@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6c.hex_8a.Thm_PersuasionNetworks_lemma_2
 -- name    : PersuasionNetworks.lemma_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:29:46.79998+00:00
 -- url     : https://prove2.me/theorems/6c8adcc9-2a93-4aad-b866-98a71524b047
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a7.hex_97.Def_CentralStrQ_Supplement_CellProbe
 -- name    : CentralStrQ_Supplement_CellProbe
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:22:42.011017+00:00
 -- url     : https://prove2.me/theorems/a797610f-66fd-4cc6-98c0-7e36ebda621c
 -- title:

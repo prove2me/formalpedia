@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_46.hex_01.Thm_SplitPMSGame_core_properties
 -- name    : SplitPMSGame.core_properties
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:12:13.125677+00:00
 -- url     : https://prove2.me/theorems/46010c3f-0b3c-4e89-84ac-77c9ecd0aed8
 -- title:

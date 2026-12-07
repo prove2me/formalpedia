@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_da.hex_c0.Def_BorderD4_LowWeightForm
 -- name    : BorderD4_LowWeightForm
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T15:59:58.167501+00:00
 -- url     : https://prove2.me/theorems/dac07d59-21b6-4e19-b696-53db5269c258
 -- title:

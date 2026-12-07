@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f0.hex_16.Thm_HousingImprove_lemma_1
 -- name    : HousingImprove.lemma_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:28:37.691642+00:00
 -- url     : https://prove2.me/theorems/f01690d4-2246-496f-80ff-b579891f3601
 -- title:

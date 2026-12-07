@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2e.hex_1d.Def_QueryDepthMIS_twoHopEvent
 -- name    : QueryDepthMIS_twoHopEvent
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T22:32:54.940006+00:00
 -- url     : https://prove2.me/theorems/2e1df344-e281-4c51-83fa-5a63f6b6ad6e
 -- title:

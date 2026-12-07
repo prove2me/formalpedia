@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_35.Thm_GlobalTheory_WeilWordGrowth_wordAct_sum
 -- name    : GlobalTheory.WeilWordGrowth.wordAct_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:26:31.200124+00:00
 -- url     : https://prove2.me/theorems/2d354d9e-1373-553e-a94b-01ffbfbb363d

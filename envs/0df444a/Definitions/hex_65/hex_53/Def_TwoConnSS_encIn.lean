@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_65.hex_53.Def_TwoConnSS_encIn
 -- name    : TwoConnSS_encIn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:45:00.28791+00:00
 -- url     : https://prove2.me/theorems/6553c5ab-f001-420d-87ca-86e26e25e4d5
 -- title:

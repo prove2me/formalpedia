@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_02.hex_24.Thm_TwoFoldOPI_Supplement_theorem_10_5
 -- name    : TwoFoldOPI.Supplement.theorem_10_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T14:09:45.376455+00:00
 -- url     : https://prove2.me/theorems/02244dc6-8d50-487c-a6b1-0b030ea9ce31
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_01.hex_00.Thm_SpatialSorting_approximating_minimal_cost
 -- name    : SpatialSorting.approximating_minimal_cost
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:56:34.532867+00:00
 -- url     : https://prove2.me/theorems/01004bcd-dd87-4dfd-aad8-671a54976e7a
 -- title:

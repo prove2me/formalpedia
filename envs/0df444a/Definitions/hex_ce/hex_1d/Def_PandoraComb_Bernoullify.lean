@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ce.hex_1d.Def_PandoraComb_Bernoullify
 -- name    : PandoraComb_Bernoullify
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:10:50.047273+00:00
 -- url     : https://prove2.me/theorems/ce1d7b2e-bc52-49c6-8669-fae813fd0ddc
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_bf.hex_cc.Thm_UnivAccel_eq_18
 -- name    : UnivAccel.eq_18
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:20:21.033192+00:00
 -- url     : https://prove2.me/theorems/bfccd514-cfcc-42c9-8e42-fd2d180a4ec7
 -- title:

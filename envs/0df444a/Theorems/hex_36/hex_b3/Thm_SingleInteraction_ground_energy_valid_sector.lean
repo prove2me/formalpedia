@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_36.hex_b3.Thm_SingleInteraction_ground_energy_valid_sector
 -- name    : SingleInteraction.ground_energy_valid_sector
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:58:38.876604+00:00
 -- url     : https://prove2.me/theorems/36b30a2d-03dd-4410-b0e6-07cc5ac8121b
 -- title:

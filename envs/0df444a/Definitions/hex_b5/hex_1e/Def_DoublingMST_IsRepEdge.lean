@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b5.hex_1e.Def_DoublingMST_IsRepEdge
 -- name    : DoublingMST_IsRepEdge
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:38:20.083348+00:00
 -- url     : https://prove2.me/theorems/b51ec8c1-d41b-4514-b552-99568dffbc1b
 -- title:

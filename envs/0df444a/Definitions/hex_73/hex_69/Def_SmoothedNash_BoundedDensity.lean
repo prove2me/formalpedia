@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_73.hex_69.Def_SmoothedNash_BoundedDensity
 -- name    : SmoothedNash_BoundedDensity
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:49:19.549306+00:00
 -- url     : https://prove2.me/theorems/73690ae7-405c-4fe1-9530-bc7612e7a53d
 -- title:

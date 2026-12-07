@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_9d.Thm_GlobalTheory_ImaginaryModulus_addEquivAddHaarChar_imA
 -- name    : GlobalTheory.ImaginaryModulus.addEquivAddHaarChar_imA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T21:03:36.161567+00:00
 -- url     : https://prove2.me/theorems/f09ddd17-2bff-534b-844f-f02c74b3b084

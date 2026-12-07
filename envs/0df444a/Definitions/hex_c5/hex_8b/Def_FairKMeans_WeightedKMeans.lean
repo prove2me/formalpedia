@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c5.hex_8b.Def_FairKMeans_WeightedKMeans
 -- name    : FairKMeans_WeightedKMeans
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:30:54.260804+00:00
 -- url     : https://prove2.me/theorems/c58b4c68-ba19-48ac-bfa8-5d6e22dfa7f3
 -- title:

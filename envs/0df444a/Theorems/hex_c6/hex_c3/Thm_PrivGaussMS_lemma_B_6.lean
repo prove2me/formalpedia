@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c6.hex_c3.Thm_PrivGaussMS_lemma_B_6
 -- name    : PrivGaussMS.lemma_B_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:11:54.150366+00:00
 -- url     : https://prove2.me/theorems/c6c31dc2-eeb2-4c97-aea2-fa409fe1f034
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c7.hex_0d.Def_PrivPCP_rsNested
 -- name    : PrivPCP_rsNested
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T21:45:28.185216+00:00
 -- url     : https://prove2.me/theorems/c70d4428-38f3-441d-9c17-6b4356b13247
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_28.hex_4f.Thm_PartPredAlloc_theorem_EC_2
 -- name    : PartPredAlloc.theorem_EC_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:16:30.953269+00:00
 -- url     : https://prove2.me/theorems/284f6c07-26fa-48aa-bf6d-57922d55b5ca
 -- title:

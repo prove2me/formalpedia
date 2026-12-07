@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_a5.Thm_GlobalTheory_T_uniformisationTorus_mono_and_factor
 -- name    : GlobalTheory.T.uniformisationTorus_mono_and_factor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:59:23.720486+00:00
 -- url     : https://prove2.me/theorems/afa59648-09d9-5c80-b48d-ad9b1bb1f92a

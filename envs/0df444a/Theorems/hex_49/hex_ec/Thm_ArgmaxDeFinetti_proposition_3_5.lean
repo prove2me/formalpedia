@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_49.hex_ec.Thm_ArgmaxDeFinetti_proposition_3_5
 -- name    : ArgmaxDeFinetti.proposition_3_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:43:57.90822+00:00
 -- url     : https://prove2.me/theorems/49ec2968-5aa0-49c7-a4b5-9b8dd78f1df3
 -- title:

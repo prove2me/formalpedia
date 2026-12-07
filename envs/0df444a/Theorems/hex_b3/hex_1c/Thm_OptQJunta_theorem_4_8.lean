@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b3.hex_1c.Thm_OptQJunta_theorem_4_8
 -- name    : OptQJunta.theorem_4_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T20:22:31.582108+00:00
 -- url     : https://prove2.me/theorems/b31cbb0e-b4b6-4d9c-959f-bd2ffe55a4d8
 -- title:

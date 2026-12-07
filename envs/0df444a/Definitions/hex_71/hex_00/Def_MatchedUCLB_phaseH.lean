@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_71.hex_00.Def_MatchedUCLB_phaseH
 -- name    : MatchedUCLB_phaseH
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:29:23.563433+00:00
 -- url     : https://prove2.me/theorems/7100b389-f14d-4c84-afe1-6d71755547b7
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_25.hex_17.Def_ProdMixedTomo_Corruption
 -- name    : ProdMixedTomo_Corruption
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:13:47.225611+00:00
 -- url     : https://prove2.me/theorems/251770f5-b030-4590-b57e-705bc2ddb35b
 -- title:

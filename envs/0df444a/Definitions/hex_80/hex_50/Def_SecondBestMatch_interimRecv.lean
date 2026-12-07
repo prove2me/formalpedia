@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_80.hex_50.Def_SecondBestMatch_interimRecv
 -- name    : SecondBestMatch_interimRecv
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:17:40.1716+00:00
 -- url     : https://prove2.me/theorems/8050fbd8-3206-40fe-8538-e70f8eca5312
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0a.hex_63.Def_ForgetAlt_Layouts
 -- name    : ForgetAlt_Layouts
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:24:09.616642+00:00
 -- url     : https://prove2.me/theorems/0a634294-3871-491d-a762-58f4edfb6b26
 -- title:

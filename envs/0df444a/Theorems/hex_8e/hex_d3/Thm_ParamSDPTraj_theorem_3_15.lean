@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8e.hex_d3.Thm_ParamSDPTraj_theorem_3_15
 -- name    : ParamSDPTraj.theorem_3_15
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:18:08.104972+00:00
 -- url     : https://prove2.me/theorems/8ed3f44e-9ae5-4688-946b-147d99e0a4e5
 -- title:

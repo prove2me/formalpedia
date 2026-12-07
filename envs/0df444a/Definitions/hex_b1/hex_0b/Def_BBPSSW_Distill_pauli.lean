@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b1.hex_0b.Def_BBPSSW_Distill_pauli
 -- name    : BBPSSW_Distill_pauli
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T03:15:32.022068+00:00
 -- url     : https://prove2.me/theorems/b10b765e-8607-4394-98dd-ac26cccd0b50
 -- title:

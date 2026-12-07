@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2d.hex_b4.Def_SkipListConc_scanStart
 -- name    : SkipListConc_scanStart
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:52:49.884702+00:00
 -- url     : https://prove2.me/theorems/2db44b3d-3980-46fd-a424-69e310260478
 -- title:

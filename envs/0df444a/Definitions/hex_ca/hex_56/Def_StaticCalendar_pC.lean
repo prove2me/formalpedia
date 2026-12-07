@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ca.hex_56.Def_StaticCalendar_pC
 -- name    : StaticCalendar_pC
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T04:26:37.235193+00:00
 -- url     : https://prove2.me/theorems/ca569d9c-7832-42b2-83d2-f2a4cc0251c1
 -- title:

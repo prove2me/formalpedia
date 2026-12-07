@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a0.hex_9c.Def_LindbladStructLearn_Supplement_HamiltonianModel
 -- name    : LindbladStructLearn_Supplement_HamiltonianModel
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:39:50.376917+00:00
 -- url     : https://prove2.me/theorems/a09cab35-395c-41a0-bc8b-cf5a35f6d5e8
 -- title:

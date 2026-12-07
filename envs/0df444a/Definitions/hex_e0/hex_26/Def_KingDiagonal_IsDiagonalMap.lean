@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e0.hex_26.Def_KingDiagonal_IsDiagonalMap
 -- name    : KingDiagonal_IsDiagonalMap
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T03:14:45.528929+00:00
 -- url     : https://prove2.me/theorems/e026c063-d2d2-4cba-b63e-bc1dd5b117ca
 -- title:

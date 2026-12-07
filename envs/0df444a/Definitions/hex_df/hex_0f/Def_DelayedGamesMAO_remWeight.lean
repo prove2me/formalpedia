@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_df.hex_0f.Def_DelayedGamesMAO_remWeight
 -- name    : DelayedGamesMAO_remWeight
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:25:32.684077+00:00
 -- url     : https://prove2.me/theorems/df0f9add-d667-4107-9d39-1702aa9c1e49
 -- title:

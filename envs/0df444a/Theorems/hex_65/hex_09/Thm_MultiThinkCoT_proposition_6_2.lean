@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_65.hex_09.Thm_MultiThinkCoT_proposition_6_2
 -- name    : MultiThinkCoT.proposition_6_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-12T06:43:28.221205+00:00
 -- url     : https://prove2.me/theorems/6509e421-6453-402a-aef4-147bb99ee401
 -- title:

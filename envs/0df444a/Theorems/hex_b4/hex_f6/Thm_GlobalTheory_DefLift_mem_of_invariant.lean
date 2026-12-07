@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_f6.Thm_GlobalTheory_DefLift_mem_of_invariant
 -- name    : GlobalTheory.DefLift.mem_of_invariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:47:48.873771+00:00
 -- url     : https://prove2.me/theorems/b4f64e70-ca2d-5c53-ab28-7f245d0c9ad8

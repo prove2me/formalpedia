@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1e.hex_99.Def_AndOrSched_fracC1
 -- name    : AndOrSched_fracC1
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:29:08.199672+00:00
 -- url     : https://prove2.me/theorems/1e99fccf-a314-43a2-9364-1f57c5aad9d4
 -- title:

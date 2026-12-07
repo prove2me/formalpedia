@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_fa.Thm_GlobalTheory_TateBaseChange_galTate_baseChange_eq_one_iff
 -- name    : GlobalTheory.TateBaseChange.galTate_baseChange_eq_one_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:13:16.726487+00:00
 -- url     : https://prove2.me/theorems/96facf82-f443-5a0f-bfc0-aa084fc6d283

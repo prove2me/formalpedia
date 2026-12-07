@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_19.hex_28.Def_NAMatchEst_U
 -- name    : NAMatchEst_U
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T02:54:04.391194+00:00
 -- url     : https://prove2.me/theorems/1928b42b-390e-458b-a153-efba16d22f1f
 -- title:

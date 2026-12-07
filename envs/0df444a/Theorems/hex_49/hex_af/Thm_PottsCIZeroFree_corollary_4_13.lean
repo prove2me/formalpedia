@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_49.hex_af.Thm_PottsCIZeroFree_corollary_4_13
 -- name    : PottsCIZeroFree.corollary_4_13
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T20:29:30.446964+00:00
 -- url     : https://prove2.me/theorems/49af2fff-fa8e-4bac-9ea1-cf7cca16988e
 -- title:

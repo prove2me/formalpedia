@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fe.hex_d3.Thm_ALAVI_theorem_1
 -- name    : ALAVI.theorem_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:40:56.106985+00:00
 -- url     : https://prove2.me/theorems/fed33b60-a5c4-49fe-85ac-57ca67786505
 -- title:

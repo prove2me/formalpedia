@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7d.hex_d1.Def_ConvexRMDP_Supplement_feasible64
 -- name    : ConvexRMDP_Supplement_feasible64
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T01:55:05.356501+00:00
 -- url     : https://prove2.me/theorems/7dd1b5b9-aa16-4f47-afad-b7fe4816f4b6
 -- title:

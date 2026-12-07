@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_24.hex_7b.Def_NeebLieExt_curv
 -- name    : NeebLieExt_curv
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:17:23.922836+00:00
 -- url     : https://prove2.me/theorems/247be58d-e201-4147-ab73-35aef7c4400a
 -- title:

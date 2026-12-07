@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_24.hex_9a.Def_PSDPolyApprox_qy
 -- name    : PSDPolyApprox_qy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T07:49:54.782382+00:00
 -- url     : https://prove2.me/theorems/249a60e2-a6d0-41e1-9a65-6541c5b5c699
 -- title:

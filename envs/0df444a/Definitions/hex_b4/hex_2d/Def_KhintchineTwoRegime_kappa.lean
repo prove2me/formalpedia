@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b4.hex_2d.Def_KhintchineTwoRegime_kappa
 -- name    : KhintchineTwoRegime_kappa
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:34:38.798116+00:00
 -- url     : https://prove2.me/theorems/b42d59f3-d27b-4bda-8378-7b6fdc3aae87
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_54.hex_a5.Def_LCPlanarSteiner_childArcs
 -- name    : LCPlanarSteiner_childArcs
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T17:05:57.417866+00:00
 -- url     : https://prove2.me/theorems/54a50102-e816-4a24-88c6-0e00a1182761
 -- title:

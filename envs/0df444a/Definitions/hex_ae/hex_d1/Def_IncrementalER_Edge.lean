@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ae.hex_d1.Def_IncrementalER_Edge
 -- name    : IncrementalER_Edge
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T17:04:12.125696+00:00
 -- url     : https://prove2.me/theorems/aed1acdc-a1ff-490d-be31-8cc589d2b74a
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_f7.Thm_GlobalTheory_CompanionTheory_GunrInert_isField_quot_iff_not_sq
 -- name    : GlobalTheory.CompanionTheory.GunrInert.isField_quot_iff_not_sq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:24:52.139694+00:00
 -- url     : https://prove2.me/theorems/1bf7146a-f346-5e3b-b4a4-457a259a2d87

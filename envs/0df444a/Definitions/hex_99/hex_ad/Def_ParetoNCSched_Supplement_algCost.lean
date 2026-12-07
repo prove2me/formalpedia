@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_99.hex_ad.Def_ParetoNCSched_Supplement_algCost
 -- name    : ParetoNCSched_Supplement_algCost
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:30:44.563622+00:00
 -- url     : https://prove2.me/theorems/99ad64af-701c-412c-a6f1-d52c71b9cd19
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e5.hex_21.Def_ProcNetStab_ExtendRevealed
 -- name    : ProcNetStab_ExtendRevealed
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T12:43:32.488305+00:00
 -- url     : https://prove2.me/theorems/e5215beb-3649-401d-a552-babfa008691b
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a5.hex_2b.Thm_TreeEdgeRankPC_lemma_4_3
 -- name    : TreeEdgeRankPC.lemma_4_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:35:45.951187+00:00
 -- url     : https://prove2.me/theorems/a52b8d38-2d9c-406a-9039-a78ff6492402
 -- title:

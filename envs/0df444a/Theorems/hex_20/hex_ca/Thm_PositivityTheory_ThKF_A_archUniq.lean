@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_ca.Thm_PositivityTheory_ThKF_A_archUniq
 -- name    : PositivityTheory.ThKF.A.archUniq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:50:10.520425+00:00
 -- url     : https://prove2.me/theorems/20cada3f-10ed-5fc3-a69c-c443620ce11e

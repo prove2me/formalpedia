@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d6.hex_64.Def_BBPSSW_Distill_BellLabel
 -- name    : BBPSSW_Distill_BellLabel
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T03:14:39.533622+00:00
 -- url     : https://prove2.me/theorems/d664add6-bd3e-47f0-be3b-a7649ca584cc
 -- title:

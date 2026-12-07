@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_96.hex_20.Def_BasketMVMNL_Algorithm
 -- name    : BasketMVMNL_Algorithm
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T10:30:47.166987+00:00
 -- url     : https://prove2.me/theorems/9620f564-d374-4746-8f10-1c1b1784670e
 -- title:

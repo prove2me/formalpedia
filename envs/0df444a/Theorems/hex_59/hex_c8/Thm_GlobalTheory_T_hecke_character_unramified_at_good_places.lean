@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_c8.Thm_GlobalTheory_T_hecke_character_unramified_at_good_places
 -- name    : GlobalTheory.T.hecke_character_unramified_at_good_places
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T05:43:15.711663+00:00
 -- url     : https://prove2.me/theorems/59c8bb2f-9053-587b-85d9-e536163fe029

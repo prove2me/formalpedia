@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_54.hex_91.Thm_DPVerify_integral_bound
 -- name    : DPVerify.integral_bound
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:53:28.093805+00:00
 -- url     : https://prove2.me/theorems/54910f8f-b45f-47eb-b5d7-a580e7dc0200
 -- title:

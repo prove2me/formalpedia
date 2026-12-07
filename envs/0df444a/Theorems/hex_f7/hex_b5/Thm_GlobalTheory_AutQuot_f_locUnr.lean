@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_b5.Thm_GlobalTheory_AutQuot_f_locUnr
 -- name    : GlobalTheory.AutQuot.f_locUnr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T20:16:26.439493+00:00
 -- url     : https://prove2.me/theorems/f7b517e6-00d9-524a-b2a9-e65b403dced7

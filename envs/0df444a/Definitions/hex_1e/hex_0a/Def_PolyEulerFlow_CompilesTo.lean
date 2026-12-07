@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1e.hex_0a.Def_PolyEulerFlow_CompilesTo
 -- name    : PolyEulerFlow_CompilesTo
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:19:50.485287+00:00
 -- url     : https://prove2.me/theorems/1e0a0720-b79f-4d41-b558-d342ade41446
 -- title:

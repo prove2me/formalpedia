@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_03.hex_ae.Def_FewInnerTSP_Charges
 -- name    : FewInnerTSP_Charges
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:30:39.527202+00:00
 -- url     : https://prove2.me/theorems/03aee8f2-c382-4275-bb33-cdc87a0b5252
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1e.hex_ff.Thm_GraphonCheeger_Supplement_theorem_2_17
 -- name    : GraphonCheeger.Supplement.theorem_2_17
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:24:43.224359+00:00
 -- url     : https://prove2.me/theorems/1effe287-0af0-4de9-843e-84b3147ab2b0
 -- title:

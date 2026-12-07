@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2c.hex_78.Def_GraphNNSphere_improvingDirs
 -- name    : GraphNNSphere_improvingDirs
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:39:59.1991+00:00
 -- url     : https://prove2.me/theorems/2c78c984-d71e-47e3-943c-0e0b8a6fb183
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9a.hex_a8.Def_BlockBochner_Wt
 -- name    : BlockBochner_Wt
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:36:48.325906+00:00
 -- url     : https://prove2.me/theorems/9aa8ec45-710f-4d99-a6e7-329d62ff4f4c
 -- title:

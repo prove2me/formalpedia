@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_21.hex_10.Def_QuantumHMMR_CopyTest
 -- name    : QuantumHMMR_CopyTest
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:36:04.921178+00:00
 -- url     : https://prove2.me/theorems/2110277e-e2ed-4be1-a39c-7c12fcf58bc7
 -- title:

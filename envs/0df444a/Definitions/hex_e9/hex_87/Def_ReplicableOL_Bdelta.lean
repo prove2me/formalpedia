@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e9.hex_87.Def_ReplicableOL_Bdelta
 -- name    : ReplicableOL_Bdelta
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:45:23.329097+00:00
 -- url     : https://prove2.me/theorems/e9876004-338e-42a7-a414-df08b66d6c84
 -- title:

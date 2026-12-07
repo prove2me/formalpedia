@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_aa.Thm_GlobalTheory_LatCoef_coef_of_local_vacuum
 -- name    : GlobalTheory.LatCoef.coef_of_local_vacuum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T20:48:17.671629+00:00
 -- url     : https://prove2.me/theorems/30aa7068-a925-5733-8460-8010d2b21375

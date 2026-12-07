@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_19.hex_99.Def_PRUPermLayer_noPlusSub
 -- name    : PRUPermLayer_noPlusSub
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:27:03.314077+00:00
 -- url     : https://prove2.me/theorems/19990220-d6f9-469a-b81f-df8817374202
 -- title:

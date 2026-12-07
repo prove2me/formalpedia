@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_40.Thm_P2M_GlobalTheory_FourierIsolation_at_realAd_mul__da907174171e
 -- name    : P2M_GlobalTheory_FourierIsolation_at_realAd_mul__da907174171e
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:28:35.628104+00:00
 -- url     : https://prove2.me/theorems/2340d0a3-d572-558f-9f7c-0e4bcc9c5a32

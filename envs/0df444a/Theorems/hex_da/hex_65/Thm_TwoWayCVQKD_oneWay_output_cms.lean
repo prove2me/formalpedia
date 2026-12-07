@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_da.hex_65.Thm_TwoWayCVQKD_oneWay_output_cms
 -- name    : TwoWayCVQKD.oneWay_output_cms
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:47:17.448365+00:00
 -- url     : https://prove2.me/theorems/da65c0da-b407-4814-9fe3-d0aa1455116b
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a9.hex_90.Thm_SpikyCVP_lemma_2_1
 -- name    : SpikyCVP.lemma_2_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T04:52:32.233496+00:00
 -- url     : https://prove2.me/theorems/a9908352-fb43-47b1-b3a1-2058fab85752
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b9.hex_20.Def_RobustBoolPCSP_Supplement_BoolOps
 -- name    : RobustBoolPCSP_Supplement_BoolOps
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:21:55.368147+00:00
 -- url     : https://prove2.me/theorems/b92006b1-920b-425d-81e9-b04b62b32b9f
 -- title:

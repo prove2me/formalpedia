@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_9e.Thm_GlobalTheory_InertRhoLaw_rho_law
 -- name    : GlobalTheory.InertRhoLaw.rho_law
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:43:00.249969+00:00
 -- url     : https://prove2.me/theorems/919e8994-69c8-5a94-a57d-128570f1889d

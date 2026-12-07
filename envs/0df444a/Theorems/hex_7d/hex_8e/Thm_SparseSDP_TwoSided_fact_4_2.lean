@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7d.hex_8e.Thm_SparseSDP_TwoSided_fact_4_2
 -- name    : SparseSDP.TwoSided.fact_4_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:56:35.970534+00:00
 -- url     : https://prove2.me/theorems/7d8ed770-377b-4960-9026-419d7ff2b557
 -- title:

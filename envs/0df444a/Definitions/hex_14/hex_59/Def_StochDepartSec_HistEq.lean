@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_14.hex_59.Def_StochDepartSec_HistEq
 -- name    : StochDepartSec_HistEq
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:57:04.223054+00:00
 -- url     : https://prove2.me/theorems/14590dfc-9af1-40ee-82ad-d2de0aca3a43
 -- title:

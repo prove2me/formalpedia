@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_19.hex_03.Def_SteinerCutDominants_DefinesFacet
 -- name    : SteinerCutDominants_DefinesFacet
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:16:59.214347+00:00
 -- url     : https://prove2.me/theorems/1903a089-2ce8-4882-83b0-94e766a56a6b
 -- title:

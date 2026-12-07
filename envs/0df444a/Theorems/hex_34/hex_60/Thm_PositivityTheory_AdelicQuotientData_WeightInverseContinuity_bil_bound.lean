@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_60.Thm_PositivityTheory_AdelicQuotientData_WeightInverseContinuity_bil_bound
 -- name    : PositivityTheory.AdelicQuotientData.WeightInverseContinuity.bil_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:29:10.238647+00:00
 -- url     : https://prove2.me/theorems/34603a73-f765-52cd-b1ea-6c302ae7f234

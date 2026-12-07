@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f5.hex_2d.Def_CSPSubsample_fPoly
 -- name    : CSPSubsample_fPoly
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:18:31.451803+00:00
 -- url     : https://prove2.me/theorems/f52de115-4b50-4ed4-941e-61c4e97343f4
 -- title:

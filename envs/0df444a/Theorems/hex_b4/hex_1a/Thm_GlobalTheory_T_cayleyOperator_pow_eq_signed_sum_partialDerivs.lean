@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_1a.Thm_GlobalTheory_T_cayleyOperator_pow_eq_signed_sum_partialDerivs
 -- name    : GlobalTheory.T.cayleyOperator_pow_eq_signed_sum_partialDerivs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:02:42.937234+00:00
 -- url     : https://prove2.me/theorems/b41a2fa6-8e34-533c-9e42-227c18518a3d

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_90.hex_0d.Thm_SilverRateSC_theorem_1_1
 -- name    : SilverRateSC.theorem_1_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:46:22.389232+00:00
 -- url     : https://prove2.me/theorems/900d6680-99ed-4b0c-8497-3885113baea4
 -- title:

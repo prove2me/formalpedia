@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e3.hex_dd.Def_CalibeatBandit_ProtocolRun
 -- name    : CalibeatBandit_ProtocolRun
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:39:43.741444+00:00
 -- url     : https://prove2.me/theorems/e3dd6ce5-b240-4c57-9e4d-aa8054545507
 -- title:

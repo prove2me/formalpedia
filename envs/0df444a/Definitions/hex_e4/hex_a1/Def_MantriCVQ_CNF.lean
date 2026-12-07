@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e4.hex_a1.Def_MantriCVQ_CNF
 -- name    : MantriCVQ_CNF
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:08:13.840716+00:00
 -- url     : https://prove2.me/theorems/e4a18ee1-4e8b-4fbb-a785-8fc0abef9343
 -- title:

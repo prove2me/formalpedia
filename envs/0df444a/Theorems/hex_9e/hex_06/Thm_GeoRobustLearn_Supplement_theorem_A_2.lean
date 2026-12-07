@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9e.hex_06.Thm_GeoRobustLearn_Supplement_theorem_A_2
 -- name    : GeoRobustLearn.Supplement.theorem_A_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:39:12.320189+00:00
 -- url     : https://prove2.me/theorems/9e063682-0407-4478-b6e7-726ffa1516a0
 -- title:

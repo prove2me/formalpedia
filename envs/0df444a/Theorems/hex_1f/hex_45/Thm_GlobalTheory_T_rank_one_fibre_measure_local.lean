@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_45.Thm_GlobalTheory_T_rank_one_fibre_measure_local
 -- name    : GlobalTheory.T.rank_one_fibre_measure_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:17:45.623576+00:00
 -- url     : https://prove2.me/theorems/1f456212-a95d-5f9e-aec0-d6fbcd1f5ce0

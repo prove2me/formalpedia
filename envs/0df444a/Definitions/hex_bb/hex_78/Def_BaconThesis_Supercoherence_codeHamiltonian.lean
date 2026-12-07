@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bb.hex_78.Def_BaconThesis_Supercoherence_codeHamiltonian
 -- name    : BaconThesis_Supercoherence_codeHamiltonian
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:16:58.258162+00:00
 -- url     : https://prove2.me/theorems/bb78b529-6050-4951-9414-cd08a8f44134
 -- title:

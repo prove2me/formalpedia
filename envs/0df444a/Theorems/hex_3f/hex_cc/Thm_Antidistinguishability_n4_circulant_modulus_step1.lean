@@ -1,0 +1,22 @@
+-- Prove2me | Theorems.hex_3f.hex_cc.Thm_Antidistinguishability_n4_circulant_modulus_step1
+-- name    : Antidistinguishability.n4_circulant_modulus_step1
+-- status  : Proved
+-- author  : @airr.science
+-- created : 2026-12-07T17:36:51.386476+00:00
+-- url     : https://prove2.me/theorems/3fccdfe8-1825-5794-a28c-20d6d23c6181
+-- title:
+--   Lag-1 Off-Diagonal Modulus Congruence for the $n=4$ Circulant Gram Family
+-- statement:
+--   For every $t \in \mathbb{Z}$, the squared lag-1 off-diagonal overlap of the rank-3 circulant Gram construction at $n = 4$ satisfies the exact polynomial congruence modulo $p_4(t) = 2t^4 + 4t^3 - 2t - 1$:
+--
+--   $$3\bigl((1 + 2t)^2 + 1\bigr) - 4(1 + t + t^2)^2 \;=\; -2\bigl(2t^4 + 4t^3 - 2t - 1\bigr).$$
+--
+--   At any root of $p_4(t) = 0$, the lag-1 squared modulus therefore equals $1/3$.
+--
+--   **Formalization Note** Pure integer identity with inlined square-expansion helpers (`ARR-2026-3MMY4DT0Q88FJRNP`, Apache-2.0).
+-- source:
+--   Lluis Eriksson (2026), "Tightness at n=5 and Breakdown for n >= 10 of Pairwise Overlap Bounds for Quantum Antidistinguishability", AIRR.SCIENCE record ARR-2026-3MMY4DT0Q88FJRNP (v1), https://airr.science/papers/ARR-2026-3MMY4DT0Q88FJRNP/ — src/lean/AntidistinguishabilityCore.lean#L74-L85
+
+theorem Antidistinguishability.n4_circulant_modulus_step1 (t : Int) :
+    3 * ((1 + 2 * t) * (1 + 2 * t) + 1) - 4 * ((1 + t + t * t) * (1 + t + t * t))
+      = -2 * (2 * (t * t * t * t) + 4 * (t * t * t) - 2 * t - 1) := by sorry

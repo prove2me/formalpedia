@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1e.hex_2b.Thm_MultimodularDocks_marginal_dock
 -- name    : MultimodularDocks.marginal_dock
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:35:28.261285+00:00
 -- url     : https://prove2.me/theorems/1e2b0567-c601-4053-819b-0e1a45e4cd64
 -- title:

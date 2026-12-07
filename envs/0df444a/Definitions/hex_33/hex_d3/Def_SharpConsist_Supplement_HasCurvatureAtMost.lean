@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_33.hex_d3.Def_SharpConsist_Supplement_HasCurvatureAtMost
 -- name    : SharpConsist_Supplement_HasCurvatureAtMost
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:21:35.410277+00:00
 -- url     : https://prove2.me/theorems/33d35c8e-0a2b-47b4-a112-d368dc7b84a4
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d6.hex_40.Def_SpectrumLB_fAOp
 -- name    : SpectrumLB_fAOp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:36:39.479331+00:00
 -- url     : https://prove2.me/theorems/d640c51e-a6f1-4345-8cc9-3fd987179e0d
 -- title:

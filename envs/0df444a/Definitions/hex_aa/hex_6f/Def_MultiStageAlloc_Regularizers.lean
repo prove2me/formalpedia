@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_aa.hex_6f.Def_MultiStageAlloc_Regularizers
 -- name    : MultiStageAlloc_Regularizers
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:29:53.121219+00:00
 -- url     : https://prove2.me/theorems/aa6f9e3f-9c3a-4bd6-bda1-c5687f05794d
 -- title:

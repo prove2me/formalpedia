@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_06.hex_1f.Thm_ROLDescent_lemma_5_4_claim
 -- name    : ROLDescent.lemma_5_4_claim
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T21:44:21.852189+00:00
 -- url     : https://prove2.me/theorems/061fc23d-b4c1-4fd0-9f79-3726817903e4
 -- title:

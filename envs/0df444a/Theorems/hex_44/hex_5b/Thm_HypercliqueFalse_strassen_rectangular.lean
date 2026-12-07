@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_44.hex_5b.Thm_HypercliqueFalse_strassen_rectangular
 -- name    : HypercliqueFalse.strassen_rectangular
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T17:30:54.970233+00:00
 -- url     : https://prove2.me/theorems/445b2eef-c164-424a-b2fc-c36d543d9f4c
 -- title:

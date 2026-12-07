@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c9.hex_e6.Def_VDCyclePack_value
 -- name    : VDCyclePack_value
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T13:08:19.262572+00:00
 -- url     : https://prove2.me/theorems/c9e63a08-3118-42a0-b75d-a9cb143792e8
 -- title:

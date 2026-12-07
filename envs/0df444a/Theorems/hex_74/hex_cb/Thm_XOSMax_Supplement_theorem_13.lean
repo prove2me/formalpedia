@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_74.hex_cb.Thm_XOSMax_Supplement_theorem_13
 -- name    : XOSMax.Supplement.theorem_13
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-27T01:38:10.442429+00:00
 -- url     : https://prove2.me/theorems/74cb64b5-1b60-550f-b469-49ae75082958
 -- title:

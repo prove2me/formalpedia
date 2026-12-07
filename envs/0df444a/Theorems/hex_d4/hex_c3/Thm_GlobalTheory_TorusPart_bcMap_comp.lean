@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_c3.Thm_GlobalTheory_TorusPart_bcMap_comp
 -- name    : GlobalTheory.TorusPart.bcMap_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:16:23.386274+00:00
 -- url     : https://prove2.me/theorems/d4c38d23-ff91-5596-825d-66edd8b8b011

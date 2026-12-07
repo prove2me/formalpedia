@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_db.hex_95.Thm_PfisterCEP_hasDerivAt_smul_unique
 -- name    : PfisterCEP.hasDerivAt_smul_unique
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:26:05.77161+00:00
 -- url     : https://prove2.me/theorems/db9573a9-1855-4ed6-af49-ad994c51192c
 -- title:

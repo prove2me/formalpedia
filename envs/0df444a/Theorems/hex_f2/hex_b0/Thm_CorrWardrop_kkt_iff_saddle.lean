@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f2.hex_b0.Thm_CorrWardrop_kkt_iff_saddle
 -- name    : CorrWardrop.kkt_iff_saddle
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:29:14.534583+00:00
 -- url     : https://prove2.me/theorems/f2b00daf-53e2-4e53-a673-fbd709487ef0
 -- title:

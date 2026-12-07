@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_55.hex_27.Def_MarkovSA_IsSmoothNorm
 -- name    : MarkovSA_IsSmoothNorm
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:50:09.010654+00:00
 -- url     : https://prove2.me/theorems/55274ae6-28f9-4a40-8015-5919b345aa78
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_88.hex_c9.Def_CoCoNet_Lmat
 -- name    : CoCoNet_Lmat
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:25:59.777934+00:00
 -- url     : https://prove2.me/theorems/88c98edd-f274-4c49-a436-f3af00d9b19e
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_59.Thm_GlobalTheory_LeviFrameH_form_herm
 -- name    : GlobalTheory.LeviFrameH.form_herm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:11:37.161246+00:00
 -- url     : https://prove2.me/theorems/f959a1a4-1cc1-5c26-a967-a9aa733d1bd9

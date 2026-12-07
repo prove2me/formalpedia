@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_87.Thm_UpperTheory_V_Ws_nn
 -- name    : UpperTheory.V.Ws.nn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:37:18.199066+00:00
 -- url     : https://prove2.me/theorems/a48734be-8a59-57d2-b67c-31c91fe320b5

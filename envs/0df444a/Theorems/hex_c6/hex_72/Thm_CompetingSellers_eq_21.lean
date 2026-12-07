@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c6.hex_72.Thm_CompetingSellers_eq_21
 -- name    : CompetingSellers.eq_21
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:10:31.215361+00:00
 -- url     : https://prove2.me/theorems/c672934b-bc69-40d1-9faf-0c4cba47f83d
 -- title:

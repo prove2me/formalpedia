@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_d0.Thm_PositivityTheory_AdelicQuotientData_UnipotentMeasureProperties_row_mul
 -- name    : PositivityTheory.AdelicQuotientData.UnipotentMeasureProperties.row_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:30:27.875608+00:00
 -- url     : https://prove2.me/theorems/96d00f92-c239-5789-a995-bc5c7e5ac39f

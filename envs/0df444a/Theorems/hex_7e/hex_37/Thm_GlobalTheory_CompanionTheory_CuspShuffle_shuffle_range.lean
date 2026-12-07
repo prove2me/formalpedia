@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_37.Thm_GlobalTheory_CompanionTheory_CuspShuffle_shuffle_range
 -- name    : GlobalTheory.CompanionTheory.CuspShuffle.shuffle_range
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:28:48.444118+00:00
 -- url     : https://prove2.me/theorems/7e37e435-db91-59de-8c12-26093380abf5

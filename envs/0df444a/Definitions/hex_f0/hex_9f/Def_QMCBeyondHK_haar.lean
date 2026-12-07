@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f0.hex_9f.Def_QMCBeyondHK_haar
 -- name    : QMCBeyondHK_haar
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:34:59.28319+00:00
 -- url     : https://prove2.me/theorems/f09f278d-33b3-4e54-8398-6ef46c937c02
 -- title:

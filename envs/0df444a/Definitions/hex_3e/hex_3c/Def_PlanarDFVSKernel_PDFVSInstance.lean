@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3e.hex_3c.Def_PlanarDFVSKernel_PDFVSInstance
 -- name    : PlanarDFVSKernel_PDFVSInstance
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:35:13.495704+00:00
 -- url     : https://prove2.me/theorems/3e3c8d63-a316-4732-a767-5769df962b3c
 -- title:

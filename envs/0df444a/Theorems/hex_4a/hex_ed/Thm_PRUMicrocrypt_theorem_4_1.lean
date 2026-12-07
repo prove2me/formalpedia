@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4a.hex_ed.Thm_PRUMicrocrypt_theorem_4_1
 -- name    : PRUMicrocrypt.theorem_4_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T22:28:51.660222+00:00
 -- url     : https://prove2.me/theorems/4aedad51-19f7-432d-93a9-9c4c13fc0a0c
 -- title:

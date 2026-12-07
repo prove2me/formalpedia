@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_43.hex_cb.Thm_SmoothBerr_Supplement_theorem_2_3
 -- name    : SmoothBerr.Supplement.theorem_2_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:56:48.611534+00:00
 -- url     : https://prove2.me/theorems/43cbb04a-29db-423b-bbb1-516cc248e513
 -- title:

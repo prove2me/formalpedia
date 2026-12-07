@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_0e.hex_bf.Thm_RiskBalancingMNL_lemma_1
 -- name    : RiskBalancingMNL.lemma_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T12:43:29.660866+00:00
 -- url     : https://prove2.me/theorems/0ebf8817-b562-4c3f-83d6-a73f66fe319e
 -- title:

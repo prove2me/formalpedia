@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b6.hex_cf.Thm_MultiServerAppt_phase_type_representation
 -- name    : MultiServerAppt.phase_type_representation
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:01:38.530129+00:00
 -- url     : https://prove2.me/theorems/b6cfc612-8200-4fc8-b3bc-6eb2d48e669f
 -- title:

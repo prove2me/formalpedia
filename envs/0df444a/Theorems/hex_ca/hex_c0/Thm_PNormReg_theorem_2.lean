@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ca.hex_c0.Thm_PNormReg_theorem_2
 -- name    : PNormReg.theorem_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:41:08.96114+00:00
 -- url     : https://prove2.me/theorems/cac04aef-6f74-41e4-b89d-2c9ebdd72e5a
 -- title:

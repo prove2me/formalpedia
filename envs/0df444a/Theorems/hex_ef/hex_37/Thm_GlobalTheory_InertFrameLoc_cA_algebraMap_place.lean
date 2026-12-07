@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_37.Thm_GlobalTheory_InertFrameLoc_cA_algebraMap_place
 -- name    : GlobalTheory.InertFrameLoc.cA_algebraMap_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:46:45.345037+00:00
 -- url     : https://prove2.me/theorems/ef373a3f-7af0-5c0e-ba87-2f9c69a0b165

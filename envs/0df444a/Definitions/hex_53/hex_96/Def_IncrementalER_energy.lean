@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_53.hex_96.Def_IncrementalER_energy
 -- name    : IncrementalER_energy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T17:04:22.532848+00:00
 -- url     : https://prove2.me/theorems/53964885-73f8-45dd-945c-cab4296de2e0
 -- title:

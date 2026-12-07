@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c5.hex_c1.Def_LocalPush_Supplement_QueryAlg
 -- name    : LocalPush_Supplement_QueryAlg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:18:57.006333+00:00
 -- url     : https://prove2.me/theorems/c5c15715-1098-40c3-a10f-d4239ebb2168
 -- title:

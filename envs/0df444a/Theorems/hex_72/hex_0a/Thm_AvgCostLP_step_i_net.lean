@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_72.hex_0a.Thm_AvgCostLP_step_i_net
 -- name    : AvgCostLP.step_i_net
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:30:26.981032+00:00
 -- url     : https://prove2.me/theorems/720a76e8-3a9a-4144-b250-55a240440646
 -- title:

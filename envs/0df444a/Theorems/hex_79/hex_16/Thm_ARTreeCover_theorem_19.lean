@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_79.hex_16.Thm_ARTreeCover_theorem_19
 -- name    : ARTreeCover.theorem_19
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:56:19.222821+00:00
 -- url     : https://prove2.me/theorems/791632df-1a91-4c50-bcdb-806b4200dc3a
 -- title:

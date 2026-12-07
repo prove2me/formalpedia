@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_12.hex_86.Def_PolyContract_CutForm
 -- name    : PolyContract_CutForm
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:40:44.275195+00:00
 -- url     : https://prove2.me/theorems/12862689-501e-4070-8a72-37cee02619f6
 -- title:

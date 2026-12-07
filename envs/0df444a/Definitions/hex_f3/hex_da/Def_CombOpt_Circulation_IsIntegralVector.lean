@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f3.hex_da.Def_CombOpt_Circulation_IsIntegralVector
 -- name    : CombOpt_Circulation_IsIntegralVector
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:00:20.774855+00:00
 -- url     : https://prove2.me/theorems/f3da394a-3fe0-431a-a2c2-e1039d708317
 -- title:

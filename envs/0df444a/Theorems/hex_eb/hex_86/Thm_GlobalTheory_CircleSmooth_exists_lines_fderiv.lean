@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_86.Thm_GlobalTheory_CircleSmooth_exists_lines_fderiv
 -- name    : GlobalTheory.CircleSmooth.exists_lines_fderiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:50:11.77151+00:00
 -- url     : https://prove2.me/theorems/eb86befa-0031-511b-af18-3f38e7e60ff7

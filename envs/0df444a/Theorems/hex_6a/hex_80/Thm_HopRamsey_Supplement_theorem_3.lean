@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6a.hex_80.Thm_HopRamsey_Supplement_theorem_3
 -- name    : HopRamsey.Supplement.theorem_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:08:31.868714+00:00
 -- url     : https://prove2.me/theorems/6a80b0f1-dc20-4391-8f80-97ca91bcfdba
 -- title:

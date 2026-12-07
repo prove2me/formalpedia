@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_b8.Thm_UpperTheory_ConvolutionTheory_Tf_convZ
 -- name    : UpperTheory.ConvolutionTheory.Tf.convZ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:36:09.090479+00:00
 -- url     : https://prove2.me/theorems/26b853d0-12e1-5d65-939b-cbc27531be99

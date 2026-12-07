@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_70.hex_81.Def_AGProxGap_Supplement_codeDist
 -- name    : AGProxGap_Supplement_codeDist
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:14:01.019777+00:00
 -- url     : https://prove2.me/theorems/7081a666-5a2e-4769-af9c-9ca026ff6c96
 -- title:

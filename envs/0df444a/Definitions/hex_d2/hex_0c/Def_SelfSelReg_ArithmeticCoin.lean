@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d2.hex_0c.Def_SelfSelReg_ArithmeticCoin
 -- name    : SelfSelReg_ArithmeticCoin
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:45:57.607466+00:00
 -- url     : https://prove2.me/theorems/d20ce369-312e-42b4-a45c-b10340a10247
 -- title:

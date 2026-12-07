@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d0.hex_d0.Def_ReplicableOL_Supplement_IsThm3Chain
 -- name    : ReplicableOL_Supplement_IsThm3Chain
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:22:02.407696+00:00
 -- url     : https://prove2.me/theorems/d0d02bdf-9af4-41f9-858d-b0ca8abe81e0
 -- title:

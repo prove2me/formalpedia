@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_09.hex_b9.Def_InfHorizonVP_valueFn
 -- name    : InfHorizonVP_valueFn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:18:13.23666+00:00
 -- url     : https://prove2.me/theorems/09b96b06-bfd5-4a3a-92fc-632a0c22172f
 -- title:

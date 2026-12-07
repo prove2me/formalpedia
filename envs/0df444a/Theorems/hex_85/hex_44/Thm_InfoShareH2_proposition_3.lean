@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_85.hex_44.Thm_InfoShareH2_proposition_3
 -- name    : InfoShareH2.proposition_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:28:44.977688+00:00
 -- url     : https://prove2.me/theorems/8544d51a-db12-46d4-8984-84c8c08215d4
 -- title:

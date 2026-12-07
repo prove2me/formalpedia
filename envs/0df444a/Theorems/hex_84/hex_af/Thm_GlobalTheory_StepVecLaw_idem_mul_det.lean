@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_af.Thm_GlobalTheory_StepVecLaw_idem_mul_det
 -- name    : GlobalTheory.StepVecLaw.idem_mul_det
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:03:52.474479+00:00
 -- url     : https://prove2.me/theorems/84af9244-8f3a-54df-8031-c6f08f412a04

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_14.hex_99.Def_MetricMinTest_Tester_stopTime
 -- name    : MetricMinTest_Tester_stopTime
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:07:00.971932+00:00
 -- url     : https://prove2.me/theorems/14991679-998c-4753-9ac2-201b6a2948ae
 -- title:

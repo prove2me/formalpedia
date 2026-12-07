@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ce.hex_03.Thm_ProjFPOracle_lemma_4
 -- name    : ProjFPOracle.lemma_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:33:13.497457+00:00
 -- url     : https://prove2.me/theorems/ce03b87d-7499-40b9-84d6-1f044d403fec
 -- title:

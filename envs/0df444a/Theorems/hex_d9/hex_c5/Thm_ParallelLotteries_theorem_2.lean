@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d9.hex_c5.Thm_ParallelLotteries_theorem_2
 -- name    : ParallelLotteries.theorem_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:37:03.100468+00:00
 -- url     : https://prove2.me/theorems/d9c5dfcb-bf44-4188-85cc-ea9aa5e7952b
 -- title:

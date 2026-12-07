@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ac.hex_d7.Def_QVolTransducer_gridIdx
 -- name    : QVolTransducer_gridIdx
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:22:10.050352+00:00
 -- url     : https://prove2.me/theorems/acd77f04-148f-4624-91b4-1488f3a1f08a
 -- title:

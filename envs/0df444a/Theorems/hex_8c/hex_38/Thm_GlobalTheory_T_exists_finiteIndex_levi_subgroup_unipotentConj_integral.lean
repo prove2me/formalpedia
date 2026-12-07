@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_38.Thm_GlobalTheory_T_exists_finiteIndex_levi_subgroup_unipotentConj_integral
 -- name    : GlobalTheory.T.exists_finiteIndex_levi_subgroup_unipotentConj_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:06:25.495136+00:00
 -- url     : https://prove2.me/theorems/8c38bc88-5b7e-534f-bdcf-9cc97f365bad

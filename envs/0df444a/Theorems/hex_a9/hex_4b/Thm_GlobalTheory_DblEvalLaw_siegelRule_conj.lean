@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_4b.Thm_GlobalTheory_DblEvalLaw_siegelRule_conj
 -- name    : GlobalTheory.DblEvalLaw.siegelRule_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:30:09.120619+00:00
 -- url     : https://prove2.me/theorems/a94b077b-e064-5bd0-9ff4-4a3dc79afeb3

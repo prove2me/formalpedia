@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_9c.Thm_P2M_GlobalTheory_DepthZeroSer_serFix_of_locS__b2498fd2be7c
 -- name    : P2M_GlobalTheory_DepthZeroSer_serFix_of_locS__b2498fd2be7c
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:25:05.617215+00:00
 -- url     : https://prove2.me/theorems/419cd3aa-e3fb-5e36-9430-096201c2a60d

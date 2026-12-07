@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ee.hex_30.Def_GMFGLearn_FiniteLayer
 -- name    : GMFGLearn_FiniteLayer
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:54:14.405235+00:00
 -- url     : https://prove2.me/theorems/ee303eb9-d7db-4b49-951b-e7ffe9fd9bd0
 -- title:

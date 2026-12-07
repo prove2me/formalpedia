@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2b.hex_cf.Thm_FuchsThesis_Daroczy_eq_2_122
 -- name    : FuchsThesis.Daroczy.eq_2_122
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T15:22:27.807441+00:00
 -- url     : https://prove2.me/theorems/2bcfe751-012e-4c7d-b5ba-f94214d5ca76
 -- title:

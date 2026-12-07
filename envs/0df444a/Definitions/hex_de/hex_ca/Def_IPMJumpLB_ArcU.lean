@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_de.hex_ca.Def_IPMJumpLB_ArcU
 -- name    : IPMJumpLB_ArcU
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:28:11.062996+00:00
 -- url     : https://prove2.me/theorems/deca58d2-f809-4964-8abd-e837ac4eefaa
 -- title:

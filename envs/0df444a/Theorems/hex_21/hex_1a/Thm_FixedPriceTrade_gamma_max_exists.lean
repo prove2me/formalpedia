@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_21.hex_1a.Thm_FixedPriceTrade_gamma_max_exists
 -- name    : FixedPriceTrade.gamma_max_exists
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:41:30.80424+00:00
 -- url     : https://prove2.me/theorems/211aea73-c306-4b86-9059-e88fb67b361f
 -- title:

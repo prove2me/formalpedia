@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_02.Thm_GlobalTheory_RankChart_Extend_exists_sb_extension
 -- name    : GlobalTheory.RankChart.Extend.exists_sb_extension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:56:28.776187+00:00
 -- url     : https://prove2.me/theorems/bf02ee6d-d34a-5877-a172-514bf37d1b59

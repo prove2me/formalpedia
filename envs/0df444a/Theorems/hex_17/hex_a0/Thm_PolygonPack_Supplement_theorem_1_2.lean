@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_17.hex_a0.Thm_PolygonPack_Supplement_theorem_1_2
 -- name    : PolygonPack.Supplement.theorem_1_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:15:06.507111+00:00
 -- url     : https://prove2.me/theorems/17a0a7d9-0cea-4752-918b-a87c38e27829
 -- title:

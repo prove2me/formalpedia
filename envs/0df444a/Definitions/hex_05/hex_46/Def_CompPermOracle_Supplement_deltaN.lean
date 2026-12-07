@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_05.hex_46.Def_CompPermOracle_Supplement_deltaN
 -- name    : CompPermOracle_Supplement_deltaN
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:47:13.242728+00:00
 -- url     : https://prove2.me/theorems/0546929d-571b-43a0-bd47-ae09126ae122
 -- title:

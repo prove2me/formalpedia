@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0f.hex_16.Def_AltRegret_lossAt
 -- name    : AltRegret_lossAt
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T23:59:37.733737+00:00
 -- url     : https://prove2.me/theorems/0f1695fa-3331-468d-959e-3aee73fd0ae0
 -- title:

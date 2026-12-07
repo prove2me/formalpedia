@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_be.hex_7e.Def_PADMPriv_padmIter
 -- name    : PADMPriv_padmIter
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:09:06.468666+00:00
 -- url     : https://prove2.me/theorems/be7e161e-f680-415d-bb54-2f33a6db41bf
 -- title:

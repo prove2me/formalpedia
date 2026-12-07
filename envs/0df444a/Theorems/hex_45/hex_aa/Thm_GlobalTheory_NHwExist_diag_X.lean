@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_aa.Thm_GlobalTheory_NHwExist_diag_X
 -- name    : GlobalTheory.NHwExist.diag_X
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:52:45.638486+00:00
 -- url     : https://prove2.me/theorems/45aaf1a0-c773-5a05-b91a-4f4c5e7c20d5

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_0b.hex_3f.Thm_NearestDSM_lemma_3_16
 -- name    : NearestDSM.lemma_3_16
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:20:10.439234+00:00
 -- url     : https://prove2.me/theorems/0b3fe5e8-57d2-4e55-b257-9ae93955ce90
 -- title:

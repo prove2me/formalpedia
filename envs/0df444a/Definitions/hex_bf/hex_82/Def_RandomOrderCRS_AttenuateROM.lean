@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bf.hex_82.Def_RandomOrderCRS_AttenuateROM
 -- name    : RandomOrderCRS_AttenuateROM
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:21:09.722692+00:00
 -- url     : https://prove2.me/theorems/bf820006-b105-4245-b55d-372b7bf4f80f
 -- title:

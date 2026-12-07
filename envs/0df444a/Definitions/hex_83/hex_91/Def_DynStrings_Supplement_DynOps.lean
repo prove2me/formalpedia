@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_83.hex_91.Def_DynStrings_Supplement_DynOps
 -- name    : DynStrings_Supplement_DynOps
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:51:11.373741+00:00
 -- url     : https://prove2.me/theorems/83918b46-3f14-41a7-83fe-aa231dd59a5c
 -- title:

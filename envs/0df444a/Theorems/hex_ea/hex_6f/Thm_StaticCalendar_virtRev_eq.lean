@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ea.hex_6f.Thm_StaticCalendar_virtRev_eq
 -- name    : StaticCalendar.virtRev_eq
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T04:28:41.628696+00:00
 -- url     : https://prove2.me/theorems/ea6fe25c-99ae-48ac-bb4c-88aee7829399
 -- title:

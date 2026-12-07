@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e6.hex_dc.Def_ParamSDPTraj_MultiValuedAt
 -- name    : ParamSDPTraj_MultiValuedAt
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:12:37.354895+00:00
 -- url     : https://prove2.me/theorems/e6dc94bc-3f85-4c14-bc0a-d841c01052c9
 -- title:

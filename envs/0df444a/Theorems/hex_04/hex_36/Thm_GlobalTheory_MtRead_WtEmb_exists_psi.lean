@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_36.Thm_GlobalTheory_MtRead_WtEmb_exists_psi
 -- name    : GlobalTheory.MtRead.WtEmb.exists_psi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:29:02.60218+00:00
 -- url     : https://prove2.me/theorems/04363c35-eaa6-5bbe-b228-789659b81b7f

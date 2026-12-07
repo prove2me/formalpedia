@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0d.hex_cc.Def_DRSub4633_qAt
 -- name    : DRSub4633_qAt
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:00:22.420234+00:00
 -- url     : https://prove2.me/theorems/0dcca5ae-667b-4a8e-be07-439bca54dc7c
 -- title:

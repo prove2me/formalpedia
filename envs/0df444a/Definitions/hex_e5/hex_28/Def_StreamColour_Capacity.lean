@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e5.hex_28.Def_StreamColour_Capacity
 -- name    : StreamColour_Capacity
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:53:41.226294+00:00
 -- url     : https://prove2.me/theorems/e5284388-6a62-473e-8740-882d909d72ea
 -- title:

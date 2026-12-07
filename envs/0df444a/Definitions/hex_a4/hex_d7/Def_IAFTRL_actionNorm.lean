@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a4.hex_d7.Def_IAFTRL_actionNorm
 -- name    : IAFTRL_actionNorm
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:44:39.004659+00:00
 -- url     : https://prove2.me/theorems/a4d78c7f-0264-41fb-8b96-d2b7ab500324
 -- title:

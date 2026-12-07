@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5a.hex_a1.Thm_RepGQML_intertwiner_eq_tensor_id
 -- name    : RepGQML.intertwiner_eq_tensor_id
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:43:30.968009+00:00
 -- url     : https://prove2.me/theorems/5aa157a2-87a7-4b28-ab4d-04687e17bd68
 -- title:

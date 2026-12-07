@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_40.hex_65.Def_NKtLB_RnKt
 -- name    : NKtLB_RnKt
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T06:10:45.131034+00:00
 -- url     : https://prove2.me/theorems/40650238-523e-4736-b391-600265005ac5
 -- title:

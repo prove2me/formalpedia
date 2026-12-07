@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_1d.Thm_GlobalTheory_T_exists_linear_tensor_polyVacuum_pureTensors
 -- name    : GlobalTheory.T.exists_linear_tensor_polyVacuum_pureTensors
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T20:57:55.796184+00:00
 -- url     : https://prove2.me/theorems/591d5c39-b1e2-5172-b916-dafe6ef3414e

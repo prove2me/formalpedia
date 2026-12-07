@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2d.hex_f9.Def_SmoothedNash_pureStrat
 -- name    : SmoothedNash_pureStrat
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:46:42.075394+00:00
 -- url     : https://prove2.me/theorems/2df92254-ab89-4e1d-8023-01ee7468d786
 -- title:

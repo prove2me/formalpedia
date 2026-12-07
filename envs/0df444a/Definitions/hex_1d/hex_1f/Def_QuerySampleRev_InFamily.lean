@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1d.hex_1f.Def_QuerySampleRev_InFamily
 -- name    : QuerySampleRev_InFamily
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:36:29.695895+00:00
 -- url     : https://prove2.me/theorems/1d1ff83f-97bf-4c28-9e3f-5f15d7e3b805
 -- title:

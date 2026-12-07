@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ea.hex_d6.Def_SubspaceConv_zetaT
 -- name    : SubspaceConv_zetaT
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:16:08.68628+00:00
 -- url     : https://prove2.me/theorems/ead606aa-46b6-45e9-8473-769476ccffcb
 -- title:

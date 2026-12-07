@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_76.Thm_GlobalTheory_T_vacuum_fixed_nonsplit_place_of_characterFrame
 -- name    : GlobalTheory.T.vacuum_fixed_nonsplit_place_of_characterFrame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:13:30.685685+00:00
 -- url     : https://prove2.me/theorems/5f7640fe-645a-58e8-bec4-ac10175d77e2

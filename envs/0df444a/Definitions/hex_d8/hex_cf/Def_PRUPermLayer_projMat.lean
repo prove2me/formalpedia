@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d8.hex_cf.Def_PRUPermLayer_projMat
 -- name    : PRUPermLayer_projMat
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:25:51.022251+00:00
 -- url     : https://prove2.me/theorems/d8cf126c-82bd-4bb5-86cd-7e8662eb2edb
 -- title:

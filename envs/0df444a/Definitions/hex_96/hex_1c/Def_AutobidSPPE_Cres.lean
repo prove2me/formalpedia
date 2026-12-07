@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_96.hex_1c.Def_AutobidSPPE_Cres
 -- name    : AutobidSPPE_Cres
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T18:06:27.59056+00:00
 -- url     : https://prove2.me/theorems/961c5757-d251-4324-a015-c1b889165c1a
 -- title:

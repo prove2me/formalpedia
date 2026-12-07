@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_da.Thm_GlobalTheory_LowestKType_fockForm_kop_adjoint
 -- name    : GlobalTheory.LowestKType.fockForm_kop_adjoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:47:08.128998+00:00
 -- url     : https://prove2.me/theorems/f4da3ffc-aff3-5789-9a37-796f1711b5fe

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_57.hex_91.Def_FASTournament_InP
 -- name    : FASTournament_InP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:31:59.013265+00:00
 -- url     : https://prove2.me/theorems/5791de62-0996-4325-866d-aa6662f1dac6
 -- title:

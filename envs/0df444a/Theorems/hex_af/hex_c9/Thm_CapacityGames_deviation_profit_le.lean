@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_af.hex_c9.Thm_CapacityGames_deviation_profit_le
 -- name    : CapacityGames.deviation_profit_le
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:37:52.650804+00:00
 -- url     : https://prove2.me/theorems/afc9e9f8-407c-42e6-860e-e109bb263b98
 -- title:

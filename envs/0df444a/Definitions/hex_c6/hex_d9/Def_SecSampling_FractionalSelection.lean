@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c6.hex_d9.Def_SecSampling_FractionalSelection
 -- name    : SecSampling_FractionalSelection
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:31:45.471394+00:00
 -- url     : https://prove2.me/theorems/c6d93fe9-e375-4a5a-8a78-24ebdeaaa038
 -- title:

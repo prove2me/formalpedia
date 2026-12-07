@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_4b.Thm_GlobalTheory_T_exists_powerSeries_ringHom_of_isAdicComplete
 -- name    : GlobalTheory.T.exists_powerSeries_ringHom_of_isAdicComplete
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:05:05.023662+00:00
 -- url     : https://prove2.me/theorems/ea4bb554-6fbc-566f-90ea-a4eb16c8ddc0

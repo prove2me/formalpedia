@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1e.hex_8b.Def_NKtLB_IsValidUniversal
 -- name    : NKtLB_IsValidUniversal
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T06:07:22.565063+00:00
 -- url     : https://prove2.me/theorems/1e8b266c-dc3c-4cbf-94b0-f5dd3602bbff
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4f.hex_22.Def_QuadraticRE_encE
 -- name    : QuadraticRE_encE
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T05:07:21.281626+00:00
 -- url     : https://prove2.me/theorems/4f22a387-d25a-415a-b115-f16a2043a1ef
 -- title:

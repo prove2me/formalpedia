@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_73.hex_a5.Thm_FermiHubbardMix_Supplement_theorem_7_3
 -- name    : FermiHubbardMix.Supplement.theorem_7_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:06:04.809221+00:00
 -- url     : https://prove2.me/theorems/73a58649-c5d0-4be9-add3-f4a9125353b1
 -- title:

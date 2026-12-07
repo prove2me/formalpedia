@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_30.hex_4b.Def_PunctSketch_DecInput
 -- name    : PunctSketch_DecInput
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:42:33.500251+00:00
 -- url     : https://prove2.me/theorems/304bb6af-201b-473f-96c4-ace35eb686e5
 -- title:

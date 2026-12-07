@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_81.hex_40.Thm_AgnosticTNS_Supplement_theorem_4_10
 -- name    : AgnosticTNS.Supplement.theorem_4_10
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:46:31.080312+00:00
 -- url     : https://prove2.me/theorems/81405fa3-7725-4a31-be0b-e31ec30fed0c
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b3.hex_a9.Thm_GradedReserve_Supplement_theorem_3_6
 -- name    : GradedReserve.Supplement.theorem_3_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:52:23.400439+00:00
 -- url     : https://prove2.me/theorems/b3a9ff8c-24a6-471c-a264-7f4a7b181ccd
 -- title:

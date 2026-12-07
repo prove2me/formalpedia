@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8d.hex_7d.Thm_OnlineUBSR_Supplement_theorem_2
 -- name    : OnlineUBSR.Supplement.theorem_2
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-26T21:36:10.101057+00:00
 -- url     : https://prove2.me/theorems/8d7d3fd7-9110-5a6b-ae04-ccbee3600be0
 -- title:

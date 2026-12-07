@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_78.hex_56.Thm_LaconicBarrier_theorem_6_3
 -- name    : LaconicBarrier.theorem_6_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:45:39.016174+00:00
 -- url     : https://prove2.me/theorems/7856aea8-1fc2-4024-b789-33b0ff845a85
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_78.Thm_GlobalTheory_ThetaCplV_integrableOn_mul_right
 -- name    : GlobalTheory.ThetaCplV.integrableOn_mul_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:16:20.533566+00:00
 -- url     : https://prove2.me/theorems/72780e10-5052-5d40-baab-6747d4956912

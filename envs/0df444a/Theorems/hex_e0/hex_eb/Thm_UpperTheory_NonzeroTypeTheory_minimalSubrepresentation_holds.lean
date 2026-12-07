@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_eb.Thm_UpperTheory_NonzeroTypeTheory_minimalSubrepresentation_holds
 -- name    : UpperTheory.NonzeroTypeTheory.minimalSubrepresentation_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:35:59.43762+00:00
 -- url     : https://prove2.me/theorems/e0ebf680-ddd6-569e-9608-b82d892b357b

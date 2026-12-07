@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_32.hex_49.Thm_CombOpt_HeldKarp_oneTreeBound_le_tour
 -- name    : CombOpt.HeldKarp.oneTreeBound_le_tour
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:13:31.543121+00:00
 -- url     : https://prove2.me/theorems/3249d639-f5db-4dfe-8199-dfb191d6e176
 -- title:

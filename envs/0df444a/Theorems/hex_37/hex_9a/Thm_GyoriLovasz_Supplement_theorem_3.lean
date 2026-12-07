@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_37.hex_9a.Thm_GyoriLovasz_Supplement_theorem_3
 -- name    : GyoriLovasz.Supplement.theorem_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:13:57.035694+00:00
 -- url     : https://prove2.me/theorems/379a8008-3d1f-40dd-85f7-b61e52ccb078
 -- title:

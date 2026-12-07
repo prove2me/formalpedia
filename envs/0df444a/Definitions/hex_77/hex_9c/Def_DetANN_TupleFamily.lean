@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_77.hex_9c.Def_DetANN_TupleFamily
 -- name    : DetANN_TupleFamily
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:25:40.760503+00:00
 -- url     : https://prove2.me/theorems/779c8791-32cf-4843-8989-64fc269808ee
 -- title:

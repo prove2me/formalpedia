@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_dd.hex_d2.Def_ManipPotential_Supplement_scoreAt
 -- name    : ManipPotential_Supplement_scoreAt
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:59:08.710598+00:00
 -- url     : https://prove2.me/theorems/ddd281fe-c9e6-4eaf-b82d-69b27c4dab36
 -- title:

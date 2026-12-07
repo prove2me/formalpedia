@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_77.hex_84.Thm_PlanningProphet_focal_width_one
 -- name    : PlanningProphet.focal_width_one
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:12:51.700198+00:00
 -- url     : https://prove2.me/theorems/778492ba-c3fa-44a1-9d70-9ea433551d64
 -- title:

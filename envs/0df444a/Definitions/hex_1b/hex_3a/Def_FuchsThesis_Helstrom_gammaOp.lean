@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1b.hex_3a.Def_FuchsThesis_Helstrom_gammaOp
 -- name    : FuchsThesis_Helstrom_gammaOp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T15:55:11.076446+00:00
 -- url     : https://prove2.me/theorems/1b3a2b51-f52e-4f91-8b0b-6a59430cb092
 -- title:

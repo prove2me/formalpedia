@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_48.hex_8b.Def_KTUnitary_Synth_FPUSEAS
 -- name    : KTUnitary_Synth_FPUSEAS
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:32:38.637303+00:00
 -- url     : https://prove2.me/theorems/488b654e-4f86-40b9-81f0-1d6735dc5bd4
 -- title:

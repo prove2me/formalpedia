@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_92.hex_dd.Def_DelayedGamesMAO_kappa
 -- name    : DelayedGamesMAO_kappa
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:27:11.027863+00:00
 -- url     : https://prove2.me/theorems/92dd26eb-f5a6-40a4-98ba-2fc9271bda51
 -- title:

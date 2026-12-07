@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_90.hex_82.Def_HSElemKernel_PhiVar
 -- name    : HSElemKernel_PhiVar
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:26:31.057826+00:00
 -- url     : https://prove2.me/theorems/908282f0-3ed4-4489-89ac-0e3d7484e2a9
 -- title:

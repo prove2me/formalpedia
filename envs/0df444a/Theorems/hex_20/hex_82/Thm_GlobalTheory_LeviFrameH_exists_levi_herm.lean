@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_82.Thm_GlobalTheory_LeviFrameH_exists_levi_herm
 -- name    : GlobalTheory.LeviFrameH.exists_levi_herm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:52:06.685683+00:00
 -- url     : https://prove2.me/theorems/208260cb-d393-5442-b602-33b07f0081bb

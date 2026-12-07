@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e0.hex_d3.Thm_ROLDescent_eq_86
 -- name    : ROLDescent.eq_86
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T21:47:26.082961+00:00
 -- url     : https://prove2.me/theorems/e0d3afec-f7cb-487f-84dd-af0e43a74bcb
 -- title:

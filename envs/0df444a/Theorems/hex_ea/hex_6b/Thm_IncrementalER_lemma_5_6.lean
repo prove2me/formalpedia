@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ea.hex_6b.Thm_IncrementalER_lemma_5_6
 -- name    : IncrementalER.lemma_5_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T17:09:06.983892+00:00
 -- url     : https://prove2.me/theorems/ea6b103c-1553-4729-8d40-3c1a80cf31b0
 -- title:

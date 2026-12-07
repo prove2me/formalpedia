@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f6.hex_0e.Def_FixedPriceTrade_Supplement_J2
 -- name    : FixedPriceTrade_Supplement_J2
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:15:59.818419+00:00
 -- url     : https://prove2.me/theorems/f60ea853-d881-4443-8405-e423dbd2a595
 -- title:

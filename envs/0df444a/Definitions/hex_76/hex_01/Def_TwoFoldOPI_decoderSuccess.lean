@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_76.hex_01.Def_TwoFoldOPI_decoderSuccess
 -- name    : TwoFoldOPI_decoderSuccess
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:46:53.623483+00:00
 -- url     : https://prove2.me/theorems/760168cf-8bc7-4c6b-b949-149a5acf6b40
 -- title:

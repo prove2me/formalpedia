@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_7a.Thm_PositivityTheory_AdelicQuotientData_ShellSummation_map_wd
 -- name    : PositivityTheory.AdelicQuotientData.ShellSummation.map_wd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:32:12.907052+00:00
 -- url     : https://prove2.me/theorems/ca7a96ae-0e80-57c7-91a3-83b2b1c6faa0

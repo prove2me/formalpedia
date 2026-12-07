@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_09.hex_2a.Def_StrategicObfuscation_SolvesFour
 -- name    : StrategicObfuscation_SolvesFour
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:50:05.287249+00:00
 -- url     : https://prove2.me/theorems/092ace0f-5682-4a89-83e4-4f8e6dad9544
 -- title:

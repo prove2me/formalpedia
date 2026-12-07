@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_45.hex_02.Def_BauerleRiederMDP_LQ_Supplement_IsUniversallyMeasurable
 -- name    : BauerleRiederMDP_LQ_Supplement_IsUniversallyMeasurable
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-26T23:10:09.222048+00:00
 -- url     : https://prove2.me/theorems/4502a3ef-d524-4947-9c7b-597b4ddc7bff
 -- title:

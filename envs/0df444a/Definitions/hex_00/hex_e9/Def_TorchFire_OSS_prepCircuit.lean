@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_00.hex_e9.Def_TorchFire_OSS_prepCircuit
 -- name    : TorchFire_OSS_prepCircuit
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T08:35:01.178736+00:00
 -- url     : https://prove2.me/theorems/00e9bce0-1c04-489f-a8e7-4bb61dc71dbd
 -- title:

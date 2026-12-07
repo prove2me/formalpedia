@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f4.hex_f7.Thm_OptLocalHamSim_lemma_7
 -- name    : OptLocalHamSim.lemma_7
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:36:19.929487+00:00
 -- url     : https://prove2.me/theorems/f4f779d8-4639-43a2-8848-922a287719b9
 -- title:

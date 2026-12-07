@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_ee.Thm_PositivityTheory_AdelicQuotientData_BaseRankDimension_dt_kappa
 -- name    : PositivityTheory.AdelicQuotientData.BaseRankDimension.dt_kappa
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:27:39.158958+00:00
 -- url     : https://prove2.me/theorems/c1eeb28e-7a41-587a-9bb2-b62eda8baf8b

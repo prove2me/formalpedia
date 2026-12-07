@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_98.Thm_PositivityTheory_SiegelWeilFormula_Act_C6_non_lagrangian_cosets_bijection_rank
 -- name    : PositivityTheory.SiegelWeilFormula.Act.C6.non_lagrangian_cosets_bijection_rank
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:02:24.935479+00:00
 -- url     : https://prove2.me/theorems/a9984554-a9b3-5d90-bc1e-e4e7708935dd

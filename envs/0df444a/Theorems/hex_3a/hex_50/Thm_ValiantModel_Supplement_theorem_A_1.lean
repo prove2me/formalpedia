@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3a.hex_50.Thm_ValiantModel_Supplement_theorem_A_1
 -- name    : ValiantModel.Supplement.theorem_A_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:25:13.232809+00:00
 -- url     : https://prove2.me/theorems/3a50d63e-5369-41e6-a510-aa931a52bc4e
 -- title:

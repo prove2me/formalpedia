@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5c.hex_72.Def_LocalBreadth_Supplement_deltaH
 -- name    : LocalBreadth_Supplement_deltaH
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:18:26.455339+00:00
 -- url     : https://prove2.me/theorems/5c7217f6-eb30-4456-82a1-2df41483d208
 -- title:

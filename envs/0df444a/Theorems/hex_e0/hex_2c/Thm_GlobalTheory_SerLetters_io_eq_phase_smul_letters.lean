@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_2c.Thm_GlobalTheory_SerLetters_io_eq_phase_smul_letters
 -- name    : GlobalTheory.SerLetters.io_eq_phase_smul_letters
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:13:54.475476+00:00
 -- url     : https://prove2.me/theorems/e02c273f-ab14-5336-9528-0d134cc2880f

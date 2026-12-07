@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_51.hex_a9.Def_QPSpinParisi_ProdStates
 -- name    : QPSpinParisi_ProdStates
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:02:05.000749+00:00
 -- url     : https://prove2.me/theorems/51a9fc62-2e4a-486b-b1ea-a47d70d4a029
 -- title:

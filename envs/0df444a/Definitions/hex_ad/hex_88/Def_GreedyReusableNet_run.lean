@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ad.hex_88.Def_GreedyReusableNet_run
 -- name    : GreedyReusableNet_run
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:35:35.710209+00:00
 -- url     : https://prove2.me/theorems/ad88aa3f-59ef-4c03-9b39-427b1c751ce2
 -- title:

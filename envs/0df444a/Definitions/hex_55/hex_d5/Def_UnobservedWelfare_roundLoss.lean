@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_55.hex_d5.Def_UnobservedWelfare_roundLoss
 -- name    : UnobservedWelfare_roundLoss
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:30:26.388259+00:00
 -- url     : https://prove2.me/theorems/55d53892-d622-498d-a337-ef327ed85b1c
 -- title:

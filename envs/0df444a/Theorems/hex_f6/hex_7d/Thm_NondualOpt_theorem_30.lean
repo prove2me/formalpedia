@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f6.hex_7d.Thm_NondualOpt_theorem_30
 -- name    : NondualOpt.theorem_30
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:01:39.082618+00:00
 -- url     : https://prove2.me/theorems/f67df107-0102-441a-a69e-d3aed73db85c
 -- title:

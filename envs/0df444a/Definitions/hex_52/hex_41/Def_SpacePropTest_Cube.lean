@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_52.hex_41.Def_SpacePropTest_Cube
 -- name    : SpacePropTest_Cube
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:54:52.423545+00:00
 -- url     : https://prove2.me/theorems/5241e80c-13f2-4dcc-aa68-481990194272
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_85.hex_68.Thm_DuanEP_Pure_qnd_outcome_law
 -- name    : DuanEP.Pure.qnd_outcome_law
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:24:00.248608+00:00
 -- url     : https://prove2.me/theorems/85688ac8-3bf8-48bd-a403-d35b88e576b4
 -- title:

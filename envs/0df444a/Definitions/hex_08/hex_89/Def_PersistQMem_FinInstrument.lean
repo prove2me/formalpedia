@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_08.hex_89.Def_PersistQMem_FinInstrument
 -- name    : PersistQMem_FinInstrument
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T08:37:45.623737+00:00
 -- url     : https://prove2.me/theorems/088994e1-31b0-4a4d-9bad-50665190ac3d
 -- title:

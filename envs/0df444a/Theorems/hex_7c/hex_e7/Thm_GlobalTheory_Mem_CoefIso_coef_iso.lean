@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_e7.Thm_GlobalTheory_Mem_CoefIso_coef_iso
 -- name    : GlobalTheory.Mem.CoefIso.coef_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:16:58.467183+00:00
 -- url     : https://prove2.me/theorems/7ce7af8f-2016-5363-bd48-8fb2b2a8884e

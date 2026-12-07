@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a2.hex_72.Def_RandomLPIPM_Algo1State
 -- name    : RandomLPIPM_Algo1State
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:06:43.574195+00:00
 -- url     : https://prove2.me/theorems/a272ecea-2b6e-4769-a76c-5372b5261afc
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d7.hex_c8.Thm_MaxMinFracSched_lemma_3_3
 -- name    : MaxMinFracSched.lemma_3_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:22:09.336133+00:00
 -- url     : https://prove2.me/theorems/d7c86d7a-3930-415a-b27f-c17ed287c38d
 -- title:

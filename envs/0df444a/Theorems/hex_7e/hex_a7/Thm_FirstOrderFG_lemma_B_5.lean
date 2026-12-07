@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7e.hex_a7.Thm_FirstOrderFG_lemma_B_5
 -- name    : FirstOrderFG.lemma_B_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:54:18.685486+00:00
 -- url     : https://prove2.me/theorems/7ea7687c-f672-4ff0-a1fd-315a2798a2a8
 -- title:

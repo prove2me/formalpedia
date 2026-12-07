@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ff.hex_5b.Def_SuperlatSVP_shellA
 -- name    : SuperlatSVP_shellA
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T21:45:06.960308+00:00
 -- url     : https://prove2.me/theorems/ff5b7d0f-3c67-4935-8880-68fe842b1beb
 -- title:

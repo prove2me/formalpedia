@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_81.hex_a5.Def_SemiStreamMWM_StreamModel
 -- name    : SemiStreamMWM_StreamModel
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:14:52.574204+00:00
 -- url     : https://prove2.me/theorems/81a568ff-63c1-461e-b891-15dc1093072c
 -- title:

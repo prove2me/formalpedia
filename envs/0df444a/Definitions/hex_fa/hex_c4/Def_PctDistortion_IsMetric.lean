@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fa.hex_c4.Def_PctDistortion_IsMetric
 -- name    : PctDistortion_IsMetric
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:41:08.332096+00:00
 -- url     : https://prove2.me/theorems/fac4b4ef-fe92-47cb-acc7-c7fc9adacccf
 -- title:

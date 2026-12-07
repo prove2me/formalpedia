@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_84.Thm_Formalism_L2_SG_Pf_ProdEApprox_smul_eq_of_cx
 -- name    : Formalism.L2.SG.Pf.ProdEApprox.smul_eq_of_cx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:20:18.293886+00:00
 -- url     : https://prove2.me/theorems/ae843827-1d90-582d-8ea2-9797769d19db

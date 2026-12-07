@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b8.hex_94.Def_SteinerAPX_CableLayout
 -- name    : SteinerAPX_CableLayout
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:34:54.802708+00:00
 -- url     : https://prove2.me/theorems/b8942c2f-58f7-4ab3-9150-db1adb6df1eb
 -- title:

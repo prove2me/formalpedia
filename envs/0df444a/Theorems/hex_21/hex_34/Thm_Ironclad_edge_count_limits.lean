@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_21.hex_34.Thm_Ironclad_edge_count_limits
 -- name    : Ironclad.edge_count_limits
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:26:36.250553+00:00
 -- url     : https://prove2.me/theorems/2134569b-b736-4139-8a52-2606a7dd11a5
 -- title:

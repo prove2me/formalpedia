@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_b6.Thm_GlobalTheory_T_levelMultiplicity_stable_under_action
 -- name    : GlobalTheory.T.levelMultiplicity_stable_under_action
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:07:17.701615+00:00
 -- url     : https://prove2.me/theorems/73b61e65-3a89-523e-ace9-431c8b05eeb0

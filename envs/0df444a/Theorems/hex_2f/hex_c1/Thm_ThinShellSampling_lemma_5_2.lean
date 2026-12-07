@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2f.hex_c1.Thm_ThinShellSampling_lemma_5_2
 -- name    : ThinShellSampling.lemma_5_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:46:16.629849+00:00
 -- url     : https://prove2.me/theorems/2fc13523-33c3-4d4f-9fa2-c2952d33c3ef
 -- title:

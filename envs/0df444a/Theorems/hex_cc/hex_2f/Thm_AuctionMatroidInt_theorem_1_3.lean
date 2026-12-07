@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_cc.hex_2f.Thm_AuctionMatroidInt_theorem_1_3
 -- name    : AuctionMatroidInt.theorem_1_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:26:21.124243+00:00
 -- url     : https://prove2.me/theorems/cc2f4934-885b-4f3e-9639-68335ad99bc1
 -- title:

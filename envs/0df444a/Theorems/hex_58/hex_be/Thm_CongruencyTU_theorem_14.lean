@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_58.hex_be.Thm_CongruencyTU_theorem_14
 -- name    : CongruencyTU.theorem_14
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:46:35.839742+00:00
 -- url     : https://prove2.me/theorems/58be9a55-1caf-4419-8050-6d0957877820
 -- title:

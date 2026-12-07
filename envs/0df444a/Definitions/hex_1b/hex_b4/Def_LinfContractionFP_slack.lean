@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1b.hex_b4.Def_LinfContractionFP_slack
 -- name    : LinfContractionFP_slack
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:11:57.536622+00:00
 -- url     : https://prove2.me/theorems/1bb49d0a-db59-4231-95ca-ffcc2629ec11
 -- title:

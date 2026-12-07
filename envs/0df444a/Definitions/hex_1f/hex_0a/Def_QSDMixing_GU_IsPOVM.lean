@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1f.hex_0a.Def_QSDMixing_GU_IsPOVM
 -- name    : QSDMixing_GU_IsPOVM
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:50:30.156082+00:00
 -- url     : https://prove2.me/theorems/1f0acde3-38e0-4454-8a6d-421a90f70054
 -- title:

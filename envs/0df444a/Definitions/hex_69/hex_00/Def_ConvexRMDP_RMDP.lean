@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_69.hex_00.Def_ConvexRMDP_RMDP
 -- name    : ConvexRMDP_RMDP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:15:30.909583+00:00
 -- url     : https://prove2.me/theorems/6900c40a-3392-4422-994e-20e8ad2187c3
 -- title:

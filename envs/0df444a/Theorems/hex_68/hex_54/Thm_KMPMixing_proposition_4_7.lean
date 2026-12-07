@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_68.hex_54.Thm_KMPMixing_proposition_4_7
 -- name    : KMPMixing.proposition_4_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:12:09.295902+00:00
 -- url     : https://prove2.me/theorems/68543195-eb51-41ab-a566-74c2a8ade055
 -- title:

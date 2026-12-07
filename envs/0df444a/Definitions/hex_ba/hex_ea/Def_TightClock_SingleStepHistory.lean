@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ba.hex_ea.Def_TightClock_SingleStepHistory
 -- name    : TightClock_SingleStepHistory
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T04:38:48.015036+00:00
 -- url     : https://prove2.me/theorems/baea461c-cb40-4be3-bb34-c6415a17376b
 -- title:

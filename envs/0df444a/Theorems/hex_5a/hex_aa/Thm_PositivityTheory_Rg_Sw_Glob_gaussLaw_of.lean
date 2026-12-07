@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_aa.Thm_PositivityTheory_Rg_Sw_Glob_gaussLaw_of
 -- name    : PositivityTheory.Rg.Sw.Glob.gaussLaw_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T06:08:15.892013+00:00
 -- url     : https://prove2.me/theorems/5aaabecf-4de9-5597-90d4-9fb9e915799a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_cf.Thm_GlobalTheory_T_hyperspecial_fixes_vacua_good_inert_place
 -- name    : GlobalTheory.T.hyperspecial_fixes_vacua_good_inert_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T23:10:38.286499+00:00
 -- url     : https://prove2.me/theorems/3ecf2abc-4ea3-53e3-97a3-e443e8686fcb

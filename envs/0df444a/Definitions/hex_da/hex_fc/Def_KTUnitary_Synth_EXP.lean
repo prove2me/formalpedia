@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_da.hex_fc.Def_KTUnitary_Synth_EXP
 -- name    : KTUnitary_Synth_EXP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:24:25.573987+00:00
 -- url     : https://prove2.me/theorems/dafc01b1-a628-4de3-ae22-41a2af096d3b
 -- title:

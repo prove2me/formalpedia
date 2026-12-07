@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_2a.Thm_PositivityTheory_AdelicQuotientData_fourier_column_of
 -- name    : PositivityTheory.AdelicQuotientData.fourier_column_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:31:46.104485+00:00
 -- url     : https://prove2.me/theorems/be2a75fe-68d6-56a0-bea4-c7dd98de89ee

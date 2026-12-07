@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_46.hex_d2.Def_MSetBandit_expect
 -- name    : MSetBandit_expect
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:38:55.010673+00:00
 -- url     : https://prove2.me/theorems/46d2bbec-66a7-475f-bf0a-a5e373bbd0ad
 -- title:

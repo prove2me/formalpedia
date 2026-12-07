@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_58.hex_06.Def_ParetoNCSched_waitRate
 -- name    : ParetoNCSched_waitRate
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:10:59.921202+00:00
 -- url     : https://prove2.me/theorems/58063a78-6d14-4177-a3f4-3a6fefe5e4e3
 -- title:

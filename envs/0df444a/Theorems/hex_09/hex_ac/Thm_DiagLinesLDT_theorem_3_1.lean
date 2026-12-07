@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_09.hex_ac.Thm_DiagLinesLDT_theorem_3_1
 -- name    : DiagLinesLDT.theorem_3_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:56:36.788442+00:00
 -- url     : https://prove2.me/theorems/09ac37e1-a19f-4fff-9440-397ed7f5f607
 -- title:

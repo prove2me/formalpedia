@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_5d.Thm_GlobalTheory_MtRed_exists_approx
 -- name    : GlobalTheory.MtRed.exists_approx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T20:06:21.34565+00:00
 -- url     : https://prove2.me/theorems/e45da181-fbd7-5eff-bfa0-be4c87e599d6

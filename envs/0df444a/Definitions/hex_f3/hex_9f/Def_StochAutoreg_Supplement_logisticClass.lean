@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f3.hex_9f.Def_StochAutoreg_Supplement_logisticClass
 -- name    : StochAutoreg_Supplement_logisticClass
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:18:38.620396+00:00
 -- url     : https://prove2.me/theorems/f39f579a-18b3-4206-a2e3-a1cddf8e5f79
 -- title:

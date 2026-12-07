@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_63.hex_ae.Def_GroupIsoPoly_coboundary
 -- name    : GroupIsoPoly_coboundary
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T02:51:20.335515+00:00
 -- url     : https://prove2.me/theorems/63ae5886-292c-4dac-996a-9dcbd89ef2e7
 -- title:

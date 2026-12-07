@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_ad.Thm_PositivityTheory_Member_ZakTransform_Z_lv_isOpen
 -- name    : PositivityTheory.Member.ZakTransform.Z.lv_isOpen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:31:24.212879+00:00
 -- url     : https://prove2.me/theorems/60ad511f-c583-5580-8276-ae5046e500ea

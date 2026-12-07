@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8e.hex_6d.Thm_OptTwoSrcExt_corollary_2_20
 -- name    : OptTwoSrcExt.corollary_2_20
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T20:26:32.617597+00:00
 -- url     : https://prove2.me/theorems/8e6df895-829a-4f08-af30-09a7f0d2da41
 -- title:

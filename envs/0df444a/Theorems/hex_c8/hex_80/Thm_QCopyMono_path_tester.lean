@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c8.hex_80.Thm_QCopyMono_path_tester
 -- name    : QCopyMono.path_tester
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:42:38.102233+00:00
 -- url     : https://prove2.me/theorems/c880f1e6-4bbf-454f-a07d-a1608fcfdc89
 -- title:

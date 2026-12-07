@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_6a.Thm_GlobalTheory_ThetaSchrCont_schr_pureA_eq
 -- name    : GlobalTheory.ThetaSchrCont.schr_pureA_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:19:07.74022+00:00
 -- url     : https://prove2.me/theorems/7d6a512f-e894-5c2c-b0de-ffe9ff3035ea

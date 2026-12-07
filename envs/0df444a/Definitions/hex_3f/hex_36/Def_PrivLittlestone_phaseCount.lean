@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3f.hex_36.Def_PrivLittlestone_phaseCount
 -- name    : PrivLittlestone_phaseCount
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:29:33.426096+00:00
 -- url     : https://prove2.me/theorems/3f3645ba-d112-4115-90c1-4f64d391f527
 -- title:

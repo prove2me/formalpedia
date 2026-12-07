@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6b.hex_1e.Def_LEDPCount_gH
 -- name    : LEDPCount_gH
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:05:32.927987+00:00
 -- url     : https://prove2.me/theorems/6b1e09e8-d98f-4f59-862c-c429c73b4a83
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_a1.Thm_GlobalTheory_WittLift_step
 -- name    : GlobalTheory.WittLift.step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:21:52.074871+00:00
 -- url     : https://prove2.me/theorems/a4a1cdec-a1ae-5bcb-b95c-e9946fcc6e71

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8c.hex_96.Def_CodedSorting_BitArray
 -- name    : CodedSorting_BitArray
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T23:06:31.212192+00:00
 -- url     : https://prove2.me/theorems/8c96cecd-3e1c-4b71-addc-0505f46e4984
 -- title:

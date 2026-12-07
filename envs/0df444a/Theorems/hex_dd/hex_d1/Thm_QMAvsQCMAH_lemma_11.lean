@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_dd.hex_d1.Thm_QMAvsQCMAH_lemma_11
 -- name    : QMAvsQCMAH.lemma_11
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:20:52.457896+00:00
 -- url     : https://prove2.me/theorems/ddd10cf0-60b2-459f-acd1-833a61aca52d
 -- title:

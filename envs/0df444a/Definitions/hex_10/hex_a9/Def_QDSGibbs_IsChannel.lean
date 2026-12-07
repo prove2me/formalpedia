@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_10.hex_a9.Def_QDSGibbs_IsChannel
 -- name    : QDSGibbs_IsChannel
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:34:09.226408+00:00
 -- url     : https://prove2.me/theorems/10a971c0-43c4-403e-bfe9-df73bcc0b4c1
 -- title:

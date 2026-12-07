@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_c3.Thm_GlobalTheory_LeviModulus_sigR_eq_cA
 -- name    : GlobalTheory.LeviModulus.sigR_eq_cA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:45:11.868474+00:00
 -- url     : https://prove2.me/theorems/98c394cb-5205-59f5-9a39-c708475225a6

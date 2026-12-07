@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_85.hex_2e.Thm_QNatProofs_corollary_3_2_1
 -- name    : QNatProofs.corollary_3_2_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T22:02:35.0802+00:00
 -- url     : https://prove2.me/theorems/852ee8a8-9a85-4a04-8e70-d21a526c27fa
 -- title:

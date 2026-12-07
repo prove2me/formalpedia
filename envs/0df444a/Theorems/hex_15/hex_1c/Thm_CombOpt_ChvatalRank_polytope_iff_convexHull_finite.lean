@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_15.hex_1c.Thm_CombOpt_ChvatalRank_polytope_iff_convexHull_finite
 -- name    : CombOpt.ChvatalRank.polytope_iff_convexHull_finite
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:07:35.024927+00:00
 -- url     : https://prove2.me/theorems/151c9621-17d7-40b0-9839-5cceac6bf3f8
 -- title:

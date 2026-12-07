@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c0.hex_94.Def_PunctSketch_RoundCoins
 -- name    : PunctSketch_RoundCoins
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:43:13.947846+00:00
 -- url     : https://prove2.me/theorems/c094f752-c269-4a38-8100-bdb62b3494f7
 -- title:

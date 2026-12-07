@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_12.hex_0f.Def_SmoothedNash_bary
 -- name    : SmoothedNash_bary
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:48:18.84021+00:00
 -- url     : https://prove2.me/theorems/120f479d-3d32-4c22-9ad8-50e790f1a7a8
 -- title:

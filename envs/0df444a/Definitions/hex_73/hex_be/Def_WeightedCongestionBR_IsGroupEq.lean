@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_73.hex_be.Def_WeightedCongestionBR_IsGroupEq
 -- name    : WeightedCongestionBR_IsGroupEq
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:16:04.756208+00:00
 -- url     : https://prove2.me/theorems/73beb370-0ee9-4d85-b990-85f3230944f1
 -- title:

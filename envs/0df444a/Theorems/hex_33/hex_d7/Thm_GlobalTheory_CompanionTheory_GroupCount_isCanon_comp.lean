@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_d7.Thm_GlobalTheory_CompanionTheory_GroupCount_isCanon_comp
 -- name    : GlobalTheory.CompanionTheory.GroupCount.isCanon_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:23:23.568798+00:00
 -- url     : https://prove2.me/theorems/33d72512-cd7b-5723-a421-d283727a6eb5

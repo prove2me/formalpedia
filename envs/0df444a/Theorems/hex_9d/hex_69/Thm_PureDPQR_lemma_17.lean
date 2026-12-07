@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9d.hex_69.Thm_PureDPQR_lemma_17
 -- name    : PureDPQR.lemma_17
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:59:24.560398+00:00
 -- url     : https://prove2.me/theorems/9d69a846-3d84-4b17-bb01-c8533f2767bc
 -- title:

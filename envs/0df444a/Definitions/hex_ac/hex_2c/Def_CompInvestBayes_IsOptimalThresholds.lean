@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ac.hex_2c.Def_CompInvestBayes_IsOptimalThresholds
 -- name    : CompInvestBayes_IsOptimalThresholds
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:07:09.499996+00:00
 -- url     : https://prove2.me/theorems/ac2c8001-45e7-4e34-be5f-59db9f9466e1
 -- title:

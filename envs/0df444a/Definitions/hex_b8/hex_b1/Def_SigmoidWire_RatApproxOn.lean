@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b8.hex_b1.Def_SigmoidWire_RatApproxOn
 -- name    : SigmoidWire_RatApproxOn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:04:17.795218+00:00
 -- url     : https://prove2.me/theorems/b8b1dd93-079a-417a-b241-b1830e364e06
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_17.hex_5c.Def_ImpliedAmbiguity_excessReturn
 -- name    : ImpliedAmbiguity_excessReturn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:05:04.790163+00:00
 -- url     : https://prove2.me/theorems/175cb925-6306-44e5-8ae3-729977df6b6b
 -- title:

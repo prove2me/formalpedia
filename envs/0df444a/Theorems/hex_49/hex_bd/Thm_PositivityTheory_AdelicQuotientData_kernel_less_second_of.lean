@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_bd.Thm_PositivityTheory_AdelicQuotientData_kernel_less_second_of
 -- name    : PositivityTheory.AdelicQuotientData.kernel_less_second_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:35:50.865383+00:00
 -- url     : https://prove2.me/theorems/49bdde80-6273-5368-9b99-333ace0adc61

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fc.hex_fb.Thm_SubmodMFG_Supplement_theorem_5_9
 -- name    : SubmodMFG.Supplement.theorem_5_9
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T01:26:07.264042+00:00
 -- url     : https://prove2.me/theorems/fcfb36da-2762-59d4-ac96-7bfe8c9924fc
 -- title:

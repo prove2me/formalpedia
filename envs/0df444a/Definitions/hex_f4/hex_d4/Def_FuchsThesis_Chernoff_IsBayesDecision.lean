@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f4.hex_d4.Def_FuchsThesis_Chernoff_IsBayesDecision
 -- name    : FuchsThesis_Chernoff_IsBayesDecision
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T15:55:15.612445+00:00
 -- url     : https://prove2.me/theorems/f4d4d3b1-8536-4d00-9c1e-ace4ccbe6bb8
 -- title:

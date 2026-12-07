@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_3e.Thm_GlobalTheory_CompanionTheory_Ar_Flat_nval_flat_rule
 -- name    : GlobalTheory.CompanionTheory.Ar.Flat.nval_flat_rule
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:39:16.38769+00:00
 -- url     : https://prove2.me/theorems/153e44ca-f3cd-5aa9-8c6b-f9a79147ac23

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e5.hex_82.Def_TargetedSamplers_InPrDTIME
 -- name    : TargetedSamplers_InPrDTIME
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T04:04:55.515695+00:00
 -- url     : https://prove2.me/theorems/e5827bbe-7cb7-41ef-aeea-17189440665f
 -- title:

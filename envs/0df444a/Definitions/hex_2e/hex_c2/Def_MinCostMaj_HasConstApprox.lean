@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2e.hex_c2.Def_MinCostMaj_HasConstApprox
 -- name    : MinCostMaj_HasConstApprox
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T06:33:09.276534+00:00
 -- url     : https://prove2.me/theorems/2ec2ae46-51cf-4aca-8e49-69c362b13753
 -- title:

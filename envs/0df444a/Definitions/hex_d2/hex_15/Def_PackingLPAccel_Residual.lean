@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d2.hex_15.Def_PackingLPAccel_Residual
 -- name    : PackingLPAccel_Residual
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:41:52.181041+00:00
 -- url     : https://prove2.me/theorems/d21519d4-6047-4dfb-84b4-04ffcf998c49
 -- title:

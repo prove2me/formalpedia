@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_31.Thm_PositivityTheory_Member_ZakTransform_L_mul_mem
 -- name    : PositivityTheory.Member.ZakTransform.L_mul_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:59:50.876389+00:00
 -- url     : https://prove2.me/theorems/e53154fd-0e26-5dab-923c-24fc417dcaf3

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_dc.hex_a0.Def_MomentSearch_sketchCollection
 -- name    : MomentSearch_sketchCollection
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:07:38.505295+00:00
 -- url     : https://prove2.me/theorems/dca04c96-3111-4031-aef0-f324bdf19dd5
 -- title:

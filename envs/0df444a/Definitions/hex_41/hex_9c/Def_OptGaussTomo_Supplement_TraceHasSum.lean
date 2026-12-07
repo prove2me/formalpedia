@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_41.hex_9c.Def_OptGaussTomo_Supplement_TraceHasSum
 -- name    : OptGaussTomo_Supplement_TraceHasSum
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:43:29.27629+00:00
 -- url     : https://prove2.me/theorems/419c029a-acc3-406c-87eb-cfe0ab6c75df
 -- title:

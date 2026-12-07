@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_19.Thm_GlobalTheory_CompanionTheory_WeilSiegel_HypMass_HH_mass_isotropic
 -- name    : GlobalTheory.CompanionTheory.WeilSiegel.HypMass.HH.mass_isotropic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T05:23:04.761663+00:00
 -- url     : https://prove2.me/theorems/cf197b6d-4b6c-5c1a-b8c9-3588cefc8059

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b3.hex_79.Def_BauerleRiederMDP_PartialObs_Dset
 -- name    : BauerleRiederMDP_PartialObs_Dset
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T07:01:14.975385+00:00
 -- url     : https://prove2.me/theorems/b379d2fd-f2b3-4dc0-8b92-3a0ffde0029f
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c3.hex_31.Def_LawLocalComp_expMax
 -- name    : LawLocalComp_expMax
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:11:37.966019+00:00
 -- url     : https://prove2.me/theorems/c33106c2-88f3-49b7-a9c9-bdf9edc9526b
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_98.hex_b5.Def_RepellingPairs_Config
 -- name    : RepellingPairs_Config
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:01:22.553421+00:00
 -- url     : https://prove2.me/theorems/98b51ee8-d360-4df8-b26c-849b0a47b872
 -- title:

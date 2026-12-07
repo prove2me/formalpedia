@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_60.hex_f4.Thm_PottsRapidMixing_theorem_2_1
 -- name    : PottsRapidMixing.theorem_2_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:53:44.359527+00:00
 -- url     : https://prove2.me/theorems/60f4e317-77b6-49a2-9c3d-7c92dbc7e6d8
 -- title:

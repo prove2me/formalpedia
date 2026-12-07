@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2b.hex_bb.Thm_PacketFlowConv_hypothetical_arrival_identity
 -- name    : PacketFlowConv.hypothetical_arrival_identity
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:28:17.146013+00:00
 -- url     : https://prove2.me/theorems/2bbbad8d-02ec-4afd-bd9d-5399be568cd4
 -- title:

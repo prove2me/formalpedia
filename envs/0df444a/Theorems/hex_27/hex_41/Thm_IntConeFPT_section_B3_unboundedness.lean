@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_27.hex_41.Thm_IntConeFPT_section_B3_unboundedness
 -- name    : IntConeFPT.section_B3_unboundedness
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:42:15.13666+00:00
 -- url     : https://prove2.me/theorems/274103d7-d21c-4b04-baf8-4ce2ab10d376
 -- title:

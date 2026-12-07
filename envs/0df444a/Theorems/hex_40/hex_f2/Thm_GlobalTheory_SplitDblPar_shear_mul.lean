@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_f2.Thm_GlobalTheory_SplitDblPar_shear_mul
 -- name    : GlobalTheory.SplitDblPar.shear_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:02:49.153717+00:00
 -- url     : https://prove2.me/theorems/40f25ada-8c9e-5bb4-9d71-2cd5203826b5

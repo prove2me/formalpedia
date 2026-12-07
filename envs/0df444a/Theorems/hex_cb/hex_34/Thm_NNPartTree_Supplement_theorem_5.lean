@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_cb.hex_34.Thm_NNPartTree_Supplement_theorem_5
 -- name    : NNPartTree.Supplement.theorem_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:11:54.153577+00:00
 -- url     : https://prove2.me/theorems/cb34227e-aad3-48a3-878b-0e64df3b630b
 -- title:

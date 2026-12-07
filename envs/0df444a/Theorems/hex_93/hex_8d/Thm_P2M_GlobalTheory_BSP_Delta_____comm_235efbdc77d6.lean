@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_8d.Thm_P2M_GlobalTheory_BSP_Delta_____comm_235efbdc77d6
 -- name    : P2M_GlobalTheory_BSP_Delta_____comm_235efbdc77d6
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:26:04.186464+00:00
 -- url     : https://prove2.me/theorems/938d7a2a-761d-5020-b029-72e5c51e548e

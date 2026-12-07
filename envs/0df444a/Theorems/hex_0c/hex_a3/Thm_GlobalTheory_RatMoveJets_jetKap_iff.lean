@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_a3.Thm_GlobalTheory_RatMoveJets_jetKap_iff
 -- name    : GlobalTheory.RatMoveJets.jetKap_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:14:21.345539+00:00
 -- url     : https://prove2.me/theorems/0ca3780b-6903-5c61-8733-c31fcd317889

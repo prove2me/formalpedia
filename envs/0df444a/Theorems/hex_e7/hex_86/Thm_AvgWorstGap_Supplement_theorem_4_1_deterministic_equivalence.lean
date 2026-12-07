@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e7.hex_86.Thm_AvgWorstGap_Supplement_theorem_4_1_deterministic_equivalence
 -- name    : AvgWorstGap.Supplement.theorem_4_1_deterministic_equivalence
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:08:24.958778+00:00
 -- url     : https://prove2.me/theorems/e786796c-993b-478b-a871-83d376676f57
 -- title:

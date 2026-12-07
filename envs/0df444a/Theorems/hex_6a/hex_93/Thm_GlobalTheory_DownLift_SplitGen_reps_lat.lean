@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_93.Thm_GlobalTheory_DownLift_SplitGen_reps_lat
 -- name    : GlobalTheory.DownLift.SplitGen.reps_lat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:36:09.202953+00:00
 -- url     : https://prove2.me/theorems/6a9338af-4c8c-555a-b2e9-253388aa260d

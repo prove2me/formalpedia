@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_6d.Thm_GlobalTheory_SkewLocDual_isIntegral_algebraMap_int
 -- name    : GlobalTheory.SkewLocDual.isIntegral_algebraMap_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:01:02.143794+00:00
 -- url     : https://prove2.me/theorems/b86dbb7c-ae38-5939-b317-a312e168751d

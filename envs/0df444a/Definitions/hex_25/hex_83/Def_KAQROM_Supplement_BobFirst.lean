@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_25.hex_83.Def_KAQROM_Supplement_BobFirst
 -- name    : KAQROM_Supplement_BobFirst
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:48:50.374909+00:00
 -- url     : https://prove2.me/theorems/258338d6-dd50-4335-b85b-61cc27842ea8
 -- title:

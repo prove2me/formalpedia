@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d9.hex_99.Def_CalibeatBandit_IsProbVec
 -- name    : CalibeatBandit_IsProbVec
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:39:26.610134+00:00
 -- url     : https://prove2.me/theorems/d9994492-d0a7-42bc-9c76-c71c352173c1
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_02.Thm_GlobalTheory_SchrodingerUniq_exists_good_small
 -- name    : GlobalTheory.SchrodingerUniq.exists_good_small
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:57:22.376249+00:00
 -- url     : https://prove2.me/theorems/37025546-4ce4-5226-80c8-19df140115af

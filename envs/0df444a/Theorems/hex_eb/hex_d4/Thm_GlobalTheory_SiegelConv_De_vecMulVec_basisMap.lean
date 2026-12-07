@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_d4.Thm_GlobalTheory_SiegelConv_De_vecMulVec_basisMap
 -- name    : GlobalTheory.SiegelConv.De_vecMulVec_basisMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:00:09.832823+00:00
 -- url     : https://prove2.me/theorems/ebd4af46-461f-5133-8820-3aae92d4b8bb

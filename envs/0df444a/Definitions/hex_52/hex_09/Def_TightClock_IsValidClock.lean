@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_52.hex_09.Def_TightClock_IsValidClock
 -- name    : TightClock_IsValidClock
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T04:58:56.712204+00:00
 -- url     : https://prove2.me/theorems/52090514-2073-4b8c-ba28-e4c820e76d74
 -- title:

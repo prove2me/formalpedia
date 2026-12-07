@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_d8.Thm_GlobalTheory_T_termPairs_rowLattice_counted_via_embeddings
 -- name    : GlobalTheory.T.termPairs_rowLattice_counted_via_embeddings
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T19:11:36.502968+00:00
 -- url     : https://prove2.me/theorems/44d84597-45c0-5503-a1eb-528dff1b05fd

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f2.hex_4f.Thm_PermInvCC_Supplement_theorem_1_6
 -- name    : PermInvCC.Supplement.theorem_1_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:04:09.542851+00:00
 -- url     : https://prove2.me/theorems/f24f02fc-d354-4a4d-9e4a-6bdc1cfab3c8
 -- title:

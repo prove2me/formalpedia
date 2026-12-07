@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_e0.Thm_GlobalTheory_T_exists_halfCosetRepresentatives_card_dvd
 -- name    : GlobalTheory.T.exists_halfCosetRepresentatives_card_dvd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:07:09.958596+00:00
 -- url     : https://prove2.me/theorems/78e01978-287e-51b5-8acf-de26cab0bdf2

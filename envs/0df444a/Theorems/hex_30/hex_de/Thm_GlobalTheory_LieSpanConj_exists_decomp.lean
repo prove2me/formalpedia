@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_de.Thm_GlobalTheory_LieSpanConj_exists_decomp
 -- name    : GlobalTheory.LieSpanConj.exists_decomp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:43:21.341888+00:00
 -- url     : https://prove2.me/theorems/30de2a92-aa5b-5d5e-9880-69975c387028

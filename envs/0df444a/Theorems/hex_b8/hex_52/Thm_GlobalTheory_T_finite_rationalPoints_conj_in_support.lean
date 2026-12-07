@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_52.Thm_GlobalTheory_T_finite_rationalPoints_conj_in_support
 -- name    : GlobalTheory.T.finite_rationalPoints_conj_in_support
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T19:09:03.712831+00:00
 -- url     : https://prove2.me/theorems/b852abe2-7eb7-5206-9e48-13323c900f8a

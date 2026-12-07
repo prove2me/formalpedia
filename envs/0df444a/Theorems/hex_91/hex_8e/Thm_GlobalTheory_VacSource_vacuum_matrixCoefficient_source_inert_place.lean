@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_8e.Thm_GlobalTheory_VacSource_vacuum_matrixCoefficient_source_inert_place
 -- name    : GlobalTheory.VacSource.vacuum_matrixCoefficient_source_inert_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T05:41:42.867234+00:00
 -- url     : https://prove2.me/theorems/918e7c2b-a040-5ed9-a5b7-ae3709483286

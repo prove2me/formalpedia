@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_76.Thm_GlobalTheory_UnipChart_mat_ext
 -- name    : GlobalTheory.UnipChart.mat_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:18:14.787143+00:00
 -- url     : https://prove2.me/theorems/fc7671e1-4895-5663-abc6-77690170e9ba

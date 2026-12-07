@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_12.hex_9a.Def_ScalarMultiRisk_dualKK
 -- name    : ScalarMultiRisk_dualKK
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:17:38.463007+00:00
 -- url     : https://prove2.me/theorems/129aa7bc-c930-4578-a47d-f52ac74e767c
 -- title:

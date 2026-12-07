@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_50.hex_10.Thm_StrategicObfuscation_example_backfire
 -- name    : StrategicObfuscation.example_backfire
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:53:30.316162+00:00
 -- url     : https://prove2.me/theorems/5010bf31-0ee8-4028-b84c-4e00cd0fcb97
 -- title:

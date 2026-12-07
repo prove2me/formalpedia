@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_37.hex_38.Def_OptGaussTomo_boseGauss
 -- name    : OptGaussTomo_boseGauss
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:06:08.793119+00:00
 -- url     : https://prove2.me/theorems/37388f55-5cf2-4db2-b8f0-9e1a2620120a
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_f8.Thm_PositivityTheory_ThKR_PMod_sigR_algebraMap
 -- name    : PositivityTheory.ThKR.PMod.sigR_algebraMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:17:31.436971+00:00
 -- url     : https://prove2.me/theorems/fcf8a101-bfa6-57ea-85a2-e169806f0259

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_19.hex_aa.Def_ShrinkingUCB_TieBreak
 -- name    : ShrinkingUCB_TieBreak
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:16:35.619799+00:00
 -- url     : https://prove2.me/theorems/19aa5cb6-fc2c-49b4-9d03-9ed62e2b145b
 -- title:

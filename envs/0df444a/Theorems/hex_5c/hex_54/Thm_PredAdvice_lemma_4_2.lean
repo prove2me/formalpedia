@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5c.hex_54.Thm_PredAdvice_lemma_4_2
 -- name    : PredAdvice.lemma_4_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:36:19.126593+00:00
 -- url     : https://prove2.me/theorems/5c54cdf2-bee1-4a0f-8326-d68915639849
 -- title:

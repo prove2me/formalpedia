@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_3b.Thm_GlobalTheory_SliceSB_mem_SB_of_rest
 -- name    : GlobalTheory.SliceSB.mem_SB_of_rest
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:06:45.783484+00:00
 -- url     : https://prove2.me/theorems/bb3b4939-eb17-51f1-9eb0-d8fa8c491765

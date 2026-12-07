@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6c.hex_42.Thm_SpectralParab_eq_1_3
 -- name    : SpectralParab.eq_1_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:46:04.686555+00:00
 -- url     : https://prove2.me/theorems/6c42c13e-b0dc-4bca-95c2-ecd6ccac76a2
 -- title:

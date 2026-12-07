@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_56.hex_f1.Def_GPHigherGauge_Flatness_generalizedHolonomy
 -- name    : GPHigherGauge_Flatness_generalizedHolonomy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:55:42.411718+00:00
 -- url     : https://prove2.me/theorems/56f13ec9-8f02-45eb-9fda-e9f46c7cc018
 -- title:

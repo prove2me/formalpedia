@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4d.hex_2a.Thm_DSICHardRev_lemma_4_4
 -- name    : DSICHardRev.lemma_4_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:36:38.748203+00:00
 -- url     : https://prove2.me/theorems/4d2a7cba-537d-4dc3-8f25-4a0dff1bccce
 -- title:

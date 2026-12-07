@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_97.Thm_GlobalTheory_PureML_pure_multilinear
 -- name    : GlobalTheory.PureML.pure_multilinear
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:56:03.62926+00:00
 -- url     : https://prove2.me/theorems/af975d3b-8b5b-504d-83a4-316661db3521

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_a7.Thm_GlobalTheory_SchwartzHadamard_hasFDerivAt_integral
 -- name    : GlobalTheory.SchwartzHadamard.hasFDerivAt_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:56:16.605498+00:00
 -- url     : https://prove2.me/theorems/45a78db0-ae4c-57a1-9314-5dcc89d8e8b2

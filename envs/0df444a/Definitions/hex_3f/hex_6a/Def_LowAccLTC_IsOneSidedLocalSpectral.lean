@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3f.hex_6a.Def_LowAccLTC_IsOneSidedLocalSpectral
 -- name    : LowAccLTC_IsOneSidedLocalSpectral
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:37:20.010434+00:00
 -- url     : https://prove2.me/theorems/3f6a6d52-dc10-4bd5-94bb-19c83d18feca
 -- title:

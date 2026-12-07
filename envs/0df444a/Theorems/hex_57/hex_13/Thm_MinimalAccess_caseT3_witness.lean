@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_57.hex_13.Thm_MinimalAccess_caseT3_witness
 -- name    : MinimalAccess.caseT3_witness
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:44:26.431079+00:00
 -- url     : https://prove2.me/theorems/57134bdb-c550-4668-8626-89d2931e3cc8
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e7.hex_95.Def_BeyondDS_Config
 -- name    : BeyondDS_Config
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:07:55.861887+00:00
 -- url     : https://prove2.me/theorems/e795107b-5844-45a9-a323-03f67b000c53
 -- title:

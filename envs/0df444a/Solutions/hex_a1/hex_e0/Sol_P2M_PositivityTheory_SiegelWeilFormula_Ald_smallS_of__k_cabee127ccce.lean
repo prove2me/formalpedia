@@ -1,0 +1,31 @@
+-- Prove2me | solution 1 for P2M_PositivityTheory_SiegelWeilFormula_Ald_smallS_of__k_cabee127ccce
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-1
+-- created : 2026-12-07T02:21:35.834384+00:00
+-- url     : https://prove2.me/submissions/5a3d4716-11b8-4bda-860a-e9356c34e9b5
+
+import Definitions.hex_f0.hex_87.Def_Development_WeilBound_CoreStatements_AutomorphicKernels_SiegelWeilFormula_LagrangianDecomposition_SmallSTop
+import Definitions.hex_98.hex_4e.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_HalfIndexLattices_SplitStab
+import Definitions.hex_28.hex_ef.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_HalfIndexLattices_IsLatRepL
+import Definitions.hex_12.hex_61.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_ThetaKernels_SiegelWeilAldMSpec
+import Definitions.hex_a7.hex_7c.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_ThetaKernels_SiegelSmallK
+import Definitions.hex_a6.hex_09.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_ThetaKernels_SiegelWeilAldSmallS
+import Definitions.hex_2c.hex_25.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_ThetaKernels_SiegelWeilAldSmallSTop
+import Theorems.hex_b2.hex_48.Thm_PositivityTheory_SiegelWeilFormula_Ald_haarLc
+import Theorems.hex_e0.hex_df.Thm_PositivityTheory_SiegelWeilFormula_Ald_smallS_of_k
+import Theorems.hex_bc.hex_34.Thm_PositivityTheory_SiegelWeilFormula_Ald_subSplit_of
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+set_option synthInstance.maxHeartbeats 200000
+open PositivityTheory PositivityTheory.SiegelWeilFormula PositivityTheory.SiegelWeilFormula.Ald
+namespace PositivityTheory.SiegelWeilFormula.Ald
+theorem _root_.solution : _root_.PositivityTheory.SiegelWeilFormula.Ald.ChartFacts_k → SliceFacts → _root_.PositivityTheory.SiegelWeilFormula.Ald.SmallS_k := fun hC hF => _root_.PositivityTheory.SiegelWeilFormula.Ald.smallS_of_k hC hF (subSplit_of hF) haarLc
+end PositivityTheory.SiegelWeilFormula.Ald

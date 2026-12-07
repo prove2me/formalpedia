@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_bb.hex_23.Thm_LiftSAParity_semantic_subsumes_syntactic
 -- name    : LiftSAParity.semantic_subsumes_syntactic
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T13:11:34.593371+00:00
 -- url     : https://prove2.me/theorems/bb239cb4-1e66-40d6-9362-13aadf23e995
 -- title:

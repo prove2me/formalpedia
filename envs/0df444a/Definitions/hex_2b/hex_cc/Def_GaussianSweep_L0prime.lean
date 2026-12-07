@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2b.hex_cc.Def_GaussianSweep_L0prime
 -- name    : GaussianSweep_L0prime
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:53:59.060752+00:00
 -- url     : https://prove2.me/theorems/2bcc15b2-fbfd-4dd5-92a8-bffd98d433cd
 -- title:

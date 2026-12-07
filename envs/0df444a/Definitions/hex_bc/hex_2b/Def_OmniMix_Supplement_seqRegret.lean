@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bc.hex_2b.Def_OmniMix_Supplement_seqRegret
 -- name    : OmniMix_Supplement_seqRegret
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:33:08.496879+00:00
 -- url     : https://prove2.me/theorems/bc2bf0c8-00bf-4217-a7cf-cfbefa69e119
 -- title:

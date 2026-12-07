@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_37.hex_23.Thm_DepthOptQC_Synth_Supplement_theorem_11
 -- name    : DepthOptQC.Synth.Supplement.theorem_11
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T00:49:40.756595+00:00
 -- url     : https://prove2.me/theorems/372374de-43b7-4368-987d-a9a92e28cd90
 -- title:

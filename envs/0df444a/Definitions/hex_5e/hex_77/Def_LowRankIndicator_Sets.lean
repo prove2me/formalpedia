@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5e.hex_77.Def_LowRankIndicator_Sets
 -- name    : LowRankIndicator_Sets
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:17:56.515486+00:00
 -- url     : https://prove2.me/theorems/5e7718d9-57e1-41e7-86ba-fbb9afee1742
 -- title:

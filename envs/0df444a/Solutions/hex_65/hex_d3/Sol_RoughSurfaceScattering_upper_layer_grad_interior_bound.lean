@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for RoughSurfaceScattering.upper_layer_grad_interior_bound
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @もち
 -- created : 2026-12-04T03:20:51.764734+00:00
 -- url     : https://prove2.me/submissions/b406859a-fc3c-4ad2-a6ae-2a221ab39f91
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Definitions.hex_93.hex_e2.Def_RoughSurfaceScattering_Basic

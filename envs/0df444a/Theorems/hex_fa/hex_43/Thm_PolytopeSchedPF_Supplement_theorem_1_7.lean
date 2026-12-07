@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fa.hex_43.Thm_PolytopeSchedPF_Supplement_theorem_1_7
 -- name    : PolytopeSchedPF.Supplement.theorem_1_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:22:49.963492+00:00
 -- url     : https://prove2.me/theorems/fa4352cb-d18c-4b10-9cc1-b427de53b7a7
 -- title:

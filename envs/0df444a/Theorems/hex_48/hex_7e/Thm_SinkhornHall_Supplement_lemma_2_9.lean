@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_48.hex_7e.Thm_SinkhornHall_Supplement_lemma_2_9
 -- name    : SinkhornHall.Supplement.lemma_2_9
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-27T02:06:14.910479+00:00
 -- url     : https://prove2.me/theorems/487e9ad8-7192-5b3a-be6a-1f3c9b6d45a2
 -- title:

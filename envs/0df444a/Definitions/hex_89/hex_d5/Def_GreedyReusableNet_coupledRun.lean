@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_89.hex_d5.Def_GreedyReusableNet_coupledRun
 -- name    : GreedyReusableNet_coupledRun
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:36:52.237628+00:00
 -- url     : https://prove2.me/theorems/89d59454-1802-463a-9472-9c1902950b32
 -- title:

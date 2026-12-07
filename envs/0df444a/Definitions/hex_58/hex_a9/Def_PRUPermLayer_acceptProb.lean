@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_58.hex_a9.Def_PRUPermLayer_acceptProb
 -- name    : PRUPermLayer_acceptProb
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:28:06.93877+00:00
 -- url     : https://prove2.me/theorems/58a99e72-09eb-4d3d-a17d-61b994c134ec
 -- title:

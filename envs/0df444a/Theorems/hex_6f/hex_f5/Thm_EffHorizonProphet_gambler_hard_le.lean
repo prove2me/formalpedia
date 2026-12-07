@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6f.hex_f5.Thm_EffHorizonProphet_gambler_hard_le
 -- name    : EffHorizonProphet.gambler_hard_le
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:44:59.897104+00:00
 -- url     : https://prove2.me/theorems/6ff5c1f7-8600-4dc0-afe6-782def65e2f1
 -- title:

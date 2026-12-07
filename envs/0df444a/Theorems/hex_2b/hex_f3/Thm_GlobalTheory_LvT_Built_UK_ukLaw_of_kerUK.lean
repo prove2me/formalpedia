@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_f3.Thm_GlobalTheory_LvT_Built_UK_ukLaw_of_kerUK
 -- name    : GlobalTheory.LvT.Built.UK.ukLaw_of_kerUK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:44:34.909621+00:00
 -- url     : https://prove2.me/theorems/2bf31bd0-d0fe-5833-9846-a7b1af764ead

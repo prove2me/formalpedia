@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_26.Thm_PositivityTheory_ThKF_A_Coord_rho_iff
 -- name    : PositivityTheory.ThKF.A.Coord.rho_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T23:13:13.153002+00:00
 -- url     : https://prove2.me/theorems/b526d651-a9a9-55b2-abf7-fda5cebc305c

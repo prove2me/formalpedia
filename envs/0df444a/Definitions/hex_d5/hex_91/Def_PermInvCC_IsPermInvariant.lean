@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d5.hex_91.Def_PermInvCC_IsPermInvariant
 -- name    : PermInvCC_IsPermInvariant
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T20:23:58.721883+00:00
 -- url     : https://prove2.me/theorems/d5913f15-8314-4246-b7ec-98cfb0508154
 -- title:

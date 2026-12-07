@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7a.hex_fd.Thm_NonlinearPriority_longRunCost_eq_two
 -- name    : NonlinearPriority.longRunCost_eq_two
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:25:34.959019+00:00
 -- url     : https://prove2.me/theorems/7afdbf01-0999-44c3-8fb9-09e249fba93a
 -- title:

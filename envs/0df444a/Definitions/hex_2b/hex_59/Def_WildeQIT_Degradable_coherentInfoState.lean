@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2b.hex_59.Def_WildeQIT_Degradable_coherentInfoState
 -- name    : WildeQIT_Degradable_coherentInfoState
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:56:45.35889+00:00
 -- url     : https://prove2.me/theorems/2b590ebe-9cf0-4422-96fa-786f1b871ba9
 -- title:

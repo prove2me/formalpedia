@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_90.hex_fd.Thm_AgnosticTNS_lemma_3_9
 -- name    : AgnosticTNS.lemma_3_9
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T16:40:37.060636+00:00
 -- url     : https://prove2.me/theorems/90fd0fbe-2b04-4f48-a60f-fecf6a7b242e
 -- title:

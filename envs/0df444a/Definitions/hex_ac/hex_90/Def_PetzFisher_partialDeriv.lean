@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ac.hex_90.Def_PetzFisher_partialDeriv
 -- name    : PetzFisher_partialDeriv
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:26:02.062972+00:00
 -- url     : https://prove2.me/theorems/ac90a42c-4d70-4463-bd0d-418eca5ad1eb
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_8a.Thm_GlobalTheory_T_matrixCoeff_finitePlace_offLevel_const_mul
 -- name    : GlobalTheory.T.matrixCoeff_finitePlace_offLevel_const_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T05:06:32.863868+00:00
 -- url     : https://prove2.me/theorems/198a6a72-4d36-5dff-851f-5065e576b5de

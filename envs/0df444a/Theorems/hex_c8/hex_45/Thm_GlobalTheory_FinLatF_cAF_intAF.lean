@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_45.Thm_GlobalTheory_FinLatF_cAF_intAF
 -- name    : GlobalTheory.FinLatF.cAF_intAF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:43:02.295207+00:00
 -- url     : https://prove2.me/theorems/c84526d8-f131-5669-a594-e4ba1a6829c2

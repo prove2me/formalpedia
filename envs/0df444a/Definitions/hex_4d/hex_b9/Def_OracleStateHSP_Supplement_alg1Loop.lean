@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4d.hex_b9.Def_OracleStateHSP_Supplement_alg1Loop
 -- name    : OracleStateHSP_Supplement_alg1Loop
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:08:45.10831+00:00
 -- url     : https://prove2.me/theorems/4db9ccc4-0cf1-47c8-9c62-47105ad80910
 -- title:

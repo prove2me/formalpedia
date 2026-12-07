@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_c0.Thm_GlobalTheory_CondLESplit_isEquiv_Fv
 -- name    : GlobalTheory.CondLESplit.isEquiv_Fv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:08:02.018+00:00
 -- url     : https://prove2.me/theorems/51c05fb5-06af-56a6-ba8f-d37e903b0c9c

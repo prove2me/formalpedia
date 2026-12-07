@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1e.hex_e5.Def_PNormReg_InputLayout
 -- name    : PNormReg_InputLayout
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:39:43.720779+00:00
 -- url     : https://prove2.me/theorems/1ee5b94c-e3fa-408e-8075-2dd004268669
 -- title:

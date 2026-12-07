@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3d.hex_9a.Def_MetricMinTest_Supplement_randBall
 -- name    : MetricMinTest_Supplement_randBall
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:29:24.684203+00:00
 -- url     : https://prove2.me/theorems/3d9a45b3-e195-42c8-b30a-ca04e7661152
 -- title:

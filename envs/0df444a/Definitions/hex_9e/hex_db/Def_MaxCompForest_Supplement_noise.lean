@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9e.hex_db.Def_MaxCompForest_Supplement_noise
 -- name    : MaxCompForest_Supplement_noise
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:10:33.359504+00:00
 -- url     : https://prove2.me/theorems/9edb2570-cc4b-4bb4-abba-7459869ec3bd
 -- title:

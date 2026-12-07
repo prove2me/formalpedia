@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fa.hex_d6.Thm_TestScoreSubmod_overlay_inequality
 -- name    : TestScoreSubmod.overlay_inequality
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:47:52.445752+00:00
 -- url     : https://prove2.me/theorems/fad60563-c6a9-493a-a842-bd12c6b0e6f4
 -- title:

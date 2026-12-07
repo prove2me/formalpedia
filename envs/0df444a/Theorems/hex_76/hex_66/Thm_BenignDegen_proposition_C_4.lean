@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_76.hex_66.Thm_BenignDegen_proposition_C_4
 -- name    : BenignDegen.proposition_C_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:56:51.518347+00:00
 -- url     : https://prove2.me/theorems/76668e2d-8901-4f55-9a1b-eb2e7637af0d
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_81.hex_24.Thm_ConstrainedTrading_polymatroid_face_mnat_integral
 -- name    : ConstrainedTrading.polymatroid_face_mnat_integral
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:19:38.058681+00:00
 -- url     : https://prove2.me/theorems/8124b135-ab65-4f91-95a3-53e0707c4321
 -- title:

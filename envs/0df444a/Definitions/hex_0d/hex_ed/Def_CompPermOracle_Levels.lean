@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0d.hex_ed.Def_CompPermOracle_Levels
 -- name    : CompPermOracle_Levels
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:51:05.330935+00:00
 -- url     : https://prove2.me/theorems/0ded6229-c435-41c7-8fc1-aa748da63a72
 -- title:

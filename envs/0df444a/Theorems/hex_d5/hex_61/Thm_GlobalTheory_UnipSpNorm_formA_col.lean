@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_61.Thm_GlobalTheory_UnipSpNorm_formA_col
 -- name    : GlobalTheory.UnipSpNorm.formA_col
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:19:47.919419+00:00
 -- url     : https://prove2.me/theorems/d56170d2-a85a-5806-ab37-631cffe93d9b

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_33.hex_b8.Def_RandOrderCSP_BasicLPSolves
 -- name    : RandOrderCSP_BasicLPSolves
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:08:59.388688+00:00
 -- url     : https://prove2.me/theorems/33b83729-3d0f-4ee7-98c3-bf843f5818e7
 -- title:

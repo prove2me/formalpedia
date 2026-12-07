@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_30.hex_14.Def_PRUPermLayer_advantage
 -- name    : PRUPermLayer_advantage
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:29:20.184268+00:00
 -- url     : https://prove2.me/theorems/3014387a-90b8-4439-8bcc-7d4e4b473bb1
 -- title:

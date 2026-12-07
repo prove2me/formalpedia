@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_db.hex_d6.Thm_Ironclad_edge_lengths
 -- name    : Ironclad.edge_lengths
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:26:33.589141+00:00
 -- url     : https://prove2.me/theorems/dbd6b0c5-5c8a-4fb6-959d-312e0303f6b0
 -- title:

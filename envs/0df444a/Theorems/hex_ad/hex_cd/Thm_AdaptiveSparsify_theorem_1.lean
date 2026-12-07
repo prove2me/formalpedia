@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ad.hex_cd.Thm_AdaptiveSparsify_theorem_1
 -- name    : AdaptiveSparsify.theorem_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:46:16.511655+00:00
 -- url     : https://prove2.me/theorems/adcd8f48-8b18-430e-a44e-d3f32930bdb9
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_16.hex_0b.Thm_LocalDOvS_SUS_eq_EC_13
 -- name    : LocalDOvS.SUS.eq_EC_13
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:24:22.067981+00:00
 -- url     : https://prove2.me/theorems/160b88d1-1a1f-4775-9398-7af3c4b16b5f
 -- title:

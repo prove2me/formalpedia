@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5e.hex_32.Def_CoDecompFO_Supplement_HThTotal
 -- name    : CoDecompFO_Supplement_HThTotal
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:47:24.345219+00:00
 -- url     : https://prove2.me/theorems/5e32e997-0df7-4f80-a6ef-e920c620f2e4
 -- title:

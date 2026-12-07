@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_23.hex_51.Thm_RobustQSC_theorem_1_constant_robustness
 -- name    : RobustQSC.theorem_1_constant_robustness
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:56:02.966737+00:00
 -- url     : https://prove2.me/theorems/23511bdd-8c90-4305-8d81-86e419ba0f4a
 -- title:

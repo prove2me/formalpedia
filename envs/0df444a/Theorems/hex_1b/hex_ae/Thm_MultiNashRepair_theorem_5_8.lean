@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1b.hex_ae.Thm_MultiNashRepair_theorem_5_8
 -- name    : MultiNashRepair.theorem_5_8
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T22:29:49.862196+00:00
 -- url     : https://prove2.me/theorems/1baebd56-9236-4ac4-84dc-066e7580cf6f
 -- title:

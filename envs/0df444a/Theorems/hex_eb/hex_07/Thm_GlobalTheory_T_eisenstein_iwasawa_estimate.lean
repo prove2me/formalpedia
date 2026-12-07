@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_07.Thm_GlobalTheory_T_eisenstein_iwasawa_estimate
 -- name    : GlobalTheory.T.eisenstein_iwasawa_estimate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:05:11.461306+00:00
 -- url     : https://prove2.me/theorems/eb074a50-8987-5f39-9c09-497145b6fa91

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_05.hex_8e.Def_ReplicableOL_roundLaw
 -- name    : ReplicableOL_roundLaw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:45:00.249983+00:00
 -- url     : https://prove2.me/theorems/058e70df-c03b-4ffd-be00-aedb1b9c23bf
 -- title:

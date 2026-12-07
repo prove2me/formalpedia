@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_de.hex_23.Thm_ARTreeCover_theorem_11_item_1
 -- name    : ARTreeCover.theorem_11_item_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:55:59.852259+00:00
 -- url     : https://prove2.me/theorems/de2308f2-cd31-47ff-8244-edeffc72ea0d
 -- title:

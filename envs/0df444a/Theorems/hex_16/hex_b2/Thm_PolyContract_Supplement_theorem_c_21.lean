@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_16.hex_b2.Thm_PolyContract_Supplement_theorem_c_21
 -- name    : PolyContract.Supplement.theorem_c_21
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:06:55.094984+00:00
 -- url     : https://prove2.me/theorems/16b26841-3339-4e01-9adf-84df1cab7758
 -- title:

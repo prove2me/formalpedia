@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_80.hex_ae.Def_TechBreakthrough_Model
 -- name    : TechBreakthrough_Model
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:32:24.49299+00:00
 -- url     : https://prove2.me/theorems/80aedba2-774c-4402-a39c-e98eb8166f53
 -- title:

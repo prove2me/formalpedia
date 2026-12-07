@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_fc.Thm_GlobalTheory_ProjLift_mult_congr
 -- name    : GlobalTheory.ProjLift.mult_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:51:06.660919+00:00
 -- url     : https://prove2.me/theorems/65fc31ce-470e-5831-9704-727c9ef4e0c7

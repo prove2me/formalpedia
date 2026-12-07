@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_37.hex_c6.Thm_LocalPush_theorem_4_1
 -- name    : LocalPush.theorem_4_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T23:06:12.094854+00:00
 -- url     : https://prove2.me/theorems/37c6b19f-a635-409b-a524-a1371688a079
 -- title:

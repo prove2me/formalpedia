@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_1b.Thm_GlobalTheory_ThKUTr_cmConj_fixed
 -- name    : GlobalTheory.ThKUTr.cmConj_fixed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:17:39.032607+00:00
 -- url     : https://prove2.me/theorems/1f1b7b3c-972e-5079-a6b4-4880df2f81b0

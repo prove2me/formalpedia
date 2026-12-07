@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c1.hex_60.Def_FeedbackSwitching_CSet
 -- name    : FeedbackSwitching_CSet
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:40:27.822702+00:00
 -- url     : https://prove2.me/theorems/c160ba45-eb19-475f-9f08-c8b6ebea857e
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_af.hex_d8.Def_OptQJunta_nuJ
 -- name    : OptQJunta_nuJ
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T20:20:31.169147+00:00
 -- url     : https://prove2.me/theorems/afd8dc43-d0dd-41c1-b94f-81240816e053
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_df.hex_03.Def_TwoConnSS_BridgeCoverAssumptions
 -- name    : TwoConnSS_BridgeCoverAssumptions
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:47:57.017197+00:00
 -- url     : https://prove2.me/theorems/df030e05-f13d-46eb-b9ab-e5dfa1e8eee3
 -- title:

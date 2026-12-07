@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bd.hex_3c.Def_KawasakiSOS_Threshold_peak
 -- name    : KawasakiSOS_Threshold_peak
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T21:02:13.189542+00:00
 -- url     : https://prove2.me/theorems/bd3c5e4f-2067-4e4c-a531-a9dfb54d035d
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_96.hex_a5.Def_MatSemiBurnside_Supplement_IsGroupIn
 -- name    : MatSemiBurnside_Supplement_IsGroupIn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:44:52.229711+00:00
 -- url     : https://prove2.me/theorems/96a51773-9bc2-4a6e-a462-1d41eb385ad8
 -- title:

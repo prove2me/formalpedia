@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4e.hex_ea.Def_DRSub4633_t0
 -- name    : DRSub4633_t0
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T23:57:34.983209+00:00
 -- url     : https://prove2.me/theorems/4eea0c64-9657-4744-9d28-70f19a070b14
 -- title:

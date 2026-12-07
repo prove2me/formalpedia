@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_16.Thm_GlobalTheory_T_thetaKernel_finitePoint_mem_span_rationalFormLifts
 -- name    : GlobalTheory.T.thetaKernel_finitePoint_mem_span_rationalFormLifts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T06:17:52.817278+00:00
 -- url     : https://prove2.me/theorems/f9160d46-6f55-55e2-a577-9de0e02f689c

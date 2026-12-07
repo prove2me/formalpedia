@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_aa.hex_c2.Def_GeoSemialgCSP_RE3
 -- name    : GeoSemialgCSP_RE3
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:49:19.519124+00:00
 -- url     : https://prove2.me/theorems/aac23df0-2829-4b83-a1f4-368d751720af
 -- title:

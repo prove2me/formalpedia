@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8a.hex_02.Def_FairKMeans_CandidateSets
 -- name    : FairKMeans_CandidateSets
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:31:06.439448+00:00
 -- url     : https://prove2.me/theorems/8a023186-8cbb-4095-a838-bfa322718489
 -- title:

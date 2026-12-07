@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_cc.hex_46.Thm_DattaDiscord_eq_4_entropies
 -- name    : DattaDiscord.eq_4_entropies
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:22:44.552404+00:00
 -- url     : https://prove2.me/theorems/cc46ea60-52e1-4435-b90d-ddfc82822a81
 -- title:

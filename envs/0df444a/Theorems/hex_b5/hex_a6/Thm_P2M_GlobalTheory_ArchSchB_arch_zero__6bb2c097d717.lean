@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_a6.Thm_P2M_GlobalTheory_ArchSchB_arch_zero__6bb2c097d717
 -- name    : P2M_GlobalTheory_ArchSchB_arch_zero__6bb2c097d717
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:24:48.835928+00:00
 -- url     : https://prove2.me/theorems/b5a66dc8-16bb-51ed-841c-89da8f710cc8

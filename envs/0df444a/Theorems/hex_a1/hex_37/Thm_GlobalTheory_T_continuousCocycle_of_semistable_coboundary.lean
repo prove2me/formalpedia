@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_37.Thm_GlobalTheory_T_continuousCocycle_of_semistable_coboundary
 -- name    : GlobalTheory.T.continuousCocycle_of_semistable_coboundary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:04:13.883659+00:00
 -- url     : https://prove2.me/theorems/a137829f-22c4-5f11-b68e-9efff8119a77

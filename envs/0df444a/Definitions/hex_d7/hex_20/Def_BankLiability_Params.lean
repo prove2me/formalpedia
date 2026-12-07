@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d7.hex_20.Def_BankLiability_Params
 -- name    : BankLiability_Params
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:47:43.743974+00:00
 -- url     : https://prove2.me/theorems/d72049b1-6793-4a1f-872b-4af2316353e4
 -- title:

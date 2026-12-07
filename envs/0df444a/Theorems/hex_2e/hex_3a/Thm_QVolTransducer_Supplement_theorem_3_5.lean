@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2e.hex_3a.Thm_QVolTransducer_Supplement_theorem_3_5
 -- name    : QVolTransducer.Supplement.theorem_3_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:37:03.429448+00:00
 -- url     : https://prove2.me/theorems/2e3a0152-9b5a-4dde-b72d-c7985f4bd6e9
 -- title:

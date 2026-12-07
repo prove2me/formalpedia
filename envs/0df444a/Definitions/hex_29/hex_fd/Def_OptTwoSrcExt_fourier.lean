@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_29.hex_fd.Def_OptTwoSrcExt_fourier
 -- name    : OptTwoSrcExt_fourier
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T20:24:41.9962+00:00
 -- url     : https://prove2.me/theorems/29fdeb49-bd91-4d17-837e-ea40daab473f
 -- title:

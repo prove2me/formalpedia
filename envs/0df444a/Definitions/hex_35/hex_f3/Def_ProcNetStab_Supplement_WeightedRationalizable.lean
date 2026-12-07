@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_35.hex_f3.Def_ProcNetStab_Supplement_WeightedRationalizable
 -- name    : ProcNetStab_Supplement_WeightedRationalizable
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T00:57:12.630077+00:00
 -- url     : https://prove2.me/theorems/35f328ff-7f6f-50d7-b21a-ff3a18f2ca81
 -- title:

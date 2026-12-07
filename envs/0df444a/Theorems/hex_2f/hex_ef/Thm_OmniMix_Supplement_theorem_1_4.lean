@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2f.hex_ef.Thm_OmniMix_Supplement_theorem_1_4
 -- name    : OmniMix.Supplement.theorem_1_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:39:00.376649+00:00
 -- url     : https://prove2.me/theorems/2fef0e21-f286-49d5-ba14-d55395a77491
 -- title:

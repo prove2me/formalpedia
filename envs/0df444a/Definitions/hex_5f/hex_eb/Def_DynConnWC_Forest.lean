@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5f.hex_eb.Def_DynConnWC_Forest
 -- name    : DynConnWC_Forest
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:30:38.514121+00:00
 -- url     : https://prove2.me/theorems/5feb4bca-e4f9-49f9-90b9-2f3a4bd1e5f5
 -- title:

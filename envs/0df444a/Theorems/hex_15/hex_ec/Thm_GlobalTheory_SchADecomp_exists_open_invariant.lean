@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_ec.Thm_GlobalTheory_SchADecomp_exists_open_invariant
 -- name    : GlobalTheory.SchADecomp.exists_open_invariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:14:58.454085+00:00
 -- url     : https://prove2.me/theorems/15ec579d-84d3-52b0-b7aa-dea1e77a7d5c

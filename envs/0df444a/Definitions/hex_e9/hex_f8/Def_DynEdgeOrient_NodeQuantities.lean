@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e9.hex_f8.Def_DynEdgeOrient_NodeQuantities
 -- name    : DynEdgeOrient_NodeQuantities
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:38:41.983185+00:00
 -- url     : https://prove2.me/theorems/e9f82622-336e-48a5-8b83-4cadb82f7e3e
 -- title:

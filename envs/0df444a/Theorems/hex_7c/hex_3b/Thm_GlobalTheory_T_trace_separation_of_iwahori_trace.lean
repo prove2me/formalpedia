@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_3b.Thm_GlobalTheory_T_trace_separation_of_iwahori_trace
 -- name    : GlobalTheory.T.trace_separation_of_iwahori_trace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T07:28:47.063363+00:00
 -- url     : https://prove2.me/theorems/7c3b414b-b535-5caa-813c-d383b702c5ba

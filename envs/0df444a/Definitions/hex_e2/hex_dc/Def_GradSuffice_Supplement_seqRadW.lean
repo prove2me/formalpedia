@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e2.hex_dc.Def_GradSuffice_Supplement_seqRadW
 -- name    : GradSuffice_Supplement_seqRadW
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T20:25:48.136938+00:00
 -- url     : https://prove2.me/theorems/e2dc185d-85c5-48f9-8c3c-8e8790e819d8
 -- title:

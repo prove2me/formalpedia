@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_82.hex_f9.Def_SubexpPrimes_Supplement_ETH
 -- name    : SubexpPrimes_Supplement_ETH
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:44:24.393703+00:00
 -- url     : https://prove2.me/theorems/82f97e04-dcc9-47da-91ba-88f8f22bc796
 -- title:

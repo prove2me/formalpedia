@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e6.hex_e4.Def_DHRUniq_P3
 -- name    : DHRUniq_P3
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:33:41.828096+00:00
 -- url     : https://prove2.me/theorems/e6e4ee48-1809-4a61-b286-2675d2a6b2f2
 -- title:

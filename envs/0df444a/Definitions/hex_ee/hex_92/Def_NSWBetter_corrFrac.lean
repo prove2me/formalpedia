@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ee.hex_92.Def_NSWBetter_corrFrac
 -- name    : NSWBetter_corrFrac
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:51:03.050418+00:00
 -- url     : https://prove2.me/theorems/ee92699b-e31c-4664-acd7-95697c83ea75
 -- title:

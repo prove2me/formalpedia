@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c9.hex_4a.Thm_MatSemiBurnside_eq_9
 -- name    : MatSemiBurnside.eq_9
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:38:41.530444+00:00
 -- url     : https://prove2.me/theorems/c94a024a-50da-455c-88b0-b48e3addc0a9
 -- title:

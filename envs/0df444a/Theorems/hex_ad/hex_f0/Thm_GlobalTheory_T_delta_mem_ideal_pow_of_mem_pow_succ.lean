@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_f0.Thm_GlobalTheory_T_delta_mem_ideal_pow_of_mem_pow_succ
 -- name    : GlobalTheory.T.delta_mem_ideal_pow_of_mem_pow_succ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:14:13.855573+00:00
 -- url     : https://prove2.me/theorems/adf066c3-76da-5c18-945a-e2fb9af032d5

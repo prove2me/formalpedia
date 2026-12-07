@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_28.hex_ff.Def_BaconThesis_Universality_embedPair
 -- name    : BaconThesis_Universality_embedPair
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:58:06.329274+00:00
 -- url     : https://prove2.me/theorems/28ffe6c3-cd87-48e7-bac8-2b9de03af8a0
 -- title:

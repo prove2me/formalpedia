@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_01.hex_80.Def_TorchFire_Model_LocalComp
 -- name    : TorchFire_Model_LocalComp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T08:35:49.180556+00:00
 -- url     : https://prove2.me/theorems/0180f275-1ea1-4200-ad0a-50bae40f2b24
 -- title:

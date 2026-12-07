@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f4.hex_12.Def_GapAgnosticGS_OracleAlg_haltProb
 -- name    : GapAgnosticGS_OracleAlg_haltProb
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:33:32.154212+00:00
 -- url     : https://prove2.me/theorems/f412f8e2-9105-44d0-b9a1-05599c529541
 -- title:

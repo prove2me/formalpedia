@@ -1,0 +1,64 @@
+-- Prove2me | solution 1 for GlobalTheory.Chain.ItPairObj.exists_record
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-1
+-- created : 2026-12-06T21:54:15.845472+00:00
+-- url     : https://prove2.me/submissions/2b79779d-10ff-439a-bbb8-8ed12d10f4f6
+
+import Mathlib
+import Definitions.hex_72.hex_40.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_IsItWOfGlobIt
+import Definitions.hex_8d.hex_47.Def_Development_AbelianVarietyTheory_PublishedTheorems_TwistedTraceFormula_HarishChandraModulesOn
+import Definitions.hex_62.hex_a6.Def_Development_AbelianVarietyTheory_PublishedTheorems_TwistedTraceFormula_AdmissibleDiscreteSeriesOfHasParam
+import Definitions.hex_a5.hex_46.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_RealPlaceStdParamIsParam
+import Definitions.hex_3f.hex_69.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_LineMatrixKroneckerLeftFactorEqZeroOfIsPC
+import Definitions.hex_08.hex_cd.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_AbsSubOfDisjoint
+import Definitions.hex_c2.hex_14.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_HighestWeightTensor
+import Definitions.hex_35.hex_bd.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_SymmetrisationInjective
+import Definitions.hex_5d.hex_c2.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_DoublingIntegralJointHarmonicPosStatement
+import Definitions.hex_48.hex_b4.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_FockSpaceContainsDiscreteSeriesTensorStatement
+import Definitions.hex_69.hex_b4.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_LowestTypePositiveAndDecays
+import Definitions.hex_56.hex_8d.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_PolarCoordinatesUnitaryPQDoubleCoverStatement
+import Definitions.hex_ec.hex_14.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_TprodNeZeroOfNe
+import Definitions.hex_13.hex_88.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_ChainParIffStepGap
+import Definitions.hex_7e.hex_bf.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_FockVectorsOverVacuumIsometryOfSkeletonDatumStatement
+import Definitions.hex_fa.hex_9f.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_ThetaVacuumCharactersAtRealPlacesStatement
+import Definitions.hex_af.hex_5e.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_ThetaModelsEqCoverDiscreteSeriesStatement
+import Definitions.hex_d7.hex_6c.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_ExistsUniformRealThetaIntertwinerChainStep
+import Theorems.hex_60.hex_d5.Thm_GlobalTheory_CoverDS_admissibleDiscreteSeries_of_hasParam
+import Theorems.hex_90.hex_83.Thm_GlobalTheory_CoverDS_exists_hasParam
+import Theorems.hex_a4.hex_c9.Thm_GlobalTheory_FockDeg_degrees_and_adjoints
+import Theorems.hex_bc.hex_0c.Thm_GlobalTheory_InducedPBW_pbw_induced
+import Theorems.hex_6f.hex_57.Thm_GlobalTheory_JointHarm_fock_polynomials
+import Theorems.hex_07.hex_ee.Thm_GlobalTheory_Published_HarishChandraModules_admQ5_of_harishChandraModules
+import Theorems.hex_26.hex_68.Thm_GlobalTheory_SphJet_lowest_type_positive_and_decays
+import Theorems.hex_96.hex_9e.Thm_GlobalTheory_T_doublingIntegral_jointHarmonic_pos
+import Theorems.hex_13.hex_c9.Thm_GlobalTheory_T_fockSpace_contains_discreteSeriesTensor
+import Theorems.hex_f2.hex_e5.Thm_GlobalTheory_T_polarCoordinates_unitaryPQ_doubleCover
+import Theorems.hex_49.hex_46.Thm_GlobalTheory_TensorHW_highestWeight_tensor
+import Theorems.hex_9f.hex_03.Thm_GlobalTheory_exists_provA_of_forall_exists_hasParam
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open Formalism.BasicNotions Formalism.BasicNotions.TH Formalism.MainNotions.SchurIrreducible GlobalTheory.Published GlobalTheory.Chain.RealIt
+open GlobalTheory GlobalTheory.Chain GlobalTheory.Chain.ItPairObj
+namespace GlobalTheory.Chain.ItPairObj
+theorem _root_.solution (hD : DiscreteSeriesCover) (hH : HarishChandraModules) :
+    ∃ X : ProvA, ChosenSeries X ∧ ArchimedeanRallisFirst X ∧ ArchimedeanRallisSecond X := by
+  obtain ⟨X, hX⟩ := GlobalTheory.exists_provA_of_forall_exists_hasParam (GlobalTheory.CoverDS.exists_hasParam hD)
+  have a1 : admH1 X := GlobalTheory.FockDeg.degrees_and_adjoints X
+  have a2 : admH2 X := GlobalTheory.JointHarm.fock_polynomials X
+  have a3 : DiscreteSeriesBlattner X := GlobalTheory.CoverDS.admissibleDiscreteSeries_of_hasParam hD X hX
+  have a5 : admQ5 X := hH.admQ5_of_harishChandraModules X
+  have a6 : CoverHaarIntegration X := GlobalTheory.T.polarCoordinates_unitaryPQ_doubleCover X
+  have a7 : admQ7 := GlobalTheory.TensorHW.highestWeight_tensor
+  have a8 : admQ8 := GlobalTheory.InducedPBW.pbw_induced
+  have a4 : DiscreteSeriesPositivity X := GlobalTheory.SphJet.lowest_type_positive_and_decays X a3 a5 a7 a8
+  have h1 := GlobalTheory.T.doublingIntegral_jointHarmonic_pos X a1 a2 a3 a4 a5 a6 a7 a8
+  exact ⟨X, hX, h1, GlobalTheory.T.fockSpace_contains_discreteSeriesTensor X a1 a2 a3 a4 a5 a6 a7 a8 h1⟩
+end GlobalTheory.Chain.ItPairObj

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_62.hex_78.Def_QVolKLS_memOracle
 -- name    : QVolKLS_memOracle
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:37:36.402419+00:00
 -- url     : https://prove2.me/theorems/627869d0-4964-461e-b894-01bd8349c4bd
 -- title:

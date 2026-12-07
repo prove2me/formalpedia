@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6b.hex_ec.Def_AvgPHETH_Supplement_Lk
 -- name    : AvgPHETH_Supplement_Lk
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-22T04:59:13.061814+00:00
 -- url     : https://prove2.me/theorems/6bec35ff-d8ee-4812-8c8d-a048eb76a789
 -- title:

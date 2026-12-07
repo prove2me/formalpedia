@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_93.hex_2e.Def_MantriCVQ_Strategy
 -- name    : MantriCVQ_Strategy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:08:22.674095+00:00
 -- url     : https://prove2.me/theorems/932edbe2-ffd5-49db-8cc7-61251ae7801e
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f6.hex_38.Thm_PNormReg_lemma_7
 -- name    : PNormReg.lemma_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:41:18.345549+00:00
 -- url     : https://prove2.me/theorems/f638c81d-1de2-4d28-b914-97b5e74bbd12
 -- title:

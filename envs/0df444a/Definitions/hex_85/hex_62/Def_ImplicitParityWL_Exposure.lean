@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_85.hex_62.Def_ImplicitParityWL_Exposure
 -- name    : ImplicitParityWL_Exposure
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:16:58.872846+00:00
 -- url     : https://prove2.me/theorems/85626564-72aa-44e1-80f6-393e76066642
 -- title:

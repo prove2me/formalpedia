@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_cc.Thm_GlobalTheory_FlipRun_sand_zip_append
 -- name    : GlobalTheory.FlipRun.sand_zip_append
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:32:23.56508+00:00
 -- url     : https://prove2.me/theorems/1bccab62-63c1-5b35-a7ed-954960c7055f

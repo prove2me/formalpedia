@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fc.hex_b4.Thm_MobilePromo_eq_A3
 -- name    : MobilePromo.eq_A3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:17:08.00735+00:00
 -- url     : https://prove2.me/theorems/fcb4efd8-172c-4c83-a15b-ea677ac19b2b
 -- title:

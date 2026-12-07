@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_82.Thm_GlobalTheory_GalOne_Facts_factsAt
 -- name    : GlobalTheory.GalOne.Facts.factsAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:41:48.58048+00:00
 -- url     : https://prove2.me/theorems/1382c054-9177-5d18-a3cb-95d4bf9f38df

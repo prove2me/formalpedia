@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3d.hex_1a.Def_AutoQMem_Lindblad_Op
 -- name    : AutoQMem_Lindblad_Op
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:52:47.953846+00:00
 -- url     : https://prove2.me/theorems/3d1a72ec-0ebb-405d-b8fd-30595117b52b
 -- title:

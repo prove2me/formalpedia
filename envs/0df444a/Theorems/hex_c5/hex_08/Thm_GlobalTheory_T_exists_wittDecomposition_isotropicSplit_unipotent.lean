@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_08.Thm_GlobalTheory_T_exists_wittDecomposition_isotropicSplit_unipotent
 -- name    : GlobalTheory.T.exists_wittDecomposition_isotropicSplit_unipotent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T21:13:37.728846+00:00
 -- url     : https://prove2.me/theorems/c508a321-2efb-52a0-89dc-63a2f7450331

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_b1.Thm_GlobalTheory_SphLineComm_Bound_mem_satHat_of_at
 -- name    : GlobalTheory.SphLineComm.Bound.mem_satHat_of_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:21:50.903278+00:00
 -- url     : https://prove2.me/theorems/52b15d1e-a05b-507f-a090-b86429e16e54

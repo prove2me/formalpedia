@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5e.hex_65.Def_SparseDisc_Supplement_bundleEdges
 -- name    : SparseDisc_Supplement_bundleEdges
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T03:01:13.706165+00:00
 -- url     : https://prove2.me/theorems/5e652db1-8565-49d6-801b-707cc548db16
 -- title:

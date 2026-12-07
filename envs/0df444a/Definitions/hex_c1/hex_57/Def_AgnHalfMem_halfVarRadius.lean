@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c1.hex_57.Def_AgnHalfMem_halfVarRadius
 -- name    : AgnHalfMem_halfVarRadius
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:10:44.952273+00:00
 -- url     : https://prove2.me/theorems/c157e63e-6595-41ee-961f-dedece60b441
 -- title:

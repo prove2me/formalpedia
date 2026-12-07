@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e9.hex_23.Def_SpatialSorting_IsCoexistenceField
 -- name    : SpatialSorting_IsCoexistenceField
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:52:10.295798+00:00
 -- url     : https://prove2.me/theorems/e92380c6-77e8-457e-bed6-8c8eb2494484
 -- title:

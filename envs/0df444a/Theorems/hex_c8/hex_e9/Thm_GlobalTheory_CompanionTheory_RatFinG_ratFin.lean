@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_e9.Thm_GlobalTheory_CompanionTheory_RatFinG_ratFin
 -- name    : GlobalTheory.CompanionTheory.RatFinG.ratFin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T06:25:12.559088+00:00
 -- url     : https://prove2.me/theorems/c8e944ca-feb9-51d6-86d5-1606c842c76a

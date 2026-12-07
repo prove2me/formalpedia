@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fa.hex_59.Def_AC02Frege_lift
 -- name    : AC02Frege_lift
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:47:41.485092+00:00
 -- url     : https://prove2.me/theorems/fa595303-9ec1-4c66-aa04-c7b4dca6ea1b
 -- title:

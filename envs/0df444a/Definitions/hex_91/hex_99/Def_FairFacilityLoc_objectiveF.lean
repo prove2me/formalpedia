@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_91.hex_99.Def_FairFacilityLoc_objectiveF
 -- name    : FairFacilityLoc_objectiveF
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:11:59.509494+00:00
 -- url     : https://prove2.me/theorems/9199f321-073a-42e7-9d46-7398d7a25351
 -- title:

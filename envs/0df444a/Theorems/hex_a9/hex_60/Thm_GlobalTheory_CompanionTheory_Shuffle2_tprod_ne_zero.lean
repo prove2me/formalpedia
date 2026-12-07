@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_60.Thm_GlobalTheory_CompanionTheory_Shuffle2_tprod_ne_zero
 -- name    : GlobalTheory.CompanionTheory.Shuffle2.tprod_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:25:36.884065+00:00
 -- url     : https://prove2.me/theorems/a96056ab-9c12-558a-a3fe-968d8c15df65

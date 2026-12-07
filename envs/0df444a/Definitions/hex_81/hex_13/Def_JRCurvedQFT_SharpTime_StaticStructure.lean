@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_81.hex_13.Def_JRCurvedQFT_SharpTime_StaticStructure
 -- name    : JRCurvedQFT_SharpTime_StaticStructure
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T18:35:44.564016+00:00
 -- url     : https://prove2.me/theorems/811347a9-0580-4f10-ae0c-96d2a804b52f
 -- title:

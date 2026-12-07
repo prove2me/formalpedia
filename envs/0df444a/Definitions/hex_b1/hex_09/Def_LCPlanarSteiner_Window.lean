@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b1.hex_09.Def_LCPlanarSteiner_Window
 -- name    : LCPlanarSteiner_Window
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T17:03:22.634213+00:00
 -- url     : https://prove2.me/theorems/b1096fb9-30df-490b-9e91-a4cebe9b5094
 -- title:

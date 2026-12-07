@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ef.hex_4e.Thm_LowDepthPRF_corollary_4_11_main_result
 -- name    : LowDepthPRF.corollary_4_11_main_result
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:38:11.898415+00:00
 -- url     : https://prove2.me/theorems/ef4e8340-df3e-40dd-93b9-2a9f5dd02a6c
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4d.hex_1f.Thm_DynOracleConn_probe_simulation
 -- name    : DynOracleConn.probe_simulation
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:52:11.779339+00:00
 -- url     : https://prove2.me/theorems/4d1fc7ad-dcfe-4abd-86da-22cca56d2d14
 -- title:

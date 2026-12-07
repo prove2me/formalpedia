@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b6.hex_52.Def_GapAgnosticGS_OracleAlg_Step
 -- name    : GapAgnosticGS_OracleAlg_Step
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:28:22.54437+00:00
 -- url     : https://prove2.me/theorems/b6524353-5a19-44d7-ac79-459acdc04661
 -- title:

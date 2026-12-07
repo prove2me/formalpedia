@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_f8.Thm_GlobalTheory_IntegralDetModule_norm_le_one
 -- name    : GlobalTheory.IntegralDetModule.norm_le_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:06:08.080247+00:00
 -- url     : https://prove2.me/theorems/15f81fef-b249-54fa-9939-413101ceeddb

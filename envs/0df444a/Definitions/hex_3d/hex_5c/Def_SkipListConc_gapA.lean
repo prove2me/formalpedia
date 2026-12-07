@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3d.hex_5c.Def_SkipListConc_gapA
 -- name    : SkipListConc_gapA
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:52:23.815994+00:00
 -- url     : https://prove2.me/theorems/3d5cf94e-b9ce-44f5-9a1c-b08758db98c2
 -- title:

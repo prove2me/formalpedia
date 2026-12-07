@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_22.hex_d3.Def_CatalystQLB_Query_catalystWeight
 -- name    : CatalystQLB_Query_catalystWeight
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T20:20:26.281489+00:00
 -- url     : https://prove2.me/theorems/22d3cc5b-ff13-442b-b710-5b6ff9f93a58
 -- title:

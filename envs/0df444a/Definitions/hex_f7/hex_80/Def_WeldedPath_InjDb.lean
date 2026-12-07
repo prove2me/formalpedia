@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f7.hex_80.Def_WeldedPath_InjDb
 -- name    : WeldedPath_InjDb
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T05:56:42.044642+00:00
 -- url     : https://prove2.me/theorems/f780a46b-bdbd-4d95-a04b-7c1878f340f9
 -- title:

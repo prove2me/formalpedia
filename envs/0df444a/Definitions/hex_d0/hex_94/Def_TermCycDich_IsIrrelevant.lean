@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d0.hex_94.Def_TermCycDich_IsIrrelevant
 -- name    : TermCycDich_IsIrrelevant
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T21:45:10.783184+00:00
 -- url     : https://prove2.me/theorems/d0942c62-4527-485b-8708-d2b81e5f3fbc
 -- title:

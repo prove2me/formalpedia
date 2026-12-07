@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_64.Thm_GlobalTheory_KFourier_rder_bound_basisWords
 -- name    : GlobalTheory.KFourier.rder_bound_basisWords
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T20:16:48.737743+00:00
 -- url     : https://prove2.me/theorems/9064e8d0-2709-5ade-91b1-d067d01fc9bc

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c4.hex_3f.Def_UniqueOptScores_score
 -- name    : UniqueOptScores_score
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:27:03.358414+00:00
 -- url     : https://prove2.me/theorems/c43ff041-d39c-49e9-869b-fe02250791c4
 -- title:

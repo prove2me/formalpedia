@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_34.hex_5f.Def_LCAntiConc_IsInducedBy
 -- name    : LCAntiConc_IsInducedBy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:48:18.733201+00:00
 -- url     : https://prove2.me/theorems/345f9866-39d8-4477-8a27-1f732a4fdcd8
 -- title:

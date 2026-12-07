@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_35.Thm_GlobalTheory_T_exists_integralFramePoint_of_inertHalf_latticePoint
 -- name    : GlobalTheory.T.exists_integralFramePoint_of_inertHalf_latticePoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:09:25.127483+00:00
 -- url     : https://prove2.me/theorems/56356de4-cc2b-5a52-996a-caf408ecf607

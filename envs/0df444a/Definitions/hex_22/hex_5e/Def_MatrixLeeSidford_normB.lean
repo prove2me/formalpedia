@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_22.hex_5e.Def_MatrixLeeSidford_normB
 -- name    : MatrixLeeSidford_normB
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:31:17.263057+00:00
 -- url     : https://prove2.me/theorems/225e168a-3868-4de4-b1a8-4b1e293e927d
 -- title:

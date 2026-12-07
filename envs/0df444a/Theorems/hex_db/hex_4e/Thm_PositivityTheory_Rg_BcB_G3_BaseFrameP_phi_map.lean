@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_4e.Thm_PositivityTheory_Rg_BcB_G3_BaseFrameP_phi_map
 -- name    : PositivityTheory.Rg.BcB.G3.BaseFrameP.phi_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:31:32.976703+00:00
 -- url     : https://prove2.me/theorems/db4eca88-150a-5caa-809e-356bfc666579

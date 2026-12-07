@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_94.Thm_GlobalTheory_SumSize_OppConj_infRowK_main
 -- name    : GlobalTheory.SumSize.OppConj.infRowK_main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T07:19:06.929055+00:00
 -- url     : https://prove2.me/theorems/3c9490fa-be3e-50f1-8de4-cf403835ec50

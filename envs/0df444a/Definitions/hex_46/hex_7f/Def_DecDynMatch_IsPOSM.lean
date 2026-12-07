@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_46.hex_7f.Def_DecDynMatch_IsPOSM
 -- name    : DecDynMatch_IsPOSM
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:56:04.418571+00:00
 -- url     : https://prove2.me/theorems/467fd976-9989-454d-aec1-bb3c4ce6fa40
 -- title:

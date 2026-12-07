@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ac.hex_fe.Def_KhintchineTwoRegime_Supplement_sgn
 -- name    : KhintchineTwoRegime_Supplement_sgn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:24:03.402672+00:00
 -- url     : https://prove2.me/theorems/acfe2456-ba56-43ef-8b71-ed145e29147e
 -- title:

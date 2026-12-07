@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f3.hex_a4.Def_TIESharp_liftComp
 -- name    : TIESharp_liftComp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:36:02.201742+00:00
 -- url     : https://prove2.me/theorems/f3a4bb89-1129-472e-9a3a-9ecfa71efe01
 -- title:

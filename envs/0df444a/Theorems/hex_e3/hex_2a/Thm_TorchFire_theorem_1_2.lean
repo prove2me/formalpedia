@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e3.hex_2a.Thm_TorchFire_theorem_1_2
 -- name    : TorchFire.theorem_1_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T08:48:56.202838+00:00
 -- url     : https://prove2.me/theorems/e32aa72d-393e-41f7-81a9-c0e7f8d5bbea
 -- title:

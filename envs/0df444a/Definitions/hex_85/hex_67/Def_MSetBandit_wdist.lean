@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_85.hex_67.Def_MSetBandit_wdist
 -- name    : MSetBandit_wdist
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:39:39.450881+00:00
 -- url     : https://prove2.me/theorems/85671f05-18c6-4abb-907b-69433aacd3ef
 -- title:

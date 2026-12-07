@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_79.hex_46.Thm_HybridXorLift_theorem_1_1
 -- name    : HybridXorLift.theorem_1_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:15:42.697874+00:00
 -- url     : https://prove2.me/theorems/79464b91-ecee-44f7-a61b-5177cbcaa002
 -- title:

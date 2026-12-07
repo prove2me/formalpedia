@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_d5.Thm_GlobalTheory_JointHarm_mem_K_allPos
 -- name    : GlobalTheory.JointHarm.mem_K_allPos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:12:17.593093+00:00
 -- url     : https://prove2.me/theorems/5ed593ab-f602-5d5b-8deb-a8ab6d7bce37

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e0.hex_1d.Def_UnitalMIP_MIP
 -- name    : UnitalMIP_MIP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T10:38:09.150972+00:00
 -- url     : https://prove2.me/theorems/e01dfc34-9476-4046-bf7e-6f739566f1f6
 -- title:

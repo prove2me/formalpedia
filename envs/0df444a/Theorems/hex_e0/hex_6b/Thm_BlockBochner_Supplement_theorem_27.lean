@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e0.hex_6b.Thm_BlockBochner_Supplement_theorem_27
 -- name    : BlockBochner.Supplement.theorem_27
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:34:41.098715+00:00
 -- url     : https://prove2.me/theorems/e06b16ca-8bd6-4ab8-9e16-3a0b1b887828
 -- title:

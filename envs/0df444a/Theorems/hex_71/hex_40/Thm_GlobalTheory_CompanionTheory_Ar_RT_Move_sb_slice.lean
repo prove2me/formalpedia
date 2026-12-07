@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_40.Thm_GlobalTheory_CompanionTheory_Ar_RT_Move_sb_slice
 -- name    : GlobalTheory.CompanionTheory.Ar.RT.Move.sb_slice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:24:26.744642+00:00
 -- url     : https://prove2.me/theorems/71400dbf-c509-505b-8c89-bd3e534f3ba4

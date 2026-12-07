@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7a.hex_18.Thm_ReviewInfoShare_theorem_1_limit_case
 -- name    : ReviewInfoShare.theorem_1_limit_case
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:40:36.870306+00:00
 -- url     : https://prove2.me/theorems/7a189061-5947-4431-8d64-120eb6f8ef61
 -- title:

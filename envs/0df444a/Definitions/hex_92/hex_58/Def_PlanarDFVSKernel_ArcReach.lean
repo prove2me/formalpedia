@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_92.hex_58.Def_PlanarDFVSKernel_ArcReach
 -- name    : PlanarDFVSKernel_ArcReach
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:34:23.365921+00:00
 -- url     : https://prove2.me/theorems/9258e2e9-7e3b-4267-96ec-b237f85a578f
 -- title:

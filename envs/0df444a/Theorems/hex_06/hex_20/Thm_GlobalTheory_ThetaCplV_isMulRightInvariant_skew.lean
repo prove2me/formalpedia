@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_20.Thm_GlobalTheory_ThetaCplV_isMulRightInvariant_skew
 -- name    : GlobalTheory.ThetaCplV.isMulRightInvariant_skew
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:16:04.097492+00:00
 -- url     : https://prove2.me/theorems/06201f7a-99fa-5b0b-8bb1-7b738fc11167

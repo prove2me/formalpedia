@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a0.hex_21.Def_SmoothNestedSim_krrEstimator
 -- name    : SmoothNestedSim_krrEstimator
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:38:17.935983+00:00
 -- url     : https://prove2.me/theorems/a021c3d0-be20-410f-8f79-08a44a3f7ada
 -- title:

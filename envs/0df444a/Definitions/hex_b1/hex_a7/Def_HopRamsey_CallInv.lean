@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b1.hex_a7.Def_HopRamsey_CallInv
 -- name    : HopRamsey_CallInv
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T21:46:16.670876+00:00
 -- url     : https://prove2.me/theorems/b1a75033-fbc4-47cf-935e-cdbb2316e15f
 -- title:

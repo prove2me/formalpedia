@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5a.hex_6a.Thm_RelPerfMFG_lemma_4_3
 -- name    : RelPerfMFG.lemma_4_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:28:36.564398+00:00
 -- url     : https://prove2.me/theorems/5a6aeb4f-a8c1-4fe7-a385-b3b1ba638030
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c0.hex_d3.Def_TermCycDich_HasRCycle
 -- name    : TermCycDich_HasRCycle
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T21:43:34.46075+00:00
 -- url     : https://prove2.me/theorems/c0d3278a-397b-437f-b622-82a713c58b7c
 -- title:

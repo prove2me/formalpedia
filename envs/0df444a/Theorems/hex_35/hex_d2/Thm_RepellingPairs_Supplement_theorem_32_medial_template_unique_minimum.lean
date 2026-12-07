@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_35.hex_d2.Thm_RepellingPairs_Supplement_theorem_32_medial_template_unique_minimum
 -- name    : RepellingPairs.Supplement.theorem_32_medial_template_unique_minimum
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:59:30.347139+00:00
 -- url     : https://prove2.me/theorems/35d20443-d3e6-495b-a5cb-feeadc849466
 -- title:

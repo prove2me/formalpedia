@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3b.hex_50.Def_SPFacilityGraph_Profile
 -- name    : SPFacilityGraph_Profile
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T21:52:38.348787+00:00
 -- url     : https://prove2.me/theorems/3b505937-1183-4b8f-8b46-cbe148e63d2c
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1c.hex_2f.Def_PrivGaussMS_Sampler
 -- name    : PrivGaussMS_Sampler
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:11:02.719713+00:00
 -- url     : https://prove2.me/theorems/1c2f7b94-4f6f-4697-811c-4de8065b4e90
 -- title:

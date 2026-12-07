@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4e.hex_6f.Def_LawLocalComp_structMap
 -- name    : LawLocalComp_structMap
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:15:28.985459+00:00
 -- url     : https://prove2.me/theorems/4e6f8ce2-cfa6-4bfa-9d18-ec720084ac42
 -- title:

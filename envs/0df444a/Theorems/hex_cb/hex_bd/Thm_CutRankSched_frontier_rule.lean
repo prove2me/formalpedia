@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_cb.hex_bd.Thm_CutRankSched_frontier_rule
 -- name    : CutRankSched.frontier_rule
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T13:34:46.577189+00:00
 -- url     : https://prove2.me/theorems/cbbdac70-e1aa-4dd3-8c52-9696e33f6436
 -- title:

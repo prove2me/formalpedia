@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_91.hex_28.Thm_MatroidSensOracle_Supplement_theorem_8_7
 -- name    : MatroidSensOracle.Supplement.theorem_8_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:18:37.074884+00:00
 -- url     : https://prove2.me/theorems/91281e38-d681-4432-9272-d10909aa96d8
 -- title:

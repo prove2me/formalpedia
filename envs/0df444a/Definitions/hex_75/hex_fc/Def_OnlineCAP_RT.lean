@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_75.hex_fc.Def_OnlineCAP_RT
 -- name    : OnlineCAP_RT
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:23:36.121204+00:00
 -- url     : https://prove2.me/theorems/75fce005-52c6-41e9-9eec-7c0a6f87d8af
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_97.Thm_GlobalTheory_QuantumMinorCharts_qminor_cols
 -- name    : GlobalTheory.QuantumMinorCharts.qminor_cols
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T20:46:23.347831+00:00
 -- url     : https://prove2.me/theorems/cd97eb2b-56be-530c-a99a-2f6d52f86ae7

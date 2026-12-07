@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_82.hex_ce.Def_DoublyEffIP_Supplement_proverWord
 -- name    : DoublyEffIP_Supplement_proverWord
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:33:35.892281+00:00
 -- url     : https://prove2.me/theorems/82ceb393-ce9e-490b-b41b-77176d5731e7
 -- title:

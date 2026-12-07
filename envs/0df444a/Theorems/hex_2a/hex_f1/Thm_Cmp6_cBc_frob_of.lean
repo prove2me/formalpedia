@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_f1.Thm_Cmp6_cBc_frob_of
 -- name    : Cmp6.cBc_frob_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:37:01.765029+00:00
 -- url     : https://prove2.me/theorems/2af1ffdb-2bcc-51f0-82ab-f27a382dbe56

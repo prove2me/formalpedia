@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_22.hex_2c.Def_MVBlossoms_IsKIndex
 -- name    : MVBlossoms_IsKIndex
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:44:15.077992+00:00
 -- url     : https://prove2.me/theorems/222c2721-ad64-48e0-9422-cf15f818cb3c
 -- title:

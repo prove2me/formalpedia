@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_7a.Thm_GlobalTheory_RowTest_Tflip_mem_range
 -- name    : GlobalTheory.RowTest.Tflip_mem_range
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:01:18.825836+00:00
 -- url     : https://prove2.me/theorems/cf7acb19-42bc-5943-b031-9684edcc3e95

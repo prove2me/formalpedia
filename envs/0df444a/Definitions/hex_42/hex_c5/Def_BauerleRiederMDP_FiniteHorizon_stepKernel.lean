@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_42.hex_c5.Def_BauerleRiederMDP_FiniteHorizon_stepKernel
 -- name    : BauerleRiederMDP_FiniteHorizon_stepKernel
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:23:11.78761+00:00
 -- url     : https://prove2.me/theorems/42c5c28b-338b-4c52-bf12-529567373156
 -- title:

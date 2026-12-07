@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_31.Thm_GlobalTheory_T_splitDoublingTMatrix_mul_inverse_eq_one
 -- name    : GlobalTheory.T.splitDoublingTMatrix_mul_inverse_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T05:14:57.216003+00:00
 -- url     : https://prove2.me/theorems/b4312dc4-de25-5646-a0c9-d41deb8cdaa9

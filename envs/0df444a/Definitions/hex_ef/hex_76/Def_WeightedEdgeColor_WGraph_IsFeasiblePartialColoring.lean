@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ef.hex_76.Def_WeightedEdgeColor_WGraph_IsFeasiblePartialColoring
 -- name    : WeightedEdgeColor_WGraph_IsFeasiblePartialColoring
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T02:47:03.754445+00:00
 -- url     : https://prove2.me/theorems/ef767a7b-1e78-4f34-a032-8648a6c4c38d
 -- title:

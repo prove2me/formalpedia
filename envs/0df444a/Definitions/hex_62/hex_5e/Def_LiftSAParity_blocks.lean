@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_62.hex_5e.Def_LiftSAParity_blocks
 -- name    : LiftSAParity_blocks
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T13:08:49.127825+00:00
 -- url     : https://prove2.me/theorems/625e0225-7f89-473a-a760-3e6f98d80975
 -- title:

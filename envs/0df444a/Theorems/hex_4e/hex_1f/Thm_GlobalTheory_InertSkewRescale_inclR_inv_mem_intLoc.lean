@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_1f.Thm_GlobalTheory_InertSkewRescale_inclR_inv_mem_intLoc
 -- name    : GlobalTheory.InertSkewRescale.inclR_inv_mem_intLoc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:42:31.846796+00:00
 -- url     : https://prove2.me/theorems/4e1ff6c0-0181-5265-83c9-bde87bf8b125

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5f.hex_1b.Thm_QThermalClassical_lemma_9
 -- name    : QThermalClassical.lemma_9
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:13:09.092075+00:00
 -- url     : https://prove2.me/theorems/5f1b1c39-04ba-42b6-8d21-68825e47db36
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_55.hex_ff.Def_PredAdvice_IsSeparated
 -- name    : PredAdvice_IsSeparated
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:34:44.420045+00:00
 -- url     : https://prove2.me/theorems/55ffb7a9-a9bc-436a-b966-e1d4fd857b59
 -- title:

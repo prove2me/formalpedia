@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_29.hex_6a.Thm_LiqPremiaEq_eq_7_17_7_19
 -- name    : LiqPremiaEq.eq_7_17_7_19
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:02:08.649258+00:00
 -- url     : https://prove2.me/theorems/296a679b-7fb9-4b78-a6d8-42e7b2b0cbe4
 -- title:

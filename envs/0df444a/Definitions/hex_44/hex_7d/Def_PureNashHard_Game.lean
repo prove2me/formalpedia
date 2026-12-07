@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_44.hex_7d.Def_PureNashHard_Game
 -- name    : PureNashHard_Game
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:37:12.835833+00:00
 -- url     : https://prove2.me/theorems/447d2116-bd31-4aca-9da2-3dcf054e18fd
 -- title:

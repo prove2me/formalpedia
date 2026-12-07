@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_b4.Thm_GlobalTheory_UnipCompact_unitary_iff
 -- name    : GlobalTheory.UnipCompact.unitary_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:28:05.737148+00:00
 -- url     : https://prove2.me/theorems/42b4750f-8980-5df7-94ba-1ab84bacf9fe

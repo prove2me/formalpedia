@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_69.hex_c5.Def_ThreshRankBIS_hardcoreZ
 -- name    : ThreshRankBIS_hardcoreZ
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T05:58:29.816901+00:00
 -- url     : https://prove2.me/theorems/69c5ce17-784e-4a40-bd1a-d63fa0dd51bb
 -- title:

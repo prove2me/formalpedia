@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_41.Thm_UpperTheory_V_Lit_Bor_cxGrp
 -- name    : UpperTheory.V.Lit.Bor.cxGrp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:18:24.949671+00:00
 -- url     : https://prove2.me/theorems/fb4107a3-1f07-581a-ad90-dd78a2d36ad5

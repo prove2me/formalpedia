@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_87.hex_6d.Thm_QBFBackdoor_qbf3_falsity_pspaceComplete
 -- name    : QBFBackdoor.qbf3_falsity_pspaceComplete
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:35:47.624263+00:00
 -- url     : https://prove2.me/theorems/876d3231-6f4a-443e-8802-4bbd50c6a774
 -- title:

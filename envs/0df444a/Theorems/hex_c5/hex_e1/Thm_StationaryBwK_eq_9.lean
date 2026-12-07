@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c5.hex_e1.Thm_StationaryBwK_eq_9
 -- name    : StationaryBwK.eq_9
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:51:12.697147+00:00
 -- url     : https://prove2.me/theorems/c5e1560f-a324-4de2-8bc0-517c865ba988
 -- title:

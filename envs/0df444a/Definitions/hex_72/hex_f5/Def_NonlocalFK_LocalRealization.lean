@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_72.hex_f5.Def_NonlocalFK_LocalRealization
 -- name    : NonlocalFK_LocalRealization
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:42:09.686284+00:00
 -- url     : https://prove2.me/theorems/72f5579a-cf79-464f-ac1b-4bf697319a0e
 -- title:

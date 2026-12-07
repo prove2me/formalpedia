@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5d.hex_a7.Def_ComplementarySourcing_Supplement_recourseRevenue
 -- name    : ComplementarySourcing_Supplement_recourseRevenue
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T03:46:05.360745+00:00
 -- url     : https://prove2.me/theorems/5da76d7f-9c66-5d32-bf19-db9ef3c52f59
 -- title:

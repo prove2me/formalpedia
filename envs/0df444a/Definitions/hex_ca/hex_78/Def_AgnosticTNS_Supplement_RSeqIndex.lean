@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ca.hex_78.Def_AgnosticTNS_Supplement_RSeqIndex
 -- name    : AgnosticTNS_Supplement_RSeqIndex
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:29:58.571283+00:00
 -- url     : https://prove2.me/theorems/ca78ad35-5193-4780-a748-be9f24c4e8c0
 -- title:

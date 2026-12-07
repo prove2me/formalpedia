@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_62.hex_37.Thm_PolygonPack_theorem_D_4
 -- name    : PolygonPack.theorem_D_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:58:26.212508+00:00
 -- url     : https://prove2.me/theorems/6237d8b8-5e70-49ed-83ab-1a9e58feb3c1
 -- title:

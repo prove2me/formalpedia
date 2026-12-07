@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e5.hex_d1.Def_NoSignalPA_Str
 -- name    : NoSignalPA_Str
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T16:01:46.280494+00:00
 -- url     : https://prove2.me/theorems/e5d11d4c-46d1-4448-b84c-f49ef1bdbcf0
 -- title:

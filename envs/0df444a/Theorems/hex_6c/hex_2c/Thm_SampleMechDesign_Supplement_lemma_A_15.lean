@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6c.hex_2c.Thm_SampleMechDesign_Supplement_lemma_A_15
 -- name    : SampleMechDesign.Supplement.lemma_A_15
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-26T22:52:01.469724+00:00
 -- url     : https://prove2.me/theorems/6c2c63b0-c320-4f0c-871e-aa1d3aa437cd
 -- title:

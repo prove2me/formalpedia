@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e8.hex_c1.Thm_BewleyGE_fixed_point_is_zero
 -- name    : BewleyGE.fixed_point_is_zero
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:36:24.007212+00:00
 -- url     : https://prove2.me/theorems/e8c18e84-a735-4405-8c3d-f267b56c4c9e
 -- title:

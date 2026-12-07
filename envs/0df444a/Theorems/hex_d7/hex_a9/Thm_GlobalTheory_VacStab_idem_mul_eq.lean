@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_a9.Thm_GlobalTheory_VacStab_idem_mul_eq
 -- name    : GlobalTheory.VacStab.idem_mul_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:26:18.188056+00:00
 -- url     : https://prove2.me/theorems/d7a9cbe5-cb64-5525-a9ad-f86b160e24a0

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1a.hex_bc.Def_MetricMinTest_streamLaw
 -- name    : MetricMinTest_streamLaw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:05:51.746382+00:00
 -- url     : https://prove2.me/theorems/1abcd55a-6546-4faf-a397-fcbabfeca3e6
 -- title:

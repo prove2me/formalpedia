@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_af.hex_35.Def_DecodablePOMDP_RevealResidual
 -- name    : DecodablePOMDP_RevealResidual
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:24:53.649725+00:00
 -- url     : https://prove2.me/theorems/af356747-33b6-4114-8935-12f970bd4c90
 -- title:

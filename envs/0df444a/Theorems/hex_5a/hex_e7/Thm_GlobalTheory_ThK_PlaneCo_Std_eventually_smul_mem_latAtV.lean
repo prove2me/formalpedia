@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_e7.Thm_GlobalTheory_ThK_PlaneCo_Std_eventually_smul_mem_latAtV
 -- name    : GlobalTheory.ThK.PlaneCo.Std.eventually_smul_mem_latAtV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:14:31.646869+00:00
 -- url     : https://prove2.me/theorems/5ae7f9f4-3531-5607-a41f-af0517a34d0b

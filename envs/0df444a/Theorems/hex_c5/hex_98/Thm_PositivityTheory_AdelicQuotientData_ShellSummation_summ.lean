@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_98.Thm_PositivityTheory_AdelicQuotientData_ShellSummation_summ
 -- name    : PositivityTheory.AdelicQuotientData.ShellSummation.summ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:31:32.202509+00:00
 -- url     : https://prove2.me/theorems/c59826dd-92df-548d-9d33-57becaff895a

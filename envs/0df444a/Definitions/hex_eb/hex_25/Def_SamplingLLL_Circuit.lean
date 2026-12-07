@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_eb.hex_25.Def_SamplingLLL_Circuit
 -- name    : SamplingLLL_Circuit
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T15:53:17.055742+00:00
 -- url     : https://prove2.me/theorems/eb256581-b9a5-4a9e-bf78-d00324ec4f5d
 -- title:

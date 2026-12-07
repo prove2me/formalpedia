@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ba.hex_ee.Def_DSICCompComp_Supplement_interimUtility
 -- name    : DSICCompComp_Supplement_interimUtility
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T14:19:37.581715+00:00
 -- url     : https://prove2.me/theorems/baee9d9b-27aa-4da5-b546-860e7425e06e
 -- title:

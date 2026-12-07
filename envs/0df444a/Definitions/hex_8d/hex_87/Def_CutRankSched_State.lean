@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8d.hex_87.Def_CutRankSched_State
 -- name    : CutRankSched_State
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T13:31:42.266728+00:00
 -- url     : https://prove2.me/theorems/8d87eeec-c9a5-4abe-a665-508e59047807
 -- title:

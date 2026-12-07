@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5a.hex_89.Def_PCNonBool_restrict
 -- name    : PCNonBool_restrict
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:27:03.242984+00:00
 -- url     : https://prove2.me/theorems/5a8935a1-cd7e-4208-bfdc-10e355e219c0
 -- title:

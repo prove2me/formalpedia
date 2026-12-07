@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_60.Thm_GlobalTheory_UnipMass_nmat_mul_nmat
 -- name    : GlobalTheory.UnipMass.nmat_mul_nmat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:19:54.93005+00:00
 -- url     : https://prove2.me/theorems/c160c3fc-f1e8-5d33-a5cc-0165d7daa8fd

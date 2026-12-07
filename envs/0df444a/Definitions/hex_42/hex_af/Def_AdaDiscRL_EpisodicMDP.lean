@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_42.hex_af.Def_AdaDiscRL_EpisodicMDP
 -- name    : AdaDiscRL_EpisodicMDP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:25:56.317071+00:00
 -- url     : https://prove2.me/theorems/42af52b5-76b5-45f3-842f-53961894d4fd
 -- title:

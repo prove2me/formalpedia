@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_25.hex_7b.Def_SATotalCoeffLB_Supplement_avgTotalCoeffSize
 -- name    : SATotalCoeffLB_Supplement_avgTotalCoeffSize
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:30:55.365882+00:00
 -- url     : https://prove2.me/theorems/257b40e4-aa51-4952-a2fe-d8b319879ade
 -- title:

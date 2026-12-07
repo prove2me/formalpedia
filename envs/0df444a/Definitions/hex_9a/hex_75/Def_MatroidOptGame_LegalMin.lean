@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9a.hex_75.Def_MatroidOptGame_LegalMin
 -- name    : MatroidOptGame_LegalMin
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:56:16.020351+00:00
 -- url     : https://prove2.me/theorems/9a75f8a4-7b29-4428-9853-04d820614a3d
 -- title:

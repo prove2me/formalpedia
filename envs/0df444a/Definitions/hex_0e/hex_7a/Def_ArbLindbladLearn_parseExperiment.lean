@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0e.hex_7a.Def_ArbLindbladLearn_parseExperiment
 -- name    : ArbLindbladLearn_parseExperiment
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:23:39.117014+00:00
 -- url     : https://prove2.me/theorems/0e7a5774-225d-465d-9751-9ee20ec95ba7
 -- title:

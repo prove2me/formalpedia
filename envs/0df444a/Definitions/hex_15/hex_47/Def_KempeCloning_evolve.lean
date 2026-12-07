@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_15.hex_47.Def_KempeCloning_evolve
 -- name    : KempeCloning_evolve
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T15:27:03.660132+00:00
 -- url     : https://prove2.me/theorems/15473cd9-e25b-41a4-b6cc-c88ddd4a964d
 -- title:

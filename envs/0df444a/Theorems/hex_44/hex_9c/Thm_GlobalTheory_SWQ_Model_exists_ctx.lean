@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_9c.Thm_GlobalTheory_SWQ_Model_exists_ctx
 -- name    : GlobalTheory.SWQ.Model.exists_ctx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:40:04.70368+00:00
 -- url     : https://prove2.me/theorems/449c8316-622d-5685-b774-179486d52368

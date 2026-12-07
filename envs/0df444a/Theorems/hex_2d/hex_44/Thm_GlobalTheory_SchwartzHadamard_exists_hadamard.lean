@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_44.Thm_GlobalTheory_SchwartzHadamard_exists_hadamard
 -- name    : GlobalTheory.SchwartzHadamard.exists_hadamard
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:56:43.855704+00:00
 -- url     : https://prove2.me/theorems/2d443e6e-789c-5231-bf2b-6e1533e869bd

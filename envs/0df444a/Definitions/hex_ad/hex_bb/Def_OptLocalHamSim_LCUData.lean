@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ad.hex_bb.Def_OptLocalHamSim_LCUData
 -- name    : OptLocalHamSim_LCUData
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:32:39.596237+00:00
 -- url     : https://prove2.me/theorems/adbb1c6f-6e09-4fe3-8f55-6fd91b0d745a
 -- title:

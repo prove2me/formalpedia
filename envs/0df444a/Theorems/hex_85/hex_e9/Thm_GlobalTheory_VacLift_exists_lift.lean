@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_e9.Thm_GlobalTheory_VacLift_exists_lift
 -- name    : GlobalTheory.VacLift.exists_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:27:42.153754+00:00
 -- url     : https://prove2.me/theorems/85e99158-523f-5044-a648-8ed2dc7e7ef2

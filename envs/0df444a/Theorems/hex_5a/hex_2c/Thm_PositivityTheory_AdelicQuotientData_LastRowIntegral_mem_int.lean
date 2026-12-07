@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_2c.Thm_PositivityTheory_AdelicQuotientData_LastRowIntegral_mem_int
 -- name    : PositivityTheory.AdelicQuotientData.LastRowIntegral.mem_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:30:28.433585+00:00
 -- url     : https://prove2.me/theorems/5a2c42a1-e15c-5638-a0ae-13e2c805360a

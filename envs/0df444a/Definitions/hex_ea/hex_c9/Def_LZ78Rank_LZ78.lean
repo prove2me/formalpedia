@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ea.hex_c9.Def_LZ78Rank_LZ78
 -- name    : LZ78Rank_LZ78
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T02:44:41.003247+00:00
 -- url     : https://prove2.me/theorems/eac968c2-c6bb-4f9f-8de0-7569e3baeb33
 -- title:

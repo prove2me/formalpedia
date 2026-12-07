@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c8.hex_09.Thm_MonoidProdQ_theorem_18
 -- name    : MonoidProdQ.theorem_18
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T05:01:49.520115+00:00
 -- url     : https://prove2.me/theorems/c8092e30-f607-4379-ab86-bc15e293b094
 -- title:

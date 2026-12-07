@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_cb.hex_07.Thm_ProdMomentConc_Supplement_theorem_4_2
 -- name    : ProdMomentConc.Supplement.theorem_4_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T14:34:34.914599+00:00
 -- url     : https://prove2.me/theorems/cb07a689-dc81-4eed-89e4-671be02a1cf9
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7e.hex_47.Def_SublinearSteiner_Machine
 -- name    : SublinearSteiner_Machine
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:39:31.448628+00:00
 -- url     : https://prove2.me/theorems/7e472914-336a-49cd-99a1-aa583d7db6cb
 -- title:

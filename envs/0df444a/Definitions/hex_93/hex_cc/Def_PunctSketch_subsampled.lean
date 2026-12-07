@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_93.hex_cc.Def_PunctSketch_subsampled
 -- name    : PunctSketch_subsampled
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:43:02.840206+00:00
 -- url     : https://prove2.me/theorems/93ccbdef-6b3c-4a7a-acc9-b7954fb3d99e
 -- title:

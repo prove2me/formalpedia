@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c1.hex_88.Def_TiltedCvx_TiltedConvexWrt
 -- name    : TiltedCvx_TiltedConvexWrt
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:40:14.988119+00:00
 -- url     : https://prove2.me/theorems/c18873af-742d-4d4d-822e-bc21b23f435b
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_35.hex_e8.Thm_FairKMeans_lemma_22
 -- name    : FairKMeans.lemma_22
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:33:54.728405+00:00
 -- url     : https://prove2.me/theorems/35e882d8-13c0-41d6-b58b-4239c3d388a4
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d2.hex_e8.Thm_BorelRobustMDP_lsc_supL
 -- name    : BorelRobustMDP.lsc_supL
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:16:10.979202+00:00
 -- url     : https://prove2.me/theorems/d2e889a1-46a4-450c-b509-abd9d9a503a1
 -- title:

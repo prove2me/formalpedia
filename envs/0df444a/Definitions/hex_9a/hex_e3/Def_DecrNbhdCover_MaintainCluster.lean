@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9a.hex_e3.Def_DecrNbhdCover_MaintainCluster
 -- name    : DecrNbhdCover_MaintainCluster
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:03:10.7285+00:00
 -- url     : https://prove2.me/theorems/9ae38054-dfbb-48d4-abe9-6e6e32d71803
 -- title:

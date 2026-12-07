@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fd.hex_e6.Thm_AggStatePG_lemma_6
 -- name    : AggStatePG.lemma_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T12:44:44.180992+00:00
 -- url     : https://prove2.me/theorems/fde66713-95ab-4137-a794-1edabbdeada0
 -- title:

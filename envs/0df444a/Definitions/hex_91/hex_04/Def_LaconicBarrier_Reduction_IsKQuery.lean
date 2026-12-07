@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_91.hex_04.Def_LaconicBarrier_Reduction_IsKQuery
 -- name    : LaconicBarrier_Reduction_IsKQuery
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:41:01.782213+00:00
 -- url     : https://prove2.me/theorems/9104cf6b-a58d-491e-b5ee-335b64784672
 -- title:

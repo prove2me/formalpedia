@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_57.hex_26.Def_PolygonPack_IsTight
 -- name    : PolygonPack_IsTight
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:56:49.375084+00:00
 -- url     : https://prove2.me/theorems/5726d201-ed65-46b9-b952-0ed480efa78d
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e4.hex_48.Thm_AFIsingKS_theorem_1_2
 -- name    : AFIsingKS.theorem_1_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T10:15:00.03832+00:00
 -- url     : https://prove2.me/theorems/e4482f92-e993-47c4-9a40-21d7bae5fc2c
 -- title:

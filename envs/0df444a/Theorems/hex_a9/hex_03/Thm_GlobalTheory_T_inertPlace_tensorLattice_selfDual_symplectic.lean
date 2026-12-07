@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_03.Thm_GlobalTheory_T_inertPlace_tensorLattice_selfDual_symplectic
 -- name    : GlobalTheory.T.inertPlace_tensorLattice_selfDual_symplectic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:07:37.256321+00:00
 -- url     : https://prove2.me/theorems/a9032448-e2ba-5882-b4c5-69f7747b2b8a

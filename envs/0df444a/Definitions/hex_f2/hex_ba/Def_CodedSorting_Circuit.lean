@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f2.hex_ba.Def_CodedSorting_Circuit
 -- name    : CodedSorting_Circuit
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T23:05:02.748437+00:00
 -- url     : https://prove2.me/theorems/f2ba822a-6702-4b0b-bbbc-32d48265966f
 -- title:

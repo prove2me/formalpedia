@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_03.hex_d8.Def_UltrametricFit_Supplement_mergeRatioSup
 -- name    : UltrametricFit_Supplement_mergeRatioSup
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:21:26.270326+00:00
 -- url     : https://prove2.me/theorems/03d8cacd-d050-4c50-ad34-0c32376c123b
 -- title:

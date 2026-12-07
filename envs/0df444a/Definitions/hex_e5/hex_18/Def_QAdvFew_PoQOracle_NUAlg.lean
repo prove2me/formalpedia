@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e5.hex_18.Def_QAdvFew_PoQOracle_NUAlg
 -- name    : QAdvFew_PoQOracle_NUAlg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:50:35.792455+00:00
 -- url     : https://prove2.me/theorems/e518a6ee-cbca-4855-a99f-aa0ac79417a5
 -- title:

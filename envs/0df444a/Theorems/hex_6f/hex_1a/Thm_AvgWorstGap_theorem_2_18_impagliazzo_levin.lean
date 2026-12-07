@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6f.hex_1a.Thm_AvgWorstGap_theorem_2_18_impagliazzo_levin
 -- name    : AvgWorstGap.theorem_2_18_impagliazzo_levin
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:48:36.051403+00:00
 -- url     : https://prove2.me/theorems/6f1a80fd-bc96-43f7-bbfd-587dd81a5107
 -- title:

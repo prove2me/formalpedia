@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d4.hex_ab.Def_GuhaBroadcast_bobMessageState
 -- name    : GuhaBroadcast_bobMessageState
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:24:24.92435+00:00
 -- url     : https://prove2.me/theorems/d4ab0541-8f20-470e-8fce-f54ad40bad94
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9a.hex_89.Def_QMAvsQCIP_readSym
 -- name    : QMAvsQCIP_readSym
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T02:46:14.351056+00:00
 -- url     : https://prove2.me/theorems/9a898a4d-dc39-4a31-8c3b-1a937e0bf307
 -- title:

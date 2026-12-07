@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_92.hex_05.Def_NoSignalPA_ones
 -- name    : NoSignalPA_ones
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T16:02:37.55119+00:00
 -- url     : https://prove2.me/theorems/9205120b-3866-4a6b-92ab-4e218c5e4ff1
 -- title:

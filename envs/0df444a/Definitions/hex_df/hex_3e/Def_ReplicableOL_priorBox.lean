@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_df.hex_3e.Def_ReplicableOL_priorBox
 -- name    : ReplicableOL_priorBox
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:43:52.46319+00:00
 -- url     : https://prove2.me/theorems/df3ef198-9a8b-423c-af13-c2289b2882c3
 -- title:

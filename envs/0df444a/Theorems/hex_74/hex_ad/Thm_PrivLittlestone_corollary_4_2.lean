@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_74.hex_ad.Thm_PrivLittlestone_corollary_4_2
 -- name    : PrivLittlestone.corollary_4_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:45:33.693025+00:00
 -- url     : https://prove2.me/theorems/74ade8de-6e33-4b5d-b841-9e538ac49fe5
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0f.hex_52.Def_NoisyOWMPC_SecErr
 -- name    : NoisyOWMPC_SecErr
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:54:37.448995+00:00
 -- url     : https://prove2.me/theorems/0f520145-4a0a-4d64-980d-90a3b4a1d9c4
 -- title:

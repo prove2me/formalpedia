@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_52.Thm_GlobalTheory_Mem_R3_LiftBrg_ActQ_inv_redZ_mul_g0Hat_type
 -- name    : GlobalTheory.Mem.R3.LiftBrg.ActQ.inv_redZ_mul_g0Hat_type
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T15:13:20.275485+00:00
 -- url     : https://prove2.me/theorems/965299fd-d1c2-5ae8-895d-5328e8722bfe

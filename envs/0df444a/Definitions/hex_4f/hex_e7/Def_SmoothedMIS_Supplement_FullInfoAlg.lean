@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4f.hex_e7.Def_SmoothedMIS_Supplement_FullInfoAlg
 -- name    : SmoothedMIS_Supplement_FullInfoAlg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:38:32.669784+00:00
 -- url     : https://prove2.me/theorems/4fe70ee9-c115-4e12-8de7-f1bd694122b3
 -- title:

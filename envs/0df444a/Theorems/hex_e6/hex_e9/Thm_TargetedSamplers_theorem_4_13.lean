@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e6.hex_e9.Thm_TargetedSamplers_theorem_4_13
 -- name    : TargetedSamplers.theorem_4_13
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T04:10:29.453798+00:00
 -- url     : https://prove2.me/theorems/e6e906ed-097b-49a5-ac8a-2865bc1323b7
 -- title:

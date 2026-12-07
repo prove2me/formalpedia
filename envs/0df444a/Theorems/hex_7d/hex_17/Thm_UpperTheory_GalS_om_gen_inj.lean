@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_17.Thm_UpperTheory_GalS_om_gen_inj
 -- name    : UpperTheory.GalS.om_gen_inj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:37:03.631686+00:00
 -- url     : https://prove2.me/theorems/7d17f205-823c-5905-b0b3-d63b7c032bc3

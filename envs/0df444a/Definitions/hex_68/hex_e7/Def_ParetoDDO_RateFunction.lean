@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_68.hex_e7.Def_ParetoDDO_RateFunction
 -- name    : ParetoDDO_RateFunction
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:34:26.228125+00:00
 -- url     : https://prove2.me/theorems/68e7dba1-d6d8-430e-b158-7ddb52964859
 -- title:

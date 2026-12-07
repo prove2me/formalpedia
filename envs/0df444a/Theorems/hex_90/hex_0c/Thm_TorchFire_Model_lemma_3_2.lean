@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_90.hex_0c.Thm_TorchFire_Model_lemma_3_2
 -- name    : TorchFire.Model.lemma_3_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T08:35:58.690196+00:00
 -- url     : https://prove2.me/theorems/900c093a-b6ed-4c59-8e8f-4cd3956c4c37
 -- title:

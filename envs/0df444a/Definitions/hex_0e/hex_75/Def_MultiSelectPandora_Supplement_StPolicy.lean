@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0e.hex_75.Def_MultiSelectPandora_Supplement_StPolicy
 -- name    : MultiSelectPandora_Supplement_StPolicy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:28:44.924213+00:00
 -- url     : https://prove2.me/theorems/0e753e05-88ce-403f-abb1-53d18a3b0703
 -- title:

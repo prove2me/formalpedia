@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_c8.Thm_MindUpload_Boundary_exactReadoutWithOneBoundaryAggregate
 -- name    : MindUpload.Boundary.exactReadoutWithOneBoundaryAggregate
--- status  : Open
+-- status  : Proved
 -- author  : @Yasufumi Nakata
 -- created : 2026-12-05T20:31:46.300067+00:00
 -- url     : https://prove2.me/theorems/7bc8e9e3-0144-58fd-bd0b-5ffaacc4de3d

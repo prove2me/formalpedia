@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a6.hex_73.Def_WildeQIT_Compression_Supplement_cqRegion
 -- name    : WildeQIT_Compression_Supplement_cqRegion
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T04:07:46.645478+00:00
 -- url     : https://prove2.me/theorems/a673c07c-ade7-5010-89b3-2248444b26b8
 -- title:

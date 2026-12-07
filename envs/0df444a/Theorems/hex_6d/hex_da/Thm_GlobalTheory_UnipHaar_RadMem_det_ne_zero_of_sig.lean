@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_da.Thm_GlobalTheory_UnipHaar_RadMem_det_ne_zero_of_sig
 -- name    : GlobalTheory.UnipHaar.RadMem.det_ne_zero_of_sig
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:19:09.379569+00:00
 -- url     : https://prove2.me/theorems/6dda8875-5593-5656-9abe-96c8a4cc484b

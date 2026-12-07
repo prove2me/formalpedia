@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_cf.hex_b2.Thm_UninformedMG_lemma_B_3
 -- name    : UninformedMG.lemma_B_3
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:43:06.363095+00:00
 -- url     : https://prove2.me/theorems/cfb29472-5306-4060-83d4-0c7301395003
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_c6.Thm_GlobalTheory_SectionsSpread_pairs
 -- name    : GlobalTheory.SectionsSpread.pairs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:56:58.885881+00:00
 -- url     : https://prove2.me/theorems/5fc67214-fbf3-52ec-9535-685d86d8119d

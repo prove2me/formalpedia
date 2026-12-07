@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_bf.Thm_GlobalTheory_DblIwasawa_hasIwasawa_fin
 -- name    : GlobalTheory.DblIwasawa.hasIwasawa_fin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T05:00:56.113066+00:00
 -- url     : https://prove2.me/theorems/c6bf614b-cd4f-5a9a-884c-bd659652fd74

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_14.hex_01.Def_OptGaussTomo_rootFidelity
 -- name    : OptGaussTomo_rootFidelity
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:05:44.416034+00:00
 -- url     : https://prove2.me/theorems/14010004-d926-4ea8-9a44-a047c690870e
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6f.hex_ac.Def_NKtLB_dbl
 -- name    : NKtLB_dbl
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T05:54:21.553745+00:00
 -- url     : https://prove2.me/theorems/6fac08f1-7df4-42a2-b8cf-662976a56657
 -- title:

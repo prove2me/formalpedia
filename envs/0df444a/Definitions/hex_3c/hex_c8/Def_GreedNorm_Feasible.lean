@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3c.hex_c8.Def_GreedNorm_Feasible
 -- name    : GreedNorm_Feasible
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T21:43:47.361277+00:00
 -- url     : https://prove2.me/theorems/3cc89770-47e7-4562-96f5-f19ff51dfa93
 -- title:

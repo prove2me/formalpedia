@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6c.hex_9c.Def_SupermodDRO_levelMass
 -- name    : SupermodDRO_levelMass
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:30:58.176463+00:00
 -- url     : https://prove2.me/theorems/6c9cd989-377d-40ef-ba33-6b4649f88407
 -- title:

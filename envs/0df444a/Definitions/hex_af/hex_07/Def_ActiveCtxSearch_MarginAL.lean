@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_af.hex_07.Def_ActiveCtxSearch_MarginAL
 -- name    : ActiveCtxSearch_MarginAL
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T14:41:44.326376+00:00
 -- url     : https://prove2.me/theorems/af07f086-79b4-41b6-a05d-ac87884b8645
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ef.hex_5d.Def_GaussDiffSVP_InClassC
 -- name    : GaussDiffSVP_InClassC
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:58:51.799292+00:00
 -- url     : https://prove2.me/theorems/ef5db0e2-4daf-4856-86fd-3758d34d361d
 -- title:

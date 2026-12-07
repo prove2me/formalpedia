@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c9.hex_6f.Def_QNatProofs_pralFamily
 -- name    : QNatProofs_pralFamily
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T22:04:40.101924+00:00
 -- url     : https://prove2.me/theorems/c96f7078-dc76-43da-a965-e9d015b83a79
 -- title:

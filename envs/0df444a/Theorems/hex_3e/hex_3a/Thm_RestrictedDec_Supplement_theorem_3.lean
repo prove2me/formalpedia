@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3e.hex_3a.Thm_RestrictedDec_Supplement_theorem_3
 -- name    : RestrictedDec.Supplement.theorem_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T13:37:00.495283+00:00
 -- url     : https://prove2.me/theorems/3e3a2fb7-c91e-4d34-b120-32a46dfaea12
 -- title:

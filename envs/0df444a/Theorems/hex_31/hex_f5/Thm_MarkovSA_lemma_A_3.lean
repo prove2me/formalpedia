@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_31.hex_f5.Thm_MarkovSA_lemma_A_3
 -- name    : MarkovSA.lemma_A_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:52:23.246394+00:00
 -- url     : https://prove2.me/theorems/31f524ed-3123-4891-a756-bedbc4556f1b
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_47.hex_90.Def_RankOneSK_resY
 -- name    : RankOneSK_resY
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:32:05.64626+00:00
 -- url     : https://prove2.me/theorems/4790d8ba-739d-4054-a09b-be700264d3ff
 -- title:

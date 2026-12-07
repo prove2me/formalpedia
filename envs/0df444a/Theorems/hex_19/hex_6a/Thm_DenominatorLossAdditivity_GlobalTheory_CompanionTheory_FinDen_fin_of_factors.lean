@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_6a.Thm_DenominatorLossAdditivity_GlobalTheory_CompanionTheory_FinDen_fin_of_factors
 -- name    : DenominatorLossAdditivity.GlobalTheory.CompanionTheory.FinDen.fin_of_factors
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T20:10:25.312027+00:00
 -- url     : https://prove2.me/theorems/196ae2ed-04ec-5e8b-b74b-25e1bcdcdb25

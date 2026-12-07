@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8b.hex_49.Thm_ClawFreeChoosable_lemma_12_5_peculiar_attachments
 -- name    : ClawFreeChoosable.lemma_12_5_peculiar_attachments
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:48:04.321492+00:00
 -- url     : https://prove2.me/theorems/8b491feb-a49e-449e-b1be-6bceaac7a896
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_70.Thm_GlobalTheory_CTLevi_ct_levi
 -- name    : GlobalTheory.CTLevi.ct_levi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:22:45.424538+00:00
 -- url     : https://prove2.me/theorems/6b70827e-d5da-58e9-92e5-9914ad3d2a44

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_26.hex_fb.Def_RegimeDRCVaR_Scenario
 -- name    : RegimeDRCVaR_Scenario
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:22:38.763089+00:00
 -- url     : https://prove2.me/theorems/26fbcc3e-7ccb-4545-8218-abd5e5677d5d
 -- title:

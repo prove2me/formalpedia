@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_49.hex_90.Def_LinfContractionFP_RunsWithin
 -- name    : LinfContractionFP_RunsWithin
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:13:04.197998+00:00
 -- url     : https://prove2.me/theorems/49902f18-0a96-455c-883d-d22b643bc799
 -- title:

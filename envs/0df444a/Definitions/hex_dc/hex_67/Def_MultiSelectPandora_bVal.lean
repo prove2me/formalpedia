@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_dc.hex_67.Def_MultiSelectPandora_bVal
 -- name    : MultiSelectPandora_bVal
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:21:32.782201+00:00
 -- url     : https://prove2.me/theorems/dc6700e8-d9b9-4a17-b8c7-34d921b697a4
 -- title:

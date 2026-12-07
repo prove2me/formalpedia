@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_19.hex_43.Thm_BosonicLearn_theorem_8
 -- name    : BosonicLearn.theorem_8
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:34:31.061367+00:00
 -- url     : https://prove2.me/theorems/19432860-99c6-4195-902e-8454109fc0d1
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_64.hex_a5.Thm_ObliviousRSP_eq_3_randomizing
 -- name    : ObliviousRSP.eq_3_randomizing
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-10-30T15:23:22.888468+00:00
 -- url     : https://prove2.me/theorems/64a50670-5beb-44ca-a451-c6c0618e36db
 -- title:

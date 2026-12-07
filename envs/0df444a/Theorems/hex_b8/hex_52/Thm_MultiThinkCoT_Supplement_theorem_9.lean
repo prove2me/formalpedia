@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b8.hex_52.Thm_MultiThinkCoT_Supplement_theorem_9
 -- name    : MultiThinkCoT.Supplement.theorem_9
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:00:20.860647+00:00
 -- url     : https://prove2.me/theorems/b852acdc-12e8-46a3-979a-89861efea954
 -- title:

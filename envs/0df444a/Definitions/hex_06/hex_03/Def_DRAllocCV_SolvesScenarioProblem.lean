@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_06.hex_03.Def_DRAllocCV_SolvesScenarioProblem
 -- name    : DRAllocCV_SolvesScenarioProblem
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:14:23.132005+00:00
 -- url     : https://prove2.me/theorems/060303c9-269d-4ccd-b9cc-4b1966fae3f7
 -- title:

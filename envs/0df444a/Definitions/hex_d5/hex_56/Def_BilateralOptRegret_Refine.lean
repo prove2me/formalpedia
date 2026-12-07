@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d5.hex_56.Def_BilateralOptRegret_Refine
 -- name    : BilateralOptRegret_Refine
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:43:04.070189+00:00
 -- url     : https://prove2.me/theorems/d55666e1-08a6-4f57-816e-b6b7407a985b
 -- title:

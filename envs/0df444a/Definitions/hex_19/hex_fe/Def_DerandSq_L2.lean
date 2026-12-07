@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_19.hex_fe.Def_DerandSq_L2
 -- name    : DerandSq_L2
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T05:53:54.610597+00:00
 -- url     : https://prove2.me/theorems/19fe782c-1675-4033-89d0-d66d0de4c55a
 -- title:

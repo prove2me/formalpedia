@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_16.hex_bf.Thm_AvgCostLP_eq_5_9
 -- name    : AvgCostLP.eq_5_9
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:31:36.355768+00:00
 -- url     : https://prove2.me/theorems/16bf6ebd-74bf-4617-b79f-c52151640335
 -- title:

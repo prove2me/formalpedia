@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_93.hex_5c.Def_OnlineDiscUniv_radVec
 -- name    : OnlineDiscUniv_radVec
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:12:10.111915+00:00
 -- url     : https://prove2.me/theorems/935c6452-b8d5-4b64-8326-7558ad49c32d
 -- title:

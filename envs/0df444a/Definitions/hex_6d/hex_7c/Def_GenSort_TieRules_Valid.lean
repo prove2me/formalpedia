@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6d.hex_7c.Def_GenSort_TieRules_Valid
 -- name    : GenSort_TieRules_Valid
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:29:28.828845+00:00
 -- url     : https://prove2.me/theorems/6d7c6e10-900f-4c58-ba8a-7836810b3893
 -- title:

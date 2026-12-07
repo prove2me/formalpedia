@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_62.hex_8b.Def_FractionalSpectralGP_MemS1
 -- name    : FractionalSpectralGP_MemS1
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:24:16.917119+00:00
 -- url     : https://prove2.me/theorems/628bce06-6444-4e7d-b918-0881e777e21b
 -- title:

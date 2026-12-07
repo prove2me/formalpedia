@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e9.hex_e4.Def_EuclidSPAgg_IsStrategyproof
 -- name    : EuclidSPAgg_IsStrategyproof
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:40:15.52995+00:00
 -- url     : https://prove2.me/theorems/e9e42070-93f1-49e4-b578-69f86e800273
 -- title:

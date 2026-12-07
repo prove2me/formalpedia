@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f1.hex_15.Thm_PottsCIZeroFree_lemma_4_7
 -- name    : PottsCIZeroFree.lemma_4_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T20:29:34.057793+00:00
 -- url     : https://prove2.me/theorems/f115abfc-0225-4d27-bbcd-b848d1a67af8
 -- title:

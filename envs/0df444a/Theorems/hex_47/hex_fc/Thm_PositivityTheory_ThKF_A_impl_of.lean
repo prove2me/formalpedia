@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_fc.Thm_PositivityTheory_ThKF_A_impl_of
 -- name    : PositivityTheory.ThKF.A.impl_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:49:52.681162+00:00
 -- url     : https://prove2.me/theorems/47fc5fda-700d-5f9e-9fa7-49aaf0425172

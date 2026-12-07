@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_80.hex_eb.Thm_MultiCollQ_Supplement_theorem_3_2
 -- name    : MultiCollQ.Supplement.theorem_3_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T10:59:20.279478+00:00
 -- url     : https://prove2.me/theorems/80eb92c7-a733-4c9a-9b54-d6d9062b45ba
 -- title:

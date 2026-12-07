@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6e.hex_63.Def_OmniMix_deltaT
 -- name    : OmniMix_deltaT
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:38:21.50904+00:00
 -- url     : https://prove2.me/theorems/6e63337e-4aee-48b3-8f25-6347fd83d511
 -- title:

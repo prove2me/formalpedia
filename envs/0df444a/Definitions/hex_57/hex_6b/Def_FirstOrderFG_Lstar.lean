@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_57.hex_6b.Def_FirstOrderFG_Lstar
 -- name    : FirstOrderFG_Lstar
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:46:29.613536+00:00
 -- url     : https://prove2.me/theorems/576bdcd7-572d-47e3-86e7-60549276fead
 -- title:

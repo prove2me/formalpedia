@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_97.hex_77.Def_DelayedGamesMAO_IsGradientOn
 -- name    : DelayedGamesMAO_IsGradientOn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:23:41.413+00:00
 -- url     : https://prove2.me/theorems/97777bf0-1639-49af-b5f4-390771c4fa9c
 -- title:

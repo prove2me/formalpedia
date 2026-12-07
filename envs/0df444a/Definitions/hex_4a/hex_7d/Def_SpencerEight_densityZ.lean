@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4a.hex_7d.Def_SpencerEight_densityZ
 -- name    : SpencerEight_densityZ
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:10:27.444214+00:00
 -- url     : https://prove2.me/theorems/4a7dfcca-c6de-45f1-a1c6-affbf55b3068
 -- title:

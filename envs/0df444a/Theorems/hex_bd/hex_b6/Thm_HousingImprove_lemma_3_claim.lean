@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_bd.hex_b6.Thm_HousingImprove_lemma_3_claim
 -- name    : HousingImprove.lemma_3_claim
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:28:35.326601+00:00
 -- url     : https://prove2.me/theorems/bdb6578a-29ca-4f2a-b9c2-7ac0f8365b31
 -- title:

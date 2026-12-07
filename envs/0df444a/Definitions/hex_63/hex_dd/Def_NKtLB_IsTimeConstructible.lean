@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_63.hex_dd.Def_NKtLB_IsTimeConstructible
 -- name    : NKtLB_IsTimeConstructible
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T06:01:17.430981+00:00
 -- url     : https://prove2.me/theorems/63dd520d-fddb-4f7a-b52b-af6a356c2553
 -- title:

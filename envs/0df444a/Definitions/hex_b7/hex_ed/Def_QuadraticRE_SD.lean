@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b7.hex_ed.Def_QuadraticRE_SD
 -- name    : QuadraticRE_SD
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T05:00:07.343084+00:00
 -- url     : https://prove2.me/theorems/b7ede924-0f4e-45a7-bfbc-2c3c5e611313
 -- title:

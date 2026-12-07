@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b8.hex_e8.Def_RandLatEnum_rhoL
 -- name    : RandLatEnum_rhoL
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:13:19.86181+00:00
 -- url     : https://prove2.me/theorems/b8e80298-2357-433a-bb74-e50ecc3d2682
 -- title:

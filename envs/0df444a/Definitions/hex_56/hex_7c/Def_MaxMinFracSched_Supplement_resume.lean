@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_56.hex_7c.Def_MaxMinFracSched_Supplement_resume
 -- name    : MaxMinFracSched_Supplement_resume
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T19:17:39.314264+00:00
 -- url     : https://prove2.me/theorems/567c182a-25f3-433a-8099-af711742c621
 -- title:

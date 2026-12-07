@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a3.hex_f8.Def_AvoidPlast_Supplement_Circuit
 -- name    : AvoidPlast_Supplement_Circuit
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:11:07.651203+00:00
 -- url     : https://prove2.me/theorems/a3f89460-17da-4ceb-af51-bda5527a001f
 -- title:

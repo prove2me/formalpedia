@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_91.Thm_GlobalTheory_T_exists_scaledIntegralFiniteAdelePoints_subset_nhds
 -- name    : GlobalTheory.T.exists_scaledIntegralFiniteAdelePoints_subset_nhds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T07:16:54.270388+00:00
 -- url     : https://prove2.me/theorems/d491e613-2e4a-5241-a03b-8fd5d364a826

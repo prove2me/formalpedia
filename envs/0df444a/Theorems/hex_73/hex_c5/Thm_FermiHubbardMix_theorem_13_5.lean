@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_73.hex_c5.Thm_FermiHubbardMix_theorem_13_5
 -- name    : FermiHubbardMix.theorem_13_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:35:29.950606+00:00
 -- url     : https://prove2.me/theorems/73c512aa-d9c9-4981-b618-5a55d7c5d3aa
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_94.hex_cc.Def_QStateSearch_Supplement_QCircuit_ArityAt
 -- name    : QStateSearch_Supplement_QCircuit_ArityAt
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:09:03.31685+00:00
 -- url     : https://prove2.me/theorems/94cc01f2-d1a6-4da4-a5b8-b3d9a9ee4b43
 -- title:

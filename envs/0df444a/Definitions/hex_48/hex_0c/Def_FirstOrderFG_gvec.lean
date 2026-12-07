@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_48.hex_0c.Def_FirstOrderFG_gvec
 -- name    : FirstOrderFG_gvec
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:46:14.562411+00:00
 -- url     : https://prove2.me/theorems/480c7231-a830-455c-9b07-26f0837495d8
 -- title:

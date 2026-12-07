@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_dc.hex_51.Thm_ShapleyNV_theorem_1
 -- name    : ShapleyNV.theorem_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:55:50.081235+00:00
 -- url     : https://prove2.me/theorems/dc51c0c1-14de-4272-b02b-facb7e608356
 -- title:

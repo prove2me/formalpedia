@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_69.hex_1b.Def_PersuadeFly_l1Dist
 -- name    : PersuadeFly_l1Dist
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:28:09.645991+00:00
 -- url     : https://prove2.me/theorems/691b7543-7508-4f79-93a6-50d8f4d45a8b
 -- title:

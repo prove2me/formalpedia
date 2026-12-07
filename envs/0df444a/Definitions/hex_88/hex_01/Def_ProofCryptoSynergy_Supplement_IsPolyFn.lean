@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_88.hex_01.Def_ProofCryptoSynergy_Supplement_IsPolyFn
 -- name    : ProofCryptoSynergy_Supplement_IsPolyFn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:44:10.520183+00:00
 -- url     : https://prove2.me/theorems/8801857a-2be7-454c-8240-c53a46d50c51
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_01.hex_3f.Def_RankingCertGap_Inst
 -- name    : RankingCertGap_Inst
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:47:10.244915+00:00
 -- url     : https://prove2.me/theorems/013fbedd-34c0-490c-a70d-bdb6599cd238
 -- title:

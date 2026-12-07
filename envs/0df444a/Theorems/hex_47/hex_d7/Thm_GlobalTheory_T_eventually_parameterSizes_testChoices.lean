@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_d7.Thm_GlobalTheory_T_eventually_parameterSizes_testChoices
 -- name    : GlobalTheory.T.eventually_parameterSizes_testChoices
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T23:10:43.731579+00:00
 -- url     : https://prove2.me/theorems/47d71384-d713-50d9-a614-77031cb6123d

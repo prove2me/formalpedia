@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6b.hex_fe.Def_SeqHolevo_vecNormSq
 -- name    : SeqHolevo_vecNormSq
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:57:01.816024+00:00
 -- url     : https://prove2.me/theorems/6bfe439b-3468-41c3-9e45-360b5f979a09
 -- title:

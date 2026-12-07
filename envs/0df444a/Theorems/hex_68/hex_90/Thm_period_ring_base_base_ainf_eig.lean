@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_90.Thm_period_ring_base_base_ainf_eig
 -- name    : period_ring_base.base_ainf_eig
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:16:29.316174+00:00
 -- url     : https://prove2.me/theorems/6890eefb-5f56-5e57-ae17-429ceb678f76

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0d.hex_f2.Def_TorchFire_CGS_verEffect
 -- name    : TorchFire_CGS_verEffect
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T08:42:10.719502+00:00
 -- url     : https://prove2.me/theorems/0df2a9ad-7743-4de2-9bcf-784595e74520
 -- title:

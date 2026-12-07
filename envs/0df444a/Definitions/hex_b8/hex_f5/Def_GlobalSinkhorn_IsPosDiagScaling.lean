@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b8.hex_f5.Def_GlobalSinkhorn_IsPosDiagScaling
 -- name    : GlobalSinkhorn_IsPosDiagScaling
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T04:21:26.489721+00:00
 -- url     : https://prove2.me/theorems/b8f56b28-2b07-4bce-85bd-06cd0464d554
 -- title:

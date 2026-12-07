@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ba.hex_2a.Def_OracleStateHSP_Supplement_IsDualSolver
 -- name    : OracleStateHSP_Supplement_IsDualSolver
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:08:31.8165+00:00
 -- url     : https://prove2.me/theorems/ba2a8b37-28ee-4811-8cf8-c306ae4a152c
 -- title:

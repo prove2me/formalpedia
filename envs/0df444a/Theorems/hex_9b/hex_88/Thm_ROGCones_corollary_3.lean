@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9b.hex_88.Thm_ROGCones_corollary_3
 -- name    : ROGCones.corollary_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T20:21:45.909738+00:00
 -- url     : https://prove2.me/theorems/9b8851a3-70eb-479a-ac80-2b10deadc3e6
 -- title:

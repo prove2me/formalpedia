@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a6.hex_03.Thm_SublinearSteiner_Supplement_theorem_1_2
 -- name    : SublinearSteiner.Supplement.theorem_1_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T10:01:07.059197+00:00
 -- url     : https://prove2.me/theorems/a60319ba-710d-4cb4-a1a6-c54b60c90c87
 -- title:

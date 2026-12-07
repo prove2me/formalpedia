@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_08.hex_a1.Thm_MatSemiBurnside_Supplement_theorem_2
 -- name    : MatSemiBurnside.Supplement.theorem_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:46:29.831473+00:00
 -- url     : https://prove2.me/theorems/08a15cdc-08fc-4098-bbb9-bb5dcfb83857
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b3.hex_b4.Def_ApproxVI_segIdx
 -- name    : ApproxVI_segIdx
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:14:19.417004+00:00
 -- url     : https://prove2.me/theorems/b3b48f3e-5bcc-4fc4-a759-c5e66c6de614
 -- title:

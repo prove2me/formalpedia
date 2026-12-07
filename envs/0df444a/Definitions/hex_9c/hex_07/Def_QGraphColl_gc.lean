@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9c.hex_07.Def_QGraphColl_gc
 -- name    : QGraphColl_gc
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:09:12.638214+00:00
 -- url     : https://prove2.me/theorems/9c07ca7a-9edb-4f37-a433-5e7d7bc45627
 -- title:

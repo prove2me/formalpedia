@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_88.hex_ae.Thm_ConstDepthUnitary_indexed_state_prep
 -- name    : ConstDepthUnitary.indexed_state_prep
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:46:30.979462+00:00
 -- url     : https://prove2.me/theorems/88ae1de9-57ce-4b75-85a1-fdd515a67e66
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5a.hex_1e.Thm_ForgetAlt_lemma_3_8
 -- name    : ForgetAlt.lemma_3_8
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:23:10.320322+00:00
 -- url     : https://prove2.me/theorems/5a1e919c-0e65-4a71-a89b-62c1bdf7183d
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_1f.Thm_GlobalTheory_T_unipotent_radical_rational_translate
 -- name    : GlobalTheory.T.unipotent_radical_rational_translate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T05:01:29.303324+00:00
 -- url     : https://prove2.me/theorems/be1f660e-731f-54c7-8d5c-c5863bf78fe1

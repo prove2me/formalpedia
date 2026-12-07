@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1e.hex_2e.Def_CollectiveDFS_IsPath
 -- name    : CollectiveDFS_IsPath
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T16:01:10.696997+00:00
 -- url     : https://prove2.me/theorems/1e2e2ad8-9ffb-4df1-8cd6-b0883c76a9f7
 -- title:

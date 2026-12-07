@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4b.hex_69.Def_GenSwitchHT_Model
 -- name    : GenSwitchHT_Model
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:19:47.332147+00:00
 -- url     : https://prove2.me/theorems/4b69e460-7857-4950-b091-c53c9f9de709
 -- title:

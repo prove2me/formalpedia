@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_7a.Thm_PositivityTheory_Rg_BcB_G3_ClsEqP_adj_span
 -- name    : PositivityTheory.Rg.BcB.G3.ClsEqP.adj_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:31:16.232718+00:00
 -- url     : https://prove2.me/theorems/067a6b01-0429-5f80-8403-55d3c29214eb

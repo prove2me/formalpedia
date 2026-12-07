@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b3.hex_c5.Def_PctDistortion_inDeg
 -- name    : PctDistortion_inDeg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:39:57.773626+00:00
 -- url     : https://prove2.me/theorems/b3c5415f-7524-4afe-9be8-6c6506d5db9d
 -- title:

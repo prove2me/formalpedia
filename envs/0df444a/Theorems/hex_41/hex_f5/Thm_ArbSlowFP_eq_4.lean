@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_41.hex_f5.Thm_ArbSlowFP_eq_4
 -- name    : ArbSlowFP.eq_4
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:46:28.874793+00:00
 -- url     : https://prove2.me/theorems/41f501e2-93a2-4d59-8f5c-01708318ae23
 -- title:

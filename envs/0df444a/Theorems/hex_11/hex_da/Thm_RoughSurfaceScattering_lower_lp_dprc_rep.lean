@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_da.Thm_RoughSurfaceScattering_lower_lp_dprc_rep
 -- name    : RoughSurfaceScattering.lower_lp_dprc_rep
--- status  : Open
+-- status  : Proved
 -- author  : @もち
 -- created : 2026-12-03T16:42:23.32715+00:00
 -- url     : https://prove2.me/theorems/11da6e2b-3cca-5044-b110-3f7921bd195e

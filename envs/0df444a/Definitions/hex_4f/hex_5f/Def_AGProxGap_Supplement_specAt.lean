@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4f.hex_5f.Def_AGProxGap_Supplement_specAt
 -- name    : AGProxGap_Supplement_specAt
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:17:52.678403+00:00
 -- url     : https://prove2.me/theorems/4f5f69a7-8cb8-4771-a637-daefab89f81f
 -- title:

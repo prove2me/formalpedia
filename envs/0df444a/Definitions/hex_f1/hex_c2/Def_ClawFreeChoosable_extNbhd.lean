@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f1.hex_c2.Def_ClawFreeChoosable_extNbhd
 -- name    : ClawFreeChoosable_extNbhd
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:43:46.746133+00:00
 -- url     : https://prove2.me/theorems/f1c20d5b-348b-4141-9933-f757643d87b1
 -- title:

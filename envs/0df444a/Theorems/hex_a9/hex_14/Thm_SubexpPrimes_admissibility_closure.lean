@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a9.hex_14.Thm_SubexpPrimes_admissibility_closure
 -- name    : SubexpPrimes.admissibility_closure
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:01:46.096251+00:00
 -- url     : https://prove2.me/theorems/a914195d-bec5-4318-99eb-e74078561603
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_78.hex_01.Thm_DarkKnights_lemma_4
 -- name    : DarkKnights.lemma_4
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:42:39.009673+00:00
 -- url     : https://prove2.me/theorems/7801882b-0adc-42e1-a821-b9aa1bf22ce3
 -- title:

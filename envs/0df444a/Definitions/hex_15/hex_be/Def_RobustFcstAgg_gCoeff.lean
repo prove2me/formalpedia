@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_15.hex_be.Def_RobustFcstAgg_gCoeff
 -- name    : RobustFcstAgg_gCoeff
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:43:27.746197+00:00
 -- url     : https://prove2.me/theorems/15be539d-4b4a-4c45-9f08-8c52744854c3
 -- title:

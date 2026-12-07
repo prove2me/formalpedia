@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_50.hex_44.Def_QMAvsQCIP_yesExp
 -- name    : QMAvsQCIP_yesExp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T02:54:32.926467+00:00
 -- url     : https://prove2.me/theorems/50441ecc-db3f-4b6d-9a56-e9e79943e248
 -- title:

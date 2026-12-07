@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_25.hex_fb.Thm_WildeQIT_HSW_theorem_13_3_2
 -- name    : WildeQIT.HSW.theorem_13_3_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T19:13:27.068832+00:00
 -- url     : https://prove2.me/theorems/25fbc424-7e61-4d3b-b6f2-3c1a7e797c88
 -- title:

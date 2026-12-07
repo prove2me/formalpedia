@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b9.hex_8c.Thm_PriceDelegation_inventory_identities
 -- name    : PriceDelegation.inventory_identities
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T07:50:39.369297+00:00
 -- url     : https://prove2.me/theorems/b98c0018-bdac-4851-a42d-9e73e9f68f71
 -- title:

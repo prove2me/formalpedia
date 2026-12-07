@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d8.hex_77.Def_DIObliviousTransfer_Supplement_protocol9
 -- name    : DIObliviousTransfer_Supplement_protocol9
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:15:44.099195+00:00
 -- url     : https://prove2.me/theorems/d877fa3f-fba8-4ddc-a21f-1bf09130ea8b
 -- title:

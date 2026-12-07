@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_fa.Thm_PositivityTheory_SiegelWeilFormula_AStep_COne_Ln
 -- name    : PositivityTheory.SiegelWeilFormula.AStep.COne.Ln
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:34:45.869752+00:00
 -- url     : https://prove2.me/theorems/d7fa2dc2-099c-5797-a335-84d55a982dec

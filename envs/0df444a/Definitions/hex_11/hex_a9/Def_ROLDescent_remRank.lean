@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_11.hex_a9.Def_ROLDescent_remRank
 -- name    : ROLDescent_remRank
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T21:44:01.102049+00:00
 -- url     : https://prove2.me/theorems/11a9ac64-1e5c-4352-bb91-39223c310f35
 -- title:

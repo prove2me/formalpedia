@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_48.hex_3c.Def_PRUPermLayer_finalState
 -- name    : PRUPermLayer_finalState
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:27:11.276619+00:00
 -- url     : https://prove2.me/theorems/483cabed-c736-42ec-8f95-6ca079dca9f1
 -- title:

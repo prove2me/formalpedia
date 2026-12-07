@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_41.hex_aa.Def_WildeQIT_QMemory_IsPOVM
 -- name    : WildeQIT_QMemory_IsPOVM
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:56:16.211002+00:00
 -- url     : https://prove2.me/theorems/41aac017-1c9f-4307-8277-f49c18675584
 -- title:

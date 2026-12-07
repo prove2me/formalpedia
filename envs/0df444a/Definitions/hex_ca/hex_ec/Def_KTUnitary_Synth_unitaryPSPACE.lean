@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ca.hex_ec.Def_KTUnitary_Synth_unitaryPSPACE
 -- name    : KTUnitary_Synth_unitaryPSPACE
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:32:57.940185+00:00
 -- url     : https://prove2.me/theorems/caecbc76-7dc8-465a-aae4-07e52ade3b3b
 -- title:

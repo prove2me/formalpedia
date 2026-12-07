@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a7.hex_e0.Thm_MonDepMW_lemma_4_2
 -- name    : MonDepMW.lemma_4_2
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:48:45.803636+00:00
 -- url     : https://prove2.me/theorems/a7e0b11f-02ac-457a-a7f7-6f1acbda9909
 -- title:

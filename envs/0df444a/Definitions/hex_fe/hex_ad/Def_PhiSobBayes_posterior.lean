@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fe.hex_ad.Def_PhiSobBayes_posterior
 -- name    : PhiSobBayes_posterior
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T23:05:22.662063+00:00
 -- url     : https://prove2.me/theorems/feada170-bd2a-421d-8080-3826f3ceb413
 -- title:

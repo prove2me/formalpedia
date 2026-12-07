@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_56.hex_37.Thm_PetzFisher_inverse_JMap
 -- name    : PetzFisher.inverse_JMap
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:28:12.958868+00:00
 -- url     : https://prove2.me/theorems/5637cad0-b6a3-4105-b8d5-db55350ce66f
 -- title:

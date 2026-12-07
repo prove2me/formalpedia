@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0c.hex_21.Def_DarkKnights_ActiveSellerEquilibrium
 -- name    : DarkKnights_ActiveSellerEquilibrium
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:42:45.973383+00:00
 -- url     : https://prove2.me/theorems/0c21347c-e407-4d8d-9c10-725dbb9561c4
 -- title:

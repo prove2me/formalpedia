@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6f.hex_0e.Thm_OptQJunta_Supplement_theorem_5_2
 -- name    : OptQJunta.Supplement.theorem_5_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:16:44.359906+00:00
 -- url     : https://prove2.me/theorems/6f0e27e5-3200-467b-b2f4-c37768a3c607
 -- title:

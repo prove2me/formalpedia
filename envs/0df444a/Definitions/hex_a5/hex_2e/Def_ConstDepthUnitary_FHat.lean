@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a5.hex_2e.Def_ConstDepthUnitary_FHat
 -- name    : ConstDepthUnitary_FHat
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:45:36.036577+00:00
 -- url     : https://prove2.me/theorems/a52e9473-d731-41d1-8466-8161e60d34e0
 -- title:

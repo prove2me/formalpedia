@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_d0.Thm_GlobalTheory_IntTerm_RecTerm_gpt_ptOf_of_not_at
 -- name    : GlobalTheory.IntTerm.RecTerm.gpt_ptOf_of_not_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:41:59.061714+00:00
 -- url     : https://prove2.me/theorems/11d0f31f-aee3-5c9c-94be-db44e0c94a24

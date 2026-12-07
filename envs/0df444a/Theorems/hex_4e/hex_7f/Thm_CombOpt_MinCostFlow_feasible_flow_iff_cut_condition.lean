@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4e.hex_7f.Thm_CombOpt_MinCostFlow_feasible_flow_iff_cut_condition
 -- name    : CombOpt.MinCostFlow.feasible_flow_iff_cut_condition
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:02:30.882994+00:00
 -- url     : https://prove2.me/theorems/4e7f6b03-f7fc-4350-9af5-62df2e08c763
 -- title:

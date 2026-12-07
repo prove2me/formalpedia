@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_94.hex_28.Thm_DeReserve_daBT_isAssignment
 -- name    : DeReserve.daBT_isAssignment
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T20:21:15.328968+00:00
 -- url     : https://prove2.me/theorems/9428b3f5-79ae-4152-b38f-aef974705040
 -- title:

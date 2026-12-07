@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_99.hex_70.Def_LeastMajorized_IsSubmodular
 -- name    : LeastMajorized_IsSubmodular
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:47:35.782228+00:00
 -- url     : https://prove2.me/theorems/997082d3-cef2-4f37-8b12-f08bf95b3ca1
 -- title:

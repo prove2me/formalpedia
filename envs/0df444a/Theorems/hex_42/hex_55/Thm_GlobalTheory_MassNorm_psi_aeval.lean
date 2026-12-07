@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_55.Thm_GlobalTheory_MassNorm_psi_aeval
 -- name    : GlobalTheory.MassNorm.psi_aeval
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T20:07:39.311215+00:00
 -- url     : https://prove2.me/theorems/4255776c-d074-51ad-b940-50944b97e11c

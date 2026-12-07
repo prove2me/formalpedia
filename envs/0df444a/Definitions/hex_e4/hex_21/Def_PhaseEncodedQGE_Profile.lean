@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e4.hex_21.Def_PhaseEncodedQGE_Profile
 -- name    : PhaseEncodedQGE_Profile
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-12T06:48:52.338703+00:00
 -- url     : https://prove2.me/theorems/e42188f0-58aa-418e-bf8f-9f0bd7908f5e
 -- title:

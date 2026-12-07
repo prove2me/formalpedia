@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c4.hex_09.Thm_StableCount_theorem_1
 -- name    : StableCount.theorem_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:48:13.774198+00:00
 -- url     : https://prove2.me/theorems/c4094bc3-5fd7-477c-a43a-0690d0dc15f3
 -- title:

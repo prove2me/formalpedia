@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d4.hex_20.Def_DesignTest_Supplement_mubSet
 -- name    : DesignTest_Supplement_mubSet
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:08:08.322927+00:00
 -- url     : https://prove2.me/theorems/d420e2e3-128e-40a7-8065-6273e76fd4c0
 -- title:

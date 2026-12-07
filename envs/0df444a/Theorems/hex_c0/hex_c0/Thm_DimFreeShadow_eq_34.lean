@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c0.hex_c0.Thm_DimFreeShadow_eq_34
 -- name    : DimFreeShadow.eq_34
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:03:03.365211+00:00
 -- url     : https://prove2.me/theorems/c0c04006-7531-4e22-9550-763d53246a83
 -- title:

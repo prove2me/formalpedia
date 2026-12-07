@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_83.hex_98.Thm_QStateSearch_theorem_4
 -- name    : QStateSearch.theorem_4
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:22:14.399587+00:00
 -- url     : https://prove2.me/theorems/8398f3eb-39c5-4323-bdc1-9ecba074bf75
 -- title:

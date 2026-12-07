@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_73.hex_6e.Def_GnpColoring_recolorGrad
 -- name    : GnpColoring_recolorGrad
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:31:22.216842+00:00
 -- url     : https://prove2.me/theorems/736e4ae1-e771-47a5-8a8c-3bb80a1b01b6
 -- title:

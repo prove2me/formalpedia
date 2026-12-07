@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_a1.Thm_GlobalTheory_CompanionTheory_WeilSiegel_FreeOpen_lip_of_ringEquiv
 -- name    : GlobalTheory.CompanionTheory.WeilSiegel.FreeOpen.lip_of_ringEquiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:34:41.897569+00:00
 -- url     : https://prove2.me/theorems/87a1dffc-3082-5c78-8468-25c76f285302

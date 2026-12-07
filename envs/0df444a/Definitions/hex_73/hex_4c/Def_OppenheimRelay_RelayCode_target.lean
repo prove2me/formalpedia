@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_73.hex_4c.Def_OppenheimRelay_RelayCode_target
 -- name    : OppenheimRelay_RelayCode_target
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:27:15.761822+00:00
 -- url     : https://prove2.me/theorems/734c01dc-4653-4238-bc44-83e5715563b2
 -- title:

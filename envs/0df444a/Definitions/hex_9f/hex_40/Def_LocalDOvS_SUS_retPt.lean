@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9f.hex_40.Def_LocalDOvS_SUS_retPt
 -- name    : LocalDOvS_SUS_retPt
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:27:45.286556+00:00
 -- url     : https://prove2.me/theorems/9f40c9cb-a61f-4826-ab1c-1058e1cfe112
 -- title:

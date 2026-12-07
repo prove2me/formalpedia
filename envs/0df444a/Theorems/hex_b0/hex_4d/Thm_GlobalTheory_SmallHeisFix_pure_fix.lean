@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_4d.Thm_GlobalTheory_SmallHeisFix_pure_fix
 -- name    : GlobalTheory.SmallHeisFix.pure_fix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:55:54.760408+00:00
 -- url     : https://prove2.me/theorems/b04dbe20-a4e8-5516-b94e-2ff4c092d4b7

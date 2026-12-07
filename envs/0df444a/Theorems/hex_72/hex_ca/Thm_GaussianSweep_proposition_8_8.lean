@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_72.hex_ca.Thm_GaussianSweep_proposition_8_8
 -- name    : GaussianSweep.proposition_8_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:54:46.372609+00:00
 -- url     : https://prove2.me/theorems/72ca1393-c98c-4b9b-80c7-4fcb63075bdf
 -- title:

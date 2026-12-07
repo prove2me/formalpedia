@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_93.hex_00.Def_QuasiStrictNE_Supplement_NGame_IsQSNE
 -- name    : QuasiStrictNE_Supplement_NGame_IsQSNE
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:40:34.355209+00:00
 -- url     : https://prove2.me/theorems/9300b1a1-0ba5-4b35-8fe3-3efa6bea2d39
 -- title:

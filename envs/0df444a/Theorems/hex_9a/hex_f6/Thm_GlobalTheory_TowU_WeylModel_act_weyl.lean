@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_f6.Thm_GlobalTheory_TowU_WeylModel_act_weyl
 -- name    : GlobalTheory.TowU.WeylModel.act_weyl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:22:03.949094+00:00
 -- url     : https://prove2.me/theorems/9af647a2-af1a-54a6-b976-8930d1e0341b

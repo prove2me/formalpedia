@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_dd.hex_9c.Def_TSDRiem_IsOrthDecomp
 -- name    : TSDRiem_IsOrthDecomp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:25:30.86361+00:00
 -- url     : https://prove2.me/theorems/dd9c6a9f-ad5d-4c97-81b0-352bf7248eca
 -- title:

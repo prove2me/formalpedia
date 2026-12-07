@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cc.hex_cb.Def_PhysReaudit_Delta
 -- name    : PhysReaudit_Delta
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-12T06:42:20.586073+00:00
 -- url     : https://prove2.me/theorems/cccb29a3-08eb-48cb-bada-6ba24f2bc582
 -- title:

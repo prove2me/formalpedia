@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_94.Thm_GlobalTheory_SplitDblPar_shear_mem_latAtD
 -- name    : GlobalTheory.SplitDblPar.shear_mem_latAtD
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:03:56.586278+00:00
 -- url     : https://prove2.me/theorems/5c947815-1b28-5bfd-8a49-315e4b67fed8

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f6.hex_77.Def_ALAVI_rho
 -- name    : ALAVI_rho
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:38:37.834919+00:00
 -- url     : https://prove2.me/theorems/f6774e4b-e6b0-4091-8ef1-10641efddf85
 -- title:

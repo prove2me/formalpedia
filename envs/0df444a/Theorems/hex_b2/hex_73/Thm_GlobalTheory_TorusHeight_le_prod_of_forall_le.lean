@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_73.Thm_GlobalTheory_TorusHeight_le_prod_of_forall_le
 -- name    : GlobalTheory.TorusHeight.le_prod_of_forall_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:13:56.269588+00:00
 -- url     : https://prove2.me/theorems/b2735645-94b2-571b-98a5-5370ae97173e

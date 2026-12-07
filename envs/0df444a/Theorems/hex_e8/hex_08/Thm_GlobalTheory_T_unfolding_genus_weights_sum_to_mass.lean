@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_08.Thm_GlobalTheory_T_unfolding_genus_weights_sum_to_mass
 -- name    : GlobalTheory.T.unfolding_genus_weights_sum_to_mass
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:11:15.243456+00:00
 -- url     : https://prove2.me/theorems/e808de87-2d6f-59cf-a7fc-82a4c7dfee44

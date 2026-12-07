@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_28.hex_14.Def_GradedReserve_IsGradedReserve
 -- name    : GradedReserve_IsGradedReserve
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:28:50.572228+00:00
 -- url     : https://prove2.me/theorems/2814913b-7894-425a-8116-8a921f6db379
 -- title:

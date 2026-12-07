@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c1.hex_73.Def_CodedSorting_LinAlg
 -- name    : CodedSorting_LinAlg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T23:05:01.008346+00:00
 -- url     : https://prove2.me/theorems/c173741d-2c04-4795-93e0-98abf9e7ac22
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_5d.Thm_GlobalTheory_UnitaryToGl_exists_transport_sop
 -- name    : GlobalTheory.UnitaryToGl.exists_transport_sop
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:19:29.108999+00:00
 -- url     : https://prove2.me/theorems/8b5d150e-e6e9-572d-8ef1-180973d2d40c

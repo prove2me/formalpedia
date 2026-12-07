@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_cf.Thm_GlobalTheory_StepLaw_resEta_one_of_step
 -- name    : GlobalTheory.StepLaw.resEta_one_of_step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:02:39.54114+00:00
 -- url     : https://prove2.me/theorems/cecfa445-838e-5f48-8754-ed3a79d5eab1

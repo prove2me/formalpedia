@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9f.hex_e0.Def_DQILocal_Recon_Ensembles
 -- name    : DQILocal_Recon_Ensembles
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:06:01.298122+00:00
 -- url     : https://prove2.me/theorems/9fe05fd6-a96e-4168-a315-49981a5ca1dc
 -- title:

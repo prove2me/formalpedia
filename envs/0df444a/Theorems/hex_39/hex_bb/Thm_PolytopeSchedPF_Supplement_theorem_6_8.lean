@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_39.hex_bb.Thm_PolytopeSchedPF_Supplement_theorem_6_8
 -- name    : PolytopeSchedPF.Supplement.theorem_6_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:25:03.16291+00:00
 -- url     : https://prove2.me/theorems/39bb0582-08c1-4ec8-93d4-c8264e7d88e8
 -- title:

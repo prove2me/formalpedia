@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7b.hex_32.Def_FRouting_InQSZK
 -- name    : FRouting_InQSZK
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:12:42.61655+00:00
 -- url     : https://prove2.me/theorems/7b326df3-81ed-4063-9bb8-7b5917a28fd6
 -- title:

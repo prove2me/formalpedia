@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_22.hex_e6.Def_InvMarketMaking_LOB_doublePointer
 -- name    : InvMarketMaking_LOB_doublePointer
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:18:50.280296+00:00
 -- url     : https://prove2.me/theorems/22e63aa6-f5aa-42dc-8608-aee75e8316c9
 -- title:

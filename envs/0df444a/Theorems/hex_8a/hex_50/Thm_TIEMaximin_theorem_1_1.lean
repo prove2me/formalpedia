@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8a.hex_50.Thm_TIEMaximin_theorem_1_1
 -- name    : TIEMaximin.theorem_1_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:42:55.902636+00:00
 -- url     : https://prove2.me/theorems/8a504a4e-875b-47af-9c92-eedc42c26613
 -- title:

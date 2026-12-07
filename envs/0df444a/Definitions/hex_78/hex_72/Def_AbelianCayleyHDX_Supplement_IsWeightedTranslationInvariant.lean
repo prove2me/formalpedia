@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_78.hex_72.Def_AbelianCayleyHDX_Supplement_IsWeightedTranslationInvariant
 -- name    : AbelianCayleyHDX_Supplement_IsWeightedTranslationInvariant
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T10:02:24.713388+00:00
 -- url     : https://prove2.me/theorems/78725372-bdee-4613-be87-d48915877623
 -- title:

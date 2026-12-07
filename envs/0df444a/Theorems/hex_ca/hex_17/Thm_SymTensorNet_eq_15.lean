@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ca.hex_17.Thm_SymTensorNet_eq_15
 -- name    : SymTensorNet.eq_15
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:21:20.685618+00:00
 -- url     : https://prove2.me/theorems/ca172ef5-fc42-4931-830d-6b0ea8a869eb
 -- title:

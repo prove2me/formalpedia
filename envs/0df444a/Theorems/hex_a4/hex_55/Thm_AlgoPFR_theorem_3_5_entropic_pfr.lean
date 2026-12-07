@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a4.hex_55.Thm_AlgoPFR_theorem_3_5_entropic_pfr
 -- name    : AlgoPFR.theorem_3_5_entropic_pfr
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:41:50.540514+00:00
 -- url     : https://prove2.me/theorems/a455120e-e934-4238-b7a3-9ef2af70e7c3
 -- title:

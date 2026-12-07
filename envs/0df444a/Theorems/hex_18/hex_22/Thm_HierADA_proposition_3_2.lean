@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_18.hex_22.Thm_HierADA_proposition_3_2
 -- name    : HierADA.proposition_3_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T18:09:09.611244+00:00
 -- url     : https://prove2.me/theorems/18222d2b-7d8a-4f53-ac26-4efb76fc3c10
 -- title:

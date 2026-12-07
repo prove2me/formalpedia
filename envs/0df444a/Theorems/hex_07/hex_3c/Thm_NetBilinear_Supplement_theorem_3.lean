@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_07.hex_3c.Thm_NetBilinear_Supplement_theorem_3
 -- name    : NetBilinear.Supplement.theorem_3
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-27T02:44:36.497838+00:00
 -- url     : https://prove2.me/theorems/073c435b-b992-57bd-98b0-995cb304bb74
 -- title:

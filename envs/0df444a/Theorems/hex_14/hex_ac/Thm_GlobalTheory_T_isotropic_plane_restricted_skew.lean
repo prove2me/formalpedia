@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_ac.Thm_GlobalTheory_T_isotropic_plane_restricted_skew
 -- name    : GlobalTheory.T.isotropic_plane_restricted_skew
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:57:07.360843+00:00
 -- url     : https://prove2.me/theorems/14acfa8e-017f-5ef1-beae-440a350c907b

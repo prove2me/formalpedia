@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_f4.Thm_GlobalTheory_T_exists_split_period_any_level
 -- name    : GlobalTheory.T.exists_split_period_any_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:05:31.704489+00:00
 -- url     : https://prove2.me/theorems/6af44ae4-a530-595d-9fb8-a1700d0425d6

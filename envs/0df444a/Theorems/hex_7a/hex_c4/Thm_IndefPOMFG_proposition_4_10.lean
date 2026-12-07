@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7a.hex_c4.Thm_IndefPOMFG_proposition_4_10
 -- name    : IndefPOMFG.proposition_4_10
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:14:45.763849+00:00
 -- url     : https://prove2.me/theorems/7ac45515-3ac0-42c0-a476-ed414c10a065
 -- title:

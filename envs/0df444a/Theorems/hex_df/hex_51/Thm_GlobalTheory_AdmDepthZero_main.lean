@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_51.Thm_GlobalTheory_AdmDepthZero_main
 -- name    : GlobalTheory.AdmDepthZero.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T19:54:15.452429+00:00
 -- url     : https://prove2.me/theorems/df51b0e6-b35f-5ab2-82f7-8ef2038cf1fa

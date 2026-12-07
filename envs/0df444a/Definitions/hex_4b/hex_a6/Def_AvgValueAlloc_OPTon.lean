@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4b.hex_a6.Def_AvgValueAlloc_OPTon
 -- name    : AvgValueAlloc_OPTon
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:38:59.234764+00:00
 -- url     : https://prove2.me/theorems/4ba61000-206f-4d9c-9a07-b2249582e63c
 -- title:

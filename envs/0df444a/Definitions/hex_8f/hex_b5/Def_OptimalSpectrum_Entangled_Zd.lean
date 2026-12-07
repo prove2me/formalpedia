@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8f.hex_b5.Def_OptimalSpectrum_Entangled_Zd
 -- name    : OptimalSpectrum_Entangled_Zd
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:18:30.33972+00:00
 -- url     : https://prove2.me/theorems/8fb51c72-6ca0-4158-afcd-4fa2016ece9b
 -- title:

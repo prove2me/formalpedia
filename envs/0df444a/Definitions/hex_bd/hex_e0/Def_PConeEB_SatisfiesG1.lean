@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bd.hex_e0.Def_PConeEB_SatisfiesG1
 -- name    : PConeEB_SatisfiesG1
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:32:10.058992+00:00
 -- url     : https://prove2.me/theorems/bde09fc8-d149-44a0-a9b6-fed370c90b2f
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_a6.Thm_GlobalTheory_KBridge_mulVec_mem_latHat
 -- name    : GlobalTheory.KBridge.mulVec_mem_latHat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:10:15.04718+00:00
 -- url     : https://prove2.me/theorems/12a62677-ad95-503f-9296-6423c3f3361e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_a2.Thm_PositivityTheory_AdelicQuotientData_PKLt1_blkU_unipotent_zero
 -- name    : PositivityTheory.AdelicQuotientData.PKLt1.blkU_unipotent_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:30:20.417616+00:00
 -- url     : https://prove2.me/theorems/c1a23f4c-937a-5c58-b224-a8ad8dd9105a

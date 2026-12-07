@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e3.hex_27.Thm_ArgmaxDeFinetti_eq_3_13
 -- name    : ArgmaxDeFinetti.eq_3_13
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:40:51.082564+00:00
 -- url     : https://prove2.me/theorems/e3275111-fffb-4063-878c-d00df72eb9a0
 -- title:

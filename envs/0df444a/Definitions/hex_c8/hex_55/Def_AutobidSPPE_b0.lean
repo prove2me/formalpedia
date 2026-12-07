@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c8.hex_55.Def_AutobidSPPE_b0
 -- name    : AutobidSPPE_b0
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T18:00:46.521199+00:00
 -- url     : https://prove2.me/theorems/c855b184-3677-407d-868d-abdc3f2be64a
 -- title:

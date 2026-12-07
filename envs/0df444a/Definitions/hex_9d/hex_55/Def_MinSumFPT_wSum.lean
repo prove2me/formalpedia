@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9d.hex_55.Def_MinSumFPT_wSum
 -- name    : MinSumFPT_wSum
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:15:43.864451+00:00
 -- url     : https://prove2.me/theorems/9d557406-883d-4d3f-8ca2-66a8116134f1
 -- title:

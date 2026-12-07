@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_1a.Thm_P2M_GlobalTheory_FinZeta_MoveVac_mt_one__93a6c98bcd87
 -- name    : P2M_GlobalTheory_FinZeta_MoveVac_mt_one__93a6c98bcd87
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:28:16.636807+00:00
 -- url     : https://prove2.me/theorems/841af0f0-21e2-523a-b564-8000985de951

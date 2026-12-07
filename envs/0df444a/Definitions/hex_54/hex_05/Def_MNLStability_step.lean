@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_54.hex_05.Def_MNLStability_step
 -- name    : MNLStability_step
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:27:01.123993+00:00
 -- url     : https://prove2.me/theorems/5405aa75-129f-4787-8265-f7f7e862215e
 -- title:

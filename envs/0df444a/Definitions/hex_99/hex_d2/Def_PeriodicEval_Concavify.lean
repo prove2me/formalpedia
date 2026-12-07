@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_99.hex_d2.Def_PeriodicEval_Concavify
 -- name    : PeriodicEval_Concavify
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:05:21.900173+00:00
 -- url     : https://prove2.me/theorems/99d24807-0dcb-45cc-9e44-bbd0c894c997
 -- title:

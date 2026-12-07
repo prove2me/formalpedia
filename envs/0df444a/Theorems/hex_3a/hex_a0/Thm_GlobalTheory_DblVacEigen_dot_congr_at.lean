@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_a0.Thm_GlobalTheory_DblVacEigen_dot_congr_at
 -- name    : GlobalTheory.DblVacEigen.dot_congr_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:35:51.263816+00:00
 -- url     : https://prove2.me/theorems/3aa021ef-b2e1-54f5-8b3c-f735dfdce09b

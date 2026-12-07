@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_b5.Thm_PositivityTheory_Rg_BcB_G3_invar2_pf
 -- name    : PositivityTheory.Rg.BcB.G3.invar2_pf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:34:12.096913+00:00
 -- url     : https://prove2.me/theorems/1fb56e4a-de72-55c3-bb27-8292d67a358f

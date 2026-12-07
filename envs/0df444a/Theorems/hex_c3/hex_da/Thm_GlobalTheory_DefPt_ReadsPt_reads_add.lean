@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_da.Thm_GlobalTheory_DefPt_ReadsPt_reads_add
 -- name    : GlobalTheory.DefPt.ReadsPt.reads_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:32:26.823623+00:00
 -- url     : https://prove2.me/theorems/c3da27eb-74bd-5724-9fbb-e1dc5930a78f

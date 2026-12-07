@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_09.Thm_GlobalTheory_AutQuot_exists_auSide
 -- name    : GlobalTheory.AutQuot.exists_auSide
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T20:15:31.381644+00:00
 -- url     : https://prove2.me/theorems/dc09a5b8-bd86-5e79-a93b-216444be5fa2

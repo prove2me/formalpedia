@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4a.hex_f2.Def_GapAgnosticGS_armGap
 -- name    : GapAgnosticGS_armGap
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:32:46.22022+00:00
 -- url     : https://prove2.me/theorems/4af23dc5-e960-4886-a79f-d5a48433cf9f
 -- title:

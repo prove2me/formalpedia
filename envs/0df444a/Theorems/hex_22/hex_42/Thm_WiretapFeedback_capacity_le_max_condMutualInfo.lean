@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_22.hex_42.Thm_WiretapFeedback_capacity_le_max_condMutualInfo
 -- name    : WiretapFeedback.capacity_le_max_condMutualInfo
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T16:05:22.790984+00:00
 -- url     : https://prove2.me/theorems/2242f6db-cc21-441b-8f1e-80d024549567
 -- title:

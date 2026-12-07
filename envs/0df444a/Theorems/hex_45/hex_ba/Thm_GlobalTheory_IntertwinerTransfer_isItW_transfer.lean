@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_ba.Thm_GlobalTheory_IntertwinerTransfer_isItW_transfer
 -- name    : GlobalTheory.IntertwinerTransfer.isItW_transfer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:46:10.166355+00:00
 -- url     : https://prove2.me/theorems/45bacad7-358d-5f95-a95e-3704d0ea89b9

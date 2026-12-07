@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_28.hex_cd.Def_BayesBAI_RegularPrior
 -- name    : BayesBAI_RegularPrior
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T07:53:38.414695+00:00
 -- url     : https://prove2.me/theorems/28cdc119-34de-40a7-88e2-0dfbd4f533d3
 -- title:

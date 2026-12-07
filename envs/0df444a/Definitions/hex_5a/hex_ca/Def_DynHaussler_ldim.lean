@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5a.hex_ca.Def_DynHaussler_ldim
 -- name    : DynHaussler_ldim
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:34:46.365742+00:00
 -- url     : https://prove2.me/theorems/5acac25f-2d0c-4cfb-8e62-01daf7f61878
 -- title:

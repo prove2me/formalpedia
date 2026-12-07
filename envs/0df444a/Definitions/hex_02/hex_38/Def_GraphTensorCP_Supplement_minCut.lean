@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_02.hex_38.Def_GraphTensorCP_Supplement_minCut
 -- name    : GraphTensorCP_Supplement_minCut
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T04:23:33.988674+00:00
 -- url     : https://prove2.me/theorems/02381c52-d937-4644-bda8-ee1eec63eb91
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_12.hex_c3.Def_OptGaussTomo_fermiGauss
 -- name    : OptGaussTomo_fermiGauss
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:05:48.509176+00:00
 -- url     : https://prove2.me/theorems/12c33870-d50e-46f9-9cad-ce9eff880a00
 -- title:

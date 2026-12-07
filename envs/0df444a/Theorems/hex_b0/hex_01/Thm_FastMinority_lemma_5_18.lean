@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b0.hex_01.Thm_FastMinority_lemma_5_18
 -- name    : FastMinority.lemma_5_18
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:07:52.14837+00:00
 -- url     : https://prove2.me/theorems/b001abe2-3440-4649-93ea-4fb7086ce798
 -- title:

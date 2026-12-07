@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6f.hex_0d.Def_SpencerEight_gammaM
 -- name    : SpencerEight_gammaM
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:09:19.569163+00:00
 -- url     : https://prove2.me/theorems/6f0d6392-facc-42e9-bde2-669aa10a9a1d
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_53.Thm_GlobalTheory_TwLat_GramUnit_det_gram_ne_zero
 -- name    : GlobalTheory.TwLat.GramUnit.det_gram_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T19:11:21.816483+00:00
 -- url     : https://prove2.me/theorems/e9539922-b502-5b8b-b424-19212cdec587

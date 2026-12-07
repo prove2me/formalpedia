@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4c.hex_75.Def_NAMatchEst_Supplement_templateMult
 -- name    : NAMatchEst_Supplement_templateMult
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:36:56.378543+00:00
 -- url     : https://prove2.me/theorems/4c75fa46-1cc7-41fe-9525-c7b666d29652
 -- title:

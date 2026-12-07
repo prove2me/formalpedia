@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_42.hex_ce.Def_SupplierLearning_Params_buyerPayoff
 -- name    : SupplierLearning_Params_buyerPayoff
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:45:54.876621+00:00
 -- url     : https://prove2.me/theorems/42ceae93-0fd6-481c-b46c-db9f50e61573
 -- title:

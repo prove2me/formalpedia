@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5f.hex_45.Def_SparseSDP_TwoSided_sdpSolve
 -- name    : SparseSDP_TwoSided_sdpSolve
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:59:12.680966+00:00
 -- url     : https://prove2.me/theorems/5f451dd3-8a1a-48ca-bb25-3f3bc538e215
 -- title:

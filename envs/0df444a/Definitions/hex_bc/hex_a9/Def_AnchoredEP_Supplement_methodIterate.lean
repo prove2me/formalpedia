@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bc.hex_a9.Def_AnchoredEP_Supplement_methodIterate
 -- name    : AnchoredEP_Supplement_methodIterate
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:12:31.540403+00:00
 -- url     : https://prove2.me/theorems/bca92a23-0133-41d5-827e-7901485e4af2
 -- title:

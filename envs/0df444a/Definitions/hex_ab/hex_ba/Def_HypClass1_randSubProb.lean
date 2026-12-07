@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ab.hex_ba.Def_HypClass1_randSubProb
 -- name    : HypClass1_randSubProb
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:17:42.805795+00:00
 -- url     : https://prove2.me/theorems/abbadc53-a84e-4baf-bf81-b58bccff99b2
 -- title:

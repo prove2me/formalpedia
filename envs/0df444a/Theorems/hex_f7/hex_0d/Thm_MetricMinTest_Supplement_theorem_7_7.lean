@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f7.hex_0d.Thm_MetricMinTest_Supplement_theorem_7_7
 -- name    : MetricMinTest.Supplement.theorem_7_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:46:47.600413+00:00
 -- url     : https://prove2.me/theorems/f70dd772-491c-4654-94da-58ee9ab894a9
 -- title:

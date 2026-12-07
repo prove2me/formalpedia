@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5b.hex_17.Def_GenCountSampleLLL_twoTrees
 -- name    : GenCountSampleLLL_twoTrees
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T04:43:59.795268+00:00
 -- url     : https://prove2.me/theorems/5b178cc1-6919-4f5e-8904-5987f7315c01
 -- title:

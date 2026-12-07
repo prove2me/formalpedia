@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_da.hex_23.Thm_SelfAdaptingFNR_lemma_EC_2
 -- name    : SelfAdaptingFNR.lemma_EC_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:39:26.075618+00:00
 -- url     : https://prove2.me/theorems/da232ded-0a99-410a-adb5-0d583ce2b221
 -- title:

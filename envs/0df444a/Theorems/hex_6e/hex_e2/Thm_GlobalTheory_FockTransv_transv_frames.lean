@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_e2.Thm_GlobalTheory_FockTransv_transv_frames
 -- name    : GlobalTheory.FockTransv.transv_frames
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:25:15.026663+00:00
 -- url     : https://prove2.me/theorems/6ee2c336-a0f8-54bd-a662-e48add3368c3

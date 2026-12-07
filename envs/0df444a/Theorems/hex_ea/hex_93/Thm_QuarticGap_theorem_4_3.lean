@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ea.hex_93.Thm_QuarticGap_theorem_4_3
 -- name    : QuarticGap.theorem_4_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:46:53.817995+00:00
 -- url     : https://prove2.me/theorems/ea93b390-356b-4c25-9e8d-b896a898e5ee
 -- title:

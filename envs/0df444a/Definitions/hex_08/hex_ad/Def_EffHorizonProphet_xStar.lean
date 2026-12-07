@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_08.hex_ad.Def_EffHorizonProphet_xStar
 -- name    : EffHorizonProphet_xStar
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:41:59.755631+00:00
 -- url     : https://prove2.me/theorems/08ad6438-3890-4a93-87bd-4b5607a05cf7
 -- title:

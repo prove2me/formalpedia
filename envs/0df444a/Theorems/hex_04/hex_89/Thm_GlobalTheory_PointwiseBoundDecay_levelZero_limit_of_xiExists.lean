@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_89.Thm_GlobalTheory_PointwiseBoundDecay_levelZero_limit_of_xiExists
 -- name    : GlobalTheory.PointwiseBoundDecay.levelZero_limit_of_xiExists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:50:16.718291+00:00
 -- url     : https://prove2.me/theorems/04890e0a-62ad-598f-bb29-72f8d308148a

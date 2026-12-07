@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4c.hex_5f.Def_GevreyGibbsSep_SamplingAlg
 -- name    : GevreyGibbsSep_SamplingAlg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T16:36:09.428249+00:00
 -- url     : https://prove2.me/theorems/4c5f0852-81a8-41c7-9852-239cb02dd025
 -- title:

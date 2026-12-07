@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_76.Thm_GlobalTheory_WittBoundSkew_wittIndex_le
 -- name    : GlobalTheory.WittBoundSkew.wittIndex_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:16:50.516553+00:00
 -- url     : https://prove2.me/theorems/5f762495-1db3-5d25-81c7-cc07a38d4f4d

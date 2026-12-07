@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_0e.hex_5f.Thm_FermiGaussMix_eq_B_1
 -- name    : FermiGaussMix.eq_B_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:01:09.759913+00:00
 -- url     : https://prove2.me/theorems/0e5fbeb2-f23c-4ef7-97f3-a38a3f3bb6d8
 -- title:

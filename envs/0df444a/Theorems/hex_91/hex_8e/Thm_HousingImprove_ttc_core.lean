@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_91.hex_8e.Thm_HousingImprove_ttc_core
 -- name    : HousingImprove.ttc_core
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:29:04.129257+00:00
 -- url     : https://prove2.me/theorems/918e3258-85d8-4a42-9056-20d18b661a31
 -- title:

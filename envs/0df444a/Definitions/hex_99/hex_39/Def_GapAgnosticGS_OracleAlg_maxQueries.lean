@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_99.hex_39.Def_GapAgnosticGS_OracleAlg_maxQueries
 -- name    : GapAgnosticGS_OracleAlg_maxQueries
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:33:52.557851+00:00
 -- url     : https://prove2.me/theorems/9939f40c-8a25-4c59-a12d-51214f68f683
 -- title:

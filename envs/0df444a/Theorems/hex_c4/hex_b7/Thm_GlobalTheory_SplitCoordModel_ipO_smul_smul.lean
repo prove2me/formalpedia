@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_b7.Thm_GlobalTheory_SplitCoordModel_ipO_smul_smul
 -- name    : GlobalTheory.SplitCoordModel.ipO_smul_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:04:37.614147+00:00
 -- url     : https://prove2.me/theorems/c4b7f26e-f710-5bda-aabd-058cef7c1b37

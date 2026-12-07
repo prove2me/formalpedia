@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_f6.Thm_PositivityTheory_SiegelWeilFormula_Act_C5_Meas_padCond
 -- name    : PositivityTheory.SiegelWeilFormula.Act.C5.Meas.padCond
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:45:07.433376+00:00
 -- url     : https://prove2.me/theorems/80f61b2e-7992-5f3d-b00b-e70183895bb9

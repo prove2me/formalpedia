@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_16.Thm_GlobalTheory_WeilWordGrowth_wordAct_smul
 -- name    : GlobalTheory.WeilWordGrowth.wordAct_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:16:30.693617+00:00
 -- url     : https://prove2.me/theorems/1116dda4-0e0e-58e1-8328-18d075529793

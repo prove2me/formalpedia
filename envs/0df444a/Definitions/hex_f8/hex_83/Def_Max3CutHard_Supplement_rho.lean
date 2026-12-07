@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f8.hex_83.Def_Max3CutHard_Supplement_rho
 -- name    : Max3CutHard_Supplement_rho
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T10:47:14.480264+00:00
 -- url     : https://prove2.me/theorems/f883cbda-f92e-46df-8f04-6b71d997e864
 -- title:

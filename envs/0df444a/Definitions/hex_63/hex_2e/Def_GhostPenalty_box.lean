@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_63.hex_2e.Def_GhostPenalty_box
 -- name    : GhostPenalty_box
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:33:59.867274+00:00
 -- url     : https://prove2.me/theorems/632e6b16-d16c-4aac-a022-2ad71902fb42
 -- title:

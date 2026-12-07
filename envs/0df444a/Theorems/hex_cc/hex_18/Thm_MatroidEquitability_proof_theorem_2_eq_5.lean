@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_cc.hex_18.Thm_MatroidEquitability_proof_theorem_2_eq_5
 -- name    : MatroidEquitability.proof_theorem_2_eq_5
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:32:41.862229+00:00
 -- url     : https://prove2.me/theorems/cc182bec-1804-49ed-b563-9c83bb96af2d
 -- title:

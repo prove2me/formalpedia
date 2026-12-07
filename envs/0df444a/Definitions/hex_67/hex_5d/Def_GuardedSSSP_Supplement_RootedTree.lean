@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_67.hex_5d.Def_GuardedSSSP_Supplement_RootedTree
 -- name    : GuardedSSSP_Supplement_RootedTree
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:19:24.674331+00:00
 -- url     : https://prove2.me/theorems/675d0446-6964-4f43-9822-e08bcf4f830c
 -- title:

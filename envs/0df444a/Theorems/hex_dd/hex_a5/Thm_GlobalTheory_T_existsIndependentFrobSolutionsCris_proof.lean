@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_a5.Thm_GlobalTheory_T_existsIndependentFrobSolutionsCris_proof
 -- name    : GlobalTheory.T.existsIndependentFrobSolutionsCris_proof
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:49:04.237637+00:00
 -- url     : https://prove2.me/theorems/dda5f266-57e1-5201-8879-4fe58e67cd8c

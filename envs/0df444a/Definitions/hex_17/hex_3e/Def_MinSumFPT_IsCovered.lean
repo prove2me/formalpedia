@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_17.hex_3e.Def_MinSumFPT_IsCovered
 -- name    : MinSumFPT_IsCovered
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:16:57.261616+00:00
 -- url     : https://prove2.me/theorems/173eca7d-3ed6-4a36-925e-e84c19aa9e1d
 -- title:

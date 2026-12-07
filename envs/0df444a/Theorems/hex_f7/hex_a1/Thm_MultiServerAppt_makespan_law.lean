@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f7.hex_a1.Thm_MultiServerAppt_makespan_law
 -- name    : MultiServerAppt.makespan_law
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:01:42.743563+00:00
 -- url     : https://prove2.me/theorems/f7a10e8e-3e10-4dfe-b3da-4f8ea7447f2d
 -- title:

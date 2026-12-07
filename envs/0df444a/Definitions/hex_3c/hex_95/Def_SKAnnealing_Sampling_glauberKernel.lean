@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3c.hex_95.Def_SKAnnealing_Sampling_glauberKernel
 -- name    : SKAnnealing_Sampling_glauberKernel
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:15:36.133867+00:00
 -- url     : https://prove2.me/theorems/3c9508d5-a136-4ebc-8fe9-e526759b7fbd
 -- title:

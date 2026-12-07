@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_80.hex_63.Thm_RSCapacity_theorem_5_2
 -- name    : RSCapacity.theorem_5_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T11:28:45.272717+00:00
 -- url     : https://prove2.me/theorems/80638c46-04eb-4700-af35-8d53ee28c2ae
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3b.hex_7a.Thm_BilateralOptRegret_eq_25
 -- name    : BilateralOptRegret.eq_25
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:44:04.802412+00:00
 -- url     : https://prove2.me/theorems/3b7a41f0-bb75-400a-aa54-92d1cefdde46
 -- title:

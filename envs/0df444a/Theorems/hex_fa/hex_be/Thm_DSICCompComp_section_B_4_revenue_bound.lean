@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fa.hex_be.Thm_DSICCompComp_section_B_4_revenue_bound
 -- name    : DSICCompComp.section_B_4_revenue_bound
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T13:33:29.666103+00:00
 -- url     : https://prove2.me/theorems/fabe4d87-affa-4b16-8dd7-87d6a5726542
 -- title:

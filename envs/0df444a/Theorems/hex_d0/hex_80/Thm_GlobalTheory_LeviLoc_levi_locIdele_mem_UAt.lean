@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_80.Thm_GlobalTheory_LeviLoc_levi_locIdele_mem_UAt
 -- name    : GlobalTheory.LeviLoc.levi_locIdele_mem_UAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:44:01.368739+00:00
 -- url     : https://prove2.me/theorems/d0809c53-5665-54b3-9a56-dbf5b426a12b

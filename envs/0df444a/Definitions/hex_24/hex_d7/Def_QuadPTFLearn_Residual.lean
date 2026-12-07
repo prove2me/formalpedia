@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_24.hex_d7.Def_QuadPTFLearn_Residual
 -- name    : QuadPTFLearn_Residual
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:23:51.952532+00:00
 -- url     : https://prove2.me/theorems/24d7240a-562e-4a57-89b5-d2e38428d6c8
 -- title:

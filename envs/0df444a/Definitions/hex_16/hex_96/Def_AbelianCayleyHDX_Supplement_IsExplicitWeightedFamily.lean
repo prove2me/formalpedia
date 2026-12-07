@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_16.hex_96.Def_AbelianCayleyHDX_Supplement_IsExplicitWeightedFamily
 -- name    : AbelianCayleyHDX_Supplement_IsExplicitWeightedFamily
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T10:05:01.040041+00:00
 -- url     : https://prove2.me/theorems/1696fa19-cc5a-421f-8cba-92a346c2dca9
 -- title:

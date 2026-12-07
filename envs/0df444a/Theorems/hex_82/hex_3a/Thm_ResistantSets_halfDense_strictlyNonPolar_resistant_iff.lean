@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_82.hex_3a.Thm_ResistantSets_halfDense_strictlyNonPolar_resistant_iff
 -- name    : ResistantSets.halfDense_strictlyNonPolar_resistant_iff
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:28:09.168447+00:00
 -- url     : https://prove2.me/theorems/823a7ed2-c28a-4380-b533-0df2a9ddc1f9
 -- title:

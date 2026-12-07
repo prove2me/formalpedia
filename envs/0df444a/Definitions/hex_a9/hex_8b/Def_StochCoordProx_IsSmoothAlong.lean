@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a9.hex_8b.Def_StochCoordProx_IsSmoothAlong
 -- name    : StochCoordProx_IsSmoothAlong
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:32:19.892735+00:00
 -- url     : https://prove2.me/theorems/a98bb7d9-ec4b-4e1f-bfcb-be73f257ae42
 -- title:

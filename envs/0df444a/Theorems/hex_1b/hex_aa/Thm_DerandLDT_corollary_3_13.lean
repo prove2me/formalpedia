@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1b.hex_aa.Thm_DerandLDT_corollary_3_13
 -- name    : DerandLDT.corollary_3_13
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T23:06:22.104507+00:00
 -- url     : https://prove2.me/theorems/1baa9179-1df9-4b7e-b037-9109835de1ed
 -- title:

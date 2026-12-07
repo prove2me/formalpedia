@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_98.hex_33.Thm_QuantumPRC_Supplement_theorem_9_8
 -- name    : QuantumPRC.Supplement.theorem_9_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:40:48.418547+00:00
 -- url     : https://prove2.me/theorems/98339151-289e-469a-9a5a-381b6b3083cd
 -- title:

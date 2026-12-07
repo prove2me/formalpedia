@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6c.hex_13.Def_PctDistortion_alphaMajority
 -- name    : PctDistortion_alphaMajority
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:40:54.329317+00:00
 -- url     : https://prove2.me/theorems/6c13794c-851b-4c1a-abcc-97dd916b2a52
 -- title:

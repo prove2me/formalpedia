@@ -27826,19 +27826,19 @@
 {"parent": "Formalism.HC.EvenGrp.exists_theta", "child": "Formalism_SharpRestriction_RamificationFrobenius_TotientGaloisClasses_ExplicitFormulaErrorOfHostConditions", "via": ["solution", "statement"]}
 {"parent": "Formalism.HC.EvenGrp.exists_theta", "child": "Formalism_SharpRestriction_RamificationFrobenius_TotientGaloisClasses_InertiaGaloisSymmetry_OfCharFrame", "via": ["solution", "statement"]}
 {"parent": "Formalism.HC.EvenGrp.exists_theta", "child": "Formalism_SharpRestriction_RamificationFrobenius_TotientGaloisClasses_InertiaGaloisSymmetry_OfCharLevel", "via": ["solution", "statement"]}
-{"parent": "Formalism.HC.EvenGrp.frame_e", "child": "Formalism.HC.EvenData.frame_e", "via": ["statement"]}
+{"parent": "Formalism.HC.EvenGrp.frame_e", "child": "Formalism.HC.EvenData.frame_e", "via": ["solution", "statement"]}
 {"parent": "Formalism.HC.EvenGrp.frame_e", "child": "Formalism_SharpRestriction_RamificationFrobenius_TotientGaloisClasses_ExplicitFormulaErrorOfHostConditions", "via": ["solution", "statement"]}
 {"parent": "Formalism.HC.EvenGrp.frame_e", "child": "Formalism_SharpRestriction_RamificationFrobenius_TotientGaloisClasses_InertiaGaloisSymmetry_OfCharFrame", "via": ["solution", "statement"]}
 {"parent": "Formalism.HC.EvenGrp.frame_e", "child": "Formalism_SharpRestriction_RamificationFrobenius_TotientGaloisClasses_InertiaGaloisSymmetry_OfCharLevel", "via": ["solution", "statement"]}
-{"parent": "Formalism.HC.EvenGrp.host_QS", "child": "Formalism.HC.EvenData.host_QS", "via": ["statement"]}
+{"parent": "Formalism.HC.EvenGrp.host_QS", "child": "Formalism.HC.EvenData.host_QS", "via": ["solution", "statement"]}
 {"parent": "Formalism.HC.EvenGrp.host_QS", "child": "Formalism_SharpRestriction_RamificationFrobenius_TotientGaloisClasses_ExplicitFormulaErrorOfHostConditions", "via": ["solution", "statement"]}
 {"parent": "Formalism.HC.EvenGrp.host_QS", "child": "Formalism_SharpRestriction_RamificationFrobenius_TotientGaloisClasses_InertiaGaloisSymmetry_OfCharFrame", "via": ["solution", "statement"]}
 {"parent": "Formalism.HC.EvenGrp.host_QS", "child": "Formalism_SharpRestriction_RamificationFrobenius_TotientGaloisClasses_InertiaGaloisSymmetry_OfCharLevel", "via": ["solution", "statement"]}
-{"parent": "Formalism.HC.EvenGrp.host_d", "child": "Formalism.HC.EvenData.host_d", "via": ["statement"]}
+{"parent": "Formalism.HC.EvenGrp.host_d", "child": "Formalism.HC.EvenData.host_d", "via": ["solution", "statement"]}
 {"parent": "Formalism.HC.EvenGrp.host_d", "child": "Formalism_SharpRestriction_RamificationFrobenius_TotientGaloisClasses_ExplicitFormulaErrorOfHostConditions", "via": ["solution", "statement"]}
 {"parent": "Formalism.HC.EvenGrp.host_d", "child": "Formalism_SharpRestriction_RamificationFrobenius_TotientGaloisClasses_InertiaGaloisSymmetry_OfCharFrame", "via": ["solution", "statement"]}
 {"parent": "Formalism.HC.EvenGrp.host_d", "child": "Formalism_SharpRestriction_RamificationFrobenius_TotientGaloisClasses_InertiaGaloisSymmetry_OfCharLevel", "via": ["solution", "statement"]}
-{"parent": "Formalism.HC.EvenGrp.host_q", "child": "Formalism.HC.EvenData.host_q", "via": ["statement"]}
+{"parent": "Formalism.HC.EvenGrp.host_q", "child": "Formalism.HC.EvenData.host_q", "via": ["solution", "statement"]}
 {"parent": "Formalism.HC.EvenGrp.host_q", "child": "Formalism_SharpRestriction_RamificationFrobenius_TotientGaloisClasses_ExplicitFormulaErrorOfHostConditions", "via": ["solution", "statement"]}
 {"parent": "Formalism.HC.EvenGrp.host_q", "child": "Formalism_SharpRestriction_RamificationFrobenius_TotientGaloisClasses_InertiaGaloisSymmetry_OfCharFrame", "via": ["solution", "statement"]}
 {"parent": "Formalism.HC.EvenGrp.host_q", "child": "Formalism_SharpRestriction_RamificationFrobenius_TotientGaloisClasses_InertiaGaloisSymmetry_OfCharLevel", "via": ["solution", "statement"]}
@@ -28113,7 +28113,7 @@
 {"parent": "Formalism.HC.Frame.cc_notMem_Psi", "child": "Formalism_FrobeniusOrbits_FrobeniusOrbitsProofs_ThickOrbit", "via": ["solution", "statement"]}
 {"parent": "Formalism.HC.Frame.cc_notMem_Psi", "child": "Formalism_SharpRestriction_RamificationFrobenius_TotientGaloisClasses_FrameFacts", "via": ["solution", "statement"]}
 {"parent": "Formalism.HC.Frame.cc_notMem_Psi", "child": "Formalism_SharpRestriction_RamificationFrobenius_TotientGaloisClasses_ZsmulGeneratorEqZeroOfProjection", "via": ["solution", "statement"]}
-{"parent": "Formalism.HC.Frame.chC_apply", "child": "Formalism.FrobeniusOrbits.Misc2.chC_apply", "via": ["statement"]}
+{"parent": "Formalism.HC.Frame.chC_apply", "child": "Formalism.FrobeniusOrbits.Misc2.chC_apply", "via": ["solution", "statement"]}
 {"parent": "Formalism.HC.Frame.chC_apply", "child": "Formalism_FrobeniusOrbits_FrobeniusOrbitsProofs_CardExtendedGaloisGroup", "via": ["solution", "statement"]}
 {"parent": "Formalism.HC.Frame.chC_apply", "child": "Formalism_FrobeniusOrbits_FrobeniusOrbitsProofs_CoprimeTwoPow", "via": ["solution", "statement"]}
 {"parent": "Formalism.HC.Frame.chC_apply", "child": "Formalism_FrobeniusOrbits_FrobeniusOrbitsProofs_OrbitSg", "via": ["solution", "statement"]}
@@ -28135,7 +28135,7 @@
 {"parent": "Formalism.HC.Frame.chC_ne_one", "child": "Formalism_FrobeniusOrbits_FrobeniusOrbitsProofs_ThickOrbit", "via": ["solution", "statement"]}
 {"parent": "Formalism.HC.Frame.chC_ne_one", "child": "Formalism_SharpRestriction_RamificationFrobenius_TotientGaloisClasses_FrameFacts", "via": ["solution", "statement"]}
 {"parent": "Formalism.HC.Frame.chC_ne_one", "child": "Formalism_SharpRestriction_RamificationFrobenius_TotientGaloisClasses_ZsmulGeneratorEqZeroOfProjection", "via": ["solution", "statement"]}
-{"parent": "Formalism.HC.Frame.chD_apply", "child": "Formalism.FrobeniusOrbits.Orbits.chD_apply", "via": ["statement"]}
+{"parent": "Formalism.HC.Frame.chD_apply", "child": "Formalism.FrobeniusOrbits.Orbits.chD_apply", "via": ["solution", "statement"]}
 {"parent": "Formalism.HC.Frame.chD_apply", "child": "Formalism_FrobeniusOrbits_FrobeniusOrbitsProofs_CardExtendedGaloisGroup", "via": ["solution", "statement"]}
 {"parent": "Formalism.HC.Frame.chD_apply", "child": "Formalism_FrobeniusOrbits_FrobeniusOrbitsProofs_CoprimeTwoPow", "via": ["solution", "statement"]}
 {"parent": "Formalism.HC.Frame.chD_apply", "child": "Formalism_FrobeniusOrbits_FrobeniusOrbitsProofs_OrbitSg", "via": ["solution", "statement"]}
@@ -28605,7 +28605,7 @@
 {"parent": "Formalism.HC.Frame.iota_injective", "child": "Formalism_SharpRestriction_RamificationFrobenius_TotientGaloisClasses_ZsmulGeneratorEqZeroOfProjection", "via": ["solution", "statement"]}
 {"parent": "Formalism.HC.Frame.iota_iotaInv", "child": "Formalism_FrobeniusOrbits_Statement", "via": ["solution", "statement"]}
 {"parent": "Formalism.HC.Frame.iota_iotaInv", "child": "Formalism_SharpRestriction_RamificationFrobenius_TotientGaloisClasses_ZsmulGeneratorEqZeroOfProjection", "via": ["solution", "statement"]}
-{"parent": "Formalism.HC.Frame.iota_neg", "child": "Formalism.TwoAdicCyclotomicDecomposition.iota_neg", "via": ["statement"]}
+{"parent": "Formalism.HC.Frame.iota_neg", "child": "Formalism.TwoAdicCyclotomicDecomposition.iota_neg", "via": ["solution", "statement"]}
 {"parent": "Formalism.HC.Frame.iota_neg", "child": "Formalism_FrobeniusOrbits_FrobeniusOrbitsProofs_CardExtendedGaloisGroup", "via": ["solution", "statement"]}
 {"parent": "Formalism.HC.Frame.iota_neg", "child": "Formalism_FrobeniusOrbits_FrobeniusOrbitsProofs_CoprimeTwoPow", "via": ["solution", "statement"]}
 {"parent": "Formalism.HC.Frame.iota_neg", "child": "Formalism_FrobeniusOrbits_FrobeniusOrbitsProofs_OrbitSg", "via": ["solution", "statement"]}
@@ -28624,7 +28624,7 @@
 {"parent": "Formalism.HC.Frame.iota_nsmul", "child": "Formalism_SharpRestriction_RamificationFrobenius_TotientGaloisClasses_ZsmulGeneratorEqZeroOfProjection", "via": ["solution", "statement"]}
 {"parent": "Formalism.HC.Frame.iota_zero", "child": "Formalism_FrobeniusOrbits_Statement", "via": ["solution", "statement"]}
 {"parent": "Formalism.HC.Frame.iota_zero", "child": "Formalism_SharpRestriction_RamificationFrobenius_TotientGaloisClasses_ZsmulGeneratorEqZeroOfProjection", "via": ["solution", "statement"]}
-{"parent": "Formalism.HC.Frame.mem_Psi_iff", "child": "Formalism.FrobeniusOrbits.mem_Psi_iff", "via": ["statement"]}
+{"parent": "Formalism.HC.Frame.mem_Psi_iff", "child": "Formalism.FrobeniusOrbits.mem_Psi_iff", "via": ["solution", "statement"]}
 {"parent": "Formalism.HC.Frame.mem_Psi_iff", "child": "Formalism_FrobeniusOrbits_Statement", "via": ["solution", "statement"]}
 {"parent": "Formalism.HC.Frame.mem_Psi_iff", "child": "Formalism_SharpRestriction_RamificationFrobenius_TotientGaloisClasses_ZsmulGeneratorEqZeroOfProjection", "via": ["solution", "statement"]}
 {"parent": "Formalism.HC.Frame.mem_Psi_iff_tau", "child": "Formalism.FrobeniusOrbits.mem_Psi_iff", "via": ["solution"]}
@@ -48485,7 +48485,7 @@
 {"parent": "Formalism.HermitianLattices.Ext.PrimesInProgressions.Dens.EtaPartialSums.Ap_succ", "child": "Formalism.FX.LFunctionPartialSum.Ap_succ", "via": ["statement"]}
 {"parent": "Formalism.HermitianLattices.Ext.PrimesInProgressions.Dens.EtaPartialSums.Ap_succ", "child": "Formalism_GL3MeanSquares_GenusMeanAsymptotics_JacobiCharacterSums_PNTDensLsA", "via": ["solution", "statement"]}
 {"parent": "Formalism.HermitianLattices.Ext.PrimesInProgressions.Dens.EtaPartialSums.Ap_succ", "child": "Formalism_LFunctionBounds_LFunctionBoundsProofs_LFunctionEqGOfOneLt", "via": ["solution", "statement"]}
-{"parent": "Formalism.HermitianLattices.Ext.PrimesInProgressions.Dens.EtaPartialSums.Ap_zero", "child": "Formalism.FX.LFunctionPartialSum.Ap_zero", "via": ["statement"]}
+{"parent": "Formalism.HermitianLattices.Ext.PrimesInProgressions.Dens.EtaPartialSums.Ap_zero", "child": "Formalism.FX.LFunctionPartialSum.Ap_zero", "via": ["solution", "statement"]}
 {"parent": "Formalism.HermitianLattices.Ext.PrimesInProgressions.Dens.EtaPartialSums.Ap_zero", "child": "Formalism_GL3MeanSquares_GenusMeanAsymptotics_JacobiCharacterSums_PNTDensLsA", "via": ["solution", "statement"]}
 {"parent": "Formalism.HermitianLattices.Ext.PrimesInProgressions.Dens.EtaPartialSums.Ap_zero", "child": "Formalism_LFunctionBounds_LFunctionBoundsProofs_LFunctionEqGOfOneLt", "via": ["solution", "statement"]}
 {"parent": "Formalism.HermitianLattices.Ext.PrimesInProgressions.Dens.EtaPartialSums.G_differentiableOn", "child": "Formalism.FX.LFunctionPartialSum.G_differentiableOn", "via": ["statement"]}

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_49.hex_6d.Thm_RLCDiscrepancy_theorem_2_4_translation_family
 -- name    : RLCDiscrepancy.theorem_2_4_translation_family
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:53:30.57616+00:00
 -- url     : https://prove2.me/theorems/496da0bb-c7b4-4658-b590-def6304d7b42
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a1.hex_68.Thm_ParetoNCSched_theorem_D_6
 -- name    : ParetoNCSched.theorem_D_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:22:20.327404+00:00
 -- url     : https://prove2.me/theorems/a1683426-f67b-4e9f-969a-933ed6a4e231
 -- title:

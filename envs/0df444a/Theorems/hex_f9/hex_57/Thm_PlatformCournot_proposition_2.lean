@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f9.hex_57.Thm_PlatformCournot_proposition_2
 -- name    : PlatformCournot.proposition_2
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:27:52.503333+00:00
 -- url     : https://prove2.me/theorems/f957b1df-7609-42eb-98d1-521e51bf8283
 -- title:

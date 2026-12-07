@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_da.Thm_GlobalTheory_IwEmb_mat_levi_inv
 -- name    : GlobalTheory.IwEmb.mat_levi_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:08:06.008057+00:00
 -- url     : https://prove2.me/theorems/9eda55a2-08fe-5d56-ae2d-be2bba1168c9

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e8.hex_db.Def_FastCore_step
 -- name    : FastCore_step
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:30:44.604904+00:00
 -- url     : https://prove2.me/theorems/e8dbd1ae-6497-45d6-945c-00d8e70ef5a2
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a7.hex_a6.Thm_QuantumPRC_lemma_7_11
 -- name    : QuantumPRC.lemma_7_11
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:40:23.104546+00:00
 -- url     : https://prove2.me/theorems/a7a68a74-3a3e-4b60-a24e-2f1d4db931ee
 -- title:

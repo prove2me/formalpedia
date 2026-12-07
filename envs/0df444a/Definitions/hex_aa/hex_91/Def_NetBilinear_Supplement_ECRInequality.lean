@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_aa.hex_91.Def_NetBilinear_Supplement_ECRInequality
 -- name    : NetBilinear_Supplement_ECRInequality
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T02:41:57.30217+00:00
 -- url     : https://prove2.me/theorems/aa914ad0-85b6-44e7-a9df-a66af3f3c636
 -- title:

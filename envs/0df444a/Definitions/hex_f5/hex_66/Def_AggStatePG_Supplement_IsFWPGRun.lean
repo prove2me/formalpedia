@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f5.hex_66.Def_AggStatePG_Supplement_IsFWPGRun
 -- name    : AggStatePG_Supplement_IsFWPGRun
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T03:23:12.264964+00:00
 -- url     : https://prove2.me/theorems/f566945f-0abe-5215-b391-85bf4c96e580
 -- title:

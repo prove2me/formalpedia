@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_32.Thm_GlobalTheory_T_exists_unitary_commuting_of_mem_normOneTorus
 -- name    : GlobalTheory.T.exists_unitary_commuting_of_mem_normOneTorus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:05:03.094366+00:00
 -- url     : https://prove2.me/theorems/25327b09-02dc-58ed-b1f6-70db07beca01

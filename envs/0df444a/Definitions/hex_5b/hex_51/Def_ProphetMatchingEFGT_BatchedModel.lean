@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5b.hex_51.Def_ProphetMatchingEFGT_BatchedModel
 -- name    : ProphetMatchingEFGT_BatchedModel
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:49:58.406775+00:00
 -- url     : https://prove2.me/theorems/5b51872a-c0f9-4e86-8dad-5191ff866111
 -- title:

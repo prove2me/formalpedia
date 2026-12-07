@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_aa.hex_af.Thm_FoundationsRL_LinUCB_elliptic_potential_lemma
 -- name    : FoundationsRL.LinUCB.elliptic_potential_lemma
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:19:53.831293+00:00
 -- url     : https://prove2.me/theorems/aaaf7773-d27f-459f-a850-affc22c6ee77
 -- title:

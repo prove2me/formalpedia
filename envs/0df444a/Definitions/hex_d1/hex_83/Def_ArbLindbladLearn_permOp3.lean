@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d1.hex_83.Def_ArbLindbladLearn_permOp3
 -- name    : ArbLindbladLearn_permOp3
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:21:45.610186+00:00
 -- url     : https://prove2.me/theorems/d183464d-45af-4a75-835c-c178454c6e32
 -- title:

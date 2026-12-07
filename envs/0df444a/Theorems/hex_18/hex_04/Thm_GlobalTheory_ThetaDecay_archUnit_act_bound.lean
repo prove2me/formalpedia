@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_04.Thm_GlobalTheory_ThetaDecay_archUnit_act_bound
 -- name    : GlobalTheory.ThetaDecay.archUnit_act_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:08:41.517853+00:00
 -- url     : https://prove2.me/theorems/1804c827-948f-572d-9858-a85c5b341b24

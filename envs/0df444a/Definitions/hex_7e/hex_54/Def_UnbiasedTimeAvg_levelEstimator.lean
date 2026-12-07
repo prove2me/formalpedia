@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7e.hex_54.Def_UnbiasedTimeAvg_levelEstimator
 -- name    : UnbiasedTimeAvg_levelEstimator
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:20:32.410684+00:00
 -- url     : https://prove2.me/theorems/7e549f8f-4c92-40af-8d8f-3791e7d78dae
 -- title:

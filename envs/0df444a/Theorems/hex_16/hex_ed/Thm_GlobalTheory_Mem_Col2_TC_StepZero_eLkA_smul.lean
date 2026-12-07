@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_ed.Thm_GlobalTheory_Mem_Col2_TC_StepZero_eLkA_smul
 -- name    : GlobalTheory.Mem.Col2.TC.StepZero.eLkA_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:44:13.737341+00:00
 -- url     : https://prove2.me/theorems/16eda090-aff8-5ecb-898b-c5fad176cf85

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7e.hex_ec.Def_CutRankSched_FindsWithin
 -- name    : CutRankSched_FindsWithin
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T13:29:49.357217+00:00
 -- url     : https://prove2.me/theorems/7eecb597-cd71-48ec-9d2b-ebb3ea45dd2b
 -- title:

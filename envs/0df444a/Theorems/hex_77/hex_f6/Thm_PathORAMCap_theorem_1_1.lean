@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_77.hex_f6.Thm_PathORAMCap_theorem_1_1
 -- name    : PathORAMCap.theorem_1_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:50:06.525477+00:00
 -- url     : https://prove2.me/theorems/77f641be-ceac-4023-b1bc-d0bf765104fd
 -- title:

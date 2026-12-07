@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_37.Thm_GlobalTheory_CompanionTheory_SatAe_exists_hasSatGL_locRep
 -- name    : GlobalTheory.CompanionTheory.SatAe.exists_hasSatGL_locRep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T20:56:38.417048+00:00
 -- url     : https://prove2.me/theorems/ea379d88-ecfb-5520-bfad-b12934f1b3a8

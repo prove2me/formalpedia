@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f4.hex_f8.Def_LiftSAParity_Supplement_bphp
 -- name    : LiftSAParity_Supplement_bphp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T14:15:09.19347+00:00
 -- url     : https://prove2.me/theorems/f4f8f355-0cbd-422e-b867-3b657f3da5ec
 -- title:

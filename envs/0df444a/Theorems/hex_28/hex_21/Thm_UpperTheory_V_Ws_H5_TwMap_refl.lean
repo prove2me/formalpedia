@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_21.Thm_UpperTheory_V_Ws_H5_TwMap_refl
 -- name    : UpperTheory.V.Ws.H5.TwMap.refl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:39:46.880276+00:00
 -- url     : https://prove2.me/theorems/28211d85-0c0e-53b1-9e85-3ecc088f8696

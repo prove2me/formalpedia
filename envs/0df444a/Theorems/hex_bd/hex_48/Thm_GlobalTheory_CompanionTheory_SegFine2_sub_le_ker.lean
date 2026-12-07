@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_48.Thm_GlobalTheory_CompanionTheory_SegFine2_sub_le_ker
 -- name    : GlobalTheory.CompanionTheory.SegFine2.sub_le_ker
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:26:45.184727+00:00
 -- url     : https://prove2.me/theorems/bd488e35-b40d-59bb-9921-3f9397813e98

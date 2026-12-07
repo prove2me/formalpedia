@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_64.hex_48.Def_LeGallBrownianMap_pseudoQuotientGH
 -- name    : LeGallBrownianMap_pseudoQuotientGH
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:36:50.581397+00:00
 -- url     : https://prove2.me/theorems/64482110-125d-4af0-b06e-86ac2fd73505
 -- title:

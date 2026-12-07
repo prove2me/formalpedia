@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2a.hex_37.Def_ChoresEFX_BrbiRun
 -- name    : ChoresEFX_BrbiRun
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:06:08.911917+00:00
 -- url     : https://prove2.me/theorems/2a37ba1d-64f4-4e36-b337-de2dab3dd759
 -- title:

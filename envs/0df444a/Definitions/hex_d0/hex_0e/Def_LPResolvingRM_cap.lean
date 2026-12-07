@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d0.hex_0e.Def_LPResolvingRM_cap
 -- name    : LPResolvingRM_cap
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T14:40:00.15237+00:00
 -- url     : https://prove2.me/theorems/d00eb0f6-e797-4d4d-844b-45a93f364ae2
 -- title:

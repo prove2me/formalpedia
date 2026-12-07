@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_50.hex_2e.Thm_SYKEdge_fact_3_1
 -- name    : SYKEdge.fact_3_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T13:06:53.396194+00:00
 -- url     : https://prove2.me/theorems/502efe9c-c248-47e3-8585-cdce27caa22a
 -- title:

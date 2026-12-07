@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_b4.Thm_period_ring_base_DualB_qB_eq
 -- name    : period_ring_base.DualB.qB_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:18:13.85962+00:00
 -- url     : https://prove2.me/theorems/43b48793-b872-50b8-8711-91c9638033e8

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f8.hex_b5.Def_OracleStateHSP_flagZero
 -- name    : OracleStateHSP_flagZero
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T11:30:35.194536+00:00
 -- url     : https://prove2.me/theorems/f8b545f5-7e6a-4c4b-be1f-e6a791cb9894
 -- title:

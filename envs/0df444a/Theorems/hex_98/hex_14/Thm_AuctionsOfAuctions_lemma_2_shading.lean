@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_98.hex_14.Thm_AuctionsOfAuctions_lemma_2_shading
 -- name    : AuctionsOfAuctions.lemma_2_shading
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:27:31.275538+00:00
 -- url     : https://prove2.me/theorems/9814caba-b246-4d06-9b9e-d94089bf5de5
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_5c.Thm_GlobalTheory_SeriesTie_nonempty_algHom_of_isIntegral
 -- name    : GlobalTheory.SeriesTie.nonempty_algHom_of_isIntegral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:57:55.470182+00:00
 -- url     : https://prove2.me/theorems/905c8faa-139e-5192-8d77-58031e2fccc6

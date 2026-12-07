@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_14.hex_fc.Thm_MaskingHardness_theorem_2_9
 -- name    : MaskingHardness.theorem_2_9
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T02:49:48.151511+00:00
 -- url     : https://prove2.me/theorems/14fce7ca-effe-4834-9321-9b2e5fba7ac6
 -- title:

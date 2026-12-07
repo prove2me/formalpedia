@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b1.hex_af.Def_QMAvsQCMAH_DNF
 -- name    : QMAvsQCMAH_DNF
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:18:32.330984+00:00
 -- url     : https://prove2.me/theorems/b1af5dea-27d9-419c-8f31-048d532d14cd
 -- title:

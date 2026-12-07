@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_76.hex_49.Def_BaconThesis_ExchangeUniv_suAlg
 -- name    : BaconThesis_ExchangeUniv_suAlg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:50:12.381523+00:00
 -- url     : https://prove2.me/theorems/7649aa05-1891-4a39-81ba-01a1b17e123a
 -- title:

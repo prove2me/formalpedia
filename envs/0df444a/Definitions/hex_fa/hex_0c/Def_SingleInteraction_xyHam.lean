@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fa.hex_0c.Def_SingleInteraction_xyHam
 -- name    : SingleInteraction_xyHam
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:55:34.140227+00:00
 -- url     : https://prove2.me/theorems/fa0c8ddc-b6fa-4e5f-b447-316e0567354a
 -- title:

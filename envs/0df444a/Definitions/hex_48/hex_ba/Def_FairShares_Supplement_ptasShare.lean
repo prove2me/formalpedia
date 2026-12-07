@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_48.hex_ba.Def_FairShares_Supplement_ptasShare
 -- name    : FairShares_Supplement_ptasShare
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-26T21:27:47.943082+00:00
 -- url     : https://prove2.me/theorems/48babda5-8cfb-46c0-86f5-6cca18dca69d
 -- title:

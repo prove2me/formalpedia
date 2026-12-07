@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_18.hex_ce.Thm_RevRedSAT_Supplement_theorem_2_5
 -- name    : RevRedSAT.Supplement.theorem_2_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T11:05:14.009104+00:00
 -- url     : https://prove2.me/theorems/18ce1f46-b4e7-4b99-b69d-ee981e2e5a41
 -- title:

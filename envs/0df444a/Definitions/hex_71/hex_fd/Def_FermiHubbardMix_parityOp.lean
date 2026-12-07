@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_71.hex_fd.Def_FermiHubbardMix_parityOp
 -- name    : FermiHubbardMix_parityOp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:29:39.56854+00:00
 -- url     : https://prove2.me/theorems/71fd27c8-5188-40fa-a929-89776d009a2b
 -- title:

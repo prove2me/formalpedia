@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d6.hex_94.Def_EuclidKSteiner_Template
 -- name    : EuclidKSteiner_Template
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:16:53.025911+00:00
 -- url     : https://prove2.me/theorems/d69488db-a7b4-4b93-bdb6-6bbac3013ba6
 -- title:

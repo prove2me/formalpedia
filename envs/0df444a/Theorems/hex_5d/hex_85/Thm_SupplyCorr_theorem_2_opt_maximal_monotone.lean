@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5d.hex_85.Thm_SupplyCorr_theorem_2_opt_maximal_monotone
 -- name    : SupplyCorr.theorem_2_opt_maximal_monotone
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:28:09.023802+00:00
 -- url     : https://prove2.me/theorems/5d85c423-d67c-4e1e-89da-9b3749ad39d9
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_93.hex_e0.Def_RegimeDRCVaR_normM
 -- name    : RegimeDRCVaR_normM
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:22:39.750433+00:00
 -- url     : https://prove2.me/theorems/93e04a75-7e61-421a-b90e-d47dd8293cad
 -- title:

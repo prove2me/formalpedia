@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_ae.Thm_GlobalTheory_T_eisenstein_far_estimate
 -- name    : GlobalTheory.T.eisenstein_far_estimate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:04:09.107898+00:00
 -- url     : https://prove2.me/theorems/8dae68b5-1926-5168-9d9d-0c22bde17304

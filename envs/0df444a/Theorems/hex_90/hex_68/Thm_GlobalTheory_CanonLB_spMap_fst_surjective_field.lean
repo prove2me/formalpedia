@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_68.Thm_GlobalTheory_CanonLB_spMap_fst_surjective_field
 -- name    : GlobalTheory.CanonLB.spMap_fst_surjective_field
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:23:24.0238+00:00
 -- url     : https://prove2.me/theorems/9068d687-6743-575c-817c-fa0a1cc55dfd

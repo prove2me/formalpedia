@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_b5.Thm_GlobalTheory_SplitConjPar_symmetricScalarBlockMatrix_mul_antidiagonalColumns
 -- name    : GlobalTheory.SplitConjPar.symmetricScalarBlockMatrix_mul_antidiagonalColumns
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:01:01.141476+00:00
 -- url     : https://prove2.me/theorems/acb53fe2-fc6f-566e-af9e-fb41b675c085

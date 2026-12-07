@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7a.hex_e2.Def_GeomRescale_pref
 -- name    : GeomRescale_pref
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:13:41.297874+00:00
 -- url     : https://prove2.me/theorems/7ae2de2b-5e7c-45c0-8a15-fe6b1738e825
 -- title:

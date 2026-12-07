@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0f.hex_fb.Def_BayesBAI_tapeProb
 -- name    : BayesBAI_tapeProb
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T07:54:14.928802+00:00
 -- url     : https://prove2.me/theorems/0ffb26e0-5b01-4711-bc56-79b8881410f0
 -- title:

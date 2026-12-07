@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_17.hex_f1.Thm_PunctSketch_theorem_4
 -- name    : PunctSketch.theorem_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:46:04.378421+00:00
 -- url     : https://prove2.me/theorems/17f1b1b0-8b5d-4d71-a7ea-5d794b19cf60
 -- title:

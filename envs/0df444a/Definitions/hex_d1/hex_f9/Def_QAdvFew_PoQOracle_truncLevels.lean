@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d1.hex_f9.Def_QAdvFew_PoQOracle_truncLevels
 -- name    : QAdvFew_PoQOracle_truncLevels
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:49:29.560858+00:00
 -- url     : https://prove2.me/theorems/d1f9c705-557c-40a6-9457-5fdcb750e48f
 -- title:

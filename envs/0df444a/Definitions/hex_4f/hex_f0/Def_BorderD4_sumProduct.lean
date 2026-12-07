@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4f.hex_f0.Def_BorderD4_sumProduct
 -- name    : BorderD4_sumProduct
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T15:58:14.750506+00:00
 -- url     : https://prove2.me/theorems/4ff0cca0-f034-4cd2-b2b1-6ab5cc94309f
 -- title:

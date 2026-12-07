@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d1.hex_9c.Def_CombOpt_HeldKarp_Graph_IsForest
 -- name    : CombOpt_HeldKarp_Graph_IsForest
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:09:39.590116+00:00
 -- url     : https://prove2.me/theorems/d19ca14c-a408-4b29-923d-914ff7230fea
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a9.hex_df.Thm_LaconicBarrier_corollary_6_4
 -- name    : LaconicBarrier.corollary_6_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:45:30.774206+00:00
 -- url     : https://prove2.me/theorems/a9dfe95a-96dc-4d13-b5dd-5c5699bb4587
 -- title:

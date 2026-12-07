@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7c.hex_ed.Def_SecondBestMatch_secondBest
 -- name    : SecondBestMatch_secondBest
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:21:58.242883+00:00
 -- url     : https://prove2.me/theorems/7ced8c76-cafe-435f-a257-21482f81fc09
 -- title:

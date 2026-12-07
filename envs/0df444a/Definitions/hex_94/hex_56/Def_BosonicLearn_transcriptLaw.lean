@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_94.hex_56.Def_BosonicLearn_transcriptLaw
 -- name    : BosonicLearn_transcriptLaw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:26:13.452192+00:00
 -- url     : https://prove2.me/theorems/9456fcb4-f12c-497b-b205-d05f9a4107ad
 -- title:

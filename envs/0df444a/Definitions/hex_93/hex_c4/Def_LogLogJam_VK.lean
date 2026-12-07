@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_93.hex_c4.Def_LogLogJam_VK
 -- name    : LogLogJam_VK
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T20:22:51.211767+00:00
 -- url     : https://prove2.me/theorems/93c45bea-54c7-402c-9486-e1f6217fec58
 -- title:

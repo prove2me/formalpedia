@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_bf.hex_96.Thm_MemoryRegret_lemma_3_4_significant
 -- name    : MemoryRegret.lemma_3_4_significant
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:41:37.789878+00:00
 -- url     : https://prove2.me/theorems/bf963baf-88fa-4b30-ad96-6b4fc58ac1ab
 -- title:

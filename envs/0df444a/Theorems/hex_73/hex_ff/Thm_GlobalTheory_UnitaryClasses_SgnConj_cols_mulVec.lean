@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_ff.Thm_GlobalTheory_UnitaryClasses_SgnConj_cols_mulVec
 -- name    : GlobalTheory.UnitaryClasses.SgnConj.cols_mulVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:19:11.41991+00:00
 -- url     : https://prove2.me/theorems/73ff4409-3641-58ac-aa96-0a0d07f21b5d

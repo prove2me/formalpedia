@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d9.hex_88.Def_VAS5Reach_HybridSet
 -- name    : VAS5Reach_HybridSet
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T22:29:32.143224+00:00
 -- url     : https://prove2.me/theorems/d9883e90-4bde-4bce-8e4d-3b734a1fd4a3
 -- title:

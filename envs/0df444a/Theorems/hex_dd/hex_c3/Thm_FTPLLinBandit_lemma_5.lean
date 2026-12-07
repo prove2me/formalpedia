@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_dd.hex_c3.Thm_FTPLLinBandit_lemma_5
 -- name    : FTPLLinBandit.lemma_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:04:07.016212+00:00
 -- url     : https://prove2.me/theorems/ddc3010c-2a92-46fc-afff-f0bf25ac7164
 -- title:

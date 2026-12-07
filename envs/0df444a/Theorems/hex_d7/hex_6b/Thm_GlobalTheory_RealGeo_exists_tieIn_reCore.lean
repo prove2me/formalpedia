@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_6b.Thm_GlobalTheory_RealGeo_exists_tieIn_reCore
 -- name    : GlobalTheory.RealGeo.exists_tieIn_reCore
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:55:05.343898+00:00
 -- url     : https://prove2.me/theorems/d76b50fb-543c-5e5d-bf3c-61d29b1e32ab

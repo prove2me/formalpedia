@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f3.hex_13.Def_KallMayerSLP_ICC_H
 -- name    : KallMayerSLP_ICC_H
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:10:55.389986+00:00
 -- url     : https://prove2.me/theorems/f313aaff-3dc0-4ea0-a707-40e5c6f2bb57
 -- title:

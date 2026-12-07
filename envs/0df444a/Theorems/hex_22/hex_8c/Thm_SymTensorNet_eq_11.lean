@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_22.hex_8c.Thm_SymTensorNet_eq_11
 -- name    : SymTensorNet.eq_11
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:20:24.095987+00:00
 -- url     : https://prove2.me/theorems/228c11a1-cc75-430a-8f65-f7c8a597a786
 -- title:

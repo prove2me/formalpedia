@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_15.hex_16.Thm_AssignToSeatRM_ec22_lambda_min
 -- name    : AssignToSeatRM.ec22_lambda_min
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:27:48.48899+00:00
 -- url     : https://prove2.me/theorems/1516d6e9-db68-4427-88ef-a7651742afbb
 -- title:

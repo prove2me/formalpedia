@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ca.hex_48.Def_BauerleRiederMDP_LQ_Supplement_TradeExec_fstar
 -- name    : BauerleRiederMDP_LQ_Supplement_TradeExec_fstar
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-26T23:41:25.574656+00:00
 -- url     : https://prove2.me/theorems/ca485efe-6863-4420-a9e5-29b591edc9e2
 -- title:

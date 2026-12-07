@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ad.hex_e1.Def_WildeQIT_Covering_obfuscationError
 -- name    : WildeQIT_Covering_obfuscationError
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T18:36:13.855777+00:00
 -- url     : https://prove2.me/theorems/ade164b9-de8d-43ec-8fbd-b48d7b94dad6
 -- title:

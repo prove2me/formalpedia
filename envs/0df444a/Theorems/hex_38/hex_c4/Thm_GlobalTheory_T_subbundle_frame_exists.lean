@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_c4.Thm_GlobalTheory_T_subbundle_frame_exists
 -- name    : GlobalTheory.T.subbundle_frame_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:09:36.721588+00:00
 -- url     : https://prove2.me/theorems/38c4059b-08c8-532e-b3be-25d3137766f6

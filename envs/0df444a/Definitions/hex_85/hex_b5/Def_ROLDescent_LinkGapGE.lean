@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_85.hex_b5.Def_ROLDescent_LinkGapGE
 -- name    : ROLDescent_LinkGapGE
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T21:44:22.424372+00:00
 -- url     : https://prove2.me/theorems/85b58929-3492-4c73-a71c-28f4c5820c1a
 -- title:

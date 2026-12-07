@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_95.hex_1b.Def_FractionalSpectralGP_sigmaHat
 -- name    : FractionalSpectralGP_sigmaHat
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:22:55.092722+00:00
 -- url     : https://prove2.me/theorems/951b928c-c14b-4dc5-a0bd-24601e503629
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_3b.Thm_PositivityTheory_Member_ZakTransform_Z_decay
 -- name    : PositivityTheory.Member.ZakTransform.Z.decay
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:20:04.057664+00:00
 -- url     : https://prove2.me/theorems/1e3b0fba-fdd5-50a0-87bd-b4f67bb061fe

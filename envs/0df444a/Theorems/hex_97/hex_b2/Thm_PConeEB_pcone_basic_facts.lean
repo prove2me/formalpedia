@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_97.hex_b2.Thm_PConeEB_pcone_basic_facts
 -- name    : PConeEB.pcone_basic_facts
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:33:59.553056+00:00
 -- url     : https://prove2.me/theorems/97b278c4-87d0-4077-8511-0daf3aff9fc4
 -- title:

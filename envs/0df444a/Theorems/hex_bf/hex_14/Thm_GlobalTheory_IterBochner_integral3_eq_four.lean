@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_14.Thm_GlobalTheory_IterBochner_integral3_eq_four
 -- name    : GlobalTheory.IterBochner.integral3_eq_four
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:44:33.203505+00:00
 -- url     : https://prove2.me/theorems/bf14f674-16b5-52d0-b346-3379b6bdb040

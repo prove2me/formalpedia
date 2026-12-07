@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_62.Thm_GlobalTheory_ThK_PlaneCo_Std_coefLin_incM
 -- name    : GlobalTheory.ThK.PlaneCo.Std.coefLin_incM
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:16:31.323652+00:00
 -- url     : https://prove2.me/theorems/5a629871-283c-5f87-a4bb-2ee59d761196

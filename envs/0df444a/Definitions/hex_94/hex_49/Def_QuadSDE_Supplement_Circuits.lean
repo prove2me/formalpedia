@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_94.hex_49.Def_QuadSDE_Supplement_Circuits
 -- name    : QuadSDE_Supplement_Circuits
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:12:22.597073+00:00
 -- url     : https://prove2.me/theorems/94495d2b-78f6-4e04-a4b9-4f1d21ebd7de
 -- title:

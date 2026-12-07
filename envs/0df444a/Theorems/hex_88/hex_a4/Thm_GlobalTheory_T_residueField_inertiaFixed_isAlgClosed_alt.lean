@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_a4.Thm_GlobalTheory_T_residueField_inertiaFixed_isAlgClosed_alt
 -- name    : GlobalTheory.T.residueField_inertiaFixed_isAlgClosed_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:10:47.319037+00:00
 -- url     : https://prove2.me/theorems/88a48f07-85c4-59f2-b52d-6a86870378f2

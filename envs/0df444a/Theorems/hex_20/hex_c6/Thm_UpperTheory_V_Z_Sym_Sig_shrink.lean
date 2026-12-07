@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_c6.Thm_UpperTheory_V_Z_Sym_Sig_shrink
 -- name    : UpperTheory.V.Z.Sym.Sig.shrink
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:35:53.072956+00:00
 -- url     : https://prove2.me/theorems/20c6c6bc-6da7-56d8-bd9a-47ce526a317f

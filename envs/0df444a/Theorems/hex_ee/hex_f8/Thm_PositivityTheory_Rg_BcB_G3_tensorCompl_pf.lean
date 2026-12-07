@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_f8.Thm_PositivityTheory_Rg_BcB_G3_tensorCompl_pf
 -- name    : PositivityTheory.Rg.BcB.G3.tensorCompl_pf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:30:27.211311+00:00
 -- url     : https://prove2.me/theorems/eef8a852-2d12-5c1c-8e4e-1dc309640e93

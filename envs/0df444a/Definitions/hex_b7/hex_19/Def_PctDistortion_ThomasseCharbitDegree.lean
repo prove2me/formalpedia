@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b7.hex_19.Def_PctDistortion_ThomasseCharbitDegree
 -- name    : PctDistortion_ThomasseCharbitDegree
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:41:53.946029+00:00
 -- url     : https://prove2.me/theorems/b7193ccf-3c3e-4a11-9908-2961eaccec77
 -- title:

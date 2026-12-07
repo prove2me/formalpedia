@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_de.hex_b2.Def_CritWinSpin_Lhat
 -- name    : CritWinSpin_Lhat
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:44:43.326882+00:00
 -- url     : https://prove2.me/theorems/deb25362-df27-474d-8397-9263e4bcc981
 -- title:

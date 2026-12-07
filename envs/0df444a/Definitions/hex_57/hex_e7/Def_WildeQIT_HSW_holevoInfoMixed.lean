@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_57.hex_e7.Def_WildeQIT_HSW_holevoInfoMixed
 -- name    : WildeQIT_HSW_holevoInfoMixed
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T19:12:10.326986+00:00
 -- url     : https://prove2.me/theorems/57e7fd9c-3e70-4ca2-a267-3367c60d05dd
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_5c.Thm_GlobalTheory_T_polynomial_descent_estimate
 -- name    : GlobalTheory.T.polynomial_descent_estimate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:10:58.974487+00:00
 -- url     : https://prove2.me/theorems/4b5cc6ab-fa9f-5803-aff0-1c34b48c5a65

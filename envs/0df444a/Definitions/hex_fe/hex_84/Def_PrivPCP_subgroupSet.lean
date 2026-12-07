@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fe.hex_84.Def_PrivPCP_subgroupSet
 -- name    : PrivPCP_subgroupSet
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T21:42:26.499577+00:00
 -- url     : https://prove2.me/theorems/fe84f4bb-299e-421f-b5a5-7cea21239aed
 -- title:

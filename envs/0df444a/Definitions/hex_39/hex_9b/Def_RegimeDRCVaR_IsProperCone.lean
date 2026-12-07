@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_39.hex_9b.Def_RegimeDRCVaR_IsProperCone
 -- name    : RegimeDRCVaR_IsProperCone
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:22:39.586033+00:00
 -- url     : https://prove2.me/theorems/399ba603-371b-4c9a-b063-010862773ab3
 -- title:

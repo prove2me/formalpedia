@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_df.Thm_GlobalTheory_T_conj_local_operator
 -- name    : GlobalTheory.T.conj_local_operator
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:45:03.644219+00:00
 -- url     : https://prove2.me/theorems/badf9d97-b4d8-5abc-9945-889a70bc1354

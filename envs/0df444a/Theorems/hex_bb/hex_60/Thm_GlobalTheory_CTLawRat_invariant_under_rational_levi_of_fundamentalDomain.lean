@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_60.Thm_GlobalTheory_CTLawRat_invariant_under_rational_levi_of_fundamentalDomain
 -- name    : GlobalTheory.CTLawRat.invariant_under_rational_levi_of_fundamentalDomain
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:31:56.609159+00:00
 -- url     : https://prove2.me/theorems/bb60d426-bbc7-5003-910c-4cf729a1cd83

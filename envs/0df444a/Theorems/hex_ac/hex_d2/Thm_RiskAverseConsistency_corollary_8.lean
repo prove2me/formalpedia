@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ac.hex_d2.Thm_RiskAverseConsistency_corollary_8
 -- name    : RiskAverseConsistency.corollary_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:23:24.552112+00:00
 -- url     : https://prove2.me/theorems/acd2a67f-f1f3-4ace-aef7-04f48e7de673
 -- title:

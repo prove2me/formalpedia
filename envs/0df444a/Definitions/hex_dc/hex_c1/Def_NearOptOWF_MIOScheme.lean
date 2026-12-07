@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_dc.hex_c1.Def_NearOptOWF_MIOScheme
 -- name    : NearOptOWF_MIOScheme
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:12:20.818792+00:00
 -- url     : https://prove2.me/theorems/dcc12ead-1e05-4978-a5b2-50a75b7ff2f9
 -- title:

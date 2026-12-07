@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fa.hex_ac.Def_ClusterDecomp_Alg2Run
 -- name    : ClusterDecomp_Alg2Run
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:08:17.52228+00:00
 -- url     : https://prove2.me/theorems/faac1fa7-a012-473c-88eb-597b7528769e
 -- title:

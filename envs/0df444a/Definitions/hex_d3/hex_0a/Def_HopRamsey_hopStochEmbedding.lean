@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d3.hex_0a.Def_HopRamsey_hopStochEmbedding
 -- name    : HopRamsey_hopStochEmbedding
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T21:47:12.813525+00:00
 -- url     : https://prove2.me/theorems/d30a9dca-acd2-4891-863a-9fbf85593e4f
 -- title:

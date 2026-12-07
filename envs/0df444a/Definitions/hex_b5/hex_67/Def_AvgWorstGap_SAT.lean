@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b5.hex_67.Def_AvgWorstGap_SAT
 -- name    : AvgWorstGap_SAT
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:45:58.411418+00:00
 -- url     : https://prove2.me/theorems/b567f956-f38e-4c38-b202-4b300bd974f9
 -- title:

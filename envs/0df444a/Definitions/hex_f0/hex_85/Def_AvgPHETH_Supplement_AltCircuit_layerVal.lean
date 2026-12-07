@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f0.hex_85.Def_AvgPHETH_Supplement_AltCircuit_layerVal
 -- name    : AvgPHETH_Supplement_AltCircuit_layerVal
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-22T04:31:15.506353+00:00
 -- url     : https://prove2.me/theorems/f0850c18-db54-4b54-b2ff-bb334aad73e0
 -- title:

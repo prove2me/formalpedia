@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_95.hex_02.Def_QuadBogolyubov_Lam
 -- name    : QuadBogolyubov_Lam
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:00:15.021506+00:00
 -- url     : https://prove2.me/theorems/9502c7ed-5145-4a57-93d1-797e4a90d180
 -- title:

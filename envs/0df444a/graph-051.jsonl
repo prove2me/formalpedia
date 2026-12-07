@@ -424,65 +424,65 @@
 {"parent": "UnaryQuadraticKKT_Hardness_Normalization", "child": "UnaryQuadraticKKT_Hardness_Input", "via": ["statement"]}
 {"parent": "UnaryQuadraticKKT_Hardness_Output", "child": "UnaryQuadraticKKT_Hardness_Combined", "via": ["statement"]}
 {"parent": "UnaryRecordStream.roundtrip_and_prefix", "child": "UnaryRecordStream", "via": ["solution", "statement"]}
-{"parent": "UnbiasedTimeAvg.eq_3_8", "child": "UnbiasedTimeAvg_A1Sequence", "via": ["statement"]}
-{"parent": "UnbiasedTimeAvg.eq_3_8", "child": "UnbiasedTimeAvg_levelProb", "via": ["statement"]}
-{"parent": "UnbiasedTimeAvg.eq_3_8", "child": "UnbiasedTimeAvg_nuBar", "via": ["statement"]}
-{"parent": "UnbiasedTimeAvg.eq_E_1", "child": "UnbiasedTimeAvg_AssumptionA1", "via": ["statement"]}
-{"parent": "UnbiasedTimeAvg.eq_E_1", "child": "UnbiasedTimeAvg_ChainModel", "via": ["statement"]}
-{"parent": "UnbiasedTimeAvg.eq_E_1", "child": "UnbiasedTimeAvg_nuBar", "via": ["statement"]}
-{"parent": "UnbiasedTimeAvg.eq_E_1", "child": "UnbiasedTimeAvg_timeAvgEstimator", "via": ["statement"]}
-{"parent": "UnbiasedTimeAvg.lemma_2_1", "child": "UnbiasedTimeAvg_AssumptionA1", "via": ["statement"]}
-{"parent": "UnbiasedTimeAvg.lemma_2_1", "child": "UnbiasedTimeAvg_ChainModel", "via": ["statement"]}
-{"parent": "UnbiasedTimeAvg.lemma_2_1", "child": "UnbiasedTimeAvg_nuBar", "via": ["statement"]}
-{"parent": "UnbiasedTimeAvg.lemma_3_1", "child": "UnbiasedTimeAvg_AssumptionA1", "via": ["statement"]}
-{"parent": "UnbiasedTimeAvg.lemma_3_1", "child": "UnbiasedTimeAvg_ChainModel", "via": ["statement"]}
-{"parent": "UnbiasedTimeAvg.lemma_3_1", "child": "UnbiasedTimeAvg_levelEstimator", "via": ["statement"]}
-{"parent": "UnbiasedTimeAvg.lemma_3_1", "child": "UnbiasedTimeAvg_nuBar", "via": ["statement"]}
-{"parent": "UnbiasedTimeAvg.lemma_3_1", "child": "UnbiasedTimeAvg_timeAvgEstimator", "via": ["statement"]}
-{"parent": "UnbiasedTimeAvg.lemma_3_2", "child": "UnbiasedTimeAvg_AssumptionA1", "via": ["statement"]}
-{"parent": "UnbiasedTimeAvg.lemma_3_2", "child": "UnbiasedTimeAvg_ChainModel", "via": ["statement"]}
-{"parent": "UnbiasedTimeAvg.lemma_3_2", "child": "UnbiasedTimeAvg_costZ", "via": ["statement"]}
-{"parent": "UnbiasedTimeAvg.lemma_3_2", "child": "UnbiasedTimeAvg_levelEstimator", "via": ["statement"]}
-{"parent": "UnbiasedTimeAvg.lemma_3_2", "child": "UnbiasedTimeAvg_nuBar", "via": ["statement"]}
-{"parent": "UnbiasedTimeAvg.lemma_3_2", "child": "UnbiasedTimeAvg_singleTermEstimator", "via": ["statement"]}
-{"parent": "UnbiasedTimeAvg.lemma_3_3", "child": "UnbiasedTimeAvg_AssumptionA1", "via": ["statement"]}
-{"parent": "UnbiasedTimeAvg.lemma_3_3", "child": "UnbiasedTimeAvg_ChainModel", "via": ["statement"]}
-{"parent": "UnbiasedTimeAvg.lemma_3_3", "child": "UnbiasedTimeAvg_costZ", "via": ["statement"]}
-{"parent": "UnbiasedTimeAvg.lemma_3_3", "child": "UnbiasedTimeAvg_levelEstimator", "via": ["statement"]}
-{"parent": "UnbiasedTimeAvg.lemma_3_3", "child": "UnbiasedTimeAvg_levelProb", "via": ["statement"]}
-{"parent": "UnbiasedTimeAvg.lemma_3_3", "child": "UnbiasedTimeAvg_nuBar", "via": ["statement"]}
-{"parent": "UnbiasedTimeAvg.lemma_3_3", "child": "UnbiasedTimeAvg_singleTermEstimator", "via": ["statement"]}
-{"parent": "UnbiasedTimeAvg.lemma_E_1", "child": "UnbiasedTimeAvg_AssumptionA1", "via": ["statement"]}
-{"parent": "UnbiasedTimeAvg.lemma_E_1", "child": "UnbiasedTimeAvg_ChainModel", "via": ["statement"]}
-{"parent": "UnbiasedTimeAvg.lemma_E_1", "child": "UnbiasedTimeAvg_levelEstimator", "via": ["statement"]}
-{"parent": "UnbiasedTimeAvg.lemma_E_1", "child": "UnbiasedTimeAvg_nuBar", "via": ["statement"]}
-{"parent": "UnbiasedTimeAvg.lemma_E_1", "child": "UnbiasedTimeAvg_timeAvgEstimator", "via": ["statement"]}
-{"parent": "UnbiasedTimeAvg.lemma_F_1", "child": "UnbiasedTimeAvg_A1Sequence", "via": ["statement"]}
-{"parent": "UnbiasedTimeAvg.lemma_F_1", "child": "UnbiasedTimeAvg_nuBar", "via": ["statement"]}
-{"parent": "UnbiasedTimeAvg.lemma_F_1", "child": "UnbiasedTimeAvg_nuKL", "via": ["statement"]}
-{"parent": "UnbiasedTimeAvg.lemma_F_2", "child": "UnbiasedTimeAvg_AssumptionA1", "via": ["statement"]}
-{"parent": "UnbiasedTimeAvg.lemma_F_2", "child": "UnbiasedTimeAvg_ChainModel", "via": ["statement"]}
-{"parent": "UnbiasedTimeAvg.lemma_F_2", "child": "UnbiasedTimeAvg_increment", "via": ["statement"]}
-{"parent": "UnbiasedTimeAvg.lemma_F_2", "child": "UnbiasedTimeAvg_levelEstimator", "via": ["statement"]}
-{"parent": "UnbiasedTimeAvg.lemma_F_2", "child": "UnbiasedTimeAvg_nuBar", "via": ["statement"]}
-{"parent": "UnbiasedTimeAvg.lemma_F_2", "child": "UnbiasedTimeAvg_nuKL", "via": ["statement"]}
-{"parent": "UnbiasedTimeAvg.proposition_B_1", "child": "UnbiasedTimeAvg_ChainModel", "via": ["statement"]}
+{"parent": "UnbiasedTimeAvg.eq_3_8", "child": "UnbiasedTimeAvg_A1Sequence", "via": ["solution", "statement"]}
+{"parent": "UnbiasedTimeAvg.eq_3_8", "child": "UnbiasedTimeAvg_levelProb", "via": ["solution", "statement"]}
+{"parent": "UnbiasedTimeAvg.eq_3_8", "child": "UnbiasedTimeAvg_nuBar", "via": ["solution", "statement"]}
+{"parent": "UnbiasedTimeAvg.eq_E_1", "child": "UnbiasedTimeAvg_AssumptionA1", "via": ["solution", "statement"]}
+{"parent": "UnbiasedTimeAvg.eq_E_1", "child": "UnbiasedTimeAvg_ChainModel", "via": ["solution", "statement"]}
+{"parent": "UnbiasedTimeAvg.eq_E_1", "child": "UnbiasedTimeAvg_nuBar", "via": ["solution", "statement"]}
+{"parent": "UnbiasedTimeAvg.eq_E_1", "child": "UnbiasedTimeAvg_timeAvgEstimator", "via": ["solution", "statement"]}
+{"parent": "UnbiasedTimeAvg.lemma_2_1", "child": "UnbiasedTimeAvg_AssumptionA1", "via": ["solution", "statement"]}
+{"parent": "UnbiasedTimeAvg.lemma_2_1", "child": "UnbiasedTimeAvg_ChainModel", "via": ["solution", "statement"]}
+{"parent": "UnbiasedTimeAvg.lemma_2_1", "child": "UnbiasedTimeAvg_nuBar", "via": ["solution", "statement"]}
+{"parent": "UnbiasedTimeAvg.lemma_3_1", "child": "UnbiasedTimeAvg_AssumptionA1", "via": ["solution", "statement"]}
+{"parent": "UnbiasedTimeAvg.lemma_3_1", "child": "UnbiasedTimeAvg_ChainModel", "via": ["solution", "statement"]}
+{"parent": "UnbiasedTimeAvg.lemma_3_1", "child": "UnbiasedTimeAvg_levelEstimator", "via": ["solution", "statement"]}
+{"parent": "UnbiasedTimeAvg.lemma_3_1", "child": "UnbiasedTimeAvg_nuBar", "via": ["solution", "statement"]}
+{"parent": "UnbiasedTimeAvg.lemma_3_1", "child": "UnbiasedTimeAvg_timeAvgEstimator", "via": ["solution", "statement"]}
+{"parent": "UnbiasedTimeAvg.lemma_3_2", "child": "UnbiasedTimeAvg_AssumptionA1", "via": ["solution", "statement"]}
+{"parent": "UnbiasedTimeAvg.lemma_3_2", "child": "UnbiasedTimeAvg_ChainModel", "via": ["solution", "statement"]}
+{"parent": "UnbiasedTimeAvg.lemma_3_2", "child": "UnbiasedTimeAvg_costZ", "via": ["solution", "statement"]}
+{"parent": "UnbiasedTimeAvg.lemma_3_2", "child": "UnbiasedTimeAvg_levelEstimator", "via": ["solution", "statement"]}
+{"parent": "UnbiasedTimeAvg.lemma_3_2", "child": "UnbiasedTimeAvg_nuBar", "via": ["solution", "statement"]}
+{"parent": "UnbiasedTimeAvg.lemma_3_2", "child": "UnbiasedTimeAvg_singleTermEstimator", "via": ["solution", "statement"]}
+{"parent": "UnbiasedTimeAvg.lemma_3_3", "child": "UnbiasedTimeAvg_AssumptionA1", "via": ["solution", "statement"]}
+{"parent": "UnbiasedTimeAvg.lemma_3_3", "child": "UnbiasedTimeAvg_ChainModel", "via": ["solution", "statement"]}
+{"parent": "UnbiasedTimeAvg.lemma_3_3", "child": "UnbiasedTimeAvg_costZ", "via": ["solution", "statement"]}
+{"parent": "UnbiasedTimeAvg.lemma_3_3", "child": "UnbiasedTimeAvg_levelEstimator", "via": ["solution", "statement"]}
+{"parent": "UnbiasedTimeAvg.lemma_3_3", "child": "UnbiasedTimeAvg_levelProb", "via": ["solution", "statement"]}
+{"parent": "UnbiasedTimeAvg.lemma_3_3", "child": "UnbiasedTimeAvg_nuBar", "via": ["solution", "statement"]}
+{"parent": "UnbiasedTimeAvg.lemma_3_3", "child": "UnbiasedTimeAvg_singleTermEstimator", "via": ["solution", "statement"]}
+{"parent": "UnbiasedTimeAvg.lemma_E_1", "child": "UnbiasedTimeAvg_AssumptionA1", "via": ["solution", "statement"]}
+{"parent": "UnbiasedTimeAvg.lemma_E_1", "child": "UnbiasedTimeAvg_ChainModel", "via": ["solution", "statement"]}
+{"parent": "UnbiasedTimeAvg.lemma_E_1", "child": "UnbiasedTimeAvg_levelEstimator", "via": ["solution", "statement"]}
+{"parent": "UnbiasedTimeAvg.lemma_E_1", "child": "UnbiasedTimeAvg_nuBar", "via": ["solution", "statement"]}
+{"parent": "UnbiasedTimeAvg.lemma_E_1", "child": "UnbiasedTimeAvg_timeAvgEstimator", "via": ["solution", "statement"]}
+{"parent": "UnbiasedTimeAvg.lemma_F_1", "child": "UnbiasedTimeAvg_A1Sequence", "via": ["solution", "statement"]}
+{"parent": "UnbiasedTimeAvg.lemma_F_1", "child": "UnbiasedTimeAvg_nuBar", "via": ["solution", "statement"]}
+{"parent": "UnbiasedTimeAvg.lemma_F_1", "child": "UnbiasedTimeAvg_nuKL", "via": ["solution", "statement"]}
+{"parent": "UnbiasedTimeAvg.lemma_F_2", "child": "UnbiasedTimeAvg_AssumptionA1", "via": ["solution", "statement"]}
+{"parent": "UnbiasedTimeAvg.lemma_F_2", "child": "UnbiasedTimeAvg_ChainModel", "via": ["solution", "statement"]}
+{"parent": "UnbiasedTimeAvg.lemma_F_2", "child": "UnbiasedTimeAvg_increment", "via": ["solution", "statement"]}
+{"parent": "UnbiasedTimeAvg.lemma_F_2", "child": "UnbiasedTimeAvg_levelEstimator", "via": ["solution", "statement"]}
+{"parent": "UnbiasedTimeAvg.lemma_F_2", "child": "UnbiasedTimeAvg_nuBar", "via": ["solution", "statement"]}
+{"parent": "UnbiasedTimeAvg.lemma_F_2", "child": "UnbiasedTimeAvg_nuKL", "via": ["solution", "statement"]}
+{"parent": "UnbiasedTimeAvg.proposition_B_1", "child": "UnbiasedTimeAvg_ChainModel", "via": ["solution", "statement"]}
 {"parent": "UnbiasedTimeAvg.proposition_C_1", "child": "UnbiasedTimeAvg_A1Sequence", "via": ["solution", "statement"]}
 {"parent": "UnbiasedTimeAvg.proposition_C_1", "child": "UnbiasedTimeAvg_nuBar", "via": ["solution", "statement"]}
-{"parent": "UnbiasedTimeAvg.theorem_2_1", "child": "UnbiasedTimeAvg_AssumptionA1", "via": ["statement"]}
-{"parent": "UnbiasedTimeAvg.theorem_2_1", "child": "UnbiasedTimeAvg_ChainModel", "via": ["statement"]}
-{"parent": "UnbiasedTimeAvg.theorem_2_1", "child": "UnbiasedTimeAvg_nuBar", "via": ["statement"]}
-{"parent": "UnbiasedTimeAvg.theorem_3_1", "child": "UnbiasedTimeAvg_increment", "via": ["statement"]}
-{"parent": "UnbiasedTimeAvg.theorem_3_2_unbiased_work_normalized_variance", "child": "UnbiasedTimeAvg_AssumptionA1", "via": ["statement"]}
-{"parent": "UnbiasedTimeAvg.theorem_3_2_unbiased_work_normalized_variance", "child": "UnbiasedTimeAvg_ChainModel", "via": ["statement"]}
-{"parent": "UnbiasedTimeAvg.theorem_3_2_unbiased_work_normalized_variance", "child": "UnbiasedTimeAvg_coinProb", "via": ["statement"]}
-{"parent": "UnbiasedTimeAvg.theorem_3_2_unbiased_work_normalized_variance", "child": "UnbiasedTimeAvg_costFhat", "via": ["statement"]}
-{"parent": "UnbiasedTimeAvg.theorem_3_2_unbiased_work_normalized_variance", "child": "UnbiasedTimeAvg_debiasedEstimator", "via": ["statement"]}
-{"parent": "UnbiasedTimeAvg.theorem_3_2_unbiased_work_normalized_variance", "child": "UnbiasedTimeAvg_levelEstimator", "via": ["statement"]}
-{"parent": "UnbiasedTimeAvg.theorem_3_2_unbiased_work_normalized_variance", "child": "UnbiasedTimeAvg_levelProb", "via": ["statement"]}
-{"parent": "UnbiasedTimeAvg.theorem_3_2_unbiased_work_normalized_variance", "child": "UnbiasedTimeAvg_nuBar", "via": ["statement"]}
-{"parent": "UnbiasedTimeAvg.theorem_3_2_unbiased_work_normalized_variance", "child": "UnbiasedTimeAvg_singleTermEstimator", "via": ["statement"]}
-{"parent": "UnbiasedTimeAvg.theorem_3_2_unbiased_work_normalized_variance", "child": "UnbiasedTimeAvg_timeAvgEstimator", "via": ["statement"]}
+{"parent": "UnbiasedTimeAvg.theorem_2_1", "child": "UnbiasedTimeAvg_AssumptionA1", "via": ["solution", "statement"]}
+{"parent": "UnbiasedTimeAvg.theorem_2_1", "child": "UnbiasedTimeAvg_ChainModel", "via": ["solution", "statement"]}
+{"parent": "UnbiasedTimeAvg.theorem_2_1", "child": "UnbiasedTimeAvg_nuBar", "via": ["solution", "statement"]}
+{"parent": "UnbiasedTimeAvg.theorem_3_1", "child": "UnbiasedTimeAvg_increment", "via": ["solution", "statement"]}
+{"parent": "UnbiasedTimeAvg.theorem_3_2_unbiased_work_normalized_variance", "child": "UnbiasedTimeAvg_AssumptionA1", "via": ["solution", "statement"]}
+{"parent": "UnbiasedTimeAvg.theorem_3_2_unbiased_work_normalized_variance", "child": "UnbiasedTimeAvg_ChainModel", "via": ["solution", "statement"]}
+{"parent": "UnbiasedTimeAvg.theorem_3_2_unbiased_work_normalized_variance", "child": "UnbiasedTimeAvg_coinProb", "via": ["solution", "statement"]}
+{"parent": "UnbiasedTimeAvg.theorem_3_2_unbiased_work_normalized_variance", "child": "UnbiasedTimeAvg_costFhat", "via": ["solution", "statement"]}
+{"parent": "UnbiasedTimeAvg.theorem_3_2_unbiased_work_normalized_variance", "child": "UnbiasedTimeAvg_debiasedEstimator", "via": ["solution", "statement"]}
+{"parent": "UnbiasedTimeAvg.theorem_3_2_unbiased_work_normalized_variance", "child": "UnbiasedTimeAvg_levelEstimator", "via": ["solution", "statement"]}
+{"parent": "UnbiasedTimeAvg.theorem_3_2_unbiased_work_normalized_variance", "child": "UnbiasedTimeAvg_levelProb", "via": ["solution", "statement"]}
+{"parent": "UnbiasedTimeAvg.theorem_3_2_unbiased_work_normalized_variance", "child": "UnbiasedTimeAvg_nuBar", "via": ["solution", "statement"]}
+{"parent": "UnbiasedTimeAvg.theorem_3_2_unbiased_work_normalized_variance", "child": "UnbiasedTimeAvg_singleTermEstimator", "via": ["solution", "statement"]}
+{"parent": "UnbiasedTimeAvg.theorem_3_2_unbiased_work_normalized_variance", "child": "UnbiasedTimeAvg_timeAvgEstimator", "via": ["solution", "statement"]}
 {"parent": "UnbiasedTimeAvg_AssumptionA1", "child": "UnbiasedTimeAvg_A1Sequence", "via": ["statement"]}
 {"parent": "UnbiasedTimeAvg_AssumptionA1", "child": "UnbiasedTimeAvg_coupledChain", "via": ["statement"]}
 {"parent": "UnbiasedTimeAvg_ChainModel", "child": "UnbiasedTimeAvg_coupledChain", "via": ["statement"]}
@@ -876,7 +876,7 @@
 {"parent": "UnequalHuffman.NPC.lemma_A_3", "child": "UnequalHuffman_NPC_Gadgets", "via": ["solution", "statement"]}
 {"parent": "UnequalHuffman.NPC.lemma_A_4", "child": "UnequalHuffman_NPC_Gadgets", "via": ["solution", "statement"]}
 {"parent": "UnequalHuffman.NPC.lemma_A_5", "child": "UnequalHuffman_NPC_Gadgets", "via": ["statement"]}
-{"parent": "UnequalHuffman.NPC.suppression", "child": "UnequalHuffman_NPC_Coding", "via": ["statement"]}
+{"parent": "UnequalHuffman.NPC.suppression", "child": "UnequalHuffman_NPC_Coding", "via": ["solution", "statement"]}
 {"parent": "UnequalHuffman.NPC.theorem_1_1", "child": "UnequalHuffman_NPC_Language", "via": ["statement"]}
 {"parent": "UnequalHuffman_NPC_Coding", "child": "FuchsThesis_Coding_IsInstantaneous", "via": ["statement"]}
 {"parent": "UnequalHuffman_NPC_Gadgets", "child": "UnequalHuffman_NPC_LocalConstruction", "via": ["statement"]}
@@ -3744,13 +3744,13 @@
 {"parent": "UniformPrecSched_Makespan_Supplement_IntervalLP", "child": "UniformPrecSched_Makespan_LP", "via": ["statement"]}
 {"parent": "UniformPrecSched_Makespan_Supplement_IntervalLP", "child": "UniformPrecSched_Makespan_Supplement_Weighted", "via": ["statement"]}
 {"parent": "UniformPrecSched_Makespan_Supplement_Weighted", "child": "UniformPrecSched_Makespan_Rounding", "via": ["statement"]}
-{"parent": "UniformSubpower.Supplied.lemma_4_2", "child": "UniformSubpower_Supplied_LatticeOracle", "via": ["statement"]}
+{"parent": "UniformSubpower.Supplied.lemma_4_2", "child": "UniformSubpower_Supplied_LatticeOracle", "via": ["solution", "statement"]}
 {"parent": "UniformSubpower.Supplied.lemma_6_1", "child": "PvsNP_bitstring_encoding", "via": ["statement"]}
 {"parent": "UniformSubpower.Supplied.lemma_6_1", "child": "PvsNP_complexity_classes", "via": ["statement"]}
 {"parent": "UniformSubpower.Supplied.lemma_6_1", "child": "UniformSubpower_Supplied_Algebra", "via": ["statement"]}
 {"parent": "UniformSubpower.Supplied.lemma_6_1", "child": "UniformSubpower_Supplied_Congruence", "via": ["statement"]}
 {"parent": "UniformSubpower.Supplied.lemma_6_1", "child": "UniformSubpower_Supplied_Encoding", "via": ["statement"]}
-{"parent": "UniformSubpower.Supplied.lemma_8_2", "child": "UniformSubpower_Supplied_SparseCentral", "via": ["statement"]}
+{"parent": "UniformSubpower.Supplied.lemma_8_2", "child": "UniformSubpower_Supplied_SparseCentral", "via": ["solution", "statement"]}
 {"parent": "UniformSubpower.Supplied.proposition_5_1", "child": "UniformSubpower_Supplied_Algebra", "via": ["statement"]}
 {"parent": "UniformSubpower.Supplied.proposition_5_1", "child": "UniformSubpower_Supplied_Congruence", "via": ["statement"]}
 {"parent": "UniformSubpower.Supplied.theorem_1_1", "child": "PvsNP_bitstring_encoding", "via": ["statement"]}
@@ -4045,7 +4045,7 @@
 {"parent": "UnipMove.GraphH.bot_mulVec_ext", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_FundamentalDomains_LminorSubmatrixCastSucc", "via": ["solution", "statement"]}
 {"parent": "UnipMove.GraphH.bot_mulVec_ext", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_FundamentalDomains_LowBlock", "via": ["solution", "statement"]}
 {"parent": "UnipMove.GraphH.bot_mulVec_ext", "child": "UnipMove.GraphH.sum_mul_ext", "via": ["solution"]}
-{"parent": "UnipMove.GraphH.col_mul", "child": "ReciprocityTheory.ChartRestriction.G.FD.Data.col_mul", "via": ["statement"]}
+{"parent": "UnipMove.GraphH.col_mul", "child": "ReciprocityTheory.ChartRestriction.G.FD.Data.col_mul", "via": ["solution", "statement"]}
 {"parent": "UnipMove.GraphH.col_mul", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_FundamentalDomains_FundamentalDomainExtension_UnipotentMoves_BotMulVecExt", "via": ["solution", "statement"]}
 {"parent": "UnipMove.GraphH.col_mul", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_FundamentalDomains_FundamentalDomainExtension_UnipotentMoves_KatoClassHeckeEulerFactorRelation", "via": ["solution", "statement"]}
 {"parent": "UnipMove.GraphH.col_mul", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_FundamentalDomains_LminorSubmatrixCastSucc", "via": ["solution", "statement"]}
@@ -13974,7 +13974,7 @@
 {"parent": "VHmGA.Convergence.theorem_8_1", "child": "ConvexOptAlg_SmoothGD_Defs", "via": ["solution", "statement"]}
 {"parent": "VHmGA.Convergence.theorem_8_1", "child": "VHmGA.Convergence.eq_25", "via": ["solution"]}
 {"parent": "VHmGA.Convergence.theorem_8_1", "child": "VHmGA_Convergence_Defs", "via": ["solution", "statement"]}
-{"parent": "VLearning.CCE.lemma_10", "child": "VLearning_CCE_WeightedBandit", "via": ["statement"]}
+{"parent": "VLearning.CCE.lemma_10", "child": "VLearning_CCE_WeightedBandit", "via": ["solution", "statement"]}
 {"parent": "VLearning.CCE.lemma_11", "child": "VLearning_CCE_Model", "via": ["statement"]}
 {"parent": "VLearning.CCE.lemma_12", "child": "VLearning_CCE_Model", "via": ["statement"]}
 {"parent": "VLearning.CCE.lemma_13", "child": "VLearning_CCE_Model", "via": ["statement"]}
@@ -28355,7 +28355,7 @@
 {"parent": "VariableBound.Net.SizeB.sum_map_range", "child": "Groundwork.Host.withIO_some", "via": ["solution"]}
 {"parent": "VariableBound.Net.SizeB.sum_map_range", "child": "Groundwork.PolyT.map", "via": ["solution", "statement"]}
 {"parent": "VariableBound.Net.SizeB.sum_map_range", "child": "Groundwork.PolyT.sum", "via": ["solution", "statement"]}
-{"parent": "VariableBound.Net.SizeB.sum_map_range", "child": "Groundwork.Stepped.sum_map_range", "via": ["statement"]}
+{"parent": "VariableBound.Net.SizeB.sum_map_range", "child": "Groundwork.Stepped.sum_map_range", "via": ["solution", "statement"]}
 {"parent": "VariableBound.Net.SizeB.sum_map_range", "child": "Groundwork.TM.beq_LR", "via": ["solution"]}
 {"parent": "VariableBound.Net.SizeB.sum_map_range", "child": "Groundwork.TM.beq_RL", "via": ["solution"]}
 {"parent": "VariableBound.Net.SizeB.sum_map_range", "child": "Groundwork.TM.beq_bL", "via": ["solution"]}
@@ -28389,7 +28389,7 @@
 {"parent": "VariableBound.Net.SizeB.sum_map_range", "child": "Groundwork.size_prod", "via": ["solution"]}
 {"parent": "VariableBound.Net.SizeB.sum_map_range", "child": "Groundwork.size_some", "via": ["solution"]}
 {"parent": "VariableBound.Net.SizeB.sum_map_range", "child": "Groundwork.size_unit", "via": ["solution"]}
-{"parent": "VariableBound.Net.SizeB.sum_map_range", "child": "PaddedDescent.F.Mark.Prof.sum_map_range", "via": ["statement"]}
+{"parent": "VariableBound.Net.SizeB.sum_map_range", "child": "PaddedDescent.F.Mark.Prof.sum_map_range", "via": ["solution", "statement"]}
 {"parent": "VariableBound.Net.SizeB.sum_map_range", "child": "VariableBound_Net_Basic", "via": ["solution", "statement"]}
 {"parent": "VariableBound.Net.SizeB.sum_map_range", "child": "VariableBound_Net_Defs", "via": ["solution", "statement"]}
 {"parent": "VariableBound.Net.SizeB.sum_map_range", "child": "VariableBound_Net_SizeB", "via": ["solution", "statement"]}
@@ -29845,7 +29845,7 @@
 {"parent": "VariableBound.Net.Tests.sum_map_range", "child": "Groundwork.Host.withIO_some", "via": ["solution"]}
 {"parent": "VariableBound.Net.Tests.sum_map_range", "child": "Groundwork.PolyT.map", "via": ["solution", "statement"]}
 {"parent": "VariableBound.Net.Tests.sum_map_range", "child": "Groundwork.PolyT.sum", "via": ["solution", "statement"]}
-{"parent": "VariableBound.Net.Tests.sum_map_range", "child": "Groundwork.Stepped.sum_map_range", "via": ["statement"]}
+{"parent": "VariableBound.Net.Tests.sum_map_range", "child": "Groundwork.Stepped.sum_map_range", "via": ["solution", "statement"]}
 {"parent": "VariableBound.Net.Tests.sum_map_range", "child": "Groundwork.TM.beq_LR", "via": ["solution"]}
 {"parent": "VariableBound.Net.Tests.sum_map_range", "child": "Groundwork.TM.beq_RL", "via": ["solution"]}
 {"parent": "VariableBound.Net.Tests.sum_map_range", "child": "Groundwork.TM.beq_bL", "via": ["solution"]}
@@ -29879,7 +29879,7 @@
 {"parent": "VariableBound.Net.Tests.sum_map_range", "child": "Groundwork.size_prod", "via": ["solution"]}
 {"parent": "VariableBound.Net.Tests.sum_map_range", "child": "Groundwork.size_some", "via": ["solution"]}
 {"parent": "VariableBound.Net.Tests.sum_map_range", "child": "Groundwork.size_unit", "via": ["solution"]}
-{"parent": "VariableBound.Net.Tests.sum_map_range", "child": "PaddedDescent.F.Mark.Prof.sum_map_range", "via": ["statement"]}
+{"parent": "VariableBound.Net.Tests.sum_map_range", "child": "PaddedDescent.F.Mark.Prof.sum_map_range", "via": ["solution", "statement"]}
 {"parent": "VariableBound.Net.Tests.sum_map_range", "child": "VariableBound_Net_Basic", "via": ["solution", "statement"]}
 {"parent": "VariableBound.Net.Tests.sum_map_range", "child": "VariableBound_Net_Rank", "via": ["solution", "statement"]}
 {"parent": "VariableBound.Net.Tests.sum_map_range", "child": "VariableBound_Net_Tests", "via": ["solution", "statement"]}
@@ -38068,10 +38068,10 @@
 {"parent": "VerifiedHAMT.Set.toRaw_empty", "child": "VerifiedHAMT.Map.toRaw_empty", "via": ["statement"]}
 {"parent": "VerifiedHAMT.Set.toRaw_empty", "child": "VerifiedHAMT_Map", "via": ["solution", "statement"]}
 {"parent": "VerifiedHAMT.Set.toRaw_empty", "child": "VerifiedHAMT_Set", "via": ["solution", "statement"]}
-{"parent": "VerifiedHAMT.Set.toRaw_insert", "child": "VerifiedHAMT.Map.toRaw_insert", "via": ["statement"]}
+{"parent": "VerifiedHAMT.Set.toRaw_insert", "child": "VerifiedHAMT.Map.toRaw_insert", "via": ["solution", "statement"]}
 {"parent": "VerifiedHAMT.Set.toRaw_insert", "child": "VerifiedHAMT_Map", "via": ["solution", "statement"]}
 {"parent": "VerifiedHAMT.Set.toRaw_insert", "child": "VerifiedHAMT_Set", "via": ["solution", "statement"]}
-{"parent": "VerifiedHAMT.Set.toRaw_ofRaw", "child": "VerifiedHAMT.Map.toRaw_ofRaw", "via": ["statement"]}
+{"parent": "VerifiedHAMT.Set.toRaw_ofRaw", "child": "VerifiedHAMT.Map.toRaw_ofRaw", "via": ["solution", "statement"]}
 {"parent": "VerifiedHAMT.Set.toRaw_ofRaw", "child": "VerifiedHAMT_Map", "via": ["solution", "statement"]}
 {"parent": "VerifiedHAMT.Set.toRaw_ofRaw", "child": "VerifiedHAMT_Set", "via": ["solution", "statement"]}
 {"parent": "VerifiedHAMT.SetWithoutValArray.Raw.DistinctKeys.nodup_toList", "child": "VerifiedHAMT.SetWithoutValArray.Raw.keyList_collision", "via": ["solution"]}
@@ -39353,23 +39353,23 @@
 {"parent": "VolunteerNotify.Supplement.lemma_5", "child": "VolunteerNotify_Supplement_instanceI2", "via": ["statement"]}
 {"parent": "VolunteerNotify.Supplement.lemma_5", "child": "VolunteerNotify_Supplement_kappa", "via": ["statement"]}
 {"parent": "VolunteerNotify.Supplement.lemma_5", "child": "VolunteerNotify_lpValue", "via": ["statement"]}
-{"parent": "VolunteerNotify.Supplement.lemma_6", "child": "VolunteerNotify_Supplement_OnlinePolicy", "via": ["statement"]}
-{"parent": "VolunteerNotify.Supplement.lemma_6", "child": "VolunteerNotify_Supplement_instanceI3", "via": ["statement"]}
-{"parent": "VolunteerNotify.Supplement.lemma_6", "child": "VolunteerNotify_lpValue", "via": ["statement"]}
-{"parent": "VolunteerNotify.Supplement.lemma_7", "child": "VolunteerNotify_Process", "via": ["statement"]}
-{"parent": "VolunteerNotify.Supplement.lemma_7", "child": "VolunteerNotify_Supplement_sdnProb", "via": ["statement"]}
-{"parent": "VolunteerNotify.Supplement.lemma_7", "child": "VolunteerNotify_lpValue", "via": ["statement"]}
-{"parent": "VolunteerNotify.Supplement.lemma_8", "child": "VolunteerNotify_Process", "via": ["statement"]}
-{"parent": "VolunteerNotify.Supplement.lemma_8", "child": "VolunteerNotify_Supplement_sdnProb", "via": ["statement"]}
-{"parent": "VolunteerNotify.Supplement.lemma_8", "child": "VolunteerNotify_f", "via": ["statement"]}
-{"parent": "VolunteerNotify.Supplement.lemma_8", "child": "VolunteerNotify_lpValue", "via": ["statement"]}
+{"parent": "VolunteerNotify.Supplement.lemma_6", "child": "VolunteerNotify_Supplement_OnlinePolicy", "via": ["solution", "statement"]}
+{"parent": "VolunteerNotify.Supplement.lemma_6", "child": "VolunteerNotify_Supplement_instanceI3", "via": ["solution", "statement"]}
+{"parent": "VolunteerNotify.Supplement.lemma_6", "child": "VolunteerNotify_lpValue", "via": ["solution", "statement"]}
+{"parent": "VolunteerNotify.Supplement.lemma_7", "child": "VolunteerNotify_Process", "via": ["solution", "statement"]}
+{"parent": "VolunteerNotify.Supplement.lemma_7", "child": "VolunteerNotify_Supplement_sdnProb", "via": ["solution", "statement"]}
+{"parent": "VolunteerNotify.Supplement.lemma_7", "child": "VolunteerNotify_lpValue", "via": ["solution", "statement"]}
+{"parent": "VolunteerNotify.Supplement.lemma_8", "child": "VolunteerNotify_Process", "via": ["solution", "statement"]}
+{"parent": "VolunteerNotify.Supplement.lemma_8", "child": "VolunteerNotify_Supplement_sdnProb", "via": ["solution", "statement"]}
+{"parent": "VolunteerNotify.Supplement.lemma_8", "child": "VolunteerNotify_f", "via": ["solution", "statement"]}
+{"parent": "VolunteerNotify.Supplement.lemma_8", "child": "VolunteerNotify_lpValue", "via": ["solution", "statement"]}
 {"parent": "VolunteerNotify.Supplement.theorem_2", "child": "VolunteerNotify_Supplement_OnlinePolicy", "via": ["statement"]}
 {"parent": "VolunteerNotify.Supplement.theorem_2", "child": "VolunteerNotify_Supplement_kappa", "via": ["statement"]}
 {"parent": "VolunteerNotify.Supplement.theorem_2", "child": "VolunteerNotify_lpValue", "via": ["statement"]}
 {"parent": "VolunteerNotify.Supplement.theorem_2", "child": "VolunteerNotify_mdhr", "via": ["statement"]}
-{"parent": "VolunteerNotify.Supplement.theorem_3", "child": "VolunteerNotify_IsExAnte", "via": ["statement"]}
-{"parent": "VolunteerNotify.Supplement.theorem_3", "child": "VolunteerNotify_Process", "via": ["statement"]}
-{"parent": "VolunteerNotify.Supplement.theorem_3", "child": "VolunteerNotify_Supplement_sdnProb", "via": ["statement"]}
+{"parent": "VolunteerNotify.Supplement.theorem_3", "child": "VolunteerNotify_IsExAnte", "via": ["solution", "statement"]}
+{"parent": "VolunteerNotify.Supplement.theorem_3", "child": "VolunteerNotify_Process", "via": ["solution", "statement"]}
+{"parent": "VolunteerNotify.Supplement.theorem_3", "child": "VolunteerNotify_Supplement_sdnProb", "via": ["solution", "statement"]}
 {"parent": "VolunteerNotify.b2_inequality", "child": "VolunteerNotify_lpValue", "via": ["solution", "statement"]}
 {"parent": "VolunteerNotify.closing_step", "child": "VolunteerNotify.exAnte_feasible", "via": ["solution"]}
 {"parent": "VolunteerNotify.closing_step", "child": "VolunteerNotify.lemma_1", "via": ["solution"]}
@@ -40264,7 +40264,7 @@
 {"parent": "WalledBrauer.LevelTwo.lemma_8_7", "child": "WalledBrauer_LevelTwo_Setting", "via": ["statement"]}
 {"parent": "WalledBrauer.LevelTwo.proposition_4_2", "child": "WalledBrauer_LevelTwo_Setting", "via": ["statement"]}
 {"parent": "WalledBrauer.SuperSchurWeyl.equation_2_1_2_2", "child": "WalledBrauer_SuperSchurWeyl_Weights", "via": ["solution", "statement"]}
-{"parent": "WalledBrauer.SuperSchurWeyl.lemma_7_1", "child": "WalledBrauer_SuperSchurWeyl_Weights", "via": ["statement"]}
+{"parent": "WalledBrauer.SuperSchurWeyl.lemma_7_1", "child": "WalledBrauer_SuperSchurWeyl_Weights", "via": ["solution", "statement"]}
 {"parent": "WalledBrauer.SuperSchurWeyl.lemma_7_3", "child": "WalledBrauer_SuperSchurWeyl_Weights", "via": ["statement"]}
 {"parent": "WalledBrauer.SuperSchurWeyl.lemma_7_4", "child": "WalledBrauer_SuperSchurWeyl_Weights", "via": ["statement"]}
 {"parent": "WalledBrauer.SuperSchurWeyl.lemma_7_6", "child": "WalledBrauer_SuperSchurWeyl_Weights", "via": ["statement"]}
@@ -42329,8 +42329,8 @@
 {"parent": "WeaklyCoupledDP.alp_le_lagrangian", "child": "WeaklyCoupledDP_Model_ALPFeasible", "via": ["statement"]}
 {"parent": "WeaklyCoupledDP.alp_le_lagrangian", "child": "WeaklyCoupledDP_Model_lagrangianValue", "via": ["statement"]}
 {"parent": "WeaklyCoupledDP.lagrangian_dual_eq_lp7", "child": "WeaklyCoupledDP_Model_LagrangianLPFeasible", "via": ["statement"]}
-{"parent": "WeaklyCoupledDP.proposition_3_1", "child": "WeaklyCoupledDP_Model_ALPFeasible", "via": ["statement"]}
-{"parent": "WeaklyCoupledDP.proposition_3_1", "child": "WeaklyCoupledDP_Model_optimalValue", "via": ["statement"]}
+{"parent": "WeaklyCoupledDP.proposition_3_1", "child": "WeaklyCoupledDP_Model_ALPFeasible", "via": ["solution", "statement"]}
+{"parent": "WeaklyCoupledDP.proposition_3_1", "child": "WeaklyCoupledDP_Model_optimalValue", "via": ["solution", "statement"]}
 {"parent": "WeaklyCoupledDP.proposition_3_2", "child": "WeaklyCoupledDP_Model_lagrangianValue", "via": ["statement"]}
 {"parent": "WeaklyCoupledDP.proposition_3_2", "child": "WeaklyCoupledDP_Model_optimalValue", "via": ["statement"]}
 {"parent": "WeaklyCoupledDP.theorem_4_1", "child": "WeaklyCoupledDP_Model_integralityGap", "via": ["statement"]}

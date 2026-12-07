@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_65.hex_f0.Def_RiskDistMDP_DPP_IsLinf
 -- name    : RiskDistMDP_DPP_IsLinf
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:52:41.672568+00:00
 -- url     : https://prove2.me/theorems/65f0ed7f-99de-441e-b769-6f022dd31219
 -- title:

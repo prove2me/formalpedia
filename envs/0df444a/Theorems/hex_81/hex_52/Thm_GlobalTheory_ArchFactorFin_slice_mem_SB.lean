@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_52.Thm_GlobalTheory_ArchFactorFin_slice_mem_SB
 -- name    : GlobalTheory.ArchFactorFin.slice_mem_SB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:25:08.804065+00:00
 -- url     : https://prove2.me/theorems/81522443-97ac-57cf-9ebc-641ebc1ccda1

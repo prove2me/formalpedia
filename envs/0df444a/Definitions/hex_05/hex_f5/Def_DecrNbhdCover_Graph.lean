@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_05.hex_f5.Def_DecrNbhdCover_Graph
 -- name    : DecrNbhdCover_Graph
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:00:44.550111+00:00
 -- url     : https://prove2.me/theorems/05f558c6-7046-4c41-a66d-c9e2c94ddae2
 -- title:

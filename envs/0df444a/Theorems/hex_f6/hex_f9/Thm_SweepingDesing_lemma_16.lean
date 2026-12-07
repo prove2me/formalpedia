@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f6.hex_f9.Thm_SweepingDesing_lemma_16
 -- name    : SweepingDesing.lemma_16
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:17:23.188905+00:00
 -- url     : https://prove2.me/theorems/f6f9aef8-ac13-4c7c-bd65-1e64820d1c30
 -- title:

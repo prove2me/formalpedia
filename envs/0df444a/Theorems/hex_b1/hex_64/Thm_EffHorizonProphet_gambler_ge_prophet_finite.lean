@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b1.hex_64.Thm_EffHorizonProphet_gambler_ge_prophet_finite
 -- name    : EffHorizonProphet.gambler_ge_prophet_finite
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:44:50.283463+00:00
 -- url     : https://prove2.me/theorems/b1643d99-9a42-4e97-a2e1-2057ddda94bf
 -- title:

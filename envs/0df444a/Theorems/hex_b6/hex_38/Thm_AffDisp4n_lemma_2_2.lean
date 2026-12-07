@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b6.hex_38.Thm_AffDisp4n_lemma_2_2
 -- name    : AffDisp4n.lemma_2_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:56:33.393168+00:00
 -- url     : https://prove2.me/theorems/b638242f-fb5c-4e5f-8748-ce0d481053df
 -- title:

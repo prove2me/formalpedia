@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_26.hex_9e.Def_ApproxVI_tSeq
 -- name    : ApproxVI_tSeq
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:13:30.192229+00:00
 -- url     : https://prove2.me/theorems/269e67de-f005-4626-a416-c1ada9f31654
 -- title:

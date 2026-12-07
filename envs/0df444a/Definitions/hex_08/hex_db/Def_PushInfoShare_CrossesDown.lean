@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_08.hex_db.Def_PushInfoShare_CrossesDown
 -- name    : PushInfoShare_CrossesDown
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:45:19.45015+00:00
 -- url     : https://prove2.me/theorems/08db99d2-94bf-4de0-af72-e27b301be01c
 -- title:

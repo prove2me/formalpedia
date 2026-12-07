@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_5f.Thm_GlobalTheory_PsiLocal_psi_loc_main
 -- name    : GlobalTheory.PsiLocal.psi_loc_main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:59:27.674871+00:00
 -- url     : https://prove2.me/theorems/365f3468-b42b-5023-a1d7-cbf1e7d17c05

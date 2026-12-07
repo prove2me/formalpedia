@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_55.hex_1b.Def_QuantumLTF_Membership_Supplement_padKet
 -- name    : QuantumLTF_Membership_Supplement_padKet
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T10:40:42.375319+00:00
 -- url     : https://prove2.me/theorems/551b9781-ecab-4f49-9a29-9238b34a9599
 -- title:

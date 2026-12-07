@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_78.hex_9b.Thm_SumReLU_fact_3_4
 -- name    : SumReLU.fact_3_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T08:27:24.037446+00:00
 -- url     : https://prove2.me/theorems/789b2a71-f440-41d1-9610-5033e210922c
 -- title:

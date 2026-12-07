@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d1.hex_a5.Thm_DynSort_Supplement_theorem_45
 -- name    : DynSort.Supplement.theorem_45
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T23:42:53.183149+00:00
 -- url     : https://prove2.me/theorems/d1a54504-6882-4411-b27e-f46b380afd4c
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d0.hex_36.Def_MarkovSA_sigmaF
 -- name    : MarkovSA_sigmaF
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:49:12.641534+00:00
 -- url     : https://prove2.me/theorems/d036d67d-6e44-4580-af1d-c4aef93e9b8b
 -- title:

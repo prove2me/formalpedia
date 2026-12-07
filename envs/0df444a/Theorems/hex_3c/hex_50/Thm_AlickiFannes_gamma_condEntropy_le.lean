@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3c.hex_50.Thm_AlickiFannes_gamma_condEntropy_le
 -- name    : AlickiFannes.gamma_condEntropy_le
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T15:21:58.966732+00:00
 -- url     : https://prove2.me/theorems/3c5031b6-b37a-4bfb-938b-aad6490b21a1
 -- title:

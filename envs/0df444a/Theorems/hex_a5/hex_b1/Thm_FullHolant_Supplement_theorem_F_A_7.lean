@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a5.hex_b1.Thm_FullHolant_Supplement_theorem_F_A_7
 -- name    : FullHolant.Supplement.theorem_F_A_7
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T12:09:31.180714+00:00
 -- url     : https://prove2.me/theorems/a5b1d178-7573-4dc0-9520-2a843512c08f
 -- title:

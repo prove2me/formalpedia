@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_b0.Thm_GlobalTheory_ThK_Dbl_mem_of_good
 -- name    : GlobalTheory.ThK.Dbl.mem_of_good
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T16:34:42.587505+00:00
 -- url     : https://prove2.me/theorems/abb00e5c-95df-554e-a737-eb33696d7127

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f8.hex_0e.Thm_LowAccLTC_claim_2_1_johnson_bound
 -- name    : LowAccLTC.claim_2_1_johnson_bound
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:36:39.837978+00:00
 -- url     : https://prove2.me/theorems/f80e86e1-1d62-4f4f-a413-e07432177f29
 -- title:

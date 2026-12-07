@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0f.hex_63.Def_CompDesignBFM_mcPay
 -- name    : CompDesignBFM_mcPay
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:32:33.575606+00:00
 -- url     : https://prove2.me/theorems/0f632ab8-3722-4fc6-9702-e25b6f04d2fe
 -- title:

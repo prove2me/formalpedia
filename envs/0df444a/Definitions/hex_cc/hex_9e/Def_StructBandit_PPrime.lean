@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cc.hex_9e.Def_StructBandit_PPrime
 -- name    : StructBandit_PPrime
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:32:37.19595+00:00
 -- url     : https://prove2.me/theorems/cc9eb5da-d848-46d8-bf59-d01d2b6af783
 -- title:

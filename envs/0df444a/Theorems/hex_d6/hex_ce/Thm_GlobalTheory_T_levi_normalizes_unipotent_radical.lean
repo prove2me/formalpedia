@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_ce.Thm_GlobalTheory_T_levi_normalizes_unipotent_radical
 -- name    : GlobalTheory.T.levi_normalizes_unipotent_radical
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:08:17.492002+00:00
 -- url     : https://prove2.me/theorems/d6ced257-0e1c-547c-b124-b999aaabe392

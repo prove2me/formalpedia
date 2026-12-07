@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_9c.Thm_Gp91_GlobalTheory_T_family_setup_cayley_recursion
 -- name    : Gp91.GlobalTheory.T.family_setup_cayley_recursion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T01:19:28.10908+00:00
 -- url     : https://prove2.me/theorems/859cbf56-5b12-5e0f-a331-54a7dcda2fc8

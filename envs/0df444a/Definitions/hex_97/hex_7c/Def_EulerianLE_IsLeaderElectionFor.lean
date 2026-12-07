@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_97.hex_7c.Def_EulerianLE_IsLeaderElectionFor
 -- name    : EulerianLE_IsLeaderElectionFor
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:59:45.568211+00:00
 -- url     : https://prove2.me/theorems/977cd1a3-feef-4bef-ab0e-9ab4b2807b04
 -- title:

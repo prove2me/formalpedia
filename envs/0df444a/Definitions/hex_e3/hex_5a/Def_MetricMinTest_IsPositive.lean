@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e3.hex_5a.Def_MetricMinTest_IsPositive
 -- name    : MetricMinTest_IsPositive
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:08:05.570296+00:00
 -- url     : https://prove2.me/theorems/e35a92a8-ac38-4d59-99ac-149bb8925641
 -- title:

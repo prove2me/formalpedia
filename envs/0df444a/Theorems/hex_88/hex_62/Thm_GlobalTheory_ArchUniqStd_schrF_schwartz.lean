@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_62.Thm_GlobalTheory_ArchUniqStd_schrF_schwartz
 -- name    : GlobalTheory.ArchUniqStd.schrF_schwartz
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T06:59:45.552536+00:00
 -- url     : https://prove2.me/theorems/8862617a-80ff-59fd-9f47-3e9b85ba17c0

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_42.hex_32.Def_QPSpinParisi_brownVecFiltration
 -- name    : QPSpinParisi_brownVecFiltration
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:00:49.678278+00:00
 -- url     : https://prove2.me/theorems/42326f6b-4acd-436b-9451-081c25b01796
 -- title:

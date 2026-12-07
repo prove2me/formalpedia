@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e1.hex_76.Thm_HyperCheeger_eq_7
 -- name    : HyperCheeger.eq_7
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:03:11.816612+00:00
 -- url     : https://prove2.me/theorems/e1765bbe-4909-4e79-84a3-0ef858097d61
 -- title:

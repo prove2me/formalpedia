@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_80.hex_d6.Thm_IndefPOMFG_lemma_5_3
 -- name    : IndefPOMFG.lemma_5_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:15:40.107819+00:00
 -- url     : https://prove2.me/theorems/80d6677e-ecea-4812-8ef6-66d239d4541a
 -- title:

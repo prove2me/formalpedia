@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7c.hex_8e.Def_DirTeleMC_IsJumpArb
 -- name    : DirTeleMC_IsJumpArb
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T11:30:21.645133+00:00
 -- url     : https://prove2.me/theorems/7c8ea1b8-43b2-44b6-9371-5551f4de8524
 -- title:

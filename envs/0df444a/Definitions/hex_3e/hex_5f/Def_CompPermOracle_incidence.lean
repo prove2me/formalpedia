@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3e.hex_5f.Def_CompPermOracle_incidence
 -- name    : CompPermOracle_incidence
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:55:01.040076+00:00
 -- url     : https://prove2.me/theorems/3e5ffa74-3dca-4ac3-ac78-6b4ada5ac9e0
 -- title:

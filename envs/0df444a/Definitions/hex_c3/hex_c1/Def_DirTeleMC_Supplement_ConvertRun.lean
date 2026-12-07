@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c3.hex_c1.Def_DirTeleMC_Supplement_ConvertRun
 -- name    : DirTeleMC_Supplement_ConvertRun
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:38:29.195796+00:00
 -- url     : https://prove2.me/theorems/c3c12c90-a8fe-4b5d-8774-20a04ff0acbe
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_bf.hex_53.Thm_QVolTransducer_Supplement_theorem_7_7
 -- name    : QVolTransducer.Supplement.theorem_7_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:42:53.477755+00:00
 -- url     : https://prove2.me/theorems/bf533fcb-71f9-490c-a68e-b9012165cf60
 -- title:

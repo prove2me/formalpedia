@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_da.hex_03.Def_TiltedCvx_Supplement_IsPseudoconvex
 -- name    : TiltedCvx_Supplement_IsPseudoconvex
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T13:21:03.960138+00:00
 -- url     : https://prove2.me/theorems/da0398dd-9268-40a7-a674-d4712f37fde1
 -- title:

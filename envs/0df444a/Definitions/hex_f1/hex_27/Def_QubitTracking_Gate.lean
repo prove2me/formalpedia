@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f1.hex_27.Def_QubitTracking_Gate
 -- name    : QubitTracking_Gate
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T08:27:41.133193+00:00
 -- url     : https://prove2.me/theorems/f1279bdc-6a09-4777-ae87-2e363878d892
 -- title:

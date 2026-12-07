@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_82.hex_14.Def_AdaDiscRL_AdaParams
 -- name    : AdaDiscRL_AdaParams
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:26:01.567051+00:00
 -- url     : https://prove2.me/theorems/82140fe4-aedb-4ba7-8bc5-eeb3c5add1e9
 -- title:

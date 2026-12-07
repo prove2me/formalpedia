@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_39.Thm_GlobalTheory_ThetaSep_at_of_snd
 -- name    : GlobalTheory.ThetaSep.at_of_snd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:18:13.173636+00:00
 -- url     : https://prove2.me/theorems/34399a76-8376-58d6-8de3-726bb568c32a

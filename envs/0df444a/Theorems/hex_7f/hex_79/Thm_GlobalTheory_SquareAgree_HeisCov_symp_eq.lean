@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_79.Thm_GlobalTheory_SquareAgree_HeisCov_symp_eq
 -- name    : GlobalTheory.SquareAgree.HeisCov.symp_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T21:08:43.488866+00:00
 -- url     : https://prove2.me/theorems/7f790ef3-9549-5793-ba04-5e9a96045743

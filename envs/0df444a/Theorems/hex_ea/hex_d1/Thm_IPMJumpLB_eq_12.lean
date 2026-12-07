@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ea.hex_d1.Thm_IPMJumpLB_eq_12
 -- name    : IPMJumpLB.eq_12
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:32:00.839617+00:00
 -- url     : https://prove2.me/theorems/ead18416-e9d2-477d-9a54-f350d620a5c6
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1f.hex_8e.Def_DetCCHard_Supplement_Ineq10
 -- name    : DetCCHard_Supplement_Ineq10
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:55:28.535224+00:00
 -- url     : https://prove2.me/theorems/1f8e8582-3e70-4ea6-97c6-aec43d6056eb
 -- title:

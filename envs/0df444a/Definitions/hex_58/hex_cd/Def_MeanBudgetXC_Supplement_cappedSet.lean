@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_58.hex_cd.Def_MeanBudgetXC_Supplement_cappedSet
 -- name    : MeanBudgetXC_Supplement_cappedSet
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:07:28.946746+00:00
 -- url     : https://prove2.me/theorems/58cd6922-9d26-4322-9825-ae9b2e96a945
 -- title:

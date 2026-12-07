@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ea.hex_33.Thm_OrderedExperts_theorem_1
 -- name    : OrderedExperts.theorem_1
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:35:59.476376+00:00
 -- url     : https://prove2.me/theorems/ea33544a-aa15-403d-b3a7-2504f47284ca
 -- title:

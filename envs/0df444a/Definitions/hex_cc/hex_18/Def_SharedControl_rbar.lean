@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cc.hex_18.Def_SharedControl_rbar
 -- name    : SharedControl_rbar
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:05:51.421677+00:00
 -- url     : https://prove2.me/theorems/cc18f5f0-f6a0-4588-a290-8bb86171f45f
 -- title:

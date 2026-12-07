@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_16.hex_c4.Thm_QNatProofs_par25_lemma_6_3
 -- name    : QNatProofs.par25_lemma_6_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T22:03:50.667025+00:00
 -- url     : https://prove2.me/theorems/16c400e0-73ae-47de-a8f5-b9e6c12ddb05
 -- title:

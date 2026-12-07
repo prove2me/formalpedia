@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_11.Thm_GlobalTheory_ArchSch_OrthPlane_symp_tens_orth
 -- name    : GlobalTheory.ArchSch.OrthPlane.symp_tens_orth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:02:51.185152+00:00
 -- url     : https://prove2.me/theorems/4611502d-e6ca-5671-8de3-cb49e36c7573

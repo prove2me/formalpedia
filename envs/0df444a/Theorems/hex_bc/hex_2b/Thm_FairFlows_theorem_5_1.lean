@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_bc.hex_2b.Thm_FairFlows_theorem_5_1
 -- name    : FairFlows.theorem_5_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:17:19.977492+00:00
 -- url     : https://prove2.me/theorems/bc2b8515-a7d8-4a0b-aa86-7a6d3bb064d0
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ab.hex_e1.Def_RandomLPIPM_dDiv
 -- name    : RandomLPIPM_dDiv
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:05:20.254226+00:00
 -- url     : https://prove2.me/theorems/abe1126c-0713-412c-92cc-1b6a7c2b442d
 -- title:

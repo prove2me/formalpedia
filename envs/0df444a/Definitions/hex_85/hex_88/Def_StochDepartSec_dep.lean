@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_85.hex_88.Def_StochDepartSec_dep
 -- name    : StochDepartSec_dep
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:55:58.480972+00:00
 -- url     : https://prove2.me/theorems/85883737-7f79-4a11-aac0-6d358027b7b6
 -- title:

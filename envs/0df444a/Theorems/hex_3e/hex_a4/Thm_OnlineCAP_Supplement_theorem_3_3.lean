@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3e.hex_a4.Thm_OnlineCAP_Supplement_theorem_3_3
 -- name    : OnlineCAP.Supplement.theorem_3_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:22:29.677853+00:00
 -- url     : https://prove2.me/theorems/3ea49f2c-a11e-48e4-865f-299f3ce689af
 -- title:

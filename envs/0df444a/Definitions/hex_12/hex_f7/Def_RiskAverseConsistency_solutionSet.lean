@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_12.hex_f7.Def_RiskAverseConsistency_solutionSet
 -- name    : RiskAverseConsistency_solutionSet
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:22:22.880632+00:00
 -- url     : https://prove2.me/theorems/12f73097-1ebe-4b60-a1fd-fa4258b5c709
 -- title:

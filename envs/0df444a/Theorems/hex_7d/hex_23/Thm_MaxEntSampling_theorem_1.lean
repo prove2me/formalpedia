@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7d.hex_23.Thm_MaxEntSampling_theorem_1
 -- name    : MaxEntSampling.theorem_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:59:49.09098+00:00
 -- url     : https://prove2.me/theorems/7d2350c8-e56f-4a21-ae90-1e4418b09476
 -- title:

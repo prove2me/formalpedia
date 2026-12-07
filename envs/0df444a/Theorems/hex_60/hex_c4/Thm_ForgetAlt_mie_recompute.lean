@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_60.hex_c4.Thm_ForgetAlt_mie_recompute
 -- name    : ForgetAlt.mie_recompute
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:25:36.262436+00:00
 -- url     : https://prove2.me/theorems/60c48268-be75-41ec-a3ff-110ed6b43a3d
 -- title:

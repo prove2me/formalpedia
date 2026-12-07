@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f8.hex_7a.Def_QFairEx_clonedPOVM
 -- name    : QFairEx_clonedPOVM
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:23:39.943549+00:00
 -- url     : https://prove2.me/theorems/f87a5a71-04ea-4342-9c0c-997fc89cbd38
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_f3.Thm_GlobalTheory_SeriesTie_exists_isRatPhase
 -- name    : GlobalTheory.SeriesTie.exists_isRatPhase
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:58:31.849165+00:00
 -- url     : https://prove2.me/theorems/21f381b0-859a-5b32-a9b3-a9e43e748afd

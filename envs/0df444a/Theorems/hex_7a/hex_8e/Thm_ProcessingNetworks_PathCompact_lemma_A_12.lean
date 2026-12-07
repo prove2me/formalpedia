@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7a.hex_8e.Thm_ProcessingNetworks_PathCompact_lemma_A_12
 -- name    : ProcessingNetworks.PathCompact.lemma_A_12
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:30:05.450848+00:00
 -- url     : https://prove2.me/theorems/7a8eaa5d-a1f9-4e44-9087-965be2a5daab
 -- title:

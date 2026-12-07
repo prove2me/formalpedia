@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_78.hex_e7.Def_DiffCtrlRobust_generator
 -- name    : DiffCtrlRobust_generator
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:47:32.955671+00:00
 -- url     : https://prove2.me/theorems/78e78b1e-8e2b-417a-859c-5c7612b6e45e
 -- title:

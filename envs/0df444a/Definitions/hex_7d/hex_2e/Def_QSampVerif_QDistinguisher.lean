@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7d.hex_2e.Def_QSampVerif_QDistinguisher
 -- name    : QSampVerif_QDistinguisher
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T08:29:37.599203+00:00
 -- url     : https://prove2.me/theorems/7d2ea0ed-00f5-4bb3-b103-2dae8b0a6ffb
 -- title:

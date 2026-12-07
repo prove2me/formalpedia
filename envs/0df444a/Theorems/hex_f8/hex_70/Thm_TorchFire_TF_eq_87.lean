@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f8.hex_70.Thm_TorchFire_TF_eq_87
 -- name    : TorchFire.TF.eq_87
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T08:42:53.360229+00:00
 -- url     : https://prove2.me/theorems/f870e64f-a8be-45e2-8c46-d25fe83f37ed
 -- title:

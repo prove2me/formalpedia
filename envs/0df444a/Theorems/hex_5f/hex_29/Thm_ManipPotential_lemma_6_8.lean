@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5f.hex_29.Thm_ManipPotential_lemma_6_8
 -- name    : ManipPotential.lemma_6_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T21:45:01.114623+00:00
 -- url     : https://prove2.me/theorems/5f290cc3-0c06-4f22-bebd-4b1579629893
 -- title:

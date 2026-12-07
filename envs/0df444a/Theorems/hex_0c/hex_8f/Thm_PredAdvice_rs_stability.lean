@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_0c.hex_8f.Thm_PredAdvice_rs_stability
 -- name    : PredAdvice.rs_stability
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:34:10.345896+00:00
 -- url     : https://prove2.me/theorems/0c8fc936-8868-4ded-bba9-64e4caa2f41d
 -- title:

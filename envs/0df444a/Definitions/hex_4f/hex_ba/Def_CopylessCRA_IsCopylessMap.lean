@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4f.hex_ba.Def_CopylessCRA_IsCopylessMap
 -- name    : CopylessCRA_IsCopylessMap
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:46:19.946965+00:00
 -- url     : https://prove2.me/theorems/4fba36c0-a5de-4dad-b506-788ebbfdcbc8
 -- title:

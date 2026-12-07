@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_23.Thm_GlobalTheory_T_exists_archimedeanOperator_weilRep_pureTensor
 -- name    : GlobalTheory.T.exists_archimedeanOperator_weilRep_pureTensor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:13:16.633977+00:00
 -- url     : https://prove2.me/theorems/ba23692c-c9c6-5591-aa67-135f1f42c14e

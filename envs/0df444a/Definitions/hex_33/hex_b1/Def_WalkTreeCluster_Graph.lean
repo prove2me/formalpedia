@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_33.hex_b1.Def_WalkTreeCluster_Graph
 -- name    : WalkTreeCluster_Graph
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:39:15.702199+00:00
 -- url     : https://prove2.me/theorems/33b13b0e-5657-4e0b-a192-362411b15f13
 -- title:

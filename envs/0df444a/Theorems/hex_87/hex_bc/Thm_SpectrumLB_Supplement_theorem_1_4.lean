@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_87.hex_bc.Thm_SpectrumLB_Supplement_theorem_1_4
 -- name    : SpectrumLB.Supplement.theorem_1_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:00:36.077016+00:00
 -- url     : https://prove2.me/theorems/87bc1cb5-5ced-4277-8ce8-559def1ad8d5
 -- title:

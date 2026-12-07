@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_92.hex_c1.Thm_PhaseEncodedQGE_lemma_A_1
 -- name    : PhaseEncodedQGE.lemma_A_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-12T06:50:27.899685+00:00
 -- url     : https://prove2.me/theorems/92c1568a-7293-49fe-9586-e9556187ca7f
 -- title:

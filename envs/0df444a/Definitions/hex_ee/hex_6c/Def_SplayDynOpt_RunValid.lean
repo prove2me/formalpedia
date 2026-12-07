@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ee.hex_6c.Def_SplayDynOpt_RunValid
 -- name    : SplayDynOpt_RunValid
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T15:56:44.891206+00:00
 -- url     : https://prove2.me/theorems/ee6c1eca-ae6f-480f-a5c0-ec14b3509664
 -- title:

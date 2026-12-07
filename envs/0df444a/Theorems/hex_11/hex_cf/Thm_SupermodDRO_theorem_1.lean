@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_11.hex_cf.Thm_SupermodDRO_theorem_1
 -- name    : SupermodDRO.theorem_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:35:45.310655+00:00
 -- url     : https://prove2.me/theorems/11cfd9b3-0319-4d8a-b2c7-6bc7b5ec2521
 -- title:

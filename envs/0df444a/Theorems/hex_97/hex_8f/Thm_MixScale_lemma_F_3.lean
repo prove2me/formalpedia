@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_97.hex_8f.Thm_MixScale_lemma_F_3
 -- name    : MixScale.lemma_F_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:08:41.707197+00:00
 -- url     : https://prove2.me/theorems/978fc787-ddf1-4485-beb5-b51b6a907134
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_cd.hex_83.Thm_KingDiagonal_eq_22
 -- name    : KingDiagonal.eq_22
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T03:17:06.644603+00:00
 -- url     : https://prove2.me/theorems/cd838e32-6579-406d-905d-c8129fe02581
 -- title:

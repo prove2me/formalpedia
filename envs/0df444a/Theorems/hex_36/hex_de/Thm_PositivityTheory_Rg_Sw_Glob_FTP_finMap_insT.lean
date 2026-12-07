@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_de.Thm_PositivityTheory_Rg_Sw_Glob_FTP_finMap_insT
 -- name    : PositivityTheory.Rg.Sw.Glob.FTP.finMap_insT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:22:28.192058+00:00
 -- url     : https://prove2.me/theorems/36dedca6-cb23-5a51-92aa-db1d46304a77

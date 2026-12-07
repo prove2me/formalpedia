@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c7.hex_cc.Def_AgnosticTNS_Mset
 -- name    : AgnosticTNS_Mset
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T16:34:09.654173+00:00
 -- url     : https://prove2.me/theorems/c7ccbe80-7975-4b2e-8e02-74336187fda6
 -- title:

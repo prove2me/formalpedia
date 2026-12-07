@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_12.hex_37.Def_ByzSigT_Term
 -- name    : ByzSigT_Term
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:51:40.774505+00:00
 -- url     : https://prove2.me/theorems/123739b1-765c-43e0-bfa1-871773e1e786
 -- title:

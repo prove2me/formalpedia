@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e1.hex_48.Def_BauerleRiederMDP_AmericanPut_IsStochasticallyMonotone
 -- name    : BauerleRiederMDP_AmericanPut_IsStochasticallyMonotone
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:29:55.406011+00:00
 -- url     : https://prove2.me/theorems/e148a2a4-fed9-4cdd-944b-ec27ebeb465f
 -- title:

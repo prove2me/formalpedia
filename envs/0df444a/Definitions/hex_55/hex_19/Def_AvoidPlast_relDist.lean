@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_55.hex_19.Def_AvoidPlast_relDist
 -- name    : AvoidPlast_relDist
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:37:39.490029+00:00
 -- url     : https://prove2.me/theorems/55190096-58da-4a4c-9b38-08aefc7634a3
 -- title:

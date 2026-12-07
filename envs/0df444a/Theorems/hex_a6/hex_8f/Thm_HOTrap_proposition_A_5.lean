@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a6.hex_8f.Thm_HOTrap_proposition_A_5
 -- name    : HOTrap.proposition_A_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:48:58.60825+00:00
 -- url     : https://prove2.me/theorems/a68f5802-c99a-426b-b22c-529e6a1c2c8e
 -- title:

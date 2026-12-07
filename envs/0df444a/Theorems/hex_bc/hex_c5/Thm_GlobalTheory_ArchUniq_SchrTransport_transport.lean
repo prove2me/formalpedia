@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_c5.Thm_GlobalTheory_ArchUniq_SchrTransport_transport
 -- name    : GlobalTheory.ArchUniq.SchrTransport.transport
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:27:14.323582+00:00
 -- url     : https://prove2.me/theorems/bcc562e8-3000-5120-a55c-e577ad5dad16

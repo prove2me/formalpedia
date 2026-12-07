@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e4.hex_a4.Def_ScalableMARL_ProjectedBellman
 -- name    : ScalableMARL_ProjectedBellman
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:47:25.658488+00:00
 -- url     : https://prove2.me/theorems/e4a4a339-37b4-4959-a226-87af2ec25521
 -- title:

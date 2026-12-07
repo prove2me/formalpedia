@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_78.hex_b7.Def_PopularMixed_MixedLP
 -- name    : PopularMixed_MixedLP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:53:38.994759+00:00
 -- url     : https://prove2.me/theorems/78b7a164-ce74-4448-8eee-9dfb435903e2
 -- title:

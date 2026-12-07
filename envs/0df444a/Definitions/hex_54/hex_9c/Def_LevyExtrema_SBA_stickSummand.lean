@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_54.hex_9c.Def_LevyExtrema_SBA_stickSummand
 -- name    : LevyExtrema_SBA_stickSummand
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:39:56.45439+00:00
 -- url     : https://prove2.me/theorems/549ce7d9-7caf-4f25-a788-c598d3005c83
 -- title:

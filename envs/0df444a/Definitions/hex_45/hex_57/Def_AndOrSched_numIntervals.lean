@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_45.hex_57.Def_AndOrSched_numIntervals
 -- name    : AndOrSched_numIntervals
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:29:00.405222+00:00
 -- url     : https://prove2.me/theorems/45574ba2-0b99-4d68-9f5c-bf37c1e62dd4
 -- title:

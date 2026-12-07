@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_f9.Thm_GlobalTheory_FrameColSmul_mulVec_eq_sum_col
 -- name    : GlobalTheory.FrameColSmul.mulVec_eq_sum_col
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:40:51.109609+00:00
 -- url     : https://prove2.me/theorems/aef9a0bc-2b77-51b0-ae5a-268e3116bfee

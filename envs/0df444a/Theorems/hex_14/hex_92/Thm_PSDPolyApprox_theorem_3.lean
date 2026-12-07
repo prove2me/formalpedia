@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_14.hex_92.Thm_PSDPolyApprox_theorem_3
 -- name    : PSDPolyApprox.theorem_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T07:52:31.845545+00:00
 -- url     : https://prove2.me/theorems/1492e03a-5ba8-4d54-9bc7-9633e8fe4c8d
 -- title:

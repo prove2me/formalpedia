@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b8.hex_57.Thm_SeededShannon_owf_to_pprf
 -- name    : SeededShannon.owf_to_pprf
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:46:39.065973+00:00
 -- url     : https://prove2.me/theorems/b857aea9-2d71-4465-938a-1c0bd0a19fee
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_92.hex_95.Def_SetMultCost_Circuit_HasProductDepthLE
 -- name    : SetMultCost_Circuit_HasProductDepthLE
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T15:53:49.943137+00:00
 -- url     : https://prove2.me/theorems/9295f761-f2f2-4652-888c-eba1acf9fc83
 -- title:

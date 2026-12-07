@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c8.hex_30.Def_VolunteerNotify_Supplement_instanceI2
 -- name    : VolunteerNotify_Supplement_instanceI2
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-26T22:24:31.183865+00:00
 -- url     : https://prove2.me/theorems/c83036f1-dc1a-48af-996f-476034031464
 -- title:

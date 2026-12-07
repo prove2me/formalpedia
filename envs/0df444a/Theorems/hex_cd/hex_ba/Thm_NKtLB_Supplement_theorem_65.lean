@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_cd.hex_ba.Thm_NKtLB_Supplement_theorem_65
 -- name    : NKtLB.Supplement.theorem_65
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:43:46.941203+00:00
 -- url     : https://prove2.me/theorems/cdba688f-e108-406e-8d66-755465625eb4
 -- title:

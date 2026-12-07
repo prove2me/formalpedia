@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_81.hex_1a.Def_QuantumPRC_diamondDist
 -- name    : QuantumPRC_diamondDist
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:34:20.057772+00:00
 -- url     : https://prove2.me/theorems/811a50ce-834f-4bd9-a050-29c791801da3
 -- title:

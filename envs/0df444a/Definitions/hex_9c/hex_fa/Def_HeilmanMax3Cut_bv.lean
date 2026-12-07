@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9c.hex_fa.Def_HeilmanMax3Cut_bv
 -- name    : HeilmanMax3Cut_bv
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:27:25.919645+00:00
 -- url     : https://prove2.me/theorems/9cfa01d8-25d4-4a3a-9b8d-b5da6f413ae1
 -- title:

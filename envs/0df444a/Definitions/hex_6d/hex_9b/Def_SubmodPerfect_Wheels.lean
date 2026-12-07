@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6d.hex_9b.Def_SubmodPerfect_Wheels
 -- name    : SubmodPerfect_Wheels
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T07:49:45.502749+00:00
 -- url     : https://prove2.me/theorems/6d9b4829-a50e-44a8-afe6-401caf0b8ae5
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a4.hex_7a.Def_PhyloCSP_splitHolds
 -- name    : PhyloCSP_splitHolds
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:23:53.279943+00:00
 -- url     : https://prove2.me/theorems/a47ab5fa-d1f4-43fe-9854-9e687d3ab369
 -- title:

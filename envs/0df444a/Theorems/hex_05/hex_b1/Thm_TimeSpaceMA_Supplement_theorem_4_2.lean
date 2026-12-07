@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_05.hex_b1.Thm_TimeSpaceMA_Supplement_theorem_4_2
 -- name    : TimeSpaceMA.Supplement.theorem_4_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T01:46:20.919104+00:00
 -- url     : https://prove2.me/theorems/05b1d01f-ef72-4ac2-b5a0-e68bb8cae9ab
 -- title:

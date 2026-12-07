@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_89.Thm_GlobalTheory_T_deRham_potSemistable_of_matrix_monodromy
 -- name    : GlobalTheory.T.deRham_potSemistable_of_matrix_monodromy
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:42:34.750757+00:00
 -- url     : https://prove2.me/theorems/b08927c1-25f5-51eb-bef4-59068d5ce0cf

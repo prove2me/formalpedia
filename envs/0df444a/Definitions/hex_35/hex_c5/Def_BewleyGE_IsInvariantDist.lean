@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_35.hex_c5.Def_BewleyGE_IsInvariantDist
 -- name    : BewleyGE_IsInvariantDist
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:31:13.300815+00:00
 -- url     : https://prove2.me/theorems/35c533b7-5a6a-45b5-bd8b-3ac86afe0ea2
 -- title:

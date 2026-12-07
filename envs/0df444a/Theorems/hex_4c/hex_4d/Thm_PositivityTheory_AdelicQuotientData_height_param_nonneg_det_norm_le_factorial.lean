@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_4d.Thm_PositivityTheory_AdelicQuotientData_height_param_nonneg_det_norm_le_factorial
 -- name    : PositivityTheory.AdelicQuotientData.height_param_nonneg.det_norm_le_factorial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:31:29.198819+00:00
 -- url     : https://prove2.me/theorems/4c4d42aa-805d-5df7-8754-9b5581e62260

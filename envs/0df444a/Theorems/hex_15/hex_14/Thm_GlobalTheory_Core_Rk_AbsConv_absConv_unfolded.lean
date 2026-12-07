@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_14.Thm_GlobalTheory_Core_Rk_AbsConv_absConv_unfolded
 -- name    : GlobalTheory.Core.Rk.AbsConv.absConv_unfolded
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:53:30.756887+00:00
 -- url     : https://prove2.me/theorems/1514d19c-c7bb-596f-9bd9-3a47227ae686

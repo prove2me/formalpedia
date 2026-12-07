@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_61.Thm_HypercliqueCircuits_Circuits_lemma_6
 -- name    : HypercliqueCircuits.Circuits.lemma_6
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-10T00:35:39.985121+00:00
 -- url     : https://prove2.me/theorems/09614fb3-b414-4e25-aaff-c8e3c3fd9c96

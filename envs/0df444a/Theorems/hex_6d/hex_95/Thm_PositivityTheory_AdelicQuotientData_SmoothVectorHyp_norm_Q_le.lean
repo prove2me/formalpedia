@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_95.Thm_PositivityTheory_AdelicQuotientData_SmoothVectorHyp_norm_Q_le
 -- name    : PositivityTheory.AdelicQuotientData.SmoothVectorHyp.norm_Q_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:32:46.276688+00:00
 -- url     : https://prove2.me/theorems/6d9524c7-14e8-556c-b274-7773f7bf3e16

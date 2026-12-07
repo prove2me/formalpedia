@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8b.hex_14.Def_SpencerEight_tailCost
 -- name    : SpencerEight_tailCost
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:10:39.454984+00:00
 -- url     : https://prove2.me/theorems/8b1466bc-b7e1-46ac-887d-99d72047e6a8
 -- title:

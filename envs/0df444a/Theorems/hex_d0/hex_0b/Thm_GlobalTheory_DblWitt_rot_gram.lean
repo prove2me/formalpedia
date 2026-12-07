@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_0b.Thm_GlobalTheory_DblWitt_rot_gram
 -- name    : GlobalTheory.DblWitt.rot_gram
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:33:16.489722+00:00
 -- url     : https://prove2.me/theorems/d00b0cb4-866f-5cee-b59d-f776f755cfe4

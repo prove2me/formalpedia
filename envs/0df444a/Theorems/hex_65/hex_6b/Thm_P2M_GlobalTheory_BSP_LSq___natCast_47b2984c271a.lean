@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_6b.Thm_P2M_GlobalTheory_BSP_LSq___natCast_47b2984c271a
 -- name    : P2M_GlobalTheory_BSP_LSq___natCast_47b2984c271a
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:27:29.7174+00:00
 -- url     : https://prove2.me/theorems/656bd1ac-f943-5bb3-a970-0b414c0284cf

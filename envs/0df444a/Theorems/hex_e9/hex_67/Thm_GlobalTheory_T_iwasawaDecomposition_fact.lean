@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_67.Thm_GlobalTheory_T_iwasawaDecomposition_fact
 -- name    : GlobalTheory.T.iwasawaDecomposition_fact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:05:57.406105+00:00
 -- url     : https://prove2.me/theorems/e967a436-9ba4-5c56-9117-9bfb3f703811

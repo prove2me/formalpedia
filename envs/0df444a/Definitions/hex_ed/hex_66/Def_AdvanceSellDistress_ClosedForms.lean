@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ed.hex_66.Def_AdvanceSellDistress_ClosedForms
 -- name    : AdvanceSellDistress_ClosedForms
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:24:25.091172+00:00
 -- url     : https://prove2.me/theorems/ed664b6c-ccb4-4ade-92af-f4009785ff4e
 -- title:

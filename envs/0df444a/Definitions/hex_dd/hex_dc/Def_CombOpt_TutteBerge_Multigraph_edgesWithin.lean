@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_dd.hex_dc.Def_CombOpt_TutteBerge_Multigraph_edgesWithin
 -- name    : CombOpt_TutteBerge_Multigraph_edgesWithin
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:04:15.975961+00:00
 -- url     : https://prove2.me/theorems/dddcf3ed-87f6-429b-8362-6c24c6403b5b
 -- title:

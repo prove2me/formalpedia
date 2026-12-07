@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8a.hex_ee.Def_CutwidthCircuitLB_CubicCutwidthAtMost
 -- name    : CutwidthCircuitLB_CubicCutwidthAtMost
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:26:51.817149+00:00
 -- url     : https://prove2.me/theorems/8aee91c3-83b6-4f78-831b-e2d458740955
 -- title:

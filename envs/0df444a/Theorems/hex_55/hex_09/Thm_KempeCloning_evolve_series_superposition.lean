@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_55.hex_09.Thm_KempeCloning_evolve_series_superposition
 -- name    : KempeCloning.evolve_series_superposition
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T15:28:09.62763+00:00
 -- url     : https://prove2.me/theorems/5509c5f8-f310-4069-91ea-b5afed8b7459
 -- title:

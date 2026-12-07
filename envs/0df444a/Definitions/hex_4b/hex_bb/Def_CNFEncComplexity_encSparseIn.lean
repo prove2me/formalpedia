@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4b.hex_bb.Def_CNFEncComplexity_encSparseIn
 -- name    : CNFEncComplexity_encSparseIn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:32:30.587358+00:00
 -- url     : https://prove2.me/theorems/4bbb10e4-bf38-417a-ba50-bde07d5d911d
 -- title:

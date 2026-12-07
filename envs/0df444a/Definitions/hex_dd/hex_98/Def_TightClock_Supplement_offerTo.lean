@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_dd.hex_98.Def_TightClock_Supplement_offerTo
 -- name    : TightClock_Supplement_offerTo
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T18:05:21.773388+00:00
 -- url     : https://prove2.me/theorems/dd9887ec-9b35-4350-b19e-935ad58a64a4
 -- title:

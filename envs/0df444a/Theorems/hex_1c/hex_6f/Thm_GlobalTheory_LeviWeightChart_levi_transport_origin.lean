@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_6f.Thm_GlobalTheory_LeviWeightChart_levi_transport_origin
 -- name    : GlobalTheory.LeviWeightChart.levi_transport_origin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T03:47:00.550823+00:00
 -- url     : https://prove2.me/theorems/1c6ff97b-336c-5887-901a-af89ee3e26c0

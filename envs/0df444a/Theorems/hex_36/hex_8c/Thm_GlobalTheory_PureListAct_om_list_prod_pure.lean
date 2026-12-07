@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_8c.Thm_GlobalTheory_PureListAct_om_list_prod_pure
 -- name    : GlobalTheory.PureListAct.om_list_prod_pure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:55:15.046824+00:00
 -- url     : https://prove2.me/theorems/368c424c-5066-5843-ba03-09ddedac6b43

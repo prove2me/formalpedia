@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_66.Thm_PositivityTheory_Rg_BcB_G3_TensorComplP_finite_over
 -- name    : PositivityTheory.Rg.BcB.G3.TensorComplP.finite_over
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:32:06.707923+00:00
 -- url     : https://prove2.me/theorems/f9663911-166d-5f7f-8c0d-0a241a8e93db

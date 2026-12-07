@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c1.hex_33.Def_AvgWorstGap_MINKT
 -- name    : AvgWorstGap_MINKT
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:49:12.599791+00:00
 -- url     : https://prove2.me/theorems/c133b36f-c8fd-4b02-bf78-aa75f4a417f5
 -- title:

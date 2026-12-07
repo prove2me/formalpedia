@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_70.hex_88.Def_RandLatEnum_cFlat
 -- name    : RandLatEnum_cFlat
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:13:04.385314+00:00
 -- url     : https://prove2.me/theorems/70881cee-bc94-49ec-b576-e7cac123fce4
 -- title:

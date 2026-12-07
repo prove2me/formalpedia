@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_f1.Thm_GlobalTheory_UnipLine_ext_mat
 -- name    : GlobalTheory.UnipLine.ext_mat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:20:08.180942+00:00
 -- url     : https://prove2.me/theorems/07f1b819-8883-5397-ac9a-27a6bb9c64b2

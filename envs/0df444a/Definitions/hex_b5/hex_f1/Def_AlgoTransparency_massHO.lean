@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b5.hex_f1.Def_AlgoTransparency_massHO
 -- name    : AlgoTransparency_massHO
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:49:11.720393+00:00
 -- url     : https://prove2.me/theorems/b5f18891-c968-4997-9e78-6bfad6e06b51
 -- title:

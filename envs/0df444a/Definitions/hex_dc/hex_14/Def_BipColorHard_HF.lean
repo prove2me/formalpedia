@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_dc.hex_14.Def_BipColorHard_HF
 -- name    : BipColorHard_HF
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:35:37.425206+00:00
 -- url     : https://prove2.me/theorems/dc141bb6-33df-4f7d-9d92-d29c902f39f7
 -- title:

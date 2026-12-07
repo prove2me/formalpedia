@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6b.hex_18.Thm_ImpatientMatching_theorem_3_2
 -- name    : ImpatientMatching.theorem_3_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:50:55.35154+00:00
 -- url     : https://prove2.me/theorems/6b180e1b-6a33-4104-8c4d-112e66ad0d93
 -- title:

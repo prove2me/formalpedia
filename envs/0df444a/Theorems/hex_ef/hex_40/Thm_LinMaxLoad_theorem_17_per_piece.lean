@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ef.hex_40.Thm_LinMaxLoad_theorem_17_per_piece
 -- name    : LinMaxLoad.theorem_17_per_piece
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T16:35:38.826364+00:00
 -- url     : https://prove2.me/theorems/ef40219e-7a15-4edc-9c70-e0a9726351a6
 -- title:

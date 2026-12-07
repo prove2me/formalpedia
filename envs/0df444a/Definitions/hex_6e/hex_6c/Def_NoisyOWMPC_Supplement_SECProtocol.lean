@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6e.hex_6c.Def_NoisyOWMPC_Supplement_SECProtocol
 -- name    : NoisyOWMPC_Supplement_SECProtocol
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:58:18.235294+00:00
 -- url     : https://prove2.me/theorems/6e6c7cb3-1d8b-4ad7-8a86-df68b2866977
 -- title:

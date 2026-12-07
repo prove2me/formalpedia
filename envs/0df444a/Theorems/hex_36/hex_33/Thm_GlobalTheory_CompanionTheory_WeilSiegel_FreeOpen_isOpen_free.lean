@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_33.Thm_GlobalTheory_CompanionTheory_WeilSiegel_FreeOpen_isOpen_free
 -- name    : GlobalTheory.CompanionTheory.WeilSiegel.FreeOpen.isOpen_free
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T22:43:53.032587+00:00
 -- url     : https://prove2.me/theorems/3633e6aa-f821-540e-b781-09d80694893f

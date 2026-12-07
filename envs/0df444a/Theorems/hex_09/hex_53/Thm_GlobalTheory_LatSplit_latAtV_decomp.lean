@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_53.Thm_GlobalTheory_LatSplit_latAtV_decomp
 -- name    : GlobalTheory.LatSplit.latAtV_decomp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T20:08:02.572218+00:00
 -- url     : https://prove2.me/theorems/095329a5-2da6-5c43-a57d-3884b1a0a2b1

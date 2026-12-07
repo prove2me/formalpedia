@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9b.hex_25.Thm_ForecastAggLearn_Supplement_theorem_1
 -- name    : ForecastAggLearn.Supplement.theorem_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-26T22:43:35.702366+00:00
 -- url     : https://prove2.me/theorems/9b256fba-b01b-4f47-9154-be1b400dc1ec
 -- title:

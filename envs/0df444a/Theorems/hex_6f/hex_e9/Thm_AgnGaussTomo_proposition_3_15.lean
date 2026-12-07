@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6f.hex_e9.Thm_AgnGaussTomo_proposition_3_15
 -- name    : AgnGaussTomo.proposition_3_15
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T20:24:33.31821+00:00
 -- url     : https://prove2.me/theorems/6fe92793-4379-48ea-91e1-8d08d41495f2
 -- title:

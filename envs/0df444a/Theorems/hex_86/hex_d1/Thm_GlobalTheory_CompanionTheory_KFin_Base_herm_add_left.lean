@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_d1.Thm_GlobalTheory_CompanionTheory_KFin_Base_herm_add_left
 -- name    : GlobalTheory.CompanionTheory.KFin.Base.herm_add_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:24:28.737503+00:00
 -- url     : https://prove2.me/theorems/86d15f6f-dfdc-5301-996d-e6e19e199145

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b7.hex_77.Thm_LDPSelect_complete_multipartite
 -- name    : LDPSelect.complete_multipartite
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T15:58:09.535725+00:00
 -- url     : https://prove2.me/theorems/b777d024-bd9b-48b7-ad24-c01acbd7f7dc
 -- title:

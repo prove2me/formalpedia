@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5f.hex_14.Def_DelaunayStretch_PiecewiseC1
 -- name    : DelaunayStretch_PiecewiseC1
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T02:54:39.686244+00:00
 -- url     : https://prove2.me/theorems/5f14a488-c9a9-4ebd-b7aa-6103b3460fb4
 -- title:

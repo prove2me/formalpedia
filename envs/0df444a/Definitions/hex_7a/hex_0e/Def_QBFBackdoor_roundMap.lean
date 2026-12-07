@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7a.hex_0e.Def_QBFBackdoor_roundMap
 -- name    : QBFBackdoor_roundMap
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:31:31.893867+00:00
 -- url     : https://prove2.me/theorems/7a0ea8d1-3e22-47be-bb26-aa904f1ade80
 -- title:

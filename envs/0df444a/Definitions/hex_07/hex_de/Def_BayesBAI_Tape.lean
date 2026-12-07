@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_07.hex_de.Def_BayesBAI_Tape
 -- name    : BayesBAI_Tape
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T07:52:52.426978+00:00
 -- url     : https://prove2.me/theorems/07de9c61-046d-4bb8-bef5-cec310270570
 -- title:

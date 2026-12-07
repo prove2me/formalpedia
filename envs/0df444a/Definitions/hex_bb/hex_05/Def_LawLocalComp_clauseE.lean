@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bb.hex_05.Def_LawLocalComp_clauseE
 -- name    : LawLocalComp_clauseE
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:13:41.393028+00:00
 -- url     : https://prove2.me/theorems/bb054889-7050-4feb-88de-053cd1e55eb5
 -- title:

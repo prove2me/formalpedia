@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_22.Thm_GlobalTheory_Mem_SymChar_CharProd_psiEf_conj_eq_prod
 -- name    : GlobalTheory.Mem.SymChar.CharProd.psiEf_conj_eq_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:47:17.168271+00:00
 -- url     : https://prove2.me/theorems/0122b563-9695-5ea5-9828-0f8e68c36738

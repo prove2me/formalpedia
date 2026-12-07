@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_3a.Thm_GlobalTheory_FiniteGroupUnitary_isUnitaryAtAll_of_tie
 -- name    : GlobalTheory.FiniteGroupUnitary.isUnitaryAtAll_of_tie
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:34:56.270118+00:00
 -- url     : https://prove2.me/theorems/e53a3c7d-7358-522a-8f03-44c2a49f8863

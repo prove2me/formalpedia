@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f2.hex_40.Thm_IntroDelayAMDP_Supplement_theorem_4_1
 -- name    : IntroDelayAMDP.Supplement.theorem_4_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:55:47.692011+00:00
 -- url     : https://prove2.me/theorems/f240ee6c-3bda-4e2f-9358-17331206f7d8
 -- title:

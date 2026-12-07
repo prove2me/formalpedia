@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_28.Thm_GlobalTheory_LevGeo_Reps_components_double_cosets
 -- name    : GlobalTheory.LevGeo.Reps.components_double_cosets
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T20:47:53.109496+00:00
 -- url     : https://prove2.me/theorems/3b280ba0-faeb-5940-922c-cf35eacab1cc

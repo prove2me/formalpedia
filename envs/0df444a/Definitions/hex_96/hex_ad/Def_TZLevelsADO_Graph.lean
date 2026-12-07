@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_96.hex_ad.Def_TZLevelsADO_Graph
 -- name    : TZLevelsADO_Graph
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:48:56.789322+00:00
 -- url     : https://prove2.me/theorems/96adee84-c726-470e-b488-a3c8c7ebb79b
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_de.Thm_GlobalTheory_T_lintegral_rationalPair_fundDomain_eq_iterated
 -- name    : GlobalTheory.T.lintegral_rationalPair_fundDomain_eq_iterated
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T07:15:13.373376+00:00
 -- url     : https://prove2.me/theorems/2fde5193-75c7-5946-a307-fd2a944e13bc

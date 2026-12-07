@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_19.hex_72.Def_LosslessCond_domain
 -- name    : LosslessCond_domain
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:34:13.863199+00:00
 -- url     : https://prove2.me/theorems/1972517d-492c-499b-bdad-d1f5406c593a
 -- title:

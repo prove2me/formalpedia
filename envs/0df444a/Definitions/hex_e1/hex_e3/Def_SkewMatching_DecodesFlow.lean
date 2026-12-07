@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e1.hex_e3.Def_SkewMatching_DecodesFlow
 -- name    : SkewMatching_DecodesFlow
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:09:31.920872+00:00
 -- url     : https://prove2.me/theorems/e1e34ad2-394b-41f6-a676-89868ef3080f
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8d.hex_09.Def_MatrixSpencer_gam
 -- name    : MatrixSpencer_gam
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:41:07.968647+00:00
 -- url     : https://prove2.me/theorems/8d09d283-ff95-4aeb-986e-4c52e915a67f
 -- title:

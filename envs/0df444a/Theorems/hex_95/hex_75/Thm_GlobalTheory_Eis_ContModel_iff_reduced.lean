@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_75.Thm_GlobalTheory_Eis_ContModel_iff_reduced
 -- name    : GlobalTheory.Eis.ContModel.iff_reduced
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:41:20.824943+00:00
 -- url     : https://prove2.me/theorems/95752ab9-f84e-535a-8873-21b889cc0faa

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5f.hex_68.Thm_CombOpt_TotalUnimodularity_isTotallyUnimodular_iff_isUnimodular_fromCols_one
 -- name    : CombOpt.TotalUnimodularity.isTotallyUnimodular_iff_isUnimodular_fromCols_one
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:05:02.726948+00:00
 -- url     : https://prove2.me/theorems/5f68c39f-f901-45ac-8852-bf40ebcc52e6
 -- title:

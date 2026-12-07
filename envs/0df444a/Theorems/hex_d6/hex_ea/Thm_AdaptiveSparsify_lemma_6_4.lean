@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d6.hex_ea.Thm_AdaptiveSparsify_lemma_6_4
 -- name    : AdaptiveSparsify.lemma_6_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:47:28.518319+00:00
 -- url     : https://prove2.me/theorems/d6ead328-970f-49ef-adfc-c1a4f6d7bc91
 -- title:

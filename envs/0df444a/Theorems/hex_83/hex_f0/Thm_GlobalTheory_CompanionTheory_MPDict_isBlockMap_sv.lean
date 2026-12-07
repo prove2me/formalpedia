@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_f0.Thm_GlobalTheory_CompanionTheory_MPDict_isBlockMap_sv
 -- name    : GlobalTheory.CompanionTheory.MPDict.isBlockMap_sv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:44:14.351354+00:00
 -- url     : https://prove2.me/theorems/83f0e3b9-e7ab-5cbc-a5ba-1b00f7bd54e1

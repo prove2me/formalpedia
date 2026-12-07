@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_da.hex_47.Thm_TightQLB_Supplement_theorem_5_25
 -- name    : TightQLB.Supplement.theorem_5_25
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T16:22:13.588167+00:00
 -- url     : https://prove2.me/theorems/da4730fb-188b-4cf1-b3ea-8501e5bd6bc6
 -- title:

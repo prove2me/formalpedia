@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_38.hex_b0.Thm_GuardedSSSP_lemma_3_2
 -- name    : GuardedSSSP.lemma_3_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:49:28.050201+00:00
 -- url     : https://prove2.me/theorems/38b0adb3-d7e3-4dfe-8c5e-3641bde65583
 -- title:

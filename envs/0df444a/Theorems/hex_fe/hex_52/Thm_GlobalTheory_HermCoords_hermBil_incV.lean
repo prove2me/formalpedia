@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_52.Thm_GlobalTheory_HermCoords_hermBil_incV
 -- name    : GlobalTheory.HermCoords.hermBil_incV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:18:58.507981+00:00
 -- url     : https://prove2.me/theorems/fe522af8-ef5b-53d5-9924-0eb0dfad72b0

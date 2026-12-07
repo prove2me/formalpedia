@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fd.hex_35.Thm_GenTuranHard_theorem_3_2
 -- name    : GenTuranHard.theorem_3_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:36:44.944264+00:00
 -- url     : https://prove2.me/theorems/fd35f63c-0f0e-40b9-827a-0fed3c3c4455
 -- title:

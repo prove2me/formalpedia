@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_28.Thm_GlobalTheory_SplitConj_mult_algebraMap
 -- name    : GlobalTheory.SplitConj.mult_algebraMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T23:08:27.74359+00:00
 -- url     : https://prove2.me/theorems/db28a5dd-b9a0-58b4-8575-c464759455f8

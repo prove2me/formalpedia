@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_40.Thm_GlobalTheory_MixedPlane_Pm_gram
 -- name    : GlobalTheory.MixedPlane.Pm_gram
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:50:04.312453+00:00
 -- url     : https://prove2.me/theorems/ce40a338-97db-552c-9651-1d66020424af

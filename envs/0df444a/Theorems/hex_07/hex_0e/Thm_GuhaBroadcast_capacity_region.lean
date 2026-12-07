@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_07.hex_0e.Thm_GuhaBroadcast_capacity_region
 -- name    : GuhaBroadcast.capacity_region
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:23:37.25848+00:00
 -- url     : https://prove2.me/theorems/070e4443-6f44-4eb3-b898-7b856d190d9b
 -- title:

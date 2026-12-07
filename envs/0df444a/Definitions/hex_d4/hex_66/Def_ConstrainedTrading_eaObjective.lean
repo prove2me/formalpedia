@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d4.hex_66.Def_ConstrainedTrading_eaObjective
 -- name    : ConstrainedTrading_eaObjective
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:20:24.988516+00:00
 -- url     : https://prove2.me/theorems/d46691ec-63f5-4d7c-a63d-11b02a2896e5
 -- title:

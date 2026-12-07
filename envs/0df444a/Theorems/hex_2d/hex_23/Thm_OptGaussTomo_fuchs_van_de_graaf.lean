@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2d.hex_23.Thm_OptGaussTomo_fuchs_van_de_graaf
 -- name    : OptGaussTomo.fuchs_van_de_graaf
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:07:38.01968+00:00
 -- url     : https://prove2.me/theorems/2d23fe0f-17df-4be2-abad-68dfeaa26437
 -- title:

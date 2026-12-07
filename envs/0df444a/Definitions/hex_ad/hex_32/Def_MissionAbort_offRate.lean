@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ad.hex_32.Def_MissionAbort_offRate
 -- name    : MissionAbort_offRate
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:49:25.208991+00:00
 -- url     : https://prove2.me/theorems/ad3282c5-544c-47f3-afc0-860f8e4633a1
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_df.hex_4d.Def_SpinGirth5_pottsDist
 -- name    : SpinGirth5_pottsDist
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:11:25.688203+00:00
 -- url     : https://prove2.me/theorems/df4dafc8-f0e0-4b6c-9031-44c9e4aa16e6
 -- title:

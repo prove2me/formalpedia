@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fa.hex_fa.Thm_QStateSearch_val_comparison
 -- name    : QStateSearch.val_comparison
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:25:37.94978+00:00
 -- url     : https://prove2.me/theorems/fafac340-d20a-4023-9924-5cd7c47b9e6d
 -- title:

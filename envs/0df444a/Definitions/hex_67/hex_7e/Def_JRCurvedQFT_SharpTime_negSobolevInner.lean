@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_67.hex_7e.Def_JRCurvedQFT_SharpTime_negSobolevInner
 -- name    : JRCurvedQFT_SharpTime_negSobolevInner
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T18:38:00.06532+00:00
 -- url     : https://prove2.me/theorems/677e87f8-3945-4265-b50e-78aaf88dc00a
 -- title:

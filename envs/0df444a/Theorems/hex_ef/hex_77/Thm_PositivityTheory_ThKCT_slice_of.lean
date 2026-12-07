@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_77.Thm_PositivityTheory_ThKCT_slice_of
 -- name    : PositivityTheory.ThKCT.slice_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:39:51.184308+00:00
 -- url     : https://prove2.me/theorems/ef776689-a963-5e0e-b27a-99819a216c88

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_51.hex_80.Thm_ShapleyNV_lemma_EC_1
 -- name    : ShapleyNV.lemma_EC_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:55:02.99105+00:00
 -- url     : https://prove2.me/theorems/5180870a-7b1d-447c-895e-25e60216b760
 -- title:

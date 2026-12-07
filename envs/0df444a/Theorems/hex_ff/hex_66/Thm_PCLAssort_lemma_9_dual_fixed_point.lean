@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ff.hex_66.Thm_PCLAssort_lemma_9_dual_fixed_point
 -- name    : PCLAssort.lemma_9_dual_fixed_point
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:22:16.263837+00:00
 -- url     : https://prove2.me/theorems/ff66695c-ba98-4890-9836-39b6477f0a4a
 -- title:

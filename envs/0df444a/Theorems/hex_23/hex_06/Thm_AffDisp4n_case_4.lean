@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_23.hex_06.Thm_AffDisp4n_case_4
 -- name    : AffDisp4n.case_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T08:04:32.980069+00:00
 -- url     : https://prove2.me/theorems/2306096b-fb95-455c-8620-4f202a7aa216
 -- title:

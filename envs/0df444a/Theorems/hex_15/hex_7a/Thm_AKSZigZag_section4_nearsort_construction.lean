@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_15.hex_7a.Thm_AKSZigZag_section4_nearsort_construction
 -- name    : AKSZigZag.section4_nearsort_construction
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:20:23.682846+00:00
 -- url     : https://prove2.me/theorems/157a33ce-1586-4bc3-976b-91b5fce0b71e
 -- title:

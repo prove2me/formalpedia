@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_52.Thm_GlobalTheory_HL_Cov0_const_entry
 -- name    : GlobalTheory.HL.Cov0.const_entry
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:34:35.77185+00:00
 -- url     : https://prove2.me/theorems/4b5271ca-e1f1-54fc-9652-4d2a2f849a2e

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c8.hex_bd.Thm_RiskDistMDP_DPP_theorem_5_5
 -- name    : RiskDistMDP.DPP.theorem_5_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T21:01:29.401321+00:00
 -- url     : https://prove2.me/theorems/c8bd9f0c-8262-4532-b4d7-bbd257e1223a
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f9.hex_d0.Thm_DQILocal_Recon_theorem_4_6
 -- name    : DQILocal.Recon.theorem_4_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:09:19.164421+00:00
 -- url     : https://prove2.me/theorems/f9d0dd33-6e6a-48ec-a88b-400422fe2fc2
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f2.hex_bc.Thm_RandGraphStates_Supplement_theorem_2_2
 -- name    : RandGraphStates.Supplement.theorem_2_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:21:55.245978+00:00
 -- url     : https://prove2.me/theorems/f2bc2abd-ece5-4979-97c7-17fc2222d13a
 -- title:

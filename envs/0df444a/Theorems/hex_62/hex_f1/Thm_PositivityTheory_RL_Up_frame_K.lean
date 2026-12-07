@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_f1.Thm_PositivityTheory_RL_Up_frame_K
 -- name    : PositivityTheory.RL.Up.frame_K
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:19:40.797191+00:00
 -- url     : https://prove2.me/theorems/62f1c238-1ac7-5dcf-be40-db9e3a926167

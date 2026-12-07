@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_73.Thm_P2M_GlobalTheory_SquareAgree_HeisCov_invOf_two__7a51183b7f66
 -- name    : P2M_GlobalTheory_SquareAgree_HeisCov_invOf_two__7a51183b7f66
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:29:56.623182+00:00
 -- url     : https://prove2.me/theorems/eb7342b2-1d9d-5d91-93ca-3901d7df76ae

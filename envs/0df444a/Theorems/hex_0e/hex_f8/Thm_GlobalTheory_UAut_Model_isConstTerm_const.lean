@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_f8.Thm_GlobalTheory_UAut_Model_isConstTerm_const
 -- name    : GlobalTheory.UAut.Model.isConstTerm_const
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:40:02.352706+00:00
 -- url     : https://prove2.me/theorems/0ef87a09-752a-5a25-b2c5-3b833a266a66

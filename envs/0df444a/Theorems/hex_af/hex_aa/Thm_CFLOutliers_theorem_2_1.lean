@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_af.hex_aa.Thm_CFLOutliers_theorem_2_1
 -- name    : CFLOutliers.theorem_2_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:40:04.055668+00:00
 -- url     : https://prove2.me/theorems/afaa82f4-3d40-4f20-80be-8215929ac35a
 -- title:

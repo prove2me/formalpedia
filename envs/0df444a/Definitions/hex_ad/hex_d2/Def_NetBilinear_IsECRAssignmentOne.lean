@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ad.hex_d2.Def_NetBilinear_IsECRAssignmentOne
 -- name    : NetBilinear_IsECRAssignmentOne
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:41:42.106025+00:00
 -- url     : https://prove2.me/theorems/add2e242-fee9-4684-91d4-bfe784899153
 -- title:

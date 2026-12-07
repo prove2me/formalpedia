@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_15.hex_34.Def_DualRCD_Ystar
 -- name    : DualRCD_Ystar
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:47:27.007677+00:00
 -- url     : https://prove2.me/theorems/1534b5fe-122e-46d9-9e21-95b3fd0d59df
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b5.hex_b5.Def_ReusableMatching_MatchedInPrevPeriod
 -- name    : ReusableMatching_MatchedInPrevPeriod
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:32:49.701014+00:00
 -- url     : https://prove2.me/theorems/b5b5e9b9-f10f-400f-935e-96b319c78780
 -- title:

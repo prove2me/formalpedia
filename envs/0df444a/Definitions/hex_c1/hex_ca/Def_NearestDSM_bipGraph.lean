@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c1.hex_ca.Def_NearestDSM_bipGraph
 -- name    : NearestDSM_bipGraph
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:16:33.297038+00:00
 -- url     : https://prove2.me/theorems/c1cadcd2-edf1-4e8f-adc4-f6e2b58dc351
 -- title:

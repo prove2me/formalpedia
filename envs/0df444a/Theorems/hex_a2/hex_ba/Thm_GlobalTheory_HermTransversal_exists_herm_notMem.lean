@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_ba.Thm_GlobalTheory_HermTransversal_exists_herm_notMem
 -- name    : GlobalTheory.HermTransversal.exists_herm_notMem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:26:28.023552+00:00
 -- url     : https://prove2.me/theorems/a2ba2790-f377-5aa4-9803-9ddd61221ca6

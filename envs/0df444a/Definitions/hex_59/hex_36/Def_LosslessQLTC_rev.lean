@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_59.hex_36.Def_LosslessQLTC_rev
 -- name    : LosslessQLTC_rev
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:17:06.008566+00:00
 -- url     : https://prove2.me/theorems/5936f0b2-fad3-4ff5-adc6-5e0ae78647f2
 -- title:

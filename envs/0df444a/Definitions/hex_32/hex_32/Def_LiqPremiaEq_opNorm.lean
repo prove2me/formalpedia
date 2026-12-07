@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_32.hex_32.Def_LiqPremiaEq_opNorm
 -- name    : LiqPremiaEq_opNorm
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:01:02.218968+00:00
 -- url     : https://prove2.me/theorems/32325df8-bd09-41a9-92ca-7997d0f2bc8a
 -- title:

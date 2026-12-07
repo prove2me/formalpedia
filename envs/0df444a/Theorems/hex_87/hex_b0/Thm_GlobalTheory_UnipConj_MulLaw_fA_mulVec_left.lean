@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_b0.Thm_GlobalTheory_UnipConj_MulLaw_fA_mulVec_left
 -- name    : GlobalTheory.UnipConj.MulLaw.fA_mulVec_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:20:02.461476+00:00
 -- url     : https://prove2.me/theorems/87b0f5e3-12a1-58fb-a136-ee9520fc423d

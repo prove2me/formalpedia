@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_85.Thm_GlobalTheory_Mem_Col2_MemChart_chart_of
 -- name    : GlobalTheory.Mem.Col2.MemChart.chart_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T20:00:37.386804+00:00
 -- url     : https://prove2.me/theorems/cb851ad8-3d1a-511f-a81c-5b8997abe2f1

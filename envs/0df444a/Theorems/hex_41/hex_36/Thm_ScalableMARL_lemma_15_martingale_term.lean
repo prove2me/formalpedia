@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_41.hex_36.Thm_ScalableMARL_lemma_15_martingale_term
 -- name    : ScalableMARL.lemma_15_martingale_term
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:48:22.877+00:00
 -- url     : https://prove2.me/theorems/4136743d-010c-4fda-8699-8c42e55fc222
 -- title:

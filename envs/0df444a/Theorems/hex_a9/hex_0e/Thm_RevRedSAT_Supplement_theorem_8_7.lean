@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a9.hex_0e.Thm_RevRedSAT_Supplement_theorem_8_7
 -- name    : RevRedSAT.Supplement.theorem_8_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T11:04:33.707493+00:00
 -- url     : https://prove2.me/theorems/a90e81fc-ca16-44de-9d53-d755d58c73ab
 -- title:

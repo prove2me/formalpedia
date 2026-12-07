@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4c.hex_11.Def_ToricMemory_TorusSAP
 -- name    : ToricMemory_TorusSAP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:21:41.575764+00:00
 -- url     : https://prove2.me/theorems/4c115b85-9434-4b8b-94b4-6babc24eae78
 -- title:

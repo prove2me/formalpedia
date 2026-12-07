@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_81.hex_93.Def_AffDisp4n_State_Phi
 -- name    : AffDisp4n_State_Phi
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:58:46.216138+00:00
 -- url     : https://prove2.me/theorems/81931f11-91ae-442e-ab3a-1d7a05d131f8
 -- title:

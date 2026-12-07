@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_a9.Thm_GlobalTheory_RatUDiscreteSub_discreteTopology_subgroupOf
 -- name    : GlobalTheory.RatUDiscreteSub.discreteTopology_subgroupOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:52:28.449487+00:00
 -- url     : https://prove2.me/theorems/6aa92ad8-3c94-50e8-89d3-ee928eaa8362

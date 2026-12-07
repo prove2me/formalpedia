@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_e6.Thm_UpperTheory_ConvolutionTheory_R2_C_chunk
 -- name    : UpperTheory.ConvolutionTheory.R2.C.chunk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:36:18.435857+00:00
 -- url     : https://prove2.me/theorems/b0e643ac-a96b-5b07-83d9-b2b6aaf846b4

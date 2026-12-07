@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_81.hex_67.Def_PrivLittlestone_RankedCandidateSystem
 -- name    : PrivLittlestone_RankedCandidateSystem
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:25:01.490965+00:00
 -- url     : https://prove2.me/theorems/8167b2e2-6cd2-49ce-b091-d8495f56cb4f
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_65.hex_64.Def_MWMSLagrange_Instance_Valid
 -- name    : MWMSLagrange_Instance_Valid
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:01:34.767332+00:00
 -- url     : https://prove2.me/theorems/656417e4-a55c-4b02-95f7-65e3cd7f5eb3
 -- title:

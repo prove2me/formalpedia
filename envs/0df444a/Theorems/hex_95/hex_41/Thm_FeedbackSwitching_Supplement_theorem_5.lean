@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_95.hex_41.Thm_FeedbackSwitching_Supplement_theorem_5
 -- name    : FeedbackSwitching.Supplement.theorem_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:20:49.796188+00:00
 -- url     : https://prove2.me/theorems/9541e4ad-eb71-4eb0-b180-3a7a37a61e60
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_42.hex_28.Def_DelayedGamesMAO_IsMAOOMDRun
 -- name    : DelayedGamesMAO_IsMAOOMDRun
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:32:17.555799+00:00
 -- url     : https://prove2.me/theorems/4228aeb9-d269-4ccd-940c-9eec7eeb7034
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_54.hex_3e.Thm_PersuasionNetworks_lemma_4_c3
 -- name    : PersuasionNetworks.lemma_4_c3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:30:38.943476+00:00
 -- url     : https://prove2.me/theorems/543e6bbb-4993-4c42-96dd-51ced8b1b53e
 -- title:

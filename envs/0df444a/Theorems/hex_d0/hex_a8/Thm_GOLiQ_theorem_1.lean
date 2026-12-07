@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d0.hex_a8.Thm_GOLiQ_theorem_1
 -- name    : GOLiQ.theorem_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:53:59.232417+00:00
 -- url     : https://prove2.me/theorems/d0a87f64-2818-4234-af9f-4eb85c7625ce
 -- title:

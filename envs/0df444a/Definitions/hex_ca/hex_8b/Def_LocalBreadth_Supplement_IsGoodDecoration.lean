@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ca.hex_8b.Def_LocalBreadth_Supplement_IsGoodDecoration
 -- name    : LocalBreadth_Supplement_IsGoodDecoration
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:23:12.326843+00:00
 -- url     : https://prove2.me/theorems/ca8bfc51-fc15-4303-ba0f-819651309172
 -- title:

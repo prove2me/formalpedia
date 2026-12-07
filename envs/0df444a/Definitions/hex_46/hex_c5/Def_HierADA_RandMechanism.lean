@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_46.hex_c5.Def_HierADA_RandMechanism
 -- name    : HierADA_RandMechanism
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:57:22.507354+00:00
 -- url     : https://prove2.me/theorems/46c53855-5e91-47e8-970d-47f598b3d78e
 -- title:

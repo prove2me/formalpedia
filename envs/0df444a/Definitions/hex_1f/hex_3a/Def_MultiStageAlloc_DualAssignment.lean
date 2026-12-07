@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1f.hex_3a.Def_MultiStageAlloc_DualAssignment
 -- name    : MultiStageAlloc_DualAssignment
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:33:00.769206+00:00
 -- url     : https://prove2.me/theorems/1f3a1431-1af2-4b25-8d1b-f8e5839cf09d
 -- title:

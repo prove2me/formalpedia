@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_53.hex_c1.Thm_DQILocal_Recon_Supplement_theorem_7_7
 -- name    : DQILocal.Recon.Supplement.theorem_7_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:03:57.866762+00:00
 -- url     : https://prove2.me/theorems/53c10bbc-9906-42bf-a04c-78d3fd562731
 -- title:

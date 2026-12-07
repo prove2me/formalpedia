@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b8.hex_71.Def_SpectrumLB_jmGA
 -- name    : SpectrumLB_jmGA
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:36:16.222782+00:00
 -- url     : https://prove2.me/theorems/b87147c7-650e-46b6-96f3-70640bbe4eca
 -- title:

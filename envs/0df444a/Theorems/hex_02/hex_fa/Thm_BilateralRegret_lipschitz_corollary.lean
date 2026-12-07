@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_02.hex_fa.Thm_BilateralRegret_lipschitz_corollary
 -- name    : BilateralRegret.lipschitz_corollary
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:13:02.291503+00:00
 -- url     : https://prove2.me/theorems/02fa9609-4a1c-4d9d-8fbb-91fc3d6b0b81
 -- title:

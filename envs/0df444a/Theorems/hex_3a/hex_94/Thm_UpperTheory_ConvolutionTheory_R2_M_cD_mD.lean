@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_94.Thm_UpperTheory_ConvolutionTheory_R2_M_cD_mD
 -- name    : UpperTheory.ConvolutionTheory.R2.M.cD_mD
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:43:25.984689+00:00
 -- url     : https://prove2.me/theorems/3a94f11c-1aa2-5233-8e8a-52ad2698b4bc

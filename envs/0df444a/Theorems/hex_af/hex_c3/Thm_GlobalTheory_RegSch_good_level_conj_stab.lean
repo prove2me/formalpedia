@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_c3.Thm_GlobalTheory_RegSch_good_level_conj_stab
 -- name    : GlobalTheory.RegSch.good_level_conj_stab
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:54:34.36348+00:00
 -- url     : https://prove2.me/theorems/afc3cc5f-61db-551e-99af-6252b5e6157b

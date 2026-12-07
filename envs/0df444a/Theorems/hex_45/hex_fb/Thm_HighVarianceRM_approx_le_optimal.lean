@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_45.hex_fb.Thm_HighVarianceRM_approx_le_optimal
 -- name    : HighVarianceRM.approx_le_optimal
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:13:55.123551+00:00
 -- url     : https://prove2.me/theorems/45fb2ec4-c23c-41ba-b38c-d1d253f8a33c
 -- title:

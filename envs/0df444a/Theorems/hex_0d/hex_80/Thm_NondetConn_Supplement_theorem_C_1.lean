@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_0d.hex_80.Thm_NondetConn_Supplement_theorem_C_1
 -- name    : NondetConn.Supplement.theorem_C_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T04:14:43.901046+00:00
 -- url     : https://prove2.me/theorems/0d8095b1-cc47-40b9-b9a2-afe7e51e3940
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ed.hex_4e.Def_EffHorizonProphet_Supplement_rewardG
 -- name    : EffHorizonProphet_Supplement_rewardG
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T10:01:47.645962+00:00
 -- url     : https://prove2.me/theorems/ed4eb1cd-d1e2-45fa-86c9-76e17c398bc1
 -- title:

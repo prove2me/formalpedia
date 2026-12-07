@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_7f.Thm_GlobalTheory_KapOrb_CptInt_mem_cptPart_iff_torusOf_mem_intUnits
 -- name    : GlobalTheory.KapOrb.CptInt.mem_cptPart_iff_torusOf_mem_intUnits
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:41:32.757561+00:00
 -- url     : https://prove2.me/theorems/cc7f996e-df93-5e33-b888-e50a7f3eb5ec

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_bf.Thm_Formalism_L2_GlobalTheoryTheory_Br_norm_bound_of_injective_stable
 -- name    : Formalism.L2.GlobalTheoryTheory.Br.norm_bound_of_injective_stable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:20:15.964461+00:00
 -- url     : https://prove2.me/theorems/53bf3ec7-ad05-5a92-8097-aa11c7e71782

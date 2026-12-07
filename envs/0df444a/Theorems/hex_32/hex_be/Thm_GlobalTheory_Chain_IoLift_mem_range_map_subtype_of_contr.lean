@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_be.Thm_GlobalTheory_Chain_IoLift_mem_range_map_subtype_of_contr
 -- name    : GlobalTheory.Chain.IoLift.mem_range_map_subtype_of_contr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T19:56:30.806321+00:00
 -- url     : https://prove2.me/theorems/32be5539-dd4d-56a9-99e0-3d8d64669216

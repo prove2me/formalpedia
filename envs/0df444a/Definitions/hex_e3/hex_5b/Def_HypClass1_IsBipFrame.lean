@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e3.hex_5b.Def_HypClass1_IsBipFrame
 -- name    : HypClass1_IsBipFrame
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:19:47.095538+00:00
 -- url     : https://prove2.me/theorems/e35bbf3b-35dc-4e79-9e8d-b52c88ac8f70
 -- title:

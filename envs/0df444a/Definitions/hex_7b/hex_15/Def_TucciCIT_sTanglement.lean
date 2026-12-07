@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7b.hex_15.Def_TucciCIT_sTanglement
 -- name    : TucciCIT_sTanglement
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:28:40.96937+00:00
 -- url     : https://prove2.me/theorems/7b152898-0b20-4e7b-998e-0d7dd21ccd35
 -- title:

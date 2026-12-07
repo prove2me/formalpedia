@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_d0.Thm_GlobalTheory_T_adapted_planes_darboux_reordering
 -- name    : GlobalTheory.T.adapted_planes_darboux_reordering
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T05:23:38.839818+00:00
 -- url     : https://prove2.me/theorems/28d0e66a-8c9e-511e-9c4d-904f4ea6d142

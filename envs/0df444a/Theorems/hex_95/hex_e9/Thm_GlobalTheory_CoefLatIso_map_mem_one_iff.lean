@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_e9.Thm_GlobalTheory_CoefLatIso_map_mem_one_iff
 -- name    : GlobalTheory.CoefLatIso.map_mem_one_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:24:22.442537+00:00
 -- url     : https://prove2.me/theorems/95e9be20-db48-51f5-9763-ef04e58d34d7

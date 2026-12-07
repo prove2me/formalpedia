@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ad.hex_7f.Def_GeomRescale_IsSortedBy
 -- name    : GeomRescale_IsSortedBy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:13:38.232503+00:00
 -- url     : https://prove2.me/theorems/ad7f4209-f9da-474f-befc-1470e3043888
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_41.hex_3e.Def_DesignTest_Supplement_UNAC
 -- name    : DesignTest_Supplement_UNAC
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:04:31.531175+00:00
 -- url     : https://prove2.me/theorems/413ef0b0-d21b-4d07-9052-69eea76821dc
 -- title:

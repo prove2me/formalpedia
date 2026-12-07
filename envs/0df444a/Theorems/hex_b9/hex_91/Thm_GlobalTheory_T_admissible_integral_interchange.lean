@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_91.Thm_GlobalTheory_T_admissible_integral_interchange
 -- name    : GlobalTheory.T.admissible_integral_interchange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:02:45.831036+00:00
 -- url     : https://prove2.me/theorems/b99145b0-b0e5-5e0f-a898-e3869a02f464

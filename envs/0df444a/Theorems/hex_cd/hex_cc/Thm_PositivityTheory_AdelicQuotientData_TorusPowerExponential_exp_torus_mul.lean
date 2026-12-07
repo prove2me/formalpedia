@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_cc.Thm_PositivityTheory_AdelicQuotientData_TorusPowerExponential_exp_torus_mul
 -- name    : PositivityTheory.AdelicQuotientData.TorusPowerExponential.exp_torus_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:29:34.480845+00:00
 -- url     : https://prove2.me/theorems/cdcc65e4-125f-5c1b-94c2-585f3c01a623

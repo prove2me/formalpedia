@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6a.hex_5f.Def_AggCG_Supplement_linkageHierarchy
 -- name    : AggCG_Supplement_linkageHierarchy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T23:20:22.604943+00:00
 -- url     : https://prove2.me/theorems/6a5fab41-b233-4be7-8b55-854b5d5d5e78
 -- title:

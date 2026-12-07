@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f9.hex_60.Def_LindbladShallow_dnorm
 -- name    : LindbladShallow_dnorm
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T04:10:56.406203+00:00
 -- url     : https://prove2.me/theorems/f9603d01-5533-4719-91ec-2b93c8815fe2
 -- title:

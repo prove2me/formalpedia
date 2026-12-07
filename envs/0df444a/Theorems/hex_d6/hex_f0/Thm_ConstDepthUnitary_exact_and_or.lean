@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d6.hex_f0.Thm_ConstDepthUnitary_exact_and_or
 -- name    : ConstDepthUnitary.exact_and_or
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:47:52.764269+00:00
 -- url     : https://prove2.me/theorems/d6f0e760-e5d1-451f-9d9f-b83783c627dc
 -- title:

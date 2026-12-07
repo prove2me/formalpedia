@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_64.hex_5a.Thm_SpencerEight_Supplement_theorem_7_1
 -- name    : SpencerEight.Supplement.theorem_7_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T23:52:12.29291+00:00
 -- url     : https://prove2.me/theorems/645ab751-68aa-47f4-af73-983c4316f2c7
 -- title:

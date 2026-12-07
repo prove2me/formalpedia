@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_24.Thm_MinimaxInterventions1429_Separable_interval_search
 -- name    : MinimaxInterventions1429.Separable.interval_search
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-10T07:56:09.871936+00:00
 -- url     : https://prove2.me/theorems/9b24e080-3c50-4fc2-826c-f05b8b32ce9e

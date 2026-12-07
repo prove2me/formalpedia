@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3e.hex_0d.Def_MWCSherali_IsNormalized
 -- name    : MWCSherali_IsNormalized
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:11:27.821081+00:00
 -- url     : https://prove2.me/theorems/3e0d8066-f681-44b3-a50e-e4748e6536c4
 -- title:

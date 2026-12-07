@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e2.hex_35.Def_RestrictedDec_Supplement_Simulates
 -- name    : RestrictedDec_Supplement_Simulates
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T13:25:26.030491+00:00
 -- url     : https://prove2.me/theorems/e2353da3-9d08-4fd1-adaf-b5564c2d4c65
 -- title:

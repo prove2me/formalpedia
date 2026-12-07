@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_68.hex_0c.Def_SetDefinedGraphs_Clauses
 -- name    : SetDefinedGraphs_Clauses
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T22:24:49.377434+00:00
 -- url     : https://prove2.me/theorems/680c3c0e-c066-49ae-adce-f14bfb5253d0
 -- title:

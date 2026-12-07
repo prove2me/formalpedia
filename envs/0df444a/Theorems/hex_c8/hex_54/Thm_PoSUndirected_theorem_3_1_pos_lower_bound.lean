@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c8.hex_54.Thm_PoSUndirected_theorem_3_1_pos_lower_bound
 -- name    : PoSUndirected.theorem_3_1_pos_lower_bound
 -- status  : Disproved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:58:38.418692+00:00
 -- url     : https://prove2.me/theorems/c854d9ae-81f3-4d84-8718-9a5383bc5cbf
 -- title:

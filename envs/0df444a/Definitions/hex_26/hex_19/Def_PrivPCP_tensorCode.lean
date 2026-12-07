@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_26.hex_19.Def_PrivPCP_tensorCode
 -- name    : PrivPCP_tensorCode
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T21:42:46.349196+00:00
 -- url     : https://prove2.me/theorems/2619dc39-bc06-4ca6-9eac-dd9d90ab393e
 -- title:

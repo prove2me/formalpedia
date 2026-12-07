@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fd.hex_34.Def_PConeEB_IsPPS
 -- name    : PConeEB_IsPPS
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:31:57.267601+00:00
 -- url     : https://prove2.me/theorems/fd342736-4ab7-4503-b983-8fed2af47bd6
 -- title:

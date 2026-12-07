@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_23.hex_69.Thm_ABPOnline_lemma_B_1
 -- name    : ABPOnline.lemma_B_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:56:50.799205+00:00
 -- url     : https://prove2.me/theorems/23690d23-8760-4caf-88b7-8162580839af
 -- title:

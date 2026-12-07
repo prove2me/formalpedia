@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_28.hex_71.Def_CutRankSched_Supplement_gSpaceBound
 -- name    : CutRankSched_Supplement_gSpaceBound
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:47:48.089004+00:00
 -- url     : https://prove2.me/theorems/287188be-cb52-4841-8229-06c16697063f
 -- title:

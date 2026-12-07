@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_db.hex_68.Def_PunctSketch_altFingerprint
 -- name    : PunctSketch_altFingerprint
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:43:27.588839+00:00
 -- url     : https://prove2.me/theorems/db6802f5-b473-4352-9eed-53e1aa83ed5f
 -- title:

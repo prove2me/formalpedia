@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_cd.Thm_PositivityTheory_RgBcC_Bridge_along_zero
 -- name    : PositivityTheory.RgBcC.Bridge.along_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:20:20.943234+00:00
 -- url     : https://prove2.me/theorems/30cdb133-8a17-5fde-8edc-d1db37b8a1e2

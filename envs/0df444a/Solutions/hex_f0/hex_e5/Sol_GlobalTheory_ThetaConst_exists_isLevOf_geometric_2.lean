@@ -1,0 +1,39 @@
+-- Prove2me | solution 2 for GlobalTheory.ThetaConst.exists_isLevOf_geometric
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-1
+-- created : 2026-12-06T13:40:35.618479+00:00
+-- url     : https://prove2.me/submissions/d1850677-b166-4dde-9876-33407d73b6ae
+
+import Mathlib
+import Definitions.hex_08.hex_0b.Def_Development_AbelianVarietyTheory_Proofs_CuspFormEvaluations_FullLinearLevelCoverBaseChangeTorsor
+import Definitions.hex_61.hex_44.Def_Development_AbelianVarietyTheory_Proofs_CuspFormEvaluations_UniversalWeilPairingPullbackExistsUnique
+import Definitions.hex_5e.hex_a2.Def_Development_AbelianVarietyTheory_Proofs_CuspFormEvaluations_ConnectionLinearInSection
+import Definitions.hex_6b.hex_ce.Def_Development_AbelianVarietyTheory_Proofs_UniformizationProofs_AllUniformizationLawsHold
+import Definitions.hex_b4.hex_32.Def_Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_ExistsUniqueWeilIs
+import Definitions.hex_5c.hex_04.Def_Development_AbelianVarietyTheory_Definitions_Divisors_ExistsIsLevWithGeometric
+import Theorems.hex_5b.hex_55.Thm_GlobalTheory_ThetaConst_isPrimitiveRoot_rootOn
+import Theorems.hex_2b.hex_98.Thm_GlobalTheory_ThetaConst_exists_isLevWith_geometric
+import Theorems.hex_5b.hex_cf.Thm_GlobalTheory_IsGradedMap_id
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+set_option autoImplicit false
+noncomputable section
+open GlobalTheory GlobalTheory.ThetaConst
+open AlgebraicGeometry CategoryTheory Limits MonoidalCategory CartesianMonoidalCategory MonObj NumberField
+open ReciprocityTheory.ChartRestriction.G ReciprocityTheory.ChartRestriction.G.Semi ReciprocityTheory.ChartRestriction.G.Out ReciprocityTheory.ChartRestriction.G.Geo.Tor Formalism.L2.Pj GlobalTheory.EtaForm
+attribute [local instance] Over.cartesianMonoidalCategory
+variable {E : Type} [Field E] [NumberField E] [IsCMField E] {H : Host E} {Dw : Datum H} {l : Level H}
+variable (Xo : Moduli Dw l) (c : Coeff l)
+namespace GlobalTheory.ThetaConst
+theorem _root_.solution {k : ℕ} (hk : k ∣ l.M) {K : Type} [Field K] [IsAlgClosed K] [Algebra c.F K]
+    (x0 : Sp K ⟶ Xo.X) : ∃ ev, IsLevOf Xo c k x0 ev :=
+  (exists_isLevWith_geometric Xo hk x0 (isPrimitiveRoot_rootOn c hk K (RingHom.id K))).imp fun _ h => ⟨hk, h⟩
+end GlobalTheory.ThetaConst

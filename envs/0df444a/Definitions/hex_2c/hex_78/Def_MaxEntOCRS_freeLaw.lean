@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2c.hex_78.Def_MaxEntOCRS_freeLaw
 -- name    : MaxEntOCRS_freeLaw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:33:58.893293+00:00
 -- url     : https://prove2.me/theorems/2c784c5c-91e7-4004-ad77-e5b1c2bf2b53
 -- title:

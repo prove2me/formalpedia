@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_8d.Thm_Formalism_IndefR_Fin_splitLin_of
 -- name    : Formalism.IndefR.Fin.splitLin_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T18:45:59.877321+00:00
 -- url     : https://prove2.me/theorems/c68d5b68-7eb0-5051-9426-7ad8103d68c5

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_13.hex_aa.Def_NAMatchEst_Supplement_hSeq
 -- name    : NAMatchEst_Supplement_hSeq
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:36:22.471009+00:00
 -- url     : https://prove2.me/theorems/13aa33ef-a780-4e1f-a880-5a314b1e9277
 -- title:

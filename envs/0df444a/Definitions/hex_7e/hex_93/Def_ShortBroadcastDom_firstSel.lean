@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7e.hex_93.Def_ShortBroadcastDom_firstSel
 -- name    : ShortBroadcastDom_firstSel
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:27:43.877614+00:00
 -- url     : https://prove2.me/theorems/7e934178-2e41-4cfb-b417-a973acd6be6b
 -- title:

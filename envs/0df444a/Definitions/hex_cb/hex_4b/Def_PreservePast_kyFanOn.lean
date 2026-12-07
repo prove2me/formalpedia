@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cb.hex_4b.Def_PreservePast_kyFanOn
 -- name    : PreservePast_kyFanOn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T10:39:32.339687+00:00
 -- url     : https://prove2.me/theorems/cb4b17f1-b079-484c-8b4f-af96e3dec282
 -- title:

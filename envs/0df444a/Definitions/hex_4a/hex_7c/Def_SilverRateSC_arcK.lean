@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4a.hex_7c.Def_SilverRateSC_arcK
 -- name    : SilverRateSC_arcK
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:45:44.730548+00:00
 -- url     : https://prove2.me/theorems/4a7c967d-a15f-4ed9-ac38-6748baf2fb05
 -- title:

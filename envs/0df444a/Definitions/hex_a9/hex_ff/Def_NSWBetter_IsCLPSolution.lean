@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a9.hex_ff.Def_NSWBetter_IsCLPSolution
 -- name    : NSWBetter_IsCLPSolution
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:51:11.368935+00:00
 -- url     : https://prove2.me/theorems/a9ff3d30-7247-42ba-b940-5331afec465f
 -- title:

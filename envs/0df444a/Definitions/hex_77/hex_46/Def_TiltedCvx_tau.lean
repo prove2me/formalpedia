@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_77.hex_46.Def_TiltedCvx_tau
 -- name    : TiltedCvx_tau
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:39:12.743199+00:00
 -- url     : https://prove2.me/theorems/7746d457-fcde-4e38-8e45-4850a3b6b068
 -- title:

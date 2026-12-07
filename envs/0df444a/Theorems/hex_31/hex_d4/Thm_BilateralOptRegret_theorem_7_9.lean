@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_31.hex_d4.Thm_BilateralOptRegret_theorem_7_9
 -- name    : BilateralOptRegret.theorem_7_9
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:43:08.103498+00:00
 -- url     : https://prove2.me/theorems/31d4fec1-1d89-4964-b4ea-75befbf014ac
 -- title:

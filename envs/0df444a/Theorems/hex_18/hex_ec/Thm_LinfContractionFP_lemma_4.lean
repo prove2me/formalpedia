@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_18.hex_ec.Thm_LinfContractionFP_lemma_4
 -- name    : LinfContractionFP.lemma_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:16:16.095204+00:00
 -- url     : https://prove2.me/theorems/18ec1b6b-76bb-4b6d-ba6d-1ba2f6fd014d
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f8.hex_27.Def_RollingProbeQN_Convex_iterQueries
 -- name    : RollingProbeQN_Convex_iterQueries
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:27:42.943914+00:00
 -- url     : https://prove2.me/theorems/f8277967-95e0-4110-a9c0-3f5c641a39d3
 -- title:

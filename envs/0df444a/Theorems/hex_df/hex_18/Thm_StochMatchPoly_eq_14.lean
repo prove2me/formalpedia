@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_df.hex_18.Thm_StochMatchPoly_eq_14
 -- name    : StochMatchPoly.eq_14
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:32:31.793609+00:00
 -- url     : https://prove2.me/theorems/df18ef55-59d4-40dc-8541-e73b7256b5e0
 -- title:

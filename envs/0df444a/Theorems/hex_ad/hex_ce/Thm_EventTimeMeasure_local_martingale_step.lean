@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ad.hex_ce.Thm_EventTimeMeasure_local_martingale_step
 -- name    : EventTimeMeasure.local_martingale_step
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T20:25:37.372791+00:00
 -- url     : https://prove2.me/theorems/adce0092-70e2-4098-80f0-b5d4992fec9b
 -- title:

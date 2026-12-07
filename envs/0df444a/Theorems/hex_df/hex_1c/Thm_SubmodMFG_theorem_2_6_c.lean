@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_df.hex_1c.Thm_SubmodMFG_theorem_2_6_c
 -- name    : SubmodMFG.theorem_2_6_c
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:18:10.729132+00:00
 -- url     : https://prove2.me/theorems/df1c343d-60f5-4b61-b432-e062becaac9d
 -- title:

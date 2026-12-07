@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e9.hex_ce.Def_QBFBackdoor_PrefixHolds
 -- name    : QBFBackdoor_PrefixHolds
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:31:16.9637+00:00
 -- url     : https://prove2.me/theorems/e9ce2bae-f7a9-45f8-8db9-afcaa6de5615
 -- title:

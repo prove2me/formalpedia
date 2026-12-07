@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c3.hex_e9.Def_FOMCMonDep_VCDimLE
 -- name    : FOMCMonDep_VCDimLE
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:22:23.405194+00:00
 -- url     : https://prove2.me/theorems/c3e9ae03-a5fe-4563-b26e-d8019a15ab9c
 -- title:

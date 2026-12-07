@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_17.hex_b2.Def_SymCircMM_WCircuit_IsBilinear
 -- name    : SymCircMM_WCircuit_IsBilinear
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T17:31:34.593565+00:00
 -- url     : https://prove2.me/theorems/17b2fc5e-ff11-452c-8fd8-2a0351522654
 -- title:

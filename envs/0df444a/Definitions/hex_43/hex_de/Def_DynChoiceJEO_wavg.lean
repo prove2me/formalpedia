@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_43.hex_de.Def_DynChoiceJEO_wavg
 -- name    : DynChoiceJEO_wavg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:38:41.903278+00:00
 -- url     : https://prove2.me/theorems/43dea568-0bb5-4c0c-a89a-d97310a7b7bb
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c0.hex_aa.Thm_QuadPTFLearn_theorem_5_1
 -- name    : QuadPTFLearn.theorem_5_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:22:54.246506+00:00
 -- url     : https://prove2.me/theorems/c0aa86b6-da81-4bbf-8268-a169dba3b4a7
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_f1.Thm_Formalism_L2_SG_Pf_ProdEApprox_cong_at
 -- name    : Formalism.L2.SG.Pf.ProdEApprox.cong_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T22:58:33.362306+00:00
 -- url     : https://prove2.me/theorems/04f19f6e-2291-5cdb-a412-58a4df8d6828

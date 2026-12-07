@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_3f.Thm_GlobalTheory_UnipCompact_dec_adelic
 -- name    : GlobalTheory.UnipCompact.dec_adelic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:26:03.308017+00:00
 -- url     : https://prove2.me/theorems/913fd499-8718-57ae-807a-9cb888cfbadb

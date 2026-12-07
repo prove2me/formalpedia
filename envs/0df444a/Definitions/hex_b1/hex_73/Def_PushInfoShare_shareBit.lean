@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b1.hex_73.Def_PushInfoShare_shareBit
 -- name    : PushInfoShare_shareBit
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:45:38.388974+00:00
 -- url     : https://prove2.me/theorems/b173088f-1a66-4067-8e7c-db3bd0c24bff
 -- title:

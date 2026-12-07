@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_19.Thm_GlobalTheory_SeriesTie_mem_range_realRd_iff
 -- name    : GlobalTheory.SeriesTie.mem_range_realRd_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:59:39.628087+00:00
 -- url     : https://prove2.me/theorems/2119ae54-c9aa-5d3e-bc84-a025206198b4

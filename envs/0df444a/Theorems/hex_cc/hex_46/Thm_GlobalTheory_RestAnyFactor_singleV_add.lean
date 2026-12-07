@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_46.Thm_GlobalTheory_RestAnyFactor_singleV_add
 -- name    : GlobalTheory.RestAnyFactor.singleV_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:00:11.409869+00:00
 -- url     : https://prove2.me/theorems/cc460d97-a9f2-598d-bcb5-0ab467fc0659

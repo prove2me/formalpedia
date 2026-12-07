@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_25.hex_46.Def_BilateralProfitRegular_ConvexBandit
 -- name    : BilateralProfitRegular_ConvexBandit
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-13T19:18:24.088801+00:00
 -- url     : https://prove2.me/theorems/2546f96e-75cf-440c-b478-9210621b208b
 -- title:

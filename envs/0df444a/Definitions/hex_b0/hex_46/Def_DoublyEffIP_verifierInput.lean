@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b0.hex_46.Def_DoublyEffIP_verifierInput
 -- name    : DoublyEffIP_verifierInput
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:16:01.802368+00:00
 -- url     : https://prove2.me/theorems/b046d45a-a6d2-42cd-9ccc-39dede8c213f
 -- title:

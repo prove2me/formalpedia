@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9b.hex_66.Thm_PoSUndirected_section_A_4_opt_tree
 -- name    : PoSUndirected.section_A_4_opt_tree
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T08:00:52.076213+00:00
 -- url     : https://prove2.me/theorems/9b6608be-37f6-4eae-93bb-5e4e4484373c
 -- title:

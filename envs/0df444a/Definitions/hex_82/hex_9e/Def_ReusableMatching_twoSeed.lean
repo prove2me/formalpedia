@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_82.hex_9e.Def_ReusableMatching_twoSeed
 -- name    : ReusableMatching_twoSeed
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:31:24.762749+00:00
 -- url     : https://prove2.me/theorems/829e8360-550f-4937-bd04-a363d9171ce9
 -- title:

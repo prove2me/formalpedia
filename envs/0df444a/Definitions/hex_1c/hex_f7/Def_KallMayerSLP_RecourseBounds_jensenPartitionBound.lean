@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1c.hex_f7.Def_KallMayerSLP_RecourseBounds_jensenPartitionBound
 -- name    : KallMayerSLP_RecourseBounds_jensenPartitionBound
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:11:45.202866+00:00
 -- url     : https://prove2.me/theorems/1cf745a3-40aa-4b9a-9b7f-1fc56cb9eb1f
 -- title:

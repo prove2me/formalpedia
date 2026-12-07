@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d3.hex_35.Def_CosDensity_Supplement_WordStreamAlg
 -- name    : CosDensity_Supplement_WordStreamAlg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T03:16:29.043466+00:00
 -- url     : https://prove2.me/theorems/d33545b6-053d-4625-b50c-cc3afcdd9abd
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_18.hex_19.Def_LatentMixDRO_empR
 -- name    : LatentMixDRO_empR
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:24:34.63244+00:00
 -- url     : https://prove2.me/theorems/1819d077-e0a6-4b0a-96aa-32672d911d89
 -- title:

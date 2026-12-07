@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0d.hex_a8.Def_NCPComm_idealSetup
 -- name    : NCPComm_idealSetup
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:01:56.184909+00:00
 -- url     : https://prove2.me/theorems/0da83753-8e6a-4ac4-ad7e-f3091441290b
 -- title:

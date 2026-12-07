@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a0.hex_ab.Def_BaconThesis_Collective_dfsWeak
 -- name    : BaconThesis_Collective_dfsWeak
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:13:02.345452+00:00
 -- url     : https://prove2.me/theorems/a0abcd98-5786-4966-acf3-2cc917fbdedf
 -- title:

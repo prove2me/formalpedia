@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_dc.hex_9d.Def_AgnosticTNS_Supplement_cwGraph
 -- name    : AgnosticTNS_Supplement_cwGraph
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:32:49.344175+00:00
 -- url     : https://prove2.me/theorems/dc9d8b89-52df-4d26-87f4-f67c73a8d134
 -- title:

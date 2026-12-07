@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_17.Thm_GlobalTheory_FullRankCoinv_JacReduce_rtr_diffSp
 -- name    : GlobalTheory.FullRankCoinv.JacReduce.rtr_diffSp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:41:10.840156+00:00
 -- url     : https://prove2.me/theorems/9617f740-82ad-5e7e-b535-b8fa8e0235a1

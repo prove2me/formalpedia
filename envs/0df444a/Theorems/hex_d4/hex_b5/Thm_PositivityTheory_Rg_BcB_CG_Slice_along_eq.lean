@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_b5.Thm_PositivityTheory_Rg_BcB_CG_Slice_along_eq
 -- name    : PositivityTheory.Rg.BcB.CG.Slice.along_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:20:07.795939+00:00
 -- url     : https://prove2.me/theorems/d4b5d76e-d831-5cdb-953a-3dc97fd29af2

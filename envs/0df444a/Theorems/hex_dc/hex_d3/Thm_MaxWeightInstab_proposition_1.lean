@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_dc.hex_d3.Thm_MaxWeightInstab_proposition_1
 -- name    : MaxWeightInstab.proposition_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:19:17.089461+00:00
 -- url     : https://prove2.me/theorems/dcd3b666-b9a9-42f6-9de9-d32f6145d4d0
 -- title:

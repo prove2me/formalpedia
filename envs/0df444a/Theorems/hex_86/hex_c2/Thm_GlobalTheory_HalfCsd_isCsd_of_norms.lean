@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_c2.Thm_GlobalTheory_HalfCsd_isCsd_of_norms
 -- name    : GlobalTheory.HalfCsd.isCsd_of_norms
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:38:32.763718+00:00
 -- url     : https://prove2.me/theorems/86c2c6d3-64b4-5dbe-96c6-9c74a7cc4c11

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cd.hex_9b.Def_RealAPSP_Machine
 -- name    : RealAPSP_Machine
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:56:22.590441+00:00
 -- url     : https://prove2.me/theorems/cd9b1504-b3be-4e4c-a00d-74f039991c41
 -- title:

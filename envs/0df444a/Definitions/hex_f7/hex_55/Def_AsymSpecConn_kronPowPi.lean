@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f7.hex_55.Def_AsymSpecConn_kronPowPi
 -- name    : AsymSpecConn_kronPowPi
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:39:04.016088+00:00
 -- url     : https://prove2.me/theorems/f7557eb9-22e9-4d2a-b03d-bb00d3a60c19
 -- title:

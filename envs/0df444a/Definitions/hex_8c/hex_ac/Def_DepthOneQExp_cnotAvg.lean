@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8c.hex_ac.Def_DepthOneQExp_cnotAvg
 -- name    : DepthOneQExp_cnotAvg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T02:50:29.294304+00:00
 -- url     : https://prove2.me/theorems/8cacce6c-e183-45d3-9661-5e8931c0c4be
 -- title:

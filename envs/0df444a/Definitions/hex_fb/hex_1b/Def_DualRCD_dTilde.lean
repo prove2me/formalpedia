@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fb.hex_1b.Def_DualRCD_dTilde
 -- name    : DualRCD_dTilde
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:45:35.390981+00:00
 -- url     : https://prove2.me/theorems/fb1b1675-6efe-408a-a506-07b9f1b51c44
 -- title:

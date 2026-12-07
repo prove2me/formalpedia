@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0e.hex_93.Def_CtxSearchTSR_Supplement_Moments
 -- name    : CtxSearchTSR_Supplement_Moments
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:19:44.182889+00:00
 -- url     : https://prove2.me/theorems/0e939d9a-31c0-4f39-8585-9b0eefa52d96
 -- title:

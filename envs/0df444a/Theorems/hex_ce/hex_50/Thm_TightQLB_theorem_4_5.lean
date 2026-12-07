@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ce.hex_50.Thm_TightQLB_theorem_4_5
 -- name    : TightQLB.theorem_4_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:04:08.910371+00:00
 -- url     : https://prove2.me/theorems/ce503bf1-d2f3-4811-8b64-c7d8ba542d6c
 -- title:

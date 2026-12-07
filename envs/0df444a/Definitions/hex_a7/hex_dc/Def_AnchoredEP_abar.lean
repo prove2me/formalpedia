@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a7.hex_dc.Def_AnchoredEP_abar
 -- name    : AnchoredEP_abar
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:35:44.532309+00:00
 -- url     : https://prove2.me/theorems/a7dc4528-d28e-4041-955a-6356a3d7fd20
 -- title:

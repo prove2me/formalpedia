@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_be.hex_cc.Def_SDEConvexOpt_H0
 -- name    : SDEConvexOpt_H0
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:25:58.025984+00:00
 -- url     : https://prove2.me/theorems/becc211b-f34e-434b-b3bc-3a9cb6c04a14
 -- title:

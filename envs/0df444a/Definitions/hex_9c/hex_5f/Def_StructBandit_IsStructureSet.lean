@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9c.hex_5f.Def_StructBandit_IsStructureSet
 -- name    : StructBandit_IsStructureSet
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:31:56.723467+00:00
 -- url     : https://prove2.me/theorems/9c5f01c7-5c98-4eff-9467-c0d01a8114ca
 -- title:

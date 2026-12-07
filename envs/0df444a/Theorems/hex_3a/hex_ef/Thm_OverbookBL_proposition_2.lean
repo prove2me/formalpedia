@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3a.hex_ef.Thm_OverbookBL_proposition_2
 -- name    : OverbookBL.proposition_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:51:16.051301+00:00
 -- url     : https://prove2.me/theorems/3aef9df2-7bf3-4140-bee7-8438dadf9ce9
 -- title:

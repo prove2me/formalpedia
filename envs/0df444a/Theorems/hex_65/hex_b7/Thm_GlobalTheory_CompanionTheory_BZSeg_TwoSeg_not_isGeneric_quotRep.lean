@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_b7.Thm_GlobalTheory_CompanionTheory_BZSeg_TwoSeg_not_isGeneric_quotRep
 -- name    : GlobalTheory.CompanionTheory.BZSeg.TwoSeg.not_isGeneric_quotRep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:33:57.658708+00:00
 -- url     : https://prove2.me/theorems/65b7a983-c1ad-5da5-b6c8-bf22f20e060d

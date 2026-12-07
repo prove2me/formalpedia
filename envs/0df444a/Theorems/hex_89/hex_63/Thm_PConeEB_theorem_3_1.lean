@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_89.hex_63.Thm_PConeEB_theorem_3_1
 -- name    : PConeEB.theorem_3_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:34:09.821726+00:00
 -- url     : https://prove2.me/theorems/89638349-01ac-432a-ae96-a43e4fd57140
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d4.hex_ff.Def_LowDepthPRF_FunctionFamily
 -- name    : LowDepthPRF_FunctionFamily
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:34:43.355725+00:00
 -- url     : https://prove2.me/theorems/d4ff2060-6f02-44a0-9d7b-064c918034b9
 -- title:

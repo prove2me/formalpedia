@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d6.hex_73.Def_ArcFlowBPP_RemovalClosed
 -- name    : ArcFlowBPP_RemovalClosed
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:05:06.902278+00:00
 -- url     : https://prove2.me/theorems/d67346bf-bd5a-4a59-9225-a0da627a042e
 -- title:

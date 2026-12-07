@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9c.hex_95.Def_RedundancyHT_prefixSet
 -- name    : RedundancyHT_prefixSet
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:23:40.715574+00:00
 -- url     : https://prove2.me/theorems/9c95c1e5-686e-4456-a103-6d86afb73b4e
 -- title:

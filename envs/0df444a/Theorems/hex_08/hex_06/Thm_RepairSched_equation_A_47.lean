@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_08.hex_06.Thm_RepairSched_equation_A_47
 -- name    : RepairSched.equation_A_47
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:50:47.703161+00:00
 -- url     : https://prove2.me/theorems/0806a04d-fee4-43fd-bf8a-1e25a7e6c38b
 -- title:

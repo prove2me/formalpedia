@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b1.hex_ad.Thm_WeakStrongMSR_lemma_3_5
 -- name    : WeakStrongMSR.lemma_3_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T08:27:30.543716+00:00
 -- url     : https://prove2.me/theorems/b1ad06ce-268f-4694-b368-44b9f61eb3ce
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_79.Thm_GlobalTheory_FinLatF_hOF_smul_right
 -- name    : GlobalTheory.FinLatF.hOF_smul_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:07:32.511484+00:00
 -- url     : https://prove2.me/theorems/47795edf-0739-5627-b774-05adfa439d9d

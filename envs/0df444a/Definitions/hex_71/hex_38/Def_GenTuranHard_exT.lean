@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_71.hex_38.Def_GenTuranHard_exT
 -- name    : GenTuranHard_exT
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:34:17.988525+00:00
 -- url     : https://prove2.me/theorems/71381c65-7a1f-40c9-85f8-22a9c1fbf088
 -- title:

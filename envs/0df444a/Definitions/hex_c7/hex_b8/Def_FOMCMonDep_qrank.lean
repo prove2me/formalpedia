@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c7.hex_b8.Def_FOMCMonDep_qrank
 -- name    : FOMCMonDep_qrank
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:22:09.080035+00:00
 -- url     : https://prove2.me/theorems/c7b8b24f-606b-4fc2-b0bf-daccc3e73c93
 -- title:

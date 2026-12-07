@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ad.hex_07.Def_SublinearSteiner_Retention
 -- name    : SublinearSteiner_Retention
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:40:51.497192+00:00
 -- url     : https://prove2.me/theorems/ad07bf8f-c309-4d90-83d9-b99d9cf556f5
 -- title:

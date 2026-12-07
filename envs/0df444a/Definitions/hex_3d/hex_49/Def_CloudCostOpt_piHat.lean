@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3d.hex_49.Def_CloudCostOpt_piHat
 -- name    : CloudCostOpt_piHat
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T12:08:50.156531+00:00
 -- url     : https://prove2.me/theorems/3d4925b3-5276-4f16-9ae6-207929567981
 -- title:

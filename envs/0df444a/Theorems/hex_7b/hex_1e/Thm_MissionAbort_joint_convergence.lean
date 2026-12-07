@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7b.hex_1e.Thm_MissionAbort_joint_convergence
 -- name    : MissionAbort.joint_convergence
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:52:06.79351+00:00
 -- url     : https://prove2.me/theorems/7b1e0fe7-159b-42a1-828c-078c09436363
 -- title:

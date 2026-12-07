@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_31.hex_26.Def_BlockBochner_Supplement_mixingTime
 -- name    : BlockBochner_Supplement_mixingTime
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:29:53.733195+00:00
 -- url     : https://prove2.me/theorems/312656bf-d7da-4669-815e-1a8d4dfe3cd3
 -- title:

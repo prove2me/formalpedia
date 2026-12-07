@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_18.hex_2c.Def_CommitFrontRun_StratB_threat
 -- name    : CommitFrontRun_StratB_threat
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:40:12.126011+00:00
 -- url     : https://prove2.me/theorems/182c5a0c-ffe1-4961-811d-4afbac453d32
 -- title:

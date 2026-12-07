@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ba.hex_08.Thm_BaconThesis_Control_eq_3_13
 -- name    : BaconThesis.Control.eq_3_13
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:58:12.968893+00:00
 -- url     : https://prove2.me/theorems/ba08d00d-f064-4a84-afcd-ff5ebfeee1f4
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9a.hex_c1.Def_PlanningProphet_FocalGraph
 -- name    : PlanningProphet_FocalGraph
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:11:45.18292+00:00
 -- url     : https://prove2.me/theorems/9ac18af0-0136-4376-b0ee-a033e60b8e43
 -- title:

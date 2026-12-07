@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_56.hex_1d.Def_MaskingHardness_centered
 -- name    : MaskingHardness_centered
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T02:45:34.67244+00:00
 -- url     : https://prove2.me/theorems/561d3280-deb0-4bfd-9ed1-336ddf5c162d
 -- title:

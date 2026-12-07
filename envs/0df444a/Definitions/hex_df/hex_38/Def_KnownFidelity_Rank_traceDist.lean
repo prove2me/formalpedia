@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_df.hex_38.Def_KnownFidelity_Rank_traceDist
 -- name    : KnownFidelity_Rank_traceDist
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T21:45:40.224201+00:00
 -- url     : https://prove2.me/theorems/df389e49-b08a-40d2-850f-4f471193140a
 -- title:

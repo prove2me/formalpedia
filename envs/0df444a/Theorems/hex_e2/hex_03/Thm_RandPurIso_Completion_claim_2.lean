@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e2.hex_03.Thm_RandPurIso_Completion_claim_2
 -- name    : RandPurIso.Completion.claim_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:32:59.624193+00:00
 -- url     : https://prove2.me/theorems/e203a5c2-91de-4b28-bd0e-5f0050264649
 -- title:

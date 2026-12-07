@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e1.hex_16.Thm_PrettyGoodShadow_eq_26_laplace
 -- name    : PrettyGoodShadow.eq_26_laplace
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:25:46.854361+00:00
 -- url     : https://prove2.me/theorems/e116845f-6cb6-41e4-a9cb-3287449803b1
 -- title:

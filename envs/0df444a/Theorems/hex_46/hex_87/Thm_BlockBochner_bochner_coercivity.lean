@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_46.hex_87.Thm_BlockBochner_bochner_coercivity
 -- name    : BlockBochner.bochner_coercivity
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:38:49.115421+00:00
 -- url     : https://prove2.me/theorems/4687ed6f-fa07-483d-9281-30a848ecd0f9
 -- title:

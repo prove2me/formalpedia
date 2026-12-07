@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fe.hex_28.Def_SparseBatchBandit_gramSum
 -- name    : SparseBatchBandit_gramSum
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:23:04.827855+00:00
 -- url     : https://prove2.me/theorems/fe288802-e679-4df3-9849-b5ce14197a09
 -- title:

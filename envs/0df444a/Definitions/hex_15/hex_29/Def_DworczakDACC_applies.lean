@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_15.hex_29.Def_DworczakDACC_applies
 -- name    : DworczakDACC_applies
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:51:53.147738+00:00
 -- url     : https://prove2.me/theorems/15292453-e723-4142-9fba-bdef165e5917
 -- title:

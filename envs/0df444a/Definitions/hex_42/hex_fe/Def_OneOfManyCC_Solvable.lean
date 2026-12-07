@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_42.hex_fe.Def_OneOfManyCC_Solvable
 -- name    : OneOfManyCC_Solvable
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:53:44.191342+00:00
 -- url     : https://prove2.me/theorems/42fecb6f-9947-4c9b-bf1e-af94c5cbb949
 -- title:

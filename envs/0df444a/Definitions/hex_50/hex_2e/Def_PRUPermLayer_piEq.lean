@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_50.hex_2e.Def_PRUPermLayer_piEq
 -- name    : PRUPermLayer_piEq
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:25:51.670301+00:00
 -- url     : https://prove2.me/theorems/502ede3d-2e23-45f2-b64c-c68f1fce8f91
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ff.hex_bf.Thm_CascadeCC_claim_EC2_permutation
 -- name    : CascadeCC.claim_EC2_permutation
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:34:30.38299+00:00
 -- url     : https://prove2.me/theorems/ffbf944e-9135-4b13-b18d-e73881d19c85
 -- title:

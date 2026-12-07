@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_58.hex_a9.Def_RevRedSAT_restrict
 -- name    : RevRedSAT_restrict
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:47:02.888529+00:00
 -- url     : https://prove2.me/theorems/58a90279-c1a8-4294-bf10-8eb733b44388
 -- title:

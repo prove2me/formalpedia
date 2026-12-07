@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1f.hex_ff.Thm_ImplicitParityWL_Supplement_theorem_10_11
 -- name    : ImplicitParityWL.Supplement.theorem_10_11
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:32:49.4992+00:00
 -- url     : https://prove2.me/theorems/1fffa9f8-7d60-40d5-9598-e74944e98a38
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_47.hex_d4.Def_MosonyiPetz_IsSufficient
 -- name    : MosonyiPetz_IsSufficient
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:42:50.860891+00:00
 -- url     : https://prove2.me/theorems/47d46084-d180-439e-a022-61554ff3f0ac
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ee.hex_91.Def_SelectiveDPT_prodDomain
 -- name    : SelectiveDPT_prodDomain
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:49:34.895923+00:00
 -- url     : https://prove2.me/theorems/ee912ec9-f3e6-40f1-94ad-5ee681109ac1
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_a5.Thm_PositivityTheory_AdelicQuotientData_unitaryGroupGeometricSide_of_quotient_identities
 -- name    : PositivityTheory.AdelicQuotientData.unitaryGroupGeometricSide_of_quotient_identities
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:30:12.314046+00:00
 -- url     : https://prove2.me/theorems/13a54cee-4c9a-5499-973d-9709d3efbaab

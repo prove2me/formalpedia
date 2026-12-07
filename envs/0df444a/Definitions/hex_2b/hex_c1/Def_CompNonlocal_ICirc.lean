@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2b.hex_c1.Def_CompNonlocal_ICirc
 -- name    : CompNonlocal_ICirc
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:39:08.785207+00:00
 -- url     : https://prove2.me/theorems/2bc12aad-4994-473b-8ae6-39c5719377c3
 -- title:

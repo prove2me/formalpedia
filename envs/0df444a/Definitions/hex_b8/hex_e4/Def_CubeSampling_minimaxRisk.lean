@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b8.hex_e4.Def_CubeSampling_minimaxRisk
 -- name    : CubeSampling_minimaxRisk
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:18:55.682522+00:00
 -- url     : https://prove2.me/theorems/b8e42d52-14d4-410d-bd11-b9df274564c1
 -- title:

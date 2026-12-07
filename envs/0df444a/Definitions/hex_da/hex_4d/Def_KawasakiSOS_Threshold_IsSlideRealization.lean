@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_da.hex_4d.Def_KawasakiSOS_Threshold_IsSlideRealization
 -- name    : KawasakiSOS_Threshold_IsSlideRealization
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T21:06:07.73401+00:00
 -- url     : https://prove2.me/theorems/da4d8989-112c-434c-b505-99fc6cb06aac
 -- title:

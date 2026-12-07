@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_73.Thm_GlobalTheory_OppConv_flipFin_of_repFin
 -- name    : GlobalTheory.OppConv.flipFin_of_repFin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T20:48:58.072161+00:00
 -- url     : https://prove2.me/theorems/5973cf1e-f3f3-535d-b786-353deb89e3ae

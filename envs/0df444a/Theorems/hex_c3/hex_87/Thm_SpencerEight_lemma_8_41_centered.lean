@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c3.hex_87.Thm_SpencerEight_lemma_8_41_centered
 -- name    : SpencerEight.lemma_8_41_centered
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:12:38.901938+00:00
 -- url     : https://prove2.me/theorems/c3874ea2-b188-4572-8067-77dc8280739e
 -- title:

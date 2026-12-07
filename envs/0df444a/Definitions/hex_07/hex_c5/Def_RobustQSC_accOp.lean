@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_07.hex_c5.Def_RobustQSC_accOp
 -- name    : RobustQSC_accOp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:48:42.052389+00:00
 -- url     : https://prove2.me/theorems/07c512a5-4677-4931-8247-7b288e152924
 -- title:

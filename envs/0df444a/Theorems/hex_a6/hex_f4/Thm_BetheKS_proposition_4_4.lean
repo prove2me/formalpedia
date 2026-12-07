@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a6.hex_f4.Thm_BetheKS_proposition_4_4
 -- name    : BetheKS.proposition_4_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:36:29.123696+00:00
 -- url     : https://prove2.me/theorems/a6f42f7e-9327-41a2-88e8-20f62d98c667
 -- title:

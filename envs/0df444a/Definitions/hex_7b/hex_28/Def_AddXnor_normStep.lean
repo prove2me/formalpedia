@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7b.hex_28.Def_AddXnor_normStep
 -- name    : AddXnor_normStep
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:56:37.493935+00:00
 -- url     : https://prove2.me/theorems/7b281cc5-8fbd-441b-aa31-45e4914f024f
 -- title:

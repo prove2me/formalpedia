@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_52.hex_02.Thm_OptimalSpectrum_Entangled_theorem_1_1
 -- name    : OptimalSpectrum.Entangled.theorem_1_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:24:02.733498+00:00
 -- url     : https://prove2.me/theorems/52029921-b324-4dd1-8978-b67e7e9a3f53
 -- title:

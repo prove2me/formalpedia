@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_59.hex_26.Def_WagerFairDiv_Model
 -- name    : WagerFairDiv_Model
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:14:30.966677+00:00
 -- url     : https://prove2.me/theorems/5926d878-62d3-44e2-a1b6-c8fd1d169e93
 -- title:

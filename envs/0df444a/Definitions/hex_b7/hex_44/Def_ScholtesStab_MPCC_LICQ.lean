@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b7.hex_44.Def_ScholtesStab_MPCC_LICQ
 -- name    : ScholtesStab_MPCC_LICQ
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:21:37.969478+00:00
 -- url     : https://prove2.me/theorems/b744eb38-d1b3-4ce1-85fc-5b02e6ba5f0e
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_41.Thm_GlobalTheory_PerTwClose_perDecTwT_of_std
 -- name    : GlobalTheory.PerTwClose.perDecTwT_of_std
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:54:03.226642+00:00
 -- url     : https://prove2.me/theorems/9041fca1-3981-5d49-95b9-bb3d8fa4dbf9

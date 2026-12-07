@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7d.hex_53.Thm_DirTeleMC_lemma_3_1
 -- name    : DirTeleMC.lemma_3_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T11:32:48.790898+00:00
 -- url     : https://prove2.me/theorems/7d539f4d-976f-431f-9c67-56471fe35b49
 -- title:

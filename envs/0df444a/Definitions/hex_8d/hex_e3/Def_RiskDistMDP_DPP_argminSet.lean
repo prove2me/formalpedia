@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8d.hex_e3.Def_RiskDistMDP_DPP_argminSet
 -- name    : RiskDistMDP_DPP_argminSet
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:56:26.398196+00:00
 -- url     : https://prove2.me/theorems/8de3f8c0-2060-4343-9a0e-05f8a54a57b2
 -- title:

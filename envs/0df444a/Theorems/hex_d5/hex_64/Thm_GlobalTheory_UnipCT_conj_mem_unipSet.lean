@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_64.Thm_GlobalTheory_UnipCT_conj_mem_unipSet
 -- name    : GlobalTheory.UnipCT.conj_mem_unipSet
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:20:02.485851+00:00
 -- url     : https://prove2.me/theorems/d5644db6-5a93-52a8-b837-100b2f80d988

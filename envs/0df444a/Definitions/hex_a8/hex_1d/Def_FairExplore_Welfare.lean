@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a8.hex_1d.Def_FairExplore_Welfare
 -- name    : FairExplore_Welfare
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:18:02.660763+00:00
 -- url     : https://prove2.me/theorems/a81d028b-b103-4971-9165-dac7c39ab09d
 -- title:

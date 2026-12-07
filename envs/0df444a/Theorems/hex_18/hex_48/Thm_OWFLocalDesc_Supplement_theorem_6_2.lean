@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_18.hex_48.Thm_OWFLocalDesc_Supplement_theorem_6_2
 -- name    : OWFLocalDesc.Supplement.theorem_6_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T16:59:48.697726+00:00
 -- url     : https://prove2.me/theorems/184858af-e965-43be-88ec-c5fb2abf0604
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_39.Thm_GlobalTheory_SiegelIsotr_transpose_mul_col_apply
 -- name    : GlobalTheory.SiegelIsotr.transpose_mul_col_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:14:16.496491+00:00
 -- url     : https://prove2.me/theorems/2b399cea-b93b-5cb8-a818-e079a789128f

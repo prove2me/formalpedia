@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cd.hex_0e.Def_RGMISFast_rankCharge
 -- name    : RGMISFast_rankCharge
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:27:00.048655+00:00
 -- url     : https://prove2.me/theorems/cd0ec80e-08a0-4895-9586-c76e55941f10
 -- title:

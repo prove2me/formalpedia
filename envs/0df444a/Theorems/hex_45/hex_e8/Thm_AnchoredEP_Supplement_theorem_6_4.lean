@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_45.hex_e8.Thm_AnchoredEP_Supplement_theorem_6_4
 -- name    : AnchoredEP.Supplement.theorem_6_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:16:02.887493+00:00
 -- url     : https://prove2.me/theorems/45e89789-4436-40ce-9f55-acd815414991
 -- title:

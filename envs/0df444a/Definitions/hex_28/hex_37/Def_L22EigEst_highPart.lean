@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_28.hex_37.Def_L22EigEst_highPart
 -- name    : L22EigEst_highPart
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T06:14:27.848522+00:00
 -- url     : https://prove2.me/theorems/2837473e-e6e0-4e19-b761-96733b54c279
 -- title:

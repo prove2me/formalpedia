@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_16.hex_be.Def_AggCG_BBSize
 -- name    : AggCG_BBSize
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:07:08.621242+00:00
 -- url     : https://prove2.me/theorems/16be9fe0-8902-4c67-8eb7-2d11f3c27495
 -- title:

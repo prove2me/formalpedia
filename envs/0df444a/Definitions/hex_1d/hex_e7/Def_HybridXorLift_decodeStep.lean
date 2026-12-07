@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1d.hex_e7.Def_HybridXorLift_decodeStep
 -- name    : HybridXorLift_decodeStep
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:12:42.707207+00:00
 -- url     : https://prove2.me/theorems/1de7727e-cb74-49ae-82b1-aa1122c1d7f6
 -- title:

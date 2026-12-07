@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_25.Thm_GlobalTheory_ThKCtFin_LeftInvLevi_levi_mem_ratU
 -- name    : GlobalTheory.ThKCtFin.LeftInvLevi.levi_mem_ratU
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:50:47.498576+00:00
 -- url     : https://prove2.me/theorems/cd251983-4985-5545-b995-707432182c7d

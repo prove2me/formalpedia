@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_f1.Thm_GlobalTheory_T_exists_lift_adapted_basis_quasi_logarithms_frame
 -- name    : GlobalTheory.T.exists_lift_adapted_basis_quasi_logarithms_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:05:07.514863+00:00
 -- url     : https://prove2.me/theorems/d9f13a01-781d-5cd0-ab88-31dd08fafd3f

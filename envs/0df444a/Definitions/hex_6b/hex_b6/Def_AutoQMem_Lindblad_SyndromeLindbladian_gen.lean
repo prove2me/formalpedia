@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6b.hex_b6.Def_AutoQMem_Lindblad_SyndromeLindbladian_gen
 -- name    : AutoQMem_Lindblad_SyndromeLindbladian_gen
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:56:20.185358+00:00
 -- url     : https://prove2.me/theorems/6bb62600-290a-4819-bf0c-de3b1e17f42a
 -- title:

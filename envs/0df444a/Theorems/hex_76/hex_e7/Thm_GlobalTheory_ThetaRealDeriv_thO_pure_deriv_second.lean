@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_e7.Thm_GlobalTheory_ThetaRealDeriv_thO_pure_deriv_second
 -- name    : GlobalTheory.ThetaRealDeriv.thO_pure_deriv_second
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T06:23:45.733941+00:00
 -- url     : https://prove2.me/theorems/76e7107f-e656-5f5c-9c2e-2727016d4b96

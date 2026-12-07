@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_37.hex_ab.Def_TrDegJac_IsMaxAlgIndep
 -- name    : TrDegJac_IsMaxAlgIndep
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:35:30.835006+00:00
 -- url     : https://prove2.me/theorems/37ab45f4-be0a-4783-be03-e6685ef2fd72
 -- title:

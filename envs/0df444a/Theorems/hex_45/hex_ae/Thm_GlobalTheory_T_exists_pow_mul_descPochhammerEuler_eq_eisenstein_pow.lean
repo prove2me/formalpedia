@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_ae.Thm_GlobalTheory_T_exists_pow_mul_descPochhammerEuler_eq_eisenstein_pow
 -- name    : GlobalTheory.T.exists_pow_mul_descPochhammerEuler_eq_eisenstein_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T07:06:08.383483+00:00
 -- url     : https://prove2.me/theorems/45ae3a8f-fd96-5798-98a1-4843f2dae350

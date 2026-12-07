@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_9a.Thm_GlobalTheory_T_groupAverage_restrictedProduct_maxCompact_prod
 -- name    : GlobalTheory.T.groupAverage_restrictedProduct_maxCompact_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:05:29.165961+00:00
 -- url     : https://prove2.me/theorems/e29af2b3-676f-51b7-8138-46ca018120b8

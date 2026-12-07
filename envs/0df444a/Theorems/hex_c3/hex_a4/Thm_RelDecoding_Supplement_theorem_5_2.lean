@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c3.hex_a4.Thm_RelDecoding_Supplement_theorem_5_2
 -- name    : RelDecoding.Supplement.theorem_5_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T14:15:47.151169+00:00
 -- url     : https://prove2.me/theorems/c3a434a7-21a1-46bf-855c-8bf24b5b415b
 -- title:

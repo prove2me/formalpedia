@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_5c.Thm_GlobalTheory_T_admissibleConjugatePairPlaces_eq_self_of_good_chars
 -- name    : GlobalTheory.T.admissibleConjugatePairPlaces_eq_self_of_good_chars
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:03:07.193508+00:00
 -- url     : https://prove2.me/theorems/375c62f7-9717-553c-8b71-79e906bd38dd

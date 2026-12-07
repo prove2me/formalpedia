@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_61.hex_a4.Def_HolevoEntropyGain_IsGaussianChannel
 -- name    : HolevoEntropyGain_IsGaussianChannel
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:19:28.712201+00:00
 -- url     : https://prove2.me/theorems/61a495b7-9c71-42ce-9355-8c9542166826
 -- title:

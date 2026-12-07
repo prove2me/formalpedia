@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d9.hex_0d.Def_TTTSampling_qBound
 -- name    : TTTSampling_qBound
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:36:15.217065+00:00
 -- url     : https://prove2.me/theorems/d90dc047-2ac6-4ff4-aece-1975efb751e0
 -- title:

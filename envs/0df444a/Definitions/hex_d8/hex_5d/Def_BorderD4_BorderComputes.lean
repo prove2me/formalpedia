@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d8.hex_5d.Def_BorderD4_BorderComputes
 -- name    : BorderD4_BorderComputes
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T15:59:05.253531+00:00
 -- url     : https://prove2.me/theorems/d85de6b4-6222-4ecb-b4ce-2c71e0441bf3
 -- title:

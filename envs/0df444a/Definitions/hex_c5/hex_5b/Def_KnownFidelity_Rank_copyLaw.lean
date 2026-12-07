@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c5.hex_5b.Def_KnownFidelity_Rank_copyLaw
 -- name    : KnownFidelity_Rank_copyLaw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T21:45:41.630433+00:00
 -- url     : https://prove2.me/theorems/c55b7b04-6df2-49a7-ba10-6b342ca9a0b7
 -- title:

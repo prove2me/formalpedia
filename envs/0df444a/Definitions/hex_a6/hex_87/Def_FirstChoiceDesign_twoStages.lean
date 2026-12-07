@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a6.hex_87.Def_FirstChoiceDesign_twoStages
 -- name    : FirstChoiceDesign_twoStages
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:25:47.07385+00:00
 -- url     : https://prove2.me/theorems/a6870b0b-b960-4257-8650-85e90ca8b7d1
 -- title:

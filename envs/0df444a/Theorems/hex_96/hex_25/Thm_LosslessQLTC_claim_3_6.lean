@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_96.hex_25.Thm_LosslessQLTC_claim_3_6
 -- name    : LosslessQLTC.claim_3_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:22:14.837147+00:00
 -- url     : https://prove2.me/theorems/9625042c-4fc8-4312-8649-ae2e46b73f32
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a8.hex_b8.Thm_ShrinkingUCB_lemma_2
 -- name    : ShrinkingUCB.lemma_2
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:17:22.37358+00:00
 -- url     : https://prove2.me/theorems/a8b812f5-17c2-4852-8221-da3230a39d34
 -- title:

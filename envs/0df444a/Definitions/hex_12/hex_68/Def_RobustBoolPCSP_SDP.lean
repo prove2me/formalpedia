@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_12.hex_68.Def_RobustBoolPCSP_SDP
 -- name    : RobustBoolPCSP_SDP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:24:22.927317+00:00
 -- url     : https://prove2.me/theorems/12682f0d-28a2-450d-b7aa-0542cb3302ba
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5a.hex_c4.Def_KallMayerSLP_CondExp_mrlInv
 -- name    : KallMayerSLP_CondExp_mrlInv
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:10:30.699684+00:00
 -- url     : https://prove2.me/theorems/5ac49bfa-760e-4542-a486-bc7efc5f61aa
 -- title:

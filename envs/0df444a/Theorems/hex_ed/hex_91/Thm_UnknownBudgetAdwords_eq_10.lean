@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ed.hex_91.Thm_UnknownBudgetAdwords_eq_10
 -- name    : UnknownBudgetAdwords.eq_10
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:23:32.736975+00:00
 -- url     : https://prove2.me/theorems/ed9186b0-d3ee-4206-ab59-50b10e834e9a
 -- title:

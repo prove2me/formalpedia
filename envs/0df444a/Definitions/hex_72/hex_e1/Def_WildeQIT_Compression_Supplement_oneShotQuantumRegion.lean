@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_72.hex_e1.Def_WildeQIT_Compression_Supplement_oneShotQuantumRegion
 -- name    : WildeQIT_Compression_Supplement_oneShotQuantumRegion
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T04:09:31.50079+00:00
 -- url     : https://prove2.me/theorems/72e13cd1-a2da-55d7-ac3d-3e053dbae8c7
 -- title:

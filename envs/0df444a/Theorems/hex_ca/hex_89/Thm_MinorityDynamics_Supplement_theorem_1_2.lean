@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ca.hex_89.Thm_MinorityDynamics_Supplement_theorem_1_2
 -- name    : MinorityDynamics.Supplement.theorem_1_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:03:08.028128+00:00
 -- url     : https://prove2.me/theorems/ca89c2ec-c5ce-4c9d-bc0f-a64f77c08048
 -- title:

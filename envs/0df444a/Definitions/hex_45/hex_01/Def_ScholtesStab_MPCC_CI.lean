@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_45.hex_01.Def_ScholtesStab_MPCC_CI
 -- name    : ScholtesStab_MPCC_CI
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:23:14.06912+00:00
 -- url     : https://prove2.me/theorems/4501ba6f-363e-430d-8750-5f6766b585ac
 -- title:

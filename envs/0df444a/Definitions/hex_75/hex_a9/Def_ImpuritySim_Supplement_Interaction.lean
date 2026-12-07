@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_75.hex_a9.Def_ImpuritySim_Supplement_Interaction
 -- name    : ImpuritySim_Supplement_Interaction
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:31:29.729597+00:00
 -- url     : https://prove2.me/theorems/75a9e77b-ca37-4da6-9695-dacecf035c9c
 -- title:

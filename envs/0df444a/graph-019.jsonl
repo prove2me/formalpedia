@@ -60226,15 +60226,15 @@
 {"parent": "LabelConnected_Treewidth_Witnesses", "child": "LabelConnected_Treewidth_Multigraph", "via": ["statement"]}
 {"parent": "LabelSymmetricCollision215.Collision.claim_4_12", "child": "LabelSymmetricCollision215_Collision_Tensor", "via": ["statement"]}
 {"parent": "LabelSymmetricCollision215.Collision.claim_4_13", "child": "LabelSymmetricCollision215_Collision_Tensor", "via": ["statement"]}
-{"parent": "LabelSymmetricCollision215.Collision.claim_4_8", "child": "LabelSymmetricCollision215_Collision_Tensor", "via": ["statement"]}
-{"parent": "LabelSymmetricCollision215.Collision.claim_4_9", "child": "LabelSymmetricCollision215_Collision_Tensor", "via": ["statement"]}
+{"parent": "LabelSymmetricCollision215.Collision.claim_4_8", "child": "LabelSymmetricCollision215_Collision_Tensor", "via": ["solution", "statement"]}
+{"parent": "LabelSymmetricCollision215.Collision.claim_4_9", "child": "LabelSymmetricCollision215_Collision_Tensor", "via": ["solution", "statement"]}
 {"parent": "LabelSymmetricCollision215.Collision.collision_time_space_lower_bounds", "child": "LabelSymmetricCollision215_Collision_Tensor", "via": ["statement"]}
 {"parent": "LabelSymmetricCollision215.Collision.corollary_4_16", "child": "LabelSymmetricCollision215_Collision_Tensor", "via": ["statement"]}
 {"parent": "LabelSymmetricCollision215.Collision.corollary_4_18", "child": "LabelSymmetricCollision215_Collision_Tensor", "via": ["statement"]}
 {"parent": "LabelSymmetricCollision215.Collision.fact_4_14", "child": "LabelSymmetricCollision215_Collision_Specht", "via": ["statement"]}
 {"parent": "LabelSymmetricCollision215.Collision.lemma_3_2", "child": "LabelSymmetricCollision215_Collision_Tensor", "via": ["statement"]}
-{"parent": "LabelSymmetricCollision215.Collision.lemma_3_3", "child": "LabelSymmetricCollision215_Collision_Tensor", "via": ["statement"]}
-{"parent": "LabelSymmetricCollision215.Collision.lemma_3_4", "child": "LabelSymmetricCollision215_Collision_Tensor", "via": ["statement"]}
+{"parent": "LabelSymmetricCollision215.Collision.lemma_3_3", "child": "LabelSymmetricCollision215_Collision_Tensor", "via": ["solution", "statement"]}
+{"parent": "LabelSymmetricCollision215.Collision.lemma_3_4", "child": "LabelSymmetricCollision215_Collision_Tensor", "via": ["solution", "statement"]}
 {"parent": "LabelSymmetricCollision215.Collision.lemma_3_5", "child": "LabelSymmetricCollision215_Collision_Tensor", "via": ["statement"]}
 {"parent": "LabelSymmetricCollision215.Collision.lemma_3_6", "child": "LabelSymmetricCollision215_Collision_Tensor", "via": ["statement"]}
 {"parent": "LabelSymmetricCollision215.Collision.lemma_4_10", "child": "LabelSymmetricCollision215_Collision_Specht", "via": ["statement"]}
@@ -60667,8 +60667,6 @@
 {"parent": "LanglandsFunctoriality.ramakrishnan_tensor_gl2", "child": "LanglandsFunctoriality_transfer", "via": ["statement"]}
 {"parent": "LanglandsFunctoriality.weil_converse", "child": "LanglandsFunctoriality_automorphic_data", "via": ["statement"]}
 {"parent": "LanglandsFunctoriality.weil_converse", "child": "LanglandsFunctoriality_converse_data", "via": ["statement"]}
-{"parent": "LanglandsFunctorialityGeneral.ckpss_standard_transfer", "child": "GlobalLanglandsSetup", "via": ["statement"]}
-{"parent": "LanglandsFunctorialityGeneral.global_functoriality", "child": "GlobalLanglandsSetup", "via": ["statement"]}
 {"parent": "LanglandsFunctoriality_converse_data", "child": "LanglandsFunctoriality_automorphic_data", "via": ["statement"]}
 {"parent": "LanglandsFunctoriality_transfer", "child": "LanglandsFunctoriality_automorphic_data", "via": ["statement"]}
 {"parent": "LanglandsReciprocity.reciprocity_conjecture", "child": "LanglandsReciprocity_defs", "via": ["statement"]}
@@ -97109,15 +97107,15 @@
 {"parent": "LearnVsOpt_Supplement_Play", "child": "LearnVsOpt_Supplement_Forecaster", "via": ["statement"]}
 {"parent": "LearnVsOpt_Supplement_Weak", "child": "LearnVsOpt_BSE", "via": ["statement"]}
 {"parent": "LearnVsOpt_Supplement_Weak", "child": "LearnVsOpt_Play", "via": ["statement"]}
-{"parent": "LearningBasedRO.Supplement.display_6", "child": "LearningBasedRO_Model", "via": ["statement"]}
-{"parent": "LearningBasedRO.Supplement.display_6", "child": "LearningBasedRO_Supplement_uniformOrderStatLaw", "via": ["statement"]}
-{"parent": "LearningBasedRO.Supplement.display_EC_6", "child": "KallMayerSLP_NormalCC_normalQuantile", "via": ["statement"]}
-{"parent": "LearningBasedRO.Supplement.display_EC_6", "child": "LearningBasedRO_Model", "via": ["statement"]}
-{"parent": "LearningBasedRO.Supplement.theorem_2", "child": "LearningBasedRO_Model", "via": ["statement"]}
-{"parent": "LearningBasedRO.Supplement.theorem_3", "child": "LearningBasedRO_Model", "via": ["statement"]}
-{"parent": "LearningBasedRO.Supplement.theorem_3", "child": "LearningBasedRO_Supplement_Reconstruction", "via": ["statement"]}
-{"parent": "LearningBasedRO.Supplement.theorem_4", "child": "LearningBasedRO_Model", "via": ["statement"]}
-{"parent": "LearningBasedRO.Supplement.theorem_4", "child": "LearningBasedRO_Supplement_Reconstruction", "via": ["statement"]}
+{"parent": "LearningBasedRO.Supplement.display_6", "child": "LearningBasedRO_Model", "via": ["solution", "statement"]}
+{"parent": "LearningBasedRO.Supplement.display_6", "child": "LearningBasedRO_Supplement_uniformOrderStatLaw", "via": ["solution", "statement"]}
+{"parent": "LearningBasedRO.Supplement.display_EC_6", "child": "KallMayerSLP_NormalCC_normalQuantile", "via": ["solution", "statement"]}
+{"parent": "LearningBasedRO.Supplement.display_EC_6", "child": "LearningBasedRO_Model", "via": ["solution", "statement"]}
+{"parent": "LearningBasedRO.Supplement.theorem_2", "child": "LearningBasedRO_Model", "via": ["solution", "statement"]}
+{"parent": "LearningBasedRO.Supplement.theorem_3", "child": "LearningBasedRO_Model", "via": ["solution", "statement"]}
+{"parent": "LearningBasedRO.Supplement.theorem_3", "child": "LearningBasedRO_Supplement_Reconstruction", "via": ["solution", "statement"]}
+{"parent": "LearningBasedRO.Supplement.theorem_4", "child": "LearningBasedRO_Model", "via": ["solution", "statement"]}
+{"parent": "LearningBasedRO.Supplement.theorem_4", "child": "LearningBasedRO_Supplement_Reconstruction", "via": ["solution", "statement"]}
 {"parent": "LearningBasedRO.display_5", "child": "LearningBasedRO.iStar_valid_iff", "via": ["solution"]}
 {"parent": "LearningBasedRO.display_5", "child": "LearningBasedRO.lemma_3", "via": ["solution"]}
 {"parent": "LearningBasedRO.display_5", "child": "LearningBasedRO_Model", "via": ["solution", "statement"]}

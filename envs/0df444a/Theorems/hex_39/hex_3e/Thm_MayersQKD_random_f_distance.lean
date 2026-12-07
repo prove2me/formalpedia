@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_39.hex_3e.Thm_MayersQKD_random_f_distance
 -- name    : MayersQKD.random_f_distance
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:42:37.265888+00:00
 -- url     : https://prove2.me/theorems/393e7483-6af6-4d86-a503-87dd8e3c87cd
 -- title:

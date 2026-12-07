@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cf.hex_4d.Def_RainsSep_Distill_polyBprime
 -- name    : RainsSep_Distill_polyBprime
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T15:59:06.840928+00:00
 -- url     : https://prove2.me/theorems/cf4da987-053f-4420-bbb9-498edfbf6821
 -- title:

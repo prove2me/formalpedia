@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_10.hex_77.Thm_DepthOptQC_Synth_eq_61
 -- name    : DepthOptQC.Synth.eq_61
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T04:16:57.707901+00:00
 -- url     : https://prove2.me/theorems/1077a455-a2bb-40df-9018-509d0cb73deb
 -- title:

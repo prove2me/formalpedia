@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7c.hex_6f.Def_HZTractability_IsThresholdSol
 -- name    : HZTractability_IsThresholdSol
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T04:08:34.834664+00:00
 -- url     : https://prove2.me/theorems/7c6ffdad-00bb-484e-956a-43be440a7c46
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_79.Thm_GlobalTheory_FockJetBound_l1Norm_subD_le_mul_pow
 -- name    : GlobalTheory.FockJetBound.l1Norm_subD_le_mul_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:34:39.587316+00:00
 -- url     : https://prove2.me/theorems/0579863f-6f02-5c34-9b7e-16b43d68c9e6

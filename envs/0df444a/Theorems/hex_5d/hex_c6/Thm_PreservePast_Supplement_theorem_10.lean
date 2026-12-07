@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5d.hex_c6.Thm_PreservePast_Supplement_theorem_10
 -- name    : PreservePast.Supplement.theorem_10
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-22T04:36:19.746948+00:00
 -- url     : https://prove2.me/theorems/5dc6a36e-d8a0-490b-8db2-4a22318aff67
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_be.hex_23.Def_MatrixLeeSidford_Qform
 -- name    : MatrixLeeSidford_Qform
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:36:55.059002+00:00
 -- url     : https://prove2.me/theorems/be236c66-584d-4175-8459-cf4e3affaf88
 -- title:

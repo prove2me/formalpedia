@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b1.hex_ed.Def_GaussToomCook_Step
 -- name    : GaussToomCook_Step
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:45:10.700275+00:00
 -- url     : https://prove2.me/theorems/b1ed2c77-3c10-440d-887a-773fca32b8b2
 -- title:

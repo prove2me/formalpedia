@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f8.hex_56.Thm_LinfContractionFP_Supplement_theorem_2
 -- name    : LinfContractionFP.Supplement.theorem_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T14:52:23.824493+00:00
 -- url     : https://prove2.me/theorems/f85637a8-9a72-4575-9eba-b043f57d6700
 -- title:

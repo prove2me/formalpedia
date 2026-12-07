@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_22.hex_b4.Def_SubexpPrimes_NetDesc
 -- name    : SubexpPrimes_NetDesc
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:57:26.416857+00:00
 -- url     : https://prove2.me/theorems/22b4bd67-6eef-4eca-8919-e18ef788eea8
 -- title:

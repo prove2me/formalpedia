@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d0.hex_64.Def_BinaryQueryLB_PtSpace
 -- name    : BinaryQueryLB_PtSpace
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:42:55.918255+00:00
 -- url     : https://prove2.me/theorems/d06446ce-fe11-42ab-99b4-8cf68f014110
 -- title:

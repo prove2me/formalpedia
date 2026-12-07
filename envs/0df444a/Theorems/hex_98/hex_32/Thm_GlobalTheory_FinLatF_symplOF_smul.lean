@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_32.Thm_GlobalTheory_FinLatF_symplOF_smul
 -- name    : GlobalTheory.FinLatF.symplOF_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:36:41.86243+00:00
 -- url     : https://prove2.me/theorems/9832435a-369c-5873-b109-8e7eef296056

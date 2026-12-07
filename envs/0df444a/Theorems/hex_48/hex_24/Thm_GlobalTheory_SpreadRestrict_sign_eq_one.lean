@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_24.Thm_GlobalTheory_SpreadRestrict_sign_eq_one
 -- name    : GlobalTheory.SpreadRestrict.sign_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:00:47.903317+00:00
 -- url     : https://prove2.me/theorems/4824a4a9-dcd0-545a-83ce-d8398a68eba3

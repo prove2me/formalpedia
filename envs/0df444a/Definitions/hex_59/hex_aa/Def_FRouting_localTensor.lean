@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_59.hex_aa.Def_FRouting_localTensor
 -- name    : FRouting_localTensor
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:09:00.58743+00:00
 -- url     : https://prove2.me/theorems/59aae3ce-7229-4309-9c07-0bcfb8905dbc
 -- title:

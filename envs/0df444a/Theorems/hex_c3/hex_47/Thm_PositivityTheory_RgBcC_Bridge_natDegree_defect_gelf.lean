@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_47.Thm_PositivityTheory_RgBcC_Bridge_natDegree_defect_gelf
 -- name    : PositivityTheory.RgBcC.Bridge.natDegree_defect_gelf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T22:56:31.379363+00:00
 -- url     : https://prove2.me/theorems/c347085a-420a-5c5d-8eb2-342a2e0c99c6

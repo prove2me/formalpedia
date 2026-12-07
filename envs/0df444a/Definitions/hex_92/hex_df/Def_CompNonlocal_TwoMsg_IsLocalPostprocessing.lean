@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_92.hex_df.Def_CompNonlocal_TwoMsg_IsLocalPostprocessing
 -- name    : CompNonlocal_TwoMsg_IsLocalPostprocessing
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:44:42.468683+00:00
 -- url     : https://prove2.me/theorems/92df7bbc-28eb-453b-8d64-cf8e3887bf75
 -- title:

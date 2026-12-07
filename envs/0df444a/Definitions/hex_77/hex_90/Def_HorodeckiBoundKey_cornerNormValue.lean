@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_77.hex_90.Def_HorodeckiBoundKey_cornerNormValue
 -- name    : HorodeckiBoundKey_cornerNormValue
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T03:14:41.456129+00:00
 -- url     : https://prove2.me/theorems/77902003-a905-40f5-828b-60ff48a0ef02
 -- title:

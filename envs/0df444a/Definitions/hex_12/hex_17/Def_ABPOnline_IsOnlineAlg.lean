@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_12.hex_17.Def_ABPOnline_IsOnlineAlg
 -- name    : ABPOnline_IsOnlineAlg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:53:41.194301+00:00
 -- url     : https://prove2.me/theorems/121765ec-a1b5-4ba5-96e7-f779eacae9d4
 -- title:

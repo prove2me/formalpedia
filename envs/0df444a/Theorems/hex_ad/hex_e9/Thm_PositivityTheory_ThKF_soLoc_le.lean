@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_e9.Thm_PositivityTheory_ThKF_soLoc_le
 -- name    : PositivityTheory.ThKF.soLoc_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:36:05.798029+00:00
 -- url     : https://prove2.me/theorems/ade9084c-eddb-5186-a28c-f4c38b741b91

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_73.hex_13.Def_ABPOnline_IsBrownianVec
 -- name    : ABPOnline_IsBrownianVec
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:54:21.360373+00:00
 -- url     : https://prove2.me/theorems/73138636-b502-46f0-8b11-5c91de51553e
 -- title:

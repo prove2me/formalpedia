@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3b.hex_9c.Def_SmoothedNash_IsEpsNash
 -- name    : SmoothedNash_IsEpsNash
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:48:39.572205+00:00
 -- url     : https://prove2.me/theorems/3b9cd22b-6fa4-4414-b49c-220a761896ab
 -- title:

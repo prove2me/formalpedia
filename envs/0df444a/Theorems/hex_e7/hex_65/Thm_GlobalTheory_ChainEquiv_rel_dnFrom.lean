@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_65.Thm_GlobalTheory_ChainEquiv_rel_dnFrom
 -- name    : GlobalTheory.ChainEquiv.rel_dnFrom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:30:07.148719+00:00
 -- url     : https://prove2.me/theorems/e76541a7-8e63-5160-b640-eec4fa080fe3

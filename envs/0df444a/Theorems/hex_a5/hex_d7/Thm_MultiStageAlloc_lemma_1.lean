@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a5.hex_d7.Thm_MultiStageAlloc_lemma_1
 -- name    : MultiStageAlloc.lemma_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:30:34.9057+00:00
 -- url     : https://prove2.me/theorems/a5d763a4-4208-47c1-b771-9a682b3cf95e
 -- title:

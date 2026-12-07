@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6f.hex_a8.Def_SpatialSorting_selected
 -- name    : SpatialSorting_selected
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:46:38.299936+00:00
 -- url     : https://prove2.me/theorems/6fa89a39-4e2e-4dc2-bf81-10b3edeeb137
 -- title:

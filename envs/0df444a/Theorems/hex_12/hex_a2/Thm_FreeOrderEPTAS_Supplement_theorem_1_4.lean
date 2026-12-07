@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_12.hex_a2.Thm_FreeOrderEPTAS_Supplement_theorem_1_4
 -- name    : FreeOrderEPTAS.Supplement.theorem_1_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-26T22:42:54.713548+00:00
 -- url     : https://prove2.me/theorems/12a2b74f-0251-56a9-8728-e9b28c7f0437
 -- title:

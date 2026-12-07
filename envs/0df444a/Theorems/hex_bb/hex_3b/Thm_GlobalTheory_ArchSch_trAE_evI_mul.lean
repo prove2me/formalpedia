@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_3b.Thm_GlobalTheory_ArchSch_trAE_evI_mul
 -- name    : GlobalTheory.ArchSch.trAE_evI_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:20:36.376901+00:00
 -- url     : https://prove2.me/theorems/bb3bd1ca-d41e-5a31-a711-42529f794d93

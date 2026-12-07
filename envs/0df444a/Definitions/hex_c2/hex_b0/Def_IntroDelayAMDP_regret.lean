@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c2.hex_b0.Def_IntroDelayAMDP_regret
 -- name    : IntroDelayAMDP_regret
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:45:09.979195+00:00
 -- url     : https://prove2.me/theorems/c2b0c14f-daf7-4a40-b616-0f061a7e6ebc
 -- title:

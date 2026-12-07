@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_28.Thm_GlobalTheory_BRing_sqz_pow
 -- name    : GlobalTheory.BRing.sqz_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:20:16.02779+00:00
 -- url     : https://prove2.me/theorems/b32876c1-dc1e-54fd-b773-a8901f05f8b9

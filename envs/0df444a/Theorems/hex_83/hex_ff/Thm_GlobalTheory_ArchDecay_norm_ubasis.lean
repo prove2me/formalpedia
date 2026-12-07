@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_ff.Thm_GlobalTheory_ArchDecay_norm_ubasis
 -- name    : GlobalTheory.ArchDecay.norm_ubasis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:18:58.74374+00:00
 -- url     : https://prove2.me/theorems/83ff3543-9b34-5454-904a-a85414b49c02

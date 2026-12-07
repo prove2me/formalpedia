@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cf.hex_60.Def_UnionVolEst_badSet
 -- name    : UnionVolEst_badSet
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T08:02:41.934229+00:00
 -- url     : https://prove2.me/theorems/cf60cc4d-1a47-46d1-b03f-7279d0f53b31
 -- title:

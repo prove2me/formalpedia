@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7f.hex_1e.Def_ProperHalfspace_Machine
 -- name    : ProperHalfspace_Machine
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:01:47.49765+00:00
 -- url     : https://prove2.me/theorems/7f1e8170-cd76-425a-b668-96ed114dc437
 -- title:

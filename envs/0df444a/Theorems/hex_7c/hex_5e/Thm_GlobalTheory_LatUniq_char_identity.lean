@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_5e.Thm_GlobalTheory_LatUniq_char_identity
 -- name    : GlobalTheory.LatUniq.char_identity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:45:49.224851+00:00
 -- url     : https://prove2.me/theorems/7c5e3e63-0c89-5f13-a6d5-a3b09adf148a

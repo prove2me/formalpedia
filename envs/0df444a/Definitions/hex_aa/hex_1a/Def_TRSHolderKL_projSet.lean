@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_aa.hex_1a.Def_TRSHolderKL_projSet
 -- name    : TRSHolderKL_projSet
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:49:55.550018+00:00
 -- url     : https://prove2.me/theorems/aa1ad082-f46e-497a-b5f3-64d8ec6f92fa
 -- title:

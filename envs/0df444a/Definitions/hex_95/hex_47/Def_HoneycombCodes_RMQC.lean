@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_95.hex_47.Def_HoneycombCodes_RMQC
 -- name    : HoneycombCodes_RMQC
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T22:27:53.292909+00:00
 -- url     : https://prove2.me/theorems/9547009c-f1b6-43d2-bc53-396e4a1b17cf
 -- title:

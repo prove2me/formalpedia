@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_85.Thm_UpperTheory_local_euler_characteristic_of_prime_not_mem
 -- name    : UpperTheory.local_euler_characteristic_of_prime_not_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:38:39.077668+00:00
 -- url     : https://prove2.me/theorems/4985d3f0-48a1-5ab3-8f1c-71ee5d806fda

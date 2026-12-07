@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_5c.Thm_GlobalTheory_NormExact_Reads_unique
 -- name    : GlobalTheory.NormExact.Reads.unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:27:54.59955+00:00
 -- url     : https://prove2.me/theorems/275c043c-b34e-5add-b0a1-0f86dd0935f7

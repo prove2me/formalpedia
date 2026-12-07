@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4e.hex_08.Thm_PersistQMem_zeta_attained_budget_pos
 -- name    : PersistQMem.zeta_attained_budget_pos
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T08:38:04.306878+00:00
 -- url     : https://prove2.me/theorems/4e082ac6-7e12-408b-b6a8-163ec54b540b
 -- title:

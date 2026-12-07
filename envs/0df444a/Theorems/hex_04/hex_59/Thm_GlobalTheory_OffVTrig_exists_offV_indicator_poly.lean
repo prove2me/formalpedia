@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_59.Thm_GlobalTheory_OffVTrig_exists_offV_indicator_poly
 -- name    : GlobalTheory.OffVTrig.exists_offV_indicator_poly
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:52:55.395828+00:00
 -- url     : https://prove2.me/theorems/0459ab44-7c35-5b44-b956-15f69ca98088

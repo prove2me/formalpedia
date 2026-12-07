@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b9.hex_a3.Thm_LiftSAParity_claim_4_3_restrictive
 -- name    : LiftSAParity.claim_4_3_restrictive
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T13:11:07.706305+00:00
 -- url     : https://prove2.me/theorems/b9a38172-ea87-4101-bd9d-6dad86cf4312
 -- title:

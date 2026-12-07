@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8a.hex_2c.Def_TightClock_Supplement_ClockProg_step
 -- name    : TightClock_Supplement_ClockProg_step
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T18:02:18.434535+00:00
 -- url     : https://prove2.me/theorems/8a2c2f5e-80f6-489c-aafa-eafddd915daf
 -- title:

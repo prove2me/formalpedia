@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_13.hex_e4.Def_AvgValueAlloc_groupSum
 -- name    : AvgValueAlloc_groupSum
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:38:20.853099+00:00
 -- url     : https://prove2.me/theorems/13e483d3-29f7-4359-98af-dfe25692eb8e
 -- title:

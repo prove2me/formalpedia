@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_45.Thm_GlobalTheory_LogResBound_bound
 -- name    : GlobalTheory.LogResBound.bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:46:39.784508+00:00
 -- url     : https://prove2.me/theorems/f545a785-7904-5f46-acee-edd7a4c750a3

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fd.hex_ee.Thm_BilateralOptRegret_proposition_7_10
 -- name    : BilateralOptRegret.proposition_7_10
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:44:19.180214+00:00
 -- url     : https://prove2.me/theorems/fdee5183-6c2b-46b6-89cf-5b436146b936
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_67.hex_98.Def_SubexpPrimes_harmonicCount
 -- name    : SubexpPrimes_harmonicCount
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:56:33.975213+00:00
 -- url     : https://prove2.me/theorems/67981cda-6b4c-4627-9927-c2d84ac411ff
 -- title:

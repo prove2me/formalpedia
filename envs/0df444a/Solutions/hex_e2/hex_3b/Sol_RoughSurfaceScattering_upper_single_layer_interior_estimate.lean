@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for RoughSurfaceScattering.upper_single_layer_interior_estimate
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @もち
 -- created : 2026-12-05T01:31:50.242603+00:00
 -- url     : https://prove2.me/submissions/8207ff44-734b-446d-81b8-024d8662ddda
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Definitions.hex_93.hex_e2.Def_RoughSurfaceScattering_Basic

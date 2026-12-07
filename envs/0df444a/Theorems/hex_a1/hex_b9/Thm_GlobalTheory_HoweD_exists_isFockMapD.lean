@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_b9.Thm_GlobalTheory_HoweD_exists_isFockMapD
 -- name    : GlobalTheory.HoweD.exists_isFockMapD
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:33:07.071095+00:00
 -- url     : https://prove2.me/theorems/a1b9ef20-942f-5c1a-896b-6ade8ed84d03

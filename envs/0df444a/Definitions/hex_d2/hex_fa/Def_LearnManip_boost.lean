@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d2.hex_fa.Def_LearnManip_boost
 -- name    : LearnManip_boost
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:57:47.713063+00:00
 -- url     : https://prove2.me/theorems/d2fab3ca-1216-4d3a-a7cb-ca227a43255f
 -- title:

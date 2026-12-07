@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_79.hex_2a.Def_SpectrumLB_haarK
 -- name    : SpectrumLB_haarK
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:36:40.637113+00:00
 -- url     : https://prove2.me/theorems/792aa927-3f40-4ede-9975-006fe90a1f79
 -- title:

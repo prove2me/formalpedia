@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_83.Thm_GlobalTheory_ThK_Dbl_I_lin
 -- name    : GlobalTheory.ThK.Dbl.I_lin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T21:17:01.630309+00:00
 -- url     : https://prove2.me/theorems/b3838d36-54e9-5ff2-a681-119f6fa06f1c

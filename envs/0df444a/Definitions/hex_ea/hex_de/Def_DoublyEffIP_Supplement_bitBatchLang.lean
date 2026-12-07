@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ea.hex_de.Def_DoublyEffIP_Supplement_bitBatchLang
 -- name    : DoublyEffIP_Supplement_bitBatchLang
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:41:05.128257+00:00
 -- url     : https://prove2.me/theorems/eade742c-63f7-47d4-bbef-1f2e2d6534b8
 -- title:

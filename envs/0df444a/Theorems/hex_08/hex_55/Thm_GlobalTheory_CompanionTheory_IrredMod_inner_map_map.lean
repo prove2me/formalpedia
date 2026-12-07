@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_55.Thm_GlobalTheory_CompanionTheory_IrredMod_inner_map_map
 -- name    : GlobalTheory.CompanionTheory.IrredMod.inner_map_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:07:20.941608+00:00
 -- url     : https://prove2.me/theorems/08556536-3676-5411-98b1-cb6af7dd01ec

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0b.hex_6f.Def_FixedPriceTrade_J
 -- name    : FixedPriceTrade_J
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:40:44.088829+00:00
 -- url     : https://prove2.me/theorems/0b6ffaed-a756-4d7d-afda-49101987b810
 -- title:

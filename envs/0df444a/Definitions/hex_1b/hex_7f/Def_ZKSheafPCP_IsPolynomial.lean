@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1b.hex_7f.Def_ZKSheafPCP_IsPolynomial
 -- name    : ZKSheafPCP_IsPolynomial
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:09:40.873238+00:00
 -- url     : https://prove2.me/theorems/1b7f2b17-2614-451c-965a-51bb9bff1fe9
 -- title:

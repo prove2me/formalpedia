@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1f.hex_f1.Def_QuantumKtSoI_qKt
 -- name    : QuantumKtSoI_qKt
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T08:39:50.398781+00:00
 -- url     : https://prove2.me/theorems/1ff1d430-9f47-4070-a93d-75b873b26180
 -- title:

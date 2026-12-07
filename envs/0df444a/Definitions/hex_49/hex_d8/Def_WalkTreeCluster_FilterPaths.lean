@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_49.hex_d8.Def_WalkTreeCluster_FilterPaths
 -- name    : WalkTreeCluster_FilterPaths
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:39:59.274093+00:00
 -- url     : https://prove2.me/theorems/49d8822e-264a-4835-ad7b-33bd7be722b7
 -- title:

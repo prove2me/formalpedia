@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3c.hex_7c.Def_PureDPQR_errQ
 -- name    : PureDPQR_errQ
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:58:34.603196+00:00
 -- url     : https://prove2.me/theorems/3c7c1b06-e133-47e4-a502-75374d1bd295
 -- title:

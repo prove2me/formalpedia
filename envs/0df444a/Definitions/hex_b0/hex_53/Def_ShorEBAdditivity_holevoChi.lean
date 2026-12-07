@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b0.hex_53.Def_ShorEBAdditivity_holevoChi
 -- name    : ShorEBAdditivity_holevoChi
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T03:18:10.900582+00:00
 -- url     : https://prove2.me/theorems/b053036c-77ff-45c9-b8ea-922841ac6d99
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_64.hex_91.Thm_ScarceIdeas_eq_21_22
 -- name    : ScarceIdeas.eq_21_22
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:17:55.059867+00:00
 -- url     : https://prove2.me/theorems/649192c1-0fb5-4583-93d6-3c4aa262cd07
 -- title:

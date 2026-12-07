@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ff.hex_77.Def_MatrixLewis_Supplement_PathFollowing
 -- name    : MatrixLewis_Supplement_PathFollowing
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:06:43.173396+00:00
 -- url     : https://prove2.me/theorems/ff77a92b-edbf-48e3-a160-cb8d7fad1c80
 -- title:

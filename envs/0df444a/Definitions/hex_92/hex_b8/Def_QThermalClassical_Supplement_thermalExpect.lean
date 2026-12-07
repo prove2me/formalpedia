@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_92.hex_b8.Def_QThermalClassical_Supplement_thermalExpect
 -- name    : QThermalClassical_Supplement_thermalExpect
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:36:22.295808+00:00
 -- url     : https://prove2.me/theorems/92b807e5-7a8e-43ee-aa15-e8b7e8a21a8b
 -- title:

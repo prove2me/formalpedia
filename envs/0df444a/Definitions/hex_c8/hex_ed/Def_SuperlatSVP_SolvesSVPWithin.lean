@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c8.hex_ed.Def_SuperlatSVP_SolvesSVPWithin
 -- name    : SuperlatSVP_SolvesSVPWithin
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T21:44:25.063348+00:00
 -- url     : https://prove2.me/theorems/c8edbc67-ab16-4597-ac23-5ca465e9ee56
 -- title:

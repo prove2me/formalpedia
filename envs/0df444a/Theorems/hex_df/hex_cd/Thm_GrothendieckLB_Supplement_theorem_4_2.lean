@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_df.hex_cd.Thm_GrothendieckLB_Supplement_theorem_4_2
 -- name    : GrothendieckLB.Supplement.theorem_4_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T14:43:07.743621+00:00
 -- url     : https://prove2.me/theorems/dfcd24e8-5183-470e-b72d-5bebbaef3484
 -- title:

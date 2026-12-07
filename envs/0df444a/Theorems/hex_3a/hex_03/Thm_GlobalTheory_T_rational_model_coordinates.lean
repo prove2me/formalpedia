@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_03.Thm_GlobalTheory_T_rational_model_coordinates
 -- name    : GlobalTheory.T.rational_model_coordinates
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T05:50:30.914776+00:00
 -- url     : https://prove2.me/theorems/3a0324d7-0b1a-58a6-a127-fb9607bfbf3a

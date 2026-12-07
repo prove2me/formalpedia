@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a8.hex_8f.Thm_FractionalSpectralGP_theorem_7_1_step2
 -- name    : FractionalSpectralGP.theorem_7_1_step2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:27:03.232765+00:00
 -- url     : https://prove2.me/theorems/a88f3ce7-d1da-431e-be55-796d4b7197cc
 -- title:

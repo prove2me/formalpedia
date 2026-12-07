@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6b.hex_7f.Def_GaussPart_sizeBound
 -- name    : GaussPart_sizeBound
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:27:30.002397+00:00
 -- url     : https://prove2.me/theorems/6b7f3656-c099-4246-a348-6fee585597d0
 -- title:

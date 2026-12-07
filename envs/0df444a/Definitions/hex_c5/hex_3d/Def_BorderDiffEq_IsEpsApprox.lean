@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c5.hex_3d.Def_BorderDiffEq_IsEpsApprox
 -- name    : BorderDiffEq_IsEpsApprox
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T22:26:34.468584+00:00
 -- url     : https://prove2.me/theorems/c53df573-5251-46db-9026-b626b6156899
 -- title:

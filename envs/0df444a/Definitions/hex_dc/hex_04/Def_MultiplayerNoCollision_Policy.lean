@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_dc.hex_04.Def_MultiplayerNoCollision_Policy
 -- name    : MultiplayerNoCollision_Policy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:22:23.589798+00:00
 -- url     : https://prove2.me/theorems/dc04ed86-a27c-4c9d-97b2-c746e67a70dc
 -- title:

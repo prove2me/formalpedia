@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f0.hex_16.Thm_CosDensity_lemma_8_6
 -- name    : CosDensity.lemma_8_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:39:43.348773+00:00
 -- url     : https://prove2.me/theorems/f0166956-5efb-449f-891a-a5c939e16c79
 -- title:

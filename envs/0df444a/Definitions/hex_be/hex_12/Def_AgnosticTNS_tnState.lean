@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_be.hex_12.Def_AgnosticTNS_tnState
 -- name    : AgnosticTNS_tnState
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T16:33:09.414607+00:00
 -- url     : https://prove2.me/theorems/be1296b7-394e-49fe-8d2d-66fa48c4e098
 -- title:

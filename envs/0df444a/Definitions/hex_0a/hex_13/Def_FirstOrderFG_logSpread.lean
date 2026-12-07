@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0a.hex_13.Def_FirstOrderFG_logSpread
 -- name    : FirstOrderFG_logSpread
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:48:45.96292+00:00
 -- url     : https://prove2.me/theorems/0a134892-d67c-449f-afa0-eabbf3f4abb2
 -- title:

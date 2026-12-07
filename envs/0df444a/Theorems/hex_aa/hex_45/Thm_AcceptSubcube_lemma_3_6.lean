@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_aa.hex_45.Thm_AcceptSubcube_lemma_3_6
 -- name    : AcceptSubcube.lemma_3_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T22:00:50.113023+00:00
 -- url     : https://prove2.me/theorems/aa45fe64-0f47-44ef-a7ec-f26aec59a5ef
 -- title:

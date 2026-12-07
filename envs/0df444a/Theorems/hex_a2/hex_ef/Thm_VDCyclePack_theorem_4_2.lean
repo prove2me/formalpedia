@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a2.hex_ef.Thm_VDCyclePack_theorem_4_2
 -- name    : VDCyclePack.theorem_4_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T13:09:52.946772+00:00
 -- url     : https://prove2.me/theorems/a2ef76d0-2bb6-4ddc-97c5-29c96d005d51
 -- title:

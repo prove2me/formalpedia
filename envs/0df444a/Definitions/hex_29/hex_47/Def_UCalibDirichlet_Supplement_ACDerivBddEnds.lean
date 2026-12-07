@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_29.hex_47.Def_UCalibDirichlet_Supplement_ACDerivBddEnds
 -- name    : UCalibDirichlet_Supplement_ACDerivBddEnds
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:11:23.025192+00:00
 -- url     : https://prove2.me/theorems/29476fad-bbc9-4aec-b77d-d8632cca7128
 -- title:

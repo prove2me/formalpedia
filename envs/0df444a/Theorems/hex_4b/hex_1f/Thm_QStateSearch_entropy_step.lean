@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4b.hex_1f.Thm_QStateSearch_entropy_step
 -- name    : QStateSearch.entropy_step
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:15:30.448303+00:00
 -- url     : https://prove2.me/theorems/4b1ff21d-fdc8-4cf1-8288-b1502327e3d8
 -- title:

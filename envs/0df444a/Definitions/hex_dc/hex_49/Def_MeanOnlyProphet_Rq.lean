@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_dc.hex_49.Def_MeanOnlyProphet_Rq
 -- name    : MeanOnlyProphet_Rq
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:26:14.81299+00:00
 -- url     : https://prove2.me/theorems/dc495b56-9266-4a05-831b-c99bf88b9144
 -- title:

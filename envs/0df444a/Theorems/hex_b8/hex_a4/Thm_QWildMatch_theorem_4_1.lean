@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b8.hex_a4.Thm_QWildMatch_theorem_4_1
 -- name    : QWildMatch.theorem_4_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T10:18:52.539285+00:00
 -- url     : https://prove2.me/theorems/b8a4e618-2948-489d-b81b-292feda9294b
 -- title:

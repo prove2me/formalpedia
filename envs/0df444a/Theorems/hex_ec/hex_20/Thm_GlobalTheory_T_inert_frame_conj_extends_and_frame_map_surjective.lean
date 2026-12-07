@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_20.Thm_GlobalTheory_T_inert_frame_conj_extends_and_frame_map_surjective
 -- name    : GlobalTheory.T.inert_frame_conj_extends_and_frame_map_surjective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:06:26.061485+00:00
 -- url     : https://prove2.me/theorems/ec205f47-e295-5545-9d10-aea852b7587a

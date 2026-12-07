@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8a.hex_4d.Thm_BilateralRegret_term_V_VI_IV
 -- name    : BilateralRegret.term_V_VI_IV
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:14:48.102423+00:00
 -- url     : https://prove2.me/theorems/8a4de0b8-a955-4bcd-a6e4-86027f863c38
 -- title:

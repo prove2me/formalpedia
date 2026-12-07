@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9f.hex_c2.Def_AvgPHETH_DistSubAvgP
 -- name    : AvgPHETH_DistSubAvgP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:33:08.741254+00:00
 -- url     : https://prove2.me/theorems/9fc2803f-84db-4e66-9845-309eb88889ed
 -- title:

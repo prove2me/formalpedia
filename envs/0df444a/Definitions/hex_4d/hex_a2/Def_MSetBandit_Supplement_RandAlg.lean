@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4d.hex_a2.Def_MSetBandit_Supplement_RandAlg
 -- name    : MSetBandit_Supplement_RandAlg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T23:45:33.612782+00:00
 -- url     : https://prove2.me/theorems/4da27a71-61c1-4ce9-91b8-7dc1f464881e
 -- title:

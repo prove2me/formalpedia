@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_39.hex_8d.Def_QuantumKtSoI_pair
 -- name    : QuantumKtSoI_pair
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T08:32:29.327878+00:00
 -- url     : https://prove2.me/theorems/398da483-6d65-4608-8d59-8d3db9cd0d79
 -- title:

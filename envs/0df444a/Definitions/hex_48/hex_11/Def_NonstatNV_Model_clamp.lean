@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_48.hex_11.Def_NonstatNV_Model_clamp
 -- name    : NonstatNV_Model_clamp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T14:02:32.426332+00:00
 -- url     : https://prove2.me/theorems/4811338d-5ca1-4129-8758-78f28ff06197
 -- title:

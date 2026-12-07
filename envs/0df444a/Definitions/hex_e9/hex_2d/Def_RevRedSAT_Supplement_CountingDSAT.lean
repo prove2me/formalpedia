@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e9.hex_2d.Def_RevRedSAT_Supplement_CountingDSAT
 -- name    : RevRedSAT_Supplement_CountingDSAT
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T10:53:40.554954+00:00
 -- url     : https://prove2.me/theorems/e92da369-20fc-4dc7-a908-c88f2ad118b1
 -- title:

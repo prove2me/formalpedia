@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_03.hex_30.Def_RSSubspaceDesign_IsEffective
 -- name    : RSSubspaceDesign_IsEffective
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T22:25:16.210307+00:00
 -- url     : https://prove2.me/theorems/03302a98-58c9-4301-8df5-366b6e3d6029
 -- title:

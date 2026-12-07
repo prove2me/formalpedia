@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_03.hex_00.Thm_ProdMomentConc_theorem_3_5
 -- name    : ProdMomentConc.theorem_3_5
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:14:18.346197+00:00
 -- url     : https://prove2.me/theorems/03000884-aecc-42f0-b7f4-6d2d8357ac15
 -- title:

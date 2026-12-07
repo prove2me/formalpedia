@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_03.Thm_GlobalTheory_MixVUnipPlane_twist_heis_inv
 -- name    : GlobalTheory.MixVUnipPlane.twist_heis_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:50:09.27317+00:00
 -- url     : https://prove2.me/theorems/8903d7a7-6786-5818-8bdf-20f43027d0a3

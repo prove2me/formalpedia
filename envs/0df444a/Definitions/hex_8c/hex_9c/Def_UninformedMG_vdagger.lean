@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8c.hex_9c.Def_UninformedMG_vdagger
 -- name    : UninformedMG_vdagger
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:38:56.380561+00:00
 -- url     : https://prove2.me/theorems/8c9c10a0-b365-4964-b12c-d8724d80750d
 -- title:

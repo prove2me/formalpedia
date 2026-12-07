@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_90.hex_c8.Thm_SweepingDesing_theoremA
 -- name    : SweepingDesing.theoremA
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:18:57.623131+00:00
 -- url     : https://prove2.me/theorems/90c8a0a9-03e7-4616-839b-83672bd1c815
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_86.hex_6e.Def_DiagLinesLDT_Weyl
 -- name    : DiagLinesLDT_Weyl
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:51:04.166011+00:00
 -- url     : https://prove2.me/theorems/866e1071-9fb9-47ca-b242-6abf2e3f2f83
 -- title:

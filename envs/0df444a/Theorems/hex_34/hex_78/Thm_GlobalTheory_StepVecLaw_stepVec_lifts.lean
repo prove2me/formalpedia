@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_78.Thm_GlobalTheory_StepVecLaw_stepVec_lifts
 -- name    : GlobalTheory.StepVecLaw.stepVec_lifts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T22:56:04.046726+00:00
 -- url     : https://prove2.me/theorems/34781255-5ba2-5f31-9f63-6f6572029103

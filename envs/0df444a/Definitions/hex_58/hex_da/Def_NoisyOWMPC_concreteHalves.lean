@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_58.hex_da.Def_NoisyOWMPC_concreteHalves
 -- name    : NoisyOWMPC_concreteHalves
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:57:49.225202+00:00
 -- url     : https://prove2.me/theorems/58daba02-397c-49c3-a72f-2a33891ddaf8
 -- title:

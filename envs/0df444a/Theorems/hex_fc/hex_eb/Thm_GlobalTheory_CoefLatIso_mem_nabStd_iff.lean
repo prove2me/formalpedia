@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_eb.Thm_GlobalTheory_CoefLatIso_mem_nabStd_iff
 -- name    : GlobalTheory.CoefLatIso.mem_nabStd_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:24:26.689216+00:00
 -- url     : https://prove2.me/theorems/fceb2411-7a56-5ff0-8502-c690e045957e

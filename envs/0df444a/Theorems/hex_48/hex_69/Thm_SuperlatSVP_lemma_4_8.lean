@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_48.hex_69.Thm_SuperlatSVP_lemma_4_8
 -- name    : SuperlatSVP.lemma_4_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T21:46:29.051388+00:00
 -- url     : https://prove2.me/theorems/4869c9df-0d5e-4901-bd72-7fc30077b5e3
 -- title:

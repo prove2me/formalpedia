@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d4.hex_ed.Def_StochAutoreg_Supplement_innerF2
 -- name    : StochAutoreg_Supplement_innerF2
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:18:51.797931+00:00
 -- url     : https://prove2.me/theorems/d4ed2190-62bb-4eb7-86ac-3a5b131c04bf
 -- title:

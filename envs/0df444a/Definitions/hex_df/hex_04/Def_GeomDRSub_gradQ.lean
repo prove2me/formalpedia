@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_df.hex_04.Def_GeomDRSub_gradQ
 -- name    : GeomDRSub_gradQ
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:12:00.760027+00:00
 -- url     : https://prove2.me/theorems/df043799-06a8-4f54-b429-070e173eb1a4
 -- title:

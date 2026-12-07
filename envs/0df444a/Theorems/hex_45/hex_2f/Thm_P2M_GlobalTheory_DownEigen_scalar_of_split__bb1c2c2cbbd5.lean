@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_2f.Thm_P2M_GlobalTheory_DownEigen_scalar_of_split__bb1c2c2cbbd5
 -- name    : P2M_GlobalTheory_DownEigen_scalar_of_split__bb1c2c2cbbd5
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:25:52.266969+00:00
 -- url     : https://prove2.me/theorems/452f3a67-3085-535b-8e6a-8c7d80783425

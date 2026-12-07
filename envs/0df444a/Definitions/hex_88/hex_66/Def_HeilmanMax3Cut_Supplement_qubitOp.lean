@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_88.hex_66.Def_HeilmanMax3Cut_Supplement_qubitOp
 -- name    : HeilmanMax3Cut_Supplement_qubitOp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:02:00.275185+00:00
 -- url     : https://prove2.me/theorems/88662953-7e66-4f53-ba45-123cffd9dc48
 -- title:

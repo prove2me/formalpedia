@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_85.hex_e0.Thm_RISRO_lemma_7_schur_perturbation
 -- name    : RISRO.lemma_7_schur_perturbation
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T10:30:54.935137+00:00
 -- url     : https://prove2.me/theorems/85e07672-ee8d-44b9-901e-daf84c70f817
 -- title:

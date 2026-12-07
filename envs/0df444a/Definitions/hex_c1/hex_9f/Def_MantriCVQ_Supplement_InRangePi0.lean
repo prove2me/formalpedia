@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c1.hex_9f.Def_MantriCVQ_Supplement_InRangePi0
 -- name    : MantriCVQ_Supplement_InRangePi0
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:05:19.039384+00:00
 -- url     : https://prove2.me/theorems/c19f3e06-4036-497a-bec2-305f042057d7
 -- title:

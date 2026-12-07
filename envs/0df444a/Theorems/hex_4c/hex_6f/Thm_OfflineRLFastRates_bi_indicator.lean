@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4c.hex_6f.Thm_OfflineRLFastRates_bi_indicator
 -- name    : OfflineRLFastRates.bi_indicator
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:27:39.322672+00:00
 -- url     : https://prove2.me/theorems/4c6fe861-3908-45ec-9c28-4b081430108d
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_65.hex_79.Thm_BlockBochner_Supplement_theorem_29
 -- name    : BlockBochner.Supplement.theorem_29
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:35:14.436781+00:00
 -- url     : https://prove2.me/theorems/65792a91-4ee3-42ec-958a-89497da2877f
 -- title:

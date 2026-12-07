@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c7.hex_89.Def_NondualOpt_dotPair
 -- name    : NondualOpt_dotPair
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T23:57:40.147469+00:00
 -- url     : https://prove2.me/theorems/c789d406-0909-451d-9d32-015ca86f4cb0
 -- title:

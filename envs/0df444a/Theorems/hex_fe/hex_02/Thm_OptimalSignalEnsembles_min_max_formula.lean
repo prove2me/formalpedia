@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fe.hex_02.Thm_OptimalSignalEnsembles_min_max_formula
 -- name    : OptimalSignalEnsembles.min_max_formula
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T03:20:51.26581+00:00
 -- url     : https://prove2.me/theorems/fe0259b3-2480-47d5-8f2a-7e9fe2aef1de
 -- title:

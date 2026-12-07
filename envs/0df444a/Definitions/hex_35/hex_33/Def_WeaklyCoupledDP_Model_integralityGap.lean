@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_35.hex_33.Def_WeaklyCoupledDP_Model_integralityGap
 -- name    : WeaklyCoupledDP_Model_integralityGap
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:13:39.916111+00:00
 -- url     : https://prove2.me/theorems/35332382-d0e2-47ae-8d4b-20ba74054603
 -- title:

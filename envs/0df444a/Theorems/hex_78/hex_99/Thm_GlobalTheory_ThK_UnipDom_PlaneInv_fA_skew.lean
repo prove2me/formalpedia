@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_99.Thm_GlobalTheory_ThK_UnipDom_PlaneInv_fA_skew
 -- name    : GlobalTheory.ThK.UnipDom.PlaneInv.fA_skew
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:11:51.329423+00:00
 -- url     : https://prove2.me/theorems/78992c1c-ef7a-5166-ac64-697a91ab82c7

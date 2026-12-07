@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_15.hex_f9.Def_ToricMemory_Failure
 -- name    : ToricMemory_Failure
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:22:48.729719+00:00
 -- url     : https://prove2.me/theorems/15f91b82-79ea-4282-9e99-8212071f56e4
 -- title:

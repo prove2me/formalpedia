@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_53.hex_96.Def_PolytopeSchedPF_Supplement_SparseBinary
 -- name    : PolytopeSchedPF_Supplement_SparseBinary
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:19:52.384606+00:00
 -- url     : https://prove2.me/theorems/53965e45-4c3d-42fb-9523-87728d5a8b24
 -- title:

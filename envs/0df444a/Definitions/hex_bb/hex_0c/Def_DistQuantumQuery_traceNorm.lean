@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bb.hex_0c.Def_DistQuantumQuery_traceNorm
 -- name    : DistQuantumQuery_traceNorm
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:14:02.699901+00:00
 -- url     : https://prove2.me/theorems/bb0cfb65-1e13-4b80-9fb4-9ce944d07ede
 -- title:

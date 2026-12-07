@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_50.hex_ed.Thm_RevRedSAT_proposition_5_1
 -- name    : RevRedSAT.proposition_5_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:48:00.15673+00:00
 -- url     : https://prove2.me/theorems/50ed6554-1c49-423f-b8a5-4434afebfda3
 -- title:

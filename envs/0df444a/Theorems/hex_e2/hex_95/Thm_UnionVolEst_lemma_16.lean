@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e2.hex_95.Thm_UnionVolEst_lemma_16
 -- name    : UnionVolEst.lemma_16
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T08:06:39.317978+00:00
 -- url     : https://prove2.me/theorems/e29518b0-8991-4b20-b892-90b1161b2968
 -- title:

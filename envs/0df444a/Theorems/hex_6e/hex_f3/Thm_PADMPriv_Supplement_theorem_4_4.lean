@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6e.hex_f3.Thm_PADMPriv_Supplement_theorem_4_4
 -- name    : PADMPriv.Supplement.theorem_4_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:51:29.627351+00:00
 -- url     : https://prove2.me/theorems/6ef33916-2757-42b9-87d2-8ce44b8dbcda
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_45.hex_45.Thm_KnownFidelity_Rank_eq_16
 -- name    : KnownFidelity.Rank.eq_16
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T21:46:22.765463+00:00
 -- url     : https://prove2.me/theorems/45453ac5-11db-43e3-b377-2e8c34cf1bf7
 -- title:

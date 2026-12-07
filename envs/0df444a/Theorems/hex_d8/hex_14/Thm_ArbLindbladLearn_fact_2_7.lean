@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d8.hex_14.Thm_ArbLindbladLearn_fact_2_7
 -- name    : ArbLindbladLearn.fact_2_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:22:28.522518+00:00
 -- url     : https://prove2.me/theorems/d8149816-6301-4b79-a653-a26123c28634
 -- title:

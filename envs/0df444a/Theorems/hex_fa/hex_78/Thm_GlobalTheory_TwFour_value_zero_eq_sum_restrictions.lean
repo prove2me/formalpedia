@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_78.Thm_GlobalTheory_TwFour_value_zero_eq_sum_restrictions
 -- name    : GlobalTheory.TwFour.value_zero_eq_sum_restrictions
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T22:57:01.08359+00:00
 -- url     : https://prove2.me/theorems/fa78b408-0a27-5fde-9c45-399d9b8088e3

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_db.hex_0b.Thm_NoStretch1PRS_lemma_3_7
 -- name    : NoStretch1PRS.lemma_3_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:06:23.134452+00:00
 -- url     : https://prove2.me/theorems/db0ba0d8-9bd6-4f06-b54e-a6f355f019a1
 -- title:

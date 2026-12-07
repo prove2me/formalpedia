@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7d.hex_19.Def_KnownFidelity_Rank_mse
 -- name    : KnownFidelity_Rank_mse
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T21:46:48.78418+00:00
 -- url     : https://prove2.me/theorems/7d197ef8-7c75-4e36-945c-e58a49aacad9
 -- title:

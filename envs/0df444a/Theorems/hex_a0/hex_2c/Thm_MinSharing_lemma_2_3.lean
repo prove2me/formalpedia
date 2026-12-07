@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a0.hex_2c.Thm_MinSharing_lemma_2_3
 -- name    : MinSharing.lemma_2_3
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T08:25:07.021076+00:00
 -- url     : https://prove2.me/theorems/a02c03de-605f-4ac9-9a2c-6fec7127aa37
 -- title:

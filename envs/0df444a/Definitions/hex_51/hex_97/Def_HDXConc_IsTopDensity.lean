@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_51.hex_97.Def_HDXConc_IsTopDensity
 -- name    : HDXConc_IsTopDensity
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T15:58:22.066128+00:00
 -- url     : https://prove2.me/theorems/519739f1-8ab9-4e3d-b6ca-f8a6937788c2
 -- title:

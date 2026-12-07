@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7f.hex_a6.Def_NestedCRP_sweep
 -- name    : NestedCRP_sweep
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:29:46.198183+00:00
 -- url     : https://prove2.me/theorems/7fa6bc03-3628-4ccb-ba14-013e2095d605
 -- title:

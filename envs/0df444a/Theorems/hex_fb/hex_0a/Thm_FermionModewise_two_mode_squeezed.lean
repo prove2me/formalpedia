@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fb.hex_0a.Thm_FermionModewise_two_mode_squeezed
 -- name    : FermionModewise.two_mode_squeezed
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:32:17.745578+00:00
 -- url     : https://prove2.me/theorems/fb0adf0b-99b3-4126-ace7-9ae46876c083
 -- title:

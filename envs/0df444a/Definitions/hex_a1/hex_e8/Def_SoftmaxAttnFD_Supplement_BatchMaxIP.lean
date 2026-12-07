@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a1.hex_e8.Def_SoftmaxAttnFD_Supplement_BatchMaxIP
 -- name    : SoftmaxAttnFD_Supplement_BatchMaxIP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:41:21.96613+00:00
 -- url     : https://prove2.me/theorems/a1e8ddec-85c3-47b5-a31a-80422a95c987
 -- title:

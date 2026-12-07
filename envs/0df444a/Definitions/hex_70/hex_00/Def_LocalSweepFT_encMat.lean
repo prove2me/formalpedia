@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_70.hex_00.Def_LocalSweepFT_encMat
 -- name    : LocalSweepFT_encMat
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T08:42:09.986261+00:00
 -- url     : https://prove2.me/theorems/700051c8-ae53-4f38-a102-dfcbe9e905f7
 -- title:

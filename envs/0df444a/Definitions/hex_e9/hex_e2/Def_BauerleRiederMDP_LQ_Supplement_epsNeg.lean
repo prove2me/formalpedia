@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e9.hex_e2.Def_BauerleRiederMDP_LQ_Supplement_epsNeg
 -- name    : BauerleRiederMDP_LQ_Supplement_epsNeg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-26T23:09:02.2138+00:00
 -- url     : https://prove2.me/theorems/e9e232d0-0c12-545c-9c14-a45a03005910
 -- title:

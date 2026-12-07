@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_98.hex_13.Thm_IDEPoA_active_shortest_of_small_volume
 -- name    : IDEPoA.active_shortest_of_small_volume
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T07:51:44.09798+00:00
 -- url     : https://prove2.me/theorems/981354d2-b600-48d3-9854-57a3eea7f9e3
 -- title:

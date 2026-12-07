@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_51.hex_3c.Def_SemAC02_Supplement_IsPseudoRed
 -- name    : SemAC02_Supplement_IsPseudoRed
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T19:43:01.606443+00:00
 -- url     : https://prove2.me/theorems/513c9aeb-5315-4e11-a2d9-787dc404f5ab
 -- title:

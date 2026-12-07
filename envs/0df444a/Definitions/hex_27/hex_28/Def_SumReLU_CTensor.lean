@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_27.hex_28.Def_SumReLU_CTensor
 -- name    : SumReLU_CTensor
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T08:25:24.380841+00:00
 -- url     : https://prove2.me/theorems/2728b321-bf89-4fe0-9b83-cade96ea6973
 -- title:

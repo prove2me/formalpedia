@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cc.hex_ce.Def_Max3CutHard_WInst_IsWeighting
 -- name    : Max3CutHard_WInst_IsWeighting
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:44:59.059375+00:00
 -- url     : https://prove2.me/theorems/ccced1d2-b158-4627-8e27-0a1d45979b93
 -- title:

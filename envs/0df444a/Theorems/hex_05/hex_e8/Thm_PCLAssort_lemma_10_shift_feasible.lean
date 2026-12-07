@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_05.hex_e8.Thm_PCLAssort_lemma_10_shift_feasible
 -- name    : PCLAssort.lemma_10_shift_feasible
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:18:17.167244+00:00
 -- url     : https://prove2.me/theorems/05e817c5-3a8c-485c-874a-70a142c288c6
 -- title:

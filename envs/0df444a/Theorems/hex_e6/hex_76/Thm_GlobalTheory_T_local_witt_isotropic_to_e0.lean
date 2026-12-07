@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_76.Thm_GlobalTheory_T_local_witt_isotropic_to_e0
 -- name    : GlobalTheory.T.local_witt_isotropic_to_e0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:38:28.358559+00:00
 -- url     : https://prove2.me/theorems/e676c813-2f70-5a8d-8def-bbf37555e154

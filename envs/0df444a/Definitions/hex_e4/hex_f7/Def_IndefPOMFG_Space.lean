@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e4.hex_f7.Def_IndefPOMFG_Space
 -- name    : IndefPOMFG_Space
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:11:55.589476+00:00
 -- url     : https://prove2.me/theorems/e4f7872b-cdf1-418b-80c7-8fc1904cc854
 -- title:

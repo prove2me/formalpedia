@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_39.Thm_GlobalTheory_T_definiteUnitary_spherical_iff_hasSatake_inert
 -- name    : GlobalTheory.T.definiteUnitary_spherical_iff_hasSatake_inert
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:04:21.29363+00:00
 -- url     : https://prove2.me/theorems/c239851d-cfc8-5cbe-be0c-ba1e37e607f7

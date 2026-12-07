@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_54.Thm_GlobalTheory_T_exists_cmArcData_descent_numberField
 -- name    : GlobalTheory.T.exists_cmArcData_descent_numberField
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T19:09:32.032287+00:00
 -- url     : https://prove2.me/theorems/e2542b8b-0e26-519b-8adc-09145eade901

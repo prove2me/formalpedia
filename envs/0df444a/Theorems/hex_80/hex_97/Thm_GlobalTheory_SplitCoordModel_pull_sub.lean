@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_97.Thm_GlobalTheory_SplitCoordModel_pull_sub
 -- name    : GlobalTheory.SplitCoordModel.pull_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:03:39.209945+00:00
 -- url     : https://prove2.me/theorems/8097846b-d0f8-5242-bb35-19adb3a85c4b

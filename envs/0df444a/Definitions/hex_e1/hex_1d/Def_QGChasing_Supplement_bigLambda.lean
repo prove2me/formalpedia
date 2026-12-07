@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e1.hex_1d.Def_QGChasing_Supplement_bigLambda
 -- name    : QGChasing_Supplement_bigLambda
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:24:04.572106+00:00
 -- url     : https://prove2.me/theorems/e11dc207-61c8-458b-b420-4d9d5b3d9e7a
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ac.hex_a4.Def_GeoSemialgCSP_msOPT
 -- name    : GeoSemialgCSP_msOPT
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:49:16.634506+00:00
 -- url     : https://prove2.me/theorems/aca4b835-0f0c-4586-a8aa-65825a025f2e
 -- title:

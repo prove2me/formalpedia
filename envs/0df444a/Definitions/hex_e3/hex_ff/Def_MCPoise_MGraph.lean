@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e3.hex_ff.Def_MCPoise_MGraph
 -- name    : MCPoise_MGraph
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:25:51.620522+00:00
 -- url     : https://prove2.me/theorems/e3ff708a-5c35-4a91-8665-bd40ecb8bead
 -- title:

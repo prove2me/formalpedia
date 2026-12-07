@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f1.hex_30.Thm_PRUPermLayer_collision_test_haar
 -- name    : PRUPermLayer.collision_test_haar
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:28:31.087005+00:00
 -- url     : https://prove2.me/theorems/f1306dff-5adc-40f6-9626-7b10fa9cb478
 -- title:

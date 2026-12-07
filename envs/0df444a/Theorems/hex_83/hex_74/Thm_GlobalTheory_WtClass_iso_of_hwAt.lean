@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_74.Thm_GlobalTheory_WtClass_iso_of_hwAt
 -- name    : GlobalTheory.WtClass.iso_of_hwAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:22:05.976903+00:00
 -- url     : https://prove2.me/theorems/8374eb35-4a5f-58df-858b-b6b6991d0fbc

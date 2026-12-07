@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_dd.hex_1e.Thm_KashUpgrade_appendixD_foc_maximizer
 -- name    : KashUpgrade.appendixD_foc_maximizer
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:23:23.321576+00:00
 -- url     : https://prove2.me/theorems/dd1ed339-719e-48d6-8355-c58d83d87854
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9d.hex_ef.Def_TreeMultiflow_lpOpt
 -- name    : TreeMultiflow_lpOpt
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:00:15.385242+00:00
 -- url     : https://prove2.me/theorems/9deff879-a877-4d17-8cc8-d7f56a214513
 -- title:

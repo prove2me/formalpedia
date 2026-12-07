@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f5.hex_86.Def_SuperPareto_IsRegularSuperPareto
 -- name    : SuperPareto_IsRegularSuperPareto
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:15:22.540926+00:00
 -- url     : https://prove2.me/theorems/f5860ec7-559a-4cd8-9412-650bd37d7b31
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1e.hex_6a.Def_LogStarBinPacking_fiveClassOutput
 -- name    : LogStarBinPacking_fiveClassOutput
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:30:22.661014+00:00
 -- url     : https://prove2.me/theorems/1e6aa425-856b-4d7d-a4b4-2b3e57ab1fc3
 -- title:

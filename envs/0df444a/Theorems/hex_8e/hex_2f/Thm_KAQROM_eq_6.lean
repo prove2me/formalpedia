@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8e.hex_2f.Thm_KAQROM_eq_6
 -- name    : KAQROM.eq_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:37:53.031866+00:00
 -- url     : https://prove2.me/theorems/8e2fe29a-5a5b-4bb3-ac2a-552f57e0bae2
 -- title:

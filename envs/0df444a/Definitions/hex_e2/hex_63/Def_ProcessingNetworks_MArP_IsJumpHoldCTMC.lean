@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e2.hex_63.Def_ProcessingNetworks_MArP_IsJumpHoldCTMC
 -- name    : ProcessingNetworks_MArP_IsJumpHoldCTMC
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:29:58.687092+00:00
 -- url     : https://prove2.me/theorems/e2639e64-fe94-4194-af1a-ec1fd2e020de
 -- title:

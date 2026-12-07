@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9e.hex_4e.Thm_ReusableMatching_Supplement_proposition_1
 -- name    : ReusableMatching.Supplement.proposition_1
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-26T22:05:17.748823+00:00
 -- url     : https://prove2.me/theorems/9e4e83dc-ea6d-4406-b8d6-77362435a820
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3d.hex_86.Thm_GPHigherGauge_Flatness_generalizedHolonomy_secondOrder
 -- name    : GPHigherGauge.Flatness.generalizedHolonomy_secondOrder
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:58:08.690852+00:00
 -- url     : https://prove2.me/theorems/3d86aa49-72ea-4f97-8b69-ad9910f56ef1
 -- title:

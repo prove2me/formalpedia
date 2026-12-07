@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_aa.hex_54.Def_UnionVolEst_OracleModel
 -- name    : UnionVolEst_OracleModel
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T08:04:44.866515+00:00
 -- url     : https://prove2.me/theorems/aa54beca-3d8a-4e4b-8337-d146fc226ae3
 -- title:

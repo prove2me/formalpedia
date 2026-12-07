@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5a.hex_7f.Def_AndOrSched_Instance
 -- name    : AndOrSched_Instance
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:26:06.55862+00:00
 -- url     : https://prove2.me/theorems/5a7f2709-f4f3-4f5e-8f75-d71e6b978c9a
 -- title:

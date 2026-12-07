@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fa.hex_ed.Def_DDNNFNeg_edgeNbhd
 -- name    : DDNNFNeg_edgeNbhd
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:18:08.129482+00:00
 -- url     : https://prove2.me/theorems/faed2a32-68ce-4c02-932c-c62603d9bb1a
 -- title:

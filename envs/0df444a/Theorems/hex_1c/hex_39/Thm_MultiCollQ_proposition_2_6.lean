@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1c.hex_39.Thm_MultiCollQ_proposition_2_6
 -- name    : MultiCollQ.proposition_2_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:15:56.391202+00:00
 -- url     : https://prove2.me/theorems/1c391f4f-1a64-46a1-8e3b-4cb49c0ff13c
 -- title:

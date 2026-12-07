@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f1.hex_81.Thm_CompDesign_Supplement_theorem_7_3
 -- name    : CompDesign.Supplement.theorem_7_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T21:00:37.658294+00:00
 -- url     : https://prove2.me/theorems/f1813ac8-2d05-49ab-a824-84b7b315e370
 -- title:

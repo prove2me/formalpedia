@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f9.hex_10.Def_LeGallBrownianMap_QAngulation
 -- name    : LeGallBrownianMap_QAngulation
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:37:02.08287+00:00
 -- url     : https://prove2.me/theorems/f9106b57-c984-4f18-9768-02dcf3a7d15d
 -- title:

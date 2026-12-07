@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_1f.Thm_GlobalTheory_ThetaKInv_cA_eq_sigR
 -- name    : GlobalTheory.ThetaKInv.cA_eq_sigR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:17:00.923243+00:00
 -- url     : https://prove2.me/theorems/111fb562-04b3-590c-8d24-4cdd65869cb9

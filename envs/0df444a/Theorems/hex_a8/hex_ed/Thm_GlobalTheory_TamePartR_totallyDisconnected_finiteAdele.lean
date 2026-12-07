@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_ed.Thm_GlobalTheory_TamePartR_totallyDisconnected_finiteAdele
 -- name    : GlobalTheory.TamePartR.totallyDisconnected_finiteAdele
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:48:50.491573+00:00
 -- url     : https://prove2.me/theorems/a8ed9eed-4b02-5e64-a28d-804420d37e0b

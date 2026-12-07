@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_79.Thm_PositivityTheory_Rg_BcB_F_Tail_B_blk_mul
 -- name    : PositivityTheory.Rg.BcB.F.Tail.B.blk_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:34:43.604919+00:00
 -- url     : https://prove2.me/theorems/b07941b0-0eb1-551a-bbd5-b78318187a29

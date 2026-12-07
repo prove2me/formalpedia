@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_44.Thm_GlobalTheory_ConjScalar_LiftPart_tri_solve
 -- name    : GlobalTheory.ConjScalar.LiftPart.tri_solve
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:27:16.136481+00:00
 -- url     : https://prove2.me/theorems/3c44749c-09a1-5a0c-b3f9-1f1f29b302c3

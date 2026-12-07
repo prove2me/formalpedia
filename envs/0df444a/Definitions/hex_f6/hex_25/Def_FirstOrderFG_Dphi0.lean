@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f6.hex_25.Def_FirstOrderFG_Dphi0
 -- name    : FirstOrderFG_Dphi0
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:44:23.871545+00:00
 -- url     : https://prove2.me/theorems/f6257ba5-2a84-41ce-bb7e-727e6a525a74
 -- title:

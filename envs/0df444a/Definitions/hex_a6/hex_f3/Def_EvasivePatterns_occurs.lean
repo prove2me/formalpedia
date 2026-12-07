@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a6.hex_f3.Def_EvasivePatterns_occurs
 -- name    : EvasivePatterns_occurs
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T22:26:09.560781+00:00
 -- url     : https://prove2.me/theorems/a6f3815d-a10a-4c98-bd00-2c2ad80e1340
 -- title:

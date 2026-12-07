@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b7.hex_05.Def_LaconicBarrier_Supplement_NonAdaptiveQueries
 -- name    : LaconicBarrier_Supplement_NonAdaptiveQueries
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:31:16.586337+00:00
 -- url     : https://prove2.me/theorems/b705e68f-f72a-47ed-b025-c29a48cd522c
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_9b.Thm_GlobalTheory_WittLift_fn_apply
 -- name    : GlobalTheory.WittLift.fn_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T22:55:12.025037+00:00
 -- url     : https://prove2.me/theorems/389b2821-7aaa-506b-94d6-efb8790e52f4

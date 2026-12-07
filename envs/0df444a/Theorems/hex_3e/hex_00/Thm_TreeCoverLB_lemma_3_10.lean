@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3e.hex_00.Thm_TreeCoverLB_lemma_3_10
 -- name    : TreeCoverLB.lemma_3_10
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:24:31.977868+00:00
 -- url     : https://prove2.me/theorems/3e00726f-6cec-43c6-8336-45843d1760c6
 -- title:

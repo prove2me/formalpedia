@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f7.hex_ac.Def_HypClass1_ellMax
 -- name    : HypClass1_ellMax
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:30:20.0594+00:00
 -- url     : https://prove2.me/theorems/f7acef2a-6361-476c-9e56-48e5a6aaff7e
 -- title:

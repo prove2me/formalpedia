@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_da.hex_5a.Def_IntroDelayAMDP_alg1BonusQ
 -- name    : IntroDelayAMDP_alg1BonusQ
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:56:00.426203+00:00
 -- url     : https://prove2.me/theorems/da5a236b-a54b-4fb2-b64f-bd63bbcd837f
 -- title:

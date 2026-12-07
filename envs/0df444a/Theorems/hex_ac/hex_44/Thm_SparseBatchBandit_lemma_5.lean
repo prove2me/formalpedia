@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ac.hex_44.Thm_SparseBatchBandit_lemma_5
 -- name    : SparseBatchBandit.lemma_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:36:06.217813+00:00
 -- url     : https://prove2.me/theorems/ac446db8-2815-467e-82ce-8a8047dbec80
 -- title:

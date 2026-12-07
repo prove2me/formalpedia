@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a3.hex_d0.Thm_OgawaNagaoka_eq2_operator_monotone
 -- name    : OgawaNagaoka.eq2_operator_monotone
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T15:23:15.841199+00:00
 -- url     : https://prove2.me/theorems/a3d0e255-29ab-4217-8a6a-5607db2c5e67
 -- title:

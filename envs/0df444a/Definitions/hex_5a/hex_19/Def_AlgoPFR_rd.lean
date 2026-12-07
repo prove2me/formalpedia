@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5a.hex_19.Def_AlgoPFR_rd
 -- name    : AlgoPFR_rd
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:40:54.081325+00:00
 -- url     : https://prove2.me/theorems/5a19d559-29dd-49cb-9d48-4a7234635aab
 -- title:

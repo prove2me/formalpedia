@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_48.hex_29.Def_MagnonCode_AQEDC_IsLocalOn
 -- name    : MagnonCode_AQEDC_IsLocalOn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:37:29.55522+00:00
 -- url     : https://prove2.me/theorems/48293acf-849b-486c-9b2b-db08a01cebd5
 -- title:

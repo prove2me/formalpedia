@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e1.hex_5d.Thm_DepthOneQExp_lemma_2_4
 -- name    : DepthOneQExp.lemma_2_4
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T02:46:11.780785+00:00
 -- url     : https://prove2.me/theorems/e15dbcfe-1bfe-4245-9502-9b69cb685229
 -- title:

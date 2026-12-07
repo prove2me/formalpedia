@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_32.Thm_GlobalTheory_CompanionTheory_GunrInert_norm_two_eq
 -- name    : GlobalTheory.CompanionTheory.GunrInert.norm_two_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:04:47.968266+00:00
 -- url     : https://prove2.me/theorems/71329563-2f65-5920-918c-7d36550c3cea

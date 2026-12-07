@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_9b.Thm_GlobalTheory_LeviRat_exists_rat_isLevi_one
 -- name    : GlobalTheory.LeviRat.exists_rat_isLevi_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:42:11.759315+00:00
 -- url     : https://prove2.me/theorems/db9b0443-9b26-5fd4-bfb1-c4d147112231

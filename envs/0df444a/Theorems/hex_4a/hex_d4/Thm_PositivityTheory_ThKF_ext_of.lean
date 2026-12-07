@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_d4.Thm_PositivityTheory_ThKF_ext_of
 -- name    : PositivityTheory.ThKF.ext_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:36:27.694425+00:00
 -- url     : https://prove2.me/theorems/4ad403cb-901b-544a-ad0b-abe1d74cac85

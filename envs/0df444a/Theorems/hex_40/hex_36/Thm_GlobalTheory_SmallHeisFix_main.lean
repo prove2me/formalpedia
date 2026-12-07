@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_36.Thm_GlobalTheory_SmallHeisFix_main
 -- name    : GlobalTheory.SmallHeisFix.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:56:09.812967+00:00
 -- url     : https://prove2.me/theorems/40362e24-b901-593c-aff3-bf6700b425d2

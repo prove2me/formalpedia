@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_f0.Thm_GlobalTheory_ThetaCplV_setIntegral_mul_right
 -- name    : GlobalTheory.ThetaCplV.setIntegral_mul_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:46:24.629632+00:00
 -- url     : https://prove2.me/theorems/e5f06077-46b7-562d-8ab9-b252b27df6ba

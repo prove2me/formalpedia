@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_fb.Thm_GlobalTheory_DiagUnip_incV_mulVec
 -- name    : GlobalTheory.DiagUnip.incV_mulVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:05:45.64098+00:00
 -- url     : https://prove2.me/theorems/70fbd091-0bad-58bf-8d89-7802c98d1e24

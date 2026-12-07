@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_7f.Thm_GlobalTheory_IterBochner_ofReal_im_le
 -- name    : GlobalTheory.IterBochner.ofReal_im_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:07:34.967154+00:00
 -- url     : https://prove2.me/theorems/8a7f485f-6320-5e9b-ab33-7edc73fe2613

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ce.hex_02.Def_StableVotingDistortion_Supplement_IsMaximalLottery
 -- name    : StableVotingDistortion_Supplement_IsMaximalLottery
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:53:54.775981+00:00
 -- url     : https://prove2.me/theorems/ce028124-2092-45df-b71c-0747f4b57e06
 -- title:

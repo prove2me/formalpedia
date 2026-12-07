@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_22.hex_1e.Def_IAFTRL_gapHat
 -- name    : IAFTRL_gapHat
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:46:38.539536+00:00
 -- url     : https://prove2.me/theorems/221e95cc-2c43-4f48-b169-e3994563f9ba
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_82.Thm_GlobalTheory_ProjLift_heckeProjector_idempotent_compositeLift
 -- name    : GlobalTheory.ProjLift.heckeProjector_idempotent_compositeLift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:50:24.645546+00:00
 -- url     : https://prove2.me/theorems/0d8269dc-6386-5e85-b85c-339fa5842f9a

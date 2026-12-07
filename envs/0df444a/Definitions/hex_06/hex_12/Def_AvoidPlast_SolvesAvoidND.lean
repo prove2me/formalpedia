@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_06.hex_12.Def_AvoidPlast_SolvesAvoidND
 -- name    : AvoidPlast_SolvesAvoidND
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:47:53.270058+00:00
 -- url     : https://prove2.me/theorems/06127d91-a54d-4144-8f50-eb6b240175b7
 -- title:

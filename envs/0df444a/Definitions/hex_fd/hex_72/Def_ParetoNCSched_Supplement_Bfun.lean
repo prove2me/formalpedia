@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fd.hex_72.Def_ParetoNCSched_Supplement_Bfun
 -- name    : ParetoNCSched_Supplement_Bfun
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:34:37.183298+00:00
 -- url     : https://prove2.me/theorems/fd72fc2f-5320-4e78-ab20-0dfb5f089ce0
 -- title:

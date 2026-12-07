@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_72.hex_c6.Def_NSWBetter_muFrac
 -- name    : NSWBetter_muFrac
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:54:15.329194+00:00
 -- url     : https://prove2.me/theorems/72c6d334-fb26-4dc0-9649-cf405d057ace
 -- title:

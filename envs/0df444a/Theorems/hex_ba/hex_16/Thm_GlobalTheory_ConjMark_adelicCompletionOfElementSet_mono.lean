@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_16.Thm_GlobalTheory_ConjMark_adelicCompletionOfElementSet_mono
 -- name    : GlobalTheory.ConjMark.adelicCompletionOfElementSet_mono
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:06:19.125674+00:00
 -- url     : https://prove2.me/theorems/ba16c4da-c48e-5cab-b7ff-251089e796dc

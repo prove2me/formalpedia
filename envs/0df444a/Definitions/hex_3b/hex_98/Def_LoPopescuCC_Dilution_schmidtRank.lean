@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3b.hex_98.Def_LoPopescuCC_Dilution_schmidtRank
 -- name    : LoPopescuCC_Dilution_schmidtRank
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:41:48.974878+00:00
 -- url     : https://prove2.me/theorems/3b982c6f-6e38-4670-a660-399cfea8c6e3
 -- title:

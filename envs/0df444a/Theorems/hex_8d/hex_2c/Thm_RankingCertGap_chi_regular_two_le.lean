@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8d.hex_2c.Thm_RankingCertGap_chi_regular_two_le
 -- name    : RankingCertGap.chi_regular_two_le
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:55:14.772191+00:00
 -- url     : https://prove2.me/theorems/8d2cedff-0ac3-455c-b99f-320e79124cbe
 -- title:

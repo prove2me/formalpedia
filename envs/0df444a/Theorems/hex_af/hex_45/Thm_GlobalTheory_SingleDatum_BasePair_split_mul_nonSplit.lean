@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_45.Thm_GlobalTheory_SingleDatum_BasePair_split_mul_nonSplit
 -- name    : GlobalTheory.SingleDatum.BasePair.split_mul_nonSplit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:59:59.584484+00:00
 -- url     : https://prove2.me/theorems/af45e594-7c04-53f1-8eee-b4993d5f49ed

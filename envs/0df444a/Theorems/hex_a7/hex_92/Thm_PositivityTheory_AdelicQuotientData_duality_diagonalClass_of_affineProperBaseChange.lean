@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_92.Thm_PositivityTheory_AdelicQuotientData_duality_diagonalClass_of_affineProperBaseChange
 -- name    : PositivityTheory.AdelicQuotientData.duality_diagonalClass_of_affineProperBaseChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:29:15.095401+00:00
 -- url     : https://prove2.me/theorems/a792489d-1380-5117-a369-76d4589702e7

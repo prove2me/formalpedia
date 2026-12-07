@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cb.hex_64.Def_SuperPareto_StrictStochLE
 -- name    : SuperPareto_StrictStochLE
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:15:19.851725+00:00
 -- url     : https://prove2.me/theorems/cb646f38-37d0-4bc2-8b67-ffb189698f89
 -- title:

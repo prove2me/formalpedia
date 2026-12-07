@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_46.hex_30.Def_ForecastAggLearn_post
 -- name    : ForecastAggLearn_post
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:25:19.111235+00:00
 -- url     : https://prove2.me/theorems/46304e32-2c20-4ff9-b1b1-f132fc8ada0b
 -- title:

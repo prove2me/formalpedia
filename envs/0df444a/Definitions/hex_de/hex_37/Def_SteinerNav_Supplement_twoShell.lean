@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_de.hex_37.Def_SteinerNav_Supplement_twoShell
 -- name    : SteinerNav_Supplement_twoShell
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:12:01.366282+00:00
 -- url     : https://prove2.me/theorems/de37ab36-9a57-4a0a-916b-cf70107a5c3e
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_94.hex_86.Def_StochDepartSec_outcomeLaw
 -- name    : StochDepartSec_outcomeLaw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:55:46.454999+00:00
 -- url     : https://prove2.me/theorems/948635c9-4cc2-48dc-a4e2-5110dc74a9fd
 -- title:

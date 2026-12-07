@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ad.hex_85.Def_CombOpt_Circulation_excess
 -- name    : CombOpt_Circulation_excess
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:01:08.605293+00:00
 -- url     : https://prove2.me/theorems/ad85570b-1c4a-48aa-bf45-13722dd59355
 -- title:

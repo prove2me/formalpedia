@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_9d.Thm_GlobalTheory_CompanionTheory_WeilSiegel_StageAbs_stages_compose_disintegration
 -- name    : GlobalTheory.CompanionTheory.WeilSiegel.StageAbs.stages_compose_disintegration
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:30:38.12367+00:00
 -- url     : https://prove2.me/theorems/fc9db6fc-b5c0-5724-83e6-bd8e36a736bc

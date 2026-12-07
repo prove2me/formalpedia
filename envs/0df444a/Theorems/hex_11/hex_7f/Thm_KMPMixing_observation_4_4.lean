@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_11.hex_7f.Thm_KMPMixing_observation_4_4
 -- name    : KMPMixing.observation_4_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:12:14.354532+00:00
 -- url     : https://prove2.me/theorems/117f8825-cabb-498d-a833-0b4b5dd82c77
 -- title:

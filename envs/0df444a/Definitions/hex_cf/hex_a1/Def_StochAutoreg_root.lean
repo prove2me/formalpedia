@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cf.hex_a1.Def_StochAutoreg_root
 -- name    : StochAutoreg_root
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:12:33.558835+00:00
 -- url     : https://prove2.me/theorems/cfa1b48a-28d4-4495-9dd3-3a355c5dfd36
 -- title:

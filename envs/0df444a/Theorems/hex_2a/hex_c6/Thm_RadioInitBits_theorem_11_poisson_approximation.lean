@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2a.hex_c6.Thm_RadioInitBits_theorem_11_poisson_approximation
 -- name    : RadioInitBits.theorem_11_poisson_approximation
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:10:56.395399+00:00
 -- url     : https://prove2.me/theorems/2ac603b4-5518-4686-902d-a9047c126937
 -- title:

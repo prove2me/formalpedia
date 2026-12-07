@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_49.hex_95.Def_PoSUndirected_Supplement_HasSingletonRouting
 -- name    : PoSUndirected_Supplement_HasSingletonRouting
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T00:32:18.664517+00:00
 -- url     : https://prove2.me/theorems/49955f93-8798-434e-b66a-76e5be6639ad
 -- title:

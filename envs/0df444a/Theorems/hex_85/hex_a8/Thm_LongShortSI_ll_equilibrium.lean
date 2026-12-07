@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_85.hex_a8.Thm_LongShortSI_ll_equilibrium
 -- name    : LongShortSI.ll_equilibrium
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:26:52.561991+00:00
 -- url     : https://prove2.me/theorems/85a8852c-5b3d-4c06-b1fb-7642176d36f9
 -- title:

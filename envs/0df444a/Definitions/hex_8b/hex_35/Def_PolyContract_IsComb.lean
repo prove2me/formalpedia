@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8b.hex_35.Def_PolyContract_IsComb
 -- name    : PolyContract_IsComb
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:50:54.536221+00:00
 -- url     : https://prove2.me/theorems/8b359c50-cc0f-42d4-8d12-5b1ad03f3d85
 -- title:

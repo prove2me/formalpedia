@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6f.hex_b9.Def_ROLDescent_sumMap
 -- name    : ROLDescent_sumMap
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T21:44:04.480829+00:00
 -- url     : https://prove2.me/theorems/6fb972b1-b3d8-47ad-ab08-f0f0e5ded1c7
 -- title:

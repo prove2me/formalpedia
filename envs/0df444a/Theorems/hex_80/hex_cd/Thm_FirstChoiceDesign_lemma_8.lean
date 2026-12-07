@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_80.hex_cd.Thm_FirstChoiceDesign_lemma_8
 -- name    : FirstChoiceDesign.lemma_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:26:43.175198+00:00
 -- url     : https://prove2.me/theorems/80cdd796-d7f5-451d-8e17-7eb9ce57b868
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_42.hex_27.Thm_RobustQSC_avg_eq_one_sub_infMu
 -- name    : RobustQSC.avg_eq_one_sub_infMu
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:50:28.42461+00:00
 -- url     : https://prove2.me/theorems/4227bfa5-4cbb-4495-ada3-30457e01ecae
 -- title:

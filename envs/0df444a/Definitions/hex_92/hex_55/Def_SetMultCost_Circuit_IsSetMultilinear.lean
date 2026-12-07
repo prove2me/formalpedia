@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_92.hex_55.Def_SetMultCost_Circuit_IsSetMultilinear
 -- name    : SetMultCost_Circuit_IsSetMultilinear
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T15:53:44.462092+00:00
 -- url     : https://prove2.me/theorems/9255fe35-1ad8-40e9-86d8-99216263bce4
 -- title:

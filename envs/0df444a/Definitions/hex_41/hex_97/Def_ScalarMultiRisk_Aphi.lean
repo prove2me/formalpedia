@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_41.hex_97.Def_ScalarMultiRisk_Aphi
 -- name    : ScalarMultiRisk_Aphi
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:24:52.608663+00:00
 -- url     : https://prove2.me/theorems/4197d76b-20f6-4568-b41c-6e5a79c255da
 -- title:

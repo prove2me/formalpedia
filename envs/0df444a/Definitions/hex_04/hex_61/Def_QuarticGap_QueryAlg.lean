@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_04.hex_61.Def_QuarticGap_QueryAlg
 -- name    : QuarticGap_QueryAlg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:41:51.91144+00:00
 -- url     : https://prove2.me/theorems/04613b86-10bd-499d-b30d-bb49cfd6ade1
 -- title:

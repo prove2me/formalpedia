@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_2d.Thm_GlobalTheory_HoweLocal_cm_exists_moved
 -- name    : GlobalTheory.HoweLocal.cm_exists_moved
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:38:17.799091+00:00
 -- url     : https://prove2.me/theorems/6e2d86ac-595f-55d0-9c07-f903558cf639

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4b.hex_4a.Def_GeomDRSub_pd
 -- name    : GeomDRSub_pd
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:11:03.355208+00:00
 -- url     : https://prove2.me/theorems/4b4a1e06-11bb-4a18-ba24-4e40d75ad592
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1f.hex_30.Def_TSPSDPGap_Amat
 -- name    : TSPSDPGap_Amat
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:38:07.489047+00:00
 -- url     : https://prove2.me/theorems/1f3077ab-b7a6-413a-9f59-6ac5c86e28dc
 -- title:

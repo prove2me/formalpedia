@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_60.hex_a4.Def_EffRobustLearn_Supplement_HasL2Approx
 -- name    : EffRobustLearn_Supplement_HasL2Approx
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T10:15:12.486299+00:00
 -- url     : https://prove2.me/theorems/60a41986-4490-4069-9a3a-98e2e0ee5bfb
 -- title:

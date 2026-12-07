@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f4.hex_98.Thm_WindowedMatching_disjoint_paths
 -- name    : WindowedMatching.disjoint_paths
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:26:38.098085+00:00
 -- url     : https://prove2.me/theorems/f4981a44-19f6-45fa-9cc3-c19f1f540cc2
 -- title:

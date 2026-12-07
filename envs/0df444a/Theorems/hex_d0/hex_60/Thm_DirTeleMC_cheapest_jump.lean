@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d0.hex_60.Thm_DirTeleMC_cheapest_jump
 -- name    : DirTeleMC.cheapest_jump
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T11:33:21.667133+00:00
 -- url     : https://prove2.me/theorems/d0609cd7-954f-4d62-8f17-9c5109545af2
 -- title:

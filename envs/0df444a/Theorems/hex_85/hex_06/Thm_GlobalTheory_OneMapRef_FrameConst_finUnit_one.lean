@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_06.Thm_GlobalTheory_OneMapRef_FrameConst_finUnit_one
 -- name    : GlobalTheory.OneMapRef.FrameConst.finUnit_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:50:50.158483+00:00
 -- url     : https://prove2.me/theorems/85061d82-e972-53eb-8e21-d6aedb4f093f

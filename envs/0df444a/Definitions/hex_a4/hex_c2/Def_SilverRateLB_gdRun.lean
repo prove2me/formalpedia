@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a4.hex_c2.Def_SilverRateLB_gdRun
 -- name    : SilverRateLB_gdRun
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:20:17.053589+00:00
 -- url     : https://prove2.me/theorems/a4c21e23-ea9e-4989-9fc0-3a6742c32b7b
 -- title:

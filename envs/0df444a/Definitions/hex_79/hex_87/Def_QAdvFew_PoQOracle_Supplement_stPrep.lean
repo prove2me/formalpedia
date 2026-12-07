@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_79.hex_87.Def_QAdvFew_PoQOracle_Supplement_stPrep
 -- name    : QAdvFew_PoQOracle_Supplement_stPrep
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:15:50.792561+00:00
 -- url     : https://prove2.me/theorems/79877aa0-60b5-443b-a093-61bb14f6b936
 -- title:

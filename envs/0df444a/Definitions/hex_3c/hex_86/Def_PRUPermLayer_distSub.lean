@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3c.hex_86.Def_PRUPermLayer_distSub
 -- name    : PRUPermLayer_distSub
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:25:50.260035+00:00
 -- url     : https://prove2.me/theorems/3c86b632-3195-4916-bcd6-30eaec7edec4
 -- title:

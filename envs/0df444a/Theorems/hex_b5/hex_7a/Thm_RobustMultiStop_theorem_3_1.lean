@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b5.hex_7a.Thm_RobustMultiStop_theorem_3_1
 -- name    : RobustMultiStop.theorem_3_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:32:18.64699+00:00
 -- url     : https://prove2.me/theorems/b57af5db-73cc-488b-8e5d-db56ab4e05a5
 -- title:

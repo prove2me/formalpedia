@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_54.hex_c6.Thm_SybilClinch_lemma_4_15
 -- name    : SybilClinch.lemma_4_15
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:45:22.656731+00:00
 -- url     : https://prove2.me/theorems/54c65161-2ff9-47c4-aaf0-b7df04171cfe
 -- title:

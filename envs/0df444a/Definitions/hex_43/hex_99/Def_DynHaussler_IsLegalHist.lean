@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_43.hex_99.Def_DynHaussler_IsLegalHist
 -- name    : DynHaussler_IsLegalHist
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:34:47.592538+00:00
 -- url     : https://prove2.me/theorems/43996804-3735-496b-bde0-a59b8ca6995f
 -- title:

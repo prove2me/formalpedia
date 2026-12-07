@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_11.Thm_HaahQSP_Decomp_leading_ne_zero_iff
 -- name    : HaahQSP.Decomp.leading_ne_zero_iff
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-18T17:28:50.484998+00:00
 -- url     : https://prove2.me/theorems/831123fd-7fba-4bcd-8b6a-14a78776566c

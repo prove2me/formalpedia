@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a6.hex_f5.Thm_FuchsThesis_Helstrom_eq_3_18
 -- name    : FuchsThesis.Helstrom.eq_3_18
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T15:56:16.116361+00:00
 -- url     : https://prove2.me/theorems/a6f50d11-3f0a-48e8-8b11-564429134c22
 -- title:

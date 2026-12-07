@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_c4.Thm_GlobalTheory_SeeConjChar_cast_hA_add
 -- name    : GlobalTheory.SeeConjChar.cast_hA_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:57:34.759497+00:00
 -- url     : https://prove2.me/theorems/7ac4e334-e9d5-5da4-93ff-e16a35782642

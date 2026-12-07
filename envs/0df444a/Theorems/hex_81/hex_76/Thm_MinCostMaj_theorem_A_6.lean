@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_81.hex_76.Thm_MinCostMaj_theorem_A_6
 -- name    : MinCostMaj.theorem_A_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T06:19:22.955958+00:00
 -- url     : https://prove2.me/theorems/81762ea7-9db5-410a-82d0-a4881146691d
 -- title:

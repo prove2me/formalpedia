@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d3.hex_a5.Thm_SplayDynOpt_theorem_2
 -- name    : SplayDynOpt.theorem_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:00:25.411025+00:00
 -- url     : https://prove2.me/theorems/d3a513a9-7dde-43c2-989d-4c8ebefb246d
 -- title:

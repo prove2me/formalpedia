@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b3.hex_e9.Thm_TwoBoxMemory_Supplement_theorem_E_3
 -- name    : TwoBoxMemory.Supplement.theorem_E_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T10:16:01.498715+00:00
 -- url     : https://prove2.me/theorems/b3e9d463-f752-4c8c-a538-f260e4c0a712
 -- title:

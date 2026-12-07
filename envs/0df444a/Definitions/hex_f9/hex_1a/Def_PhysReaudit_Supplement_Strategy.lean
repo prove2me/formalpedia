@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f9.hex_1a.Def_PhysReaudit_Supplement_Strategy
 -- name    : PhysReaudit_Supplement_Strategy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:24:27.201095+00:00
 -- url     : https://prove2.me/theorems/f91af1e4-ae9b-46a1-8a39-fc31ac6156e6
 -- title:

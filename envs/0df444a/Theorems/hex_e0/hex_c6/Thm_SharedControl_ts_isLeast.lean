@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e0.hex_c6.Thm_SharedControl_ts_isLeast
 -- name    : SharedControl.ts_isLeast
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:07:42.342367+00:00
 -- url     : https://prove2.me/theorems/e0c68fc9-660d-49ec-9add-103362ed6d46
 -- title:

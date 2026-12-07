@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a2.hex_52.Def_DeReserve_Model
 -- name    : DeReserve_Model
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T20:20:10.68637+00:00
 -- url     : https://prove2.me/theorems/a2520815-6961-41a5-b7d5-2582a2b53fdd
 -- title:

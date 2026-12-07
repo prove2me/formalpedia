@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_14.hex_ea.Def_QuadPTFLearn_Supplement_InterHyp
 -- name    : QuadPTFLearn_Supplement_InterHyp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:40:21.747209+00:00
 -- url     : https://prove2.me/theorems/14ea588d-ac41-4e36-ad00-44174af74225
 -- title:

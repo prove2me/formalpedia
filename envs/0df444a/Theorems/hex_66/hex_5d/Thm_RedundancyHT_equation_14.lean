@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_66.hex_5d.Thm_RedundancyHT_equation_14
 -- name    : RedundancyHT.equation_14
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:28:51.513194+00:00
 -- url     : https://prove2.me/theorems/665d764b-f4ab-4b56-8fca-cf6b400a1702
 -- title:

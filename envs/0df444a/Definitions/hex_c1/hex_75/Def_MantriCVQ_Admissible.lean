@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c1.hex_75.Def_MantriCVQ_Admissible
 -- name    : MantriCVQ_Admissible
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:10:19.248795+00:00
 -- url     : https://prove2.me/theorems/c175cdb8-8653-4190-b25b-4dae0604a767
 -- title:

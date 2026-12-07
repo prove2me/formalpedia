@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_1f.Thm_GlobalTheory_SchwartzHadamard_contDiff_dSnd
 -- name    : GlobalTheory.SchwartzHadamard.contDiff_dSnd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:14:51.248997+00:00
 -- url     : https://prove2.me/theorems/b41fba4f-2e36-5115-8b48-dcf7f103ce0a

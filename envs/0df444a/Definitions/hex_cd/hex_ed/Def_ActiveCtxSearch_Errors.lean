@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cd.hex_ed.Def_ActiveCtxSearch_Errors
 -- name    : ActiveCtxSearch_Errors
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T14:40:53.323+00:00
 -- url     : https://prove2.me/theorems/cded695d-963b-42bc-985b-e4216bced2d3
 -- title:

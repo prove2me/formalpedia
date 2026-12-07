@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9a.hex_71.Def_KallMayerSLP_ValueOfInfo_recourse
 -- name    : KallMayerSLP_ValueOfInfo_recourse
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:13:10.774854+00:00
 -- url     : https://prove2.me/theorems/9a7138a7-010b-4eb6-9158-3cd95da066f4
 -- title:

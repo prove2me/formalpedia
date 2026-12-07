@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_14.hex_aa.Thm_ArbSlowFP_lemma_7_2
 -- name    : ArbSlowFP.lemma_7_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:52:39.745185+00:00
 -- url     : https://prove2.me/theorems/14aa2d10-cacb-4231-8a3e-cab217685a58
 -- title:

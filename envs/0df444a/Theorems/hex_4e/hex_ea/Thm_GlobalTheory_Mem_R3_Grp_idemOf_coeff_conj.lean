@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_ea.Thm_GlobalTheory_Mem_R3_Grp_idemOf_coeff_conj
 -- name    : GlobalTheory.Mem.R3.Grp.idemOf_coeff_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:47:39.80032+00:00
 -- url     : https://prove2.me/theorems/4eea4e72-9ed7-577b-be3d-17ec74b30212

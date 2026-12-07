@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_1c.Thm_GlobalTheory_TorusMat_piInf_inclR
 -- name    : GlobalTheory.TorusMat.piInf_inclR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:15:40.193883+00:00
 -- url     : https://prove2.me/theorems/e81c6ea2-0050-51e5-b4a3-ef788031a5f3

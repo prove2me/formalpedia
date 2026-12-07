@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_59.hex_28.Def_OppenheimRelay_RelayCode_relayApply
 -- name    : OppenheimRelay_RelayCode_relayApply
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:28:23.145986+00:00
 -- url     : https://prove2.me/theorems/5928d439-79ca-4082-ba52-5901ec9d81ec
 -- title:

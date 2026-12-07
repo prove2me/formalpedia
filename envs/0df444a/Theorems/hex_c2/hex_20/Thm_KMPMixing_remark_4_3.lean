@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c2.hex_20.Thm_KMPMixing_remark_4_3
 -- name    : KMPMixing.remark_4_3
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:12:26.60885+00:00
 -- url     : https://prove2.me/theorems/c2202450-992d-41b5-ba8e-0a3717a406ac
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_05.Thm_GlobalTheory_CentralOps_envRepAll_injective
 -- name    : GlobalTheory.CentralOps.envRepAll_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T06:50:29.892933+00:00
 -- url     : https://prove2.me/theorems/450588f2-20a2-58af-b76e-ad6b8abf5ec9

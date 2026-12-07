@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2f.hex_e4.Def_ROGCones_NSet
 -- name    : ROGCones_NSet
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T20:20:06.130408+00:00
 -- url     : https://prove2.me/theorems/2fe4728c-e112-47b8-ab5d-57e42cc5f4f9
 -- title:

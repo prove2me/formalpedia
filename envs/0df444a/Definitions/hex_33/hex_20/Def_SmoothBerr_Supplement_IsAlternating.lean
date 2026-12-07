@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_33.hex_20.Def_SmoothBerr_Supplement_IsAlternating
 -- name    : SmoothBerr_Supplement_IsAlternating
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:53:27.837605+00:00
 -- url     : https://prove2.me/theorems/332071b8-5f75-4e85-adb6-e3b67c23a03e
 -- title:

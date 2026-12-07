@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c1.hex_d9.Thm_HMajConsensus_corollary_5_18_sample_size_majorization
 -- name    : HMajConsensus.corollary_5_18_sample_size_majorization
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:13:35.780217+00:00
 -- url     : https://prove2.me/theorems/c1d94c26-9dfa-4b8c-be2a-d738dd1e3367
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_5c.Thm_GlobalTheory_GaussDiv_val_rep_sub
 -- name    : GlobalTheory.GaussDiv.val_rep_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:39:25.968437+00:00
 -- url     : https://prove2.me/theorems/795cc41e-7c89-550d-ae8d-f94e79e0d006

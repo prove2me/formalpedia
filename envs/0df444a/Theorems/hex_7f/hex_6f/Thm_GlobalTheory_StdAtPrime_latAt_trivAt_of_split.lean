@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_6f.Thm_GlobalTheory_StdAtPrime_latAt_trivAt_of_split
 -- name    : GlobalTheory.StdAtPrime.latAt_trivAt_of_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:40:54.497112+00:00
 -- url     : https://prove2.me/theorems/7f6f0a30-d87f-51f1-83f4-bf277bcb5184

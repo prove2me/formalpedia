@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_88.hex_97.Def_IPMJumpLB_shortcutOutFlow
 -- name    : IPMJumpLB_shortcutOutFlow
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:28:59.14012+00:00
 -- url     : https://prove2.me/theorems/889725a7-9df8-4df4-a0de-4423f485f972
 -- title:

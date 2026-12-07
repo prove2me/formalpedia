@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_36.hex_45.Def_RankOneBTF_lpObjective
 -- name    : RankOneBTF_lpObjective
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:23:05.911936+00:00
 -- url     : https://prove2.me/theorems/3645de59-d37b-4975-8aa3-5eaf95ea27ef
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2b.hex_46.Def_DoublyEffIP_IsSoundIP
 -- name    : DoublyEffIP_IsSoundIP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:18:07.262841+00:00
 -- url     : https://prove2.me/theorems/2b46d4eb-ae43-4cff-b480-629e1e9ced44
 -- title:

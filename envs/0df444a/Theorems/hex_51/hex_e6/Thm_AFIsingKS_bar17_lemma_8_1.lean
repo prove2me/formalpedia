@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_51.hex_e6.Thm_AFIsingKS_bar17_lemma_8_1
 -- name    : AFIsingKS.bar17_lemma_8_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T10:13:45.107331+00:00
 -- url     : https://prove2.me/theorems/51e63cb9-e9c7-42b9-b9ee-b649c1d2db45
 -- title:

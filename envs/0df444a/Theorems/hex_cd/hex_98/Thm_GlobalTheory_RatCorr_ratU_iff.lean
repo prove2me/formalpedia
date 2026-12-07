@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_98.Thm_GlobalTheory_RatCorr_ratU_iff
 -- name    : GlobalTheory.RatCorr.ratU_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:52:45.555274+00:00
 -- url     : https://prove2.me/theorems/cd98efb0-7488-5e3a-820e-fbe4a06fbb2a

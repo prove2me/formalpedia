@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b9.hex_27.Thm_FairFlows_beta_cap_reduction
 -- name    : FairFlows.beta_cap_reduction
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:16:14.0359+00:00
 -- url     : https://prove2.me/theorems/b9271c39-12bd-4e9b-bbba-82f1f4f8aa00
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d1.hex_ad.Thm_ReviewInfoShare_eq_15_16_threshold_order
 -- name    : ReviewInfoShare.eq_15_16_threshold_order
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:39:24.386698+00:00
 -- url     : https://prove2.me/theorems/d1ad6948-3344-42be-b0c0-40c1c0223be3
 -- title:

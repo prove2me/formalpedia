@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1c.hex_02.Thm_AltRegret_Supplement_theorem_6
 -- name    : AltRegret.Supplement.theorem_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T00:10:45.158514+00:00
 -- url     : https://prove2.me/theorems/1c026a5e-eb9b-49c1-80e3-8b5625a7d2c2
 -- title:

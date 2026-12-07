@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_ac.Thm_GlobalTheory_SchrIrred_eq_zero_of_mul_translates
 -- name    : GlobalTheory.SchrIrred.eq_zero_of_mul_translates
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:58:09.947071+00:00
 -- url     : https://prove2.me/theorems/1fac70bf-45db-5b4e-ac89-57eb7755d4a9

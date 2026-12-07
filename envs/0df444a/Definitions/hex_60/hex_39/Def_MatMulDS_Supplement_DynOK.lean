@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_60.hex_39.Def_MatMulDS_Supplement_DynOK
 -- name    : MatMulDS_Supplement_DynOK
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T20:12:06.817639+00:00
 -- url     : https://prove2.me/theorems/60390a59-3923-4386-bd26-6eb660c399ef
 -- title:

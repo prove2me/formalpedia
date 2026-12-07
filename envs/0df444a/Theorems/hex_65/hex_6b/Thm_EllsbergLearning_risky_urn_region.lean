@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_65.hex_6b.Thm_EllsbergLearning_risky_urn_region
 -- name    : EllsbergLearning.risky_urn_region
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T20:22:02.520629+00:00
 -- url     : https://prove2.me/theorems/656bc614-3205-4da5-8a0d-5c5a53dd343a
 -- title:

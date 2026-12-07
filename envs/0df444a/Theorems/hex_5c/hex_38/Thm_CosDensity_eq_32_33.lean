@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5c.hex_38.Thm_CosDensity_eq_32_33
 -- name    : CosDensity.eq_32_33
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:40:07.931209+00:00
 -- url     : https://prove2.me/theorems/5c38c4ae-6a13-416e-8791-5f2d11d9ae19
 -- title:

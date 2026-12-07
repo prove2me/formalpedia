@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_d9.Thm_GlobalTheory_CarriedPart_core_witness
 -- name    : GlobalTheory.CarriedPart.core_witness
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T06:22:50.134109+00:00
 -- url     : https://prove2.me/theorems/54d9559a-2ab2-5093-b646-3c2df983becf

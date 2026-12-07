@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_04.hex_89.Def_PPSLattice_decGMove
 -- name    : PPSLattice_decGMove
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T22:32:20.358195+00:00
 -- url     : https://prove2.me/theorems/0489438c-14ac-4c1d-89fd-07926c772895
 -- title:

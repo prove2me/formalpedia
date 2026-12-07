@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_df.Thm_GlobalTheory_CompanionTheory_IrredMod_finiteDimensional_span_inf
 -- name    : GlobalTheory.CompanionTheory.IrredMod.finiteDimensional_span_inf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:06:49.499863+00:00
 -- url     : https://prove2.me/theorems/91df4ea3-af3e-5ef4-99a5-2d4d8ea9949e

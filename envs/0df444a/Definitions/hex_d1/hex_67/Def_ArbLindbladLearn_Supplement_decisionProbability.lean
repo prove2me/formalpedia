@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d1.hex_67.Def_ArbLindbladLearn_Supplement_decisionProbability
 -- name    : ArbLindbladLearn_Supplement_decisionProbability
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:20:42.374275+00:00
 -- url     : https://prove2.me/theorems/d1670e0b-d1dd-4e0b-bbce-b86c74fdfbc2
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fd.hex_40.Thm_RandMatDisc_lemma_4_6
 -- name    : RandMatDisc.lemma_4_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T04:44:19.022656+00:00
 -- url     : https://prove2.me/theorems/fd4001a7-f46c-459f-9967-c4374c694fd3
 -- title:

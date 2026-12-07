@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f7.hex_c0.Def_QiOPoQ_IOPpoly
 -- name    : QiOPoQ_IOPpoly
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:03:40.871794+00:00
 -- url     : https://prove2.me/theorems/f7c06d5a-5a52-4f26-9b90-75f981f40541
 -- title:

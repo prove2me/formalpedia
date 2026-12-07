@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_93.hex_7b.Def_DecrNbhdCover_Supplement_PLDD
 -- name    : DecrNbhdCover_Supplement_PLDD
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-22T04:27:44.753261+00:00
 -- url     : https://prove2.me/theorems/937b93d6-e27e-464c-afd5-743964f97060
 -- title:

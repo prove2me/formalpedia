@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3a.hex_6e.Def_MethodFulfillment_lpObj
 -- name    : MethodFulfillment_lpObj
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:10:48.493246+00:00
 -- url     : https://prove2.me/theorems/3a6e2320-8974-4aee-b6c0-c77e5491ca95
 -- title:

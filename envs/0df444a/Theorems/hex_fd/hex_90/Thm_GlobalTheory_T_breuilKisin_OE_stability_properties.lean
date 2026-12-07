@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_90.Thm_GlobalTheory_T_breuilKisin_OE_stability_properties
 -- name    : GlobalTheory.T.breuilKisin_OE_stability_properties
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:52:17.268483+00:00
 -- url     : https://prove2.me/theorems/fd904f7c-e7c0-5685-aa73-6bae0dc666c0

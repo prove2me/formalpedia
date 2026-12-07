@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_07.hex_30.Def_ALAVI_IsMVIS
 -- name    : ALAVI_IsMVIS
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:38:35.963498+00:00
 -- url     : https://prove2.me/theorems/07307499-323e-4edf-9755-fb96cf8086b1
 -- title:

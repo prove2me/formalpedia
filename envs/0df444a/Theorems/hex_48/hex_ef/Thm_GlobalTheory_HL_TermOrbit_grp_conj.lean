@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_ef.Thm_GlobalTheory_HL_TermOrbit_grp_conj
 -- name    : GlobalTheory.HL.TermOrbit.grp_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:42:12.449238+00:00
 -- url     : https://prove2.me/theorems/48ef3b80-04ba-51d1-8fda-dc4b3b6ae2df

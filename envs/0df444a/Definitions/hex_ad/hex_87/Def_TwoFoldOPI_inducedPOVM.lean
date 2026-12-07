@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ad.hex_87.Def_TwoFoldOPI_inducedPOVM
 -- name    : TwoFoldOPI_inducedPOVM
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:43:26.422187+00:00
 -- url     : https://prove2.me/theorems/ad8719f4-6af2-4523-8608-43ec2592a3fc
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_a6.Thm_GlobalTheory_EvLevi_ev_levi
 -- name    : GlobalTheory.EvLevi.ev_levi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T07:29:02.312955+00:00
 -- url     : https://prove2.me/theorems/a4a64087-384f-59dc-beb5-f0d1657984b7

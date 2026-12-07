@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_42.hex_fb.Thm_SmoothedNash_lemma_2_1
 -- name    : SmoothedNash.lemma_2_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:52:10.461299+00:00
 -- url     : https://prove2.me/theorems/42fb7401-c504-4ec7-9c25-3e4e8cf97b5a
 -- title:

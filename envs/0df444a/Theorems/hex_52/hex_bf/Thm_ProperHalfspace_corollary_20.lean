@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_52.hex_bf.Thm_ProperHalfspace_corollary_20
 -- name    : ProperHalfspace.corollary_20
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:05:40.729761+00:00
 -- url     : https://prove2.me/theorems/52bf3181-e389-46d7-be9b-f65c92a543ce
 -- title:

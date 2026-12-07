@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_82.hex_c2.Thm_AlmostMMS_Supplement_theorem_2_1
 -- name    : AlmostMMS.Supplement.theorem_2_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:29:05.192817+00:00
 -- url     : https://prove2.me/theorems/82c2f267-343e-4329-8af2-f4a43c694eae
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_ac.Thm_GroundTheory_Global_unitsLevel_le_ker_localSymbol_iff
 -- name    : GroundTheory.Global.unitsLevel_le_ker_localSymbol_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T07:47:42.465236+00:00
 -- url     : https://prove2.me/theorems/d1acd623-8b28-54e1-9229-6f8b8c910cc2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_69.Thm_GlobalTheory_DoubledPlaneEmb_coef_transpose_mul
 -- name    : GlobalTheory.DoubledPlaneEmb.coef_transpose_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:05:28.405678+00:00
 -- url     : https://prove2.me/theorems/7e6952df-e0c2-532a-af2e-ee79d54d8a21

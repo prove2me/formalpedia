@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ac.hex_90.Def_MaskingHardness_Supplement_IsMonotoneFidelity
 -- name    : MaskingHardness_Supplement_IsMonotoneFidelity
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:32:14.218963+00:00
 -- url     : https://prove2.me/theorems/ac9026fe-0d49-4f19-8746-c5483b0370a7
 -- title:

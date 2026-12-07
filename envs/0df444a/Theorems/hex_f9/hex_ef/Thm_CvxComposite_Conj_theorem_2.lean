@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_ef.Thm_CvxComposite_Conj_theorem_2
 -- name    : CvxComposite.Conj.theorem_2
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-18T22:14:41.474485+00:00
 -- url     : https://prove2.me/theorems/f9ef189b-4d88-4395-a5af-7002b02a9dbf

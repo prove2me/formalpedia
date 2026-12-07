@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d4.hex_c3.Def_OmniMix_Feta
 -- name    : OmniMix_Feta
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:38:21.798819+00:00
 -- url     : https://prove2.me/theorems/d4c3a565-a11b-4190-8bb8-5b2589a9e959
 -- title:

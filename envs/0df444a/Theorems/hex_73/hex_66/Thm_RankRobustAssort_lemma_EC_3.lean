@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_73.hex_66.Thm_RankRobustAssort_lemma_EC_3
 -- name    : RankRobustAssort.lemma_EC_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:28:39.505206+00:00
 -- url     : https://prove2.me/theorems/7366184a-1e74-4413-a1dd-cf7568e338ea
 -- title:

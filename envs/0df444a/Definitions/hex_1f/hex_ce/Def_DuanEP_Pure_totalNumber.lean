@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1f.hex_ce.Def_DuanEP_Pure_totalNumber
 -- name    : DuanEP_Pure_totalNumber
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:20:48.05107+00:00
 -- url     : https://prove2.me/theorems/1fce5e65-10d0-4c61-9865-2d2365753b5a
 -- title:

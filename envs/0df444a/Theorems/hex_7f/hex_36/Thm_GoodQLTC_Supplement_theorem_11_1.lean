@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7f.hex_36.Thm_GoodQLTC_Supplement_theorem_11_1
 -- name    : GoodQLTC.Supplement.theorem_11_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:01:08.685577+00:00
 -- url     : https://prove2.me/theorems/7f366f49-9c95-419f-a748-e9f632939e92
 -- title:

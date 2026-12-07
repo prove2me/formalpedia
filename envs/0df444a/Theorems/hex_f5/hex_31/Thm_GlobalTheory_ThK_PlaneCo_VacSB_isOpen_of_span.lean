@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_31.Thm_GlobalTheory_ThK_PlaneCo_VacSB_isOpen_of_span
 -- name    : GlobalTheory.ThK.PlaneCo.VacSB.isOpen_of_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:15:22.474915+00:00
 -- url     : https://prove2.me/theorems/f531c87c-dd2a-5a56-9370-0f5a9b6b5aef

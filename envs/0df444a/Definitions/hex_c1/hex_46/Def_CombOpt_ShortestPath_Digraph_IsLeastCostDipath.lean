@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c1.hex_46.Def_CombOpt_ShortestPath_Digraph_IsLeastCostDipath
 -- name    : CombOpt_ShortestPath_Digraph_IsLeastCostDipath
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:02:21.693546+00:00
 -- url     : https://prove2.me/theorems/c1462e9e-038a-44d3-8d9a-07c45be77e56
 -- title:

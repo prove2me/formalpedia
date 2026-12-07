@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_eb.hex_96.Def_MultiSelectPandora_Inst
 -- name    : MultiSelectPandora_Inst
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:00:41.476418+00:00
 -- url     : https://prove2.me/theorems/eb96a345-ddcf-45cc-99b3-bce664bb31bf
 -- title:

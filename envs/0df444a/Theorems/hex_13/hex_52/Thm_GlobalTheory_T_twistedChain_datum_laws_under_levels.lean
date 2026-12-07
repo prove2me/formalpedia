@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_52.Thm_GlobalTheory_T_twistedChain_datum_laws_under_levels
 -- name    : GlobalTheory.T.twistedChain_datum_laws_under_levels
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:36:39.333908+00:00
 -- url     : https://prove2.me/theorems/1352b387-8a49-5df6-abf0-da6a23ca52df

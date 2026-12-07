@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_60.Thm_GlobalTheory_CompanionTheory_GE_exists_sub_of_ample
 -- name    : GlobalTheory.CompanionTheory.GE.exists_sub_of_ample
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:24:51.762482+00:00
 -- url     : https://prove2.me/theorems/9060f4af-9b3e-53ef-b33c-3791a4353840

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_79.hex_bf.Thm_RankingCertGap_Supplement_theorem_7
 -- name    : RankingCertGap.Supplement.theorem_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T01:59:54.322996+00:00
 -- url     : https://prove2.me/theorems/79bf28ff-cf6b-4c19-897b-53b76e26bf5e
 -- title:

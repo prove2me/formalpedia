@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_63.hex_9a.Def_BilateralProfitLB_Stochastic
 -- name    : BilateralProfitLB_Stochastic
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-13T19:18:31.979297+00:00
 -- url     : https://prove2.me/theorems/639a6c12-0115-4ab4-a5fb-f19bdddc4b33
 -- title:

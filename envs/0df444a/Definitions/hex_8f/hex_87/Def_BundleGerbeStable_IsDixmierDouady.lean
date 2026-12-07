@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8f.hex_87.Def_BundleGerbeStable_IsDixmierDouady
 -- name    : BundleGerbeStable_IsDixmierDouady
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:48:28.86258+00:00
 -- url     : https://prove2.me/theorems/8f8784d0-316d-4444-8833-b5769e48adf8
 -- title:

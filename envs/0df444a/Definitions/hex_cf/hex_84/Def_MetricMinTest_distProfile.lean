@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cf.hex_84.Def_MetricMinTest_distProfile
 -- name    : MetricMinTest_distProfile
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:06:11.119227+00:00
 -- url     : https://prove2.me/theorems/cf84f421-5423-4274-98ce-11f94be5515a
 -- title:

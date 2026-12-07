@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_29.hex_d0.Thm_ScutaruFid_displaced_state_kernel
 -- name    : ScutaruFid.displaced_state_kernel
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:58:05.75683+00:00
 -- url     : https://prove2.me/theorems/29d00c81-7271-43fe-a4ab-256f57de4375
 -- title:

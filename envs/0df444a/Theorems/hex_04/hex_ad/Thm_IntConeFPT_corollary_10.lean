@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_04.hex_ad.Thm_IntConeFPT_corollary_10
 -- name    : IntConeFPT.corollary_10
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:44:19.744223+00:00
 -- url     : https://prove2.me/theorems/04ad966c-0963-45b3-b1d7-507cdc83441e
 -- title:

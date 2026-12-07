@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_80.hex_24.Def_RockafellianRelax_Supplement_trivialRockafellian
 -- name    : RockafellianRelax_Supplement_trivialRockafellian
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T03:11:28.495062+00:00
 -- url     : https://prove2.me/theorems/80242245-9d08-4341-a003-1b076ef23812
 -- title:

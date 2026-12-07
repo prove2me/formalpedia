@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_17.Thm_PositivityTheory_BCUSide_HermitianLocalForms_Lem_norm_mem
 -- name    : PositivityTheory.BCUSide.HermitianLocalForms.Lem.norm_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T05:44:07.358571+00:00
 -- url     : https://prove2.me/theorems/fc1767dd-4da8-527e-af5e-1de53cc36728

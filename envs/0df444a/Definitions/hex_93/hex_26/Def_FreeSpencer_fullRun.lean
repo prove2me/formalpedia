@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_93.hex_26.Def_FreeSpencer_fullRun
 -- name    : FreeSpencer_fullRun
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:08:57.588226+00:00
 -- url     : https://prove2.me/theorems/9326debe-4215-4638-b85d-c9d2f9657a9c
 -- title:

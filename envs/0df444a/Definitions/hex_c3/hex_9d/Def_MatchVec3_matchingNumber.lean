@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c3.hex_9d.Def_MatchVec3_matchingNumber
 -- name    : MatchVec3_matchingNumber
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:40:54.658906+00:00
 -- url     : https://prove2.me/theorems/c39d2618-8975-486d-a017-87d0a59038ae
 -- title:

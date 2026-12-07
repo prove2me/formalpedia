@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_65.hex_03.Def_JakulinBratko_condLaw
 -- name    : JakulinBratko_condLaw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T16:01:27.627224+00:00
 -- url     : https://prove2.me/theorems/65031d60-ea4f-4db7-bc05-07e4421d4902
 -- title:

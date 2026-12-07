@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_06.Thm_GlobalTheory_CoefPsi_weylSub_eq
 -- name    : GlobalTheory.CoefPsi.weylSub_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T07:47:32.849801+00:00
 -- url     : https://prove2.me/theorems/8506fff9-8204-5567-8a70-4c28f8b2d3a4

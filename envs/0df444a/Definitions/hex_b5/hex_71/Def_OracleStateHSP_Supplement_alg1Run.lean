@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b5.hex_71.Def_OracleStateHSP_Supplement_alg1Run
 -- name    : OracleStateHSP_Supplement_alg1Run
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:09:23.986949+00:00
 -- url     : https://prove2.me/theorems/b57103a5-9863-473b-ba76-a48202a42c0a
 -- title:

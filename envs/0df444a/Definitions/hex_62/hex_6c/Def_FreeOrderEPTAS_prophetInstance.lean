@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_62.hex_6c.Def_FreeOrderEPTAS_prophetInstance
 -- name    : FreeOrderEPTAS_prophetInstance
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:24:14.837956+00:00
 -- url     : https://prove2.me/theorems/626c14ef-3ac4-4246-afc2-efb3d039444c
 -- title:

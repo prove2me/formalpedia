@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_7c.Thm_GlobalTheory_ConjFinArch_smul_mat_conjU_sub_one
 -- name    : GlobalTheory.ConjFinArch.smul_mat_conjU_sub_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:30:24.729421+00:00
 -- url     : https://prove2.me/theorems/a97c9589-4f96-500a-bc84-33472b78ba6e

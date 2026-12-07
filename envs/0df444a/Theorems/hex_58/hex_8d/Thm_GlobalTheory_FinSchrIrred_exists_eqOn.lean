@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_8d.Thm_GlobalTheory_FinSchrIrred_exists_eqOn
 -- name    : GlobalTheory.FinSchrIrred.exists_eqOn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:36:39.858497+00:00
 -- url     : https://prove2.me/theorems/588dc8db-f580-5315-89eb-9779c47dba31

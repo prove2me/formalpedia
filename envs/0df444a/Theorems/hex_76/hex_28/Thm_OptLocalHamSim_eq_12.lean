@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_76.hex_28.Thm_OptLocalHamSim_eq_12
 -- name    : OptLocalHamSim.eq_12
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:33:48.930312+00:00
 -- url     : https://prove2.me/theorems/7628b69b-1829-4513-8871-acd53151341e
 -- title:

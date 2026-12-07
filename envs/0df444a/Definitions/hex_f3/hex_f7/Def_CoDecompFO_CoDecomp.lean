@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f3.hex_f7.Def_CoDecompFO_CoDecomp
 -- name    : CoDecompFO_CoDecomp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:47:02.644381+00:00
 -- url     : https://prove2.me/theorems/f3f7266f-ba57-431f-a165-a924ca44f327
 -- title:

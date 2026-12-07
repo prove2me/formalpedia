@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9c.hex_fd.Def_SeqExpDiffusion_IsValueFunction
 -- name    : SeqExpDiffusion_IsValueFunction
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:09:48.934682+00:00
 -- url     : https://prove2.me/theorems/9cfd2797-add1-41e0-958e-f396cd94448f
 -- title:

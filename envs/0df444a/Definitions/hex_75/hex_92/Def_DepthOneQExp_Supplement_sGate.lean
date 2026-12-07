@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_75.hex_92.Def_DepthOneQExp_Supplement_sGate
 -- name    : DepthOneQExp_Supplement_sGate
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T21:33:36.263999+00:00
 -- url     : https://prove2.me/theorems/75927831-7bc7-4fbb-9385-1a783297df22
 -- title:

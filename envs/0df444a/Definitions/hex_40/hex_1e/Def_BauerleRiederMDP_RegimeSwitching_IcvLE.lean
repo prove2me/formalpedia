@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_40.hex_1e.Def_BauerleRiederMDP_RegimeSwitching_IcvLE
 -- name    : BauerleRiederMDP_RegimeSwitching_IcvLE
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:22:56.649202+00:00
 -- url     : https://prove2.me/theorems/401eeaa0-e552-4f1b-a967-c056a037dbb8
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c1.hex_a2.Def_LowDepthPRF_Circuit
 -- name    : LowDepthPRF_Circuit
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:33:56.110509+00:00
 -- url     : https://prove2.me/theorems/c1a22e7f-0d90-493e-a3d6-a8da954c51eb
 -- title:

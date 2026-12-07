@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e0.hex_30.Thm_StreamSubmod_Supplement_proposition_29
 -- name    : StreamSubmod.Supplement.proposition_29
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-26T21:49:04.092267+00:00
 -- url     : https://prove2.me/theorems/e0303bc7-0973-5c1b-9286-8c9e91bc42e6
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_76.hex_02.Def_UniqueOptScores_Dtt
 -- name    : UniqueOptScores_Dtt
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:28:02.97114+00:00
 -- url     : https://prove2.me/theorems/76024208-f1f7-41e6-8dc5-bf98e1fa977c
 -- title:

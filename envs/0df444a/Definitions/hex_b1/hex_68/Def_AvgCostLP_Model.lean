@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b1.hex_68.Def_AvgCostLP_Model
 -- name    : AvgCostLP_Model
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:27:30.845999+00:00
 -- url     : https://prove2.me/theorems/b168049b-3116-4f2a-9f10-efd9f4c2dd39
 -- title:

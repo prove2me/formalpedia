@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b9.hex_f9.Def_BaconThesis_WeakUniv_embed
 -- name    : BaconThesis_WeakUniv_embed
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T16:36:44.227105+00:00
 -- url     : https://prove2.me/theorems/b9f9091b-8454-48c1-b255-7b66d6c19902
 -- title:

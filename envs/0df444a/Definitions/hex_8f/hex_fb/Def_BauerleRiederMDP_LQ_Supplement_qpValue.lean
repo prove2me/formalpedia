@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8f.hex_fb.Def_BauerleRiederMDP_LQ_Supplement_qpValue
 -- name    : BauerleRiederMDP_LQ_Supplement_qpValue
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-26T23:45:30.844282+00:00
 -- url     : https://prove2.me/theorems/8ffb71a6-ad0c-5b9d-a5a1-5b3c482f7330
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d0.hex_6a.Def_SmoothedNash_devVec
 -- name    : SmoothedNash_devVec
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:48:21.890784+00:00
 -- url     : https://prove2.me/theorems/d06aa5b6-48f1-45fc-9c4c-9f9ae4e2b9ef
 -- title:

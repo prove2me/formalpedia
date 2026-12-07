@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_78.hex_5a.Def_MetricMinTest_geomMetric
 -- name    : MetricMinTest_geomMetric
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:07:22.001211+00:00
 -- url     : https://prove2.me/theorems/785a9cbf-a22b-4cf3-8ad9-74c15603f208
 -- title:

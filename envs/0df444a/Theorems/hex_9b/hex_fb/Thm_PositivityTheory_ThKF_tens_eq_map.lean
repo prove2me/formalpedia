@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_fb.Thm_PositivityTheory_ThKF_tens_eq_map
 -- name    : PositivityTheory.ThKF.tens_eq_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:34:03.486016+00:00
 -- url     : https://prove2.me/theorems/9bfb3935-4e86-5918-8330-bd7ee5399597

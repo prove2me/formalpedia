@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3e.hex_6e.Def_TermCycDich_Supplement_Thirsty
 -- name    : TermCycDich_Supplement_Thirsty
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:47:55.217796+00:00
 -- url     : https://prove2.me/theorems/3e6e14e7-864c-43be-8ba5-0d7f7ec2c68f
 -- title:

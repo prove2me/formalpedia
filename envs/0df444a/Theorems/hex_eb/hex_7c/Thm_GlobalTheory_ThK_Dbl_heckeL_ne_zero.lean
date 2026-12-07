@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_7c.Thm_GlobalTheory_ThK_Dbl_heckeL_ne_zero
 -- name    : GlobalTheory.ThK.Dbl.heckeL_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T19:13:05.790467+00:00
 -- url     : https://prove2.me/theorems/eb7c4d25-1114-5aa1-81f1-16551928a6df

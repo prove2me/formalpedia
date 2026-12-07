@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_ff.Thm_GlobalTheory_GridJoin_ColIt_hasInfExp_mu
 -- name    : GlobalTheory.GridJoin.ColIt.hasInfExp_mu
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:10:57.908921+00:00
 -- url     : https://prove2.me/theorems/fdff3620-51bf-59ad-84ca-b7e1915edd22

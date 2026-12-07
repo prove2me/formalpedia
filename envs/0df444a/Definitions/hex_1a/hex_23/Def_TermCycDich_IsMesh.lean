@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1a.hex_23.Def_TermCycDich_IsMesh
 -- name    : TermCycDich_IsMesh
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T21:43:41.884988+00:00
 -- url     : https://prove2.me/theorems/1a23a2c0-b832-4b59-822e-a65e25d549c5
 -- title:

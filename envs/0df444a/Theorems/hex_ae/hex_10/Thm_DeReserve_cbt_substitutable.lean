@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ae.hex_10.Thm_DeReserve_cbt_substitutable
 -- name    : DeReserve.cbt_substitutable
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T20:21:54.873035+00:00
 -- url     : https://prove2.me/theorems/ae108084-5133-4700-b6b5-881df98f3e22
 -- title:

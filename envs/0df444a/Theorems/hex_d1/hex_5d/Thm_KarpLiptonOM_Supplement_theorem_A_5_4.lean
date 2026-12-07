@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d1.hex_5d.Thm_KarpLiptonOM_Supplement_theorem_A_5_4
 -- name    : KarpLiptonOM.Supplement.theorem_A_5_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:43:42.582905+00:00
 -- url     : https://prove2.me/theorems/d15d3d64-270c-4ef9-8b7b-e10f641d9caf
 -- title:

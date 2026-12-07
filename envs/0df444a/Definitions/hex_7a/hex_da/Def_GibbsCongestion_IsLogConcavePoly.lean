@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7a.hex_da.Def_GibbsCongestion_IsLogConcavePoly
 -- name    : GibbsCongestion_IsLogConcavePoly
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T12:00:24.827833+00:00
 -- url     : https://prove2.me/theorems/7adaf204-1242-45e0-926a-49424447b9f9
 -- title:

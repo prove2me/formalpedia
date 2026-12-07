@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_40.Thm_GlobalTheory_LagLocForm_lagr_local_form
 -- name    : GlobalTheory.LagLocForm.lagr_local_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:43:18.795535+00:00
 -- url     : https://prove2.me/theorems/e940af1b-71c4-5468-9ad1-d38b88ccae5a

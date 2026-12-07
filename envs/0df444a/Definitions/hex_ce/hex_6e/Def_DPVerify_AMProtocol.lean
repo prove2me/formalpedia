@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ce.hex_6e.Def_DPVerify_AMProtocol
 -- name    : DPVerify_AMProtocol
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:52:27.125555+00:00
 -- url     : https://prove2.me/theorems/ce6e9e78-fd4a-497a-bce4-7ea8b48316c9
 -- title:

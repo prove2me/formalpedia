@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bd.hex_7b.Def_TimeScaleAvg_muS
 -- name    : TimeScaleAvg_muS
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:08:53.880994+00:00
 -- url     : https://prove2.me/theorems/bd7bca5d-445a-4e09-8729-ee9f89d79b76
 -- title:

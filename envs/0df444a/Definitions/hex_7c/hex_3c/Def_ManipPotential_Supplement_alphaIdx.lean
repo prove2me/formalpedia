@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7c.hex_3c.Def_ManipPotential_Supplement_alphaIdx
 -- name    : ManipPotential_Supplement_alphaIdx
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:00:41.972103+00:00
 -- url     : https://prove2.me/theorems/7c3c1ffd-6f20-4484-a113-bdb3aa2a3e2c
 -- title:

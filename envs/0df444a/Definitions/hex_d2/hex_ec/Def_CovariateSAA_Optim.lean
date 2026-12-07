@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d2.hex_ec.Def_CovariateSAA_Optim
 -- name    : CovariateSAA_Optim
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:27:39.770189+00:00
 -- url     : https://prove2.me/theorems/d2ec229b-3914-4e7b-8648-ad62ac81035e
 -- title:

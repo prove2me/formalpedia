@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_44.Thm_GlobalTheory_UnipChart_unip_homeo_coords
 -- name    : GlobalTheory.UnipChart.unip_homeo_coords
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:18:42.168834+00:00
 -- url     : https://prove2.me/theorems/11441fa1-7dad-5ee7-8bc2-c86298489201

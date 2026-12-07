@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_8c.Thm_GlobalTheory_ThetaKInv_countable_ratU
 -- name    : GlobalTheory.ThetaKInv.countable_ratU
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:14:27.212878+00:00
 -- url     : https://prove2.me/theorems/5e8c6a53-ba29-5f33-a8c1-0557d8f999d7

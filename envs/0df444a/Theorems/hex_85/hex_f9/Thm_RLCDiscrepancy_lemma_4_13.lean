@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_85.hex_f9.Thm_RLCDiscrepancy_lemma_4_13
 -- name    : RLCDiscrepancy.lemma_4_13
 -- status  : Disproved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:54:58.429198+00:00
 -- url     : https://prove2.me/theorems/85f94deb-1c95-451f-9e94-57064bc47618
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0b.hex_00.Def_PrivLittlestone_restrictCls
 -- name    : PrivLittlestone_restrictCls
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:28:36.747184+00:00
 -- url     : https://prove2.me/theorems/0b0070f3-64e2-4dcb-b6e9-f483f544be6c
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ae.hex_ba.Def_XOSMax_Supplement_ConditionStar
 -- name    : XOSMax_Supplement_ConditionStar
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T01:31:56.032002+00:00
 -- url     : https://prove2.me/theorems/aeba6e99-ecf6-59db-8712-a1a60bfc3aeb
 -- title:

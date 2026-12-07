@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_ff.Thm_GlobalTheory_PlaceInt_exists_ext_intChart_unif
 -- name    : GlobalTheory.PlaceInt.exists_ext_intChart_unif
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T20:47:27.936055+00:00
 -- url     : https://prove2.me/theorems/8aff018b-9977-5486-8231-edfb85b18e83

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_35.hex_3d.Def_LinfContractionFP_label
 -- name    : LinfContractionFP_label
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:19:12.461315+00:00
 -- url     : https://prove2.me/theorems/353d88bc-fa3a-4b1b-9062-4d70bb6daf06
 -- title:

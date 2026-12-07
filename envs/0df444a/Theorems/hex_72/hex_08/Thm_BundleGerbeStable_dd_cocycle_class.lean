@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_72.hex_08.Thm_BundleGerbeStable_dd_cocycle_class
 -- name    : BundleGerbeStable.dd_cocycle_class
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:49:47.733845+00:00
 -- url     : https://prove2.me/theorems/7208617e-4bc4-40a6-a2c4-24bee7e6b825
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_18.Thm_GlobalTheory_T_index_moved_homLattice_inertPlace
 -- name    : GlobalTheory.T.index_moved_homLattice_inertPlace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:35:10.919079+00:00
 -- url     : https://prove2.me/theorems/3218c22f-aadf-5cc7-a3a8-bb1cfe2593db

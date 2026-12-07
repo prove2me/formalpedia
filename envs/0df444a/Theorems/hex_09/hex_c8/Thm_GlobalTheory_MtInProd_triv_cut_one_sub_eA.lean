@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_c8.Thm_GlobalTheory_MtInProd_triv_cut_one_sub_eA
 -- name    : GlobalTheory.MtInProd.triv_cut_one_sub_eA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:48:58.879054+00:00
 -- url     : https://prove2.me/theorems/09c82933-01e5-59fe-ac16-c547b1ea16a4

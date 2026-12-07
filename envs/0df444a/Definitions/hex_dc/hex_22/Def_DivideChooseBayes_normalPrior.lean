@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_dc.hex_22.Def_DivideChooseBayes_normalPrior
 -- name    : DivideChooseBayes_normalPrior
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:26:14.325403+00:00
 -- url     : https://prove2.me/theorems/dc223004-c52b-4eb8-96a4-b584a9e40699
 -- title:

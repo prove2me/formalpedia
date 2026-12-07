@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_5c.Thm_GlobalTheory_CompanionTheory_BZSeg_twoSegNonGenQuot_of_char
 -- name    : GlobalTheory.CompanionTheory.BZSeg.twoSegNonGenQuot_of_char
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:32:44.823472+00:00
 -- url     : https://prove2.me/theorems/ec5c4265-cb9d-5c2d-8fee-0a01096b24a6

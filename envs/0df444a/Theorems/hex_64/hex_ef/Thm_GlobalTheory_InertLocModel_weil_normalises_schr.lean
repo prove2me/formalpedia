@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_ef.Thm_GlobalTheory_InertLocModel_weil_normalises_schr
 -- name    : GlobalTheory.InertLocModel.weil_normalises_schr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:44:39.346073+00:00
 -- url     : https://prove2.me/theorems/64ef3d7b-d3d2-50a6-a9f6-9b5685123f1f

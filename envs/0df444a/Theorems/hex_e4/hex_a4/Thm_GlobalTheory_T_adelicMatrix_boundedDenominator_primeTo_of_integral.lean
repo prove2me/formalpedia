@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_a4.Thm_GlobalTheory_T_adelicMatrix_boundedDenominator_primeTo_of_integral
 -- name    : GlobalTheory.T.adelicMatrix_boundedDenominator_primeTo_of_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:02:34.969477+00:00
 -- url     : https://prove2.me/theorems/e4a47906-e001-5262-995f-a9b8c5c26841

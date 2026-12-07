@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6b.hex_eb.Def_LPResolvingRM_SFOptimal
 -- name    : LPResolvingRM_SFOptimal
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T14:39:21.92207+00:00
 -- url     : https://prove2.me/theorems/6beb1484-0906-49b3-92a7-75b53a4f54e4
 -- title:

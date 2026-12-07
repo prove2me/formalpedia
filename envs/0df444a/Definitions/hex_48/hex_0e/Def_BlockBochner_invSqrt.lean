@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_48.hex_0e.Def_BlockBochner_invSqrt
 -- name    : BlockBochner_invSqrt
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:35:33.650656+00:00
 -- url     : https://prove2.me/theorems/480e0c2e-6201-46fe-85dc-a93557ed6457
 -- title:

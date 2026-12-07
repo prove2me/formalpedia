@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2f.hex_ba.Def_GaussOptCVQKD_Purification
 -- name    : GaussOptCVQKD_Purification
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T16:00:10.40811+00:00
 -- url     : https://prove2.me/theorems/2fbaa00e-a1fa-4e5b-b80e-b02450b43bb0
 -- title:

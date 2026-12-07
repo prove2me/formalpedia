@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b6.hex_d8.Def_SATotalCoeffLB_DependsOnAtMost
 -- name    : SATotalCoeffLB_DependsOnAtMost
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:17:10.582236+00:00
 -- url     : https://prove2.me/theorems/b6d8b51c-cbb5-4297-91db-ad7ccd7160fa
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_55.hex_2c.Def_UnbiasedTimeAvg_costFhat
 -- name    : UnbiasedTimeAvg_costFhat
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:19:19.959514+00:00
 -- url     : https://prove2.me/theorems/552cdba2-a3c0-401d-bc60-cfdaf1193ce0
 -- title:

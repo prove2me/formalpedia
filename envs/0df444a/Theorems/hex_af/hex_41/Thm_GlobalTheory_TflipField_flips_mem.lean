@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_41.Thm_GlobalTheory_TflipField_flips_mem
 -- name    : GlobalTheory.TflipField.flips_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:18:37.385477+00:00
 -- url     : https://prove2.me/theorems/af419f71-5322-5eb3-ad47-221b40660d5a

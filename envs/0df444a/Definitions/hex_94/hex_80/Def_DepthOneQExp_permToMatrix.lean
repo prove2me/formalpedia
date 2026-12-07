@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_94.hex_80.Def_DepthOneQExp_permToMatrix
 -- name    : DepthOneQExp_permToMatrix
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T02:43:55.175089+00:00
 -- url     : https://prove2.me/theorems/94805262-ae3e-44ef-bd95-3adefdb5dd4a
 -- title:

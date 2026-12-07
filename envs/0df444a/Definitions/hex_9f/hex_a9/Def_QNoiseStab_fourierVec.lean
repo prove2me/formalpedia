@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9f.hex_a9.Def_QNoiseStab_fourierVec
 -- name    : QNoiseStab_fourierVec
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T20:21:55.962243+00:00
 -- url     : https://prove2.me/theorems/9fa96cfb-4c55-4f83-a4cc-aa90cf8be21c
 -- title:

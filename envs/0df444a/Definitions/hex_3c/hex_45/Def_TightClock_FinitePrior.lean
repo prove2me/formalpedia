@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3c.hex_45.Def_TightClock_FinitePrior
 -- name    : TightClock_FinitePrior
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T04:38:27.096188+00:00
 -- url     : https://prove2.me/theorems/3c45acc0-0d56-4270-b836-f6034bc262d6
 -- title:

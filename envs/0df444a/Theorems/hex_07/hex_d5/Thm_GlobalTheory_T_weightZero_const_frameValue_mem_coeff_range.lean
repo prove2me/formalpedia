@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_d5.Thm_GlobalTheory_T_weightZero_const_frameValue_mem_coeff_range
 -- name    : GlobalTheory.T.weightZero_const_frameValue_mem_coeff_range
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:24:24.95332+00:00
 -- url     : https://prove2.me/theorems/07d5bb6a-d017-59ad-85fb-79dec78d64fe

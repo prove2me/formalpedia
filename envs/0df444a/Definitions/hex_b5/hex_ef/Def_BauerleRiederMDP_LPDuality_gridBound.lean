@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b5.hex_ef.Def_BauerleRiederMDP_LPDuality_gridBound
 -- name    : BauerleRiederMDP_LPDuality_gridBound
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:29:55.276921+00:00
 -- url     : https://prove2.me/theorems/b5efeb66-ca44-48ae-a13c-9cdd23029b5e
 -- title:

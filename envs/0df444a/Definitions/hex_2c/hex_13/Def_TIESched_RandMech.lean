@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2c.hex_13.Def_TIESched_RandMech
 -- name    : TIESched_RandMech
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:45:52.371353+00:00
 -- url     : https://prove2.me/theorems/2c1387bd-11b3-4364-95f5-bc1f71d9bcac
 -- title:

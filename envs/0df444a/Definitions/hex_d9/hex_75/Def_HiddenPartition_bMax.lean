@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d9.hex_75.Def_HiddenPartition_bMax
 -- name    : HiddenPartition_bMax
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:27:14.684859+00:00
 -- url     : https://prove2.me/theorems/d975ddfd-e35f-4ea4-ac73-b915fd26a47f
 -- title:

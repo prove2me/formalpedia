@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f2.hex_28.Thm_QRetrieval_Adaptive_Supplement_theorem_2
 -- name    : QRetrieval.Adaptive.Supplement.theorem_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:59:24.389127+00:00
 -- url     : https://prove2.me/theorems/f228e085-9798-4253-8e3b-865d636b980d
 -- title:

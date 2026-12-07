@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ce.hex_8c.Def_PathORAMCap_HasUEST
 -- name    : PathORAMCap_HasUEST
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:49:02.183039+00:00
 -- url     : https://prove2.me/theorems/ce8cd7fe-48ff-41eb-b396-c976e40dd17a
 -- title:

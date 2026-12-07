@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_87.hex_41.Def_StrategyproofMultidim_IsPivotal
 -- name    : StrategyproofMultidim_IsPivotal
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:13:18.27411+00:00
 -- url     : https://prove2.me/theorems/874183f9-a033-4cc2-a9c4-66a858b455e2
 -- title:

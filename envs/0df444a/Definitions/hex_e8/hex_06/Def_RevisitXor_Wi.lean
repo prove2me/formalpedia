@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e8.hex_06.Def_RevisitXor_Wi
 -- name    : RevisitXor_Wi
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T17:06:26.893345+00:00
 -- url     : https://prove2.me/theorems/e806722e-2ca7-4d66-a97e-9d8ed38fb7e2
 -- title:

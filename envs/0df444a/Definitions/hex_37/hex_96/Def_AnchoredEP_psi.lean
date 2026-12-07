@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_37.hex_96.Def_AnchoredEP_psi
 -- name    : AnchoredEP_psi
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:39:00.456362+00:00
 -- url     : https://prove2.me/theorems/37969aac-3f71-4476-8edc-1e1cde03a875
 -- title:

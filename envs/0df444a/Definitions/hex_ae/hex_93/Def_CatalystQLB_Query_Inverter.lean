@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ae.hex_93.Def_CatalystQLB_Query_Inverter
 -- name    : CatalystQLB_Query_Inverter
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T20:20:30.441606+00:00
 -- url     : https://prove2.me/theorems/ae93db33-56cb-4520-af0a-079d06d58aa5
 -- title:

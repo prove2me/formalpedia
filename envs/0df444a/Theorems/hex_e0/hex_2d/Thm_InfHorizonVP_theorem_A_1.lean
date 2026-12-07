@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e0.hex_2d.Thm_InfHorizonVP_theorem_A_1
 -- name    : InfHorizonVP.theorem_A_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:18:54.999012+00:00
 -- url     : https://prove2.me/theorems/e02dc57a-a611-4949-9d7a-4ba43d41d04a
 -- title:

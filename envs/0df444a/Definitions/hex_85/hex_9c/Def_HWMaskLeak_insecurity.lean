@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_85.hex_9c.Def_HWMaskLeak_insecurity
 -- name    : HWMaskLeak_insecurity
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:30:48.4601+00:00
 -- url     : https://prove2.me/theorems/859c217e-d576-44ae-871b-59fda48ff471
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_2a.Thm_GlobalTheory_MixedModel_linRealised_unip
 -- name    : GlobalTheory.MixedModel.linRealised_unip
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:53:40.279775+00:00
 -- url     : https://prove2.me/theorems/942af664-7b9f-5eee-8154-de11f7b11a02

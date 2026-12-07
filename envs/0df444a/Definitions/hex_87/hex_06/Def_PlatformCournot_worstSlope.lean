@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_87.hex_06.Def_PlatformCournot_worstSlope
 -- name    : PlatformCournot_worstSlope
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:22:26.471101+00:00
 -- url     : https://prove2.me/theorems/87061cb2-1cc5-4fb8-a1c3-dbe015c1d247
 -- title:

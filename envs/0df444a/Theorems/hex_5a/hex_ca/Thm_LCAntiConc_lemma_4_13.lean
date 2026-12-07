@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5a.hex_ca.Thm_LCAntiConc_lemma_4_13
 -- name    : LCAntiConc.lemma_4_13
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:51:17.801743+00:00
 -- url     : https://prove2.me/theorems/5aca226e-ecb8-4d7a-a9be-453ace86a66e
 -- title:

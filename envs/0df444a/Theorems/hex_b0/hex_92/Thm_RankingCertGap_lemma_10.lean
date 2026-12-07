@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b0.hex_92.Thm_RankingCertGap_lemma_10
 -- name    : RankingCertGap.lemma_10
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:54:52.971446+00:00
 -- url     : https://prove2.me/theorems/b0926ef7-0d55-4c49-8227-be3eda39271d
 -- title:

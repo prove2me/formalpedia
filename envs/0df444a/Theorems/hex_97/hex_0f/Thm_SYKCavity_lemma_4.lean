@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_97.hex_0f.Thm_SYKCavity_lemma_4
 -- name    : SYKCavity.lemma_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:36:53.151044+00:00
 -- url     : https://prove2.me/theorems/970f3f8d-f700-474b-93c3-51177c7c3376
 -- title:

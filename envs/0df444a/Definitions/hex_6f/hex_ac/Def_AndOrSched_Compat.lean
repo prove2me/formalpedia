@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6f.hex_ac.Def_AndOrSched_Compat
 -- name    : AndOrSched_Compat
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:28:19.496334+00:00
 -- url     : https://prove2.me/theorems/6fac971c-8b98-47a7-9761-7e69ff1333e2
 -- title:

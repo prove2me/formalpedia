@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_79.Thm_GlobalTheory_MtRead_WtEmb_exists_wtMap
 -- name    : GlobalTheory.MtRead.WtEmb.exists_wtMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:24:43.307549+00:00
 -- url     : https://prove2.me/theorems/5d799fcd-9c08-5be1-a4a1-6432b189bcfe

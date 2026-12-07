@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_08.hex_c4.Def_GeoSemialgCSP_YesInst
 -- name    : GeoSemialgCSP_YesInst
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:50:46.806855+00:00
 -- url     : https://prove2.me/theorems/08c43c4f-890c-4cef-969b-6d14a3eec577
 -- title:

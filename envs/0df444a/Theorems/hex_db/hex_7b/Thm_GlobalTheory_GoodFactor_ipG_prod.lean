@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_7b.Thm_GlobalTheory_GoodFactor_ipG_prod
 -- name    : GlobalTheory.GoodFactor.ipG_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:36:10.540307+00:00
 -- url     : https://prove2.me/theorems/db7b1e18-b965-5dfb-8bd6-8465d40effdb

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7a.hex_e1.Def_MatrixLewis_potential
 -- name    : MatrixLewis_potential
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:08:10.938171+00:00
 -- url     : https://prove2.me/theorems/7ae12abd-8077-4d56-b3ef-b3d6af0e7b32
 -- title:

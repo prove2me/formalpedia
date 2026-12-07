@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_53.hex_97.Thm_RobustFcstAgg_theorem_4
 -- name    : RobustFcstAgg.theorem_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:02:46.335462+00:00
 -- url     : https://prove2.me/theorems/5397f807-491b-4c83-993e-b8f2f783dfad
 -- title:

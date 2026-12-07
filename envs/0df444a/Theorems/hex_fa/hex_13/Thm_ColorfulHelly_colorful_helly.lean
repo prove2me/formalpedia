@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fa.hex_13.Thm_ColorfulHelly_colorful_helly
 -- name    : ColorfulHelly.colorful_helly
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-08T18:16:58.895973+00:00
 -- url     : https://prove2.me/theorems/fa1381b7-4039-440e-99c7-09d1ef17dad1
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_aa.hex_2a.Def_IndefPOMFG_EpsNash
 -- name    : IndefPOMFG_EpsNash
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:14:18.88623+00:00
 -- url     : https://prove2.me/theorems/aa2a3d2a-0871-4b6c-885e-95c805a93a65
 -- title:

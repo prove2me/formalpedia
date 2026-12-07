@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2b.hex_3d.Def_KhintchineTwoRegime_haagerupF
 -- name    : KhintchineTwoRegime_haagerupF
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:33:49.632075+00:00
 -- url     : https://prove2.me/theorems/2b3dfcc9-efd7-418a-98ea-84cae96fee23
 -- title:

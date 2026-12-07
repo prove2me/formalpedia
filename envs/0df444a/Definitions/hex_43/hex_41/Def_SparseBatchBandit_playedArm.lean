@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_43.hex_41.Def_SparseBatchBandit_playedArm
 -- name    : SparseBatchBandit_playedArm
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:26:45.231594+00:00
 -- url     : https://prove2.me/theorems/43418d6f-04df-4d6b-8f87-76deab8481df
 -- title:

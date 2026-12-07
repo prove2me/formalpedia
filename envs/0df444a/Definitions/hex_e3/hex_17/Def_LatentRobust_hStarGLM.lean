@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e3.hex_17.Def_LatentRobust_hStarGLM
 -- name    : LatentRobust_hStarGLM
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:20:40.831826+00:00
 -- url     : https://prove2.me/theorems/e317ac4a-61bf-44f5-aba2-2382c2d230ff
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d1.hex_45.Def_PolyEulerFlow_Supplement_PromiseInPSPACE
 -- name    : PolyEulerFlow_Supplement_PromiseInPSPACE
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:04:49.223197+00:00
 -- url     : https://prove2.me/theorems/d14548af-87d3-48b9-82fa-b9200d3a8bbc
 -- title:

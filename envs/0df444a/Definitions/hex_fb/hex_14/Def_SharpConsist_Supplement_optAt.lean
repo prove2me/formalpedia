@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fb.hex_14.Def_SharpConsist_Supplement_optAt
 -- name    : SharpConsist_Supplement_optAt
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:20:36.304778+00:00
 -- url     : https://prove2.me/theorems/fb14c029-6019-4e79-8de7-067b2522bd01
 -- title:

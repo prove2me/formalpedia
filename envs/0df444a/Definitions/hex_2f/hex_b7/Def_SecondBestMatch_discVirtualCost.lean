@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2f.hex_b7.Def_SecondBestMatch_discVirtualCost
 -- name    : SecondBestMatch_discVirtualCost
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:16:31.776905+00:00
 -- url     : https://prove2.me/theorems/2fb7b957-ca56-48e1-9a91-9e96363dae6d
 -- title:

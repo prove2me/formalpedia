@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0c.hex_93.Def_ClusterDecomp_Supplement_LemmaB1
 -- name    : ClusterDecomp_Supplement_LemmaB1
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T23:58:31.222099+00:00
 -- url     : https://prove2.me/theorems/0c93c747-fc7b-45de-bb57-2efd8df02c20
 -- title:

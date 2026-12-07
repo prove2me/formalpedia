@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_4d.Thm_GlobalTheory_UnipEvLaw_schr_comp
 -- name    : GlobalTheory.UnipEvLaw.schr_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:18:47.610782+00:00
 -- url     : https://prove2.me/theorems/e74d9e53-c953-5255-b6e7-1813abbe512e

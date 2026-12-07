@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9b.hex_25.Thm_PNormReg_lemma_13
 -- name    : PNormReg.lemma_13
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:40:41.036096+00:00
 -- url     : https://prove2.me/theorems/9b253da1-51dd-413c-a12c-a6e403c36cc2
 -- title:

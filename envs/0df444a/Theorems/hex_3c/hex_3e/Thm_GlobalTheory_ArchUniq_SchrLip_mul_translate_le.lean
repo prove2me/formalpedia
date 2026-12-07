@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_3e.Thm_GlobalTheory_ArchUniq_SchrLip_mul_translate_le
 -- name    : GlobalTheory.ArchUniq.SchrLip.mul_translate_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:31:08.680664+00:00
 -- url     : https://prove2.me/theorems/3c3e0c01-62be-51eb-958b-5a4bca7986fc

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b6.hex_f1.Thm_GoodQLTC_main_theorem_good_qltc
 -- name    : GoodQLTC.main_theorem_good_qltc
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:53:34.306356+00:00
 -- url     : https://prove2.me/theorems/b6f17e17-aed5-4189-9de0-27acc3ec169b
 -- title:

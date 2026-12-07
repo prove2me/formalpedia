@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d4.hex_e6.Thm_CongestionApproxPNE_lemma_3
 -- name    : CongestionApproxPNE.lemma_3
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:17:04.548417+00:00
 -- url     : https://prove2.me/theorems/d4e6859b-dbfc-4ad6-b2db-a8061b358813
 -- title:

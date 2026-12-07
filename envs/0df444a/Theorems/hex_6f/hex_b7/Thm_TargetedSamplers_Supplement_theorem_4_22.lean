@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6f.hex_b7.Thm_TargetedSamplers_Supplement_theorem_4_22
 -- name    : TargetedSamplers.Supplement.theorem_4_22
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:14:46.533777+00:00
 -- url     : https://prove2.me/theorems/6fb7252f-89cd-412f-81e5-c0424a69e2cd
 -- title:

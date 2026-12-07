@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4f.hex_85.Def_SQMeanEstimation_ringPart
 -- name    : SQMeanEstimation_ringPart
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:16:01.592591+00:00
 -- url     : https://prove2.me/theorems/4f85457e-720d-43e9-9b23-6084ca3c1a32
 -- title:

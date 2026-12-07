@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_eb.hex_cd.Thm_FreeReplExchange_Supplement_theorem_7
 -- name    : FreeReplExchange.Supplement.theorem_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T02:38:23.973906+00:00
 -- url     : https://prove2.me/theorems/ebcd309e-e289-4fd5-8204-113631737535
 -- title:

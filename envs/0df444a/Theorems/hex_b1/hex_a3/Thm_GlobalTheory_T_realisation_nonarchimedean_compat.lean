@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_a3.Thm_GlobalTheory_T_realisation_nonarchimedean_compat
 -- name    : GlobalTheory.T.realisation_nonarchimedean_compat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:02:30.251483+00:00
 -- url     : https://prove2.me/theorems/b1a3a45e-aa59-5f93-97f9-c046f417b19d

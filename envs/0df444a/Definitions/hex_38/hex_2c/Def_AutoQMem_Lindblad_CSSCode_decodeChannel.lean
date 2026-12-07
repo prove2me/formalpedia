@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_38.hex_2c.Def_AutoQMem_Lindblad_CSSCode_decodeChannel
 -- name    : AutoQMem_Lindblad_CSSCode_decodeChannel
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:56:34.883201+00:00
 -- url     : https://prove2.me/theorems/382c33cc-b2ee-47ab-9f8d-0930b939cca7
 -- title:

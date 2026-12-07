@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_68.hex_6f.Thm_BilateralRegret_eq_9_first
 -- name    : BilateralRegret.eq_9_first
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:14:06.44868+00:00
 -- url     : https://prove2.me/theorems/686f7c74-6219-419e-96e4-224b9d97969d
 -- title:

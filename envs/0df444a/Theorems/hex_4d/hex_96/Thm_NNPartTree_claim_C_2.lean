@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4d.hex_96.Thm_NNPartTree_claim_C_2
 -- name    : NNPartTree.claim_C_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:09:22.618283+00:00
 -- url     : https://prove2.me/theorems/4d96e120-0263-446c-b2bd-120943aa49a0
 -- title:

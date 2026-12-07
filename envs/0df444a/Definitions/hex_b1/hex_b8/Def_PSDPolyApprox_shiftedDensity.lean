@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b1.hex_b8.Def_PSDPolyApprox_shiftedDensity
 -- name    : PSDPolyApprox_shiftedDensity
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T07:49:53.141158+00:00
 -- url     : https://prove2.me/theorems/b1b8413a-c7cd-460a-9498-aa5cef5ef39c
 -- title:

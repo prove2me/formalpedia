@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_18.hex_37.Def_Holant3Dich_BoolTractClass
 -- name    : Holant3Dich_BoolTractClass
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T04:44:38.848197+00:00
 -- url     : https://prove2.me/theorems/1837bac8-a02d-43fc-a4ed-1720cd95eba0
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_81.hex_22.Thm_FreeSpencer_theorem_6_5
 -- name    : FreeSpencer.theorem_6_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:06:54.461798+00:00
 -- url     : https://prove2.me/theorems/81220856-c374-46a1-8c82-a22bd56ce54d
 -- title:

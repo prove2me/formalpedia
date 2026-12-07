@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_29.hex_46.Thm_KingDiagonal_lieb_thirring_9
 -- name    : KingDiagonal.lieb_thirring_9
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T03:14:18.544699+00:00
 -- url     : https://prove2.me/theorems/294682fb-0a3b-46e5-a0d7-8939bb7b2daa
 -- title:

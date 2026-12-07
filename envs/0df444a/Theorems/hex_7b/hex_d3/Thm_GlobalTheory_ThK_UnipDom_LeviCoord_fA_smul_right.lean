@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_d3.Thm_GlobalTheory_ThK_UnipDom_LeviCoord_fA_smul_right
 -- name    : GlobalTheory.ThK.UnipDom.LeviCoord.fA_smul_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:12:31.756488+00:00
 -- url     : https://prove2.me/theorems/7bd3dd49-4113-59b4-9258-76a392987ac3

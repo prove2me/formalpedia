@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6f.hex_a2.Def_TiltedCvx_gammaMono
 -- name    : TiltedCvx_gammaMono
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:41:29.061825+00:00
 -- url     : https://prove2.me/theorems/6fa27a4c-d464-4f4a-aeb9-1cf04f3c8451
 -- title:

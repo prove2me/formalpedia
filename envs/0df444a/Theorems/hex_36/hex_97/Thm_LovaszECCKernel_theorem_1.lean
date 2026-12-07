@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_36.hex_97.Thm_LovaszECCKernel_theorem_1
 -- name    : LovaszECCKernel.theorem_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:56:51.49251+00:00
 -- url     : https://prove2.me/theorems/36973e7d-f150-4b0e-95ef-2364ec3c0b8a
 -- title:

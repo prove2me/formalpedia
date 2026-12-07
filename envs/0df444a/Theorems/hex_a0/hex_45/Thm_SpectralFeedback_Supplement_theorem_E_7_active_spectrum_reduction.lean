@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a0.hex_45.Thm_SpectralFeedback_Supplement_theorem_E_7_active_spectrum_reduction
 -- name    : SpectralFeedback.Supplement.theorem_E_7_active_spectrum_reduction
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T13:59:54.420131+00:00
 -- url     : https://prove2.me/theorems/a0450c4b-f02d-4053-a5cc-0827895fa283
 -- title:

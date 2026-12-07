@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8b.hex_ab.Thm_MonoidProdQ_eq_2
 -- name    : MonoidProdQ.eq_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T04:57:48.962919+00:00
 -- url     : https://prove2.me/theorems/8babec14-6c60-4fb2-8bca-b40a06dd999c
 -- title:

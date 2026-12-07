@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b4.hex_71.Thm_ShrinkingUCB_regret_decomposition
 -- name    : ShrinkingUCB.regret_decomposition
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:20:07.988172+00:00
 -- url     : https://prove2.me/theorems/b471ce97-a023-481d-8f36-2ab59b22e569
 -- title:

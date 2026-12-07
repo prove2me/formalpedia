@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b4.hex_72.Thm_NoSignalPA_abs_mu_le
 -- name    : NoSignalPA.abs_mu_le
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T16:04:51.763758+00:00
 -- url     : https://prove2.me/theorems/b472fff9-4898-4663-bbc6-ff972ad097b7
 -- title:

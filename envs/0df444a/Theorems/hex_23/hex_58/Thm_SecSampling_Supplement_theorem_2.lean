@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_23.hex_58.Thm_SecSampling_Supplement_theorem_2
 -- name    : SecSampling.Supplement.theorem_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-26T22:02:40.881375+00:00
 -- url     : https://prove2.me/theorems/23589de6-88a5-497b-a3e4-c40dde525010
 -- title:

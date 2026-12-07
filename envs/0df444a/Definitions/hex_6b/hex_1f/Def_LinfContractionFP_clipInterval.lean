@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6b.hex_1f.Def_LinfContractionFP_clipInterval
 -- name    : LinfContractionFP_clipInterval
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:11:54.51029+00:00
 -- url     : https://prove2.me/theorems/6b1f917d-df19-450f-9d1c-7628acc573ea
 -- title:

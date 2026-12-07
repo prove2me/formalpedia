@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2f.hex_ad.Thm_GenCountSampleLLL_proposition_3_1
 -- name    : GenCountSampleLLL.proposition_3_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T04:56:16.03687+00:00
 -- url     : https://prove2.me/theorems/2fad4258-21ca-4854-9cee-1c5355d877d8
 -- title:

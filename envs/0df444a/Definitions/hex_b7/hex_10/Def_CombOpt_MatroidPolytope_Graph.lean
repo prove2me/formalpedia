@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b7.hex_10.Def_CombOpt_MatroidPolytope_Graph
 -- name    : CombOpt_MatroidPolytope_Graph
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:06:55.764025+00:00
 -- url     : https://prove2.me/theorems/b7107232-abe6-4b28-9818-748604fab2c9
 -- title:

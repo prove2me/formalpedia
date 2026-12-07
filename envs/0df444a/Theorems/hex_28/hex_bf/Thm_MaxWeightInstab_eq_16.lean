@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_28.hex_bf.Thm_MaxWeightInstab_eq_16
 -- name    : MaxWeightInstab.eq_16
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:14:37.941807+00:00
 -- url     : https://prove2.me/theorems/28bf88d0-1f73-43fb-a26f-5ef959da7144
 -- title:

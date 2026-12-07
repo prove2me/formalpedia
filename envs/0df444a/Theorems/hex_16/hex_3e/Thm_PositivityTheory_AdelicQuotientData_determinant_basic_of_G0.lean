@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_3e.Thm_PositivityTheory_AdelicQuotientData_determinant_basic_of_G0
 -- name    : PositivityTheory.AdelicQuotientData.determinant_basic_of_G0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:39:50.996962+00:00
 -- url     : https://prove2.me/theorems/163eb481-6375-5f02-a995-16a8d6b4dfb6

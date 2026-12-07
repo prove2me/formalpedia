@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e2.hex_b4.Def_LocalPush_SeedRun
 -- name    : LocalPush_SeedRun
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T23:07:31.826288+00:00
 -- url     : https://prove2.me/theorems/e2b4d9c4-2992-483c-8192-67d8499fc1e5
 -- title:

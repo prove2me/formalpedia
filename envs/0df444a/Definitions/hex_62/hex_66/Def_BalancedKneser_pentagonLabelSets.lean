@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_62.hex_66.Def_BalancedKneser_pentagonLabelSets
 -- name    : BalancedKneser_pentagonLabelSets
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:46:13.377491+00:00
 -- url     : https://prove2.me/theorems/626690e2-896e-49ae-ab2f-d9f6731cadf3
 -- title:

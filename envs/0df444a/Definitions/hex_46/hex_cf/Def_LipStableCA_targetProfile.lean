@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_46.hex_cf.Def_LipStableCA_targetProfile
 -- name    : LipStableCA_targetProfile
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:50:14.258195+00:00
 -- url     : https://prove2.me/theorems/46cf3a28-2bc3-4fcd-91f5-4fc16ce459d3
 -- title:

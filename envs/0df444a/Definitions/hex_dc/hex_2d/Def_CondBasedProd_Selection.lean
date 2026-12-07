@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_dc.hex_2d.Def_CondBasedProd_Selection
 -- name    : CondBasedProd_Selection
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:31:50.674347+00:00
 -- url     : https://prove2.me/theorems/dc2dabd7-35ec-4c05-90d2-52b487421bc2
 -- title:

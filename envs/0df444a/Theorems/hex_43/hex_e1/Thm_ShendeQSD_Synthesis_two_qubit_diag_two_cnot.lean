@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_43.hex_e1.Thm_ShendeQSD_Synthesis_two_qubit_diag_two_cnot
 -- name    : ShendeQSD.Synthesis.two_qubit_diag_two_cnot
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:18:13.868422+00:00
 -- url     : https://prove2.me/theorems/43e1bfa0-85e8-499c-ac3b-2e8e6014d0a3
 -- title:

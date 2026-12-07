@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fa.hex_64.Thm_ComplementarySourcing_Supplement_theorem_5
 -- name    : ComplementarySourcing.Supplement.theorem_5
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-27T03:49:35.945205+00:00
 -- url     : https://prove2.me/theorems/fa643bf7-190c-4133-bfec-7e504c6e22a8
 -- title:

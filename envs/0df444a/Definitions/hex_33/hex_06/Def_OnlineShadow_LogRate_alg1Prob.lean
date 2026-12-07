@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_33.hex_06.Def_OnlineShadow_LogRate_alg1Prob
 -- name    : OnlineShadow_LogRate_alg1Prob
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T04:15:41.459213+00:00
 -- url     : https://prove2.me/theorems/330676b2-ee42-4b06-b530-ed318631c53a
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7a.hex_e3.Thm_MayersQKD_info_bound
 -- name    : MayersQKD.info_bound
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:47:14.594176+00:00
 -- url     : https://prove2.me/theorems/7ae38616-e022-41f3-a9a3-d6a1ba211349
 -- title:

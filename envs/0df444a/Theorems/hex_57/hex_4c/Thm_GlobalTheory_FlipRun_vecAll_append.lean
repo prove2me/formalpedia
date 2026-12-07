@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_4c.Thm_GlobalTheory_FlipRun_vecAll_append
 -- name    : GlobalTheory.FlipRun.vecAll_append
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:34:37.505421+00:00
 -- url     : https://prove2.me/theorems/574c2118-2e3c-5b5c-bbe2-fa83a8d6ff4f

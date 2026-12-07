@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0a.hex_9e.Def_DRBaseline_IsLeastRebateOptimal
 -- name    : DRBaseline_IsLeastRebateOptimal
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:42:28.254994+00:00
 -- url     : https://prove2.me/theorems/0a9e1fa0-1aa0-43ce-a27a-64f26b489d67
 -- title:

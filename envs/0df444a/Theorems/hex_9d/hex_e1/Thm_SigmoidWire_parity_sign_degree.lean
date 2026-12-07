@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9d.hex_e1.Thm_SigmoidWire_parity_sign_degree
 -- name    : SigmoidWire.parity_sign_degree
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:06:23.802949+00:00
 -- url     : https://prove2.me/theorems/9de18820-d425-48bc-af28-9195a6d7559d
 -- title:

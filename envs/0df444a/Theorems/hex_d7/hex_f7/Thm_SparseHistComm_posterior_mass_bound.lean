@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d7.hex_f7.Thm_SparseHistComm_posterior_mass_bound
 -- name    : SparseHistComm.posterior_mass_bound
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:41:10.265868+00:00
 -- url     : https://prove2.me/theorems/d7f7e358-d333-43e0-8083-dde1a3112b3b
 -- title:

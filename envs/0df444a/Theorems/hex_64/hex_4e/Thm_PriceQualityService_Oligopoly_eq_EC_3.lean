@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_4e.Thm_PriceQualityService_Oligopoly_eq_EC_3
 -- name    : PriceQualityService.Oligopoly.eq_EC_3
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-09T19:17:22.633958+00:00
 -- url     : https://prove2.me/theorems/644ec94e-bbfc-4f47-899b-329ad7dffb1e

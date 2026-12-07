@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e6.hex_86.Def_QMCBeyondHK_swapMap
 -- name    : QMCBeyondHK_swapMap
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:34:28.858974+00:00
 -- url     : https://prove2.me/theorems/e6860d25-7fd4-45d4-a467-1a83618425cb
 -- title:

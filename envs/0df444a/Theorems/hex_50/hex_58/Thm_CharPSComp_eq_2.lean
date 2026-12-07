@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_50.hex_58.Thm_CharPSComp_eq_2
 -- name    : CharPSComp.eq_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T13:08:44.459866+00:00
 -- url     : https://prove2.me/theorems/5058956d-9f7d-4cf7-b81e-b8f750e57873
 -- title:

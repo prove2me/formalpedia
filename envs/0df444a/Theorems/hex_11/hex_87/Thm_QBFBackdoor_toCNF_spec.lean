@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_11.hex_87.Thm_QBFBackdoor_toCNF_spec
 -- name    : QBFBackdoor.toCNF_spec
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:34:04.404194+00:00
 -- url     : https://prove2.me/theorems/1187dec7-f69e-4918-bbde-406953d86cd7
 -- title:

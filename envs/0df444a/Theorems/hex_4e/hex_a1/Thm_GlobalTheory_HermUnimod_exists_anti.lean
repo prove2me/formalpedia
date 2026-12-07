@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_a1.Thm_GlobalTheory_HermUnimod_exists_anti
 -- name    : GlobalTheory.HermUnimod.exists_anti
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:46:16.624993+00:00
 -- url     : https://prove2.me/theorems/4ea1152d-e08d-56db-bab4-fbb9dd40406d

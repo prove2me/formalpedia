@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_70.hex_19.Def_FoundationsRL_E2DStructured_sqError
 -- name    : FoundationsRL_E2DStructured_sqError
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:19:49.827174+00:00
 -- url     : https://prove2.me/theorems/70191820-223c-48f2-a84e-ab683d90946c
 -- title:

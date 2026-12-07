@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_07.Thm_GlobalTheory_SeeConjRead_cT_mul_entry
 -- name    : GlobalTheory.SeeConjRead.cT_mul_entry
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:58:37.209219+00:00
 -- url     : https://prove2.me/theorems/180788b0-43e2-56b1-9af0-d4736112b32a

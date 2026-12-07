@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_97.hex_f3.Thm_CutRankSched_Supplement_theorem_7_1
 -- name    : CutRankSched.Supplement.theorem_7_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:55:43.260079+00:00
 -- url     : https://prove2.me/theorems/97f3503c-363b-4740-af1f-a986eb89564d
 -- title:

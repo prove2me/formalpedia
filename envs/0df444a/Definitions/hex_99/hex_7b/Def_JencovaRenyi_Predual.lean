@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_99.hex_7b.Def_JencovaRenyi_Predual
 -- name    : JencovaRenyi_Predual
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:39:43.039922+00:00
 -- url     : https://prove2.me/theorems/997b32d8-8483-4ddd-ac30-a22e69869402
 -- title:

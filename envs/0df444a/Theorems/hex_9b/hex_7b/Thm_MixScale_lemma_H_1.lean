@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9b.hex_7b.Thm_MixScale_lemma_H_1
 -- name    : MixScale.lemma_H_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:11:13.557403+00:00
 -- url     : https://prove2.me/theorems/9b7bd252-c162-4d3a-abb2-55249f6ff487
 -- title:

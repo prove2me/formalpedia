@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_98.hex_d4.Def_TwoFoldOPI_pairSuccess
 -- name    : TwoFoldOPI_pairSuccess
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:46:14.205384+00:00
 -- url     : https://prove2.me/theorems/98d4db79-a619-45b0-b9d3-155ad1fed0a7
 -- title:

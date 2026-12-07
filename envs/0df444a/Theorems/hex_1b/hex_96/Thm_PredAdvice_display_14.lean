@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1b.hex_96.Thm_PredAdvice_display_14
 -- name    : PredAdvice.display_14
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:34:07.783199+00:00
 -- url     : https://prove2.me/theorems/1b96e5d7-88fb-47fa-9ee1-67ad7d3ad0c2
 -- title:

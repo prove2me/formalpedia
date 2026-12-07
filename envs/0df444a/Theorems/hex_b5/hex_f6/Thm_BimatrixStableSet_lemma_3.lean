@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b5.hex_f6.Thm_BimatrixStableSet_lemma_3
 -- name    : BimatrixStableSet.lemma_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:19:46.244089+00:00
 -- url     : https://prove2.me/theorems/b5f63e71-7919-42e4-bca1-8a4afea1f07f
 -- title:

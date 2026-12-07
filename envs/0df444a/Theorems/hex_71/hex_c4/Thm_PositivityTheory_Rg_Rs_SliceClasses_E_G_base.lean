@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_c4.Thm_PositivityTheory_Rg_Rs_SliceClasses_E_G_base
 -- name    : PositivityTheory.Rg.Rs.SliceClasses.E_G_base
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:31:54.527879+00:00
 -- url     : https://prove2.me/theorems/71c4dbe8-4396-5e01-b293-17d6adcf1fa2

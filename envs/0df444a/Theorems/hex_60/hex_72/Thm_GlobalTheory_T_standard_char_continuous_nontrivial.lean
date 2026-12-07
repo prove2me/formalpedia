@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_72.Thm_GlobalTheory_T_standard_char_continuous_nontrivial
 -- name    : GlobalTheory.T.standard_char_continuous_nontrivial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T07:12:00.34738+00:00
 -- url     : https://prove2.me/theorems/60721d2c-9323-5f52-bfc3-511ead019694

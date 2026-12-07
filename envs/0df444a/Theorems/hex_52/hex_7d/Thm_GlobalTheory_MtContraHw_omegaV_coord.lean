@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_7d.Thm_GlobalTheory_MtContraHw_omegaV_coord
 -- name    : GlobalTheory.MtContraHw.omegaV_coord
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:14:35.610079+00:00
 -- url     : https://prove2.me/theorems/527d5e6f-6cf1-53a5-8d08-4765f0888278

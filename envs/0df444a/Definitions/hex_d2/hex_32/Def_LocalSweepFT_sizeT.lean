@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d2.hex_32.Def_LocalSweepFT_sizeT
 -- name    : LocalSweepFT_sizeT
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T08:39:43.036355+00:00
 -- url     : https://prove2.me/theorems/d232c142-0c59-4ddf-a886-01fd6a38e629
 -- title:

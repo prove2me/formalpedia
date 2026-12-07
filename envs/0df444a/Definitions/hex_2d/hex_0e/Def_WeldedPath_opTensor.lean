@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2d.hex_0e.Def_WeldedPath_opTensor
 -- name    : WeldedPath_opTensor
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T05:53:33.54785+00:00
 -- url     : https://prove2.me/theorems/2d0ee37b-7d35-4ce6-8ab1-327ff3abf9e5
 -- title:

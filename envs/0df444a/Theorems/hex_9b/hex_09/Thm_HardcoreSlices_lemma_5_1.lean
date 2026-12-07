@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9b.hex_09.Thm_HardcoreSlices_lemma_5_1
 -- name    : HardcoreSlices.lemma_5_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:39:52.666673+00:00
 -- url     : https://prove2.me/theorems/9b09d592-f045-45c9-8a67-e2d512ac740a
 -- title:

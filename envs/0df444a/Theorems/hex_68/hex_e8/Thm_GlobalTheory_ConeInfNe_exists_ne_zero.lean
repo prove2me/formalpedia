@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_e8.Thm_GlobalTheory_ConeInfNe_exists_ne_zero
 -- name    : GlobalTheory.ConeInfNe.exists_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T07:02:40.765566+00:00
 -- url     : https://prove2.me/theorems/68e8afe2-f27f-5a11-9677-ba2442fceee8

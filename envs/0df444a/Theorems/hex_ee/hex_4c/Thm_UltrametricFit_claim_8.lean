@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ee.hex_4c.Thm_UltrametricFit_claim_8
 -- name    : UltrametricFit.claim_8
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:46:02.262254+00:00
 -- url     : https://prove2.me/theorems/ee4c0434-6ef3-44cc-8ade-44482299fef6
 -- title:

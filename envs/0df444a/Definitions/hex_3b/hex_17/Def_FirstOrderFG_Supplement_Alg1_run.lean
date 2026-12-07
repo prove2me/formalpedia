@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3b.hex_17.Def_FirstOrderFG_Supplement_Alg1_run
 -- name    : FirstOrderFG_Supplement_Alg1_run
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T03:41:43.153297+00:00
 -- url     : https://prove2.me/theorems/3b17827c-9a0c-4654-819a-a8ab3f4323c6
 -- title:

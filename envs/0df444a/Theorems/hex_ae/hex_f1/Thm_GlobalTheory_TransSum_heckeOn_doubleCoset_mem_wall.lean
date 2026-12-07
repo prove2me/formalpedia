@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_f1.Thm_GlobalTheory_TransSum_heckeOn_doubleCoset_mem_wall
 -- name    : GlobalTheory.TransSum.heckeOn_doubleCoset_mem_wall
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T19:13:07.859114+00:00
 -- url     : https://prove2.me/theorems/aef1ad6f-ec40-5aae-9297-5ae351f4ad8c

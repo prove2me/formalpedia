@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_77.hex_af.Thm_MultiwaySoS_lemma_8
 -- name    : MultiwaySoS.lemma_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:19:42.634544+00:00
 -- url     : https://prove2.me/theorems/77af78b7-bb7a-4858-851a-707100d575bb
 -- title:

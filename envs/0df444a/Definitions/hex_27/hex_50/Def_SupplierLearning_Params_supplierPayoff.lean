@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_27.hex_50.Def_SupplierLearning_Params_supplierPayoff
 -- name    : SupplierLearning_Params_supplierPayoff
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:48:10.804629+00:00
 -- url     : https://prove2.me/theorems/275033e4-5688-469a-a57a-75a5f68217bf
 -- title:

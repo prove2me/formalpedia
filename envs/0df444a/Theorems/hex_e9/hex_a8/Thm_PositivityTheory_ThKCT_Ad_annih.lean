@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_a8.Thm_PositivityTheory_ThKCT_Ad_annih
 -- name    : PositivityTheory.ThKCT.Ad.annih
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:35:46.119228+00:00
 -- url     : https://prove2.me/theorems/e9a8a0f6-53d1-57c1-9295-ef27cec3b4ff

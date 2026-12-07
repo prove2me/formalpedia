@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_68.hex_2f.Def_PathRecording_adversary
 -- name    : PathRecording_adversary
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T08:09:39.890008+00:00
 -- url     : https://prove2.me/theorems/682fbbb8-83ba-455e-b346-cf086c1374a4
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f7.hex_f9.Def_TargetedSamplers_IsCondenser
 -- name    : TargetedSamplers_IsCondenser
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T04:06:01.22306+00:00
 -- url     : https://prove2.me/theorems/f7f963de-9442-41d0-abe4-5c053ccfdbb2
 -- title:

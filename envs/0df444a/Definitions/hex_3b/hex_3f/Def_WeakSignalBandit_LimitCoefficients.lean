@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3b.hex_3f.Def_WeakSignalBandit_LimitCoefficients
 -- name    : WeakSignalBandit_LimitCoefficients
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:30:23.886149+00:00
 -- url     : https://prove2.me/theorems/3b3f030e-e1a2-4d30-9f97-cba6bb592315
 -- title:

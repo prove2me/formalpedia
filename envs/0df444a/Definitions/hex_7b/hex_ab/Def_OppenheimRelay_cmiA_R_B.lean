@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7b.hex_ab.Def_OppenheimRelay_cmiA_R_B
 -- name    : OppenheimRelay_cmiA_R_B
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:27:36.503505+00:00
 -- url     : https://prove2.me/theorems/7babaeca-347f-4536-ac20-88aa93deb356
 -- title:

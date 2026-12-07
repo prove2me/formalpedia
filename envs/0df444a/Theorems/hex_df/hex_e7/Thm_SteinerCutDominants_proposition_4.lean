@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_df.hex_e7.Thm_SteinerCutDominants_proposition_4
 -- name    : SteinerCutDominants.proposition_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:19:52.05841+00:00
 -- url     : https://prove2.me/theorems/dfe775a9-1d22-4061-8b6d-a3550e26ddde
 -- title:

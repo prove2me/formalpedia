@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_6b.Thm_GlobalTheory_PointRepAboveL_main
 -- name    : GlobalTheory.PointRepAboveL.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T19:44:32.023343+00:00
 -- url     : https://prove2.me/theorems/716bba25-b03b-538a-83e4-929dd3b5fdcc

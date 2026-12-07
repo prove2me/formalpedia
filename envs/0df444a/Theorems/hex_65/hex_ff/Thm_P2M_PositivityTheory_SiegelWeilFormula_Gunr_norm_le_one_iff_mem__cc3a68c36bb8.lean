@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_ff.Thm_P2M_PositivityTheory_SiegelWeilFormula_Gunr_norm_le_one_iff_mem__cc3a68c36bb8
 -- name    : P2M_PositivityTheory_SiegelWeilFormula_Gunr_norm_le_one_iff_mem__cc3a68c36bb8
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:31:51.598977+00:00
 -- url     : https://prove2.me/theorems/65ffc88e-66ce-51f6-a104-f116e6a2cfa2

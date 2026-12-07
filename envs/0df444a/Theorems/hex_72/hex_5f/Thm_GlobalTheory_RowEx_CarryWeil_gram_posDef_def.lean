@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_5f.Thm_GlobalTheory_RowEx_CarryWeil_gram_posDef_def
 -- name    : GlobalTheory.RowEx.CarryWeil.gram_posDef_def
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:57:12.522009+00:00
 -- url     : https://prove2.me/theorems/725f3ee1-ee6f-5855-886e-0d4885c6a1c2

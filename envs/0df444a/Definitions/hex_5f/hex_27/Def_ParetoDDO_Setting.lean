@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5f.hex_27.Def_ParetoDDO_Setting
 -- name    : ParetoDDO_Setting
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:33:30.773819+00:00
 -- url     : https://prove2.me/theorems/5f276179-ec60-4a9d-a39f-a89f63da742f
 -- title:

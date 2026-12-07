@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e1.hex_09.Def_HomotopyProxVM_parametrizedFn
 -- name    : HomotopyProxVM_parametrizedFn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:35:54.730608+00:00
 -- url     : https://prove2.me/theorems/e1093514-df6b-448f-818f-7c16227e1815
 -- title:

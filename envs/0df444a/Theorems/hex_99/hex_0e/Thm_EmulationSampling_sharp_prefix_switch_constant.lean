@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_0e.Thm_EmulationSampling_sharp_prefix_switch_constant
 -- name    : EmulationSampling.sharp_prefix_switch_constant
--- status  : Open
+-- status  : Proved
 -- author  : @Yasufumi Nakata
 -- created : 2026-12-06T00:11:07.430159+00:00
 -- url     : https://prove2.me/theorems/990eb5cb-1f69-512c-983f-a31f929a1b94

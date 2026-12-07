@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d7.hex_dc.Thm_MultiCollQ_eq_3_6
 -- name    : MultiCollQ.eq_3_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:15:55.010448+00:00
 -- url     : https://prove2.me/theorems/d7dc5526-5ae5-4a78-91fd-721522a2c695
 -- title:

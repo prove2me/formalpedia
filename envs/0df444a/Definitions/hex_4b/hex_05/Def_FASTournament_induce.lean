@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4b.hex_05.Def_FASTournament_induce
 -- name    : FASTournament_induce
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:30:51.589885+00:00
 -- url     : https://prove2.me/theorems/4b05d062-6668-429f-8cc8-21f47e5bdf4c
 -- title:

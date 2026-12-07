@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ec.hex_b9.Def_CoDecompFO_Supplement_ExistsFO
 -- name    : CoDecompFO_Supplement_ExistsFO
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:49:42.490435+00:00
 -- url     : https://prove2.me/theorems/ecb92116-5435-4df2-9507-5584e161a9ca
 -- title:

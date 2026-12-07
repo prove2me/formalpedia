@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ba.hex_09.Thm_TIESharp_Supplement_theorem_1_3
 -- name    : TIESharp.Supplement.theorem_1_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:57:27.547889+00:00
 -- url     : https://prove2.me/theorems/ba09e1a4-ec4c-48c9-af68-b0b98a7c6a32
 -- title:

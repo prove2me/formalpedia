@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_3b.Thm_GlobalTheory_FockPureTensor_fockPure
 -- name    : GlobalTheory.FockPureTensor.fockPure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:35:52.560349+00:00
 -- url     : https://prove2.me/theorems/073bd77b-c536-587d-8fca-b1878166e63d

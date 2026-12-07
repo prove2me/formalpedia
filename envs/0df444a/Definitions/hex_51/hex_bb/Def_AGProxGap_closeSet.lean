@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_51.hex_bb.Def_AGProxGap_closeSet
 -- name    : AGProxGap_closeSet
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:37:11.350744+00:00
 -- url     : https://prove2.me/theorems/51bba12b-2b63-4b6a-97a3-5f33ef6dd360
 -- title:

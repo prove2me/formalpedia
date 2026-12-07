@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e4.hex_37.Thm_PermInvCC_lemma_4_3
 -- name    : PermInvCC.lemma_4_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T20:26:35.854022+00:00
 -- url     : https://prove2.me/theorems/e43744b2-d4dd-44da-b628-e05e041f4f05
 -- title:

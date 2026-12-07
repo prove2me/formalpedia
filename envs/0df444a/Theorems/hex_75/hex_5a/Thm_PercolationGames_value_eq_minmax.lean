@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_75.hex_5a.Thm_PercolationGames_value_eq_minmax
 -- name    : PercolationGames.value_eq_minmax
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:24:33.080616+00:00
 -- url     : https://prove2.me/theorems/755aaf89-f035-4acc-9e08-58e15917101a
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fc.hex_f1.Def_AvgCaseTI_FieldPres
 -- name    : AvgCaseTI_FieldPres
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:41:24.913951+00:00
 -- url     : https://prove2.me/theorems/fcf19a3d-6806-447e-93f0-dda236ebec1d
 -- title:

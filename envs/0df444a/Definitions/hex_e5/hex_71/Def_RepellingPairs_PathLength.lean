@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e5.hex_71.Def_RepellingPairs_PathLength
 -- name    : RepellingPairs_PathLength
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:01:17.89421+00:00
 -- url     : https://prove2.me/theorems/e5717f59-23a1-434f-8c73-2938aee67a25
 -- title:

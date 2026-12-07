@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_72.Thm_PositivityTheory_AdelicQuotientData_PKLt2_lastRow_eq
 -- name    : PositivityTheory.AdelicQuotientData.PKLt2.lastRow_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:29:48.590485+00:00
 -- url     : https://prove2.me/theorems/0d721607-9e9b-52b1-b46a-ea05e045381f

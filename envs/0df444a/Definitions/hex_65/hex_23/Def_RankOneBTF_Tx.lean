@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_65.hex_23.Def_RankOneBTF_Tx
 -- name    : RankOneBTF_Tx
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:23:16.550206+00:00
 -- url     : https://prove2.me/theorems/6523d64b-f3be-4864-a6e3-0271c7ffad87
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_21.hex_c3.Thm_DRBatchBandit_cover_FPix
 -- name    : DRBatchBandit.cover_FPix
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:25:11.862601+00:00
 -- url     : https://prove2.me/theorems/21c3ac12-d907-44ad-8a5a-fc38c831528e
 -- title:

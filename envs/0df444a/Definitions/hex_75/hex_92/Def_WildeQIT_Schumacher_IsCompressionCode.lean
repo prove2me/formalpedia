@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_75.hex_92.Def_WildeQIT_Schumacher_IsCompressionCode
 -- name    : WildeQIT_Schumacher_IsCompressionCode
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T18:37:26.848181+00:00
 -- url     : https://prove2.me/theorems/75926c66-9ede-4eb6-af06-47d1dba8a551
 -- title:

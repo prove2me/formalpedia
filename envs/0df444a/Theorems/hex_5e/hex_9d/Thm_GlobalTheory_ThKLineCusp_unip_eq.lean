@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_9d.Thm_GlobalTheory_ThKLineCusp_unip_eq
 -- name    : GlobalTheory.ThKLineCusp.unip_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:12:29.734908+00:00
 -- url     : https://prove2.me/theorems/5e9df9bf-9426-53cb-ae0d-118f2773619a

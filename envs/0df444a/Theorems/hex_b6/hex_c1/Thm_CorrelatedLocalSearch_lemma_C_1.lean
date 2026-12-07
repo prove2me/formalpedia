@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b6.hex_c1.Thm_CorrelatedLocalSearch_lemma_C_1
 -- name    : CorrelatedLocalSearch.lemma_C_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:39:32.24556+00:00
 -- url     : https://prove2.me/theorems/b6c18145-ba74-4b5e-88d3-09c3e9b1ab6f
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_44.hex_97.Def_ConeL2G_leafRestrict
 -- name    : ConeL2G_leafRestrict
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:39:52.668504+00:00
 -- url     : https://prove2.me/theorems/4497e9b5-8e2e-40c7-be65-888514049ff9
 -- title:

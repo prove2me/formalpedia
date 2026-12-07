@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a1.hex_8a.Def_MatroidEquitability_dualVector
 -- name    : MatroidEquitability_dualVector
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:30:48.350842+00:00
 -- url     : https://prove2.me/theorems/a18aca2c-a78f-4d23-aebb-75e3b1eee881
 -- title:

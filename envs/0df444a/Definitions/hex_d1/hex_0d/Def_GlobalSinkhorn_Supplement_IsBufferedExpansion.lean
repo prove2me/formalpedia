@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d1.hex_0d.Def_GlobalSinkhorn_Supplement_IsBufferedExpansion
 -- name    : GlobalSinkhorn_Supplement_IsBufferedExpansion
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:56:02.991043+00:00
 -- url     : https://prove2.me/theorems/d10dc018-b192-4325-ab01-654ad7e7ef1f
 -- title:

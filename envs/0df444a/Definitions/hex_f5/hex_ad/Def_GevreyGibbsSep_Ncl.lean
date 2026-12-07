@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f5.hex_ad.Def_GevreyGibbsSep_Ncl
 -- name    : GevreyGibbsSep_Ncl
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T16:43:39.773893+00:00
 -- url     : https://prove2.me/theorems/f5adc00d-a432-487e-8a11-d7353dec47b6
 -- title:

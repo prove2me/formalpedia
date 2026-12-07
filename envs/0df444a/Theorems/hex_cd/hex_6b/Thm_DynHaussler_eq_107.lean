@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_cd.hex_6b.Thm_DynHaussler_eq_107
 -- name    : DynHaussler.eq_107
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:36:09.71849+00:00
 -- url     : https://prove2.me/theorems/cd6b94ec-48d9-4917-a0d3-48117ae7992e
 -- title:

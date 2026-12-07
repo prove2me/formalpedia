@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_27.hex_f3.Def_SmallBiasPRF_KB
 -- name    : SmallBiasPRF_KB
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:11:14.196431+00:00
 -- url     : https://prove2.me/theorems/27f38eff-8e32-477d-9c68-a2794705e85c
 -- title:

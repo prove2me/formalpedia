@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_9e.Thm_GlobalTheory_TwUnit_isKsForm_and_unit
 -- name    : GlobalTheory.TwUnit.isKsForm_and_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:22:06.244958+00:00
 -- url     : https://prove2.me/theorems/b79ef1d7-da08-548c-87a6-d24b42ed342a

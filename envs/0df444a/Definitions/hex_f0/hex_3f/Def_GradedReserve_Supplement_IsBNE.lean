@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f0.hex_3f.Def_GradedReserve_Supplement_IsBNE
 -- name    : GradedReserve_Supplement_IsBNE
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:36:03.999014+00:00
 -- url     : https://prove2.me/theorems/f03f844a-6305-4c45-9a8f-dd474617232a
 -- title:

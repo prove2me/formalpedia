@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_da.hex_19.Thm_FreeReplExchange_Supplement_theorem_5
 -- name    : FreeReplExchange.Supplement.theorem_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T02:36:58.066203+00:00
 -- url     : https://prove2.me/theorems/da19c3ed-0e3c-4b18-af02-f55275156cf3
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_0f.Thm_GlobalTheory_CompanionTheory_SiegelAssemble_mat_projInf
 -- name    : GlobalTheory.CompanionTheory.SiegelAssemble.mat_projInf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:25:57.094331+00:00
 -- url     : https://prove2.me/theorems/fe0fe561-7c10-5bb4-9f97-5cfca4448c3c

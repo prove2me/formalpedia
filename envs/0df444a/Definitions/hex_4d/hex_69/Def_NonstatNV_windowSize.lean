@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4d.hex_69.Def_NonstatNV_windowSize
 -- name    : NonstatNV_windowSize
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T14:01:55.018874+00:00
 -- url     : https://prove2.me/theorems/4d69f053-1990-49d5-8220-fa03a17596ca
 -- title:

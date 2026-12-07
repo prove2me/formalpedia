@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_da.Thm_GlobalTheory_IntegralDetModule_modu_norm_det
 -- name    : GlobalTheory.IntegralDetModule.modu_norm_det
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:05:29.670499+00:00
 -- url     : https://prove2.me/theorems/12daa84c-1ae2-54e5-b05f-573838756712

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_23.hex_a0.Def_StabTestMem_sigmaP
 -- name    : StabTestMem_sigmaP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:11:18.511142+00:00
 -- url     : https://prove2.me/theorems/23a0dd37-d2ea-4538-a4d8-ee401effd518
 -- title:

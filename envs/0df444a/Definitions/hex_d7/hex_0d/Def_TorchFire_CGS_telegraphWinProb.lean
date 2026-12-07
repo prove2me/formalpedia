@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d7.hex_0d.Def_TorchFire_CGS_telegraphWinProb
 -- name    : TorchFire_CGS_telegraphWinProb
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T08:43:37.411422+00:00
 -- url     : https://prove2.me/theorems/d70d5803-9b9f-40b4-9f7a-bb3b17f6cc34
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_72.Thm_GlobalTheory_UnipHaar_RadMem_mem_raise3
 -- name    : GlobalTheory.UnipHaar.RadMem.mem_raise3
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:19:59.002028+00:00
 -- url     : https://prove2.me/theorems/46726c47-5482-5534-88e8-07230cb8c76c

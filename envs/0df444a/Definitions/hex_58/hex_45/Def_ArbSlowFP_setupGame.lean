@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_58.hex_45.Def_ArbSlowFP_setupGame
 -- name    : ArbSlowFP_setupGame
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:45:54.154194+00:00
 -- url     : https://prove2.me/theorems/5845d235-5ca5-4918-97d2-312981fc6297
 -- title:

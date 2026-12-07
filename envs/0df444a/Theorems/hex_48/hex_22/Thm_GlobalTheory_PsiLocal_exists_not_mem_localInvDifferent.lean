@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_22.Thm_GlobalTheory_PsiLocal_exists_not_mem_localInvDifferent
 -- name    : GlobalTheory.PsiLocal.exists_not_mem_localInvDifferent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:01:02.573145+00:00
 -- url     : https://prove2.me/theorems/4822b1ec-8ed4-53bb-b6d4-31b80272aab3

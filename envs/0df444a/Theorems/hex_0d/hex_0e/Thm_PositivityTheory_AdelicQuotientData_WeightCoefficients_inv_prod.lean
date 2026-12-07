@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_0e.Thm_PositivityTheory_AdelicQuotientData_WeightCoefficients_inv_prod
 -- name    : PositivityTheory.AdelicQuotientData.WeightCoefficients.inv_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:32:05.694851+00:00
 -- url     : https://prove2.me/theorems/0d0e5bbd-7d3e-5c6a-8775-c831546464a2

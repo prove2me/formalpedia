@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9f.hex_53.Def_ArcFlowBPP_LabelledGraph
 -- name    : ArcFlowBPP_LabelledGraph
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:05:08.148999+00:00
 -- url     : https://prove2.me/theorems/9f538033-e8ee-4113-b667-87b4fe43e7ee
 -- title:

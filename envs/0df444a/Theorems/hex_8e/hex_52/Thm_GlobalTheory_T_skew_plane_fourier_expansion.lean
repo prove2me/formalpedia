@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_52.Thm_GlobalTheory_T_skew_plane_fourier_expansion
 -- name    : GlobalTheory.T.skew_plane_fourier_expansion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:37:21.659523+00:00
 -- url     : https://prove2.me/theorems/8e52ab9d-1106-5748-a0cb-bcce4d48040b

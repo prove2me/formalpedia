@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9a.hex_62.Def_QuantumKtSoI_Supplement_Estimates
 -- name    : QuantumKtSoI_Supplement_Estimates
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-22T04:30:32.59527+00:00
 -- url     : https://prove2.me/theorems/9a62f4c7-f3c2-43e4-89f2-53b9dc5416b9
 -- title:

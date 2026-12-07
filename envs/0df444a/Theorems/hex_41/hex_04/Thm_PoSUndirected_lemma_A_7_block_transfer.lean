@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_41.hex_04.Thm_PoSUndirected_lemma_A_7_block_transfer
 -- name    : PoSUndirected.lemma_A_7_block_transfer
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T08:00:24.484794+00:00
 -- url     : https://prove2.me/theorems/41047798-5e45-4ad6-a72a-ab955e6f71d4
 -- title:

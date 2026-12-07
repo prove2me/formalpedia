@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5b.hex_b6.Thm_ApproxNashSet_epsArgMin_iff
 -- name    : ApproxNashSet.epsArgMin_iff
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:17:46.843032+00:00
 -- url     : https://prove2.me/theorems/5bb66841-1d09-450a-8ecd-beaff12d52aa
 -- title:

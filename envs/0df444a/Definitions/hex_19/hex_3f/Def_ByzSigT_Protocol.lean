@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_19.hex_3f.Def_ByzSigT_Protocol
 -- name    : ByzSigT_Protocol
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:52:39.897146+00:00
 -- url     : https://prove2.me/theorems/193fd5ed-67e3-47db-8023-5397061627f3
 -- title:

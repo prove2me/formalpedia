@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_cf.hex_8a.Thm_QSDMixing_GU_Supplement_phase_state_abelian_walk
 -- name    : QSDMixing.GU.Supplement.phase_state_abelian_walk
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T04:41:47.293911+00:00
 -- url     : https://prove2.me/theorems/cf8a91bc-3d1a-4e9f-886d-b01f35f129a3
 -- title:

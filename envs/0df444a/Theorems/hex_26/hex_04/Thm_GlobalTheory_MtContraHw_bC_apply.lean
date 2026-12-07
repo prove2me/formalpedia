@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_04.Thm_GlobalTheory_MtContraHw_bC_apply
 -- name    : GlobalTheory.MtContraHw.bC_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:16:49.837439+00:00
 -- url     : https://prove2.me/theorems/2604237a-2b56-5879-8972-a49d3029dd95

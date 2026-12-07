@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_00.hex_44.Def_SilverRateSC_bridgePhi
 -- name    : SilverRateSC_bridgePhi
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:46:59.0591+00:00
 -- url     : https://prove2.me/theorems/004459ed-dd9d-4220-94b9-3144f1e70f5c
 -- title:

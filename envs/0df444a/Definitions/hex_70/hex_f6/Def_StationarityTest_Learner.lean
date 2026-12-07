@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_70.hex_f6.Def_StationarityTest_Learner
 -- name    : StationarityTest_Learner
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:23:08.240131+00:00
 -- url     : https://prove2.me/theorems/70f6762a-31a9-47a7-85d6-f94456f44d67
 -- title:

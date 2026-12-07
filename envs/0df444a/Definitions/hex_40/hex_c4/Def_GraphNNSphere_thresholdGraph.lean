@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_40.hex_c4.Def_GraphNNSphere_thresholdGraph
 -- name    : GraphNNSphere_thresholdGraph
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:39:18.347195+00:00
 -- url     : https://prove2.me/theorems/40c49bea-1040-46c8-9b46-cd1a60b7522a
 -- title:

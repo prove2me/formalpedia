@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6c.hex_04.Thm_MonoTestDAG_lemma_5_8
 -- name    : MonoTestDAG.lemma_5_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:10:50.504296+00:00
 -- url     : https://prove2.me/theorems/6c0419fe-92f1-489d-98f7-8cccf92bf7a9
 -- title:

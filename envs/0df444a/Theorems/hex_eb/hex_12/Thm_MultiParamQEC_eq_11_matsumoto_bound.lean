@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_eb.hex_12.Thm_MultiParamQEC_eq_11_matsumoto_bound
 -- name    : MultiParamQEC.eq_11_matsumoto_bound
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:37:55.840218+00:00
 -- url     : https://prove2.me/theorems/eb1288e5-c598-42ff-ae9f-bf846bf514b4
 -- title:

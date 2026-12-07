@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7e.hex_ca.Def_LindbladStructLearn_IsKLocal
 -- name    : LindbladStructLearn_IsKLocal
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T21:47:26.66963+00:00
 -- url     : https://prove2.me/theorems/7eca1544-7fe9-439a-9a78-9ab9275ac1d2
 -- title:

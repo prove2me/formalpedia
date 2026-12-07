@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e9.hex_d9.Def_ApproxDegComp_Supplement_prTh
 -- name    : ApproxDegComp_Supplement_prTh
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T12:58:11.700566+00:00
 -- url     : https://prove2.me/theorems/e9d93483-545e-45d0-abfe-9370ee0b17d0
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_aa.Thm_P2M_GlobalTheory_LeviK_map_mul__db706980a005
 -- name    : P2M_GlobalTheory_LeviK_map_mul__db706980a005
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:26:10.307485+00:00
 -- url     : https://prove2.me/theorems/30aa8ad2-c49f-50f2-ade7-46af9742d158

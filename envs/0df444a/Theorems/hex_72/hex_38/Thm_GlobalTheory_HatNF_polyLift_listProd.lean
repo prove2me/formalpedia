@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_38.Thm_GlobalTheory_HatNF_polyLift_listProd
 -- name    : GlobalTheory.HatNF.polyLift_listProd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:37:02.091591+00:00
 -- url     : https://prove2.me/theorems/72382033-5115-5d4f-9720-ebae7e8d0006

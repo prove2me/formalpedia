@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_62.hex_73.Def_ShapleyNV_vPhat
 -- name    : ShapleyNV_vPhat
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:54:30.616445+00:00
 -- url     : https://prove2.me/theorems/62737086-e5da-4620-a055-4a272d97a010
 -- title:

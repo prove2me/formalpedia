@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_44.hex_b2.Def_NashOrTriangle_Supplement_NashAnswer
 -- name    : NashOrTriangle_Supplement_NashAnswer
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:45:50.129337+00:00
 -- url     : https://prove2.me/theorems/44b27e8c-ada7-4aef-8edd-79cda56c76ce
 -- title:

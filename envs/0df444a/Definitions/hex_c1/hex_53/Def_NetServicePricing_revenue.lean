@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c1.hex_53.Def_NetServicePricing_revenue
 -- name    : NetServicePricing_revenue
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:38:09.166994+00:00
 -- url     : https://prove2.me/theorems/c1539ae8-c245-43f1-affb-bc8eeaed785b
 -- title:

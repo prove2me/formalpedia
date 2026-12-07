@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e1.hex_2d.Def_UnbiasedTimeAvg_costZ
 -- name    : UnbiasedTimeAvg_costZ
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:18:37.931118+00:00
 -- url     : https://prove2.me/theorems/e12d66a8-6bb8-4d9c-8ea8-7ffccc398965
 -- title:

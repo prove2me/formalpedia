@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_50.hex_d5.Thm_ALAVI_subproblem_unique
 -- name    : ALAVI.subproblem_unique
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:40:27.014669+00:00
 -- url     : https://prove2.me/theorems/50d52f88-ee86-4cff-859f-8536c11dd310
 -- title:

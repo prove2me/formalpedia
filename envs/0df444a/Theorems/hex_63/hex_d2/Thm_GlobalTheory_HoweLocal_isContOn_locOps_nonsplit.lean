@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_d2.Thm_GlobalTheory_HoweLocal_isContOn_locOps_nonsplit
 -- name    : GlobalTheory.HoweLocal.isContOn_locOps_nonsplit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:39:29.171686+00:00
 -- url     : https://prove2.me/theorems/63d2c6a7-1d2e-5eef-8ae6-032cd95de32b

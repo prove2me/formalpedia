@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_27.Thm_GlobalTheory_BCT_MassU_mem_ratFinU
 -- name    : GlobalTheory.BCT.MassU.mem_ratFinU
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T23:28:49.85649+00:00
 -- url     : https://prove2.me/theorems/9d2747d1-aa9b-5b74-9b0e-a18247e68897

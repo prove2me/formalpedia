@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_e3.Thm_PositivityTheory_ThKCT_Ad_psi_eq
 -- name    : PositivityTheory.ThKCT.Ad.psi_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:22:47.784724+00:00
 -- url     : https://prove2.me/theorems/5de32859-9a3c-52e4-bc9c-c50478b4dd2d

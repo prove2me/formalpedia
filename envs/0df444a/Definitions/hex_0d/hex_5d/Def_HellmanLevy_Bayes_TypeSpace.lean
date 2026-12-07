@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0d.hex_5d.Def_HellmanLevy_Bayes_TypeSpace
 -- name    : HellmanLevy_Bayes_TypeSpace
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:54:24.167981+00:00
 -- url     : https://prove2.me/theorems/0d5d8cd9-d1ae-49fa-8900-6aa6d60f43b4
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_be.Thm_GlobalTheory_CompHS_snd_eq_zero_of_isAlgebraic
 -- name    : GlobalTheory.CompHS.snd_eq_zero_of_isAlgebraic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:29:17.677884+00:00
 -- url     : https://prove2.me/theorems/1abe1e1c-0aa4-56b5-8fde-f9d6956466ea

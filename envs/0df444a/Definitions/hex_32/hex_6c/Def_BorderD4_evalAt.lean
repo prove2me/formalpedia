@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_32.hex_6c.Def_BorderD4_evalAt
 -- name    : BorderD4_evalAt
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T15:59:02.431343+00:00
 -- url     : https://prove2.me/theorems/326c8a84-1f5b-488e-9b60-816ac08a4ffe
 -- title:

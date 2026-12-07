@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e3.hex_60.Thm_ArgmaxDeFinetti_Supplement_theorem_B_6
 -- name    : ArgmaxDeFinetti.Supplement.theorem_B_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:48:49.116653+00:00
 -- url     : https://prove2.me/theorems/e360650d-10f7-4284-a34b-df5d516a7830
 -- title:

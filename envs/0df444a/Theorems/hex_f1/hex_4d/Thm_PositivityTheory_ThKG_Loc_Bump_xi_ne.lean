@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_4d.Thm_PositivityTheory_ThKG_Loc_Bump_xi_ne
 -- name    : PositivityTheory.ThKG.Loc.Bump.xi_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:32:14.966262+00:00
 -- url     : https://prove2.me/theorems/f14df326-7f6d-54eb-96f0-be37593e9031

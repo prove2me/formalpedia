@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_92.Thm_GlobalTheory_T_rowFormClassSum_principal_eq_card_mul_level
 -- name    : GlobalTheory.T.rowFormClassSum_principal_eq_card_mul_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:09:54.934158+00:00
 -- url     : https://prove2.me/theorems/6a921a99-ef01-5852-8b99-efcb49660cc5

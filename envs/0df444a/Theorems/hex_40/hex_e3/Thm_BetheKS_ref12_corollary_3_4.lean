@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_40.hex_e3.Thm_BetheKS_ref12_corollary_3_4
 -- name    : BetheKS.ref12_corollary_3_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:35:45.827203+00:00
 -- url     : https://prove2.me/theorems/40e3b107-58eb-440e-921e-dac27ecc73b1
 -- title:

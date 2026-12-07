@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_76.hex_75.Def_OMSRArbitrary_Guarantees
 -- name    : OMSRArbitrary_Guarantees
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:35:17.90345+00:00
 -- url     : https://prove2.me/theorems/76752e20-b29a-4d2c-b9cb-b782cd2fc876
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_58.hex_be.Def_IAFTRL_regretVs
 -- name    : IAFTRL_regretVs
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:45:39.167203+00:00
 -- url     : https://prove2.me/theorems/58be73ed-f0ed-4677-a123-caabe3d6589e
 -- title:

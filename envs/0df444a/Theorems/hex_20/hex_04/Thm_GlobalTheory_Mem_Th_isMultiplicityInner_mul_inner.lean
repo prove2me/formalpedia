@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_04.Thm_GlobalTheory_Mem_Th_isMultiplicityInner_mul_inner
 -- name    : GlobalTheory.Mem.Th.isMultiplicityInner_mul_inner
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:45:47.52113+00:00
 -- url     : https://prove2.me/theorems/20044ae7-6bbc-5e24-9e1a-d0db0eba78b9

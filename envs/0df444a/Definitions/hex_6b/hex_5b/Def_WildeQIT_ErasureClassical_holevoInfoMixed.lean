@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6b.hex_5b.Def_WildeQIT_ErasureClassical_holevoInfoMixed
 -- name    : WildeQIT_ErasureClassical_holevoInfoMixed
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T18:36:50.398884+00:00
 -- url     : https://prove2.me/theorems/6b5b3d30-1a1b-4908-a520-876abdd739cd
 -- title:

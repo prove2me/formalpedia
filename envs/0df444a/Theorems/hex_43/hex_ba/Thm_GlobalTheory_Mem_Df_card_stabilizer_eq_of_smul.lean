@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_ba.Thm_GlobalTheory_Mem_Df_card_stabilizer_eq_of_smul
 -- name    : GlobalTheory.Mem.Df.card_stabilizer_eq_of_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:46:40.743022+00:00
 -- url     : https://prove2.me/theorems/43ba00a9-7745-5cfb-a411-17b300c14dab

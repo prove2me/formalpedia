@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_28.Thm_GlobalTheory_SeriesTie_isNorm_of_root
 -- name    : GlobalTheory.SeriesTie.isNorm_of_root
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:43:04.93784+00:00
 -- url     : https://prove2.me/theorems/172875d7-9841-554e-b110-f344f5fb88c9

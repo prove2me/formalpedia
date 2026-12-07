@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3c.hex_93.Def_GL2QFT_Supplement_Beals
 -- name    : GL2QFT_Supplement_Beals
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:36:02.158541+00:00
 -- url     : https://prove2.me/theorems/3c937c59-fde8-40b0-b9d9-e0a34654b310
 -- title:

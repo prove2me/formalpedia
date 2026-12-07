@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_85.hex_59.Def_ErasureQTanner_uniformAvg
 -- name    : ErasureQTanner_uniformAvg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:05:48.23626+00:00
 -- url     : https://prove2.me/theorems/8559375e-24d9-4f82-aa71-90f7ea57bf6b
 -- title:

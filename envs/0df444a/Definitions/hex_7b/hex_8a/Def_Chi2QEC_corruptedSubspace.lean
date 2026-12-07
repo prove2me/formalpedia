@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7b.hex_8a.Def_Chi2QEC_corruptedSubspace
 -- name    : Chi2QEC_corruptedSubspace
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:42:49.173986+00:00
 -- url     : https://prove2.me/theorems/7b8ac0d7-cd51-4dac-a773-17a0f3730026
 -- title:

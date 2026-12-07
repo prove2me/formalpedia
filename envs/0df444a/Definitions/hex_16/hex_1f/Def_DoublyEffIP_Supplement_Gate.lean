@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_16.hex_1f.Def_DoublyEffIP_Supplement_Gate
 -- name    : DoublyEffIP_Supplement_Gate
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:24:30.6708+00:00
 -- url     : https://prove2.me/theorems/161ff81d-a36b-4d38-b1bb-edbecf45ccff
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_e2.Thm_GlobalTheory_ThK_UnipDom_PlaneRatC_fA_unitary
 -- name    : GlobalTheory.ThK.UnipDom.PlaneRatC.fA_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:13:24.954858+00:00
 -- url     : https://prove2.me/theorems/82e27de5-876e-524f-9a10-7b2fc4752cdc

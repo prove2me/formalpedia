@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_36.Thm_GlobalTheory_WitCong_coeff_dvd
 -- name    : GlobalTheory.WitCong.coeff_dvd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:50:22.978193+00:00
 -- url     : https://prove2.me/theorems/6836e8df-e34a-57e3-b3b7-6ed4f09adad6

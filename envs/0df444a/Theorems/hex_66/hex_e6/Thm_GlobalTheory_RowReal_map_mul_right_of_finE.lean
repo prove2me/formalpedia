@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_e6.Thm_GlobalTheory_RowReal_map_mul_right_of_finE
 -- name    : GlobalTheory.RowReal.map_mul_right_of_finE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T07:41:26.320243+00:00
 -- url     : https://prove2.me/theorems/66e61f17-cea2-57da-be9b-9d0ec543ec66

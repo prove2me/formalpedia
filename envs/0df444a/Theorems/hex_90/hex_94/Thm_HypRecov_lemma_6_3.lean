@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_90.hex_94.Thm_HypRecov_lemma_6_3
 -- name    : HypRecov.lemma_6_3
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T16:38:25.480849+00:00
 -- url     : https://prove2.me/theorems/9094e256-4343-41d7-a261-c60bd4d1633e
 -- title:

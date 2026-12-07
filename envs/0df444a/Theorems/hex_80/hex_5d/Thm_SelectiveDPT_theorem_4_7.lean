@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_80.hex_5d.Thm_SelectiveDPT_theorem_4_7
 -- name    : SelectiveDPT.theorem_4_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:53:09.956385+00:00
 -- url     : https://prove2.me/theorems/805daac4-ac67-4b0a-a364-d97ed13fcb1d
 -- title:

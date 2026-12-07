@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_af.hex_95.Thm_RealAPSP_lemma_4_8
 -- name    : RealAPSP.lemma_4_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:58:27.553918+00:00
 -- url     : https://prove2.me/theorems/af953f89-807f-45f7-aacd-6ef80a586509
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cf.hex_9c.Def_JRCurvedQFT_Symmetries_IsFlowAction
 -- name    : JRCurvedQFT_Symmetries_IsFlowAction
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T07:04:56.805208+00:00
 -- url     : https://prove2.me/theorems/cf9c8842-cc3d-4574-9fa6-c42a84cacb08
 -- title:

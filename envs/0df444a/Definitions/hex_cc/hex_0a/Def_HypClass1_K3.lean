@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cc.hex_0a.Def_HypClass1_K3
 -- name    : HypClass1_K3
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:15:44.337379+00:00
 -- url     : https://prove2.me/theorems/cc0aa0d4-ad05-482a-9109-11aef488ef7c
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6c.hex_0d.Def_SpectrumLB_jmPowSumCirc
 -- name    : SpectrumLB_jmPowSumCirc
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:38:25.451361+00:00
 -- url     : https://prove2.me/theorems/6c0df2bd-babd-463e-82a7-91a091d3de11
 -- title:

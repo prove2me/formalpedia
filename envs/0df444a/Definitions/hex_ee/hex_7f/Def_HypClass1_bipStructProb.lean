@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ee.hex_7f.Def_HypClass1_bipStructProb
 -- name    : HypClass1_bipStructProb
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:26:25.695996+00:00
 -- url     : https://prove2.me/theorems/ee7f7db6-42bb-4cd4-88a9-d9d09e222543
 -- title:

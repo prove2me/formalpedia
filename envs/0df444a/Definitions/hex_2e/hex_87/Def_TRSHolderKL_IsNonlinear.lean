@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2e.hex_87.Def_TRSHolderKL_IsNonlinear
 -- name    : TRSHolderKL_IsNonlinear
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:49:54.219429+00:00
 -- url     : https://prove2.me/theorems/2e87d675-89a2-4121-a1be-d397d14a48f5
 -- title:

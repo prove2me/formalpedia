@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_48.hex_3d.Thm_RestrictedDec_probe_scheme_not_prechallenge_secure
 -- name    : RestrictedDec.probe_scheme_not_prechallenge_secure
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:55:38.698503+00:00
 -- url     : https://prove2.me/theorems/483d8d37-fed5-401d-88f9-e1bdb79506a7
 -- title:

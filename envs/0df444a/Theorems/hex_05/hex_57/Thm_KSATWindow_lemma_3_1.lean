@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_05.hex_57.Thm_KSATWindow_lemma_3_1
 -- name    : KSATWindow.lemma_3_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:32:54.997201+00:00
 -- url     : https://prove2.me/theorems/0557f9cb-6ed6-46e3-932e-4d6150142830
 -- title:

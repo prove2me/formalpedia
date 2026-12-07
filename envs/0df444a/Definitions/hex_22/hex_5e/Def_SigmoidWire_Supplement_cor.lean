@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_22.hex_5e.Def_SigmoidWire_Supplement_cor
 -- name    : SigmoidWire_Supplement_cor
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T11:39:22.498205+00:00
 -- url     : https://prove2.me/theorems/225eaa01-ec14-475f-9c4d-4b2461c913cc
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_cd.Thm_GlobalTheory_T_exists_mul_galois_conj_eq_prime_imagQuadratic
 -- name    : GlobalTheory.T.exists_mul_galois_conj_eq_prime_imagQuadratic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:05:16.916487+00:00
 -- url     : https://prove2.me/theorems/84cdca19-5071-54df-88e1-ade68f10f8b8

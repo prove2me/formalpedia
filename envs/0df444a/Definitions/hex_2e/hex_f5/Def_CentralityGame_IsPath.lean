@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2e.hex_f5.Def_CentralityGame_IsPath
 -- name    : CentralityGame_IsPath
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:12:26.934154+00:00
 -- url     : https://prove2.me/theorems/2ef527dd-f94a-4b0d-849c-02215eb2a076
 -- title:

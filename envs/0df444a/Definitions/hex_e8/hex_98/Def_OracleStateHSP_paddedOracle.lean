@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e8.hex_98.Def_OracleStateHSP_paddedOracle
 -- name    : OracleStateHSP_paddedOracle
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T11:29:54.447001+00:00
 -- url     : https://prove2.me/theorems/e898ee13-d5dd-42ef-a48b-eacb8640131d
 -- title:

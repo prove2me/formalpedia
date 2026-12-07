@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_58.hex_e4.Def_RiskBalancingMNL_mHat
 -- name    : RiskBalancingMNL_mHat
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T12:43:42.764584+00:00
 -- url     : https://prove2.me/theorems/58e4ca6c-940e-40e2-a217-f8c51076ee19
 -- title:

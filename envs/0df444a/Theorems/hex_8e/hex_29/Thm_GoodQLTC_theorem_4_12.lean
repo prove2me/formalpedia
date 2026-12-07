@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8e.hex_29.Thm_GoodQLTC_theorem_4_12
 -- name    : GoodQLTC.theorem_4_12
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:57:04.724645+00:00
 -- url     : https://prove2.me/theorems/8e29dd51-949e-4714-8ed3-e843fcbdca9c
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f6.hex_13.Thm_LPResolvingRM_corollary_1
 -- name    : LPResolvingRM.corollary_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T14:42:58.507125+00:00
 -- url     : https://prove2.me/theorems/f613c844-b635-4a73-99c7-7653075aed33
 -- title:

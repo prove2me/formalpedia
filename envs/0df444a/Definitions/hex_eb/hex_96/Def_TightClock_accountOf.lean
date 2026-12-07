@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_eb.hex_96.Def_TightClock_accountOf
 -- name    : TightClock_accountOf
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T05:00:29.284264+00:00
 -- url     : https://prove2.me/theorems/eb96c2d5-cf31-4557-9228-4a0c892fbacc
 -- title:

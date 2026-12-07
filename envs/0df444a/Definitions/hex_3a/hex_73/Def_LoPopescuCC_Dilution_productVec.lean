@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3a.hex_73.Def_LoPopescuCC_Dilution_productVec
 -- name    : LoPopescuCC_Dilution_productVec
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:41:12.138405+00:00
 -- url     : https://prove2.me/theorems/3a736af2-9090-4a4f-9896-3c0802cf81cb
 -- title:

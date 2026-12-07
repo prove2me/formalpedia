@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2a.hex_db.Def_KallMayerSLP_RiskMeasures_cvar
 -- name    : KallMayerSLP_RiskMeasures_cvar
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:40:09.854339+00:00
 -- url     : https://prove2.me/theorems/2adb1715-7768-4432-8d24-bcbe177c0544
 -- title:

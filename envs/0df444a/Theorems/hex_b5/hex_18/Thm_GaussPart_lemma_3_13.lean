@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b5.hex_18.Thm_GaussPart_lemma_3_13
 -- name    : GaussPart.lemma_3_13
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:29:07.02145+00:00
 -- url     : https://prove2.me/theorems/b518e57a-ba44-46cf-877b-59f5b729fe0e
 -- title:

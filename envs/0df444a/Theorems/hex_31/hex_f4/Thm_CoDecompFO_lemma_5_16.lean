@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_31.hex_f4.Thm_CoDecompFO_lemma_5_16
 -- name    : CoDecompFO.lemma_5_16
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:49:26.777197+00:00
 -- url     : https://prove2.me/theorems/31f42472-4ed1-42b7-8408-ad10d6363304
 -- title:

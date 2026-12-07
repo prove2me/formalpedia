@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b4.hex_00.Def_ShamirLeak_Supplement_tauQR
 -- name    : ShamirLeak_Supplement_tauQR
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:55:57.427205+00:00
 -- url     : https://prove2.me/theorems/b400b878-d1f6-4e8d-9606-f9e10a89cf66
 -- title:

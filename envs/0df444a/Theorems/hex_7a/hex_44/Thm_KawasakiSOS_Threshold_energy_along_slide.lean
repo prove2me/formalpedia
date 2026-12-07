@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7a.hex_44.Thm_KawasakiSOS_Threshold_energy_along_slide
 -- name    : KawasakiSOS.Threshold.energy_along_slide
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T21:07:25.030038+00:00
 -- url     : https://prove2.me/theorems/7a4444ad-0f09-4539-a507-960548c7249e
 -- title:

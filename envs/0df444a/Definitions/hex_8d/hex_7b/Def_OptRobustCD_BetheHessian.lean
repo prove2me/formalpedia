@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8d.hex_7b.Def_OptRobustCD_BetheHessian
 -- name    : OptRobustCD_BetheHessian
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:51:23.718433+00:00
 -- url     : https://prove2.me/theorems/8d7bd094-3179-48e3-9b9c-9d9a63f85c3b
 -- title:

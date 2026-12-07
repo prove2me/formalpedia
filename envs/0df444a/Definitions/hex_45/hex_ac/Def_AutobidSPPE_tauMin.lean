@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_45.hex_ac.Def_AutobidSPPE_tauMin
 -- name    : AutobidSPPE_tauMin
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:56:55.945192+00:00
 -- url     : https://prove2.me/theorems/45ac1beb-8e12-4597-9a1d-491c27943a41
 -- title:

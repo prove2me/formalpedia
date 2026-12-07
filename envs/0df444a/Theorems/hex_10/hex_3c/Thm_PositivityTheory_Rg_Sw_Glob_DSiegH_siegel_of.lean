@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_3c.Thm_PositivityTheory_Rg_Sw_Glob_DSiegH_siegel_of
 -- name    : PositivityTheory.Rg.Sw.Glob.DSiegH.siegel_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:31:25.90224+00:00
 -- url     : https://prove2.me/theorems/103c7060-f94e-5dce-bd14-cd54207b20aa

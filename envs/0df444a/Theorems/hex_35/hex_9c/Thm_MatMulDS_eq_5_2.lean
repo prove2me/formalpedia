@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_35.hex_9c.Thm_MatMulDS_eq_5_2
 -- name    : MatMulDS.eq_5_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:06:09.683635+00:00
 -- url     : https://prove2.me/theorems/359cb9ab-de62-4556-acf0-a1a3027b7aca
 -- title:

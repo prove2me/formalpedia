@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_62.hex_cd.Def_SConvexGS_IsConcaveFn
 -- name    : SConvexGS_IsConcaveFn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:27:05.780227+00:00
 -- url     : https://prove2.me/theorems/62cd5c37-6372-4b92-843f-607214a43e26
 -- title:

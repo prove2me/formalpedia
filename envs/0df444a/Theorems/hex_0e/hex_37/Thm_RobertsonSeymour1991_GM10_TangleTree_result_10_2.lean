@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_37.Thm_RobertsonSeymour1991_GM10_TangleTree_result_10_2
 -- name    : RobertsonSeymour1991.GM10.TangleTree.result_10_2
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-06T17:39:58.613035+00:00
 -- url     : https://prove2.me/theorems/0e37712b-7a73-450d-b8fb-2e1feb20dde5

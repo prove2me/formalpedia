@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5e.hex_37.Thm_RQCMoments_orthonormal_zeros
 -- name    : RQCMoments.orthonormal_zeros
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T04:10:22.008365+00:00
 -- url     : https://prove2.me/theorems/5e37c968-3e3e-4445-952f-f48940bd3102
 -- title:

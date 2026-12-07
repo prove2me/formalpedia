@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d3.hex_50.Def_BFAlmostLinear_IsSSSPOutput
 -- name    : BFAlmostLinear_IsSSSPOutput
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:38:33.937061+00:00
 -- url     : https://prove2.me/theorems/d350b28e-4918-482f-9576-528c5632f085
 -- title:

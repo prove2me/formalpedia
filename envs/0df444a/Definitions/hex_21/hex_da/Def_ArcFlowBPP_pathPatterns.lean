@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_21.hex_da.Def_ArcFlowBPP_pathPatterns
 -- name    : ArcFlowBPP_pathPatterns
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:07:06.47605+00:00
 -- url     : https://prove2.me/theorems/21da208e-7f44-42ca-ba47-2c86c9ea37d5
 -- title:

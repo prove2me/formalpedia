@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_66.hex_ba.Def_SplayDynOpt_OPT
 -- name    : SplayDynOpt_OPT
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T15:58:23.169602+00:00
 -- url     : https://prove2.me/theorems/66ba4186-2616-4f97-bead-e15327b753c8
 -- title:

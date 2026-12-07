@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_29.hex_c4.Def_PertComp_Bop
 -- name    : PertComp_Bop
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:13:05.208266+00:00
 -- url     : https://prove2.me/theorems/29c45e2a-1413-4e57-a341-262a9032b19d
 -- title:

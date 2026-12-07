@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_6f.Thm_GlobalTheory_RayInFrac_exists_field
 -- name    : GlobalTheory.RayInFrac.exists_field
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T20:54:54.774211+00:00
 -- url     : https://prove2.me/theorems/ff6f910e-e5e7-5309-83c3-db717e91c92f

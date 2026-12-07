@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e6.hex_c7.Def_KarpLiptonOM_circuitLen
 -- name    : KarpLiptonOM_circuitLen
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:38:26.013034+00:00
 -- url     : https://prove2.me/theorems/e6c7be8a-72d6-410c-9938-e9cdb3dca76e
 -- title:

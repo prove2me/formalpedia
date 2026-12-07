@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e5.hex_f2.Def_PolytopeSchedPF_Supplement_Nonclairvoyant
 -- name    : PolytopeSchedPF_Supplement_Nonclairvoyant
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:20:56.476423+00:00
 -- url     : https://prove2.me/theorems/e5f2f0db-c877-48d9-8588-cb59810e47a5
 -- title:

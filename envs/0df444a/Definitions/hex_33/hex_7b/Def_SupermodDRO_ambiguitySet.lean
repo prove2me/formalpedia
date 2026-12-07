@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_33.hex_7b.Def_SupermodDRO_ambiguitySet
 -- name    : SupermodDRO_ambiguitySet
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:32:32.536852+00:00
 -- url     : https://prove2.me/theorems/337b0080-cf1f-426e-9c9e-33b896a6229d
 -- title:

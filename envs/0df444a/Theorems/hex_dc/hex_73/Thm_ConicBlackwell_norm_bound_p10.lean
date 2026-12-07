@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_dc.hex_73.Thm_ConicBlackwell_norm_bound_p10
 -- name    : ConicBlackwell.norm_bound_p10
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T12:45:56.104422+00:00
 -- url     : https://prove2.me/theorems/dc7378b1-4722-41ff-9a3f-42e4c50fbc84
 -- title:

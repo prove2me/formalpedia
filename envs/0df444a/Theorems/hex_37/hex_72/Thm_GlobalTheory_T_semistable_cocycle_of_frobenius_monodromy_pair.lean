@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_72.Thm_GlobalTheory_T_semistable_cocycle_of_frobenius_monodromy_pair
 -- name    : GlobalTheory.T.semistable_cocycle_of_frobenius_monodromy_pair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:10:26.96576+00:00
 -- url     : https://prove2.me/theorems/3772ccd6-68fc-5ff3-9f4e-2693749a73d8

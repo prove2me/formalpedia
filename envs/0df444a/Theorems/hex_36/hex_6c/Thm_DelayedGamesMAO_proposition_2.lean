@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_36.hex_6c.Thm_DelayedGamesMAO_proposition_2
 -- name    : DelayedGamesMAO.proposition_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:25:02.816164+00:00
 -- url     : https://prove2.me/theorems/366cac9f-fb28-4f89-b09c-b45c3a033a10
 -- title:

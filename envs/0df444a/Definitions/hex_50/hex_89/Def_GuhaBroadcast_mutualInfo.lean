@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_50.hex_89.Def_GuhaBroadcast_mutualInfo
 -- name    : GuhaBroadcast_mutualInfo
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:23:15.095648+00:00
 -- url     : https://prove2.me/theorems/50896180-6ed7-44e2-a104-e70e62087844
 -- title:

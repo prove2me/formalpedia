@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_04.hex_c4.Def_SecondBestMatch_edgeRankRegion
 -- name    : SecondBestMatch_edgeRankRegion
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:15:54.920451+00:00
 -- url     : https://prove2.me/theorems/04c4709f-d9d5-44df-b519-7439bfeddfa5
 -- title:

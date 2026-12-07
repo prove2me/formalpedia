@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_25.hex_8b.Def_StochAutoreg_AmpData
 -- name    : StochAutoreg_AmpData
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:15:40.789413+00:00
 -- url     : https://prove2.me/theorems/258b14d0-baa5-470e-8fa5-cd8939c7d5d6
 -- title:

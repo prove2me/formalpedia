@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_67.hex_49.Thm_KashUpgrade_appendixD_jointTerm_quasiconcave
 -- name    : KashUpgrade.appendixD_jointTerm_quasiconcave
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:21:39.519506+00:00
 -- url     : https://prove2.me/theorems/67497cfc-ffb1-45de-8269-2979195b1c2d
 -- title:

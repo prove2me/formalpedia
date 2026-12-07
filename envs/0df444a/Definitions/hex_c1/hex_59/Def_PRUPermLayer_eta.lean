@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c1.hex_59.Def_PRUPermLayer_eta
 -- name    : PRUPermLayer_eta
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:29:06.421803+00:00
 -- url     : https://prove2.me/theorems/c15962c9-f154-473d-bbad-d3c4a451dca5
 -- title:

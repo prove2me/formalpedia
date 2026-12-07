@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2f.hex_2a.Thm_DepthOptQC_Synth_lemma_2
 -- name    : DepthOptQC.Synth.lemma_2
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T04:13:53.635358+00:00
 -- url     : https://prove2.me/theorems/2f2a0ae6-b92a-4188-b4ed-cf28971828fc
 -- title:

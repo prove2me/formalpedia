@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_dd.hex_86.Thm_TechBreakthrough_corollary_1
 -- name    : TechBreakthrough.corollary_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:37:12.464842+00:00
 -- url     : https://prove2.me/theorems/dd866fda-ae74-4b83-bff0-66dd717a8c54
 -- title:

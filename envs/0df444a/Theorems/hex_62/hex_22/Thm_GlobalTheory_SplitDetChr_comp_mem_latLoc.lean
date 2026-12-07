@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_22.Thm_GlobalTheory_SplitDetChr_comp_mem_latLoc
 -- name    : GlobalTheory.SplitDetChr.comp_mem_latLoc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:03:03.408923+00:00
 -- url     : https://prove2.me/theorems/6222d6a0-da75-5c90-93b8-3ffae30356cc

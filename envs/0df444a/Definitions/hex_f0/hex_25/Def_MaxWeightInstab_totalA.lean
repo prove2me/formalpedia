@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f0.hex_25.Def_MaxWeightInstab_totalA
 -- name    : MaxWeightInstab_totalA
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:13:27.741345+00:00
 -- url     : https://prove2.me/theorems/f0255c43-58ff-42ab-b952-e606c6e7cead
 -- title:

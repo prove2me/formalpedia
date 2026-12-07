@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_d1.Thm_GlobalTheory_T_lattice_sum_polynomial_bound
 -- name    : GlobalTheory.T.lattice_sum_polynomial_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T06:21:09.758698+00:00
 -- url     : https://prove2.me/theorems/eed1d051-58d2-5662-a482-730c7ec27b3c

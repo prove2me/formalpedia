@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_38.Thm_PositivityTheory_SiegelWeilFormula_Act_C5_Meas_inFrame_j_nb
 -- name    : PositivityTheory.SiegelWeilFormula.Act.C5.Meas.inFrame_j_nb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:45:11.285411+00:00
 -- url     : https://prove2.me/theorems/6a38f4e1-ffc8-51cc-8c11-2f95081524c3

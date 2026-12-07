@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7d.hex_48.Def_ZKSheafPCP_TestTree
 -- name    : ZKSheafPCP_TestTree
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:11:11.410216+00:00
 -- url     : https://prove2.me/theorems/7d4826dc-1b19-478e-96cc-8cce36c7a641
 -- title:

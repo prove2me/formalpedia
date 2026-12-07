@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_05.Thm_GlobalTheory_SourceTrans_exists_lift_at
 -- name    : GlobalTheory.SourceTrans.exists_lift_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:50:34.459285+00:00
 -- url     : https://prove2.me/theorems/b205de68-3bb6-5246-a68d-bbf44cd24285

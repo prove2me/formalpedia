@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_44.hex_8f.Def_TractableComposite_prodVert
 -- name    : TractableComposite_prodVert
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:49:44.947002+00:00
 -- url     : https://prove2.me/theorems/448f6fa7-5a25-4fa6-a407-72bbcf73d54a
 -- title:

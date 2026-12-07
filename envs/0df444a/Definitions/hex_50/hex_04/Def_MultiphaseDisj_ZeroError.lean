@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_50.hex_04.Def_MultiphaseDisj_ZeroError
 -- name    : MultiphaseDisj_ZeroError
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:29:14.517537+00:00
 -- url     : https://prove2.me/theorems/5004ddfc-0384-4829-88fe-9bbfb83f8a4b
 -- title:

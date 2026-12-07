@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_63.hex_14.Def_MinrankTW_Supplement_thm6Input
 -- name    : MinrankTW_Supplement_thm6Input
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T13:05:29.393815+00:00
 -- url     : https://prove2.me/theorems/6314b44f-1da5-4313-a0b0-c137a6f11185
 -- title:

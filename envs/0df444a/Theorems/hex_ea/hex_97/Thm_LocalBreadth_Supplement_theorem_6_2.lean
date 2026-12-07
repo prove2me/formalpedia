@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ea.hex_97.Thm_LocalBreadth_Supplement_theorem_6_2
 -- name    : LocalBreadth.Supplement.theorem_6_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:25:21.429718+00:00
 -- url     : https://prove2.me/theorems/ea97d2dd-df24-4c11-aede-25c48233be1e
 -- title:

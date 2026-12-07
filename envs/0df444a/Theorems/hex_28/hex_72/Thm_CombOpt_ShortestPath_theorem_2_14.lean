@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_28.hex_72.Thm_CombOpt_ShortestPath_theorem_2_14
 -- name    : CombOpt.ShortestPath.theorem_2_14
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:03:30.816562+00:00
 -- url     : https://prove2.me/theorems/2872caa3-19b7-422a-8ebd-a8785496efa7
 -- title:

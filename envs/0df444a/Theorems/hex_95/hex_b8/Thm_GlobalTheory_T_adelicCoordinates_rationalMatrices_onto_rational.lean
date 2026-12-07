@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_b8.Thm_GlobalTheory_T_adelicCoordinates_rationalMatrices_onto_rational
 -- name    : GlobalTheory.T.adelicCoordinates_rationalMatrices_onto_rational
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:02:58.371487+00:00
 -- url     : https://prove2.me/theorems/95b81f0a-e674-5a23-8ff5-973cd6493792

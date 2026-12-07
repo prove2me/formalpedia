@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6c.hex_85.Def_LPAllocRM_accepted
 -- name    : LPAllocRM_accepted
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:06:09.430539+00:00
 -- url     : https://prove2.me/theorems/6c858794-8553-4680-9c53-bde981cc2b87
 -- title:

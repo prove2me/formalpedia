@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c8.hex_50.Def_KhintchineTwoRegime_Supplement_fourierCoeff
 -- name    : KhintchineTwoRegime_Supplement_fourierCoeff
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:24:16.397469+00:00
 -- url     : https://prove2.me/theorems/c8506045-761e-47c0-a97a-1c50ffe2e2ca
 -- title:

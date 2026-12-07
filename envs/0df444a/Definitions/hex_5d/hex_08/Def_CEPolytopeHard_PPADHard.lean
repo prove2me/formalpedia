@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5d.hex_08.Def_CEPolytopeHard_PPADHard
 -- name    : CEPolytopeHard_PPADHard
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:15:41.244723+00:00
 -- url     : https://prove2.me/theorems/5d085fc2-fbb7-41b6-8fcc-c4a120544c9e
 -- title:

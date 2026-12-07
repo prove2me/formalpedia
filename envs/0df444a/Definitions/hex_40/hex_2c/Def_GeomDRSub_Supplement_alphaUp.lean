@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_40.hex_2c.Def_GeomDRSub_Supplement_alphaUp
 -- name    : GeomDRSub_Supplement_alphaUp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T18:51:45.863358+00:00
 -- url     : https://prove2.me/theorems/402c19a6-246f-400f-94db-548551a4f9a0
 -- title:

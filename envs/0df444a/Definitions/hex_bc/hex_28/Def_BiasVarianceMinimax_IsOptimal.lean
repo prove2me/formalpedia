@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bc.hex_28.Def_BiasVarianceMinimax_IsOptimal
 -- name    : BiasVarianceMinimax_IsOptimal
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:31:42.272605+00:00
 -- url     : https://prove2.me/theorems/bc2887d6-dfda-48e3-b82c-bc09d518d53a
 -- title:

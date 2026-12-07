@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cd.hex_30.Def_MethodFulfillment_Valid
 -- name    : MethodFulfillment_Valid
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:10:51.753904+00:00
 -- url     : https://prove2.me/theorems/cd300a90-23f9-48c8-a51f-2170ada2199e
 -- title:

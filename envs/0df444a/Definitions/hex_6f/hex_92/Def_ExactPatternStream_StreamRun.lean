@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6f.hex_92.Def_ExactPatternStream_StreamRun
 -- name    : ExactPatternStream_StreamRun
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:03:22.477194+00:00
 -- url     : https://prove2.me/theorems/6f92c21f-5c14-499c-9748-2c9d41c61d77
 -- title:

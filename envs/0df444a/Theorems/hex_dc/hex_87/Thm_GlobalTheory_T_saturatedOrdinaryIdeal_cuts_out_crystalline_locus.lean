@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_87.Thm_GlobalTheory_T_saturatedOrdinaryIdeal_cuts_out_crystalline_locus
 -- name    : GlobalTheory.T.saturatedOrdinaryIdeal_cuts_out_crystalline_locus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T22:47:45.130859+00:00
 -- url     : https://prove2.me/theorems/dc870d25-909c-51ff-98bb-3014e5b30edd

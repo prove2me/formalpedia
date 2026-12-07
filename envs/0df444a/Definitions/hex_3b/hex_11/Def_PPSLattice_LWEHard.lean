@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3b.hex_11.Def_PPSLattice_LWEHard
 -- name    : PPSLattice_LWEHard
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T22:36:52.239367+00:00
 -- url     : https://prove2.me/theorems/3b115efe-28f9-42fd-8271-e64f6d4dbc23
 -- title:

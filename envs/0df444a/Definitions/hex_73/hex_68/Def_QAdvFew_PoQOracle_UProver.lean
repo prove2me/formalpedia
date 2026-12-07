@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_73.hex_68.Def_QAdvFew_PoQOracle_UProver
 -- name    : QAdvFew_PoQOracle_UProver
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:49:35.501611+00:00
 -- url     : https://prove2.me/theorems/73682ce7-8985-474c-ac61-7da0dd85eb89
 -- title:

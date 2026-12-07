@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_c3.Thm_GlobalTheory_LocalData_uniq_of_factorsFin
 -- name    : GlobalTheory.LocalData.uniq_of_factorsFin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T20:49:09.284464+00:00
 -- url     : https://prove2.me/theorems/94c33a7b-4583-5467-bc95-30d9b1d5e96a

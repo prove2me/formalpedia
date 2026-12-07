@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ec.hex_95.Thm_ElimAgree_Supplement_theorem_6_9
 -- name    : ElimAgree.Supplement.theorem_6_9
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:40:04.287893+00:00
 -- url     : https://prove2.me/theorems/ec954105-93ad-43e3-959f-a17e8604b37c
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b2.hex_e5.Def_CondGeoVerif_GaussTotallyBounded
 -- name    : CondGeoVerif_GaussTotallyBounded
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:18:49.124173+00:00
 -- url     : https://prove2.me/theorems/b2e557bf-3e7f-47d8-91fe-ed61ee4447be
 -- title:

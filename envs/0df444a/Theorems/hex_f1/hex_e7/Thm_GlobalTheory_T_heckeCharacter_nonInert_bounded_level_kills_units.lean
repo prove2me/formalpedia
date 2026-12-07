@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_e7.Thm_GlobalTheory_T_heckeCharacter_nonInert_bounded_level_kills_units
 -- name    : GlobalTheory.T.heckeCharacter_nonInert_bounded_level_kills_units
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:06:21.567567+00:00
 -- url     : https://prove2.me/theorems/f1e79938-9646-5887-b514-49cb2c65bd9d

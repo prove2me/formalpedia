@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_8f.Thm_PositivityTheory_SiegelWeilFormula_Act_C5_CoordK_coordsC_ck
 -- name    : PositivityTheory.SiegelWeilFormula.Act.C5.CoordK.coordsC_ck
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T06:58:31.428269+00:00
 -- url     : https://prove2.me/theorems/f98f0747-95d9-50d7-a488-deb3664ca3b7

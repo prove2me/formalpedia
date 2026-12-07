@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_69.Thm_GlobalTheory_T_exists_darboux_complex_structure_two_involutions
 -- name    : GlobalTheory.T.exists_darboux_complex_structure_two_involutions
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:07:49.488558+00:00
 -- url     : https://prove2.me/theorems/5469f3ea-01da-5354-9d80-af287ee516fd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_1f.Thm_PositivityTheory_ThKG_Loc_Cone_Fin_ev_inv
 -- name    : PositivityTheory.ThKG.Loc.Cone.Fin.ev_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:29:58.203186+00:00
 -- url     : https://prove2.me/theorems/4b1f9dc0-d76f-5061-91a1-05e285054b2e

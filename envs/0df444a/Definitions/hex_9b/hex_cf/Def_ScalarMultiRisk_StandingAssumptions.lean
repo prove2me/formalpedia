@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9b.hex_cf.Def_ScalarMultiRisk_StandingAssumptions
 -- name    : ScalarMultiRisk_StandingAssumptions
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:20:13.607004+00:00
 -- url     : https://prove2.me/theorems/9bcfd867-c11e-45fb-bf36-9225aa64a30e
 -- title:

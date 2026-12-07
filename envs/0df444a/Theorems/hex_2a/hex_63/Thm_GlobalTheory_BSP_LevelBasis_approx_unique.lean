@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_63.Thm_GlobalTheory_BSP_LevelBasis_approx_unique
 -- name    : GlobalTheory.BSP.LevelBasis.approx_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T23:28:27.783348+00:00
 -- url     : https://prove2.me/theorems/2a63fd82-6c64-52fc-a0d5-9402112ba113

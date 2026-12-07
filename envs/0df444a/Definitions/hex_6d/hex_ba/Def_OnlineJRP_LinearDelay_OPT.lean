@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6d.hex_ba.Def_OnlineJRP_LinearDelay_OPT
 -- name    : OnlineJRP_LinearDelay_OPT
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:51:43.772682+00:00
 -- url     : https://prove2.me/theorems/6dbae155-e12d-4dee-905f-88b9f256128b
 -- title:

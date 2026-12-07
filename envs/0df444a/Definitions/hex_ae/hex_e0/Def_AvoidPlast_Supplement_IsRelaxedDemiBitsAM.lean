@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ae.hex_e0.Def_AvoidPlast_Supplement_IsRelaxedDemiBitsAM
 -- name    : AvoidPlast_Supplement_IsRelaxedDemiBitsAM
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:08:51.797211+00:00
 -- url     : https://prove2.me/theorems/aee06789-6c1c-46a8-b7b4-40cb42e4edf5
 -- title:

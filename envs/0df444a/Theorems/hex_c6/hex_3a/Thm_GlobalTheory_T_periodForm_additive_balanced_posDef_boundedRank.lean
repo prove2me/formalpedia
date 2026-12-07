@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_3a.Thm_GlobalTheory_T_periodForm_additive_balanced_posDef_boundedRank
 -- name    : GlobalTheory.T.periodForm_additive_balanced_posDef_boundedRank
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T19:11:32.255575+00:00
 -- url     : https://prove2.me/theorems/c63acc47-d69a-52a0-a875-bdd4a1175c80

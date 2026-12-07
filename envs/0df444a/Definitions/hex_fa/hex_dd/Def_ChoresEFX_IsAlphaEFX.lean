@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fa.hex_dd.Def_ChoresEFX_IsAlphaEFX
 -- name    : ChoresEFX_IsAlphaEFX
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:05:33.883204+00:00
 -- url     : https://prove2.me/theorems/fadd8192-03e5-467c-b08e-828c290e0610
 -- title:

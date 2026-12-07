@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_54.Thm_GlobalTheory_T_twist_second_step_kept_with_localisations
 -- name    : GlobalTheory.T.twist_second_step_kept_with_localisations
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:58:28.375842+00:00
 -- url     : https://prove2.me/theorems/a4548813-d896-5083-bc48-8ce29f37b8b8

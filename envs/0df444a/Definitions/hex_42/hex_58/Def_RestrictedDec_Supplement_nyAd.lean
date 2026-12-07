@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_42.hex_58.Def_RestrictedDec_Supplement_nyAd
 -- name    : RestrictedDec_Supplement_nyAd
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T13:33:30.521739+00:00
 -- url     : https://prove2.me/theorems/42586a38-bc3d-4010-baf5-e7f967376f2e
 -- title:

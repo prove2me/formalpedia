@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_35.Thm_GlobalTheory_schr_block_factor
 -- name    : GlobalTheory.schr_block_factor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:25:51.20987+00:00
 -- url     : https://prove2.me/theorems/9a35626d-76c9-5abc-ada4-417e540711db

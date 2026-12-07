@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d4.hex_fe.Def_NSWBetter_vals
 -- name    : NSWBetter_vals
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:49:06.803116+00:00
 -- url     : https://prove2.me/theorems/d4fe95c2-4d34-4009-af2f-de793d59dc36
 -- title:

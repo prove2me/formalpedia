@@ -1,0 +1,45 @@
+-- Prove2me | solution 1 for GlobalTheory.CompanionTheory.Rodier.RadInt.thetaU_conjU
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-1
+-- created : 2026-12-06T22:20:30.467774+00:00
+-- url     : https://prove2.me/submissions/b888fc08-73b0-4197-bce4-18a82c61fd4d
+
+import Mathlib
+import Definitions.hex_cc.hex_f2.Def_Development_WeilBound_CoreStatements_TemperedRepresentationTheory_MirabolicDerivatives_LeibnizDerivatives_GenericProdIff
+import Definitions.hex_65.hex_f6.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_OpenFns
+import Definitions.hex_1b.hex_88.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_UnipotentRadicalDecompositionNormal
+import Definitions.hex_17.hex_83.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_OpenCellUnipotentUniquenessClosed
+import Definitions.hex_6f.hex_20.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_SmoothIntegralLinear
+import Definitions.hex_c2.hex_ce.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_UnipotentConjugationMeasureInvariant
+import Definitions.hex_03.hex_88.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_OpenCellFunctionCompactSupportUnipotentStatement
+import Definitions.hex_99.hex_b9.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__IsGenericIffIsGenericFor_8a4406ca3ef79c9c
+import Definitions.hex_79.hex_7e.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ExistsCompactSubgroupOfFinset
+import Definitions.hex_53.hex_96.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_OpenCellJacquetIntegralVolume
+import Theorems.hex_02.hex_ef.Thm_ReciprocityTheory_L2DbarEstimates_Ck_d
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open GlobalTheory.PRep GlobalTheory.SmGL GlobalTheory.LocGL GlobalTheory.BZMir.Leib GlobalTheory.CompanionTheory.Rodier
+open scoped TensorProduct
+noncomputable section
+open GlobalTheory GlobalTheory.CompanionTheory GlobalTheory.CompanionTheory.Rodier GlobalTheory.CompanionTheory.Rodier.RadInt
+open MeasureTheory
+variable {k : Type} [Field k] [ValuativeRel k] [TopologicalSpace k] [IsNonarchimedeanLocalField k]
+variable {h N : ℕ} {d : Fin h → ℕ} {hd : ∑ a, d a = N}
+variable {W : Type} [AddCommGroup W] [Module ℂ W] {ρ : Representation ℂ (Levi k fun a => Fin (d a)) W}
+variable [MeasurableSpace (unipU k d hd)] [BorelSpace (unipU k d hd)]
+namespace GlobalTheory.CompanionTheory.Rodier.RadInt
+theorem _root_.solution (ψ : AddChar k Circle) (n : GL (Fin N) k) (hn : n ∈ unipB k (Fin N)) (x : unipU k d hd) :
+    thetaU ψ (conjU n hn x) = thetaU ψ x := by
+  have e : Subgroup.inclusion (unipU_le (k := k) (d := d) (hd := hd)) (conjU n hn x) =
+      (⟨n, hn⟩ : unipB k (Fin N)) * Subgroup.inclusion unipU_le x * (⟨n, hn⟩ : unipB k (Fin N))⁻¹ := rfl
+  show whitChar ψ N (Subgroup.inclusion _ _) = whitChar ψ N (Subgroup.inclusion _ _)
+  rw [e, map_mul, map_mul, map_inv, mul_inv_cancel_comm]
+end GlobalTheory.CompanionTheory.Rodier.RadInt

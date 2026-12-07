@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b7.hex_c0.Def_PushInfoShare_forecast
 -- name    : PushInfoShare_forecast
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:46:03.908994+00:00
 -- url     : https://prove2.me/theorems/b7c0ee73-dd03-4095-a7ff-76d1de7f5aa0
 -- title:

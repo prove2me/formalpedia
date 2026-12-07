@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_85.hex_6f.Thm_QStateSearch_eq_2
 -- name    : QStateSearch.eq_2
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:19:45.888727+00:00
 -- url     : https://prove2.me/theorems/856fdc08-0563-4c03-badd-ff934dcfac8e
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9c.hex_24.Thm_MinorityDynamics_lemma_8_6
 -- name    : MinorityDynamics.lemma_8_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:17:31.307013+00:00
 -- url     : https://prove2.me/theorems/9c24689e-615d-45c6-88d4-3e1087fddb19
 -- title:

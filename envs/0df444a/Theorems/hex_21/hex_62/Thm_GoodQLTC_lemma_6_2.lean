@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_21.hex_62.Thm_GoodQLTC_lemma_6_2
 -- name    : GoodQLTC.lemma_6_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:49:19.09229+00:00
 -- url     : https://prove2.me/theorems/2162249f-277b-4558-b0c4-acd462439b41
 -- title:

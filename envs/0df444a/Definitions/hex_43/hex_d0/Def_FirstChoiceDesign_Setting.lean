@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_43.hex_d0.Def_FirstChoiceDesign_Setting
 -- name    : FirstChoiceDesign_Setting
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:21:39.561596+00:00
 -- url     : https://prove2.me/theorems/43d06725-7827-49af-8799-03d557734436
 -- title:

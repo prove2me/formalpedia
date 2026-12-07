@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d7.hex_08.Def_FlexRigidity_DIImpl
 -- name    : FlexRigidity_DIImpl
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:18:42.301782+00:00
 -- url     : https://prove2.me/theorems/d70840fb-bdd2-47a4-a831-1f5228445480
 -- title:

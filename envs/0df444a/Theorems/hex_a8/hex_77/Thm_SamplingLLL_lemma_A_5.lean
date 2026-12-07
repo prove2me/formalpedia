@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a8.hex_77.Thm_SamplingLLL_lemma_A_5
 -- name    : SamplingLLL.lemma_A_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T15:55:49.673944+00:00
 -- url     : https://prove2.me/theorems/a8770fd7-4d06-4a51-9220-e8630f11b1cc
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a9.hex_e7.Thm_LocalSepDecomp_theorem_8_21
 -- name    : LocalSepDecomp.theorem_8_21
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:45:50.17622+00:00
 -- url     : https://prove2.me/theorems/a9e7d116-9360-48c3-9a0e-a48e78b8e88f
 -- title:

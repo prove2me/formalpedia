@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_05.Thm_PositivityTheory_AdelicQuotientData_infinite_place_step_of
 -- name    : PositivityTheory.AdelicQuotientData.infinite_place_step_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:30:47.680256+00:00
 -- url     : https://prove2.me/theorems/35057ed9-cfad-5f98-821d-800b53e7cc7a

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5a.hex_ba.Def_SpiderDiameter_ValueFunction
 -- name    : SpiderDiameter_ValueFunction
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:38:39.088123+00:00
 -- url     : https://prove2.me/theorems/5aba421e-38ee-4933-aa91-84fadec76c8b
 -- title:

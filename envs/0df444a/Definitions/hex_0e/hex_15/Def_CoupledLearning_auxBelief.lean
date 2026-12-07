@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0e.hex_15.Def_CoupledLearning_auxBelief
 -- name    : CoupledLearning_auxBelief
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:39:00.268437+00:00
 -- url     : https://prove2.me/theorems/0e1582b2-ec4e-4227-90fe-fd2c55d80ea1
 -- title:

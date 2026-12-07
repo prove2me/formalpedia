@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_55.hex_5d.Def_CombOpt_MatroidPolytope_IsMatroid
 -- name    : CombOpt_MatroidPolytope_IsMatroid
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:07:27.430001+00:00
 -- url     : https://prove2.me/theorems/555db0d2-4b7d-42da-a25c-72b4b3e0ab3a
 -- title:

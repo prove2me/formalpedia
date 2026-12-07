@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_65.hex_51.Thm_MultiSelectPandora_claim_3_1
 -- name    : MultiSelectPandora.claim_3_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:16:03.903201+00:00
 -- url     : https://prove2.me/theorems/65512683-7f59-4484-8527-937ff7875246
 -- title:

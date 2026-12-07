@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ba.hex_86.Def_GenSort_IsTopSelection
 -- name    : GenSort_IsTopSelection
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:27:10.762656+00:00
 -- url     : https://prove2.me/theorems/ba86d1b1-e9c7-492e-9884-ae9042ec03a0
 -- title:

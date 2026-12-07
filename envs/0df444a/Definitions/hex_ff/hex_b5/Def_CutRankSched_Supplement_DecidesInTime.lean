@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ff.hex_b5.Def_CutRankSched_Supplement_DecidesInTime
 -- name    : CutRankSched_Supplement_DecidesInTime
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:49:35.729474+00:00
 -- url     : https://prove2.me/theorems/ffb563d0-9dd9-4461-9b98-e58162a27ace
 -- title:

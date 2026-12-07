@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_74.hex_a4.Def_BundleGerbeStable_LocallySplit
 -- name    : BundleGerbeStable_LocallySplit
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:43:12.080926+00:00
 -- url     : https://prove2.me/theorems/74a4ad94-0793-4ef6-9449-05c5b2be375c
 -- title:

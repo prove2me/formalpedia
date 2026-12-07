@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8d.hex_b5.Def_SYKCavity_Machine
 -- name    : SYKCavity_Machine
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:34:33.645349+00:00
 -- url     : https://prove2.me/theorems/8db55cdf-9973-4423-a75f-9966793ca236
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_10.Thm_GlobalTheory_LiftScalarCompare_span_jVx
 -- name    : GlobalTheory.LiftScalarCompare.span_jVx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:43:37.584489+00:00
 -- url     : https://prove2.me/theorems/0c108d8f-aed0-5e33-9caf-0f48a0be7cbb

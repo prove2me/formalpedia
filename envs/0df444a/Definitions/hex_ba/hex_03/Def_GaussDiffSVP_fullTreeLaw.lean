@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ba.hex_03.Def_GaussDiffSVP_fullTreeLaw
 -- name    : GaussDiffSVP_fullTreeLaw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T22:00:55.87459+00:00
 -- url     : https://prove2.me/theorems/ba03cf03-c26d-43a3-9321-4c3506e32966
 -- title:

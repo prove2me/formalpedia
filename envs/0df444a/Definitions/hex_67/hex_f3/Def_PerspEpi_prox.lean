@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_67.hex_f3.Def_PerspEpi_prox
 -- name    : PerspEpi_prox
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:49:42.262566+00:00
 -- url     : https://prove2.me/theorems/67f360f7-e233-43e8-a04b-d668b945365a
 -- title:

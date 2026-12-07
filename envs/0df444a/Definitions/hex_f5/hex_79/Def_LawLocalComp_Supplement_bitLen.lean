@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f5.hex_79.Def_LawLocalComp_Supplement_bitLen
 -- name    : LawLocalComp_Supplement_bitLen
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T14:03:03.011773+00:00
 -- url     : https://prove2.me/theorems/f5799172-e645-43b7-a39f-6e7086305ef2
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2f.hex_59.Def_ExitSpirals_Network
 -- name    : ExitSpirals_Network
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:00:19.301+00:00
 -- url     : https://prove2.me/theorems/2f595062-43cf-42e6-beaf-8e6972aa575b
 -- title:

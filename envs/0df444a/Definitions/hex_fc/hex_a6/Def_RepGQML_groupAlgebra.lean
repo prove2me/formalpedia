@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fc.hex_a6.Def_RepGQML_groupAlgebra
 -- name    : RepGQML_groupAlgebra
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:43:29.621351+00:00
 -- url     : https://prove2.me/theorems/fca6b4c2-880f-4728-bc09-296dfe42a197
 -- title:

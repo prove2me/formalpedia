@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_14.hex_33.Def_PNormReg_Lewis
 -- name    : PNormReg_Lewis
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:38:14.453499+00:00
 -- url     : https://prove2.me/theorems/1433dcb8-1b3e-47bb-8600-e5b5f702bc45
 -- title:

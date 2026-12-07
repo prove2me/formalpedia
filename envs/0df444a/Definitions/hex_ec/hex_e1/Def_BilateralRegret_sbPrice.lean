@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ec.hex_e1.Def_BilateralRegret_sbPrice
 -- name    : BilateralRegret_sbPrice
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:13:24.886997+00:00
 -- url     : https://prove2.me/theorems/ece1955a-9fb2-4a70-af8b-d1fb1b8e193c
 -- title:

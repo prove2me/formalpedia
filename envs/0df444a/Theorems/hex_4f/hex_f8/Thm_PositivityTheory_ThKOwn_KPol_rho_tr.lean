@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_f8.Thm_PositivityTheory_ThKOwn_KPol_rho_tr
 -- name    : PositivityTheory.ThKOwn.KPol.rho_tr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:40:31.394175+00:00
 -- url     : https://prove2.me/theorems/4ff83b4a-0b8a-5ade-ab81-c76ab84901be

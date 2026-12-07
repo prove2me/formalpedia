@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_d4.Thm_GlobalTheory_T_uniform_vanishing_of_graded_noetherian
 -- name    : GlobalTheory.T.uniform_vanishing_of_graded_noetherian
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:10:47.220999+00:00
 -- url     : https://prove2.me/theorems/69d4ddf6-5fb0-532c-8726-ccd70f936737

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f7.hex_f8.Thm_SparseSDP_TwoSided_lemma_7_6
 -- name    : SparseSDP.TwoSided.lemma_7_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:58:56.64145+00:00
 -- url     : https://prove2.me/theorems/f7f8b792-7e99-4e1f-b996-0e0b396d5624
 -- title:

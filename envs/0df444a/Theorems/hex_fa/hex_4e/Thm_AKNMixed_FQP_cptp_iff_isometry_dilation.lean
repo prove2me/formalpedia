@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fa.hex_4e.Thm_AKNMixed_FQP_cptp_iff_isometry_dilation
 -- name    : AKNMixed.FQP.cptp_iff_isometry_dilation
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T03:14:54.910996+00:00
 -- url     : https://prove2.me/theorems/fa4efde1-8d1a-4b7d-a684-ebb22655c1c3
 -- title:

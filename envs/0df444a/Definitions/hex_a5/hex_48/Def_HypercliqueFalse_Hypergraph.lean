@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a5.hex_48.Def_HypercliqueFalse_Hypergraph
 -- name    : HypercliqueFalse_Hypergraph
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T17:29:56.1826+00:00
 -- url     : https://prove2.me/theorems/a548856b-3e8e-4213-9faa-c00a961c3871
 -- title:

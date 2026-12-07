@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_da.Thm_GlobalTheory_TwOrbLat_stabLat_mulLat
 -- name    : GlobalTheory.TwOrbLat.stabLat_mulLat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:22:00.594198+00:00
 -- url     : https://prove2.me/theorems/12da60f6-347e-5d91-9f79-f71747541679

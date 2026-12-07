@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cc.hex_c4.Def_ShendeQSD_Synthesis_ry
 -- name    : ShendeQSD_Synthesis_ry
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:17:30.457968+00:00
 -- url     : https://prove2.me/theorems/ccc49562-729c-487b-bf3a-425a4e39172b
 -- title:

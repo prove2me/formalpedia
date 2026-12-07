@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_04.hex_3c.Def_AnytimeAdaVR_xhat
 -- name    : AnytimeAdaVR_xhat
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:37:42.505183+00:00
 -- url     : https://prove2.me/theorems/043cdf21-c81d-4680-8ab7-e665d6d99197
 -- title:

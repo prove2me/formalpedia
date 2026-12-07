@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_36.hex_21.Def_SpatialSorting_theta
 -- name    : SpatialSorting_theta
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:52:30.118812+00:00
 -- url     : https://prove2.me/theorems/362109ce-68ad-4e6f-a4f9-045f027e8588
 -- title:

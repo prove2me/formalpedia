@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9d.hex_cb.Def_AlgoTransparency_massLT
 -- name    : AlgoTransparency_massLT
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:49:17.667993+00:00
 -- url     : https://prove2.me/theorems/9dcbedb5-d58b-4949-9a17-4f3944f5bfad
 -- title:

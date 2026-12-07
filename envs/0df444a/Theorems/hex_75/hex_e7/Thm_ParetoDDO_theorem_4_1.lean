@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_75.hex_e7.Thm_ParetoDDO_theorem_4_1
 -- name    : ParetoDDO.theorem_4_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:35:03.662475+00:00
 -- url     : https://prove2.me/theorems/75e70516-214a-4109-aa62-1a7573b8889d
 -- title:

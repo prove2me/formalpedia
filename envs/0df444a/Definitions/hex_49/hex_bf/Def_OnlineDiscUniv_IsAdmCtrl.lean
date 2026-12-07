@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_49.hex_bf.Def_OnlineDiscUniv_IsAdmCtrl
 -- name    : OnlineDiscUniv_IsAdmCtrl
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:12:53.462396+00:00
 -- url     : https://prove2.me/theorems/49bf117d-0618-4a47-8a37-26a85550ab98
 -- title:

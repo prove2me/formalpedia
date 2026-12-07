@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ed.hex_91.Def_ForgetAlt_Postdom
 -- name    : ForgetAlt_Postdom
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:19:45.158745+00:00
 -- url     : https://prove2.me/theorems/ed912717-bbfb-435d-937c-13976bdc38e7
 -- title:

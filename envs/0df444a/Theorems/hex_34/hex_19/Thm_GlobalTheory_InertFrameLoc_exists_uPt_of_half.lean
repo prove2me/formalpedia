@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_19.Thm_GlobalTheory_InertFrameLoc_exists_uPt_of_half
 -- name    : GlobalTheory.InertFrameLoc.exists_uPt_of_half
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:47:23.139488+00:00
 -- url     : https://prove2.me/theorems/34195a8a-effa-5c93-9f97-4cd6ddada114

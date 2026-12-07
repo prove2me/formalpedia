@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c0.hex_a4.Thm_BilatMatch_Supplement_theorem_4_1
 -- name    : BilatMatch.Supplement.theorem_4_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:30:12.775832+00:00
 -- url     : https://prove2.me/theorems/c0a4b4a9-f189-43bb-b499-71a50f641287
 -- title:

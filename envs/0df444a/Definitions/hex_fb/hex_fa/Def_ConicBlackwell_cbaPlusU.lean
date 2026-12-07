@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fb.hex_fa.Def_ConicBlackwell_cbaPlusU
 -- name    : ConicBlackwell_cbaPlusU
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T12:44:55.096368+00:00
 -- url     : https://prove2.me/theorems/fbfa9f08-cf52-4639-a61d-326abc28995a
 -- title:

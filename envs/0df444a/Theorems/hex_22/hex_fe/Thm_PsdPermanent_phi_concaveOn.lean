@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_22.hex_fe.Thm_PsdPermanent_phi_concaveOn
 -- name    : PsdPermanent.phi_concaveOn
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:31:36.10799+00:00
 -- url     : https://prove2.me/theorems/22fe044e-2a78-4dc1-bc8e-694a5643d3b2
 -- title:

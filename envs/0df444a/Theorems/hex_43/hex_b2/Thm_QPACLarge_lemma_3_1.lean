@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_43.hex_b2.Thm_QPACLarge_lemma_3_1
 -- name    : QPACLarge.lemma_3_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:08:39.429231+00:00
 -- url     : https://prove2.me/theorems/43b2c723-6e71-433d-92d3-cdeb217e9f4f
 -- title:

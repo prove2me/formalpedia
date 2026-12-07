@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e4.hex_59.Def_ImbalPricing_HCGCost
 -- name    : ImbalPricing_HCGCost
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:35:45.871801+00:00
 -- url     : https://prove2.me/theorems/e459dd31-5104-4dac-aac5-4a5ee34dad57
 -- title:

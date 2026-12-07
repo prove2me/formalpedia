@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f0.hex_2b.Thm_ResistantSets_lemma_5_2
 -- name    : ResistantSets.lemma_5_2
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:28:38.091984+00:00
 -- url     : https://prove2.me/theorems/f02b6ecb-c1a9-42e3-b51a-532104179ee3
 -- title:

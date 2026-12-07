@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_21.hex_ba.Thm_OLPRegret_theorem_3
 -- name    : OLPRegret.theorem_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T14:04:37.283995+00:00
 -- url     : https://prove2.me/theorems/21bae2b4-8c10-4754-86b7-f9a8671d9651
 -- title:

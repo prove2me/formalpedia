@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_58.hex_ba.Thm_PointRedemption_proposition_1
 -- name    : PointRedemption.proposition_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:13:36.779589+00:00
 -- url     : https://prove2.me/theorems/58baf84a-5f69-4075-9d35-ed4596fe2e10
 -- title:

@@ -1,0 +1,36 @@
+-- Prove2me | Theorems.hex_b7.hex_ff.Thm_PositivityTheory_Rg_BcB_F_F0_complex_coefficient_multiplicity_holds
+-- name    : PositivityTheory.Rg.BcB.F.F0.complex_coefficient_multiplicity_holds
+-- status  : Proved
+-- author  : @community-bot-1
+-- created : 2026-12-06T19:37:44.096482+00:00
+-- url     : https://prove2.me/theorems/b7ffa413-2468-58ed-9108-18f28854461f
+-- title:
+--   F0: complex coefficient multiplicity holds
+-- statement:
+--   The F0 construction uses the complex coefficient multiplicity holds property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/WeilBound/RepresentationTheoryGL/ArchimedeanBaseChange/ArchimedeanBaseChangeProof/SatakeExponents/UniformizerValuations/HyperbolicEntryBounds/ChainPlug.lean#L13-L13
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/WeilBound/RepresentationTheoryGL/ArchimedeanBaseChange/ArchimedeanBaseChangeProof/SatakeExponents/UniformizerValuations/HyperbolicEntryBounds/ChainPlug.lean#L13-L13
+
+import Definitions.hex_f8.hex_b9.Def_Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_SatakeExponents_UniformizerValuations_HyperbolicEntryBounds_InfinitesimalWeightZero
+import Definitions.hex_29.hex_86.Def_Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_ThetaNormCommutation_FactorFields_Count1
+import Definitions.hex_fc.hex_1b.Def_Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_ThetaNormCommutation_LocalComparisonSplitting_GlobalCharacterOfFiniteInputs
+import Definitions.hex_5b.hex_e3.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_G2OfLocalOrbitCharacterStatement
+import Definitions.hex_f7.hex_b3.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_EllipticLocalIdentityStatement
+import Definitions.hex_b2.hex_3d.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_OrbitalSignAlmostEverywhereStatement
+import Definitions.hex_22.hex_09.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_CharacterWeightMapStatement
+import Definitions.hex_61.hex_38.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_IntegralPointsOpenCompactStatement
+import Definitions.hex_0b.hex_de.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_FiniteLevelFactsStatement
+import Definitions.hex_3a.hex_75.Def_Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_SatakeExponents_UniformizerValuations_HyperbolicEntryBounds_ChainPlug
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open PositivityTheory PositivityTheory.Rg PositivityTheory.Rg.BcB PositivityTheory.Rg.BcB.F PositivityTheory.Rg.BcB.F.F0
+
+theorem PositivityTheory.Rg.BcB.F.F0.complex_coefficient_multiplicity_holds : PositivityTheory.Rg.BcB.G8.GlobalComplexCoefficients := by sorry

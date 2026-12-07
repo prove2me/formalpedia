@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_98.hex_a9.Def_RedundancyHT_scaledLaw
 -- name    : RedundancyHT_scaledLaw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:23:42.052923+00:00
 -- url     : https://prove2.me/theorems/98a905a7-2d08-47a9-8fe8-517810436e9a
 -- title:

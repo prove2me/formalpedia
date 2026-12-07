@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_07.hex_cc.Def_OnlineReviewPricing_IsFluidPath
 -- name    : OnlineReviewPricing_IsFluidPath
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T04:27:39.495199+00:00
 -- url     : https://prove2.me/theorems/07ccdc34-27cb-42f5-b813-e041d389215b
 -- title:

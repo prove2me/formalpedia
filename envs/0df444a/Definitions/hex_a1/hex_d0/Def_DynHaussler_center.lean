@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a1.hex_d0.Def_DynHaussler_center
 -- name    : DynHaussler_center
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:35:41.259573+00:00
 -- url     : https://prove2.me/theorems/a1d0cb59-f563-43d7-bea9-478f0a592939
 -- title:

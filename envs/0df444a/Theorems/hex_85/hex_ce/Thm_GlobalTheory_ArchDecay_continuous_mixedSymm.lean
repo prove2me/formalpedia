@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_ce.Thm_GlobalTheory_ArchDecay_continuous_mixedSymm
 -- name    : GlobalTheory.ArchDecay.continuous_mixedSymm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:20:52.618458+00:00
 -- url     : https://prove2.me/theorems/85ce16d1-79cc-51f8-a3a4-1f9a70359fcf

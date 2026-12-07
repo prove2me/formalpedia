@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_21.hex_e0.Thm_QuantumNoise_quantum_noise_inequality
 -- name    : QuantumNoise.quantum_noise_inequality
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T04:27:50.092912+00:00
 -- url     : https://prove2.me/theorems/21e05ef2-9cd3-49fa-9587-7331c84c41f5
 -- title:

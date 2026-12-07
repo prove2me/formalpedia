@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_17.hex_c2.Def_ReplicableOL_embed
 -- name    : ReplicableOL_embed
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:46:21.368273+00:00
 -- url     : https://prove2.me/theorems/17c27e16-4c85-402a-80da-e38f71c19ab9
 -- title:

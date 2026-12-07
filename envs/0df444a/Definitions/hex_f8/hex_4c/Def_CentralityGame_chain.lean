@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f8.hex_4c.Def_CentralityGame_chain
 -- name    : CentralityGame_chain
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:12:40.423453+00:00
 -- url     : https://prove2.me/theorems/f84c32e8-ed8b-4ada-a7b4-53208aeaaf77
 -- title:

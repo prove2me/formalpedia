@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_82.Thm_GlobalTheory_T_evaluation_automorphism_commutes_schwartz
 -- name    : GlobalTheory.T.evaluation_automorphism_commutes_schwartz
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:22:14.733359+00:00
 -- url     : https://prove2.me/theorems/fc82d1ed-8824-59b6-a73a-ab853d323f77

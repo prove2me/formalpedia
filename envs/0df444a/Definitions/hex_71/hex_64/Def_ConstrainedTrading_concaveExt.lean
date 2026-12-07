@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_71.hex_64.Def_ConstrainedTrading_concaveExt
 -- name    : ConstrainedTrading_concaveExt
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:19:38.596981+00:00
 -- url     : https://prove2.me/theorems/716416ca-affd-45b3-8d27-8228b873c9e1
 -- title:

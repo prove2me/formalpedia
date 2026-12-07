@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d5.hex_79.Thm_BimatrixStableSet_theorem_5
 -- name    : BimatrixStableSet.theorem_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:19:52.473845+00:00
 -- url     : https://prove2.me/theorems/d5792251-dd8c-4729-bd71-1d6ffdcc6d75
 -- title:

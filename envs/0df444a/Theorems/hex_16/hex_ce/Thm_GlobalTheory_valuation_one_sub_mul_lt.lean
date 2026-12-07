@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_ce.Thm_GlobalTheory_valuation_one_sub_mul_lt
 -- name    : GlobalTheory.valuation_one_sub_mul_lt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:26:18.342277+00:00
 -- url     : https://prove2.me/theorems/16ce201c-6bd3-5f58-b632-e0980c98ea52

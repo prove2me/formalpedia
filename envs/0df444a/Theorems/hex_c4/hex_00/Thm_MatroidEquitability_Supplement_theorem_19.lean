@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c4.hex_00.Thm_MatroidEquitability_Supplement_theorem_19
 -- name    : MatroidEquitability.Supplement.theorem_19
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:27:44.424785+00:00
 -- url     : https://prove2.me/theorems/c400b75f-275f-40bf-ad3b-8c0cbb92467d
 -- title:

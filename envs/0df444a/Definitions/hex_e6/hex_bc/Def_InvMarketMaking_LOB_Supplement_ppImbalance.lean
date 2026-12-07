@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e6.hex_bc.Def_InvMarketMaking_LOB_Supplement_ppImbalance
 -- name    : InvMarketMaking_LOB_Supplement_ppImbalance
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T12:29:27.545192+00:00
 -- url     : https://prove2.me/theorems/e6bcc471-324a-4170-aeff-0753a54278dc
 -- title:

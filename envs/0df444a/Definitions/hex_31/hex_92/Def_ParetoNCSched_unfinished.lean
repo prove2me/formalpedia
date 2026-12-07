@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_31.hex_92.Def_ParetoNCSched_unfinished
 -- name    : ParetoNCSched_unfinished
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:05:21.928381+00:00
 -- url     : https://prove2.me/theorems/3192d6de-f2f8-46e5-b6f2-06746f979480
 -- title:

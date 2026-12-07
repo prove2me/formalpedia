@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f5.hex_5e.Def_VertexSampleCSP_Cr
 -- name    : VertexSampleCSP_Cr
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T15:53:32.863889+00:00
 -- url     : https://prove2.me/theorems/f55e18e4-a5e6-4360-b141-eb7131c97062
 -- title:

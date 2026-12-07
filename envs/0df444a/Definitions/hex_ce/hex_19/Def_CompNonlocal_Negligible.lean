@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ce.hex_19.Def_CompNonlocal_Negligible
 -- name    : CompNonlocal_Negligible
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:38:45.111198+00:00
 -- url     : https://prove2.me/theorems/ce19cb4c-4781-4790-a40e-e1606a5660bf
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f2.hex_3e.Thm_ForgetAlt_theorem_3_22
 -- name    : ForgetAlt.theorem_3_22
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:27:40.74431+00:00
 -- url     : https://prove2.me/theorems/f23e9ad7-596d-4ae6-b328-ff7186a12135
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_55.hex_9f.Def_KSPolySign_faceFun
 -- name    : KSPolySign_faceFun
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T22:36:49.79026+00:00
 -- url     : https://prove2.me/theorems/559fef2c-7c06-41aa-82c3-27e0cc35f8e7
 -- title:

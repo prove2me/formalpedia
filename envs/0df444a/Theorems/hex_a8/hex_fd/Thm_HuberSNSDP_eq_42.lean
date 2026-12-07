@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a8.hex_fd.Thm_HuberSNSDP_eq_42
 -- name    : HuberSNSDP.eq_42
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:24:15.537635+00:00
 -- url     : https://prove2.me/theorems/a8fda711-59fc-43e9-bbfa-5691370265dc
 -- title:

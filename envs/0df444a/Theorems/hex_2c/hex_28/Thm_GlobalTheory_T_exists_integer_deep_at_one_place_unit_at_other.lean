@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_28.Thm_GlobalTheory_T_exists_integer_deep_at_one_place_unit_at_other
 -- name    : GlobalTheory.T.exists_integer_deep_at_one_place_unit_at_other
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:06:39.361391+00:00
 -- url     : https://prove2.me/theorems/2c2861e0-e142-5dca-86dc-746469e45133

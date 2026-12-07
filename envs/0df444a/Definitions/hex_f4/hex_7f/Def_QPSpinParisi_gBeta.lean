@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f4.hex_7f.Def_QPSpinParisi_gBeta
 -- name    : QPSpinParisi_gBeta
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:00:38.585672+00:00
 -- url     : https://prove2.me/theorems/f47f867d-20fd-484a-9798-5ac86de86469
 -- title:

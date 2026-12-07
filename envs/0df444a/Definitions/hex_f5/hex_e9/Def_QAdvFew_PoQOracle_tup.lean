@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f5.hex_e9.Def_QAdvFew_PoQOracle_tup
 -- name    : QAdvFew_PoQOracle_tup
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:47:57.255202+00:00
 -- url     : https://prove2.me/theorems/f5e91151-e321-407f-8a28-6a494657706b
 -- title:

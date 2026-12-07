@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_29.Thm_GlobalTheory_CMArg_exists_ne_zero_arg_pow_ne_one
 -- name    : GlobalTheory.CMArg.exists_ne_zero_arg_pow_ne_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T23:28:15.962643+00:00
 -- url     : https://prove2.me/theorems/ca295fbc-a9d0-5a5b-97d0-95bd09745d9c

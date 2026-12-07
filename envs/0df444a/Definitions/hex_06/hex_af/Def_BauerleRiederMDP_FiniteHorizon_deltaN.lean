@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_06.hex_af.Def_BauerleRiederMDP_FiniteHorizon_deltaN
 -- name    : BauerleRiederMDP_FiniteHorizon_deltaN
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:25:05.955616+00:00
 -- url     : https://prove2.me/theorems/06af88c2-d689-4d2d-bef2-471ea2cf3a39
 -- title:

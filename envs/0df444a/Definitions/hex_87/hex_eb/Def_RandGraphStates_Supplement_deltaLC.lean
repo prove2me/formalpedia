@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_87.hex_eb.Def_RandGraphStates_Supplement_deltaLC
 -- name    : RandGraphStates_Supplement_deltaLC
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:20:49.049935+00:00
 -- url     : https://prove2.me/theorems/87ebc9a6-03a6-4a63-9cee-c80a82f91072
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_00.hex_18.Def_StochDepartSec_Policy_successProb
 -- name    : StochDepartSec_Policy_successProb
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:58:48.20899+00:00
 -- url     : https://prove2.me/theorems/001886b4-3543-4578-9810-1473ad5b4aed
 -- title:

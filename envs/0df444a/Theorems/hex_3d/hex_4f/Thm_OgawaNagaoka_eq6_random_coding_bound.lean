@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3d.hex_4f.Thm_OgawaNagaoka_eq6_random_coding_bound
 -- name    : OgawaNagaoka.eq6_random_coding_bound
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T15:24:14.136378+00:00
 -- url     : https://prove2.me/theorems/3d4fe81b-b0eb-43ab-aac2-80aa0a4b956c
 -- title:

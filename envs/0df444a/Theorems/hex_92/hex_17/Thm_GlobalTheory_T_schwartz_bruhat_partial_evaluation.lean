@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_17.Thm_GlobalTheory_T_schwartz_bruhat_partial_evaluation
 -- name    : GlobalTheory.T.schwartz_bruhat_partial_evaluation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:38:36.880672+00:00
 -- url     : https://prove2.me/theorems/9217a6f5-67c0-583a-87ca-a967fff98aae

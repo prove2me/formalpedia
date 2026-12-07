@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_a0.Thm_P2M_PositivityTheory_LocInh__CD_qB_8faee73605a6
 -- name    : P2M_PositivityTheory_LocInh__CD_qB_8faee73605a6
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:39:18.788981+00:00
 -- url     : https://prove2.me/theorems/cba06fd9-7cd3-5e29-9fb1-558283dd9387

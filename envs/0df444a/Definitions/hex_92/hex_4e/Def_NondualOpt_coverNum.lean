@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_92.hex_4e.Def_NondualOpt_coverNum
 -- name    : NondualOpt_coverNum
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T23:58:50.503701+00:00
 -- url     : https://prove2.me/theorems/924e0d97-3c64-4154-8507-1524666a00fc
 -- title:

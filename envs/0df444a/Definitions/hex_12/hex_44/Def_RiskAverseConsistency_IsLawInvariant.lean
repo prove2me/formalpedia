@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_12.hex_44.Def_RiskAverseConsistency_IsLawInvariant
 -- name    : RiskAverseConsistency_IsLawInvariant
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:21:13.15351+00:00
 -- url     : https://prove2.me/theorems/12446eb1-6de4-44c6-812f-a60e118de19f
 -- title:

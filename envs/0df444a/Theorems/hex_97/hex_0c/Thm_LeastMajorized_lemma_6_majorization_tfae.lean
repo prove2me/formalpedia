@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_97.hex_0c.Thm_LeastMajorized_lemma_6_majorization_tfae
 -- name    : LeastMajorized.lemma_6_majorization_tfae
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:48:47.181799+00:00
 -- url     : https://prove2.me/theorems/970c8680-92cc-4167-bb55-df4ec8766895
 -- title:

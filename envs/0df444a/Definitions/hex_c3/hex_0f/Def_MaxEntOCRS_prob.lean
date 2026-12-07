@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c3.hex_0f.Def_MaxEntOCRS_prob
 -- name    : MaxEntOCRS_prob
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:29:57.80873+00:00
 -- url     : https://prove2.me/theorems/c30feda0-b35c-4a79-8a45-fa4ba2151235
 -- title:

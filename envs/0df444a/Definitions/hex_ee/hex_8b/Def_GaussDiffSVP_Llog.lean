@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ee.hex_8b.Def_GaussDiffSVP_Llog
 -- name    : GaussDiffSVP_Llog
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:57:40.513234+00:00
 -- url     : https://prove2.me/theorems/ee8b3cfc-91b3-41d3-a8a3-0c52ecb9fc49
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_05.hex_23.Def_KarpLiptonOM_OracleTM_Accepts
 -- name    : KarpLiptonOM_OracleTM_Accepts
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:44:19.820202+00:00
 -- url     : https://prove2.me/theorems/0523e1ca-adf2-4313-97e5-681ed2b37a11
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fc.hex_de.Thm_PrideGuilt_Supplement_proposition_4
 -- name    : PrideGuilt.Supplement.proposition_4
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-27T02:25:54.857589+00:00
 -- url     : https://prove2.me/theorems/fcde5526-e2fe-448d-8290-c453a8b33729
 -- title:

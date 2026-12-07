@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_44.hex_74.Thm_SeqHolevo_second_term_bound
 -- name    : SeqHolevo.second_term_bound
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T18:00:11.745173+00:00
 -- url     : https://prove2.me/theorems/447476fa-f1da-4c58-9741-8ba108698cb9
 -- title:

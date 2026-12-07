@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7c.hex_6c.Def_QWildMatch_dpCell
 -- name    : QWildMatch_dpCell
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T10:18:04.157865+00:00
 -- url     : https://prove2.me/theorems/7c6ccfb5-e6b6-445e-8656-31271c24a90f
 -- title:

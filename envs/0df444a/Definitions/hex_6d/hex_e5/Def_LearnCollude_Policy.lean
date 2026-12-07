@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6d.hex_e5.Def_LearnCollude_Policy
 -- name    : LearnCollude_Policy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T14:04:12.691988+00:00
 -- url     : https://prove2.me/theorems/6de54d8c-653a-4e95-a497-ba4a23f5f4e4
 -- title:

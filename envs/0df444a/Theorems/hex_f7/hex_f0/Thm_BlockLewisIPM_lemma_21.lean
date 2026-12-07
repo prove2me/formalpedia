@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f7.hex_f0.Thm_BlockLewisIPM_lemma_21
 -- name    : BlockLewisIPM.lemma_21
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:52:26.8542+00:00
 -- url     : https://prove2.me/theorems/f7f0e5bf-6d56-42db-babf-2ac7740f5c25
 -- title:

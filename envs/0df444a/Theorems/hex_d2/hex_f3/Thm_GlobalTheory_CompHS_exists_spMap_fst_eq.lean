@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_f3.Thm_GlobalTheory_CompHS_exists_spMap_fst_eq
 -- name    : GlobalTheory.CompHS.exists_spMap_fst_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:24:25.923856+00:00
 -- url     : https://prove2.me/theorems/d2f39799-4986-5abd-a8bf-a5c1ee7330c4

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5d.hex_fc.Def_SelfAdaptingFNR_slackNetwork
 -- name    : SelfAdaptingFNR_slackNetwork
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:38:34.591522+00:00
 -- url     : https://prove2.me/theorems/5dfcfda9-0dfd-457a-827f-be0795f29b01
 -- title:

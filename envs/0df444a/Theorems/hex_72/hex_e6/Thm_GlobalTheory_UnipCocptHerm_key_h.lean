@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_e6.Thm_GlobalTheory_UnipCocptHerm_key_h
 -- name    : GlobalTheory.UnipCocptHerm.key_h
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T06:21:58.420356+00:00
 -- url     : https://prove2.me/theorems/72e6d61b-0022-5d51-9b48-5017debde848

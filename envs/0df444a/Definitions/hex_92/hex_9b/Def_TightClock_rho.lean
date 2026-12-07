@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_92.hex_9b.Def_TightClock_rho
 -- name    : TightClock_rho
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T04:43:42.860394+00:00
 -- url     : https://prove2.me/theorems/929b82b3-5444-448e-bbeb-f538caa17cfe
 -- title:

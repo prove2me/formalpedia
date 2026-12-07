@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5a.hex_85.Thm_SubexpPrimes_lemma_3_1_convolution
 -- name    : SubexpPrimes.lemma_3_1_convolution
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:58:32.101511+00:00
 -- url     : https://prove2.me/theorems/5a85a24c-2003-4b70-9630-796f706f2b1d
 -- title:

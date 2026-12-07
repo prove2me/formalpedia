@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f1.hex_7e.Def_OppenheimRelay_RelaySource
 -- name    : OppenheimRelay_RelaySource
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:26:22.855995+00:00
 -- url     : https://prove2.me/theorems/f17eacde-f9fb-4a36-8465-750007f49e7a
 -- title:

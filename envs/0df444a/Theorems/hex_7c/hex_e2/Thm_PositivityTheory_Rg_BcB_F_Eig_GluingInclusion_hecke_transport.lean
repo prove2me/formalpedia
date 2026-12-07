@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_e2.Thm_PositivityTheory_Rg_BcB_F_Eig_GluingInclusion_hecke_transport
 -- name    : PositivityTheory.Rg.BcB.F.Eig.GluingInclusion.hecke_transport
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:40:52.445041+00:00
 -- url     : https://prove2.me/theorems/7ce2bf11-4838-5285-9e73-6a4ebccae0f0

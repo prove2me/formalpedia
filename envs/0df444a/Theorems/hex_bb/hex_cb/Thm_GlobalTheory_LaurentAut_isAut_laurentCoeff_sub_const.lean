@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_cb.Thm_GlobalTheory_LaurentAut_isAut_laurentCoeff_sub_const
 -- name    : GlobalTheory.LaurentAut.isAut_laurentCoeff_sub_const
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:44:47.102361+00:00
 -- url     : https://prove2.me/theorems/bbcb5efc-259f-5aad-92be-a4623d2af821

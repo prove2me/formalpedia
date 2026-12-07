@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_6f.Thm_GlobalTheory_SplitCorr_eval_heckePolyOf
 -- name    : GlobalTheory.SplitCorr.eval_heckePolyOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:03:00.593622+00:00
 -- url     : https://prove2.me/theorems/626f1165-acf3-54d5-ac98-1138f2e7852b

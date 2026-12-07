@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b8.hex_e5.Def_RandLatEnum_Supplement_fglProduct
 -- name    : RandLatEnum_Supplement_fglProduct
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:58:48.463701+00:00
 -- url     : https://prove2.me/theorems/b8e5c341-7381-460e-9279-a0d2dd45d9f9
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0f.hex_4b.Def_Z2PostSamp_Scalars
 -- name    : Z2PostSamp_Scalars
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T13:06:08.568978+00:00
 -- url     : https://prove2.me/theorems/0f4bba3d-1ef2-4b33-a46d-12f5da50e145
 -- title:

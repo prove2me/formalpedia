@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ea.hex_e0.Def_KTCenter_InversionUnion
 -- name    : KTCenter_InversionUnion
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:27:35.727526+00:00
 -- url     : https://prove2.me/theorems/eae00616-856e-4172-a83a-45d750d1c563
 -- title:

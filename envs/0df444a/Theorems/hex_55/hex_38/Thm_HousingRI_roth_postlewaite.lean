@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_55.hex_38.Thm_HousingRI_roth_postlewaite
 -- name    : HousingRI.roth_postlewaite
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:11:41.241194+00:00
 -- url     : https://prove2.me/theorems/5538b587-adce-4041-ab0d-0cc28e7b840f
 -- title:

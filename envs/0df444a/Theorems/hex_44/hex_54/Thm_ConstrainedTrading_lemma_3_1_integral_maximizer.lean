@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_44.hex_54.Thm_ConstrainedTrading_lemma_3_1_integral_maximizer
 -- name    : ConstrainedTrading.lemma_3_1_integral_maximizer
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:20:28.650617+00:00
 -- url     : https://prove2.me/theorems/44543230-48c5-438f-a235-87cadc5f51ab
 -- title:

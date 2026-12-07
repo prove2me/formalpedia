@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_7e.Thm_GlobalTheory_GoodDescW_one_sq
 -- name    : GlobalTheory.GoodDescW.one_sq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:35:51.926617+00:00
 -- url     : https://prove2.me/theorems/517e91ed-f7f5-5242-a30e-172a86609aff

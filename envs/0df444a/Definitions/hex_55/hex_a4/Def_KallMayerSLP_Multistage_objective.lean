@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_55.hex_a4.Def_KallMayerSLP_Multistage_objective
 -- name    : KallMayerSLP_Multistage_objective
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:14:56.7279+00:00
 -- url     : https://prove2.me/theorems/55a4f8de-57dd-4bb9-8f5f-07b36c45f51f
 -- title:

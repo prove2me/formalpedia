@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_71.hex_22.Def_AvgPHETH_Supplement_restrictRound
 -- name    : AvgPHETH_Supplement_restrictRound
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-22T04:38:23.395892+00:00
 -- url     : https://prove2.me/theorems/71220efb-42e2-481e-9d8c-7e7aa42617e3
 -- title:

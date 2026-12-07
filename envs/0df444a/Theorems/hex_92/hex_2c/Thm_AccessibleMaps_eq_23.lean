@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_92.hex_2c.Thm_AccessibleMaps_eq_23
 -- name    : AccessibleMaps.eq_23
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T16:08:51.906708+00:00
 -- url     : https://prove2.me/theorems/922c8a91-cc05-4d47-b7cc-c6b672ce250b
 -- title:

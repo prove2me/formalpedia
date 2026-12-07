@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6a.hex_a7.Thm_StaticCalendar_prop_EC_1_antitone
 -- name    : StaticCalendar.prop_EC_1_antitone
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T04:26:49.742965+00:00
 -- url     : https://prove2.me/theorems/6aa7b37f-5dfe-4140-9255-f28a10719cae
 -- title:

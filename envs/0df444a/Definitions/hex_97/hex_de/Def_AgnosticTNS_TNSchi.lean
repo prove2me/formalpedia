@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_97.hex_de.Def_AgnosticTNS_TNSchi
 -- name    : AgnosticTNS_TNSchi
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T16:35:20.342488+00:00
 -- url     : https://prove2.me/theorems/97dec78f-bcef-47c9-a5d6-6c2051c2f3ae
 -- title:

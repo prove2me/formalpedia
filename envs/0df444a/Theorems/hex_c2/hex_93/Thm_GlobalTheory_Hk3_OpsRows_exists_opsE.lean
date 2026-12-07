@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_93.Thm_GlobalTheory_Hk3_OpsRows_exists_opsE
 -- name    : GlobalTheory.Hk3.OpsRows.exists_opsE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T20:54:43.913113+00:00
 -- url     : https://prove2.me/theorems/c29394f1-6fe3-5de7-83ec-b7c82a038a0c

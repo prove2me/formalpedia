@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d6.hex_8d.Thm_RedundancyHT_proposition_2
 -- name    : RedundancyHT.proposition_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:29:45.101978+00:00
 -- url     : https://prove2.me/theorems/d68dd183-96c3-48f4-ad57-073bd6d6fd64
 -- title:

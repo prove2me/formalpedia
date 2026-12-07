@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_60.Thm_GlobalTheory_SymmetricBilinearHalf_wAt_of_half
 -- name    : GlobalTheory.SymmetricBilinearHalf.wAt_of_half
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:02:25.752599+00:00
 -- url     : https://prove2.me/theorems/42602b49-46b3-5784-8afb-88ef4984820e

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_42.hex_dc.Def_HybridXorLift_potentialAt
 -- name    : HybridXorLift_potentialAt
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:21:50.657461+00:00
 -- url     : https://prove2.me/theorems/42dcb1f0-576e-4be5-8650-6a9ab1c9104f
 -- title:

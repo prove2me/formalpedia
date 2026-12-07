@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_29.hex_64.Thm_MonoidProdQ_Supplement_theorem_77
 -- name    : MonoidProdQ.Supplement.theorem_77
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T11:25:27.323896+00:00
 -- url     : https://prove2.me/theorems/29646e53-3686-4dbf-ad77-27a6b8f0937c
 -- title:

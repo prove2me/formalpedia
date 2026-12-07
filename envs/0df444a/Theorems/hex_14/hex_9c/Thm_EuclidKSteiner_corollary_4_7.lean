@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_14.hex_9c.Thm_EuclidKSteiner_corollary_4_7
 -- name    : EuclidKSteiner.corollary_4_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:18:41.30075+00:00
 -- url     : https://prove2.me/theorems/149c4177-db9b-43fc-b6c5-48eb947c6289
 -- title:

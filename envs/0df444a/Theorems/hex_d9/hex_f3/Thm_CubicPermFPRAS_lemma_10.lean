@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d9.hex_f3.Thm_CubicPermFPRAS_lemma_10
 -- name    : CubicPermFPRAS.lemma_10
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:57:51.097145+00:00
 -- url     : https://prove2.me/theorems/d9f3699c-32ac-423e-b063-1b594ef93873
 -- title:

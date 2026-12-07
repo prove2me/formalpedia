@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4c.hex_71.Thm_ClawFreeChoosable_lemma_7_3_simplicial_cliques
 -- name    : ClawFreeChoosable.lemma_7_3_simplicial_cliques
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:46:40.385902+00:00
 -- url     : https://prove2.me/theorems/4c718fb6-63b8-416d-8cbd-b5592d51e86f
 -- title:

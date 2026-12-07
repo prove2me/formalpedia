@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b8.hex_67.Thm_RandGraphStates_proposition_4_11
 -- name    : RandGraphStates.proposition_4_11
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:02:14.933865+00:00
 -- url     : https://prove2.me/theorems/b8672176-f16e-45c3-9c1a-954c1f730aac
 -- title:

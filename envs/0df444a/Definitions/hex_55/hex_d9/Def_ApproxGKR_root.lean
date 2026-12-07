@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_55.hex_d9.Def_ApproxGKR_root
 -- name    : ApproxGKR_root
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:27:01.120212+00:00
 -- url     : https://prove2.me/theorems/55d94251-d723-4593-b083-e142603ea85c
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7f.hex_40.Thm_NondetConn_lemma_4_6
 -- name    : NondetConn.lemma_4_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T06:27:49.626233+00:00
 -- url     : https://prove2.me/theorems/7f406ed0-c8b9-46bc-bc02-e915656b505e
 -- title:

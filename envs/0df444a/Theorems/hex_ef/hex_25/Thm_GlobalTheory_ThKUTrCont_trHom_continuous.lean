@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_25.Thm_GlobalTheory_ThKUTrCont_trHom_continuous
 -- name    : GlobalTheory.ThKUTrCont.trHom_continuous
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:14:11.705415+00:00
 -- url     : https://prove2.me/theorems/ef25b549-cb27-5173-914c-9d03dff2836f

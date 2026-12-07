@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_32.Thm_GlobalTheory_ThK_UnipCpt_det_ne_zero_of_adapted
 -- name    : GlobalTheory.ThK.UnipCpt.det_ne_zero_of_adapted
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:59:46.765172+00:00
 -- url     : https://prove2.me/theorems/29321e9f-322f-5692-8c8f-f44049bd96ba

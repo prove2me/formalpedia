@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_14.hex_57.Thm_FullPriceTime_lemma_4_1
 -- name    : FullPriceTime.lemma_4_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:48:55.043734+00:00
 -- url     : https://prove2.me/theorems/1457b09e-a3a2-4fe8-a27e-70ae8c82d544
 -- title:

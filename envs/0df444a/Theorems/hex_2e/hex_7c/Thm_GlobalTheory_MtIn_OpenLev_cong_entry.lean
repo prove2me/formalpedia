@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_7c.Thm_GlobalTheory_MtIn_OpenLev_cong_entry
 -- name    : GlobalTheory.MtIn.OpenLev.cong_entry
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:50:07.826366+00:00
 -- url     : https://prove2.me/theorems/2e7caf80-d06c-5bdd-8132-aff6505b91a5

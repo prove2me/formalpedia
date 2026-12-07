@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4f.hex_06.Def_IDEPoA_Model
 -- name    : IDEPoA_Model
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T07:50:25.602925+00:00
 -- url     : https://prove2.me/theorems/4f061aec-558f-42f7-a9bb-be29c6d5bb97
 -- title:

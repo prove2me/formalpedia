@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_1c.Thm_UpperTheory_V_Af_CuspFin_casMem
 -- name    : UpperTheory.V.Af.CuspFin.casMem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:35:04.094868+00:00
 -- url     : https://prove2.me/theorems/351c15ef-0f1e-5954-bf12-4346a94a36a8

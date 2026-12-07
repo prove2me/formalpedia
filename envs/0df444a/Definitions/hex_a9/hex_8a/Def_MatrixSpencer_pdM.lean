@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a9.hex_8a.Def_MatrixSpencer_pdM
 -- name    : MatrixSpencer_pdM
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:41:18.859747+00:00
 -- url     : https://prove2.me/theorems/a98af760-5c26-4517-af1d-e28495eee1d3
 -- title:

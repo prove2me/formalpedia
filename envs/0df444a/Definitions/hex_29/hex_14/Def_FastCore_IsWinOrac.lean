@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_29.hex_14.Def_FastCore_IsWinOrac
 -- name    : FastCore_IsWinOrac
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:30:50.851993+00:00
 -- url     : https://prove2.me/theorems/2914a176-cd94-4efa-afb9-08a9f58585ef
 -- title:

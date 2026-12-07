@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_be.Thm_GlobalTheory_TraceSelfDualAt_isSelfDualAt_smul_transpose
 -- name    : GlobalTheory.TraceSelfDualAt.isSelfDualAt_smul_transpose
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T05:07:29.4806+00:00
 -- url     : https://prove2.me/theorems/60be9923-329d-5057-90f5-b7aa3e043328

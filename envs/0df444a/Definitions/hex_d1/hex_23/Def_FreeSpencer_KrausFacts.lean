@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d1.hex_23.Def_FreeSpencer_KrausFacts
 -- name    : FreeSpencer_KrausFacts
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:06:30.045826+00:00
 -- url     : https://prove2.me/theorems/d123a9be-a8ab-499e-91ad-5747dcc0ac6f
 -- title:

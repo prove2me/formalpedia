@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_76.hex_96.Thm_PrivGaussMS_lemma_A_15
 -- name    : PrivGaussMS.lemma_A_15
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:10:56.668191+00:00
 -- url     : https://prove2.me/theorems/7696849c-58d8-49ce-8b13-1c6cb5a96653
 -- title:

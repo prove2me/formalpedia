@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_06.hex_d5.Thm_NoRegretLastIterate_claim_3_5
 -- name    : NoRegretLastIterate.claim_3_5
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:31:15.669871+00:00
 -- url     : https://prove2.me/theorems/06d5549f-a8a5-49ee-8a29-0c3f1947d9d8
 -- title:

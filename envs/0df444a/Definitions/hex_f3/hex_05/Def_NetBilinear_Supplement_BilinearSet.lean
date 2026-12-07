@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f3.hex_05.Def_NetBilinear_Supplement_BilinearSet
 -- name    : NetBilinear_Supplement_BilinearSet
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T02:41:28.334345+00:00
 -- url     : https://prove2.me/theorems/f305b866-b44e-508b-8d72-17455d831f61
 -- title:

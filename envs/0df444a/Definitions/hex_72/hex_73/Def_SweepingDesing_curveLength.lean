@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_72.hex_73.Def_SweepingDesing_curveLength
 -- name    : SweepingDesing_curveLength
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:14:59.043088+00:00
 -- url     : https://prove2.me/theorems/727372ba-e0b6-4558-8bc0-4cbf0ffd92bb
 -- title:

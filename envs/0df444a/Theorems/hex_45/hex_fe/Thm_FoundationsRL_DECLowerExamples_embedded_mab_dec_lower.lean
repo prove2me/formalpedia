@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_45.hex_fe.Thm_FoundationsRL_DECLowerExamples_embedded_mab_dec_lower
 -- name    : FoundationsRL.DECLowerExamples.embedded_mab_dec_lower
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:22:06.346986+00:00
 -- url     : https://prove2.me/theorems/45feb084-2161-4594-ba2c-4e65a18a7bba
 -- title:

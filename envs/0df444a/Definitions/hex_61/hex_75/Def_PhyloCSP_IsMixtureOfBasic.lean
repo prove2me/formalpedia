@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_61.hex_75.Def_PhyloCSP_IsMixtureOfBasic
 -- name    : PhyloCSP_IsMixtureOfBasic
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:25:09.676703+00:00
 -- url     : https://prove2.me/theorems/61759c8f-7ed5-4b1c-b28d-ffb78380af65
 -- title:

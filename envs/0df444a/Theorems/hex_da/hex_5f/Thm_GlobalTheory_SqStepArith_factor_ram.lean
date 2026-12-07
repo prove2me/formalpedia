@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_5f.Thm_GlobalTheory_SqStepArith_factor_ram
 -- name    : GlobalTheory.SqStepArith.factor_ram
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:10:36.853394+00:00
 -- url     : https://prove2.me/theorems/da5f39e1-4d26-5c64-b60e-a2b8aa0d7550

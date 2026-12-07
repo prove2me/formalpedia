@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8d.hex_e4.Thm_DRAllocCV_theorem_3
 -- name    : DRAllocCV.theorem_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:15:15.964497+00:00
 -- url     : https://prove2.me/theorems/8de42999-63cd-47fc-a3f1-eb753724cb63
 -- title:

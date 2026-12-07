@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_11.hex_a4.Thm_FreeReplExchange_theorem_11
 -- name    : FreeReplExchange.theorem_11
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:18:43.425994+00:00
 -- url     : https://prove2.me/theorems/11a4017e-5bf8-4093-b115-39855d8f68ca
 -- title:

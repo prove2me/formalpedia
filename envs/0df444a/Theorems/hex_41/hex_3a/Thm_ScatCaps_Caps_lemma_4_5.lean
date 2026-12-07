@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_3a.Thm_ScatCaps_Caps_lemma_4_5
 -- name    : ScatCaps.Caps.lemma_4_5
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-07T22:06:01.194915+00:00
 -- url     : https://prove2.me/theorems/413ae121-a180-4dbd-94d8-31c322058d42

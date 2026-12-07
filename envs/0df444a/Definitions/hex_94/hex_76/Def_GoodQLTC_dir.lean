@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_94.hex_76.Def_GoodQLTC_dir
 -- name    : GoodQLTC_dir
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:40:15.447559+00:00
 -- url     : https://prove2.me/theorems/94765206-bd56-40e7-b748-837ef6f077fe
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a6.hex_c5.Def_UnionVolEst_badRegion
 -- name    : UnionVolEst_badRegion
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T08:03:39.015081+00:00
 -- url     : https://prove2.me/theorems/a6c5ff5b-4bd4-468b-b4cd-47f0c5de692c
 -- title:

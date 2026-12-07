@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_43.Thm_GlobalTheory_T_lintegral_sq_comp_continuousLinearEquiv_mixedSpace
 -- name    : GlobalTheory.T.lintegral_sq_comp_continuousLinearEquiv_mixedSpace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:21:12.141919+00:00
 -- url     : https://prove2.me/theorems/6f432266-3c7d-52b6-9c1b-d53e919603de

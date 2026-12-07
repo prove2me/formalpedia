@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_84.hex_31.Def_LogLogJam_postFisher
 -- name    : LogLogJam_postFisher
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T20:23:55.230659+00:00
 -- url     : https://prove2.me/theorems/8431847c-775b-4e0d-b54b-beb2c88a534d
 -- title:

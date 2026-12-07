@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fa.hex_5a.Thm_ProcessingNetworks_CTMCFoster_uniformized_drift_iff
 -- name    : ProcessingNetworks.CTMCFoster.uniformized_drift_iff
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:27:39.110584+00:00
 -- url     : https://prove2.me/theorems/fa5a4406-b592-4e72-88d9-fe3d6301a9b2
 -- title:

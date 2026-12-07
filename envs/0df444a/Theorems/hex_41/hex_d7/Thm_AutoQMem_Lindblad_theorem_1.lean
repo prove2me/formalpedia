@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_41.hex_d7.Thm_AutoQMem_Lindblad_theorem_1
 -- name    : AutoQMem.Lindblad.theorem_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T21:02:20.421045+00:00
 -- url     : https://prove2.me/theorems/41d7a349-0228-404f-ba75-01eafccb8693
 -- title:

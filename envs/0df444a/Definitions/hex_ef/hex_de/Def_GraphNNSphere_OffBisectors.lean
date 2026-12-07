@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ef.hex_de.Def_GraphNNSphere_OffBisectors
 -- name    : GraphNNSphere_OffBisectors
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:39:10.209074+00:00
 -- url     : https://prove2.me/theorems/efde0592-ee5d-44fc-a98a-2094e64116ee
 -- title:

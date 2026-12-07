@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d6.hex_2a.Thm_TrDegJac_proposition_3_30
 -- name    : TrDegJac.proposition_3_30
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:37:10.463171+00:00
 -- url     : https://prove2.me/theorems/d62a0251-a002-4efe-9f00-f8d71d929d2d
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_43.hex_18.Def_RegevRecon_etaLaw
 -- name    : RegevRecon_etaLaw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:03:35.013677+00:00
 -- url     : https://prove2.me/theorems/431891c8-90ce-4e09-b414-f202bd2b00ba
 -- title:

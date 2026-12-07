@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_57.hex_d3.Def_WassChanceCvx_IsAlphaConcaveOn
 -- name    : WassChanceCvx_IsAlphaConcaveOn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T08:25:18.172691+00:00
 -- url     : https://prove2.me/theorems/57d30cf8-cbb2-4cda-9c7b-c5ef96a432b9
 -- title:

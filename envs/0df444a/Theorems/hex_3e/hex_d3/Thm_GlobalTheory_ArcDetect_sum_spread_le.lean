@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_d3.Thm_GlobalTheory_ArcDetect_sum_spread_le
 -- name    : GlobalTheory.ArcDetect.sum_spread_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T23:29:04.677868+00:00
 -- url     : https://prove2.me/theorems/3ed38e3f-9d18-50a5-ad7c-da141a84b418

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e4.hex_7f.Def_BindingEntChannels_choiState
 -- name    : BindingEntChannels_choiState
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:38:50.082746+00:00
 -- url     : https://prove2.me/theorems/e47fa2d0-c67f-4ef1-a5b9-fd7c8b0c6b6c
 -- title:

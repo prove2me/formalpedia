@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_75.Thm_GlobalTheory_TypeOrthClassSum_typeOrth_of_classSum
 -- name    : GlobalTheory.TypeOrthClassSum.typeOrth_of_classSum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T19:13:53.472785+00:00
 -- url     : https://prove2.me/theorems/1f758148-a918-52d3-86c0-4608fdd01efd

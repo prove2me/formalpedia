@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cf.hex_f1.Def_GreedNorm_vecOn
 -- name    : GreedNorm_vecOn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T21:43:49.965902+00:00
 -- url     : https://prove2.me/theorems/cff1a1ef-e897-4c88-890f-a0e962897572
 -- title:

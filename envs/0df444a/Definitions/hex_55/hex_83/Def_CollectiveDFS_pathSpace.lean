@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_55.hex_83.Def_CollectiveDFS_pathSpace
 -- name    : CollectiveDFS_pathSpace
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T16:04:35.601966+00:00
 -- url     : https://prove2.me/theorems/55830c4a-a062-4b2c-9ab5-bc3be4dc159f
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f8.hex_24.Def_MaxCompForest_timeBound
 -- name    : MaxCompForest_timeBound
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:33:13.835675+00:00
 -- url     : https://prove2.me/theorems/f824a3eb-5fe7-46e5-aec4-94c3c53547a4
 -- title:

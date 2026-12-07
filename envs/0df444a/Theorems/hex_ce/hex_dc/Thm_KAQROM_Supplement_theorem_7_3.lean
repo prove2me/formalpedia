@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ce.hex_dc.Thm_KAQROM_Supplement_theorem_7_3
 -- name    : KAQROM.Supplement.theorem_7_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:57:16.974585+00:00
 -- url     : https://prove2.me/theorems/cedc02f7-45cd-4b20-b9ad-c5a37d69b746
 -- title:

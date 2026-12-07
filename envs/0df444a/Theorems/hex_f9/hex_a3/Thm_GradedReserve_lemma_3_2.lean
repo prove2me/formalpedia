@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f9.hex_a3.Thm_GradedReserve_lemma_3_2
 -- name    : GradedReserve.lemma_3_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:37:39.127099+00:00
 -- url     : https://prove2.me/theorems/f9a31953-b29e-493b-8b64-cba3e54c25d4
 -- title:

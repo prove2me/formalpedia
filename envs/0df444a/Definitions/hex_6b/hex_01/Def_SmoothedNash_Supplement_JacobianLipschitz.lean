@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6b.hex_01.Def_SmoothedNash_Supplement_JacobianLipschitz
 -- name    : SmoothedNash_Supplement_JacobianLipschitz
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T22:58:28.721849+00:00
 -- url     : https://prove2.me/theorems/6b011295-84ca-4598-86da-42cbec5b273d
 -- title:

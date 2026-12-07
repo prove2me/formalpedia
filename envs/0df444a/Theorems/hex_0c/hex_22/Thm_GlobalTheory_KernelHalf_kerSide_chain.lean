@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_22.Thm_GlobalTheory_KernelHalf_kerSide_chain
 -- name    : GlobalTheory.KernelHalf.kerSide_chain
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T20:15:13.593379+00:00
 -- url     : https://prove2.me/theorems/0c22649f-ee77-567e-a71c-1b8e8fb9ddca

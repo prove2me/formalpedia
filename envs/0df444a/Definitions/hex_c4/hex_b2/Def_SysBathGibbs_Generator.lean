@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c4.hex_b2.Def_SysBathGibbs_Generator
 -- name    : SysBathGibbs_Generator
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:35:19.39112+00:00
 -- url     : https://prove2.me/theorems/c4b2aee0-3a4b-4a3e-9f04-ea693ce17203
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b5.hex_1f.Thm_HighVarianceRM_demand_dominates_capacity
 -- name    : HighVarianceRM.demand_dominates_capacity
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:13:45.96213+00:00
 -- url     : https://prove2.me/theorems/b51f619b-6439-45b6-b891-d836b6bcab79
 -- title:

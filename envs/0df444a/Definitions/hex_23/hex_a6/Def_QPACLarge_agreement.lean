@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_23.hex_a6.Def_QPACLarge_agreement
 -- name    : QPACLarge_agreement
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:05:11.900242+00:00
 -- url     : https://prove2.me/theorems/23a6116f-fb9c-4524-aa66-bde6073a708d
 -- title:

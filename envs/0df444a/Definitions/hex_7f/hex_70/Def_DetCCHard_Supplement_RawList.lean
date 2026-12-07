@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7f.hex_70.Def_DetCCHard_Supplement_RawList
 -- name    : DetCCHard_Supplement_RawList
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:53:58.755468+00:00
 -- url     : https://prove2.me/theorems/7f7037fd-e49b-4af4-bb65-d194fdf22990
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7f.hex_7a.Def_QuantumNoise_chiTilde
 -- name    : QuantumNoise_chiTilde
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T04:26:39.12053+00:00
 -- url     : https://prove2.me/theorems/7f7a0af7-95f1-4960-a143-80ad7fe4e33e
 -- title:

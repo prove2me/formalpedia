@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_53.hex_12.Def_AffDisp4n_Z
 -- name    : AffDisp4n_Z
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:55:33.650738+00:00
 -- url     : https://prove2.me/theorems/53129176-4e00-4dbc-951f-40c472f72ea1
 -- title:

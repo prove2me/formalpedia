@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4a.hex_88.Def_PoSUndirected_gadgetRegion
 -- name    : PoSUndirected_gadgetRegion
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:59:29.955134+00:00
 -- url     : https://prove2.me/theorems/4a881c34-023d-4bba-bbf6-fd52d0b881e4
 -- title:

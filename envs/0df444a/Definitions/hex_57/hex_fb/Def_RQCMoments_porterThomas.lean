@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_57.hex_fb.Def_RQCMoments_porterThomas
 -- name    : RQCMoments_porterThomas
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T04:08:06.767203+00:00
 -- url     : https://prove2.me/theorems/57fb67b2-f95c-4a68-ba69-7a48c25567f2
 -- title:

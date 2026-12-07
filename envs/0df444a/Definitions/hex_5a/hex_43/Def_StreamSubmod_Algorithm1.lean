@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5a.hex_43.Def_StreamSubmod_Algorithm1
 -- name    : StreamSubmod_Algorithm1
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:26:04.477571+00:00
 -- url     : https://prove2.me/theorems/5a4393a0-31c6-424c-b276-94f577b47d32
 -- title:

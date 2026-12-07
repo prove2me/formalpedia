@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a5.hex_df.Def_IPMJumpLB_IsJump
 -- name    : IPMJumpLB_IsJump
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:32:25.12341+00:00
 -- url     : https://prove2.me/theorems/a5df5910-caaf-4dff-adf9-39958377cb0c
 -- title:

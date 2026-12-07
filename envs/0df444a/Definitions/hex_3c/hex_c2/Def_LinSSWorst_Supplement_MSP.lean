@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3c.hex_c2.Def_LinSSWorst_Supplement_MSP
 -- name    : LinSSWorst_Supplement_MSP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T12:46:04.797781+00:00
 -- url     : https://prove2.me/theorems/3cc25a4b-925a-4522-84f0-5dfe8cc6afe5
 -- title:

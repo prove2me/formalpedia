@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_09.hex_3b.Thm_CubicProductLB_lemma_9
 -- name    : CubicProductLB.lemma_9
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:17:49.101032+00:00
 -- url     : https://prove2.me/theorems/093b703c-bd41-4875-9e3f-1dde7f4f4115
 -- title:

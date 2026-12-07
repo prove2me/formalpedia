@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a0.hex_32.Def_NashOrTriangle_IsPayoff
 -- name    : NashOrTriangle_IsPayoff
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T21:43:25.445267+00:00
 -- url     : https://prove2.me/theorems/a0323464-43d9-4d07-8526-ec7db562da52
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f8.hex_29.Def_QuasiStrictNE_labelsQ
 -- name    : QuasiStrictNE_labelsQ
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T13:08:17.588205+00:00
 -- url     : https://prove2.me/theorems/f829999f-b48a-4c1a-b26a-9b3314836997
 -- title:

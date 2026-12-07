@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_04.hex_55.Def_FasterPrimeEnum_RunsWithin
 -- name    : FasterPrimeEnum_RunsWithin
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T10:37:57.983884+00:00
 -- url     : https://prove2.me/theorems/04557406-b202-40e0-8d0d-30854c69e33a
 -- title:

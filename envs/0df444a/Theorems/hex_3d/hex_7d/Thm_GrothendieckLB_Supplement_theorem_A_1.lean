@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3d.hex_7d.Thm_GrothendieckLB_Supplement_theorem_A_1
 -- name    : GrothendieckLB.Supplement.theorem_A_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T14:44:28.09548+00:00
 -- url     : https://prove2.me/theorems/3d7de157-6050-4271-8fc0-657a24e9e050
 -- title:

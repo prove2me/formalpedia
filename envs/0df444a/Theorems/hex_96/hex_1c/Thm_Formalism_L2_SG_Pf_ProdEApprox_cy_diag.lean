@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_1c.Thm_Formalism_L2_SG_Pf_ProdEApprox_cy_diag
 -- name    : Formalism.L2.SG.Pf.ProdEApprox.cy_diag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:21:33.590031+00:00
 -- url     : https://prove2.me/theorems/961c891a-38a5-5394-ad68-9a67a25b1211

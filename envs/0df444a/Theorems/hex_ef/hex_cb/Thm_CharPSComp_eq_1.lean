@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ef.hex_cb.Thm_CharPSComp_eq_1
 -- name    : CharPSComp.eq_1
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-06T13:08:22.399446+00:00
 -- url     : https://prove2.me/theorems/efcb3838-656a-441b-bfae-ec9927e9dc74
 -- title:

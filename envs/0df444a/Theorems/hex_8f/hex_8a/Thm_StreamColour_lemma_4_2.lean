@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8f.hex_8a.Thm_StreamColour_lemma_4_2
 -- name    : StreamColour.lemma_4_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:52:56.731876+00:00
 -- url     : https://prove2.me/theorems/8f8a4182-3520-47c8-a3e3-1e3d0fe1b16b
 -- title:

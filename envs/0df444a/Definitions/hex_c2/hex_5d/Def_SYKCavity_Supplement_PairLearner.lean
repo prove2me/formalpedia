@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c2.hex_5d.Def_SYKCavity_Supplement_PairLearner
 -- name    : SYKCavity_Supplement_PairLearner
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T14:46:04.134611+00:00
 -- url     : https://prove2.me/theorems/c25d048e-e303-4089-b943-e8a05e39e085
 -- title:

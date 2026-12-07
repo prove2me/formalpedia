@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_95.Thm_GlobalTheory_FamCont_cM_expFam_zero
 -- name    : GlobalTheory.FamCont.cM_expFam_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T20:14:59.566277+00:00
 -- url     : https://prove2.me/theorems/5f95654a-4ff5-54a9-b996-4407bd0e9463

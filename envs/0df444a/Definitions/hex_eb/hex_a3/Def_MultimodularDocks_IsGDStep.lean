@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_eb.hex_a3.Def_MultimodularDocks_IsGDStep
 -- name    : MultimodularDocks_IsGDStep
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:37:56.086159+00:00
 -- url     : https://prove2.me/theorems/eba36c2f-b7ac-4438-971e-0b10b00ddebb
 -- title:

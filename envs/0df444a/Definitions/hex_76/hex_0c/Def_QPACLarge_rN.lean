@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_76.hex_0c.Def_QPACLarge_rN
 -- name    : QPACLarge_rN
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:05:25.842891+00:00
 -- url     : https://prove2.me/theorems/760cd113-d69e-46f1-ad46-e30c7aede941
 -- title:

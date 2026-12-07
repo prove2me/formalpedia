@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6f.hex_44.Thm_BoundEntPPT_two_qubit_separable_of_ppt
 -- name    : BoundEntPPT.two_qubit_separable_of_ppt
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:24:47.454623+00:00
 -- url     : https://prove2.me/theorems/6f44df67-3b37-4cf9-99e4-5820b3b97152
 -- title:

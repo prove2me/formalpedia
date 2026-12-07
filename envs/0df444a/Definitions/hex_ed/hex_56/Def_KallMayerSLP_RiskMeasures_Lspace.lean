@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ed.hex_56.Def_KallMayerSLP_RiskMeasures_Lspace
 -- name    : KallMayerSLP_RiskMeasures_Lspace
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:40:04.869+00:00
 -- url     : https://prove2.me/theorems/ed56c97a-5804-4a41-8ffa-cd0d1fc9342f
 -- title:

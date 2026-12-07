@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9f.hex_bb.Def_JencovaRenyi_infNorm
 -- name    : JencovaRenyi_infNorm
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:41:26.222018+00:00
 -- url     : https://prove2.me/theorems/9fbbce91-a9c7-4eac-a6c7-9e614e12292c
 -- title:

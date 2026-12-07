@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9a.hex_02.Thm_MatroidSensOracle_theorem_5_5
 -- name    : MatroidSensOracle.theorem_5_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:51:31.530471+00:00
 -- url     : https://prove2.me/theorems/9a0295b7-7b0c-4518-bf27-92250ac1d59b
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_b6.Thm_GlobalTheory_CutAtGood_bc_all
 -- name    : GlobalTheory.CutAtGood.bc_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:30:22.020505+00:00
 -- url     : https://prove2.me/theorems/b9b68cf6-f2b4-52eb-981f-34d0195c4700

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_f4.Thm_GlobalTheory_SysW_matched_operators_theta_intertwine
 -- name    : GlobalTheory.SysW.matched_operators_theta_intertwine
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:14:53.663113+00:00
 -- url     : https://prove2.me/theorems/67f47add-ccad-586a-bad1-bb7ac7cde24d

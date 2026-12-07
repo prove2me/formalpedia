@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a0.hex_33.Def_RotationLadder_Protocol_xRot
 -- name    : RotationLadder_Protocol_xRot
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:34:35.890097+00:00
 -- url     : https://prove2.me/theorems/a0331eef-1092-4c58-94b8-0fac9b686f82
 -- title:

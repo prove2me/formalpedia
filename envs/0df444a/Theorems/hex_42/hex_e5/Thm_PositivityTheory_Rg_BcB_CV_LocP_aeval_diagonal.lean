@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_e5.Thm_PositivityTheory_Rg_BcB_CV_LocP_aeval_diagonal
 -- name    : PositivityTheory.Rg.BcB.CV.LocP.aeval_diagonal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:31:27.85646+00:00
 -- url     : https://prove2.me/theorems/42e57a99-da4b-5207-a967-7d125b668c0d

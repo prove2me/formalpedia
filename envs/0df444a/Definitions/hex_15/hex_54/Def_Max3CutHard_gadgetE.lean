@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_15.hex_54.Def_Max3CutHard_gadgetE
 -- name    : Max3CutHard_gadgetE
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:45:56.93827+00:00
 -- url     : https://prove2.me/theorems/1554e605-1355-497e-a4e9-cb680d035a20
 -- title:

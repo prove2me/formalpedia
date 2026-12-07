@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8c.hex_94.Thm_TightQLearning_bellman_facts
 -- name    : TightQLearning.bellman_facts
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:33:20.409772+00:00
 -- url     : https://prove2.me/theorems/8c948be9-6a66-4c89-a113-3ae67d39fbdf
 -- title:

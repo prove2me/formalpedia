@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_66.hex_1f.Thm_AdvMultiplayer_lemma_2
 -- name    : AdvMultiplayer.lemma_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:55:26.504336+00:00
 -- url     : https://prove2.me/theorems/661f0b41-f230-4bd9-bfa1-6481fced9c62
 -- title:

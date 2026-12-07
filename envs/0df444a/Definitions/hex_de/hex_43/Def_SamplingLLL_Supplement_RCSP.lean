@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_de.hex_43.Def_SamplingLLL_Supplement_RCSP
 -- name    : SamplingLLL_Supplement_RCSP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-22T04:47:04.479068+00:00
 -- url     : https://prove2.me/theorems/de435e03-be64-4454-9669-b3286873e0e8
 -- title:

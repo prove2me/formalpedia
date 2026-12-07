@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_82.hex_39.Def_RSSubspaceDesign_Supplement_IsCurveDecodable
 -- name    : RSSubspaceDesign_Supplement_IsCurveDecodable
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T20:35:35.434844+00:00
 -- url     : https://prove2.me/theorems/823939fc-9d7d-4fec-ac4c-8fedb6ae45e6
 -- title:

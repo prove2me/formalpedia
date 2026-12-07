@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9b.hex_a0.Def_ProofCryptoSynergy_PiFamily
 -- name    : ProofCryptoSynergy_PiFamily
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:06:37.510786+00:00
 -- url     : https://prove2.me/theorems/9ba03e72-cd92-4a7d-ad0d-c41ac7f1c8ca
 -- title:

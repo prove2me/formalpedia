@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_31.Thm_FunctorialResolution_EmbeddedResolution_isBoundaryDivisorReduction_divisorFamily_canonicalAlgorithmRules
 -- name    : FunctorialResolution.EmbeddedResolution.isBoundaryDivisorReduction_divisorFamily_canonicalAlgorithmRules
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T18:17:06.907213+00:00
 -- url     : https://prove2.me/theorems/3c31c266-b83f-550d-aa78-247f3a6a3d68

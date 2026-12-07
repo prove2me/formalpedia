@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_76.hex_f5.Thm_FirstChoiceDesign_case_2b_closure
 -- name    : FirstChoiceDesign.case_2b_closure
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:26:55.802445+00:00
 -- url     : https://prove2.me/theorems/76f51918-e985-4298-bdc4-8da6f4d31504
 -- title:

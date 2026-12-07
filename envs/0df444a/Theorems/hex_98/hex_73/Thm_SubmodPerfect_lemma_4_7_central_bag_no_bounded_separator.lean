@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_98.hex_73.Thm_SubmodPerfect_lemma_4_7_central_bag_no_bounded_separator
 -- name    : SubmodPerfect.lemma_4_7_central_bag_no_bounded_separator
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T07:52:12.954347+00:00
 -- url     : https://prove2.me/theorems/9873372d-2ca5-4086-96b4-6f92edfa0466
 -- title:

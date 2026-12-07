@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_dd.hex_4f.Thm_QuantumKtSoI_Supplement_theorem_D_45
 -- name    : QuantumKtSoI.Supplement.theorem_D_45
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-22T04:54:57.20251+00:00
 -- url     : https://prove2.me/theorems/dd4f9b1b-58ab-4c1a-a04e-6990fbfa3a97
 -- title:

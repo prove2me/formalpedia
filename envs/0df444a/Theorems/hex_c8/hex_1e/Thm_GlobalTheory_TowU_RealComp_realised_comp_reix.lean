@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_1e.Thm_GlobalTheory_TowU_RealComp_realised_comp_reix
 -- name    : GlobalTheory.TowU.RealComp.realised_comp_reix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:10:07.232381+00:00
 -- url     : https://prove2.me/theorems/c81e4c24-6e32-5c2d-bf55-f09afd43a2f5

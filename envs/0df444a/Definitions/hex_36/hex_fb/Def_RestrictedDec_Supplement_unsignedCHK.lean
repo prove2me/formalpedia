@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_36.hex_fb.Def_RestrictedDec_Supplement_unsignedCHK
 -- name    : RestrictedDec_Supplement_unsignedCHK
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T13:29:59.938937+00:00
 -- url     : https://prove2.me/theorems/36fb91fa-f474-4812-a0a9-a7db005cc526
 -- title:

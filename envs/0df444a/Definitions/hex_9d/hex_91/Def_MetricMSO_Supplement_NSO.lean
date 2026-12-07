@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9d.hex_91.Def_MetricMSO_Supplement_NSO
 -- name    : MetricMSO_Supplement_NSO
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:58:42.880245+00:00
 -- url     : https://prove2.me/theorems/9d91b9d9-09a8-4ed9-a0d9-de4dc584df5c
 -- title:

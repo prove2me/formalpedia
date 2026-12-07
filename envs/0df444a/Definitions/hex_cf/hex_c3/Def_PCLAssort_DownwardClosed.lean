@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cf.hex_c3.Def_PCLAssort_DownwardClosed
 -- name    : PCLAssort_DownwardClosed
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:17:33.412855+00:00
 -- url     : https://prove2.me/theorems/cfc301cf-89d1-4e9a-9433-14afeefafa47
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_32.Thm_GlobalTheory_Core_Rk_IP_Model_exists_isSphCoef_one
 -- name    : GlobalTheory.Core.Rk.IP.Model.exists_isSphCoef_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:39:40.612755+00:00
 -- url     : https://prove2.me/theorems/ff322543-f06b-50a7-aa73-98c2cec467f9

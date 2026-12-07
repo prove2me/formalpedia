@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_74.hex_20.Def_DecDynMatch_Supplement_SCPCParams
 -- name    : DecDynMatch_Supplement_SCPCParams
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:25:18.411778+00:00
 -- url     : https://prove2.me/theorems/74208aa4-ee46-4931-bde1-6ada959d3cd6
 -- title:

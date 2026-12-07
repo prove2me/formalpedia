@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2c.hex_d6.Def_RouzeFranca_LearnGibbs_maxEntObjective
 -- name    : RouzeFranca_LearnGibbs_maxEntObjective
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:46:43.276366+00:00
 -- url     : https://prove2.me/theorems/2cd62ea9-89df-44b2-8c94-fbec5b656415
 -- title:

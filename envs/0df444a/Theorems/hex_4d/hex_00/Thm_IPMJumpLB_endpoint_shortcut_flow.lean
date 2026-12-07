@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4d.hex_00.Thm_IPMJumpLB_endpoint_shortcut_flow
 -- name    : IPMJumpLB.endpoint_shortcut_flow
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:32:10.317206+00:00
 -- url     : https://prove2.me/theorems/4d009672-9828-4c2d-a20f-d50e306702bd
 -- title:

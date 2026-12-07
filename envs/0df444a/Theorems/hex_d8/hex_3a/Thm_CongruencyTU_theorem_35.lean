@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d8.hex_3a.Thm_CongruencyTU_theorem_35
 -- name    : CongruencyTU.theorem_35
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:44:58.582722+00:00
 -- url     : https://prove2.me/theorems/d83aa50b-c778-4cec-a3cb-19483eb6fc04
 -- title:

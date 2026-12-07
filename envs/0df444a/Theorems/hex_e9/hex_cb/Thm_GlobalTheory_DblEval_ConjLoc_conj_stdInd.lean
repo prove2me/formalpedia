@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_cb.Thm_GlobalTheory_DblEval_ConjLoc_conj_stdInd
 -- name    : GlobalTheory.DblEval.ConjLoc.conj_stdInd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:28:03.164551+00:00
 -- url     : https://prove2.me/theorems/e9cbb52f-e8dc-5558-8cd2-48843373605e

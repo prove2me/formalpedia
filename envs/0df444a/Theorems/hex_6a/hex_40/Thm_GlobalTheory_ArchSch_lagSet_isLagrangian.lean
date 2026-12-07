@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_40.Thm_GlobalTheory_ArchSch_lagSet_isLagrangian
 -- name    : GlobalTheory.ArchSch.lagSet_isLagrangian
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:46:18.461806+00:00
 -- url     : https://prove2.me/theorems/6a406014-2302-5791-94f9-5802faab8cc3

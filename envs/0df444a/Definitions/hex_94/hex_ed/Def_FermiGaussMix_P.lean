@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_94.hex_ed.Def_FermiGaussMix_P
 -- name    : FermiGaussMix_P
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:57:36.239384+00:00
 -- url     : https://prove2.me/theorems/94edb2d5-7d5a-4f9a-8261-5e4e54bbb2a4
 -- title:

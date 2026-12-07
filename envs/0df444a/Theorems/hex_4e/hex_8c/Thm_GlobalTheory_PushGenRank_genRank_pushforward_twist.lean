@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_8c.Thm_GlobalTheory_PushGenRank_genRank_pushforward_twist
 -- name    : GlobalTheory.PushGenRank.genRank_pushforward_twist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:52:33.531307+00:00
 -- url     : https://prove2.me/theorems/4e8c0229-78ce-5bd0-b6e2-822984148564

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_10.hex_47.Def_BalancedKneser_nbhdComplex
 -- name    : BalancedKneser_nbhdComplex
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:44:20.273331+00:00
 -- url     : https://prove2.me/theorems/1047481f-f515-4ec3-b73a-9343a2cd9ad4
 -- title:

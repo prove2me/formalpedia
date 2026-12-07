@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_e0.Thm_GlobalTheory_HorFrame_exists_deform_of_comb
 -- name    : GlobalTheory.HorFrame.exists_deform_of_comb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T07:17:55.75609+00:00
 -- url     : https://prove2.me/theorems/5ae09b3e-e643-5ea5-85e8-d520928e880f

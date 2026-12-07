@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_03.hex_a7.Thm_DecodablePOMDP_Supplement_theorem_7
 -- name    : DecodablePOMDP.Supplement.theorem_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:46:51.342051+00:00
 -- url     : https://prove2.me/theorems/03a7f24a-d2ba-4ad9-84ad-438a2848209a
 -- title:

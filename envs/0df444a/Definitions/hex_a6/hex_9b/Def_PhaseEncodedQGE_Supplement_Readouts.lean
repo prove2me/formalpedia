@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a6.hex_9b.Def_PhaseEncodedQGE_Supplement_Readouts
 -- name    : PhaseEncodedQGE_Supplement_Readouts
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T10:29:48.686206+00:00
 -- url     : https://prove2.me/theorems/a69b1914-82f2-471b-bf07-9c81f5fd94b0
 -- title:

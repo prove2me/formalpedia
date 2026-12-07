@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_5f.Thm_GlobalTheory_KFourier_rder_real_linear
 -- name    : GlobalTheory.KFourier.rder_real_linear
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T19:52:55.776712+00:00
 -- url     : https://prove2.me/theorems/fb5f13de-7acf-5d5f-8cb6-5a224a1ae2f4

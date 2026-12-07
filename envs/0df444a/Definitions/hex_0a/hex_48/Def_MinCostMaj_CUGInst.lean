@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0a.hex_48.Def_MinCostMaj_CUGInst
 -- name    : MinCostMaj_CUGInst
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T06:04:49.610192+00:00
 -- url     : https://prove2.me/theorems/0a4800b7-bba2-4145-a1c9-fb7c52ab8e0c
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_56.hex_4b.Def_BaconThesis_Stability_rate
 -- name    : BaconThesis_Stability_rate
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:59:02.027625+00:00
 -- url     : https://prove2.me/theorems/564bf74c-aead-4c35-817f-5b48aa8b37ea
 -- title:

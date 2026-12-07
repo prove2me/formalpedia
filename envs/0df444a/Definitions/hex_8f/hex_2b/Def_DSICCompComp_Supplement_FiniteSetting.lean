@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8f.hex_2b.Def_DSICCompComp_Supplement_FiniteSetting
 -- name    : DSICCompComp_Supplement_FiniteSetting
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T14:23:08.289401+00:00
 -- url     : https://prove2.me/theorems/8f2bbd83-ff12-45f4-bd4d-27e028c78fcd
 -- title:

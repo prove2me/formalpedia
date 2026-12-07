@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_02.hex_29.Thm_KMPMixing_Supplement_theorem_B_7
 -- name    : KMPMixing.Supplement.theorem_B_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:57:37.918251+00:00
 -- url     : https://prove2.me/theorems/0229e944-da0e-4ddf-8a67-5c443d717bf3
 -- title:

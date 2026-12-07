@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_56.Thm_GlobalTheory_ArchUniq_SchrTransport_coords
 -- name    : GlobalTheory.ArchUniq.SchrTransport.coords
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:26:03.854523+00:00
 -- url     : https://prove2.me/theorems/2156d02c-370a-5b3e-995d-553ffc78ca6f

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1f.hex_1a.Thm_StabTestMem_badPrefix_prob_ge_half
 -- name    : StabTestMem.badPrefix_prob_ge_half
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:15:26.117199+00:00
 -- url     : https://prove2.me/theorems/1f1a4c9c-70c0-4a95-ba6f-9aa23250ea93
 -- title:

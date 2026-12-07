@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_0c.hex_fa.Thm_DynOracleConn_prob_not_E
 -- name    : DynOracleConn.prob_not_E
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:52:45.941196+00:00
 -- url     : https://prove2.me/theorems/0cfa3960-1a76-4fc8-a268-11aed4b66599
 -- title:

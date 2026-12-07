@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_70.hex_76.Def_DSICCompComp_Supplement_dsicSlack
 -- name    : DSICCompComp_Supplement_dsicSlack
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T14:25:26.916599+00:00
 -- url     : https://prove2.me/theorems/7076b255-44bb-48ab-b4b8-5a7514318d12
 -- title:

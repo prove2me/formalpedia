@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_30.hex_b3.Thm_SelfGuidedALP_proposition_EC_2
 -- name    : SelfGuidedALP.proposition_EC_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:29:32.670487+00:00
 -- url     : https://prove2.me/theorems/30b30815-7332-4e19-accb-3a59e628a428
 -- title:

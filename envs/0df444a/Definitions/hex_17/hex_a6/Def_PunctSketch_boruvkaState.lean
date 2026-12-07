@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_17.hex_a6.Def_PunctSketch_boruvkaState
 -- name    : PunctSketch_boruvkaState
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:44:32.839658+00:00
 -- url     : https://prove2.me/theorems/17a616da-ffca-45a5-adaf-f6774ecdd5f2
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_60.Thm_GlobalTheory_T_skewHermitianLattice_splitPlace_components_dual
 -- name    : GlobalTheory.T.skewHermitianLattice_splitPlace_components_dual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T21:16:36.296333+00:00
 -- url     : https://prove2.me/theorems/b66009f2-4b5f-5264-836a-e38f725418dd

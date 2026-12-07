@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_41.hex_14.Def_BrionAntiAffine_IsTorus
 -- name    : BrionAntiAffine_IsTorus
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:33:42.752733+00:00
 -- url     : https://prove2.me/theorems/41143349-0b8b-48a1-841b-426ea62a9558
 -- title:

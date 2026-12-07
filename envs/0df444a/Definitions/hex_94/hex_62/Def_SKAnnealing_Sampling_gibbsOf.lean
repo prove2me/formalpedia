@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_94.hex_62.Def_SKAnnealing_Sampling_gibbsOf
 -- name    : SKAnnealing_Sampling_gibbsOf
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:14:22.785903+00:00
 -- url     : https://prove2.me/theorems/94628c0f-7500-4733-aed0-14d0a3a94b92
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_19.hex_77.Def_BrownianEnergyRep_AbstractWienerSpace
 -- name    : BrownianEnergyRep_AbstractWienerSpace
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T07:00:31.555255+00:00
 -- url     : https://prove2.me/theorems/1977dae7-f05c-43a0-a82e-d07abb20c061
 -- title:

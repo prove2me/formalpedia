@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b0.hex_f3.Thm_ByzSigT_lemma_4_23
 -- name    : ByzSigT.lemma_4_23
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:01:06.708192+00:00
 -- url     : https://prove2.me/theorems/b0f38454-b08c-4330-9440-6de1e9298b24
 -- title:

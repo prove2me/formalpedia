@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_51.hex_e3.Def_ExpConMinimax_Vec
 -- name    : ExpConMinimax_Vec
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:49:44.389482+00:00
 -- url     : https://prove2.me/theorems/51e33692-7b1d-4f58-9673-0736b79d620d
 -- title:

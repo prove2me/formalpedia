@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_25.hex_ca.Def_ContPatrol_MetricGraph_independentAttack
 -- name    : ContPatrol_MetricGraph_independentAttack
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:13:11.681+00:00
 -- url     : https://prove2.me/theorems/25ca36e5-b5a5-4f7b-bd17-af821d3ee9da
 -- title:

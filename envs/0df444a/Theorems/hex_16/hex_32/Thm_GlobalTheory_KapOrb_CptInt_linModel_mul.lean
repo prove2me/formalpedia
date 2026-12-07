@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_32.Thm_GlobalTheory_KapOrb_CptInt_linModel_mul
 -- name    : GlobalTheory.KapOrb.CptInt.linModel_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:41:24.840806+00:00
 -- url     : https://prove2.me/theorems/1632d874-7f2d-51ea-b3fe-02002e7ffa83

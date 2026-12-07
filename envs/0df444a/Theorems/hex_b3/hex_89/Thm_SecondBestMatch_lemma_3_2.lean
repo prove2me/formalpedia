@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b3.hex_89.Thm_SecondBestMatch_lemma_3_2
 -- name    : SecondBestMatch.lemma_3_2
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:21:10.474119+00:00
 -- url     : https://prove2.me/theorems/b38950d8-4c20-4b98-8345-3619536b7f53
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_9d.Thm_GlobalTheory_SeriesTie_ActProof_evW_rho
 -- name    : GlobalTheory.SeriesTie.ActProof.evW_rho
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:57:25.963382+00:00
 -- url     : https://prove2.me/theorems/679d17d1-4c2b-5a52-996a-f51e01045af0

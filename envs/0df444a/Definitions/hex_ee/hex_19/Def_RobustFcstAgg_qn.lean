@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ee.hex_19.Def_RobustFcstAgg_qn
 -- name    : RobustFcstAgg_qn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:43:27.60929+00:00
 -- url     : https://prove2.me/theorems/ee19497d-2011-4c7b-9390-d26d78d02c44
 -- title:

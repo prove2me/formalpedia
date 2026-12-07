@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_cc.hex_ea.Thm_MFHeisGibbs_lemma_13
 -- name    : MFHeisGibbs.lemma_13
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:57:29.126936+00:00
 -- url     : https://prove2.me/theorems/cceab5c9-4528-4573-bdd1-688742d3887e
 -- title:

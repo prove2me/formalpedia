@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5e.hex_43.Thm_SharpConsist_eq_5_3
 -- name    : SharpConsist.eq_5_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:10:56.846426+00:00
 -- url     : https://prove2.me/theorems/5e430e50-741e-439c-9545-359125e93339
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7c.hex_11.Def_KnodelPrimeCordial_cyc
 -- name    : KnodelPrimeCordial_cyc
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-12T05:59:09.782198+00:00
 -- url     : https://prove2.me/theorems/7c110b77-e99c-476a-b869-31f6fe19c51d
 -- title:

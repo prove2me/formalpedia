@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4f.hex_d4.Def_HOTrap_HolderClass
 -- name    : HOTrap_HolderClass
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:45:56.946456+00:00
 -- url     : https://prove2.me/theorems/4fd4a9c3-991c-4b6d-9528-c373aabd7cf8
 -- title:

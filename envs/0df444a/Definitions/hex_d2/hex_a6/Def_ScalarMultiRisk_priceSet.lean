@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d2.hex_a6.Def_ScalarMultiRisk_priceSet
 -- name    : ScalarMultiRisk_priceSet
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:18:51.627445+00:00
 -- url     : https://prove2.me/theorems/d2a64c96-58fb-4a85-a713-52ee5a43a379
 -- title:

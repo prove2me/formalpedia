@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ae.hex_bc.Thm_BlockLewisIPM_lemma_38
 -- name    : BlockLewisIPM.lemma_38
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:52:31.961989+00:00
 -- url     : https://prove2.me/theorems/aebcd9e4-36c4-4563-b087-cc89c406bc26
 -- title:

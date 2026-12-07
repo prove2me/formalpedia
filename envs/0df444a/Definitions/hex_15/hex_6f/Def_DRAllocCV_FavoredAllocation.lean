@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_15.hex_6f.Def_DRAllocCV_FavoredAllocation
 -- name    : DRAllocCV_FavoredAllocation
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:12:12.721536+00:00
 -- url     : https://prove2.me/theorems/156f4194-e84e-4391-a5e6-8dd3dba761e1
 -- title:

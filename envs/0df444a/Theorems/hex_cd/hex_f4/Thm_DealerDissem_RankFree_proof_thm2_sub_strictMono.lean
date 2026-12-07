@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_f4.Thm_DealerDissem_RankFree_proof_thm2_sub_strictMono
 -- name    : DealerDissem.RankFree.proof_thm2_sub_strictMono
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-21T05:02:21.115752+00:00
 -- url     : https://prove2.me/theorems/cdf4743f-aa5b-42ac-a445-32c019f48a85

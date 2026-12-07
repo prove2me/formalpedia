@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b3.hex_23.Def_BaconThesis_Commutant_blockA
 -- name    : BaconThesis_Commutant_blockA
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T16:36:39.692782+00:00
 -- url     : https://prove2.me/theorems/b3237351-ed36-4391-8c27-8200274658e5
 -- title:

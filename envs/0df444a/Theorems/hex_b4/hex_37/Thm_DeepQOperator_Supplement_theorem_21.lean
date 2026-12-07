@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b4.hex_37.Thm_DeepQOperator_Supplement_theorem_21
 -- name    : DeepQOperator.Supplement.theorem_21
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T13:48:09.287498+00:00
 -- url     : https://prove2.me/theorems/b4370b1b-53a3-4a8c-bfcc-fca7b6bfccfb
 -- title:

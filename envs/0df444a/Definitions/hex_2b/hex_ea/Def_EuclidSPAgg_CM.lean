@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2b.hex_ea.Def_EuclidSPAgg_CM
 -- name    : EuclidSPAgg_CM
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:41:37.851991+00:00
 -- url     : https://prove2.me/theorems/2beac430-4b19-4fa9-a3aa-e52625cfda78
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_37.Thm_GlobalTheory_HeisFlip_symp_bar
 -- name    : GlobalTheory.HeisFlip.symp_bar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:08:20.841655+00:00
 -- url     : https://prove2.me/theorems/8237dc88-7853-55e7-8619-3cb63351e17f

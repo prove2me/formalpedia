@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b2.hex_ea.Def_StaticProphetSec_poisE
 -- name    : StaticProphetSec_poisE
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:09:20.537379+00:00
 -- url     : https://prove2.me/theorems/b2ea36a8-b94c-406f-8f38-317a4a93a72a
 -- title:

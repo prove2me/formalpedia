@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d3.hex_7b.Def_OrderedExperts_massCC
 -- name    : OrderedExperts_massCC
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:32:40.105247+00:00
 -- url     : https://prove2.me/theorems/d37ba3d8-aa46-40bb-8334-d0b0e45e646f
 -- title:

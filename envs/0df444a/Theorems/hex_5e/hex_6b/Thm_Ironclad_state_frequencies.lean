@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5e.hex_6b.Thm_Ironclad_state_frequencies
 -- name    : Ironclad.state_frequencies
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:26:23.538946+00:00
 -- url     : https://prove2.me/theorems/5e6b1cac-14f5-4437-97e3-4c9554ae6be3
 -- title:

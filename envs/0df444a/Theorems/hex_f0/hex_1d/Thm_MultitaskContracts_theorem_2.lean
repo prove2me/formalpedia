@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f0.hex_1d.Thm_MultitaskContracts_theorem_2
 -- name    : MultitaskContracts.theorem_2
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T22:34:00.647452+00:00
 -- url     : https://prove2.me/theorems/f01da088-7e4c-4e6a-baed-dd37281b1044
 -- title:

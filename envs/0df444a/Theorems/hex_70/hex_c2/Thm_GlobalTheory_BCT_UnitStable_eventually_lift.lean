@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_c2.Thm_GlobalTheory_BCT_UnitStable_eventually_lift
 -- name    : GlobalTheory.BCT.UnitStable.eventually_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:21:46.600027+00:00
 -- url     : https://prove2.me/theorems/70c299e8-5837-57f8-a810-682d85641efa

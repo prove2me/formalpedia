@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_46.hex_de.Def_VertexSampleCSP_radAvg
 -- name    : VertexSampleCSP_radAvg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T15:53:28.778465+00:00
 -- url     : https://prove2.me/theorems/46de09f0-b518-42ca-9138-91ae57c26682
 -- title:

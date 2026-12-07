@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_39.hex_04.Def_NondualOpt_Vmax
 -- name    : NondualOpt_Vmax
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:00:55.02877+00:00
 -- url     : https://prove2.me/theorems/3904f1bb-795a-4c92-af64-e91e872a7f7c
 -- title:

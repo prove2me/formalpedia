@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5c.hex_db.Def_TTTSampling_alg3Path
 -- name    : TTTSampling_alg3Path
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:40:58.914195+00:00
 -- url     : https://prove2.me/theorems/5cdb1f33-c2c1-4477-a08e-0895d8ba5124
 -- title:

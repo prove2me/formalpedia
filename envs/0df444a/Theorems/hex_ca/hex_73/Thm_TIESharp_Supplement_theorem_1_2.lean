@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ca.hex_73.Thm_TIESharp_Supplement_theorem_1_2
 -- name    : TIESharp.Supplement.theorem_1_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:56:26.548527+00:00
 -- url     : https://prove2.me/theorems/ca7345cd-b06e-4eec-80eb-fa1a58e6302a
 -- title:

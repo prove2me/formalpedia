@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_15.Thm_GlobalTheory_T_exists_hyperbolicPlane_split_hermitianLatticeSpace
 -- name    : GlobalTheory.T.exists_hyperbolicPlane_split_hermitianLatticeSpace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:07:34.062626+00:00
 -- url     : https://prove2.me/theorems/41155348-0d6e-525c-9085-0402b9b63e95

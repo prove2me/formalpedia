@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_f0.Thm_Gp91_GlobalTheory_T_tensor_moment_transfer
 -- name    : Gp91.GlobalTheory.T.tensor_moment_transfer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:50:10.409407+00:00
 -- url     : https://prove2.me/theorems/66f02a0f-861e-568a-95fe-3626a751167b

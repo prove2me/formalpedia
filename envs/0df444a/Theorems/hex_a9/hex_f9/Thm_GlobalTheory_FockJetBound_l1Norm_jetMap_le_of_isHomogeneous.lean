@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_f9.Thm_GlobalTheory_FockJetBound_l1Norm_jetMap_le_of_isHomogeneous
 -- name    : GlobalTheory.FockJetBound.l1Norm_jetMap_le_of_isHomogeneous
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:33:55.327245+00:00
 -- url     : https://prove2.me/theorems/a9f9a0c5-a8af-5325-940e-bec0b950eda5

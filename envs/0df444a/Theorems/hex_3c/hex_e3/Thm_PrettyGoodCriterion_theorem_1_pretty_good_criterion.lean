@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3c.hex_e3.Thm_PrettyGoodCriterion_theorem_1_pretty_good_criterion
 -- name    : PrettyGoodCriterion.theorem_1_pretty_good_criterion
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T08:40:43.306915+00:00
 -- url     : https://prove2.me/theorems/3ce34a25-ab03-4edb-85e2-1b5c563bbe78
 -- title:

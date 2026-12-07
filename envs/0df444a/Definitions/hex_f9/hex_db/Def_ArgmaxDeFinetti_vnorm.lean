@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f9.hex_db.Def_ArgmaxDeFinetti_vnorm
 -- name    : ArgmaxDeFinetti_vnorm
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:39:14.505052+00:00
 -- url     : https://prove2.me/theorems/f9dbb556-024c-4f59-b33b-aae03c5c6d5d
 -- title:

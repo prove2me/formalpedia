@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ae.hex_0a.Def_DepthOneQExp_cnotU
 -- name    : DepthOneQExp_cnotU
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T02:49:55.55934+00:00
 -- url     : https://prove2.me/theorems/ae0a8396-1d08-4fad-a998-699eab70848c
 -- title:

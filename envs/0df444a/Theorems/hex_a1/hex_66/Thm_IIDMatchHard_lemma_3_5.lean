@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a1.hex_66.Thm_IIDMatchHard_lemma_3_5
 -- name    : IIDMatchHard.lemma_3_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T08:07:04.358326+00:00
 -- url     : https://prove2.me/theorems/a166d78f-2d01-48b0-89e4-1c39a93202b5
 -- title:

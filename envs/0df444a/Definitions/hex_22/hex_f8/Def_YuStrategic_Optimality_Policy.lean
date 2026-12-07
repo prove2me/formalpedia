@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_22.hex_f8.Def_YuStrategic_Optimality_Policy
 -- name    : YuStrategic_Optimality_Policy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:23:00.004008+00:00
 -- url     : https://prove2.me/theorems/22f801bb-22fb-4318-8394-2bca6ac4119e
 -- title:

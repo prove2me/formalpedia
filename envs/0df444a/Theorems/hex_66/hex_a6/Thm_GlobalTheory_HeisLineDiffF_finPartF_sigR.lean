@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_a6.Thm_GlobalTheory_HeisLineDiffF_finPartF_sigR
 -- name    : GlobalTheory.HeisLineDiffF.finPartF_sigR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:39:50.953482+00:00
 -- url     : https://prove2.me/theorems/66a64ee1-2552-5d69-97df-5149ae5395ba

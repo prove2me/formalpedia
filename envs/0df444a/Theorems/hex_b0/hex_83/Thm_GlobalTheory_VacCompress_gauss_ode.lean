@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_83.Thm_GlobalTheory_VacCompress_gauss_ode
 -- name    : GlobalTheory.VacCompress.gauss_ode
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:24:38.549234+00:00
 -- url     : https://prove2.me/theorems/b08331ac-aced-5eda-a3ac-596774fc8db1

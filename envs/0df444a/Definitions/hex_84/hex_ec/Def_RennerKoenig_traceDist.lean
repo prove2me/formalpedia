@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_84.hex_ec.Def_RennerKoenig_traceDist
 -- name    : RennerKoenig_traceDist
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:44:19.863129+00:00
 -- url     : https://prove2.me/theorems/84ec2aeb-0b5f-4013-a681-57575990f4f5
 -- title:

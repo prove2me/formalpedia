@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2f.hex_18.Thm_ChurnServiceMode_theorem_1
 -- name    : ChurnServiceMode.theorem_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:53:52.947113+00:00
 -- url     : https://prove2.me/theorems/2f18b84b-7634-45aa-be79-73b68eb11ef8
 -- title:

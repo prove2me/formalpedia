@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_79.Thm_GlobalTheory_LeviK_lev_unitary
 -- name    : GlobalTheory.LeviK.lev_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:43:03.067541+00:00
 -- url     : https://prove2.me/theorems/f279e6f9-515a-5e47-a98d-3e88910b648f

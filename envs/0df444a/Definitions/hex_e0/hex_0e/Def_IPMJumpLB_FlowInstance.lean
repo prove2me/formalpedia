@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e0.hex_0e.Def_IPMJumpLB_FlowInstance
 -- name    : IPMJumpLB_FlowInstance
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:28:23.966226+00:00
 -- url     : https://prove2.me/theorems/e00e0d7b-66f4-4a13-bbf1-006173605bf2
 -- title:

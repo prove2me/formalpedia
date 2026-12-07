@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_80.hex_6f.Thm_DivQuotient_ec1_bcd
 -- name    : DivQuotient.ec1_bcd
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T07:53:57.365533+00:00
 -- url     : https://prove2.me/theorems/806ffd09-02c5-40ab-962a-dd639a895d3c
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7f.hex_4e.Def_DualRCD_HasQuadraticGrowthOn
 -- name    : DualRCD_HasQuadraticGrowthOn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:49:37.518542+00:00
 -- url     : https://prove2.me/theorems/7f4e0013-f4d7-421e-9ace-0173fb242d45
 -- title:

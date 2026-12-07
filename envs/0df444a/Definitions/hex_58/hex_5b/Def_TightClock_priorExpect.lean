@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_58.hex_5b.Def_TightClock_priorExpect
 -- name    : TightClock_priorExpect
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T04:43:00.827439+00:00
 -- url     : https://prove2.me/theorems/585ba55c-dd03-4371-898e-d08dba481714
 -- title:

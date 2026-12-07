@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1d.hex_c1.Def_UncrowdedColoring_IsLipschitzTrials
 -- name    : UncrowdedColoring_IsLipschitzTrials
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:10:31.462483+00:00
 -- url     : https://prove2.me/theorems/1dc12289-3237-4621-b060-adcfdb2ae53b
 -- title:

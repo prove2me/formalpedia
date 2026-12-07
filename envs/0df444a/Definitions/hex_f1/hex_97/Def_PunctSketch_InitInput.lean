@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f1.hex_97.Def_PunctSketch_InitInput
 -- name    : PunctSketch_InitInput
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:42:36.419027+00:00
 -- url     : https://prove2.me/theorems/f1973d17-b465-419f-aa65-541c9ccbf757
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_cb.hex_3c.Thm_StrategyproofMultidim_utility_nonneg
 -- name    : StrategyproofMultidim.utility_nonneg
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:14:40.917693+00:00
 -- url     : https://prove2.me/theorems/cb3c6474-edd4-42b0-b591-bcd789f274b8
 -- title:

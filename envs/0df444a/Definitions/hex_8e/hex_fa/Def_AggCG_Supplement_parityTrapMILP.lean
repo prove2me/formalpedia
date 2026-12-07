@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8e.hex_fa.Def_AggCG_Supplement_parityTrapMILP
 -- name    : AggCG_Supplement_parityTrapMILP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T23:22:32.642352+00:00
 -- url     : https://prove2.me/theorems/8efa904e-bf36-45d6-ae4a-fed1d30a59b8
 -- title:

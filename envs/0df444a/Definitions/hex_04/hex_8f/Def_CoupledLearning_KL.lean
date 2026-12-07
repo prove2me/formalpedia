@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_04.hex_8f.Def_CoupledLearning_KL
 -- name    : CoupledLearning_KL
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:38:58.004786+00:00
 -- url     : https://prove2.me/theorems/048f8e91-e1df-41cf-9983-c8d8a03eb38d
 -- title:

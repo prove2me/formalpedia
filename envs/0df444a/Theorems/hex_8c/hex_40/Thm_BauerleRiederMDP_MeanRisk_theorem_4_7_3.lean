@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8c.hex_40.Thm_BauerleRiederMDP_MeanRisk_theorem_4_7_3
 -- name    : BauerleRiederMDP.MeanRisk.theorem_4_7_3
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:29:12.765015+00:00
 -- url     : https://prove2.me/theorems/8c40cfb2-72de-45fa-a878-520d57d45e13
 -- title:

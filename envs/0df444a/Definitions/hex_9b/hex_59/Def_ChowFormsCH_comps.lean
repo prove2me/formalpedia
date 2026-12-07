@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9b.hex_59.Def_ChowFormsCH_comps
 -- name    : ChowFormsCH_comps
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:58:30.353731+00:00
 -- url     : https://prove2.me/theorems/9b594af5-f825-4912-a108-d116098de01d
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_90.hex_00.Def_VDCyclePack_GraphInst
 -- name    : VDCyclePack_GraphInst
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T13:06:36.329278+00:00
 -- url     : https://prove2.me/theorems/900086f1-63c1-4e9e-a6ab-2675f542b564
 -- title:

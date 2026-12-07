@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_d1.Thm_GlobalTheory_ArchimedeanLineL2_archOp_lintegral_eq
 -- name    : GlobalTheory.ArchimedeanLineL2.archOp_lintegral_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:00:29.866138+00:00
 -- url     : https://prove2.me/theorems/57d1e842-551d-5e31-8f52-d11c8f61b915

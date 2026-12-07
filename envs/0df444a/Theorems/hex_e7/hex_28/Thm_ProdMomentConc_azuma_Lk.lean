@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e7.hex_28.Thm_ProdMomentConc_azuma_Lk
 -- name    : ProdMomentConc.azuma_Lk
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:13:21.924744+00:00
 -- url     : https://prove2.me/theorems/e72824c4-1e74-43c6-9ac6-01e891aea42d
 -- title:

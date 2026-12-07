@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_df.hex_91.Def_PPSLattice_Params_Valid
 -- name    : PPSLattice_Params_Valid
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T22:36:18.401365+00:00
 -- url     : https://prove2.me/theorems/df9128f9-ff12-429d-a548-53330735442f
 -- title:

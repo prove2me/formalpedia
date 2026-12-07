@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b8.hex_1a.Def_ArbSlowFP_rpsClockData
 -- name    : ArbSlowFP_rpsClockData
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:50:06.130109+00:00
 -- url     : https://prove2.me/theorems/b81ae9ca-e82a-4562-a121-5cc176a178be
 -- title:

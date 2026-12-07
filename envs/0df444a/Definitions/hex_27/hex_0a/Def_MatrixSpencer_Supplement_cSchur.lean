@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_27.hex_0a.Def_MatrixSpencer_Supplement_cSchur
 -- name    : MatrixSpencer_Supplement_cSchur
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T19:29:50.177937+00:00
 -- url     : https://prove2.me/theorems/270ab447-7316-40f2-ae38-e8b9a6ceea87
 -- title:

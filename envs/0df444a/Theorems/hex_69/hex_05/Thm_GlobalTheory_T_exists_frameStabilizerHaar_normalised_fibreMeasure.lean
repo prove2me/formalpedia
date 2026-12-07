@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_05.Thm_GlobalTheory_T_exists_frameStabilizerHaar_normalised_fibreMeasure
 -- name    : GlobalTheory.T.exists_frameStabilizerHaar_normalised_fibreMeasure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:05:57.333667+00:00
 -- url     : https://prove2.me/theorems/690581b9-98e5-546f-8239-d0113d0add9d

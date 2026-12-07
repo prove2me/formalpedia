@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_37.Thm_GlobalTheory_T_adelic_class_count_product
 -- name    : GlobalTheory.T.adelic_class_count_product
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:32:27.225719+00:00
 -- url     : https://prove2.me/theorems/f837aae8-be98-5143-908d-29d2fc3278e3

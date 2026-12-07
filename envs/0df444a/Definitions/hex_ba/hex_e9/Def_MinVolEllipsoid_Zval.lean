@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ba.hex_e9.Def_MinVolEllipsoid_Zval
 -- name    : MinVolEllipsoid_Zval
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:43:41.425846+00:00
 -- url     : https://prove2.me/theorems/bae9ad9d-35ec-45b8-91df-22500f68e1f0
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2d.hex_55.Thm_GradedReserve_theorem_3_1
 -- name    : GradedReserve.theorem_3_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:36:30.649346+00:00
 -- url     : https://prove2.me/theorems/2d553649-ecdf-4042-80cc-63da6b828347
 -- title:

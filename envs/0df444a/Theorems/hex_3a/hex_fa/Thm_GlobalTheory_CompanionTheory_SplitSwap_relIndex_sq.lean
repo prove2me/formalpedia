@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_fa.Thm_GlobalTheory_CompanionTheory_SplitSwap_relIndex_sq
 -- name    : GlobalTheory.CompanionTheory.SplitSwap.relIndex_sq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:26:05.089086+00:00
 -- url     : https://prove2.me/theorems/3afa1e56-3a66-5665-a142-dbccca73072a

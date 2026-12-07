@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_40.hex_f5.Thm_EllsbergLearning_boundary_maps
 -- name    : EllsbergLearning.boundary_maps
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T20:21:02.240053+00:00
 -- url     : https://prove2.me/theorems/40f5c389-47a9-4985-9f22-78fb3fa81d69
 -- title:

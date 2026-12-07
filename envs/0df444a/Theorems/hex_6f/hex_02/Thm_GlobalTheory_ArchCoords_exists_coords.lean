@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_02.Thm_GlobalTheory_ArchCoords_exists_coords
 -- name    : GlobalTheory.ArchCoords.exists_coords
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:24:15.063396+00:00
 -- url     : https://prove2.me/theorems/6f0220d3-d1f0-58de-bed3-a61df36d2f15

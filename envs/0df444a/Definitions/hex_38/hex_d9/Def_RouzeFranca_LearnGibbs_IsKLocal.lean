@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_38.hex_d9.Def_RouzeFranca_LearnGibbs_IsKLocal
 -- name    : RouzeFranca_LearnGibbs_IsKLocal
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:46:36.782756+00:00
 -- url     : https://prove2.me/theorems/38d923de-b03c-457c-b8d8-d347534f3dc5
 -- title:

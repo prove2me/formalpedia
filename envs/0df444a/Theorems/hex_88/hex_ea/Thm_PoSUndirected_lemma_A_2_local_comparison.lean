@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_88.hex_ea.Thm_PoSUndirected_lemma_A_2_local_comparison
 -- name    : PoSUndirected.lemma_A_2_local_comparison
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T08:00:43.759235+00:00
 -- url     : https://prove2.me/theorems/88ea3a23-17a3-4f31-862e-b1b770a35f68
 -- title:

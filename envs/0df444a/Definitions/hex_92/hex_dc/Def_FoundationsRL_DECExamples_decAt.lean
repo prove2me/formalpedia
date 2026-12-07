@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_92.hex_dc.Def_FoundationsRL_DECExamples_decAt
 -- name    : FoundationsRL_DECExamples_decAt
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:21:43.817384+00:00
 -- url     : https://prove2.me/theorems/92dcb84f-570b-48a0-bdeb-0fec4e878d97
 -- title:

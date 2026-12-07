@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_a9.Thm_GlobalTheory_BSP_div_E_of_topBasis
 -- name    : GlobalTheory.BSP.div_E_of_topBasis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T21:17:01.972985+00:00
 -- url     : https://prove2.me/theorems/c2a9434d-be6a-532c-adad-1f4d7e23c9a0

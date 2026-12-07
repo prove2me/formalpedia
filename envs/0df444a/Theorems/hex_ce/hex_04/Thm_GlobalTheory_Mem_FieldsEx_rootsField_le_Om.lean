@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_04.Thm_GlobalTheory_Mem_FieldsEx_rootsField_le_Om
 -- name    : GlobalTheory.Mem.FieldsEx.rootsField_le_Om
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T21:04:21.848724+00:00
 -- url     : https://prove2.me/theorems/ce048c4a-47ce-50ff-b56f-225fbcd69548

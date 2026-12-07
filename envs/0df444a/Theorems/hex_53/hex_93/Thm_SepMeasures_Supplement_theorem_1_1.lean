@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_53.hex_93.Thm_SepMeasures_Supplement_theorem_1_1
 -- name    : SepMeasures.Supplement.theorem_1_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:15:59.049113+00:00
 -- url     : https://prove2.me/theorems/53931129-0790-4852-b708-b586a2e5517a
 -- title:

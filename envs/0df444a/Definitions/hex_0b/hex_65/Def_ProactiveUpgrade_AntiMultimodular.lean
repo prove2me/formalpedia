@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0b.hex_65.Def_ProactiveUpgrade_AntiMultimodular
 -- name    : ProactiveUpgrade_AntiMultimodular
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T07:51:10.695003+00:00
 -- url     : https://prove2.me/theorems/0b654a8c-5b92-4b9d-be36-d51088141cdc
 -- title:

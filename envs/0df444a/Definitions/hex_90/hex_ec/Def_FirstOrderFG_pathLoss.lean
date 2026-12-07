@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_90.hex_ec.Def_FirstOrderFG_pathLoss
 -- name    : FirstOrderFG_pathLoss
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:44:39.960219+00:00
 -- url     : https://prove2.me/theorems/90ec2bd6-c092-4cc2-85d4-05ad4fedd745
 -- title:

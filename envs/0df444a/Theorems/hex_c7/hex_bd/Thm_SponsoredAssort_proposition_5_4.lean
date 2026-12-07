@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c7.hex_bd.Thm_SponsoredAssort_proposition_5_4
 -- name    : SponsoredAssort.proposition_5_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:55:53.935984+00:00
 -- url     : https://prove2.me/theorems/c7bde63c-999f-4a84-86cc-91bfefb00093
 -- title:

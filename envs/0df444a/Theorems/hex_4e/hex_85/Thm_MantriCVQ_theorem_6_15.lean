@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4e.hex_85.Thm_MantriCVQ_theorem_6_15
 -- name    : MantriCVQ.theorem_6_15
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:12:21.76142+00:00
 -- url     : https://prove2.me/theorems/4e8514f1-bd01-4c3c-b981-c1ead6c8adc9
 -- title:

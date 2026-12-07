@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b0.hex_0a.Thm_BilatMatch_Supplement_theorem_B_14
 -- name    : BilatMatch.Supplement.theorem_B_14
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:31:59.482036+00:00
 -- url     : https://prove2.me/theorems/b00af26c-ec05-44c1-b92d-bd9bf5be6249
 -- title:

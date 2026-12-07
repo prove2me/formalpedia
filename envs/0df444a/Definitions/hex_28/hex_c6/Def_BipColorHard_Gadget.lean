@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_28.hex_c6.Def_BipColorHard_Gadget
 -- name    : BipColorHard_Gadget
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:36:02.269914+00:00
 -- url     : https://prove2.me/theorems/28c6c213-1e07-4538-b98e-80bcb9d36d18
 -- title:

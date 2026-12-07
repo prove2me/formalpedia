@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8f.hex_1e.Def_TightClock_activeCount
 -- name    : TightClock_activeCount
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T05:00:20.160208+00:00
 -- url     : https://prove2.me/theorems/8f1ec124-c579-49c4-b73b-4cfad2ce3a91
 -- title:

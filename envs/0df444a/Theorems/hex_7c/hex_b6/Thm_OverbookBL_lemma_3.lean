@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7c.hex_b6.Thm_OverbookBL_lemma_3
 -- name    : OverbookBL.lemma_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:56:02.170016+00:00
 -- url     : https://prove2.me/theorems/7cb6e7b6-6237-4ac8-b838-9e342539d71e
 -- title:

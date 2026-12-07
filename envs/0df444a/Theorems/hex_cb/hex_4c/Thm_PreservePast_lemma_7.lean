@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_cb.hex_4c.Thm_PreservePast_lemma_7
 -- name    : PreservePast.lemma_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T10:39:58.390887+00:00
 -- url     : https://prove2.me/theorems/cb4cf161-567d-4513-96d4-faddb0199c32
 -- title:

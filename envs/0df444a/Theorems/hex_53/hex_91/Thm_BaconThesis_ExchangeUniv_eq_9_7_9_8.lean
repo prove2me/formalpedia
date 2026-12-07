@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_53.hex_91.Thm_BaconThesis_ExchangeUniv_eq_9_7_9_8
 -- name    : BaconThesis.ExchangeUniv.eq_9_7_9_8
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:51:50.358396+00:00
 -- url     : https://prove2.me/theorems/53911987-ecf4-4794-8981-0a77ff7f79c7
 -- title:

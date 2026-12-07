@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4a.hex_3d.Def_FlexRigidity_BG
 -- name    : FlexRigidity_BG
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:20:15.553343+00:00
 -- url     : https://prove2.me/theorems/4a3d5cb6-a816-4814-b8c6-b97edab84be9
 -- title:

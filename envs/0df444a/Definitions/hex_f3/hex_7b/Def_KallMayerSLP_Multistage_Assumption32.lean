@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f3.hex_7b.Def_KallMayerSLP_Multistage_Assumption32
 -- name    : KallMayerSLP_Multistage_Assumption32
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:14:51.256486+00:00
 -- url     : https://prove2.me/theorems/f37bc24c-aab4-433f-a6b7-7dbe09cb5111
 -- title:

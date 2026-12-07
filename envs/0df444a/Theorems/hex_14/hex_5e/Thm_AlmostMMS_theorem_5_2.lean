@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_14.hex_5e.Thm_AlmostMMS_theorem_5_2
 -- name    : AlmostMMS.theorem_5_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:51:21.950991+00:00
 -- url     : https://prove2.me/theorems/145e32e1-71f6-4a4e-9e88-4c8e450b9bc9
 -- title:

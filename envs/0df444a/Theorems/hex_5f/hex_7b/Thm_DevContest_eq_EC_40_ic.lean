@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5f.hex_7b.Thm_DevContest_eq_EC_40_ic
 -- name    : DevContest.eq_EC_40_ic
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:50:41.831762+00:00
 -- url     : https://prove2.me/theorems/5f7b7cae-b34f-4a62-9d23-6c282d3b7c66
 -- title:

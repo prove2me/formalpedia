@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e0.hex_d7.Def_TiltedCvx_Supplement_binMean
 -- name    : TiltedCvx_Supplement_binMean
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T13:23:29.927701+00:00
 -- url     : https://prove2.me/theorems/e0d7aa92-38fd-4be8-b320-2e3c74e45248
 -- title:

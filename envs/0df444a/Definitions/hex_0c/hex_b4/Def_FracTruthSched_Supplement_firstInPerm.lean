@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0c.hex_b4.Def_FracTruthSched_Supplement_firstInPerm
 -- name    : FracTruthSched_Supplement_firstInPerm
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T21:15:05.106749+00:00
 -- url     : https://prove2.me/theorems/0cb48ef0-33af-4b19-b1f6-916784670f89
 -- title:

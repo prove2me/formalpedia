@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_33.hex_35.Def_ConstrSOSP_Supplement_InPLS
 -- name    : ConstrSOSP_Supplement_InPLS
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T10:27:01.539541+00:00
 -- url     : https://prove2.me/theorems/333502b1-7363-4e73-8028-b6806c9a9a36
 -- title:

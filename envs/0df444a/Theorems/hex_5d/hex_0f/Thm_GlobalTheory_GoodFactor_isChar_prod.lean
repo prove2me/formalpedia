@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_0f.Thm_GlobalTheory_GoodFactor_isChar_prod
 -- name    : GlobalTheory.GoodFactor.isChar_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:36:59.627581+00:00
 -- url     : https://prove2.me/theorems/5d0f7387-86fd-5e7f-971e-5af58efdaa2c

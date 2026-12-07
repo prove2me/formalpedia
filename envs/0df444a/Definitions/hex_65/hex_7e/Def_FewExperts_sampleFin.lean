@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_65.hex_7e.Def_FewExperts_sampleFin
 -- name    : FewExperts_sampleFin
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:52:18.673352+00:00
 -- url     : https://prove2.me/theorems/657e13c5-5fe5-4856-b4e8-f09699abfb2b
 -- title:

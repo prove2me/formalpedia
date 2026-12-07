@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_3c.Thm_PositivityTheory_AdelicQuotientData_UnipotentMeasureProperties_exists_gam
 -- name    : PositivityTheory.AdelicQuotientData.UnipotentMeasureProperties.exists_gam
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:27:09.337169+00:00
 -- url     : https://prove2.me/theorems/7f3cf3fe-42f4-52cb-bea8-8c89c460119d

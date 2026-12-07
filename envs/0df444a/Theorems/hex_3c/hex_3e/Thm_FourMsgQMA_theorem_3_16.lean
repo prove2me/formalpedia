@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3c.hex_3e.Thm_FourMsgQMA_theorem_3_16
 -- name    : FourMsgQMA.theorem_3_16
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T08:34:42.442206+00:00
 -- url     : https://prove2.me/theorems/3c3edd9a-b368-4627-81d4-7f58e67bde9e
 -- title:

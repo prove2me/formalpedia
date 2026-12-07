@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_c9.Thm_GlobalTheory_WeilSmallAct_infOne_smul_tensor
 -- name    : GlobalTheory.WeilSmallAct.infOne_smul_tensor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:26:45.549258+00:00
 -- url     : https://prove2.me/theorems/f6c92cad-eff8-5278-8d81-8c3bd1fb9f96

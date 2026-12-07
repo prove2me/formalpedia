@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_a2.Thm_GlobalTheory_T_exists_admissible_thetaLatticeGenerators
 -- name    : GlobalTheory.T.exists_admissible_thetaLatticeGenerators
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:04:34.998347+00:00
 -- url     : https://prove2.me/theorems/eba24432-ddc3-5dd6-95e6-e6a618020168

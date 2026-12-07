@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_42.Thm_GlobalTheory_Mem_FieldsEx_finite_cycField
 -- name    : GlobalTheory.Mem.FieldsEx.finite_cycField
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:45:43.697125+00:00
 -- url     : https://prove2.me/theorems/00428039-f1f8-5012-b005-1597401b0810

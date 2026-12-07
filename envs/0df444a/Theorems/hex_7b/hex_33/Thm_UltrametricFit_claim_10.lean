@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7b.hex_33.Thm_UltrametricFit_claim_10
 -- name    : UltrametricFit.claim_10
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:46:15.058168+00:00
 -- url     : https://prove2.me/theorems/7b336dc6-fbf7-4f11-8afe-9a2a3c57a4cb
 -- title:

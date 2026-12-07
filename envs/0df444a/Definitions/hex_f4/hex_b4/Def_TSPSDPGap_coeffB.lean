@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f4.hex_b4.Def_TSPSDPGap_coeffB
 -- name    : TSPSDPGap_coeffB
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:38:09.50029+00:00
 -- url     : https://prove2.me/theorems/f4b433f6-7a11-4a73-b0ce-b82afdc24153
 -- title:

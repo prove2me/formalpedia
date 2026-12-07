@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d5.hex_b5.Def_FracMPGA_IsCalmOn
 -- name    : FracMPGA_IsCalmOn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:39:09.842982+00:00
 -- url     : https://prove2.me/theorems/d5b5a629-a6ab-4fd6-b52d-f01ffd9611c5
 -- title:

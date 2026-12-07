@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_36.Thm_GlobalTheory_TorusPart_Cochar_pull_injective
 -- name    : GlobalTheory.TorusPart.Cochar.pull_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:17:38.746215+00:00
 -- url     : https://prove2.me/theorems/b1361efe-0236-5cae-8e1b-62efa3e9887e

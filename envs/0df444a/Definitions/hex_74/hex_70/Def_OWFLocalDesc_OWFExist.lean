@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_74.hex_70.Def_OWFLocalDesc_OWFExist
 -- name    : OWFLocalDesc_OWFExist
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:44:00.889527+00:00
 -- url     : https://prove2.me/theorems/74704099-187a-495a-ac01-e662381f2a66
 -- title:

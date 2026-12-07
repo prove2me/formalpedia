@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fb.hex_a4.Def_DiagLinesLDT_chi
 -- name    : DiagLinesLDT_chi
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:50:04.208433+00:00
 -- url     : https://prove2.me/theorems/fba47098-d4e6-4fd8-bdf1-07fb50f85767
 -- title:

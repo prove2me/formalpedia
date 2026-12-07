@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8b.hex_96.Def_PctDistortion_abcMaximal
 -- name    : PctDistortion_abcMaximal
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:42:22.880428+00:00
 -- url     : https://prove2.me/theorems/8b96dd5f-7425-457f-936a-20162b89e519
 -- title:

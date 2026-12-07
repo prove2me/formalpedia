@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9b.hex_8a.Def_MetricTSPSublinear_IsDualFeasible
 -- name    : MetricTSPSublinear_IsDualFeasible
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T22:23:43.738534+00:00
 -- url     : https://prove2.me/theorems/9b8aa69d-1d24-4821-bfbe-f7bd0bef9b2f
 -- title:

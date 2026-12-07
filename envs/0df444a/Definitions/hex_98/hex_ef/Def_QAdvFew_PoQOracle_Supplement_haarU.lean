@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_98.hex_ef.Def_QAdvFew_PoQOracle_Supplement_haarU
 -- name    : QAdvFew_PoQOracle_Supplement_haarU
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:10:47.339123+00:00
 -- url     : https://prove2.me/theorems/98ef1760-127c-4685-a6d8-6587dc1824c3
 -- title:

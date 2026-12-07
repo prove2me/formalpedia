@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2f.hex_d7.Thm_SNPTreedepth_lemma_32
 -- name    : SNPTreedepth.lemma_32
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:28:32.29796+00:00
 -- url     : https://prove2.me/theorems/2fd778d8-74ad-440d-a85e-768447f162fd
 -- title:

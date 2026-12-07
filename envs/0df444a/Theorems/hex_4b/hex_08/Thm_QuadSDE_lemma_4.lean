@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4b.hex_08.Thm_QuadSDE_lemma_4
 -- name    : QuadSDE.lemma_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:17:06.07196+00:00
 -- url     : https://prove2.me/theorems/4b0807d9-eb55-4432-b49f-015f4b5eb59b
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_11.hex_a9.Thm_PDSEquiv_theorem_8_1
 -- name    : PDSEquiv.theorem_8_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:04:19.330413+00:00
 -- url     : https://prove2.me/theorems/11a9bdcf-dfd2-49e9-99b9-530f12a5f24e
 -- title:

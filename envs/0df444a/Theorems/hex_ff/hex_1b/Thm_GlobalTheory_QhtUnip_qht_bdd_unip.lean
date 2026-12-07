@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_1b.Thm_GlobalTheory_QhtUnip_qht_bdd_unip
 -- name    : GlobalTheory.QhtUnip.qht_bdd_unip
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:52:12.891296+00:00
 -- url     : https://prove2.me/theorems/ff1bf84b-7964-5c18-96de-f46c28362789

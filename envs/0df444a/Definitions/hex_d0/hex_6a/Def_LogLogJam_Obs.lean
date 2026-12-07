@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d0.hex_6a.Def_LogLogJam_Obs
 -- name    : LogLogJam_Obs
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T20:22:49.342547+00:00
 -- url     : https://prove2.me/theorems/d06afb79-8cf2-4e87-9ec2-e50d113b0a42
 -- title:

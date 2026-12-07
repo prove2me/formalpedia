@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_85.hex_2e.Def_ForecastAggLearn_hstar
 -- name    : ForecastAggLearn_hstar
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:25:20.266273+00:00
 -- url     : https://prove2.me/theorems/852eec19-1bd0-47be-84a4-f24d65a46434
 -- title:

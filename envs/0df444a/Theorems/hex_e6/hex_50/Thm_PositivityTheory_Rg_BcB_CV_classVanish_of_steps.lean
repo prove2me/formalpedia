@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_50.Thm_PositivityTheory_Rg_BcB_CV_classVanish_of_steps
 -- name    : PositivityTheory.Rg.BcB.CV.classVanish_of_steps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:00:27.407748+00:00
 -- url     : https://prove2.me/theorems/e650a386-3045-57b9-9922-b6d5b1e7130d

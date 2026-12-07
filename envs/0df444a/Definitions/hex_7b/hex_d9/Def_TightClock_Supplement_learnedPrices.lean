@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7b.hex_d9.Def_TightClock_Supplement_learnedPrices
 -- name    : TightClock_Supplement_learnedPrices
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T18:11:31.90581+00:00
 -- url     : https://prove2.me/theorems/7bd9278e-14f3-4cab-87bc-4a000714f17b
 -- title:

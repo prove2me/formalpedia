@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_38.hex_4f.Thm_MaxEntOCRS_closing_step
 -- name    : MaxEntOCRS.closing_step
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:32:45.481434+00:00
 -- url     : https://prove2.me/theorems/384fe00c-cadd-4470-b81a-c8449affc1ab
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_31.hex_69.Def_SkewMatching_ProcState
 -- name    : SkewMatching_ProcState
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:11:34.779683+00:00
 -- url     : https://prove2.me/theorems/31698cb8-9a60-4459-8304-d8bc9a45a449
 -- title:

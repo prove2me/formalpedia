@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bf.hex_41.Def_BrownianEnergyRep_IsPathWienerSpace
 -- name    : BrownianEnergyRep_IsPathWienerSpace
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T07:02:46.360742+00:00
 -- url     : https://prove2.me/theorems/bf410f18-3f26-43ab-aa7f-36614dc78ba7
 -- title:

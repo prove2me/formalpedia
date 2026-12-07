@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_13.hex_6b.Thm_EuclidSPAgg_eq_8_2
 -- name    : EuclidSPAgg.eq_8_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:45:45.352536+00:00
 -- url     : https://prove2.me/theorems/136b8db9-5c27-4b5c-87aa-5f4bd9d280b2
 -- title:

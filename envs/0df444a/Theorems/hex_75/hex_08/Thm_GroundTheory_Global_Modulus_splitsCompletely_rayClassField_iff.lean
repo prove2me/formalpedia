@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_08.Thm_GroundTheory_Global_Modulus_splitsCompletely_rayClassField_iff
 -- name    : GroundTheory.Global.Modulus.splitsCompletely_rayClassField_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T07:46:46.93415+00:00
 -- url     : https://prove2.me/theorems/7508d03d-f57a-5492-a0d8-51510f7963f8

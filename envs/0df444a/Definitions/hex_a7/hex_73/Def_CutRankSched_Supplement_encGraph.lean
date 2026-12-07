@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a7.hex_73.Def_CutRankSched_Supplement_encGraph
 -- name    : CutRankSched_Supplement_encGraph
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:49:57.342262+00:00
 -- url     : https://prove2.me/theorems/a7730cb6-b5cb-4c46-9eba-128c9685978a
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_b7.Thm_PositivityTheory_ThKG_Loc_eqK
 -- name    : PositivityTheory.ThKG.Loc.eqK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:28:40.812666+00:00
 -- url     : https://prove2.me/theorems/2fb77210-2be2-514b-a889-7abb18b5c80a

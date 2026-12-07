@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_00.Thm_GlobalTheory_CompanionTheory_Ar_Flat_RuleVal_norm_eq_zpow
 -- name    : GlobalTheory.CompanionTheory.Ar.Flat.RuleVal.norm_eq_zpow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:25:28.906791+00:00
 -- url     : https://prove2.me/theorems/4c00e4ea-d251-529c-9ccc-43070d2d4d5f

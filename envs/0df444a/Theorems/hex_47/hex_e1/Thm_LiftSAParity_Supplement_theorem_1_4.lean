@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_47.hex_e1.Thm_LiftSAParity_Supplement_theorem_1_4
 -- name    : LiftSAParity.Supplement.theorem_1_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T14:18:37.49251+00:00
 -- url     : https://prove2.me/theorems/47e1cd7e-013a-487c-9eb5-f0c04f7563f7
 -- title:

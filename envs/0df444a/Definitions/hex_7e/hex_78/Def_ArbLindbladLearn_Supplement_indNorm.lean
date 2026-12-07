@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7e.hex_78.Def_ArbLindbladLearn_Supplement_indNorm
 -- name    : ArbLindbladLearn_Supplement_indNorm
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:16:53.799237+00:00
 -- url     : https://prove2.me/theorems/7e78025a-18ed-4632-9cdc-49248e3b531d
 -- title:

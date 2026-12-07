@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_20.hex_40.Def_PConeEB_IsPosRescaledShift
 -- name    : PConeEB_IsPosRescaledShift
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:31:29.446088+00:00
 -- url     : https://prove2.me/theorems/20407002-8642-4f47-9e7a-f3efd3667672
 -- title:

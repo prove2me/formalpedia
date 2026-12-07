@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c0.hex_f6.Def_MaxEntSampling_dualFn
 -- name    : MaxEntSampling_dualFn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:58:38.798038+00:00
 -- url     : https://prove2.me/theorems/c0f6ca05-5e3e-4b19-9b7f-8a29377424a4
 -- title:

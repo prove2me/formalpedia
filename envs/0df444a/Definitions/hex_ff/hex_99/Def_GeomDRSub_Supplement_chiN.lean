@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ff.hex_99.Def_GeomDRSub_Supplement_chiN
 -- name    : GeomDRSub_Supplement_chiN
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T18:47:23.961581+00:00
 -- url     : https://prove2.me/theorems/ff997b1f-278f-4076-a447-a065837cd68a
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_78.Thm_GlobalTheory_T_finite_closed_stable_subgroup_semiAbelian_no_torsion
 -- name    : GlobalTheory.T.finite_closed_stable_subgroup_semiAbelian_no_torsion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:04:33.130559+00:00
 -- url     : https://prove2.me/theorems/bc78e6eb-c0fc-586e-b28c-2e31035740dd

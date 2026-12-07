@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ab.hex_51.Def_LocalDOvS_SUS_IsValidAlg
 -- name    : LocalDOvS_SUS_IsValidAlg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:25:48.953175+00:00
 -- url     : https://prove2.me/theorems/ab51b79c-e9bd-4ecc-9f50-4033b6f1bb0a
 -- title:

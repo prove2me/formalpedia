@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_9a.Thm_GlobalTheory_CompanionTheory_LkSegFine2_sub_ne_top
 -- name    : GlobalTheory.CompanionTheory.LkSegFine2.sub_ne_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:24:43.184085+00:00
 -- url     : https://prove2.me/theorems/049a48be-3ebe-56f2-bdae-f3681fe91048

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2d.hex_d2.Thm_GeoRobustLearn_fact_5_8
 -- name    : GeoRobustLearn.fact_5_8
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:07:53.692363+00:00
 -- url     : https://prove2.me/theorems/2dd23467-db9e-477a-a2d3-539d842d90e7
 -- title:

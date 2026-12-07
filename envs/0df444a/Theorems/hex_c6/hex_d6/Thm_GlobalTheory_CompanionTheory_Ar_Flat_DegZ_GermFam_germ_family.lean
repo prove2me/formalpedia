@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_d6.Thm_GlobalTheory_CompanionTheory_Ar_Flat_DegZ_GermFam_germ_family
 -- name    : GlobalTheory.CompanionTheory.Ar.Flat.DegZ.GermFam.germ_family
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T23:30:00.915265+00:00
 -- url     : https://prove2.me/theorems/c6d642d1-5a4a-598d-8e86-b5a9d9a57e35

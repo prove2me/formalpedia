@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c9.hex_ef.Thm_LiqPremiaEq_lemma_7_1
 -- name    : LiqPremiaEq.lemma_7_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:02:27.10355+00:00
 -- url     : https://prove2.me/theorems/c9ef5824-5877-421c-a437-5592ff45ead5
 -- title:

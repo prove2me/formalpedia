@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_0c.Thm_P2M_PositivityTheory_LocInh__B_comp_d33a606b75c9
 -- name    : P2M_PositivityTheory_LocInh__B_comp_d33a606b75c9
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:17:15.714484+00:00
 -- url     : https://prove2.me/theorems/9a0c22e9-425b-59e6-94ac-7c1221447992

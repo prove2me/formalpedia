@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_01.Thm_GlobalTheory_TotPosSign_term_eq
 -- name    : GlobalTheory.TotPosSign.term_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:15:44.642572+00:00
 -- url     : https://prove2.me/theorems/a501b3fd-1660-5a12-af0e-d879411b09bc

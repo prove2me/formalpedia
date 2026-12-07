@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_80.hex_59.Thm_SpinGirth5_proposition_16_bochner
 -- name    : SpinGirth5.proposition_16_bochner
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:10:35.003821+00:00
 -- url     : https://prove2.me/theorems/805923f1-9451-45dd-a08f-8769c361b28a
 -- title:

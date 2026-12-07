@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_81.Thm_GlobalTheory_MeetsUnit_single_mul_cU
 -- name    : GlobalTheory.MeetsUnit.single_mul_cU
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:46:56.306185+00:00
 -- url     : https://prove2.me/theorems/1281a959-d564-55a7-af95-db838bdbecea

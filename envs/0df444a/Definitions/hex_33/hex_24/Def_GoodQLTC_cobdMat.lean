@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_33.hex_24.Def_GoodQLTC_cobdMat
 -- name    : GoodQLTC_cobdMat
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:46:25.397264+00:00
 -- url     : https://prove2.me/theorems/3324d484-84e1-404f-83aa-54abcbe898b8
 -- title:

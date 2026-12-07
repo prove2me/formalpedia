@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_ef.Thm_GlobalTheory_CompanionTheory_TwistOrbit_rStab_index_ne_zero
 -- name    : GlobalTheory.CompanionTheory.TwistOrbit.rStab_index_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:35:16.055564+00:00
 -- url     : https://prove2.me/theorems/08ef7eb9-b120-5c33-ae42-b5626c47a3b2

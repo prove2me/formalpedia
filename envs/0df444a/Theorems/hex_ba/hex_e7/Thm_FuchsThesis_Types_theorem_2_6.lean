@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ba.hex_e7.Thm_FuchsThesis_Types_theorem_2_6
 -- name    : FuchsThesis.Types.theorem_2_6
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T15:22:00.46204+00:00
 -- url     : https://prove2.me/theorems/bae7ed86-ad7e-4a37-85e3-b7414186d15f
 -- title:

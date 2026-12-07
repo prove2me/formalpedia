@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_36.hex_2d.Thm_CollectiveDFS_conj_mem_exchangeLie
 -- name    : CollectiveDFS.conj_mem_exchangeLie
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T16:03:01.278038+00:00
 -- url     : https://prove2.me/theorems/362d99bd-6f30-4370-85cc-b7cf7b506dda
 -- title:

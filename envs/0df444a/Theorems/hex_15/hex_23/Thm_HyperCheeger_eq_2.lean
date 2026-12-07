@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_15.hex_23.Thm_HyperCheeger_eq_2
 -- name    : HyperCheeger.eq_2
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:04:52.214655+00:00
 -- url     : https://prove2.me/theorems/1523bb72-ad03-4ace-b994-2cfb30516688
 -- title:

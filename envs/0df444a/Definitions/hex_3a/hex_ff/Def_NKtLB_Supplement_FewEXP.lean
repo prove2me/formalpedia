@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3a.hex_ff.Def_NKtLB_Supplement_FewEXP
 -- name    : NKtLB_Supplement_FewEXP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:32:40.505919+00:00
 -- url     : https://prove2.me/theorems/3affb344-3ba8-4aa9-9090-70446327c284
 -- title:

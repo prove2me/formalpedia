@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0d.hex_ca.Def_QAdvFew_PoQOracle_truncO
 -- name    : QAdvFew_PoQOracle_truncO
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:52:42.083673+00:00
 -- url     : https://prove2.me/theorems/0dcad551-89d6-4734-a16e-8f479fa9adfb
 -- title:

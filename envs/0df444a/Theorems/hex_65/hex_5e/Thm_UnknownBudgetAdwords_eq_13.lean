@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_65.hex_5e.Thm_UnknownBudgetAdwords_eq_13
 -- name    : UnknownBudgetAdwords.eq_13
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:23:39.170383+00:00
 -- url     : https://prove2.me/theorems/655e8ec5-1697-48e0-b181-07d40ed4733e
 -- title:

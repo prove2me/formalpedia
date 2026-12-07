@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_5a.Thm_GlobalTheory_HermSelfDualLoc_hE_transpose
 -- name    : GlobalTheory.HermSelfDualLoc.hE_transpose
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:24:32.99048+00:00
 -- url     : https://prove2.me/theorems/ed5a1b97-593c-5b2f-817a-fcb9edad9e97

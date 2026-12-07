@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_01.Thm_GlobalTheory_T_witt_character_conjugate_inverse
 -- name    : GlobalTheory.T.witt_character_conjugate_inverse
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:17:31.415546+00:00
 -- url     : https://prove2.me/theorems/b401f1c4-3d23-5321-8dde-0621e1ced1b1

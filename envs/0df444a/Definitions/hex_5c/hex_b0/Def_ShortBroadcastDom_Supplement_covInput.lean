@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5c.hex_b0.Def_ShortBroadcastDom_Supplement_covInput
 -- name    : ShortBroadcastDom_Supplement_covInput
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T23:38:20.472781+00:00
 -- url     : https://prove2.me/theorems/5cb05a05-c3ee-43f6-a13d-b5cfd6f3410e
 -- title:

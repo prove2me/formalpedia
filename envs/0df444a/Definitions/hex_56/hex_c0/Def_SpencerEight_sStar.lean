@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_56.hex_c0.Def_SpencerEight_sStar
 -- name    : SpencerEight_sStar
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:09:55.409195+00:00
 -- url     : https://prove2.me/theorems/56c07704-7c9d-4952-aecb-a01c45cdfdc5
 -- title:

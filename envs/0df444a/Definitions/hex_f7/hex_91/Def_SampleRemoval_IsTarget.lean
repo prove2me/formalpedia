@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f7.hex_91.Def_SampleRemoval_IsTarget
 -- name    : SampleRemoval_IsTarget
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T05:10:39.249005+00:00
 -- url     : https://prove2.me/theorems/f791fd53-557c-46b0-92f1-58eaff4c9dc8
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a7.hex_c9.Def_PfisterCEP_heisenbergGen
 -- name    : PfisterCEP_heisenbergGen
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:26:07.584997+00:00
 -- url     : https://prove2.me/theorems/a7c9dcad-4ede-412c-a968-34ca1f8cb577
 -- title:

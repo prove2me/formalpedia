@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_23.hex_d0.Thm_DRORSEquiv_lemma_1
 -- name    : DRORSEquiv.lemma_1
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:38:11.19597+00:00
 -- url     : https://prove2.me/theorems/23d055ce-5659-4d6e-aada-f6d56b5c9575
 -- title:

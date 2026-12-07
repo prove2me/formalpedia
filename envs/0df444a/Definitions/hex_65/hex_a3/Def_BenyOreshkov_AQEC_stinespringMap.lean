@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_65.hex_a3.Def_BenyOreshkov_AQEC_stinespringMap
 -- name    : BenyOreshkov_AQEC_stinespringMap
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:21:05.712659+00:00
 -- url     : https://prove2.me/theorems/65a38a99-3f5a-44a0-b1ac-9c1f0cdde1b2
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_85.hex_83.Def_NashOrTriangle_inputKT
 -- name    : NashOrTriangle_inputKT
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T21:43:34.511331+00:00
 -- url     : https://prove2.me/theorems/85834b8f-40f7-418e-8952-b7dc28e1cbec
 -- title:

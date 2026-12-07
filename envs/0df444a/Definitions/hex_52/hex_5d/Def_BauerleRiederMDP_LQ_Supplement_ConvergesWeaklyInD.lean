@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_52.hex_5d.Def_BauerleRiederMDP_LQ_Supplement_ConvergesWeaklyInD
 -- name    : BauerleRiederMDP_LQ_Supplement_ConvergesWeaklyInD
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-26T23:08:31.847606+00:00
 -- url     : https://prove2.me/theorems/525df371-b3f7-4e69-879a-e493459efb83
 -- title:

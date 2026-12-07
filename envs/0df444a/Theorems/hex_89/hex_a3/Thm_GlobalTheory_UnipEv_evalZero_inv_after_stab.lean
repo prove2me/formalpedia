@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_a3.Thm_GlobalTheory_UnipEv_evalZero_inv_after_stab
 -- name    : GlobalTheory.UnipEv.evalZero_inv_after_stab
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:20:49.96149+00:00
 -- url     : https://prove2.me/theorems/89a385cc-613d-58ed-badf-4e851bf16ffa

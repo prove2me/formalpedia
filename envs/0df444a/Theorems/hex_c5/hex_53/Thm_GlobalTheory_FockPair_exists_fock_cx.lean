@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_53.Thm_GlobalTheory_FockPair_exists_fock_cx
 -- name    : GlobalTheory.FockPair.exists_fock_cx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T06:25:40.58234+00:00
 -- url     : https://prove2.me/theorems/c55341c0-daca-5402-b9d8-871bc8e4bac9

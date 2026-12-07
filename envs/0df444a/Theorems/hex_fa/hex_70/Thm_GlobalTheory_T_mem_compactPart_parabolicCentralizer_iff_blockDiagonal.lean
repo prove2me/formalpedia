@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_70.Thm_GlobalTheory_T_mem_compactPart_parabolicCentralizer_iff_blockDiagonal
 -- name    : GlobalTheory.T.mem_compactPart_parabolicCentralizer_iff_blockDiagonal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:15:45.621402+00:00
 -- url     : https://prove2.me/theorems/fa7076a1-b8d4-42ea-b7e8-c892b33f36a2

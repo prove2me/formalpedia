@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f2.hex_34.Thm_MaxEntCont_theorem_5_6_two_of_one
 -- name    : MaxEntCont.theorem_5_6_two_of_one
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:18:45.606519+00:00
 -- url     : https://prove2.me/theorems/f2349127-e937-4648-b061-753bc3e7f8f1
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_85.hex_ef.Thm_ExactPatternStream_lemma_4_11
 -- name    : ExactPatternStream.lemma_4_11
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:05:16.178984+00:00
 -- url     : https://prove2.me/theorems/85ef8b72-7c12-4f68-b609-a27d85996c42
 -- title:

@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for FiniteEnergyPlane.exists_embeddedHoloDisk_of_isXiClose
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @Mazecto
 -- created : 2026-12-04T20:54:03.332005+00:00
 -- url     : https://prove2.me/submissions/0b5d620b-c824-4857-a19f-aafefc82e66b
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Definitions.hex_0a.hex_dc.Def_FiniteEnergyPlane_SpanningDisk
 import Theorems.hex_fe.hex_31.Thm_FiniteEnergyPlane_exists_holoDisk_C1_close_of_isXiClose

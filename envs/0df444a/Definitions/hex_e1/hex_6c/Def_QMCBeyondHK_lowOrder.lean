@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e1.hex_6c.Def_QMCBeyondHK_lowOrder
 -- name    : QMCBeyondHK_lowOrder
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:36:00.746287+00:00
 -- url     : https://prove2.me/theorems/e16cf702-2b76-453a-8915-dc005b950372
 -- title:

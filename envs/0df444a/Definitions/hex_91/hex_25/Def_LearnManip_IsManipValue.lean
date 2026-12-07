@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_91.hex_25.Def_LearnManip_IsManipValue
 -- name    : LearnManip_IsManipValue
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:57:12.80098+00:00
 -- url     : https://prove2.me/theorems/9125c983-f3b8-4a6c-a694-b50052ec2edf
 -- title:

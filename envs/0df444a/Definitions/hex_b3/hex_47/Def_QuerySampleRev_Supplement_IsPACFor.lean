@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b3.hex_47.Def_QuerySampleRev_Supplement_IsPACFor
 -- name    : QuerySampleRev_Supplement_IsPACFor
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:17:50.107847+00:00
 -- url     : https://prove2.me/theorems/b347be8c-fbef-4bce-b012-def3c2a87f0d
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fc.hex_fa.Def_GibbsCongestion_strategyLoad
 -- name    : GibbsCongestion_strategyLoad
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T12:00:23.672348+00:00
 -- url     : https://prove2.me/theorems/fcfacaf9-d501-4020-b1a1-992e43cd1ef2
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_8d.Thm_P2M_GlobalTheory_IntTerm_RecTerm_frame_fl__mem_de8f6d20f00a
 -- name    : P2M_GlobalTheory_IntTerm_RecTerm_frame_fl__mem_de8f6d20f00a
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:30:16.22468+00:00
 -- url     : https://prove2.me/theorems/b78db2d9-6c46-5196-a8e1-fdcdc9b056de

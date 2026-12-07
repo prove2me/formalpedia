@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0c.hex_02.Def_CutwidthCircuitLB_ROBP_numEdges
 -- name    : CutwidthCircuitLB_ROBP_numEdges
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:25:24.579502+00:00
 -- url     : https://prove2.me/theorems/0c02bffa-8e59-4d14-9a93-b2d5198c60b1
 -- title:

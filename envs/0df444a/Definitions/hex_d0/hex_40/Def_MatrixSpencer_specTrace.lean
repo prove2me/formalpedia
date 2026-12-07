@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d0.hex_40.Def_MatrixSpencer_specTrace
 -- name    : MatrixSpencer_specTrace
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:40:58.780821+00:00
 -- url     : https://prove2.me/theorems/d0406863-98bd-4bbf-b86f-d4450828950c
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_73.hex_0e.Thm_RecursiveStopping_Infinite_display_11
 -- name    : RecursiveStopping.Infinite.display_11
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:43:26.143536+00:00
 -- url     : https://prove2.me/theorems/730e6771-0a2c-4f6f-b2de-003103c4c0ae
 -- title:

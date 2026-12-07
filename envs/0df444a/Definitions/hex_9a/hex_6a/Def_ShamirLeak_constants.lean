@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9a.hex_6a.Def_ShamirLeak_constants
 -- name    : ShamirLeak_constants
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:12:06.13973+00:00
 -- url     : https://prove2.me/theorems/9a6ada84-b4a9-4a4a-b6e8-d3107caf410e
 -- title:

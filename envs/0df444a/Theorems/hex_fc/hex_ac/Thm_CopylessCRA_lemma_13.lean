@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fc.hex_ac.Thm_CopylessCRA_lemma_13
 -- name    : CopylessCRA.lemma_13
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:48:28.98825+00:00
 -- url     : https://prove2.me/theorems/fcacefb0-b975-493d-a01e-c2076ac8c5fc
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_e9.Thm_GlobalTheory_QuantumMinorCharts_glRel_Eop
 -- name    : GlobalTheory.QuantumMinorCharts.glRel_Eop
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T20:46:38.617372+00:00
 -- url     : https://prove2.me/theorems/3ee9b535-3842-59aa-b80a-1b336b6bfb6d

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5f.hex_d9.Thm_LowTempGlauber_lemma_15
 -- name    : LowTempGlauber.lemma_15
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:27:05.028212+00:00
 -- url     : https://prove2.me/theorems/5fd9d83b-0842-410b-92a1-46463d7fdf7a
 -- title:

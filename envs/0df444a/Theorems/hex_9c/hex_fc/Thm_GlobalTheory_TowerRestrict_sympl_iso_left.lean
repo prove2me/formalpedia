@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_fc.Thm_GlobalTheory_TowerRestrict_sympl_iso_left
 -- name    : GlobalTheory.TowerRestrict.sympl_iso_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:20:13.186419+00:00
 -- url     : https://prove2.me/theorems/9cfc39a0-a078-5586-84b1-e1d63cc85737

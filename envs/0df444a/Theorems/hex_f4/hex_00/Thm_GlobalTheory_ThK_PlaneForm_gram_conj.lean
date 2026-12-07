@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_00.Thm_GlobalTheory_ThK_PlaneForm_gram_conj
 -- name    : GlobalTheory.ThK.PlaneForm.gram_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:13:12.374608+00:00
 -- url     : https://prove2.me/theorems/f4000bf1-bf6b-5456-8fc5-2e682f31add2

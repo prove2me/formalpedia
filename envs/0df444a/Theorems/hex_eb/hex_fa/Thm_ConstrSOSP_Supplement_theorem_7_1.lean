@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_eb.hex_fa.Thm_ConstrSOSP_Supplement_theorem_7_1
 -- name    : ConstrSOSP.Supplement.theorem_7_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T10:27:53.369897+00:00
 -- url     : https://prove2.me/theorems/ebfa1c7b-10fd-4c5d-adeb-a8e818ee3b7a
 -- title:

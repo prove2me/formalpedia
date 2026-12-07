@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_45.hex_21.Def_HopRamsey_IsStochRamseyEmbedding
 -- name    : HopRamsey_IsStochRamseyEmbedding
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T21:45:53.683012+00:00
 -- url     : https://prove2.me/theorems/45215b10-9c37-4381-9fda-dd4901be5583
 -- title:

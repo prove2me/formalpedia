@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_51.hex_24.Def_StochHiddenConvex_Model_invEst
 -- name    : StochHiddenConvex_Model_invEst
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:52:41.345598+00:00
 -- url     : https://prove2.me/theorems/51249dd0-b0c6-4daa-b686-538a2c6d47bf
 -- title:

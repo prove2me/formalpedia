@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e6.hex_fa.Def_PrivOptTest_Supplement_algo3
 -- name    : PrivOptTest_Supplement_algo3
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:34:31.78035+00:00
 -- url     : https://prove2.me/theorems/e6fa5e67-d356-4512-8550-a55420b96ded
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_dc.hex_03.Thm_PFRelease_fact_B_4
 -- name    : PFRelease.fact_B_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:46:58.179703+00:00
 -- url     : https://prove2.me/theorems/dc031995-acf8-4a32-8aa7-eb9ec9e6ac51
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_97.hex_2c.Def_CoupledLearning_expectedUtility
 -- name    : CoupledLearning_expectedUtility
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:38:05.378015+00:00
 -- url     : https://prove2.me/theorems/972c0bd9-cfca-4793-882e-cce94c4006bd
 -- title:

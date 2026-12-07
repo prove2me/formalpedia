@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_2d.Thm_GlobalTheory_T_rallis_nonGraphLagrangian_sum_eq_zero_cuspidal
 -- name    : GlobalTheory.T.rallis_nonGraphLagrangian_sum_eq_zero_cuspidal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:09:41.090294+00:00
 -- url     : https://prove2.me/theorems/7a2d5501-faed-5aa4-a799-02bb21ee8fe0

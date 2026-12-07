@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c9.hex_6a.Def_TiltedCvx_classMono
 -- name    : TiltedCvx_classMono
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:41:38.470307+00:00
 -- url     : https://prove2.me/theorems/c96a794f-1b3d-4631-bc3b-7ca62eb18bf8
 -- title:

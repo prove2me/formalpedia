@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_75.hex_ba.Def_CombOpt_TotalUnimodularity_IsIntegralPolyhedron
 -- name    : CombOpt_TotalUnimodularity_IsIntegralPolyhedron
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:04:59.719991+00:00
 -- url     : https://prove2.me/theorems/75ba3ab7-2c58-4da1-a30d-d9b938571f55
 -- title:

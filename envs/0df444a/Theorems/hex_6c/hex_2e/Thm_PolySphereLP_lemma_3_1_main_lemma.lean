@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6c.hex_2e.Thm_PolySphereLP_lemma_3_1_main_lemma
 -- name    : PolySphereLP.lemma_3_1_main_lemma
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T17:02:34.510211+00:00
 -- url     : https://prove2.me/theorems/6c2ed503-fefe-4928-b4de-6072453d3c9c
 -- title:

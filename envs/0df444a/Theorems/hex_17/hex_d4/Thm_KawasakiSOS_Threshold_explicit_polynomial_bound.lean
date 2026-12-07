@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_17.hex_d4.Thm_KawasakiSOS_Threshold_explicit_polynomial_bound
 -- name    : KawasakiSOS.Threshold.explicit_polynomial_bound
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T21:06:42.654852+00:00
 -- url     : https://prove2.me/theorems/17d431c1-d596-479f-bcc9-a9dbeef296b9
 -- title:

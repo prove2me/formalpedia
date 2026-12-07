@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_ec.Thm_GlobalTheory_ThetaDecay_schr_finset_sum
 -- name    : GlobalTheory.ThetaDecay.schr_finset_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:24:15.08905+00:00
 -- url     : https://prove2.me/theorems/65ecb8e7-219d-5845-a3c9-fb82b3643f98

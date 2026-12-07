@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_51.hex_10.Def_DepthOptQC_Synth_thresh
 -- name    : DepthOptQC_Synth_thresh
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T04:16:51.747121+00:00
 -- url     : https://prove2.me/theorems/5110c082-c2e2-4d98-9ff1-22a9d81a5304
 -- title:

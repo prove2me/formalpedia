@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f6.hex_e9.Def_ShallowShadows_ShadowNorm_tCoeff
 -- name    : ShallowShadows_ShadowNorm_tCoeff
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:33:05.092212+00:00
 -- url     : https://prove2.me/theorems/f6e96b5b-0859-41c3-8df6-a14427654261
 -- title:

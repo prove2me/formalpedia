@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_dd.Thm_GlobalTheory_SheafCycle_interNum_nonneg_of_interNumRed_nonneg
 -- name    : GlobalTheory.SheafCycle.interNum_nonneg_of_interNumRed_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T20:07:48.379716+00:00
 -- url     : https://prove2.me/theorems/7cdd5a5e-4c1f-54fc-b58e-cb81728c91bb

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2e.hex_28.Thm_DisjointPathsDAG_lemma_3_4
 -- name    : DisjointPathsDAG.lemma_3_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:33:45.082811+00:00
 -- url     : https://prove2.me/theorems/2e280b37-097d-47c8-b43b-a333d0154623
 -- title:

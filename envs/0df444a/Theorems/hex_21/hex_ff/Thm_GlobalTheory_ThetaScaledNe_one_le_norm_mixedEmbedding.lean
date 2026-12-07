@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_ff.Thm_GlobalTheory_ThetaScaledNe_one_le_norm_mixedEmbedding
 -- name    : GlobalTheory.ThetaScaledNe.one_le_norm_mixedEmbedding
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:13:21.351994+00:00
 -- url     : https://prove2.me/theorems/21ff5621-5386-565c-b656-7892aa770a82

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7f.hex_1a.Def_RandGraphStates_cEtaEps
 -- name    : RandGraphStates_cEtaEps
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:00:58.204425+00:00
 -- url     : https://prove2.me/theorems/7f1aff80-d557-4f4d-bec2-b2bdf7636c93
 -- title:

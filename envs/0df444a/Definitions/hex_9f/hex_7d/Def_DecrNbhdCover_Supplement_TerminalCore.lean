@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9f.hex_7d.Def_DecrNbhdCover_Supplement_TerminalCore
 -- name    : DecrNbhdCover_Supplement_TerminalCore
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-22T04:28:10.074796+00:00
 -- url     : https://prove2.me/theorems/9f7da788-1756-4960-b617-008b22e5b2d4
 -- title:

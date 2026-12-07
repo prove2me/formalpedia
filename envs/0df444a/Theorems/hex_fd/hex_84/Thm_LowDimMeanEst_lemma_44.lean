@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fd.hex_84.Thm_LowDimMeanEst_lemma_44
 -- name    : LowDimMeanEst.lemma_44
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T04:56:05.99188+00:00
 -- url     : https://prove2.me/theorems/fd84e016-146e-4e01-b35f-4eefda208462
 -- title:

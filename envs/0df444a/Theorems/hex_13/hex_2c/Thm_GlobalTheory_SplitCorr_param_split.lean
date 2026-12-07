@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_2c.Thm_GlobalTheory_SplitCorr_param_split
 -- name    : GlobalTheory.SplitCorr.param_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:02:07.250669+00:00
 -- url     : https://prove2.me/theorems/132c7da1-e7a8-5319-bb8e-49fdf58bf818

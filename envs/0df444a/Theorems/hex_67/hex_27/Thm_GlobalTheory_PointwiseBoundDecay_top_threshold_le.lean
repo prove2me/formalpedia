@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_27.Thm_GlobalTheory_PointwiseBoundDecay_top_threshold_le
 -- name    : GlobalTheory.PointwiseBoundDecay.top_threshold_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:51:30.007488+00:00
 -- url     : https://prove2.me/theorems/6727f0ef-4e9e-5d7b-9c2e-d300b7266a76

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_2c.Thm_GlobalTheory_ProjLift_lifts_exist_at_base_level
 -- name    : GlobalTheory.ProjLift.lifts_exist_at_base_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:50:39.645202+00:00
 -- url     : https://prove2.me/theorems/8d2cb3a1-c990-5422-83e9-82f08fe376bd

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_69.hex_7c.Def_AlmostMMS_rhoQN
 -- name    : AlmostMMS_rhoQN
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:47:39.706596+00:00
 -- url     : https://prove2.me/theorems/697c1060-a407-4b39-930d-b08aae9142c0
 -- title:

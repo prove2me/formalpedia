@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f9.hex_1e.Def_UCalibDirichlet_W
 -- name    : UCalibDirichlet_W
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:25:23.273417+00:00
 -- url     : https://prove2.me/theorems/f91e37ca-3afd-4407-8b38-dac45574799a
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1a.hex_fb.Thm_ReusableMatching_Supplement_theorem_2
 -- name    : ReusableMatching.Supplement.theorem_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-26T22:06:48.714328+00:00
 -- url     : https://prove2.me/theorems/1afbf829-c6e2-4ee6-b56d-9f888460b486
 -- title:

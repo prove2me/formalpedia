@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9a.hex_f8.Def_SemAC02_Supplement_fphpG
 -- name    : SemAC02_Supplement_fphpG
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T19:44:29.196847+00:00
 -- url     : https://prove2.me/theorems/9af8b6ee-e560-4d35-b8ac-2184926b3d9b
 -- title:

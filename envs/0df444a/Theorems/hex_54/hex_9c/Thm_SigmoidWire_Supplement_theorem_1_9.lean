@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_54.hex_9c.Thm_SigmoidWire_Supplement_theorem_1_9
 -- name    : SigmoidWire.Supplement.theorem_1_9
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T11:48:42.999681+00:00
 -- url     : https://prove2.me/theorems/549c05ba-8ff9-40a1-94d9-d29890bf22fa
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b6.hex_e6.Thm_DynEdgeOrient_lemma_4_9
 -- name    : DynEdgeOrient.lemma_4_9
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:39:37.53299+00:00
 -- url     : https://prove2.me/theorems/b6e6cd7a-6378-4ace-8b56-2df2b0bd2aed
 -- title:

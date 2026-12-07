@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8b.hex_a8.Def_PrivLittlestone_IsPhaseDecomposition
 -- name    : PrivLittlestone_IsPhaseDecomposition
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:23:12.666193+00:00
 -- url     : https://prove2.me/theorems/8ba83c5c-a3e2-42bb-a896-aacac0c503b4
 -- title:

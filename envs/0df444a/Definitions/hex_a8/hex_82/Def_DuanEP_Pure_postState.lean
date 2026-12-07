@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a8.hex_82.Def_DuanEP_Pure_postState
 -- name    : DuanEP_Pure_postState
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:23:24.959926+00:00
 -- url     : https://prove2.me/theorems/a882de25-b949-460a-8618-795de6aa5fe7
 -- title:

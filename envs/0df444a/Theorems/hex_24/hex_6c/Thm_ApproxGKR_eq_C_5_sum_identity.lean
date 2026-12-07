@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_24.hex_6c.Thm_ApproxGKR_eq_C_5_sum_identity
 -- name    : ApproxGKR.eq_C_5_sum_identity
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:30:15.420376+00:00
 -- url     : https://prove2.me/theorems/246c82dd-852d-4ff4-84a7-3416ef54764c
 -- title:

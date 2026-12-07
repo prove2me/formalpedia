@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a4.hex_b9.Def_OmniMix_IsLipschitzLoss
 -- name    : OmniMix_IsLipschitzLoss
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:38:53.893447+00:00
 -- url     : https://prove2.me/theorems/a4b90414-0fa5-4ddc-8d02-d61f6f1efc62
 -- title:

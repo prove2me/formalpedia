@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_f8.Thm_GlobalTheory_T_semiAbelianScheme_uniformisation_exists_geometric
 -- name    : GlobalTheory.T.semiAbelianScheme_uniformisation_exists_geometric
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T08:37:13.249704+00:00
 -- url     : https://prove2.me/theorems/19f8a1e7-0776-5db1-8b0e-b14f8492262a

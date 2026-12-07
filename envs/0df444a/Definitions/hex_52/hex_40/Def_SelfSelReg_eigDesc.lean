@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_52.hex_40.Def_SelfSelReg_eigDesc
 -- name    : SelfSelReg_eigDesc
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:46:42.664456+00:00
 -- url     : https://prove2.me/theorems/5240da16-b436-4b9f-928a-16b5484edfed
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_47.hex_16.Thm_QMAvsQCMAH_lemma_8
 -- name    : QMAvsQCMAH.lemma_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:20:39.094418+00:00
 -- url     : https://prove2.me/theorems/47166584-5834-48b9-8132-89113dda95a9
 -- title:

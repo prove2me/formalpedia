@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_59.hex_c1.Def_NondualOpt_IsOracleAnswer
 -- name    : NondualOpt_IsOracleAnswer
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T23:58:52.858376+00:00
 -- url     : https://prove2.me/theorems/59c17b57-aaf3-4d19-8c95-e281bdae4e77
 -- title:

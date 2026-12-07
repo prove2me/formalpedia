@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d5.hex_ef.Def_TractableComposite_liftProg
 -- name    : TractableComposite_liftProg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:51:53.126996+00:00
 -- url     : https://prove2.me/theorems/d5ef6620-efe7-4ef1-99ea-6ce3cc98d091
 -- title:

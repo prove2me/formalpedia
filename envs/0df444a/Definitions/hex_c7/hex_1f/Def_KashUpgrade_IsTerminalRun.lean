@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c7.hex_1f.Def_KashUpgrade_IsTerminalRun
 -- name    : KashUpgrade_IsTerminalRun
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:21:52.137956+00:00
 -- url     : https://prove2.me/theorems/c71f1fbd-0d6c-427d-a8d3-2824f70ca4dd
 -- title:

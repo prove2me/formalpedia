@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_65.hex_82.Def_AvgCaseTI_cn
 -- name    : AvgCaseTI_cn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:41:24.950397+00:00
 -- url     : https://prove2.me/theorems/65822078-6bb8-4545-942a-d8ef8342bc81
 -- title:

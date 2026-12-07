@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_94.hex_96.Def_FlexRigidity_SelfTestBound
 -- name    : FlexRigidity_SelfTestBound
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:24:14.298901+00:00
 -- url     : https://prove2.me/theorems/949606f1-37ab-432e-8c5a-0d6817668c60
 -- title:

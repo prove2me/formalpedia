@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6e.hex_cc.Thm_ClusterDecomp_theorem_1_1_ii_size
 -- name    : ClusterDecomp.theorem_1_1_ii_size
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:09:31.341189+00:00
 -- url     : https://prove2.me/theorems/6eccbfe0-d9f3-4795-89cf-2cec754da453
 -- title:

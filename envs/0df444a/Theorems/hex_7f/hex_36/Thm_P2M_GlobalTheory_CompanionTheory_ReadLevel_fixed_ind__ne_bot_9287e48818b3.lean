@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_36.Thm_P2M_GlobalTheory_CompanionTheory_ReadLevel_fixed_ind__ne_bot_9287e48818b3
 -- name    : P2M_GlobalTheory_CompanionTheory_ReadLevel_fixed_ind__ne_bot_9287e48818b3
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T07:29:21.880575+00:00
 -- url     : https://prove2.me/theorems/7f36f9b2-f3d5-5589-925c-81121d40bd8d

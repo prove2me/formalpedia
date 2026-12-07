@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6f.hex_99.Def_RankRobustAssort_Supplement_Bset
 -- name    : RankRobustAssort_Supplement_Bset
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T03:33:01.51161+00:00
 -- url     : https://prove2.me/theorems/6f99a667-49bd-4320-9a54-4df446a4d255
 -- title:

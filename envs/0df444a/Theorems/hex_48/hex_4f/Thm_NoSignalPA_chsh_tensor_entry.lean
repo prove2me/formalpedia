@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_48.hex_4f.Thm_NoSignalPA_chsh_tensor_entry
 -- name    : NoSignalPA.chsh_tensor_entry
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T16:04:29.129276+00:00
 -- url     : https://prove2.me/theorems/484f958f-d2ec-4610-bf82-72ba0a5c67e3
 -- title:

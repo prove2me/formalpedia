@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_86.hex_44.Thm_AlmostMMS_lemma_2_2
 -- name    : AlmostMMS.lemma_2_2
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:49:29.011362+00:00
 -- url     : https://prove2.me/theorems/86444891-0e3a-43d8-96ab-1ce5b719e6ff
 -- title:

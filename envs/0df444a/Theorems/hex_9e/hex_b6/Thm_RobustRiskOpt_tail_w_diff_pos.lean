@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9e.hex_b6.Thm_RobustRiskOpt_tail_w_diff_pos
 -- name    : RobustRiskOpt.tail_w_diff_pos
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:42:43.688124+00:00
 -- url     : https://prove2.me/theorems/9eb6b18a-71bb-422f-a67d-a464ca9a6e5b
 -- title:

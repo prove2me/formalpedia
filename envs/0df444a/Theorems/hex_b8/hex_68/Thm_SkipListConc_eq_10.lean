@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b8.hex_68.Thm_SkipListConc_eq_10
 -- name    : SkipListConc.eq_10
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:55:26.228933+00:00
 -- url     : https://prove2.me/theorems/b86819ab-808e-4671-88e8-c338d4ad0b8c
 -- title:

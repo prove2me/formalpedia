@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b8.hex_0b.Thm_BayesClock_theorem_1
 -- name    : BayesClock.theorem_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:13:05.415992+00:00
 -- url     : https://prove2.me/theorems/b80b02d4-7aac-4700-89d1-b7e31d73f740
 -- title:

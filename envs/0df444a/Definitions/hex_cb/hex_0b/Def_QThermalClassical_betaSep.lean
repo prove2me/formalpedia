@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cb.hex_0b.Def_QThermalClassical_betaSep
 -- name    : QThermalClassical_betaSep
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:12:55.426057+00:00
 -- url     : https://prove2.me/theorems/cb0b5450-8aa1-4342-babc-d57ba3c3b11e
 -- title:

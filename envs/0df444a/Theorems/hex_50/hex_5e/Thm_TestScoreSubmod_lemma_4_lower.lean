@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_50.hex_5e.Thm_TestScoreSubmod_lemma_4_lower
 -- name    : TestScoreSubmod.lemma_4_lower
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:48:58.600189+00:00
 -- url     : https://prove2.me/theorems/505e6d6b-0d9b-4654-ac9d-2fa54761a77c
 -- title:

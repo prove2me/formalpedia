@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_dc.hex_6e.Def_EuclidKSteiner_MergeTree
 -- name    : EuclidKSteiner_MergeTree
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:15:36.834511+00:00
 -- url     : https://prove2.me/theorems/dc6e8feb-f724-43cb-9504-abf32dea5408
 -- title:

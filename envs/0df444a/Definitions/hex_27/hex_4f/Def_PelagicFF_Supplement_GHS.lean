@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_27.hex_4f.Def_PelagicFF_Supplement_GHS
 -- name    : PelagicFF_Supplement_GHS
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T21:28:49.736203+00:00
 -- url     : https://prove2.me/theorems/274f1b2a-d5c8-4e05-b823-ca0ac6dc9a1e
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_23.hex_10.Def_ThinShellSampling_heatAdjoint
 -- name    : ThinShellSampling_heatAdjoint
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:45:29.19622+00:00
 -- url     : https://prove2.me/theorems/23102918-4959-4b09-aa63-eeb07d12be26
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d6.hex_c1.Def_AgnosticTNS_Supplement_torsoMult
 -- name    : AgnosticTNS_Supplement_torsoMult
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:36:36.60019+00:00
 -- url     : https://prove2.me/theorems/d6c1b5c9-ac22-418b-b866-52ea5437ea92
 -- title:

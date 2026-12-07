@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d0.hex_eb.Thm_DynConnWC_lemma_18
 -- name    : DynConnWC.lemma_18
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:39:12.751212+00:00
 -- url     : https://prove2.me/theorems/d0eb45a6-1c60-4ec7-8165-69f3e35dff63
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_ec.Thm_GlobalTheory_ThK_OneParamLie_lie_of_archMat_eq_exp
 -- name    : GlobalTheory.ThK.OneParamLie.lie_of_archMat_eq_exp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:48:33.61658+00:00
 -- url     : https://prove2.me/theorems/e1ecd439-81f3-51bf-b61d-4fb00e0b74dc

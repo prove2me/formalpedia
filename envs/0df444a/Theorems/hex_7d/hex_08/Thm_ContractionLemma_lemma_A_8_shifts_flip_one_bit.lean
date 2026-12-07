@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7d.hex_08.Thm_ContractionLemma_lemma_A_8_shifts_flip_one_bit
 -- name    : ContractionLemma.lemma_A_8_shifts_flip_one_bit
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:56:25.86635+00:00
 -- url     : https://prove2.me/theorems/7d08f68e-fa39-4ec0-84ec-9d3c8d422d53
 -- title:

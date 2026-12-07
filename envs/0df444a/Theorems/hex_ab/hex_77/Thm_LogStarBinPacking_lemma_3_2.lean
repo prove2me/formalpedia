@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ab.hex_77.Thm_LogStarBinPacking_lemma_3_2
 -- name    : LogStarBinPacking.lemma_3_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:30:45.93047+00:00
 -- url     : https://prove2.me/theorems/ab770b1b-36ef-417d-b608-928ad1ee9ee9
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_00.hex_9c.Thm_PrefixVR_Supplement_theorem_3
 -- name    : PrefixVR.Supplement.theorem_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:52:28.743881+00:00
 -- url     : https://prove2.me/theorems/009cc3e5-3c1c-4614-a6c5-9f626afdd5a5
 -- title:

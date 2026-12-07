@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4b.hex_7b.Thm_XOSMax_Supplement_claim_7
 -- name    : XOSMax.Supplement.claim_7
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-27T01:34:27.417031+00:00
 -- url     : https://prove2.me/theorems/4b7bf38a-a91a-4f27-b57a-ea27903f5df7
 -- title:

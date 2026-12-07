@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_dc.Thm_PositivityTheory_Rg_BcB_N3_Psl_isSmooth_sub
 -- name    : PositivityTheory.Rg.BcB.N3.Psl.isSmooth_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:33:03.899284+00:00
 -- url     : https://prove2.me/theorems/fcdc4164-9991-5c50-b70f-e78e6496dd83

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ab.hex_59.Thm_ErrAmpOV_Supplement_theorem_3_5
 -- name    : ErrAmpOV.Supplement.theorem_3_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:18:29.395696+00:00
 -- url     : https://prove2.me/theorems/ab59f95b-805b-40b0-8502-90b135bd8467
 -- title:

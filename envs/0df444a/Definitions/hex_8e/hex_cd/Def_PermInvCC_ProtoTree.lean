@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8e.hex_cd.Def_PermInvCC_ProtoTree
 -- name    : PermInvCC_ProtoTree
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T20:23:04.78271+00:00
 -- url     : https://prove2.me/theorems/8ecd7d79-4841-4b4f-8071-deda29dff104
 -- title:

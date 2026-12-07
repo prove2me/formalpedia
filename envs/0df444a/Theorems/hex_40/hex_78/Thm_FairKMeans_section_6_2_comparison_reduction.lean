@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_40.hex_78.Thm_FairKMeans_section_6_2_comparison_reduction
 -- name    : FairKMeans.section_6_2_comparison_reduction
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:33:42.720264+00:00
 -- url     : https://prove2.me/theorems/4078ce4f-c48f-4b99-99c9-147c7ec13e72
 -- title:

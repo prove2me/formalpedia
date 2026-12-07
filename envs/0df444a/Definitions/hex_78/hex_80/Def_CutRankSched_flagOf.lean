@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_78.hex_80.Def_CutRankSched_flagOf
 -- name    : CutRankSched_flagOf
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T13:34:21.829596+00:00
 -- url     : https://prove2.me/theorems/788010d1-f0d4-4eab-a55d-40a64c0903fd
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_eb.hex_eb.Def_NoPerfectRandComp_uq
 -- name    : NoPerfectRandComp_uq
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:42:54.734199+00:00
 -- url     : https://prove2.me/theorems/ebeb8624-3fa4-4524-a431-1508c7d217be
 -- title:

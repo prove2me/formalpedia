@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_a9.Thm_GlobalTheory_SplitAdeleTrace_liftV_one_mul_comp
 -- name    : GlobalTheory.SplitAdeleTrace.liftV_one_mul_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:01:18.04253+00:00
 -- url     : https://prove2.me/theorems/46a9a60f-a74b-57b4-971a-821ea29c443e

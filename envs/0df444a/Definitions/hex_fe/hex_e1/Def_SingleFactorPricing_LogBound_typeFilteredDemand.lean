@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fe.hex_e1.Def_SingleFactorPricing_LogBound_typeFilteredDemand
 -- name    : SingleFactorPricing_LogBound_typeFilteredDemand
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:15:51.619249+00:00
 -- url     : https://prove2.me/theorems/fee10487-0a8f-4177-aefb-f57b00cf8af4
 -- title:

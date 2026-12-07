@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_da.hex_8b.Def_HypRecov_Supplement_LinkRecord
 -- name    : HypRecov_Supplement_LinkRecord
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T03:25:11.214808+00:00
 -- url     : https://prove2.me/theorems/da8b1948-03dc-4cdb-a719-011a812eb703
 -- title:

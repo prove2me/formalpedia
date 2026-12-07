@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1b.hex_bc.Def_NashStackelberg_Lottery
 -- name    : NashStackelberg_Lottery
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:14:10.584191+00:00
 -- url     : https://prove2.me/theorems/1bbc094f-9ecd-4c6e-a763-200fdb3e2c67
 -- title:

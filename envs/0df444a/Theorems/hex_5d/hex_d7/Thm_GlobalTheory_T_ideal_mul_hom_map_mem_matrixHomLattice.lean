@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_d7.Thm_GlobalTheory_T_ideal_mul_hom_map_mem_matrixHomLattice
 -- name    : GlobalTheory.T.ideal_mul_hom_map_mem_matrixHomLattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:06:19.173672+00:00
 -- url     : https://prove2.me/theorems/5dd72cd5-d642-5ba2-98ad-3ae39bdffc06

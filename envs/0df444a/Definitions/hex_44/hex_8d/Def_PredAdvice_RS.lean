@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_44.hex_8d.Def_PredAdvice_RS
 -- name    : PredAdvice_RS
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:33:18.237058+00:00
 -- url     : https://prove2.me/theorems/448d3616-f393-46be-b75f-eb72ad07a1f5
 -- title:

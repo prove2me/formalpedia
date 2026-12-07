@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a4.hex_b9.Def_GaussTesting_tpow
 -- name    : GaussTesting_tpow
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:58:13.72687+00:00
 -- url     : https://prove2.me/theorems/a4b97b6c-84bc-4b16-ae6d-daba98d40b47
 -- title:

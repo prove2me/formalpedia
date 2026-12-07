@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_01.hex_b0.Def_ContPatrol_MetricGraph_PatrolGuarantee
 -- name    : ContPatrol_MetricGraph_PatrolGuarantee
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:13:44.823232+00:00
 -- url     : https://prove2.me/theorems/01b0a0cc-1400-4ee4-a44d-1f34a4581453
 -- title:

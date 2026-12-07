@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_a7.Thm_UpperTheory_V_X_xppOf
 -- name    : UpperTheory.V.X.xppOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:35:42.995693+00:00
 -- url     : https://prove2.me/theorems/c9a78f67-aadd-59c3-b417-90b64e2b7673

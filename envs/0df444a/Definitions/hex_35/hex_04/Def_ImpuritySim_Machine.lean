@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_35.hex_04.Def_ImpuritySim_Machine
 -- name    : ImpuritySim_Machine
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T08:28:10.698393+00:00
 -- url     : https://prove2.me/theorems/35043683-5164-4299-9ec3-0d89269de188
 -- title:

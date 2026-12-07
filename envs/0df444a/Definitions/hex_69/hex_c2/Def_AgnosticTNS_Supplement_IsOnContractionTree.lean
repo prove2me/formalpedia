@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_69.hex_c2.Def_AgnosticTNS_Supplement_IsOnContractionTree
 -- name    : AgnosticTNS_Supplement_IsOnContractionTree
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:28:49.052088+00:00
 -- url     : https://prove2.me/theorems/69c25161-cfbf-4637-88a1-5ba916f58ba3
 -- title:

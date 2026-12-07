@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d3.hex_2f.Def_AvgWorstGap_pairStr
 -- name    : AvgWorstGap_pairStr
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:45:12.008853+00:00
 -- url     : https://prove2.me/theorems/d32f1749-9720-470b-9856-aa4a18f6396a
 -- title:

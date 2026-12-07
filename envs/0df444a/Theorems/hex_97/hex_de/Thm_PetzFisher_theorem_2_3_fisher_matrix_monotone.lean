@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_97.hex_de.Thm_PetzFisher_theorem_2_3_fisher_matrix_monotone
 -- name    : PetzFisher.theorem_2_3_fisher_matrix_monotone
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:28:23.164089+00:00
 -- url     : https://prove2.me/theorems/97ded16c-e1df-4ced-b09d-ce6c9cd35509
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c4.hex_27.Def_SparseSDP_TwoSided_alg7
 -- name    : SparseSDP_TwoSided_alg7
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:56:29.689611+00:00
 -- url     : https://prove2.me/theorems/c4275e85-888c-4d0a-aca4-41173bb181fc
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fd.hex_c4.Thm_SpatialSorting_coexistence_smooth_activities
 -- name    : SpatialSorting.coexistence_smooth_activities
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:53:35.828084+00:00
 -- url     : https://prove2.me/theorems/fdc489b4-d4ff-4dc7-8e38-07b5f00564f6
 -- title:

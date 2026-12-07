@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_24.hex_71.Def_BauerleRiederMDP_LPDuality_IMc
 -- name    : BauerleRiederMDP_LPDuality_IMc
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:29:22.242644+00:00
 -- url     : https://prove2.me/theorems/24710891-01b4-4fce-8119-9dd3b5d6ef80
 -- title:

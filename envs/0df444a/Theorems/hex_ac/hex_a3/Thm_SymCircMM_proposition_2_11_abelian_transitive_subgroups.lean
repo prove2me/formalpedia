@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ac.hex_a3.Thm_SymCircMM_proposition_2_11_abelian_transitive_subgroups
 -- name    : SymCircMM.proposition_2_11_abelian_transitive_subgroups
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T17:30:35.43537+00:00
 -- url     : https://prove2.me/theorems/aca30660-79f4-4d11-911d-a6b16ea8a0c3
 -- title:

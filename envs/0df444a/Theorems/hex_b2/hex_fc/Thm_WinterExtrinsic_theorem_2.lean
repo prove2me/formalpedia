@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b2.hex_fc.Thm_WinterExtrinsic_theorem_2
 -- name    : WinterExtrinsic.theorem_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T03:20:20.635768+00:00
 -- url     : https://prove2.me/theorems/b2fc747f-571f-41db-a9ec-48971106d5f2
 -- title:

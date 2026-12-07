@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7b.hex_d9.Def_MatchVec3_fiberMax
 -- name    : MatchVec3_fiberMax
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:41:28.423066+00:00
 -- url     : https://prove2.me/theorems/7bd99e65-b5b2-483e-8465-6ec6a295ca19
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_9c.Thm_GlobalTheory_SeriesInstall_latI_eq
 -- name    : GlobalTheory.SeriesInstall.latI_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:56:53.362942+00:00
 -- url     : https://prove2.me/theorems/5c9c265f-167f-5bee-8e63-d7ac09c09e37

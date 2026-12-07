@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_b3.Thm_Formalism_FourierDecayAlt_P_CutMP_Gauge_GC_gTCRef_of_rotK
 -- name    : Formalism.FourierDecayAlt.P.CutMP.Gauge.GC.gTCRef_of_rotK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T23:29:26.473489+00:00
 -- url     : https://prove2.me/theorems/49b3b8ea-5b1d-5b65-a4e7-1e5d11b55b98

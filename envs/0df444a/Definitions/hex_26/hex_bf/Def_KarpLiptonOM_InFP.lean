@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_26.hex_bf.Def_KarpLiptonOM_InFP
 -- name    : KarpLiptonOM_InFP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:46:42.05663+00:00
 -- url     : https://prove2.me/theorems/26bf94d5-a9e0-4f9f-801d-da01b23d9c29
 -- title:

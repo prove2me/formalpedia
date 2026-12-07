@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_06.hex_5d.Def_BimatrixStableSet_PolytopeTypes
 -- name    : BimatrixStableSet_PolytopeTypes
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:19:08.063719+00:00
 -- url     : https://prove2.me/theorems/065d2db2-379c-4079-b214-9b30c2d79d03
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_47.hex_36.Def_AccelNewtonDinkelbach_newtonPoint
 -- name    : AccelNewtonDinkelbach_newtonPoint
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:14:58.274983+00:00
 -- url     : https://prove2.me/theorems/4736d170-d707-43f4-bc74-f5bbc59d5cab
 -- title:

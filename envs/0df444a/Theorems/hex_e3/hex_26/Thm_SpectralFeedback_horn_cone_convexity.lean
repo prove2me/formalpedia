@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e3.hex_26.Thm_SpectralFeedback_horn_cone_convexity
 -- name    : SpectralFeedback.horn_cone_convexity
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T20:28:38.73584+00:00
 -- url     : https://prove2.me/theorems/e3265b31-d56e-4ea7-ba1d-f0617c60aab3
 -- title:

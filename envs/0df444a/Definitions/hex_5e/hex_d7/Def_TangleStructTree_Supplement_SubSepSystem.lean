@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5e.hex_d7.Def_TangleStructTree_Supplement_SubSepSystem
 -- name    : TangleStructTree_Supplement_SubSepSystem
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:04:59.325198+00:00
 -- url     : https://prove2.me/theorems/5ed734ae-0b34-4a1f-a450-d5c264c00df3
 -- title:

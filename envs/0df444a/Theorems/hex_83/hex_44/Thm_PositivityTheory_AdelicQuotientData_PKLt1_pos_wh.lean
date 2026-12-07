@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_44.Thm_PositivityTheory_AdelicQuotientData_PKLt1_pos_wh
 -- name    : PositivityTheory.AdelicQuotientData.PKLt1.pos_wh
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:28:51.75869+00:00
 -- url     : https://prove2.me/theorems/83447e39-939e-5c09-931c-b26df95c2dbe

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_ae.Thm_GlobalTheory_AutQuot_f_sat
 -- name    : GlobalTheory.AutQuot.f_sat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T20:15:07.617905+00:00
 -- url     : https://prove2.me/theorems/60aef725-ce03-5a01-87cc-b49e784826ad

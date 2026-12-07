@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_14.hex_ea.Def_ZKSheafPCP_queryLog
 -- name    : ZKSheafPCP_queryLog
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:09:52.38533+00:00
 -- url     : https://prove2.me/theorems/14eac4b5-d189-4727-a909-ed3839ade04c
 -- title:

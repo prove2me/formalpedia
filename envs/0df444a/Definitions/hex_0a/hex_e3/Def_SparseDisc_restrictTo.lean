@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0a.hex_e3.Def_SparseDisc_restrictTo
 -- name    : SparseDisc_restrictTo
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:52:25.811653+00:00
 -- url     : https://prove2.me/theorems/0ae309f0-85c8-4051-8ded-9cb3795f8c1c
 -- title:

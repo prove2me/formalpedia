@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_f8.Thm_GlobalTheory_LocSame_over_same
 -- name    : GlobalTheory.LocSame.over_same
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T06:45:28.301558+00:00
 -- url     : https://prove2.me/theorems/21f87fa9-86a5-567f-856e-12abfb933e1c

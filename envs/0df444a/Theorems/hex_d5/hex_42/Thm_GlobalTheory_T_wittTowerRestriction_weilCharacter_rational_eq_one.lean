@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_42.Thm_GlobalTheory_T_wittTowerRestriction_weilCharacter_rational_eq_one
 -- name    : GlobalTheory.T.wittTowerRestriction_weilCharacter_rational_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:12:34.483307+00:00
 -- url     : https://prove2.me/theorems/d5424558-546b-537d-bcbe-97b318ff3522

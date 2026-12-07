@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8d.hex_83.Def_StengelZeroSum_IsBasic
 -- name    : StengelZeroSum_IsBasic
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:02:53.751859+00:00
 -- url     : https://prove2.me/theorems/8d832c10-8c89-41f4-9df6-2e251fb7994e
 -- title:

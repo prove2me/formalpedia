@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_18.hex_2d.Def_WiretapFeedback_WiretapCode_law
 -- name    : WiretapFeedback_WiretapCode_law
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T16:00:44.0894+00:00
 -- url     : https://prove2.me/theorems/182d6f22-2f86-4698-aa92-7cee2e1c3ebf
 -- title:

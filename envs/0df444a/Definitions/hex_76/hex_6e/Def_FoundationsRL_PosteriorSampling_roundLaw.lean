@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_76.hex_6e.Def_FoundationsRL_PosteriorSampling_roundLaw
 -- name    : FoundationsRL_PosteriorSampling_roundLaw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:20:38.90382+00:00
 -- url     : https://prove2.me/theorems/766ea496-cd85-4537-ab6c-a0a313958f41
 -- title:

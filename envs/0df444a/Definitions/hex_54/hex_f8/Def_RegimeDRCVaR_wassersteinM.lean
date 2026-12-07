@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_54.hex_f8.Def_RegimeDRCVaR_wassersteinM
 -- name    : RegimeDRCVaR_wassersteinM
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:23:22.855788+00:00
 -- url     : https://prove2.me/theorems/54f85cd2-324c-4f1f-9110-f824ec524032
 -- title:

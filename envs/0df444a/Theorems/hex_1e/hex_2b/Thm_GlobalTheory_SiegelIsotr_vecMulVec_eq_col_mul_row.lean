@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_2b.Thm_GlobalTheory_SiegelIsotr_vecMulVec_eq_col_mul_row
 -- name    : GlobalTheory.SiegelIsotr.vecMulVec_eq_col_mul_row
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:58:00.008483+00:00
 -- url     : https://prove2.me/theorems/1e2b5783-5d5a-5884-8f18-54f398256245

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4e.hex_f7.Thm_GL2QFT_Supplement_theorem_6_14
 -- name    : GL2QFT.Supplement.theorem_6_14
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:43:17.593669+00:00
 -- url     : https://prove2.me/theorems/4ef707ca-154e-4a08-8fdd-3229d6cc16b1
 -- title:

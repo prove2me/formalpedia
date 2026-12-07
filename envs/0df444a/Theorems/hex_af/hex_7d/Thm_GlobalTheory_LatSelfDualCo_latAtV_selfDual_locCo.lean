@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_7d.Thm_GlobalTheory_LatSelfDualCo_latAtV_selfDual_locCo
 -- name    : GlobalTheory.LatSelfDualCo.latAtV_selfDual_locCo
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T22:52:41.351526+00:00
 -- url     : https://prove2.me/theorems/af7d93a8-18a9-5619-8f24-7de65df02d21

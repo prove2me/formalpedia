@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_bc.hex_65.Thm_RGGDetect_lemma_2
 -- name    : RGGDetect.lemma_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:40:08.391434+00:00
 -- url     : https://prove2.me/theorems/bc65c026-fc6a-46ce-83a1-2f0306b68986
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_93.Thm_GlobalTheory_Mem_FieldsEx_charField_le_Om
 -- name    : GlobalTheory.Mem.FieldsEx.charField_le_Om
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:46:11.443923+00:00
 -- url     : https://prove2.me/theorems/8d938a20-61b8-5254-8c15-9ad2b2d9f1c7

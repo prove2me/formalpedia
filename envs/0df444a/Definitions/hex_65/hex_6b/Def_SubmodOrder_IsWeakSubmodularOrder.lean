@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_65.hex_6b.Def_SubmodOrder_IsWeakSubmodularOrder
 -- name    : SubmodOrder_IsWeakSubmodularOrder
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:36:49.630919+00:00
 -- url     : https://prove2.me/theorems/656bc8f6-0285-423b-8146-f272b8630f1f
 -- title:

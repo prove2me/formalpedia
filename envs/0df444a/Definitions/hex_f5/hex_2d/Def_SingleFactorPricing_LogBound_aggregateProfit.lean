@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f5.hex_2d.Def_SingleFactorPricing_LogBound_aggregateProfit
 -- name    : SingleFactorPricing_LogBound_aggregateProfit
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:16:11.658348+00:00
 -- url     : https://prove2.me/theorems/f52d8157-26a0-400d-b8c2-7986febaf7db
 -- title:

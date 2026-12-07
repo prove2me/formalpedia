@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_90.hex_a0.Def_FairReplay_Supplement_Qsuite
 -- name    : FairReplay_Supplement_Qsuite
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T13:47:05.584857+00:00
 -- url     : https://prove2.me/theorems/90a031ac-16a6-4323-8d2c-27d53ac5b1f0
 -- title:

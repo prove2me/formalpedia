@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fb.hex_48.Def_RevisitXor_validSeqs
 -- name    : RevisitXor_validSeqs
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T17:05:03.811788+00:00
 -- url     : https://prove2.me/theorems/fb48d5a4-3900-458d-a2d4-d08727c85ebd
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d2.hex_65.Def_KallMayerSLP_Multistage_ex31Node
 -- name    : KallMayerSLP_Multistage_ex31Node
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:13:01.600996+00:00
 -- url     : https://prove2.me/theorems/d2652b21-49db-4abe-abd9-aac882b16551
 -- title:

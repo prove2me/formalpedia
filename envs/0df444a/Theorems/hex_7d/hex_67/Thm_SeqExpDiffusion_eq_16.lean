@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7d.hex_67.Thm_SeqExpDiffusion_eq_16
 -- name    : SeqExpDiffusion.eq_16
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:09:52.063979+00:00
 -- url     : https://prove2.me/theorems/7d67dc25-f538-4e2b-b62c-f7a783474537
 -- title:

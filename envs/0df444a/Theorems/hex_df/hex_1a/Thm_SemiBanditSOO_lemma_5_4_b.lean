@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_df.hex_1a.Thm_SemiBanditSOO_lemma_5_4_b
 -- name    : SemiBanditSOO.lemma_5_4_b
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T23:59:34.312464+00:00
 -- url     : https://prove2.me/theorems/df1aa975-50ce-406a-94a6-dabbda6c9c52
 -- title:

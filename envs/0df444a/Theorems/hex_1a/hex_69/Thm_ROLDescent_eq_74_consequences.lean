@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1a.hex_69.Thm_ROLDescent_eq_74_consequences
 -- name    : ROLDescent.eq_74_consequences
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T21:45:10.166087+00:00
 -- url     : https://prove2.me/theorems/1a69aa04-0920-4d50-8d77-44937f995f41
 -- title:

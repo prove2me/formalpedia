@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_af.Thm_GlobalTheory_AdTh_RealCompact_isONFr_frMove
 -- name    : GlobalTheory.AdTh.RealCompact.isONFr_frMove
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T22:47:41.528753+00:00
 -- url     : https://prove2.me/theorems/75af29a4-4b91-5b02-aaf7-74fce92b0a91

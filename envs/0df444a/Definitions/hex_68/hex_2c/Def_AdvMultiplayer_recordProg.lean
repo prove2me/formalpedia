@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_68.hex_2c.Def_AdvMultiplayer_recordProg
 -- name    : AdvMultiplayer_recordProg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T21:01:16.140796+00:00
 -- url     : https://prove2.me/theorems/682cca08-146f-40b9-a5dc-e45a3bafae26
 -- title:

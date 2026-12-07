@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c1.hex_28.Thm_GraphonCheeger_Supplement_theorem_3_8
 -- name    : GraphonCheeger.Supplement.theorem_3_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:25:37.496196+00:00
 -- url     : https://prove2.me/theorems/c1282e83-c8d7-4824-b226-6d6ac533a9c9
 -- title:

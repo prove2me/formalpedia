@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_76.hex_05.Def_PerspEpi_epiL2
 -- name    : PerspEpi_epiL2
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:49:31.120043+00:00
 -- url     : https://prove2.me/theorems/76056c94-3ac0-4c87-ba31-0df9733f79aa
 -- title:

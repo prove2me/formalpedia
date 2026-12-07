@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_00.hex_e6.Def_MaxEntSampling_kIdx
 -- name    : MaxEntSampling_kIdx
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:57:44.592452+00:00
 -- url     : https://prove2.me/theorems/00e6e6ae-ee41-4259-a287-d66354d8fba0
 -- title:

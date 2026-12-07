@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_44.hex_92.Def_StatefulPricing_Instance_toDdMDP
 -- name    : StatefulPricing_Instance_toDdMDP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T08:25:22.923979+00:00
 -- url     : https://prove2.me/theorems/44928734-3c32-4031-900f-82c238533606
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_43.hex_99.Def_QVolKLS_productOracles
 -- name    : QVolKLS_productOracles
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:40:23.556578+00:00
 -- url     : https://prove2.me/theorems/439926f3-7d17-4352-9595-f76d4ddf0b10
 -- title:

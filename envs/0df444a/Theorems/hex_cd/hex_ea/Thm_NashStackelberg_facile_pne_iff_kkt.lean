@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_cd.hex_ea.Thm_NashStackelberg_facile_pne_iff_kkt
 -- name    : NashStackelberg.facile_pne_iff_kkt
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:14:46.172369+00:00
 -- url     : https://prove2.me/theorems/cdea0524-5f80-492c-8e10-8e9b3e3fa9f1
 -- title:

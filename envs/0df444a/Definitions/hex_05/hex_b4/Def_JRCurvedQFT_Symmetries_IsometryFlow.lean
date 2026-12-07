@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_05.hex_b4.Def_JRCurvedQFT_Symmetries_IsometryFlow
 -- name    : JRCurvedQFT_Symmetries_IsometryFlow
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T07:01:17.15802+00:00
 -- url     : https://prove2.me/theorems/05b4c28b-8c9c-4f51-b1b7-91c486ea3c8c
 -- title:

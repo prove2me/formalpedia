@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_71.Thm_GlobalTheory_StabNormal_inv_mulVec_of
 -- name    : GlobalTheory.StabNormal.inv_mulVec_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:55:57.536823+00:00
 -- url     : https://prove2.me/theorems/3471d6c5-70d5-5bcc-907d-37a68c23821a

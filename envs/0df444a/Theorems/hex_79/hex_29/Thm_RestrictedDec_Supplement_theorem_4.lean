@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_79.hex_29.Thm_RestrictedDec_Supplement_theorem_4
 -- name    : RestrictedDec.Supplement.theorem_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T13:38:00.907771+00:00
 -- url     : https://prove2.me/theorems/7929eb97-8214-4570-9e7a-4b0e6e6da2ef
 -- title:

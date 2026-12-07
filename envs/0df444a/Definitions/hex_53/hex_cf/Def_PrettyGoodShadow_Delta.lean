@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_53.hex_cf.Def_PrettyGoodShadow_Delta
 -- name    : PrettyGoodShadow_Delta
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:23:40.877813+00:00
 -- url     : https://prove2.me/theorems/53cf0991-7fa6-4d57-b17f-a4d7d2393a9d
 -- title:

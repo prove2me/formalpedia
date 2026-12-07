@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_5a.Thm_GlobalTheory_UnipCocompact_gram_col
 -- name    : GlobalTheory.UnipCocompact.gram_col
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:48:01.452304+00:00
 -- url     : https://prove2.me/theorems/7d5a123d-0f4e-529c-b517-6eb44a646a3f

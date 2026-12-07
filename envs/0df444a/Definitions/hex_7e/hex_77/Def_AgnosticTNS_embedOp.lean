@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7e.hex_77.Def_AgnosticTNS_embedOp
 -- name    : AgnosticTNS_embedOp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T16:33:15.773195+00:00
 -- url     : https://prove2.me/theorems/7e775290-ba39-450f-ad6f-31fed1fe3950
 -- title:

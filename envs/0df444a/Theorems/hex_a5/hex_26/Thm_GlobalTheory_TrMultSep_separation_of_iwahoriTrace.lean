@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_26.Thm_GlobalTheory_TrMultSep_separation_of_iwahoriTrace
 -- name    : GlobalTheory.TrMultSep.separation_of_iwahoriTrace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T07:26:37.166398+00:00
 -- url     : https://prove2.me/theorems/a526d8a9-6ccb-549c-8a5d-e6300035cc09

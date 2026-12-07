@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_82.hex_5b.Def_StabTestMem_Supplement_IsFullSupport
 -- name    : StabTestMem_Supplement_IsFullSupport
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T22:40:28.339291+00:00
 -- url     : https://prove2.me/theorems/825b1d42-ccf7-4137-a84b-e9dd77e56300
 -- title:

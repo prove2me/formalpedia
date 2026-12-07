@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_ae.Thm_GlobalTheory_HermTransversal_half_mul_two
 -- name    : GlobalTheory.HermTransversal.half_mul_two
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:24:16.602378+00:00
 -- url     : https://prove2.me/theorems/b7aecb37-139e-5fb7-a1fa-1d72b0557b06

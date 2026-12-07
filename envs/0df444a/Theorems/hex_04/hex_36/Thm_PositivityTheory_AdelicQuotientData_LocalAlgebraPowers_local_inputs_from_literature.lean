@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_36.Thm_PositivityTheory_AdelicQuotientData_LocalAlgebraPowers_local_inputs_from_literature
 -- name    : PositivityTheory.AdelicQuotientData.LocalAlgebraPowers.local_inputs_from_literature
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:35:50.739237+00:00
 -- url     : https://prove2.me/theorems/0436cefa-5b16-5972-9615-c3bd9e3258d7

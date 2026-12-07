@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_24.hex_63.Def_QAdvFew_PoQOracle_join3
 -- name    : QAdvFew_PoQOracle_join3
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:50:05.755147+00:00
 -- url     : https://prove2.me/theorems/2463fb01-c298-464d-b9dc-0444a016a5ff
 -- title:

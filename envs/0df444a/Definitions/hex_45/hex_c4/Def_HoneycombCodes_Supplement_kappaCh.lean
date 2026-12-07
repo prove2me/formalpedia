@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_45.hex_c4.Def_HoneycombCodes_Supplement_kappaCh
 -- name    : HoneycombCodes_Supplement_kappaCh
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:33:53.63774+00:00
 -- url     : https://prove2.me/theorems/45c4d9fa-a9ce-48a4-be0a-a8b6d69d0400
 -- title:

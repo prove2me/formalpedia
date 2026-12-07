@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_00.hex_94.Thm_SYKEdge_lemma_4_16
 -- name    : SYKEdge.lemma_4_16
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T13:09:14.3162+00:00
 -- url     : https://prove2.me/theorems/0094a2d8-f5fd-4aec-a8bc-25baef6f72de
 -- title:

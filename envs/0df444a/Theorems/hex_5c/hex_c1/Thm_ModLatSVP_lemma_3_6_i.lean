@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5c.hex_c1.Thm_ModLatSVP_lemma_3_6_i
 -- name    : ModLatSVP.lemma_3_6_i
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:17:24.799302+00:00
 -- url     : https://prove2.me/theorems/5cc1711e-72f6-4a76-881f-3ce28dd6bc88
 -- title:

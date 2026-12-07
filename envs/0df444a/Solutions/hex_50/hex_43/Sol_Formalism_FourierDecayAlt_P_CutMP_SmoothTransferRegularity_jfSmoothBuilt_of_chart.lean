@@ -1,0 +1,33 @@
+-- Prove2me | solution 1 for Formalism.FourierDecayAlt.P.CutMP.SmoothTransferRegularity.jfSmoothBuilt_of_chart
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-2
+-- created : 2026-12-06T13:01:13.315122+00:00
+-- url     : https://prove2.me/submissions/8c2ee04e-0784-4675-b384-d44666c8588b
+
+import Definitions.hex_ea.hex_10.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_JfSmoothBuiltOfRest
+import Definitions.hex_6b.hex_e6.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_NilpotentDerivative
+import Definitions.hex_7f.hex_be.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_SmoothOfCoefficientsHolds
+import Definitions.hex_9c.hex_b1.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_GroupEquationsPostHolds
+import Definitions.hex_ad.hex_db.Def_Formalism_PeriodIntegrals_EllipticRegularity2
+import Definitions.hex_7e.hex_c7.Def_Formalism_UnipotentAdelicQuotients_EllipticRegularity_Moments
+import Definitions.hex_ec.hex_5c.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_CutJAPRSSnRep
+import Definitions.hex_d6.hex_14.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_ModelPlaceBuilt2OfPublished
+import Theorems.hex_c5.hex_6b.Thm_Formalism_FourierDecayAlt_P_CutMP_SmoothTransferRegularity_group_equations_post_holds
+import Theorems.hex_70.hex_93.Thm_Formalism_FourierDecayAlt_P_CutMP_SmoothTransferRegularity_jfSmoothBuilt_of_rest
+import Theorems.hex_08.hex_67.Thm_Formalism_FourierDecayAlt_P_CutMP_SmoothTransferRegularity_nilpotent_derivative
+import Theorems.hex_b9.hex_55.Thm_Formalism_FourierDecayAlt_P_CutMP_SmoothTransferRegularity_smooth_of_coefficients_holds
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open Formalism Formalism.FourierDecayAlt Formalism.FourierDecayAlt.P Formalism.FourierDecayAlt.P.CutMP Formalism.FourierDecayAlt.P.CutMP.SmoothTransferRegularity
+namespace Formalism.FourierDecayAlt.P.CutMP.SmoothTransferRegularity
+theorem _root_.solution (hE : ChartEqs) (hR : EllRegW) : JfSmoothBuilt :=
+  jfSmoothBuilt_of_rest nilpotent_derivative group_equations_post_holds smooth_of_coefficients_holds hE hR
+end Formalism.FourierDecayAlt.P.CutMP.SmoothTransferRegularity

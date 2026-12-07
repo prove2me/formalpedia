@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_67.hex_7b.Thm_GaussTesting_theorem_1_4_testing_upper_bounds
 -- name    : GaussTesting.theorem_1_4_testing_upper_bounds
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T17:02:28.799972+00:00
 -- url     : https://prove2.me/theorems/677b0aa4-a7b8-4097-b442-abbbc657c097
 -- title:

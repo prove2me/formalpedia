@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_53.hex_7f.Thm_ContAssortLogit_sap_process_exists
 -- name    : ContAssortLogit.sap_process_exists
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:36:53.317391+00:00
 -- url     : https://prove2.me/theorems/537f6ff3-7a68-4628-bd62-45ef0f6ee5a9
 -- title:

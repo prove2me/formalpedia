@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8b.hex_71.Def_FairFacilityLoc_IsSublinearEffect
 -- name    : FairFacilityLoc_IsSublinearEffect
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:10:17.772773+00:00
 -- url     : https://prove2.me/theorems/8b717c4c-52be-4d5b-baf6-c86b194577a6
 -- title:

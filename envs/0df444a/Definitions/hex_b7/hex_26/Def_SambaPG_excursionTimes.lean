@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b7.hex_26.Def_SambaPG_excursionTimes
 -- name    : SambaPG_excursionTimes
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:37:55.705256+00:00
 -- url     : https://prove2.me/theorems/b726c932-9bc1-438c-9da7-124b1069b8c4
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_fb.Thm_GlobalTheory_GLZetaBound_norm_trivial_sub_one_le
 -- name    : GlobalTheory.GLZetaBound.norm_trivial_sub_one_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:33:48.759799+00:00
 -- url     : https://prove2.me/theorems/4dfb8fd4-f0c0-5510-bca5-f0779578d742

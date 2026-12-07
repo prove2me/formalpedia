@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ce.hex_59.Def_SecondBestBT_IsExAnteWBB
 -- name    : SecondBestBT_IsExAnteWBB
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:43:36.233952+00:00
 -- url     : https://prove2.me/theorems/ce595403-706a-4095-a76b-15b3c81a2d32
 -- title:

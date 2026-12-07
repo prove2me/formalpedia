@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c6.hex_71.Def_OracleStateHSP_Supplement_CycProd
 -- name    : OracleStateHSP_Supplement_CycProd
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:05:31.757597+00:00
 -- url     : https://prove2.me/theorems/c671c92a-265d-4745-93b9-3440db104795
 -- title:

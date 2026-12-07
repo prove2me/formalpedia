@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_64.Thm_GlobalTheory_T_piola_identity_wirtingerAntiholomorphic
 -- name    : GlobalTheory.T.piola_identity_wirtingerAntiholomorphic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:08:03.156292+00:00
 -- url     : https://prove2.me/theorems/8664af3e-4375-571f-8c85-0d105f32d68c

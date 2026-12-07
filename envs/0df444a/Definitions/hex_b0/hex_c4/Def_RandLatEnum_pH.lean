@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b0.hex_c4.Def_RandLatEnum_pH
 -- name    : RandLatEnum_pH
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:13:04.636516+00:00
 -- url     : https://prove2.me/theorems/b0c43d33-0b19-415d-b7af-e534d7a5f1d9
 -- title:

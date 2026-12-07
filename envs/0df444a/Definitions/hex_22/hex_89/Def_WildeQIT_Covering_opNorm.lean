@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_22.hex_89.Def_WildeQIT_Covering_opNorm
 -- name    : WildeQIT_Covering_opNorm
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T18:35:50.846995+00:00
 -- url     : https://prove2.me/theorems/22896168-c7ca-48a5-9e97-44174cefefb8
 -- title:

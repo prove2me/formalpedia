@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_42.hex_be.Def_FreeOrderEPTAS_Supplement_kappa
 -- name    : FreeOrderEPTAS_Supplement_kappa
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-26T22:37:06.449631+00:00
 -- url     : https://prove2.me/theorems/42bef367-d7b2-56e3-9c18-bbd7792ab18b
 -- title:

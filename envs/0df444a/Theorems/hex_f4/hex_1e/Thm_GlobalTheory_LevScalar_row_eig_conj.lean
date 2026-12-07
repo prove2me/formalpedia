@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_1e.Thm_GlobalTheory_LevScalar_row_eig_conj
 -- name    : GlobalTheory.LevScalar.row_eig_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:44:45.654234+00:00
 -- url     : https://prove2.me/theorems/f41e4228-1535-5e49-998f-6ed7c91cc2d7

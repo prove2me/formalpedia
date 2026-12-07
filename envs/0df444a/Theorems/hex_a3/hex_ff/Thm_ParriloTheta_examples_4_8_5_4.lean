@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a3.hex_ff.Thm_ParriloTheta_examples_4_8_5_4
 -- name    : ParriloTheta.examples_4_8_5_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:31:18.773529+00:00
 -- url     : https://prove2.me/theorems/a3ff5bbe-4c5b-4e2b-b637-113f5243d3ed
 -- title:

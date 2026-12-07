@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_c9.Thm_GlobalTheory_Core_Rk_IP_continuous_hgtL
 -- name    : GlobalTheory.Core.Rk.IP.continuous_hgtL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:29:14.872094+00:00
 -- url     : https://prove2.me/theorems/e7c92c84-2664-56ce-b2da-331bbe5dd68b

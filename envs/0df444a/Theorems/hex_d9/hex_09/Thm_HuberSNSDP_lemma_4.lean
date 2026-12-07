@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d9.hex_09.Thm_HuberSNSDP_lemma_4
 -- name    : HuberSNSDP.lemma_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:23:19.18877+00:00
 -- url     : https://prove2.me/theorems/d909e0cf-cf1c-4ab6-a819-16fd76842eeb
 -- title:

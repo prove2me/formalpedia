@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d3.hex_cb.Def_NoPerfectRandComp_Supplement_chiBar
 -- name    : NoPerfectRandComp_Supplement_chiBar
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T10:15:48.396979+00:00
 -- url     : https://prove2.me/theorems/d3cbefc9-0dcb-47d4-a9f9-6ee84251334a
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_77.hex_31.Thm_MatchedUCLB_proposition_4_6
 -- name    : MatchedUCLB.proposition_4_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:43:41.853761+00:00
 -- url     : https://prove2.me/theorems/773102f0-2cc3-404b-805c-57b303e47585
 -- title:

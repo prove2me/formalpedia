@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_28.hex_e9.Def_GeomRescale_VN
 -- name    : GeomRescale_VN
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:13:52.192182+00:00
 -- url     : https://prove2.me/theorems/28e9e648-eab4-4708-a1ec-78adb7c7e887
 -- title:

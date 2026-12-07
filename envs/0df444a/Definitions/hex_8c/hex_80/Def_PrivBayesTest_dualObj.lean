@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8c.hex_80.Def_PrivBayesTest_dualObj
 -- name    : PrivBayesTest_dualObj
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:23:54.405263+00:00
 -- url     : https://prove2.me/theorems/8c80972d-b28e-4caf-8577-713b6215e254
 -- title:

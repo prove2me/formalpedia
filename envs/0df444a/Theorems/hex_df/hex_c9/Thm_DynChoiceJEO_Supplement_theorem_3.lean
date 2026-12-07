@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_df.hex_c9.Thm_DynChoiceJEO_Supplement_theorem_3
 -- name    : DynChoiceJEO.Supplement.theorem_3
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-27T02:13:38.734593+00:00
 -- url     : https://prove2.me/theorems/dfc923a8-fe99-4cca-bcc0-dd8c0f0d607a
 -- title:

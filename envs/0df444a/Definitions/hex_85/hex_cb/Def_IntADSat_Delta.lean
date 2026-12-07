@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_85.hex_cb.Def_IntADSat_Delta
 -- name    : IntADSat_Delta
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:52:25.46833+00:00
 -- url     : https://prove2.me/theorems/85cb8490-6058-4bcc-b595-727810d50769
 -- title:

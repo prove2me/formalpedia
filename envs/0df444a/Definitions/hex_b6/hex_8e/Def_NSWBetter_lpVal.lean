@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b6.hex_8e.Def_NSWBetter_lpVal
 -- name    : NSWBetter_lpVal
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:49:34.30248+00:00
 -- url     : https://prove2.me/theorems/b68e7e5d-8adb-4b70-8a1a-dba961265c43
 -- title:

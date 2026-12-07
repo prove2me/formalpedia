@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_93.hex_ac.Def_DynHaussler_CausalExpert
 -- name    : DynHaussler_CausalExpert
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:34:39.009772+00:00
 -- url     : https://prove2.me/theorems/93ac2bca-03c8-4614-bc4f-ccedd61c2961
 -- title:

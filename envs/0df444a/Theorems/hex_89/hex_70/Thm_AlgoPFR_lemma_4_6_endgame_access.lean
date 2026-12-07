@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_89.hex_70.Thm_AlgoPFR_lemma_4_6_endgame_access
 -- name    : AlgoPFR.lemma_4_6_endgame_access
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:45:27.113686+00:00
 -- url     : https://prove2.me/theorems/8970bebb-aab0-4a3e-bda5-f5f9efbc28b2
 -- title:

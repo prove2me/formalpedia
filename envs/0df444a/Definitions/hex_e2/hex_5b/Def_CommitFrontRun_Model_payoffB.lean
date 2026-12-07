@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e2.hex_5b.Def_CommitFrontRun_Model_payoffB
 -- name    : CommitFrontRun_Model_payoffB
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:40:19.739926+00:00
 -- url     : https://prove2.me/theorems/e25b84ba-85c5-4ec2-8420-9ea83485d898
 -- title:

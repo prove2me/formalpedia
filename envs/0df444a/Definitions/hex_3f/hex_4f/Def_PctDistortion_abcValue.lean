@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3f.hex_4f.Def_PctDistortion_abcValue
 -- name    : PctDistortion_abcValue
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:40:49.350205+00:00
 -- url     : https://prove2.me/theorems/3f4fa0fc-4ef6-4230-8dc5-37b5b2146982
 -- title:

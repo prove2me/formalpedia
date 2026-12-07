@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_91.hex_7c.Thm_SeededShannon_io_owf_to_sph
 -- name    : SeededShannon.io_owf_to_sph
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:46:29.772204+00:00
 -- url     : https://prove2.me/theorems/917c67c7-01c1-4488-a497-a665fb439b5c
 -- title:

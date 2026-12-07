@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7b.hex_85.Thm_LocalDOvS_SUS_lemma_EC_6
 -- name    : LocalDOvS.SUS.lemma_EC_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:29:50.73326+00:00
 -- url     : https://prove2.me/theorems/7b85ed31-b4a9-49f2-8d78-39c7245eb3d3
 -- title:

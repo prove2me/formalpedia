@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_64.hex_af.Def_UnitaryQIPPSPACE_OCirc
 -- name    : UnitaryQIPPSPACE_OCirc
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:30:34.206228+00:00
 -- url     : https://prove2.me/theorems/64afda2c-039b-4b63-bcc7-c2b1bd7facee
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_78.hex_c7.Thm_LowErrExt_corollary_6_34
 -- name    : LowErrExt.corollary_6_34
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:54:27.341746+00:00
 -- url     : https://prove2.me/theorems/78c75531-fffa-4292-ab71-2a8a04abef25
 -- title:

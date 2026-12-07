@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_53.hex_e6.Def_CompNonlocal_Certificate_estimatorError
 -- name    : CompNonlocal_Certificate_estimatorError
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:47:45.092716+00:00
 -- url     : https://prove2.me/theorems/53e61b70-2502-479f-b5b1-bc2c10eac538
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d4.hex_66.Def_FoundationsRL_PosteriorSampling_jointLaw
 -- name    : FoundationsRL_PosteriorSampling_jointLaw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:19:26.471879+00:00
 -- url     : https://prove2.me/theorems/d466efc0-faa7-49a3-9115-261bb4bc68f6
 -- title:

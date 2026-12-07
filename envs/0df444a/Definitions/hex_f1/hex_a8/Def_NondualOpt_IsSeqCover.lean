@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f1.hex_a8.Def_NondualOpt_IsSeqCover
 -- name    : NondualOpt_IsSeqCover
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T23:58:36.619203+00:00
 -- url     : https://prove2.me/theorems/f1a85d58-4aea-4b6c-bb02-dfab66bfbed2
 -- title:

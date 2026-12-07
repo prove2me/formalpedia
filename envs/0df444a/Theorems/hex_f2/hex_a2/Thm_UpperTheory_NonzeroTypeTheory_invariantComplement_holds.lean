@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_a2.Thm_UpperTheory_NonzeroTypeTheory_invariantComplement_holds
 -- name    : UpperTheory.NonzeroTypeTheory.invariantComplement_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:36:16.237033+00:00
 -- url     : https://prove2.me/theorems/f2a297cd-042c-5180-b51d-757126a4aa28

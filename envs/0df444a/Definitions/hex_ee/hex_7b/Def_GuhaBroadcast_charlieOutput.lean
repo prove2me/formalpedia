@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ee.hex_7b.Def_GuhaBroadcast_charlieOutput
 -- name    : GuhaBroadcast_charlieOutput
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:23:36.93248+00:00
 -- url     : https://prove2.me/theorems/ee7bd0d8-d398-41ee-bc77-8015883e05a1
 -- title:

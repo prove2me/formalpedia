@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fd.hex_40.Thm_MissionAbort_theorem_1
 -- name    : MissionAbort.theorem_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:54:58.639005+00:00
 -- url     : https://prove2.me/theorems/fd40a22f-f0c2-4a8e-a6be-49185e068a45
 -- title:

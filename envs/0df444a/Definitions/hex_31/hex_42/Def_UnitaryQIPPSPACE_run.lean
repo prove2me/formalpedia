@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_31.hex_42.Def_UnitaryQIPPSPACE_run
 -- name    : UnitaryQIPPSPACE_run
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:33:18.710057+00:00
 -- url     : https://prove2.me/theorems/31421468-0cac-44ad-9dc6-528761e7a468
 -- title:

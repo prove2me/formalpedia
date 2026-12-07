@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_90.hex_4a.Def_ZeroOneIALM_Prox
 -- name    : ZeroOneIALM_Prox
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:28:54.162536+00:00
 -- url     : https://prove2.me/theorems/904aaf77-62f1-43a8-bc42-0b2c723b6acb
 -- title:

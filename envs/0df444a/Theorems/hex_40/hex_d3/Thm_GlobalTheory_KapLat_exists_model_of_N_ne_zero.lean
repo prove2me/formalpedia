@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_d3.Thm_GlobalTheory_KapLat_exists_model_of_N_ne_zero
 -- name    : GlobalTheory.KapLat.exists_model_of_N_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:41:24.522923+00:00
 -- url     : https://prove2.me/theorems/40d3ae40-fd2a-55a9-8b6f-ec9dff61fbdc

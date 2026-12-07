@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5d.hex_d0.Def_SmolenskyAC_GoalBasis
 -- name    : SmolenskyAC_GoalBasis
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:47:10.74827+00:00
 -- url     : https://prove2.me/theorems/5dd06015-408c-4a59-aea8-510d9b2e6fe8
 -- title:

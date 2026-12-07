@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_35.hex_e0.Def_PlugInRisk_empiricalMeasure
 -- name    : PlugInRisk_empiricalMeasure
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:25:52.770555+00:00
 -- url     : https://prove2.me/theorems/35e041b2-8780-4453-b6ba-0d3239d712e2
 -- title:

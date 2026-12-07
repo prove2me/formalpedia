@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_0d.Thm_GlobalTheory_ConvCT_ct_conv_zero
 -- name    : GlobalTheory.ConvCT.ct_conv_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:28:44.902768+00:00
 -- url     : https://prove2.me/theorems/ba0d3153-3b13-557d-b75f-0c54e1ed3897

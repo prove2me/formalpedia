@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_49.hex_31.Thm_SybilClinch_exists_sybilRobust_weaklyPareto_mechanism
 -- name    : SybilClinch.exists_sybilRobust_weaklyPareto_mechanism
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:42:15.719369+00:00
 -- url     : https://prove2.me/theorems/4931d510-1a32-453b-8c11-690b117cf59b
 -- title:

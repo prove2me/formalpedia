@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_3d.Thm_GlobalTheory_UnipMass_StdMat_incV_add_eq
 -- name    : GlobalTheory.UnipMass.StdMat.incV_add_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:18:52.28779+00:00
 -- url     : https://prove2.me/theorems/e93de849-5394-5d84-8b21-96693e2555f4

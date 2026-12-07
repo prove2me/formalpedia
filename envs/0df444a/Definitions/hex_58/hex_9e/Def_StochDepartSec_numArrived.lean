@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_58.hex_9e.Def_StochDepartSec_numArrived
 -- name    : StochDepartSec_numArrived
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:56:11.478982+00:00
 -- url     : https://prove2.me/theorems/589e791e-180c-48d2-b28a-801e424a7cec
 -- title:

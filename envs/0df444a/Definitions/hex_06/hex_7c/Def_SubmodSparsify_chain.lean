@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_06.hex_7c.Def_SubmodSparsify_chain
 -- name    : SubmodSparsify_chain
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:21:38.569575+00:00
 -- url     : https://prove2.me/theorems/067c7b8c-d2e2-44a4-b852-52c991b99af3
 -- title:

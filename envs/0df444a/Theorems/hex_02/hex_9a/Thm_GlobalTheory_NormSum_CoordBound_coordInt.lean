@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_9a.Thm_GlobalTheory_NormSum_CoordBound_coordInt
 -- name    : GlobalTheory.NormSum.CoordBound.coordInt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T19:05:26.948484+00:00
 -- url     : https://prove2.me/theorems/029a4e3d-0fd9-534f-b345-18c7e9888d46

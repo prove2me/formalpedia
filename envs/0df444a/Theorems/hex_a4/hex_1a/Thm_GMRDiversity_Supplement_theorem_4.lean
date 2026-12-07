@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a4.hex_1a.Thm_GMRDiversity_Supplement_theorem_4
 -- name    : GMRDiversity.Supplement.theorem_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:11:33.092202+00:00
 -- url     : https://prove2.me/theorems/a41a15b2-d42f-4952-a238-f3dbf1a4db76
 -- title:

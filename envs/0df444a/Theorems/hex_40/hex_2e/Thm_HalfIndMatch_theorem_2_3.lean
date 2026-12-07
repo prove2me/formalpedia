@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_40.hex_2e.Thm_HalfIndMatch_theorem_2_3
 -- name    : HalfIndMatch.theorem_2_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:16:12.865233+00:00
 -- url     : https://prove2.me/theorems/402e312f-d269-4b9c-a4f8-6c723136f9c9
 -- title:

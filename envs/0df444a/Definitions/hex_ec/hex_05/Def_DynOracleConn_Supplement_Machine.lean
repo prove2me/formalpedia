@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ec.hex_05.Def_DynOracleConn_Supplement_Machine
 -- name    : DynOracleConn_Supplement_Machine
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T22:45:35.016249+00:00
 -- url     : https://prove2.me/theorems/ec05a1dd-45d1-4df7-8127-a5bfec0b31c3
 -- title:

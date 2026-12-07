@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_0d.Thm_GlobalTheory_T_smoothCommGroupScheme_eq_of_pow_eq_of_closedPoint
 -- name    : GlobalTheory.T.smoothCommGroupScheme_eq_of_pow_eq_of_closedPoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:57:08.125299+00:00
 -- url     : https://prove2.me/theorems/610d493c-087c-5509-945b-dc3f17f29039

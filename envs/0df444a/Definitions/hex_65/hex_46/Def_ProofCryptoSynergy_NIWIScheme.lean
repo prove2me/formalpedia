@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_65.hex_46.Def_ProofCryptoSynergy_NIWIScheme
 -- name    : ProofCryptoSynergy_NIWIScheme
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:06:16.319642+00:00
 -- url     : https://prove2.me/theorems/65460718-d87a-4a4d-8a62-e4fe24b28143
 -- title:

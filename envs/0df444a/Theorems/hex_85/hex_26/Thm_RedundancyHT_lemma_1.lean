@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_85.hex_26.Thm_RedundancyHT_lemma_1
 -- name    : RedundancyHT.lemma_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:28:51.25312+00:00
 -- url     : https://prove2.me/theorems/8526054f-d78b-4925-932f-91e206e7ec03
 -- title:

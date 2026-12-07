@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d2.hex_f7.Def_GenTuranHard_validSeqs
 -- name    : GenTuranHard_validSeqs
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:35:19.497079+00:00
 -- url     : https://prove2.me/theorems/d2f7d9fd-1b95-4987-a711-51d101fa5753
 -- title:

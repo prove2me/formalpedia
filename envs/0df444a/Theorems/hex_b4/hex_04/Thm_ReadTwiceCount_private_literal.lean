@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b4.hex_04.Thm_ReadTwiceCount_private_literal
 -- name    : ReadTwiceCount.private_literal
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:40:52.033456+00:00
 -- url     : https://prove2.me/theorems/b404b4da-3af3-4c09-905d-71f3d1a91397
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_72.hex_4f.Def_OptimalSpectrum_Entangled_supNormDeriv
 -- name    : OptimalSpectrum_Entangled_supNormDeriv
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:18:17.301919+00:00
 -- url     : https://prove2.me/theorems/724f659f-b304-4f08-9049-ff6fef4bcfc3
 -- title:

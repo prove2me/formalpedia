@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_83.hex_7c.Def_CircTrichotomy_OccComputable
 -- name    : CircTrichotomy_OccComputable
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:58:47.17169+00:00
 -- url     : https://prove2.me/theorems/837cfe19-0740-4b74-a590-0e808a243d3a
 -- title:

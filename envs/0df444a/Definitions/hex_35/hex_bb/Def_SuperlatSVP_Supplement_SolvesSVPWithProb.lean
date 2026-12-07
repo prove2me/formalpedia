@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_35.hex_bb.Def_SuperlatSVP_Supplement_SolvesSVPWithProb
 -- name    : SuperlatSVP_Supplement_SolvesSVPWithProb
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:35:30.207+00:00
 -- url     : https://prove2.me/theorems/35bbca0e-53f2-44b3-9f36-81e72f4c045e
 -- title:

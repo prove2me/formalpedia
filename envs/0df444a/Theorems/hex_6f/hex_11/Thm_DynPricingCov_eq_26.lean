@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6f.hex_11.Thm_DynPricingCov_eq_26
 -- name    : DynPricingCov.eq_26
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T14:04:39.988554+00:00
 -- url     : https://prove2.me/theorems/6f118bb4-c6c2-4a65-b06f-ea3a47b28b89
 -- title:

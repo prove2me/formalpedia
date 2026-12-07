@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a5.hex_df.Def_MatMulTimeLP_Supplement_ResidualSamplerImplementation
 -- name    : MatMulTimeLP_Supplement_ResidualSamplerImplementation
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T04:56:21.403727+00:00
 -- url     : https://prove2.me/theorems/a5df3f5e-3f25-4502-bb24-1ff91680ebdc
 -- title:

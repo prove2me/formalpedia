@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_70.Thm_GlobalTheory_T_exists_const_sqNorm_two_haar_fundamentalDomains
 -- name    : GlobalTheory.T.exists_const_sqNorm_two_haar_fundamentalDomains
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:03:55.600553+00:00
 -- url     : https://prove2.me/theorems/5b70165d-8533-50ce-bccf-d7cc686b93b5

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_16.hex_cf.Def_OnlineMatchFrameworks_PatienceModels
 -- name    : OnlineMatchFrameworks_PatienceModels
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:29:32.273408+00:00
 -- url     : https://prove2.me/theorems/16cfa50b-4cd1-4322-a252-f99cd6131de1
 -- title:

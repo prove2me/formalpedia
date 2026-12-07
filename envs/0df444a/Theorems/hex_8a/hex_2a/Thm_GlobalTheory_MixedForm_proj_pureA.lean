@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_2a.Thm_GlobalTheory_MixedForm_proj_pureA
 -- name    : GlobalTheory.MixedForm.proj_pureA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:53:30.085779+00:00
 -- url     : https://prove2.me/theorems/8a2a53c5-707c-5142-88db-2d71a6c5196a

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d0.hex_f2.Def_OptimalSpectrum_Entangled_condUniformX
 -- name    : OptimalSpectrum_Entangled_condUniformX
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:18:41.522203+00:00
 -- url     : https://prove2.me/theorems/d0f2bbdf-a39e-466a-8c8b-1b9d42369921
 -- title:

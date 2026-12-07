@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3a.hex_a0.Def_DetAuctions_tail
 -- name    : DetAuctions_tail
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:16:05.40656+00:00
 -- url     : https://prove2.me/theorems/3aa0db40-154e-4cc9-9923-f0799c58fb19
 -- title:

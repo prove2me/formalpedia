@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_8d.Thm_PositivityTheory_SiegelWeilFormula_kunf_continuous_a
 -- name    : PositivityTheory.SiegelWeilFormula.kunf.continuous_a
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T23:11:25.826228+00:00
 -- url     : https://prove2.me/theorems/5b8df6a8-9e5e-534f-ae01-133428c9b778

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6a.hex_d0.Def_KServerConj_minorVal
 -- name    : KServerConj_minorVal
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:48:05.91634+00:00
 -- url     : https://prove2.me/theorems/6ad075e0-74de-4fef-992f-39ebffc46421
 -- title:

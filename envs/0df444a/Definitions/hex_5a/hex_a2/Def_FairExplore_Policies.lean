@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5a.hex_a2.Def_FairExplore_Policies
 -- name    : FairExplore_Policies
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:16:58.142719+00:00
 -- url     : https://prove2.me/theorems/5aa26148-5c40-499c-9369-ddf16635c167
 -- title:

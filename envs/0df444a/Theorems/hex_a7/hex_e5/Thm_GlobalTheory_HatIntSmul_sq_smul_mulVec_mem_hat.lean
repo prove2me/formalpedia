@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_e5.Thm_GlobalTheory_HatIntSmul_sq_smul_mulVec_mem_hat
 -- name    : GlobalTheory.HatIntSmul.sq_smul_mulVec_mem_hat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:35:52.619129+00:00
 -- url     : https://prove2.me/theorems/a7e5ac75-151b-512a-b2f5-906d62584609

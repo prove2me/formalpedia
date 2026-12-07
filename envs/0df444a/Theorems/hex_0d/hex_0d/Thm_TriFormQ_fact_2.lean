@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_0d.hex_0d.Thm_TriFormQ_fact_2
 -- name    : TriFormQ.fact_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T21:57:13.499103+00:00
 -- url     : https://prove2.me/theorems/0d0d9658-a4b8-4cd3-b9ea-fcc1741055ed
 -- title:

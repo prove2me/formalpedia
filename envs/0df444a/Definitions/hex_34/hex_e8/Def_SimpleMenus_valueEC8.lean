@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_34.hex_e8.Def_SimpleMenus_valueEC8
 -- name    : SimpleMenus_valueEC8
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:36:52.435874+00:00
 -- url     : https://prove2.me/theorems/34e8c117-f824-4cf3-a415-8ca2199e7c02
 -- title:

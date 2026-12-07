@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_05.hex_22.Def_RBMSensitivity_Data_M0
 -- name    : RBMSensitivity_Data_M0
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:35:23.200007+00:00
 -- url     : https://prove2.me/theorems/0522c70e-1147-4085-aa73-447386adfd8d
 -- title:

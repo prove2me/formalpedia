@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_28.Thm_GlobalTheory_Mem_Col2_KerRat_sum_cl
 -- name    : GlobalTheory.Mem.Col2.KerRat.sum_cl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:44:13.572851+00:00
 -- url     : https://prove2.me/theorems/8f285e15-51a5-5a71-801a-3d52549599b5

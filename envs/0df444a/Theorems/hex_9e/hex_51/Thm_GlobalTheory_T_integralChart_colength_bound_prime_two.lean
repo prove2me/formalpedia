@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_51.Thm_GlobalTheory_T_integralChart_colength_bound_prime_two
 -- name    : GlobalTheory.T.integralChart_colength_bound_prime_two
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T19:11:11.302865+00:00
 -- url     : https://prove2.me/theorems/9e513c07-42a8-5dfa-bed1-f177d8f79325

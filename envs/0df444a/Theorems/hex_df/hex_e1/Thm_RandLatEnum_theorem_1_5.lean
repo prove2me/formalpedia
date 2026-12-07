@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_df.hex_e1.Thm_RandLatEnum_theorem_1_5
 -- name    : RandLatEnum.theorem_1_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:15:33.665092+00:00
 -- url     : https://prove2.me/theorems/dfe1a35c-136b-4f37-93c7-56aec0e19c54
 -- title:

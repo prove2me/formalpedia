@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c6.hex_5d.Thm_WildeQIT_Compression_property_14_3_1
 -- name    : WildeQIT.Compression.property_14_3_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:20:27.364701+00:00
 -- url     : https://prove2.me/theorems/c65df042-4eb5-41b9-b665-94b78f3bc30f
 -- title:

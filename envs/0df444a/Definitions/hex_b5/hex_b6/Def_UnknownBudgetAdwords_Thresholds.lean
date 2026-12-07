@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b5.hex_b6.Def_UnknownBudgetAdwords_Thresholds
 -- name    : UnknownBudgetAdwords_Thresholds
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:22:05.641892+00:00
 -- url     : https://prove2.me/theorems/b5b61097-dbea-459b-a6b5-ae2f2195725a
 -- title:

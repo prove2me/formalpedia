@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_89.hex_09.Def_LDPSelect_IsMinorOf
 -- name    : LDPSelect_IsMinorOf
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T15:54:50.258206+00:00
 -- url     : https://prove2.me/theorems/8909a7b7-245d-4a8c-b052-17b2a2b6ef2e
 -- title:

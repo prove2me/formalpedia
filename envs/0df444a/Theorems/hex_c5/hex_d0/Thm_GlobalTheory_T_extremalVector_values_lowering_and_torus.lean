@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_d0.Thm_GlobalTheory_T_extremalVector_values_lowering_and_torus
 -- name    : GlobalTheory.T.extremalVector_values_lowering_and_torus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T19:19:36.043265+00:00
 -- url     : https://prove2.me/theorems/c5d07dfe-1742-5de6-a0b6-397f72c745f3

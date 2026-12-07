@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_51.hex_e0.Def_CliffordHierTest_PNormBias
 -- name    : CliffordHierTest_PNormBias
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:22:59.279304+00:00
 -- url     : https://prove2.me/theorems/51e033d1-651c-44e1-a154-0e6a5b38c79a
 -- title:

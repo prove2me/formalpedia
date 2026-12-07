@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_d2.Thm_GlobalTheory_T_torsionUnramified_of_hasGoodReduction_alt
 -- name    : GlobalTheory.T.torsionUnramified_of_hasGoodReduction_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:11:17.112159+00:00
 -- url     : https://prove2.me/theorems/fad2ed36-3b07-5263-9e51-363ccaa9d99c

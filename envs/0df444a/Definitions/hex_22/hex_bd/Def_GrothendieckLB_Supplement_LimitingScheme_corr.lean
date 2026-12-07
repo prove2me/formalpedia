@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_22.hex_bd.Def_GrothendieckLB_Supplement_LimitingScheme_corr
 -- name    : GrothendieckLB_Supplement_LimitingScheme_corr
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T14:37:46.503725+00:00
 -- url     : https://prove2.me/theorems/22bd66ad-e0ad-45a3-858f-343304f9faba
 -- title:

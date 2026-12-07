@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_2c.Thm_GlobalTheory_HoweOne_comp_subMap
 -- name    : GlobalTheory.HoweOne.comp_subMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:35:40.347068+00:00
 -- url     : https://prove2.me/theorems/2e2c7e92-58e1-55a2-a498-c118bcfde050

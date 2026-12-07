@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_a1.Thm_GlobalTheory_T_localLatticeIndex_cartanDecomposition_eq_normPow
 -- name    : GlobalTheory.T.localLatticeIndex_cartanDecomposition_eq_normPow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T05:02:33.031036+00:00
 -- url     : https://prove2.me/theorems/5da1623d-e771-5c88-bb81-1e160a854d7b

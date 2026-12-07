@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_5e.Thm_GlobalTheory_Mem_KsBase_span_eq_of_isPrincipal
 -- name    : GlobalTheory.Mem.KsBase.span_eq_of_isPrincipal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:46:01.743298+00:00
 -- url     : https://prove2.me/theorems/a45efdc1-8bd4-5846-9952-850926c40695

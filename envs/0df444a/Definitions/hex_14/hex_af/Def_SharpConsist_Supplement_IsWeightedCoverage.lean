@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_14.hex_af.Def_SharpConsist_Supplement_IsWeightedCoverage
 -- name    : SharpConsist_Supplement_IsWeightedCoverage
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:21:19.234465+00:00
 -- url     : https://prove2.me/theorems/14af20b6-df23-42c3-833a-5081c9e8d3ff
 -- title:

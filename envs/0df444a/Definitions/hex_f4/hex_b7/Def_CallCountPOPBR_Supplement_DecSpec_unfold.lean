@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f4.hex_b7.Def_CallCountPOPBR_Supplement_DecSpec_unfold
 -- name    : CallCountPOPBR_Supplement_DecSpec_unfold
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T00:02:58.16084+00:00
 -- url     : https://prove2.me/theorems/f4b7a41d-c047-42b4-898c-e26646dc10c8
 -- title:

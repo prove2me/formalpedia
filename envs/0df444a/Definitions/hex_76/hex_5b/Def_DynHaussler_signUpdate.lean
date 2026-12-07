@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_76.hex_5b.Def_DynHaussler_signUpdate
 -- name    : DynHaussler_signUpdate
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:36:46.131442+00:00
 -- url     : https://prove2.me/theorems/765b1b29-d850-48d9-a8cd-cef12dd2225e
 -- title:

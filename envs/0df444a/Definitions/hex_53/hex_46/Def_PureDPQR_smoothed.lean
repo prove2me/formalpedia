@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_53.hex_46.Def_PureDPQR_smoothed
 -- name    : PureDPQR_smoothed
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:58:44.112343+00:00
 -- url     : https://prove2.me/theorems/534670ba-de6d-4114-9d61-f893366b7723
 -- title:

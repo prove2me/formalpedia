@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a7.hex_43.Def_ProcessingNetworks_EntropyIneq_traffic
 -- name    : ProcessingNetworks_EntropyIneq_traffic
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:28:00.663854+00:00
 -- url     : https://prove2.me/theorems/a743df4a-98f0-4d04-9f4b-33a14b3fccca
 -- title:

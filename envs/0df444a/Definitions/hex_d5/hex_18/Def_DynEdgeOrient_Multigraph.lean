@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d5.hex_18.Def_DynEdgeOrient_Multigraph
 -- name    : DynEdgeOrient_Multigraph
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:35:18.200975+00:00
 -- url     : https://prove2.me/theorems/d518fc28-4ff4-4814-ace5-1343a450208a
 -- title:

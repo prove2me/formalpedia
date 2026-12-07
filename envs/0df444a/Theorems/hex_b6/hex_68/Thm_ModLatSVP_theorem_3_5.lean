@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b6.hex_68.Thm_ModLatSVP_theorem_3_5
 -- name    : ModLatSVP.theorem_3_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:16:06.833195+00:00
 -- url     : https://prove2.me/theorems/b6683d08-1fdc-46b9-9d13-cf818b3f1943
 -- title:

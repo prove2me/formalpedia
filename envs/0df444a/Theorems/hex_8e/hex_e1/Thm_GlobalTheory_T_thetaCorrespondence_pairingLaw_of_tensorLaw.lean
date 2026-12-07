@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_e1.Thm_GlobalTheory_T_thetaCorrespondence_pairingLaw_of_tensorLaw
 -- name    : GlobalTheory.T.thetaCorrespondence_pairingLaw_of_tensorLaw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:18:30.965833+00:00
 -- url     : https://prove2.me/theorems/8ee1baba-ab98-55b6-a53c-a583e85c48b4

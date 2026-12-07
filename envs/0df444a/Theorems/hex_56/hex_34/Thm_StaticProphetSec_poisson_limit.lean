@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_56.hex_34.Thm_StaticProphetSec_poisson_limit
 -- name    : StaticProphetSec.poisson_limit
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:10:35.144993+00:00
 -- url     : https://prove2.me/theorems/563425e9-1527-4e34-ac2d-5c42b7b73e60
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_85.hex_4b.Def_MultitaskContracts_Instance_IsIdentical
 -- name    : MultitaskContracts_Instance_IsIdentical
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T22:32:30.513256+00:00
 -- url     : https://prove2.me/theorems/854bc765-4514-49eb-9b65-265a912ac7a6
 -- title:

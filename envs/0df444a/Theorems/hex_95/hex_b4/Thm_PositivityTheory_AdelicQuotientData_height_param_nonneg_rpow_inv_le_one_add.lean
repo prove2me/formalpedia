@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_b4.Thm_PositivityTheory_AdelicQuotientData_height_param_nonneg_rpow_inv_le_one_add
 -- name    : PositivityTheory.AdelicQuotientData.height_param_nonneg.rpow_inv_le_one_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:30:36.504564+00:00
 -- url     : https://prove2.me/theorems/95b4d00d-4d09-5b44-ba4a-10cfbfad4992

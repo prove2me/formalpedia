@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_72.hex_6c.Thm_FourColorLinear_accounting
 -- name    : FourColorLinear.accounting
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:52:16.322292+00:00
 -- url     : https://prove2.me/theorems/726c5843-7dcf-4455-93f9-069579a15ebe
 -- title:

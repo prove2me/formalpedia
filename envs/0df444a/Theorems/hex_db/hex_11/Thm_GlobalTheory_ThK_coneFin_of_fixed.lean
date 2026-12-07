@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_11.Thm_GlobalTheory_ThK_coneFin_of_fixed
 -- name    : GlobalTheory.ThK.coneFin_of_fixed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:27:18.554209+00:00
 -- url     : https://prove2.me/theorems/db11c912-352c-5bdc-a2e0-8b53e236bad4

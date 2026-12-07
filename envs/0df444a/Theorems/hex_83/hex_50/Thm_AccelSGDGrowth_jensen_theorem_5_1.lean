@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_83.hex_50.Thm_AccelSGDGrowth_jensen_theorem_5_1
 -- name    : AccelSGDGrowth.jensen_theorem_5_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:33:41.549583+00:00
 -- url     : https://prove2.me/theorems/8350a704-cf93-4d2e-9c0a-98478640e6ce
 -- title:

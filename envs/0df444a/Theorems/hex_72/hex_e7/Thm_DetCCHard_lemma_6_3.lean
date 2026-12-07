@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_72.hex_e7.Thm_DetCCHard_lemma_6_3
 -- name    : DetCCHard.lemma_6_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:36:58.765342+00:00
 -- url     : https://prove2.me/theorems/72e793fd-97f3-47b8-b62c-8d5ed35d7dbb
 -- title:

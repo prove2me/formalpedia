@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_6d.Thm_GlobalTheory_ThK_PlaneForm_sum_sI_mul_pairI
 -- name    : GlobalTheory.ThK.PlaneForm.sum_sI_mul_pairI
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:14:00.240794+00:00
 -- url     : https://prove2.me/theorems/b06d8c1b-13e2-56f4-8680-bcc790127a9a

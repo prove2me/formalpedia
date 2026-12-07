@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0c.hex_01.Def_MantriCVQ_nodeVal
 -- name    : MantriCVQ_nodeVal
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:08:40.193732+00:00
 -- url     : https://prove2.me/theorems/0c01c0f7-8399-4939-b93a-c2bc70b01806
 -- title:

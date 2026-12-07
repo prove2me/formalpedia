@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_88.hex_c3.Def_PNormReg_Supplement_Layouts
 -- name    : PNormReg_Supplement_Layouts
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T17:51:03.86621+00:00
 -- url     : https://prove2.me/theorems/88c32b1c-9bf9-49b1-9b5b-86821ce5a773
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f3.hex_e9.Def_WeaklyCoupledDP_FiniteHorizonMDP
 -- name    : WeaklyCoupledDP_FiniteHorizonMDP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:12:11.722391+00:00
 -- url     : https://prove2.me/theorems/f3e942cd-4dd3-400a-b4bb-3405686c41d4
 -- title:

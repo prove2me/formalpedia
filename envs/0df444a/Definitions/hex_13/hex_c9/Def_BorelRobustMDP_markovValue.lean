@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_13.hex_c9.Def_BorelRobustMDP_markovValue
 -- name    : BorelRobustMDP_markovValue
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:15:48.712577+00:00
 -- url     : https://prove2.me/theorems/13c93f88-560c-4d55-890a-5ff0363827fb
 -- title:

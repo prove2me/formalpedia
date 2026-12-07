@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_67.hex_f2.Def_QuadraticRE_pj
 -- name    : QuadraticRE_pj
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T05:11:50.198212+00:00
 -- url     : https://prove2.me/theorems/67f28659-9f41-4d15-aff2-bedb1482a0f9
 -- title:

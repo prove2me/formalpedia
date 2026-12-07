@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ea.hex_39.Def_PushInfoShare_accuracy
 -- name    : PushInfoShare_accuracy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:46:27.384923+00:00
 -- url     : https://prove2.me/theorems/ea3940d3-e754-48cc-bb48-7e56bc308eb3
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_56.hex_6f.Def_PhysReaudit_Supplement_risk
 -- name    : PhysReaudit_Supplement_risk
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:25:08.283189+00:00
 -- url     : https://prove2.me/theorems/566fe124-d0c5-45d1-a52c-de392a501f35
 -- title:

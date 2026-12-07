@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_42.hex_aa.Thm_ShamirLeak_lemma_12
 -- name    : ShamirLeak.lemma_12
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:13:10.012091+00:00
 -- url     : https://prove2.me/theorems/42aac508-bfe6-4200-81d9-7b3db232218f
 -- title:

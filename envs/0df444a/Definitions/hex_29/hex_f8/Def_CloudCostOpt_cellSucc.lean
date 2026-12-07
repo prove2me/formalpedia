@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_29.hex_f8.Def_CloudCostOpt_cellSucc
 -- name    : CloudCostOpt_cellSucc
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T12:02:29.682995+00:00
 -- url     : https://prove2.me/theorems/29f8749a-02c1-4655-9fd6-923b68827565
 -- title:

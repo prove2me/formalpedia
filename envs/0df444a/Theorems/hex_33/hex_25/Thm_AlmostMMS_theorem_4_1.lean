@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_33.hex_25.Thm_AlmostMMS_theorem_4_1
 -- name    : AlmostMMS.theorem_4_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:50:40.706099+00:00
 -- url     : https://prove2.me/theorems/3325feab-f8ba-485b-a93a-de61dfad22fd
 -- title:

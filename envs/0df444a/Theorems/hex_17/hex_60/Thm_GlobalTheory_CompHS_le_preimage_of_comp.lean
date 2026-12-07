@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_60.Thm_GlobalTheory_CompHS_le_preimage_of_comp
 -- name    : GlobalTheory.CompHS.le_preimage_of_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:24:53.216478+00:00
 -- url     : https://prove2.me/theorems/1760b8e6-e6db-5068-8ad1-d25e36652187

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_64.Thm_RoughSurfaceScattering_upper_ansatz_strip_grad
 -- name    : RoughSurfaceScattering.upper_ansatz_strip_grad
--- status  : Open
+-- status  : Proved
 -- author  : @もち
 -- created : 2026-12-04T00:23:51.031788+00:00
 -- url     : https://prove2.me/theorems/1f64bbf5-47bd-545e-ab32-a52a13d6d3d6

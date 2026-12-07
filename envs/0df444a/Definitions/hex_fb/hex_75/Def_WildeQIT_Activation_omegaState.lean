@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fb.hex_75.Def_WildeQIT_Activation_omegaState
 -- name    : WildeQIT_Activation_omegaState
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T19:12:00.098811+00:00
 -- url     : https://prove2.me/theorems/fb75cdee-7622-4064-8f6c-b64469c38200
 -- title:

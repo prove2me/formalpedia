@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9b.hex_7c.Def_ReplicableDecisions_Supplement_positionRule
 -- name    : ReplicableDecisions_Supplement_positionRule
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:01:51.093235+00:00
 -- url     : https://prove2.me/theorems/9b7cd4d5-93ae-4e11-9e03-408e5ef1423d
 -- title:

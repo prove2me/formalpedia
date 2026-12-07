@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9c.hex_c2.Thm_AggStatePG_Supplement_theorem_8
 -- name    : AggStatePG.Supplement.theorem_8
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-27T03:25:33.22334+00:00
 -- url     : https://prove2.me/theorems/9cc2d7dd-1b49-56a2-aa9b-1f722feb7985
 -- title:

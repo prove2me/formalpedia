@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_85.hex_b1.Def_SelectiveDPT_maskC
 -- name    : SelectiveDPT_maskC
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:48:53.593676+00:00
 -- url     : https://prove2.me/theorems/85b1b09f-b5d6-4d62-82f0-b35b26fbf2ed
 -- title:

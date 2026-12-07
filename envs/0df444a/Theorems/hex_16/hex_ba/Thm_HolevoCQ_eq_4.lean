@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_16.hex_ba.Thm_HolevoCQ_eq_4
 -- name    : HolevoCQ.eq_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T03:18:59.492065+00:00
 -- url     : https://prove2.me/theorems/16ba1ca4-592e-497a-82eb-c33056e3c095
 -- title:

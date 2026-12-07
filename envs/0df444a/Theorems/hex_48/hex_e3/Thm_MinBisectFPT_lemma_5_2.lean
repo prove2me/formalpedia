@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_48.hex_e3.Thm_MinBisectFPT_lemma_5_2
 -- name    : MinBisectFPT.lemma_5_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T15:55:26.766503+00:00
 -- url     : https://prove2.me/theorems/48e3b285-b5bd-49fd-90c7-029b8accba5c
 -- title:

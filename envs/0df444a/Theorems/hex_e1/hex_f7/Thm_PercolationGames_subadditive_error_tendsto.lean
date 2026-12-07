@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e1.hex_f7.Thm_PercolationGames_subadditive_error_tendsto
 -- name    : PercolationGames.subadditive_error_tendsto
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:24:34.32606+00:00
 -- url     : https://prove2.me/theorems/e1f755f2-52b2-48dd-8edc-48627024ab60
 -- title:

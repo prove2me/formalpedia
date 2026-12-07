@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2d.hex_18.Thm_FoundationsRL_OnlineLearning_proposition_2
 -- name    : FoundationsRL.OnlineLearning.proposition_2
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:19:03.481029+00:00
 -- url     : https://prove2.me/theorems/2d188bbb-f17e-4aa5-bd20-afb280f1c479
 -- title:

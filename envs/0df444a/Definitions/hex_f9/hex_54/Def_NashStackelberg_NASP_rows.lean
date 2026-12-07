@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f9.hex_54.Def_NashStackelberg_NASP_rows
 -- name    : NashStackelberg_NASP_rows
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:15:30.635266+00:00
 -- url     : https://prove2.me/theorems/f9544dd2-3f6d-485e-8db7-5b30a3d67894
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_e3.Thm_GlobalTheory_T_nondegenerateCollision_rowBound_at_parameters
 -- name    : GlobalTheory.T.nondegenerateCollision_rowBound_at_parameters
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:08:09.856482+00:00
 -- url     : https://prove2.me/theorems/eee31a64-694f-542f-b5b7-bcc3789bb1ed

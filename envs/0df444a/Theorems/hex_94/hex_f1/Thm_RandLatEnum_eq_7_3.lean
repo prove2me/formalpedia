@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_94.hex_f1.Thm_RandLatEnum_eq_7_3
 -- name    : RandLatEnum.eq_7_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:16:12.624471+00:00
 -- url     : https://prove2.me/theorems/94f1dbab-f95b-42e0-a767-03390f040966
 -- title:

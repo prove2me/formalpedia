@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4c.hex_89.Def_QueryDepthMIS_shortcutIdx
 -- name    : QueryDepthMIS_shortcutIdx
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T22:25:34.329508+00:00
 -- url     : https://prove2.me/theorems/4c8992a1-d405-4958-abaa-190e74c2e7bc
 -- title:

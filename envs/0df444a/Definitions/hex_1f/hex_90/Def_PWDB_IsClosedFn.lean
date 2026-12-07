@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1f.hex_90.Def_PWDB_IsClosedFn
 -- name    : PWDB_IsClosedFn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:36:12.628694+00:00
 -- url     : https://prove2.me/theorems/1f901e6b-6ec3-4b3a-b453-a4fdbe92a6e1
 -- title:

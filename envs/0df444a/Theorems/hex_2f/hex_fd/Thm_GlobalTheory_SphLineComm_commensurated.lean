@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_fd.Thm_GlobalTheory_SphLineComm_commensurated
 -- name    : GlobalTheory.SphLineComm.commensurated
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T06:54:52.676673+00:00
 -- url     : https://prove2.me/theorems/2ffdd302-b2dc-5ac3-8dc5-fbff5015f717

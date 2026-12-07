@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_29.Thm_GlobalTheory_ThK_UnipDom_PlaneInv_fA_mat
 -- name    : GlobalTheory.ThK.UnipDom.PlaneInv.fA_mat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:13:30.017405+00:00
 -- url     : https://prove2.me/theorems/bc2939ee-33db-554f-9652-41780ba26995

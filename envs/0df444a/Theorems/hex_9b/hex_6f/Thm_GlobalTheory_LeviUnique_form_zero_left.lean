@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_6f.Thm_GlobalTheory_LeviUnique_form_zero_left
 -- name    : GlobalTheory.LeviUnique.form_zero_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:45:51.51922+00:00
 -- url     : https://prove2.me/theorems/9b6f7347-5812-5d27-a70a-979cf637072c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_a0.Thm_GlobalTheory_UAut_Model_commute_of_isCentral
 -- name    : GlobalTheory.UAut.Model.commute_of_isCentral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:42:20.530263+00:00
 -- url     : https://prove2.me/theorems/8fa065f0-764c-5a48-a758-f4d5a5625f7d

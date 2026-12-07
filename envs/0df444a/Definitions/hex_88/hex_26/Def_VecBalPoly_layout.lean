@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_88.hex_26.Def_VecBalPoly_layout
 -- name    : VecBalPoly_layout
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T23:09:57.966823+00:00
 -- url     : https://prove2.me/theorems/882696b3-1c2f-4edb-bfc9-fc6a11772af1
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_55.Thm_GlobalTheory_T_closed_points_count_complex
 -- name    : GlobalTheory.T.closed_points_count_complex
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:04:10.4479+00:00
 -- url     : https://prove2.me/theorems/f155b624-3a46-5a1f-8864-b16a45582582

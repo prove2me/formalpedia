@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_f1.Thm_GlobalTheory_PointwiseBoundDecay_main
 -- name    : GlobalTheory.PointwiseBoundDecay.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T20:54:58.102037+00:00
 -- url     : https://prove2.me/theorems/3cf13928-cfe3-5d8a-a8f8-278b1175d231

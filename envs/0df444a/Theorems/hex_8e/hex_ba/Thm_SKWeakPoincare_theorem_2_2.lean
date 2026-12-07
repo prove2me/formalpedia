@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8e.hex_ba.Thm_SKWeakPoincare_theorem_2_2
 -- name    : SKWeakPoincare.theorem_2_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:41:09.552539+00:00
 -- url     : https://prove2.me/theorems/8eba732d-c464-48ba-ac53-df2ecccc23cb
 -- title:

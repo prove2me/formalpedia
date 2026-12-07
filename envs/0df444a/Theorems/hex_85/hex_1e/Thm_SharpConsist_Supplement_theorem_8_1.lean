@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_85.hex_1e.Thm_SharpConsist_Supplement_theorem_8_1
 -- name    : SharpConsist.Supplement.theorem_8_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:25:16.05434+00:00
 -- url     : https://prove2.me/theorems/851e0578-5d11-4262-b8a0-dc0f57740c9e
 -- title:

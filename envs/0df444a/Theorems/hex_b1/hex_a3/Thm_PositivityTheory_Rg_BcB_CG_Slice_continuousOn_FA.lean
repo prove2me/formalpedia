@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_a3.Thm_PositivityTheory_Rg_BcB_CG_Slice_continuousOn_FA
 -- name    : PositivityTheory.Rg.BcB.CG.Slice.continuousOn_FA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:30:58.543229+00:00
 -- url     : https://prove2.me/theorems/b1a3b8bc-f71c-5fe3-8203-fde04a8e204a

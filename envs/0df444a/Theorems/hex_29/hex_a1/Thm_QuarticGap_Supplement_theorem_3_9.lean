@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_29.hex_a1.Thm_QuarticGap_Supplement_theorem_3_9
 -- name    : QuarticGap.Supplement.theorem_3_9
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:53:43.272601+00:00
 -- url     : https://prove2.me/theorems/29a174bb-5783-416e-95ec-8bb83129cf46
 -- title:

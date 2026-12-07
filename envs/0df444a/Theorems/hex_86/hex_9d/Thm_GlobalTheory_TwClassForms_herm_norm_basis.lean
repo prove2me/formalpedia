@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_9d.Thm_GlobalTheory_TwClassForms_herm_norm_basis
 -- name    : GlobalTheory.TwClassForms.herm_norm_basis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:18:03.613801+00:00
 -- url     : https://prove2.me/theorems/869dbe17-6bb3-51e3-8928-aacfacbaf4aa

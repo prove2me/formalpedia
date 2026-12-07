@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0c.hex_28.Def_ChoresEFX_IsCappedPriceStructure
 -- name    : ChoresEFX_IsCappedPriceStructure
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:06:14.432923+00:00
 -- url     : https://prove2.me/theorems/0c28e222-9ff9-4e5d-80aa-cf80c518b7da
 -- title:

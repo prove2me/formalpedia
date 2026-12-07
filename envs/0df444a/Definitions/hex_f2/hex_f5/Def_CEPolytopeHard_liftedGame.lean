@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f2.hex_f5.Def_CEPolytopeHard_liftedGame
 -- name    : CEPolytopeHard_liftedGame
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:16:42.375584+00:00
 -- url     : https://prove2.me/theorems/f2f5da19-edc9-44ec-8d67-1f05608c9625
 -- title:

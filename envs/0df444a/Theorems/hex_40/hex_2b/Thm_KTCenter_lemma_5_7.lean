@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_40.hex_2b.Thm_KTCenter_lemma_5_7
 -- name    : KTCenter.lemma_5_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:31:15.75574+00:00
 -- url     : https://prove2.me/theorems/402b66f3-198a-4956-949a-f3b3e8f418de
 -- title:

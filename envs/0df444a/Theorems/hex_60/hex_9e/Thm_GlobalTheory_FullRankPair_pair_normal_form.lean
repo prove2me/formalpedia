@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_9e.Thm_GlobalTheory_FullRankPair_pair_normal_form
 -- name    : GlobalTheory.FullRankPair.pair_normal_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:37:31.224001+00:00
 -- url     : https://prove2.me/theorems/609e0507-d0bd-504b-a860-62623c660a39

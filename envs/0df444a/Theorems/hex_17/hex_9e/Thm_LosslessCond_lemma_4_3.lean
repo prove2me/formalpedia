@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_17.hex_9e.Thm_LosslessCond_lemma_4_3
 -- name    : LosslessCond.lemma_4_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:36:01.434057+00:00
 -- url     : https://prove2.me/theorems/179ef64e-a0ff-480e-a43f-755b54b72d9f
 -- title:

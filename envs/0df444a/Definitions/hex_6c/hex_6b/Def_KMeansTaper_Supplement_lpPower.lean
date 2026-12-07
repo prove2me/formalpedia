@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6c.hex_6b.Def_KMeansTaper_Supplement_lpPower
 -- name    : KMeansTaper_Supplement_lpPower
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T04:44:40.482672+00:00
 -- url     : https://prove2.me/theorems/6c6b1dae-48cb-406b-b592-0d497da21018
 -- title:

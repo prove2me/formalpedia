@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_85.hex_5d.Def_WinterExtrinsic_canonWeight
 -- name    : WinterExtrinsic_canonWeight
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T03:17:39.855265+00:00
 -- url     : https://prove2.me/theorems/855d10f3-f45e-46b9-834a-123895c589e8
 -- title:

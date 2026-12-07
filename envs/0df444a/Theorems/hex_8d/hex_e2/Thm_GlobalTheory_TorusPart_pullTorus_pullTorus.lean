@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_e2.Thm_GlobalTheory_TorusPart_pullTorus_pullTorus
 -- name    : GlobalTheory.TorusPart.pullTorus_pullTorus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T22:40:33.753485+00:00
 -- url     : https://prove2.me/theorems/8de24214-1233-57e6-951f-17d2d85a5521

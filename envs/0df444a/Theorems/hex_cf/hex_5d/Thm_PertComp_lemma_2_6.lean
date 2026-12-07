@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_cf.hex_5d.Thm_PertComp_lemma_2_6
 -- name    : PertComp.lemma_2_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:13:10.031627+00:00
 -- url     : https://prove2.me/theorems/cf5d074e-f05c-421b-a0b8-f28ac5292dda
 -- title:

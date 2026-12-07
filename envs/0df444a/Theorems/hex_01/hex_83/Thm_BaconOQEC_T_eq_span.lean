@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_01.hex_83.Thm_BaconOQEC_T_eq_span
 -- name    : BaconOQEC.T_eq_span
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:25:44.798721+00:00
 -- url     : https://prove2.me/theorems/0183798b-8a90-409b-9e30-abcbc72396c7
 -- title:

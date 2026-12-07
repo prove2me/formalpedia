@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_90.hex_19.Thm_MonoTestDAG_blue_region
 -- name    : MonoTestDAG.blue_region
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:10:35.697426+00:00
 -- url     : https://prove2.me/theorems/9019f2d2-944b-44ec-9f56-9f1994c2e199
 -- title:

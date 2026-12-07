@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_4a.Thm_GlobalTheory_SourceOperatorLemmas_equiv_alt
 -- name    : GlobalTheory.SourceOperatorLemmas.equiv_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:59:26.263125+00:00
 -- url     : https://prove2.me/theorems/dc4a03c4-ce8c-5a6a-a357-4454737d32d2

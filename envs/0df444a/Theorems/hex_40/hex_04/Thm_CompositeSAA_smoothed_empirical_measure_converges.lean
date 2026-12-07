@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_40.hex_04.Thm_CompositeSAA_smoothed_empirical_measure_converges
 -- name    : CompositeSAA.smoothed_empirical_measure_converges
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:32:48.758972+00:00
 -- url     : https://prove2.me/theorems/40046ab3-2402-4146-a2ef-3b0812b77eff
 -- title:

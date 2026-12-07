@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_6b.Thm_GlobalTheory_Unfold_Inter_isCompl_MW
 -- name    : GlobalTheory.Unfold.Inter.isCompl_MW
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:50:30.544076+00:00
 -- url     : https://prove2.me/theorems/8c6b9371-506c-5a2a-8011-5c7ab2e79cf7

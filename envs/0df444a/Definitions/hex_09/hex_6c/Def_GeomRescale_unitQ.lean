@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_09.hex_6c.Def_GeomRescale_unitQ
 -- name    : GeomRescale_unitQ
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:15:37.869627+00:00
 -- url     : https://prove2.me/theorems/096cd954-d808-4e43-90d9-1f955419305e
 -- title:

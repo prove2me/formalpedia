@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c7.hex_b8.Thm_OnlineBudgetAlloc_eq_5
 -- name    : OnlineBudgetAlloc.eq_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:35:26.825963+00:00
 -- url     : https://prove2.me/theorems/c7b8f040-a739-479a-9f70-7cdbfa87d748
 -- title:

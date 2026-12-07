@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_46.hex_22.Def_OnlineJRP_LinearDelay_St_IsPlan
 -- name    : OnlineJRP_LinearDelay_St_IsPlan
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:53:53.226312+00:00
 -- url     : https://prove2.me/theorems/46222654-663d-406b-8371-a5f1e5fd1f99
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5a.hex_04.Def_HalfIndMatch_IsInducedMatching
 -- name    : HalfIndMatch_IsInducedMatching
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:10:01.247204+00:00
 -- url     : https://prove2.me/theorems/5a047691-3778-4e54-9ac8-d0cc9a262580
 -- title:

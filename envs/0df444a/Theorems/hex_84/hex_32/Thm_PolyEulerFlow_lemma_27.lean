@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_84.hex_32.Thm_PolyEulerFlow_lemma_27
 -- name    : PolyEulerFlow.lemma_27
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:19:26.740891+00:00
 -- url     : https://prove2.me/theorems/84320bae-ec00-42b9-8329-39cd676a3b46
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_34.hex_1b.Def_OverbookBL_obj
 -- name    : OverbookBL_obj
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:51:20.126118+00:00
 -- url     : https://prove2.me/theorems/341b1455-7305-499a-bff4-922f84f71ccb
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4b.hex_3d.Thm_ParetoDDO_lemma_G_2
 -- name    : ParetoDDO.lemma_G_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:34:11.636309+00:00
 -- url     : https://prove2.me/theorems/4b3d2ef9-4782-4e8d-85ed-849bd0ee7847
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_81.hex_a0.Thm_CliffordHierTest_lemma_5
 -- name    : CliffordHierTest.lemma_5
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:23:03.785598+00:00
 -- url     : https://prove2.me/theorems/81a0d517-5df4-4700-8110-87a655a4d3b5
 -- title:

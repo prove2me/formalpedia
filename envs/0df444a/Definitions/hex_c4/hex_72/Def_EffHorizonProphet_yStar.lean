@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c4.hex_72.Def_EffHorizonProphet_yStar
 -- name    : EffHorizonProphet_yStar
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:43:50.923782+00:00
 -- url     : https://prove2.me/theorems/c4725730-9b66-4a4b-a2c4-b591862e139c
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_74.hex_0c.Thm_TolProdTest_theorem_3_8_implementation
 -- name    : TolProdTest.theorem_3_8_implementation
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T03:27:26.27692+00:00
 -- url     : https://prove2.me/theorems/740ccc5d-a626-4376-b0fb-577ead991da0
 -- title:

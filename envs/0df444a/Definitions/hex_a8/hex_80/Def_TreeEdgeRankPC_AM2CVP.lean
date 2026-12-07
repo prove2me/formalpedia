@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a8.hex_80.Def_TreeEdgeRankPC_AM2CVP
 -- name    : TreeEdgeRankPC_AM2CVP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:34:29.572867+00:00
 -- url     : https://prove2.me/theorems/a8809a37-4ced-425f-88aa-8d565c31660f
 -- title:

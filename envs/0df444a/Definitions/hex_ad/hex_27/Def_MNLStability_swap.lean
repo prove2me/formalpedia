@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ad.hex_27.Def_MNLStability_swap
 -- name    : MNLStability_swap
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:26:23.218912+00:00
 -- url     : https://prove2.me/theorems/ad278e00-95ca-41e0-b840-d46f8093d008
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_37.hex_df.Thm_OptHedgeGames_lemma_5_6
 -- name    : OptHedgeGames.lemma_5_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:42:35.972296+00:00
 -- url     : https://prove2.me/theorems/37df8788-db25-47a1-8382-905781963019
 -- title:

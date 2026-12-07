@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_64.hex_03.Thm_MetricTSPSublinear_lemma_4_2
 -- name    : MetricTSPSublinear.lemma_4_2
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T22:29:56.329355+00:00
 -- url     : https://prove2.me/theorems/6403983c-887d-4c61-b9b8-112dbc9f57d4
 -- title:

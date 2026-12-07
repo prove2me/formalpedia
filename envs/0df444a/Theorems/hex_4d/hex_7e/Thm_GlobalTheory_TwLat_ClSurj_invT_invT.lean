@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_7e.Thm_GlobalTheory_TwLat_ClSurj_invT_invT
 -- name    : GlobalTheory.TwLat.ClSurj.invT_invT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:24:10.374153+00:00
 -- url     : https://prove2.me/theorems/4d7e45bb-4d70-5f37-bfbf-6fd924f0ab7f

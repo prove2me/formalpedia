@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_87.hex_48.Def_DeltaSLearning_optAvgCostGap
 -- name    : DeltaSLearning_optAvgCostGap
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:08:29.105299+00:00
 -- url     : https://prove2.me/theorems/8748c2ca-e898-4c73-b67b-54266353ce3b
 -- title:

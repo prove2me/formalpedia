@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_72.hex_d8.Def_SampleRemoval_GeneralPosition
 -- name    : SampleRemoval_GeneralPosition
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T05:05:55.847921+00:00
 -- url     : https://prove2.me/theorems/72d8c6c3-ddb8-4c75-981b-9456e8566769
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7a.hex_47.Thm_SparseHistComm_Supplement_theorem_4
 -- name    : SparseHistComm.Supplement.theorem_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T02:44:16.306306+00:00
 -- url     : https://prove2.me/theorems/7a4775a2-2b62-4c9f-8045-342edf713c7c
 -- title:

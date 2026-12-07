@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_45.hex_ca.Thm_HedgePSNV_remark_1
 -- name    : HedgePSNV.remark_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T12:02:54.157925+00:00
 -- url     : https://prove2.me/theorems/45caf667-450a-4f17-b0c8-5f2e1192eb71
 -- title:

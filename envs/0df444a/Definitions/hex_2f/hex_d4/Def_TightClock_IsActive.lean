@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2f.hex_d4.Def_TightClock_IsActive
 -- name    : TightClock_IsActive
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T04:51:56.389646+00:00
 -- url     : https://prove2.me/theorems/2fd41ebc-6360-4e5f-8eba-e22cbd8458be
 -- title:

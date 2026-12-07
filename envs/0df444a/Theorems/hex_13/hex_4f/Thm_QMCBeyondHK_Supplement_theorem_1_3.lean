@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_13.hex_4f.Thm_QMCBeyondHK_Supplement_theorem_1_3
 -- name    : QMCBeyondHK.Supplement.theorem_1_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:17:03.684533+00:00
 -- url     : https://prove2.me/theorems/134faaca-b1fd-42e1-ba49-0124cb396b9c
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_02.hex_60.Def_DepthOptQC_Synth_LayeredCircuit
 -- name    : DepthOptQC_Synth_LayeredCircuit
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T04:11:25.259068+00:00
 -- url     : https://prove2.me/theorems/02606ab6-5e86-4b18-bf24-67264a0d1458
 -- title:

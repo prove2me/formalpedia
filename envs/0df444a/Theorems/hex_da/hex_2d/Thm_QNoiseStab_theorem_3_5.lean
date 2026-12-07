@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_da.hex_2d.Thm_QNoiseStab_theorem_3_5
 -- name    : QNoiseStab.theorem_3_5
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T20:23:48.347491+00:00
 -- url     : https://prove2.me/theorems/da2da167-86c9-41d1-882f-8123ea789508
 -- title:

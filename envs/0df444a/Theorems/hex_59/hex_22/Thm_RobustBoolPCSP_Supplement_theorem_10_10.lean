@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_59.hex_22.Thm_RobustBoolPCSP_Supplement_theorem_10_10
 -- name    : RobustBoolPCSP.Supplement.theorem_10_10
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:41:35.466522+00:00
 -- url     : https://prove2.me/theorems/592223f5-ae23-4d44-aaeb-422bea7e2025
 -- title:

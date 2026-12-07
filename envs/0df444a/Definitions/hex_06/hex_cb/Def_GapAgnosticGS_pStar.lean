@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_06.hex_cb.Def_GapAgnosticGS_pStar
 -- name    : GapAgnosticGS_pStar
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:31:31.767187+00:00
 -- url     : https://prove2.me/theorems/06cbf8ae-2d3b-459b-b60d-05587782b6a4
 -- title:

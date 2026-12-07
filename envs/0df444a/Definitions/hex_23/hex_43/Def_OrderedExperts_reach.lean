@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_23.hex_43.Def_OrderedExperts_reach
 -- name    : OrderedExperts_reach
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:33:38.457593+00:00
 -- url     : https://prove2.me/theorems/23431514-bb0e-4fdd-99ac-8bc27fc283d4
 -- title:

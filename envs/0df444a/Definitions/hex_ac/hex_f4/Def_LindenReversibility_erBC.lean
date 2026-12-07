@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ac.hex_f4.Def_LindenReversibility_erBC
 -- name    : LindenReversibility_erBC
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T03:18:56.101841+00:00
 -- url     : https://prove2.me/theorems/acf4a206-064b-465a-82af-1d2db4eb8064
 -- title:

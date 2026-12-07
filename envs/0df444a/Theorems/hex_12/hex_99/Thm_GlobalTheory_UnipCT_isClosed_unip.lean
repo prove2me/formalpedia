@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_99.Thm_GlobalTheory_UnipCT_isClosed_unip
 -- name    : GlobalTheory.UnipCT.isClosed_unip
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T22:32:52.240362+00:00
 -- url     : https://prove2.me/theorems/1299dbe1-776f-5fc3-a3ec-f2a152891c5f

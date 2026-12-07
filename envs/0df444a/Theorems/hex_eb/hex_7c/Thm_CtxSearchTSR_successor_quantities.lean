@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_eb.hex_7c.Thm_CtxSearchTSR_successor_quantities
 -- name    : CtxSearchTSR.successor_quantities
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:35:12.067722+00:00
 -- url     : https://prove2.me/theorems/eb7c3be7-de6e-4e6c-80d6-af9b74f58205
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4d.hex_bf.Def_MinSumClust_IsCritical
 -- name    : MinSumClust_IsCritical
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:47:24.205516+00:00
 -- url     : https://prove2.me/theorems/4dbf8ac2-5ff5-489f-bc2c-0f585b8a9747
 -- title:

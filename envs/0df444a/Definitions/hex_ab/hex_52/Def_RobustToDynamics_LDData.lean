@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ab.hex_52.Def_RobustToDynamics_LDData
 -- name    : RobustToDynamics_LDData
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:36:35.007013+00:00
 -- url     : https://prove2.me/theorems/ab5210e4-2455-4641-8d71-eb4c9e36bbd9
 -- title:

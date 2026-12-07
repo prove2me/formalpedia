@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_18.hex_d8.Def_TSPSDPGap_IsSDP1Feasible
 -- name    : TSPSDPGap_IsSDP1Feasible
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:37:09.639995+00:00
 -- url     : https://prove2.me/theorems/18d8875d-c4d0-442a-8d89-019abfbc7b59
 -- title:

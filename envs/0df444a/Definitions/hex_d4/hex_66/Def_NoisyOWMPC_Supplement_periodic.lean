@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d4.hex_66.Def_NoisyOWMPC_Supplement_periodic
 -- name    : NoisyOWMPC_Supplement_periodic
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:59:42.157197+00:00
 -- url     : https://prove2.me/theorems/d466c4f9-832c-4564-a497-fed14a9217bb
 -- title:

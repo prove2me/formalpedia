@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7f.hex_32.Def_MultiwaySoS_Algorithm
 -- name    : MultiwaySoS_Algorithm
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:18:00.861722+00:00
 -- url     : https://prove2.me/theorems/7f3233f7-775f-4981-9bfb-6943a7e3c593
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a6.hex_71.Thm_LevyExtrema_SBA_theorem_1
 -- name    : LevyExtrema.SBA.theorem_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:42:09.010096+00:00
 -- url     : https://prove2.me/theorems/a671ab58-63cd-47c1-b7a0-5429fa386691
 -- title:

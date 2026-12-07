@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f9.hex_75.Thm_QLocalCert_Supplement_theorem_4
 -- name    : QLocalCert.Supplement.theorem_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:42:26.282584+00:00
 -- url     : https://prove2.me/theorems/f975d9c6-06e3-40d1-94e6-d17550e90f40
 -- title:

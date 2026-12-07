@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6e.hex_de.Thm_SubexpPrimes_corollary_2_8
 -- name    : SubexpPrimes.corollary_2_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:02:48.692886+00:00
 -- url     : https://prove2.me/theorems/6edeb510-4692-455f-a0c7-6aeb4fa10e72
 -- title:

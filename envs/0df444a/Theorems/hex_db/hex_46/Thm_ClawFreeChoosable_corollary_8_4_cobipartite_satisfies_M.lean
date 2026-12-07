@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_db.hex_46.Thm_ClawFreeChoosable_corollary_8_4_cobipartite_satisfies_M
 -- name    : ClawFreeChoosable.corollary_8_4_cobipartite_satisfies_M
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:46:30.556675+00:00
 -- url     : https://prove2.me/theorems/db46ae28-4b99-43a6-ac10-fa30ae5699af
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_47.hex_a0.Thm_NSWBetter_lemma_4_2
 -- name    : NSWBetter.lemma_4_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:54:10.298219+00:00
 -- url     : https://prove2.me/theorems/47a0cc9e-3d1f-4a90-92fa-be07eea8da6a
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9c.hex_0e.Thm_ExpConMinimax_lemma_21_b
 -- name    : ExpConMinimax.lemma_21_b
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:50:45.037145+00:00
 -- url     : https://prove2.me/theorems/9c0ed373-5193-4778-8ced-2003720cbe84
 -- title:

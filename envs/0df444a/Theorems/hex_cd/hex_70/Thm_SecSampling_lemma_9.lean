@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_cd.hex_70.Thm_SecSampling_lemma_9
 -- name    : SecSampling.lemma_9
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:32:00.438094+00:00
 -- url     : https://prove2.me/theorems/cd70fedc-8923-4897-9361-a2bb5b6bdff9
 -- title:

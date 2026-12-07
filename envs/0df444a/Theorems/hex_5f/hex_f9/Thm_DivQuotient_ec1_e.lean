@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5f.hex_f9.Thm_DivQuotient_ec1_e
 -- name    : DivQuotient.ec1_e
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T07:53:46.901719+00:00
 -- url     : https://prove2.me/theorems/5ff9923c-0fd3-4bdf-961e-997b08469059
 -- title:

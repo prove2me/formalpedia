@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bf.hex_3a.Def_MultiwayCut_CutDensity
 -- name    : MultiwayCut_CutDensity
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:14:06.277596+00:00
 -- url     : https://prove2.me/theorems/bf3a0b8d-e594-4d7e-880c-49bebbf046db
 -- title:

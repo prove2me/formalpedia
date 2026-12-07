@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_66.Thm_GlobalTheory_T_side_eigen_frobenius_alt
 -- name    : GlobalTheory.T.side_eigen_frobenius_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T05:52:35.204535+00:00
 -- url     : https://prove2.me/theorems/1a6694fc-0280-57d1-8288-a471a12cbd8c

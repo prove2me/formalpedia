@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_0e.Thm_GlobalTheory_UnitaryConj_main
 -- name    : GlobalTheory.UnitaryConj.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:40:57.636622+00:00
 -- url     : https://prove2.me/theorems/fa0e4225-9943-54b5-9d94-f7bee7179fa8

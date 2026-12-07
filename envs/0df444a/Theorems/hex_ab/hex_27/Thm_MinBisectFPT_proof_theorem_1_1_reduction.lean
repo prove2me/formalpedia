@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ab.hex_27.Thm_MinBisectFPT_proof_theorem_1_1_reduction
 -- name    : MinBisectFPT.proof_theorem_1_1_reduction
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T15:56:22.999358+00:00
 -- url     : https://prove2.me/theorems/ab272cee-5e25-4157-8dbb-b3225a7f715c
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_19.hex_6e.Def_WeakStrongMSR_Repair
 -- name    : WeakStrongMSR_Repair
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T08:29:03.574014+00:00
 -- url     : https://prove2.me/theorems/196e63ec-1493-4062-a3f1-17b3c33e07d2
 -- title:

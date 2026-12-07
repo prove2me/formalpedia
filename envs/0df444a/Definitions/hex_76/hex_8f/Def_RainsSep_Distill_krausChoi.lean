@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_76.hex_8f.Def_RainsSep_Distill_krausChoi
 -- name    : RainsSep_Distill_krausChoi
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T15:57:17.997996+00:00
 -- url     : https://prove2.me/theorems/768f85da-0b08-45fc-9d5b-23625c201d7a
 -- title:

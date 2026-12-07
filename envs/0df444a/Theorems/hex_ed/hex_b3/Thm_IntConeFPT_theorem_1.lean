@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ed.hex_b3.Thm_IntConeFPT_theorem_1
 -- name    : IntConeFPT.theorem_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:44:29.807346+00:00
 -- url     : https://prove2.me/theorems/edb39f60-2944-4d13-9c2e-c30a7b9c150e
 -- title:

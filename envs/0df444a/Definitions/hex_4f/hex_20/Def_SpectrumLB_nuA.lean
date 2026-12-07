@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4f.hex_20.Def_SpectrumLB_nuA
 -- name    : SpectrumLB_nuA
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:36:37.431215+00:00
 -- url     : https://prove2.me/theorems/4f2067db-64e6-4e13-b910-597c0688ea09
 -- title:

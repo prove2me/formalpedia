@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_21.hex_3d.Thm_HMajConsensus_lemma_5_19_multinomial_coupling
 -- name    : HMajConsensus.lemma_5_19_multinomial_coupling
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:13:42.083086+00:00
 -- url     : https://prove2.me/theorems/213dd77c-9baa-4c88-9f15-b0cdf231dac1
 -- title:

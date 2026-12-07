@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_42.hex_94.Def_TightClock_Supplement_betaM
 -- name    : TightClock_Supplement_betaM
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T18:14:58.904192+00:00
 -- url     : https://prove2.me/theorems/4294bd48-de2d-4461-a01d-5e1c0a3581c2
 -- title:

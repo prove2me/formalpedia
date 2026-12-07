@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_49.hex_a5.Def_DoublyEffIP_Supplement_subMatBits
 -- name    : DoublyEffIP_Supplement_subMatBits
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:34:49.328099+00:00
 -- url     : https://prove2.me/theorems/49a5fe9a-dae1-422e-b743-cf203f142d7b
 -- title:

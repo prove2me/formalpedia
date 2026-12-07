@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a9.hex_44.Thm_TwoStageMatch_Supplement_theorem_ec2
 -- name    : TwoStageMatch.Supplement.theorem_ec2
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-26T22:14:55.903923+00:00
 -- url     : https://prove2.me/theorems/a944956f-ea62-5d94-8860-d32d328ef673
 -- title:

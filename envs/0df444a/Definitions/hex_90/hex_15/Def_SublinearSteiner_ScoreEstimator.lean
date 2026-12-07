@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_90.hex_15.Def_SublinearSteiner_ScoreEstimator
 -- name    : SublinearSteiner_ScoreEstimator
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:46:24.83622+00:00
 -- url     : https://prove2.me/theorems/9015a536-c242-422a-88ad-33937fc824e9
 -- title:

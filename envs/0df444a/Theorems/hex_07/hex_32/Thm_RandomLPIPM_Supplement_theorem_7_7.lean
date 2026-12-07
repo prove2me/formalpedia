@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_07.hex_32.Thm_RandomLPIPM_Supplement_theorem_7_7
 -- name    : RandomLPIPM.Supplement.theorem_7_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:53:22.655206+00:00
 -- url     : https://prove2.me/theorems/07321d92-3113-4570-a08d-b38ebaf7acca
 -- title:

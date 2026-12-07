@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_34.hex_56.Def_RainsSep_Distill_opVec
 -- name    : RainsSep_Distill_opVec
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T15:56:17.833044+00:00
 -- url     : https://prove2.me/theorems/3456dbd3-c3a2-40c0-870e-dbe2a4b22722
 -- title:

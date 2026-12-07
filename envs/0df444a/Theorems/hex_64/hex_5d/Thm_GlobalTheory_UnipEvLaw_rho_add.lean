@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_5d.Thm_GlobalTheory_UnipEvLaw_rho_add
 -- name    : GlobalTheory.UnipEvLaw.rho_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:41:26.713977+00:00
 -- url     : https://prove2.me/theorems/645dd0f5-ae95-578c-ac61-3c42291081cb

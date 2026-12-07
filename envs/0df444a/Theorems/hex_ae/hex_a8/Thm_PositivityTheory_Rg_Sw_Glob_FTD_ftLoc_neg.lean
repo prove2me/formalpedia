@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_a8.Thm_PositivityTheory_Rg_Sw_Glob_FTD_ftLoc_neg
 -- name    : PositivityTheory.Rg.Sw.Glob.FTD.ftLoc_neg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:33:32.086868+00:00
 -- url     : https://prove2.me/theorems/aea8264e-73de-5f50-acaa-a7c050ec1960

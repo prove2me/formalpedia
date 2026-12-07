@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a6.hex_8d.Def_BSCvsBEC_Supplement_lamStarB
 -- name    : BSCvsBEC_Supplement_lamStarB
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:35:30.929963+00:00
 -- url     : https://prove2.me/theorems/a68d82a6-1497-4080-be29-7a57690fda7f
 -- title:

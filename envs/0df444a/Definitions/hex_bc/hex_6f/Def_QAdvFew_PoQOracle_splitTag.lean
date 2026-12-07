@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bc.hex_6f.Def_QAdvFew_PoQOracle_splitTag
 -- name    : QAdvFew_PoQOracle_splitTag
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:47:58.301962+00:00
 -- url     : https://prove2.me/theorems/bc6f1404-87c5-4dbe-ac47-00d1990e2d74
 -- title:

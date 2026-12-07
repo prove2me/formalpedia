@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_09.hex_69.Def_BalancedKneser_CC
 -- name    : BalancedKneser_CC
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:44:52.561518+00:00
 -- url     : https://prove2.me/theorems/09690e50-f8b7-41b3-a464-6f5f5d23c377
 -- title:

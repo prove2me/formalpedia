@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_99.Thm_GlobalTheory_T_trace_pow_finProdKronecker_add_binomial
 -- name    : GlobalTheory.T.trace_pow_finProdKronecker_add_binomial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:10:09.691956+00:00
 -- url     : https://prove2.me/theorems/5399e0e6-17d8-5dc8-8fbf-b845a6addb35

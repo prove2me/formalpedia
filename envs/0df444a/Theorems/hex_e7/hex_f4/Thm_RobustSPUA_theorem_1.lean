@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e7.hex_f4.Thm_RobustSPUA_theorem_1
 -- name    : RobustSPUA.theorem_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T12:44:09.7696+00:00
 -- url     : https://prove2.me/theorems/e7f4cd66-4fa7-4229-b363-4a7d84817bdb
 -- title:

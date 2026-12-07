@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_25.Thm_GlobalTheory_T_coboundary_bcris_of_dualExponential_zero
 -- name    : GlobalTheory.T.coboundary_bcris_of_dualExponential_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T05:03:23.759628+00:00
 -- url     : https://prove2.me/theorems/8a253fdf-7e68-50b3-a058-ab037e44b202

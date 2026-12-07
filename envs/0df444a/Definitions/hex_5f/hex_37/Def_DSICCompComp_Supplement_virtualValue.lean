@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5f.hex_37.Def_DSICCompComp_Supplement_virtualValue
 -- name    : DSICCompComp_Supplement_virtualValue
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T14:28:54.570135+00:00
 -- url     : https://prove2.me/theorems/5f37077a-7425-442a-8094-de14b37eb4ac
 -- title:

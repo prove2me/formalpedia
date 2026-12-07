@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_2c.Thm_GlobalTheory_EulerTw_Transport_cptPart_map_equiv
 -- name    : GlobalTheory.EulerTw.Transport.cptPart_map_equiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:32:18.387191+00:00
 -- url     : https://prove2.me/theorems/332cc626-3b1f-5f22-8e4c-5a1df9835936

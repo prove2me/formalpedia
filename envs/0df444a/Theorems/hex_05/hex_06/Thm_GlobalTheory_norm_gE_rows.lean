@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_06.Thm_GlobalTheory_norm_gE_rows
 -- name    : GlobalTheory.norm_gE_rows
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T21:15:19.78448+00:00
 -- url     : https://prove2.me/theorems/0506ef4f-c32a-5740-858e-ea601b05748c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_f3.Thm_GlobalTheory_MixParsevalPoint_res_smul
 -- name    : GlobalTheory.MixParsevalPoint.res_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:48:08.476314+00:00
 -- url     : https://prove2.me/theorems/60f33b7c-0863-5ca8-bce0-371af43cc62e

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8e.hex_03.Thm_SQMeanEstimation_theorem_3_15
 -- name    : SQMeanEstimation.theorem_3_15
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:18:49.834146+00:00
 -- url     : https://prove2.me/theorems/8e030f43-74e2-42b5-ad3f-1e0bdd28319a
 -- title:

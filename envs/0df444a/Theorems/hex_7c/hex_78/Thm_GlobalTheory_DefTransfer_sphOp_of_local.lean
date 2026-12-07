@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_78.Thm_GlobalTheory_DefTransfer_sphOp_of_local
 -- name    : GlobalTheory.DefTransfer.sphOp_of_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:35:18.055021+00:00
 -- url     : https://prove2.me/theorems/7c7814cf-fe78-5ec7-857e-9531dbe448d4

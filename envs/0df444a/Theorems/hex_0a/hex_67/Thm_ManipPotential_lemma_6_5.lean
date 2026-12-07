@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_0a.hex_67.Thm_ManipPotential_lemma_6_5
 -- name    : ManipPotential.lemma_6_5
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T21:53:07.430048+00:00
 -- url     : https://prove2.me/theorems/0a6724b7-9e3a-444d-b786-9182baf566bf
 -- title:

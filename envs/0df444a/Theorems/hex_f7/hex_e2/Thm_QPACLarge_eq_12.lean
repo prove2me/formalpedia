@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f7.hex_e2.Thm_QPACLarge_eq_12
 -- name    : QPACLarge.eq_12
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:07:05.452446+00:00
 -- url     : https://prove2.me/theorems/f7e23b74-5dd8-46e0-91e0-eae4dcd80d67
 -- title:

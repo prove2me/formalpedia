@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_af.Thm_GlobalTheory_T_heisenberg_realPoint_fockVacuum_pairing_scalar
 -- name    : GlobalTheory.T.heisenberg_realPoint_fockVacuum_pairing_scalar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T07:08:34.598484+00:00
 -- url     : https://prove2.me/theorems/78af23fb-2b74-566f-84a3-7a37e84a75a2

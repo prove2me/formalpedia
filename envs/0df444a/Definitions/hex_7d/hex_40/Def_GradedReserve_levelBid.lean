@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7d.hex_40.Def_GradedReserve_levelBid
 -- name    : GradedReserve_levelBid
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:33:30.593623+00:00
 -- url     : https://prove2.me/theorems/7d40a1e6-4df2-4d5f-abe9-8f0239764c42
 -- title:

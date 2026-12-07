@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0d.hex_5e.Def_PCNonBool_qset
 -- name    : PCNonBool_qset
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:27:03.983414+00:00
 -- url     : https://prove2.me/theorems/0d5e0044-f946-4f67-bcaa-e7e5637c8257
 -- title:

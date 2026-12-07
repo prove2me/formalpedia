@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ed.hex_45.Def_OptGaussTomo_Supplement_mulOp
 -- name    : OptGaussTomo_Supplement_mulOp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:42:30.779204+00:00
 -- url     : https://prove2.me/theorems/ed4539d8-595e-4165-94dd-e8623ae1b4f0
 -- title:

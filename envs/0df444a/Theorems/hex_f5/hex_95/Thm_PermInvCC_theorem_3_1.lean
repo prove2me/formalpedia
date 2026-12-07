@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f5.hex_95.Thm_PermInvCC_theorem_3_1
 -- name    : PermInvCC.theorem_3_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T20:27:53.572647+00:00
 -- url     : https://prove2.me/theorems/f59536d0-5963-41d9-b99d-bba31747e2a3
 -- title:

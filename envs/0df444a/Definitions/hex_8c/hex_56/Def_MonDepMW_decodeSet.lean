@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8c.hex_56.Def_MonDepMW_decodeSet
 -- name    : MonDepMW_decodeSet
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:50:45.760674+00:00
 -- url     : https://prove2.me/theorems/8c567cac-0bfa-46d1-aa8d-d0246d5dba63
 -- title:

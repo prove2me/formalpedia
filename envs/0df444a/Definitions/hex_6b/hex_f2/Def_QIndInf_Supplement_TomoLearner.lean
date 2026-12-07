@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6b.hex_f2.Def_QIndInf_Supplement_TomoLearner
 -- name    : QIndInf_Supplement_TomoLearner
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:26:49.521613+00:00
 -- url     : https://prove2.me/theorems/6bf23c5e-50e5-4ad1-9558-f4b1a78c1aff
 -- title:

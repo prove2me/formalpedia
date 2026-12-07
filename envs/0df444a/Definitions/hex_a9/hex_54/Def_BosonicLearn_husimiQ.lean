@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a9.hex_54.Def_BosonicLearn_husimiQ
 -- name    : BosonicLearn_husimiQ
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:19:32.338961+00:00
 -- url     : https://prove2.me/theorems/a954b419-3fbb-4cc4-8dea-d91b01e70955
 -- title:

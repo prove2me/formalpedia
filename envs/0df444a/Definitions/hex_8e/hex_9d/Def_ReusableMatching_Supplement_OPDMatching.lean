@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8e.hex_9d.Def_ReusableMatching_Supplement_OPDMatching
 -- name    : ReusableMatching_Supplement_OPDMatching
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-26T22:03:58.472792+00:00
 -- url     : https://prove2.me/theorems/8e9dd28f-8fa8-5996-9320-590eab88ca2e
 -- title:

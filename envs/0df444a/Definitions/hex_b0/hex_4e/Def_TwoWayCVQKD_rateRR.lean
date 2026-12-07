@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b0.hex_4e.Def_TwoWayCVQKD_rateRR
 -- name    : TwoWayCVQKD_rateRR
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:49:10.481522+00:00
 -- url     : https://prove2.me/theorems/b04e6d29-20d4-4826-b70c-5629a30ebb57
 -- title:

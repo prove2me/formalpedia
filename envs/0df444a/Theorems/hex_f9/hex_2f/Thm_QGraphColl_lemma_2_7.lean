@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f9.hex_2f.Thm_QGraphColl_lemma_2_7
 -- name    : QGraphColl.lemma_2_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:11:07.88012+00:00
 -- url     : https://prove2.me/theorems/f92f0dce-15d1-4357-a92e-2d105e62c41f
 -- title:

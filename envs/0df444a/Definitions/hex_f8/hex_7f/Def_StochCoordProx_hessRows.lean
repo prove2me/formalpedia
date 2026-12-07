@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f8.hex_7f.Def_StochCoordProx_hessRows
 -- name    : StochCoordProx_hessRows
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:32:23.486006+00:00
 -- url     : https://prove2.me/theorems/f87f08a6-8292-4462-b66e-ab868a341590
 -- title:

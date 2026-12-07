@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_00.hex_bc.Thm_ReplParity_collect_conditional_law
 -- name    : ReplParity.collect_conditional_law
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:37:45.526072+00:00
 -- url     : https://prove2.me/theorems/00bc04d1-16b0-4fb0-add1-93c263619060
 -- title:

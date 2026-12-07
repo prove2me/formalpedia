@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ad.hex_e1.Def_CompDesignBFM_Supplement_lbValue
 -- name    : CompDesignBFM_Supplement_lbValue
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T21:05:03.658029+00:00
 -- url     : https://prove2.me/theorems/ade12a68-20c0-4846-b251-248056ec2438
 -- title:

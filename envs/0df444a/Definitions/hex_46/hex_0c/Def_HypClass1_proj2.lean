@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_46.hex_0c.Def_HypClass1_proj2
 -- name    : HypClass1_proj2
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:19:45.206207+00:00
 -- url     : https://prove2.me/theorems/460ca9bf-3dbe-49c3-8b77-af08b1f7e7b2
 -- title:

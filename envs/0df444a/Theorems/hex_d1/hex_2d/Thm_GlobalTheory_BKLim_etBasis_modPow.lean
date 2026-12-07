@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_2d.Thm_GlobalTheory_BKLim_etBasis_modPow
 -- name    : GlobalTheory.BKLim.etBasis_modPow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:24:40.742575+00:00
 -- url     : https://prove2.me/theorems/d12d5975-5ac1-5973-93be-d36b92950c75

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_f7.Thm_GlobalTheory_EulerTw_Transport_twOrb_transport
 -- name    : GlobalTheory.EulerTw.Transport.twOrb_transport
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T22:43:42.125323+00:00
 -- url     : https://prove2.me/theorems/f8f79a54-2d11-5824-a42e-2e1a5f002464

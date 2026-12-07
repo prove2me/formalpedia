@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_18.Thm_UpperTheory_ConvolutionTheory_R2_C_measScale
 -- name    : UpperTheory.ConvolutionTheory.R2.C.measScale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:35:55.372204+00:00
 -- url     : https://prove2.me/theorems/4d18187a-52a3-59ba-a4b5-3a8dc26aaa28

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5d.hex_f5.Def_NoPerfectRandComp_Mhat
 -- name    : NoPerfectRandComp_Mhat
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:47:04.546207+00:00
 -- url     : https://prove2.me/theorems/5df53b8e-2b2b-4925-9173-82cfb9c199f9
 -- title:

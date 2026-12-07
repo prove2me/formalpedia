@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_2d.Thm_GlobalTheory_T_eisenstein_residue_holomorphic_region
 -- name    : GlobalTheory.T.eisenstein_residue_holomorphic_region
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:31:11.884482+00:00
 -- url     : https://prove2.me/theorems/702d47dc-90cf-5009-b883-ef472f9ea543

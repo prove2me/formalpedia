@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_89.hex_88.Def_AutobidSPPE_endpointResidual
 -- name    : AutobidSPPE_endpointResidual
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T18:02:21.710451+00:00
 -- url     : https://prove2.me/theorems/8988d4c5-4eab-46e7-afcf-a0d4b9d68140
 -- title:

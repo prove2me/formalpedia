@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_11.hex_f7.Def_GroupIsoPoly_soc
 -- name    : GroupIsoPoly_soc
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T02:50:49.31346+00:00
 -- url     : https://prove2.me/theorems/11f74948-cafa-4ff5-b919-64458e3ddf87
 -- title:

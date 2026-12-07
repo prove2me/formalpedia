@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_54.Thm_PositivityTheory_Member_ZakTransform_S_hadamard_lemma
 -- name    : PositivityTheory.Member.ZakTransform.S.hadamard_lemma
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:31:37.356329+00:00
 -- url     : https://prove2.me/theorems/80545749-378d-5196-b038-c46a0f4b7fa1

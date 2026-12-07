@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_15.hex_f6.Def_OnlineColoringKYY_admits
 -- name    : OnlineColoringKYY_admits
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:27:30.413196+00:00
 -- url     : https://prove2.me/theorems/15f6621d-feb3-4797-bdd1-3db6da8375ed
 -- title:

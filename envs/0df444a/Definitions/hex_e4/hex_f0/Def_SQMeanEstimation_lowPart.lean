@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e4.hex_f0.Def_SQMeanEstimation_lowPart
 -- name    : SQMeanEstimation_lowPart
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:16:00.233375+00:00
 -- url     : https://prove2.me/theorems/e4f0ad33-1d93-42f4-aa4a-944f4f20764a
 -- title:

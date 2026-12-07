@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_71.Thm_GlobalTheory_DoubledPlaneEmb_frame_gram
 -- name    : GlobalTheory.DoubledPlaneEmb.frame_gram
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:31:37.185486+00:00
 -- url     : https://prove2.me/theorems/c671771f-2cac-562e-8551-b6c2b7692360

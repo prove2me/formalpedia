@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_71.Thm_GlobalTheory_T_exists_scale_movedHeisenbergLattice_polynomial_heights
 -- name    : GlobalTheory.T.exists_scale_movedHeisenbergLattice_polynomial_heights
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T05:15:52.043315+00:00
 -- url     : https://prove2.me/theorems/08719ff2-94c7-53c5-819c-d8ba7255a1ad

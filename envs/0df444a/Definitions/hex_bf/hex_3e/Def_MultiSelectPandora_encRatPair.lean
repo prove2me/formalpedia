@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bf.hex_3e.Def_MultiSelectPandora_encRatPair
 -- name    : MultiSelectPandora_encRatPair
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:08:51.918254+00:00
 -- url     : https://prove2.me/theorems/bf3e788b-d881-4770-a4ad-729741cb967e
 -- title:

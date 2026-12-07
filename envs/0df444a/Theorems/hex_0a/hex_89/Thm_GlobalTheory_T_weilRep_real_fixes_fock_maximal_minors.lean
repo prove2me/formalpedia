@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_89.Thm_GlobalTheory_T_weilRep_real_fixes_fock_maximal_minors
 -- name    : GlobalTheory.T.weilRep_real_fixes_fock_maximal_minors
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:18:48.897869+00:00
 -- url     : https://prove2.me/theorems/0a897a48-8753-538c-982b-4b90766b14ab

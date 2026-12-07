@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_9b.Thm_GlobalTheory_LowestKType_fadj_term
 -- name    : GlobalTheory.LowestKType.fadj_term
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:46:24.627484+00:00
 -- url     : https://prove2.me/theorems/7e9ba7a5-4f2e-53e5-bef6-2781778715bb

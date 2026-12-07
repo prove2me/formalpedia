@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_35.hex_19.Thm_NAMatchEst_Supplement_theorem_13
 -- name    : NAMatchEst.Supplement.theorem_13
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:46:07.669404+00:00
 -- url     : https://prove2.me/theorems/3519ab29-cf36-499a-8954-3bd79af12ab5
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6d.hex_16.Def_CompDesignBFM_expectedValue
 -- name    : CompDesignBFM_expectedValue
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:33:57.670256+00:00
 -- url     : https://prove2.me/theorems/6d164e00-813e-4f1a-9157-fcb7cf00cfd9
 -- title:

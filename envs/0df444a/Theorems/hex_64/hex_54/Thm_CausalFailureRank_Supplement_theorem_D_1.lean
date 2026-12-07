@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_64.hex_54.Thm_CausalFailureRank_Supplement_theorem_D_1
 -- name    : CausalFailureRank.Supplement.theorem_D_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T02:53:22.446013+00:00
 -- url     : https://prove2.me/theorems/64545140-838a-4ee3-b4af-fbef979d2ec3
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_41.hex_e0.Def_BindingEntChannels_IsObtainable
 -- name    : BindingEntChannels_IsObtainable
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:39:38.548656+00:00
 -- url     : https://prove2.me/theorems/41e0ba86-2f9d-45b9-8663-941b57d8f023
 -- title:

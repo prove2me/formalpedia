@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f9.hex_ed.Def_KTUnitary_Synth_unitaryP
 -- name    : KTUnitary_Synth_unitaryP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:32:40.845384+00:00
 -- url     : https://prove2.me/theorems/f9ed0e46-bb1e-4d9c-a6aa-c6186e4a1442
 -- title:

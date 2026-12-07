@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_11.hex_bb.Def_MVBlossoms_evenLevelFrom
 -- name    : MVBlossoms_evenLevelFrom
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:38:08.120299+00:00
 -- url     : https://prove2.me/theorems/11bb4b23-40dd-44db-9648-62934423073d
 -- title:

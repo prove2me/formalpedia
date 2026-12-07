@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e4.hex_7f.Thm_DRBaseline_firm_optimum_closed_form
 -- name    : DRBaseline.firm_optimum_closed_form
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:43:49.182097+00:00
 -- url     : https://prove2.me/theorems/e47fb506-7286-414a-99ca-95a35e9702ae
 -- title:

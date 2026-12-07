@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_95.hex_62.Def_SampleMechDesign_Supplement_secondPriceProfit
 -- name    : SampleMechDesign_Supplement_secondPriceProfit
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-26T22:44:49.603806+00:00
 -- url     : https://prove2.me/theorems/9562cae3-9073-5e01-a136-4ea2944dadb2
 -- title:

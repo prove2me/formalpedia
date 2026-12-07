@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_43.hex_2a.Thm_CSPSubsample_claim_5_2
 -- name    : CSPSubsample.claim_5_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:33:32.938379+00:00
 -- url     : https://prove2.me/theorems/432add17-2d93-474f-acd2-7e5bfdf72b01
 -- title:

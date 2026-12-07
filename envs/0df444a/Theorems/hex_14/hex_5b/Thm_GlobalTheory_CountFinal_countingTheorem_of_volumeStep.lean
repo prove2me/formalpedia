@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_5b.Thm_GlobalTheory_CountFinal_countingTheorem_of_volumeStep
 -- name    : GlobalTheory.CountFinal.countingTheorem_of_volumeStep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T20:18:29.281948+00:00
 -- url     : https://prove2.me/theorems/145b8513-8d0f-5787-aaba-953d8402fc2e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_70.Thm_UpperTheory_V_Th_Det_cocField
 -- name    : UpperTheory.V.Th.Det.cocField
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:36:05.405069+00:00
 -- url     : https://prove2.me/theorems/d970dbcd-f7ef-5bb5-b06b-8d7347bdce26

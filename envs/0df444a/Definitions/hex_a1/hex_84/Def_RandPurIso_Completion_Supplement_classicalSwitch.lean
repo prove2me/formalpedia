@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a1.hex_84.Def_RandPurIso_Completion_Supplement_classicalSwitch
 -- name    : RandPurIso_Completion_Supplement_classicalSwitch
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:48:41.462022+00:00
 -- url     : https://prove2.me/theorems/a184c63e-7bf7-4cf8-9c12-a60143aafd72
 -- title:

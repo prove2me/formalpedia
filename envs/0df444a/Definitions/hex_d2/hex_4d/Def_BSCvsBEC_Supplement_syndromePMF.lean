@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d2.hex_4d.Def_BSCvsBEC_Supplement_syndromePMF
 -- name    : BSCvsBEC_Supplement_syndromePMF
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:34:49.837203+00:00
 -- url     : https://prove2.me/theorems/d24d375e-b7d0-49a1-b9b5-3d6f2bbe73b3
 -- title:

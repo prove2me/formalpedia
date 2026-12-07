@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_f0.Thm_GlobalTheory_T_polarisedTopChernCoeff_position_linear
 -- name    : GlobalTheory.T.polarisedTopChernCoeff_position_linear
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T23:06:22.911772+00:00
 -- url     : https://prove2.me/theorems/5df0518a-570e-5bda-993e-3b2049f7288c

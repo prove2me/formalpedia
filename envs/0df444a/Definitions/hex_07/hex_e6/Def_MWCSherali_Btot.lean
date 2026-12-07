@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_07.hex_e6.Def_MWCSherali_Btot
 -- name    : MWCSherali_Btot
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:15:57.858203+00:00
 -- url     : https://prove2.me/theorems/07e689b4-34f9-41b1-8d2b-d4496877339b
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b9.hex_55.Thm_PhyloCSP_theorem_12_1
 -- name    : PhyloCSP.theorem_12_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:26:24.74353+00:00
 -- url     : https://prove2.me/theorems/b95549be-25db-4199-a4a5-fd1778384344
 -- title:

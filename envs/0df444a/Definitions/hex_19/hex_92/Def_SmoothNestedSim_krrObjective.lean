@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_19.hex_92.Def_SmoothNestedSim_krrObjective
 -- name    : SmoothNestedSim_krrObjective
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:39:19.836215+00:00
 -- url     : https://prove2.me/theorems/1992e291-3dc9-4245-a12e-2d2e1c692995
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5e.hex_be.Def_AubinLipschitz_contingentCone
 -- name    : AubinLipschitz_contingentCone
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:50:02.899+00:00
 -- url     : https://prove2.me/theorems/5ebe3c10-2c03-4893-8d8b-04edd2e9d938
 -- title:

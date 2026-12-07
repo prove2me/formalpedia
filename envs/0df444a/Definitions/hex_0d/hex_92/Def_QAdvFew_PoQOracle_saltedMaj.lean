@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0d.hex_92.Def_QAdvFew_PoQOracle_saltedMaj
 -- name    : QAdvFew_PoQOracle_saltedMaj
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:48:19.146568+00:00
 -- url     : https://prove2.me/theorems/0d924936-906e-4fee-9d00-2a60e9cc3eea
 -- title:

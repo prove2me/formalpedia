@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b4.hex_f3.Def_PLIAG_IsLegendre
 -- name    : PLIAG_IsLegendre
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:26:35.761589+00:00
 -- url     : https://prove2.me/theorems/b4f345bb-9fab-4952-b8f8-08f6a2a0ecae
 -- title:

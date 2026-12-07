@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a9.hex_18.Def_IntroDelayAMDP_regTerm
 -- name    : IntroDelayAMDP_regTerm
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:57:16.408201+00:00
 -- url     : https://prove2.me/theorems/a91807c7-a038-4ba8-a7d7-b2c56e2bd87e
 -- title:

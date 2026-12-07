@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a5.hex_22.Def_PlanarDFVSKernel_CompressionSetting_rule7
 -- name    : PlanarDFVSKernel_CompressionSetting_rule7
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:37:31.447381+00:00
 -- url     : https://prove2.me/theorems/a5229c73-6163-408b-a8ef-3feb54f336ff
 -- title:

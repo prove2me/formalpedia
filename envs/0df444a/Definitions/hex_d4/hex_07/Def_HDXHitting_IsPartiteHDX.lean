@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d4.hex_07.Def_HDXHitting_IsPartiteHDX
 -- name    : HDXHitting_IsPartiteHDX
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:57:56.629334+00:00
 -- url     : https://prove2.me/theorems/d407c776-a6d1-4baf-a0eb-c69e771c17f0
 -- title:

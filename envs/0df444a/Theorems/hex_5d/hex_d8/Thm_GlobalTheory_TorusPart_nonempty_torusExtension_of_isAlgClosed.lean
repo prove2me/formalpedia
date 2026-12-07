@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_d8.Thm_GlobalTheory_TorusPart_nonempty_torusExtension_of_isAlgClosed
 -- name    : GlobalTheory.TorusPart.nonempty_torusExtension_of_isAlgClosed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:15:18.867933+00:00
 -- url     : https://prove2.me/theorems/5dd8c78f-8843-5b3a-b40b-64a5b7a22d6a

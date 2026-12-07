@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_25.Thm_GlobalTheory_PlaceTensor_OmPure_isPure_om
 -- name    : GlobalTheory.PlaceTensor.OmPure.isPure_om
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:16:01.815292+00:00
 -- url     : https://prove2.me/theorems/ed2519cb-cee6-5768-a730-a2aa1b53948d

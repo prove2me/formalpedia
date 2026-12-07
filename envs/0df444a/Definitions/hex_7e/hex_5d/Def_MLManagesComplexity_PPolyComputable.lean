@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7e.hex_5d.Def_MLManagesComplexity_PPolyComputable
 -- name    : MLManagesComplexity_PPolyComputable
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-12T06:40:51.574727+00:00
 -- url     : https://prove2.me/theorems/7e5daf87-0b2a-4216-a300-39f664d28c11
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_90.hex_d2.Def_DoublyEffIP_Supplement_IsSoundIPPRR
 -- name    : DoublyEffIP_Supplement_IsSoundIPPRR
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:37:39.366281+00:00
 -- url     : https://prove2.me/theorems/90d282d9-e32c-4c69-9e6f-7fc7783db676
 -- title:

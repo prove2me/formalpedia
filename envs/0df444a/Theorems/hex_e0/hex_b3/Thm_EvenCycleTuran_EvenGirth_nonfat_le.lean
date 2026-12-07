@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_b3.Thm_EvenCycleTuran_EvenGirth_nonfat_le
 -- name    : EvenCycleTuran.EvenGirth.nonfat_le
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-08T21:26:31.299906+00:00
 -- url     : https://prove2.me/theorems/e0b31ea3-cf60-42c5-93ef-b19d5991632b

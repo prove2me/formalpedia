@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_97.Thm_GlobalTheory_TwistChart_exists_isChart
 -- name    : GlobalTheory.TwistChart.exists_isChart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:21:29.598741+00:00
 -- url     : https://prove2.me/theorems/0e973e26-303b-5d17-b2f3-39ed42ba1bda

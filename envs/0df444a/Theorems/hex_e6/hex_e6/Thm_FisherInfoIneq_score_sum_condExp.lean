@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e6.hex_e6.Thm_FisherInfoIneq_score_sum_condExp
 -- name    : FisherInfoIneq.score_sum_condExp
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:57:54.364639+00:00
 -- url     : https://prove2.me/theorems/e6e6233f-06f7-4239-a288-c0a06c763dde
 -- title:

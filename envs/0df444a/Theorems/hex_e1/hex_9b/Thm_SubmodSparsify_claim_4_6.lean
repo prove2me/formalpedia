@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e1.hex_9b.Thm_SubmodSparsify_claim_4_6
 -- name    : SubmodSparsify.claim_4_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:23:22.143622+00:00
 -- url     : https://prove2.me/theorems/e19b4180-76b2-4d28-8c9c-b598e034cf93
 -- title:

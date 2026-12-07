@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_48.hex_1b.Def_MVBlossoms_IsProp
 -- name    : MVBlossoms_IsProp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:42:29.178056+00:00
 -- url     : https://prove2.me/theorems/481bfebd-2f2c-490a-a27c-22c10c674b1c
 -- title:

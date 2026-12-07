@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_dd.hex_0b.Thm_StreamSubmod_proposition_8
 -- name    : StreamSubmod.proposition_8
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:27:05.989194+00:00
 -- url     : https://prove2.me/theorems/dd0baeb9-601e-4c69-990a-127d3508d59a
 -- title:

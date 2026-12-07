@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e1.hex_eb.Def_LipStableCA_Alloc
 -- name    : LipStableCA_Alloc
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:46:37.043278+00:00
 -- url     : https://prove2.me/theorems/e1eb6d7f-7022-4aa7-a4cb-7115fe5f76a3
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6c.hex_3c.Thm_ConstDepthUnitary_qacf_to_standard
 -- name    : ConstDepthUnitary.qacf_to_standard
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:46:54.143984+00:00
 -- url     : https://prove2.me/theorems/6c3c22d4-5e70-4adf-bdca-9afb3676e87e
 -- title:

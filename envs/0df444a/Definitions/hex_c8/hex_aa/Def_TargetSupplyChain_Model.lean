@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c8.hex_aa.Def_TargetSupplyChain_Model
 -- name    : TargetSupplyChain_Model
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T20:20:53.649735+00:00
 -- url     : https://prove2.me/theorems/c8aa27f3-b1aa-4e1d-b6e0-f3550c61c62c
 -- title:

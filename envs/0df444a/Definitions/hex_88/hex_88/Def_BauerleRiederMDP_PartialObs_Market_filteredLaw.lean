@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_88.hex_88.Def_BauerleRiederMDP_PartialObs_Market_filteredLaw
 -- name    : BauerleRiederMDP_PartialObs_Market_filteredLaw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T07:03:03.881331+00:00
 -- url     : https://prove2.me/theorems/8888909c-2d36-4653-9f10-0b4908e51857
 -- title:

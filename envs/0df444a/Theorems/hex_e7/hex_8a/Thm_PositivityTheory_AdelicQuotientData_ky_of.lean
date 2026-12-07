@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_8a.Thm_PositivityTheory_AdelicQuotientData_ky_of
 -- name    : PositivityTheory.AdelicQuotientData.ky_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:33:08.97307+00:00
 -- url     : https://prove2.me/theorems/e78a8db3-4d9f-517b-ad3b-62f24bfbdf5d

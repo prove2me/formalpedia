@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a1.hex_07.Def_DelayedGamesMAO_Supplement_IsBoldRun
 -- name    : DelayedGamesMAO_Supplement_IsBoldRun
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:53:20.45976+00:00
 -- url     : https://prove2.me/theorems/a1075160-eeff-4214-8b7e-0aa5a4c77fa6
 -- title:

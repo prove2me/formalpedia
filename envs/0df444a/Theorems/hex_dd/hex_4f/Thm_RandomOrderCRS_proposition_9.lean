@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_dd.hex_4f.Thm_RandomOrderCRS_proposition_9
 -- name    : RandomOrderCRS.proposition_9
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:21:09.031183+00:00
 -- url     : https://prove2.me/theorems/dd4fa6d7-1e90-4ae3-934b-74e83bc21b6b
 -- title:

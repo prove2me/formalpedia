@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_48.hex_af.Def_ResistantSets_Diamond
 -- name    : ResistantSets_Diamond
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:26:29.766024+00:00
 -- url     : https://prove2.me/theorems/48af2ca0-34fb-42b3-b381-3ddc07047e3c
 -- title:

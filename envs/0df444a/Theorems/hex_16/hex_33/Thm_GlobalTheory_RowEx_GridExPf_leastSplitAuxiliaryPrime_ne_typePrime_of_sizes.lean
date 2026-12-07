@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_33.Thm_GlobalTheory_RowEx_GridExPf_leastSplitAuxiliaryPrime_ne_typePrime_of_sizes
 -- name    : GlobalTheory.RowEx.GridExPf.leastSplitAuxiliaryPrime_ne_typePrime_of_sizes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:17:54.507521+00:00
 -- url     : https://prove2.me/theorems/16336dae-040b-58ce-a8fd-d5c3d134ebbe

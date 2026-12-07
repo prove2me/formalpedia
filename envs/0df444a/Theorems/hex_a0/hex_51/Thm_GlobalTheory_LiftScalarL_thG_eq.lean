@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_51.Thm_GlobalTheory_LiftScalarL_thG_eq
 -- name    : GlobalTheory.LiftScalarL.thG_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:43:16.391946+00:00
 -- url     : https://prove2.me/theorems/a051d15a-2566-56fe-afbe-4ab741873936

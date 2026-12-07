@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_d5.Thm_GlobalTheory_T_vacuum_eigen_at_all_places
 -- name    : GlobalTheory.T.vacuum_eigen_at_all_places
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:18:04.233806+00:00
 -- url     : https://prove2.me/theorems/28d5dbe5-330c-5cac-81c5-a2a2375af94e

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_42.hex_fb.Def_HellmanLevy_Graphical_IsHyperfiniteGraph
 -- name    : HellmanLevy_Graphical_IsHyperfiniteGraph
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:55:42.035508+00:00
 -- url     : https://prove2.me/theorems/42fb3517-da0f-459e-9dff-9d8c983a818c
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0b.hex_73.Def_HolevoEntropyGain_gibbsState
 -- name    : HolevoEntropyGain_gibbsState
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:17:50.547195+00:00
 -- url     : https://prove2.me/theorems/0b732a8a-b21d-4d01-8179-1422b6b5da3c
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a8.hex_5d.Def_IAFTRL_IsIAFTRLRun
 -- name    : IAFTRL_IsIAFTRLRun
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:49:03.113379+00:00
 -- url     : https://prove2.me/theorems/a85dedfe-715d-4227-8f1a-1de7d529d18c
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ac.hex_53.Thm_SteinerNav_lemma_4_1
 -- name    : SteinerNav.lemma_4_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:48:41.627612+00:00
 -- url     : https://prove2.me/theorems/ac5316ec-e6ba-4e1e-8664-aa6f1f19380b
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7c.hex_ac.Def_OptimalSpectrum_Entangled_chebCoeff
 -- name    : OptimalSpectrum_Entangled_chebCoeff
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:18:26.051869+00:00
 -- url     : https://prove2.me/theorems/7cac6e58-e079-4c07-a5c2-179ad2df1955
 -- title:

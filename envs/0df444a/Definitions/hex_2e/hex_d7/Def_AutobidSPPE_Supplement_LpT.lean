@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2e.hex_d7.Def_AutobidSPPE_Supplement_LpT
 -- name    : AutobidSPPE_Supplement_LpT
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:49:18.969203+00:00
 -- url     : https://prove2.me/theorems/2ed790b6-924e-478c-a36f-e87a5a6a1ed6
 -- title:

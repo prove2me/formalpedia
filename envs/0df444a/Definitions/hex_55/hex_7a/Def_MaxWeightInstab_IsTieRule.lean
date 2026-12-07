@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_55.hex_7a.Def_MaxWeightInstab_IsTieRule
 -- name    : MaxWeightInstab_IsTieRule
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:15:29.226012+00:00
 -- url     : https://prove2.me/theorems/557ae77c-31ec-450b-9693-11837e077d96
 -- title:

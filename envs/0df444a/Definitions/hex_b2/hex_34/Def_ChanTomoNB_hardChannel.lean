@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b2.hex_34.Def_ChanTomoNB_hardChannel
 -- name    : ChanTomoNB_hardChannel
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T11:28:45.453136+00:00
 -- url     : https://prove2.me/theorems/b2342c14-396e-450a-8b1a-f95dad5d0d79
 -- title:

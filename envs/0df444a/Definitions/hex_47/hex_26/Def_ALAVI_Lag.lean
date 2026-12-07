@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_47.hex_26.Def_ALAVI_Lag
 -- name    : ALAVI_Lag
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:38:38.06023+00:00
 -- url     : https://prove2.me/theorems/4726d459-b3d4-47c4-9250-8ec18687f4d4
 -- title:

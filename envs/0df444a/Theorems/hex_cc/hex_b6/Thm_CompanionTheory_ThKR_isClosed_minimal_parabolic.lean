@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_b6.Thm_CompanionTheory_ThKR_isClosed_minimal_parabolic
 -- name    : CompanionTheory.ThKR.isClosed_minimal_parabolic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:38:55.946127+00:00
 -- url     : https://prove2.me/theorems/ccb6daa0-b6aa-5720-8db7-5a1b39df7e37

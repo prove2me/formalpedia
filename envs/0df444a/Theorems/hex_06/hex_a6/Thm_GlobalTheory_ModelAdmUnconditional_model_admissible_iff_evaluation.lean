@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_a6.Thm_GlobalTheory_ModelAdmUnconditional_model_admissible_iff_evaluation
 -- name    : GlobalTheory.ModelAdmUnconditional.model_admissible_iff_evaluation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T07:26:30.711184+00:00
 -- url     : https://prove2.me/theorems/06a6e72a-6c58-5ccf-9fa8-4488e0fd09ed

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a3.hex_64.Thm_AsymSpecConn_Supplement_theorem_3_12
 -- name    : AsymSpecConn.Supplement.theorem_3_12
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T01:22:54.822467+00:00
 -- url     : https://prove2.me/theorems/a36437bf-4914-49fb-ac68-56ba152476e3
 -- title:

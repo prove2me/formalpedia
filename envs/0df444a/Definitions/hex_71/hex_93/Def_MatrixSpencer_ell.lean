@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_71.hex_93.Def_MatrixSpencer_ell
 -- name    : MatrixSpencer_ell
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:40:58.252342+00:00
 -- url     : https://prove2.me/theorems/71931c64-58c5-4197-9121-9432193902da
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3f.hex_4e.Def_GOLiQ_estimatorVariance
 -- name    : GOLiQ_estimatorVariance
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:51:11.175551+00:00
 -- url     : https://prove2.me/theorems/3f4e730e-7fab-4da1-b7bc-ae2032e50196
 -- title:

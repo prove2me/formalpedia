@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_90.hex_e8.Def_TimeSpaceMA_SubsetSumCode
 -- name    : TimeSpaceMA_SubsetSumCode
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:56:11.255842+00:00
 -- url     : https://prove2.me/theorems/90e8c722-92a3-4097-a6d2-73142ebaeae6
 -- title:

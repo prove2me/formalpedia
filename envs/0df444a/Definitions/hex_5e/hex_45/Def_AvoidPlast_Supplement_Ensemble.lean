@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5e.hex_45.Def_AvoidPlast_Supplement_Ensemble
 -- name    : AvoidPlast_Supplement_Ensemble
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:55:45.078804+00:00
 -- url     : https://prove2.me/theorems/5e455ddc-c222-44d9-af47-ddf66bdbdcd1
 -- title:

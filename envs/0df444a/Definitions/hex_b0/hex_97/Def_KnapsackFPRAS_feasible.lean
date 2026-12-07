@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b0.hex_97.Def_KnapsackFPRAS_feasible
 -- name    : KnapsackFPRAS_feasible
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T08:29:42.239008+00:00
 -- url     : https://prove2.me/theorems/b097abac-a1fa-4071-81fd-c04321c9adc8
 -- title:

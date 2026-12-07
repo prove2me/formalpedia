@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b0.hex_40.Thm_BewleyGE_savings_excess_near_one
 -- name    : BewleyGE.savings_excess_near_one
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:36:35.27099+00:00
 -- url     : https://prove2.me/theorems/b0404fd2-b6f2-4678-8002-e2dbecf54c1c
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a8.hex_d7.Def_OfflineToOnline_payoffPlay
 -- name    : OfflineToOnline_payoffPlay
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:33:13.617782+00:00
 -- url     : https://prove2.me/theorems/a8d790ad-2cba-4ed6-9098-ffa73af08590
 -- title:

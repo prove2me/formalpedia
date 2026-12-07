@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d4.hex_e7.Thm_SubmodPerfect_theorem_5_3_proper_wheel_breaks
 -- name    : SubmodPerfect.theorem_5_3_proper_wheel_breaks
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T07:50:50.259149+00:00
 -- url     : https://prove2.me/theorems/d4e7fafc-a066-4766-8524-64225dbcbf05
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bb.hex_e5.Def_ChanTomoNB_nearBoundaryParams
 -- name    : ChanTomoNB_nearBoundaryParams
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T11:27:20.261087+00:00
 -- url     : https://prove2.me/theorems/bbe55e6a-ba19-4fdd-86f9-23ea0b667595
 -- title:

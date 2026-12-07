@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8b.hex_b2.Def_KallMayerSLP_CondExp_rhoCexp
 -- name    : KallMayerSLP_CondExp_rhoCexp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:10:17.270373+00:00
 -- url     : https://prove2.me/theorems/8bb2ab60-5ff8-4620-b471-ec0e2a208a98
 -- title:

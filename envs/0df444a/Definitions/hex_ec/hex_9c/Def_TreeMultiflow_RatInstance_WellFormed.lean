@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ec.hex_9c.Def_TreeMultiflow_RatInstance_WellFormed
 -- name    : TreeMultiflow_RatInstance_WellFormed
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:01:24.390236+00:00
 -- url     : https://prove2.me/theorems/ec9cba0e-8fef-4d02-b8dc-f7827673d8e2
 -- title:

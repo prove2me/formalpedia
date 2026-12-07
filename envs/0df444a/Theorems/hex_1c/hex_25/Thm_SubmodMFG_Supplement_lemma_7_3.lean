@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1c.hex_25.Thm_SubmodMFG_Supplement_lemma_7_3
 -- name    : SubmodMFG.Supplement.lemma_7_3
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-27T01:28:02.437823+00:00
 -- url     : https://prove2.me/theorems/1c250da6-f7bc-42c7-a5a9-d8f835566a4d
 -- title:

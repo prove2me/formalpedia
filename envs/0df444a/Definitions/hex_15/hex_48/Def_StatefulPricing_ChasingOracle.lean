@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_15.hex_48.Def_StatefulPricing_ChasingOracle
 -- name    : StatefulPricing_ChasingOracle
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T08:25:17.937599+00:00
 -- url     : https://prove2.me/theorems/1548fcaa-a76e-407a-ac35-272d2613f3f1
 -- title:

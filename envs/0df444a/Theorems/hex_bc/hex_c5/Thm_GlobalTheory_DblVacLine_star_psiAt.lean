@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_c5.Thm_GlobalTheory_DblVacLine_star_psiAt
 -- name    : GlobalTheory.DblVacLine.star_psiAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T23:01:30.629573+00:00
 -- url     : https://prove2.me/theorems/bcc52987-972f-59a2-bad9-8b3345021417

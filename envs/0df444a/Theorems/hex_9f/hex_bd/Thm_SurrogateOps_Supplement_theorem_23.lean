@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9f.hex_bd.Thm_SurrogateOps_Supplement_theorem_23
 -- name    : SurrogateOps.Supplement.theorem_23
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-27T00:40:55.526882+00:00
 -- url     : https://prove2.me/theorems/9fbda938-ad49-56ff-892a-7068a66bf4b4
 -- title:

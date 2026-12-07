@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_6e.Thm_GlobalTheory_PureTensor_sum_prod_functionals
 -- name    : GlobalTheory.PureTensor.sum_prod_functionals
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:53:05.355211+00:00
 -- url     : https://prove2.me/theorems/8d6e2385-7e81-5f31-a176-7ff0ce8309ca

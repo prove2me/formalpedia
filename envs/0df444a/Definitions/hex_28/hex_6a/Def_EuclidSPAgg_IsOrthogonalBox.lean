@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_28.hex_6a.Def_EuclidSPAgg_IsOrthogonalBox
 -- name    : EuclidSPAgg_IsOrthogonalBox
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:39:25.543309+00:00
 -- url     : https://prove2.me/theorems/286a3688-231a-4c51-9aa3-95549d4cddbf
 -- title:

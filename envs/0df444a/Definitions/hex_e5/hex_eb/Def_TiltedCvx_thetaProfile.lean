@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e5.hex_eb.Def_TiltedCvx_thetaProfile
 -- name    : TiltedCvx_thetaProfile
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:39:15.119928+00:00
 -- url     : https://prove2.me/theorems/e5eb9b42-fa38-46af-a664-dacba98f048b
 -- title:

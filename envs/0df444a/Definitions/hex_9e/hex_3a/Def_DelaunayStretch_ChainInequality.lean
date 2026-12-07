@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9e.hex_3a.Def_DelaunayStretch_ChainInequality
 -- name    : DelaunayStretch_ChainInequality
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T02:51:33.940477+00:00
 -- url     : https://prove2.me/theorems/9e3a5566-9e90-447f-bf50-8be88047d6ce
 -- title:

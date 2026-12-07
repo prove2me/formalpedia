@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_ae.Thm_GlobalTheory_T_isUnit_saturated_basis_etale_lattice
 -- name    : GlobalTheory.T.isUnit_saturated_basis_etale_lattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:23:41.887892+00:00
 -- url     : https://prove2.me/theorems/9aaecc47-a361-514a-9253-efc17e3386ad

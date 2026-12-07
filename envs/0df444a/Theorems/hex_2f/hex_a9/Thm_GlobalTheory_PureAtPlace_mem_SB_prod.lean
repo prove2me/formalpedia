@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_a9.Thm_GlobalTheory_PureAtPlace_mem_SB_prod
 -- name    : GlobalTheory.PureAtPlace.mem_SB_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:54:42.532821+00:00
 -- url     : https://prove2.me/theorems/2fa9262d-ba1f-5384-8d26-bce4b376fcef

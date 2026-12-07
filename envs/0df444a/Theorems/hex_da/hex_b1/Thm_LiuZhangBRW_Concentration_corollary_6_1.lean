@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_da.hex_b1.Thm_LiuZhangBRW_Concentration_corollary_6_1
 -- name    : LiuZhangBRW.Concentration.corollary_6_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:20:19.504641+00:00
 -- url     : https://prove2.me/theorems/dab13269-ff99-46b2-841a-8de6c11602f1
 -- title:

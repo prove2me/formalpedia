@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d7.hex_cf.Def_PreprocOWS_win
 -- name    : PreprocOWS_win
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:26:44.601121+00:00
 -- url     : https://prove2.me/theorems/d7cf681f-6803-48a1-9694-2db89fbcfb70
 -- title:

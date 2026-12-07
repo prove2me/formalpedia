@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e7.hex_19.Def_BauerleRiederMDP_Indifference_FinancialMarket_NoArbitrage
 -- name    : BauerleRiederMDP_Indifference_FinancialMarket_NoArbitrage
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:28:52.716365+00:00
 -- url     : https://prove2.me/theorems/e7194806-bd84-409f-af79-87acb6f49a44
 -- title:

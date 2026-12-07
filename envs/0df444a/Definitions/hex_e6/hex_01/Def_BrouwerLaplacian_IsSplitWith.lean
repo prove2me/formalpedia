@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e6.hex_01.Def_BrouwerLaplacian_IsSplitWith
 -- name    : BrouwerLaplacian_IsSplitWith
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:58:21.363199+00:00
 -- url     : https://prove2.me/theorems/e6014b45-b1b7-4760-9294-f5f039480bd9
 -- title:

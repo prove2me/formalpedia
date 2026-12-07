@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_ae.Thm_GlobalTheory_DiagUnip_diag_stab
 -- name    : GlobalTheory.DiagUnip.diag_stab
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:29:42.62784+00:00
 -- url     : https://prove2.me/theorems/1daefb86-fcdd-5834-9d15-6cdfb64e0a1b

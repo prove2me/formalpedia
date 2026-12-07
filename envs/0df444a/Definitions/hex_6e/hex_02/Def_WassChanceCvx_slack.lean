@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6e.hex_02.Def_WassChanceCvx_slack
 -- name    : WassChanceCvx_slack
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T08:25:01.229027+00:00
 -- url     : https://prove2.me/theorems/6e028b41-d2d4-46cc-ad59-2ba7391c4ed9
 -- title:

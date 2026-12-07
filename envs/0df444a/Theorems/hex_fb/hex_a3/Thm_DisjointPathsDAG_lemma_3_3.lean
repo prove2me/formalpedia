@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fb.hex_a3.Thm_DisjointPathsDAG_lemma_3_3
 -- name    : DisjointPathsDAG.lemma_3_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:32:11.084347+00:00
 -- url     : https://prove2.me/theorems/fba345ed-61d2-4b45-a902-2042c6f14278
 -- title:

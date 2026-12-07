@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_99.hex_09.Def_RestrictedDec_Supplement_nyPre
 -- name    : RestrictedDec_Supplement_nyPre
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T13:31:45.847839+00:00
 -- url     : https://prove2.me/theorems/99090916-b5c5-4208-a6d5-8b8d2c1cf6c9
 -- title:

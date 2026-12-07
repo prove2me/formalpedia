@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_18.Thm_P2M_GlobalTheory_Mem_FieldsEx_finite_M__fa1b69cf11da
 -- name    : P2M_GlobalTheory_Mem_FieldsEx_finite_M__fa1b69cf11da
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:28:25.379574+00:00
 -- url     : https://prove2.me/theorems/75180f11-7849-5c20-8d43-098e9d8ea552

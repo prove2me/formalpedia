@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7f.hex_fa.Def_PrivLittlestone_IsCovered
 -- name    : PrivLittlestone_IsCovered
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:29:27.423691+00:00
 -- url     : https://prove2.me/theorems/7ffae42b-bfe5-4fda-87da-81dc60b4f7b6
 -- title:

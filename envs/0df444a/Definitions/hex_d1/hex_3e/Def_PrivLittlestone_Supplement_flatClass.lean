@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d1.hex_3e.Def_PrivLittlestone_Supplement_flatClass
 -- name    : PrivLittlestone_Supplement_flatClass
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:57:54.917272+00:00
 -- url     : https://prove2.me/theorems/d13e985c-b3e8-4342-b0d7-7f02fb675d35
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_02.hex_82.Def_DecDynMatch_Supplement_HasConvSpeed
 -- name    : DecDynMatch_Supplement_HasConvSpeed
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:24:57.805489+00:00
 -- url     : https://prove2.me/theorems/02826a90-9d44-4510-8007-3ddd26dd81e0
 -- title:

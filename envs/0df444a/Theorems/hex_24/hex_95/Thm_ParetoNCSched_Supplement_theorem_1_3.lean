@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_24.hex_95.Thm_ParetoNCSched_Supplement_theorem_1_3
 -- name    : ParetoNCSched.Supplement.theorem_1_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:44:01.719782+00:00
 -- url     : https://prove2.me/theorems/24953721-25e7-4535-be2d-cdcffdc881a2
 -- title:

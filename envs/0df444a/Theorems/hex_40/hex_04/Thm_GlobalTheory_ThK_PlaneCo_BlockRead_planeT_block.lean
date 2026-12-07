@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_04.Thm_GlobalTheory_ThK_PlaneCo_BlockRead_planeT_block
 -- name    : GlobalTheory.ThK.PlaneCo.BlockRead.planeT_block
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:17:57.009145+00:00
 -- url     : https://prove2.me/theorems/40040438-3d34-5f57-b665-6b2f2b3e1474

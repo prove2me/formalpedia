@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_cc.Thm_UpperTheory_V_U3_boxPres
 -- name    : UpperTheory.V.U3.boxPres
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:37:56.246376+00:00
 -- url     : https://prove2.me/theorems/75cce187-c014-5b16-aef0-99985e0a5553

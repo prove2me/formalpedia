@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e5.hex_ba.Def_GaussianSweep_Supplement_gammaP
 -- name    : GaussianSweep_Supplement_gammaP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:35:04.316493+00:00
 -- url     : https://prove2.me/theorems/e5ba7808-c956-4a24-9f94-26e477e380a4
 -- title:

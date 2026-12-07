@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_05.Thm_PositivityTheory_AdelicQuotientData_tableDegreeThreeBase_parseval
 -- name    : PositivityTheory.AdelicQuotientData.tableDegreeThreeBase.parseval
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:30:52.695144+00:00
 -- url     : https://prove2.me/theorems/3d05c6b8-9562-5436-b5ad-ae98809b9113

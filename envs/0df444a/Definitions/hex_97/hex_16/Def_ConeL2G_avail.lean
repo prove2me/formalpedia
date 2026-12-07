@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_97.hex_16.Def_ConeL2G_avail
 -- name    : ConeL2G_avail
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:39:38.321261+00:00
 -- url     : https://prove2.me/theorems/97165be3-451c-46fb-98ae-78e70f08f56d
 -- title:

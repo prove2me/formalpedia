@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f7.hex_32.Def_AlgoPFR_Families
 -- name    : AlgoPFR_Families
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:42:31.929985+00:00
 -- url     : https://prove2.me/theorems/f732098d-baed-4253-8078-f1a78cf95e26
 -- title:

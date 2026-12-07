@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c9.hex_d8.Def_ApproxVI_IsAVI
 -- name    : ApproxVI_IsAVI
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:13:34.282841+00:00
 -- url     : https://prove2.me/theorems/c9d8fc22-7846-49ad-a9e6-6d3d2b246b42
 -- title:

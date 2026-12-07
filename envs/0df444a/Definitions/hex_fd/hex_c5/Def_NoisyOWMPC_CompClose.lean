@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fd.hex_c5.Def_NoisyOWMPC_CompClose
 -- name    : NoisyOWMPC_CompClose
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:45:59.095671+00:00
 -- url     : https://prove2.me/theorems/fdc51134-8179-4cfd-a50b-3a4225d332c3
 -- title:

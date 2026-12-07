@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5d.hex_3a.Def_CombOpt_TJoin_Graph_IsFeasible533
 -- name    : CombOpt_TJoin_Graph_IsFeasible533
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:05:22.155987+00:00
 -- url     : https://prove2.me/theorems/5d3a8392-9569-4b1b-844d-8774345664cd
 -- title:

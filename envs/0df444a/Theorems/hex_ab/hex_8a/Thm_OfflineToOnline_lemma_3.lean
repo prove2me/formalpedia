@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ab.hex_8a.Thm_OfflineToOnline_lemma_3
 -- name    : OfflineToOnline.lemma_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:33:27.965195+00:00
 -- url     : https://prove2.me/theorems/ab8adbd6-2ce9-4397-b27c-73902b3bd46c
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_73.Thm_GlobalTheory_ThK_mem_KAt
 -- name    : GlobalTheory.ThK.mem_KAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:22:33.782462+00:00
 -- url     : https://prove2.me/theorems/b773a608-fded-5447-998a-589783da5fea

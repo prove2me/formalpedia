@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e9.hex_a8.Def_PrivGaussMS_Pruning
 -- name    : PrivGaussMS_Pruning
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:10:02.129751+00:00
 -- url     : https://prove2.me/theorems/e9a82bfe-630a-4cb8-95c5-5490e41c1869
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_de.hex_51.Thm_BipColorHard_lemma_14
 -- name    : BipColorHard.lemma_14
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:36:45.763529+00:00
 -- url     : https://prove2.me/theorems/de51ec1a-c17a-4125-b09e-13a67424cb5f
 -- title:

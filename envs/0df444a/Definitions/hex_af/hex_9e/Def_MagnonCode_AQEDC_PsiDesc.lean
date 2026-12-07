@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_af.hex_9e.Def_MagnonCode_AQEDC_PsiDesc
 -- name    : MagnonCode_AQEDC_PsiDesc
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:39:13.602653+00:00
 -- url     : https://prove2.me/theorems/af9e2624-4224-49f1-8224-f1ec1a14fc4d
 -- title:

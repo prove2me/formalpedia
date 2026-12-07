@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c0.hex_9c.Def_AuctionMatroidInt_IsAlg3Output
 -- name    : AuctionMatroidInt_IsAlg3Output
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:29:07.324208+00:00
 -- url     : https://prove2.me/theorems/c09cc35e-0894-4e58-acf0-c473ebe49296
 -- title:

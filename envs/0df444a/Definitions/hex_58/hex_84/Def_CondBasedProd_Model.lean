@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_58.hex_84.Def_CondBasedProd_Model
 -- name    : CondBasedProd_Model
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:29:44.795502+00:00
 -- url     : https://prove2.me/theorems/5884e3d7-2c18-4da9-ac20-600f31577cb2
 -- title:

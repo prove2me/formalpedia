@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_25.hex_38.Def_IPMJumpLB_IsPathFollowing
 -- name    : IPMJumpLB_IsPathFollowing
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:33:17.501385+00:00
 -- url     : https://prove2.me/theorems/25388fc3-5d4b-429e-a63a-6eeb13073c79
 -- title:

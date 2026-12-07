@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_62.hex_63.Thm_CloudCostOpt_eq_3_lb_eq_opt_no_reserve
 -- name    : CloudCostOpt.eq_3_lb_eq_opt_no_reserve
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T12:12:30.990774+00:00
 -- url     : https://prove2.me/theorems/62639eb5-2ae1-4862-98ab-1e6de77b9173
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c3.hex_a8.Def_ForkJoinDelay_coefA
 -- name    : ForkJoinDelay_coefA
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:28:45.309325+00:00
 -- url     : https://prove2.me/theorems/c3a86cdd-431a-4114-985b-2665d262d58f
 -- title:

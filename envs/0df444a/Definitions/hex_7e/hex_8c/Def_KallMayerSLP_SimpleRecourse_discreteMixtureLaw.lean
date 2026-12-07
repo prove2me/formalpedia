@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7e.hex_8c.Def_KallMayerSLP_SimpleRecourse_discreteMixtureLaw
 -- name    : KallMayerSLP_SimpleRecourse_discreteMixtureLaw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:12:29.642183+00:00
 -- url     : https://prove2.me/theorems/7e8c8960-55d2-405b-a083-1e10c4897584
 -- title:

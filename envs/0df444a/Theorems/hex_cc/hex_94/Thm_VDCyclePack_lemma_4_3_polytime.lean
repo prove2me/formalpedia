@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_cc.hex_94.Thm_VDCyclePack_lemma_4_3_polytime
 -- name    : VDCyclePack.lemma_4_3_polytime
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T13:11:49.628818+00:00
 -- url     : https://prove2.me/theorems/cc94865d-38e2-4920-96ae-9b060bef37f6
 -- title:

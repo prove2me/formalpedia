@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_81.hex_a8.Thm_SqrtQueries_proposition_3_7
 -- name    : SqrtQueries.proposition_3_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T13:31:24.839731+00:00
 -- url     : https://prove2.me/theorems/81a8432b-afa3-430b-81dc-e6ab5a82027e
 -- title:

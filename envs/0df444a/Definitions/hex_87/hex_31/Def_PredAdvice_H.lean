@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_87.hex_31.Def_PredAdvice_H
 -- name    : PredAdvice_H
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:33:58.258173+00:00
 -- url     : https://prove2.me/theorems/87317950-7289-4d28-a36f-e71a83390bdf
 -- title:

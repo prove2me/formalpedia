@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_96.hex_c1.Thm_NCQuadLB_lemma_3_3
 -- name    : NCQuadLB.lemma_3_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T20:30:13.391708+00:00
 -- url     : https://prove2.me/theorems/96c1ac61-b72e-42d1-ad71-de332e9ac3ff
 -- title:

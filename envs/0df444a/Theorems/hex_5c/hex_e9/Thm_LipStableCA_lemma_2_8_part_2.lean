@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5c.hex_e9.Thm_LipStableCA_lemma_2_8_part_2
 -- name    : LipStableCA.lemma_2_8_part_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:48:31.400776+00:00
 -- url     : https://prove2.me/theorems/5ce957d7-8682-41be-8fc3-84cbe1c47631
 -- title:

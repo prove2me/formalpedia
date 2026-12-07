@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c5.hex_91.Def_FewExperts_Supplement_mainDPAlg
 -- name    : FewExperts_Supplement_mainDPAlg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T22:54:24.1982+00:00
 -- url     : https://prove2.me/theorems/c5918b73-2ac3-4010-90ac-f5c4972f8d3f
 -- title:

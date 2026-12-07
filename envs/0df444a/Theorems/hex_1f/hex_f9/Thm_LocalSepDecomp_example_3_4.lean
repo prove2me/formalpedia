@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1f.hex_f9.Thm_LocalSepDecomp_example_3_4
 -- name    : LocalSepDecomp.example_3_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:44:12.981915+00:00
 -- url     : https://prove2.me/theorems/1ff9eab9-3501-46fb-bd0c-bc5097791917
 -- title:

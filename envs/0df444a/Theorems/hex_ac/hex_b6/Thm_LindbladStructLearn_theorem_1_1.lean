@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ac.hex_b6.Thm_LindbladStructLearn_theorem_1_1
 -- name    : LindbladStructLearn.theorem_1_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T22:05:24.033829+00:00
 -- url     : https://prove2.me/theorems/acb611b7-80b2-47da-ba43-93c147bcf788
 -- title:

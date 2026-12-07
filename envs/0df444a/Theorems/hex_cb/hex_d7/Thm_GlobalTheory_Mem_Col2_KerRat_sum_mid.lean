@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_d7.Thm_GlobalTheory_Mem_Col2_KerRat_sum_mid
 -- name    : GlobalTheory.Mem.Col2.KerRat.sum_mid
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:44:55.782253+00:00
 -- url     : https://prove2.me/theorems/cbd7c701-987b-5db1-b1a0-4303494687bd

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d3.hex_c7.Thm_CongestionTaxes_approx_solution_bound
 -- name    : CongestionTaxes.approx_solution_bound
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:36:46.332487+00:00
 -- url     : https://prove2.me/theorems/d3c77755-c4e5-4604-8fa2-bcd1ced459b4
 -- title:

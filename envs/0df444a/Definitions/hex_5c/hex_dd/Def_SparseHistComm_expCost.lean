@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5c.hex_dd.Def_SparseHistComm_expCost
 -- name    : SparseHistComm_expCost
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:37:28.324059+00:00
 -- url     : https://prove2.me/theorems/5cdd1282-8028-4633-b319-1e54de2f3f7c
 -- title:

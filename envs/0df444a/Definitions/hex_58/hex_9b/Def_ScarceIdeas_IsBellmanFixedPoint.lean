@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_58.hex_9b.Def_ScarceIdeas_IsBellmanFixedPoint
 -- name    : ScarceIdeas_IsBellmanFixedPoint
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:15:53.087534+00:00
 -- url     : https://prove2.me/theorems/589bfb47-8b8b-4b19-9159-707fad0a5f4a
 -- title:

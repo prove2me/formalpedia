@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cb.hex_62.Def_SConvexGS_superdiff
 -- name    : SConvexGS_superdiff
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:26:24.311989+00:00
 -- url     : https://prove2.me/theorems/cb626fe6-bcb0-49c4-b925-d0f2d868c5c6
 -- title:

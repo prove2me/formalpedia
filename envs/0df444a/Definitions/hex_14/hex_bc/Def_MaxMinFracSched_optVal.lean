@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_14.hex_bc.Def_MaxMinFracSched_optVal
 -- name    : MaxMinFracSched_optVal
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:20:37.130952+00:00
 -- url     : https://prove2.me/theorems/14bc0d35-320e-4be5-a98e-567e4b31c77b
 -- title:

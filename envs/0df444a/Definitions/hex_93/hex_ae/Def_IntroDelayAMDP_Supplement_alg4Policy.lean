@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_93.hex_ae.Def_IntroDelayAMDP_Supplement_alg4Policy
 -- name    : IntroDelayAMDP_Supplement_alg4Policy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:44:36.182717+00:00
 -- url     : https://prove2.me/theorems/93aefaf8-86d6-4aeb-b972-05223ffd8f7f
 -- title:

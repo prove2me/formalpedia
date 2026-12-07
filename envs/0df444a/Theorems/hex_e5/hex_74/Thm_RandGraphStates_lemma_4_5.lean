@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e5.hex_74.Thm_RandGraphStates_lemma_4_5
 -- name    : RandGraphStates.lemma_4_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:02:07.39414+00:00
 -- url     : https://prove2.me/theorems/e5749220-51e2-4d35-94d7-a48613f0ac47
 -- title:

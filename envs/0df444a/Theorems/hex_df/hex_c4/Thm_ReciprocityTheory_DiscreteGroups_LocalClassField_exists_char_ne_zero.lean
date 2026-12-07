@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_c4.Thm_ReciprocityTheory_DiscreteGroups_LocalClassField_exists_char_ne_zero
 -- name    : ReciprocityTheory.DiscreteGroups.LocalClassField.exists_char_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:40:24.689871+00:00
 -- url     : https://prove2.me/theorems/dfc4ff21-12fc-5e49-bcb4-6e145781b8f7

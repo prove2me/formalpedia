@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8b.hex_c6.Def_GenTuranHard_encGraph
 -- name    : GenTuranHard_encGraph
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:34:20.919767+00:00
 -- url     : https://prove2.me/theorems/8bc68dd5-c8a7-48d9-9285-9840df14dbea
 -- title:

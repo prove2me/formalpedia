@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_f7.Thm_GlobalTheory_ThK_DescB_PrimeSplit_skew_gram
 -- name    : GlobalTheory.ThK.DescB.PrimeSplit.skew_gram
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:27:36.707596+00:00
 -- url     : https://prove2.me/theorems/86f7ef73-d49a-570c-bd48-210063d01980

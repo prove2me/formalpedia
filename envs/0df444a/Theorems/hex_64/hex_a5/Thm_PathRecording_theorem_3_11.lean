@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_64.hex_a5.Thm_PathRecording_theorem_3_11
 -- name    : PathRecording.theorem_3_11
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T08:05:35.915291+00:00
 -- url     : https://prove2.me/theorems/64a503cc-f250-478a-b94c-430598401e76
 -- title:

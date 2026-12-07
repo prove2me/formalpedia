@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a2.hex_bd.Def_KawasakiSOS_Threshold_IsCycleBase
 -- name    : KawasakiSOS_Threshold_IsCycleBase
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T21:01:58.031926+00:00
 -- url     : https://prove2.me/theorems/a2bd8cc9-6ef1-4902-a11a-093cb1b47c91
 -- title:

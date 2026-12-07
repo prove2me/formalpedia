@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_98.hex_d4.Thm_PolygonPack_Supplement_theorem_H_4
 -- name    : PolygonPack.Supplement.theorem_H_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:16:30.867118+00:00
 -- url     : https://prove2.me/theorems/98d41e33-94f0-411d-ad5d-d2a2ceb88ade
 -- title:

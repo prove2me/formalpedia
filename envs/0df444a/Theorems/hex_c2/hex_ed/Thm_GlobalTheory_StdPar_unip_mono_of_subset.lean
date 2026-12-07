@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_ed.Thm_GlobalTheory_StdPar_unip_mono_of_subset
 -- name    : GlobalTheory.StdPar.unip_mono_of_subset
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:48:34.640816+00:00
 -- url     : https://prove2.me/theorems/c2eda5da-6bad-56dc-ac53-520bdf527d56

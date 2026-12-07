@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_14.hex_bb.Def_CryptoMiningMFG_Model
 -- name    : CryptoMiningMFG_Model
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:57:32.762255+00:00
 -- url     : https://prove2.me/theorems/14bbcffd-d4b0-43f2-9831-7c3a48d2f20f
 -- title:

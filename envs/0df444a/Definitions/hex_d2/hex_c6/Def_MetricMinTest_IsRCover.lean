@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d2.hex_c6.Def_MetricMinTest_IsRCover
 -- name    : MetricMinTest_IsRCover
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:04:53.331173+00:00
 -- url     : https://prove2.me/theorems/d2c62487-0984-4737-9918-76c9c00ae6fe
 -- title:

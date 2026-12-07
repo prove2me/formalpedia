@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_07.hex_6c.Def_MarkovEntanglementExact_Supplement_muInducedNorm
 -- name    : MarkovEntanglementExact_Supplement_muInducedNorm
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T00:45:39.698779+00:00
 -- url     : https://prove2.me/theorems/076c28f5-267f-4c71-a63d-749e1a5c4d31
 -- title:

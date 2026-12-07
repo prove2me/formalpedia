@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bc.hex_1c.Def_GraphNNSphere_Supplement_etaStarLog
 -- name    : GraphNNSphere_Supplement_etaStarLog
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:46:16.714812+00:00
 -- url     : https://prove2.me/theorems/bc1c8e23-0e9c-455b-9645-5f19b4a6dffd
 -- title:

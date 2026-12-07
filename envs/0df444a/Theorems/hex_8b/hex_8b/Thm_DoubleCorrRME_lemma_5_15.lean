@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8b.hex_8b.Thm_DoubleCorrRME_lemma_5_15
 -- name    : DoubleCorrRME.lemma_5_15
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:57:31.539564+00:00
 -- url     : https://prove2.me/theorems/8b8bf8f2-4fe0-4e81-b3b0-c52a2d33d5fc
 -- title:

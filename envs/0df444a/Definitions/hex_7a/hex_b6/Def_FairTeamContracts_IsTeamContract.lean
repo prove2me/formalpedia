@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7a.hex_b6.Def_FairTeamContracts_IsTeamContract
 -- name    : FairTeamContracts_IsTeamContract
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:29:47.017508+00:00
 -- url     : https://prove2.me/theorems/7ab61016-d55b-4633-b984-ca377afc3104
 -- title:

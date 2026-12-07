@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c3.hex_b8.Thm_ProactiveUpgrade_proposition_2
 -- name    : ProactiveUpgrade.proposition_2
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T07:51:35.785549+00:00
 -- url     : https://prove2.me/theorems/c3b8b618-5f36-431d-aa08-5fcae1d4109e
 -- title:

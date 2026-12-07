@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_d2.Thm_GlobalTheory_HkFam_Swap_exists_dual
 -- name    : GlobalTheory.HkFam.Swap.exists_dual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:41:40.653363+00:00
 -- url     : https://prove2.me/theorems/79d28ae1-86a2-542b-bbad-4bd2a072d036

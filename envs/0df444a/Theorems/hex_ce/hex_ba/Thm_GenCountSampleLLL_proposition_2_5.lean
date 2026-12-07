@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ce.hex_ba.Thm_GenCountSampleLLL_proposition_2_5
 -- name    : GenCountSampleLLL.proposition_2_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T04:53:44.083196+00:00
 -- url     : https://prove2.me/theorems/ceba7161-46e2-4ab8-8b9e-2d7589d6293e
 -- title:

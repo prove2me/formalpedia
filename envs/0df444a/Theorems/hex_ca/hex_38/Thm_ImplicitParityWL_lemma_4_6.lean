@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ca.hex_38.Thm_ImplicitParityWL_lemma_4_6
 -- name    : ImplicitParityWL.lemma_4_6
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:10:39.34502+00:00
 -- url     : https://prove2.me/theorems/ca3885ea-57c4-4d34-b5f8-e78a8b44b13f
 -- title:

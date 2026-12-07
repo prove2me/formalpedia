@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f6.hex_e5.Def_IntroDelayAMDP_Supplement_alg4Run
 -- name    : IntroDelayAMDP_Supplement_alg4Run
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:42:59.235403+00:00
 -- url     : https://prove2.me/theorems/f6e56764-c114-4248-80a9-f9ce6c5db5e8
 -- title:

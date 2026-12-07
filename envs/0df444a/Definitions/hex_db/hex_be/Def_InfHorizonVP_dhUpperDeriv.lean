@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_db.hex_be.Def_InfHorizonVP_dhUpperDeriv
 -- name    : InfHorizonVP_dhUpperDeriv
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:16:39.122734+00:00
 -- url     : https://prove2.me/theorems/dbbee555-eb14-45da-8d3c-5aa023b67c89
 -- title:

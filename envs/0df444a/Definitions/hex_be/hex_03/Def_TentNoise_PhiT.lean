@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_be.hex_03.Def_TentNoise_PhiT
 -- name    : TentNoise_PhiT
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-12T06:40:08.84605+00:00
 -- url     : https://prove2.me/theorems/be035159-5392-4e0d-b1b6-44e6402397ff
 -- title:

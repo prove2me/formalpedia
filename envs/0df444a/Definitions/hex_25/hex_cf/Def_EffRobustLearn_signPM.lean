@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_25.hex_cf.Def_EffRobustLearn_signPM
 -- name    : EffRobustLearn_signPM
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:31:39.617301+00:00
 -- url     : https://prove2.me/theorems/25cfb2b5-6b96-423d-a6e1-c777586fb781
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_84.hex_ee.Def_AsymSpecConn_permRep
 -- name    : AsymSpecConn_permRep
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:39:01.865299+00:00
 -- url     : https://prove2.me/theorems/84ee076d-f7cf-4e49-b35a-1933877aea9e
 -- title:

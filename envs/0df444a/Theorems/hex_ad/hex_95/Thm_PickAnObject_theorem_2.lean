@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ad.hex_95.Thm_PickAnObject_theorem_2
 -- name    : PickAnObject.theorem_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:14:42.19835+00:00
 -- url     : https://prove2.me/theorems/ad95f5eb-75a5-4c77-85b6-fa1390e00b10
 -- title:

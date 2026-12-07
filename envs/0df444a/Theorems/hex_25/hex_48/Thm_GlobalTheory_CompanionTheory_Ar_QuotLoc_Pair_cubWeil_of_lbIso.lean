@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_48.Thm_GlobalTheory_CompanionTheory_Ar_QuotLoc_Pair_cubWeil_of_lbIso
 -- name    : GlobalTheory.CompanionTheory.Ar.QuotLoc.Pair.cubWeil_of_lbIso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:21:07.916586+00:00
 -- url     : https://prove2.me/theorems/254822b3-c3ed-5438-9e2a-321191f7fc54

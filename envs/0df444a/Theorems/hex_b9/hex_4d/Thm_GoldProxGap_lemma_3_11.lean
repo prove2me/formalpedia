@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b9.hex_4d.Thm_GoldProxGap_lemma_3_11
 -- name    : GoldProxGap.lemma_3_11
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:22:56.386689+00:00
 -- url     : https://prove2.me/theorems/b94d7211-2e8a-4cf7-96d8-94067b9d3f08
 -- title:

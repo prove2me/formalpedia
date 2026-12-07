@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5b.hex_eb.Def_LosslessCond_domainFamily
 -- name    : LosslessCond_domainFamily
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:35:08.960171+00:00
 -- url     : https://prove2.me/theorems/5beb2e7c-e5ba-41ed-ba07-7dcf302b356e
 -- title:

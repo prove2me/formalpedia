@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_16.hex_f1.Def_ClawFreeChoosable_SatisfiesP
 -- name    : ClawFreeChoosable_SatisfiesP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:44:38.609181+00:00
 -- url     : https://prove2.me/theorems/16f1e7c9-e4cf-4a9c-bff4-ee07db6100d9
 -- title:

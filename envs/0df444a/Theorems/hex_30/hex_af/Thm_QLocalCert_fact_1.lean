@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_30.hex_af.Thm_QLocalCert_fact_1
 -- name    : QLocalCert.fact_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:41:32.060328+00:00
 -- url     : https://prove2.me/theorems/30afd28f-36a2-4854-8bf1-60bbc48215aa
 -- title:

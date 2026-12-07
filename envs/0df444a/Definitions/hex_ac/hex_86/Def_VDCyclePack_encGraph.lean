@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ac.hex_86.Def_VDCyclePack_encGraph
 -- name    : VDCyclePack_encGraph
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T13:09:11.099235+00:00
 -- url     : https://prove2.me/theorems/ac860f68-3b1c-4248-a42e-a1f18e340df3
 -- title:

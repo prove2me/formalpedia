@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_94.hex_45.Def_FRouting_StrMachine
 -- name    : FRouting_StrMachine
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:09:09.905418+00:00
 -- url     : https://prove2.me/theorems/94451b99-ab9b-4a30-9f2e-b4a0be5a0e79
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d9.hex_22.Thm_DRSubmodHull_lemma_5_20_t_nonincreasing
 -- name    : DRSubmodHull.lemma_5_20_t_nonincreasing
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:27:57.204842+00:00
 -- url     : https://prove2.me/theorems/d922a8fe-8850-4d22-a0a0-dc84a50c18d8
 -- title:

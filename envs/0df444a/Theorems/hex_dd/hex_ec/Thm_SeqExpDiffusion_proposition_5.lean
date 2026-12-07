@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_dd.hex_ec.Thm_SeqExpDiffusion_proposition_5
 -- name    : SeqExpDiffusion.proposition_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:11:50.451236+00:00
 -- url     : https://prove2.me/theorems/ddec0919-1a9c-43bd-b63e-63b79c07443d
 -- title:

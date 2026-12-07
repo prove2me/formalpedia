@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_07.hex_05.Def_GradSuffice_IsDualValued
 -- name    : GradSuffice_IsDualValued
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:18:49.144204+00:00
 -- url     : https://prove2.me/theorems/07059606-ea2a-487a-a847-0ee5228d6c90
 -- title:

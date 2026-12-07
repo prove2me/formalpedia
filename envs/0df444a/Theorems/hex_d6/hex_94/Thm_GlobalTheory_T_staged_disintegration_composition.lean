@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_94.Thm_GlobalTheory_T_staged_disintegration_composition
 -- name    : GlobalTheory.T.staged_disintegration_composition
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:34:58.253274+00:00
 -- url     : https://prove2.me/theorems/d694c481-3394-5f52-85f2-37ea72a12bd0

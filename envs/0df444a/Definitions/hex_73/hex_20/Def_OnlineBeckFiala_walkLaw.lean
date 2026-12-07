@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_73.hex_20.Def_OnlineBeckFiala_walkLaw
 -- name    : OnlineBeckFiala_walkLaw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:33:50.129268+00:00
 -- url     : https://prove2.me/theorems/732010a5-700e-4b26-9670-2c3ea51530d8
 -- title:

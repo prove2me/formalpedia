@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_38.hex_1e.Def_KallMayerSLP_Multistage_Phi
 -- name    : KallMayerSLP_Multistage_Phi
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:16:49.516692+00:00
 -- url     : https://prove2.me/theorems/381eaf55-1a2b-4ff6-a655-6fed9d64ef55
 -- title:

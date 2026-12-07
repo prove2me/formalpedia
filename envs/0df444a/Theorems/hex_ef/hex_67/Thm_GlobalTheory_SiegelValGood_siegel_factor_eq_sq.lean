@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_67.Thm_GlobalTheory_SiegelValGood_siegel_factor_eq_sq
 -- name    : GlobalTheory.SiegelValGood.siegel_factor_eq_sq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:55:18.077485+00:00
 -- url     : https://prove2.me/theorems/ef67b023-3762-5ea9-a65f-2ef9cc27e2e0

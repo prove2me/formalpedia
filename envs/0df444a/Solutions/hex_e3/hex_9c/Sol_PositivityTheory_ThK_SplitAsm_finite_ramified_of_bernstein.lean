@@ -1,0 +1,39 @@
+-- Prove2me | solution 1 for PositivityTheory.ThK.SplitAsm.finite_ramified_of_bernstein
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-1
+-- created : 2026-12-07T01:46:21.485594+00:00
+-- url     : https://prove2.me/submissions/525b40a6-ca63-4560-abba-2c3ba1310db5
+
+import Definitions.hex_0d.hex_de.Def_Development_WeilBound_CoreStatements_CompactAveragingSplitting_EigenvectorLifting_SplitFin
+import Definitions.hex_fb.hex_17.Def_Development_WeilBound_CoreStatements_CompactAveragingSplitting_EigenvectorLifting_ExistsUpperProjectionInverseTranspose
+import Definitions.hex_22.hex_0b.Def_Development_WeilBound_CoreStatements_CompactAveragingSplitting_EigenvectorLifting_UpperProjectionInverseTransposeRightInverse
+import Definitions.hex_07.hex_6f.Def_Development_WeilBound_CoreStatements_CompactAveragingSplitting_EigenvectorLifting_InducedVanishOfVanishOnIntegral
+import Definitions.hex_57.hex_15.Def_Development_WeilBound_CoreStatements_CompactAveragingSplitting_EigenvectorLifting_SplitCharacterFacts
+import Definitions.hex_2d.hex_80.Def_Development_WeilBound_CoreStatements_CompactAveragingSplitting_EigenvectorLifting_ValuationIntegersEqCompletion
+import Definitions.hex_82.hex_1b.Def_Development_WeilBound_CoreStatements_LocallyConstantCoinvariants_PfActs
+import Definitions.hex_f6.hex_94.Def_Development_WeilBound_CoreStatements_CompactAveragingSplitting_EigenvectorLifting_PfDict
+import Definitions.hex_4f.hex_50.Def_Development_WeilBound_CoreStatements_CompactAveragingSplitting_EigenvectorLifting_SplitTop
+import Theorems.hex_ff.hex_b4.Thm_PositivityTheory_KCo_action_uniqueness
+import Theorems.hex_95.hex_3c.Thm_PositivityTheory_ThK_SplitAsm_finRam_of
+import Theorems.hex_5b.hex_30.Thm_PositivityTheory_ThK_SplitAsm_split_character_facts
+import Theorems.hex_04.hex_af.Thm_PositivityTheory_ThK_SplitDict_ramified_map_ne_zero
+import Theorems.hex_a4.hex_58.Thm_PositivityTheory_ThK_SplitDict_split_place_dictionary
+import Theorems.hex_90.hex_43.Thm_PositivityTheory_ThK_SplitLoc_indIrred_of
+import Theorems.hex_d9.hex_49.Thm_PositivityTheory_ThK_SplitLoc_ramMaps_of
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open PositivityTheory PositivityTheory.ThK PositivityTheory.ThK.SplitAsm
+open PositivityTheory.ThK.SplitLoc PositivityTheory.ThK.SplitDict
+namespace PositivityTheory.ThK.SplitAsm
+theorem _root_.solution (hB : GlobalTheory.Published.BernsteinUnitaryProductIrreducible) : PositivityTheory.ThK.FinRam :=
+  finRam_of (ramMaps_of (indIrred_of hB)) ramified_map_ne_zero (indIrred_of hB) split_place_dictionary PositivityTheory.KCo.action_uniqueness
+    split_character_facts
+end PositivityTheory.ThK.SplitAsm

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_14.hex_bf.Def_SeqHolevo_codebookLaw
 -- name    : SeqHolevo_codebookLaw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:57:07.870916+00:00
 -- url     : https://prove2.me/theorems/14bfe34e-32bc-4103-b2a1-9396037f6594
 -- title:

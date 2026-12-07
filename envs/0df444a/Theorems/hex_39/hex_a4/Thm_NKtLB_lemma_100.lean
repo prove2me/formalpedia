@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_39.hex_a4.Thm_NKtLB_lemma_100
 -- name    : NKtLB.lemma_100
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T06:13:21.72648+00:00
 -- url     : https://prove2.me/theorems/39a410c9-d83e-4eec-9a35-e285c7b2f454
 -- title:

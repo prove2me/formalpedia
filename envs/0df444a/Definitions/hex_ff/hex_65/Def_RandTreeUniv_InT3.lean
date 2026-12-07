@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ff.hex_65.Def_RandTreeUniv_InT3
 -- name    : RandTreeUniv_InT3
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:12:22.450677+00:00
 -- url     : https://prove2.me/theorems/ff6530b7-6126-4729-b65e-7b65da7b1301
 -- title:

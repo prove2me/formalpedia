@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2b.hex_7b.Def_ReplicableDecisions_IsValid
 -- name    : ReplicableDecisions_IsValid
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:03:11.49183+00:00
 -- url     : https://prove2.me/theorems/2b7b4f00-e1b5-4163-8359-0a8098fa4554
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_28.hex_e2.Thm_DynOracleConn_epoch_answer
 -- name    : DynOracleConn.epoch_answer
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:54:43.479508+00:00
 -- url     : https://prove2.me/theorems/28e27a37-4d14-4e9b-901f-21af9ef5131a
 -- title:

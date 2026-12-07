@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_af.Thm_P2M_GlobalTheory_CompanionTheory_Ar_abelian__LamModel_not_lamS_top_488d0cce8904
 -- name    : P2M_GlobalTheory_CompanionTheory_Ar_abelian__LamModel_not_lamS_top_488d0cce8904
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:41:55.937101+00:00
 -- url     : https://prove2.me/theorems/f7af02fb-0226-59e1-a3b5-fa9c1d7f20f1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_bd.Thm_GlobalTheory_T_exists_dvr_congr_of_residue_fixed_by_decomposition
 -- name    : GlobalTheory.T.exists_dvr_congr_of_residue_fixed_by_decomposition
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:06:19.512487+00:00
 -- url     : https://prove2.me/theorems/74bdd16d-d5e5-5bf2-a955-6b4a8e3a3b45

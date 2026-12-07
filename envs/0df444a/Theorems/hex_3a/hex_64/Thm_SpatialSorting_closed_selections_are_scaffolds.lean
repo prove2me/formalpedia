@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3a.hex_64.Thm_SpatialSorting_closed_selections_are_scaffolds
 -- name    : SpatialSorting.closed_selections_are_scaffolds
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:46:17.882632+00:00
 -- url     : https://prove2.me/theorems/3a64e4dc-8bce-4f34-b8f6-c59ff4e31310
 -- title:

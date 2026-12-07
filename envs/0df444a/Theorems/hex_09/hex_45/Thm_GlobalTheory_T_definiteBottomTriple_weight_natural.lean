@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_45.Thm_GlobalTheory_T_definiteBottomTriple_weight_natural
 -- name    : GlobalTheory.T.definiteBottomTriple_weight_natural
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:15:51.203788+00:00
 -- url     : https://prove2.me/theorems/09450b8b-0364-5ceb-94de-ffaf8e649c18

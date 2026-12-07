@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fd.hex_d2.Def_SweepingDesing_modulus
 -- name    : SweepingDesing_modulus
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:15:10.510257+00:00
 -- url     : https://prove2.me/theorems/fdd2a4e4-a927-4b2d-88dc-c6cc3b1667e6
 -- title:

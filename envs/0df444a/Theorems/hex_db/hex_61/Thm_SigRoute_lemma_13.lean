@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_db.hex_61.Thm_SigRoute_lemma_13
 -- name    : SigRoute.lemma_13
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-12T06:43:08.183266+00:00
 -- url     : https://prove2.me/theorems/db61863b-1d74-4df9-8e7d-d545412eeedc
 -- title:

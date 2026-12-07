@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_14.hex_06.Def_ZeroOneSCO_Equations
 -- name    : ZeroOneSCO_Equations
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:52:27.850984+00:00
 -- url     : https://prove2.me/theorems/1406ade6-30c8-4f8f-a1d7-b44c00d0748b
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_03.hex_84.Thm_SSNonExt_theorem_1_1
 -- name    : SSNonExt.theorem_1_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T06:05:10.60249+00:00
 -- url     : https://prove2.me/theorems/03840354-7637-4e2b-adfb-4bb9df168b9c
 -- title:

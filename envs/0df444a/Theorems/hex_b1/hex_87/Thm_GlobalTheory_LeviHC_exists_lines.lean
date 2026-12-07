@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_87.Thm_GlobalTheory_LeviHC_exists_lines
 -- name    : GlobalTheory.LeviHC.exists_lines
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:20:13.106481+00:00
 -- url     : https://prove2.me/theorems/b1874601-f8d7-5090-8985-cf5a6a17a5ea

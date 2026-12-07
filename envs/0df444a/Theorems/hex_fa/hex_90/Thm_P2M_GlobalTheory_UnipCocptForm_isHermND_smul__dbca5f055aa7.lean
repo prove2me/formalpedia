@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_90.Thm_P2M_GlobalTheory_UnipCocptForm_isHermND_smul__dbca5f055aa7
 -- name    : P2M_GlobalTheory_UnipCocptForm_isHermND_smul__dbca5f055aa7
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:28:04.648559+00:00
 -- url     : https://prove2.me/theorems/fa906da2-a0a3-5c87-b3b9-43fbd81d2606

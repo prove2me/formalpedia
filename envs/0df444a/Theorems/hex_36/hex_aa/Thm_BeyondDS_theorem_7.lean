@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_36.hex_aa.Thm_BeyondDS_theorem_7
 -- name    : BeyondDS.theorem_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:14:26.841758+00:00
 -- url     : https://prove2.me/theorems/36aaf785-64cb-472a-bf11-77b6c7e160c4
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f0.hex_c5.Def_EffRobustLearn_errD
 -- name    : EffRobustLearn_errD
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:31:40.48071+00:00
 -- url     : https://prove2.me/theorems/f0c506b7-a981-4d27-b67b-20272d2818d6
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b1.hex_4e.Def_DIObliviousTransfer_idealCP
 -- name    : DIObliviousTransfer_idealCP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T09:05:21.24749+00:00
 -- url     : https://prove2.me/theorems/b14e2feb-54b9-4b9d-858b-fee89f541b43
 -- title:

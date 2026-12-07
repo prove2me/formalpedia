@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_1e.Thm_GlobalTheory_T_squareModel_negSpace_goodSchroedinger
 -- name    : GlobalTheory.T.squareModel_negSpace_goodSchroedinger
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:36:49.707275+00:00
 -- url     : https://prove2.me/theorems/2d1e8513-e4c3-5acb-8aee-6a363b16b116

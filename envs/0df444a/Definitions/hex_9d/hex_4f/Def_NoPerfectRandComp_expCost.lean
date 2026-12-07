@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9d.hex_4f.Def_NoPerfectRandComp_expCost
 -- name    : NoPerfectRandComp_expCost
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:42:17.038592+00:00
 -- url     : https://prove2.me/theorems/9d4f1d98-9267-401d-9204-46ea934de3b1
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4b.hex_08.Def_SecSampling_LastZero
 -- name    : SecSampling_LastZero
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:30:23.997267+00:00
 -- url     : https://prove2.me/theorems/4b083dde-892c-4881-9c2d-d1f731cc053a
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_80.Thm_GlobalTheory_TwFour_adj_mul_gram
 -- name    : GlobalTheory.TwFour.adj_mul_gram
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:16:47.323562+00:00
 -- url     : https://prove2.me/theorems/7b80e5c5-43bb-5cfb-9994-70774783f4a1

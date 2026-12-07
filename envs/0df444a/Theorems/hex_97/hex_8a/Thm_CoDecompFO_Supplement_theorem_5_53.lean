@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_97.hex_8a.Thm_CoDecompFO_Supplement_theorem_5_53
 -- name    : CoDecompFO.Supplement.theorem_5_53
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:52:37.013207+00:00
 -- url     : https://prove2.me/theorems/978a3b9b-33b1-4caf-bd68-333acf5b7a6c
 -- title:

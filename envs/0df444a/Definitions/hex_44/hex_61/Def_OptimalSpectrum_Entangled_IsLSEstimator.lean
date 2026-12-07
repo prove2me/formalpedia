@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_44.hex_61.Def_OptimalSpectrum_Entangled_IsLSEstimator
 -- name    : OptimalSpectrum_Entangled_IsLSEstimator
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:20:18.098003+00:00
 -- url     : https://prove2.me/theorems/4461d010-3082-474e-8256-9fbc7c6d0972
 -- title:

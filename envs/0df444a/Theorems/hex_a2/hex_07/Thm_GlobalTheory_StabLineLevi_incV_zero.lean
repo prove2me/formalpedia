@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_07.Thm_GlobalTheory_StabLineLevi_incV_zero
 -- name    : GlobalTheory.StabLineLevi.incV_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:46:24.214553+00:00
 -- url     : https://prove2.me/theorems/a207496f-c6dc-5e2e-bf41-27ebe372b347

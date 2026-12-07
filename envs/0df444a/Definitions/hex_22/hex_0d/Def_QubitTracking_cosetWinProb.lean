@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_22.hex_0d.Def_QubitTracking_cosetWinProb
 -- name    : QubitTracking_cosetWinProb
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T08:29:19.909228+00:00
 -- url     : https://prove2.me/theorems/220df17e-2f4e-4de8-9dbe-a666ee19fbd1
 -- title:

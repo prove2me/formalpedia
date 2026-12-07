@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a4.hex_40.Thm_NearLinIsing_theorem_1_1
 -- name    : NearLinIsing.theorem_1_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:45:43.344965+00:00
 -- url     : https://prove2.me/theorems/a440d984-7641-4c6b-8e9f-90f154bfabd4
 -- title:

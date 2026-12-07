@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fe.hex_af.Def_PersistQMem_Supplement_Achievable
 -- name    : PersistQMem_Supplement_Achievable
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T00:13:58.963205+00:00
 -- url     : https://prove2.me/theorems/feafdccf-caa6-4944-b25c-7c64b5feef03
 -- title:

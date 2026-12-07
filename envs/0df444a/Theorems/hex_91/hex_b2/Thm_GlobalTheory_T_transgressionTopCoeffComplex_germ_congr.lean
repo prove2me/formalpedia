@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_b2.Thm_GlobalTheory_T_transgressionTopCoeffComplex_germ_congr
 -- name    : GlobalTheory.T.transgressionTopCoeffComplex_germ_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:10:11.66476+00:00
 -- url     : https://prove2.me/theorems/91b274ab-34c6-5859-91c8-a23e09018125

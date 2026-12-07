@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a6.hex_09.Def_ExpConMinimax_deltaX
 -- name    : ExpConMinimax_deltaX
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:52:16.515269+00:00
 -- url     : https://prove2.me/theorems/a609dd53-600e-402c-a8e8-aeac89d56036
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e0.hex_c9.Def_LipStableCA_hardProfile
 -- name    : LipStableCA_hardProfile
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:48:25.292048+00:00
 -- url     : https://prove2.me/theorems/e0c9db3c-22e9-40fe-9cf2-0487cce76561
 -- title:

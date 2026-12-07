@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ac.hex_8d.Def_KallMayerSLP_NormalCC_IsStandardCauchyVector
 -- name    : KallMayerSLP_NormalCC_IsStandardCauchyVector
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:10:43.932403+00:00
 -- url     : https://prove2.me/theorems/ac8d9d0e-7c31-4369-9b28-409cf610e729
 -- title:

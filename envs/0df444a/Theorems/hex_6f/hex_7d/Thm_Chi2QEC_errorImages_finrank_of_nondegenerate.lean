@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6f.hex_7d.Thm_Chi2QEC_errorImages_finrank_of_nondegenerate
 -- name    : Chi2QEC.errorImages_finrank_of_nondegenerate
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:43:27.336198+00:00
 -- url     : https://prove2.me/theorems/6f7d83c0-8dc5-48f8-85d1-5f21c8516240
 -- title:

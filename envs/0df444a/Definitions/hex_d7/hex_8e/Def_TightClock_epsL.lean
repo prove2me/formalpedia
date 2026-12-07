@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d7.hex_8e.Def_TightClock_epsL
 -- name    : TightClock_epsL
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T04:47:48.822709+00:00
 -- url     : https://prove2.me/theorems/d78e55e4-4ec4-41fb-ae6e-07328fe71232
 -- title:

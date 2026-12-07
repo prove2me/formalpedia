@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_aa.hex_cc.Thm_DimFreeShadow_theorem_4_2
 -- name    : DimFreeShadow.theorem_4_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:02:31.097101+00:00
 -- url     : https://prove2.me/theorems/aaccd5d4-83ba-46a3-a221-ac386935e0e4
 -- title:

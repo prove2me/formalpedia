@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_4b.Thm_GlobalTheory_EisCT_unipRad_cover_of_dual
 -- name    : GlobalTheory.EisCT.unipRad_cover_of_dual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:57:08.342909+00:00
 -- url     : https://prove2.me/theorems/d34ba2f9-8c1a-548d-b7ce-fb3d1e105fba

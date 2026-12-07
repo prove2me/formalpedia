@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f8.hex_c2.Def_NSWBetter_Inst_rv
 -- name    : NSWBetter_Inst_rv
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:49:08.115098+00:00
 -- url     : https://prove2.me/theorems/f8c2567c-4290-40b1-ad30-9b07b114f6f7
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_68.hex_d1.Thm_DegenNRM_lemma_5
 -- name    : DegenNRM.lemma_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:37:34.843975+00:00
 -- url     : https://prove2.me/theorems/68d1b7ae-425c-4f3b-8d30-990c28361c32
 -- title:

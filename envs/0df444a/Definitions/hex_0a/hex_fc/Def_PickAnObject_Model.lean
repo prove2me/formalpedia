@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0a.hex_fc.Def_PickAnObject_Model
 -- name    : PickAnObject_Model
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:14:01.091418+00:00
 -- url     : https://prove2.me/theorems/0afce8d4-3c7d-4e88-8901-a33864a3006e
 -- title:

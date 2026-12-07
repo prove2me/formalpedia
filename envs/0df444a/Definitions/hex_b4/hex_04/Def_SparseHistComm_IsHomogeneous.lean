@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b4.hex_04.Def_SparseHistComm_IsHomogeneous
 -- name    : SparseHistComm_IsHomogeneous
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:37:26.07298+00:00
 -- url     : https://prove2.me/theorems/b404fd35-6298-4d9b-91bb-8c337c59079a
 -- title:

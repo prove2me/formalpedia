@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_a1.Thm_PositivityTheory_Rg_Sw_Glob_DCalcCH_cnt_add
 -- name    : PositivityTheory.Rg.Sw.Glob.DCalcCH.cnt_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:33:11.726809+00:00
 -- url     : https://prove2.me/theorems/1ea1c7ab-db2b-534d-8c3b-d4cd4a363792

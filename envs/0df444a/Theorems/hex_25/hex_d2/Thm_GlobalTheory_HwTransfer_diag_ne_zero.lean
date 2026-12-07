@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_d2.Thm_GlobalTheory_HwTransfer_diag_ne_zero
 -- name    : GlobalTheory.HwTransfer.diag_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:38:04.395018+00:00
 -- url     : https://prove2.me/theorems/25d21a1d-b0c6-55c0-b8dd-407ae121107b

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5e.hex_81.Def_QGChasing_IsCPDStep
 -- name    : QGChasing_IsCPDStep
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:29:11.375603+00:00
 -- url     : https://prove2.me/theorems/5e81a14b-52f9-43c5-a07a-1c7585bc701f
 -- title:

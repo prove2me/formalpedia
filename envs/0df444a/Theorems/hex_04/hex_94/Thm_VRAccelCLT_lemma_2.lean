@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_04.hex_94.Thm_VRAccelCLT_lemma_2
 -- name    : VRAccelCLT.lemma_2
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:21:10.487991+00:00
 -- url     : https://prove2.me/theorems/049475f4-19d3-49dc-b790-6a52734bee4b
 -- title:

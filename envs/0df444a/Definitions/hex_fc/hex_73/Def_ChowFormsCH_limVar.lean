@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fc.hex_73.Def_ChowFormsCH_limVar
 -- name    : ChowFormsCH_limVar
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:59:39.739773+00:00
 -- url     : https://prove2.me/theorems/fc735b62-1363-4460-b689-6fd6652a6ed8
 -- title:

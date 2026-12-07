@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_81.hex_2a.Thm_NestedLogitFPTAS_running_time
 -- name    : NestedLogitFPTAS.running_time
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:28:54.301036+00:00
 -- url     : https://prove2.me/theorems/812a4475-c116-4ea4-9e42-3fb11f2ef02e
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c4.hex_24.Def_SampleRemoval_Supplement_dpWork
 -- name    : SampleRemoval_Supplement_dpWork
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T02:17:55.579027+00:00
 -- url     : https://prove2.me/theorems/c42489c2-b773-4d3b-9b11-bf56484efdf5
 -- title:

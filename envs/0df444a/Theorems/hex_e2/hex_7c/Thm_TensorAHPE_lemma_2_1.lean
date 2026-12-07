@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e2.hex_7c.Thm_TensorAHPE_lemma_2_1
 -- name    : TensorAHPE.lemma_2_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:26:05.945304+00:00
 -- url     : https://prove2.me/theorems/e27c989f-48a8-4960-aa09-e8b9d877d9ae
 -- title:

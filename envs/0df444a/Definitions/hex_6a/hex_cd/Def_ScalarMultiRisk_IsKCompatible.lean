@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6a.hex_cd.Def_ScalarMultiRisk_IsKCompatible
 -- name    : ScalarMultiRisk_IsKCompatible
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:19:12.445896+00:00
 -- url     : https://prove2.me/theorems/6acd8883-0697-4fca-993c-8b830b190492
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_1a.Thm_PositivityTheory_ThKH_Evl_exists_rest
 -- name    : PositivityTheory.ThKH.Evl.exists_rest
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:43:08.36419+00:00
 -- url     : https://prove2.me/theorems/471ac8a1-e277-53d2-b70b-921cddbc4874

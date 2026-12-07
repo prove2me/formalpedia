@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fe.hex_9a.Thm_SoftmaxAttnFD_lemma_2_5
 -- name    : SoftmaxAttnFD.lemma_2_5
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:02:23.945762+00:00
 -- url     : https://prove2.me/theorems/fe9a1480-bce8-4571-a46b-31dc9f6bfd8d
 -- title:

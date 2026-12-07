@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7e.hex_da.Thm_NonlinearPriority_proposition_2
 -- name    : NonlinearPriority.proposition_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:25:42.034967+00:00
 -- url     : https://prove2.me/theorems/7edab9f0-202e-4246-8760-2701f24c7483
 -- title:

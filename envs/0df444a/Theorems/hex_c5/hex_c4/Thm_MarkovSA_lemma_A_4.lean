@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c5.hex_c4.Thm_MarkovSA_lemma_A_4
 -- name    : MarkovSA.lemma_A_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:52:20.695124+00:00
 -- url     : https://prove2.me/theorems/c5c43efa-7d91-4a51-af3d-b2756219d2ef
 -- title:

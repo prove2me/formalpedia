@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_9d.Thm_GlobalTheory_LoopVol_act_zhatO_eq
 -- name    : GlobalTheory.LoopVol.act_zhatO_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:46:26.992592+00:00
 -- url     : https://prove2.me/theorems/839d097f-0a0a-5b22-8e9c-05f8afc2691f

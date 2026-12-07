@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_25.hex_2b.Thm_WeightedEdgeColor_Supplement_theorem_E_5
 -- name    : WeightedEdgeColor.Supplement.theorem_E_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:40:51.356107+00:00
 -- url     : https://prove2.me/theorems/252b0add-45d2-49ba-b13c-dc0181d7c1a1
 -- title:

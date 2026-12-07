@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5c.hex_46.Def_TimeVaryingGames_DGF
 -- name    : TimeVaryingGames_DGF
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:29:35.735536+00:00
 -- url     : https://prove2.me/theorems/5c464051-7535-469a-b1fb-be7843c4fa1e
 -- title:

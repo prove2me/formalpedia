@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a6.hex_30.Def_KawasakiSOS_Threshold_IsZState
 -- name    : KawasakiSOS_Threshold_IsZState
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T21:04:36.61217+00:00
 -- url     : https://prove2.me/theorems/a630cd2c-63cb-4638-b784-54cd589fb528
 -- title:

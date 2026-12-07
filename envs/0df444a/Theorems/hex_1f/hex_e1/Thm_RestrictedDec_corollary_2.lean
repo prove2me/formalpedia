@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1f.hex_e1.Thm_RestrictedDec_corollary_2
 -- name    : RestrictedDec.corollary_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:56:56.77781+00:00
 -- url     : https://prove2.me/theorems/1fe12ff4-aa9f-4914-98ba-2a3ad8c301eb
 -- title:

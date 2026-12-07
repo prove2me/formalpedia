@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b0.hex_38.Thm_MatrixLewis_lemma_3_20
 -- name    : MatrixLewis.lemma_3_20
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:14:06.569557+00:00
 -- url     : https://prove2.me/theorems/b038ae75-aadd-4945-b7b0-dadbadd9f592
 -- title:

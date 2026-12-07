@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e7.hex_58.Def_QPACLarge_qa
 -- name    : QPACLarge_qa
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:06:29.732729+00:00
 -- url     : https://prove2.me/theorems/e758185b-1b49-4d21-b646-b06283d4924b
 -- title:

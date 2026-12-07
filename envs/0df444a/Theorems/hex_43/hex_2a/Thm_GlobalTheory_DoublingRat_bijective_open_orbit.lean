@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_2a.Thm_GlobalTheory_DoublingRat_bijective_open_orbit
 -- name    : GlobalTheory.DoublingRat.bijective_open_orbit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:29:04.546087+00:00
 -- url     : https://prove2.me/theorems/432a9bab-9718-5862-b71b-0ee467369906

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_42.hex_48.Def_SparseHistComm_levelSucc
 -- name    : SparseHistComm_levelSucc
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:37:26.961205+00:00
 -- url     : https://prove2.me/theorems/4248af4c-037d-4513-a54a-dbab3bf6b013
 -- title:

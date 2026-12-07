@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_30.hex_f0.Def_KAQROM_Supplement_Sampler
 -- name    : KAQROM_Supplement_Sampler
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:52:07.518681+00:00
 -- url     : https://prove2.me/theorems/30f0eda2-de77-456d-8ddd-5a6431d6e432
 -- title:

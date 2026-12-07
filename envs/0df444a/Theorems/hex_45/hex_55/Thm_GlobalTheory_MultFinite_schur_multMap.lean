@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_55.Thm_GlobalTheory_MultFinite_schur_multMap
 -- name    : GlobalTheory.MultFinite.schur_multMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:51:55.780568+00:00
 -- url     : https://prove2.me/theorems/4555c976-184b-54e9-93c1-9970e8141e77

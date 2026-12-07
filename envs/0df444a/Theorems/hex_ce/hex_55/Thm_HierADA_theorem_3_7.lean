@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ce.hex_55.Thm_HierADA_theorem_3_7
 -- name    : HierADA.theorem_3_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T18:07:25.075858+00:00
 -- url     : https://prove2.me/theorems/ce55e18d-9b12-4869-afee-a8b19d2b930f
 -- title:

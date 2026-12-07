@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fa.hex_a1.Thm_CodeSW_lemma_31
 -- name    : CodeSW.lemma_31
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:26:02.702677+00:00
 -- url     : https://prove2.me/theorems/faa12931-4b98-404d-9275-ae123f49658e
 -- title:

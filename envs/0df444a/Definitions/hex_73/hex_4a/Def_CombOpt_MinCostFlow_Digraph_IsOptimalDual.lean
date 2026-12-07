@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_73.hex_4a.Def_CombOpt_MinCostFlow_Digraph_IsOptimalDual
 -- name    : CombOpt_MinCostFlow_Digraph_IsOptimalDual
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:02:21.066998+00:00
 -- url     : https://prove2.me/theorems/734a0a3b-cbf2-45cf-ac05-90a7668a4779
 -- title:

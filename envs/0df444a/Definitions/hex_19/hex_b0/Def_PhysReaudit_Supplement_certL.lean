@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_19.hex_b0.Def_PhysReaudit_Supplement_certL
 -- name    : PhysReaudit_Supplement_certL
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:24:10.89125+00:00
 -- url     : https://prove2.me/theorems/19b0ef2d-081e-4eb6-af3c-a93d552f21b9
 -- title:

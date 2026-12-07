@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7f.hex_17.Def_FractionalSpectralGP_MemHprime
 -- name    : FractionalSpectralGP_MemHprime
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:24:18.359799+00:00
 -- url     : https://prove2.me/theorems/7f173369-cd79-45ed-8fd5-92dfeaeec668
 -- title:

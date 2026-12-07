@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_fb.Thm_GlobalTheory_RowTransport_mulSingle_eq
 -- name    : GlobalTheory.RowTransport.mulSingle_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:58:49.405892+00:00
 -- url     : https://prove2.me/theorems/bbfb097b-c68c-5379-89bb-2ef249c2e657

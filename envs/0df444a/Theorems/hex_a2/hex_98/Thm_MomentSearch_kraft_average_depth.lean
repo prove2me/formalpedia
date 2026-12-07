@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a2.hex_98.Thm_MomentSearch_kraft_average_depth
 -- name    : MomentSearch.kraft_average_depth
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:09:26.969958+00:00
 -- url     : https://prove2.me/theorems/a2987e1d-b7de-48c9-b9fb-adbe91b3c66c
 -- title:

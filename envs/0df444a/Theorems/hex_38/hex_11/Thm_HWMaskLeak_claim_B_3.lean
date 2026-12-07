@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_38.hex_11.Thm_HWMaskLeak_claim_B_3
 -- name    : HWMaskLeak.claim_B_3
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:29:36.820381+00:00
 -- url     : https://prove2.me/theorems/38110975-c016-43c3-bb03-40179a17b291
 -- title:

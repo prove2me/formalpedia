@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_97.Thm_Formalism_L2_SG_Pf_FrameGlobalPatching_frGlob_of_fstar
 -- name    : Formalism.L2.SG.Pf.FrameGlobalPatching.frGlob_of_fstar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T19:46:53.143066+00:00
 -- url     : https://prove2.me/theorems/fc975fab-2486-5d87-a92d-ef90cbfacf0e

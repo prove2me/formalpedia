@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_92.hex_b6.Def_PCNonBool_localAxioms
 -- name    : PCNonBool_localAxioms
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:30:10.86062+00:00
 -- url     : https://prove2.me/theorems/92b67ca5-3e12-4394-a589-833b0190b620
 -- title:

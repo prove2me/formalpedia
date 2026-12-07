@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8d.hex_e5.Def_SpencerEight_Supplement_Dmat
 -- name    : SpencerEight_Supplement_Dmat
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T23:48:44.025421+00:00
 -- url     : https://prove2.me/theorems/8de54613-5311-4223-a98c-6f76d6bf2953
 -- title:

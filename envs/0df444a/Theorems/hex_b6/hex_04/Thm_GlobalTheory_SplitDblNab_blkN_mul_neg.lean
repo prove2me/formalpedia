@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_04.Thm_GlobalTheory_SplitDblNab_blkN_mul_neg
 -- name    : GlobalTheory.SplitDblNab.blkN_mul_neg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:15:10.325322+00:00
 -- url     : https://prove2.me/theorems/b604f9ba-b45e-55f7-9d42-53f5d63bf96f

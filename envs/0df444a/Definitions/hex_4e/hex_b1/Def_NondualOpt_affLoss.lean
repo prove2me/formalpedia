@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4e.hex_b1.Def_NondualOpt_affLoss
 -- name    : NondualOpt_affLoss
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T23:57:41.032004+00:00
 -- url     : https://prove2.me/theorems/4eb13209-60e6-41da-8837-16602584118a
 -- title:

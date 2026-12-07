@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_17.hex_19.Def_StreamSubmod_Supplement_Algorithm3
 -- name    : StreamSubmod_Supplement_Algorithm3
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-26T21:43:21.743038+00:00
 -- url     : https://prove2.me/theorems/1719450d-9136-47d9-ac66-0987cf564eed
 -- title:

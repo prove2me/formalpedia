@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_07.hex_7b.Thm_DIObliviousTransfer_theorem_22
 -- name    : DIObliviousTransfer.theorem_22
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T09:05:56.677256+00:00
 -- url     : https://prove2.me/theorems/077b70da-0a89-45b1-984c-8ae7d9907a38
 -- title:

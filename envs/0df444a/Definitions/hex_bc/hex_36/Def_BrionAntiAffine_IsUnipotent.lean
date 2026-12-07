@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bc.hex_36.Def_BrionAntiAffine_IsUnipotent
 -- name    : BrionAntiAffine_IsUnipotent
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:33:35.576208+00:00
 -- url     : https://prove2.me/theorems/bc363ee9-c463-4fe7-a8ed-7d898aafebdc
 -- title:

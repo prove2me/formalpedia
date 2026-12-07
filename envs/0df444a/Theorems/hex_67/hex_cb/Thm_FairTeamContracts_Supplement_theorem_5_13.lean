@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_67.hex_cb.Thm_FairTeamContracts_Supplement_theorem_5_13
 -- name    : FairTeamContracts.Supplement.theorem_5_13
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:11:58.495197+00:00
 -- url     : https://prove2.me/theorems/67cb0d2f-890d-4f19-95c7-13f087f6e47a
 -- title:

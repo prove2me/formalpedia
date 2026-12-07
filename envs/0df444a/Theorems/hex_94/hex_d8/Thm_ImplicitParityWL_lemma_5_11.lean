@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_94.hex_d8.Thm_ImplicitParityWL_lemma_5_11
 -- name    : ImplicitParityWL.lemma_5_11
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:19:24.151489+00:00
 -- url     : https://prove2.me/theorems/94d80b09-638c-4985-88bd-0409f1e272b3
 -- title:

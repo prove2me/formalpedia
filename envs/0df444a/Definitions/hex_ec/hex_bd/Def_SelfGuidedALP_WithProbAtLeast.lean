@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ec.hex_bd.Def_SelfGuidedALP_WithProbAtLeast
 -- name    : SelfGuidedALP_WithProbAtLeast
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:22:43.405399+00:00
 -- url     : https://prove2.me/theorems/ecbdb688-5a90-4af1-a596-bf3a2452981a
 -- title:

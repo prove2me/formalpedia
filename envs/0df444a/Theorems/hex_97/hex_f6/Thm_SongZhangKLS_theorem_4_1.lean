@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_97.hex_f6.Thm_SongZhangKLS_theorem_4_1
 -- name    : SongZhangKLS.theorem_4_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T23:08:51.429625+00:00
 -- url     : https://prove2.me/theorems/97f6fef7-f02c-4561-955e-9b25ff1f8fca
 -- title:

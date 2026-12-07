@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_38.hex_49.Def_OrderedExperts_roundEst
 -- name    : OrderedExperts_roundEst
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:36:48.479254+00:00
 -- url     : https://prove2.me/theorems/38491ea5-d699-4f44-b0ef-63588b8944ab
 -- title:

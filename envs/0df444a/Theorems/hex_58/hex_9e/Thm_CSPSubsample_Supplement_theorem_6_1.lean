@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_58.hex_9e.Thm_CSPSubsample_Supplement_theorem_6_1
 -- name    : CSPSubsample.Supplement.theorem_6_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:54:43.294214+00:00
 -- url     : https://prove2.me/theorems/589e0f72-9d5f-42be-a9f5-0e7ded6c040f
 -- title:

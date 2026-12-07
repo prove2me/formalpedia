@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_34.Thm_GlobalTheory_T_fixed_integral_unit_eq_norm_unramified
 -- name    : GlobalTheory.T.fixed_integral_unit_eq_norm_unramified
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:05:35.167305+00:00
 -- url     : https://prove2.me/theorems/b9343716-e19a-54d8-865c-5652c26c5b28

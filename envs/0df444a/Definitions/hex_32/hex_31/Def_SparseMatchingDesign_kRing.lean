@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_32.hex_31.Def_SparseMatchingDesign_kRing
 -- name    : SparseMatchingDesign_kRing
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:15:36.966421+00:00
 -- url     : https://prove2.me/theorems/323133b4-7cc1-445d-9077-23748c1ffe5d
 -- title:

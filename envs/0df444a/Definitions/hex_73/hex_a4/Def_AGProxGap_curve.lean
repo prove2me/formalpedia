@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_73.hex_a4.Def_AGProxGap_curve
 -- name    : AGProxGap_curve
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:34:09.459902+00:00
 -- url     : https://prove2.me/theorems/73a409fd-7912-46b4-9d89-29ca9bb5d0f4
 -- title:

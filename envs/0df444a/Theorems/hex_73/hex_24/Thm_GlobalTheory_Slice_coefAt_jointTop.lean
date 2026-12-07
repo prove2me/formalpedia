@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_24.Thm_GlobalTheory_Slice_coefAt_jointTop
 -- name    : GlobalTheory.Slice.coefAt_jointTop
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:59:07.041904+00:00
 -- url     : https://prove2.me/theorems/73243d95-3015-5cf0-97c6-99927895b0d9

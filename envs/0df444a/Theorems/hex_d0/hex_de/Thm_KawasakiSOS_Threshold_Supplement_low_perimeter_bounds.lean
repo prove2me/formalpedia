@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d0.hex_de.Thm_KawasakiSOS_Threshold_Supplement_low_perimeter_bounds
 -- name    : KawasakiSOS.Threshold.Supplement.low_perimeter_bounds
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T14:11:49.17588+00:00
 -- url     : https://prove2.me/theorems/d0de4695-3e27-40ba-b679-9a9316b47eb6
 -- title:

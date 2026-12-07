@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6e.hex_9e.Def_FOMCMonDep_encSentence
 -- name    : FOMCMonDep_encSentence
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:22:33.442913+00:00
 -- url     : https://prove2.me/theorems/6e9e5c8f-080c-48c2-84b3-b8595b0019e8
 -- title:

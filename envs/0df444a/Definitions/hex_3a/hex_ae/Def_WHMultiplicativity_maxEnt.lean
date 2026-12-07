@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3a.hex_ae.Def_WHMultiplicativity_maxEnt
 -- name    : WHMultiplicativity_maxEnt
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T15:22:51.581951+00:00
 -- url     : https://prove2.me/theorems/3aaede9e-bac5-4b0b-aba6-87337bed6adc
 -- title:

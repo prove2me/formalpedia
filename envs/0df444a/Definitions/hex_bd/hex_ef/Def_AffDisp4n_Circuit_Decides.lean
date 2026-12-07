@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bd.hex_ef.Def_AffDisp4n_Circuit_Decides
 -- name    : AffDisp4n_Circuit_Decides
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:59:39.248565+00:00
 -- url     : https://prove2.me/theorems/bdef8e33-1cc9-44a8-b662-abdab4115eeb
 -- title:

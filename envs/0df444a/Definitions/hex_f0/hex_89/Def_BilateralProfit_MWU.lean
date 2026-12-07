@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f0.hex_89.Def_BilateralProfit_MWU
 -- name    : BilateralProfit_MWU
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:18:30.697673+00:00
 -- url     : https://prove2.me/theorems/f0891e3a-6422-48d2-87c8-69169c696492
 -- title:

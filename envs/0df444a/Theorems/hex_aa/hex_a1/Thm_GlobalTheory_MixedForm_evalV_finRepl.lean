@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_a1.Thm_GlobalTheory_MixedForm_evalV_finRepl
 -- name    : GlobalTheory.MixedForm.evalV_finRepl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:51:21.842722+00:00
 -- url     : https://prove2.me/theorems/aaa1e214-ec7c-514b-ad90-f2e0b014bdc2

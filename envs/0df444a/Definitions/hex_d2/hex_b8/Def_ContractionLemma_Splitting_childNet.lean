@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d2.hex_b8.Def_ContractionLemma_Splitting_childNet
 -- name    : ContractionLemma_Splitting_childNet
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:02:29.275622+00:00
 -- url     : https://prove2.me/theorems/d2b88d60-2179-4661-99d5-5b074a9f792d
 -- title:

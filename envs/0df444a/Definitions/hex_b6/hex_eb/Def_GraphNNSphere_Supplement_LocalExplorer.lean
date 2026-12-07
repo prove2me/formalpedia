@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b6.hex_eb.Def_GraphNNSphere_Supplement_LocalExplorer
 -- name    : GraphNNSphere_Supplement_LocalExplorer
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:46:49.874166+00:00
 -- url     : https://prove2.me/theorems/b6ebc260-4b60-43a3-b7aa-a310ecc46eef
 -- title:

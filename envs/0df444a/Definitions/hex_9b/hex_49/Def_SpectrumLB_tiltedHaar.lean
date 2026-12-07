@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9b.hex_49.Def_SpectrumLB_tiltedHaar
 -- name    : SpectrumLB_tiltedHaar
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:39:32.736203+00:00
 -- url     : https://prove2.me/theorems/9b49d72a-5745-4f32-bb41-fa41332fc21c
 -- title:

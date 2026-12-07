@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2d.hex_20.Def_PfisterCEP_phaseQuad
 -- name    : PfisterCEP_phaseQuad
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:26:00.99351+00:00
 -- url     : https://prove2.me/theorems/2d20d3a3-3045-4253-b8dd-37c011c3f30d
 -- title:

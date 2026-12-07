@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a3.hex_5b.Def_LinearZeroSumMG_clip
 -- name    : LinearZeroSumMG_clip
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:50:20.293356+00:00
 -- url     : https://prove2.me/theorems/a35b0f38-1c2d-438e-a92e-30ecdf74947c
 -- title:

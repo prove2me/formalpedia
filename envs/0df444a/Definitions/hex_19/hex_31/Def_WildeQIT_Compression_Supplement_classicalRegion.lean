@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_19.hex_31.Def_WildeQIT_Compression_Supplement_classicalRegion
 -- name    : WildeQIT_Compression_Supplement_classicalRegion
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T04:04:31.914104+00:00
 -- url     : https://prove2.me/theorems/193182fe-825d-40f4-8c90-4f311112f7f6
 -- title:

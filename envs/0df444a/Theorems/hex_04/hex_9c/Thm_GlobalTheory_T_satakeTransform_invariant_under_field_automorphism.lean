@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_9c.Thm_GlobalTheory_T_satakeTransform_invariant_under_field_automorphism
 -- name    : GlobalTheory.T.satakeTransform_invariant_under_field_automorphism
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:09:26.604556+00:00
 -- url     : https://prove2.me/theorems/049cb6a0-6e05-502a-bff1-a6c07734570f

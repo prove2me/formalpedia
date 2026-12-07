@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_84.Thm_GlobalTheory_CompanionTheory_KoszulCount_ncard_cxPts_over_closed
 -- name    : GlobalTheory.CompanionTheory.KoszulCount.ncard_cxPts_over_closed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T20:15:06.573924+00:00
 -- url     : https://prove2.me/theorems/2d842d6e-2fcb-513a-b227-b1afee6225e3

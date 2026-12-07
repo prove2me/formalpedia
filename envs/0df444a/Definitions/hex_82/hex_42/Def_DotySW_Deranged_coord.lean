@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_82.hex_42.Def_DotySW_Deranged_coord
 -- name    : DotySW_Deranged_coord
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:33:57.101142+00:00
 -- url     : https://prove2.me/theorems/82421fed-feec-4ecd-94ee-bc17f1b5d561
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_89.Thm_PositivityTheory_ThKH_Evl_invol
 -- name    : PositivityTheory.ThKH.Evl.invol
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:40:58.861592+00:00
 -- url     : https://prove2.me/theorems/7f89ff24-7edc-5946-b727-5ce273ad2171

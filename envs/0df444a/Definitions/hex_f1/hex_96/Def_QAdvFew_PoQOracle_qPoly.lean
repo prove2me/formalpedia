@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f1.hex_96.Def_QAdvFew_PoQOracle_qPoly
 -- name    : QAdvFew_PoQOracle_qPoly
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:47:55.328911+00:00
 -- url     : https://prove2.me/theorems/f196d19f-0d33-43c8-ac1f-03cfa8297b9b
 -- title:

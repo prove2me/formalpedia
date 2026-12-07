@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_db.Thm_RoughSurfaceScattering_doubleLayer_jump_limits
 -- name    : RoughSurfaceScattering.doubleLayer_jump_limits
--- status  : Open
+-- status  : Proved
 -- author  : @もち
 -- created : 2026-12-03T23:42:08.727517+00:00
 -- url     : https://prove2.me/theorems/f8db767b-333c-513c-a644-866a10b3a2ff

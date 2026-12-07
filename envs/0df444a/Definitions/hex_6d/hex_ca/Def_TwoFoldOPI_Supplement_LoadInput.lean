@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6d.hex_ca.Def_TwoFoldOPI_Supplement_LoadInput
 -- name    : TwoFoldOPI_Supplement_LoadInput
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T13:57:55.773431+00:00
 -- url     : https://prove2.me/theorems/6dcaa8fd-cdf2-4f6e-90de-399128dc3fe4
 -- title:

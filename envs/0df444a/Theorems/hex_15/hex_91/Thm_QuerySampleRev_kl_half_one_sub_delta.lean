@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_15.hex_91.Thm_QuerySampleRev_kl_half_one_sub_delta
 -- name    : QuerySampleRev.kl_half_one_sub_delta
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:35:07.506032+00:00
 -- url     : https://prove2.me/theorems/15917030-9450-4501-9cdf-7b9d3baf08a4
 -- title:

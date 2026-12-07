@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_28.Thm_GlobalTheory_CompanionTheory_GE_UV_kerOps_gen_bounded
 -- name    : GlobalTheory.CompanionTheory.GE.UV.kerOps_gen_bounded
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T23:19:56.167194+00:00
 -- url     : https://prove2.me/theorems/cf28e96e-7661-5038-89cb-031c8a5e2246

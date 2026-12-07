@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9b.hex_4e.Thm_NearOptOWF_Supplement_theorem_4_3
 -- name    : NearOptOWF.Supplement.theorem_4_3
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:12:29.01891+00:00
 -- url     : https://prove2.me/theorems/9b4e5048-bee2-4de9-91dd-3483838765f9
 -- title:

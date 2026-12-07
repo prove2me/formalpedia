@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_db.hex_86.Def_KMPMixing_Supplement_contKMP
 -- name    : KMPMixing_Supplement_contKMP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:54:15.703452+00:00
 -- url     : https://prove2.me/theorems/db869606-8e10-4f4a-a526-7ab1966951e4
 -- title:

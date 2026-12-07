@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_df.hex_55.Def_ContinualCounting_medianMechanism
 -- name    : ContinualCounting_medianMechanism
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:44:17.448195+00:00
 -- url     : https://prove2.me/theorems/df55a85f-5dc2-4541-bca2-f57e484c16e2
 -- title:

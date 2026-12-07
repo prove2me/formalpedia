@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5a.hex_a2.Def_IntADSat_Supplement_IsSmithInvariants
 -- name    : IntADSat_Supplement_IsSmithInvariants
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:41:36.432614+00:00
 -- url     : https://prove2.me/theorems/5aa24f81-877c-48ee-a75a-9917af081574
 -- title:

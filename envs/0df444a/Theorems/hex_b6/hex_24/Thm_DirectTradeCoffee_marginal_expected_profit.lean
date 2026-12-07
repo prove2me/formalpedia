@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b6.hex_24.Thm_DirectTradeCoffee_marginal_expected_profit
 -- name    : DirectTradeCoffee.marginal_expected_profit
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:51:27.482419+00:00
 -- url     : https://prove2.me/theorems/b62421f5-311a-45a0-839d-3a2cb23e3e58
 -- title:

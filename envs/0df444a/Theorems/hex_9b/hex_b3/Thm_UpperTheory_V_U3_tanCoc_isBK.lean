@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_b3.Thm_UpperTheory_V_U3_tanCoc_isBK
 -- name    : UpperTheory.V.U3.tanCoc_isBK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T07:44:54.151519+00:00
 -- url     : https://prove2.me/theorems/9bb3d5e4-e63d-5d09-ade3-e00b453598b2

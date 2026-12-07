@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e9.hex_30.Def_HOTrap_IsLagrangeBasis
 -- name    : HOTrap_IsLagrangeBasis
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:46:00.408315+00:00
 -- url     : https://prove2.me/theorems/e930541d-832c-427d-815b-8b603a2bc5a5
 -- title:

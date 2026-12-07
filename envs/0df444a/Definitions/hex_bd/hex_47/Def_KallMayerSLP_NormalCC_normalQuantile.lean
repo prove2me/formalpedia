@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bd.hex_47.Def_KallMayerSLP_NormalCC_normalQuantile
 -- name    : KallMayerSLP_NormalCC_normalQuantile
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:10:04.524331+00:00
 -- url     : https://prove2.me/theorems/bd47302e-e28d-4d61-a9dd-2647076cfc2a
 -- title:

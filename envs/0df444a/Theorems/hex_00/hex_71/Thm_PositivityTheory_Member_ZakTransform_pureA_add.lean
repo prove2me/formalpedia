@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_71.Thm_PositivityTheory_Member_ZakTransform_pureA_add
 -- name    : PositivityTheory.Member.ZakTransform.pureA_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:20:22.121851+00:00
 -- url     : https://prove2.me/theorems/00717fad-6a38-52bb-9b2e-5c94bd5abe6a

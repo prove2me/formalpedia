@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c3.hex_dd.Thm_ScarceIdeas_lemma_2_iii
 -- name    : ScarceIdeas.lemma_2_iii
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:16:03.359026+00:00
 -- url     : https://prove2.me/theorems/c3dd1d58-f8c5-41f8-953c-5082e268dc3f
 -- title:

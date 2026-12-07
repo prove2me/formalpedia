@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1c.hex_a1.Thm_SelfSelReg_lemma_7_2
 -- name    : SelfSelReg.lemma_7_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:48:51.258786+00:00
 -- url     : https://prove2.me/theorems/1ca19f5c-c6b3-40e1-a6a1-62d1b7d81c8c
 -- title:

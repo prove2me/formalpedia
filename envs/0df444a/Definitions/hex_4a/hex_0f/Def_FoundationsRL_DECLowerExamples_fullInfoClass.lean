@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4a.hex_0f.Def_FoundationsRL_DECLowerExamples_fullInfoClass
 -- name    : FoundationsRL_DECLowerExamples_fullInfoClass
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:20:26.89954+00:00
 -- url     : https://prove2.me/theorems/4a0facbc-bae4-4dad-8d46-f88d9ba91503
 -- title:

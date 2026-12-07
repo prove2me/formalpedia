@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1b.hex_9f.Def_LCPlanarSteiner_pcost
 -- name    : LCPlanarSteiner_pcost
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T17:03:30.871669+00:00
 -- url     : https://prove2.me/theorems/1b9f8258-067d-49be-86c6-7a66b5ba6016
 -- title:

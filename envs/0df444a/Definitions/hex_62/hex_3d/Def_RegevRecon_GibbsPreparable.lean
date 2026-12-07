@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_62.hex_3d.Def_RegevRecon_GibbsPreparable
 -- name    : RegevRecon_GibbsPreparable
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:05:23.643979+00:00
 -- url     : https://prove2.me/theorems/623d5e34-280f-4091-86b4-1607c2acad2d
 -- title:

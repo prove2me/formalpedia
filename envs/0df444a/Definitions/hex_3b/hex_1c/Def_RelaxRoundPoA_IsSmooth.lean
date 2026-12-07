@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3b.hex_1c.Def_RelaxRoundPoA_IsSmooth
 -- name    : RelaxRoundPoA_IsSmooth
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T07:50:42.562827+00:00
 -- url     : https://prove2.me/theorems/3b1c8e0a-9688-41d3-9f11-6e15e4f387d3
 -- title:

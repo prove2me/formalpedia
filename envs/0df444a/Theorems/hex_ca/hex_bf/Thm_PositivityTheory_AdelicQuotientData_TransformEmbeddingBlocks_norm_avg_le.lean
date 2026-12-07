@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_bf.Thm_PositivityTheory_AdelicQuotientData_TransformEmbeddingBlocks_norm_avg_le
 -- name    : PositivityTheory.AdelicQuotientData.TransformEmbeddingBlocks.norm_avg_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:28:51.751916+00:00
 -- url     : https://prove2.me/theorems/cabf0099-f0d2-5369-9f30-74511931aed3

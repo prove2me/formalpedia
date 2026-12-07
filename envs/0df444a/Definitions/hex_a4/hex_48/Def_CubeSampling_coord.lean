@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a4.hex_48.Def_CubeSampling_coord
 -- name    : CubeSampling_coord
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:15:03.706724+00:00
 -- url     : https://prove2.me/theorems/a448cfed-73c3-4ce8-83be-2a61d1cd21fa
 -- title:

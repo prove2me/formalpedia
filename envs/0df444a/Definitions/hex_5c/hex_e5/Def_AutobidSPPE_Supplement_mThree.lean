@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5c.hex_e5.Def_AutobidSPPE_Supplement_mThree
 -- name    : AutobidSPPE_Supplement_mThree
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:48:00.755583+00:00
 -- url     : https://prove2.me/theorems/5ce5691c-40a7-48cf-8138-cfea2f0caab5
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_32.hex_37.Thm_DHRUniq_nielsen_theorem
 -- name    : DHRUniq.nielsen_theorem
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:34:34.415583+00:00
 -- url     : https://prove2.me/theorems/3237fe76-8462-4876-90c7-d03f83717a3c
 -- title:

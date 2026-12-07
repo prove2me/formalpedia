@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_48.hex_3d.Thm_FirstOrderFG_lemma_2_1
 -- name    : FirstOrderFG.lemma_2_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:46:51.437177+00:00
 -- url     : https://prove2.me/theorems/483dd8d2-2f8a-4b44-8133-0b3d0eb13d43
 -- title:

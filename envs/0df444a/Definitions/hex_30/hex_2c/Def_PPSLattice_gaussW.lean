@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_30.hex_2c.Def_PPSLattice_gaussW
 -- name    : PPSLattice_gaussW
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T22:32:08.834982+00:00
 -- url     : https://prove2.me/theorems/302c08fb-1830-42a2-a648-5a0c6016dbb0
 -- title:

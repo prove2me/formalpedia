@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b4.hex_ae.Def_ForestBackdoorFPT_cyc
 -- name    : ForestBackdoorFPT_cyc
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:29:33.696085+00:00
 -- url     : https://prove2.me/theorems/b4aeccf3-ac74-4e07-83da-6df91ccc62b6
 -- title:

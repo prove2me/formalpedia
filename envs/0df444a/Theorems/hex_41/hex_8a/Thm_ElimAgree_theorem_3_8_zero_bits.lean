@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_41.hex_8a.Thm_ElimAgree_theorem_3_8_zero_bits
 -- name    : ElimAgree.theorem_3_8_zero_bits
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:31:25.214327+00:00
 -- url     : https://prove2.me/theorems/418aafc2-02c5-470f-9709-eb479f71221e
 -- title:

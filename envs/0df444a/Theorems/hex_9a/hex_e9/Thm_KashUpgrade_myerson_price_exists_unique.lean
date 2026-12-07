@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9a.hex_e9.Thm_KashUpgrade_myerson_price_exists_unique
 -- name    : KashUpgrade.myerson_price_exists_unique
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:21:52.552232+00:00
 -- url     : https://prove2.me/theorems/9ae9a7f9-27a8-460a-a253-b4eb9299a145
 -- title:

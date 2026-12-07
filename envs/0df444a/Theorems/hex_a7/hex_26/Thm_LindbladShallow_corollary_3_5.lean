@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a7.hex_26.Thm_LindbladShallow_corollary_3_5
 -- name    : LindbladShallow.corollary_3_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T04:22:47.194003+00:00
 -- url     : https://prove2.me/theorems/a72678f5-f2c4-4cb7-b7af-5124bdc75391
 -- title:

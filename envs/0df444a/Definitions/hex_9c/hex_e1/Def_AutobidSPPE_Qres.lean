@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9c.hex_e1.Def_AutobidSPPE_Qres
 -- name    : AutobidSPPE_Qres
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T18:04:20.269182+00:00
 -- url     : https://prove2.me/theorems/9ce192ad-3215-4d6c-9d9e-b9e2392d5310
 -- title:

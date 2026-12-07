@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_8f.Thm_GlobalTheory_DiagUnip_incV_add
 -- name    : GlobalTheory.DiagUnip.incV_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:29:55.207526+00:00
 -- url     : https://prove2.me/theorems/ef8f2225-5de1-583f-8a56-28151c0abba8

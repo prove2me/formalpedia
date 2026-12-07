@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f9.hex_23.Def_HeilmanMax3Cut_angProf
 -- name    : HeilmanMax3Cut_angProf
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:27:37.395696+00:00
 -- url     : https://prove2.me/theorems/f9230b62-fc52-4064-8ae5-69455285fe77
 -- title:

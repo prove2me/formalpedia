@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_b6.Thm_GlobalTheory_T_prime_dvd_ainfEnvelope_of_galois_sections
 -- name    : GlobalTheory.T.prime_dvd_ainfEnvelope_of_galois_sections
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T06:02:07.379427+00:00
 -- url     : https://prove2.me/theorems/8db6ba09-17c0-543e-8525-c93eef25c86e

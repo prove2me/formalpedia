@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4b.hex_c3.Thm_ProperHalfspace_lemma_24
 -- name    : ProperHalfspace.lemma_24
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:04:53.490063+00:00
 -- url     : https://prove2.me/theorems/4bc32b7f-9fb0-4d16-bfb0-434f0cf389ac
 -- title:

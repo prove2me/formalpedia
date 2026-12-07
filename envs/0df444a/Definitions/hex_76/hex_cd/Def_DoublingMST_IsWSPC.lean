@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_76.hex_cd.Def_DoublingMST_IsWSPC
 -- name    : DoublingMST_IsWSPC
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:30:25.445825+00:00
 -- url     : https://prove2.me/theorems/76cd04b4-842b-4bf1-9628-80c27f9f042c
 -- title:

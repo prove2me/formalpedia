@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7a.hex_d7.Def_QuadSDE_LCHS
 -- name    : QuadSDE_LCHS
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:14:31.70855+00:00
 -- url     : https://prove2.me/theorems/7ad7e0f8-1585-4747-a684-d8118d433e97
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a8.hex_12.Thm_DirTeleMC_jumpgreedy_time
 -- name    : DirTeleMC.jumpgreedy_time
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T11:36:34.356622+00:00
 -- url     : https://prove2.me/theorems/a812a553-c452-45c0-b9cd-e846ba9a0163
 -- title:

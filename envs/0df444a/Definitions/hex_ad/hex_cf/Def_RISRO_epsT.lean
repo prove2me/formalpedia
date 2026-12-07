@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ad.hex_cf.Def_RISRO_epsT
 -- name    : RISRO_epsT
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T10:30:49.807099+00:00
 -- url     : https://prove2.me/theorems/adcf5e8c-519a-4980-8c60-b85f76c23d7d
 -- title:

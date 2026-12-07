@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0b.hex_76.Def_GradedReserve_cZero
 -- name    : GradedReserve_cZero
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:31:09.569025+00:00
 -- url     : https://prove2.me/theorems/0b76ba05-7d59-4bd4-9eea-eb611e10b096
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1d.hex_3f.Def_SupplierLearning_Params_reducedValue
 -- name    : SupplierLearning_Params_reducedValue
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:50:14.155686+00:00
 -- url     : https://prove2.me/theorems/1d3f6bf3-739e-4efa-988d-62c6dacecb05
 -- title:

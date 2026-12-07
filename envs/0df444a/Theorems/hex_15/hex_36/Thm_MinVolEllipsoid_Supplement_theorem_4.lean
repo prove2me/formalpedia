@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_15.hex_36.Thm_MinVolEllipsoid_Supplement_theorem_4
 -- name    : MinVolEllipsoid.Supplement.theorem_4
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-26T22:35:44.139955+00:00
 -- url     : https://prove2.me/theorems/153654c9-8bc5-564e-a26f-594feb2084a5
 -- title:

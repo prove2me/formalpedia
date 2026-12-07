@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_f8.Thm_PositivityTheory_ThKW_LatA_phaseF_ne_zero
 -- name    : PositivityTheory.ThKW.LatA.phaseF_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:47:08.445229+00:00
 -- url     : https://prove2.me/theorems/41f8cc3b-ba48-5219-b971-7aacb3a085b9

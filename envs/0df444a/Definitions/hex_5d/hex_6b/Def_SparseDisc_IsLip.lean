@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5d.hex_6b.Def_SparseDisc_IsLip
 -- name    : SparseDisc_IsLip
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:52:28.600183+00:00
 -- url     : https://prove2.me/theorems/5d6b634d-a76d-4293-934a-5205ee19b98b
 -- title:

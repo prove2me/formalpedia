@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_79.hex_ca.Thm_ProjFPOracle_lemma_5
 -- name    : ProjFPOracle.lemma_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:33:16.142921+00:00
 -- url     : https://prove2.me/theorems/79ca5fe1-bc5e-4d60-b00d-5ff6ddd3738c
 -- title:

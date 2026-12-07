@@ -1,0 +1,31 @@
+-- Prove2me | solution 2 for CrystallineSemistableComparison.Onto.FormUniqueness.mkC_add
+-- status  : ACCEPTED   (prove)
+-- author  : @もち
+-- created : 2026-12-07T12:04:34.579484+00:00
+-- url     : https://prove2.me/submissions/48816065-85d2-4807-9a40-f4da03cce916
+
+import Definitions.hex_fd.hex_89.Def_Development_WeilBound_CoreStatements_PadicHodgeComparison_HodgeSurjectivity_RelativeLiftCosieves_LiftsNonempty
+import Definitions.hex_9e.hex_bb.Def_Development_WeilBound_CoreStatements_PadicHodgeComparison_EtaleCohomologyComparison_CechPairings_Imports
+import Definitions.hex_d0.hex_49.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_StCocycle
+import Definitions.hex_00.hex_21.Def_Development_WeilBound_CoreStatements_PadicHodgeComparison_HodgeSurjectivity_RelativeLiftCosieves_FormUniq
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+set_option autoImplicit false
+set_option backward.isDefEq.respectTransparency false
+set_option linter.unusedVariables false
+noncomputable section
+open CategoryTheory Limits AlgebraicGeometry GlobalTheory.LogCris
+universe u v
+open CrystallineSemistableComparison CrystallineSemistableComparison.Onto CrystallineSemistableComparison.Onto.FormUniqueness
+open CrystallineSemistableComparison.Onto Pb HT CH
+variable {K : Type} [Field K] {Z : Scheme.{0}} (q : Z ⟶ Spec (CommRingCat.of K)) (V : Z.Opens)
+variable {q V}
+theorem solution {n a : ℕ} (z z' : Cn (modF (AF q V)) n) (hz : InF q V a z) (hz' : InF q V a z') :
+    mkC (z + z') (hz.add hz') = mkC z hz + mkC z' hz' := by 
+  first | rfl | exact Iff.rfl | (ext; rfl) | simp

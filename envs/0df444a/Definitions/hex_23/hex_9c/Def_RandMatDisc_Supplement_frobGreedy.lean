@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_23.hex_9c.Def_RandMatDisc_Supplement_frobGreedy
 -- name    : RandMatDisc_Supplement_frobGreedy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T10:09:49.583987+00:00
 -- url     : https://prove2.me/theorems/239c4ad5-683e-4109-8693-a0e3794f5580
 -- title:

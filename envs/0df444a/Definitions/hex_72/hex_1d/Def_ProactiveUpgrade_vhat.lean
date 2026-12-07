@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_72.hex_1d.Def_ProactiveUpgrade_vhat
 -- name    : ProactiveUpgrade_vhat
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T07:49:45.403279+00:00
 -- url     : https://prove2.me/theorems/721db382-2998-428f-88e0-d3da130bd77f
 -- title:

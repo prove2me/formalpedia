@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_f9.Thm_PositivityTheory_ThKF0_Grow_weil_rep_rapid_decay_of_growth
 -- name    : PositivityTheory.ThKF0.Grow.weil_rep_rapid_decay_of_growth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:39:30.639589+00:00
 -- url     : https://prove2.me/theorems/73f9d904-1471-577d-9e58-3c0e25d78b2d

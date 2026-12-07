@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_2f.Thm_GlobalTheory_ArchDecay_per_iff
 -- name    : GlobalTheory.ArchDecay.per_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:39:08.331364+00:00
 -- url     : https://prove2.me/theorems/7a2ffc6c-bc05-5d33-bca5-ee54a2bded3b

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e5.hex_76.Def_AdaptiveSparsify_Machine
 -- name    : AdaptiveSparsify_Machine
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:43:41.142215+00:00
 -- url     : https://prove2.me/theorems/e5761aad-6402-427f-acde-86b29535c5d9
 -- title:

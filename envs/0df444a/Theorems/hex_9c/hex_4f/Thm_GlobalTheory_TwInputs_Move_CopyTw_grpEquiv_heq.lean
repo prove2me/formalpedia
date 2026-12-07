@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_4f.Thm_GlobalTheory_TwInputs_Move_CopyTw_grpEquiv_heq
 -- name    : GlobalTheory.TwInputs.Move.CopyTw.grpEquiv_heq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:20:46.650094+00:00
 -- url     : https://prove2.me/theorems/9c4faac7-398a-5aee-9c74-e7fd69a833d6

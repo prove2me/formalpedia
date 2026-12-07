@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_47.hex_74.Def_KallMayerSLP_Bonferroni_binomialMoment
 -- name    : KallMayerSLP_Bonferroni_binomialMoment
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:13:04.611089+00:00
 -- url     : https://prove2.me/theorems/47741d4d-0b07-4189-a8a9-99945e9e5a91
 -- title:

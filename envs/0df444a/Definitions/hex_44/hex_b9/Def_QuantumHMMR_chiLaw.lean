@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_44.hex_b9.Def_QuantumHMMR_chiLaw
 -- name    : QuantumHMMR_chiLaw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:35:02.87221+00:00
 -- url     : https://prove2.me/theorems/44b9e277-1747-407d-b4b0-4eb7eae5fd09
 -- title:

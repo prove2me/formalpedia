@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_47.hex_25.Def_QuantumLTF_Membership_splitReg
 -- name    : QuantumLTF_Membership_splitReg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:32:09.515103+00:00
 -- url     : https://prove2.me/theorems/47259f91-57f2-4c65-a3c6-92dbae9cd366
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_16.hex_12.Def_LindenReversibility_Protocol_avg
 -- name    : LindenReversibility_Protocol_avg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T03:17:33.090506+00:00
 -- url     : https://prove2.me/theorems/1612fa7f-5114-42fd-b04e-acc66b3bde3c
 -- title:

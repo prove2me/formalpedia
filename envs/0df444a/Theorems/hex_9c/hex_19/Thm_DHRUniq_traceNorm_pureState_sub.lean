@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9c.hex_19.Thm_DHRUniq_traceNorm_pureState_sub
 -- name    : DHRUniq.traceNorm_pureState_sub
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:33:49.673057+00:00
 -- url     : https://prove2.me/theorems/9c1943a9-49c5-4141-90c4-58005327fd47
 -- title:

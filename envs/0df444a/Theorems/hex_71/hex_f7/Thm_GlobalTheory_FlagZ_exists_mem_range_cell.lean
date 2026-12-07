@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_f7.Thm_GlobalTheory_FlagZ_exists_mem_range_cell
 -- name    : GlobalTheory.FlagZ.exists_mem_range_cell
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T20:53:41.488197+00:00
 -- url     : https://prove2.me/theorems/71f7c11a-719e-520a-8ffb-7fccfe182f5c

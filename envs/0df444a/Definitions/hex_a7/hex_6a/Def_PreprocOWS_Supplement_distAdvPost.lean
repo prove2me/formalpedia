@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a7.hex_6a.Def_PreprocOWS_Supplement_distAdvPost
 -- name    : PreprocOWS_Supplement_distAdvPost
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:10:18.409309+00:00
 -- url     : https://prove2.me/theorems/a76a7af4-f41e-4941-9161-b4c8be3bc383
 -- title:

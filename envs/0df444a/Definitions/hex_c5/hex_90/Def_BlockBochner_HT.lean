@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c5.hex_90.Def_BlockBochner_HT
 -- name    : BlockBochner_HT
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:35:50.109689+00:00
 -- url     : https://prove2.me/theorems/c590d48d-af9e-4384-8d95-ce4eefef4fd7
 -- title:

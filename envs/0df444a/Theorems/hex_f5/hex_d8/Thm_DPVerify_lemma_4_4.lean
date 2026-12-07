@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f5.hex_d8.Thm_DPVerify_lemma_4_4
 -- name    : DPVerify.lemma_4_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:54:05.166062+00:00
 -- url     : https://prove2.me/theorems/f5d865fb-8a3c-420c-8235-488393fc2433
 -- title:

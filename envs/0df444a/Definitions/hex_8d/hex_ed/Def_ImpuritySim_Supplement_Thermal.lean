@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8d.hex_ed.Def_ImpuritySim_Supplement_Thermal
 -- name    : ImpuritySim_Supplement_Thermal
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:31:14.556908+00:00
 -- url     : https://prove2.me/theorems/8ded470a-59c6-4075-99bc-878c2bcefbae
 -- title:

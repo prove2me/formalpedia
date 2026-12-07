@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4e.hex_59.Def_PushInfoShare_condH3
 -- name    : PushInfoShare_condH3
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:45:28.045595+00:00
 -- url     : https://prove2.me/theorems/4e59814b-e306-416f-a830-82a5d1efc8db
 -- title:

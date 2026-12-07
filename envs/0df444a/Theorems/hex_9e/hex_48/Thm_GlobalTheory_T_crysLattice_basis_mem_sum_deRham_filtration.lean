@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_48.Thm_GlobalTheory_T_crysLattice_basis_mem_sum_deRham_filtration
 -- name    : GlobalTheory.T.crysLattice_basis_mem_sum_deRham_filtration
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:03:44.769499+00:00
 -- url     : https://prove2.me/theorems/9e4846f9-74ce-5c25-aa1b-92974f63e3bd

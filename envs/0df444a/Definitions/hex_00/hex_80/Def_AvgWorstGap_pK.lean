@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_00.hex_80.Def_AvgWorstGap_pK
 -- name    : AvgWorstGap_pK
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:49:04.556363+00:00
 -- url     : https://prove2.me/theorems/00802a76-4c1c-4f14-8517-bb243c10bc65
 -- title:

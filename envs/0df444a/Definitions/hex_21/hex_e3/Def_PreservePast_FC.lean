@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_21.hex_e3.Def_PreservePast_FC
 -- name    : PreservePast_FC
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T10:39:30.201192+00:00
 -- url     : https://prove2.me/theorems/21e32c54-6501-4b69-a9ad-cac41c63b1dc
 -- title:

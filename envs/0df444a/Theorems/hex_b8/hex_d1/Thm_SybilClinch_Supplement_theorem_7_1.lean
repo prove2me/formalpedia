@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b8.hex_d1.Thm_SybilClinch_Supplement_theorem_7_1
 -- name    : SybilClinch.Supplement.theorem_7_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T04:20:42.388513+00:00
 -- url     : https://prove2.me/theorems/b8d19e92-3144-4289-8f53-345839a71807
 -- title:

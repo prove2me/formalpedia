@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b0.hex_c6.Thm_Z2PostSamp_eq_3_8
 -- name    : Z2PostSamp.eq_3_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T13:08:55.716203+00:00
 -- url     : https://prove2.me/theorems/b0c66d32-eb1c-4099-8bd6-5f4ec7461aca
 -- title:

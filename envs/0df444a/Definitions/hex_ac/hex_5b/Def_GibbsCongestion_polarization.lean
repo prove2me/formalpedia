@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ac.hex_5b.Def_GibbsCongestion_polarization
 -- name    : GibbsCongestion_polarization
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T12:00:24.754866+00:00
 -- url     : https://prove2.me/theorems/ac5be083-83ee-49b2-a7a9-321b87729d05
 -- title:

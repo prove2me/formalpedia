@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1f.hex_3a.Def_WildeQIT_Compression_Supplement_oneShotClassicalRegion
 -- name    : WildeQIT_Compression_Supplement_oneShotClassicalRegion
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T04:09:00.28629+00:00
 -- url     : https://prove2.me/theorems/1f3ab4f3-7648-500f-95dd-5aabb3bce6fa
 -- title:

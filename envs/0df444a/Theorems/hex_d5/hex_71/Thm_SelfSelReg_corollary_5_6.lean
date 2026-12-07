@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d5.hex_71.Thm_SelfSelReg_corollary_5_6
 -- name    : SelfSelReg.corollary_5_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:48:16.766777+00:00
 -- url     : https://prove2.me/theorems/d571a53a-56ee-4f61-8b14-68468a383f5e
 -- title:

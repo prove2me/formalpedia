@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_dd.hex_78.Thm_TTTSampling_lemma_3_15
 -- name    : TTTSampling.lemma_3_15
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:43:14.182406+00:00
 -- url     : https://prove2.me/theorems/dd787b06-86b1-492c-a433-83b64d8a988c
 -- title:

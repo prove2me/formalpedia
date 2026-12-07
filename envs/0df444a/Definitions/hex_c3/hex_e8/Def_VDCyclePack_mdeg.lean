@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c3.hex_e8.Def_VDCyclePack_mdeg
 -- name    : VDCyclePack_mdeg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T13:06:31.226171+00:00
 -- url     : https://prove2.me/theorems/c3e88888-2d66-46df-934a-a7b07c807daf
 -- title:

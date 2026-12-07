@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_38.hex_0a.Def_ZOGlobalLB_lipConst
 -- name    : ZOGlobalLB_lipConst
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:45:17.732233+00:00
 -- url     : https://prove2.me/theorems/380a71cb-c72d-46d5-817a-d5ef2a19c342
 -- title:

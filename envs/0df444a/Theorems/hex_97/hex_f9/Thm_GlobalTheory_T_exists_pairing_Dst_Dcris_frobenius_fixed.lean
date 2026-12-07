@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_f9.Thm_GlobalTheory_T_exists_pairing_Dst_Dcris_frobenius_fixed
 -- name    : GlobalTheory.T.exists_pairing_Dst_Dcris_frobenius_fixed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:04:35.501568+00:00
 -- url     : https://prove2.me/theorems/97f97d21-755a-5b7c-ac49-913bab4314c4

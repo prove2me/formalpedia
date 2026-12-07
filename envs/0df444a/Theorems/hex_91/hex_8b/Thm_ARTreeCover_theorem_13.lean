@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_91.hex_8b.Thm_ARTreeCover_theorem_13
 -- name    : ARTreeCover.theorem_13
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:55:59.654735+00:00
 -- url     : https://prove2.me/theorems/918b94be-9f00-4b99-9816-91087039aae2
 -- title:

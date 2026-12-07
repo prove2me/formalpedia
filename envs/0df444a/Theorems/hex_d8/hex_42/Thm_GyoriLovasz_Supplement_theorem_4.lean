@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d8.hex_42.Thm_GyoriLovasz_Supplement_theorem_4
 -- name    : GyoriLovasz.Supplement.theorem_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:14:42.345199+00:00
 -- url     : https://prove2.me/theorems/d842c188-688f-462b-a7eb-15d15be7fac0
 -- title:

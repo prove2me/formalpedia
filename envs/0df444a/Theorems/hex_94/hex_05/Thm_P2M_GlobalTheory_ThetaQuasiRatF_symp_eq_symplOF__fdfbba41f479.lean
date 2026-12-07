@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_05.Thm_P2M_GlobalTheory_ThetaQuasiRatF_symp_eq_symplOF__fdfbba41f479
 -- name    : P2M_GlobalTheory_ThetaQuasiRatF_symp_eq_symplOF__fdfbba41f479
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T07:45:49.228943+00:00
 -- url     : https://prove2.me/theorems/94059128-254e-523f-b353-b7a8cbfc8dbd

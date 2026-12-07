@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b5.hex_e9.Def_MultiServerAppt_sysMat
 -- name    : MultiServerAppt_sysMat
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:58:53.122363+00:00
 -- url     : https://prove2.me/theorems/b5e9d66f-a005-4a8d-87e5-4cfd8412cbd7
 -- title:

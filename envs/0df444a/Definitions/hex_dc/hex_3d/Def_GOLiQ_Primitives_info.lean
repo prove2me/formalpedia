@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_dc.hex_3d.Def_GOLiQ_Primitives_info
 -- name    : GOLiQ_Primitives_info
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:51:09.589731+00:00
 -- url     : https://prove2.me/theorems/dc3d02c9-0787-4b20-85f7-ad6c49b50fd0
 -- title:

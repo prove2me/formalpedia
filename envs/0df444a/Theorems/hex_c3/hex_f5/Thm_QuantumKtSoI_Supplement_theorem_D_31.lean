@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c3.hex_f5.Thm_QuantumKtSoI_Supplement_theorem_D_31
 -- name    : QuantumKtSoI.Supplement.theorem_D_31
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-22T04:51:53.388647+00:00
 -- url     : https://prove2.me/theorems/c3f57ea4-ae42-4d83-9e9d-e6181ad4fec8
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7c.hex_88.Def_GuoZhaoADRC_maxOver
 -- name    : GuoZhaoADRC_maxOver
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:36:52.749474+00:00
 -- url     : https://prove2.me/theorems/7c88eafa-2667-4117-a64e-5c5a0ce50ce9
 -- title:

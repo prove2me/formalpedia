@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_39.Thm_PositivityTheory_FTA_ZFC_chr_ker
 -- name    : PositivityTheory.FTA.ZFC.chr_ker
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:29:15.084654+00:00
 -- url     : https://prove2.me/theorems/c9398264-eb0c-5e23-9fa0-c1c97b18876b

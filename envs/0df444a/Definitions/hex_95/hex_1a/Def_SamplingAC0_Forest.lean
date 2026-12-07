@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_95.hex_1a.Def_SamplingAC0_Forest
 -- name    : SamplingAC0_Forest
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:44:50.702427+00:00
 -- url     : https://prove2.me/theorems/951aee8e-ec84-4ec4-b235-5fec17276be1
 -- title:

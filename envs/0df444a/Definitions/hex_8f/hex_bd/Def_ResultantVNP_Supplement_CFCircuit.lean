@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8f.hex_bd.Def_ResultantVNP_Supplement_CFCircuit
 -- name    : ResultantVNP_Supplement_CFCircuit
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:56:11.203143+00:00
 -- url     : https://prove2.me/theorems/8fbd138f-a508-4cae-bc8b-5fd9bc6950f3
 -- title:

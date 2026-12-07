@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fa.hex_01.Thm_RBMSensitivity_proposition_7_3
 -- name    : RBMSensitivity.proposition_7_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:40:20.728988+00:00
 -- url     : https://prove2.me/theorems/fa0120b1-1e0c-4cbf-a2bf-6c8b3538affc
 -- title:

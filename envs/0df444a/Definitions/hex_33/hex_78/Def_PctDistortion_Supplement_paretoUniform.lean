@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_33.hex_78.Def_PctDistortion_Supplement_paretoUniform
 -- name    : PctDistortion_Supplement_paretoUniform
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:28:39.581481+00:00
 -- url     : https://prove2.me/theorems/33789e13-07a0-477e-ae83-1a74fd21b397
 -- title:

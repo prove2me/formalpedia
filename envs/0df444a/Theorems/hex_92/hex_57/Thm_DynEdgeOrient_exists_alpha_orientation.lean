@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_92.hex_57.Thm_DynEdgeOrient_exists_alpha_orientation
 -- name    : DynEdgeOrient.exists_alpha_orientation
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:36:50.511433+00:00
 -- url     : https://prove2.me/theorems/92576268-2743-4db1-872d-35d1b40b5e77
 -- title:

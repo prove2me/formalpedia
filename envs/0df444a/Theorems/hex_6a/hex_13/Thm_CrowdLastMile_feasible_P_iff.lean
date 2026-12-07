@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6a.hex_13.Thm_CrowdLastMile_feasible_P_iff
 -- name    : CrowdLastMile.feasible_P_iff
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T20:24:29.073012+00:00
 -- url     : https://prove2.me/theorems/6a13ebd2-aac5-47e3-ad8b-e16c365d4ecf
 -- title:

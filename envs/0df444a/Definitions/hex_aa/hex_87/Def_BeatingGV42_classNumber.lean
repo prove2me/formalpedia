@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_aa.hex_87.Def_BeatingGV42_classNumber
 -- name    : BeatingGV42_classNumber
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:31:48.246662+00:00
 -- url     : https://prove2.me/theorems/aa8778c8-e40d-4855-8116-73e04c8cea18
 -- title:

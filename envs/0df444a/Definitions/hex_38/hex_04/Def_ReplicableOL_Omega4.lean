@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_38.hex_04.Def_ReplicableOL_Omega4
 -- name    : ReplicableOL_Omega4
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:46:44.149495+00:00
 -- url     : https://prove2.me/theorems/3804308d-88b4-4d6f-b033-fddc033b737f
 -- title:

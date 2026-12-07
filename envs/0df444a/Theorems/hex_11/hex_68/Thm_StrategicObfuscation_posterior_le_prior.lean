@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_11.hex_68.Thm_StrategicObfuscation_posterior_le_prior
 -- name    : StrategicObfuscation.posterior_le_prior
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:52:10.447048+00:00
 -- url     : https://prove2.me/theorems/1168d627-f777-4186-a0ab-6ffc07749120
 -- title:

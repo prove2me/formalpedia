@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8e.hex_e6.Def_AvgPHETH_SigmaPO
 -- name    : AvgPHETH_SigmaPO
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:30:55.524027+00:00
 -- url     : https://prove2.me/theorems/8ee6a64f-c433-437e-8faa-8b28329cb5da
 -- title:

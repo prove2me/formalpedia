@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ba.hex_e5.Thm_DSICCompComp_lemma_3_3
 -- name    : DSICCompComp.lemma_3_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T13:31:20.999515+00:00
 -- url     : https://prove2.me/theorems/bae5ebf8-4604-47ed-92a7-3124a1ff437d
 -- title:

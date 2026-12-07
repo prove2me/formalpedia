@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_74.hex_72.Thm_BewleyGE_theorem_1
 -- name    : BewleyGE.theorem_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:35:22.644818+00:00
 -- url     : https://prove2.me/theorems/7472a2fa-51a4-47ac-b5e3-ce7bb2726110
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_10.hex_40.Thm_DNNProj_proposition_3
 -- name    : DNNProj.proposition_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:15:31.532011+00:00
 -- url     : https://prove2.me/theorems/10403a19-082b-4772-9318-7dc299f88c16
 -- title:

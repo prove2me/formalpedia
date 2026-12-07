@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e8.hex_1d.Def_BauerleRiederMDP_PartialObs_powObj
 -- name    : BauerleRiederMDP_PartialObs_powObj
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T07:02:05.88837+00:00
 -- url     : https://prove2.me/theorems/e81dfbc6-1ce6-424a-82d2-d35dcee29dce
 -- title:

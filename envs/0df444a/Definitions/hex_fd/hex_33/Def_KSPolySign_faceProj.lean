@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fd.hex_33.Def_KSPolySign_faceProj
 -- name    : KSPolySign_faceProj
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T22:31:18.034595+00:00
 -- url     : https://prove2.me/theorems/fd33e335-aaf9-446b-bcd4-e102080a5d32
 -- title:

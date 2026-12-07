@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_39.hex_cb.Thm_GaussDiffSVP_lemma_9_2
 -- name    : GaussDiffSVP.lemma_9_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:59:29.860527+00:00
 -- url     : https://prove2.me/theorems/39cb29d6-fa0f-4ac2-abe1-e5ea9847585a
 -- title:

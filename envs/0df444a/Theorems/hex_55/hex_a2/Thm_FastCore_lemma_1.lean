@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_55.hex_a2.Thm_FastCore_lemma_1
 -- name    : FastCore.lemma_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:31:25.728312+00:00
 -- url     : https://prove2.me/theorems/55a2fff4-e06b-4171-a6d9-392681c112e3
 -- title:

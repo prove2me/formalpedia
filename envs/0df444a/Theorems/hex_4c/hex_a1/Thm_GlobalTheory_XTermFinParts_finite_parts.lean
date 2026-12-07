@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_a1.Thm_GlobalTheory_XTermFinParts_finite_parts
 -- name    : GlobalTheory.XTermFinParts.finite_parts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:49:01.437834+00:00
 -- url     : https://prove2.me/theorems/4ca1d388-f029-58d6-bc65-8d6e610deab3

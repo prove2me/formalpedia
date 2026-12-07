@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_89.hex_ef.Def_EuclidDiamStream_hamBall
 -- name    : EuclidDiamStream_hamBall
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:56:15.207222+00:00
 -- url     : https://prove2.me/theorems/89ef07c6-4430-45ae-97d2-639060858468
 -- title:

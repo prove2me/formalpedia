@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_01.hex_00.Thm_ConstDepthUnitary_gammaHat_sub_gammaTilde_le
 -- name    : ConstDepthUnitary.gammaHat_sub_gammaTilde_le
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:49:56.251663+00:00
 -- url     : https://prove2.me/theorems/01000211-3a1f-46ef-abb5-af1c50719618
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_73.hex_93.Thm_AvgPHETH_Supplement_theorem_8_5
 -- name    : AvgPHETH.Supplement.theorem_8_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-22T05:04:38.635818+00:00
 -- url     : https://prove2.me/theorems/73931f82-491a-4d82-b529-3f668b21dfad
 -- title:

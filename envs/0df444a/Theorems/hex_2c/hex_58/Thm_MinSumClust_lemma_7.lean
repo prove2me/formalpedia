@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2c.hex_58.Thm_MinSumClust_lemma_7
 -- name    : MinSumClust.lemma_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:49:29.4305+00:00
 -- url     : https://prove2.me/theorems/2c583c70-b478-4295-b53d-0033f8f3acdb
 -- title:

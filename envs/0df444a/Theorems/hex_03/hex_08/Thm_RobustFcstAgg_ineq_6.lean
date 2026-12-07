@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_03.hex_08.Thm_RobustFcstAgg_ineq_6
 -- name    : RobustFcstAgg.ineq_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:59:18.380648+00:00
 -- url     : https://prove2.me/theorems/0308c7ae-2ecc-4a72-a4cf-8fa049f7b009
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3f.hex_7e.Def_DoublingMST_IsApproxMST
 -- name    : DoublingMST_IsApproxMST
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:32:51.402359+00:00
 -- url     : https://prove2.me/theorems/3f7ec81c-2115-42d8-afd1-a3067154def0
 -- title:

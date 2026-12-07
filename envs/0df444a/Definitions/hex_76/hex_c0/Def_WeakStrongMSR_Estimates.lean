@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_76.hex_c0.Def_WeakStrongMSR_Estimates
 -- name    : WeakStrongMSR_Estimates
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T08:26:32.899296+00:00
 -- url     : https://prove2.me/theorems/76c05dad-1732-40c0-91c8-75d1ae16fd8a
 -- title:

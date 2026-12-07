@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3e.hex_22.Def_SmoothedNash_runTime
 -- name    : SmoothedNash_runTime
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:47:31.323853+00:00
 -- url     : https://prove2.me/theorems/3e22e421-85e9-452b-92c2-bab815565a86
 -- title:

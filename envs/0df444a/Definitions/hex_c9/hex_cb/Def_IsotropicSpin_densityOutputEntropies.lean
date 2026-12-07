@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c9.hex_cb.Def_IsotropicSpin_densityOutputEntropies
 -- name    : IsotropicSpin_densityOutputEntropies
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T04:24:25.007355+00:00
 -- url     : https://prove2.me/theorems/c9cb9d38-31a5-4678-b8b2-e2a43fb06b04
 -- title:

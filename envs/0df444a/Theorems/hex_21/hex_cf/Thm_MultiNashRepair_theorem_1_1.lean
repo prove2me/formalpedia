@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_21.hex_cf.Thm_MultiNashRepair_theorem_1_1
 -- name    : MultiNashRepair.theorem_1_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T22:30:45.239193+00:00
 -- url     : https://prove2.me/theorems/21cfa844-f170-42d9-bbb3-1e4b358ac043
 -- title:

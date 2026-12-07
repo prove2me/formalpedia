@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_e6.Thm_PositivityTheory_RgGu_SRC_SrMult_irrAdm
 -- name    : PositivityTheory.RgGu.SRC.SrMult.irrAdm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T23:13:00.213888+00:00
 -- url     : https://prove2.me/theorems/a1e6c7ff-5080-57d1-a764-666bfc4ffbcb

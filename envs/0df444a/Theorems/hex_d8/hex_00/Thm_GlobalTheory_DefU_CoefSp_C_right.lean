@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_00.Thm_GlobalTheory_DefU_CoefSp_C_right
 -- name    : GlobalTheory.DefU.CoefSp.C_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:27:36.257592+00:00
 -- url     : https://prove2.me/theorems/d800c879-50cc-5427-a2e7-7d103066cd17

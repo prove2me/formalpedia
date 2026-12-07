@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_95.hex_2a.Def_IPMJumpLB_IsEtaIterate
 -- name    : IPMJumpLB_IsEtaIterate
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:31:13.02538+00:00
 -- url     : https://prove2.me/theorems/952aa1ce-f4f5-4c61-862c-639820821fc8
 -- title:

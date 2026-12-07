@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_55.hex_9f.Def_GrothendieckLB_Supplement_LimitingScheme
 -- name    : GrothendieckLB_Supplement_LimitingScheme
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T14:36:32.791382+00:00
 -- url     : https://prove2.me/theorems/559fb70b-c078-4c10-9e8c-6fdf4e97f78f
 -- title:

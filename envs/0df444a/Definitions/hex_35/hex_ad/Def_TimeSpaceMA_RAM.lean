@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_35.hex_ad.Def_TimeSpaceMA_RAM
 -- name    : TimeSpaceMA_RAM
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:56:10.514915+00:00
 -- url     : https://prove2.me/theorems/35addda2-e578-4337-9330-aa7b2df5e828
 -- title:

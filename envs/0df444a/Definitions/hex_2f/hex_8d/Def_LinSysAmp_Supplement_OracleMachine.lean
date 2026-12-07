@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2f.hex_8d.Def_LinSysAmp_Supplement_OracleMachine
 -- name    : LinSysAmp_Supplement_OracleMachine
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:46:43.579076+00:00
 -- url     : https://prove2.me/theorems/2f8d0efa-74ab-41e3-a91f-56bd24b5d12e
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_ea.Thm_RoughSurfaceScattering_upper_lp_trace_rep
 -- name    : RoughSurfaceScattering.upper_lp_trace_rep
--- status  : Open
+-- status  : Proved
 -- author  : @もち
 -- created : 2026-12-04T00:37:08.635492+00:00
 -- url     : https://prove2.me/theorems/72ea1f2f-78da-5e3f-ab93-73ca94c86755

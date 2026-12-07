@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0b.hex_bc.Def_TZLevelsADO_Supplement_RunsPSP
 -- name    : TZLevelsADO_Supplement_RunsPSP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:19:12.680202+00:00
 -- url     : https://prove2.me/theorems/0bbcc825-88e7-4679-bf34-2986bc2a8e80
 -- title:

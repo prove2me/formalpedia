@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b3.hex_55.Def_GeomDRSub_Supplement_betaStar
 -- name    : GeomDRSub_Supplement_betaStar
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T18:51:59.367427+00:00
 -- url     : https://prove2.me/theorems/b355ccbb-9e43-426a-a802-dd0fde1ac9b8
 -- title:

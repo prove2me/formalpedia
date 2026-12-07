@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f2.hex_84.Thm_NondualOpt_Supplement_theorem_34
 -- name    : NondualOpt.Supplement.theorem_34
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:16:55.28929+00:00
 -- url     : https://prove2.me/theorems/f284cc7b-98ad-4667-a52f-0d1da8c97ab2
 -- title:

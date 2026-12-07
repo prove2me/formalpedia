@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_af.Thm_GlobalTheory_UnitaryToGl_tor_X
 -- name    : GlobalTheory.UnitaryToGl.tor_X
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:20:33.771886+00:00
 -- url     : https://prove2.me/theorems/12af489a-75e3-52b5-99b2-476d04c9c6d9

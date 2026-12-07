@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_38.Thm_GlobalTheory_OEStable_inv
 -- name    : GlobalTheory.OEStable.inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:42:58.656247+00:00
 -- url     : https://prove2.me/theorems/dc38c482-8866-5bd1-9ef8-56bbe73b7d0e

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_12.hex_e9.Thm_BindingEntChannels_protocol_output_eq_filter
 -- name    : BindingEntChannels.protocol_output_eq_filter
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:40:42.642512+00:00
 -- url     : https://prove2.me/theorems/12e90e3a-8ac7-49b0-8671-3aa70efbc27f
 -- title:

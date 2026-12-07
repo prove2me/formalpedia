@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f2.hex_40.Def_BenignDegen_Geometry
 -- name    : BenignDegen_Geometry
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:54:47.602548+00:00
 -- url     : https://prove2.me/theorems/f2404483-59f0-43f3-8e00-00c6081e960f
 -- title:

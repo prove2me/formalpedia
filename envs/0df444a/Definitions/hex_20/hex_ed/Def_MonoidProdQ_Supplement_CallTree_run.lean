@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_20.hex_ed.Def_MonoidProdQ_Supplement_CallTree_run
 -- name    : MonoidProdQ_Supplement_CallTree_run
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T11:07:22.177203+00:00
 -- url     : https://prove2.me/theorems/20ed55b9-d187-4929-95ac-c4599a1a4826
 -- title:

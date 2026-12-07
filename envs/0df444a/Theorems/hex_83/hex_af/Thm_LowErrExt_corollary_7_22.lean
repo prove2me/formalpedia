@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_83.hex_af.Thm_LowErrExt_corollary_7_22
 -- name    : LowErrExt.corollary_7_22
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:53:35.365203+00:00
 -- url     : https://prove2.me/theorems/83afc227-407e-4cad-902f-0bb87f455876
 -- title:

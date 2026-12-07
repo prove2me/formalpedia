@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ce.hex_d0.Def_ConeL2G_properColorings
 -- name    : ConeL2G_properColorings
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:39:40.184963+00:00
 -- url     : https://prove2.me/theorems/ced00430-46b6-4b63-ac99-8bd732e8b216
 -- title:

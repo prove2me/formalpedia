@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fb.hex_e7.Def_BlockSSM_Tracker_wordRes
 -- name    : BlockSSM_Tracker_wordRes
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:23:23.714808+00:00
 -- url     : https://prove2.me/theorems/fbe7306c-8ea0-4a96-b21c-18cce93b30cf
 -- title:

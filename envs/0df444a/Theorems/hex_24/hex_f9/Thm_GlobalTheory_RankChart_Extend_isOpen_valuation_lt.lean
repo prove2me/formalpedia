@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_f9.Thm_GlobalTheory_RankChart_Extend_isOpen_valuation_lt
 -- name    : GlobalTheory.RankChart.Extend.isOpen_valuation_lt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:55:34.973373+00:00
 -- url     : https://prove2.me/theorems/24f97c78-419a-5a98-aef6-0ba0f268a83e

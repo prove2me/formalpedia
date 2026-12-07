@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bd.hex_9d.Def_AvgPHETH_Supplement_Formula_IsCritical
 -- name    : AvgPHETH_Supplement_Formula_IsCritical
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-22T04:30:10.682544+00:00
 -- url     : https://prove2.me/theorems/bd9dfc0c-c1c1-42e5-8882-0c6ca6e3dee1
 -- title:

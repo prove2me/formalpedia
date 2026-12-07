@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_c9.Thm_PositivityTheory_AdelicQuotientData_LogBallEstimates_neg_log_le
 -- name    : PositivityTheory.AdelicQuotientData.LogBallEstimates.neg_log_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:34:06.250201+00:00
 -- url     : https://prove2.me/theorems/19c9dab9-766a-5cac-969a-b3da8e1b6552

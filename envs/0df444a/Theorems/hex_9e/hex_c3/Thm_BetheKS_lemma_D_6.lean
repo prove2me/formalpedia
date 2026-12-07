@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9e.hex_c3.Thm_BetheKS_lemma_D_6
 -- name    : BetheKS.lemma_D_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:37:27.299468+00:00
 -- url     : https://prove2.me/theorems/9ec320d5-6b9a-46d2-b3d6-a3b94adbf48d
 -- title:

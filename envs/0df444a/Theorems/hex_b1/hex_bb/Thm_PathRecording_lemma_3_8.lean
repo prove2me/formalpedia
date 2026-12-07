@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b1.hex_bb.Thm_PathRecording_lemma_3_8
 -- name    : PathRecording.lemma_3_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T08:03:45.506383+00:00
 -- url     : https://prove2.me/theorems/b1bb5a44-fb12-47f6-832d-7855d33d9e71
 -- title:

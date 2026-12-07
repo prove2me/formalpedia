@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_cc.Thm_GlobalTheory_Mem_FieldsEx_exists_base_fieldsOK
 -- name    : GlobalTheory.Mem.FieldsEx.exists_base_fieldsOK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:38:57.512374+00:00
 -- url     : https://prove2.me/theorems/faccf89e-c8f9-50ca-aa51-bfded6475bbc

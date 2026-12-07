@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_85.hex_64.Thm_QLocalCert_theorem_29
 -- name    : QLocalCert.theorem_29
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:42:47.8409+00:00
 -- url     : https://prove2.me/theorems/8564f9bc-6abb-4b38-969d-7bfab6706d9d
 -- title:

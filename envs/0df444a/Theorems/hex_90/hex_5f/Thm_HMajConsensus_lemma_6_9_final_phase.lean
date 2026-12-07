@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_90.hex_5f.Thm_HMajConsensus_lemma_6_9_final_phase
 -- name    : HMajConsensus.lemma_6_9_final_phase
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:14:50.165191+00:00
 -- url     : https://prove2.me/theorems/905fd1a8-c3f5-472b-92fc-ff7fa60a14a6
 -- title:

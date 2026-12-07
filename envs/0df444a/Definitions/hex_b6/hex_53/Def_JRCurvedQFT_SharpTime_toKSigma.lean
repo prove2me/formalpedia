@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b6.hex_53.Def_JRCurvedQFT_SharpTime_toKSigma
 -- name    : JRCurvedQFT_SharpTime_toKSigma
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T18:35:43.419206+00:00
 -- url     : https://prove2.me/theorems/b653624d-4718-42db-ba5d-e39829c9ef54
 -- title:

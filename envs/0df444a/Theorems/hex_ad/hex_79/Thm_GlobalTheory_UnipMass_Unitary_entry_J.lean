@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_79.Thm_GlobalTheory_UnipMass_Unitary_entry_J
 -- name    : GlobalTheory.UnipMass.Unitary.entry_J
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:17:43.773106+00:00
 -- url     : https://prove2.me/theorems/ad79a4fc-0cf7-59c2-b321-3b95c0b1ef89

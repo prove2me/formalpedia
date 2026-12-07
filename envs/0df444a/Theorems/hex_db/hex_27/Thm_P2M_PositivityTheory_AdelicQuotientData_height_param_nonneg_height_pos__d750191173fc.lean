@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_27.Thm_P2M_PositivityTheory_AdelicQuotientData_height_param_nonneg_height_pos__d750191173fc
 -- name    : P2M_PositivityTheory_AdelicQuotientData_height_param_nonneg_height_pos__d750191173fc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:24:00.038263+00:00
 -- url     : https://prove2.me/theorems/db270faf-4b6d-58d0-8bdf-51c158071481

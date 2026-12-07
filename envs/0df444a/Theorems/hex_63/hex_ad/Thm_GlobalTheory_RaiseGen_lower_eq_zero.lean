@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_ad.Thm_GlobalTheory_RaiseGen_lower_eq_zero
 -- name    : GlobalTheory.RaiseGen.lower_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:53:44.139488+00:00
 -- url     : https://prove2.me/theorems/63adc067-479e-51a1-be6a-52dcd9e67d85

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_04.hex_1a.Def_ConstrSOSP_Circuit
 -- name    : ConstrSOSP_Circuit
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:58:21.195322+00:00
 -- url     : https://prove2.me/theorems/041aa113-a5e4-42b5-b8d4-6a900f38dd72
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1f.hex_fb.Def_MatroidSensOracle_Gadget
 -- name    : MatroidSensOracle_Gadget
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:49:24.223532+00:00
 -- url     : https://prove2.me/theorems/1ffb4515-1dd7-4113-8f17-9fb27b9c242a
 -- title:

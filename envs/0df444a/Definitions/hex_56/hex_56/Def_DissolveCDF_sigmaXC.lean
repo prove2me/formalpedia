@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_56.hex_56.Def_DissolveCDF_sigmaXC
 -- name    : DissolveCDF_sigmaXC
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:30:52.148296+00:00
 -- url     : https://prove2.me/theorems/5656b2dd-784e-463f-87ad-f73a07d043fa
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_37.hex_94.Def_TwoWayCVQKD_eprCov
 -- name    : TwoWayCVQKD_eprCov
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:44:42.18072+00:00
 -- url     : https://prove2.me/theorems/3794cc8a-b5cb-4c26-817f-f0d07268ce5d
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1f.hex_0c.Def_MaxCompForest_encIndices
 -- name    : MaxCompForest_encIndices
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:36:38.39845+00:00
 -- url     : https://prove2.me/theorems/1f0c6e26-ddee-40f6-af05-7e4812108c01
 -- title:

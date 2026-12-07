@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_a8.Thm_GlobalTheory_LiftAdjointBlock_range_adjoint_le_eigSum
 -- name    : GlobalTheory.LiftAdjointBlock.range_adjoint_le_eigSum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:44:02.78956+00:00
 -- url     : https://prove2.me/theorems/00a8d5fa-f089-5994-a776-7d77a48fc411

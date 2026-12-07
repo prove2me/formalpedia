@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a7.hex_a0.Def_RockafellianRelax_Supplement_expObjective
 -- name    : RockafellianRelax_Supplement_expObjective
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T03:11:14.046854+00:00
 -- url     : https://prove2.me/theorems/a7a04d53-d564-4f0b-a7f6-20a5c6591d16
 -- title:

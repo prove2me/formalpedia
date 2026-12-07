@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9c.hex_87.Def_NashStackelberg_IsMNE
 -- name    : NashStackelberg_IsMNE
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:14:05.97691+00:00
 -- url     : https://prove2.me/theorems/9c874a7f-8fcf-44fe-bf91-8fc6862b610d
 -- title:

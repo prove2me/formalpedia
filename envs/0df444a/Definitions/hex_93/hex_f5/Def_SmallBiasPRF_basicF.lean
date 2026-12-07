@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_93.hex_f5.Def_SmallBiasPRF_basicF
 -- name    : SmallBiasPRF_basicF
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:09:40.146055+00:00
 -- url     : https://prove2.me/theorems/93f5154b-3875-4226-ba02-3b7e912b1a44
 -- title:

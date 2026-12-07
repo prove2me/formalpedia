@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_9f.Thm_GlobalTheory_GlobalModel_exists_global_model
 -- name    : GlobalTheory.GlobalModel.exists_global_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T20:06:56.335147+00:00
 -- url     : https://prove2.me/theorems/669fb881-a293-5174-bdfc-4216bf1d7ede

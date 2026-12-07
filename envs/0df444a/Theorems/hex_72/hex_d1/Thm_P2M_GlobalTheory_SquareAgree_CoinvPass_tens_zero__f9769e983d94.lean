@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_d1.Thm_P2M_GlobalTheory_SquareAgree_CoinvPass_tens_zero__f9769e983d94
 -- name    : P2M_GlobalTheory_SquareAgree_CoinvPass_tens_zero__f9769e983d94
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:26:59.413208+00:00
 -- url     : https://prove2.me/theorems/72d10b9a-7a73-5468-9d50-5d254e753d16

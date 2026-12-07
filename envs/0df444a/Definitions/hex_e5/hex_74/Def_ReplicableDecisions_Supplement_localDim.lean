@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e5.hex_74.Def_ReplicableDecisions_Supplement_localDim
 -- name    : ReplicableDecisions_Supplement_localDim
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:02:41.930569+00:00
 -- url     : https://prove2.me/theorems/e574a710-d8a3-4170-afda-f971a2b6b1c0
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d0.hex_55.Thm_BosonicLearn_Supplement_theorem_4
 -- name    : BosonicLearn.Supplement.theorem_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:01:59.695203+00:00
 -- url     : https://prove2.me/theorems/d0553787-5fc2-4a37-97bd-11ec6c65c5f6
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_21.hex_5c.Def_SingleInteraction_Gadget_Hsim
 -- name    : SingleInteraction_Gadget_Hsim
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:56:22.003007+00:00
 -- url     : https://prove2.me/theorems/215c4a56-22cc-4762-b66c-16bdb730ad3b
 -- title:

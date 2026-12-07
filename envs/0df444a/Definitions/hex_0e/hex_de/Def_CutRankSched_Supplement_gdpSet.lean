@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0e.hex_de.Def_CutRankSched_Supplement_gdpSet
 -- name    : CutRankSched_Supplement_gdpSet
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:45:42.608368+00:00
 -- url     : https://prove2.me/theorems/0ede1266-2767-4e0a-a374-ae41c9ba58c1
 -- title:

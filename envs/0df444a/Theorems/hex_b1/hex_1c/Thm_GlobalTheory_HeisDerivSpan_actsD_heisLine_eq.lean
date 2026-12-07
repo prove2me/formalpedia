@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_1c.Thm_GlobalTheory_HeisDerivSpan_actsD_heisLine_eq
 -- name    : GlobalTheory.HeisDerivSpan.actsD_heisLine_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:46:15.378575+00:00
 -- url     : https://prove2.me/theorems/b11c1e86-b696-5e19-b15c-6b96fc63e479

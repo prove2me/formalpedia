@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_02.hex_09.Def_MultiSelectPandora_thetaSeq
 -- name    : MultiSelectPandora_thetaSeq
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:16:32.000329+00:00
 -- url     : https://prove2.me/theorems/02095e16-c5ab-4a70-8c00-cb924441f652
 -- title:

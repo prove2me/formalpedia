@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9c.hex_87.Def_ParamSDPTraj_opA
 -- name    : ParamSDPTraj_opA
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:12:32.75593+00:00
 -- url     : https://prove2.me/theorems/9c875711-0c16-4319-b7ab-a7962ccc9985
 -- title:

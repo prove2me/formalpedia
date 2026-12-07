@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_86.hex_1f.Def_SmoothBerr_Supplement_grade
 -- name    : SmoothBerr_Supplement_grade
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:54:11.937713+00:00
 -- url     : https://prove2.me/theorems/861f8774-27ae-43b1-8619-59c96f26a42d
 -- title:

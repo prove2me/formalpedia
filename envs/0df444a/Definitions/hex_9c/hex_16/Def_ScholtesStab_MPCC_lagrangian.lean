@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9c.hex_16.Def_ScholtesStab_MPCC_lagrangian
 -- name    : ScholtesStab_MPCC_lagrangian
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:22:16.819917+00:00
 -- url     : https://prove2.me/theorems/9c1648c3-acbe-4dd5-8b07-a100e42510fa
 -- title:

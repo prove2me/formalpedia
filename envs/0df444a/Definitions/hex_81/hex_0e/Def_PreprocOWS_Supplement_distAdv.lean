@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_81.hex_0e.Def_PreprocOWS_Supplement_distAdv
 -- name    : PreprocOWS_Supplement_distAdv
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:08:12.200368+00:00
 -- url     : https://prove2.me/theorems/810e5399-4995-4304-bb8c-c02cae516936
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_38.Thm_GlobalTheory_T_base_frame_of_realization_models
 -- name    : GlobalTheory.T.base_frame_of_realization_models
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T19:04:52.305912+00:00
 -- url     : https://prove2.me/theorems/6f382db8-3ebe-525b-a806-d0e305635caf

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_77.Thm_GlobalTheory_LieVB_exists_isVB
 -- name    : GlobalTheory.LieVB.exists_isVB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:43:05.708492+00:00
 -- url     : https://prove2.me/theorems/2977d685-f948-57cb-b748-5f5486847876

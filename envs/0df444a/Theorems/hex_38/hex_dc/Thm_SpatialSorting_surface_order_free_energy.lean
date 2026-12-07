@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_38.hex_dc.Thm_SpatialSorting_surface_order_free_energy
 -- name    : SpatialSorting.surface_order_free_energy
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:54:14.635857+00:00
 -- url     : https://prove2.me/theorems/38dc7fe0-e409-44dc-a172-9dc0ed0e1e26
 -- title:

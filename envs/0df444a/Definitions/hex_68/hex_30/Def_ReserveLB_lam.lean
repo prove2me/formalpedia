@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_68.hex_30.Def_ReserveLB_lam
 -- name    : ReserveLB_lam
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:31:56.104325+00:00
 -- url     : https://prove2.me/theorems/6830c213-f9f4-4c0c-9d09-c578cde6a159
 -- title:

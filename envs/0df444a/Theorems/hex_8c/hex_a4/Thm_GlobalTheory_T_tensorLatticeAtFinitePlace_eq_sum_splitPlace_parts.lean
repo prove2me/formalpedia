@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_a4.Thm_GlobalTheory_T_tensorLatticeAtFinitePlace_eq_sum_splitPlace_parts
 -- name    : GlobalTheory.T.tensorLatticeAtFinitePlace_eq_sum_splitPlace_parts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T21:08:12.95358+00:00
 -- url     : https://prove2.me/theorems/8ca41d90-c767-5f1f-b5f9-15f8585d9832

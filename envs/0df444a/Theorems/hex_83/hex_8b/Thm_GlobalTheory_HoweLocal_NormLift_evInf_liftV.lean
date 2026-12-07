@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_8b.Thm_GlobalTheory_HoweLocal_NormLift_evInf_liftV
 -- name    : GlobalTheory.HoweLocal.NormLift.evInf_liftV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:39:05.88686+00:00
 -- url     : https://prove2.me/theorems/838b5db5-17b2-5861-ae60-416970d7f531

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c8.hex_15.Thm_PrivRobustStat_lemma_8
 -- name    : PrivRobustStat.lemma_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:50:27.836431+00:00
 -- url     : https://prove2.me/theorems/c815895e-743c-4f5e-a957-07bda4bd7b27
 -- title:

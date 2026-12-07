@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_89.Thm_CompanionTheory_RgGu_SRC_SrMult_irrAdm
 -- name    : CompanionTheory.RgGu.SRC.SrMult.irrAdm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T22:58:33.063479+00:00
 -- url     : https://prove2.me/theorems/5589d00e-e135-5891-8d69-87dc1add2ba7

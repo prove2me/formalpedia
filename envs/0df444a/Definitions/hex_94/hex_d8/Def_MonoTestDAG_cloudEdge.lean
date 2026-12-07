@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_94.hex_d8.Def_MonoTestDAG_cloudEdge
 -- name    : MonoTestDAG_cloudEdge
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:07:54.68714+00:00
 -- url     : https://prove2.me/theorems/94d8516d-1119-4072-a693-517c91fdee67
 -- title:

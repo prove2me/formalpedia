@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c1.hex_6f.Def_MaxCompForest_graphWords
 -- name    : MaxCompForest_graphWords
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:36:26.574966+00:00
 -- url     : https://prove2.me/theorems/c16fd917-d837-49c2-81a9-c9dacb189327
 -- title:

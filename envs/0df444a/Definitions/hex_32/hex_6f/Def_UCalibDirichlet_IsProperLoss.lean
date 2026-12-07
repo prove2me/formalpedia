@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_32.hex_6f.Def_UCalibDirichlet_IsProperLoss
 -- name    : UCalibDirichlet_IsProperLoss
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:24:08.729591+00:00
 -- url     : https://prove2.me/theorems/326f68e4-7fd0-489c-8c92-3601ef1ac3bf
 -- title:

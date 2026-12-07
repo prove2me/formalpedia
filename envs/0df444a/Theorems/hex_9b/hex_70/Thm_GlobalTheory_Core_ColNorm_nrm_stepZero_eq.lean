@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_70.Thm_GlobalTheory_Core_ColNorm_nrm_stepZero_eq
 -- name    : GlobalTheory.Core.ColNorm.nrm_stepZero_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:26:50.476567+00:00
 -- url     : https://prove2.me/theorems/9b702b0e-da9e-5481-8edd-d9fbde4b2c39

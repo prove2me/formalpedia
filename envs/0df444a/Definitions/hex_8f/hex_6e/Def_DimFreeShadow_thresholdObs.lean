@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8f.hex_6e.Def_DimFreeShadow_thresholdObs
 -- name    : DimFreeShadow_thresholdObs
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:01:53.658418+00:00
 -- url     : https://prove2.me/theorems/8f6e4267-fc1c-4610-9a6a-888fc143d7a0
 -- title:

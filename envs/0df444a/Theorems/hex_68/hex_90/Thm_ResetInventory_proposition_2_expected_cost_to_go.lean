@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_68.hex_90.Thm_ResetInventory_proposition_2_expected_cost_to_go
 -- name    : ResetInventory.proposition_2_expected_cost_to_go
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:20:35.962303+00:00
 -- url     : https://prove2.me/theorems/68906f13-40f1-4644-96f8-9eb586905505
 -- title:

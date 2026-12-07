@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fb.hex_73.Def_SybilClinch_eligX
 -- name    : SybilClinch_eligX
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:40:43.426994+00:00
 -- url     : https://prove2.me/theorems/fb73242b-f93c-4d1b-88ca-bc9b05159179
 -- title:

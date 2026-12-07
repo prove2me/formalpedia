@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_43.hex_a8.Def_SelfSelReg_Supplement_ObservableFamily
 -- name    : SelfSelReg_Supplement_ObservableFamily
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-22T05:14:43.781505+00:00
 -- url     : https://prove2.me/theorems/43a8e280-8c85-4ac2-b555-be233dc6bc32
 -- title:

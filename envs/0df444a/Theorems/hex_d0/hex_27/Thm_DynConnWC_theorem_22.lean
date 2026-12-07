@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d0.hex_27.Thm_DynConnWC_theorem_22
 -- name    : DynConnWC.theorem_22
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:39:47.468203+00:00
 -- url     : https://prove2.me/theorems/d0270d4b-4005-449d-94c4-7464429b9ed6
 -- title:

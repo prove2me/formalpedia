@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3d.hex_89.Thm_MalleableSched_theorem_1
 -- name    : MalleableSched.theorem_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:34:53.524751+00:00
 -- url     : https://prove2.me/theorems/3d89163d-9085-41c1-8634-56a9a3a83692
 -- title:

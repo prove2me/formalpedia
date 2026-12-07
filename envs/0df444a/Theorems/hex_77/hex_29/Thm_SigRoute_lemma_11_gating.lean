@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_77.hex_29.Thm_SigRoute_lemma_11_gating
 -- name    : SigRoute.lemma_11_gating
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-12T06:41:47.107197+00:00
 -- url     : https://prove2.me/theorems/7729818f-534e-49c5-90d5-b2922236828d
 -- title:

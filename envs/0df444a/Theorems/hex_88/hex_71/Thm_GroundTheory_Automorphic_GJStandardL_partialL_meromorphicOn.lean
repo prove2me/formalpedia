@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_71.Thm_GroundTheory_Automorphic_GJStandardL_partialL_meromorphicOn
 -- name    : GroundTheory.Automorphic.GJStandardL.partialL_meromorphicOn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T17:49:07.698476+00:00
 -- url     : https://prove2.me/theorems/8871c22e-174c-5927-b963-7bd1bdeb0225

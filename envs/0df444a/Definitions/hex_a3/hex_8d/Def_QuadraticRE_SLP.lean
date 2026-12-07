@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a3.hex_8d.Def_QuadraticRE_SLP
 -- name    : QuadraticRE_SLP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T05:04:25.662125+00:00
 -- url     : https://prove2.me/theorems/a38d02ff-56ec-4ee5-951f-24659ee3a1e4
 -- title:

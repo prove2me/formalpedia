@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_80.Thm_GlobalTheory_ThetaFacW_wStable_sSup
 -- name    : GlobalTheory.ThetaFacW.wStable_sSup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:16:34.456435+00:00
 -- url     : https://prove2.me/theorems/168023c5-0bb7-51a5-9cc5-c805f2237582

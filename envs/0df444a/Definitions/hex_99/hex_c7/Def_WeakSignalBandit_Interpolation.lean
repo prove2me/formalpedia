@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_99.hex_c7.Def_WeakSignalBandit_Interpolation
 -- name    : WeakSignalBandit_Interpolation
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:28:29.946672+00:00
 -- url     : https://prove2.me/theorems/99c7ca47-1cdf-4e1c-9c5a-c208d695cc5b
 -- title:

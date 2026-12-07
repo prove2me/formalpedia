@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_04.hex_b9.Def_OppenheimRelay_RelayCode_relayError
 -- name    : OppenheimRelay_RelayCode_relayError
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:30:59.450072+00:00
 -- url     : https://prove2.me/theorems/04b99653-49b0-46ab-b820-765f5e348923
 -- title:

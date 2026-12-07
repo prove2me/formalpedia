@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_df.hex_1d.Def_RandModSubsetSum_Overhead
 -- name    : RandModSubsetSum_Overhead
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T22:02:11.232206+00:00
 -- url     : https://prove2.me/theorems/df1d4e7f-0c58-405a-9ccd-9b215660b6a0
 -- title:

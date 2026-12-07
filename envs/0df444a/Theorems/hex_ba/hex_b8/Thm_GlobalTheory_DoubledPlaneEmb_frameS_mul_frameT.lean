@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_b8.Thm_GlobalTheory_DoubledPlaneEmb_frameS_mul_frameT
 -- name    : GlobalTheory.DoubledPlaneEmb.frameS_mul_frameT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:31:30.025005+00:00
 -- url     : https://prove2.me/theorems/bab828aa-6289-5853-b73b-78b6c14377f5

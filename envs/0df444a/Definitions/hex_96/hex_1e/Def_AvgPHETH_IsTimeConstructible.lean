@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_96.hex_1e.Def_AvgPHETH_IsTimeConstructible
 -- name    : AvgPHETH_IsTimeConstructible
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:29:41.279572+00:00
 -- url     : https://prove2.me/theorems/961e20c8-60e8-4488-ba5a-3a99e74b9549
 -- title:

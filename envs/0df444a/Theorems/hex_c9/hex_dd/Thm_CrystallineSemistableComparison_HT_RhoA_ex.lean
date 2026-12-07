@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_dd.Thm_CrystallineSemistableComparison_HT_RhoA_ex
 -- name    : CrystallineSemistableComparison.HT.RhoA.ex
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T06:34:40.128479+00:00
 -- url     : https://prove2.me/theorems/c9dd2133-d191-5cf8-b37b-f0bd9b2afa13

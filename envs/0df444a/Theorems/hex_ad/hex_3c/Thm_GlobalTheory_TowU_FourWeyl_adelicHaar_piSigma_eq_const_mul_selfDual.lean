@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_3c.Thm_GlobalTheory_TowU_FourWeyl_adelicHaar_piSigma_eq_const_mul_selfDual
 -- name    : GlobalTheory.TowU.FourWeyl.adelicHaar_piSigma_eq_const_mul_selfDual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:14:44.518148+00:00
 -- url     : https://prove2.me/theorems/ad3cb99a-28b3-5acb-a4a5-905bd7a36eb2

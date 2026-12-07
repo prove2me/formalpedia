@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_cf.Thm_GlobalTheory_HolLowOnce_der_coef
 -- name    : GlobalTheory.HolLowOnce.der_coef
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:41:38.410203+00:00
 -- url     : https://prove2.me/theorems/dacfd9c1-2e8b-55a2-9c8d-d8f368732a76

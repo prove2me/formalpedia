@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9a.hex_49.Def_MatroidOptGame_Supplement_partner
 -- name    : MatroidOptGame_Supplement_partner
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:49:08.922128+00:00
 -- url     : https://prove2.me/theorems/9a4901c5-0cd9-45c9-a859-788469a8e52e
 -- title:

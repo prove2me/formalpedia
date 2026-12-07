@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_70.hex_f4.Def_DynTargetMV_Market_targetPremium
 -- name    : DynTargetMV_Market_targetPremium
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:39:43.40957+00:00
 -- url     : https://prove2.me/theorems/70f468ef-50a8-4747-aaa2-8ebde5d22792
 -- title:

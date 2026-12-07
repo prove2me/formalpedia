@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_83.hex_91.Def_DeltaSLearning_nu
 -- name    : DeltaSLearning_nu
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:07:19.025534+00:00
 -- url     : https://prove2.me/theorems/8391f3a1-606e-4a49-8571-ad6ceabbe468
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_f8.Thm_GlobalTheory_PlaceModelOnto_isSBHalf_smul
 -- name    : GlobalTheory.PlaceModelOnto.isSBHalf_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:50:55.630099+00:00
 -- url     : https://prove2.me/theorems/b0f825f8-ade3-5e34-bd6f-973e14efcec7

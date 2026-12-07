@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_b8.Thm_PositivityTheory_AdelicQuotientData_EuclideanHeightMul_euclid_vecMul_near
 -- name    : PositivityTheory.AdelicQuotientData.EuclideanHeightMul.euclid_vecMul_near
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:29:57.370751+00:00
 -- url     : https://prove2.me/theorems/63b866d6-9436-5f52-a012-85e26de64048

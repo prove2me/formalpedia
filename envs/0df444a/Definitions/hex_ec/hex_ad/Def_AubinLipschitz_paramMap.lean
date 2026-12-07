@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ec.hex_ad.Def_AubinLipschitz_paramMap
 -- name    : AubinLipschitz_paramMap
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:50:29.196784+00:00
 -- url     : https://prove2.me/theorems/ecad27e3-0b09-424b-ae3e-3cbc796c3b99
 -- title:

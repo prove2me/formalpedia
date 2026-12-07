@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e4.hex_57.Def_TwoStageMatch_Instance
 -- name    : TwoStageMatch_Instance
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:30:44.433267+00:00
 -- url     : https://prove2.me/theorems/e4572f71-490d-4986-aa1f-8f6dd8e449ec
 -- title:

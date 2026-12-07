@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_3d.Thm_GlobalTheory_SplitChoose_isUnit_two_of_not_mem
 -- name    : GlobalTheory.SplitChoose.isUnit_two_of_not_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:01:13.233393+00:00
 -- url     : https://prove2.me/theorems/b73d3e2f-6d6b-5586-a651-670630c2a607

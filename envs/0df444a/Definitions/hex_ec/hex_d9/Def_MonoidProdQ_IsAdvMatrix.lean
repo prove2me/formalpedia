@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ec.hex_d9.Def_MonoidProdQ_IsAdvMatrix
 -- name    : MonoidProdQ_IsAdvMatrix
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T04:43:05.436115+00:00
 -- url     : https://prove2.me/theorems/ecd967b3-fb86-47fb-b546-3de22b0c3953
 -- title:

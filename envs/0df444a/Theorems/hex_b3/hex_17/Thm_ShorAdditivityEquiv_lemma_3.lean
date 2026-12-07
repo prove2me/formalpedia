@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b3.hex_17.Thm_ShorAdditivityEquiv_lemma_3
 -- name    : ShorAdditivityEquiv.lemma_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:28:30.285695+00:00
 -- url     : https://prove2.me/theorems/b3173740-b5c7-4adb-b0b3-0dc80f88f52d
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fe.hex_f5.Thm_JRCurvedQFT_Symmetries_theorem_6_2
 -- name    : JRCurvedQFT.Symmetries.theorem_6_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T07:03:00.596298+00:00
 -- url     : https://prove2.me/theorems/fef5d0d3-3b8b-40e7-827d-3b4ddc686940
 -- title:

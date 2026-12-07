@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_95.hex_a9.Thm_RandomLPIPM_theorem_5_1
 -- name    : RandomLPIPM.theorem_5_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:10:09.052608+00:00
 -- url     : https://prove2.me/theorems/95a97250-5983-4cf4-8372-0213cf747e44
 -- title:

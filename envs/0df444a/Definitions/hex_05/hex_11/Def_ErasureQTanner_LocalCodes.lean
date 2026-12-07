@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_05.hex_11.Def_ErasureQTanner_LocalCodes
 -- name    : ErasureQTanner_LocalCodes
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:06:22.764202+00:00
 -- url     : https://prove2.me/theorems/05115826-d4da-4240-ad2f-33c0d910c97e
 -- title:

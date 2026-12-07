@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ec.hex_30.Thm_PrettyGoodShadow_median_bound
 -- name    : PrettyGoodShadow.median_bound
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:32:57.848036+00:00
 -- url     : https://prove2.me/theorems/ec305772-e01a-45a7-be94-b94ffd41a8f5
 -- title:

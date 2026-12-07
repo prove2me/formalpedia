@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a1.hex_e3.Thm_PeriodicEval_not_case_4
 -- name    : PeriodicEval.not_case_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:07:57.16727+00:00
 -- url     : https://prove2.me/theorems/a1e3926a-61b1-478d-a1f6-9c860a6c12fa
 -- title:

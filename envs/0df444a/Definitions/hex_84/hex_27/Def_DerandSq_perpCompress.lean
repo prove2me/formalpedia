@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_84.hex_27.Def_DerandSq_perpCompress
 -- name    : DerandSq_perpCompress
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T05:53:47.214821+00:00
 -- url     : https://prove2.me/theorems/84276f74-8fdf-4c6e-9f54-e02fb9b820fb
 -- title:

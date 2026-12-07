@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_64.hex_00.Def_GibbsCongestion_projDist
 -- name    : GibbsCongestion_projDist
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T12:00:23.764361+00:00
 -- url     : https://prove2.me/theorems/640018a1-dbf2-413b-8cea-6b7a3581a7ff
 -- title:

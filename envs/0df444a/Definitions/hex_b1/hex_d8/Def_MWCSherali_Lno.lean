@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b1.hex_d8.Def_MWCSherali_Lno
 -- name    : MWCSherali_Lno
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:11:06.228194+00:00
 -- url     : https://prove2.me/theorems/b1d8c6aa-a36f-4235-bcb8-770682d5a386
 -- title:

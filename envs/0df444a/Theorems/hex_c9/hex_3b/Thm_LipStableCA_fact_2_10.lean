@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c9.hex_3b.Thm_LipStableCA_fact_2_10
 -- name    : LipStableCA.fact_2_10
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:50:02.7679+00:00
 -- url     : https://prove2.me/theorems/c93b4963-98a9-44d3-b908-12b51d3446ea
 -- title:

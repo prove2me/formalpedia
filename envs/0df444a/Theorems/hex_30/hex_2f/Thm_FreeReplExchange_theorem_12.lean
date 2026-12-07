@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_30.hex_2f.Thm_FreeReplExchange_theorem_12
 -- name    : FreeReplExchange.theorem_12
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:19:25.555202+00:00
 -- url     : https://prove2.me/theorems/302f0b88-75de-4310-bdcb-cb8ea036065e
 -- title:

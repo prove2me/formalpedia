@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_07.Thm_DecrNearAddAPSP_W2_lemma_5_1
 -- name    : DecrNearAddAPSP.W2.lemma_5_1
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-11T06:05:40.257196+00:00
 -- url     : https://prove2.me/theorems/b807fd9f-1dc2-4efc-a703-a6caaf725b87

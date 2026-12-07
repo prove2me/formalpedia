@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ed.hex_41.Thm_RandPurIso_Completion_Supplement_theorem_A_1
 -- name    : RandPurIso.Completion.Supplement.theorem_A_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:58:07.959+00:00
 -- url     : https://prove2.me/theorems/ed4182b1-b9e5-4222-a88f-5bdc8e58f4ad
 -- title:

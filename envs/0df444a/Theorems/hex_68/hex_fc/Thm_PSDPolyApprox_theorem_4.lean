@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_68.hex_fc.Thm_PSDPolyApprox_theorem_4
 -- name    : PSDPolyApprox.theorem_4
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T07:50:45.341546+00:00
 -- url     : https://prove2.me/theorems/68fc09e9-fdd6-43ea-8c0d-f15db69b5c8b
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_45.hex_ca.Thm_AnytimeAdaVR_Supplement_theorem_1
 -- name    : AnytimeAdaVR.Supplement.theorem_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:30:50.480489+00:00
 -- url     : https://prove2.me/theorems/45ca65c0-11f7-43fe-87a6-55a23b413b2e
 -- title:

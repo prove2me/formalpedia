@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d4.hex_43.Def_SelfCorrect3D_Memory_CSSCode
 -- name    : SelfCorrect3D_Memory_CSSCode
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:32:49.782101+00:00
 -- url     : https://prove2.me/theorems/d4438d15-a924-445b-9345-a34053d0c4ac
 -- title:

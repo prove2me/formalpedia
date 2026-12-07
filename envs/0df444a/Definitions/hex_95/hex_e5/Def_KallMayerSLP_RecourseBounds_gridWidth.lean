@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_95.hex_e5.Def_KallMayerSLP_RecourseBounds_gridWidth
 -- name    : KallMayerSLP_RecourseBounds_gridWidth
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:11:47.146687+00:00
 -- url     : https://prove2.me/theorems/95e52acc-635f-452a-b681-ffbeaa780c7a
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_42.hex_42.Def_MaxEntCont_IsFace
 -- name    : MaxEntCont_IsFace
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:17:19.973355+00:00
 -- url     : https://prove2.me/theorems/42421d6d-d472-47df-8693-48f1ef773116
 -- title:

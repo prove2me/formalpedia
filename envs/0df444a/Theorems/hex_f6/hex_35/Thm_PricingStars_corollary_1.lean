@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f6.hex_35.Thm_PricingStars_corollary_1
 -- name    : PricingStars.corollary_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:30:28.698374+00:00
 -- url     : https://prove2.me/theorems/f635cad6-78be-4dce-a751-e7aa48fe76b1
 -- title:

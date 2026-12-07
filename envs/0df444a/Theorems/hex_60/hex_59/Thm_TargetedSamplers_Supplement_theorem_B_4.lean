@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_60.hex_59.Thm_TargetedSamplers_Supplement_theorem_B_4
 -- name    : TargetedSamplers.Supplement.theorem_B_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:17:55.870608+00:00
 -- url     : https://prove2.me/theorems/60591293-e07b-49e4-9b3d-3f27e1325546
 -- title:

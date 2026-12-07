@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_af.hex_cd.Def_RSSubspaceDesign_encField
 -- name    : RSSubspaceDesign_encField
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T22:23:42.550394+00:00
 -- url     : https://prove2.me/theorems/afcd154d-a684-49d1-adc3-35861f9ada04
 -- title:

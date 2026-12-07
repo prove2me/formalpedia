@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_e3.Thm_GlobalTheory_SympPure_hTens_pure
 -- name    : GlobalTheory.SympPure.hTens_pure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:03:06.515657+00:00
 -- url     : https://prove2.me/theorems/efe3726e-614c-507a-85e1-bb4fe9938096

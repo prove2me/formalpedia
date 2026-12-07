@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9c.hex_0b.Def_AbelianCayleyHDX_character
 -- name    : AbelianCayleyHDX_character
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T22:25:32.644414+00:00
 -- url     : https://prove2.me/theorems/9c0b678d-59ab-4aae-8784-9f0523416ccb
 -- title:

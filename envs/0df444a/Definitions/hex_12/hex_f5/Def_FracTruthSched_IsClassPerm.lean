@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_12.hex_f5.Def_FracTruthSched_IsClassPerm
 -- name    : FracTruthSched_IsClassPerm
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:30:11.406869+00:00
 -- url     : https://prove2.me/theorems/12f57dcb-add8-4d9f-9611-4804ae42855c
 -- title:

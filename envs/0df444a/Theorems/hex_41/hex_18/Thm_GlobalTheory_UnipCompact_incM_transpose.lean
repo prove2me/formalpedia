@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_18.Thm_GlobalTheory_UnipCompact_incM_transpose
 -- name    : GlobalTheory.UnipCompact.incM_transpose
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:27:46.146464+00:00
 -- url     : https://prove2.me/theorems/4118cad6-cd1a-5bf8-9e8a-0ceeebc07fc5

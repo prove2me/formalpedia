@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_07.Thm_GlobalTheory_T_conjugateResidue_flagTerms_reindex_symmetricEdge
 -- name    : GlobalTheory.T.conjugateResidue_flagTerms_reindex_symmetricEdge
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:03:59.669707+00:00
 -- url     : https://prove2.me/theorems/5c075a24-aad3-5d0d-b88e-2295c68e8c93

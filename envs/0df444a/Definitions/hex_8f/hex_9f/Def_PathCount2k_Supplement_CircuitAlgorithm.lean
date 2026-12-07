@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8f.hex_9f.Def_PathCount2k_Supplement_CircuitAlgorithm
 -- name    : PathCount2k_Supplement_CircuitAlgorithm
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T13:21:29.292201+00:00
 -- url     : https://prove2.me/theorems/8f9f38fb-fb72-4bf7-a6a8-c58308923e8c
 -- title:

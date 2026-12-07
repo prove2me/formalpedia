@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_02.hex_26.Def_ZeroOneSimplex_IsCoherentPath
 -- name    : ZeroOneSimplex_IsCoherentPath
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:49:52.577909+00:00
 -- url     : https://prove2.me/theorems/02264443-4b7c-4482-b060-f9ea180361b5
 -- title:

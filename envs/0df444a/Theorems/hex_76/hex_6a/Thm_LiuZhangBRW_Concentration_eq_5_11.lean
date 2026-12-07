@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_76.hex_6a.Thm_LiuZhangBRW_Concentration_eq_5_11
 -- name    : LiuZhangBRW.Concentration.eq_5_11
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:20:00.749009+00:00
 -- url     : https://prove2.me/theorems/766a118f-cd33-409f-8053-b11561103d0e
 -- title:

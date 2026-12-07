@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_83.hex_65.Thm_MatrixSpencer_Supplement_theorem_1_5
 -- name    : MatrixSpencer.Supplement.theorem_1_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T19:31:03.44446+00:00
 -- url     : https://prove2.me/theorems/8365cdbd-52e4-43c4-910e-f493a6d5ff47
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_d0.Thm_GlobalTheory_LeviElem_levi_exists
 -- name    : GlobalTheory.LeviElem.levi_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T22:36:56.960008+00:00
 -- url     : https://prove2.me/theorems/40d0a52a-3bbd-523e-bbc2-945d6f4608df

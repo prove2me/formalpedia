@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9d.hex_82.Thm_ConstDepthUnitary_shallow_encoding
 -- name    : ConstDepthUnitary.shallow_encoding
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:46:33.25139+00:00
 -- url     : https://prove2.me/theorems/9d8224a7-5902-4823-9662-5b6644f26a00
 -- title:

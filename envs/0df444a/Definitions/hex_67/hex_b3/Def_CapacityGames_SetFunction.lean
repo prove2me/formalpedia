@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_67.hex_b3.Def_CapacityGames_SetFunction
 -- name    : CapacityGames_SetFunction
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:36:04.743466+00:00
 -- url     : https://prove2.me/theorems/67b394ec-abd1-44a3-9ea9-a14a2832f632
 -- title:

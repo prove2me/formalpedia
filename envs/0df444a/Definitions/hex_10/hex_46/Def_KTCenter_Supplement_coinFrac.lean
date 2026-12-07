@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_10.hex_46.Def_KTCenter_Supplement_coinFrac
 -- name    : KTCenter_Supplement_coinFrac
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:06:37.149918+00:00
 -- url     : https://prove2.me/theorems/1046bf28-ce54-4e92-bd12-488e0f8727fe
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e7.hex_08.Def_PlantedSubgraphLD_restrictTriple
 -- name    : PlantedSubgraphLD_restrictTriple
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:20:38.559239+00:00
 -- url     : https://prove2.me/theorems/e7089458-bcb8-41f7-88da-54a2d6cdc663
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_40.hex_9c.Thm_UnionVolEst_claim_20
 -- name    : UnionVolEst.claim_20
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T08:06:50.135948+00:00
 -- url     : https://prove2.me/theorems/409c5cd0-adfd-4f55-873b-ddcea7b1edde
 -- title:

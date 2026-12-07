@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_d2.Thm_PositivityTheory_AdelicQuotientData_PKEq1_law_memO
 -- name    : PositivityTheory.AdelicQuotientData.PKEq1.law_memO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:31:08.228246+00:00
 -- url     : https://prove2.me/theorems/99d254b1-1f59-5379-8a9b-9ecaf6c3ed98

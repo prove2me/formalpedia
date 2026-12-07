@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_0e.hex_5f.Thm_DynOracleConn_Supplement_theorem_6_1
 -- name    : DynOracleConn.Supplement.theorem_6_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T22:48:27.236093+00:00
 -- url     : https://prove2.me/theorems/0e5f0db8-3de0-4501-b6cf-24fe73ef7bf0
 -- title:

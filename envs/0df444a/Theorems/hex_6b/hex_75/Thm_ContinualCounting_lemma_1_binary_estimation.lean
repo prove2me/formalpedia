@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6b.hex_75.Thm_ContinualCounting_lemma_1_binary_estimation
 -- name    : ContinualCounting.lemma_1_binary_estimation
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:43:37.016025+00:00
 -- url     : https://prove2.me/theorems/6b75345f-c2a6-42dd-9a18-fb251e42a802
 -- title:

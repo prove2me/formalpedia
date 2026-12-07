@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a1.hex_f1.Def_FixpReciprocal_squareCircuit
 -- name    : FixpReciprocal_squareCircuit
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:50:08.337962+00:00
 -- url     : https://prove2.me/theorems/a1f128ff-d39e-4bd6-8dcf-7d8b7b9d428a
 -- title:

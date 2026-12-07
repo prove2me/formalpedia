@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_04.hex_e3.Def_QuantumKtSoI_Supplement_Ha
 -- name    : QuantumKtSoI_Supplement_Ha
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-22T04:24:49.166048+00:00
 -- url     : https://prove2.me/theorems/04e3fe7e-d649-4d90-9bbf-bc3c5d153f7b
 -- title:

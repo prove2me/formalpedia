@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_83.hex_54.Thm_MultiUnitProphet_section_5_4_poisson_limit
 -- name    : MultiUnitProphet.section_5_4_poisson_limit
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:13:35.433982+00:00
 -- url     : https://prove2.me/theorems/8354aae0-0993-4037-a94e-63c1422f428e
 -- title:

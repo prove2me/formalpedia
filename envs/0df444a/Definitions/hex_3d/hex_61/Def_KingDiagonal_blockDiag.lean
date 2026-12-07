@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3d.hex_61.Def_KingDiagonal_blockDiag
 -- name    : KingDiagonal_blockDiag
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T03:14:16.452985+00:00
 -- url     : https://prove2.me/theorems/3d6196dc-fe1d-4b44-b937-b6567d424f41
 -- title:

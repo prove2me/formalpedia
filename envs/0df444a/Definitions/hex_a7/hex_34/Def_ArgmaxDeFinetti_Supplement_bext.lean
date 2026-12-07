@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a7.hex_34.Def_ArgmaxDeFinetti_Supplement_bext
 -- name    : ArgmaxDeFinetti_Supplement_bext
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:40:46.274857+00:00
 -- url     : https://prove2.me/theorems/a7340520-9f78-4cad-ae3c-19f0bce48c8f
 -- title:

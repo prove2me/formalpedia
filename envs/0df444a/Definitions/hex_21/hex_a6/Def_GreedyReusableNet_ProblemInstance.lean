@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_21.hex_a6.Def_GreedyReusableNet_ProblemInstance
 -- name    : GreedyReusableNet_ProblemInstance
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:33:49.846982+00:00
 -- url     : https://prove2.me/theorems/21a6d459-d13e-4f41-92dc-7829bfc59c7a
 -- title:

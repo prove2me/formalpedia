@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5d.hex_c8.Thm_CNFEncComplexity_Supplement_theorem_15
 -- name    : CNFEncComplexity.Supplement.theorem_15
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:36:00.194581+00:00
 -- url     : https://prove2.me/theorems/5dc88763-32fa-4529-9e61-6371da010888
 -- title:

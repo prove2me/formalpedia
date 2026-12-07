@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_04.Thm_GlobalTheory_LogPair_relSnc_of_sameDiv
 -- name    : GlobalTheory.LogPair.relSnc_of_sameDiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:45:53.311254+00:00
 -- url     : https://prove2.me/theorems/8d048356-29bc-5b50-b0bf-07bc16d45cf2

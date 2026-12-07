@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e1.hex_40.Thm_OfflineZeroSumMG_lemma_1
 -- name    : OfflineZeroSumMG.lemma_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:28:54.328365+00:00
 -- url     : https://prove2.me/theorems/e14021d6-86c7-4db8-9231-b7e98a466aab
 -- title:

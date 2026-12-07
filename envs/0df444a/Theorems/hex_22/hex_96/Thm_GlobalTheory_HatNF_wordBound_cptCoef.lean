@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_96.Thm_GlobalTheory_HatNF_wordBound_cptCoef
 -- name    : GlobalTheory.HatNF.wordBound_cptCoef
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:38:23.602726+00:00
 -- url     : https://prove2.me/theorems/2296b9d6-183d-52cc-961d-d5e5592711be

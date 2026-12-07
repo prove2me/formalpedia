@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_50.hex_34.Thm_SilverRateLB_lemma_B_1
 -- name    : SilverRateLB.lemma_B_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:22:58.341276+00:00
 -- url     : https://prove2.me/theorems/5034e2a2-eeaa-4063-889a-d27367faf5e9
 -- title:

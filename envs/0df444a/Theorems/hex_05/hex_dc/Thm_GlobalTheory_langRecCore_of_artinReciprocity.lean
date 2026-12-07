@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_dc.Thm_GlobalTheory_langRecCore_of_artinReciprocity
 -- name    : GlobalTheory.langRecCore_of_artinReciprocity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:23:40.461879+00:00
 -- url     : https://prove2.me/theorems/05dc476b-ed96-5bad-a3cb-fea44d271be6

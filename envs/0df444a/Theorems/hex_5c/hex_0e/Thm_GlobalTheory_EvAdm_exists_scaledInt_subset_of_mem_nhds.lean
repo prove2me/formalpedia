@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_0e.Thm_GlobalTheory_EvAdm_exists_scaledInt_subset_of_mem_nhds
 -- name    : GlobalTheory.EvAdm.exists_scaledInt_subset_of_mem_nhds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:45:35.407424+00:00
 -- url     : https://prove2.me/theorems/5c0e3583-18b5-5e72-8b7f-641573b8f71a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_e0.Thm_GlobalTheory_ArchSchB_CoisoS_decX
 -- name    : GlobalTheory.ArchSchB.CoisoS.decX
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:59:22.258237+00:00
 -- url     : https://prove2.me/theorems/53e011cc-e0ce-541d-9906-755984a14cab

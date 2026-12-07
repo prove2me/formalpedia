@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_02.hex_eb.Def_MonoTestDAG_alg1
 -- name    : MonoTestDAG_alg1
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:10:40.986811+00:00
 -- url     : https://prove2.me/theorems/02eb8185-d162-427d-af35-d12f37124934
 -- title:

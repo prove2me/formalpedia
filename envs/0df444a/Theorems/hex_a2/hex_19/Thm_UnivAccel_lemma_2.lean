@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a2.hex_19.Thm_UnivAccel_lemma_2
 -- name    : UnivAccel.lemma_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:19:44.437726+00:00
 -- url     : https://prove2.me/theorems/a2196397-cded-435e-a3bc-b57a447b0cf1
 -- title:

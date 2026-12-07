@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fc.hex_89.Def_TorchFire_CGS_tagErr
 -- name    : TorchFire_CGS_tagErr
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T08:43:47.373222+00:00
 -- url     : https://prove2.me/theorems/fc89ba25-15df-45c7-b107-e929261fbe10
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e8.hex_b3.Def_BosonicLearn_priorMu
 -- name    : BosonicLearn_priorMu
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:25:14.151811+00:00
 -- url     : https://prove2.me/theorems/e8b30a78-b620-4da8-a59b-3f5857587787
 -- title:

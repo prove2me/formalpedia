@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_f0.Thm_GlobalTheory_WeilAdm_HaarSplit_haar_pure_slice_bounds
 -- name    : GlobalTheory.WeilAdm.HaarSplit.haar_pure_slice_bounds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T22:45:42.29354+00:00
 -- url     : https://prove2.me/theorems/9ef06b6a-6ffa-577e-bedd-a3f610c9c648

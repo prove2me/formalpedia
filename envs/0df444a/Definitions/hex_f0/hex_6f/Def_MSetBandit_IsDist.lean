@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f0.hex_6f.Def_MSetBandit_IsDist
 -- name    : MSetBandit_IsDist
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:38:45.650477+00:00
 -- url     : https://prove2.me/theorems/f06f6487-e914-47e8-8e83-da8d5c07e358
 -- title:

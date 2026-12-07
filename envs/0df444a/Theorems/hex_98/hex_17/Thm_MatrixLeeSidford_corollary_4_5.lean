@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_98.hex_17.Thm_MatrixLeeSidford_corollary_4_5
 -- name    : MatrixLeeSidford.corollary_4_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:36:25.411115+00:00
 -- url     : https://prove2.me/theorems/9817965c-bbf3-4abd-adfb-da90e2aae1c3
 -- title:

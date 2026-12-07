@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b5.hex_19.Thm_SurrogateOps_theorem_16
 -- name    : SurrogateOps.theorem_16
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:50:44.789069+00:00
 -- url     : https://prove2.me/theorems/b5194520-0bb5-4108-a219-4e16419ea56d
 -- title:

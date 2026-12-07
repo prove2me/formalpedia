@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5e.hex_b3.Def_PlanarDFVSKernel_rho
 -- name    : PlanarDFVSKernel_rho
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:34:59.937308+00:00
 -- url     : https://prove2.me/theorems/5eb38dee-def6-4b6d-945c-43cca08a41b5
 -- title:

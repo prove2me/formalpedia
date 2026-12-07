@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a0.hex_36.Def_MulticastPoS_tailCount
 -- name    : MulticastPoS_tailCount
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:40:35.825003+00:00
 -- url     : https://prove2.me/theorems/a0365ac2-1731-44b6-9542-ab9187e0324c
 -- title:

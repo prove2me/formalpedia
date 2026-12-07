@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2a.hex_3e.Def_CombOpt_TutteBerge_Multigraph_shrink
 -- name    : CombOpt_TutteBerge_Multigraph_shrink
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:05:18.173448+00:00
 -- url     : https://prove2.me/theorems/2a3ed925-5f67-4d95-b87f-cfc3f325625a
 -- title:

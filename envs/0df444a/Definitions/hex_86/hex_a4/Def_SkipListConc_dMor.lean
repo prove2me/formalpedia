@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_86.hex_a4.Def_SkipListConc_dMor
 -- name    : SkipListConc_dMor
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:51:30.000458+00:00
 -- url     : https://prove2.me/theorems/86a4bac4-e261-4a7f-ab1f-46e5f76a4395
 -- title:

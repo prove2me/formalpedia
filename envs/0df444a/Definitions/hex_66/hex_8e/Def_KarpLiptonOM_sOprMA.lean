@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_66.hex_8e.Def_KarpLiptonOM_sOprMA
 -- name    : KarpLiptonOM_sOprMA
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:39:59.852568+00:00
 -- url     : https://prove2.me/theorems/668e5919-f3fd-40cb-99ed-888f0dd67656
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fa.hex_4a.Def_IntADSat_Supplement_moment
 -- name    : IntADSat_Supplement_moment
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:42:57.200897+00:00
 -- url     : https://prove2.me/theorems/fa4a423e-09a8-40c9-8d13-5e79898ffca2
 -- title:

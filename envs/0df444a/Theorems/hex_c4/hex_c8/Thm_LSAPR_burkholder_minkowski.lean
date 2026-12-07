@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c4.hex_c8.Thm_LSAPR_burkholder_minkowski
 -- name    : LSAPR.burkholder_minkowski
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:33:16.965421+00:00
 -- url     : https://prove2.me/theorems/c4c8df4b-db0b-4aa7-9eca-5dfaed08053a
 -- title:

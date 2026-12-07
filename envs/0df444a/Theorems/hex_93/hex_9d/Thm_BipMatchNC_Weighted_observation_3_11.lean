@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_9d.Thm_BipMatchNC_Weighted_observation_3_11
 -- name    : BipMatchNC.Weighted.observation_3_11
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T20:15:40.669393+00:00
 -- url     : https://prove2.me/theorems/939d901d-bff9-4c65-a2a6-2e2659c85943

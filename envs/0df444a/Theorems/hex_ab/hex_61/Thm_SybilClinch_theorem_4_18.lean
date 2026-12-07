@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ab.hex_61.Thm_SybilClinch_theorem_4_18
 -- name    : SybilClinch.theorem_4_18
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:44:21.415498+00:00
 -- url     : https://prove2.me/theorems/ab61a60d-c8a5-46b7-a695-bc7405056833
 -- title:

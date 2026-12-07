@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_23.Thm_GlobalTheory_TwoPlanes_mul_vecMulVec_mul
 -- name    : GlobalTheory.TwoPlanes.mul_vecMulVec_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:21:14.045869+00:00
 -- url     : https://prove2.me/theorems/c32335fb-3dfd-5f8c-a247-1c60f535cfa4

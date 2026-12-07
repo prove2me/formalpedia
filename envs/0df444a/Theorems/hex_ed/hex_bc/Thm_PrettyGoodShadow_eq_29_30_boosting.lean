@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ed.hex_bc.Thm_PrettyGoodShadow_eq_29_30_boosting
 -- name    : PrettyGoodShadow.eq_29_30_boosting
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:31:18.75303+00:00
 -- url     : https://prove2.me/theorems/edbcfd8a-1197-4f56-8fff-b8e42fce7881
 -- title:

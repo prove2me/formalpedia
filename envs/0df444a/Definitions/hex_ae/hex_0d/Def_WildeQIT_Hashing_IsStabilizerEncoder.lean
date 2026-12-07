@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ae.hex_0d.Def_WildeQIT_Hashing_IsStabilizerEncoder
 -- name    : WildeQIT_Hashing_IsStabilizerEncoder
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:20:54.227366+00:00
 -- url     : https://prove2.me/theorems/ae0d1977-05a4-42d7-985c-fa7d8cca4d5d
 -- title:

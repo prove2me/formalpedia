@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b4.hex_64.Def_BauerleRiederMDP_LPDuality_gridOp
 -- name    : BauerleRiederMDP_LPDuality_gridOp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:30:06.385318+00:00
 -- url     : https://prove2.me/theorems/b4643256-f53f-412e-a591-a4bae13fb223
 -- title:

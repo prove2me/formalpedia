@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_74.hex_fd.Thm_PlantedIQP_lemma_30
 -- name    : PlantedIQP.lemma_30
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:23:22.754366+00:00
 -- url     : https://prove2.me/theorems/74fdc771-372c-483f-b1e6-b91e9d7fe16f
 -- title:

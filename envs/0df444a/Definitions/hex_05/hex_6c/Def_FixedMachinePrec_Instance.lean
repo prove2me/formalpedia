@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_05.hex_6c.Def_FixedMachinePrec_Instance
 -- name    : FixedMachinePrec_Instance
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:05:09.677608+00:00
 -- url     : https://prove2.me/theorems/056cd36d-d7a9-44d0-b105-66a77b728033
 -- title:

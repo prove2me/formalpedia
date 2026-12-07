@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_64.Thm_GlobalTheory_SchADecomp_exists_sum_pure
 -- name    : GlobalTheory.SchADecomp.exists_sum_pure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:34:28.125255+00:00
 -- url     : https://prove2.me/theorems/8f64a608-5511-554d-bd0e-78314bc83fb8

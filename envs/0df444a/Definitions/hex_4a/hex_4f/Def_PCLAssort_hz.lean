@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4a.hex_4f.Def_PCLAssort_hz
 -- name    : PCLAssort_hz
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:20:52.17741+00:00
 -- url     : https://prove2.me/theorems/4a4f325b-12cd-4df9-85fc-73f6ad13ec4c
 -- title:

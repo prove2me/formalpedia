@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5b.hex_96.Def_RedundancyHT_ValidDescr
 -- name    : RedundancyHT_ValidDescr
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:24:50.259734+00:00
 -- url     : https://prove2.me/theorems/5b96be59-9111-4737-870e-8b930de0f40f
 -- title:

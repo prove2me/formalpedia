@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_33.hex_53.Thm_LosslessQLTC_theorem_3_8
 -- name    : LosslessQLTC.theorem_3_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:20:27.930863+00:00
 -- url     : https://prove2.me/theorems/33531cd5-3269-42a8-b064-3c09ab3bd114
 -- title:

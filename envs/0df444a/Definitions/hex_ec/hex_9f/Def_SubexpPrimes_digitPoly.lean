@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ec.hex_9f.Def_SubexpPrimes_digitPoly
 -- name    : SubexpPrimes_digitPoly
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:58:39.999487+00:00
 -- url     : https://prove2.me/theorems/ec9f2f61-e188-4f01-8c24-ad7f019dc778
 -- title:

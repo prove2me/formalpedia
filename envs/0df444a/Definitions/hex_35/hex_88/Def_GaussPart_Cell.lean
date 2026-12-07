@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_35.hex_88.Def_GaussPart_Cell
 -- name    : GaussPart_Cell
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:27:15.52319+00:00
 -- url     : https://prove2.me/theorems/358899eb-3104-44e8-a6a1-c6df0b0e2c6e
 -- title:

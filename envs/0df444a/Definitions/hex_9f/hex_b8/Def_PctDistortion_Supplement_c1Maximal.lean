@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9f.hex_b8.Def_PctDistortion_Supplement_c1Maximal
 -- name    : PctDistortion_Supplement_c1Maximal
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:29:01.831521+00:00
 -- url     : https://prove2.me/theorems/9fb88233-14d7-4b3e-a444-897e43c1bf88
 -- title:

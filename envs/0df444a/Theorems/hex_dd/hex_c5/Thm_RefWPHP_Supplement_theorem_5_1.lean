@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_dd.hex_c5.Thm_RefWPHP_Supplement_theorem_5_1
 -- name    : RefWPHP.Supplement.theorem_5_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T22:28:57.178959+00:00
 -- url     : https://prove2.me/theorems/ddc57eea-21f9-4944-8e3e-05516c107f60
 -- title:

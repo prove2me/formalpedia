@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_7f.Thm_PositivityTheory_ThKG_Loc_uat_closure
 -- name    : PositivityTheory.ThKG.Loc.uat_closure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:23:37.26906+00:00
 -- url     : https://prove2.me/theorems/b77feb51-79c0-5576-8d60-e9ae329b1efd

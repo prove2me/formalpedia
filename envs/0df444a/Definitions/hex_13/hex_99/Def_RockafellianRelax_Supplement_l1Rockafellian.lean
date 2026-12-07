@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_13.hex_99.Def_RockafellianRelax_Supplement_l1Rockafellian
 -- name    : RockafellianRelax_Supplement_l1Rockafellian
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T03:14:46.817823+00:00
 -- url     : https://prove2.me/theorems/13994a71-ec82-5008-91c4-d73855efede4
 -- title:

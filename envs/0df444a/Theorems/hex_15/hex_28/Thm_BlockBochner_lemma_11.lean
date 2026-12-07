@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_15.hex_28.Thm_BlockBochner_lemma_11
 -- name    : BlockBochner.lemma_11
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:36:28.941216+00:00
 -- url     : https://prove2.me/theorems/15282a4b-2396-4fbb-bec9-d5e6f32defba
 -- title:

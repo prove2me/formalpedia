@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_1c.Thm_GlobalTheory_DepthZeroSer_nontrivial_of_irr
 -- name    : GlobalTheory.DepthZeroSer.nontrivial_of_irr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:30:27.868488+00:00
 -- url     : https://prove2.me/theorems/881c4f67-abb8-56d3-8a65-67f8ec578b34

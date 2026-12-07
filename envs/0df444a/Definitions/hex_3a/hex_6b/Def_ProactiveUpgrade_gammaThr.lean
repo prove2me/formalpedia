@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3a.hex_6b.Def_ProactiveUpgrade_gammaThr
 -- name    : ProactiveUpgrade_gammaThr
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T07:50:48.290975+00:00
 -- url     : https://prove2.me/theorems/3a6b72a0-db2a-49fd-bcb0-405f96ac8bf5
 -- title:

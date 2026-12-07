@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3e.hex_e2.Def_CardinalMatching_ApproxHZProblem
 -- name    : CardinalMatching_ApproxHZProblem
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:27:46.921231+00:00
 -- url     : https://prove2.me/theorems/3ee23337-af1f-4d6c-a11b-d54e5bafb1db
 -- title:

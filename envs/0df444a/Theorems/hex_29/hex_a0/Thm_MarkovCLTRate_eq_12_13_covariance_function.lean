@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_29.hex_a0.Thm_MarkovCLTRate_eq_12_13_covariance_function
 -- name    : MarkovCLTRate.eq_12_13_covariance_function
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:27:48.013996+00:00
 -- url     : https://prove2.me/theorems/29a0152d-fdd0-4cac-aa98-f9e52495537f
 -- title:

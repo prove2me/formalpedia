@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_86.hex_af.Def_EntangledPIR_tensorInstr
 -- name    : EntangledPIR_tensorInstr
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:09:45.960288+00:00
 -- url     : https://prove2.me/theorems/86af9b5d-9eb1-4d2c-af13-f82bcaa69705
 -- title:

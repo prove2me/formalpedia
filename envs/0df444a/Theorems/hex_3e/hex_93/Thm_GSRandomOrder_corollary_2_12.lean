@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3e.hex_93.Thm_GSRandomOrder_corollary_2_12
 -- name    : GSRandomOrder.corollary_2_12
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T17:00:50.975209+00:00
 -- url     : https://prove2.me/theorems/3e935bae-219a-4f2f-9983-e26f8bffb774
 -- title:

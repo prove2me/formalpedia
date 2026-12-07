@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2a.hex_1e.Def_OptGaussTomo_Learns
 -- name    : OptGaussTomo_Learns
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:05:51.882336+00:00
 -- url     : https://prove2.me/theorems/2a1e257b-eb76-4946-aa59-7762afa14433
 -- title:

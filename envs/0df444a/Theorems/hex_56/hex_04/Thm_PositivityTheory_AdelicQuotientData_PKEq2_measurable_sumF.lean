@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_04.Thm_PositivityTheory_AdelicQuotientData_PKEq2_measurable_sumF
 -- name    : PositivityTheory.AdelicQuotientData.PKEq2.measurable_sumF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:29:26.525296+00:00
 -- url     : https://prove2.me/theorems/56042596-5db8-5d9b-b78a-c5c153696401

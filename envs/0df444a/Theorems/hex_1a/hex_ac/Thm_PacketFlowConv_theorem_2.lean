@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1a.hex_ac.Thm_PacketFlowConv_theorem_2
 -- name    : PacketFlowConv.theorem_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:27:44.602791+00:00
 -- url     : https://prove2.me/theorems/1aace16b-ed19-4b84-b8dc-02e2c235cc6f
 -- title:

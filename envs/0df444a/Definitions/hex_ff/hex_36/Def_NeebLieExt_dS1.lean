@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ff.hex_36.Def_NeebLieExt_dS1
 -- name    : NeebLieExt_dS1
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:17:25.865998+00:00
 -- url     : https://prove2.me/theorems/ff362814-35f3-4db8-b943-32d0a83356f9
 -- title:

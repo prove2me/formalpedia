@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_23.hex_35.Thm_QuerySampleRev_theorem_21
 -- name    : QuerySampleRev.theorem_21
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:38:20.203673+00:00
 -- url     : https://prove2.me/theorems/233534f6-bc5a-4f57-8113-734aea1b20a9
 -- title:

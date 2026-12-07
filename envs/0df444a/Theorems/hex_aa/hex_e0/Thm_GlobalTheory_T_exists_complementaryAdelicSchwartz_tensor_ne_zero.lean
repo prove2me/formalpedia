@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_e0.Thm_GlobalTheory_T_exists_complementaryAdelicSchwartz_tensor_ne_zero
 -- name    : GlobalTheory.T.exists_complementaryAdelicSchwartz_tensor_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:39:19.244489+00:00
 -- url     : https://prove2.me/theorems/aae0f932-d214-511d-937f-f1e7bbfb6304

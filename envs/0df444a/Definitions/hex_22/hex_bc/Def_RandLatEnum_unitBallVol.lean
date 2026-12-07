@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_22.hex_bc.Def_RandLatEnum_unitBallVol
 -- name    : RandLatEnum_unitBallVol
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:12:51.30773+00:00
 -- url     : https://prove2.me/theorems/22bce043-8322-467f-93b9-75d8eb060528
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_09.Thm_GlobalTheory_ModuAdeleReal_modu_norm_eq_absE_real
 -- name    : GlobalTheory.ModuAdeleReal.modu_norm_eq_absE_real
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:52:36.812181+00:00
 -- url     : https://prove2.me/theorems/3309ab95-f3d4-5f51-b721-8f0a2d53a0f6

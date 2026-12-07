@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7e.hex_62.Def_DHRUniq_Majorizes
 -- name    : DHRUniq_Majorizes
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:32:42.686781+00:00
 -- url     : https://prove2.me/theorems/7e62f242-3c46-49b3-b554-5b683531aee6
 -- title:

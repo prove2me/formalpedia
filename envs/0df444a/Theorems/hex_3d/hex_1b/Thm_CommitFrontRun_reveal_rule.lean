@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3d.hex_1b.Thm_CommitFrontRun_reveal_rule
 -- name    : CommitFrontRun.reveal_rule
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:45:32.212607+00:00
 -- url     : https://prove2.me/theorems/3d1be2be-df3e-45ca-88c1-0b5b217a63c1
 -- title:

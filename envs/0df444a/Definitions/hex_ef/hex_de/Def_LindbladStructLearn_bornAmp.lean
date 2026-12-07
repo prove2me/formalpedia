@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ef.hex_de.Def_LindbladStructLearn_bornAmp
 -- name    : LindbladStructLearn_bornAmp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T21:55:14.101849+00:00
 -- url     : https://prove2.me/theorems/efde8322-6cd8-49b0-90c8-901263210795
 -- title:

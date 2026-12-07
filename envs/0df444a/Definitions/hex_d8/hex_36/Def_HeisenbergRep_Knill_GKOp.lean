@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d8.hex_36.Def_HeisenbergRep_Knill_GKOp
 -- name    : HeisenbergRep_Knill_GKOp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T16:01:09.225218+00:00
 -- url     : https://prove2.me/theorems/d836246a-95a2-47ff-acee-87f76f9c9194
 -- title:

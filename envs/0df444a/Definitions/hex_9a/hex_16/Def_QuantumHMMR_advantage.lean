@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9a.hex_16.Def_QuantumHMMR_advantage
 -- name    : QuantumHMMR_advantage
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:38:22.303405+00:00
 -- url     : https://prove2.me/theorems/9a166f7d-7dbc-4a6b-aa0f-9646a2fc50a8
 -- title:

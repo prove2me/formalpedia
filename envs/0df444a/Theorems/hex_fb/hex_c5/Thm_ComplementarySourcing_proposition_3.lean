@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fb.hex_c5.Thm_ComplementarySourcing_proposition_3
 -- name    : ComplementarySourcing.proposition_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:08:42.262371+00:00
 -- url     : https://prove2.me/theorems/fbc5e35e-c0e0-4d0a-8bbd-21717a0c54bf
 -- title:

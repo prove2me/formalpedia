@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1f.hex_8d.Def_StreamColour_Reduction
 -- name    : StreamColour_Reduction
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:52:03.250616+00:00
 -- url     : https://prove2.me/theorems/1f8d1b1b-dd16-40d4-a315-f91a476e344e
 -- title:

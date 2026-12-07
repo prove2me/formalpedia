@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_10.hex_f8.Thm_GhostPenalty_subproblem_well_posed
 -- name    : GhostPenalty.subproblem_well_posed
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:37:43.757064+00:00
 -- url     : https://prove2.me/theorems/10f835a1-3d96-41dc-b410-788a0533cf44
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_10.hex_cc.Def_TimeSpaceMA_honestTable
 -- name    : TimeSpaceMA_honestTable
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:58:10.634805+00:00
 -- url     : https://prove2.me/theorems/10ccd27d-9d3a-4e37-b888-13deb46c7bd6
 -- title:

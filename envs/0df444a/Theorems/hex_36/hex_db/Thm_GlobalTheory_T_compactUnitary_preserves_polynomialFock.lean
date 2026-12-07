@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_db.Thm_GlobalTheory_T_compactUnitary_preserves_polynomialFock
 -- name    : GlobalTheory.T.compactUnitary_preserves_polynomialFock
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:02:30.48033+00:00
 -- url     : https://prove2.me/theorems/36dbe52d-6418-578b-8636-cb7a06f2f5ad

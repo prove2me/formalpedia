@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_69.hex_9a.Def_PPSLattice_garbRun
 -- name    : PPSLattice_garbRun
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T22:33:35.891391+00:00
 -- url     : https://prove2.me/theorems/699ade04-79c8-4f4e-8501-418d9ed7ec24
 -- title:

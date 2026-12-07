@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_46.hex_29.Thm_GSRandomOrder_lemma_2_11
 -- name    : GSRandomOrder.lemma_2_11
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T17:00:41.249208+00:00
 -- url     : https://prove2.me/theorems/46293ee7-e6fb-4abd-b9cb-5efecac3c823
 -- title:

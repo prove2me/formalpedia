@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_de.hex_fc.Def_DSICCompComp_amAlloc
 -- name    : DSICCompComp_amAlloc
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T13:30:02.131844+00:00
 -- url     : https://prove2.me/theorems/defcb0b4-1eb8-42a9-85ff-b80f612330b6
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_5a.Thm_GlobalTheory_CTLevi_conj_mem
 -- name    : GlobalTheory.CTLevi.conj_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:44:48.004312+00:00
 -- url     : https://prove2.me/theorems/695a6474-d536-5b02-961b-3903e3c23c02

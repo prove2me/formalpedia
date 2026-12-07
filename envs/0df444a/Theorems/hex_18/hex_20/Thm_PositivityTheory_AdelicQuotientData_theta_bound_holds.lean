@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_20.Thm_PositivityTheory_AdelicQuotientData_theta_bound_holds
 -- name    : PositivityTheory.AdelicQuotientData.theta_bound_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:30:37.074638+00:00
 -- url     : https://prove2.me/theorems/1820455b-9106-5012-9464-512bddd18096

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b8.hex_9f.Thm_DynBrooks_theorem_5_7
 -- name    : DynBrooks.theorem_5_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T04:07:54.171581+00:00
 -- url     : https://prove2.me/theorems/b89f057b-9734-49f7-b293-c200d385432e
 -- title:

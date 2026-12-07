@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6f.hex_8b.Def_AgnosticTNS_Supplement_contrComplexity
 -- name    : AgnosticTNS_Supplement_contrComplexity
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:27:41.19919+00:00
 -- url     : https://prove2.me/theorems/6f8bf5eb-2bf8-443c-a403-1442538b99a6
 -- title:

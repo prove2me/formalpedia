@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ac.hex_3f.Def_NKtLB_Supplement_IsPolySampler
 -- name    : NKtLB_Supplement_IsPolySampler
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:35:53.177507+00:00
 -- url     : https://prove2.me/theorems/ac3f30d1-67fa-44bb-bd26-2906ce7c01e5
 -- title:

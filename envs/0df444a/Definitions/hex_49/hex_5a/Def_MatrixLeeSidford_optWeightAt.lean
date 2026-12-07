@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_49.hex_5a.Def_MatrixLeeSidford_optWeightAt
 -- name    : MatrixLeeSidford_optWeightAt
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:34:48.699401+00:00
 -- url     : https://prove2.me/theorems/495a9558-8d43-4f54-9f66-542c9bc7ef66
 -- title:

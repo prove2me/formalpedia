@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_16.hex_5b.Def_WeightedCongestionBR_AlgStep
 -- name    : WeightedCongestionBR_AlgStep
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:19:09.696927+00:00
 -- url     : https://prove2.me/theorems/165bf086-eb90-4ae6-8686-add29f728fc1
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_86.Thm_GlobalTheory_CompanionTheory_PRep_WhitExact_twKer_whitChar_reflect
 -- name    : GlobalTheory.CompanionTheory.PRep.WhitExact.twKer_whitChar_reflect
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:38:40.254908+00:00
 -- url     : https://prove2.me/theorems/de86f5c9-0ce9-561f-b3f9-2e778d470675

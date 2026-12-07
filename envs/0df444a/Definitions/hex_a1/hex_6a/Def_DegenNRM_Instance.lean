@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a1.hex_6a.Def_DegenNRM_Instance
 -- name    : DegenNRM_Instance
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:33:57.869221+00:00
 -- url     : https://prove2.me/theorems/a16a187a-9e6b-4622-bc10-a3416369ab13
 -- title:

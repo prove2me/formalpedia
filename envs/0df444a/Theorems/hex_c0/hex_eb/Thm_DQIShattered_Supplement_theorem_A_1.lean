@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c0.hex_eb.Thm_DQIShattered_Supplement_theorem_A_1
 -- name    : DQIShattered.Supplement.theorem_A_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T04:38:23.756906+00:00
 -- url     : https://prove2.me/theorems/c0eb5ed2-6fac-4b73-8012-0e5f3c6cd01a
 -- title:

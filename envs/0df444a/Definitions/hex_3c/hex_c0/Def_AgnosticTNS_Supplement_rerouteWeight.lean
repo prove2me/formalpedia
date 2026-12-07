@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3c.hex_c0.Def_AgnosticTNS_Supplement_rerouteWeight
 -- name    : AgnosticTNS_Supplement_rerouteWeight
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:34:22.244727+00:00
 -- url     : https://prove2.me/theorems/3cc0575a-87c5-4e83-ac4a-0465906a179d
 -- title:

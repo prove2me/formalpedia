@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_49.hex_79.Thm_OMSRArbitrary_lemma_13
 -- name    : OMSRArbitrary.lemma_13
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:37:07.648614+00:00
 -- url     : https://prove2.me/theorems/4979048b-5cb6-4ee9-89f3-31b5254e6737
 -- title:

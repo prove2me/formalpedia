@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_44.Thm_GlobalTheory_T_localFlipStage_isTensor_placeDepth
 -- name    : GlobalTheory.T.localFlipStage_isTensor_placeDepth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T21:16:23.103305+00:00
 -- url     : https://prove2.me/theorems/75442314-5841-55e2-9f9f-e922c6714c79

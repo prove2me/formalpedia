@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_39.Thm_GlobalTheory_SplitConj_conj_eq_sq
 -- name    : GlobalTheory.SplitConj.conj_eq_sq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:01:21.576098+00:00
 -- url     : https://prove2.me/theorems/0d395a7c-5221-5a98-aaad-cb22e48d5945

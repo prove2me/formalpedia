@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_9f.Thm_GlobalTheory_MuDivides_eq_zero_of_forall_pow_dvd
 -- name    : GlobalTheory.MuDivides.eq_zero_of_forall_pow_dvd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:48:27.423134+00:00
 -- url     : https://prove2.me/theorems/839f4bff-4424-5908-a37d-46622c52c35e

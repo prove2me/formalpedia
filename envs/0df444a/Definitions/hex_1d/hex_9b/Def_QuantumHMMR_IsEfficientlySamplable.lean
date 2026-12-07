@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1d.hex_9b.Def_QuantumHMMR_IsEfficientlySamplable
 -- name    : QuantumHMMR_IsEfficientlySamplable
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:39:04.538521+00:00
 -- url     : https://prove2.me/theorems/1d9b789b-1c3b-472b-8553-634409188675
 -- title:

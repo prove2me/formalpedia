@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ad.hex_85.Def_SurrogateOps_Supplement_VecFunAccNear
 -- name    : SurrogateOps_Supplement_VecFunAccNear
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T00:36:21.806915+00:00
 -- url     : https://prove2.me/theorems/ad85b8fe-8b9b-45c3-927e-9b1235ff8534
 -- title:

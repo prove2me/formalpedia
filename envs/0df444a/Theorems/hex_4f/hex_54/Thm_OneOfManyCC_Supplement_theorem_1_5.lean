@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4f.hex_54.Thm_OneOfManyCC_Supplement_theorem_1_5
 -- name    : OneOfManyCC.Supplement.theorem_1_5
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:21:59.576764+00:00
 -- url     : https://prove2.me/theorems/4f544149-4337-44c6-b690-3c999fe7e152
 -- title:

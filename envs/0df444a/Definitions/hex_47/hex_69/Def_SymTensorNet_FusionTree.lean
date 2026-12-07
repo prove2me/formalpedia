@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_47.hex_69.Def_SymTensorNet_FusionTree
 -- name    : SymTensorNet_FusionTree
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:19:16.631808+00:00
 -- url     : https://prove2.me/theorems/47690218-4543-4c2b-93ed-1b7b68510219
 -- title:

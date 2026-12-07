@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_60.hex_db.Def_PFRelease_Supplement_potMech
 -- name    : PFRelease_Supplement_potMech
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T14:44:12.161785+00:00
 -- url     : https://prove2.me/theorems/60db082a-6679-4dd5-a8c2-8be1a3221360
 -- title:

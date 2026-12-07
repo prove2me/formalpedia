@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bb.hex_0f.Def_GrothendieckLB_pairCorr
 -- name    : GrothendieckLB_pairCorr
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:46:46.196697+00:00
 -- url     : https://prove2.me/theorems/bb0f3686-3f42-44b4-8be8-fcec7164ff97
 -- title:

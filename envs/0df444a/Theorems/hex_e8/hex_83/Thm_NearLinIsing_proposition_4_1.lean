@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e8.hex_83.Thm_NearLinIsing_proposition_4_1
 -- name    : NearLinIsing.proposition_4_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:43:18.643598+00:00
 -- url     : https://prove2.me/theorems/e8836e75-28ed-438a-bb5f-9e80b2fe6d8d
 -- title:

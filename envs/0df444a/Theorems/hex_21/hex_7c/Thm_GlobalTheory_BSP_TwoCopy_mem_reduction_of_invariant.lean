@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_7c.Thm_GlobalTheory_BSP_TwoCopy_mem_reduction_of_invariant
 -- name    : GlobalTheory.BSP.TwoCopy.mem_reduction_of_invariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:44:02.971285+00:00
 -- url     : https://prove2.me/theorems/217cdbb8-1f14-538b-a587-055d93d4235a

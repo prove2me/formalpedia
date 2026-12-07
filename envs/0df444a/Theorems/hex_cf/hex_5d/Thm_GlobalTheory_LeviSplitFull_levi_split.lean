@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_5d.Thm_GlobalTheory_LeviSplitFull_levi_split
 -- name    : GlobalTheory.LeviSplitFull.levi_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:38:53.244719+00:00
 -- url     : https://prove2.me/theorems/cf5d4445-b2f1-5b0f-b619-d57b0bdac410

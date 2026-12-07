@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0b.hex_22.Def_AccelNewtonDinkelbach_Supplement_LinearFractionalProgram
 -- name    : AccelNewtonDinkelbach_Supplement_LinearFractionalProgram
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T00:58:54.130339+00:00
 -- url     : https://prove2.me/theorems/0b22ede7-e6ee-4376-b2ef-efb8f53594e3
 -- title:

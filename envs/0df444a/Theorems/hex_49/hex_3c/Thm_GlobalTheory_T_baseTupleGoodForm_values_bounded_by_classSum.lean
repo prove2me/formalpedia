@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_3c.Thm_GlobalTheory_T_baseTupleGoodForm_values_bounded_by_classSum
 -- name    : GlobalTheory.T.baseTupleGoodForm_values_bounded_by_classSum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T07:43:41.244806+00:00
 -- url     : https://prove2.me/theorems/493c5d5f-0fa1-56d0-831d-ac2d5052505c

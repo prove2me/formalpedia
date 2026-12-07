@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_93.hex_b3.Def_TiltedCvx_exTwo
 -- name    : TiltedCvx_exTwo
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:39:13.694702+00:00
 -- url     : https://prove2.me/theorems/93b31429-d914-425b-b536-a16a513f29d7
 -- title:

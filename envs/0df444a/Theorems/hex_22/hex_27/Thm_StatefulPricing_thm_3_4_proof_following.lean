@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_22.hex_27.Thm_StatefulPricing_thm_3_4_proof_following
 -- name    : StatefulPricing.thm_3_4_proof_following
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T08:26:19.60696+00:00
 -- url     : https://prove2.me/theorems/222794da-23d7-45d9-b388-3d43bf6b730f
 -- title:

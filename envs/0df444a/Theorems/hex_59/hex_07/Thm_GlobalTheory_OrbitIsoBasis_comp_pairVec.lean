@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_07.Thm_GlobalTheory_OrbitIsoBasis_comp_pairVec
 -- name    : GlobalTheory.OrbitIsoBasis.comp_pairVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:50:00.636357+00:00
 -- url     : https://prove2.me/theorems/5907704b-1ee8-5936-af6f-91b0858045ab

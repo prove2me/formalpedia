@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f1.hex_5c.Thm_LowDimMeanEst_lemma_23
 -- name    : LowDimMeanEst.lemma_23
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T04:57:53.274134+00:00
 -- url     : https://prove2.me/theorems/f15c45c8-a7da-43a8-9ba4-6bf9d50068bb
 -- title:

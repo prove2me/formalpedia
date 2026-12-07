@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b2.hex_b8.Def_FirstChoiceDesign_IsPivot
 -- name    : FirstChoiceDesign_IsPivot
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:25:37.864922+00:00
 -- url     : https://prove2.me/theorems/b2b87249-ca51-4735-9254-2eb0c4c1efe2
 -- title:

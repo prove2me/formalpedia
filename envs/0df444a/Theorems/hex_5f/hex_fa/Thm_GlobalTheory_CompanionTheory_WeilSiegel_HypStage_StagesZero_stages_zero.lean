@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_fa.Thm_GlobalTheory_CompanionTheory_WeilSiegel_HypStage_StagesZero_stages_zero
 -- name    : GlobalTheory.CompanionTheory.WeilSiegel.HypStage.StagesZero.stages_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:43:04.102481+00:00
 -- url     : https://prove2.me/theorems/5ffaaea4-7324-539d-899a-9f04fc5f0f11

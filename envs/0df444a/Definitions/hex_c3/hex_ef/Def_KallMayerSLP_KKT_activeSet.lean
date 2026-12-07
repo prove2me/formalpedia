@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c3.hex_ef.Def_KallMayerSLP_KKT_activeSet
 -- name    : KallMayerSLP_KKT_activeSet
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:08:32.934265+00:00
 -- url     : https://prove2.me/theorems/c3ef9672-ba57-4da8-a08c-9a9163d80975
 -- title:

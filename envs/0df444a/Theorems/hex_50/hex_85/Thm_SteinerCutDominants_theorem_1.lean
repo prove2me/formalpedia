@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_50.hex_85.Thm_SteinerCutDominants_theorem_1
 -- name    : SteinerCutDominants.theorem_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:19:25.586235+00:00
 -- url     : https://prove2.me/theorems/50859b89-f74f-45cb-9953-df8d4c3c0865
 -- title:

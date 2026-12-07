@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_11.hex_de.Thm_MMSDelta2_lemma_7_11
 -- name    : MMSDelta2.lemma_7_11
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T17:01:49.783077+00:00
 -- url     : https://prove2.me/theorems/11def5c3-c5f2-4d9f-a257-c4e4891d889b
 -- title:

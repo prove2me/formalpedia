@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a8.hex_ce.Def_LawLocalComp_Supplement_ForwardContract
 -- name    : LawLocalComp_Supplement_ForwardContract
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T14:06:10.929181+00:00
 -- url     : https://prove2.me/theorems/a8ce9abb-19f8-4dc7-aa1e-cf62d1ac31cb
 -- title:

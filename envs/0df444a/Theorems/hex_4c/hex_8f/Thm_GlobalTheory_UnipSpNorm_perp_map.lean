@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_8f.Thm_GlobalTheory_UnipSpNorm_perp_map
 -- name    : GlobalTheory.UnipSpNorm.perp_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:19:55.315245+00:00
 -- url     : https://prove2.me/theorems/4c8f5ee8-4490-5822-a594-3555fc9daee4

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ef.hex_ac.Def_TentNoise_condMeanA
 -- name    : TentNoise_condMeanA
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-12T06:41:43.962232+00:00
 -- url     : https://prove2.me/theorems/efac6849-554e-463d-b3b5-5b119cade743
 -- title:

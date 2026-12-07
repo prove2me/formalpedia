@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f7.hex_64.Thm_BorderD4_Supplement_theorem_7_5
 -- name    : BorderD4.Supplement.theorem_7_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:04:45.600492+00:00
 -- url     : https://prove2.me/theorems/f7647bbc-82e4-44e0-b9cc-6be35ff4a422
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3a.hex_61.Thm_StableVotingDistortion_eq_36
 -- name    : StableVotingDistortion.eq_36
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:04:23.067231+00:00
 -- url     : https://prove2.me/theorems/3a612027-e127-4a3d-9977-c4a7e014fae6
 -- title:

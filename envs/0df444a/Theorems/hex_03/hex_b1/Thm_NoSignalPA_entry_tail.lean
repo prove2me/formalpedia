@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_03.hex_b1.Thm_NoSignalPA_entry_tail
 -- name    : NoSignalPA.entry_tail
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T16:04:54.384449+00:00
 -- url     : https://prove2.me/theorems/03b19c43-2c00-4b3a-ac5a-3f32bc69c103
 -- title:

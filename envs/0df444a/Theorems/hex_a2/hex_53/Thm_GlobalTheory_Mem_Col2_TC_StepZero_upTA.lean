@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_53.Thm_GlobalTheory_Mem_Col2_TC_StepZero_upTA
 -- name    : GlobalTheory.Mem.Col2.TC.StepZero.upTA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:46:11.116842+00:00
 -- url     : https://prove2.me/theorems/a25365b3-61e0-5a74-b830-c56f890bfbea

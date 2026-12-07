@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_dd.Thm_GlobalTheory_OrthHeisPhase_transpose_mulVec_eq_zero
 -- name    : GlobalTheory.OrthHeisPhase.transpose_mulVec_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:53:58.608575+00:00
 -- url     : https://prove2.me/theorems/e1ddb30d-0525-5cdf-9101-bf0f6e8f28d1

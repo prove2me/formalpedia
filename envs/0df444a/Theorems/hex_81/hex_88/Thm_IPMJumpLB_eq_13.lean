@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_81.hex_88.Thm_IPMJumpLB_eq_13
 -- name    : IPMJumpLB.eq_13
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:32:53.025986+00:00
 -- url     : https://prove2.me/theorems/8188948d-66a0-41a3-a66d-09bb73802e44
 -- title:

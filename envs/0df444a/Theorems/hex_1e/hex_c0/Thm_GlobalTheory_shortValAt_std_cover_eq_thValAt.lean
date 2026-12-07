@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_c0.Thm_GlobalTheory_shortValAt_std_cover_eq_thValAt
 -- name    : GlobalTheory.shortValAt_std_cover_eq_thValAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:46:49.42073+00:00
 -- url     : https://prove2.me/theorems/1ec0e53f-8296-5188-84bf-224e7bd163e0

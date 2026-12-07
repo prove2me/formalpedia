@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_92.hex_f1.Thm_DirTeleMC_jumpgreedy_length
 -- name    : DirTeleMC.jumpgreedy_length
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T11:36:44.50831+00:00
 -- url     : https://prove2.me/theorems/92f17fdc-e0e3-48ca-8005-b854c72acf93
 -- title:

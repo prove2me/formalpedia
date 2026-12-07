@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fd.hex_a0.Def_FRouting_Gate
 -- name    : FRouting_Gate
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:08:58.382194+00:00
 -- url     : https://prove2.me/theorems/fda06872-1aa1-4ce1-993a-016d235d0f68
 -- title:

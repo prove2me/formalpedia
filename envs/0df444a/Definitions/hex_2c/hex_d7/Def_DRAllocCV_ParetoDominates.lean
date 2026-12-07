@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2c.hex_d7.Def_DRAllocCV_ParetoDominates
 -- name    : DRAllocCV_ParetoDominates
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:15:00.550985+00:00
 -- url     : https://prove2.me/theorems/2cd7cf87-7cd1-4b68-b437-3644d892e79a
 -- title:

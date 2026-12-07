@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5e.hex_65.Def_OnlineGND_Doubled
 -- name    : OnlineGND_Doubled
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:22:45.228217+00:00
 -- url     : https://prove2.me/theorems/5e6564ba-a666-49db-a75d-35f063248969
 -- title:

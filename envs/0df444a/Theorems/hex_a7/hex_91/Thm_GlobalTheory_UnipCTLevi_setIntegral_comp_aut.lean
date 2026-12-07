@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_91.Thm_GlobalTheory_UnipCTLevi_setIntegral_comp_aut
 -- name    : GlobalTheory.UnipCTLevi.setIntegral_comp_aut
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:20:46.342679+00:00
 -- url     : https://prove2.me/theorems/a79171d8-1c01-57ae-bbd2-0203e3256c4f

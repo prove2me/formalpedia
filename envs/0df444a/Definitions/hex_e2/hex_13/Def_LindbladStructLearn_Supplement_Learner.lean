@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e2.hex_13.Def_LindbladStructLearn_Supplement_Learner
 -- name    : LindbladStructLearn_Supplement_Learner
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:42:13.417017+00:00
 -- url     : https://prove2.me/theorems/e213d34f-c62c-4939-a391-b2d13b50cc5e
 -- title:

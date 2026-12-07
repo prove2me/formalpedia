@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_1f.Thm_GlobalTheory_GalLift_Vec_exists_vecData_five
 -- name    : GlobalTheory.GalLift.Vec.exists_vecData_five
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:34:55.598145+00:00
 -- url     : https://prove2.me/theorems/a21f9afb-ee49-5fe4-bdcd-3b7258f84fec

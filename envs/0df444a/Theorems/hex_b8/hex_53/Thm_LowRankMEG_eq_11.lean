@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b8.hex_53.Thm_LowRankMEG_eq_11
 -- name    : LowRankMEG.eq_11
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:51:31.431056+00:00
 -- url     : https://prove2.me/theorems/b853d2b5-a927-4870-b537-c5d2d79951c4
 -- title:

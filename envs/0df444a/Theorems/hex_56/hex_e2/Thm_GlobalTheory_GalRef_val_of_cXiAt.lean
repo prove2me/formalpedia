@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_e2.Thm_GlobalTheory_GalRef_val_of_cXiAt
 -- name    : GlobalTheory.GalRef.val_of_cXiAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T05:59:08.639182+00:00
 -- url     : https://prove2.me/theorems/56e2428a-3b90-5358-88e6-9f4492461e5d

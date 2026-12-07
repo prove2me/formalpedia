@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_be.hex_e7.Def_GaussTesting_testGf
 -- name    : GaussTesting_testGf
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:59:49.693214+00:00
 -- url     : https://prove2.me/theorems/bee72b98-e822-43cd-a1bb-9bb6d09831f7
 -- title:

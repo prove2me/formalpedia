@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e2.hex_71.Thm_DilatableEntropy_one_le_weight
 -- name    : DilatableEntropy.one_le_weight
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T07:54:04.320221+00:00
 -- url     : https://prove2.me/theorems/e271c2a9-6579-4cb6-b220-c0a32fa41bbc
 -- title:

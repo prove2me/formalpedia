@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ff.hex_6e.Thm_WildeQIT_Recover_theorem_12_2_2
 -- name    : WildeQIT.Recover.theorem_12_2_2
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:20:48.791168+00:00
 -- url     : https://prove2.me/theorems/ff6ef785-0dcf-42b3-be9a-ed21df27ada7
 -- title:

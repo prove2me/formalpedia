@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_0a.Thm_GlobalTheory_FockVacuum_exists_vacuum
 -- name    : GlobalTheory.FockVacuum.exists_vacuum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:19:21.626175+00:00
 -- url     : https://prove2.me/theorems/4d0a34ac-6435-528d-b287-b03ebc039376

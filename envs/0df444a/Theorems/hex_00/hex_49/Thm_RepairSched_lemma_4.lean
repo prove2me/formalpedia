@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_00.hex_49.Thm_RepairSched_lemma_4
 -- name    : RepairSched.lemma_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:51:10.760186+00:00
 -- url     : https://prove2.me/theorems/004961cd-7e36-4c01-afd1-98e40995ac5a
 -- title:

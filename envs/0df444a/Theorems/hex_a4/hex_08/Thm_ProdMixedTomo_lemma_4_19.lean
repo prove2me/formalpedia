@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a4.hex_08.Thm_ProdMixedTomo_lemma_4_19
 -- name    : ProdMixedTomo.lemma_4_19
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:19:55.740354+00:00
 -- url     : https://prove2.me/theorems/a4087eb6-14e1-4a44-a541-09fcd2ef40db
 -- title:

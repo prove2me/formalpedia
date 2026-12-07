@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_91.hex_a3.Def_NoPerfectRandComp_LR
 -- name    : NoPerfectRandComp_LR
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:44:28.596174+00:00
 -- url     : https://prove2.me/theorems/91a31988-853f-46bb-b2c2-01e3fe1be75e
 -- title:

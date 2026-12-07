@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ea.hex_c0.Def_PPSLattice_SEPRF_IsSEPRF
 -- name    : PPSLattice_SEPRF_IsSEPRF
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T22:35:14.125194+00:00
 -- url     : https://prove2.me/theorems/eac010b5-fd00-4890-80a2-b243542f31c6
 -- title:

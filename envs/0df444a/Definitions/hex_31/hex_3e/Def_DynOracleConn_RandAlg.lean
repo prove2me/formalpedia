@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_31.hex_3e.Def_DynOracleConn_RandAlg
 -- name    : DynOracleConn_RandAlg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:50:32.124425+00:00
 -- url     : https://prove2.me/theorems/313eb96b-b82a-4041-81db-fcb0a1f725e5
 -- title:

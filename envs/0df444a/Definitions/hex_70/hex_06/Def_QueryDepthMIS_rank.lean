@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_70.hex_06.Def_QueryDepthMIS_rank
 -- name    : QueryDepthMIS_rank
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T22:28:08.61345+00:00
 -- url     : https://prove2.me/theorems/7006a750-8454-4d4f-8734-0cc6b6ae6ecc
 -- title:

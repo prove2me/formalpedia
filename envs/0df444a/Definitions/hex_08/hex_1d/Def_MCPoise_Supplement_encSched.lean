@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_08.hex_1d.Def_MCPoise_Supplement_encSched
 -- name    : MCPoise_Supplement_encSched
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:15:10.837198+00:00
 -- url     : https://prove2.me/theorems/081de370-7ab3-44bf-8dfb-cb50c3d89cf2
 -- title:

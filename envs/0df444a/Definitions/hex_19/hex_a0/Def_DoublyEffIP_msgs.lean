@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_19.hex_a0.Def_DoublyEffIP_msgs
 -- name    : DoublyEffIP_msgs
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:15:50.818567+00:00
 -- url     : https://prove2.me/theorems/19a0ffd5-5034-4fa6-906c-23493e8cca0c
 -- title:

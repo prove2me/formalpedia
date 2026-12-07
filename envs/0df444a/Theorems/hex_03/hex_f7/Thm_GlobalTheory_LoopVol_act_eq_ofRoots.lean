@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_f7.Thm_GlobalTheory_LoopVol_act_eq_ofRoots
 -- name    : GlobalTheory.LoopVol.act_eq_ofRoots
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:46:51.871364+00:00
 -- url     : https://prove2.me/theorems/03f712df-ec17-58a6-83d2-32c49ba1fa1f

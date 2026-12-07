@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ab.hex_b8.Thm_IterRoundDet_lemma_3_1
 -- name    : IterRoundDet.lemma_3_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T15:53:28.370411+00:00
 -- url     : https://prove2.me/theorems/abb80142-4578-4d5e-965c-1b64aa51786c
 -- title:

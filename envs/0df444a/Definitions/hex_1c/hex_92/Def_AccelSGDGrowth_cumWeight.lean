@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1c.hex_92.Def_AccelSGDGrowth_cumWeight
 -- name    : AccelSGDGrowth_cumWeight
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:29:27.064076+00:00
 -- url     : https://prove2.me/theorems/1c92e677-e2d8-4b32-9dd6-7eff76bd1de4
 -- title:

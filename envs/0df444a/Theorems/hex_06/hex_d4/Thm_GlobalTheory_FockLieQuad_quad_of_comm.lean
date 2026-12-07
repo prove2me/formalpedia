@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_d4.Thm_GlobalTheory_FockLieQuad_quad_of_comm
 -- name    : GlobalTheory.FockLieQuad.quad_of_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:34:46.202833+00:00
 -- url     : https://prove2.me/theorems/06d4e88e-2308-5a66-b211-0b963c2fbde1

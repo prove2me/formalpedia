@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_db.Thm_GlobalTheory_T_exists_unramifiedQuadraticDatum_at_inertPlace
 -- name    : GlobalTheory.T.exists_unramifiedQuadraticDatum_at_inertPlace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:05:11.325771+00:00
 -- url     : https://prove2.me/theorems/d5dbadfc-379c-5372-95d5-24aaa4e2cf10

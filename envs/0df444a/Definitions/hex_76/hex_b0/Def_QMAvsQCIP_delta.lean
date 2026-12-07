@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_76.hex_b0.Def_QMAvsQCIP_delta
 -- name    : QMAvsQCIP_delta
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T02:46:41.34293+00:00
 -- url     : https://prove2.me/theorems/76b01e25-10cb-49bb-8774-4fda724096aa
 -- title:

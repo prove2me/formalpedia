@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7a.hex_97.Def_FirstOrderFG_ltilde
 -- name    : FirstOrderFG_ltilde
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:45:17.074551+00:00
 -- url     : https://prove2.me/theorems/7a977d17-37ad-41ec-8083-46f1eccdde04
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_bf.Thm_GlobalTheory_FinZeta_AbsZeta_kerGL_norm
 -- name    : GlobalTheory.FinZeta.AbsZeta.kerGL_norm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:35:29.21009+00:00
 -- url     : https://prove2.me/theorems/98bf13ce-b057-54bd-a8e9-d13e8c8e1f3f

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b6.hex_6f.Def_AbelianCayleyHDX_PD
 -- name    : AbelianCayleyHDX_PD
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T22:37:32.889208+00:00
 -- url     : https://prove2.me/theorems/b66f1652-e5ce-4f26-9ec0-0760ebe8ce40
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d4.hex_14.Def_FirstOrderFG_Alg4_sumAlong
 -- name    : FirstOrderFG_Alg4_sumAlong
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:56:13.930789+00:00
 -- url     : https://prove2.me/theorems/d41473b9-2d44-4c6a-9548-48aaf2e3f5ee
 -- title:

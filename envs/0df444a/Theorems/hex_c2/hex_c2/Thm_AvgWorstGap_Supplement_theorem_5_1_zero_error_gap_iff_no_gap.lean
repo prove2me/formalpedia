@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c2.hex_c2.Thm_AvgWorstGap_Supplement_theorem_5_1_zero_error_gap_iff_no_gap
 -- name    : AvgWorstGap.Supplement.theorem_5_1_zero_error_gap_iff_no_gap
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:10:14.578082+00:00
 -- url     : https://prove2.me/theorems/c2c25315-be6c-4489-b4f8-602fb38f27c4
 -- title:

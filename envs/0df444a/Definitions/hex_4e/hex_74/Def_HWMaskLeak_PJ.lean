@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4e.hex_74.Def_HWMaskLeak_PJ
 -- name    : HWMaskLeak_PJ
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:31:06.433439+00:00
 -- url     : https://prove2.me/theorems/4e740027-6d89-4883-9291-167c4e9b55e1
 -- title:

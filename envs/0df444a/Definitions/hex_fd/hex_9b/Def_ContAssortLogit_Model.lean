@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fd.hex_9b.Def_ContAssortLogit_Model
 -- name    : ContAssortLogit_Model
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:34:31.50585+00:00
 -- url     : https://prove2.me/theorems/fd9be33c-9f46-407e-8148-889cb9dc8225
 -- title:

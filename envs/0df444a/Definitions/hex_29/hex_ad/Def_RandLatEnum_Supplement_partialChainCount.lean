@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_29.hex_ad.Def_RandLatEnum_Supplement_partialChainCount
 -- name    : RandLatEnum_Supplement_partialChainCount
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:00:41.502728+00:00
 -- url     : https://prove2.me/theorems/29adea97-9ad5-4af8-b644-9a734f1dcfd3
 -- title:

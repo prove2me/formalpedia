@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_b2.Thm_GlobalTheory_AdelicHaarCoord_exists_addHaar_borel
 -- name    : GlobalTheory.AdelicHaarCoord.exists_addHaar_borel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:19:36.311717+00:00
 -- url     : https://prove2.me/theorems/a9b23a0c-31ee-5a4b-a6d9-afef873b1529

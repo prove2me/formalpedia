@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ac.hex_3b.Thm_SmoothBerr_eq_10
 -- name    : SmoothBerr.eq_10
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:27:51.078648+00:00
 -- url     : https://prove2.me/theorems/ac3b1cf5-37f5-47c3-857a-747907076485
 -- title:

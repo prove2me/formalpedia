@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_aa.hex_f9.Def_NSWBetter_util
 -- name    : NSWBetter_util
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:50:53.690305+00:00
 -- url     : https://prove2.me/theorems/aaf90922-7066-4255-a00b-c38730c0788b
 -- title:

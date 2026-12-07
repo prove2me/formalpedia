@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b3.hex_bc.Def_RelaxedIndexability_Supplement_passiveSet
 -- name    : RelaxedIndexability_Supplement_passiveSet
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T03:01:22.185838+00:00
 -- url     : https://prove2.me/theorems/b3bc1dec-07a8-5f0f-8f08-2794f199be33
 -- title:

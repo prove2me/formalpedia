@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4d.hex_ca.Def_PermInvCC_treePath
 -- name    : PermInvCC_treePath
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T20:24:19.510698+00:00
 -- url     : https://prove2.me/theorems/4dca134d-1f11-4a81-ac34-5b26134d520d
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_0e.Thm_GlobalTheory_HeckeVacuum_card_halfReps
 -- name    : GlobalTheory.HeckeVacuum.card_halfReps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:19:07.979916+00:00
 -- url     : https://prove2.me/theorems/b60e8715-2757-53fe-bd6c-8dd3cd1290cc

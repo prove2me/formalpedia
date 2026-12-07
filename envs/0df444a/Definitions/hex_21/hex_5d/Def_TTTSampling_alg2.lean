@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_21.hex_5d.Def_TTTSampling_alg2
 -- name    : TTTSampling_alg2
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:38:57.706785+00:00
 -- url     : https://prove2.me/theorems/215d4a86-dc78-4202-b62f-43eebd6d0159
 -- title:

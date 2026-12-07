@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_dd.hex_c4.Thm_BauerleRiederMDP_Indifference_price_nonneg
 -- name    : BauerleRiederMDP.Indifference.price_nonneg
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:31:21.388526+00:00
 -- url     : https://prove2.me/theorems/ddc48a3b-2a15-49ad-8ae0-c413dfe30699
 -- title:

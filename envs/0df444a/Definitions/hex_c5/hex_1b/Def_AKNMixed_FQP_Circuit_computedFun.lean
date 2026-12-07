@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c5.hex_1b.Def_AKNMixed_FQP_Circuit_computedFun
 -- name    : AKNMixed_FQP_Circuit_computedFun
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T03:21:40.052469+00:00
 -- url     : https://prove2.me/theorems/c51bb3dc-5978-47ed-a78c-5f03e37cfa8e
 -- title:

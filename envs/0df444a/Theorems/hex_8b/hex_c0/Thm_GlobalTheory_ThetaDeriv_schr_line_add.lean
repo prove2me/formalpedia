@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_c0.Thm_GlobalTheory_ThetaDeriv_schr_line_add
 -- name    : GlobalTheory.ThetaDeriv.schr_line_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:17:09.64619+00:00
 -- url     : https://prove2.me/theorems/8bc05534-9b68-5807-83a9-b3321fdfed23

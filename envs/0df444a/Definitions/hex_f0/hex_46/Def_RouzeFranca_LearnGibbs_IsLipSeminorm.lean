@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f0.hex_46.Def_RouzeFranca_LearnGibbs_IsLipSeminorm
 -- name    : RouzeFranca_LearnGibbs_IsLipSeminorm
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:47:08.898035+00:00
 -- url     : https://prove2.me/theorems/f046b3c8-9451-4880-8be3-28cc30f57b25
 -- title:

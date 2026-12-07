@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a3.hex_91.Thm_AvgWorstGap_lemma_3_3_easy_direction
 -- name    : AvgWorstGap.lemma_3_3_easy_direction
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:52:45.134201+00:00
 -- url     : https://prove2.me/theorems/a3917c1e-c79b-44d0-83c0-e79ab2177144
 -- title:

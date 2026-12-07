@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_eb.Thm_GlobalTheory_SplitPairNondegF_exists_detect
 -- name    : GlobalTheory.SplitPairNondegF.exists_detect
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T07:15:00.897033+00:00
 -- url     : https://prove2.me/theorems/3eebc51b-2c8e-5b77-9feb-4113a4862c5e

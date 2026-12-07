@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_4c.Thm_GlobalTheory_UnipConjSiegel_formA_pairVec
 -- name    : GlobalTheory.UnipConjSiegel.formA_pairVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:20:31.020816+00:00
 -- url     : https://prove2.me/theorems/b44c678e-b4b9-53dc-8d03-73799ec57d35

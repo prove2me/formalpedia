@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0e.hex_c6.Def_BudgetCoreExchange_InCore
 -- name    : BudgetCoreExchange_InCore
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:24:03.95243+00:00
 -- url     : https://prove2.me/theorems/0ec6ce2c-ae37-463b-8870-203e25aadd98
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e1.hex_20.Thm_QuadPTFLearn_theorem_1_3
 -- name    : QuadPTFLearn.theorem_1_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:25:06.15988+00:00
 -- url     : https://prove2.me/theorems/e120fc2e-27f3-4931-a355-df532ed6db21
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_a7.Thm_GlobalTheory_T_finiteAdeleModelsIso_mem_integral_of_OhE
 -- name    : GlobalTheory.T.finiteAdeleModelsIso_mem_integral_of_OhE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:37:53.340964+00:00
 -- url     : https://prove2.me/theorems/27a7fd4c-421b-5bf3-b484-f1f4b076ae3b

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_48.hex_36.Thm_RandOrderSort_proposition_3_3
 -- name    : RandOrderSort.proposition_3_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:05:37.454975+00:00
 -- url     : https://prove2.me/theorems/48363525-1ded-4a89-840d-77f0190c8eda
 -- title:

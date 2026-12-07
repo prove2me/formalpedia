@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_e2.Thm_PositivityTheory_ThKEst_memLp_two_schA
 -- name    : PositivityTheory.ThKEst.memLp_two_schA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:36:48.056845+00:00
 -- url     : https://prove2.me/theorems/a6e25315-a995-5940-a7f1-89a35e54aaa0

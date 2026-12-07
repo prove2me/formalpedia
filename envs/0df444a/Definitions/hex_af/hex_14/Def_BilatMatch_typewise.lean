@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_af.hex_14.Def_BilatMatch_typewise
 -- name    : BilatMatch_typewise
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:09:50.471391+00:00
 -- url     : https://prove2.me/theorems/af148034-fc7c-45ec-8a27-48db043081ff
 -- title:

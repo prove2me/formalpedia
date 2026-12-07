@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_23.hex_84.Def_IncrementalER_lap
 -- name    : IncrementalER_lap
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T17:05:30.613203+00:00
 -- url     : https://prove2.me/theorems/2384dc8e-30a2-4195-b6ff-256edf3c33df
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3b.hex_67.Thm_HDXHitting_eq_4
 -- name    : HDXHitting.eq_4
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T18:02:12.859159+00:00
 -- url     : https://prove2.me/theorems/3b67ae91-3801-4bff-973c-9a4f75d7d9ba
 -- title:

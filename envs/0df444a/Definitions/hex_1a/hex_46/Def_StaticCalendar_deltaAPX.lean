@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1a.hex_46.Def_StaticCalendar_deltaAPX
 -- name    : StaticCalendar_deltaAPX
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T04:25:55.393603+00:00
 -- url     : https://prove2.me/theorems/1a46753f-696c-43f8-ba8d-26701ca5bb59
 -- title:

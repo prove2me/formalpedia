@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_b4.Thm_GlobalTheory_BigTop_Fun_PolBound_factors_le
 -- name    : GlobalTheory.BigTop.Fun.PolBound.factors_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T23:01:47.021853+00:00
 -- url     : https://prove2.me/theorems/dfb4a8df-71a3-5dac-824d-95d9b536dd68

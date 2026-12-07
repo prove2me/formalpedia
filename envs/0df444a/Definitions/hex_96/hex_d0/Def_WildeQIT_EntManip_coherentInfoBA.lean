@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_96.hex_d0.Def_WildeQIT_EntManip_coherentInfoBA
 -- name    : WildeQIT_EntManip_coherentInfoBA
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T18:36:18.881372+00:00
 -- url     : https://prove2.me/theorems/96d0f78f-4818-4a40-bc8a-cf34ab60c4d4
 -- title:

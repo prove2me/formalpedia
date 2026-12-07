@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_17.hex_43.Thm_HolevoCQ_eq_7
 -- name    : HolevoCQ.eq_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T03:16:45.032906+00:00
 -- url     : https://prove2.me/theorems/17433c92-48ad-4ef3-b9d7-0d31c02b73ba
 -- title:

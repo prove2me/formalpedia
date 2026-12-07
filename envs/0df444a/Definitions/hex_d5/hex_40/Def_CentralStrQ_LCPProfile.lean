@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d5.hex_40.Def_CentralStrQ_LCPProfile
 -- name    : CentralStrQ_LCPProfile
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:20:44.505674+00:00
 -- url     : https://prove2.me/theorems/d5400718-f973-4752-8163-cb4fa1b56801
 -- title:

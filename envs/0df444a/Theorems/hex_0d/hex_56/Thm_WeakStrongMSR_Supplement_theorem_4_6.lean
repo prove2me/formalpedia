@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_0d.hex_56.Thm_WeakStrongMSR_Supplement_theorem_4_6
 -- name    : WeakStrongMSR.Supplement.theorem_4_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:35:08.052699+00:00
 -- url     : https://prove2.me/theorems/0d56b1a7-0c24-439b-b6a8-d0249ad9f778
 -- title:

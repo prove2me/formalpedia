@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b6.hex_ff.Thm_JRCurvedQFT_SharpTime_multiTime_dense
 -- name    : JRCurvedQFT.SharpTime.multiTime_dense
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T18:39:58.184494+00:00
 -- url     : https://prove2.me/theorems/b6ff7074-6f33-407b-a415-df935b330a93
 -- title:

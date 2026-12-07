@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d1.hex_7f.Def_SkipListConc_Supplement_reseedCount
 -- name    : SkipListConc_Supplement_reseedCount
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:50:37.837847+00:00
 -- url     : https://prove2.me/theorems/d17fab43-534a-449e-8109-09f9621aa365
 -- title:

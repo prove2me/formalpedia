@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a3.hex_4a.Def_SecondBestBT_lambdaZ
 -- name    : SecondBestBT_lambdaZ
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:43:03.259237+00:00
 -- url     : https://prove2.me/theorems/a34a99b8-309c-4096-8736-38cb3d1431a8
 -- title:

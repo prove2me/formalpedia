@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_67.hex_b0.Thm_RobustBoolPCSP_lemma_4_19
 -- name    : RobustBoolPCSP.lemma_4_19
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:26:01.15745+00:00
 -- url     : https://prove2.me/theorems/67b07c54-3f16-4eb2-b4a7-bf171e3a6588
 -- title:

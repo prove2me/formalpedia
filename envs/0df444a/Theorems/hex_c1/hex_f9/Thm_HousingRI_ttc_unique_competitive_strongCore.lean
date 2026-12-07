@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c1.hex_f9.Thm_HousingRI_ttc_unique_competitive_strongCore
 -- name    : HousingRI.ttc_unique_competitive_strongCore
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:11:40.793385+00:00
 -- url     : https://prove2.me/theorems/c1f98806-3f99-42d6-9c44-2eba4c19c981
 -- title:

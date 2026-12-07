@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_86.hex_f2.Def_AdaDiscRL_packingNum
 -- name    : AdaDiscRL_packingNum
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:25:57.164262+00:00
 -- url     : https://prove2.me/theorems/86f27512-ed71-4a8a-a7f7-f489079748e6
 -- title:

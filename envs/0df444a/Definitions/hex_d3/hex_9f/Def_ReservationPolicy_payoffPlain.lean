@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d3.hex_9f.Def_ReservationPolicy_payoffPlain
 -- name    : ReservationPolicy_payoffPlain
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T20:22:15.376508+00:00
 -- url     : https://prove2.me/theorems/d39f78a9-e54f-4f24-b76b-ebbb35615189
 -- title:

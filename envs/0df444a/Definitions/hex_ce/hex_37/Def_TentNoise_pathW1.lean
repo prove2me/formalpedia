@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ce.hex_37.Def_TentNoise_pathW1
 -- name    : TentNoise_pathW1
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-12T06:40:11.314195+00:00
 -- url     : https://prove2.me/theorems/ce374af5-2c94-48ae-b4ad-b6af3120c6da
 -- title:

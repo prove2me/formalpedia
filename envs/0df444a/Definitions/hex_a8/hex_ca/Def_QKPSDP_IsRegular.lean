@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a8.hex_ca.Def_QKPSDP_IsRegular
 -- name    : QKPSDP_IsRegular
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:48:55.354874+00:00
 -- url     : https://prove2.me/theorems/a8ca698a-5602-4279-bbc4-138a81c8c382
 -- title:

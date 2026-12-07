@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fc.hex_b4.Thm_BBPSSW_Distill_random_parity_agree
 -- name    : BBPSSW.Distill.random_parity_agree
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T03:15:56.385094+00:00
 -- url     : https://prove2.me/theorems/fcb4236c-0245-4aff-a4c1-f2a292efb6e1
 -- title:

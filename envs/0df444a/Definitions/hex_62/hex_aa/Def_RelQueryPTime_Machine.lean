@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_62.hex_aa.Def_RelQueryPTime_Machine
 -- name    : RelQueryPTime_Machine
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:39:28.932781+00:00
 -- url     : https://prove2.me/theorems/62aafbc3-c3e7-47ba-96d2-822923968161
 -- title:

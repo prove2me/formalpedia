@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_02.hex_ab.Thm_MaxEntCont_lemma_5_5_2
 -- name    : MaxEntCont.lemma_5_5_2
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:17:42.158659+00:00
 -- url     : https://prove2.me/theorems/02ab7966-4aa9-47e7-b2da-b84568cf142e
 -- title:

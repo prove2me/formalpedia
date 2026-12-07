@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_55.hex_9c.Def_RandOrderCSP_StreamAlg
 -- name    : RandOrderCSP_StreamAlg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:08:05.773997+00:00
 -- url     : https://prove2.me/theorems/559c154c-a327-46e5-a545-ec0c01f37f30
 -- title:

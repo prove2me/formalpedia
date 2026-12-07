@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_8d.Thm_GlobalTheory_CompanionTheory_Shuffle2_deltaHalf_drop
 -- name    : GlobalTheory.CompanionTheory.Shuffle2.deltaHalf_drop
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:26:21.286436+00:00
 -- url     : https://prove2.me/theorems/6e8df396-78b7-5893-9347-74e354d14d4a

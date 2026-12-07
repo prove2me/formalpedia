@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_59.Thm_UpperTheory_V_AlgRepEndIrreducible_alphaReal
 -- name    : UpperTheory.V.AlgRepEndIrreducible.alphaReal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:36:06.794772+00:00
 -- url     : https://prove2.me/theorems/2e59c70a-2948-5704-a139-13440e0766a7

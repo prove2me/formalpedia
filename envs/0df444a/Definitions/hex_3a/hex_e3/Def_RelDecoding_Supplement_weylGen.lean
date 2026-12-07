@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3a.hex_e3.Def_RelDecoding_Supplement_weylGen
 -- name    : RelDecoding_Supplement_weylGen
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T14:12:44.828329+00:00
 -- url     : https://prove2.me/theorems/3ae3aa25-7f65-4ff5-a748-1a852adb22fd
 -- title:

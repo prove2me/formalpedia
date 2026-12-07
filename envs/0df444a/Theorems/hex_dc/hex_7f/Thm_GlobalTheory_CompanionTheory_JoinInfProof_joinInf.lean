@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_7f.Thm_GlobalTheory_CompanionTheory_JoinInfProof_joinInf
 -- name    : GlobalTheory.CompanionTheory.JoinInfProof.joinInf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T07:23:25.127268+00:00
 -- url     : https://prove2.me/theorems/dc7f0797-b7f8-5515-8002-5dc419e3e87c

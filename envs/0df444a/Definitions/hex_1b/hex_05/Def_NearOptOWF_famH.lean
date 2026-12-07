@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1b.hex_05.Def_NearOptOWF_famH
 -- name    : NearOptOWF_famH
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:50:20.176245+00:00
 -- url     : https://prove2.me/theorems/1b05e06b-8fde-4473-b116-46c99d3cbd01
 -- title:

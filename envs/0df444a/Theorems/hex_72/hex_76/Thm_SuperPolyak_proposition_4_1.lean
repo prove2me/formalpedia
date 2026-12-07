@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_72.hex_76.Thm_SuperPolyak_proposition_4_1
 -- name    : SuperPolyak.proposition_4_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:12:51.924979+00:00
 -- url     : https://prove2.me/theorems/7276dc94-a035-434c-8aa6-0dc374439431
 -- title:

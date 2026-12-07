@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_44.hex_c7.Thm_PLIAG_lemma_4_2
 -- name    : PLIAG.lemma_4_2
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:26:46.672143+00:00
 -- url     : https://prove2.me/theorems/44c7efdb-bf83-4599-a877-061605843523
 -- title:

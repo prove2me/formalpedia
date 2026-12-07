@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_f9.Thm_PositivityTheory_Rg_BcB_CG_InfiniteConvergence_coeff_defect_top
 -- name    : PositivityTheory.Rg.BcB.CG.InfiniteConvergence.coeff_defect_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:52:08.887564+00:00
 -- url     : https://prove2.me/theorems/28f9b59b-23b5-5a62-ac7b-66dd8a990ee7

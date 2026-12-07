@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c7.hex_8c.Def_ConstDepthUnitary_EHat
 -- name    : ConstDepthUnitary_EHat
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:45:06.634265+00:00
 -- url     : https://prove2.me/theorems/c78c32ae-c8bb-47b1-8abf-461f4f7598cd
 -- title:

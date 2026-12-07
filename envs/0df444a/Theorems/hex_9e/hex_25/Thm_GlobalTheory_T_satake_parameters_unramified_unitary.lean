@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_25.Thm_GlobalTheory_T_satake_parameters_unramified_unitary
 -- name    : GlobalTheory.T.satake_parameters_unramified_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:11:06.230483+00:00
 -- url     : https://prove2.me/theorems/9e254d7d-5646-571e-9592-751bd793e7c1

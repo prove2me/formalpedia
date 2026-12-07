@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_0c.hex_d9.Thm_FasterPrimeEnum_proposition_9_5
 -- name    : FasterPrimeEnum.proposition_9_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T10:39:07.846738+00:00
 -- url     : https://prove2.me/theorems/0cd9047d-7f31-473e-adba-7dd32176ffbf
 -- title:

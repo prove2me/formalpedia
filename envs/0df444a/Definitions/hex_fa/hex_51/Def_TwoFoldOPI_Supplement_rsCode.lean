@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fa.hex_51.Def_TwoFoldOPI_Supplement_rsCode
 -- name    : TwoFoldOPI_Supplement_rsCode
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T13:53:18.852379+00:00
 -- url     : https://prove2.me/theorems/fa51042a-5413-4d03-9079-65e84854a8ce
 -- title:

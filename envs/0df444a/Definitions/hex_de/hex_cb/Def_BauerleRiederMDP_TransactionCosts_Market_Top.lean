@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_de.hex_cb.Def_BauerleRiederMDP_TransactionCosts_Market_Top
 -- name    : BauerleRiederMDP_TransactionCosts_Market_Top
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:27:08.322829+00:00
 -- url     : https://prove2.me/theorems/decbcbb3-0542-4ff3-ac2c-5d1334ae6dee
 -- title:

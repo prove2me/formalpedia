@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_ee.Thm_GlobalTheory_IdeleAtPlace_tv_sub_one
 -- name    : GlobalTheory.IdeleAtPlace.tv_sub_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:39:31.046172+00:00
 -- url     : https://prove2.me/theorems/f3eefc57-8905-57ec-a244-c329c43d3f37

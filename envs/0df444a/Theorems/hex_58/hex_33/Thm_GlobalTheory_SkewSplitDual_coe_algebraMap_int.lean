@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_33.Thm_GlobalTheory_SkewSplitDual_coe_algebraMap_int
 -- name    : GlobalTheory.SkewSplitDual.coe_algebraMap_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:00:34.403585+00:00
 -- url     : https://prove2.me/theorems/583301d1-c54c-5f90-b0b5-0a6b8c77568a

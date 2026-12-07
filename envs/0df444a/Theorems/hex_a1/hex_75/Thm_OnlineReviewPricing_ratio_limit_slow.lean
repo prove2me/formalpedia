@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a1.hex_75.Thm_OnlineReviewPricing_ratio_limit_slow
 -- name    : OnlineReviewPricing.ratio_limit_slow
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T04:29:11.534845+00:00
 -- url     : https://prove2.me/theorems/a175f175-20fb-4287-be20-e30200160b7c
 -- title:

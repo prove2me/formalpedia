@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4f.hex_3f.Thm_QuasiStrictNE_proposition_1
 -- name    : QuasiStrictNE.proposition_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T13:08:38.965542+00:00
 -- url     : https://prove2.me/theorems/4f3f7ec0-332b-4b18-8556-8a6a38f243db
 -- title:

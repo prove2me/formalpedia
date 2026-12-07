@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f7.hex_d4.Def_MarkovCLTRate_MartingaleCLT
 -- name    : MarkovCLTRate_MartingaleCLT
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:26:06.133495+00:00
 -- url     : https://prove2.me/theorems/f7d442db-c8f6-4b54-beec-df0307c08b42
 -- title:

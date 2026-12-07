@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_da.hex_46.Def_LowDepthPRF_Game
 -- name    : LowDepthPRF_Game
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:34:32.37227+00:00
 -- url     : https://prove2.me/theorems/da46574d-79ff-4097-9ad6-afe8b1d282f7
 -- title:

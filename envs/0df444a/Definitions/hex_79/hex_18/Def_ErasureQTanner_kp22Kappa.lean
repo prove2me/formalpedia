@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_79.hex_18.Def_ErasureQTanner_kp22Kappa
 -- name    : ErasureQTanner_kp22Kappa
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:05:45.037289+00:00
 -- url     : https://prove2.me/theorems/79185af1-10f0-42f0-9edc-65cdfbb54c5c
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_91.hex_4e.Def_GaussPart_Supplement_SQ
 -- name    : GaussPart_Supplement_SQ
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:04:38.231506+00:00
 -- url     : https://prove2.me/theorems/914ec9f5-c817-4bf6-a7a3-692998917c5a
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b4.hex_21.Def_AC02Frege_Supplement_selector
 -- name    : AC02Frege_Supplement_selector
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T19:56:36.959451+00:00
 -- url     : https://prove2.me/theorems/b421c441-a2a0-4763-abdb-94e57abde6ff
 -- title:

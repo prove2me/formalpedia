@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_35.hex_8a.Def_FlowLatRound_Sampler
 -- name    : FlowLatRound_Sampler
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:58:59.89413+00:00
 -- url     : https://prove2.me/theorems/358a451b-4696-4fa2-bfb4-ee7aa3806599
 -- title:

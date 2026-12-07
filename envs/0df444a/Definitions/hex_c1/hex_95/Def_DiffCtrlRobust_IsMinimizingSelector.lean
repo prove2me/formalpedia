@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c1.hex_95.Def_DiffCtrlRobust_IsMinimizingSelector
 -- name    : DiffCtrlRobust_IsMinimizingSelector
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:47:53.759224+00:00
 -- url     : https://prove2.me/theorems/c1957067-c40a-4331-84c4-cb09e2c73ff5
 -- title:

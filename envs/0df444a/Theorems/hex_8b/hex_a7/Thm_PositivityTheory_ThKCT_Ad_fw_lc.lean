@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_a7.Thm_PositivityTheory_ThKCT_Ad_fw_lc
 -- name    : PositivityTheory.ThKCT.Ad.fw_lc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:36:10.609568+00:00
 -- url     : https://prove2.me/theorems/8ba7bd8a-8537-5cef-bf1b-3402511851b9

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_69.hex_1c.Thm_OfflineToOnline_eq_3
 -- name    : OfflineToOnline.eq_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:36:04.487184+00:00
 -- url     : https://prove2.me/theorems/691c0da4-1ef0-4790-95a2-8ea132645e44
 -- title:

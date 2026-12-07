@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ac.hex_75.Def_SQMeanEstimation_ringDepth
 -- name    : SQMeanEstimation_ringDepth
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:16:04.182689+00:00
 -- url     : https://prove2.me/theorems/ac75236f-61b6-42dc-87bc-cbdf7945ab32
 -- title:

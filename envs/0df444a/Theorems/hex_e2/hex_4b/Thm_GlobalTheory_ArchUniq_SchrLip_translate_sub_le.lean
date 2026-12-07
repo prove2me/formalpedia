@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_4b.Thm_GlobalTheory_ArchUniq_SchrLip_translate_sub_le
 -- name    : GlobalTheory.ArchUniq.SchrLip.translate_sub_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:22:49.112898+00:00
 -- url     : https://prove2.me/theorems/e24b41f0-4fff-51b6-98b0-6205904cbfb4

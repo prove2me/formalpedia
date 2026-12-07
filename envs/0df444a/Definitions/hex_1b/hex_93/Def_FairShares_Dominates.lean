@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1b.hex_93.Def_FairShares_Dominates
 -- name    : FairShares_Dominates
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:11:38.864595+00:00
 -- url     : https://prove2.me/theorems/1b93a6f3-5225-4760-aa86-ecee0588cc49
 -- title:

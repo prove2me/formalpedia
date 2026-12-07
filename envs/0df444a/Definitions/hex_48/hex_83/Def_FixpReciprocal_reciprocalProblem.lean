@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_48.hex_83.Def_FixpReciprocal_reciprocalProblem
 -- name    : FixpReciprocal_reciprocalProblem
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:49:29.716046+00:00
 -- url     : https://prove2.me/theorems/48837085-2279-40f4-a40c-ae174ef4c448
 -- title:

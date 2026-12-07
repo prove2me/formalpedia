@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_c3.Thm_GlobalTheory_DiagUnip_incV_smul
 -- name    : GlobalTheory.DiagUnip.incV_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:06:51.391866+00:00
 -- url     : https://prove2.me/theorems/05c34793-7bbd-5f65-8ef3-87be92e16296

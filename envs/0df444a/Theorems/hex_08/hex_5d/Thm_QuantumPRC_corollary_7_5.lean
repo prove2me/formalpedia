@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_08.hex_5d.Thm_QuantumPRC_corollary_7_5
 -- name    : QuantumPRC.corollary_7_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:38:13.585136+00:00
 -- url     : https://prove2.me/theorems/085de938-37ad-4723-bfa8-7488924d553c
 -- title:

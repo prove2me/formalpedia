@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_37.hex_93.Def_KallMayerSLP_ProbConstr_feasibleSet
 -- name    : KallMayerSLP_ProbConstr_feasibleSet
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:11:13.736189+00:00
 -- url     : https://prove2.me/theorems/3793f9a6-110e-4675-9bbe-0b12243821f3
 -- title:

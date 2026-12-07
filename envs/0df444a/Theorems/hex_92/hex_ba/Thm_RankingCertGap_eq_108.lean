@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_92.hex_ba.Thm_RankingCertGap_eq_108
 -- name    : RankingCertGap.eq_108
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:52:32.027688+00:00
 -- url     : https://prove2.me/theorems/92ba0575-ea44-46de-b9a5-8fc7a1e5892a
 -- title:

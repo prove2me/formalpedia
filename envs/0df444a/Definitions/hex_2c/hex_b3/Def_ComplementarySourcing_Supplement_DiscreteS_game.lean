@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2c.hex_b3.Def_ComplementarySourcing_Supplement_DiscreteS_game
 -- name    : ComplementarySourcing_Supplement_DiscreteS_game
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T03:42:49.523819+00:00
 -- url     : https://prove2.me/theorems/2cb31613-9364-41c9-a0f3-3edb8a8ca1c3
 -- title:

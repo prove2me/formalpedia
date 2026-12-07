@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f7.hex_74.Thm_SepCostShare_stopped_enforceable
 -- name    : SepCostShare.stopped_enforceable
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:08:54.14999+00:00
 -- url     : https://prove2.me/theorems/f7746578-fd0a-4cd7-9ba0-35a7fb5db1a9
 -- title:

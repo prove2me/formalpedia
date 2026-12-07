@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_01.Thm_GlobalTheory_T_cmArcDatum_functional_finite_integrality_bound
 -- name    : GlobalTheory.T.cmArcDatum_functional_finite_integrality_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:04:44.334623+00:00
 -- url     : https://prove2.me/theorems/340170b7-6354-5e89-8a25-ef4b79b2f725

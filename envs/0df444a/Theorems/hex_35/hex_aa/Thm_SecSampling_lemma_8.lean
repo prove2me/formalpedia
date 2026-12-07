@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_35.hex_aa.Thm_SecSampling_lemma_8
 -- name    : SecSampling.lemma_8
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:31:51.313493+00:00
 -- url     : https://prove2.me/theorems/35aafcf9-8009-4a81-953d-c905b85bcb72
 -- title:

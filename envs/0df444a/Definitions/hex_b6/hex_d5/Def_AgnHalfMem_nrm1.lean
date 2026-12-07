@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b6.hex_d5.Def_AgnHalfMem_nrm1
 -- name    : AgnHalfMem_nrm1
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:10:44.049797+00:00
 -- url     : https://prove2.me/theorems/b6d5ebc6-10c7-4865-b9bd-049b9f20fd41
 -- title:

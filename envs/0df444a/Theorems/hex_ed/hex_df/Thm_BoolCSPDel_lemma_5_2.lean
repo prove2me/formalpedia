@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ed.hex_df.Thm_BoolCSPDel_lemma_5_2
 -- name    : BoolCSPDel.lemma_5_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T15:58:18.476208+00:00
 -- url     : https://prove2.me/theorems/eddfa3e6-d2aa-4480-8ffe-fec8f6f89162
 -- title:

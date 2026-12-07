@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8e.hex_db.Def_CubicProductLB_negBit
 -- name    : CubicProductLB_negBit
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:17:43.301196+00:00
 -- url     : https://prove2.me/theorems/8edbe8c5-7bd0-4e9f-88ba-f0119bd253ff
 -- title:

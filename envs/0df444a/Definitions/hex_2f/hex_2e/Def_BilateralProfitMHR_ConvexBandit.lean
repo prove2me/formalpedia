@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2f.hex_2e.Def_BilateralProfitMHR_ConvexBandit
 -- name    : BilateralProfitMHR_ConvexBandit
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-13T19:18:34.791736+00:00
 -- url     : https://prove2.me/theorems/2f2e84d9-b2b7-4b51-a3a2-982f3a4d6acb
 -- title:

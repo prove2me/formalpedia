@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a1.hex_08.Def_FourierRankQLB_rhoMinus
 -- name    : FourierRankQLB_rhoMinus
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:38:20.083212+00:00
 -- url     : https://prove2.me/theorems/a108ec53-3f0f-4050-afa4-50f60e88c9d3
 -- title:

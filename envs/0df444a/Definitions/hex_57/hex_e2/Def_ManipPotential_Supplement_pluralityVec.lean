@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_57.hex_e2.Def_ManipPotential_Supplement_pluralityVec
 -- name    : ManipPotential_Supplement_pluralityVec
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:57:30.569812+00:00
 -- url     : https://prove2.me/theorems/57e2e7e0-6e9d-4ecf-bcf3-964ca60a5959
 -- title:

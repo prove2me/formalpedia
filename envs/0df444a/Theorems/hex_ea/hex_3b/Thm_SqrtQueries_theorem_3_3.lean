@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ea.hex_3b.Thm_SqrtQueries_theorem_3_3
 -- name    : SqrtQueries.theorem_3_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T13:31:26.104372+00:00
 -- url     : https://prove2.me/theorems/ea3b2cde-39bc-41b0-9a5b-e417cf862305
 -- title:

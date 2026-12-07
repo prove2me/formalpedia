@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_de.hex_83.Def_HousingImprove_IsPImprovement
 -- name    : HousingImprove_IsPImprovement
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:26:49.205033+00:00
 -- url     : https://prove2.me/theorems/de83513d-ca60-4205-a255-46dd88c1f761
 -- title:

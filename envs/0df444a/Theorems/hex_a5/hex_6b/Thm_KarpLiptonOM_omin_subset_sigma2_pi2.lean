@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a5.hex_6b.Thm_KarpLiptonOM_omin_subset_sigma2_pi2
 -- name    : KarpLiptonOM.omin_subset_sigma2_pi2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:41:42.715391+00:00
 -- url     : https://prove2.me/theorems/a56bfa00-70ad-466f-9a1c-d61f5858d2d3
 -- title:

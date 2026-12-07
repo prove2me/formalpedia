@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_86.hex_10.Def_GenSort_passSamples
 -- name    : GenSort_passSamples
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:27:07.788095+00:00
 -- url     : https://prove2.me/theorems/8610322e-534a-43ad-9637-0e804c59e67b
 -- title:

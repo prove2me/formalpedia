@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_0c.hex_da.Thm_ModFormPIR_lemma_12_29
 -- name    : ModFormPIR.lemma_12_29
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:01:56.174512+00:00
 -- url     : https://prove2.me/theorems/0cda91da-dcfa-4095-b0f2-55bdb19fa04b
 -- title:

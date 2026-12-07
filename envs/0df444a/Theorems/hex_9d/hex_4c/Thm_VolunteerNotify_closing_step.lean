@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9d.hex_4c.Thm_VolunteerNotify_closing_step
 -- name    : VolunteerNotify.closing_step
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:40:06.61759+00:00
 -- url     : https://prove2.me/theorems/9d4cdbdd-d731-4375-8101-0c5de917efa0
 -- title:

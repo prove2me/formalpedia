@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a4.hex_66.Thm_MemQueryFeas_corollary_1
 -- name    : MemQueryFeas.corollary_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:41:50.394204+00:00
 -- url     : https://prove2.me/theorems/a4668d95-b341-4165-85bc-1f575a112e80
 -- title:

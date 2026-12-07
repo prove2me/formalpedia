@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_83.hex_cb.Thm_DRORSEquiv_subdiff_nonempty_bounded
 -- name    : DRORSEquiv.subdiff_nonempty_bounded
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:38:14.611006+00:00
 -- url     : https://prove2.me/theorems/83cb09e2-4469-4784-8538-940fc7e2d66a
 -- title:

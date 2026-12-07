@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_11.hex_9e.Thm_GibbsCongestion_relaxed_logit_mlsi
 -- name    : GibbsCongestion.relaxed_logit_mlsi
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T12:04:24.922762+00:00
 -- url     : https://prove2.me/theorems/119edd12-f7c1-49d3-90ad-ffb43e076c5e
 -- title:

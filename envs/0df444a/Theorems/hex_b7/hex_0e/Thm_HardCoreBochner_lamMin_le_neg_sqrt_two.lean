@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b7.hex_0e.Thm_HardCoreBochner_lamMin_le_neg_sqrt_two
 -- name    : HardCoreBochner.lamMin_le_neg_sqrt_two
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T17:31:30.833954+00:00
 -- url     : https://prove2.me/theorems/b70e6521-5457-4e08-a768-4c9ab5187afc
 -- title:

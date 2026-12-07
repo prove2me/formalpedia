@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0a.hex_8d.Def_JakulinBratko_condEntSum
 -- name    : JakulinBratko_condEntSum
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T16:01:28.077954+00:00
 -- url     : https://prove2.me/theorems/0a8ddc59-b028-4a42-a0f8-e92ffb5e90ad
 -- title:

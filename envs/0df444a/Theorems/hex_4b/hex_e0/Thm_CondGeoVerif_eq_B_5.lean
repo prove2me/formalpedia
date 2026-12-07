@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4b.hex_e0.Thm_CondGeoVerif_eq_B_5
 -- name    : CondGeoVerif.eq_B_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:39:52.965945+00:00
 -- url     : https://prove2.me/theorems/4be081a7-5338-4f90-9114-01d0a5649250
 -- title:

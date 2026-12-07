@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_55.hex_4d.Def_HOTrap_polyEval
 -- name    : HOTrap_polyEval
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:45:56.972893+00:00
 -- url     : https://prove2.me/theorems/554dee3e-96e9-4eb6-9773-7eb3153fa49d
 -- title:

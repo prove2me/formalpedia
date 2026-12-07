@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_30.Thm_GlobalTheory_HL_TermOrbit_grp_inv
 -- name    : GlobalTheory.HL.TermOrbit.grp_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:37:23.396493+00:00
 -- url     : https://prove2.me/theorems/d430e1f0-8705-5a78-9783-be2476cdd3c7

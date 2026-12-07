@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e8.hex_08.Thm_SubmodOrder_rejection_bound
 -- name    : SubmodOrder.rejection_bound
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:38:30.498333+00:00
 -- url     : https://prove2.me/theorems/e808a89b-57f9-4c67-993a-0f8c7ea83971
 -- title:

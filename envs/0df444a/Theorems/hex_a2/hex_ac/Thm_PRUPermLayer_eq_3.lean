@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a2.hex_ac.Thm_PRUPermLayer_eq_3
 -- name    : PRUPermLayer.eq_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:29:13.134925+00:00
 -- url     : https://prove2.me/theorems/a2aceba3-eca8-4712-ba81-c923ad37b6b8
 -- title:

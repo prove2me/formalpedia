@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_28.hex_78.Thm_AssignToSeatRM_exp_series_bounds
 -- name    : AssignToSeatRM.exp_series_bounds
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:25:24.238987+00:00
 -- url     : https://prove2.me/theorems/287832fc-0da6-4c4f-8b77-57ba6d478adf
 -- title:

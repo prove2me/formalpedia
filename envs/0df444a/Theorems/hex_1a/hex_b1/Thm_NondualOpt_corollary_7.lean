@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1a.hex_b1.Thm_NondualOpt_corollary_7
 -- name    : NondualOpt.corollary_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:01:30.853562+00:00
 -- url     : https://prove2.me/theorems/1ab1ffd7-9a84-47b2-a1d9-7d9104202bcc
 -- title:

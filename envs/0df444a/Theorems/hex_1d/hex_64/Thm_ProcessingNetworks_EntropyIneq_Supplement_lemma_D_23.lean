@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1d.hex_64.Thm_ProcessingNetworks_EntropyIneq_Supplement_lemma_D_23
 -- name    : ProcessingNetworks.EntropyIneq.Supplement.lemma_D_23
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-27T01:10:10.160803+00:00
 -- url     : https://prove2.me/theorems/1d642af2-f17a-581b-8f20-5be4f68e3dcc
 -- title:

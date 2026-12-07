@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_41.hex_58.Thm_AutoregLTF_theorem_1
 -- name    : AutoregLTF.theorem_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:53:34.197017+00:00
 -- url     : https://prove2.me/theorems/41584f7a-6068-4168-96a5-5e874bd33462
 -- title:

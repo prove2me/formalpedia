@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_55.Thm_PositivityTheory_Rg_Sw_Glob_DCalcBH_fF_iter
 -- name    : PositivityTheory.Rg.Sw.Glob.DCalcBH.fF_iter
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:31:07.867759+00:00
 -- url     : https://prove2.me/theorems/cb55fc7e-d4ca-57a3-ac2e-8970ca27557e

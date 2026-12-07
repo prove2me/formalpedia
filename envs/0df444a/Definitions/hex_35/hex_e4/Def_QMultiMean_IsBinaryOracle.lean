@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_35.hex_e4.Def_QMultiMean_IsBinaryOracle
 -- name    : QMultiMean_IsBinaryOracle
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T04:08:04.147834+00:00
 -- url     : https://prove2.me/theorems/35e416b1-a724-4f68-bed2-5afc203ec41a
 -- title:

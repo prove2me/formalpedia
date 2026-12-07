@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_50.Thm_GlobalTheory_PlaceTensor_PureScalar_pureTensor_innerProduct_eq_finprod_local_of_finset
 -- name    : GlobalTheory.PlaceTensor.PureScalar.pureTensor_innerProduct_eq_finprod_local_of_finset
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:02:19.130494+00:00
 -- url     : https://prove2.me/theorems/5650030b-a96c-515c-86f7-f426325dd362

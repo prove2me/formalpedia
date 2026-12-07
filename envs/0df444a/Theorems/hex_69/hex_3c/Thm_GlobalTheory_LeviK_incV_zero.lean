@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_3c.Thm_GlobalTheory_LeviK_incV_zero
 -- name    : GlobalTheory.LeviK.incV_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:43:24.792074+00:00
 -- url     : https://prove2.me/theorems/693c602b-6ecf-5917-8803-29a43ceb6c06

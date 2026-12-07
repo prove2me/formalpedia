@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_41.hex_a5.Def_OmniMix_bTest
 -- name    : OmniMix_bTest
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:39:44.705527+00:00
 -- url     : https://prove2.me/theorems/41a51277-5c14-4542-bf07-b612df2870f9
 -- title:

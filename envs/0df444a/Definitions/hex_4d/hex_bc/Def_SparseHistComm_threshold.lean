@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4d.hex_bc.Def_SparseHistComm_threshold
 -- name    : SparseHistComm_threshold
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:36:48.511287+00:00
 -- url     : https://prove2.me/theorems/4dbc9ba2-d174-4290-8bdb-8d73e6e26b54
 -- title:

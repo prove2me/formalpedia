@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_52.Thm_GlobalTheory_T_archimedeanHeisenbergLine_continuous_finite_zero
 -- name    : GlobalTheory.T.archimedeanHeisenbergLine_continuous_finite_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:04:49.346972+00:00
 -- url     : https://prove2.me/theorems/a1524a37-7afc-507c-8605-33b24facc55c

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6e.hex_d8.Thm_MultiIssueMediation_lemma_3
 -- name    : MultiIssueMediation.lemma_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:22:12.371818+00:00
 -- url     : https://prove2.me/theorems/6ed8b93f-2d8d-4b48-9b78-79496e1e7d12
 -- title:

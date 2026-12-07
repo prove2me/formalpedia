@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_3d.Thm_GlobalTheory_UnitaryClasses_gramOn_det_totallyPositive_of_posDef
 -- name    : GlobalTheory.UnitaryClasses.gramOn_det_totallyPositive_of_posDef
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T22:57:44.546477+00:00
 -- url     : https://prove2.me/theorems/bd3dfea1-7eb1-5505-b9d7-da33a15aee00

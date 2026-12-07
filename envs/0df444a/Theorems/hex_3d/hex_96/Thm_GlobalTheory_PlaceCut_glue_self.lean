@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_96.Thm_GlobalTheory_PlaceCut_glue_self
 -- name    : GlobalTheory.PlaceCut.glue_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:15:08.333734+00:00
 -- url     : https://prove2.me/theorems/3d96743d-ba7b-503d-be33-bed45009476e

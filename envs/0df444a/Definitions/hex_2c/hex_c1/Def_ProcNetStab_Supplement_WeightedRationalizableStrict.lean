@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2c.hex_c1.Def_ProcNetStab_Supplement_WeightedRationalizableStrict
 -- name    : ProcNetStab_Supplement_WeightedRationalizableStrict
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T00:57:49.856734+00:00
 -- url     : https://prove2.me/theorems/2cc161a9-0630-439e-aa18-dce2c372f620
 -- title:

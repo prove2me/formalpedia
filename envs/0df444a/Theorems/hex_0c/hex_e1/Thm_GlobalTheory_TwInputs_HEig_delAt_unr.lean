@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_e1.Thm_GlobalTheory_TwInputs_HEig_delAt_unr
 -- name    : GlobalTheory.TwInputs.HEig.delAt_unr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:26:20.449793+00:00
 -- url     : https://prove2.me/theorems/0ce17ea8-3bd2-559e-ae3b-aa195ebb9aa5

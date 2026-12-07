@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ad.hex_5b.Thm_IncrementalER_theorem_1_1
 -- name    : IncrementalER.theorem_1_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T17:07:30.716583+00:00
 -- url     : https://prove2.me/theorems/ad5b0873-3ac0-45c1-a769-1d2877622ba6
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6b.hex_14.Def_OrderedExperts_bigLambda
 -- name    : OrderedExperts_bigLambda
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:32:42.552001+00:00
 -- url     : https://prove2.me/theorems/6b141df7-84db-41fc-bd8f-c70e2da541ce
 -- title:

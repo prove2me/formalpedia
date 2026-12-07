@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f3.hex_45.Def_GroupIsoPoly_srad
 -- name    : GroupIsoPoly_srad
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T02:50:47.457473+00:00
 -- url     : https://prove2.me/theorems/f34510c3-f0b9-419d-8ef5-1ceba5f5d80b
 -- title:

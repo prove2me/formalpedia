@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_03.hex_d7.Def_ArbLindbladLearn_pairWitness
 -- name    : ArbLindbladLearn_pairWitness
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:21:41.578465+00:00
 -- url     : https://prove2.me/theorems/03d760df-4bfd-4072-9d89-956d30b22851
 -- title:

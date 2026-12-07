@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_0e.hex_b7.Thm_EffRobustLearn_Supplement_theorem_D_1
 -- name    : EffRobustLearn.Supplement.theorem_D_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T10:18:40.312562+00:00
 -- url     : https://prove2.me/theorems/0eb7f784-9d1a-45cd-b7fd-d7ef2a08a651
 -- title:

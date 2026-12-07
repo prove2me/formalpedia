@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fd.hex_e0.Def_RobustBoolPCSP_Supplement_ProductPalette
 -- name    : RobustBoolPCSP_Supplement_ProductPalette
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:27:20.083943+00:00
 -- url     : https://prove2.me/theorems/fde07a67-311b-487f-bc1f-e5cd26ed1492
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_dd.hex_9f.Thm_ShamirLLR_Supplement_theorem_4
 -- name    : ShamirLLR.Supplement.theorem_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:25:59.466068+00:00
 -- url     : https://prove2.me/theorems/dd9faa80-c67a-49b2-95f3-f546eada5d44
 -- title:

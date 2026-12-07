@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d3.hex_fd.Thm_MetricMSO_lemma_3_3
 -- name    : MetricMSO.lemma_3_3
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:42:54.48042+00:00
 -- url     : https://prove2.me/theorems/d3fdf05f-6a46-4463-a9fb-362fecf26d4f
 -- title:

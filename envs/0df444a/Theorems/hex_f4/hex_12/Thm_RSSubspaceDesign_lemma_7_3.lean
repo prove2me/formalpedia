@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f4.hex_12.Thm_RSSubspaceDesign_lemma_7_3
 -- name    : RSSubspaceDesign.lemma_7_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T22:28:11.519203+00:00
 -- url     : https://prove2.me/theorems/f4123f58-dbb8-4f0f-8008-8dac1ee3242f
 -- title:

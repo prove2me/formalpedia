@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_63.hex_92.Def_AvoidPlast_DiagHard
 -- name    : AvoidPlast_DiagHard
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:49:25.413196+00:00
 -- url     : https://prove2.me/theorems/6392d365-08d7-4438-8d38-87e88f3d25f3
 -- title:

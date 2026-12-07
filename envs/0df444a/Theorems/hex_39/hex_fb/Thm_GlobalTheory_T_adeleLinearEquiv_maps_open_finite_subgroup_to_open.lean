@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_fb.Thm_GlobalTheory_T_adeleLinearEquiv_maps_open_finite_subgroup_to_open
 -- name    : GlobalTheory.T.adeleLinearEquiv_maps_open_finite_subgroup_to_open
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:05:21.727298+00:00
 -- url     : https://prove2.me/theorems/39fb3678-6dc9-5e32-8390-79e1de110716

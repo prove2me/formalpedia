@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b9.hex_bc.Def_ConsModCount_PP
 -- name    : ConsModCount_PP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:27:09.04085+00:00
 -- url     : https://prove2.me/theorems/b9bc8ccf-2c62-4e11-a642-19f0985cb388
 -- title:

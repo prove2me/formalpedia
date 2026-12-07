@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d8.hex_6e.Def_MatchedUCLB_OracleAlg_hist
 -- name    : MatchedUCLB_OracleAlg_hist
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:30:32.053776+00:00
 -- url     : https://prove2.me/theorems/d86e121e-0e56-4a4b-9a8e-4a8d8f59e0ea
 -- title:

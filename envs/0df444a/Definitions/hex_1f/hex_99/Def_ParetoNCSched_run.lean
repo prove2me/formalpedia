@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1f.hex_99.Def_ParetoNCSched_run
 -- name    : ParetoNCSched_run
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:16:46.303972+00:00
 -- url     : https://prove2.me/theorems/1f99b704-06f1-4eba-a5e5-d580728635d2
 -- title:

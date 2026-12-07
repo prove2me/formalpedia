@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_73.hex_a4.Thm_GuoZhaoADRC_two_cases_3_18_3_20
 -- name    : GuoZhaoADRC.two_cases_3_18_3_20
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:43:22.908246+00:00
 -- url     : https://prove2.me/theorems/73a4f23e-3f57-4002-b865-8dd7493b2e91
 -- title:

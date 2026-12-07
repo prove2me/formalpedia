@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_85.hex_f3.Thm_ModFormPIR_fact_10_11
 -- name    : ModFormPIR.fact_10_11
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:00:49.147543+00:00
 -- url     : https://prove2.me/theorems/85f3391e-c900-465b-9195-c7d42b83fee6
 -- title:

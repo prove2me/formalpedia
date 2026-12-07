@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_97.hex_d5.Thm_TemporalVoter_corollary_3_11
 -- name    : TemporalVoter.corollary_3_11
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:14:04.385867+00:00
 -- url     : https://prove2.me/theorems/97d51e26-ca82-42b6-b78f-d763f11be371
 -- title:

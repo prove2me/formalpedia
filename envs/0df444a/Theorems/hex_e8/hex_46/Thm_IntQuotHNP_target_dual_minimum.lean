@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e8.hex_46.Thm_IntQuotHNP_target_dual_minimum
 -- name    : IntQuotHNP.target_dual_minimum
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:53:08.198244+00:00
 -- url     : https://prove2.me/theorems/e8465f40-3738-4120-bce6-9ff2b5930114
 -- title:

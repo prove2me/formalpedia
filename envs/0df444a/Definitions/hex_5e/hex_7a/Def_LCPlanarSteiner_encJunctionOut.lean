@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5e.hex_7a.Def_LCPlanarSteiner_encJunctionOut
 -- name    : LCPlanarSteiner_encJunctionOut
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T17:02:37.991204+00:00
 -- url     : https://prove2.me/theorems/5e7a1f26-9d45-4560-9356-7d7ae97d4fdd
 -- title:

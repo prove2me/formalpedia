@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0c.hex_d1.Def_GradedReserve_interimAlloc
 -- name    : GradedReserve_interimAlloc
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:32:30.626514+00:00
 -- url     : https://prove2.me/theorems/0cd1320d-65a9-491c-a128-21de24c6d058
 -- title:

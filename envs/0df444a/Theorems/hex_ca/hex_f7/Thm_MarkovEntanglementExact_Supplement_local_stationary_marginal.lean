@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ca.hex_f7.Thm_MarkovEntanglementExact_Supplement_local_stationary_marginal
 -- name    : MarkovEntanglementExact.Supplement.local_stationary_marginal
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T00:52:03.157908+00:00
 -- url     : https://prove2.me/theorems/caf74886-e830-4c38-8773-4b416dedd4c1
 -- title:

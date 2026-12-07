@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_63.hex_5a.Def_QuantileMDP_optValue
 -- name    : QuantileMDP_optValue
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:42:09.408569+00:00
 -- url     : https://prove2.me/theorems/635a1d72-1c00-431a-8ff5-073181818a64
 -- title:

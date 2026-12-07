@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_da.hex_e2.Thm_PottsCIZeroFree_lemma_4_3
 -- name    : PottsCIZeroFree.lemma_4_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T20:26:33.218201+00:00
 -- url     : https://prove2.me/theorems/dae28e8c-c26f-4e5f-ba63-37a5089eaced
 -- title:

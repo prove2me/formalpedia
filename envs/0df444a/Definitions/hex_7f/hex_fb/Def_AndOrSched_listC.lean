@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7f.hex_fb.Def_AndOrSched_listC
 -- name    : AndOrSched_listC
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:27:04.637962+00:00
 -- url     : https://prove2.me/theorems/7ffb7a7a-dfd3-4d5e-aef5-46a71e43d94a
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_16.hex_e7.Def_FreeOrderEPTAS_orc
 -- name    : FreeOrderEPTAS_orc
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:24:17.576345+00:00
 -- url     : https://prove2.me/theorems/16e7a3fa-d040-41ba-bde5-adb050e1aa61
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_f7.Thm_GlobalTheory_LiftScalarL_card_triv
 -- name    : GlobalTheory.LiftScalarL.card_triv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:44:00.956535+00:00
 -- url     : https://prove2.me/theorems/acf73b3d-01f2-5836-9c02-46ff8daba7ff

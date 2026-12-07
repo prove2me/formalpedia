@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_fe.Thm_GlobalTheory_EX_conjFn_injective
 -- name    : GlobalTheory.EX.conjFn_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:37:24.182594+00:00
 -- url     : https://prove2.me/theorems/b9fe831b-b12d-5444-a409-64cdf622b94a

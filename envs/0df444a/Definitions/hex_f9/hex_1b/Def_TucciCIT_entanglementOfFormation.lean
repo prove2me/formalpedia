@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f9.hex_1b.Def_TucciCIT_entanglementOfFormation
 -- name    : TucciCIT_entanglementOfFormation
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:29:00.265982+00:00
 -- url     : https://prove2.me/theorems/f91bbad4-52b0-4f14-b829-b5713e9ddf05
 -- title:

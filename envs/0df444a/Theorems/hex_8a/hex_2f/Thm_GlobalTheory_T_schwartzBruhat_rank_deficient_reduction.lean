@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_2f.Thm_GlobalTheory_T_schwartzBruhat_rank_deficient_reduction
 -- name    : GlobalTheory.T.schwartzBruhat_rank_deficient_reduction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:18:59.721007+00:00
 -- url     : https://prove2.me/theorems/8a2ffe99-a8f2-5ff9-b4d1-50814ad945dc

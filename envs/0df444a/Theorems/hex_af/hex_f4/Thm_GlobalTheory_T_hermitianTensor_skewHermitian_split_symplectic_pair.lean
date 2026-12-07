@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_f4.Thm_GlobalTheory_T_hermitianTensor_skewHermitian_split_symplectic_pair
 -- name    : GlobalTheory.T.hermitianTensor_skewHermitian_split_symplectic_pair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:34:24.245127+00:00
 -- url     : https://prove2.me/theorems/aff4fbfe-1248-5a9f-a39d-251fb1cc7d92

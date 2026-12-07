@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_90.hex_03.Thm_RiskStopTC_snell_dominates
 -- name    : RiskStopTC.snell_dominates
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:35:25.857683+00:00
 -- url     : https://prove2.me/theorems/9003fa97-d07f-4151-b195-f017c1edcf93
 -- title:

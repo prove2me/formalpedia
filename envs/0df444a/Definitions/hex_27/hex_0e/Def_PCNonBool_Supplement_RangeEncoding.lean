@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_27.hex_0e.Def_PCNonBool_Supplement_RangeEncoding
 -- name    : PCNonBool_Supplement_RangeEncoding
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:28:30.333909+00:00
 -- url     : https://prove2.me/theorems/270e3425-4f7b-4fbf-8b7b-c339cb0ce547
 -- title:

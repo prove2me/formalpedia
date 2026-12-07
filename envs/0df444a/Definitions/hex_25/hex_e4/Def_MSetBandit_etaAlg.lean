@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_25.hex_e4.Def_MSetBandit_etaAlg
 -- name    : MSetBandit_etaAlg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:38:01.287507+00:00
 -- url     : https://prove2.me/theorems/25e42076-aaed-40fe-b37a-b30f19e0e05b
 -- title:

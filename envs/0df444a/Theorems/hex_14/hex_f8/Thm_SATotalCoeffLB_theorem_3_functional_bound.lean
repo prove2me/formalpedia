@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_14.hex_f8.Thm_SATotalCoeffLB_theorem_3_functional_bound
 -- name    : SATotalCoeffLB.theorem_3_functional_bound
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:21:43.93355+00:00
 -- url     : https://prove2.me/theorems/14f8090c-a595-4da1-859f-80efc10c1ea8
 -- title:

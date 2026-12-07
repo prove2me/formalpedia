@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6d.hex_f3.Def_ContractionLemma_Splitting_packetInput
 -- name    : ContractionLemma_Splitting_packetInput
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:04:09.925548+00:00
 -- url     : https://prove2.me/theorems/6df34fa1-beb3-4988-bff0-88c7e4841a9e
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_94.hex_43.Def_DRSub4633_nuInc
 -- name    : DRSub4633_nuInc
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:07:50.010204+00:00
 -- url     : https://prove2.me/theorems/9443445d-db46-44cf-9afb-c1ca8ce1a1bd
 -- title:

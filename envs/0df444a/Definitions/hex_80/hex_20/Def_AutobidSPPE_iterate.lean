@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_80.hex_20.Def_AutobidSPPE_iterate
 -- name    : AutobidSPPE_iterate
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T18:03:04.846292+00:00
 -- url     : https://prove2.me/theorems/802072db-e983-4b63-b444-64a82210226c
 -- title:

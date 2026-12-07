@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b5.hex_1b.Thm_ContractionLemma_theorem_2_1_contraction_lemma
 -- name    : ContractionLemma.theorem_2_1_contraction_lemma
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:58:20.383549+00:00
 -- url     : https://prove2.me/theorems/b51b2282-82b3-4acd-90be-459f50a0d7b4
 -- title:

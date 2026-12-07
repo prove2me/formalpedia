@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_29.hex_2a.Thm_FasterPrimeEnum_lemma_10_4
 -- name    : FasterPrimeEnum.lemma_10_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T10:38:44.170434+00:00
 -- url     : https://prove2.me/theorems/292af4d4-6350-465a-984e-2748fef02ba1
 -- title:

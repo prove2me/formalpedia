@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_56.hex_c1.Def_DecDynMatch_D
 -- name    : DecDynMatch_D
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:59:43.261912+00:00
 -- url     : https://prove2.me/theorems/56c1c6b3-2aec-4c0d-9955-27f810999809
 -- title:

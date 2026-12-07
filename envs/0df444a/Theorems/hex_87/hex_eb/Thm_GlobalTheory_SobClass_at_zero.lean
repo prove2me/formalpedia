@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_eb.Thm_GlobalTheory_SobClass_at_zero
 -- name    : GlobalTheory.SobClass.at_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:15:42.43842+00:00
 -- url     : https://prove2.me/theorems/87eb2555-554b-59a0-b7c9-5a05a2cd9ef3

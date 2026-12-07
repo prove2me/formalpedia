@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c1.hex_9d.Thm_WeldedPath_Supplement_theorem_4_9
 -- name    : WeldedPath.Supplement.theorem_4_9
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:19:04.155082+00:00
 -- url     : https://prove2.me/theorems/c19dc125-99a1-491c-8164-f566bfccceb9
 -- title:

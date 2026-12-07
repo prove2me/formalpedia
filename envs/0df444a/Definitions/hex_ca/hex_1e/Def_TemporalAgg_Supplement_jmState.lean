@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ca.hex_1e.Def_TemporalAgg_Supplement_jmState
 -- name    : TemporalAgg_Supplement_jmState
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:18:29.818784+00:00
 -- url     : https://prove2.me/theorems/ca1ef553-b133-4d19-981d-192732f175d1
 -- title:

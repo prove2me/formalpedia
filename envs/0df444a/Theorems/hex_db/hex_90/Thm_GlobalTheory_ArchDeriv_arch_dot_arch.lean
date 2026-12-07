@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_90.Thm_GlobalTheory_ArchDeriv_arch_dot_arch
 -- name    : GlobalTheory.ArchDeriv.arch_dot_arch
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T23:28:41.487778+00:00
 -- url     : https://prove2.me/theorems/db9089c0-6a2b-5dd7-a432-5c9a27c15cb6

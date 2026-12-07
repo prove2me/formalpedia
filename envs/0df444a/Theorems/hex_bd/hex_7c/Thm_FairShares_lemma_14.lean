@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_bd.hex_7c.Thm_FairShares_lemma_14
 -- name    : FairShares.lemma_14
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:14:47.95723+00:00
 -- url     : https://prove2.me/theorems/bd7cd053-1b01-4c9f-bd56-759fcec03acb
 -- title:

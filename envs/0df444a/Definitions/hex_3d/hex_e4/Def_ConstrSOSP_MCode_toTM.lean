@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3d.hex_e4.Def_ConstrSOSP_MCode_toTM
 -- name    : ConstrSOSP_MCode_toTM
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:58:59.562202+00:00
 -- url     : https://prove2.me/theorems/3de47b18-52ff-4b51-b750-5a52d10e41bc
 -- title:

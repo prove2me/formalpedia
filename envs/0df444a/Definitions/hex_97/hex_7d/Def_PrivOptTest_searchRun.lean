@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_97.hex_7d.Def_PrivOptTest_searchRun
 -- name    : PrivOptTest_searchRun
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:59:01.558406+00:00
 -- url     : https://prove2.me/theorems/977d0b85-dc97-407d-a296-7c87b1ec4e5d
 -- title:

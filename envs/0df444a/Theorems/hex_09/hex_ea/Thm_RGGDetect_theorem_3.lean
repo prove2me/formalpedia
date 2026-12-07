@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_09.hex_ea.Thm_RGGDetect_theorem_3
 -- name    : RGGDetect.theorem_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:40:02.475203+00:00
 -- url     : https://prove2.me/theorems/09ea5c22-01f4-482b-8dde-5813f8ed3402
 -- title:

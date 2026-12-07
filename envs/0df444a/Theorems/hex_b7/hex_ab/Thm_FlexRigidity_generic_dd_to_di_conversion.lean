@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b7.hex_ab.Thm_FlexRigidity_generic_dd_to_di_conversion
 -- name    : FlexRigidity.generic_dd_to_di_conversion
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:29:08.051573+00:00
 -- url     : https://prove2.me/theorems/b7abd003-e1ea-46c5-aae7-b636aa586f76
 -- title:

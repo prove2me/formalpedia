@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d7.hex_af.Def_AvoidPlast_Supplement_IsSigmaMachine
 -- name    : AvoidPlast_Supplement_IsSigmaMachine
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:50:03.063982+00:00
 -- url     : https://prove2.me/theorems/d7afee1d-62bf-4bc7-9758-9905684c04fd
 -- title:

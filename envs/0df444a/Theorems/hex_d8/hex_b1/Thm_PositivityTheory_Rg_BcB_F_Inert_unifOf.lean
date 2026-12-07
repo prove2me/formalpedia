@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_b1.Thm_PositivityTheory_Rg_BcB_F_Inert_unifOf
 -- name    : PositivityTheory.Rg.BcB.F.Inert.unifOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:32:04.120486+00:00
 -- url     : https://prove2.me/theorems/d8b11f5a-7824-5063-95cb-08ec4a2e2d02

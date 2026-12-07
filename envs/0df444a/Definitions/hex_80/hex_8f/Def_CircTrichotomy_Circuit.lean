@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_80.hex_8f.Def_CircTrichotomy_Circuit
 -- name    : CircTrichotomy_Circuit
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:57:47.143383+00:00
 -- url     : https://prove2.me/theorems/808f4b7e-358c-40be-b20f-3ece15e4f849
 -- title:

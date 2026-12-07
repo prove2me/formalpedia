@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f2.hex_01.Def_FewExperts_hedgeWeights
 -- name    : FewExperts_hedgeWeights
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:52:13.987396+00:00
 -- url     : https://prove2.me/theorems/f201b4f2-e199-49e5-aab8-dd3173120b06
 -- title:

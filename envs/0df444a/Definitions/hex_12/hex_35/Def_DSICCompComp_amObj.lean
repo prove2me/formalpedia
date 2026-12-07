@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_12.hex_35.Def_DSICCompComp_amObj
 -- name    : DSICCompComp_amObj
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T13:29:17.838508+00:00
 -- url     : https://prove2.me/theorems/1235898d-fd43-48a2-b808-1cfcf72f0791
 -- title:

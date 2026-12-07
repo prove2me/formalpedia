@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d1.hex_a5.Thm_RankingCertGap_Supplement_theorem_6
 -- name    : RankingCertGap.Supplement.theorem_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T01:59:18.473354+00:00
 -- url     : https://prove2.me/theorems/d1a51a95-c03e-4c01-b9ad-e55964966c80
 -- title:

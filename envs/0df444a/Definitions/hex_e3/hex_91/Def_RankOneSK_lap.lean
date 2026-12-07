@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e3.hex_91.Def_RankOneSK_lap
 -- name    : RankOneSK_lap
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:29:32.479976+00:00
 -- url     : https://prove2.me/theorems/e391846a-34dc-4c2b-8aa7-fccb4f38bc21
 -- title:

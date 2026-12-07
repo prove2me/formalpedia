@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c2.hex_01.Def_RennerKoenig_cond
 -- name    : RennerKoenig_cond
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:44:51.04509+00:00
 -- url     : https://prove2.me/theorems/c2015f66-88c5-4733-b7ac-5831bb5d2891
 -- title:

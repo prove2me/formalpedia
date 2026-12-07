@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e5.hex_7e.Thm_CovariateSAA_lemma_3
 -- name    : CovariateSAA.lemma_3
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:28:58.080967+00:00
 -- url     : https://prove2.me/theorems/e57e1634-a132-4781-b9a7-b552e7e47796
 -- title:

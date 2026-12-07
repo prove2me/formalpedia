@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4b.hex_f7.Def_FoundationsRL_LinUCB_linearClass
 -- name    : FoundationsRL_LinUCB_linearClass
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:20:12.760991+00:00
 -- url     : https://prove2.me/theorems/4bf7a9eb-94fc-42b1-ae82-b1b6062beaf9
 -- title:

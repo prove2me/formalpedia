@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_bb.hex_46.Thm_QuerySampleRev_claim_2
 -- name    : QuerySampleRev.claim_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:36:57.142763+00:00
 -- url     : https://prove2.me/theorems/bb462c9c-3f53-4a06-8edf-0620c7c130a9
 -- title:

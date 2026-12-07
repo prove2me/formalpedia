@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_cc.hex_c5.Thm_RandLatEnum_Supplement_theorem_1_6
 -- name    : RandLatEnum.Supplement.theorem_1_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:05:09.030255+00:00
 -- url     : https://prove2.me/theorems/ccc54ed6-4430-4d8d-8a0e-7751614eb4e4
 -- title:

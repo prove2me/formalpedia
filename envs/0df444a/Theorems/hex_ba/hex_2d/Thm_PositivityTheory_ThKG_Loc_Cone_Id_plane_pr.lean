@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_2d.Thm_PositivityTheory_ThKG_Loc_Cone_Id_plane_pr
 -- name    : PositivityTheory.ThKG.Loc.Cone.Id.plane_pr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:17:30.161476+00:00
 -- url     : https://prove2.me/theorems/ba2df9cb-3add-59dd-8ac0-e8203051fdba

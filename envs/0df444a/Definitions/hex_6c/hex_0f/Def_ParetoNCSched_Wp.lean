@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6c.hex_0f.Def_ParetoNCSched_Wp
 -- name    : ParetoNCSched_Wp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:05:30.361547+00:00
 -- url     : https://prove2.me/theorems/6c0f2445-1192-4307-ab6e-3f8247410afb
 -- title:

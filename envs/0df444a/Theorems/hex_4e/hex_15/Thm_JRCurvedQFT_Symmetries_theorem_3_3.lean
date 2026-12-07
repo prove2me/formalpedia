@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4e.hex_15.Thm_JRCurvedQFT_Symmetries_theorem_3_3
 -- name    : JRCurvedQFT.Symmetries.theorem_3_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T07:02:57.425326+00:00
 -- url     : https://prove2.me/theorems/4e155e0c-f897-4e98-94c3-03a1a6935e90
 -- title:

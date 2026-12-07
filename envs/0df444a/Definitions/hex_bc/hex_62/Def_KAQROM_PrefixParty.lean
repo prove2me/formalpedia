@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bc.hex_62.Def_KAQROM_PrefixParty
 -- name    : KAQROM_PrefixParty
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:30:42.993198+00:00
 -- url     : https://prove2.me/theorems/bc6200e5-69bd-4645-a56b-2607ef203f91
 -- title:

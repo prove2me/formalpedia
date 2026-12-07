@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b5.hex_53.Def_TreeCoverLB_marginal
 -- name    : TreeCoverLB_marginal
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:22:00.861558+00:00
 -- url     : https://prove2.me/theorems/b553f19b-8769-4017-8f26-e00fe2ad457d
 -- title:

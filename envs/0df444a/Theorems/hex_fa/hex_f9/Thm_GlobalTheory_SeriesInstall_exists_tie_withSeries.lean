@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_f9.Thm_GlobalTheory_SeriesInstall_exists_tie_withSeries
 -- name    : GlobalTheory.SeriesInstall.exists_tie_withSeries
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:57:41.289103+00:00
 -- url     : https://prove2.me/theorems/faf9fedb-1552-5b09-bac6-6cff80548af3

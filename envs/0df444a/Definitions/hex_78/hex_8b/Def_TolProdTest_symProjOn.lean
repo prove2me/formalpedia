@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_78.hex_8b.Def_TolProdTest_symProjOn
 -- name    : TolProdTest_symProjOn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T03:25:30.708202+00:00
 -- url     : https://prove2.me/theorems/788b4575-a239-48e3-8aab-33702fb427ee
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_80.Thm_GlobalTheory_FullRankPair_pivotMat_mulVec
 -- name    : GlobalTheory.FullRankPair.pivotMat_mulVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:38:01.216574+00:00
 -- url     : https://prove2.me/theorems/d280a127-8a68-527d-9946-1da3e3189e0b

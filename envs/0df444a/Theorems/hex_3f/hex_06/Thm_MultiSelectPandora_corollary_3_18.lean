@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3f.hex_06.Thm_MultiSelectPandora_corollary_3_18
 -- name    : MultiSelectPandora.corollary_3_18
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:11:32.058446+00:00
 -- url     : https://prove2.me/theorems/3f06e73a-6c41-4ca5-af6d-1765603099de
 -- title:

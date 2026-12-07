@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_a7.Thm_GlobalTheory_ThK_UnipDom_PlaneMat_cA_continuous
 -- name    : GlobalTheory.ThK.UnipDom.PlaneMat.cA_continuous
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:12:20.485503+00:00
 -- url     : https://prove2.me/theorems/32a7e7d8-c1ee-56ae-904b-4dbeb7483d9d

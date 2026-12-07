@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_80.hex_6f.Thm_NashStackelberg_theorem_4
 -- name    : NashStackelberg.theorem_4
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:19:58.607993+00:00
 -- url     : https://prove2.me/theorems/806f9dda-9aad-4232-8655-23f5cdadb56c
 -- title:

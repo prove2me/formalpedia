@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e3.hex_92.Def_WildeQIT_Degradable_mutualInfoChannel
 -- name    : WildeQIT_Degradable_mutualInfoChannel
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:57:06.359529+00:00
 -- url     : https://prove2.me/theorems/e39200e2-4e1d-45a6-b84f-d34c10a07192
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_87.hex_69.Def_NearestDSM_Fres
 -- name    : NearestDSM_Fres
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:19:07.052965+00:00
 -- url     : https://prove2.me/theorems/8769c564-e287-4b0e-81e6-82c4f5167e8c
 -- title:

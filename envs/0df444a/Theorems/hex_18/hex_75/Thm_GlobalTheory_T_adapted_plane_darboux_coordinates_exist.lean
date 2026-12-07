@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_75.Thm_GlobalTheory_T_adapted_plane_darboux_coordinates_exist
 -- name    : GlobalTheory.T.adapted_plane_darboux_coordinates_exist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T07:03:39.695299+00:00
 -- url     : https://prove2.me/theorems/18759aeb-108c-53bc-b84c-998a21f88153

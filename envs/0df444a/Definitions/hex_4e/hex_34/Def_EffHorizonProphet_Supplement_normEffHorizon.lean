@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4e.hex_34.Def_EffHorizonProphet_Supplement_normEffHorizon
 -- name    : EffHorizonProphet_Supplement_normEffHorizon
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T10:00:06.812055+00:00
 -- url     : https://prove2.me/theorems/4e34b8ea-8de7-4228-ab7a-0118934e6769
 -- title:

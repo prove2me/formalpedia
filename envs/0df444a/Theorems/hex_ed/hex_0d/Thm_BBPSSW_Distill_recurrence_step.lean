@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ed.hex_0d.Thm_BBPSSW_Distill_recurrence_step
 -- name    : BBPSSW.Distill.recurrence_step
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T03:47:12.749997+00:00
 -- url     : https://prove2.me/theorems/ed0da02f-fe21-4a2d-a81c-bd17f9819f98
 -- title:

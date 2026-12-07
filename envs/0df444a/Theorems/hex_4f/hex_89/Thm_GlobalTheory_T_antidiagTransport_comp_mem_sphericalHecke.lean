@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_89.Thm_GlobalTheory_T_antidiagTransport_comp_mem_sphericalHecke
 -- name    : GlobalTheory.T.antidiagTransport_comp_mem_sphericalHecke
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:01:51.174249+00:00
 -- url     : https://prove2.me/theorems/4f89e36f-5564-5d9a-8aaa-2f2faff41287

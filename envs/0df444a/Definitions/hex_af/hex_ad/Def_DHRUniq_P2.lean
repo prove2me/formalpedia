@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_af.hex_ad.Def_DHRUniq_P2
 -- name    : DHRUniq_P2
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:34:27.00531+00:00
 -- url     : https://prove2.me/theorems/afadf394-c9cf-452e-b49d-68d81072f0ec
 -- title:

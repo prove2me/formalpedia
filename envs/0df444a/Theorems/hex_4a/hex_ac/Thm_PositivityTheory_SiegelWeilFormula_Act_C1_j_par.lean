@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_ac.Thm_PositivityTheory_SiegelWeilFormula_Act_C1_j_par
 -- name    : PositivityTheory.SiegelWeilFormula.Act.C1.j_par
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T05:42:21.854538+00:00
 -- url     : https://prove2.me/theorems/4aac6810-4011-52df-9f9a-6aee98288f2a

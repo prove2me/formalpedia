@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_95.hex_51.Def_CompositeSAA_riskFunctional
 -- name    : CompositeSAA_riskFunctional
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:34:11.167606+00:00
 -- url     : https://prove2.me/theorems/9551b8fd-0bcc-4584-b990-484c9c221083
 -- title:

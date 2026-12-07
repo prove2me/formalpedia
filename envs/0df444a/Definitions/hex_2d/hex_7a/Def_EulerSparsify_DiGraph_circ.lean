@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2d.hex_7a.Def_EulerSparsify_DiGraph_circ
 -- name    : EulerSparsify_DiGraph_circ
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:33:04.942031+00:00
 -- url     : https://prove2.me/theorems/2d7adef0-8490-415e-840b-c371e402c767
 -- title:

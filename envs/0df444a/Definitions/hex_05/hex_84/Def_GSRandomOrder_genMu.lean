@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_05.hex_84.Def_GSRandomOrder_genMu
 -- name    : GSRandomOrder_genMu
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T17:01:44.472205+00:00
 -- url     : https://prove2.me/theorems/0584bd94-9e45-4521-a834-b4ba6cd21916
 -- title:

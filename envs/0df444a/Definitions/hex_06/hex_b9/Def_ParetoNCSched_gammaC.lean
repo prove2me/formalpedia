@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_06.hex_b9.Def_ParetoNCSched_gammaC
 -- name    : ParetoNCSched_gammaC
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:05:23.626414+00:00
 -- url     : https://prove2.me/theorems/06b98456-059d-463b-9baf-68da51e6de6b
 -- title:

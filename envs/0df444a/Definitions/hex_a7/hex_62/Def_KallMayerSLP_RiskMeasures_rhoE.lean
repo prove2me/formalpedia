@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a7.hex_62.Def_KallMayerSLP_RiskMeasures_rhoE
 -- name    : KallMayerSLP_RiskMeasures_rhoE
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:40:04.154786+00:00
 -- url     : https://prove2.me/theorems/a762a77e-aa9a-4ccb-a447-5f7faa311b6f
 -- title:

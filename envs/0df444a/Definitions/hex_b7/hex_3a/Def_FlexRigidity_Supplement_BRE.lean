@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b7.hex_3a.Def_FlexRigidity_Supplement_BRE
 -- name    : FlexRigidity_Supplement_BRE
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T22:13:13.118346+00:00
 -- url     : https://prove2.me/theorems/b73a6d38-6e56-4ab4-96c2-3add31567ab7
 -- title:

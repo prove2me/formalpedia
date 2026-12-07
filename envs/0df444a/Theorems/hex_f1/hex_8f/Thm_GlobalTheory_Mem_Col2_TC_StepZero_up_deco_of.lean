@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_8f.Thm_GlobalTheory_Mem_Col2_TC_StepZero_up_deco_of
 -- name    : GlobalTheory.Mem.Col2.TC.StepZero.up_deco_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:46:54.412132+00:00
 -- url     : https://prove2.me/theorems/f18f0f36-ed9c-512c-b6c1-4d0c4f53b021

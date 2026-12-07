@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_17.hex_48.Def_RvsCert_beats
 -- name    : RvsCert_beats
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-12T06:39:33.478194+00:00
 -- url     : https://prove2.me/theorems/17488194-9577-4f07-b8b4-a92a11a4c01e
 -- title:

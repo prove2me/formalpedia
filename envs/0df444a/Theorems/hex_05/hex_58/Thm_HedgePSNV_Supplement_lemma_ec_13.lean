@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_05.hex_58.Thm_HedgePSNV_Supplement_lemma_ec_13
 -- name    : HedgePSNV.Supplement.lemma_ec_13
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T03:57:34.003155+00:00
 -- url     : https://prove2.me/theorems/0558dcef-e424-4f79-a891-d77b9d4f468e
 -- title:

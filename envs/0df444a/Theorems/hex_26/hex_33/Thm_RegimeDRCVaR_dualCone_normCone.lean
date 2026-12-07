@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_26.hex_33.Thm_RegimeDRCVaR_dualCone_normCone
 -- name    : RegimeDRCVaR.dualCone_normCone
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:24:36.298933+00:00
 -- url     : https://prove2.me/theorems/2633bce3-3750-4707-b87e-6bf561732875
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_d7.Thm_GlobalTheory_RowsNeProof_exists_part
 -- name    : GlobalTheory.RowsNeProof.exists_part
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:56:04.839613+00:00
 -- url     : https://prove2.me/theorems/a3d7425e-8767-54a2-a375-39fab516a197

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_97.hex_42.Thm_IterRoundDet_Supplement_theorem_1_3
 -- name    : IterRoundDet.Supplement.theorem_1_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:05:45.342334+00:00
 -- url     : https://prove2.me/theorems/9742058e-22b8-433e-bad3-47a9f5ad9605
 -- title:

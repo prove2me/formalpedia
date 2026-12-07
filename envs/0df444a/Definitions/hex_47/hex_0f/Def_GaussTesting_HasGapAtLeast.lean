@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_47.hex_0f.Def_GaussTesting_HasGapAtLeast
 -- name    : GaussTesting_HasGapAtLeast
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:57:31.092486+00:00
 -- url     : https://prove2.me/theorems/470fc5f1-f4ff-491d-9998-8f673614b01f
 -- title:

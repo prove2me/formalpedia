@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_2b.Thm_GlobalTheory_ThK_PlaneCo_VacSB_evFin_planeT_smul_incM
 -- name    : GlobalTheory.ThK.PlaneCo.VacSB.evFin_planeT_smul_incM
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:15:54.451133+00:00
 -- url     : https://prove2.me/theorems/e42b9447-4409-56bb-9a4c-3b66f1d658dc

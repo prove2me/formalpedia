@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_ae.Thm_GlobalTheory_SgInf_BeRankOne_exists_rankOne_of_hermitian_nonneg_operatorKernel
 -- name    : GlobalTheory.SgInf.BeRankOne.exists_rankOne_of_hermitian_nonneg_operatorKernel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:58:14.473521+00:00
 -- url     : https://prove2.me/theorems/1cae600f-9dd1-52fc-9cb8-9f6465f59828

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f7.hex_d6.Def_PolymatroidCover_Supplement_IsGenerator
 -- name    : PolymatroidCover_Supplement_IsGenerator
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:49:46.20273+00:00
 -- url     : https://prove2.me/theorems/f7d66148-e0f5-448c-980e-b7a2a1ba66d1
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_04.hex_0d.Thm_MultiphaseDisj_corollary_2_14
 -- name    : MultiphaseDisj.corollary_2_14
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:29:10.664948+00:00
 -- url     : https://prove2.me/theorems/040d6ff5-9578-49e1-adb6-ddebc50a96b4
 -- title:

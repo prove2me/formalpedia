@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8e.hex_40.Thm_StableVotingDistortion_Supplement_theorem_6
 -- name    : StableVotingDistortion.Supplement.theorem_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:57:28.073716+00:00
 -- url     : https://prove2.me/theorems/8e406def-83f3-4a8d-8826-ab0a4df08823
 -- title:

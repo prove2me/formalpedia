@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_28.Thm_GlobalTheory_TypeAsm_PairsPf_massC_nonneg
 -- name    : GlobalTheory.TypeAsm.PairsPf.massC_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:20:09.205859+00:00
 -- url     : https://prove2.me/theorems/04285e25-df99-5bf4-a767-f32231e45c8a

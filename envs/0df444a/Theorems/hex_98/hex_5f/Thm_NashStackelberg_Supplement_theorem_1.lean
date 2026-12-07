@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_98.hex_5f.Thm_NashStackelberg_Supplement_theorem_1
 -- name    : NashStackelberg.Supplement.theorem_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T00:33:24.805013+00:00
 -- url     : https://prove2.me/theorems/985f763e-a938-456b-b092-d404d1e6bbdd
 -- title:

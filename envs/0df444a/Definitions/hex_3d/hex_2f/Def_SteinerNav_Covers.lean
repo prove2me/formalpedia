@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3d.hex_2f.Def_SteinerNav_Covers
 -- name    : SteinerNav_Covers
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:46:13.933164+00:00
 -- url     : https://prove2.me/theorems/3d2f1df7-5a7d-40be-b5c1-f925a9d46b37
 -- title:

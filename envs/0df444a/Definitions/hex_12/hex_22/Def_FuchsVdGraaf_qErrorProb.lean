@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_12.hex_22.Def_FuchsVdGraaf_qErrorProb
 -- name    : FuchsVdGraaf_qErrorProb
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T03:15:13.332718+00:00
 -- url     : https://prove2.me/theorems/1222e66a-905c-4242-a1a6-6821265bdf64
 -- title:

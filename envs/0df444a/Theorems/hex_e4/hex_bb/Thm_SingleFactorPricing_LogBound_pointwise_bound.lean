@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e4.hex_bb.Thm_SingleFactorPricing_LogBound_pointwise_bound
 -- name    : SingleFactorPricing.LogBound.pointwise_bound
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:18:45.255042+00:00
 -- url     : https://prove2.me/theorems/e4bb6b9d-b134-461d-b34e-6d7a46361531
 -- title:

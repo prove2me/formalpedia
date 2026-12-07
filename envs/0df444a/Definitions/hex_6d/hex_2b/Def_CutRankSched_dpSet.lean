@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6d.hex_2b.Def_CutRankSched_dpSet
 -- name    : CutRankSched_dpSet
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T13:36:12.209515+00:00
 -- url     : https://prove2.me/theorems/6d2ba617-a84d-4ef7-9e01-44a473ca9aad
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c1.hex_a5.Def_HopRamsey_Fig2Params
 -- name    : HopRamsey_Fig2Params
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T21:43:48.182804+00:00
 -- url     : https://prove2.me/theorems/c1a5f3dc-ff07-4834-98f5-878d499561ab
 -- title:

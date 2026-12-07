@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_87.hex_f7.Def_GuoZhaoADRC_stackNorm
 -- name    : GuoZhaoADRC_stackNorm
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:37:26.160347+00:00
 -- url     : https://prove2.me/theorems/87f7c6ef-b2e8-46e1-9a2a-f119b5e65a88
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_75.Thm_PositivityTheory_Rg_BcB_CV_pf_AdTop
 -- name    : PositivityTheory.Rg.BcB.CV.pf_AdTop
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:50:40.783676+00:00
 -- url     : https://prove2.me/theorems/057566ab-dd87-51f0-8f14-48a83f8bf64a

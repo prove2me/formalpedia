@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_55.hex_4e.Def_HolevoEntropyGain_extendedExpectation
 -- name    : HolevoEntropyGain_extendedExpectation
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:17:28.873963+00:00
 -- url     : https://prove2.me/theorems/554e86f3-e8c9-44a2-91af-ce32413f904d
 -- title:

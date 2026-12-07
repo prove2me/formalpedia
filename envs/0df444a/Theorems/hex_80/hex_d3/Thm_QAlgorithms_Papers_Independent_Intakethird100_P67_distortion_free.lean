@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_d3.Thm_QAlgorithms_Papers_Independent_Intakethird100_P67_distortion_free
 -- name    : QAlgorithms.Papers.Independent.Intakethird100.P67.distortion_free
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-11-01T08:54:27.599201+00:00
 -- url     : https://prove2.me/theorems/80d336c2-dcd9-4df9-9b53-446e2b9defa1

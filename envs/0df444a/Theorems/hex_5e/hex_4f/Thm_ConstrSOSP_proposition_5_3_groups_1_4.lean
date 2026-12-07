@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5e.hex_4f.Thm_ConstrSOSP_proposition_5_3_groups_1_4
 -- name    : ConstrSOSP.proposition_5_3_groups_1_4
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T21:01:15.099269+00:00
 -- url     : https://prove2.me/theorems/5e4fbac8-fc0c-46ff-9c63-18e948074826
 -- title:

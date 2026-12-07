@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_f1.Thm_GlobalTheory_heisOF_line_add
 -- name    : GlobalTheory.heisOF_line_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:24:22.050631+00:00
 -- url     : https://prove2.me/theorems/6df1b4e0-3e0d-59d9-9c48-444fe074cb75

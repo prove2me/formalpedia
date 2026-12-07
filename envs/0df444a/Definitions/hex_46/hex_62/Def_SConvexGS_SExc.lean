@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_46.hex_62.Def_SConvexGS_SExc
 -- name    : SConvexGS_SExc
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:27:13.763946+00:00
 -- url     : https://prove2.me/theorems/4662daf8-3b53-4d02-a599-2876d1816e5b
 -- title:

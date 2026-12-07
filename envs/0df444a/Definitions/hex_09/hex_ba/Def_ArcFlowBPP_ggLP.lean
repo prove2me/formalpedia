@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_09.hex_ba.Def_ArcFlowBPP_ggLP
 -- name    : ArcFlowBPP_ggLP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:06:58.247283+00:00
 -- url     : https://prove2.me/theorems/09bab73b-ed63-4867-baa9-c5b82aa8f0f5
 -- title:

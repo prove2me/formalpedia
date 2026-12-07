@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_ef.Thm_GlobalTheory_Mem_R3_LabCarry_carried
 -- name    : GlobalTheory.Mem.R3.LabCarry.carried
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:19:14.677373+00:00
 -- url     : https://prove2.me/theorems/beefad03-42ba-5a02-96d8-3832e9635b31

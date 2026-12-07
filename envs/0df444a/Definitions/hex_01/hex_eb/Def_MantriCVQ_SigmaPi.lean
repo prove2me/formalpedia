@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_01.hex_eb.Def_MantriCVQ_SigmaPi
 -- name    : MantriCVQ_SigmaPi
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:08:19.695297+00:00
 -- url     : https://prove2.me/theorems/01ebbdb4-f9bd-4646-a04d-7917c1dec14c
 -- title:

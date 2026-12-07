@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_54.hex_1e.Thm_QuasiStrictNE_Supplement_theorem_2
 -- name    : QuasiStrictNE.Supplement.theorem_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:45:46.261622+00:00
 -- url     : https://prove2.me/theorems/541e056d-88d4-4ed2-919c-949a2119d762
 -- title:

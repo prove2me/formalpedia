@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_01.hex_8d.Def_KawasakiSOS_Threshold_IsCanonicalPath
 -- name    : KawasakiSOS_Threshold_IsCanonicalPath
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T21:09:27.387203+00:00
 -- url     : https://prove2.me/theorems/018d65bc-a6ad-4643-a4cd-56ca37ff6afd
 -- title:

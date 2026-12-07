@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d2.hex_d1.Thm_RollingProbeQN_Convex_Supplement_theorem_I_6
 -- name    : RollingProbeQN.Convex.Supplement.theorem_I_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:47:41.45467+00:00
 -- url     : https://prove2.me/theorems/d2d1d454-57dc-4222-96b8-532b6871e5ea
 -- title:

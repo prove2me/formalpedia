@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_0b.Thm_GlobalTheory_IntTerm_frame_lflagOf
 -- name    : GlobalTheory.IntTerm.frame_lflagOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:39:34.252936+00:00
 -- url     : https://prove2.me/theorems/db0bdd18-0c85-5e00-a342-bd3fd91be559

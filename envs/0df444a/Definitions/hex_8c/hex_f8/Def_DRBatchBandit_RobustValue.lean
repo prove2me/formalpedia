@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8c.hex_f8.Def_DRBatchBandit_RobustValue
 -- name    : DRBatchBandit_RobustValue
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:23:17.326144+00:00
 -- url     : https://prove2.me/theorems/8cf80a17-741d-41dd-bf57-e0dba136fdd0
 -- title:

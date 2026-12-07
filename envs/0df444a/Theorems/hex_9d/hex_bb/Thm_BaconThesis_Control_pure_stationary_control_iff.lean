@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9d.hex_bb.Thm_BaconThesis_Control_pure_stationary_control_iff
 -- name    : BaconThesis.Control.pure_stationary_control_iff
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:59:49.554112+00:00
 -- url     : https://prove2.me/theorems/9dbbf781-505f-4c4f-9468-19ee5d2fcd8f
 -- title:

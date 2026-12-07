@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_cb.hex_24.Thm_PickAnObject_sp_of_straightforward_pepe
 -- name    : PickAnObject.sp_of_straightforward_pepe
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:14:44.312025+00:00
 -- url     : https://prove2.me/theorems/cb241371-bd5b-457c-989d-3ee63659d6c7
 -- title:

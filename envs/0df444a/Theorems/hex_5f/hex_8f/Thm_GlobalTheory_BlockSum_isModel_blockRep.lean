@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_8f.Thm_GlobalTheory_BlockSum_isModel_blockRep
 -- name    : GlobalTheory.BlockSum.isModel_blockRep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:00:18.551631+00:00
 -- url     : https://prove2.me/theorems/5f8f4b33-b4a1-53a8-8037-742dad48f22f

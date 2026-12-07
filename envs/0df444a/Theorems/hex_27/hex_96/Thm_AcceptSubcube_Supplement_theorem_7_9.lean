@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_27.hex_96.Thm_AcceptSubcube_Supplement_theorem_7_9
 -- name    : AcceptSubcube.Supplement.theorem_7_9
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:53:30.216958+00:00
 -- url     : https://prove2.me/theorems/27965f77-644b-4f07-be60-b1ef87bc7012
 -- title:

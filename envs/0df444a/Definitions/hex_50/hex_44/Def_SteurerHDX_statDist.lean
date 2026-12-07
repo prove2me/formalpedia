@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_50.hex_44.Def_SteurerHDX_statDist
 -- name    : SteurerHDX_statDist
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:31:04.639197+00:00
 -- url     : https://prove2.me/theorems/5044590d-21ca-467a-9100-c352bc7382d2
 -- title:

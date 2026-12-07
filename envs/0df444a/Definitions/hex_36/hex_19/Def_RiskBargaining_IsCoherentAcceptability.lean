@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_36.hex_19.Def_RiskBargaining_IsCoherentAcceptability
 -- name    : RiskBargaining_IsCoherentAcceptability
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T20:24:12.202515+00:00
 -- url     : https://prove2.me/theorems/36195e25-8ba9-47d3-b10f-a9d8220a433e
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_93.hex_ac.Thm_TentNoise_theorem_A_10
 -- name    : TentNoise.theorem_A_10
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-12T06:45:00.553168+00:00
 -- url     : https://prove2.me/theorems/93ac20a6-7c09-46a6-bf2f-2897ba7a35a0
 -- title:

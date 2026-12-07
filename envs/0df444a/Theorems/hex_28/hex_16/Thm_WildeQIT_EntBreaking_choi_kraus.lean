@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_28.hex_16.Thm_WildeQIT_EntBreaking_choi_kraus
 -- name    : WildeQIT.EntBreaking.choi_kraus
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T04:27:03.748903+00:00
 -- url     : https://prove2.me/theorems/28166618-2c5b-49d1-9a59-dafb1461eb8e
 -- title:

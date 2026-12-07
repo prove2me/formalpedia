@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_7b.Thm_GlobalTheory_FormDictEx_fpt_mul
 -- name    : GlobalTheory.FormDictEx.fpt_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:34:46.203778+00:00
 -- url     : https://prove2.me/theorems/807bccf4-f0a9-5ba4-ac87-53cb5d5273e6

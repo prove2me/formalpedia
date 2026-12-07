@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_58.hex_0a.Thm_SchmidtKPos_lemma_3_eq19
 -- name    : SchmidtKPos.lemma_3_eq19
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:51:54.359595+00:00
 -- url     : https://prove2.me/theorems/580ad757-3d8f-4c19-b493-cc33ae469a70
 -- title:

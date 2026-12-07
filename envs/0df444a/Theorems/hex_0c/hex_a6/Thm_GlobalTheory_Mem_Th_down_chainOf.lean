@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_a6.Thm_GlobalTheory_Mem_Th_down_chainOf
 -- name    : GlobalTheory.Mem.Th.down_chainOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:46:19.245073+00:00
 -- url     : https://prove2.me/theorems/0ca65abe-dad0-51a7-84bf-ce57562bba00

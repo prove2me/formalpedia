@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_b5.Thm_GlobalTheory_LvT_Built_UK_below_finite
 -- name    : GlobalTheory.LvT.Built.UK.below_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:45:07.087288+00:00
 -- url     : https://prove2.me/theorems/d8b5eb0d-e87c-52e1-b562-ee0dc526a0f4

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1b.hex_89.Def_FracTruthSched_makespan
 -- name    : FracTruthSched_makespan
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:29:40.435964+00:00
 -- url     : https://prove2.me/theorems/1b8983a2-23c3-49db-88ed-0375718bc579
 -- title:

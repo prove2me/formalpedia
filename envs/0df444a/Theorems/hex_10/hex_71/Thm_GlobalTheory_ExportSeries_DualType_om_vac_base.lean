@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_71.Thm_GlobalTheory_ExportSeries_DualType_om_vac_base
 -- name    : GlobalTheory.ExportSeries.DualType.om_vac_base
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:46:18.319508+00:00
 -- url     : https://prove2.me/theorems/107180ba-4908-5c52-b9f2-5a5c3f2d4134

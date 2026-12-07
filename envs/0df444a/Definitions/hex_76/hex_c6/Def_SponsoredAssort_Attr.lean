@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_76.hex_c6.Def_SponsoredAssort_Attr
 -- name    : SponsoredAssort_Attr
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:49:06.137988+00:00
 -- url     : https://prove2.me/theorems/76c6cdcd-d5c5-4386-b54b-8aca0116297c
 -- title:

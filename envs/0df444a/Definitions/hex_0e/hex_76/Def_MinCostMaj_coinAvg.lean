@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0e.hex_76.Def_MinCostMaj_coinAvg
 -- name    : MinCostMaj_coinAvg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T06:30:07.805856+00:00
 -- url     : https://prove2.me/theorems/0e76c172-20f7-45ba-b201-45b65c731f6b
 -- title:

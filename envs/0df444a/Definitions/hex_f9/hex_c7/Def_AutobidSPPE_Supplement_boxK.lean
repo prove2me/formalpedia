@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f9.hex_c7.Def_AutobidSPPE_Supplement_boxK
 -- name    : AutobidSPPE_Supplement_boxK
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:45:35.602206+00:00
 -- url     : https://prove2.me/theorems/f9c75d6f-6c85-44cc-a5f3-0ea90e8ba465
 -- title:

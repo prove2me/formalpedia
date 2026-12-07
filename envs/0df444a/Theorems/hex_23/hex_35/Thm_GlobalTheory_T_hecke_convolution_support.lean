@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_35.Thm_GlobalTheory_T_hecke_convolution_support
 -- name    : GlobalTheory.T.hecke_convolution_support
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:05:32.943299+00:00
 -- url     : https://prove2.me/theorems/23357748-3789-5327-842e-eff47a31a8e4

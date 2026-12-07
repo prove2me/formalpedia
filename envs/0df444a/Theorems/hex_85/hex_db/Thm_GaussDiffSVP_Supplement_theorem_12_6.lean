@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_85.hex_db.Thm_GaussDiffSVP_Supplement_theorem_12_6
 -- name    : GaussDiffSVP.Supplement.theorem_12_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:53:12.503461+00:00
 -- url     : https://prove2.me/theorems/85dbb3a0-4f94-4bb8-bc90-a7e0397b1665
 -- title:

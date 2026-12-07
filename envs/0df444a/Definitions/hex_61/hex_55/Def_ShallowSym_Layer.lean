@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_61.hex_55.Def_ShallowSym_Layer
 -- name    : ShallowSym_Layer
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:59:10.121265+00:00
 -- url     : https://prove2.me/theorems/61557005-d406-43f9-b886-97ec8ae88371
 -- title:

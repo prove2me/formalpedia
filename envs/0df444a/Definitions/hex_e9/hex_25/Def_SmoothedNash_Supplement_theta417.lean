@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e9.hex_25.Def_SmoothedNash_Supplement_theta417
 -- name    : SmoothedNash_Supplement_theta417
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T23:08:11.4982+00:00
 -- url     : https://prove2.me/theorems/e92501f9-0d51-43ca-98dc-6cb0c19629e6
 -- title:

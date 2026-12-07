@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_05.hex_85.Def_KTUnitary_Synth_HasFPTEAS
 -- name    : KTUnitary_Synth_HasFPTEAS
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:26:24.310181+00:00
 -- url     : https://prove2.me/theorems/0585aa73-ea37-49fa-b5fe-8df3e2c03722
 -- title:

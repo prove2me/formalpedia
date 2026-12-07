@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4e.hex_d5.Def_MantriCVQ_binomLe
 -- name    : MantriCVQ_binomLe
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:08:09.657335+00:00
 -- url     : https://prove2.me/theorems/4ed53f12-76d6-49aa-bcf5-c65de6b01b42
 -- title:

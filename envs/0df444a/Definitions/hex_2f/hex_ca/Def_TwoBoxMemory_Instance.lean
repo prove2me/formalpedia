@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2f.hex_ca.Def_TwoBoxMemory_Instance
 -- name    : TwoBoxMemory_Instance
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:35:46.864088+00:00
 -- url     : https://prove2.me/theorems/2fca2bc0-b25e-44d2-a39e-714a55b95bde
 -- title:

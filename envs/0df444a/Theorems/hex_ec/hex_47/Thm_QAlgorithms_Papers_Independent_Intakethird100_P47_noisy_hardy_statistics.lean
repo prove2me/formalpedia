@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_47.Thm_QAlgorithms_Papers_Independent_Intakethird100_P47_noisy_hardy_statistics
 -- name    : QAlgorithms.Papers.Independent.Intakethird100.P47.noisy_hardy_statistics
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-11-01T05:35:23.985952+00:00
 -- url     : https://prove2.me/theorems/ec476dd9-91ab-4312-af0b-bd7a0767790c

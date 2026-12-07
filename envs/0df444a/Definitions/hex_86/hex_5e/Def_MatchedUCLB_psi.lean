@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_86.hex_5e.Def_MatchedUCLB_psi
 -- name    : MatchedUCLB_psi
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:29:12.95507+00:00
 -- url     : https://prove2.me/theorems/865e5e4d-9523-41b8-bae3-baf2495db6a7
 -- title:

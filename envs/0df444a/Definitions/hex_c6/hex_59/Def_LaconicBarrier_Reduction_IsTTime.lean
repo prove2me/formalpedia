@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c6.hex_59.Def_LaconicBarrier_Reduction_IsTTime
 -- name    : LaconicBarrier_Reduction_IsTTime
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:41:34.839054+00:00
 -- url     : https://prove2.me/theorems/c659ea35-1c5d-4534-b22a-a5532eae697f
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_78.hex_fa.Def_AvoidPlast_composedPoly
 -- name    : AvoidPlast_composedPoly
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:37:40.285205+00:00
 -- url     : https://prove2.me/theorems/78fa5606-f482-43bb-bf55-bf519d2eeeb6
 -- title:

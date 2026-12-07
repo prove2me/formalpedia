@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d2.hex_e1.Thm_StretchDepth_claim_a
 -- name    : StretchDepth.claim_a
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:07:23.372439+00:00
 -- url     : https://prove2.me/theorems/d2e1e5a4-e9c3-40f4-bfe0-b48ed339f958
 -- title:

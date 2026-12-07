@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_29.hex_c8.Thm_KelnerLinSolve_theorem_3_3
 -- name    : KelnerLinSolve.theorem_3_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:57:39.229755+00:00
 -- url     : https://prove2.me/theorems/29c88990-1016-496d-a852-5e15936c0b36
 -- title:

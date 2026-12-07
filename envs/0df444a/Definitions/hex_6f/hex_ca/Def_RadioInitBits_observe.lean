@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6f.hex_ca.Def_RadioInitBits_observe
 -- name    : RadioInitBits_observe
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:10:07.613436+00:00
 -- url     : https://prove2.me/theorems/6fca9001-1c87-4462-9466-5dc17406241f
 -- title:

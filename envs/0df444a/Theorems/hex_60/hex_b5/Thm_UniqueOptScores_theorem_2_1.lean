@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_60.hex_b5.Thm_UniqueOptScores_theorem_2_1
 -- name    : UniqueOptScores.theorem_2_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:29:53.80117+00:00
 -- url     : https://prove2.me/theorems/60b5b7ad-2809-4430-8ed8-7df0b9ab43fc
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3d.hex_2e.Thm_PelagicFF_entropy_deficiency_bounds
 -- name    : PelagicFF.entropy_deficiency_bounds
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:55:53.170227+00:00
 -- url     : https://prove2.me/theorems/3d2eafad-76b7-4724-8d98-eff127425210
 -- title:

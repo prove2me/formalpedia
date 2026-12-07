@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_97.hex_3a.Thm_SPQPoly_p33_not_sos
 -- name    : SPQPoly.p33_not_sos
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:37:15.117222+00:00
 -- url     : https://prove2.me/theorems/973a618d-a3f6-45e6-87e0-1031c4da90d4
 -- title:

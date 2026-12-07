@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e1.hex_ca.Thm_DirTeleMC_comparison_structure
 -- name    : DirTeleMC.comparison_structure
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T11:31:28.546198+00:00
 -- url     : https://prove2.me/theorems/e1ca854b-51b4-423c-a20a-1b8f3cec0afa
 -- title:

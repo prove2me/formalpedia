@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_51.hex_13.Def_HDXHitting_mean
 -- name    : HDXHitting_mean
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:57:26.335224+00:00
 -- url     : https://prove2.me/theorems/5113802c-7d90-4781-9e37-cdfe655379b1
 -- title:

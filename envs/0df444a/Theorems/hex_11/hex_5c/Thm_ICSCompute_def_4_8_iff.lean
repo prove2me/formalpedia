@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_11.hex_5c.Thm_ICSCompute_def_4_8_iff
 -- name    : ICSCompute.def_4_8_iff
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:50:23.964362+00:00
 -- url     : https://prove2.me/theorems/115c9d06-522d-4599-8b9a-e54f2224ea28
 -- title:

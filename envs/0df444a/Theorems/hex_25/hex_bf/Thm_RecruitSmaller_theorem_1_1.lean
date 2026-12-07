@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_25.hex_bf.Thm_RecruitSmaller_theorem_1_1
 -- name    : RecruitSmaller.theorem_1_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:15:36.799208+00:00
 -- url     : https://prove2.me/theorems/25bf5718-017e-4e71-9e95-d4c5139fb5af
 -- title:

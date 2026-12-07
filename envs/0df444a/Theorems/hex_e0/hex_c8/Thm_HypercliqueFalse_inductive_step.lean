@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e0.hex_c8.Thm_HypercliqueFalse_inductive_step
 -- name    : HypercliqueFalse.inductive_step
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T17:31:48.639136+00:00
 -- url     : https://prove2.me/theorems/e0c868a8-c827-4041-9ef4-d23f0f2c5338
 -- title:

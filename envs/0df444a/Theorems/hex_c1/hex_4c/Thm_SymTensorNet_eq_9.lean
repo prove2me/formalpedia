@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c1.hex_4c.Thm_SymTensorNet_eq_9
 -- name    : SymTensorNet.eq_9
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:19:24.647727+00:00
 -- url     : https://prove2.me/theorems/c14cf757-eeee-41dc-99e5-792fd4a498af
 -- title:

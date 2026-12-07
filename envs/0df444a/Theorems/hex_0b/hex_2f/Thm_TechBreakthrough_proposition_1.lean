@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_0b.hex_2f.Thm_TechBreakthrough_proposition_1
 -- name    : TechBreakthrough.proposition_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:36:53.304632+00:00
 -- url     : https://prove2.me/theorems/0b2fbb79-fd2c-48c2-bdad-3e211e571ca7
 -- title:

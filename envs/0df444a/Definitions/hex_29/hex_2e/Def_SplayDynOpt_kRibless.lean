@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_29.hex_2e.Def_SplayDynOpt_kRibless
 -- name    : SplayDynOpt_kRibless
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T15:56:29.593046+00:00
 -- url     : https://prove2.me/theorems/292e6195-e71e-48b7-bb5d-8ea5ce064dd0
 -- title:

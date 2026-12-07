@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ba.hex_f0.Def_SparseDisc_IsOneLipschitz
 -- name    : SparseDisc_IsOneLipschitz
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:49:34.515183+00:00
 -- url     : https://prove2.me/theorems/baf0e32c-5b12-461d-9361-3a7a3fb53c95
 -- title:

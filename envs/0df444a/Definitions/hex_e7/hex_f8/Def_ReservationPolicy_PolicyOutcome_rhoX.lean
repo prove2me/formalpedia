@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e7.hex_f8.Def_ReservationPolicy_PolicyOutcome_rhoX
 -- name    : ReservationPolicy_PolicyOutcome_rhoX
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T20:22:45.107053+00:00
 -- url     : https://prove2.me/theorems/e7f866dc-892d-429e-9a8b-477022d07bbd
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_86.hex_3a.Thm_RankingCertGap_lemma_22
 -- name    : RankingCertGap.lemma_22
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:54:52.204914+00:00
 -- url     : https://prove2.me/theorems/863a22dd-8a50-4004-a978-dcea512641d4
 -- title:

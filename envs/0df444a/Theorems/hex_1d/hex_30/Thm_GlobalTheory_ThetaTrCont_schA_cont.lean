@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_30.Thm_GlobalTheory_ThetaTrCont_schA_cont
 -- name    : GlobalTheory.ThetaTrCont.schA_cont
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T22:39:05.461398+00:00
 -- url     : https://prove2.me/theorems/1d3001d5-98f4-5394-ab5b-5e01dbdc124d

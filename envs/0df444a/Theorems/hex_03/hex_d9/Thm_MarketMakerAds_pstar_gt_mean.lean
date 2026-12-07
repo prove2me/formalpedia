@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_03.hex_d9.Thm_MarketMakerAds_pstar_gt_mean
 -- name    : MarketMakerAds.pstar_gt_mean
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:32:23.773323+00:00
 -- url     : https://prove2.me/theorems/03d928ca-3845-4687-8339-f13e2ec0fa72
 -- title:

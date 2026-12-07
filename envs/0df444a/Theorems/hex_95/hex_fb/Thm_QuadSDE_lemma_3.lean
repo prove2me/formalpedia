@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_95.hex_fb.Thm_QuadSDE_lemma_3
 -- name    : QuadSDE.lemma_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:15:43.366882+00:00
 -- url     : https://prove2.me/theorems/95fbd659-3e12-4bba-a635-349ea5175d2c
 -- title:

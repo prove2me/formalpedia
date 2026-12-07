@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_29.Thm_GlobalTheory_CoverFrameRead_move_mark
 -- name    : GlobalTheory.CoverFrameRead.move_mark
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:06:41.266731+00:00
 -- url     : https://prove2.me/theorems/dc29f0f5-4412-5d8c-8c0a-00f8df4e6bde

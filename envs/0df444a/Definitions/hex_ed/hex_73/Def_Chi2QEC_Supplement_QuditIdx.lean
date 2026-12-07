@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ed.hex_73.Def_Chi2QEC_Supplement_QuditIdx
 -- name    : Chi2QEC_Supplement_QuditIdx
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T03:06:21.700968+00:00
 -- url     : https://prove2.me/theorems/ed736bb3-58f3-5db4-bd2f-efdc1e67fcbc
 -- title:

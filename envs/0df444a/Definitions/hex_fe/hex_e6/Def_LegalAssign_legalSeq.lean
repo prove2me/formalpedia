@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fe.hex_e6.Def_LegalAssign_legalSeq
 -- name    : LegalAssign_legalSeq
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T20:20:57.05899+00:00
 -- url     : https://prove2.me/theorems/fee6c87d-a2b9-4dab-9131-bdaa33159f63
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_38.hex_ec.Def_NondetConn_Supplement_solves
 -- name    : NondetConn_Supplement_solves
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T04:05:38.915106+00:00
 -- url     : https://prove2.me/theorems/38ecd41a-06a9-4dc5-9240-643ab38329a2
 -- title:

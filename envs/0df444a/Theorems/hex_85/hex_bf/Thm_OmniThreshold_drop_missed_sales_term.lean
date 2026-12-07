@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_85.hex_bf.Thm_OmniThreshold_drop_missed_sales_term
 -- name    : OmniThreshold.drop_missed_sales_term
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:35:44.749898+00:00
 -- url     : https://prove2.me/theorems/85bf5240-0714-4d53-accb-0b5172549936
 -- title:

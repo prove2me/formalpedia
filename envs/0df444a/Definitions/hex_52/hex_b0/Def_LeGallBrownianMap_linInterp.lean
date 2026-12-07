@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_52.hex_b0.Def_LeGallBrownianMap_linInterp
 -- name    : LeGallBrownianMap_linInterp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:36:24.388705+00:00
 -- url     : https://prove2.me/theorems/52b09188-d9ad-457c-8fd7-65c0f0eeef4a
 -- title:

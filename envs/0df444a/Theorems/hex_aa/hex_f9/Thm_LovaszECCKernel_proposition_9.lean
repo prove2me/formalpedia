@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_aa.hex_f9.Thm_LovaszECCKernel_proposition_9
 -- name    : LovaszECCKernel.proposition_9
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:56:17.122521+00:00
 -- url     : https://prove2.me/theorems/aaf93c06-6b89-404a-8f6a-734bfde59619
 -- title:

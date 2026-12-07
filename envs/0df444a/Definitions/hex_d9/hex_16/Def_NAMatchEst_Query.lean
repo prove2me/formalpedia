@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d9.hex_16.Def_NAMatchEst_Query
 -- name    : NAMatchEst_Query
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T02:47:24.30531+00:00
 -- url     : https://prove2.me/theorems/d9169124-d7ea-43b5-89d0-bc63dfd998a4
 -- title:

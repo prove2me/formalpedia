@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_44.hex_f3.Def_MultiThinkCoT_e2eClass
 -- name    : MultiThinkCoT_e2eClass
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-12T06:41:53.305087+00:00
 -- url     : https://prove2.me/theorems/44f34753-ebb5-49e0-ad08-d71080e30f74
 -- title:

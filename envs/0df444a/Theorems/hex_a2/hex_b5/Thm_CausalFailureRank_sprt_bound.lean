@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a2.hex_b5.Thm_CausalFailureRank_sprt_bound
 -- name    : CausalFailureRank.sprt_bound
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:14:15.370645+00:00
 -- url     : https://prove2.me/theorems/a2b5be9a-a543-480e-9ff2-79805035afb1
 -- title:

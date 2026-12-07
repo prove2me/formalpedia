@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f1.hex_29.Def_ChanTomoNB_matrixNorms
 -- name    : ChanTomoNB_matrixNorms
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T11:27:13.367578+00:00
 -- url     : https://prove2.me/theorems/f129e61c-4a96-41d7-8d3b-0793a16df493
 -- title:

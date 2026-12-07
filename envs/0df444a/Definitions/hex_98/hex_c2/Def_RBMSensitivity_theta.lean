@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_98.hex_c2.Def_RBMSensitivity_theta
 -- name    : RBMSensitivity_theta
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:28:45.51729+00:00
 -- url     : https://prove2.me/theorems/98c22b5b-bdd6-40c0-8a74-e93688c0080e
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_61.Thm_GlobalTheory_T_twisted_orbital_integral_spherical_unit
 -- name    : GlobalTheory.T.twisted_orbital_integral_spherical_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:18:16.610051+00:00
 -- url     : https://prove2.me/theorems/68619528-4548-5877-9417-d57c8c9fe2d5

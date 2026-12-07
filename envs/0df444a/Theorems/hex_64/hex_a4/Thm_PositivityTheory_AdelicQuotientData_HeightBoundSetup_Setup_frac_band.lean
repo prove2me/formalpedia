@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_a4.Thm_PositivityTheory_AdelicQuotientData_HeightBoundSetup_Setup_frac_band
 -- name    : PositivityTheory.AdelicQuotientData.HeightBoundSetup.Setup.frac_band
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:25:43.255367+00:00
 -- url     : https://prove2.me/theorems/64a44afb-a822-584c-acf9-93549dc2cba9

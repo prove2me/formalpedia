@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4d.hex_4b.Def_QPSpinParisi_gaussMeas
 -- name    : QPSpinParisi_gaussMeas
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:02:30.263008+00:00
 -- url     : https://prove2.me/theorems/4d4b6d01-1115-41cb-a86a-f246a0cb8d09
 -- title:

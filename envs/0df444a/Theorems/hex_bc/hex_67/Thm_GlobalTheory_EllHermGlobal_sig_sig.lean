@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_67.Thm_GlobalTheory_EllHermGlobal_sig_sig
 -- name    : GlobalTheory.EllHermGlobal.sig_sig
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:32:55.627478+00:00
 -- url     : https://prove2.me/theorems/bc67f7eb-8d0c-5ccb-b49b-5b2e823a51a1

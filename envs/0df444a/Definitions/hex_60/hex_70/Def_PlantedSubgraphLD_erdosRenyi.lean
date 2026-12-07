@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_60.hex_70.Def_PlantedSubgraphLD_erdosRenyi
 -- name    : PlantedSubgraphLD_erdosRenyi
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:18:58.137862+00:00
 -- url     : https://prove2.me/theorems/60706a90-c6fd-4901-b89d-2224ff71fc79
 -- title:

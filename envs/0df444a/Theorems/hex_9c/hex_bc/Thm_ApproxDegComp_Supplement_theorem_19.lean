@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9c.hex_bc.Thm_ApproxDegComp_Supplement_theorem_19
 -- name    : ApproxDegComp.Supplement.theorem_19
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T13:01:18.197196+00:00
 -- url     : https://prove2.me/theorems/9cbc5aa2-875b-4cbe-b874-9f73f02b30b1
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5a.hex_e6.Def_QPACLarge_sgn
 -- name    : QPACLarge_sgn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:05:22.330196+00:00
 -- url     : https://prove2.me/theorems/5ae6ae31-2313-409e-9983-197fbdb91d98
 -- title:

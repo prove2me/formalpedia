@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_22.hex_ce.Def_TwoFoldOPI_Supplement_ansatzF
 -- name    : TwoFoldOPI_Supplement_ansatzF
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T13:56:29.391571+00:00
 -- url     : https://prove2.me/theorems/22ce3ac7-1410-4f89-a92b-38b5ac58235b
 -- title:

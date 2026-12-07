@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ef.hex_5d.Def_RedundancyHT_pSet
 -- name    : RedundancyHT_pSet
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:25:02.625325+00:00
 -- url     : https://prove2.me/theorems/ef5d4952-e35d-4478-898e-6531cb96a77a
 -- title:

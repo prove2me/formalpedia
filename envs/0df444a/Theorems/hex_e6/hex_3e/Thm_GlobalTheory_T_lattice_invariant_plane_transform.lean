@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_3e.Thm_GlobalTheory_T_lattice_invariant_plane_transform
 -- name    : GlobalTheory.T.lattice_invariant_plane_transform
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:32:05.53522+00:00
 -- url     : https://prove2.me/theorems/e63ee526-93c9-54ea-b621-725cab088d28

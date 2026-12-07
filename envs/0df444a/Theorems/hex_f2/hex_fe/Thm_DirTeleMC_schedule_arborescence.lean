@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f2.hex_fe.Thm_DirTeleMC_schedule_arborescence
 -- name    : DirTeleMC.schedule_arborescence
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T11:31:01.032691+00:00
 -- url     : https://prove2.me/theorems/f2fe590d-aa65-43cb-80d5-1b1f803968dd
 -- title:

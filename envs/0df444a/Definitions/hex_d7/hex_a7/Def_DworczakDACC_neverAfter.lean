@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d7.hex_a7.Def_DworczakDACC_neverAfter
 -- name    : DworczakDACC_neverAfter
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:56:17.093733+00:00
 -- url     : https://prove2.me/theorems/d7a735d2-f5a4-4aa6-b454-9ab1a865b1fc
 -- title:

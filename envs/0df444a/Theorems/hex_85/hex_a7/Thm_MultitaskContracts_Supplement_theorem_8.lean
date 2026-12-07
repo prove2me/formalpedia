@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_85.hex_a7.Thm_MultitaskContracts_Supplement_theorem_8
 -- name    : MultitaskContracts.Supplement.theorem_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T14:10:59.233186+00:00
 -- url     : https://prove2.me/theorems/85a793e6-1844-402c-9e33-a7c32d2e486c
 -- title:

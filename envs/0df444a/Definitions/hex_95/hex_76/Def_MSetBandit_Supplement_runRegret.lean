@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_95.hex_76.Def_MSetBandit_Supplement_runRegret
 -- name    : MSetBandit_Supplement_runRegret
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T23:48:09.011767+00:00
 -- url     : https://prove2.me/theorems/957602ef-67e4-4762-99be-7a22ecf97462
 -- title:

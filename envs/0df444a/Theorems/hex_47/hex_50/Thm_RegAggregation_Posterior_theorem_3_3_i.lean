@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_50.Thm_RegAggregation_Posterior_theorem_3_3_i
 -- name    : RegAggregation.Posterior.theorem_3_3_i
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-19T01:24:49.426635+00:00
 -- url     : https://prove2.me/theorems/4750ef22-83c0-4415-b104-2502e1aa2711

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_b0.Thm_GlobalTheory_T_hermitian_form_primitive_vector_pairing
 -- name    : GlobalTheory.T.hermitian_form_primitive_vector_pairing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:53:41.769557+00:00
 -- url     : https://prove2.me/theorems/adb04211-c72f-5558-8c38-76a967e42a84

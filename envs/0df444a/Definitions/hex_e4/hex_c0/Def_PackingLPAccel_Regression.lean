@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e4.hex_c0.Def_PackingLPAccel_Regression
 -- name    : PackingLPAccel_Regression
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:40:41.453338+00:00
 -- url     : https://prove2.me/theorems/e4c0a1c6-74c0-4603-8cba-c4ddf33694dc
 -- title:

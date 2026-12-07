@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_22.hex_10.Thm_SymNormLoad_eq_2_2
 -- name    : SymNormLoad.eq_2_2
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:32:10.742201+00:00
 -- url     : https://prove2.me/theorems/221096eb-6d29-4f33-92a7-18260862e5a1
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ae.hex_a4.Def_HedgePSNV_Model
 -- name    : HedgePSNV_Model
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T12:02:00.875616+00:00
 -- url     : https://prove2.me/theorems/aea474be-81d4-46e3-a5f1-c2b6feca6b71
 -- title:

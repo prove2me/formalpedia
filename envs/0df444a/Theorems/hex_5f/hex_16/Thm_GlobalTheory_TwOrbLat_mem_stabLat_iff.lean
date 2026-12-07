@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_16.Thm_GlobalTheory_TwOrbLat_mem_stabLat_iff
 -- name    : GlobalTheory.TwOrbLat.mem_stabLat_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:22:19.66651+00:00
 -- url     : https://prove2.me/theorems/5f167a13-b107-5f38-b264-2c0315f33029

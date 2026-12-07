@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_18.hex_df.Def_ParallelSmallWorlds_SEU_SimpleDist
 -- name    : ParallelSmallWorlds_SEU_SimpleDist
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:50:04.17202+00:00
 -- url     : https://prove2.me/theorems/18df2525-6b19-4481-8cb6-1e17a359113f
 -- title:

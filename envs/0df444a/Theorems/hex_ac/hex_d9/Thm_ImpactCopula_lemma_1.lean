@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ac.hex_d9.Thm_ImpactCopula_lemma_1
 -- name    : ImpactCopula.lemma_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:53:45.557881+00:00
 -- url     : https://prove2.me/theorems/acd9b0d7-3645-4349-9514-8152d75f98cb
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_aa.hex_f1.Def_QueryDepthMIS_Perm
 -- name    : QueryDepthMIS_Perm
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T22:25:17.891171+00:00
 -- url     : https://prove2.me/theorems/aaf10803-22f6-4cb5-b4d0-07de0f14ac59
 -- title:

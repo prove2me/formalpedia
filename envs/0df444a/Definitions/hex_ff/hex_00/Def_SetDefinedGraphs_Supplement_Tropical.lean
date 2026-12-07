@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ff.hex_00.Def_SetDefinedGraphs_Supplement_Tropical
 -- name    : SetDefinedGraphs_Supplement_Tropical
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T17:42:57.861203+00:00
 -- url     : https://prove2.me/theorems/ff00b802-804b-41a5-879f-5c9384c77284
 -- title:

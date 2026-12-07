@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_55.hex_6a.Def_FreeOrderEPTAS_mkLP
 -- name    : FreeOrderEPTAS_mkLP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:25:07.535763+00:00
 -- url     : https://prove2.me/theorems/556a37f6-c882-467a-8712-e33490469eb7
 -- title:

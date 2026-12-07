@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e5.hex_cb.Def_OWFLocalDesc_price
 -- name    : OWFLocalDesc_price
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:43:02.968194+00:00
 -- url     : https://prove2.me/theorems/e5cb00be-f9c9-44c9-9241-d56dfbd8cb36
 -- title:

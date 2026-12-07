@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_29.hex_aa.Thm_FoundationsRL_DECLowerExamples_gaussian_bandit_dec_lower
 -- name    : FoundationsRL.DECLowerExamples.gaussian_bandit_dec_lower
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:22:02.497496+00:00
 -- url     : https://prove2.me/theorems/29aac33a-7141-43ef-9f0b-371f308487f8
 -- title:

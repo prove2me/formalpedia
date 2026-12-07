@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_95.hex_c1.Def_AvoidPlast_Supplement_SatGate
 -- name    : AvoidPlast_Supplement_SatGate
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:52:28.347013+00:00
 -- url     : https://prove2.me/theorems/95c18afc-426d-42c4-9274-24a53a25a9b5
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_02.Thm_GlobalTheory_T_isTwoSidedHaar_of_leftInvariant_probability_compactUnitary
 -- name    : GlobalTheory.T.isTwoSidedHaar_of_leftInvariant_probability_compactUnitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:06:37.681046+00:00
 -- url     : https://prove2.me/theorems/b6026176-1780-5888-b7d0-4c652e86148b

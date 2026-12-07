@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bd.hex_a5.Def_KSPolySign_bernsteinCoeff
 -- name    : KSPolySign_bernsteinCoeff
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T22:32:57.403647+00:00
 -- url     : https://prove2.me/theorems/bda5636b-4db2-4f82-a9bf-1f982f55d1fc
 -- title:

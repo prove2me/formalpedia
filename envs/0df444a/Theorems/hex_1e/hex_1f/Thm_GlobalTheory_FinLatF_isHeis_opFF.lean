@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_1f.Thm_GlobalTheory_FinLatF_isHeis_opFF
 -- name    : GlobalTheory.FinLatF.isHeis_opFF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:32:09.350763+00:00
 -- url     : https://prove2.me/theorems/1e1fa170-e232-50de-b2ad-e75b4c139399

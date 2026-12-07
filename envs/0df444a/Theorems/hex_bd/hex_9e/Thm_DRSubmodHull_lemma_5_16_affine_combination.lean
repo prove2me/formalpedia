@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_bd.hex_9e.Thm_DRSubmodHull_lemma_5_16_affine_combination
 -- name    : DRSubmodHull.lemma_5_16_affine_combination
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:27:08.2133+00:00
 -- url     : https://prove2.me/theorems/bd9e6f8f-8d8b-45a1-a298-069023688b7e
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_91.Thm_P2M_GlobalTheory_SeeConjChar_hT_smul__ece0992c422d
 -- name    : P2M_GlobalTheory_SeeConjChar_hT_smul__ece0992c422d
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:28:59.214774+00:00
 -- url     : https://prove2.me/theorems/3d9120ca-850d-5c2a-be2a-b0d42af08552

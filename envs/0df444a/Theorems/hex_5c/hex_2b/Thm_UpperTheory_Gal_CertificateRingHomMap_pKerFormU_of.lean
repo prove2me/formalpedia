@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_2b.Thm_UpperTheory_Gal_CertificateRingHomMap_pKerFormU_of
 -- name    : UpperTheory.Gal.CertificateRingHomMap.pKerFormU_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:45:24.677216+00:00
 -- url     : https://prove2.me/theorems/5c2be392-962c-5bb6-8c89-3f8f5909e337

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4f.hex_26.Def_TangleStructTree_SepTree_IsTST
 -- name    : TangleStructTree_SepTree_IsTST
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:54:26.487415+00:00
 -- url     : https://prove2.me/theorems/4f2628c9-e180-49bc-b942-f895460bf582
 -- title:

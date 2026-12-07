@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_23.hex_24.Thm_ArgmaxDeFinetti_Supplement_theorem_5_1
 -- name    : ArgmaxDeFinetti.Supplement.theorem_5_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:44:57.044217+00:00
 -- url     : https://prove2.me/theorems/2324b14c-18f8-4adb-9902-6e214f3310b6
 -- title:

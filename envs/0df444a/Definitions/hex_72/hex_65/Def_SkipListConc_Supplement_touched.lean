@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_72.hex_65.Def_SkipListConc_Supplement_touched
 -- name    : SkipListConc_Supplement_touched
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:56:15.614192+00:00
 -- url     : https://prove2.me/theorems/726532ae-7335-4368-88bc-3e461e6ca096
 -- title:

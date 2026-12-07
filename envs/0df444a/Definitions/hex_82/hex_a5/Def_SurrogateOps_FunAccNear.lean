@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_82.hex_a5.Def_SurrogateOps_FunAccNear
 -- name    : SurrogateOps_FunAccNear
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:49:59.907471+00:00
 -- url     : https://prove2.me/theorems/82a5df44-dfe4-43f2-88ba-587bc54f8473
 -- title:

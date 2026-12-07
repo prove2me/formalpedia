@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_42.Thm_GlobalTheory_CompanionTheory_LkSegFine2_piTensor_eq_smul
 -- name    : GlobalTheory.CompanionTheory.LkSegFine2.piTensor_eq_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:26:25.2933+00:00
 -- url     : https://prove2.me/theorems/5842a95d-2595-5343-a464-d84c7171a2ab

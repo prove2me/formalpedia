@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a4.hex_b5.Def_InflMaxAdapt_symmToEdge
 -- name    : InflMaxAdapt_symmToEdge
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T16:33:21.609601+00:00
 -- url     : https://prove2.me/theorems/a4b501e5-ed59-40c6-ad1f-56978222fb52
 -- title:

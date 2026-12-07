@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_75.hex_82.Def_CommitFrontRun_Model_piValue
 -- name    : CommitFrontRun_Model_piValue
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:41:52.961418+00:00
 -- url     : https://prove2.me/theorems/7582fc8c-05b1-4f41-8d5d-5732c452ce3d
 -- title:

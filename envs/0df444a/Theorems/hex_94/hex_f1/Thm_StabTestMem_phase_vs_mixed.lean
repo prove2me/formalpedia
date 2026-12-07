@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_94.hex_f1.Thm_StabTestMem_phase_vs_mixed
 -- name    : StabTestMem.phase_vs_mixed
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:14:36.498705+00:00
 -- url     : https://prove2.me/theorems/94f1b4b8-ee9e-42dc-b86a-eb670065649c
 -- title:

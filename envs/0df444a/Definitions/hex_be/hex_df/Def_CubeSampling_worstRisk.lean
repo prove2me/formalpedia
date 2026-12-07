@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_be.hex_df.Def_CubeSampling_worstRisk
 -- name    : CubeSampling_worstRisk
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:19:55.591168+00:00
 -- url     : https://prove2.me/theorems/bedfddb7-fdf0-4933-ab1a-875b58c21c45
 -- title:

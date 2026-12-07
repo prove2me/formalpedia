@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_be.hex_ab.Def_ParetoNCSched_Supplement_rtRun
 -- name    : ParetoNCSched_Supplement_rtRun
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:40:05.223207+00:00
 -- url     : https://prove2.me/theorems/beab88f8-cfc7-4438-a85a-435573ea610d
 -- title:

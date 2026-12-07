@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_57.hex_fa.Def_NetServicePricing_InClass
 -- name    : NetServicePricing_InClass
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:37:46.739668+00:00
 -- url     : https://prove2.me/theorems/57fa3be3-a6e7-4835-82bc-8697493133b0
 -- title:

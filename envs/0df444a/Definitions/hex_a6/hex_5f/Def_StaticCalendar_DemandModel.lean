@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a6.hex_5f.Def_StaticCalendar_DemandModel
 -- name    : StaticCalendar_DemandModel
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T04:25:14.643011+00:00
 -- url     : https://prove2.me/theorems/a65f0cf0-d351-4150-bab5-28b0d0f12f2c
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_aa.hex_39.Def_LocalSweepFT_IdealCircuit
 -- name    : LocalSweepFT_IdealCircuit
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T08:40:21.41273+00:00
 -- url     : https://prove2.me/theorems/aa39f0b4-8d9b-4608-9fcf-39d9b9fde5d6
 -- title:

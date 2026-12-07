@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_15.Thm_GlobalTheory_SeriesTie_HkRat_ratHecke_realRd
 -- name    : GlobalTheory.SeriesTie.HkRat.ratHecke_realRd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:28:22.938127+00:00
 -- url     : https://prove2.me/theorems/0d156c48-65f1-52bd-96ab-36537bf14c41

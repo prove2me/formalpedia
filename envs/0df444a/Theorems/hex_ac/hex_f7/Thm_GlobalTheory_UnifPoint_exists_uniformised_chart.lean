@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_f7.Thm_GlobalTheory_UnifPoint_exists_uniformised_chart
 -- name    : GlobalTheory.UnifPoint.exists_uniformised_chart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:20:34.100427+00:00
 -- url     : https://prove2.me/theorems/acf78003-294d-5b23-b21b-fb2c42f3adf3

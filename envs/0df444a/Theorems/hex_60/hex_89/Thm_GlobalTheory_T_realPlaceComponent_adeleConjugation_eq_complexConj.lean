@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_89.Thm_GlobalTheory_T_realPlaceComponent_adeleConjugation_eq_complexConj
 -- name    : GlobalTheory.T.realPlaceComponent_adeleConjugation_eq_complexConj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:10:27.937766+00:00
 -- url     : https://prove2.me/theorems/60899b9d-93b9-56e1-bb7d-cf982baac470

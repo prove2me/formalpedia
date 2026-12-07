@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a8.hex_f9.Thm_DRBatchBandit_cover_FI_uniform
 -- name    : DRBatchBandit.cover_FI_uniform
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:24:42.97598+00:00
 -- url     : https://prove2.me/theorems/a8f9e652-7521-4648-b4fa-2952ae8d886a
 -- title:

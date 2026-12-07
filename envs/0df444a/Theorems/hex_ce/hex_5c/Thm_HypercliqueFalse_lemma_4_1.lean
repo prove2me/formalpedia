@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ce.hex_5c.Thm_HypercliqueFalse_lemma_4_1
 -- name    : HypercliqueFalse.lemma_4_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T17:32:22.430275+00:00
 -- url     : https://prove2.me/theorems/ce5cdfab-2e4f-438c-b159-967137fc4263
 -- title:

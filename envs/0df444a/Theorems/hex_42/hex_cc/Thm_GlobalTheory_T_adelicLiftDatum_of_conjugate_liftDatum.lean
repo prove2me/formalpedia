@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_cc.Thm_GlobalTheory_T_adelicLiftDatum_of_conjugate_liftDatum
 -- name    : GlobalTheory.T.adelicLiftDatum_of_conjugate_liftDatum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:53:00.505254+00:00
 -- url     : https://prove2.me/theorems/42cc9ab9-f9aa-5fab-829a-d8ac8db403c8

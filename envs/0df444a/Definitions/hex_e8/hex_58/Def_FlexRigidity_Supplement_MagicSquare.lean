@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e8.hex_58.Def_FlexRigidity_Supplement_MagicSquare
 -- name    : FlexRigidity_Supplement_MagicSquare
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T22:12:06.621698+00:00
 -- url     : https://prove2.me/theorems/e858f84d-a8e1-486a-b39e-0327aa98d573
 -- title:

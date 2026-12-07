@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9a.hex_ea.Def_MultiSelectPandora_Supplement_tau
 -- name    : MultiSelectPandora_Supplement_tau
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:33:29.20094+00:00
 -- url     : https://prove2.me/theorems/9aea655d-9109-4ecf-aadb-95912746ed9a
 -- title:

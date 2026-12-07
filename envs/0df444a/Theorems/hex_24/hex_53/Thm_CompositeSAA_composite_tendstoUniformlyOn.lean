@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_24.hex_53.Thm_CompositeSAA_composite_tendstoUniformlyOn
 -- name    : CompositeSAA.composite_tendstoUniformlyOn
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:33:57.298628+00:00
 -- url     : https://prove2.me/theorems/24536b3b-9e3d-4a4d-a9eb-0f67ec628112
 -- title:

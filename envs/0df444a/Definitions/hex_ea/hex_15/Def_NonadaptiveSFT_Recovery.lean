@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ea.hex_15.Def_NonadaptiveSFT_Recovery
 -- name    : NonadaptiveSFT_Recovery
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:23:46.525656+00:00
 -- url     : https://prove2.me/theorems/ea15cf57-79c9-4e78-86d2-f64ffb2205ee
 -- title:

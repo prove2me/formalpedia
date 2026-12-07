@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_65.Thm_GlobalTheory_Mem_SymChar_ResBar_modW_of
 -- name    : GlobalTheory.Mem.SymChar.ResBar.modW_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:47:16.355505+00:00
 -- url     : https://prove2.me/theorems/5a6535a3-2e96-5d34-9aa5-fdd1277ab6d1

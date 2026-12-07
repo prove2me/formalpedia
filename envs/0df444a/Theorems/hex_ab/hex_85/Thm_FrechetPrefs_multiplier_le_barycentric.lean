@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ab.hex_85.Thm_FrechetPrefs_multiplier_le_barycentric
 -- name    : FrechetPrefs.multiplier_le_barycentric
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:04:06.935258+00:00
 -- url     : https://prove2.me/theorems/ab85940c-01d3-469b-943b-9192b406cfb9
 -- title:

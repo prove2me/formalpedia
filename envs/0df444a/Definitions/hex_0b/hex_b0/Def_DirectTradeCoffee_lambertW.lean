@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0b.hex_b0.Def_DirectTradeCoffee_lambertW
 -- name    : DirectTradeCoffee_lambertW
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:50:04.047468+00:00
 -- url     : https://prove2.me/theorems/0bb0ab8d-b1d6-4ca3-bd1a-99848e4cd9f1
 -- title:

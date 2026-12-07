@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6f.hex_62.Thm_PunctSketch_Supplement_theorem_8
 -- name    : PunctSketch.Supplement.theorem_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:52:24.82248+00:00
 -- url     : https://prove2.me/theorems/6f620288-15ab-46ba-9fa3-a8b0397d3c6e
 -- title:

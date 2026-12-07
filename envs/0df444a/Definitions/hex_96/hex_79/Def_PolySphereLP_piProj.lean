@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_96.hex_79.Def_PolySphereLP_piProj
 -- name    : PolySphereLP_piProj
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:57:16.262851+00:00
 -- url     : https://prove2.me/theorems/96796021-c110-484b-b85d-7cbfbd0d10f2
 -- title:

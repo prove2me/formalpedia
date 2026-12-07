@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c9.hex_83.Def_MFHeisGibbs_Mixing
 -- name    : MFHeisGibbs_Mixing
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:56:18.172485+00:00
 -- url     : https://prove2.me/theorems/c9832579-a426-40b5-9e0b-687c5c8db3a1
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_57.hex_5c.Def_StretchDepth_RoundTree
 -- name    : StretchDepth_RoundTree
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:03:26.700247+00:00
 -- url     : https://prove2.me/theorems/575cd958-35a6-487e-9132-bee1b8858c85
 -- title:

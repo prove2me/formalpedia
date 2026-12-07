@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_68.Thm_GlobalTheory_ConjLiftUnique_exists_move
 -- name    : GlobalTheory.ConjLiftUnique.exists_move
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T21:06:59.585243+00:00
 -- url     : https://prove2.me/theorems/c868ba7e-2c6b-5c33-a4ed-305622886d8b

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8a.hex_73.Thm_StableVotingDistortion_W_nonneg_monotone
 -- name    : StableVotingDistortion.W_nonneg_monotone
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:06:46.220297+00:00
 -- url     : https://prove2.me/theorems/8a737369-8c32-46a5-9f5c-992ed85e6e89
 -- title:

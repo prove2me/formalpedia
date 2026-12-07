@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_44.hex_49.Thm_MatMulDS_Supplement_theorem_8_17
 -- name    : MatMulDS.Supplement.theorem_8_17
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T20:22:25.724208+00:00
 -- url     : https://prove2.me/theorems/4449db32-14a3-492d-ac66-f3d4f1422112
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_3c.Thm_GlobalTheory_LeviHC_IsLineOf_skew
 -- name    : GlobalTheory.LeviHC.IsLineOf.skew
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:22:11.547553+00:00
 -- url     : https://prove2.me/theorems/ce3ca46c-53e0-59b6-ba14-9e3f7e9c743c

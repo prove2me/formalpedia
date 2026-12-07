@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_29.hex_9a.Def_TreeMultiflow_StarInstance
 -- name    : TreeMultiflow_StarInstance
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T23:58:11.790361+00:00
 -- url     : https://prove2.me/theorems/299a1005-2f30-4f42-9e31-01408308e2db
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b0.hex_52.Thm_LinMaxLoad_lemma_1
 -- name    : LinMaxLoad.lemma_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T16:35:35.952361+00:00
 -- url     : https://prove2.me/theorems/b052bde8-b731-4f4b-abdd-6df23a8d6e3b
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b2.hex_2c.Def_ReviewProvision_closedForms
 -- name    : ReviewProvision_closedForms
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:51:32.806636+00:00
 -- url     : https://prove2.me/theorems/b22c2f2a-d36b-4cd1-9380-8160d1e228c3
 -- title:

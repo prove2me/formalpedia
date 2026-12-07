@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_ca.Thm_P2M_GlobalTheory_T_irreducible_character_good_idempotent_cuspidal_product__f2009aaa4c26
 -- name    : P2M_GlobalTheory_T_irreducible_character_good_idempotent_cuspidal_product__f2009aaa4c26
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:36:36.738936+00:00
 -- url     : https://prove2.me/theorems/95ca22d6-0b76-59c2-9317-edca9f7dc829

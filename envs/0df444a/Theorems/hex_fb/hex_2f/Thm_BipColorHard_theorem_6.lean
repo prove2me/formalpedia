@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fb.hex_2f.Thm_BipColorHard_theorem_6
 -- name    : BipColorHard.theorem_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:35:29.583811+00:00
 -- url     : https://prove2.me/theorems/fb2fe167-6c95-4811-a703-5c4fe45b6d4c
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_58.hex_f9.Thm_RealAPSP_sec_3_2_reductions
 -- name    : RealAPSP.sec_3_2_reductions
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:59:42.801375+00:00
 -- url     : https://prove2.me/theorems/58f9fecc-05ec-4850-9a7a-bd9a67bf635d
 -- title:

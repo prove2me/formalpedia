@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_1e.Thm_PositivityTheory_ThKW_LatA_fin_eq
 -- name    : PositivityTheory.ThKW.LatA.fin_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:45:08.894887+00:00
 -- url     : https://prove2.me/theorems/4d1eedc4-3c85-5152-a6e6-d71eaa313a05

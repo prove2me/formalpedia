@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_b6.Thm_GlobalTheory_IdealTorsion_exists_act_pow_stable
 -- name    : GlobalTheory.IdealTorsion.exists_act_pow_stable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:39:30.308859+00:00
 -- url     : https://prove2.me/theorems/c6b6017a-7fe7-598b-9fc2-4b33e69b3241

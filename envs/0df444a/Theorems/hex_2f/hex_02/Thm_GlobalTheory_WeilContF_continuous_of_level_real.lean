@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_02.Thm_GlobalTheory_WeilContF_continuous_of_level_real
 -- name    : GlobalTheory.WeilContF.continuous_of_level_real
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:27:38.77542+00:00
 -- url     : https://prove2.me/theorems/2f02013b-92fb-5c61-8cf6-ab2f5f458194

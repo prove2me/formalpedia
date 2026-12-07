@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_51.hex_b6.Def_NonlocalFK_Model
 -- name    : NonlocalFK_Model
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:42:46.641564+00:00
 -- url     : https://prove2.me/theorems/51b63be3-6eec-494a-bd0a-13ff8980049e
 -- title:

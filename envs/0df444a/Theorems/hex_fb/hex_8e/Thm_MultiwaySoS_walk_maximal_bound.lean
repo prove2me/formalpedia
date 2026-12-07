@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fb.hex_8e.Thm_MultiwaySoS_walk_maximal_bound
 -- name    : MultiwaySoS.walk_maximal_bound
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:17:22.657842+00:00
 -- url     : https://prove2.me/theorems/fb8ed600-7dcf-4d4a-8f27-87f9fe7e2e7e
 -- title:

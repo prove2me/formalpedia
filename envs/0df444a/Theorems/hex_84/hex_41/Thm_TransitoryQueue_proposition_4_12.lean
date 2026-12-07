@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_84.hex_41.Thm_TransitoryQueue_proposition_4_12
 -- name    : TransitoryQueue.proposition_4_12
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:01:56.804451+00:00
 -- url     : https://prove2.me/theorems/84410cc9-fb2b-4720-a68d-1c7eff384ee3
 -- title:

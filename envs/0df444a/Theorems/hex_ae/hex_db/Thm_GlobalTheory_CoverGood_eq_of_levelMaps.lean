@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_db.Thm_GlobalTheory_CoverGood_eq_of_levelMaps
 -- name    : GlobalTheory.CoverGood.eq_of_levelMaps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T07:47:31.268324+00:00
 -- url     : https://prove2.me/theorems/aedb940e-83c1-5522-b2c6-b5a9b9677101

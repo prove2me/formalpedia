@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d8.hex_d5.Thm_MarkdownReadjust_lemma_EC_4
 -- name    : MarkdownReadjust.lemma_EC_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:16:43.683222+00:00
 -- url     : https://prove2.me/theorems/d8d5b6eb-7aff-4859-99f4-9b1925a4b241
 -- title:

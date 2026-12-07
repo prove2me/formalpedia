@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_d3.Thm_GlobalTheory_IterBochner_ofReal_neg_re_le
 -- name    : GlobalTheory.IterBochner.ofReal_neg_re_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:09:45.459986+00:00
 -- url     : https://prove2.me/theorems/12d39234-253b-57cd-b3f0-642b5650dd52

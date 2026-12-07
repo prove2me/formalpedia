@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7c.hex_30.Def_TentNoise_revTent
 -- name    : TentNoise_revTent
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-12T06:40:03.454412+00:00
 -- url     : https://prove2.me/theorems/7c300f9e-7188-4813-946e-1f461402d64c
 -- title:

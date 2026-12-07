@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fb.hex_8c.Def_IsotropicSpin_timeReversal
 -- name    : IsotropicSpin_timeReversal
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T04:24:18.598975+00:00
 -- url     : https://prove2.me/theorems/fb8c33ad-0260-4cac-8915-d02efebea5f1
 -- title:

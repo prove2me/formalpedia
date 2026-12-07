@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_14.Thm_GlobalTheory_FrameTransport_Onto_adSwapEquiv_apply
 -- name    : GlobalTheory.FrameTransport.Onto.adSwapEquiv_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:34:53.112109+00:00
 -- url     : https://prove2.me/theorems/29147eee-7a8c-5c4f-81b2-f34102a511a9

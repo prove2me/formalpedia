@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_56.hex_42.Thm_ErasureQTanner_local_recovery_reduction
 -- name    : ErasureQTanner.local_recovery_reduction
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T17:03:29.545191+00:00
 -- url     : https://prove2.me/theorems/564244b6-8c4d-4a7b-9146-5db34d5d1ba2
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e2.hex_1c.Def_NieYangPareto_Tms
 -- name    : NieYangPareto_Tms
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:01:13.564117+00:00
 -- url     : https://prove2.me/theorems/e21cb4d1-9b45-452e-b97f-08ce7c82dca1
 -- title:

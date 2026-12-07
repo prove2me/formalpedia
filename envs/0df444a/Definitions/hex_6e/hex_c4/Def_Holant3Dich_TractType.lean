@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6e.hex_c4.Def_Holant3Dich_TractType
 -- name    : Holant3Dich_TractType
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T04:50:48.576361+00:00
 -- url     : https://prove2.me/theorems/6ec414fe-94df-4ee6-aa5b-a6594fe943db
 -- title:

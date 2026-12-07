@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4a.hex_06.Thm_QCollLB_lemma_5_15
 -- name    : QCollLB.lemma_5_15
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:15:18.239204+00:00
 -- url     : https://prove2.me/theorems/4a0617bf-85af-47f8-ad53-5d950edc0348
 -- title:

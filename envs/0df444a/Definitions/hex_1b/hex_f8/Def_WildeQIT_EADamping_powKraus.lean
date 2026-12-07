@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1b.hex_f8.Def_WildeQIT_EADamping_powKraus
 -- name    : WildeQIT_EADamping_powKraus
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T18:36:53.570351+00:00
 -- url     : https://prove2.me/theorems/1bf8d07f-f4b9-4a50-a925-86a230a1c406
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_62.hex_03.Def_DelayedGamesMAO_Supplement_IsUndelayedRun
 -- name    : DelayedGamesMAO_Supplement_IsUndelayedRun
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:53:38.373918+00:00
 -- url     : https://prove2.me/theorems/620315db-f6a8-487f-b674-50fa84f13697
 -- title:

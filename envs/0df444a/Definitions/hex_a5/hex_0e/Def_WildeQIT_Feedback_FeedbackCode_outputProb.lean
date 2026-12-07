@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a5.hex_0e.Def_WildeQIT_Feedback_FeedbackCode_outputProb
 -- name    : WildeQIT_Feedback_FeedbackCode_outputProb
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T18:36:22.731863+00:00
 -- url     : https://prove2.me/theorems/a50e023b-6d4d-4716-8e07-8b14d89c6d39
 -- title:

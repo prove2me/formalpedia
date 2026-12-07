@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_18.hex_a7.Def_AvgWorstGap_Supplement_InPrP
 -- name    : AvgWorstGap_Supplement_InPrP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:04:35.24552+00:00
 -- url     : https://prove2.me/theorems/18a7a109-d94f-4bcf-a10e-730fde2b0ef2
 -- title:

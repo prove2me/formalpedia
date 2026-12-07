@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6d.hex_d7.Thm_TentNoise_lemma_B_3
 -- name    : TentNoise.lemma_B_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-12T06:43:25.548046+00:00
 -- url     : https://prove2.me/theorems/6dd715c5-2869-439f-8517-b89722548dc8
 -- title:

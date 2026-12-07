@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_72.hex_45.Thm_BayesBAI_lemma_12
 -- name    : BayesBAI.lemma_12
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T07:53:38.456576+00:00
 -- url     : https://prove2.me/theorems/7245d063-f9f3-4371-9a97-e042ce853780
 -- title:

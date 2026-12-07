@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_38.Thm_GlobalTheory_T_compact_subgroups_act_on_fock_vectors_all_signatures
 -- name    : GlobalTheory.T.compact_subgroups_act_on_fock_vectors_all_signatures
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T22:55:34.417029+00:00
 -- url     : https://prove2.me/theorems/7f3839a8-8959-5bad-9f58-00a9dcd4b1bd

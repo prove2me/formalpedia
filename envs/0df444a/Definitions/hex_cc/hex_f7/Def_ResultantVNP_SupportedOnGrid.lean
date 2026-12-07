@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cc.hex_f7.Def_ResultantVNP_SupportedOnGrid
 -- name    : ResultantVNP_SupportedOnGrid
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T22:29:25.49421+00:00
 -- url     : https://prove2.me/theorems/ccf7d9aa-1789-40b9-a3bd-c76506899a32
 -- title:

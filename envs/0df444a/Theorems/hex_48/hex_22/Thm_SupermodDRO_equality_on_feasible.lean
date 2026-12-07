@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_48.hex_22.Thm_SupermodDRO_equality_on_feasible
 -- name    : SupermodDRO.equality_on_feasible
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:36:32.951831+00:00
 -- url     : https://prove2.me/theorems/48226771-48db-46a9-b966-8f39a6229ae7
 -- title:

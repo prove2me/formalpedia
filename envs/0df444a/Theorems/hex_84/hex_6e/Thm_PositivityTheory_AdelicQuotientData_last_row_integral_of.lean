@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_6e.Thm_PositivityTheory_AdelicQuotientData_last_row_integral_of
 -- name    : PositivityTheory.AdelicQuotientData.last_row_integral_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:31:43.988353+00:00
 -- url     : https://prove2.me/theorems/846ebe25-5c2a-5695-816d-ccd802a5aad6

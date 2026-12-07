@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_46.Thm_PositivityTheory_Member_ZakTransform_S_dense_hasCompactSupport
 -- name    : PositivityTheory.Member.ZakTransform.S.dense_hasCompactSupport
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:31:00.418906+00:00
 -- url     : https://prove2.me/theorems/3a464173-9a61-5b58-bee7-efec9be65ecb

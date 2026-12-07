@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_79.hex_b2.Def_GevreyGibbsSep_oracle
 -- name    : GevreyGibbsSep_oracle
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T16:36:47.27508+00:00
 -- url     : https://prove2.me/theorems/79b2daed-6427-4746-8298-26a796f33054
 -- title:

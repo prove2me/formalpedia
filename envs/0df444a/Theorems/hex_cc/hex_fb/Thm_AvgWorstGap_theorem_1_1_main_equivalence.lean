@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_cc.hex_fb.Thm_AvgWorstGap_theorem_1_1_main_equivalence
 -- name    : AvgWorstGap.theorem_1_1_main_equivalence
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:52:31.921174+00:00
 -- url     : https://prove2.me/theorems/ccfb6dd8-d489-4c75-9862-3522f6a3f461
 -- title:

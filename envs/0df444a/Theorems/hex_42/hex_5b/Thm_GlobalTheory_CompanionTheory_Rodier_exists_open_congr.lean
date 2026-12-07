@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_5b.Thm_GlobalTheory_CompanionTheory_Rodier_exists_open_congr
 -- name    : GlobalTheory.CompanionTheory.Rodier.exists_open_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:25:28.595796+00:00
 -- url     : https://prove2.me/theorems/425baabc-8430-5c79-bab8-171333a1d724

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_88.hex_87.Def_LocalDOvS_SUS_typeIUpdate
 -- name    : LocalDOvS_SUS_typeIUpdate
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:24:49.059607+00:00
 -- url     : https://prove2.me/theorems/8887eff8-86cf-412d-9ae4-637dfad48614
 -- title:

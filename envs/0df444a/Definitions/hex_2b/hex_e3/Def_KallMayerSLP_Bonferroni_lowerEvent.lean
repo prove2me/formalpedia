@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2b.hex_e3.Def_KallMayerSLP_Bonferroni_lowerEvent
 -- name    : KallMayerSLP_Bonferroni_lowerEvent
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:13:07.087678+00:00
 -- url     : https://prove2.me/theorems/2be30710-4c31-499e-bf2f-41caf9404ad4
 -- title:

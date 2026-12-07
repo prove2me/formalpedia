@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ab.hex_0c.Def_ForkJoinDelay_psiRec
 -- name    : ForkJoinDelay_psiRec
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:32:15.479935+00:00
 -- url     : https://prove2.me/theorems/ab0cbeef-7ddc-4c40-80dd-759b5da8a1d3
 -- title:

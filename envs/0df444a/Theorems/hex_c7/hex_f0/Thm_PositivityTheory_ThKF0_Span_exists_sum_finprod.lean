@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_f0.Thm_PositivityTheory_ThKF0_Span_exists_sum_finprod
 -- name    : PositivityTheory.ThKF0.Span.exists_sum_finprod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:54:41.790848+00:00
 -- url     : https://prove2.me/theorems/c7f09285-7196-5aba-8747-09e82d8c1051

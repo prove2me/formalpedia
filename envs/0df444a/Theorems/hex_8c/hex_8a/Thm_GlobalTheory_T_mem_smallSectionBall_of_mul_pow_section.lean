@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_8a.Thm_GlobalTheory_T_mem_smallSectionBall_of_mul_pow_section
 -- name    : GlobalTheory.T.mem_smallSectionBall_of_mul_pow_section
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T19:11:19.268482+00:00
 -- url     : https://prove2.me/theorems/8c8a82fe-f926-5ab5-ac1f-f22b4c69aca6

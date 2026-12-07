@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a4.hex_8a.Def_MarkovEntanglementExact_IsSeparableWitness
 -- name    : MarkovEntanglementExact_IsSeparableWitness
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T20:20:23.314573+00:00
 -- url     : https://prove2.me/theorems/a48a9fe8-e165-47ee-a70b-d490e011a2be
 -- title:

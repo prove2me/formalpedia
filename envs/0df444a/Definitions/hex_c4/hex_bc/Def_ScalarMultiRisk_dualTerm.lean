@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c4.hex_bc.Def_ScalarMultiRisk_dualTerm
 -- name    : ScalarMultiRisk_dualTerm
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:21:18.125979+00:00
 -- url     : https://prove2.me/theorems/c4bcc0b7-ffb9-4e9e-b498-d3891ea697af
 -- title:

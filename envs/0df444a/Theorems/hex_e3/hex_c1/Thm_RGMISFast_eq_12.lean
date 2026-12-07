@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e3.hex_c1.Thm_RGMISFast_eq_12
 -- name    : RGMISFast.eq_12
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:31:21.3502+00:00
 -- url     : https://prove2.me/theorems/e3c15aca-b041-4ddc-a547-6733ad1e96c9
 -- title:

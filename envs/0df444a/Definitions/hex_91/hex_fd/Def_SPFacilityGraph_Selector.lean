@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_91.hex_fd.Def_SPFacilityGraph_Selector
 -- name    : SPFacilityGraph_Selector
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T21:56:16.324044+00:00
 -- url     : https://prove2.me/theorems/91fdcf13-b3f3-4501-adc7-358ad1660cc2
 -- title:

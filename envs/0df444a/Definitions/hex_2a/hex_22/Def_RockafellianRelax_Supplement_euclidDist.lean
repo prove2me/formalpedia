@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2a.hex_22.Def_RockafellianRelax_Supplement_euclidDist
 -- name    : RockafellianRelax_Supplement_euclidDist
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T03:10:55.206799+00:00
 -- url     : https://prove2.me/theorems/2a22731b-8493-422b-8fc0-2fe1a45e5e00
 -- title:

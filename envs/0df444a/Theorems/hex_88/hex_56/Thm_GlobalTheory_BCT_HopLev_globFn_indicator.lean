@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_56.Thm_GlobalTheory_BCT_HopLev_globFn_indicator
 -- name    : GlobalTheory.BCT.HopLev.globFn_indicator
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:23:05.419749+00:00
 -- url     : https://prove2.me/theorems/8856b1d3-ab55-52c4-a01f-33f511a09dc5

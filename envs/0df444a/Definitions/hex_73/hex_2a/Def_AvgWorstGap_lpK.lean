@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_73.hex_2a.Def_AvgWorstGap_lpK
 -- name    : AvgWorstGap_lpK
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:50:22.364736+00:00
 -- url     : https://prove2.me/theorems/732a461a-3453-4af4-86cb-02f6ab65f87a
 -- title:

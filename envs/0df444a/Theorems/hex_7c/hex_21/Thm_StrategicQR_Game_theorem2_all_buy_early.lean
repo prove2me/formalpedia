@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_21.Thm_StrategicQR_Game_theorem2_all_buy_early
 -- name    : StrategicQR.Game.theorem2_all_buy_early
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-05T20:26:07.806739+00:00
 -- url     : https://prove2.me/theorems/7c21df11-3850-4078-bfeb-7babcf97a972

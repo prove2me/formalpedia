@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_93.hex_e6.Thm_IPMJumpLB_Supplement_theorem_3_1
 -- name    : IPMJumpLB.Supplement.theorem_3_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T17:50:08.69829+00:00
 -- url     : https://prove2.me/theorems/93e67449-e6da-4ac8-8799-859e49178a7d
 -- title:

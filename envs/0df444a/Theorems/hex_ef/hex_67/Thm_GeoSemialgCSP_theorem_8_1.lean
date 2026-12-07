@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ef.hex_67.Thm_GeoSemialgCSP_theorem_8_1
 -- name    : GeoSemialgCSP.theorem_8_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:53:28.762076+00:00
 -- url     : https://prove2.me/theorems/ef6749be-a61a-4bf6-87d6-37221a86f14f
 -- title:

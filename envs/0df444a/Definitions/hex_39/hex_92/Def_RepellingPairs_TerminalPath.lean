@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_39.hex_92.Def_RepellingPairs_TerminalPath
 -- name    : RepellingPairs_TerminalPath
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:03:33.955549+00:00
 -- url     : https://prove2.me/theorems/39922d07-d97f-4ca7-af61-6e41b2542042
 -- title:

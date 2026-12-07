@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6c.hex_f2.Thm_LowAccLTC_proposition_5_11_trickle_down
 -- name    : LowAccLTC.proposition_5_11_trickle_down
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:40:20.064996+00:00
 -- url     : https://prove2.me/theorems/6cf2a122-9b58-4a7a-a03b-0a5178610403
 -- title:

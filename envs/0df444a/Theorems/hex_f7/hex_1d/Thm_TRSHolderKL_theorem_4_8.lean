@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f7.hex_1d.Thm_TRSHolderKL_theorem_4_8
 -- name    : TRSHolderKL.theorem_4_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:53:32.550036+00:00
 -- url     : https://prove2.me/theorems/f71d6ca2-8f9b-4c91-bb87-0b9d3d31f2d9
 -- title:

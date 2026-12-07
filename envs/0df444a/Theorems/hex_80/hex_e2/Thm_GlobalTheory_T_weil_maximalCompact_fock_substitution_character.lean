@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_e2.Thm_GlobalTheory_T_weil_maximalCompact_fock_substitution_character
 -- name    : GlobalTheory.T.weil_maximalCompact_fock_substitution_character
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:33:17.31148+00:00
 -- url     : https://prove2.me/theorems/80e2d727-8c1e-5b53-b993-88b37c0070a8

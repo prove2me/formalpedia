@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_d9.Thm_GlobalTheory_LocRatPt_norm_eq_one_of_root
 -- name    : GlobalTheory.LocRatPt.norm_eq_one_of_root
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:42:53.594509+00:00
 -- url     : https://prove2.me/theorems/78d94101-af78-5d6a-894b-066f025dc703

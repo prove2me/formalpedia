@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_56.hex_20.Def_RiskBalancingMNL_Supplement_AsymParams
 -- name    : RiskBalancingMNL_Supplement_AsymParams
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T02:55:08.179944+00:00
 -- url     : https://prove2.me/theorems/562063f8-b33e-44ce-8fdd-de047417b572
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d7.hex_22.Def_MultiIssueMediation_MediationRule
 -- name    : MultiIssueMediation_MediationRule
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:19:09.101568+00:00
 -- url     : https://prove2.me/theorems/d7220873-43da-4c30-ba1c-42a307049f4d
 -- title:

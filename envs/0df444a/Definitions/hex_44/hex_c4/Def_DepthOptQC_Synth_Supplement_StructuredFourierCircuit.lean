@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_44.hex_c4.Def_DepthOptQC_Synth_Supplement_StructuredFourierCircuit
 -- name    : DepthOptQC_Synth_Supplement_StructuredFourierCircuit
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T00:46:41.601318+00:00
 -- url     : https://prove2.me/theorems/44c466b4-bfbd-442d-af8a-bd2c77f60dd6
 -- title:

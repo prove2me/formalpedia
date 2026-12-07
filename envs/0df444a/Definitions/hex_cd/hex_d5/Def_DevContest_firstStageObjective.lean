@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cd.hex_d5.Def_DevContest_firstStageObjective
 -- name    : DevContest_firstStageObjective
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:49:40.346192+00:00
 -- url     : https://prove2.me/theorems/cdd5df2c-2b36-4588-9564-7ac4f964307a
 -- title:

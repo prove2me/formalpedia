@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f2.hex_16.Thm_LowDimMeanEst_lemma_12
 -- name    : LowDimMeanEst.lemma_12
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T04:54:52.781207+00:00
 -- url     : https://prove2.me/theorems/f216e06d-9cc9-4dd2-9dbe-49db0b006516
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_53.hex_bd.Def_RadioInitBits_exactLoadProb
 -- name    : RadioInitBits_exactLoadProb
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:10:09.258962+00:00
 -- url     : https://prove2.me/theorems/53bd09af-8b18-4158-902b-7a7ada0e1f67
 -- title:

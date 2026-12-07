@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d6.hex_c8.Thm_NSWBetter_theorem_3_11
 -- name    : NSWBetter.theorem_3_11
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:56:15.564205+00:00
 -- url     : https://prove2.me/theorems/d6c8eb4a-0630-4e3b-b08e-2ba2f59909a6
 -- title:

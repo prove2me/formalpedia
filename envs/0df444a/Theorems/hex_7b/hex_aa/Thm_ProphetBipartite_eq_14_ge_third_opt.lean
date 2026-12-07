@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7b.hex_aa.Thm_ProphetBipartite_eq_14_ge_third_opt
 -- name    : ProphetBipartite.eq_14_ge_third_opt
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:50:10.369565+00:00
 -- url     : https://prove2.me/theorems/7baa025c-7478-4f67-a734-a5d784eadfed
 -- title:

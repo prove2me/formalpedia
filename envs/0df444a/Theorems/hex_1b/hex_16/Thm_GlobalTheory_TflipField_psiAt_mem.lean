@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_16.Thm_GlobalTheory_TflipField_psiAt_mem
 -- name    : GlobalTheory.TflipField.psiAt_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:19:13.224935+00:00
 -- url     : https://prove2.me/theorems/1b168f1c-000a-5b03-9669-f2626e671ca8

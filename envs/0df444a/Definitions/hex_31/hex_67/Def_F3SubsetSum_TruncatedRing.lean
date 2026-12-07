@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_31.hex_67.Def_F3SubsetSum_TruncatedRing
 -- name    : F3SubsetSum_TruncatedRing
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:28:41.182569+00:00
 -- url     : https://prove2.me/theorems/31676373-9ec5-4149-a2d1-bfd094d4e633
 -- title:

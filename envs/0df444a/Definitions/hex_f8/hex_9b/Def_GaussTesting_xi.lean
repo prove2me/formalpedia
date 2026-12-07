@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f8.hex_9b.Def_GaussTesting_xi
 -- name    : GaussTesting_xi
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:59:22.933279+00:00
 -- url     : https://prove2.me/theorems/f89bafa7-cc5d-4ea8-9e08-f9de8a51c84c
 -- title:

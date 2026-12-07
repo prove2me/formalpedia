@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f6.hex_7c.Def_RestrictedDec_encOpt
 -- name    : RestrictedDec_encOpt
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:51:00.997209+00:00
 -- url     : https://prove2.me/theorems/f67cd6f4-2e9e-4c1b-983d-f497e3be4603
 -- title:

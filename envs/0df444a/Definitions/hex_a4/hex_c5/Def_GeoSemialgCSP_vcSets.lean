@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a4.hex_c5.Def_GeoSemialgCSP_vcSets
 -- name    : GeoSemialgCSP_vcSets
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:47:01.739963+00:00
 -- url     : https://prove2.me/theorems/a4c5d1bc-f3ac-4fa0-9d14-701cd0e06ccc
 -- title:

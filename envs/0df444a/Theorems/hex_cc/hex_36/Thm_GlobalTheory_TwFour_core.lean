@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_36.Thm_GlobalTheory_TwFour_core
 -- name    : GlobalTheory.TwFour.core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T22:33:33.292104+00:00
 -- url     : https://prove2.me/theorems/cc365e69-6029-5687-9d8f-ebb317906c08

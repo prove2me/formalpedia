@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4f.hex_5c.Def_GraphonCheeger_cutDist
 -- name    : GraphonCheeger_cutDist
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T04:44:12.729896+00:00
 -- url     : https://prove2.me/theorems/4f5c1450-56e8-4307-8075-e199b5e5379b
 -- title:

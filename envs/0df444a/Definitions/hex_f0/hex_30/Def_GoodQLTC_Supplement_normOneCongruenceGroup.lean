@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f0.hex_30.Def_GoodQLTC_Supplement_normOneCongruenceGroup
 -- name    : GoodQLTC_Supplement_normOneCongruenceGroup
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:59:47.537199+00:00
 -- url     : https://prove2.me/theorems/f030d637-57a2-4b0d-b002-2805fe4bdd29
 -- title:

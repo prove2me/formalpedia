@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e4.hex_39.Def_GPHigherGauge_Flatness_tau
 -- name    : GPHigherGauge_Flatness_tau
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:55:44.287491+00:00
 -- url     : https://prove2.me/theorems/e4398bf5-41e9-4bfd-ad5a-063bac5f3ca2
 -- title:

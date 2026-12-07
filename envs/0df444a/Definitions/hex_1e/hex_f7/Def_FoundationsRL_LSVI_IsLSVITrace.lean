@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1e.hex_f7.Def_FoundationsRL_LSVI_IsLSVITrace
 -- name    : FoundationsRL_LSVI_IsLSVITrace
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:23:22.97299+00:00
 -- url     : https://prove2.me/theorems/1ef7a6b8-2534-4ff2-8fc1-d2862ff1a187
 -- title:

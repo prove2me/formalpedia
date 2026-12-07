@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d6.hex_3c.Def_RollingProbeQN_Convex_Config
 -- name    : RollingProbeQN_Convex_Config
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:19:01.416204+00:00
 -- url     : https://prove2.me/theorems/d63c6027-d44c-4617-be25-c52a735402b9
 -- title:

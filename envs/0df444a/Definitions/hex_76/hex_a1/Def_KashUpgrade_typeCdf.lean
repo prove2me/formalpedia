@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_76.hex_a1.Def_KashUpgrade_typeCdf
 -- name    : KashUpgrade_typeCdf
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:19:06.578978+00:00
 -- url     : https://prove2.me/theorems/76a1cdde-ca9c-4157-bd3c-207b9f5b1835
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_de.hex_ee.Def_DetCCHard_WMat
 -- name    : DetCCHard_WMat
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:35:57.469746+00:00
 -- url     : https://prove2.me/theorems/deeef8c0-8dc7-4e52-ab53-8987ca51d925
 -- title:

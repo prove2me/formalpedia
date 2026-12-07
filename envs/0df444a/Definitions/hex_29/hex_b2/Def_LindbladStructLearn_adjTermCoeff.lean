@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_29.hex_b2.Def_LindbladStructLearn_adjTermCoeff
 -- name    : LindbladStructLearn_adjTermCoeff
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T21:56:48.753639+00:00
 -- url     : https://prove2.me/theorems/29b2e81e-969c-4dfb-a525-d3beddc8004a
 -- title:

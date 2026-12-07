@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_79.Thm_GlobalTheory_LvT_Built_SplitPts_ys_congr
 -- name    : GlobalTheory.LvT.Built.SplitPts.ys_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:45:35.395763+00:00
 -- url     : https://prove2.me/theorems/267973eb-3a64-5a66-a87f-1cbcd394e8fd

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a0.hex_9a.Def_QuantumKtSoI_Supplement_qKtU
 -- name    : QuantumKtSoI_Supplement_qKtU
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-22T04:31:34.684846+00:00
 -- url     : https://prove2.me/theorems/a09a3523-731f-4bc4-adf6-eee6da07a3cd
 -- title:

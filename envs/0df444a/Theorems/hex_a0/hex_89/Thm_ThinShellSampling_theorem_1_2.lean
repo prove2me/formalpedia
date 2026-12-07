@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a0.hex_89.Thm_ThinShellSampling_theorem_1_2
 -- name    : ThinShellSampling.theorem_1_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:46:14.901597+00:00
 -- url     : https://prove2.me/theorems/a0891f7b-9a00-4775-990c-15131e6e1a3f
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3b.hex_c5.Def_CoverModular_Supplement_IsDualFeasible
 -- name    : CoverModular_Supplement_IsDualFeasible
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T01:16:32.311687+00:00
 -- url     : https://prove2.me/theorems/3bc5a0ad-84fe-4120-9fc6-3ea5633a6cbb
 -- title:

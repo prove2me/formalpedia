@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_3f.Thm_GlobalTheory_CompanionTheory_WeilSiegel_Free_FibreInv_map_actW_fibre_free
 -- name    : GlobalTheory.CompanionTheory.WeilSiegel.Free.FibreInv.map_actW_fibre_free
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T05:09:12.053576+00:00
 -- url     : https://prove2.me/theorems/5b3fa917-7922-5bef-903e-bbeb45ac32a0

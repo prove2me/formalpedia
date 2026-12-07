@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9f.hex_66.Thm_ContinualCounting_lemma_8_lpt21
 -- name    : ContinualCounting.lemma_8_lpt21
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:41:01.423323+00:00
 -- url     : https://prove2.me/theorems/9f661694-b185-408b-a68f-abe8b171b051
 -- title:

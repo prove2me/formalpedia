@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_45.Thm_PositivityTheory_RL_Up_at_cols
 -- name    : PositivityTheory.RL.Up.at_cols
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:18:50.83537+00:00
 -- url     : https://prove2.me/theorems/cb45ae6c-cfe4-5900-9831-e4d715c8bb47

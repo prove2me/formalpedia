@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_bb.hex_73.Thm_PreprocOWS_theorem_5_2
 -- name    : PreprocOWS.theorem_5_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:40:47.317287+00:00
 -- url     : https://prove2.me/theorems/bb730d2d-e09e-4957-8ff6-9550928977f1
 -- title:

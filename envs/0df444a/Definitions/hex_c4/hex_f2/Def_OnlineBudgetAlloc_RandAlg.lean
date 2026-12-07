@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c4.hex_f2.Def_OnlineBudgetAlloc_RandAlg
 -- name    : OnlineBudgetAlloc_RandAlg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:32:08.060808+00:00
 -- url     : https://prove2.me/theorems/c4f2c216-865b-42a2-bda1-9f5cdc52ffe9
 -- title:

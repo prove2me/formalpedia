@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7d.hex_db.Thm_ProxFlatIP_proposition_5
 -- name    : ProxFlatIP.proposition_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:13:26.495883+00:00
 -- url     : https://prove2.me/theorems/7ddb37a5-8fc8-4f8e-8646-14e70ce9f46a
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_30.hex_16.Def_RQCMoments_IsGaussRule
 -- name    : RQCMoments_IsGaussRule
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T04:08:09.356733+00:00
 -- url     : https://prove2.me/theorems/3016e793-25ce-4593-9062-6fb28961bfba
 -- title:

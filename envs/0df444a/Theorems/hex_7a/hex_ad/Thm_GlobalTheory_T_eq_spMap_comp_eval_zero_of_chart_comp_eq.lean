@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_ad.Thm_GlobalTheory_T_eq_spMap_comp_eval_zero_of_chart_comp_eq
 -- name    : GlobalTheory.T.eq_spMap_comp_eval_zero_of_chart_comp_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:04:14.013212+00:00
 -- url     : https://prove2.me/theorems/7aadb49d-237c-572e-b839-18609fec88c7

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7f.hex_00.Thm_SubspaceConv_eq_6_7
 -- name    : SubspaceConv.eq_6_7
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:17:14.919042+00:00
 -- url     : https://prove2.me/theorems/7f00cfce-78c7-464c-aeb9-b39a4d20f1aa
 -- title:

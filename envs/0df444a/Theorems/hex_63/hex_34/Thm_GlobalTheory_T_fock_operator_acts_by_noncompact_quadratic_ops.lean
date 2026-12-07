@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_34.Thm_GlobalTheory_T_fock_operator_acts_by_noncompact_quadratic_ops
 -- name    : GlobalTheory.T.fock_operator_acts_by_noncompact_quadratic_ops
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:05:29.081247+00:00
 -- url     : https://prove2.me/theorems/6334bc34-01e7-5783-b2ec-a19c635ba2c4

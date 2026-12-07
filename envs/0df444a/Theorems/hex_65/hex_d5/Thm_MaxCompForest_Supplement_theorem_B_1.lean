@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_65.hex_d5.Thm_MaxCompForest_Supplement_theorem_B_1
 -- name    : MaxCompForest.Supplement.theorem_B_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:29:10.383063+00:00
 -- url     : https://prove2.me/theorems/65d564d3-7825-4ac3-b3e5-86e9da9b12fc
 -- title:

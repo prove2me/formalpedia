@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_43.hex_35.Def_BipDijoin_Supplement_localWords
 -- name    : BipDijoin_Supplement_localWords
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:51:01.122287+00:00
 -- url     : https://prove2.me/theorems/4335d8ef-a754-4cf8-8a30-2b8a515bc660
 -- title:

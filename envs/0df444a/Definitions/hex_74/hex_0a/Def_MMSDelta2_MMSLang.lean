@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_74.hex_0a.Def_MMSDelta2_MMSLang
 -- name    : MMSDelta2_MMSLang
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:58:21.280315+00:00
 -- url     : https://prove2.me/theorems/740a242d-038a-4690-bf9a-6874c28da448
 -- title:

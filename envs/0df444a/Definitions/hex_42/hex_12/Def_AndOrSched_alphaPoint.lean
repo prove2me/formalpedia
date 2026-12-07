@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_42.hex_12.Def_AndOrSched_alphaPoint
 -- name    : AndOrSched_alphaPoint
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:26:54.632077+00:00
 -- url     : https://prove2.me/theorems/42120b23-6e4d-418a-8e22-45e0cf10b1b5
 -- title:

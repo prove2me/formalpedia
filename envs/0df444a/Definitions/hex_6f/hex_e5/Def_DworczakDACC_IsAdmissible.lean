@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6f.hex_e5.Def_DworczakDACC_IsAdmissible
 -- name    : DworczakDACC_IsAdmissible
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:50:00.587311+00:00
 -- url     : https://prove2.me/theorems/6fe5a810-4647-4632-a6d6-a2d39643b12a
 -- title:

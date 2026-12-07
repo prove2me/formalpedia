@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_95.hex_4e.Def_DelayedGLCB_TailEnvelope
 -- name    : DelayedGLCB_TailEnvelope
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T08:24:29.310872+00:00
 -- url     : https://prove2.me/theorems/954ec2b0-68c5-4f1d-a64a-e16604fd46d3
 -- title:

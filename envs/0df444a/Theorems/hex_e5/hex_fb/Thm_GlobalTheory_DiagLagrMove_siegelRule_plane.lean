@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_fb.Thm_GlobalTheory_DiagLagrMove_siegelRule_plane
 -- name    : GlobalTheory.DiagLagrMove.siegelRule_plane
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:29:32.539465+00:00
 -- url     : https://prove2.me/theorems/e5fba6c1-9e5a-53df-91fa-0a4065ab4f2a

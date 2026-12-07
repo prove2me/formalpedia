@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_55.hex_0a.Def_NSWBetter_encEntries
 -- name    : NSWBetter_encEntries
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:53:33.664281+00:00
 -- url     : https://prove2.me/theorems/550a3409-9611-450e-b95c-0d4c09d548c0
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_03.Thm_EditPRC_Boost_proposition_3_14
 -- name    : EditPRC.Boost.proposition_3_14
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-11T05:08:40.8312+00:00
 -- url     : https://prove2.me/theorems/640374b1-54c1-4b83-b66b-d0fd4cf3f775

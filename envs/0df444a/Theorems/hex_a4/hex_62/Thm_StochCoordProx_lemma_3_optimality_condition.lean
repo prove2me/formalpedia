@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a4.hex_62.Thm_StochCoordProx_lemma_3_optimality_condition
 -- name    : StochCoordProx.lemma_3_optimality_condition
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:33:47.15267+00:00
 -- url     : https://prove2.me/theorems/a462ad8a-3ae6-41c9-9b32-9fd4f9756e3c
 -- title:

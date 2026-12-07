@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_97.hex_5a.Def_TiltedCvx_Supplement_TiltedMonotoneZeroPlus
 -- name    : TiltedCvx_Supplement_TiltedMonotoneZeroPlus
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T13:22:26.095425+00:00
 -- url     : https://prove2.me/theorems/975a20f4-624a-4fc4-8121-5dc25052d81f
 -- title:

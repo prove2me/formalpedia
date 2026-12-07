@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_91.hex_41.Thm_CritWinSpin_lemma_3_1_i
 -- name    : CritWinSpin.lemma_3_1_i
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:37:16.422075+00:00
 -- url     : https://prove2.me/theorems/914194cd-da0d-4d12-8a82-ae5b7f8cb83f
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cd.hex_36.Def_NearestDSM_IsMaximalM
 -- name    : NearestDSM_IsMaximalM
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:19:24.935312+00:00
 -- url     : https://prove2.me/theorems/cd36b0e1-78fd-4a83-ac08-f951738589ee
 -- title:

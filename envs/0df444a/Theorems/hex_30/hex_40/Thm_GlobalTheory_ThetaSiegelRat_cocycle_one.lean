@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_40.Thm_GlobalTheory_ThetaSiegelRat_cocycle_one
 -- name    : GlobalTheory.ThetaSiegelRat.cocycle_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:16:03.786636+00:00
 -- url     : https://prove2.me/theorems/3040ae12-ba49-5f65-98af-5e3bf255d140

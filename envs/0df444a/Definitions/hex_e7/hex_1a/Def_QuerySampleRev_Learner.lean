@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e7.hex_1a.Def_QuerySampleRev_Learner
 -- name    : QuerySampleRev_Learner
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:34:51.754502+00:00
 -- url     : https://prove2.me/theorems/e71ab839-7bd0-4e25-815a-8fe0c9b8a91e
 -- title:

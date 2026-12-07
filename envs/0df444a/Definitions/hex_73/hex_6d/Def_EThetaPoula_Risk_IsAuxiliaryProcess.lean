@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_73.hex_6d.Def_EThetaPoula_Risk_IsAuxiliaryProcess
 -- name    : EThetaPoula_Risk_IsAuxiliaryProcess
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:23:22.433989+00:00
 -- url     : https://prove2.me/theorems/736dff73-003d-47d5-ad40-9e54788ff188
 -- title:

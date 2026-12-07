@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_06.hex_fe.Def_QuantumKtSoI_Supplement_GCodedMachine
 -- name    : QuantumKtSoI_Supplement_GCodedMachine
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-22T04:36:14.839799+00:00
 -- url     : https://prove2.me/theorems/06fe371d-2a22-4462-bc64-803419dd89b2
 -- title:

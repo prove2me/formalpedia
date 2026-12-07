@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a6.hex_d0.Def_AsymSpecConn_Fw
 -- name    : AsymSpecConn_Fw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:39:02.111327+00:00
 -- url     : https://prove2.me/theorems/a6d00900-d276-4807-9002-d9146844265d
 -- title:

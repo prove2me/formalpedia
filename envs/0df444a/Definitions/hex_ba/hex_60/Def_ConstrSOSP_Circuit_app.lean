@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ba.hex_60.Def_ConstrSOSP_Circuit_app
 -- name    : ConstrSOSP_Circuit_app
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T21:00:37.337293+00:00
 -- url     : https://prove2.me/theorems/ba60ded9-bb00-4b59-bd07-e6798ec8440b
 -- title:

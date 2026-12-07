@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cf.hex_d1.Def_ReserveLB_IsLowerEnclosure
 -- name    : ReserveLB_IsLowerEnclosure
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:35:27.055879+00:00
 -- url     : https://prove2.me/theorems/cfd1ef8b-32f5-4772-b52a-3bc9adaf42b8
 -- title:

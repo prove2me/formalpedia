@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_fe.Thm_GlobalTheory_RowEx_CarryWeil_cart_def
 -- name    : GlobalTheory.RowEx.CarryWeil.cart_def
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:00:18.653632+00:00
 -- url     : https://prove2.me/theorems/9ffe4371-fddf-5bfc-ba8f-6f93b5a0562c

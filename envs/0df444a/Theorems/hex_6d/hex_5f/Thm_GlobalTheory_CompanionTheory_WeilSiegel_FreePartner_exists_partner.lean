@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_5f.Thm_GlobalTheory_CompanionTheory_WeilSiegel_FreePartner_exists_partner
 -- name    : GlobalTheory.CompanionTheory.WeilSiegel.FreePartner.exists_partner
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:32:49.906017+00:00
 -- url     : https://prove2.me/theorems/6d5fd9db-dd7f-5071-aae0-c8c21f27f2f5

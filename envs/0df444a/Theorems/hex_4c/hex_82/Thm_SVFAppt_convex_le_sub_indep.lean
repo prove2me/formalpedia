@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4c.hex_82.Thm_SVFAppt_convex_le_sub_indep
 -- name    : SVFAppt.convex_le_sub_indep
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:21:07.374135+00:00
 -- url     : https://prove2.me/theorems/4c82c241-1d10-43ce-889c-c190706c8282
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a4.hex_bd.Thm_AgnGaussTomo_lemma_2_7
 -- name    : AgnGaussTomo.lemma_2_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T20:24:04.286934+00:00
 -- url     : https://prove2.me/theorems/a4bdd010-9ee0-46f3-9a1a-99b98ddda13a
 -- title:

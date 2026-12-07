@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cc.hex_20.Def_ColumnRandLP_Model
 -- name    : ColumnRandLP_Model
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:24:07.496429+00:00
 -- url     : https://prove2.me/theorems/cc205184-c048-4bc9-8338-445c11576123
 -- title:

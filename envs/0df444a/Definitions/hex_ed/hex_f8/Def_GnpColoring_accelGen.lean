@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ed.hex_f8.Def_GnpColoring_accelGen
 -- name    : GnpColoring_accelGen
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:33:15.025545+00:00
 -- url     : https://prove2.me/theorems/edf84ce3-134f-4c67-8abe-efae639c1f5e
 -- title:

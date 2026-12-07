@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a8.hex_64.Def_BeatingGV42_numPlaces
 -- name    : BeatingGV42_numPlaces
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:31:58.434807+00:00
 -- url     : https://prove2.me/theorems/a864ad47-abbc-44be-907d-127ff23160e2
 -- title:

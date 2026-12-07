@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_da.hex_7b.Def_InfHorizonVP_HypH5Prime
 -- name    : InfHorizonVP_HypH5Prime
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:16:24.724157+00:00
 -- url     : https://prove2.me/theorems/da7b2bc4-822a-43f1-b4b6-5f28fd262f65
 -- title:

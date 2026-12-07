@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a1.hex_8a.Thm_MaxCompForest_lemma_4_1
 -- name    : MaxCompForest.lemma_4_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:36:51.382531+00:00
 -- url     : https://prove2.me/theorems/a18a13af-21ad-4072-9cfd-07076df1c86e
 -- title:

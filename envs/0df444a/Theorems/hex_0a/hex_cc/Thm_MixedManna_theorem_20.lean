@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_0a.hex_cc.Thm_MixedManna_theorem_20
 -- name    : MixedManna.theorem_20
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:17:45.255475+00:00
 -- url     : https://prove2.me/theorems/0acca116-982d-48d3-b50f-d7d66b61216b
 -- title:

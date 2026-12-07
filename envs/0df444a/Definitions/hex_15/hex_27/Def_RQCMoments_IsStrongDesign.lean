@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_15.hex_27.Def_RQCMoments_IsStrongDesign
 -- name    : RQCMoments_IsStrongDesign
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T04:10:38.945207+00:00
 -- url     : https://prove2.me/theorems/1527f409-8b6f-4fa2-b3ed-e63969435b52
 -- title:

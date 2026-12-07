@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_08.hex_69.Def_HMBinPacking_OutputsWithin
 -- name    : HMBinPacking_OutputsWithin
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T23:58:26.491705+00:00
 -- url     : https://prove2.me/theorems/08690990-7760-4e6e-bd19-06224414dde2
 -- title:

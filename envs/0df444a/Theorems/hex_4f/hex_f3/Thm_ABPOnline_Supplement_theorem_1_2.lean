@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4f.hex_f3.Thm_ABPOnline_Supplement_theorem_1_2
 -- name    : ABPOnline.Supplement.theorem_1_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:36:08.101914+00:00
 -- url     : https://prove2.me/theorems/4ff35226-bc23-43a9-997c-1da0e49921ba
 -- title:

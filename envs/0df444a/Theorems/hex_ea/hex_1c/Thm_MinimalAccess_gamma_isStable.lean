@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ea.hex_1c.Thm_MinimalAccess_gamma_isStable
 -- name    : MinimalAccess.gamma_isStable
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:44:05.722747+00:00
 -- url     : https://prove2.me/theorems/ea1cb31c-fe53-4dfa-9cd1-172762d2eef3
 -- title:

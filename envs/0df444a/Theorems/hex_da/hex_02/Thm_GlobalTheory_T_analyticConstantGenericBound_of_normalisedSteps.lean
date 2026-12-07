@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_02.Thm_GlobalTheory_T_analyticConstantGenericBound_of_normalisedSteps
 -- name    : GlobalTheory.T.analyticConstantGenericBound_of_normalisedSteps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:02:57.48553+00:00
 -- url     : https://prove2.me/theorems/da0281b2-06ab-5c9c-8f68-010573e260c9

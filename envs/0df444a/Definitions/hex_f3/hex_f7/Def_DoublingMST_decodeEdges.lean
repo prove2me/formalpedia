@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f3.hex_f7.Def_DoublingMST_decodeEdges
 -- name    : DoublingMST_decodeEdges
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:26:59.546787+00:00
 -- url     : https://prove2.me/theorems/f3f7e1dd-5fd0-47e5-be41-be55755a6bfe
 -- title:

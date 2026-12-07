@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ff.hex_e7.Def_SambaPG_firstHitFrom
 -- name    : SambaPG_firstHitFrom
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:37:05.235073+00:00
 -- url     : https://prove2.me/theorems/ffe7af2c-47c1-4f43-a70b-43975dc26bf0
 -- title:

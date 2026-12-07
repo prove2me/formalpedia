@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_b7.Thm_GlobalTheory_LowestKType_kop_eq
 -- name    : GlobalTheory.LowestKType.kop_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:47:23.417648+00:00
 -- url     : https://prove2.me/theorems/e2b72d86-71b4-5ff0-9efa-ed8e364bd369

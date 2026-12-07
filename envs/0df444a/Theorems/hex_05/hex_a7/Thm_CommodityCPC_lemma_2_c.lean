@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_05.hex_a7.Thm_CommodityCPC_lemma_2_c
 -- name    : CommodityCPC.lemma_2_c
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:51:27.991812+00:00
 -- url     : https://prove2.me/theorems/05a7bc2e-cbfb-46c4-ba80-ee4727586396
 -- title:

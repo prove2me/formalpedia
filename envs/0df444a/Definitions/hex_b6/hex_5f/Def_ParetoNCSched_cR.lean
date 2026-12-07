@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b6.hex_5f.Def_ParetoNCSched_cR
 -- name    : ParetoNCSched_cR
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:04:26.610201+00:00
 -- url     : https://prove2.me/theorems/b65faf12-c4bc-41ff-a6ba-9a8f188fb9bd
 -- title:

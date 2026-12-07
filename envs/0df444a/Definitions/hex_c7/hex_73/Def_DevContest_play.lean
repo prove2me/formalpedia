@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c7.hex_73.Def_DevContest_play
 -- name    : DevContest_play
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:51:04.247317+00:00
 -- url     : https://prove2.me/theorems/c77352b0-d16f-4bc4-b1c2-7c34326f155e
 -- title:

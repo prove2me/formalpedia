@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_49.hex_d8.Def_CEPolytopeHard_IsApproxCE
 -- name    : CEPolytopeHard_IsApproxCE
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:15:25.106281+00:00
 -- url     : https://prove2.me/theorems/49d8c621-3d43-460e-b862-fec8476e756d
 -- title:

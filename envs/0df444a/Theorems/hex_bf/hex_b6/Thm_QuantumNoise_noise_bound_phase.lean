@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_bf.hex_b6.Thm_QuantumNoise_noise_bound_phase
 -- name    : QuantumNoise.noise_bound_phase
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T04:27:38.264753+00:00
 -- url     : https://prove2.me/theorems/bfb60d95-4c82-40ab-b939-17ad33ed7774
 -- title:

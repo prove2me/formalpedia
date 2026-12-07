@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fb.hex_04.Thm_TIEMaximin_lemma_4_4
 -- name    : TIEMaximin.lemma_4_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:39:16.931065+00:00
 -- url     : https://prove2.me/theorems/fb04c908-6099-4fd8-a979-c9555307c436
 -- title:

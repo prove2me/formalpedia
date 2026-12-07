@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_0e.Thm_GlobalTheory_T_rationalEqualSignKernels_largeConstants
 -- name    : GlobalTheory.T.rationalEqualSignKernels_largeConstants
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T22:49:07.901873+00:00
 -- url     : https://prove2.me/theorems/090e4831-7664-5cc7-ac60-991c9e51593b

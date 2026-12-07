@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_43.Thm_GlobalTheory_GlueCount_encard_stab_smul
 -- name    : GlobalTheory.GlueCount.encard_stab_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:34:21.630173+00:00
 -- url     : https://prove2.me/theorems/d843575b-b34a-5cf3-bf93-5b5367b6cc4e

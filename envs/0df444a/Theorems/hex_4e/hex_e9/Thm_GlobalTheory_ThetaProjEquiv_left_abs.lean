@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_e9.Thm_GlobalTheory_ThetaProjEquiv_left_abs
 -- name    : GlobalTheory.ThetaProjEquiv.left_abs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:40:40.699385+00:00
 -- url     : https://prove2.me/theorems/4ee9364a-5178-56fb-90f6-9f0d43531041

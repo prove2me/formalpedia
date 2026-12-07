@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4e.hex_64.Thm_PolySphereLP_lemma_2_7_norming_net
 -- name    : PolySphereLP.lemma_2_7_norming_net
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:58:31.783723+00:00
 -- url     : https://prove2.me/theorems/4e64879e-876a-4065-9165-ec57dd17f93f
 -- title:

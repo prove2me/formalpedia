@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_d4.Thm_GlobalTheory_IndLine_twPart_schur_real
 -- name    : GlobalTheory.IndLine.twPart_schur_real
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:08:34.353968+00:00
 -- url     : https://prove2.me/theorems/e7d4e08f-4851-512d-a1e3-88cac7598f06

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_07.hex_c9.Def_ConicBlackwell_weightedRegret
 -- name    : ConicBlackwell_weightedRegret
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T12:42:26.524689+00:00
 -- url     : https://prove2.me/theorems/07c92eb0-ea87-4b50-8fd8-7e10570e8684
 -- title:

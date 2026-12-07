@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_83.hex_8e.Thm_AC02Frege_corollary_5_3_rank_criterion
 -- name    : AC02Frege.corollary_5_3_rank_criterion
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:52:14.68403+00:00
 -- url     : https://prove2.me/theorems/838e7c6a-f56e-4885-93f0-55392db576b4
 -- title:

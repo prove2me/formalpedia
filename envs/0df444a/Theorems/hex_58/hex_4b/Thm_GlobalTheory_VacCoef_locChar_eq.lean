@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_4b.Thm_GlobalTheory_VacCoef_locChar_eq
 -- name    : GlobalTheory.VacCoef.locChar_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:42:11.13608+00:00
 -- url     : https://prove2.me/theorems/584baa77-940c-5445-86f6-e5b341b2b2be

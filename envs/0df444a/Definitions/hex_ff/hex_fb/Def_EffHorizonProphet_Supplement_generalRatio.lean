@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ff.hex_fb.Def_EffHorizonProphet_Supplement_generalRatio
 -- name    : EffHorizonProphet_Supplement_generalRatio
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T10:01:15.746324+00:00
 -- url     : https://prove2.me/theorems/fffb4ad9-2d48-42ef-aa0e-c090514d83a9
 -- title:

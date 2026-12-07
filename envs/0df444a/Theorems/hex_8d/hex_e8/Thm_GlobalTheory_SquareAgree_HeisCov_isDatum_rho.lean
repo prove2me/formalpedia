@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_e8.Thm_GlobalTheory_SquareAgree_HeisCov_isDatum_rho
 -- name    : GlobalTheory.SquareAgree.HeisCov.isDatum_rho
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:03:16.446071+00:00
 -- url     : https://prove2.me/theorems/8de87042-b7f0-5f0d-8b69-ecb709d8f161

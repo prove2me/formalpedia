@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b8.hex_13.Def_FTPLLinBandit_actCovQ
 -- name    : FTPLLinBandit_actCovQ
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:01:44.101199+00:00
 -- url     : https://prove2.me/theorems/b813b6fb-1499-4e4a-b597-ea6ee8fa0dee
 -- title:

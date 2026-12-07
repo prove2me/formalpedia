@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_cf.hex_fa.Thm_MFHeisGibbs_corollary_6
 -- name    : MFHeisGibbs.corollary_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:57:25.68846+00:00
 -- url     : https://prove2.me/theorems/cffa339d-8164-4193-8f36-2de5d143a071
 -- title:

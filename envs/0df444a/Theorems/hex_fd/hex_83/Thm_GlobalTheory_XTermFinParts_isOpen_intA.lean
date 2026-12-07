@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_83.Thm_GlobalTheory_XTermFinParts_isOpen_intA
 -- name    : GlobalTheory.XTermFinParts.isOpen_intA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:47:44.000838+00:00
 -- url     : https://prove2.me/theorems/fd833d0b-dd42-524d-90d7-d91f4af32bc3

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_87.hex_35.Def_PolygonPack_thick
 -- name    : PolygonPack_thick
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:53:30.447634+00:00
 -- url     : https://prove2.me/theorems/87351519-2c29-4607-8c41-9f6063e18dd5
 -- title:

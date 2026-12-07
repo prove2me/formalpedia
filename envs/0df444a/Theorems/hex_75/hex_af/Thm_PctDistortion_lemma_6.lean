@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_75.hex_af.Thm_PctDistortion_lemma_6
 -- name    : PctDistortion.lemma_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:41:58.186936+00:00
 -- url     : https://prove2.me/theorems/75af0b30-f45c-45d8-8391-15ba706c07e5
 -- title:

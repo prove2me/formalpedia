@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c3.hex_f7.Def_AvoidPlast_fixedBits
 -- name    : AvoidPlast_fixedBits
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:37:43.173215+00:00
 -- url     : https://prove2.me/theorems/c3f755e5-00cc-4a6d-a782-9ca1ef2dddc2
 -- title:

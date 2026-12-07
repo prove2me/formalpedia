@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_b1.Thm_GlobalTheory_T_theta_intertwines_matched_operators
 -- name    : GlobalTheory.T.theta_intertwines_matched_operators
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:51:19.683611+00:00
 -- url     : https://prove2.me/theorems/ddb1c46a-a920-5074-bf12-3353d565af90

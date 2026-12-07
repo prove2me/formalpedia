@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9c.hex_18.Def_ReusableMatching_OPT
 -- name    : ReusableMatching_OPT
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:31:12.303361+00:00
 -- url     : https://prove2.me/theorems/9c18ed3a-0433-420e-9f47-4056c330ab7a
 -- title:

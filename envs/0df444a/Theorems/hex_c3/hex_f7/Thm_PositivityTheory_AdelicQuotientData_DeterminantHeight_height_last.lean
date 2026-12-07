@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_f7.Thm_PositivityTheory_AdelicQuotientData_DeterminantHeight_height_last
 -- name    : PositivityTheory.AdelicQuotientData.DeterminantHeight.height_last
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:34:45.591185+00:00
 -- url     : https://prove2.me/theorems/c3f77f26-b972-5a54-9f95-1ed93154a1b1

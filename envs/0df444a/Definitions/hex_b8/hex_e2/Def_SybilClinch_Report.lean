@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b8.hex_e2.Def_SybilClinch_Report
 -- name    : SybilClinch_Report
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:37:46.71104+00:00
 -- url     : https://prove2.me/theorems/b8e2b9d2-f3a2-4b32-a197-a95f234eaff3
 -- title:

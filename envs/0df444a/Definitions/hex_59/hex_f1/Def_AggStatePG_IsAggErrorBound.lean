@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_59.hex_f1.Def_AggStatePG_IsAggErrorBound
 -- name    : AggStatePG_IsAggErrorBound
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T12:44:13.229972+00:00
 -- url     : https://prove2.me/theorems/59f12e84-3a46-466d-9cb0-cc644b26d5ad
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c2.hex_55.Def_NadlerCLS_Supplement_variablePnSearch
 -- name    : NadlerCLS_Supplement_variablePnSearch
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T01:54:59.45559+00:00
 -- url     : https://prove2.me/theorems/c2557ddf-c82c-4b2d-b288-dd40ef97f2cc
 -- title:

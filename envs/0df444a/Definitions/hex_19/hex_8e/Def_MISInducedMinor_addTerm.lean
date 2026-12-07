@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_19.hex_8e.Def_MISInducedMinor_addTerm
 -- name    : MISInducedMinor_addTerm
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:19:15.743715+00:00
 -- url     : https://prove2.me/theorems/198e7576-7a10-4be3-b208-be81886ee3de
 -- title:

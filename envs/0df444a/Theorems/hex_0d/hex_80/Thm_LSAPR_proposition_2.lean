@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_0d.hex_80.Thm_LSAPR_proposition_2
 -- name    : LSAPR.proposition_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:33:07.20327+00:00
 -- url     : https://prove2.me/theorems/0d80ef81-6be8-4d76-9285-094fced1e63c
 -- title:

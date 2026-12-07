@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_61.hex_86.Def_QiOPoQ_IsPubliclyVerifiable
 -- name    : QiOPoQ_IsPubliclyVerifiable
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:00:53.436011+00:00
 -- url     : https://prove2.me/theorems/61867c04-b807-4766-8d4b-01083f961ce8
 -- title:

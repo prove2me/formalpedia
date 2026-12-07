@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_e4.Thm_GlobalTheory_BigDat_halves_split
 -- name    : GlobalTheory.BigDat.halves_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T19:55:05.449032+00:00
 -- url     : https://prove2.me/theorems/52e463fe-f8f0-5b21-a58d-e03c9f7a54c6

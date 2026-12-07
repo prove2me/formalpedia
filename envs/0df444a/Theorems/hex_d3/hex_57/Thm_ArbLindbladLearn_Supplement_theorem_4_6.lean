@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d3.hex_57.Thm_ArbLindbladLearn_Supplement_theorem_4_6
 -- name    : ArbLindbladLearn.Supplement.theorem_4_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:23:58.921207+00:00
 -- url     : https://prove2.me/theorems/d357f892-9e64-40ff-b515-b03590e0b42b
 -- title:

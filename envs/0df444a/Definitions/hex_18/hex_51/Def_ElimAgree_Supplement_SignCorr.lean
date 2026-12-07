@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_18.hex_51.Def_ElimAgree_Supplement_SignCorr
 -- name    : ElimAgree_Supplement_SignCorr
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:34:09.506679+00:00
 -- url     : https://prove2.me/theorems/18515c39-b938-4e30-ab00-fbe118308c81
 -- title:

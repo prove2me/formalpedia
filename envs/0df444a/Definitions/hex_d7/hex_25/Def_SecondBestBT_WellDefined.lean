@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d7.hex_25.Def_SecondBestBT_WellDefined
 -- name    : SecondBestBT_WellDefined
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:43:39.450739+00:00
 -- url     : https://prove2.me/theorems/d725e475-a5a2-4b04-b2b3-c522c219b424
 -- title:

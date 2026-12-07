@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1a.hex_2e.Thm_HiddenConvexSO_fundamentalGroup_puncturedPlane
 -- name    : HiddenConvexSO.fundamentalGroup_puncturedPlane
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:31:36.565017+00:00
 -- url     : https://prove2.me/theorems/1a2ee204-dd9b-465a-b37d-ac8c7d5379df
 -- title:

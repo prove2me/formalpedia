@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6a.hex_89.Def_JRCurvedQFT_Symmetries_IsLocalSemigroupGenerator
 -- name    : JRCurvedQFT_Symmetries_IsLocalSemigroupGenerator
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T07:02:13.708116+00:00
 -- url     : https://prove2.me/theorems/6a89fdda-ba53-465e-96d5-126641cf3f17
 -- title:

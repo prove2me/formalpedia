@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_f9.Thm_GlobalTheory_ThK_PlaneEv_SchMap_ins0_eq_extend
 -- name    : GlobalTheory.ThK.PlaneEv.SchMap.ins0_eq_extend
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:13:12.356486+00:00
 -- url     : https://prove2.me/theorems/40f99e97-7595-5597-b6f9-c624736a0122

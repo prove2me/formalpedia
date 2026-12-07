@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5b.hex_23.Thm_StationarityTest_Supplement_theorem_1_12
 -- name    : StationarityTest.Supplement.theorem_1_12
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:47:21.1032+00:00
 -- url     : https://prove2.me/theorems/5b238f98-7fc8-4587-b0c6-b18b723096ca
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0c.hex_d2.Def_GenTuranHard_blowUp
 -- name    : GenTuranHard_blowUp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:34:22.229748+00:00
 -- url     : https://prove2.me/theorems/0cd2a022-4393-46ed-b01f-fefaf1dd0d5b
 -- title:

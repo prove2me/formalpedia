@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_69.hex_b7.Def_ImplicitParityWL_Supplement_Homomorphism
 -- name    : ImplicitParityWL_Supplement_Homomorphism
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:26:37.499668+00:00
 -- url     : https://prove2.me/theorems/69b76f6c-c281-4597-a5bc-3769ff1349b2
 -- title:

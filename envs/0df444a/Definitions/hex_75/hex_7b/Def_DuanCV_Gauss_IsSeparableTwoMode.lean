@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_75.hex_7b.Def_DuanCV_Gauss_IsSeparableTwoMode
 -- name    : DuanCV_Gauss_IsSeparableTwoMode
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T15:55:39.736494+00:00
 -- url     : https://prove2.me/theorems/757bf039-ddb4-4f5c-b498-dda7326ba72c
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cd.hex_87.Def_MaxEntOCRS_Ploc
 -- name    : MaxEntOCRS_Ploc
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:35:50.403401+00:00
 -- url     : https://prove2.me/theorems/cd87daa0-3f1f-4111-b5f5-13d8157e1891
 -- title:

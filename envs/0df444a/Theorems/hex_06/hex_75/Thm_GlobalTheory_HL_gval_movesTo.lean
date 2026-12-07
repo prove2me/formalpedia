@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_75.Thm_GlobalTheory_HL_gval_movesTo
 -- name    : GlobalTheory.HL.gval_movesTo
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:47:39.106401+00:00
 -- url     : https://prove2.me/theorems/06758237-4531-5a8f-ae9f-1a0ec03e9680

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_b8.Thm_GlobalTheory_UnitaryToGl_expand_gder
 -- name    : GlobalTheory.UnitaryToGl.expand_gder
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:19:36.422478+00:00
 -- url     : https://prove2.me/theorems/5ab805d3-1c75-5336-a32f-311441e74211

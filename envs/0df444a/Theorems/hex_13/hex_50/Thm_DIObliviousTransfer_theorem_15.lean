@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_13.hex_50.Thm_DIObliviousTransfer_theorem_15
 -- name    : DIObliviousTransfer.theorem_15
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T09:14:46.064182+00:00
 -- url     : https://prove2.me/theorems/1350946f-0872-48bf-9b0e-2fe37286766e
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_1c.Thm_P2M_GlobalTheory_FSDet_det_one_add_vecMulVec__a43e1023d8fe
 -- name    : P2M_GlobalTheory_FSDet_det_one_add_vecMulVec__a43e1023d8fe
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:25:47.89161+00:00
 -- url     : https://prove2.me/theorems/c21c806c-d4cc-59eb-a6af-a03bd7b1baaf

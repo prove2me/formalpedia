@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_42.hex_0d.Def_AvgPHETH_Supplement_gPar
 -- name    : AvgPHETH_Supplement_gPar
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-22T04:32:06.145842+00:00
 -- url     : https://prove2.me/theorems/420d29f2-4287-4af2-8d16-428b1b497284
 -- title:

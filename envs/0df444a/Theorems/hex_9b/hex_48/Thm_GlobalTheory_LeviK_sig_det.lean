@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_48.Thm_GlobalTheory_LeviK_sig_det
 -- name    : GlobalTheory.LeviK.sig_det
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:43:06.029191+00:00
 -- url     : https://prove2.me/theorems/9b487d32-e741-56fa-86c0-339025b1d6fe

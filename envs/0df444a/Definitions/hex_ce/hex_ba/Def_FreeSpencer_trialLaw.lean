@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ce.hex_ba.Def_FreeSpencer_trialLaw
 -- name    : FreeSpencer_trialLaw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:08:17.386797+00:00
 -- url     : https://prove2.me/theorems/cebaedd0-bf6d-4274-81f1-d494fc62b82b
 -- title:

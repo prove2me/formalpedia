@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_34.Thm_GlobalTheory_TorusPart_subsingleton_cochar_of_isProper
 -- name    : GlobalTheory.TorusPart.subsingleton_cochar_of_isProper
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:18:01.810813+00:00
 -- url     : https://prove2.me/theorems/8d3429a9-7547-57e1-b503-87e416717256

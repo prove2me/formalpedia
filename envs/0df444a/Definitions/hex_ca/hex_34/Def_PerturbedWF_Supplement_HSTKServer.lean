@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ca.hex_34.Def_PerturbedWF_Supplement_HSTKServer
 -- name    : PerturbedWF_Supplement_HSTKServer
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:07:03.986194+00:00
 -- url     : https://prove2.me/theorems/ca3441e4-a86d-4278-84a8-db93092582fb
 -- title:

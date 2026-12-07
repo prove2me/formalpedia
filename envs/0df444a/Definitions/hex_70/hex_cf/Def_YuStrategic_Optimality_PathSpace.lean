@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_70.hex_cf.Def_YuStrategic_Optimality_PathSpace
 -- name    : YuStrategic_Optimality_PathSpace
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:21:20.085753+00:00
 -- url     : https://prove2.me/theorems/70cf2309-da95-46cb-b7de-362449243105
 -- title:

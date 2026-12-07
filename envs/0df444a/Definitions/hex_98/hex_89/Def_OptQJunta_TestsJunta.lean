@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_98.hex_89.Def_OptQJunta_TestsJunta
 -- name    : OptQJunta_TestsJunta
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T20:21:20.444801+00:00
 -- url     : https://prove2.me/theorems/9889a487-480a-4c3a-9113-dfba1120745a
 -- title:

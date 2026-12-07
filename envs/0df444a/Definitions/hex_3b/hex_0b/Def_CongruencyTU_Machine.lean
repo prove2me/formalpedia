@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3b.hex_0b.Def_CongruencyTU_Machine
 -- name    : CongruencyTU_Machine
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:44:02.340735+00:00
 -- url     : https://prove2.me/theorems/3b0b1142-c1cb-45f1-aa0c-a4fb31530188
 -- title:

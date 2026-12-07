@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f5.hex_10.Def_MinSumFPT_Machine
 -- name    : MinSumFPT_Machine
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:15:38.701631+00:00
 -- url     : https://prove2.me/theorems/f5103270-8b7e-4863-8caf-1a35c9365bc4
 -- title:

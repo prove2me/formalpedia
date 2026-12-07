@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d7.hex_3e.Thm_CompNonlocal_near_optimal_certification_implies_ka_and_pke
 -- name    : CompNonlocal.near_optimal_certification_implies_ka_and_pke
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:49:47.53606+00:00
 -- url     : https://prove2.me/theorems/d73ec847-1461-4e8e-b8c3-532d4c1d3858
 -- title:

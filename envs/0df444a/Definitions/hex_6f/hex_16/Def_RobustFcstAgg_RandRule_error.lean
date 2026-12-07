@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6f.hex_16.Def_RobustFcstAgg_RandRule_error
 -- name    : RobustFcstAgg_RandRule_error
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:54:15.236815+00:00
 -- url     : https://prove2.me/theorems/6f1664f4-e27d-489a-b2be-c2297c7562bf
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_de.hex_89.Thm_MultiServerAppt_mean_waiting_time
 -- name    : MultiServerAppt.mean_waiting_time
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:03:12.364499+00:00
 -- url     : https://prove2.me/theorems/de892d99-6545-402a-abdc-d6405bf36a02
 -- title:

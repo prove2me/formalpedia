@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_b8.Thm_GlobalTheory_MtRead_isOfFinOrder_levFn
 -- name    : GlobalTheory.MtRead.isOfFinOrder_levFn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:49:06.305374+00:00
 -- url     : https://prove2.me/theorems/83b807f8-0615-5e4f-87ea-4fa10e77295b

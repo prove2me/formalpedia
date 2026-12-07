@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ec.hex_77.Def_ReservationPolicy_NoInvestOptimal
 -- name    : ReservationPolicy_NoInvestOptimal
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T20:23:24.747499+00:00
 -- url     : https://prove2.me/theorems/ec779e60-9b46-41cb-8a49-4e4dbc8baad4
 -- title:

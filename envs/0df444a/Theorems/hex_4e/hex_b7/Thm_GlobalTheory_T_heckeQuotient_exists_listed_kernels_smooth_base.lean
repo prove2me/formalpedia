@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_b7.Thm_GlobalTheory_T_heckeQuotient_exists_listed_kernels_smooth_base
 -- name    : GlobalTheory.T.heckeQuotient_exists_listed_kernels_smooth_base
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T19:11:24.845579+00:00
 -- url     : https://prove2.me/theorems/4eb71a3e-6ad3-543a-b442-828ce438eda0

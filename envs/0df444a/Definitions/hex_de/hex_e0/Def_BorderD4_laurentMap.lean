@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_de.hex_e0.Def_BorderD4_laurentMap
 -- name    : BorderD4_laurentMap
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T15:58:14.757228+00:00
 -- url     : https://prove2.me/theorems/dee00f60-0564-42d8-87b7-066b77293743
 -- title:

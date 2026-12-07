@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a9.hex_d9.Thm_PrettyGoodShadow_definition_3_1_validity
 -- name    : PrettyGoodShadow.definition_3_1_validity
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:25:55.118443+00:00
 -- url     : https://prove2.me/theorems/a9d9b47b-0104-4da9-9280-f9dafed0593f
 -- title:

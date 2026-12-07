@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9f.hex_6a.Def_MantriCVQ_Supplement_PrivVerifier
 -- name    : MantriCVQ_Supplement_PrivVerifier
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:02:49.541207+00:00
 -- url     : https://prove2.me/theorems/9f6a32c7-5dd6-4d20-bb37-5584acba108b
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a3.hex_08.Def_ParallelSmallWorlds_SEU_UtilityAxioms
 -- name    : ParallelSmallWorlds_SEU_UtilityAxioms
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:52:24.525488+00:00
 -- url     : https://prove2.me/theorems/a30805dc-5ab7-4960-9b1d-ba1dd99bee62
 -- title:

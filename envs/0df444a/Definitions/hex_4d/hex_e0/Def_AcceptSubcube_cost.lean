@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4d.hex_e0.Def_AcceptSubcube_cost
 -- name    : AcceptSubcube_cost
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:57:32.097947+00:00
 -- url     : https://prove2.me/theorems/4de0d3a6-f26a-43aa-a743-c11adfd6c27f
 -- title:

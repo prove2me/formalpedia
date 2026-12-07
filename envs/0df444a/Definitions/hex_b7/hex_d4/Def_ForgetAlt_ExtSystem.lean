@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b7.hex_d4.Def_ForgetAlt_ExtSystem
 -- name    : ForgetAlt_ExtSystem
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:20:45.401816+00:00
 -- url     : https://prove2.me/theorems/b7d4b73b-5829-43d2-9329-01cf46e1e608
 -- title:

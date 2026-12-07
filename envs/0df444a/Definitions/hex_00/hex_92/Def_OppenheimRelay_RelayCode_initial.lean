@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_00.hex_92.Def_OppenheimRelay_RelayCode_initial
 -- name    : OppenheimRelay_RelayCode_initial
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:27:19.471028+00:00
 -- url     : https://prove2.me/theorems/0092d97a-b2f5-4f9b-82e5-ec6dcc499975
 -- title:

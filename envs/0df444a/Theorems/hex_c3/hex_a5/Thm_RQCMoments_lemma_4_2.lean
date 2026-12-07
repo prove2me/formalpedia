@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c3.hex_a5.Thm_RQCMoments_lemma_4_2
 -- name    : RQCMoments.lemma_4_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T04:10:21.907877+00:00
 -- url     : https://prove2.me/theorems/c3a5099b-8020-491c-acb7-e7e19d1f08f8
 -- title:

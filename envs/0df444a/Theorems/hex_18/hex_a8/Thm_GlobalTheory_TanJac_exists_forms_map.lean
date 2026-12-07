@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_a8.Thm_GlobalTheory_TanJac_exists_forms_map
 -- name    : GlobalTheory.TanJac.exists_forms_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:16:01.249089+00:00
 -- url     : https://prove2.me/theorems/18a8dbf4-39da-5e3d-bab0-dd0d8052d147

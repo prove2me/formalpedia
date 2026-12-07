@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_0f.hex_78.Thm_SuperlatSVP_Supplement_theorem_3_6
 -- name    : SuperlatSVP.Supplement.theorem_3_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:37:22.440134+00:00
 -- url     : https://prove2.me/theorems/0f78178e-9b66-4ae6-a70e-e8f7fad7066c
 -- title:

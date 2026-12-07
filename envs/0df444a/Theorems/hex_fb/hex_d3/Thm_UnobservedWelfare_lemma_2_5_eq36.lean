@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fb.hex_d3.Thm_UnobservedWelfare_lemma_2_5_eq36
 -- name    : UnobservedWelfare.lemma_2_5_eq36
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:30:50.766426+00:00
 -- url     : https://prove2.me/theorems/fbd30add-6e37-4465-8cfb-019c00895805
 -- title:

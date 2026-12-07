@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e0.hex_8b.Def_SpacePropTest_ClockAlg
 -- name    : SpacePropTest_ClockAlg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:55:40.783463+00:00
 -- url     : https://prove2.me/theorems/e08bc1e7-d74c-4b43-ab62-088e98313559
 -- title:

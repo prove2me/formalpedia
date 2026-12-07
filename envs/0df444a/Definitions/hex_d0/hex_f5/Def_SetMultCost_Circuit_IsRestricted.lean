@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d0.hex_f5.Def_SetMultCost_Circuit_IsRestricted
 -- name    : SetMultCost_Circuit_IsRestricted
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T15:54:56.753641+00:00
 -- url     : https://prove2.me/theorems/d0f5e14f-f5d7-4ef5-9994-5870b1e28029
 -- title:

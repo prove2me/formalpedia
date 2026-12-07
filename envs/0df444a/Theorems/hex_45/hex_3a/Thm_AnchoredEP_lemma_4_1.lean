@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_45.hex_3a.Thm_AnchoredEP_lemma_4_1
 -- name    : AnchoredEP.lemma_4_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:36:21.766102+00:00
 -- url     : https://prove2.me/theorems/453a8810-823f-4e76-893d-a12aa969e8dc
 -- title:

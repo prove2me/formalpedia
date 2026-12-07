@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_72.hex_fc.Def_ProcessingNetworks_EntropyIneq_SectionB4Assumptions
 -- name    : ProcessingNetworks_EntropyIneq_SectionB4Assumptions
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:28:53.734624+00:00
 -- url     : https://prove2.me/theorems/72fc4430-3dc0-418d-b594-6b92fc0410a4
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_88.hex_c6.Thm_SATotalCoeffLB_section_9_1_choice_of_s
 -- name    : SATotalCoeffLB.section_9_1_choice_of_s
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:20:52.607837+00:00
 -- url     : https://prove2.me/theorems/88c64ae4-8734-4fdf-a401-93102301273e
 -- title:

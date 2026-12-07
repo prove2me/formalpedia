@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_90.Thm_GlobalTheory_Mem_SymChar_CharProd_wInt_le
 -- name    : GlobalTheory.Mem.SymChar.CharProd.wInt_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:47:24.327978+00:00
 -- url     : https://prove2.me/theorems/b6905b96-8c22-5f91-8854-534299772112

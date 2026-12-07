@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ca.hex_70.Def_DHRUniq_P1
 -- name    : DHRUniq_P1
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:35:52.981477+00:00
 -- url     : https://prove2.me/theorems/ca70891f-82ac-40ba-a79b-5b9348104c00
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_0b.hex_a7.Thm_ImpactCopula_copula_eq_on_rbar
 -- name    : ImpactCopula.copula_eq_on_rbar
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:54:45.591394+00:00
 -- url     : https://prove2.me/theorems/0ba724b7-91d0-4fab-92ba-11a59dc8e687
 -- title:

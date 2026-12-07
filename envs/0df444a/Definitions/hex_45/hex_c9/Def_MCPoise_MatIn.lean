@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_45.hex_c9.Def_MCPoise_MatIn
 -- name    : MCPoise_MatIn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:33:06.899601+00:00
 -- url     : https://prove2.me/theorems/45c9ec75-9e7f-4c4b-baa2-b74ed03f5b70
 -- title:

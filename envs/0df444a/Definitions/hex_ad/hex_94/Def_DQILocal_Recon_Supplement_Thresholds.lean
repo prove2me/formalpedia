@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ad.hex_94.Def_DQILocal_Recon_Supplement_Thresholds
 -- name    : DQILocal_Recon_Supplement_Thresholds
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T23:25:58.354459+00:00
 -- url     : https://prove2.me/theorems/ad949e43-0d5a-4af5-88f0-6eff29027241
 -- title:

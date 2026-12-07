@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_1a.Thm_GlobalTheory_T_prismaticEnvelopeRelation_triangular
 -- name    : GlobalTheory.T.prismaticEnvelopeRelation_triangular
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T06:25:02.326403+00:00
 -- url     : https://prove2.me/theorems/da1ae5e6-f1f5-5daf-bec2-4d68b5fe28ac

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_4b.Thm_GlobalTheory_SiegelConvRat_diagonalEmbedding_injective
 -- name    : GlobalTheory.SiegelConvRat.diagonalEmbedding_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:58:43.011426+00:00
 -- url     : https://prove2.me/theorems/1f4bfe4c-e943-5129-b8ee-f30a61ce46d9

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_bd.hex_31.Thm_RQCMoments_gauss_exact
 -- name    : RQCMoments.gauss_exact
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T04:10:12.497818+00:00
 -- url     : https://prove2.me/theorems/bd313835-40f0-471d-b23d-22b13c2ae226
 -- title:

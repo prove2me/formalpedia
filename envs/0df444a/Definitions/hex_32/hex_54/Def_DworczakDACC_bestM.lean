@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_32.hex_54.Def_DworczakDACC_bestM
 -- name    : DworczakDACC_bestM
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:50:19.978781+00:00
 -- url     : https://prove2.me/theorems/325466c2-9fb1-4010-8c79-37ce79a3c872
 -- title:

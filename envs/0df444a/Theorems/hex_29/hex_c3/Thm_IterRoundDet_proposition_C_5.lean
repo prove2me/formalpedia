@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_29.hex_c3.Thm_IterRoundDet_proposition_C_5
 -- name    : IterRoundDet.proposition_C_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T15:54:45.882786+00:00
 -- url     : https://prove2.me/theorems/29c300ed-b6d1-4c77-8e0b-1e1c016c8f6f
 -- title:

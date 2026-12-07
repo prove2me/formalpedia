@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7e.hex_94.Def_ReplicableOL_IsProductLaw
 -- name    : ReplicableOL_IsProductLaw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:43:39.461265+00:00
 -- url     : https://prove2.me/theorems/7e94c8d0-ba68-4b52-9de5-0bf1f23ecfcb
 -- title:

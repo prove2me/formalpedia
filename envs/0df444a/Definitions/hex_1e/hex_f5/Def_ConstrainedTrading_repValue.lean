@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1e.hex_f5.Def_ConstrainedTrading_repValue
 -- name    : ConstrainedTrading_repValue
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:18:50.03398+00:00
 -- url     : https://prove2.me/theorems/1ef5591a-0cbe-448f-976a-41d70ea0f0ef
 -- title:

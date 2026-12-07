@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_88.hex_c5.Def_CalendarDependentRM_PolicyRun
 -- name    : CalendarDependentRM_PolicyRun
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:36:08.701323+00:00
 -- url     : https://prove2.me/theorems/88c5b24e-4bb5-408a-bc06-2f7fcab7e816
 -- title:

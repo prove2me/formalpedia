@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_75.hex_b1.Def_CombOpt_TutteBerge_Multigraph_tutteBergeBound
 -- name    : CombOpt_TutteBerge_Multigraph_tutteBergeBound
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:06:45.237076+00:00
 -- url     : https://prove2.me/theorems/75b1397e-ffea-4ce8-9b9d-146d8e265aae
 -- title:

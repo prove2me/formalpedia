@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f9.hex_f9.Def_DynHaussler_rank
 -- name    : DynHaussler_rank
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:34:48.751533+00:00
 -- url     : https://prove2.me/theorems/f9f9d663-7c38-42c5-9365-92aaeaadad1f
 -- title:

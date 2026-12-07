@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3f.hex_3b.Def_NewtonLCP_Params
 -- name    : NewtonLCP_Params
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:28:00.947141+00:00
 -- url     : https://prove2.me/theorems/3f3b1340-5449-40ef-ae42-a185aa18fdab
 -- title:

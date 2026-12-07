@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f2.hex_a6.Def_CircTrichotomy_IsMild
 -- name    : CircTrichotomy_IsMild
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:58:33.396318+00:00
 -- url     : https://prove2.me/theorems/f2a6ac11-a64c-4fe2-af8f-b85db94b3e46
 -- title:

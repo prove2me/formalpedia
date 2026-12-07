@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_a4.Thm_GlobalTheory_T_valuation_minpoly_coeff_zero_ge_of_pow_mul_integral
 -- name    : GlobalTheory.T.valuation_minpoly_coeff_zero_ge_of_pow_mul_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:15:54.003532+00:00
 -- url     : https://prove2.me/theorems/6aa4bcaf-6996-5008-a3fc-e2b46e6ead5c

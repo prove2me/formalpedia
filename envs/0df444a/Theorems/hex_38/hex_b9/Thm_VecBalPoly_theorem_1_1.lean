@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_38.hex_b9.Thm_VecBalPoly_theorem_1_1
 -- name    : VecBalPoly.theorem_1_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T23:11:01.101159+00:00
 -- url     : https://prove2.me/theorems/38b99af2-9bc2-4756-9ba3-5bec0fd0f985
 -- title:

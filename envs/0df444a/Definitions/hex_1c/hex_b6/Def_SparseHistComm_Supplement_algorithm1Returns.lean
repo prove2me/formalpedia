@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1c.hex_b6.Def_SparseHistComm_Supplement_algorithm1Returns
 -- name    : SparseHistComm_Supplement_algorithm1Returns
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T02:41:42.369207+00:00
 -- url     : https://prove2.me/theorems/1cb6fa4d-8421-4116-9761-c995c535974b
 -- title:

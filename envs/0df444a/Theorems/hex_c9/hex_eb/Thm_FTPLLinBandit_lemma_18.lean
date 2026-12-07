@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c9.hex_eb.Thm_FTPLLinBandit_lemma_18
 -- name    : FTPLLinBandit.lemma_18
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:02:25.152628+00:00
 -- url     : https://prove2.me/theorems/c9ebeb83-7af2-4581-9a71-735167997563
 -- title:

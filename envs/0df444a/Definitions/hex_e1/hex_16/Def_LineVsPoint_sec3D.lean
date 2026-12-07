@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e1.hex_16.Def_LineVsPoint_sec3D
 -- name    : LineVsPoint_sec3D
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T08:03:06.07834+00:00
 -- url     : https://prove2.me/theorems/e116ba17-625c-4e7b-a2f5-4e3decaa0109
 -- title:

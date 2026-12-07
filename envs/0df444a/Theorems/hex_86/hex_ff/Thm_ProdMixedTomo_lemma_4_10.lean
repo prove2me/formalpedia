@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_86.hex_ff.Thm_ProdMixedTomo_lemma_4_10
 -- name    : ProdMixedTomo.lemma_4_10
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:17:45.948117+00:00
 -- url     : https://prove2.me/theorems/86ffd1cd-96b9-4424-903d-4cdb9479f72c
 -- title:

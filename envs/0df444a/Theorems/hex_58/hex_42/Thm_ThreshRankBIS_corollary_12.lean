@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_58.hex_42.Thm_ThreshRankBIS_corollary_12
 -- name    : ThreshRankBIS.corollary_12
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T06:12:43.542238+00:00
 -- url     : https://prove2.me/theorems/5842bc28-727a-4643-9d65-dbf4b60f0f1a
 -- title:

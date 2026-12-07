@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_98.hex_5c.Def_BayesBAI_tapeExp
 -- name    : BayesBAI_tapeExp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T07:54:54.987688+00:00
 -- url     : https://prove2.me/theorems/985ca0cd-db57-4758-92d1-98a5efa14478
 -- title:

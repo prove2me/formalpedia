@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_33.hex_f5.Def_SecSampling_ConflictGraph
 -- name    : SecSampling_ConflictGraph
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:31:06.195016+00:00
 -- url     : https://prove2.me/theorems/33f53b86-eb8a-40d1-89fb-54d08e71c9b3
 -- title:

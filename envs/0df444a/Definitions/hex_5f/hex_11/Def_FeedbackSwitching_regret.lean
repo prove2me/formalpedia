@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5f.hex_11.Def_FeedbackSwitching_regret
 -- name    : FeedbackSwitching_regret
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:40:12.597313+00:00
 -- url     : https://prove2.me/theorems/5f11a946-7a7a-4e09-ae79-c396168d2069
 -- title:

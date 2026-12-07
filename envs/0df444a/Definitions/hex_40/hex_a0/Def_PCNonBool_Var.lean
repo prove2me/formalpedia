@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_40.hex_a0.Def_PCNonBool_Var
 -- name    : PCNonBool_Var
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:27:49.696453+00:00
 -- url     : https://prove2.me/theorems/40a0b723-bcd8-4033-a1ae-2573324b0096
 -- title:

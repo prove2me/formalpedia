@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_b3.Thm_GlobalTheory_RealFreq_evI_mul
 -- name    : GlobalTheory.RealFreq.evI_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:55:14.975415+00:00
 -- url     : https://prove2.me/theorems/e7b3d512-3519-5551-a2ef-88f1ca30b55c

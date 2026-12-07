@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1b.hex_15.Thm_InflMaxAdapt_lemma_4
 -- name    : InflMaxAdapt.lemma_4
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T16:37:01.748089+00:00
 -- url     : https://prove2.me/theorems/1b15b1fb-8128-4ef2-bf5e-0a569b4b5bfa
 -- title:

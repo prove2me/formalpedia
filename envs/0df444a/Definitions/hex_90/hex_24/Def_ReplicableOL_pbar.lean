@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_90.hex_24.Def_ReplicableOL_pbar
 -- name    : ReplicableOL_pbar
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:48:01.601903+00:00
 -- url     : https://prove2.me/theorems/9024f51d-c2f9-4db9-bee9-dfe8bbdc7da3
 -- title:

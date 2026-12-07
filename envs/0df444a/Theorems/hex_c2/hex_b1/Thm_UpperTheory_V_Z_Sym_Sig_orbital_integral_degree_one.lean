@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_b1.Thm_UpperTheory_V_Z_Sym_Sig_orbital_integral_degree_one
 -- name    : UpperTheory.V.Z.Sym.Sig.orbital_integral_degree_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T07:41:39.817838+00:00
 -- url     : https://prove2.me/theorems/c2b1f052-a8ab-53c6-a215-d6609bd57421

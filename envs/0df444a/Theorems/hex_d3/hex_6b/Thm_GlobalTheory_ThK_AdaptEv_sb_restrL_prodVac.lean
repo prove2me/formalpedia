@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_6b.Thm_GlobalTheory_ThK_AdaptEv_sb_restrL_prodVac
 -- name    : GlobalTheory.ThK.AdaptEv.sb_restrL_prodVac
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:57:55.450056+00:00
 -- url     : https://prove2.me/theorems/d36b60d3-cbf0-5af3-ac64-3de4c417942f

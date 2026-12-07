@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_18.hex_0f.Def_GraphonCheeger_InWc
 -- name    : GraphonCheeger_InWc
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T04:44:21.344412+00:00
 -- url     : https://prove2.me/theorems/180fac01-5b4c-4a7e-b903-40673a152d27
 -- title:

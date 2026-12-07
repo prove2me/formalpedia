@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_00.hex_72.Def_MaskedLinx_linxObjective
 -- name    : MaskedLinx_linxObjective
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:40:05.164279+00:00
 -- url     : https://prove2.me/theorems/0072a873-ffee-4af8-9375-beab28f12134
 -- title:

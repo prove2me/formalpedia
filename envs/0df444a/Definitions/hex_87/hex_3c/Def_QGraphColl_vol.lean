@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_87.hex_3c.Def_QGraphColl_vol
 -- name    : QGraphColl_vol
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:10:15.589416+00:00
 -- url     : https://prove2.me/theorems/873c2b07-815b-406f-9ef4-7e3a3f72c384
 -- title:

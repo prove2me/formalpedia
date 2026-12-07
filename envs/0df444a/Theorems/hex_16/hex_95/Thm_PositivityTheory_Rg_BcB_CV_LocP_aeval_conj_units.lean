@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_95.Thm_PositivityTheory_Rg_BcB_CV_LocP_aeval_conj_units
 -- name    : PositivityTheory.Rg.BcB.CV.LocP.aeval_conj_units
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:31:56.285005+00:00
 -- url     : https://prove2.me/theorems/16959749-fa2a-57eb-90f6-d878d6771383

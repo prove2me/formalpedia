@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f0.hex_00.Thm_FixpReciprocal_Supplement_theorem_6_2
 -- name    : FixpReciprocal.Supplement.theorem_6_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T14:50:58.098201+00:00
 -- url     : https://prove2.me/theorems/f00091fc-e647-4270-988b-a8347305855c
 -- title:

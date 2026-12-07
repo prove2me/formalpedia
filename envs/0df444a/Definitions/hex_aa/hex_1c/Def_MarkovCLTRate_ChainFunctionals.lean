@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_aa.hex_1c.Def_MarkovCLTRate_ChainFunctionals
 -- name    : MarkovCLTRate_ChainFunctionals
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:27:04.555923+00:00
 -- url     : https://prove2.me/theorems/aa1c6264-727d-4a96-9b26-07ad4c74cdcd
 -- title:

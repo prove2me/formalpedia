@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d2.hex_de.Def_DynTargetMV_Market_targetGross
 -- name    : DynTargetMV_Market_targetGross
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:39:32.927306+00:00
 -- url     : https://prove2.me/theorems/d2de5e29-c7fe-457a-aad7-92651854eefd
 -- title:

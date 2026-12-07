@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8c.hex_b5.Def_AnchoredEP_Supplement_NewtonLineSearchReturnsWithin
 -- name    : AnchoredEP_Supplement_NewtonLineSearchReturnsWithin
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:09:06.534638+00:00
 -- url     : https://prove2.me/theorems/8cb58a00-2534-4903-b639-7b1b49c603cd
 -- title:

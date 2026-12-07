@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_31.hex_bd.Def_ConstrSOSP_XRho
 -- name    : ConstrSOSP_XRho
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:58:20.568963+00:00
 -- url     : https://prove2.me/theorems/31bdbbf4-f281-4dad-aa9e-f06305b082c2
 -- title:

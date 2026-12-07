@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_4e.Thm_GlobalTheory_ThetaProjEquiv_thF_type
 -- name    : GlobalTheory.ThetaProjEquiv.thF_type
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:41:11.833482+00:00
 -- url     : https://prove2.me/theorems/6e4e4e33-bd47-5708-a80c-6e808ec454da

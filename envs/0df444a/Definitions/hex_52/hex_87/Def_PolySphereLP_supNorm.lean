@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_52.hex_87.Def_PolySphereLP_supNorm
 -- name    : PolySphereLP_supNorm
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:56:30.88927+00:00
 -- url     : https://prove2.me/theorems/5287f9e5-b0ff-4ec6-9b8b-e25a40f9f973
 -- title:

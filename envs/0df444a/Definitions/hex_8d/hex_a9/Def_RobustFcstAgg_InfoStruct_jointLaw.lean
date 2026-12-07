@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8d.hex_a9.Def_RobustFcstAgg_InfoStruct_jointLaw
 -- name    : RobustFcstAgg_InfoStruct_jointLaw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:44:39.755513+00:00
 -- url     : https://prove2.me/theorems/8da9ce9f-badf-4a07-8ce2-4914613c0d2e
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f2.hex_fa.Def_HolevoCQ_capacity
 -- name    : HolevoCQ_capacity
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T03:17:44.721346+00:00
 -- url     : https://prove2.me/theorems/f2fafba2-797a-4ad2-80bc-968eb3c04b39
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_54.hex_ce.Def_MCPoise_IsSparseCut
 -- name    : MCPoise_IsSparseCut
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:30:31.987561+00:00
 -- url     : https://prove2.me/theorems/54ce8ced-05f3-4e5c-8433-00981eb75d8d
 -- title:

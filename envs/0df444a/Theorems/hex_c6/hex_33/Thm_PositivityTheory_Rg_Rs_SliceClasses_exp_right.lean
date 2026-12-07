@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_33.Thm_PositivityTheory_Rg_Rs_SliceClasses_exp_right
 -- name    : PositivityTheory.Rg.Rs.SliceClasses.exp_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:19:53.358188+00:00
 -- url     : https://prove2.me/theorems/c633cf1e-2532-5c9d-be76-41c3e12cd660

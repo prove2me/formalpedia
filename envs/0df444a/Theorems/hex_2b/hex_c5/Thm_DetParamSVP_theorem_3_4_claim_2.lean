@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2b.hex_c5.Thm_DetParamSVP_theorem_3_4_claim_2
 -- name    : DetParamSVP.theorem_3_4_claim_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:50:49.616209+00:00
 -- url     : https://prove2.me/theorems/2bc5eace-25f9-47f4-969e-65058de56ce4
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_78.Thm_UpperTheory_ConvolutionTheory_G3_cptInt
 -- name    : UpperTheory.ConvolutionTheory.G3.cptInt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:37:29.946568+00:00
 -- url     : https://prove2.me/theorems/3878964c-c9e7-5177-ad85-d7140136a2e2

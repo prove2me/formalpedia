@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c0.hex_1f.Def_HolevoEntropyGain_weylCharacteristic
 -- name    : HolevoEntropyGain_weylCharacteristic
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:18:09.366349+00:00
 -- url     : https://prove2.me/theorems/c01f32c2-a343-4c8c-9cd5-3fd73c5080a0
 -- title:

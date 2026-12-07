@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_78.Thm_GlobalTheory_CompanionTheory_RvRingPf_sigR_mem
 -- name    : GlobalTheory.CompanionTheory.RvRingPf.sigR_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:25:06.765037+00:00
 -- url     : https://prove2.me/theorems/5a782bab-510e-5ac0-a1a0-9318df2941ab

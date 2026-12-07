@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7a.hex_d2.Def_Holant3Dich_CLXForms
 -- name    : Holant3Dich_CLXForms
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T04:46:18.957209+00:00
 -- url     : https://prove2.me/theorems/7ad2ad08-a7ef-4c1f-999b-3d67f6ed3076
 -- title:

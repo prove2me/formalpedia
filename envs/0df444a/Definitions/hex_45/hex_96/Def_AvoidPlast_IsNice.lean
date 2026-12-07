@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_45.hex_96.Def_AvoidPlast_IsNice
 -- name    : AvoidPlast_IsNice
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:47:34.045132+00:00
 -- url     : https://prove2.me/theorems/4596a890-1e86-455a-ac5d-3fa8781c5fd1
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_c6.Thm_GlobalTheory_T_doubledLatticeHeightFun_properties
 -- name    : GlobalTheory.T.doubledLatticeHeightFun_properties
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T05:33:12.041542+00:00
 -- url     : https://prove2.me/theorems/35c6a2c2-e1bf-5c35-9e67-018bdb8a6dda

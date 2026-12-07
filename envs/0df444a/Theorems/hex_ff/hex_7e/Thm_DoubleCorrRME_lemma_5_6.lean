@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ff.hex_7e.Thm_DoubleCorrRME_lemma_5_6
 -- name    : DoubleCorrRME.lemma_5_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:57:18.796197+00:00
 -- url     : https://prove2.me/theorems/ff7ee630-29b2-405f-bf7d-3e868d864a54
 -- title:

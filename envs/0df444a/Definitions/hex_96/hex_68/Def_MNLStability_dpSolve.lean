@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_96.hex_68.Def_MNLStability_dpSolve
 -- name    : MNLStability_dpSolve
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:27:23.09666+00:00
 -- url     : https://prove2.me/theorems/9668039c-3e94-4198-9663-88dbab89e225
 -- title:

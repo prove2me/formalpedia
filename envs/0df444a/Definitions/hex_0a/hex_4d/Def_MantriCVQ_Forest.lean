@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0a.hex_4d.Def_MantriCVQ_Forest
 -- name    : MantriCVQ_Forest
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:11:12.149256+00:00
 -- url     : https://prove2.me/theorems/0a4dcc88-0426-490b-ae6c-b40080e2aeb7
 -- title:

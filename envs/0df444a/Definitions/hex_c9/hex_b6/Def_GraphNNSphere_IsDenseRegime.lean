@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c9.hex_b6.Def_GraphNNSphere_IsDenseRegime
 -- name    : GraphNNSphere_IsDenseRegime
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:37:14.08319+00:00
 -- url     : https://prove2.me/theorems/c9b6d9cb-6bd8-4c14-b79e-d0a6ecc13668
 -- title:

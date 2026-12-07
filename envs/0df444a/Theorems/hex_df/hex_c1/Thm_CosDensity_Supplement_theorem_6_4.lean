@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_df.hex_c1.Thm_CosDensity_Supplement_theorem_6_4
 -- name    : CosDensity.Supplement.theorem_6_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T03:21:14.0921+00:00
 -- url     : https://prove2.me/theorems/dfc15933-f261-4c40-b89c-850a243416ed
 -- title:

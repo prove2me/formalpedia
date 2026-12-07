@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_67.Thm_GlobalTheory_T_schwartz_span_local_tensors
 -- name    : GlobalTheory.T.schwartz_span_local_tensors
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:03:37.733507+00:00
 -- url     : https://prove2.me/theorems/b667582f-21eb-5d20-b15b-0bab9f9fc8ec

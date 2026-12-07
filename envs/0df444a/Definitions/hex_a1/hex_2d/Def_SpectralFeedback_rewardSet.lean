@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a1.hex_2d.Def_SpectralFeedback_rewardSet
 -- name    : SpectralFeedback_rewardSet
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T20:27:23.379201+00:00
 -- url     : https://prove2.me/theorems/a12d015d-25bc-4641-abeb-9f84d36f9541
 -- title:

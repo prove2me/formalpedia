@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_34.hex_19.Thm_SparseSDP_TwoSided_Supplement_theorem_5_1
 -- name    : SparseSDP.TwoSided.Supplement.theorem_5_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:33:40.678854+00:00
 -- url     : https://prove2.me/theorems/3419fde4-3049-4707-a80c-be80f9ae4746
 -- title:

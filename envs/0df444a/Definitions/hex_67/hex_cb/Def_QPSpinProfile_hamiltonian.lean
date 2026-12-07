@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_67.hex_cb.Def_QPSpinProfile_hamiltonian
 -- name    : QPSpinProfile_hamiltonian
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T03:26:03.230832+00:00
 -- url     : https://prove2.me/theorems/67cbf4dc-7689-4d67-9e32-e7728b9295ae
 -- title:

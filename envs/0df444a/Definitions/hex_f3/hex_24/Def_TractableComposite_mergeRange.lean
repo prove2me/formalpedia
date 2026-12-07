@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f3.hex_24.Def_TractableComposite_mergeRange
 -- name    : TractableComposite_mergeRange
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:52:11.996225+00:00
 -- url     : https://prove2.me/theorems/f324198c-ffa1-4035-aa5a-bcdd9c8f7b28
 -- title:

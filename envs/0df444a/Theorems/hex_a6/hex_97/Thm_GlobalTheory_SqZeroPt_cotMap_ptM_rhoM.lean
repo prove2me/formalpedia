@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_97.Thm_GlobalTheory_SqZeroPt_cotMap_ptM_rhoM
 -- name    : GlobalTheory.SqZeroPt.cotMap_ptM_rhoM
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T05:56:45.375997+00:00
 -- url     : https://prove2.me/theorems/a6977ca6-765f-5179-8d74-4001ddbc8574

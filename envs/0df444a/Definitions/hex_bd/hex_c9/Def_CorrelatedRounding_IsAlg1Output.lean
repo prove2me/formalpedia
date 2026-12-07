@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bd.hex_c9.Def_CorrelatedRounding_IsAlg1Output
 -- name    : CorrelatedRounding_IsAlg1Output
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:36:07.003205+00:00
 -- url     : https://prove2.me/theorems/bdc9fa49-83f5-4004-8ac6-abe09fc09ca4
 -- title:

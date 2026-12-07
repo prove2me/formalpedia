@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ab.hex_c5.Thm_AKSZigZag_section8_theorem
 -- name    : AKSZigZag.section8_theorem
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:21:15.937434+00:00
 -- url     : https://prove2.me/theorems/abc50ecb-b661-4cc8-be83-d7c5cdd5f4de
 -- title:

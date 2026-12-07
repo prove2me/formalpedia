@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_60.hex_b4.Def_HypClass1_chromaticIndex
 -- name    : HypClass1_chromaticIndex
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:15:44.943904+00:00
 -- url     : https://prove2.me/theorems/60b44f51-e264-44d4-8b92-bbe45bca4e16
 -- title:

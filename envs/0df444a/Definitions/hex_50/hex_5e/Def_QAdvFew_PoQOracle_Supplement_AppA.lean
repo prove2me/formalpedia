@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_50.hex_5e.Def_QAdvFew_PoQOracle_Supplement_AppA
 -- name    : QAdvFew_PoQOracle_Supplement_AppA
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:20:00.750673+00:00
 -- url     : https://prove2.me/theorems/505e8259-9e24-41e2-b6eb-af6b2627676e
 -- title:

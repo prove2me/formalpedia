@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e6.hex_2e.Def_JakulinBratko_cmiSum
 -- name    : JakulinBratko_cmiSum
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T16:01:32.936988+00:00
 -- url     : https://prove2.me/theorems/e62e52fd-adb7-468c-bb4c-0186fdb1f761
 -- title:

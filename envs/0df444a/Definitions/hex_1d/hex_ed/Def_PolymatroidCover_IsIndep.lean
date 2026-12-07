@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1d.hex_ed.Def_PolymatroidCover_IsIndep
 -- name    : PolymatroidCover_IsIndep
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:18:23.231532+00:00
 -- url     : https://prove2.me/theorems/1dedd682-472f-4116-afa9-23c68abea546
 -- title:

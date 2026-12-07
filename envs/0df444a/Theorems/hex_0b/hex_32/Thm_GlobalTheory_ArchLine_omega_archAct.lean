@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_32.Thm_GlobalTheory_ArchLine_omega_archAct
 -- name    : GlobalTheory.ArchLine.omega_archAct
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:58:51.839591+00:00
 -- url     : https://prove2.me/theorems/0b329fd4-1c07-5871-888f-061e99a25951

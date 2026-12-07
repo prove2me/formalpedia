@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_94.hex_d0.Def_WildeQIT_Wiretap_powChannel
 -- name    : WildeQIT_Wiretap_powChannel
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T04:27:00.555436+00:00
 -- url     : https://prove2.me/theorems/94d0256a-714d-4fc8-9aed-7251cf991a18
 -- title:

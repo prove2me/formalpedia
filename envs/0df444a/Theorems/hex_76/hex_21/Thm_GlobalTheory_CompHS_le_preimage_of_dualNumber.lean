@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_21.Thm_GlobalTheory_CompHS_le_preimage_of_dualNumber
 -- name    : GlobalTheory.CompHS.le_preimage_of_dualNumber
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T22:36:46.99974+00:00
 -- url     : https://prove2.me/theorems/76218140-bb9b-588e-92a9-963c64be8450

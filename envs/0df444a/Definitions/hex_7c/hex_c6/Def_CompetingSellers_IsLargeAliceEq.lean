@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7c.hex_c6.Def_CompetingSellers_IsLargeAliceEq
 -- name    : CompetingSellers_IsLargeAliceEq
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:07:11.380814+00:00
 -- url     : https://prove2.me/theorems/7cc695d2-bb7e-4cf5-9cd0-81118c5c8be0
 -- title:

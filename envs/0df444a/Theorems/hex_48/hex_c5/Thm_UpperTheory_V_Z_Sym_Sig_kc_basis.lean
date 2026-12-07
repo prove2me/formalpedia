@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_c5.Thm_UpperTheory_V_Z_Sym_Sig_kc_basis
 -- name    : UpperTheory.V.Z.Sym.Sig.kc_basis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:36:51.277494+00:00
 -- url     : https://prove2.me/theorems/48c57d23-1dbf-557f-bd05-b1a39198c6d3

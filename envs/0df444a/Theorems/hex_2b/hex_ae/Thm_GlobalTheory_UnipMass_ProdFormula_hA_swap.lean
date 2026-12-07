@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_ae.Thm_GlobalTheory_UnipMass_ProdFormula_hA_swap
 -- name    : GlobalTheory.UnipMass.ProdFormula.hA_swap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:18:43.607303+00:00
 -- url     : https://prove2.me/theorems/2baeea8c-d775-505d-832c-eaed6c6a6c26

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_bd.hex_ab.Thm_RiskBargaining_theorem_1_commensurable
 -- name    : RiskBargaining.theorem_1_commensurable
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T20:31:37.484826+00:00
 -- url     : https://prove2.me/theorems/bdab1a07-2c4c-45d5-886c-03bfe7b56868
 -- title:

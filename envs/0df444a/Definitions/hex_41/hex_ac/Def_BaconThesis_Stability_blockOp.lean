@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_41.hex_ac.Def_BaconThesis_Stability_blockOp
 -- name    : BaconThesis_Stability_blockOp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:58:19.369988+00:00
 -- url     : https://prove2.me/theorems/41ac316f-165e-4bee-9231-3dc747ade93c
 -- title:

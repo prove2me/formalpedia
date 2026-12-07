@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_be.hex_7d.Def_LovaszECCKernel_flip
 -- name    : LovaszECCKernel_flip
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:54:47.362505+00:00
 -- url     : https://prove2.me/theorems/be7dca9a-b9e9-4b2a-ab46-5c560a692707
 -- title:

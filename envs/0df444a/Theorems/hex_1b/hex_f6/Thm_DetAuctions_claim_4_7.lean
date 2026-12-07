@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1b.hex_f6.Thm_DetAuctions_claim_4_7
 -- name    : DetAuctions.claim_4_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:17:13.282249+00:00
 -- url     : https://prove2.me/theorems/1bf618c9-0fbb-4008-81b7-1c5a2d6400a9
 -- title:

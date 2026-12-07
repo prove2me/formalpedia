@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f2.hex_c1.Def_ShallowSym_TestPasses
 -- name    : ShallowSym_TestPasses
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:59:57.235211+00:00
 -- url     : https://prove2.me/theorems/f2c11d8d-5cc7-4f1d-8121-d1060a5b9746
 -- title:

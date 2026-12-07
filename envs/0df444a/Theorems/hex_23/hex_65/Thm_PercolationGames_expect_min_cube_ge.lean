@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_23.hex_65.Thm_PercolationGames_expect_min_cube_ge
 -- name    : PercolationGames.expect_min_cube_ge
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:24:26.922992+00:00
 -- url     : https://prove2.me/theorems/2365c80c-568b-4216-ab02-032ca1c81bc6
 -- title:

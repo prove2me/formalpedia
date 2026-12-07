@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_29.hex_dc.Def_OfflineRLFastRates_Setting
 -- name    : OfflineRLFastRates_Setting
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:26:51.231167+00:00
 -- url     : https://prove2.me/theorems/29dc7cff-8a4f-490a-aaf9-c3fe10c9370e
 -- title:

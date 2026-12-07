@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7b.hex_9a.Thm_DRSubmodHull_lemma_6_3_f_ge_drRHS
 -- name    : DRSubmodHull.lemma_6_3_f_ge_drRHS
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:28:05.066525+00:00
 -- url     : https://prove2.me/theorems/7b9ae370-0c14-4dd0-bcde-3efda0c18122
 -- title:

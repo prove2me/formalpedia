@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_f6.Thm_GlobalTheory_LevScalar_exists_row_eig
 -- name    : GlobalTheory.LevScalar.exists_row_eig
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:43:05.533499+00:00
 -- url     : https://prove2.me/theorems/7ff60068-6e2c-5e2e-9707-4bf13b217ce8

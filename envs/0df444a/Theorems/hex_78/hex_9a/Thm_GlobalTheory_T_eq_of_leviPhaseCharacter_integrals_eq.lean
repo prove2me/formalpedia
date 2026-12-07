@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_9a.Thm_GlobalTheory_T_eq_of_leviPhaseCharacter_integrals_eq
 -- name    : GlobalTheory.T.eq_of_leviPhaseCharacter_integrals_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:04:26.408809+00:00
 -- url     : https://prove2.me/theorems/789a0ccc-2d0b-5ba2-a5f3-94c53bf4f396

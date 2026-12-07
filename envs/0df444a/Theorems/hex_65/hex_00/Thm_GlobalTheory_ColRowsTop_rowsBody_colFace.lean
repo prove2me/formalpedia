@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_00.Thm_GlobalTheory_ColRowsTop_rowsBody_colFace
 -- name    : GlobalTheory.ColRowsTop.rowsBody_colFace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T23:01:46.88087+00:00
 -- url     : https://prove2.me/theorems/65007d29-f63c-557e-bcef-df60b7b7c5af

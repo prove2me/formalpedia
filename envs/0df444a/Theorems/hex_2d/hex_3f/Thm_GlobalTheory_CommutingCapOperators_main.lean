@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_3f.Thm_GlobalTheory_CommutingCapOperators_main
 -- name    : GlobalTheory.CommutingCapOperators.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:40:37.266055+00:00
 -- url     : https://prove2.me/theorems/2d3fb6f8-f5ef-5497-bcdb-fb6082af346d

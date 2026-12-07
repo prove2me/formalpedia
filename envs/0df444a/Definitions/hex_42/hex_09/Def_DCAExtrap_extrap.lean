@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_42.hex_09.Def_DCAExtrap_extrap
 -- name    : DCAExtrap_extrap
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:23:33.910092+00:00
 -- url     : https://prove2.me/theorems/4209bb13-c776-4a8a-a4c4-c8ce65dea367
 -- title:

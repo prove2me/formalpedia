@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_73.hex_87.Thm_AKSZigZag_section2_theorem_expanders_exist
 -- name    : AKSZigZag.section2_theorem_expanders_exist
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:18:58.727489+00:00
 -- url     : https://prove2.me/theorems/73877090-976f-44b2-9dc3-b54c0009606a
 -- title:

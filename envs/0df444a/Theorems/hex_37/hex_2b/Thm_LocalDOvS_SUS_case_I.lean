@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_37.hex_2b.Thm_LocalDOvS_SUS_case_I
 -- name    : LocalDOvS.SUS.case_I
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:24:55.905623+00:00
 -- url     : https://prove2.me/theorems/372b4afa-3dbd-430e-9ac0-b4655e03e309
 -- title:

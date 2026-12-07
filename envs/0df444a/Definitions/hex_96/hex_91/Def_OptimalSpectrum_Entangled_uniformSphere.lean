@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_96.hex_91.Def_OptimalSpectrum_Entangled_uniformSphere
 -- name    : OptimalSpectrum_Entangled_uniformSphere
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:18:47.710486+00:00
 -- url     : https://prove2.me/theorems/96912d2c-6d55-4769-b351-e01fc53b2540
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f2.hex_e3.Def_GradSuffice_Supplement_ThresholdUniformlyBounded
 -- name    : GradSuffice_Supplement_ThresholdUniformlyBounded
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T20:26:38.490832+00:00
 -- url     : https://prove2.me/theorems/f2e3b75e-d2ab-4c85-9196-dc6ee9045745
 -- title:

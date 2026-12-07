@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_8a.Thm_GlobalTheory_BRing_isFrame
 -- name    : GlobalTheory.BRing.isFrame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:20:43.160089+00:00
 -- url     : https://prove2.me/theorems/588ac33c-140b-515c-8077-5189ba14413e

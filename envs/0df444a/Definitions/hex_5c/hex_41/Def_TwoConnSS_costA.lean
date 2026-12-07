@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5c.hex_41.Def_TwoConnSS_costA
 -- name    : TwoConnSS_costA
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:47:20.914092+00:00
 -- url     : https://prove2.me/theorems/5c4114d2-1d2e-4076-a51f-43d635b8213a
 -- title:

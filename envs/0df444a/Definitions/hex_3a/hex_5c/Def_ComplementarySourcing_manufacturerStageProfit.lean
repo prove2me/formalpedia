@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3a.hex_5c.Def_ComplementarySourcing_manufacturerStageProfit
 -- name    : ComplementarySourcing_manufacturerStageProfit
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:06:30.592004+00:00
 -- url     : https://prove2.me/theorems/3a5c0dfe-5e68-4cd6-a011-4dd6f6332ff7
 -- title:

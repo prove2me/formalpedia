@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_cf.hex_dd.Thm_KTUnitary_Synth_Supplement_theorem_5_20
 -- name    : KTUnitary.Synth.Supplement.theorem_5_20
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:17:20.731407+00:00
 -- url     : https://prove2.me/theorems/cfdd3775-aeb3-44fd-b633-b100e8ffe755
 -- title:

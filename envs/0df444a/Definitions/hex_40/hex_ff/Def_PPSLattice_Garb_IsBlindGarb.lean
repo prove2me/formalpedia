@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_40.hex_ff.Def_PPSLattice_Garb_IsBlindGarb
 -- name    : PPSLattice_Garb_IsBlindGarb
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T22:36:25.528197+00:00
 -- url     : https://prove2.me/theorems/40ff35c8-1e80-4830-99cb-f01148c7e7d4
 -- title:

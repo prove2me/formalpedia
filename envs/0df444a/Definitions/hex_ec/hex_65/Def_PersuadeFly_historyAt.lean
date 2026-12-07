@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ec.hex_65.Def_PersuadeFly_historyAt
 -- name    : PersuadeFly_historyAt
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:28:13.707003+00:00
 -- url     : https://prove2.me/theorems/ec65ad66-1e88-4ccd-8829-d941429897fe
 -- title:

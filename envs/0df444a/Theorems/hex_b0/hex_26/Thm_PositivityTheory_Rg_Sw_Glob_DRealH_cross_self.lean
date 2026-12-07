@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_26.Thm_PositivityTheory_Rg_Sw_Glob_DRealH_cross_self
 -- name    : PositivityTheory.Rg.Sw.Glob.DRealH.cross_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:32:27.227064+00:00
 -- url     : https://prove2.me/theorems/b026e340-c7e6-51d9-a210-94ef4d0fbbfd

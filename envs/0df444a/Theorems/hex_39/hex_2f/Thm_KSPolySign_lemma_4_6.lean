@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_39.hex_2f.Thm_KSPolySign_lemma_4_6
 -- name    : KSPolySign.lemma_4_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T22:33:19.130302+00:00
 -- url     : https://prove2.me/theorems/392fac3d-ec89-48fc-b7ae-647f96440178
 -- title:

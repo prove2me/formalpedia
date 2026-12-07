@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_62.hex_ef.Thm_EllipsoidFitting_lemma_2_17
 -- name    : EllipsoidFitting.lemma_2_17
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:44:10.195262+00:00
 -- url     : https://prove2.me/theorems/62efcd67-085e-4616-b0bc-fbaec1d1fbec
 -- title:

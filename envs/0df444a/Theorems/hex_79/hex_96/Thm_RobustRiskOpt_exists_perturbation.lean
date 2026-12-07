@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_79.hex_96.Thm_RobustRiskOpt_exists_perturbation
 -- name    : RobustRiskOpt.exists_perturbation
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:43:02.49942+00:00
 -- url     : https://prove2.me/theorems/7996553b-50e3-4646-92fb-95f900144eea
 -- title:

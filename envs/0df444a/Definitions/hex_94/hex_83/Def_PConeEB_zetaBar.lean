@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_94.hex_83.Def_PConeEB_zetaBar
 -- name    : PConeEB_zetaBar
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:31:54.308931+00:00
 -- url     : https://prove2.me/theorems/948383d5-b6ac-4723-a844-4fc029f1755b
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_95.Thm_GlobalTheory_T_finite_compl_punctured_line_open
 -- name    : GlobalTheory.T.finite_compl_punctured_line_open
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:05:29.23255+00:00
 -- url     : https://prove2.me/theorems/33952c32-e6c6-5ddd-8e50-6558486b986c

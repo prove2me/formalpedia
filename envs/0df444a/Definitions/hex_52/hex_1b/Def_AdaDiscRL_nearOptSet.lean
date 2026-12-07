@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_52.hex_1b.Def_AdaDiscRL_nearOptSet
 -- name    : AdaDiscRL_nearOptSet
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:28:33.149326+00:00
 -- url     : https://prove2.me/theorems/521b3140-487c-40dd-931e-3a4bdd2bfa03
 -- title:

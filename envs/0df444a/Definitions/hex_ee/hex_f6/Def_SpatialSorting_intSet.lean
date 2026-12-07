@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ee.hex_f6.Def_SpatialSorting_intSet
 -- name    : SpatialSorting_intSet
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:44:12.021506+00:00
 -- url     : https://prove2.me/theorems/eef62e04-21dc-43b5-8592-f3130b0eb515
 -- title:

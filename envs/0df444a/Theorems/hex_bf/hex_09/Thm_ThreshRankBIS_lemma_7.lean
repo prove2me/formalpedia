@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_bf.hex_09.Thm_ThreshRankBIS_lemma_7
 -- name    : ThreshRankBIS.lemma_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T06:05:20.13121+00:00
 -- url     : https://prove2.me/theorems/bf094a51-af52-4a84-94e5-98fc003872c3
 -- title:

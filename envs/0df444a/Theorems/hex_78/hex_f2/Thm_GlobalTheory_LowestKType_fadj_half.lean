@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_f2.Thm_GlobalTheory_LowestKType_fadj_half
 -- name    : GlobalTheory.LowestKType.fadj_half
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:46:24.394482+00:00
 -- url     : https://prove2.me/theorems/78f2eef3-e599-5f7c-bbe0-43eb99ce4b2f

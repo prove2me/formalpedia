@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_84.hex_fc.Def_SparseDisc_IsCoarse
 -- name    : SparseDisc_IsCoarse
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:53:27.130639+00:00
 -- url     : https://prove2.me/theorems/84fc2644-ccc4-43b2-b136-a400592a0e12
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_77.hex_7c.Def_SteurerHDX_symWalk
 -- name    : SteurerHDX_symWalk
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:31:15.033454+00:00
 -- url     : https://prove2.me/theorems/777c97f7-2c0d-49a9-9c44-b4c020f02312
 -- title:

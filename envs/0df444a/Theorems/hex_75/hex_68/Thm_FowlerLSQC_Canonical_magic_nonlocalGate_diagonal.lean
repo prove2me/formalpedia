@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_75.hex_68.Thm_FowlerLSQC_Canonical_magic_nonlocalGate_diagonal
 -- name    : FowlerLSQC.Canonical.magic_nonlocalGate_diagonal
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:36:05.375446+00:00
 -- url     : https://prove2.me/theorems/75685042-50c4-4500-bb19-907561351c03
 -- title:

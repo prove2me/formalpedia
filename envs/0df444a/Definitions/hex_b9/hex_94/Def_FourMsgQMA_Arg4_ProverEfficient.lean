@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b9.hex_94.Def_FourMsgQMA_Arg4_ProverEfficient
 -- name    : FourMsgQMA_Arg4_ProverEfficient
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T08:37:16.727193+00:00
 -- url     : https://prove2.me/theorems/b9942094-8034-45ad-a053-630fae600ee9
 -- title:

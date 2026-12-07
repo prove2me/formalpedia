@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6c.hex_d8.Def_AlgoPFR_condLaw
 -- name    : AlgoPFR_condLaw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:41:35.159629+00:00
 -- url     : https://prove2.me/theorems/6cd81976-f8f3-4786-be78-4f63be9edc99
 -- title:

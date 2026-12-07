@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_30.hex_f9.Thm_TwoFoldOPI_lemma_5_24
 -- name    : TwoFoldOPI.lemma_5_24
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:43:55.765498+00:00
 -- url     : https://prove2.me/theorems/30f95f9d-b30f-438a-9c1b-074bb5059823
 -- title:

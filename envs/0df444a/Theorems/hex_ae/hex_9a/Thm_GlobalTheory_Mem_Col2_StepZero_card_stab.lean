@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_9a.Thm_GlobalTheory_Mem_Col2_StepZero_card_stab
 -- name    : GlobalTheory.Mem.Col2.StepZero.card_stab
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:44:33.417002+00:00
 -- url     : https://prove2.me/theorems/ae9a8691-ef36-5689-ba80-1aa4e5575a90

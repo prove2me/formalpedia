@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3a.hex_7d.Def_TightClock_Supplement_dyadicRound
 -- name    : TightClock_Supplement_dyadicRound
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T18:09:03.860205+00:00
 -- url     : https://prove2.me/theorems/3a7da387-5b59-400d-a81a-c4f879602bf9
 -- title:

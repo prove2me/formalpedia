@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_9d.Thm_GlobalTheory_T_norm_goodRows_finiteGroup_action
 -- name    : GlobalTheory.T.norm_goodRows_finiteGroup_action
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:08:56.318799+00:00
 -- url     : https://prove2.me/theorems/739dc687-bb0e-583c-8045-23e5755d41d9

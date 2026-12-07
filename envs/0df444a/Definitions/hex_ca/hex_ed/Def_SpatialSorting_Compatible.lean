@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ca.hex_ed.Def_SpatialSorting_Compatible
 -- name    : SpatialSorting_Compatible
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:40:57.400201+00:00
 -- url     : https://prove2.me/theorems/caed8720-6c09-4377-9b4a-85a2d322b8e1
 -- title:

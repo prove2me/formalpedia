@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_82.hex_14.Thm_ArgmaxDeFinetti_theorem_3_1
 -- name    : ArgmaxDeFinetti.theorem_3_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:42:55.327228+00:00
 -- url     : https://prove2.me/theorems/82146d8c-4260-48a2-8145-accf4a880197
 -- title:

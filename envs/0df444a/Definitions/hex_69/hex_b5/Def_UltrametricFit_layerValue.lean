@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_69.hex_b5.Def_UltrametricFit_layerValue
 -- name    : UltrametricFit_layerValue
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:43:43.61741+00:00
 -- url     : https://prove2.me/theorems/69b54b7e-e9af-4bae-b062-321901c1d6bb
 -- title:

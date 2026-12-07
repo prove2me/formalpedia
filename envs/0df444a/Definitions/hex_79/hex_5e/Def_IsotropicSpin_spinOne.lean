@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_79.hex_5e.Def_IsotropicSpin_spinOne
 -- name    : IsotropicSpin_spinOne
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T04:24:20.168329+00:00
 -- url     : https://prove2.me/theorems/795ec3c6-6806-432d-a8e9-99415d0cb124
 -- title:

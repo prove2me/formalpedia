@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9b.hex_46.Def_PPSLattice_PPS
 -- name    : PPSLattice_PPS
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T22:32:29.944838+00:00
 -- url     : https://prove2.me/theorems/9b46e8ef-986c-406b-94e8-6b33370b1b8a
 -- title:

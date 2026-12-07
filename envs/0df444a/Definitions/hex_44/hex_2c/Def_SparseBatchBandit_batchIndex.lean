@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_44.hex_2c.Def_SparseBatchBandit_batchIndex
 -- name    : SparseBatchBandit_batchIndex
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:25:45.235277+00:00
 -- url     : https://prove2.me/theorems/442ccbcf-74db-4c88-b478-2fada9e9460b
 -- title:

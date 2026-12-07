@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_02.hex_49.Def_AutobidSPPE_weightedError
 -- name    : AutobidSPPE_weightedError
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T18:07:38.252341+00:00
 -- url     : https://prove2.me/theorems/0249814f-6bdd-41c1-a64a-d5ebf82609f1
 -- title:

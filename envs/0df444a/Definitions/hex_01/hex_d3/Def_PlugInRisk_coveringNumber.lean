@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_01.hex_d3.Def_PlugInRisk_coveringNumber
 -- name    : PlugInRisk_coveringNumber
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:25:42.91519+00:00
 -- url     : https://prove2.me/theorems/01d3b535-4760-4f7e-b226-85f07a2ef31a
 -- title:

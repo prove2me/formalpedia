@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d6.hex_dd.Thm_PhyloCSP_lemma_10_3
 -- name    : PhyloCSP.lemma_10_3
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:24:10.136902+00:00
 -- url     : https://prove2.me/theorems/d6ddc5a8-d1ae-4b6b-8f62-44e9a80302e7
 -- title:

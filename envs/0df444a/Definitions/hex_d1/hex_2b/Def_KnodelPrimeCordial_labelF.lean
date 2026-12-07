@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d1.hex_2b.Def_KnodelPrimeCordial_labelF
 -- name    : KnodelPrimeCordial_labelF
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-12T05:59:14.321578+00:00
 -- url     : https://prove2.me/theorems/d12b7da6-e0bc-498a-81dc-1894f1de499d
 -- title:

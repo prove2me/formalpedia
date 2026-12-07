@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c9.hex_06.Thm_FirstOrderFG_lemma_B_3
 -- name    : FirstOrderFG.lemma_B_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:54:27.489035+00:00
 -- url     : https://prove2.me/theorems/c9066dca-de3d-4097-bcba-33ea592aaaef
 -- title:

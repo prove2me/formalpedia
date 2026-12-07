@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4b.hex_95.Thm_TetraOT_thm_4_1_alice_uniform
 -- name    : TetraOT.thm_4_1_alice_uniform
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T22:27:31.024059+00:00
 -- url     : https://prove2.me/theorems/4b95204a-d3a4-4558-93e5-93e6795b07a5
 -- title:

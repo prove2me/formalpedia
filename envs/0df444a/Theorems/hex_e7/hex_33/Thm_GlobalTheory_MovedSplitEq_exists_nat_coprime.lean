@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_33.Thm_GlobalTheory_MovedSplitEq_exists_nat_coprime
 -- name    : GlobalTheory.MovedSplitEq.exists_nat_coprime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:53:11.248162+00:00
 -- url     : https://prove2.me/theorems/e7330905-dbf7-5a16-9412-af9c870ca0aa

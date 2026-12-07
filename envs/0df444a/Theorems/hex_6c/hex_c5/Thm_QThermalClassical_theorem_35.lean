@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6c.hex_c5.Thm_QThermalClassical_theorem_35
 -- name    : QThermalClassical.theorem_35
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:12:52.974205+00:00
 -- url     : https://prove2.me/theorems/6cc59dc1-a2d3-4e24-9244-c3fcbcb70075
 -- title:

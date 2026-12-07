@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_91.hex_d6.Thm_SelfSelReg_Supplement_theorem_6_6
 -- name    : SelfSelReg.Supplement.theorem_6_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-22T05:20:17.940804+00:00
 -- url     : https://prove2.me/theorems/91d6d9a3-e401-4f7d-9b58-535bdd29dc56
 -- title:

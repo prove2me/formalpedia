@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d8.hex_73.Thm_MetricMSO_cbl_polytime
 -- name    : MetricMSO.cbl_polytime
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:45:39.96069+00:00
 -- url     : https://prove2.me/theorems/d87378ea-9719-40e4-a8ac-fc996c78763b
 -- title:

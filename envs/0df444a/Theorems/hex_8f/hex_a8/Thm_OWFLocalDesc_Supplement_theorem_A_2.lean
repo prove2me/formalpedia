@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8f.hex_a8.Thm_OWFLocalDesc_Supplement_theorem_A_2
 -- name    : OWFLocalDesc.Supplement.theorem_A_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T17:01:04.26606+00:00
 -- url     : https://prove2.me/theorems/8fa8a743-cf6f-49eb-a921-8ef3e1dc14c4
 -- title:

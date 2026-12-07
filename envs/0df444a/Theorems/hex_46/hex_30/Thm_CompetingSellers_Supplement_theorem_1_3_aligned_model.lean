@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_46.hex_30.Thm_CompetingSellers_Supplement_theorem_1_3_aligned_model
 -- name    : CompetingSellers.Supplement.theorem_1_3_aligned_model
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T17:33:28.652506+00:00
 -- url     : https://prove2.me/theorems/4630fa9c-6612-49f8-9f1c-15b6225e7d27
 -- title:

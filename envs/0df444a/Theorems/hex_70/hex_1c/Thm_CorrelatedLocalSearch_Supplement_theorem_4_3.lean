@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_70.hex_1c.Thm_CorrelatedLocalSearch_Supplement_theorem_4_3
 -- name    : CorrelatedLocalSearch.Supplement.theorem_4_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T02:07:21.46877+00:00
 -- url     : https://prove2.me/theorems/701c6d5f-11fe-4c29-99fc-135bc2841a91
 -- title:

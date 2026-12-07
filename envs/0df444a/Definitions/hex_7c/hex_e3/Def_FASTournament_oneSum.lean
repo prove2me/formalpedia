@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7c.hex_e3.Def_FASTournament_oneSum
 -- name    : FASTournament_oneSum
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:30:48.620992+00:00
 -- url     : https://prove2.me/theorems/7ce3c6f8-428c-4c18-a003-63f73db7e39c
 -- title:

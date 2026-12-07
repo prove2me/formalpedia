@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d7.hex_6b.Def_BauerleRiederMDP_PartialObs_bellmanQ
 -- name    : BauerleRiederMDP_PartialObs_bellmanQ
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T07:01:58.598212+00:00
 -- url     : https://prove2.me/theorems/d76b8eea-ee5f-4a55-bd2a-67f31a790d50
 -- title:

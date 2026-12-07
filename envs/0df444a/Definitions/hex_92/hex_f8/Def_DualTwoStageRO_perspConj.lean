@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_92.hex_f8.Def_DualTwoStageRO_perspConj
 -- name    : DualTwoStageRO_perspConj
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:47:44.973152+00:00
 -- url     : https://prove2.me/theorems/92f80f9f-8223-4096-9642-7eb48a10e1ad
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_81.hex_4b.Thm_CombOpt_SpanningTree_cut_property
 -- name    : CombOpt.SpanningTree.cut_property
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:07:06.860129+00:00
 -- url     : https://prove2.me/theorems/814bd3a8-c08f-4ecf-8a1d-76b20595a422
 -- title:

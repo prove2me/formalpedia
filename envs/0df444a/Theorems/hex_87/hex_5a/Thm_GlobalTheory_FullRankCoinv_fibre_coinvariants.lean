@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_5a.Thm_GlobalTheory_FullRankCoinv_fibre_coinvariants
 -- name    : GlobalTheory.FullRankCoinv.fibre_coinvariants
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T22:58:57.84316+00:00
 -- url     : https://prove2.me/theorems/875a9085-1bb2-5d18-9da8-02d47869b1c1

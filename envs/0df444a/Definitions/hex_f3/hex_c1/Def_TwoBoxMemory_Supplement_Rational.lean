@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f3.hex_c1.Def_TwoBoxMemory_Supplement_Rational
 -- name    : TwoBoxMemory_Supplement_Rational
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T10:12:07.93577+00:00
 -- url     : https://prove2.me/theorems/f3c18209-a796-4341-b9c5-b53093ece9b2
 -- title:

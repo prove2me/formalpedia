@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_72.Thm_GlobalTheory_DownLift_SplitGen_mem_span_vacGen
 -- name    : GlobalTheory.DownLift.SplitGen.mem_span_vacGen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:31:41.296213+00:00
 -- url     : https://prove2.me/theorems/3d727f2b-0bf3-5bee-b9a6-7eaddd71d657

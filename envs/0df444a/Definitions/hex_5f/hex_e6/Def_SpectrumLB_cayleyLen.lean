@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5f.hex_e6.Def_SpectrumLB_cayleyLen
 -- name    : SpectrumLB_cayleyLen
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:36:21.777983+00:00
 -- url     : https://prove2.me/theorems/5fe6011f-d7d6-424e-a80e-cf3a1720b73f
 -- title:

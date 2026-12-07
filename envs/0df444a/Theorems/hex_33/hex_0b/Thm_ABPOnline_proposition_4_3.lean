@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_33.hex_0b.Thm_ABPOnline_proposition_4_3
 -- name    : ABPOnline.proposition_4_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:58:04.399804+00:00
 -- url     : https://prove2.me/theorems/330bdaae-399a-456b-8750-89b612ab4fc7
 -- title:

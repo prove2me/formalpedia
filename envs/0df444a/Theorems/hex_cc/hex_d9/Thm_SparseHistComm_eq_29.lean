@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_cc.hex_d9.Thm_SparseHistComm_eq_29
 -- name    : SparseHistComm.eq_29
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:42:12.782752+00:00
 -- url     : https://prove2.me/theorems/ccd9d6e9-8551-43ad-a0a7-67f7554ce828
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_41.hex_4e.Def_QNatProofs_psiState
 -- name    : QNatProofs_psiState
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T22:01:16.352057+00:00
 -- url     : https://prove2.me/theorems/414e9a68-9861-4a30-a162-431838cec978
 -- title:

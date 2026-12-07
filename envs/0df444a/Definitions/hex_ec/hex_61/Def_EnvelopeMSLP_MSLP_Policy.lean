@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ec.hex_61.Def_EnvelopeMSLP_MSLP_Policy
 -- name    : EnvelopeMSLP_MSLP_Policy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:26:02.99858+00:00
 -- url     : https://prove2.me/theorems/ec613333-70d5-4c98-98b4-a270bad783cb
 -- title:

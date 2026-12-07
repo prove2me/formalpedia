@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_11.Thm_GlobalTheory_TwFour_trace_rearr
 -- name    : GlobalTheory.TwFour.trace_rearr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:23:36.923052+00:00
 -- url     : https://prove2.me/theorems/f8119599-5e2b-53ef-bf40-9f655cee928f

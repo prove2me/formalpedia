@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_b2.Thm_GlobalTheory_HeisLineF_herm_sum
 -- name    : GlobalTheory.HeisLineF.herm_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:42:27.64223+00:00
 -- url     : https://prove2.me/theorems/ccb2b5ff-f715-5758-9ba7-a29c2afb4b4d

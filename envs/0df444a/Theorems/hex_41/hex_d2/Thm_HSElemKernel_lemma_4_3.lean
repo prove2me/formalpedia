@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_41.hex_d2.Thm_HSElemKernel_lemma_4_3
 -- name    : HSElemKernel.lemma_4_3
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:24:51.502118+00:00
 -- url     : https://prove2.me/theorems/41d29d13-a9cf-4f0d-b331-f906d2a5fc18
 -- title:

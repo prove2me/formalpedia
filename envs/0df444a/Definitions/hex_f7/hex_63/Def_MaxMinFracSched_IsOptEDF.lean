@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f7.hex_63.Def_MaxMinFracSched_IsOptEDF
 -- name    : MaxMinFracSched_IsOptEDF
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:21:43.365194+00:00
 -- url     : https://prove2.me/theorems/f763798b-243b-4633-8fe9-a2aafffefa8a
 -- title:

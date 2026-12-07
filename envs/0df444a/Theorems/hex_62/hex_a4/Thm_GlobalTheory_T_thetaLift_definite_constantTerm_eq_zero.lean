@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_a4.Thm_GlobalTheory_T_thetaLift_definite_constantTerm_eq_zero
 -- name    : GlobalTheory.T.thetaLift_definite_constantTerm_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T15:19:44.028518+00:00
 -- url     : https://prove2.me/theorems/62a4093e-848a-59d0-8abf-7811da20a757

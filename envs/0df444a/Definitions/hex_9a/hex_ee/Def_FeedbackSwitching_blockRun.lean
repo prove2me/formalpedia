@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9a.hex_ee.Def_FeedbackSwitching_blockRun
 -- name    : FeedbackSwitching_blockRun
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:40:33.802837+00:00
 -- url     : https://prove2.me/theorems/9aeeba59-bb05-4fb0-b347-5df92d4778a5
 -- title:

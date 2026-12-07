@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_9c.Thm_GlobalTheory_CoverSec_section_pullback_existsUnique
 -- name    : GlobalTheory.CoverSec.section_pullback_existsUnique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:07:35.447316+00:00
 -- url     : https://prove2.me/theorems/c19cab32-700a-5bb5-8a2f-003cba1a0e23

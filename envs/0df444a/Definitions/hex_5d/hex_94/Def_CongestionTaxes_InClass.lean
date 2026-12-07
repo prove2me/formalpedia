@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5d.hex_94.Def_CongestionTaxes_InClass
 -- name    : CongestionTaxes_InClass
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:32:01.564992+00:00
 -- url     : https://prove2.me/theorems/5d94da77-c8a8-46d4-b544-9999f965e65c
 -- title:

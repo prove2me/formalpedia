@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_cf.Thm_UpperTheory_Dv_LagrForm_schr_zero_pureA
 -- name    : UpperTheory.Dv.LagrForm.schr_zero_pureA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T23:13:08.717826+00:00
 -- url     : https://prove2.me/theorems/62cf919a-84e2-57ad-b324-d008d3417e31

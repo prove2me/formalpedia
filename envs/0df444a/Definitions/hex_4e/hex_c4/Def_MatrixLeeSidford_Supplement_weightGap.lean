@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4e.hex_c4.Def_MatrixLeeSidford_Supplement_weightGap
 -- name    : MatrixLeeSidford_Supplement_weightGap
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T15:11:56.226473+00:00
 -- url     : https://prove2.me/theorems/4ec481af-aa4b-42a0-ae25-21947bdcf142
 -- title:

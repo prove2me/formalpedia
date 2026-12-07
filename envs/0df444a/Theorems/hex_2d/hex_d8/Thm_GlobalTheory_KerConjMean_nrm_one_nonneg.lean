@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_d8.Thm_GlobalTheory_KerConjMean_nrm_one_nonneg
 -- name    : GlobalTheory.KerConjMean.nrm_one_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:41:51.147141+00:00
 -- url     : https://prove2.me/theorems/2dd801a7-d107-5a9b-874a-e2441c68828e

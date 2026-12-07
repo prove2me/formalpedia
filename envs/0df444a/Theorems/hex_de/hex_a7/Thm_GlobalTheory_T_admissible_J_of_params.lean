@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_a7.Thm_GlobalTheory_T_admissible_J_of_params
 -- name    : GlobalTheory.T.admissible_J_of_params
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:03:03.494554+00:00
 -- url     : https://prove2.me/theorems/dea73ce0-1dcf-505a-a99a-8e155824964d

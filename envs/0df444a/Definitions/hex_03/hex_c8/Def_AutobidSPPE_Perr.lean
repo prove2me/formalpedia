@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_03.hex_c8.Def_AutobidSPPE_Perr
 -- name    : AutobidSPPE_Perr
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T18:04:29.324256+00:00
 -- url     : https://prove2.me/theorems/03c89d46-bd71-4ab7-9326-43991c8d6b7e
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_43.hex_2c.Def_MenuCostPricing_DP
 -- name    : MenuCostPricing_DP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:36:09.656685+00:00
 -- url     : https://prove2.me/theorems/432cdd0f-6dfc-4bd1-a2ba-a048781f23e7
 -- title:

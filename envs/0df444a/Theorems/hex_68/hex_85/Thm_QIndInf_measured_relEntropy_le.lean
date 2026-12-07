@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_68.hex_85.Thm_QIndInf_measured_relEntropy_le
 -- name    : QIndInf.measured_relEntropy_le
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T08:29:31.067532+00:00
 -- url     : https://prove2.me/theorems/68856a3a-221b-4a88-807d-40241692e363
 -- title:

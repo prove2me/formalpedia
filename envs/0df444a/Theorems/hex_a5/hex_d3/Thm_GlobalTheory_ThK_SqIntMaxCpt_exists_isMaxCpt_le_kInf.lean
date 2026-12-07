@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_d3.Thm_GlobalTheory_ThK_SqIntMaxCpt_exists_isMaxCpt_le_kInf
 -- name    : GlobalTheory.ThK.SqIntMaxCpt.exists_isMaxCpt_le_kInf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:14:18.777894+00:00
 -- url     : https://prove2.me/theorems/a5d3afa7-7219-5cbb-b50a-67fef6876f8d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_97.Thm_PositivityTheory_ThKG_Loc_Bump_std_ne_one
 -- name    : PositivityTheory.ThKG.Loc.Bump.std_ne_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:41:15.614304+00:00
 -- url     : https://prove2.me/theorems/e49757f7-7b7c-5f71-8a73-3e11d4e57209

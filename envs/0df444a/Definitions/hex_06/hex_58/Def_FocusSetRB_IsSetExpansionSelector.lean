@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_06.hex_58.Def_FocusSetRB_IsSetExpansionSelector
 -- name    : FocusSetRB_IsSetExpansionSelector
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:20:28.657287+00:00
 -- url     : https://prove2.me/theorems/0658212d-640f-4519-a601-0748fe7d6503
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b8.hex_36.Thm_MultiwayCut_lemma_5_4
 -- name    : MultiwayCut.lemma_5_4
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:15:46.478393+00:00
 -- url     : https://prove2.me/theorems/b836dbcc-7242-4287-bd91-52e0749c6255
 -- title:

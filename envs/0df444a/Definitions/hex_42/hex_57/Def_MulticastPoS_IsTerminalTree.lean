@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_42.hex_57.Def_MulticastPoS_IsTerminalTree
 -- name    : MulticastPoS_IsTerminalTree
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:38:52.85802+00:00
 -- url     : https://prove2.me/theorems/42571588-1b41-4eca-9c77-d2df3c96015a
 -- title:

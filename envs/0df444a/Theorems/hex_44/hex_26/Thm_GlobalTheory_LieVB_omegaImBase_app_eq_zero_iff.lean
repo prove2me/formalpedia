@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_26.Thm_GlobalTheory_LieVB_omegaImBase_app_eq_zero_iff
 -- name    : GlobalTheory.LieVB.omegaImBase_app_eq_zero_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:40:04.269765+00:00
 -- url     : https://prove2.me/theorems/44262d26-cc9d-5129-9007-e643ea75146b

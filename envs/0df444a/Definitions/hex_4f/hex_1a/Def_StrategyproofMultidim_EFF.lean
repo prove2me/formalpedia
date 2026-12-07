@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4f.hex_1a.Def_StrategyproofMultidim_EFF
 -- name    : StrategyproofMultidim_EFF
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:12:19.245844+00:00
 -- url     : https://prove2.me/theorems/4f1a0845-1a41-4e1b-a144-a2cec669d402
 -- title:

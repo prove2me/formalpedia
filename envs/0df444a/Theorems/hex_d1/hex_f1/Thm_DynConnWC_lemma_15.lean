@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d1.hex_f1.Thm_DynConnWC_lemma_15
 -- name    : DynConnWC.lemma_15
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:39:24.160163+00:00
 -- url     : https://prove2.me/theorems/d1f1a5d0-9484-4869-b1d1-c12f3db61d2a
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_db.hex_cf.Thm_PandoraComb_theorem_3_1
 -- name    : PandoraComb.theorem_3_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:10:26.142992+00:00
 -- url     : https://prove2.me/theorems/dbcf5d8a-795f-4af1-b42f-942afd4fc63f
 -- title:

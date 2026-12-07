@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_78.Thm_PositivityTheory_AdelicQuotientData_primeSetTwoBounds_mul_blkU_apply
 -- name    : PositivityTheory.AdelicQuotientData.primeSetTwoBounds.mul_blkU_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:39:52.844373+00:00
 -- url     : https://prove2.me/theorems/8478217c-77bf-5f51-9538-87287453e9f5

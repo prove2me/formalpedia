@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_90.hex_73.Def_WalkTreeCluster_ExceptionalSets
 -- name    : WalkTreeCluster_ExceptionalSets
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:56:42.446716+00:00
 -- url     : https://prove2.me/theorems/9073f156-871c-44c0-8134-94ed125ffcb2
 -- title:

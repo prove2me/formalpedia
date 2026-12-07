@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_16.hex_80.Def_BauerleRiederMDP_LQ_Supplement_logObj
 -- name    : BauerleRiederMDP_LQ_Supplement_logObj
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-26T23:41:49.37546+00:00
 -- url     : https://prove2.me/theorems/1680db08-3b17-536e-8da1-b0e76e3c4f66
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_56.hex_14.Def_GradedReserve_sStar
 -- name    : GradedReserve_sStar
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:32:55.683671+00:00
 -- url     : https://prove2.me/theorems/5614a1a2-a937-446e-b989-1aec0d556d9e
 -- title:

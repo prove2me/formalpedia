@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4a.hex_d0.Thm_AubinLipschitz_paramMap_isClosed
 -- name    : AubinLipschitz.paramMap_isClosed
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:51:37.596599+00:00
 -- url     : https://prove2.me/theorems/4ad0ca4b-92f3-4007-8392-06b71d74e5d0
 -- title:

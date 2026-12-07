@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3b.hex_82.Def_MetricMSO_Sat
 -- name    : MetricMSO_Sat
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:42:17.327922+00:00
 -- url     : https://prove2.me/theorems/3b826dbd-a9f0-4f28-8b16-243eaecd0d2e
 -- title:

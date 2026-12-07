@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e3.hex_8c.Def_RBMSensitivity_IsMarkovLaw
 -- name    : RBMSensitivity_IsMarkovLaw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:29:46.91888+00:00
 -- url     : https://prove2.me/theorems/e38cbc1b-3d27-43dd-a61d-50b518598cfa
 -- title:

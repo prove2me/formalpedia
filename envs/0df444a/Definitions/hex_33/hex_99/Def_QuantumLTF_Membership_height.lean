@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_33.hex_99.Def_QuantumLTF_Membership_height
 -- name    : QuantumLTF_Membership_height
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:32:46.587777+00:00
 -- url     : https://prove2.me/theorems/339935a1-d3b4-4dac-abd2-c76ce62e5784
 -- title:

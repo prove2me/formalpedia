@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_20.hex_22.Thm_GenTuranHard_Supplement_theorem_1_7
 -- name    : GenTuranHard.Supplement.theorem_1_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:40:57.653437+00:00
 -- url     : https://prove2.me/theorems/2022454f-83ad-49be-b793-f2fb91a9ae4d
 -- title:

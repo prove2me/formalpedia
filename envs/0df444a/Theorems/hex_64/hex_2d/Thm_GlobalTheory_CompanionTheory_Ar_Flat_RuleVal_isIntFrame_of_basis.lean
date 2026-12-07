@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_2d.Thm_GlobalTheory_CompanionTheory_Ar_Flat_RuleVal_isIntFrame_of_basis
 -- name    : GlobalTheory.CompanionTheory.Ar.Flat.RuleVal.isIntFrame_of_basis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:39:12.135433+00:00
 -- url     : https://prove2.me/theorems/642da752-3f1e-508f-bdac-df85734acd32

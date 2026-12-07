@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_dc.hex_4c.Def_BorderDiffEq_Supplement_hardP
 -- name    : BorderDiffEq_Supplement_hardP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:52:22.222218+00:00
 -- url     : https://prove2.me/theorems/dc4ceb47-a4ac-4414-be7c-e92f3461ed62
 -- title:

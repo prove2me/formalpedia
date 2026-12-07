@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_06.Thm_GlobalTheory_DimFull_one_pow_not_mem_height_one_asIdeal
 -- name    : GlobalTheory.DimFull.one_pow_not_mem_height_one_asIdeal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:05:27.151378+00:00
 -- url     : https://prove2.me/theorems/43062379-2257-5e2d-8b6f-adbb87bcdf9f

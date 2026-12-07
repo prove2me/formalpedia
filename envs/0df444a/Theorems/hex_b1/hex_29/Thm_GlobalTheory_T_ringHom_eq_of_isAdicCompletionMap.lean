@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_29.Thm_GlobalTheory_T_ringHom_eq_of_isAdicCompletionMap
 -- name    : GlobalTheory.T.ringHom_eq_of_isAdicCompletionMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:09:01.541666+00:00
 -- url     : https://prove2.me/theorems/b129b48a-c2bb-5ec6-9dcc-66a5b5e32302

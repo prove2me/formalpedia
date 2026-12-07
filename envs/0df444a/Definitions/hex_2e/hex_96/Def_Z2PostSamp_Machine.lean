@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2e.hex_96.Def_Z2PostSamp_Machine
 -- name    : Z2PostSamp_Machine
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T13:06:04.20659+00:00
 -- url     : https://prove2.me/theorems/2e96e76a-f29c-4714-8e46-9620242262ba
 -- title:

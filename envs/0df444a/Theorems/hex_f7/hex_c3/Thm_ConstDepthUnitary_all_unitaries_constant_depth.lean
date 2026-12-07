@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f7.hex_c3.Thm_ConstDepthUnitary_all_unitaries_constant_depth
 -- name    : ConstDepthUnitary.all_unitaries_constant_depth
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:50:12.716041+00:00
 -- url     : https://prove2.me/theorems/f7c3b4c8-d425-476e-86c8-441047c14fb7
 -- title:

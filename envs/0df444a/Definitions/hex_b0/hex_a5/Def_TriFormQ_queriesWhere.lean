@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b0.hex_a5.Def_TriFormQ_queriesWhere
 -- name    : TriFormQ_queriesWhere
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T21:44:28.35183+00:00
 -- url     : https://prove2.me/theorems/b0a5e96f-5c09-4aa8-b16d-c194332da61e
 -- title:

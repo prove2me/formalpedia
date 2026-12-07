@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_18.hex_8e.Thm_KnownFidelity_Rank_proposition_5_11
 -- name    : KnownFidelity.Rank.proposition_5_11
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T21:52:26.618919+00:00
 -- url     : https://prove2.me/theorems/188ee549-c92b-4156-9746-4fc41a355b89
 -- title:

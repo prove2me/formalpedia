@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d5.hex_90.Def_NashOrTriangle_Supplement_PMFGame
 -- name    : NashOrTriangle_Supplement_PMFGame
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:47:33.018663+00:00
 -- url     : https://prove2.me/theorems/d5904408-171b-47eb-a4d3-9009bcfb6fc9
 -- title:

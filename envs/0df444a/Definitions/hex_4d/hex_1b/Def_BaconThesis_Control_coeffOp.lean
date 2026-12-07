@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4d.hex_1b.Def_BaconThesis_Control_coeffOp
 -- name    : BaconThesis_Control_coeffOp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:58:15.315981+00:00
 -- url     : https://prove2.me/theorems/4d1bdf2a-3069-4657-b9ba-69539d1e0611
 -- title:

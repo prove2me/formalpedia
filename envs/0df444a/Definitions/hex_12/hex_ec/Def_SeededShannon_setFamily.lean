@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_12.hex_ec.Def_SeededShannon_setFamily
 -- name    : SeededShannon_setFamily
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:44:48.68073+00:00
 -- url     : https://prove2.me/theorems/12ecf622-56ae-455b-ac33-be1df0e6aa90
 -- title:

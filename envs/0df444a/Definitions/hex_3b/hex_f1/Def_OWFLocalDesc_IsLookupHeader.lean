@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3b.hex_f1.Def_OWFLocalDesc_IsLookupHeader
 -- name    : OWFLocalDesc_IsLookupHeader
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:43:42.316185+00:00
 -- url     : https://prove2.me/theorems/3bf1dc51-6c15-4983-bb09-275083dee33f
 -- title:

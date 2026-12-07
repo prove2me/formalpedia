@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ce.hex_24.Def_PrivPCP_Supplement_LCircuit_honestLaw
 -- name    : PrivPCP_Supplement_LCircuit_honestLaw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T23:53:56.005142+00:00
 -- url     : https://prove2.me/theorems/ce244529-b0da-464e-b6b2-210615ab1b43
 -- title:

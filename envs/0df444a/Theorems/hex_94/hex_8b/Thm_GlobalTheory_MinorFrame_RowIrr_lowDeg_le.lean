@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_8b.Thm_GlobalTheory_MinorFrame_RowIrr_lowDeg_le
 -- name    : GlobalTheory.MinorFrame.RowIrr.lowDeg_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:51:47.938472+00:00
 -- url     : https://prove2.me/theorems/948b58c7-7f2b-5df5-bafe-652ffb005c67

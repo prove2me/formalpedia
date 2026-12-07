@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a1.hex_3a.Thm_ShamirLLR_imported_lemma_2_2
 -- name    : ShamirLLR.imported_lemma_2_2
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T08:27:13.233264+00:00
 -- url     : https://prove2.me/theorems/a13a0bfd-a898-4416-b35b-c8882039e9e5
 -- title:

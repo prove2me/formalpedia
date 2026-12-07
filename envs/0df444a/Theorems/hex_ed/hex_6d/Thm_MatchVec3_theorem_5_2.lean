@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ed.hex_6d.Thm_MatchVec3_theorem_5_2
 -- name    : MatchVec3.theorem_5_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:42:58.395203+00:00
 -- url     : https://prove2.me/theorems/ed6d8e23-51e2-4076-977f-c9ead10c6bda
 -- title:

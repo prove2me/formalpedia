@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_83.hex_15.Def_IntroDelayAMDP_Tape
 -- name    : IntroDelayAMDP_Tape
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:44:50.463035+00:00
 -- url     : https://prove2.me/theorems/8315dbed-0a85-4e41-ba47-3a0dcaedaa9a
 -- title:

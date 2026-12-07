@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_75.hex_26.Def_CombOpt_MatroidPolytope_GreedyStep
 -- name    : CombOpt_MatroidPolytope_GreedyStep
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:06:57.061025+00:00
 -- url     : https://prove2.me/theorems/75264a84-0646-4c1c-83c7-87f986be52ae
 -- title:

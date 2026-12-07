@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_48.hex_79.Thm_ShorEBAdditivity_eq_23
 -- name    : ShorEBAdditivity.eq_23
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T03:19:09.696212+00:00
 -- url     : https://prove2.me/theorems/487925ed-e328-4d0b-877c-0ee5d57fd229
 -- title:

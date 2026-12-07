@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1b.hex_67.Def_EnvelopeMSLP_StdFeasible
 -- name    : EnvelopeMSLP_StdFeasible
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:24:48.097208+00:00
 -- url     : https://prove2.me/theorems/1b6773a1-9858-40b6-999a-eb3c90d7b153
 -- title:

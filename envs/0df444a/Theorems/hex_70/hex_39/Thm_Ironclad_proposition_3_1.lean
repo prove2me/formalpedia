@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_70.hex_39.Thm_Ironclad_proposition_3_1
 -- name    : Ironclad.proposition_3_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:26:36.927097+00:00
 -- url     : https://prove2.me/theorems/70398c94-8111-44ec-b30d-a8a3723a4e08
 -- title:

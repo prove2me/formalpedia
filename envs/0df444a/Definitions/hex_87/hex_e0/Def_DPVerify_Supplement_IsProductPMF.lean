@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_87.hex_e0.Def_DPVerify_Supplement_IsProductPMF
 -- name    : DPVerify_Supplement_IsProductPMF
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:56:57.30939+00:00
 -- url     : https://prove2.me/theorems/87e0c3bf-3632-4adc-8e28-992efce2500a
 -- title:

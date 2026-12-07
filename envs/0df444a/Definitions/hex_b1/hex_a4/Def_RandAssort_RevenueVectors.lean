@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b1.hex_a4.Def_RandAssort_RevenueVectors
 -- name    : RandAssort_RevenueVectors
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T10:31:09.456923+00:00
 -- url     : https://prove2.me/theorems/b1a4414f-5477-4d17-9016-7874da6c9d54
 -- title:

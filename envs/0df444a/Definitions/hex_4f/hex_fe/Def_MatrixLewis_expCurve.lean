@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4f.hex_fe.Def_MatrixLewis_expCurve
 -- name    : MatrixLewis_expCurve
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:12:13.170122+00:00
 -- url     : https://prove2.me/theorems/4ffe8589-33e5-471a-ac5e-6dad448a99b2
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_eb.hex_9f.Def_GradedReserve_revCurve
 -- name    : GradedReserve_revCurve
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:31:29.287571+00:00
 -- url     : https://prove2.me/theorems/eb9f087d-8b2b-4933-b559-7d6ff039451e
 -- title:

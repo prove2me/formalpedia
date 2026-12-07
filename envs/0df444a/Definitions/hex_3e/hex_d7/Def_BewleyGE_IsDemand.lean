@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3e.hex_d7.Def_BewleyGE_IsDemand
 -- name    : BewleyGE_IsDemand
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:28:22.166041+00:00
 -- url     : https://prove2.me/theorems/3ed767ec-cf32-4b49-9f74-157e924fd2ab
 -- title:

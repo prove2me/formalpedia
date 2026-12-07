@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d9.hex_c5.Def_LowErrExt_Supplement_IsRankExtAffine
 -- name    : LowErrExt_Supplement_IsRankExtAffine
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:32:37.279773+00:00
 -- url     : https://prove2.me/theorems/d9c52ceb-78b9-4ea9-a7fb-f739fe797642
 -- title:

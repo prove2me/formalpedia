@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1f.hex_4d.Def_TreeCoverLB_WeightedTree
 -- name    : TreeCoverLB_WeightedTree
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:22:12.871545+00:00
 -- url     : https://prove2.me/theorems/1f4d549f-de80-4d5d-852a-9469034a46d2
 -- title:

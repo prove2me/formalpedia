@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a7.hex_5e.Def_TreeMultiflow_RatInstance_cap
 -- name    : TreeMultiflow_RatInstance_cap
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:00:44.689219+00:00
 -- url     : https://prove2.me/theorems/a75e2814-d673-4450-a864-91e0c9c3c713
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_4d.Thm_GlobalTheory_T_ample_twisted_sections_approximation
 -- name    : GlobalTheory.T.ample_twisted_sections_approximation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:02:06.092511+00:00
 -- url     : https://prove2.me/theorems/604d81f0-58da-585d-b73d-ce63637d26c7

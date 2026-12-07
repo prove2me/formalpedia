@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_ed.Thm_PositivityTheory_Rg_BcB_G3_baseFrame_pf
 -- name    : PositivityTheory.Rg.BcB.G3.baseFrame_pf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:32:38.754473+00:00
 -- url     : https://prove2.me/theorems/a4ed0758-a6e4-5865-8262-3331c691f097

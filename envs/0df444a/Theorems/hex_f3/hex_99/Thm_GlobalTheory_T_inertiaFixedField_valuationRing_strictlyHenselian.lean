@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_99.Thm_GlobalTheory_T_inertiaFixedField_valuationRing_strictlyHenselian
 -- name    : GlobalTheory.T.inertiaFixedField_valuationRing_strictlyHenselian
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:06:20.957231+00:00
 -- url     : https://prove2.me/theorems/f3993fc6-f185-5ea1-9e99-6b1d34d92a88

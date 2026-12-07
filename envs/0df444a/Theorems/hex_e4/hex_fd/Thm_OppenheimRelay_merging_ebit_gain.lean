@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e4.hex_fd.Thm_OppenheimRelay_merging_ebit_gain
 -- name    : OppenheimRelay.merging_ebit_gain
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:29:00.107713+00:00
 -- url     : https://prove2.me/theorems/e4fd0a6c-c9b4-411b-a66d-e9866d458808
 -- title:

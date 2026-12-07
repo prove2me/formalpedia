@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_29.hex_75.Thm_MultiphaseDisj_proposition_3_8
 -- name    : MultiphaseDisj.proposition_3_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:30:41.643202+00:00
 -- url     : https://prove2.me/theorems/2975fe60-8cdf-4305-b35f-07542ea86848
 -- title:

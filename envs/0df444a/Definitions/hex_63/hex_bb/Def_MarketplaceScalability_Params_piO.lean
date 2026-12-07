@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_63.hex_bb.Def_MarketplaceScalability_Params_piO
 -- name    : MarketplaceScalability_Params_piO
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:50:14.703113+00:00
 -- url     : https://prove2.me/theorems/63bb68c2-ed10-4042-8907-417dfd0e4290
 -- title:

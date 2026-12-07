@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_42.hex_5d.Def_SparseSDP_TwoSided_lanczosProg
 -- name    : SparseSDP_TwoSided_lanczosProg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:55:17.002968+00:00
 -- url     : https://prove2.me/theorems/425d60e1-3e21-4ce8-b78e-e899915f0432
 -- title:

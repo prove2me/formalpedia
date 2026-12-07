@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6a.hex_af.Def_IsotropicSpin_minEntropyOutput
 -- name    : IsotropicSpin_minEntropyOutput
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T04:25:19.868475+00:00
 -- url     : https://prove2.me/theorems/6aaffef1-8d65-441e-b42c-539dcb9a79aa
 -- title:

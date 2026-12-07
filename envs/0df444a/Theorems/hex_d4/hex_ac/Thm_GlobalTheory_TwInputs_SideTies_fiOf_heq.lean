@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_ac.Thm_GlobalTheory_TwInputs_SideTies_fiOf_heq
 -- name    : GlobalTheory.TwInputs.SideTies.fiOf_heq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:26:21.050454+00:00
 -- url     : https://prove2.me/theorems/d4ac82c8-5e23-58a7-bf98-d38324a240b1

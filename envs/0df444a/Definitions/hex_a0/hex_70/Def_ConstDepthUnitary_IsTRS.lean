@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a0.hex_70.Def_ConstDepthUnitary_IsTRS
 -- name    : ConstDepthUnitary_IsTRS
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:43:25.58655+00:00
 -- url     : https://prove2.me/theorems/a070455a-1d45-4df9-b6b1-1d916886b915
 -- title:

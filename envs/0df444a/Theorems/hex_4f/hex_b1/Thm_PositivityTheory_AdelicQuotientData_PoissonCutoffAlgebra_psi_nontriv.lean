@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_b1.Thm_PositivityTheory_AdelicQuotientData_PoissonCutoffAlgebra_psi_nontriv
 -- name    : PositivityTheory.AdelicQuotientData.PoissonCutoffAlgebra.psi_nontriv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T20:50:04.927894+00:00
 -- url     : https://prove2.me/theorems/4fb11f4f-fe26-581b-b1e1-1ea738f96ed8

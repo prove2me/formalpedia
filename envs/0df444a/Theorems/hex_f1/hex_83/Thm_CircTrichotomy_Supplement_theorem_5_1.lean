@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f1.hex_83.Thm_CircTrichotomy_Supplement_theorem_5_1
 -- name    : CircTrichotomy.Supplement.theorem_5_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:16:05.321098+00:00
 -- url     : https://prove2.me/theorems/f1835369-aff5-45fa-b181-9a61774c8865
 -- title:

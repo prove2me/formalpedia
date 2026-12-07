@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_17.hex_c6.Def_QWildMatch_J
 -- name    : QWildMatch_J
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T10:15:21.8062+00:00
 -- url     : https://prove2.me/theorems/17c65668-07f9-4b03-af78-367731d0be64
 -- title:

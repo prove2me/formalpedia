@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d3.hex_82.Def_SparseBatchBandit_Assumption1
 -- name    : SparseBatchBandit_Assumption1
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:23:02.771308+00:00
 -- url     : https://prove2.me/theorems/d382321a-5b6c-4847-9de2-bd1c188f01de
 -- title:

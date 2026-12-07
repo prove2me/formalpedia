@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_8f.Thm_GlobalTheory_ArchFactorFin_pt_add
 -- name    : GlobalTheory.ArchFactorFin.pt_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:24:32.954768+00:00
 -- url     : https://prove2.me/theorems/b78ff081-6210-5363-af48-3bffcc89d4b7

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f3.hex_52.Def_TreeCoverLB_IsTriangulation
 -- name    : TreeCoverLB_IsTriangulation
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:22:03.311035+00:00
 -- url     : https://prove2.me/theorems/f352668c-a04f-4683-af77-6a9ab9850f84
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_eb.hex_54.Def_PlatformCournot_poaBound
 -- name    : PlatformCournot_poaBound
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:22:23.616812+00:00
 -- url     : https://prove2.me/theorems/eb547eee-1979-42c4-a546-0c51574ff82b
 -- title:

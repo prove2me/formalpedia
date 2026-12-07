@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_1e.Thm_GlobalTheory_T_exists_integer_lift_mod_nat_integralAdeleTensor
 -- name    : GlobalTheory.T.exists_integer_lift_mod_nat_integralAdeleTensor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:09:53.859631+00:00
 -- url     : https://prove2.me/theorems/811eb09c-f37b-599d-bfd6-97a0e8015730

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6b.hex_72.Thm_StochCompStatics_corollary_1
 -- name    : StochCompStatics.corollary_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:32:27.673009+00:00
 -- url     : https://prove2.me/theorems/6b72ac77-212e-4869-98cd-9d6dbf59e2b5
 -- title:

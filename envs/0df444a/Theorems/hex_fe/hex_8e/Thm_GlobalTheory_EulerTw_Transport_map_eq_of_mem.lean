@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_8e.Thm_GlobalTheory_EulerTw_Transport_map_eq_of_mem
 -- name    : GlobalTheory.EulerTw.Transport.map_eq_of_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:32:49.835487+00:00
 -- url     : https://prove2.me/theorems/fe8e8601-3b8b-5ce9-b7ed-f136e0601e12

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bf.hex_50.Def_DecodablePOMDP_Bayes
 -- name    : DecodablePOMDP_Bayes
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:23:53.759716+00:00
 -- url     : https://prove2.me/theorems/bf5052c3-4cde-4840-a800-3d045df5b67b
 -- title:

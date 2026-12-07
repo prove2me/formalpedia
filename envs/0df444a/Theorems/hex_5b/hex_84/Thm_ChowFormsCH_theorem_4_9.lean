@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5b.hex_84.Thm_ChowFormsCH_theorem_4_9
 -- name    : ChowFormsCH.theorem_4_9
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T22:00:05.108748+00:00
 -- url     : https://prove2.me/theorems/5b8430e5-5961-4a66-89d4-92b6aa297f9a
 -- title:

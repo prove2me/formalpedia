@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_21.hex_0b.Thm_BilateralProfit_lemma_4_8
 -- name    : BilateralProfit.lemma_4_8
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:19:54.324639+00:00
 -- url     : https://prove2.me/theorems/210b0f06-aa0a-474e-97bf-6fbd09916493
 -- title:

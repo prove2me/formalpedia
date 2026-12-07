@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3d.hex_06.Thm_MonoInclCLC_lemma_2_1
 -- name    : MonoInclCLC.lemma_2_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:19:58.319766+00:00
 -- url     : https://prove2.me/theorems/3d06f5b5-2450-44f6-acd4-2960b332e5f4
 -- title:

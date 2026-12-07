@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_51.hex_79.Thm_GenTuranHard_eq_4_5
 -- name    : GenTuranHard.eq_4_5
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:37:46.275836+00:00
 -- url     : https://prove2.me/theorems/5179fc57-8bdf-499c-abe6-0357dee003d4
 -- title:

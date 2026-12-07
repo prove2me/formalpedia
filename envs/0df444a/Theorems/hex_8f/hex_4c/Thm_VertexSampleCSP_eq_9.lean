@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8f.hex_4c.Thm_VertexSampleCSP_eq_9
 -- name    : VertexSampleCSP.eq_9
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T15:57:27.896965+00:00
 -- url     : https://prove2.me/theorems/8f4ce66d-6ac3-49b0-bd2b-2b96fac0a1e3
 -- title:

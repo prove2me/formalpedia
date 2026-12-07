@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7c.hex_e7.Def_FreeOrderEPTAS_typeList
 -- name    : FreeOrderEPTAS_typeList
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:24:13.292107+00:00
 -- url     : https://prove2.me/theorems/7ce71521-3b07-4f9e-b83a-060d7c19b0d9
 -- title:

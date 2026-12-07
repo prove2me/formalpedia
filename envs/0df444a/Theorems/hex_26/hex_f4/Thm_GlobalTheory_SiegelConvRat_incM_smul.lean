@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_f4.Thm_GlobalTheory_SiegelConvRat_incM_smul
 -- name    : GlobalTheory.SiegelConvRat.incM_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:58:45.624876+00:00
 -- url     : https://prove2.me/theorems/26f469a7-c9ea-5a04-8e9c-d6265d7ae1b9

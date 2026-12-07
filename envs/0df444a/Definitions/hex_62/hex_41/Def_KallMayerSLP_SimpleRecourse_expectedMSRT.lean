@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_62.hex_41.Def_KallMayerSLP_SimpleRecourse_expectedMSRT
 -- name    : KallMayerSLP_SimpleRecourse_expectedMSRT
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:12:29.375446+00:00
 -- url     : https://prove2.me/theorems/624107df-e736-4389-8433-e5ea78665960
 -- title:

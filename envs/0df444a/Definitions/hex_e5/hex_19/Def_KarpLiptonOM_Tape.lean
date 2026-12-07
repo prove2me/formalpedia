@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e5.hex_19.Def_KarpLiptonOM_Tape
 -- name    : KarpLiptonOM_Tape
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:37:30.051342+00:00
 -- url     : https://prove2.me/theorems/e5198d42-ed0c-4ceb-a3ef-b8da4fe09b65
 -- title:

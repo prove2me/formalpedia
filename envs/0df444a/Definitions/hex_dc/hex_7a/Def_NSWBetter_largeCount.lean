@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_dc.hex_7a.Def_NSWBetter_largeCount
 -- name    : NSWBetter_largeCount
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:52:36.779561+00:00
 -- url     : https://prove2.me/theorems/dc7ab014-0d1a-4f97-8df9-f3069c33f050
 -- title:

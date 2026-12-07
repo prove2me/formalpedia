@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fc.hex_69.Thm_TIESharp_proposition_5_5
 -- name    : TIESharp.proposition_5_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:42:26.552448+00:00
 -- url     : https://prove2.me/theorems/fc6968dd-878f-41ce-83cc-7bd1145c7cb7
 -- title:

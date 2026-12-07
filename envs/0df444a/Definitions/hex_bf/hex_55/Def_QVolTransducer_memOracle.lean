@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bf.hex_55.Def_QVolTransducer_memOracle
 -- name    : QVolTransducer_memOracle
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:22:10.243919+00:00
 -- url     : https://prove2.me/theorems/bf5532b7-33c8-4042-8cf9-133ad139d98f
 -- title:

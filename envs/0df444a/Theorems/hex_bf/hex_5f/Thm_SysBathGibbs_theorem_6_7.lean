@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_bf.hex_5f.Thm_SysBathGibbs_theorem_6_7
 -- name    : SysBathGibbs.theorem_6_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:38:09.712903+00:00
 -- url     : https://prove2.me/theorems/bf5f024a-53bf-43fd-b20a-12ee1097bcb6
 -- title:

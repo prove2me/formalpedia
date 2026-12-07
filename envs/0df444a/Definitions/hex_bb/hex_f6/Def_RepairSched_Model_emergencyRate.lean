@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bb.hex_f6.Def_RepairSched_Model_emergencyRate
 -- name    : RepairSched_Model_emergencyRate
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:45:41.559991+00:00
 -- url     : https://prove2.me/theorems/bbf6ad92-9353-41c4-bf69-47ce1409d94d
 -- title:

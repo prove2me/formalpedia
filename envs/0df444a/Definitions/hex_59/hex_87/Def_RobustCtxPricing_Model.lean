@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_59.hex_87.Def_RobustCtxPricing_Model
 -- name    : RobustCtxPricing_Model
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T23:57:27.417866+00:00
 -- url     : https://prove2.me/theorems/59878586-d449-4ff9-983d-ab79dc25f44c
 -- title:

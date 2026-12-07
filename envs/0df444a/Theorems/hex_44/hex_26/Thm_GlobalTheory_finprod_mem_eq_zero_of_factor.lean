@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_26.Thm_GlobalTheory_finprod_mem_eq_zero_of_factor
 -- name    : GlobalTheory.finprod_mem_eq_zero_of_factor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:24:20.807027+00:00
 -- url     : https://prove2.me/theorems/442686ea-f17d-5d87-8f15-b5946c73b272

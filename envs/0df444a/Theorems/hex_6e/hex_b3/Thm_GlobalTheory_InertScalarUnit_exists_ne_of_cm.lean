@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_b3.Thm_GlobalTheory_InertScalarUnit_exists_ne_of_cm
 -- name    : GlobalTheory.InertScalarUnit.exists_ne_of_cm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:44:37.207623+00:00
 -- url     : https://prove2.me/theorems/6eb30ee0-71f9-5449-ba53-d3a69c5a2ff7

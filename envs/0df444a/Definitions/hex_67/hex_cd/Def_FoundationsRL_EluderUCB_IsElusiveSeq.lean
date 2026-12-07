@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_67.hex_cd.Def_FoundationsRL_EluderUCB_IsElusiveSeq
 -- name    : FoundationsRL_EluderUCB_IsElusiveSeq
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:19:40.450468+00:00
 -- url     : https://prove2.me/theorems/67cdfb1e-7d1d-4521-a7bb-dfd7b87f5e0f
 -- title:

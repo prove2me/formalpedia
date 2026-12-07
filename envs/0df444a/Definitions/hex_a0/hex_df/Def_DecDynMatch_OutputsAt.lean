@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a0.hex_df.Def_DecDynMatch_OutputsAt
 -- name    : DecDynMatch_OutputsAt
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:59:24.049408+00:00
 -- url     : https://prove2.me/theorems/a0dffea9-1759-46bc-9706-915fc266b4c9
 -- title:

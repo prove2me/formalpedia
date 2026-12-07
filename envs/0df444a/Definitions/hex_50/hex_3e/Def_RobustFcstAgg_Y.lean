@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_50.hex_3e.Def_RobustFcstAgg_Y
 -- name    : RobustFcstAgg_Y
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:44:39.089801+00:00
 -- url     : https://prove2.me/theorems/503ee7fe-9291-499e-ae28-dd13dc8748a0
 -- title:

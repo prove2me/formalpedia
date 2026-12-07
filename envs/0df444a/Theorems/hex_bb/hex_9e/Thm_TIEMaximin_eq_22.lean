@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_bb.hex_9e.Thm_TIEMaximin_eq_22
 -- name    : TIEMaximin.eq_22
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:42:50.981732+00:00
 -- url     : https://prove2.me/theorems/bb9e9825-0fb7-4d04-a827-547a5d2dccc4
 -- title:

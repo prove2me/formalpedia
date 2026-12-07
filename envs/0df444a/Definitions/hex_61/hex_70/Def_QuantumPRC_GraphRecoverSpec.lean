@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_61.hex_70.Def_QuantumPRC_GraphRecoverSpec
 -- name    : QuantumPRC_GraphRecoverSpec
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:36:40.56967+00:00
 -- url     : https://prove2.me/theorems/61708e6c-1381-4e77-82e6-1e61c9a47666
 -- title:

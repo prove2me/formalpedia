@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_48.hex_3e.Def_WiretapFeedback_eveMarginal
 -- name    : WiretapFeedback_eveMarginal
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:23:55.899527+00:00
 -- url     : https://prove2.me/theorems/483e5210-25aa-43cc-a637-b33b1aba36af
 -- title:

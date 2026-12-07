@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_39.hex_68.Thm_RealAPSP_Supplement_theorem_7_6
 -- name    : RealAPSP.Supplement.theorem_7_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:04:46.418991+00:00
 -- url     : https://prove2.me/theorems/39686db5-89c2-4c84-8112-a6e505fb16de
 -- title:

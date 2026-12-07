@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ba.hex_27.Def_ChurnServiceMode_ControlSystem
 -- name    : ChurnServiceMode_ControlSystem
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:52:50.494181+00:00
 -- url     : https://prove2.me/theorems/ba272e39-98b7-4974-9b5f-13f8cf79ccdf
 -- title:

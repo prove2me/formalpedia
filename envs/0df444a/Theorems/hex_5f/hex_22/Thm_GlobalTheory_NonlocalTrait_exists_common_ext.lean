@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_22.Thm_GlobalTheory_NonlocalTrait_exists_common_ext
 -- name    : GlobalTheory.NonlocalTrait.exists_common_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:51:45.899649+00:00
 -- url     : https://prove2.me/theorems/5f22a713-30ef-5f85-998e-fc1910baa602

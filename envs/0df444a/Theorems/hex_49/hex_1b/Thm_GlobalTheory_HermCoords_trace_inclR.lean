@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_1b.Thm_GlobalTheory_HermCoords_trace_inclR
 -- name    : GlobalTheory.HermCoords.trace_inclR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:19:40.882433+00:00
 -- url     : https://prove2.me/theorems/491b4773-7f43-5e9e-865b-61f15f5d0e43

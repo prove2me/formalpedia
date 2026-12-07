@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_aa.Thm_GlobalTheory_ConeSmallSer_tsum_eq_three
 -- name    : GlobalTheory.ConeSmallSer.tsum_eq_three
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:27:58.447201+00:00
 -- url     : https://prove2.me/theorems/0daa87d5-709b-5fa3-82af-582176d5db83

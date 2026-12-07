@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_51.Thm_GlobalTheory_ThK_DescB_CentreTwoExists_exists_levi_of_unit
 -- name    : GlobalTheory.ThK.DescB.CentreTwoExists.exists_levi_of_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:06:11.124415+00:00
 -- url     : https://prove2.me/theorems/c0517e49-e664-570e-86d0-3f8ffd59e632

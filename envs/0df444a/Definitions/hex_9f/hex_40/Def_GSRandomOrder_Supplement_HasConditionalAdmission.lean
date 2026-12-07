@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9f.hex_40.Def_GSRandomOrder_Supplement_HasConditionalAdmission
 -- name    : GSRandomOrder_Supplement_HasConditionalAdmission
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:09:23.716894+00:00
 -- url     : https://prove2.me/theorems/9f40ba88-5478-4812-9862-9b9796877ccb
 -- title:

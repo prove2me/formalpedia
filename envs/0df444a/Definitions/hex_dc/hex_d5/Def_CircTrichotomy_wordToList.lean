@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_dc.hex_d5.Def_CircTrichotomy_wordToList
 -- name    : CircTrichotomy_wordToList
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:57:48.194736+00:00
 -- url     : https://prove2.me/theorems/dcd5d9ab-2b9e-4b68-98a3-205fb1e3f305
 -- title:

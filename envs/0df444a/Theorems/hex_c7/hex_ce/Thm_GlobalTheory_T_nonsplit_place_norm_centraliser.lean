@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_ce.Thm_GlobalTheory_T_nonsplit_place_norm_centraliser
 -- name    : GlobalTheory.T.nonsplit_place_norm_centraliser
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:09:20.461303+00:00
 -- url     : https://prove2.me/theorems/c7ce95af-dd3f-5109-9949-eb679821812a

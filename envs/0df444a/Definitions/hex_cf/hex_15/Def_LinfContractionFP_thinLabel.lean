@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cf.hex_15.Def_LinfContractionFP_thinLabel
 -- name    : LinfContractionFP_thinLabel
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:17:23.571306+00:00
 -- url     : https://prove2.me/theorems/cf155a94-e891-4b0f-90bd-b7ce75a96603
 -- title:

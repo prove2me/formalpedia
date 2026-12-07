@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_cd.Thm_GlobalTheory_T_exists_heckeIsogenyFamily_pullback_correspondence
 -- name    : GlobalTheory.T.exists_heckeIsogenyFamily_pullback_correspondence
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:31:46.634704+00:00
 -- url     : https://prove2.me/theorems/9acd5aa2-7f10-5bd9-a23f-100fa90ec724

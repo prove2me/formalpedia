@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_36.Thm_GlobalTheory_TwistPullTame_good_pull_tame
 -- name    : GlobalTheory.TwistPullTame.good_pull_tame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T07:37:58.941856+00:00
 -- url     : https://prove2.me/theorems/d636f36c-8e33-5604-9090-5a602a5db8f9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_59.Thm_GlobalTheory_Cyc_ClassBound_class_bound
 -- name    : GlobalTheory.Cyc.ClassBound.class_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T05:06:30.965949+00:00
 -- url     : https://prove2.me/theorems/58596e14-7a5d-5ea2-8786-88a534e2f6d0

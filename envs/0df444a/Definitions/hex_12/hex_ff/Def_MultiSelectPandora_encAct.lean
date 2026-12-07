@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_12.hex_ff.Def_MultiSelectPandora_encAct
 -- name    : MultiSelectPandora_encAct
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:04:27.859405+00:00
 -- url     : https://prove2.me/theorems/12ffe732-df15-4a10-981b-d203567f6906
 -- title:

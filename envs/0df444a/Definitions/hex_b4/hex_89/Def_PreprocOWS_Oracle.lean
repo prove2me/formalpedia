@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b4.hex_89.Def_PreprocOWS_Oracle
 -- name    : PreprocOWS_Oracle
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:15:37.554269+00:00
 -- url     : https://prove2.me/theorems/b489a408-49c0-4dd2-9b1e-70599280d771
 -- title:

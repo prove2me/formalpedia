@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_21.Thm_PositivityTheory_Rg_BcB_F_Eig_InertBorelEigenvalueBounds_chiDeltaU_uni
 -- name    : PositivityTheory.Rg.BcB.F.Eig.InertBorelEigenvalueBounds.chiDeltaU_uni
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:33:07.165434+00:00
 -- url     : https://prove2.me/theorems/5321646e-8741-5400-8e99-fcd2d8353651

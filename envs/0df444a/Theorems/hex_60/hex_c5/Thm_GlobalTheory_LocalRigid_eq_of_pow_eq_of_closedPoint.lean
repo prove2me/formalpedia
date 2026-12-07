@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_c5.Thm_GlobalTheory_LocalRigid_eq_of_pow_eq_of_closedPoint
 -- name    : GlobalTheory.LocalRigid.eq_of_pow_eq_of_closedPoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:35:25.943356+00:00
 -- url     : https://prove2.me/theorems/60c5aafc-42c7-5d26-ab22-6cd47a4fc2ce

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a1.hex_ba.Thm_OptTwoSrcExt_corollary_4_5
 -- name    : OptTwoSrcExt.corollary_4_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T20:25:08.575192+00:00
 -- url     : https://prove2.me/theorems/a1baf925-9971-42e4-9cee-e774644c9244
 -- title:

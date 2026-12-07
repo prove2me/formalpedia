@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_66.hex_f3.Def_ChowFormsCH_Supplement_IsApproxSat
 -- name    : ChowFormsCH_Supplement_IsApproxSat
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T21:19:49.529041+00:00
 -- url     : https://prove2.me/theorems/66f3adf8-b153-4673-baa6-06f635961ce5
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a8.hex_0d.Thm_PsdPermanent_machine_core
 -- name    : PsdPermanent.machine_core
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:33:42.04652+00:00
 -- url     : https://prove2.me/theorems/a80d3524-ddc2-4397-a036-36dfc35ac0a7
 -- title:

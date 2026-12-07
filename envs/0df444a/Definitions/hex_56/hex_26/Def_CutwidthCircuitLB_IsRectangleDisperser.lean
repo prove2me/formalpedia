@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_56.hex_26.Def_CutwidthCircuitLB_IsRectangleDisperser
 -- name    : CutwidthCircuitLB_IsRectangleDisperser
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:25:24.322685+00:00
 -- url     : https://prove2.me/theorems/56269e04-0b49-4537-a22d-c192bdf3afed
 -- title:

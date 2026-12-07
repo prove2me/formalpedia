@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6d.hex_92.Def_RecursiveStopping_UsualConditions
 -- name    : RecursiveStopping_UsualConditions
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:39:49.359439+00:00
 -- url     : https://prove2.me/theorems/6d92d5d2-f34c-4ef3-b8aa-1d7d5956a205
 -- title:

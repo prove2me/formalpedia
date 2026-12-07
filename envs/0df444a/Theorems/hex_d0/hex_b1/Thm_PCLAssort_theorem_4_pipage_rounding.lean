@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d0.hex_b1.Thm_PCLAssort_theorem_4_pipage_rounding
 -- name    : PCLAssort.theorem_4_pipage_rounding
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:21:05.239024+00:00
 -- url     : https://prove2.me/theorems/d0b115e8-eb08-43d4-90e7-05a15f5fd23d
 -- title:

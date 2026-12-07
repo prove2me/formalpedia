@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1d.hex_1b.Def_LowErrExt_condOn
 -- name    : LowErrExt_condOn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:52:27.960604+00:00
 -- url     : https://prove2.me/theorems/1d1bd53c-e39b-48ec-9bae-1e8660f10ba0
 -- title:

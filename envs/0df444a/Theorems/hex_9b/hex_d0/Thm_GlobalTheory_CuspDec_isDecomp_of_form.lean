@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_d0.Thm_GlobalTheory_CuspDec_isDecomp_of_form
 -- name    : GlobalTheory.CuspDec.isDecomp_of_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:26:18.3502+00:00
 -- url     : https://prove2.me/theorems/9bd0e0d4-ee5f-5cdd-83e9-0312cfb7c51d

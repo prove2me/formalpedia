@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bd.hex_cd.Def_MatchedUCLB_objDelta
 -- name    : MatchedUCLB_objDelta
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:34:29.785378+00:00
 -- url     : https://prove2.me/theorems/bdcd006b-1bb8-4e88-a569-160fa132447b
 -- title:

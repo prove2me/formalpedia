@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_1b.Thm_GlobalTheory_LocRatPt_main
 -- name    : GlobalTheory.LocRatPt.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:56:00.888534+00:00
 -- url     : https://prove2.me/theorems/3c1b460d-47d1-577c-a797-5ab73ce08eb3

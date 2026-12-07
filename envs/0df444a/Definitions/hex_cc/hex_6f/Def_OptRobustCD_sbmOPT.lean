@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cc.hex_6f.Def_OptRobustCD_sbmOPT
 -- name    : OptRobustCD_sbmOPT
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:50:58.01776+00:00
 -- url     : https://prove2.me/theorems/cc6fef2c-518c-4367-9129-fec81b3c081f
 -- title:

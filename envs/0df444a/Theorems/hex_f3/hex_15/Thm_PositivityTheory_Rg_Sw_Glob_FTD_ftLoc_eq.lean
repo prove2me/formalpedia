@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_15.Thm_PositivityTheory_Rg_Sw_Glob_FTD_ftLoc_eq
 -- name    : PositivityTheory.Rg.Sw.Glob.FTD.ftLoc_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T19:58:25.671121+00:00
 -- url     : https://prove2.me/theorems/f31564cb-c78c-5881-a854-a465a00359e1

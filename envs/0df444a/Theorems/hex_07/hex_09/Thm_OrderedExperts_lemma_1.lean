@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_07.hex_09.Thm_OrderedExperts_lemma_1
 -- name    : OrderedExperts.lemma_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:34:22.507771+00:00
 -- url     : https://prove2.me/theorems/0709f947-dc86-4dcb-b387-713c75bddddd
 -- title:

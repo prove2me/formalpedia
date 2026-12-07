@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_80.hex_39.Def_OnlineDiscUniv_OnlineAlg
 -- name    : OnlineDiscUniv_OnlineAlg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:12:07.991715+00:00
 -- url     : https://prove2.me/theorems/8039e982-e7fc-4a0d-8315-6d9438cd7b65
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ea.hex_b3.Thm_StochHiddenConvex_eq_24
 -- name    : StochHiddenConvex.eq_24
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:55:41.440766+00:00
 -- url     : https://prove2.me/theorems/eab33329-4f2d-4ff0-8f7c-82d251fb8920
 -- title:

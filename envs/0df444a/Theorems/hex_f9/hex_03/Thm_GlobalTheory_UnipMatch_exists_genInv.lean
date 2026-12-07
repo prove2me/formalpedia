@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_03.Thm_GlobalTheory_UnipMatch_exists_genInv
 -- name    : GlobalTheory.UnipMatch.exists_genInv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:19:41.477585+00:00
 -- url     : https://prove2.me/theorems/f903b054-6b94-5d0c-a308-6eaace502f15

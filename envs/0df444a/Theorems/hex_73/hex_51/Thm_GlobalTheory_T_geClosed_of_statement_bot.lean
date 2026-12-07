@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_51.Thm_GlobalTheory_T_geClosed_of_statement_bot
 -- name    : GlobalTheory.T.geClosed_of_statement_bot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T19:10:41.623809+00:00
 -- url     : https://prove2.me/theorems/73513469-ddcf-52ad-b1b6-b91c15c38851

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_b5.Thm_GlobalTheory_PSer_row_lam_sub_untilt_rowT
 -- name    : GlobalTheory.PSer.row_lam_sub_untilt_rowT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T20:46:00.33318+00:00
 -- url     : https://prove2.me/theorems/c8b559b0-6556-5904-86fd-dda7898300a0

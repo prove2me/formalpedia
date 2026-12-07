@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ec.hex_7f.Thm_GaussDiffSVP_corollary_4_6
 -- name    : GaussDiffSVP.corollary_4_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T22:03:12.100199+00:00
 -- url     : https://prove2.me/theorems/ec7fe57c-3b3c-4e86-83ed-9ebc7ef2a71c
 -- title:

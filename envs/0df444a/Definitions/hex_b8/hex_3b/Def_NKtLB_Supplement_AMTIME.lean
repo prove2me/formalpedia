@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b8.hex_3b.Def_NKtLB_Supplement_AMTIME
 -- name    : NKtLB_Supplement_AMTIME
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:27:01.299405+00:00
 -- url     : https://prove2.me/theorems/b83b5786-5353-4d74-9f76-8ce4256255fe
 -- title:

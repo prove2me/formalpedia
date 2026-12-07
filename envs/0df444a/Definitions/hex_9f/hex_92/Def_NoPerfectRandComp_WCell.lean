@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9f.hex_92.Def_NoPerfectRandComp_WCell
 -- name    : NoPerfectRandComp_WCell
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:44:49.755997+00:00
 -- url     : https://prove2.me/theorems/9f92ec52-e4b9-4d84-897f-f0f7e70e708b
 -- title:

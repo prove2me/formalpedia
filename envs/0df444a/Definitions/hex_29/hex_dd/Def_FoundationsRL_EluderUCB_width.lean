@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_29.hex_dd.Def_FoundationsRL_EluderUCB_width
 -- name    : FoundationsRL_EluderUCB_width
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:19:42.935858+00:00
 -- url     : https://prove2.me/theorems/29ddbc74-ec61-4cc2-b354-178d77b7f684
 -- title:

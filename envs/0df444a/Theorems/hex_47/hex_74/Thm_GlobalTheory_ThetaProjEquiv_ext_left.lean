@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_74.Thm_GlobalTheory_ThetaProjEquiv_ext_left
 -- name    : GlobalTheory.ThetaProjEquiv.ext_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:42:04.420614+00:00
 -- url     : https://prove2.me/theorems/47746d5f-cd76-513b-ab62-30cdcc7a4eb7

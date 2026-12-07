@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c0.hex_79.Def_FermiGaussMix_gibbs
 -- name    : FermiGaussMix_gibbs
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:57:45.013462+00:00
 -- url     : https://prove2.me/theorems/c0791578-ce6d-4b14-a143-ca587303e5d3
 -- title:

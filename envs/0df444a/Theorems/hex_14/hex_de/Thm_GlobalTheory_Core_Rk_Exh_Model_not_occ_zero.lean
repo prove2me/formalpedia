@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_de.Thm_GlobalTheory_Core_Rk_Exh_Model_not_occ_zero
 -- name    : GlobalTheory.Core.Rk.Exh.Model.not_occ_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:37:08.646174+00:00
 -- url     : https://prove2.me/theorems/14deb071-27d5-58ab-979d-3928f32fc57e

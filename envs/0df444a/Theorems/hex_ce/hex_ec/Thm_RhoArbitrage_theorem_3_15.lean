@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ce.hex_ec.Thm_RhoArbitrage_theorem_3_15
 -- name    : RhoArbitrage.theorem_3_15
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T04:26:41.586687+00:00
 -- url     : https://prove2.me/theorems/ceecdced-7df3-4ba4-8544-58cf170b6b75
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_35.hex_61.Def_MultiSelectPandora_topSum
 -- name    : MultiSelectPandora_topSum
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:07:43.118353+00:00
 -- url     : https://prove2.me/theorems/3561984e-d6be-4958-bc41-5c28b7fc2563
 -- title:

@@ -1,0 +1,30 @@
+-- Prove2me | solution 1 for PositivityTheory.SiegelWeilFormula.locOpEx_of_tAll_k
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-1
+-- created : 2026-12-07T03:39:43.439269+00:00
+-- url     : https://prove2.me/submissions/436d44cb-42fd-4c19-a656-889e7d17547f
+
+import Definitions.hex_0a.hex_d7.Def_Development_WeilBound_CoreStatements_AutomorphicKernels_SiegelWeilFormula_LocalWeilOperators_LocOpExOfTAll
+import Definitions.hex_98.hex_4e.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_HalfIndexLattices_SplitStab
+import Definitions.hex_28.hex_ef.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_HalfIndexLattices_IsLatRepL
+import Definitions.hex_d2.hex_79.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_ThetaKernels_SiegelWeilDatumProperties
+import Definitions.hex_d3.hex_62.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_ThetaKernels_SiegelWeilKlocopAssemble
+import Definitions.hex_1d.hex_24.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_ThetaKernels_SiegelWeilKfourW
+import Definitions.hex_69.hex_6f.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_ThetaKernels_SiegelWeilKlocopTop
+import Theorems.hex_12.hex_d0.Thm_PositivityTheory_SiegelWeilFormula_kfour_auxiliaryExistence_holds
+import Theorems.hex_31.hex_55.Thm_PositivityTheory_SiegelWeilFormula_locOpEx_of_k
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+set_option synthInstance.maxHeartbeats 200000
+open PositivityTheory PositivityTheory.SiegelWeilFormula
+namespace PositivityTheory.SiegelWeilFormula
+theorem _root_.solution (hT : _root_.PositivityTheory.SiegelWeilFormula.TAll_k) : _root_.PositivityTheory.SiegelWeilFormula.LocOpEx_k := _root_.PositivityTheory.SiegelWeilFormula.locOpEx_of_k hT _root_.PositivityTheory.SiegelWeilFormula.kfour.auxiliaryExistence_holds
+end PositivityTheory.SiegelWeilFormula

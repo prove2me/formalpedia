@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8f.hex_56.Def_ChanTomoNB_diamondDist
 -- name    : ChanTomoNB_diamondDist
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T11:28:12.501256+00:00
 -- url     : https://prove2.me/theorems/8f56d3e9-c3fc-4b2f-b05e-f672a5113a84
 -- title:

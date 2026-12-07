@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_a3.Thm_QAlgorithms_Papers_Independent_Intakenext100_P68_symmetricSkewBlockPositivity
 -- name    : QAlgorithms.Papers.Independent.Intakenext100.P68.symmetricSkewBlockPositivity
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-31T07:35:58.09593+00:00
 -- url     : https://prove2.me/theorems/35a38681-6a8e-43d1-af26-4203753f31b0

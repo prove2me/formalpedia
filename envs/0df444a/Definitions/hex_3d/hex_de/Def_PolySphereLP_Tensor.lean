@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3d.hex_de.Def_PolySphereLP_Tensor
 -- name    : PolySphereLP_Tensor
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:56:20.335983+00:00
 -- url     : https://prove2.me/theorems/3dde7fd6-13bc-4860-95e3-6879edd63599
 -- title:

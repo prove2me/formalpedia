@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_42.hex_e3.Def_ActiveSaddleSGD_Noise
 -- name    : ActiveSaddleSGD_Noise
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:09:11.11702+00:00
 -- url     : https://prove2.me/theorems/42e33f29-5621-4ed9-8447-38512adc2888
 -- title:

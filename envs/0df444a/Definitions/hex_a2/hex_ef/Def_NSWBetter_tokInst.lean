@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a2.hex_ef.Def_NSWBetter_tokInst
 -- name    : NSWBetter_tokInst
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:49:23.795436+00:00
 -- url     : https://prove2.me/theorems/a2ef661b-b197-4431-a14c-6aed186b9667
 -- title:

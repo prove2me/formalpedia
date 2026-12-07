@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a9.hex_e0.Thm_DistortedCondExp_lemma_3_3
 -- name    : DistortedCondExp.lemma_3_3
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:59:42.367083+00:00
 -- url     : https://prove2.me/theorems/a9e0dc9f-4f00-400b-a629-fcf1cbdb62aa
 -- title:

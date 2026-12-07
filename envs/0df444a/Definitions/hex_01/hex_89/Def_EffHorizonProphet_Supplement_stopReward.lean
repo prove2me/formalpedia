@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_01.hex_89.Def_EffHorizonProphet_Supplement_stopReward
 -- name    : EffHorizonProphet_Supplement_stopReward
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:55:31.120452+00:00
 -- url     : https://prove2.me/theorems/01899b64-22e4-4043-be4d-d390468cf6de
 -- title:

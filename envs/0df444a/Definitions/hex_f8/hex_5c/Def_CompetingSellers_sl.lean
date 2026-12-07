@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f8.hex_5c.Def_CompetingSellers_sl
 -- name    : CompetingSellers_sl
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:04:13.116433+00:00
 -- url     : https://prove2.me/theorems/f85c531b-82e6-4a10-984e-91a421a1c53b
 -- title:

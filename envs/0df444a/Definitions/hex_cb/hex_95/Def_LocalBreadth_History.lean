@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cb.hex_95.Def_LocalBreadth_History
 -- name    : LocalBreadth_History
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:53:08.683272+00:00
 -- url     : https://prove2.me/theorems/cb95a649-1a8f-45f4-b2a9-003b24771f43
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ed.hex_c0.Def_ArbLindbladLearn_Supplement_OpenProtocol
 -- name    : ArbLindbladLearn_Supplement_OpenProtocol
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:19:01.351354+00:00
 -- url     : https://prove2.me/theorems/edc03196-371b-4511-8ded-22019d20a370
 -- title:

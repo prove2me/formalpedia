@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_26.hex_66.Thm_DesignTest_eq_54_55
 -- name    : DesignTest.eq_54_55
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T04:12:39.138727+00:00
 -- url     : https://prove2.me/theorems/26666287-e318-41ea-97bd-4dff36559294
 -- title:

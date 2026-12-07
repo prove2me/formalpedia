@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_50.hex_c5.Thm_MaxEntSampling_lemma_5
 -- name    : MaxEntSampling.lemma_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:59:32.841376+00:00
 -- url     : https://prove2.me/theorems/50c5a33a-a286-4caa-82e4-49485e332c6a
 -- title:

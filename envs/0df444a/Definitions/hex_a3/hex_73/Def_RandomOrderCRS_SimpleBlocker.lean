@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a3.hex_73.Def_RandomOrderCRS_SimpleBlocker
 -- name    : RandomOrderCRS_SimpleBlocker
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:22:06.247831+00:00
 -- url     : https://prove2.me/theorems/a3732202-f96d-4b6e-a612-91a47e886ee4
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_95.hex_c7.Thm_SaglamGV_sMinus_bounds
 -- name    : SaglamGV.sMinus_bounds
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-12T06:47:43.10959+00:00
 -- url     : https://prove2.me/theorems/95c717d6-819f-4d8c-b970-beb388cc3208
 -- title:

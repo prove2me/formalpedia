@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e9.hex_28.Thm_SeqExpDiffusion_theorem_2_crossing_gain
 -- name    : SeqExpDiffusion.theorem_2_crossing_gain
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:11:01.4993+00:00
 -- url     : https://prove2.me/theorems/e928ac6e-6f5d-4a25-b74a-ec65197f153c
 -- title:

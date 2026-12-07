@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f5.hex_6c.Def_MaxEntSampling_IsKIndex
 -- name    : MaxEntSampling_IsKIndex
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:56:46.77974+00:00
 -- url     : https://prove2.me/theorems/f56c84d2-1ead-4057-89a4-1ac07894eba2
 -- title:

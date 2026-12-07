@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_76.Thm_GlobalTheory_TypeAsm_pair_count_bound_of_siegel_mass
 -- name    : GlobalTheory.TypeAsm.pair_count_bound_of_siegel_mass
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:21:33.654635+00:00
 -- url     : https://prove2.me/theorems/0b764e45-1281-5f01-9bd4-962276527626

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ba.hex_87.Def_DRSub4633_S0path
 -- name    : DRSub4633_S0path
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:05:42.702141+00:00
 -- url     : https://prove2.me/theorems/ba872e32-c524-41b2-9a39-551f3edc42c7
 -- title:

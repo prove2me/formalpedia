@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_44.hex_e8.Thm_MaxMinFracSched_Supplement_theorem_1_4
 -- name    : MaxMinFracSched.Supplement.theorem_1_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T19:26:53.131896+00:00
 -- url     : https://prove2.me/theorems/44e8e728-c788-4208-a2fb-e95e535928e5
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_86.hex_96.Def_PrefixVR_step
 -- name    : PrefixVR_step
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:34:50.752594+00:00
 -- url     : https://prove2.me/theorems/8696a5a6-f998-4c05-8503-2c410c6be509
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_06.hex_26.Thm_FourMsgQMA_corollary_5_15
 -- name    : FourMsgQMA.corollary_5_15
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T08:39:17.148648+00:00
 -- url     : https://prove2.me/theorems/0626c9de-2b39-486c-ada4-0465c5244266
 -- title:

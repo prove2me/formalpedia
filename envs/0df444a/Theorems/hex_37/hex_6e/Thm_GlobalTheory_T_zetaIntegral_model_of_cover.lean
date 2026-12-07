@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_6e.Thm_GlobalTheory_T_zetaIntegral_model_of_cover
 -- name    : GlobalTheory.T.zetaIntegral_model_of_cover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:11:28.908486+00:00
 -- url     : https://prove2.me/theorems/376eee26-5435-51e9-83d4-188ba6f9fd21

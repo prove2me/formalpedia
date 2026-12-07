@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_33.Thm_PositivityTheory_RgBcC_Bridge_atW_mul
 -- name    : PositivityTheory.RgBcC.Bridge.atW_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:39:34.271808+00:00
 -- url     : https://prove2.me/theorems/b633c994-8024-5b29-9143-b984ee9a6c2d

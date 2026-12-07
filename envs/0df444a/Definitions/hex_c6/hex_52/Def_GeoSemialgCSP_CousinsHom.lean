@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c6.hex_52.Def_GeoSemialgCSP_CousinsHom
 -- name    : GeoSemialgCSP_CousinsHom
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:49:13.329956+00:00
 -- url     : https://prove2.me/theorems/c6523133-e4e9-4e51-bf56-22f7cf43515f
 -- title:

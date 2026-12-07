@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_aa.hex_6f.Thm_KallMayerSLP_Multistage_example_3_1
 -- name    : KallMayerSLP.Multistage.example_3_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:20:47.20714+00:00
 -- url     : https://prove2.me/theorems/aa6f1b7d-2d7f-4268-98a0-c2f4d44219a6
 -- title:

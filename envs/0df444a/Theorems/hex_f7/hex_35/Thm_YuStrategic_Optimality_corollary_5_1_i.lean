@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f7.hex_35.Thm_YuStrategic_Optimality_corollary_5_1_i
 -- name    : YuStrategic.Optimality.corollary_5_1_i
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:26:30.042571+00:00
 -- url     : https://prove2.me/theorems/f735e6ca-4ffd-4845-a7bb-61322f259b45
 -- title:

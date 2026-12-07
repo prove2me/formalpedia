@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e5.hex_2e.Def_DRSub4633_Cconst
 -- name    : DRSub4633_Cconst
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:07:23.931992+00:00
 -- url     : https://prove2.me/theorems/e52e3d2c-bd5d-4303-b67f-930f630c6bef
 -- title:

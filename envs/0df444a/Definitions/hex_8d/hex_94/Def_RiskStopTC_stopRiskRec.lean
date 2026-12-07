@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8d.hex_94.Def_RiskStopTC_stopRiskRec
 -- name    : RiskStopTC_stopRiskRec
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:34:28.273339+00:00
 -- url     : https://prove2.me/theorems/8d94a2bc-8703-4786-99a3-4d46a4de8225
 -- title:

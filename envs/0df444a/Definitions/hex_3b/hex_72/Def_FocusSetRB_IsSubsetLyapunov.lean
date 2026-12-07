@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3b.hex_72.Def_FocusSetRB_IsSubsetLyapunov
 -- name    : FocusSetRB_IsSubsetLyapunov
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:18:40.838317+00:00
 -- url     : https://prove2.me/theorems/3b72e995-9227-4e86-a53a-d06cb019c313
 -- title:

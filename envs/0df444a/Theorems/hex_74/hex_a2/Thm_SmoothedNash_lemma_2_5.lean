@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_74.hex_a2.Thm_SmoothedNash_lemma_2_5
 -- name    : SmoothedNash.lemma_2_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:49:56.270196+00:00
 -- url     : https://prove2.me/theorems/74a2b540-0279-4d96-9310-5874db62cb0c
 -- title:

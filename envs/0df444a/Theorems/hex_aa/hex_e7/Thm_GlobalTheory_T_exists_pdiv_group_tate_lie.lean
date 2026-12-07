@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_e7.Thm_GlobalTheory_T_exists_pdiv_group_tate_lie
 -- name    : GlobalTheory.T.exists_pdiv_group_tate_lie
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T06:08:09.807059+00:00
 -- url     : https://prove2.me/theorems/aae740db-f9f7-5468-9ade-b59ec3c4d75f

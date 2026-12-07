@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_01.hex_49.Thm_ConstDepthUnitary_synthesis_equivalence
 -- name    : ConstDepthUnitary.synthesis_equivalence
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:50:11.431295+00:00
 -- url     : https://prove2.me/theorems/0149aace-7408-4aff-be31-f8715f9bbb7b
 -- title:

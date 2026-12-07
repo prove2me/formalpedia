@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ea.hex_39.Def_ShendeQSD_Synthesis_csMat
 -- name    : ShendeQSD_Synthesis_csMat
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:17:33.687761+00:00
 -- url     : https://prove2.me/theorems/ea399c5d-f4e6-4137-8918-c380d4fc5d33
 -- title:

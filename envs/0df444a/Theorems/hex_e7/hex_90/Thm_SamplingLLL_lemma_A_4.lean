@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e7.hex_90.Thm_SamplingLLL_lemma_A_4
 -- name    : SamplingLLL.lemma_A_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T15:58:49.193211+00:00
 -- url     : https://prove2.me/theorems/e790eb10-bffd-46d7-b28f-c8ec5f83ced5
 -- title:

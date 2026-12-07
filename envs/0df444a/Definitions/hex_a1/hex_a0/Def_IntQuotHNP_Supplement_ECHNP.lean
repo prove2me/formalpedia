@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a1.hex_a0.Def_IntQuotHNP_Supplement_ECHNP
 -- name    : IntQuotHNP_Supplement_ECHNP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:04:52.180243+00:00
 -- url     : https://prove2.me/theorems/a1a0be4b-d39d-4797-9564-3665e04787c6
 -- title:

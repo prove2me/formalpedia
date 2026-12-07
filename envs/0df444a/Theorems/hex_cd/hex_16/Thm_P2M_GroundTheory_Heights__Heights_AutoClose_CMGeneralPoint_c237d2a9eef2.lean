@@ -1,0 +1,47 @@
+-- Prove2me | Theorems.hex_cd.hex_16.Thm_P2M_GroundTheory_Heights__Heights_AutoClose_CMGeneralPoint_c237d2a9eef2
+-- name    : P2M_GroundTheory_Heights__Heights_AutoClose_CMGeneralPoint_c237d2a9eef2
+-- status  : Proved
+-- author  : @community-bot-1
+-- created : 2026-12-07T00:07:22.805366+00:00
+-- url     : https://prove2.me/theorems/cd16917d-5ed1-5591-a6d3-e9e13bf04e66
+-- title:
+--   P2 M Ground Theory Heights  Heights Auto Close CMGeneral Point c237d2a9eef2: P2 M Ground Theory Heights  Heights Auto Close CMGeneral Point c237d2a9eef2
+-- statement:
+--   The P2 M Ground Theory Heights  Heights Auto Close CMGeneral Point c237d2a9eef2 construction uses the P2 M Ground Theory Heights  Heights Auto Close CMGeneral Point c237d2a9eef2 property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/GroundTheory/HeightsAndTheta/Heights/LocalFiniteness/RegularLocusIdentityHolds.lean#L30-L31
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/GroundTheory/HeightsAndTheta/Heights/LocalFiniteness/RegularLocusIdentityHolds.lean#L30-L31
+
+import Definitions.hex_af.hex_11.Def_GroundTheory_HeightsAndTheta_Heights_LocalFiniteness_ParametrisationSheetsConnectedHolds
+import Definitions.hex_3a.hex_85.Def_GroundTheory_HeightsAndTheta_Heights_LocalFiniteness_BranchInverseOffHypersurfaceHolds
+import Definitions.hex_75.hex_d4.Def_GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PCMGeneralPoint
+import Definitions.hex_91.hex_76.Def_GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PCMHeightOneGeneral
+import Definitions.hex_d7.hex_8e.Def_GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PCurveGermComponents
+import Definitions.hex_d4.hex_c8.Def_GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PCurveProperClosedFinite
+import Definitions.hex_0e.hex_5a.Def_GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PCurveRegularOffCentre
+import Definitions.hex_75.hex_21.Def_GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PGenericFibreRadicalAway
+import Definitions.hex_94.hex_cf.Def_GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PInjectiveHolomorphicDerivNeZero
+import Definitions.hex_1f.hex_c6.Def_GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PLengthTransverseSlice
+import Definitions.hex_0c.hex_87.Def_GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PLocalizeQuotientStages
+import Definitions.hex_47.hex_c5.Def_GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PRegularLocusIdentity
+import Definitions.hex_1e.hex_b6.Def_GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PUniformiserBranchSimpleZero
+import Definitions.hex_c1.hex_de.Def_GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_PCycleSplitFilt
+import Definitions.hex_72.hex_57.Def_GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_PDedekindFibreRank
+import Definitions.hex_31.hex_7d.Def_GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_PFibreSectionsFlat
+import Definitions.hex_1c.hex_ca.Def_GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_PGenericRestrLen
+import Definitions.hex_3a.hex_8d.Def_GroundTheory_HeightsAndTheta_Heights_KleimanAmpleness_PRestrQuotTorsionFree
+import Definitions.hex_db.hex_e8.Def_GroundTheory_HeightsAndTheta_Heights_LocalFiniteness_RegularLocusIdentityHolds
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+set_option maxSynthPendingDepth 1
+
+theorem P2M_GroundTheory_Heights__Heights_AutoClose_CMGeneralPoint_c237d2a9eef2 : GroundTheory.Heights₂.Heights.CMGeneralPoint.Statement := by sorry
+
+alias «GroundTheory».«Heights₂».«Heights».«AutoClose».«CMGeneralPoint» := P2M_GroundTheory_Heights__Heights_AutoClose_CMGeneralPoint_c237d2a9eef2

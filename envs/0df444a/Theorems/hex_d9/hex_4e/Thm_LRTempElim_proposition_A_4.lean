@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d9.hex_4e.Thm_LRTempElim_proposition_A_4
 -- name    : LRTempElim.proposition_A_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T03:27:09.473572+00:00
 -- url     : https://prove2.me/theorems/d94eb9d0-b7fd-41ef-9794-f4c474536c18
 -- title:

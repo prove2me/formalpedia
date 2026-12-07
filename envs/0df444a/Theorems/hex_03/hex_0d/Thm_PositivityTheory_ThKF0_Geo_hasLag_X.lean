@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_0d.Thm_PositivityTheory_ThKF0_Geo_hasLag_X
 -- name    : PositivityTheory.ThKF0.Geo.hasLag_X
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:36:23.084982+00:00
 -- url     : https://prove2.me/theorems/030d979c-1051-539b-8e45-49f0db5fa5be

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_08.hex_97.Thm_MinVolEllipsoid_eq_8
 -- name    : MinVolEllipsoid.eq_8
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:45:58.59899+00:00
 -- url     : https://prove2.me/theorems/0897cf3b-a538-4128-9861-e95cb30191b1
 -- title:

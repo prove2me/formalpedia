@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_47.hex_f4.Def_DesignTest_Supplement_cliffordSet
 -- name    : DesignTest_Supplement_cliffordSet
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:07:36.246549+00:00
 -- url     : https://prove2.me/theorems/47f454e4-337f-43ac-972e-c7c874fa0e0b
 -- title:

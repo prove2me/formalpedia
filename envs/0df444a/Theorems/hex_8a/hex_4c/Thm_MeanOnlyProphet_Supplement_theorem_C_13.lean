@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8a.hex_4c.Thm_MeanOnlyProphet_Supplement_theorem_C_13
 -- name    : MeanOnlyProphet.Supplement.theorem_C_13
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:30:38.106686+00:00
 -- url     : https://prove2.me/theorems/8a4ce10b-685e-490c-89dd-91f4935a5aca
 -- title:

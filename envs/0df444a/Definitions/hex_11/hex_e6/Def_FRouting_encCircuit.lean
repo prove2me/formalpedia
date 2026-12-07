@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_11.hex_e6.Def_FRouting_encCircuit
 -- name    : FRouting_encCircuit
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:10:55.951144+00:00
 -- url     : https://prove2.me/theorems/11e6e8d4-75a0-4d5f-923c-116af2243c45
 -- title:

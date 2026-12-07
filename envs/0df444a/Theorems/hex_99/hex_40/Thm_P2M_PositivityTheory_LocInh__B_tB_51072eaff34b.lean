@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_40.Thm_P2M_PositivityTheory_LocInh__B_tB_51072eaff34b
 -- name    : P2M_PositivityTheory_LocInh__B_tB_51072eaff34b
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:25:34.245609+00:00
 -- url     : https://prove2.me/theorems/994069a0-09b0-5c1e-9a5c-b01bb80fc6f8

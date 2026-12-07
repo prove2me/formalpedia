@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1a.hex_36.Def_WildeQIT_Wiretap_IsDegraded
 -- name    : WildeQIT_Wiretap_IsDegraded
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T04:27:37.735864+00:00
 -- url     : https://prove2.me/theorems/1a36682c-40c1-423a-beed-7527652dd67b
 -- title:

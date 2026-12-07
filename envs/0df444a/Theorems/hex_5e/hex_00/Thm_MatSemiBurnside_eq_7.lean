@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5e.hex_00.Thm_MatSemiBurnside_eq_7
 -- name    : MatSemiBurnside.eq_7
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:38:00.655178+00:00
 -- url     : https://prove2.me/theorems/5e00b39d-03b8-4c81-9d83-97fafc0a0d65
 -- title:

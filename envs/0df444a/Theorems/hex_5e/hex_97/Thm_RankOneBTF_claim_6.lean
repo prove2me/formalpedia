@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5e.hex_97.Thm_RankOneBTF_claim_6
 -- name    : RankOneBTF.claim_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:25:31.374237+00:00
 -- url     : https://prove2.me/theorems/5e97fb48-33b3-4ff9-a36e-03e23eab9d1b
 -- title:

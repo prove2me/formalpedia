@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_45.hex_4c.Thm_QCollLB_lemma_4_9
 -- name    : QCollLB.lemma_4_9
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:18:07.798946+00:00
 -- url     : https://prove2.me/theorems/454c7a10-059f-4294-a8fe-6f784bf704e4
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6a.hex_ae.Thm_OptimalSignalEnsembles_delta_chi_lower_bound
 -- name    : OptimalSignalEnsembles.delta_chi_lower_bound
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T03:18:41.706104+00:00
 -- url     : https://prove2.me/theorems/6aaee441-d060-4727-85e2-5e2279569daf
 -- title:

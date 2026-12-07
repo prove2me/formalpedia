@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c4.hex_f1.Thm_ExactPatternStream_lemma_5_1
 -- name    : ExactPatternStream.lemma_5_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:05:33.442682+00:00
 -- url     : https://prove2.me/theorems/c4f1c443-b867-4597-a52f-29f66137592f
 -- title:

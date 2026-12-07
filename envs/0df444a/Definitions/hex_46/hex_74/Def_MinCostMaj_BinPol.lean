@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_46.hex_74.Def_MinCostMaj_BinPol
 -- name    : MinCostMaj_BinPol
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T06:14:14.350284+00:00
 -- url     : https://prove2.me/theorems/46744fd1-9ffc-4903-958b-f17dad8c5c4a
 -- title:

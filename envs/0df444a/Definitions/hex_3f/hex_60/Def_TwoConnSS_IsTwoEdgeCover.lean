@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3f.hex_60.Def_TwoConnSS_IsTwoEdgeCover
 -- name    : TwoConnSS_IsTwoEdgeCover
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:45:34.261199+00:00
 -- url     : https://prove2.me/theorems/3f606ccf-6a8b-4935-878e-6d4c7b5667f2
 -- title:

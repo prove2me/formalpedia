@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e7.hex_52.Def_MaskingHardness_pairD
 -- name    : MaskingHardness_pairD
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T02:45:49.920195+00:00
 -- url     : https://prove2.me/theorems/e752a2a0-53a4-4a71-858d-07aae2515745
 -- title:

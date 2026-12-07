@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1e.hex_11.Def_SteinerNav_annularCandidates
 -- name    : SteinerNav_annularCandidates
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:47:35.702414+00:00
 -- url     : https://prove2.me/theorems/1e11a007-279b-40b6-bece-1a543a21c107
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_e8.Thm_GlobalTheory_InertScalarUnit_idem_mul
 -- name    : GlobalTheory.InertScalarUnit.idem_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T20:47:13.546867+00:00
 -- url     : https://prove2.me/theorems/73e82dab-7aa6-51c5-b4b9-6c4864704bc4

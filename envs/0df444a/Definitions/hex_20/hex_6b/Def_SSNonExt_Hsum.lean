@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_20.hex_6b.Def_SSNonExt_Hsum
 -- name    : SSNonExt_Hsum
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T05:58:24.456519+00:00
 -- url     : https://prove2.me/theorems/206b8617-4dac-4f24-bb3f-7787211e8beb
 -- title:

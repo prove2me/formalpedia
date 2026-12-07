@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2f.hex_ac.Thm_GraphonCheeger_Supplement_theorem_6_9
 -- name    : GraphonCheeger.Supplement.theorem_6_9
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:38:26.551418+00:00
 -- url     : https://prove2.me/theorems/2fac1809-6dcb-4538-b406-fc53a422fea4
 -- title:

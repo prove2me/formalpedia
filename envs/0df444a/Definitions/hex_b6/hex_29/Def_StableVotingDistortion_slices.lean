@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b6.hex_29.Def_StableVotingDistortion_slices
 -- name    : StableVotingDistortion_slices
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:01:46.377297+00:00
 -- url     : https://prove2.me/theorems/b6298a70-565c-4447-9113-2b383af87cb6
 -- title:

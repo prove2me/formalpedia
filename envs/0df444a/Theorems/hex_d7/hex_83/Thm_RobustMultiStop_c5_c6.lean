@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d7.hex_83.Thm_RobustMultiStop_c5_c6
 -- name    : RobustMultiStop.c5_c6
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:30:24.135487+00:00
 -- url     : https://prove2.me/theorems/d7839902-05b9-4a95-a5f8-8184917b8312
 -- title:

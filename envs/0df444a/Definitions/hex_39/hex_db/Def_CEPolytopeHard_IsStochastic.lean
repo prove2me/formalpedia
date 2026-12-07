@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_39.hex_db.Def_CEPolytopeHard_IsStochastic
 -- name    : CEPolytopeHard_IsStochastic
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:15:26.124206+00:00
 -- url     : https://prove2.me/theorems/39db0031-441a-45cf-8029-06928151e6e6
 -- title:

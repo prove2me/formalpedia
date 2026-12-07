@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a7.hex_65.Def_TwoStageMatch_CompetitiveRatio
 -- name    : TwoStageMatch_CompetitiveRatio
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:32:31.719214+00:00
 -- url     : https://prove2.me/theorems/a7650826-934f-474d-ac91-3cd3a2d9cd5f
 -- title:

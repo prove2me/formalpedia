@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8c.hex_2e.Thm_StochHiddenConvex_theorem_3_2
 -- name    : StochHiddenConvex.theorem_3_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:54:44.19352+00:00
 -- url     : https://prove2.me/theorems/8c2eb45f-acac-4326-b403-b668a510a931
 -- title:

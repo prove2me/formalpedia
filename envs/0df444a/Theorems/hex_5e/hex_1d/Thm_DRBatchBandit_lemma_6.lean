@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5e.hex_1d.Thm_DRBatchBandit_lemma_6
 -- name    : DRBatchBandit.lemma_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:23:54.11586+00:00
 -- url     : https://prove2.me/theorems/5e1dace4-c472-487e-a8ce-5b56afe597f7
 -- title:

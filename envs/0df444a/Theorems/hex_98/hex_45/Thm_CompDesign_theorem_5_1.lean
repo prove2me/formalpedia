@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_98.hex_45.Thm_CompDesign_theorem_5_1
 -- name    : CompDesign.theorem_5_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T05:56:37.813729+00:00
 -- url     : https://prove2.me/theorems/98456909-bc7c-4083-8f52-7fd5f64675f4
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e5.hex_9f.Thm_WildeQIT_Wiretap_privInfo_degraded
 -- name    : WildeQIT.Wiretap.privInfo_degraded
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T04:28:55.598321+00:00
 -- url     : https://prove2.me/theorems/e59f0ef6-64e6-46bc-8bda-7df824d9ccbd
 -- title:

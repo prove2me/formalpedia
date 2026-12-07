@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5c.hex_29.Def_RefWPHP_sigma
 -- name    : RefWPHP_sigma
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:03:25.971299+00:00
 -- url     : https://prove2.me/theorems/5c295a38-d574-4dd2-bd0c-54d1aca6e716
 -- title:

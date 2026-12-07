@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_86.Thm_GlobalTheory_UnipMass_Unitary_bar_add
 -- name    : GlobalTheory.UnipMass.Unitary.bar_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:19:41.931651+00:00
 -- url     : https://prove2.me/theorems/7886b5a9-5414-511d-ae90-6a2fc8f49c55

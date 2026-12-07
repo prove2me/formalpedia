@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_12.hex_26.Thm_HighVarianceRM_lemma_B1
 -- name    : HighVarianceRM.lemma_B1
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:13:01.339564+00:00
 -- url     : https://prove2.me/theorems/1226abe6-eef8-4b18-bd69-70a995ecc1b9
 -- title:

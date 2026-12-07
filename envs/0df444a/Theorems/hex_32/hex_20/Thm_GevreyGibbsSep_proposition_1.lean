@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_32.hex_20.Thm_GevreyGibbsSep_proposition_1
 -- name    : GevreyGibbsSep.proposition_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T16:41:06.456702+00:00
 -- url     : https://prove2.me/theorems/3220cc7b-a017-4186-8fcd-f10ea02e5c83
 -- title:

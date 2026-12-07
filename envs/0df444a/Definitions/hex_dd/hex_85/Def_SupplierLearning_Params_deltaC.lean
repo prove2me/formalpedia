@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_dd.hex_85.Def_SupplierLearning_Params_deltaC
 -- name    : SupplierLearning_Params_deltaC
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:43:38.145532+00:00
 -- url     : https://prove2.me/theorems/dd85ace5-0e6a-4bd9-bfd5-0378688f285e
 -- title:

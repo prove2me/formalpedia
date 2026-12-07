@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_49.hex_93.Def_AbelianCayleyHDX_Dhat
 -- name    : AbelianCayleyHDX_Dhat
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T22:34:49.460897+00:00
 -- url     : https://prove2.me/theorems/49933e65-1bd3-49aa-88c6-93d05f725d3b
 -- title:

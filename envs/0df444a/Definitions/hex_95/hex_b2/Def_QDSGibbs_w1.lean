@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_95.hex_b2.Def_QDSGibbs_w1
 -- name    : QDSGibbs_w1
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:34:20.639234+00:00
 -- url     : https://prove2.me/theorems/95b21540-e18f-4478-8d0d-878d11a21363
 -- title:

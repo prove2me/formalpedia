@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a3.hex_1e.Def_FeedbackSwitching_steeringGain
 -- name    : FeedbackSwitching_steeringGain
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:40:29.284957+00:00
 -- url     : https://prove2.me/theorems/a31e0a70-9938-429c-a6d9-84b1b69747d8
 -- title:

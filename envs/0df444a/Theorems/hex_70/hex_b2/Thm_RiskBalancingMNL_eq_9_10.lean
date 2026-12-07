@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_70.hex_b2.Thm_RiskBalancingMNL_eq_9_10
 -- name    : RiskBalancingMNL.eq_9_10
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T12:44:17.818133+00:00
 -- url     : https://prove2.me/theorems/70b2ae3e-d9d2-4a79-93bc-4fd75d29ce6e
 -- title:

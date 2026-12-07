@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_89.Thm_GlobalTheory_BSP_ResTilt_sub_teich_dvd
 -- name    : GlobalTheory.BSP.ResTilt.sub_teich_dvd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:20:52.271435+00:00
 -- url     : https://prove2.me/theorems/ce896e65-adfa-5f40-97ec-b17e4327dafa

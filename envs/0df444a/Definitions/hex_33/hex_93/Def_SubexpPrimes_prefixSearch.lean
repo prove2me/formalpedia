@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_33.hex_93.Def_SubexpPrimes_prefixSearch
 -- name    : SubexpPrimes_prefixSearch
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:57:30.75552+00:00
 -- url     : https://prove2.me/theorems/33936b0e-3aa8-41ce-aef9-f8e5b3a92512
 -- title:

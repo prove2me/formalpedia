@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c1.hex_1d.Thm_GraphonLabelGame_theorem_6_1
 -- name    : GraphonLabelGame.theorem_6_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:22:38.151993+00:00
 -- url     : https://prove2.me/theorems/c11d7045-2255-42f9-ba9b-d2350f7f2d36
 -- title:

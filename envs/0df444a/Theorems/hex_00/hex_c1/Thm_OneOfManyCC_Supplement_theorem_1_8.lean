@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_00.hex_c1.Thm_OneOfManyCC_Supplement_theorem_1_8
 -- name    : OneOfManyCC.Supplement.theorem_1_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:24:02.564944+00:00
 -- url     : https://prove2.me/theorems/00c1f9a8-917f-433d-8c02-573777542fe6
 -- title:

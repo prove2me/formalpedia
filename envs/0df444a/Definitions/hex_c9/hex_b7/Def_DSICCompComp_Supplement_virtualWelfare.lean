@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c9.hex_b7.Def_DSICCompComp_Supplement_virtualWelfare
 -- name    : DSICCompComp_Supplement_virtualWelfare
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T14:29:33.747188+00:00
 -- url     : https://prove2.me/theorems/c9b7d884-eae1-4da6-812c-bc7fe0ef1e7d
 -- title:

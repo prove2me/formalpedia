@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_d6.Thm_GlobalTheory_CompInjInt_ringEquiv_algebraMap
 -- name    : GlobalTheory.CompInjInt.ringEquiv_algebraMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:22:02.183209+00:00
 -- url     : https://prove2.me/theorems/abd68a31-3c46-5104-a76d-feef039ebc38

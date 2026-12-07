@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_54.Thm_GlobalTheory_SchADecomp_ind_eq_finprod
 -- name    : GlobalTheory.SchADecomp.ind_eq_finprod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:59:28.322828+00:00
 -- url     : https://prove2.me/theorems/16540cc6-4674-5e7e-8aff-a46306220492

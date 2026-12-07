@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5c.hex_af.Def_DSICCompComp_Supplement_interimIntegrand
 -- name    : DSICCompComp_Supplement_interimIntegrand
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T14:19:05.688189+00:00
 -- url     : https://prove2.me/theorems/5caf9135-442b-4bfe-bd73-3c4e8c3f6732
 -- title:

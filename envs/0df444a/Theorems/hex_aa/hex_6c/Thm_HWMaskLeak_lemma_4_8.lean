@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_aa.hex_6c.Thm_HWMaskLeak_lemma_4_8
 -- name    : HWMaskLeak.lemma_4_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:33:27.527604+00:00
 -- url     : https://prove2.me/theorems/aa6c957a-1742-4c80-b1d5-222b401eb60d
 -- title:

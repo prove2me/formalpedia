@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_dc.hex_91.Def_ParetoNCSched_Supplement_rtStep
 -- name    : ParetoNCSched_Supplement_rtStep
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:39:03.819349+00:00
 -- url     : https://prove2.me/theorems/dc9151bc-088c-4d94-929f-c2dec155e08b
 -- title:

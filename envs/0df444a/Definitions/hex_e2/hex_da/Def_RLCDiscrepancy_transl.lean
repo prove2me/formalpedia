@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e2.hex_da.Def_RLCDiscrepancy_transl
 -- name    : RLCDiscrepancy_transl
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:52:14.002371+00:00
 -- url     : https://prove2.me/theorems/e2dae729-c49d-4582-a96e-34bf01974503
 -- title:

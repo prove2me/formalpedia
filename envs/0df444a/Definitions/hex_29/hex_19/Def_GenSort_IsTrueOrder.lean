@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_29.hex_19.Def_GenSort_IsTrueOrder
 -- name    : GenSort_IsTrueOrder
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:27:33.641134+00:00
 -- url     : https://prove2.me/theorems/2919033e-94f0-48f8-8a1f-41a40aa4e5da
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d4.hex_bd.Def_SkewMatching_SkewGraph_charge
 -- name    : SkewMatching_SkewGraph_charge
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:10:31.252204+00:00
 -- url     : https://prove2.me/theorems/d4bd7aa1-dadd-4af7-a518-7201edf56257
 -- title:

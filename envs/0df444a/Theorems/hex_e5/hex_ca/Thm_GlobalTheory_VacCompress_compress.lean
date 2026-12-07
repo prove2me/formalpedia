@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_ca.Thm_GlobalTheory_VacCompress_compress
 -- name    : GlobalTheory.VacCompress.compress
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T20:46:53.830655+00:00
 -- url     : https://prove2.me/theorems/e5ca51c6-f363-5bae-bd17-611d6459feea

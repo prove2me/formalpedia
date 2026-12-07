@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_91.hex_bf.Thm_EffRobustLearn_lemma_3_11
 -- name    : EffRobustLearn.lemma_3_11
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:35:25.215963+00:00
 -- url     : https://prove2.me/theorems/91bfec66-1f3f-4448-a33e-5a2ce8823e0a
 -- title:

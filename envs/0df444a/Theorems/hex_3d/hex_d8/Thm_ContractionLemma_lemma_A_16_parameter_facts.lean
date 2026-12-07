@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3d.hex_d8.Thm_ContractionLemma_lemma_A_16_parameter_facts
 -- name    : ContractionLemma.lemma_A_16_parameter_facts
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:57:14.624563+00:00
 -- url     : https://prove2.me/theorems/3dd8002c-6e44-4c86-894f-cd65ab8a9eb1
 -- title:

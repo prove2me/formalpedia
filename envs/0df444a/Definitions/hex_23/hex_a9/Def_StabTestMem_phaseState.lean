@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_23.hex_a9.Def_StabTestMem_phaseState
 -- name    : StabTestMem_phaseState
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:09:34.358239+00:00
 -- url     : https://prove2.me/theorems/23a996fc-ad28-4275-a91d-c19f4c233bfe
 -- title:

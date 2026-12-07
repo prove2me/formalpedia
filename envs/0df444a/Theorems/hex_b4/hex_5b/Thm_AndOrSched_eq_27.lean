@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b4.hex_5b.Thm_AndOrSched_eq_27
 -- name    : AndOrSched.eq_27
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:31:37.12508+00:00
 -- url     : https://prove2.me/theorems/b45bbe25-29a1-447c-b952-6255f8ddab7f
 -- title:

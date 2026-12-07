@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0f.hex_42.Def_ResistantSets_R5
 -- name    : ResistantSets_R5
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:27:08.69267+00:00
 -- url     : https://prove2.me/theorems/0f429fc1-ec34-4371-858d-e49fd588ebe0
 -- title:

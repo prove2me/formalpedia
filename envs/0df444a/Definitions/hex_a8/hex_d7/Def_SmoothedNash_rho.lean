@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a8.hex_d7.Def_SmoothedNash_rho
 -- name    : SmoothedNash_rho
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:46:43.314424+00:00
 -- url     : https://prove2.me/theorems/a8d7fd36-5d61-4f41-853f-76e7de9f451a
 -- title:

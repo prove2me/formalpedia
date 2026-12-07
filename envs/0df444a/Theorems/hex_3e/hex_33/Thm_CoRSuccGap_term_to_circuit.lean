@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3e.hex_33.Thm_CoRSuccGap_term_to_circuit
 -- name    : CoRSuccGap.term_to_circuit
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T21:48:25.769224+00:00
 -- url     : https://prove2.me/theorems/3e337799-995a-4b33-aec9-a20e7791794c
 -- title:

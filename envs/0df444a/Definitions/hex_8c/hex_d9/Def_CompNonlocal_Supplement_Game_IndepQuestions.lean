@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8c.hex_d9.Def_CompNonlocal_Supplement_Game_IndepQuestions
 -- name    : CompNonlocal_Supplement_Game_IndepQuestions
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:10:01.190083+00:00
 -- url     : https://prove2.me/theorems/8cd9b41e-7468-454b-be74-6a1ec680d8f8
 -- title:

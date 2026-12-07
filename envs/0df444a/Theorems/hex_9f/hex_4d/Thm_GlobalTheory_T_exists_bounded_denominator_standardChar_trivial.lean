@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_4d.Thm_GlobalTheory_T_exists_bounded_denominator_standardChar_trivial
 -- name    : GlobalTheory.T.exists_bounded_denominator_standardChar_trivial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T07:15:49.684931+00:00
 -- url     : https://prove2.me/theorems/9f4db2cf-0bf4-547b-94c5-ba83b4d69e24

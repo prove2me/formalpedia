@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_b6.Thm_GlobalTheory_HoweLocal_exists_isLocCo
 -- name    : GlobalTheory.HoweLocal.exists_isLocCo
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:37:32.348856+00:00
 -- url     : https://prove2.me/theorems/25b64e5a-dba1-52a3-98b8-24d4502b1594

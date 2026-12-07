@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_bc.Thm_GlobalTheory_ThK_LeviPartCpt_Acts_of_unip
 -- name    : GlobalTheory.ThK.LeviPartCpt.Acts.of_unip
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:39:19.192398+00:00
 -- url     : https://prove2.me/theorems/9abc4958-1c99-5c2a-9c46-3cbe86c6285b

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_51.hex_1c.Thm_LowAccLTC_lemma_2_19_hdx_code_distance
 -- name    : LowAccLTC.lemma_2_19_hdx_code_distance
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:38:24.795021+00:00
 -- url     : https://prove2.me/theorems/511cec72-42b5-438c-9322-7935d7e6cd64
 -- title:

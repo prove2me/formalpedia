@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_13.hex_68.Def_SparseHistComm_condProb
 -- name    : SparseHistComm_condProb
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:38:09.769003+00:00
 -- url     : https://prove2.me/theorems/13681d18-b564-4ed5-acb1-2ec00ac2467d
 -- title:

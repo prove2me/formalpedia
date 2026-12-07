@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_7a.Thm_GlobalTheory_Hk3_CorrInert_half
 -- name    : GlobalTheory.Hk3.CorrInert.half
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T06:25:25.562486+00:00
 -- url     : https://prove2.me/theorems/567a6433-b3c7-54ae-80f8-c7a67d034b70

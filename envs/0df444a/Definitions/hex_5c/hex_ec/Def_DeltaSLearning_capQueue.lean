@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5c.hex_ec.Def_DeltaSLearning_capQueue
 -- name    : DeltaSLearning_capQueue
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:05:49.213014+00:00
 -- url     : https://prove2.me/theorems/5cec9343-1d0c-40ad-8ff1-fd6a7b3e709c
 -- title:

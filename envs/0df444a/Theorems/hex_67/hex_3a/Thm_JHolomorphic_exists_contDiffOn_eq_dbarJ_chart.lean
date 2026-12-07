@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_3a.Thm_JHolomorphic_exists_contDiffOn_eq_dbarJ_chart
 -- name    : JHolomorphic.exists_contDiffOn_eq_dbarJ_chart
--- status  : Open
+-- status  : Proved
 -- author  : @Mazecto
 -- created : 2026-12-05T23:50:09.029487+00:00
 -- url     : https://prove2.me/theorems/673a526a-7444-5920-822a-705c1493ebfa

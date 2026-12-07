@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cb.hex_82.Def_SetMultCost_alphaTildeDigits
 -- name    : SetMultCost_alphaTildeDigits
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T15:53:46.774195+00:00
 -- url     : https://prove2.me/theorems/cb8218b5-2f2c-4f27-985c-dd2c554512a3
 -- title:

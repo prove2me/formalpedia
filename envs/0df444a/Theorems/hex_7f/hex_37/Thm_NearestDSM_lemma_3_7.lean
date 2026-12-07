@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7f.hex_37.Thm_NearestDSM_lemma_3_7
 -- name    : NearestDSM.lemma_3_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:21:00.311858+00:00
 -- url     : https://prove2.me/theorems/7f37804b-8307-46a2-a511-4da05643555a
 -- title:

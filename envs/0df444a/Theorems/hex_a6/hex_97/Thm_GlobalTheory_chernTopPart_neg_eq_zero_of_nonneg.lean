@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_97.Thm_GlobalTheory_chernTopPart_neg_eq_zero_of_nonneg
 -- name    : GlobalTheory.chernTopPart_neg_eq_zero_of_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T19:13:36.1825+00:00
 -- url     : https://prove2.me/theorems/a69739ba-ed09-50a0-bdf7-cc073ed71591

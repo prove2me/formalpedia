@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_f3.Thm_GlobalTheory_SchrLocModel_schr_mem_span
 -- name    : GlobalTheory.SchrLocModel.schr_mem_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:57:10.731647+00:00
 -- url     : https://prove2.me/theorems/c9f3a97e-cd56-5e3a-959a-6323a485ea65

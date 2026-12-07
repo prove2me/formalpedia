@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e0.hex_eb.Thm_CombOpt_MatroidIntersectionPolytope_theorem_6_29
 -- name    : CombOpt.MatroidIntersectionPolytope.theorem_6_29
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:41:52.977127+00:00
 -- url     : https://prove2.me/theorems/e0eb3727-6891-4304-b9dd-5098bd855cfe
 -- title:

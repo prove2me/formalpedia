@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_ba.Thm_GlobalTheory_LeviK_incM_mul
 -- name    : GlobalTheory.LeviK.incM_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:43:06.486019+00:00
 -- url     : https://prove2.me/theorems/bfba796d-302d-56cf-b55a-bb236d1dfb4e

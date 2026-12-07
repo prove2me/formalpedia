@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_a7.Thm_P2M_PositivityTheory_LocInh_inv__CD__B_af5b41fcc30c
 -- name    : P2M_PositivityTheory_LocInh_inv__CD__B_af5b41fcc30c
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:36:40.834828+00:00
 -- url     : https://prove2.me/theorems/4ba78df7-5b8a-59f7-ad8c-771f1e50bff3

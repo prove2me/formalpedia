@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_42.hex_47.Def_TwoWayCVQKD_twoWayBackward
 -- name    : TwoWayCVQKD_twoWayBackward
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:45:51.466826+00:00
 -- url     : https://prove2.me/theorems/42474f9c-71d2-46b0-9375-efad5585f204
 -- title:

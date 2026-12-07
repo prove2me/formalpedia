@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_73.hex_7d.Def_MaxWeightInstab_step
 -- name    : MaxWeightInstab_step
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:14:17.369735+00:00
 -- url     : https://prove2.me/theorems/737d8f49-ed3d-45db-8b05-2c80603b540a
 -- title:

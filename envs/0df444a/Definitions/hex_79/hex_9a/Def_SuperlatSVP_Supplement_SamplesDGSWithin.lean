@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_79.hex_9a.Def_SuperlatSVP_Supplement_SamplesDGSWithin
 -- name    : SuperlatSVP_Supplement_SamplesDGSWithin
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:35:56.589573+00:00
 -- url     : https://prove2.me/theorems/799a1c13-8b9c-4797-a85c-8f40795a340d
 -- title:

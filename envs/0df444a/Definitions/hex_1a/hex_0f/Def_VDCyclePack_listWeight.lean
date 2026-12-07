@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1a.hex_0f.Def_VDCyclePack_listWeight
 -- name    : VDCyclePack_listWeight
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T13:10:26.692304+00:00
 -- url     : https://prove2.me/theorems/1a0fefc6-dcae-4b9b-a286-d7f81b041d3f
 -- title:

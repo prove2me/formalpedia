@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_aa.hex_c1.Def_AffDisp4n_IsAffineDisperser
 -- name    : AffDisp4n_IsAffineDisperser
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:55:30.077002+00:00
 -- url     : https://prove2.me/theorems/aac1a183-257d-415e-a865-fc78c901803e
 -- title:

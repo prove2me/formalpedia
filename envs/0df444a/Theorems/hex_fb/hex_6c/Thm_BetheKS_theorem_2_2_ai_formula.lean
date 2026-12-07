@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fb.hex_6c.Thm_BetheKS_theorem_2_2_ai_formula
 -- name    : BetheKS.theorem_2_2_ai_formula
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:37:32.77278+00:00
 -- url     : https://prove2.me/theorems/fb6c98c2-c0b4-4801-b4c9-43723fdd0d9d
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e5.hex_14.Thm_RSCapacity_Supplement_theorem_1_2
 -- name    : RSCapacity.Supplement.theorem_1_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:28:00.706133+00:00
 -- url     : https://prove2.me/theorems/e5146121-fb2c-4ee2-9576-bcf361df6d73
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_07.hex_7e.Thm_LightTailBandit_ucb_regret_on_good_event
 -- name    : LightTailBandit.ucb_regret_on_good_event
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:25:47.295003+00:00
 -- url     : https://prove2.me/theorems/077e4679-61e1-4a2e-b934-2e92cf3d6dca
 -- title:

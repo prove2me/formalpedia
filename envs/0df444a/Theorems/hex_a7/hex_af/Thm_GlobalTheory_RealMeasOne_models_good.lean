@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_af.Thm_GlobalTheory_RealMeasOne_models_good
 -- name    : GlobalTheory.RealMeasOne.models_good
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:14:14.474814+00:00
 -- url     : https://prove2.me/theorems/a7af2ce2-16a7-5955-97e2-f33a2201891b

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cc.hex_1d.Def_OnlineShadow_LogRate_numberOp
 -- name    : OnlineShadow_LogRate_numberOp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T04:06:01.953411+00:00
 -- url     : https://prove2.me/theorems/cc1dd97b-ed82-419a-ad57-f6a5b983d84e
 -- title:

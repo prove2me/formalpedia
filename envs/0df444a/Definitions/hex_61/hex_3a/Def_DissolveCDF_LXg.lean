@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_61.hex_3a.Def_DissolveCDF_LXg
 -- name    : DissolveCDF_LXg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:33:18.247811+00:00
 -- url     : https://prove2.me/theorems/613addf1-05a1-429a-9fa5-67a68c6b86a3
 -- title:

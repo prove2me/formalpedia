@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_96.Thm_GlobalTheory_AutQuot_f_locPol
 -- name    : GlobalTheory.AutQuot.f_locPol
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T20:16:45.76201+00:00
 -- url     : https://prove2.me/theorems/5d960cb8-c37c-5a8c-94f1-a20c67c4ef7a

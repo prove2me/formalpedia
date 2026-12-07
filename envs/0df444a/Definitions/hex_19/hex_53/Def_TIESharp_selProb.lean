@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_19.hex_53.Def_TIESharp_selProb
 -- name    : TIESharp_selProb
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:35:58.070043+00:00
 -- url     : https://prove2.me/theorems/19531790-c107-491c-baa3-f2ec727d69db
 -- title:

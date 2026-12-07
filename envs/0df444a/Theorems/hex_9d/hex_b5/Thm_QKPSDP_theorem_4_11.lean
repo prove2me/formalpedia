@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9d.hex_b5.Thm_QKPSDP_theorem_4_11
 -- name    : QKPSDP.theorem_4_11
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:52:24.805997+00:00
 -- url     : https://prove2.me/theorems/9db5971f-f6e4-4acc-99b7-1ce9a42874ac
 -- title:

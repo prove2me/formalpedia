@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_49.hex_ef.Def_DecDepSO_IsBiasedProxSGDRun
 -- name    : DecDepSO_IsBiasedProxSGDRun
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:15:59.345884+00:00
 -- url     : https://prove2.me/theorems/49eff250-3b26-4315-bd48-11470d0932c6
 -- title:

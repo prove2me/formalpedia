@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c3.hex_79.Def_DworczakDACC_roundEnd
 -- name    : DworczakDACC_roundEnd
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:54:50.795797+00:00
 -- url     : https://prove2.me/theorems/c379f670-03b2-4e04-a92d-a942238f68e8
 -- title:

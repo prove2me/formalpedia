@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_46.Thm_PositivityTheory_AdelicQuotientData_TorusPowerExponential_countable_pl
 -- name    : PositivityTheory.AdelicQuotientData.TorusPowerExponential.countable_pl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:30:27.560508+00:00
 -- url     : https://prove2.me/theorems/2b46aca0-2ca0-5240-9f4a-a4c84f372fa2

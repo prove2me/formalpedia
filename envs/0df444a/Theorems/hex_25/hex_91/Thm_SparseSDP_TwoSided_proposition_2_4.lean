@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_25.hex_91.Thm_SparseSDP_TwoSided_proposition_2_4
 -- name    : SparseSDP.TwoSided.proposition_2_4
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:55:22.22681+00:00
 -- url     : https://prove2.me/theorems/259117fe-362e-4b03-94dc-b3806f4a525e
 -- title:

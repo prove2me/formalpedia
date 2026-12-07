@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1d.hex_f3.Def_ShorAdditivityEquiv_tensorState
 -- name    : ShorAdditivityEquiv_tensorState
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:28:06.769877+00:00
 -- url     : https://prove2.me/theorems/1df3aa07-f6c6-467c-afde-0af198280a3c
 -- title:

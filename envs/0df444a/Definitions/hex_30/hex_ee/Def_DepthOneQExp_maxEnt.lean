@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_30.hex_ee.Def_DepthOneQExp_maxEnt
 -- name    : DepthOneQExp_maxEnt
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T02:44:24.53268+00:00
 -- url     : https://prove2.me/theorems/30eec0c9-ab70-4150-ad26-8c5a34d5c6e9
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b7.hex_fb.Def_FractionalSpectralGP_multU
 -- name    : FractionalSpectralGP_multU
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:22:53.861813+00:00
 -- url     : https://prove2.me/theorems/b7fb20f6-7694-430e-97d9-1b9b3394e980
 -- title:

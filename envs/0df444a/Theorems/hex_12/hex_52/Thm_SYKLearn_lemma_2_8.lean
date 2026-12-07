@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_12.hex_52.Thm_SYKLearn_lemma_2_8
 -- name    : SYKLearn.lemma_2_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:15:35.391516+00:00
 -- url     : https://prove2.me/theorems/12525b8d-fc5f-4bca-b1a5-eb24fb622831
 -- title:

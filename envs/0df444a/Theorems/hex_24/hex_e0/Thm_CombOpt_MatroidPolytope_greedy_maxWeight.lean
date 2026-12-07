@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_24.hex_e0.Thm_CombOpt_MatroidPolytope_greedy_maxWeight
 -- name    : CombOpt.MatroidPolytope.greedy_maxWeight
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:08:49.539979+00:00
 -- url     : https://prove2.me/theorems/24e09a53-902a-4dab-a241-e7b674cb18a3
 -- title:

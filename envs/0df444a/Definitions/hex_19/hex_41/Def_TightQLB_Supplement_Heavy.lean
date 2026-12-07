@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_19.hex_41.Def_TightQLB_Supplement_Heavy
 -- name    : TightQLB_Supplement_Heavy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:22:52.87663+00:00
 -- url     : https://prove2.me/theorems/19417adf-dd80-4456-bb8e-f10a0a4a6d00
 -- title:

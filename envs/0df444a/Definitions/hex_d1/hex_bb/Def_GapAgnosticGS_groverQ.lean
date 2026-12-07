@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d1.hex_bb.Def_GapAgnosticGS_groverQ
 -- name    : GapAgnosticGS_groverQ
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:30:39.497425+00:00
 -- url     : https://prove2.me/theorems/d1bb6b34-a89e-4377-b5a5-aef37c369355
 -- title:

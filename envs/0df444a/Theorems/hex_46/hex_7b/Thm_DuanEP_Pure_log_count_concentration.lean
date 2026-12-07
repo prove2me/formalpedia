@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_46.hex_7b.Thm_DuanEP_Pure_log_count_concentration
 -- name    : DuanEP.Pure.log_count_concentration
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:21:34.825821+00:00
 -- url     : https://prove2.me/theorems/467b81f9-f2f5-424b-971c-adfe81dcca06
 -- title:

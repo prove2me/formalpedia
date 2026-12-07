@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_fb.Thm_UpperTheory_V_Lit_JL_tw
 -- name    : UpperTheory.V.Lit.JL.tw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:42:45.429579+00:00
 -- url     : https://prove2.me/theorems/b7fbf0e0-ad8f-5f0f-bebb-e70932cd9884

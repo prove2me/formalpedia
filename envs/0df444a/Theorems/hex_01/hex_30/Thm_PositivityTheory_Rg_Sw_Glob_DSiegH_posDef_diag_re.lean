@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_30.Thm_PositivityTheory_Rg_Sw_Glob_DSiegH_posDef_diag_re
 -- name    : PositivityTheory.Rg.Sw.Glob.DSiegH.posDef_diag_re
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:33:26.076391+00:00
 -- url     : https://prove2.me/theorems/01305ac8-a9cb-58d6-9aa9-feb0f3c1a088

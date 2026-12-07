@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_34.Thm_ABHS2004V2_theorem_4_9
 -- name    : ABHS2004V2.theorem_4_9
--- status  : Open
+-- status  : Disproved
 -- author  : @kmehltretter82
 -- created : 2026-11-21T05:22:13.872769+00:00
 -- url     : https://prove2.me/theorems/3a340cb9-04f7-4004-b50b-1d7c56e21139

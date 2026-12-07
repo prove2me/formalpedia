@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6b.hex_e4.Thm_MethodFulfillment_cdf_dominance
 -- name    : MethodFulfillment.cdf_dominance
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:15:03.069918+00:00
 -- url     : https://prove2.me/theorems/6be420e3-6ff6-4cec-8a11-950be4caca60
 -- title:

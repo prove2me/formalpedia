@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d9.hex_f0.Def_CloudCostOpt_State
 -- name    : CloudCostOpt_State
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T12:01:11.495898+00:00
 -- url     : https://prove2.me/theorems/d9f03d45-c9a4-4106-95ce-089d95f79e49
 -- title:

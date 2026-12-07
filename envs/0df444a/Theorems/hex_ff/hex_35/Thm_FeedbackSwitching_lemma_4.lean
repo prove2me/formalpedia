@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ff.hex_35.Thm_FeedbackSwitching_lemma_4
 -- name    : FeedbackSwitching.lemma_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:40:41.731966+00:00
 -- url     : https://prove2.me/theorems/ff359ab4-78f9-4b24-a8c2-0177e3e9534b
 -- title:

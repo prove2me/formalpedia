@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_a9.Thm_GlobalTheory_ThK_IsoPhase_inclR_form
 -- name    : GlobalTheory.ThK.IsoPhase.inclR_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T23:08:45.403773+00:00
 -- url     : https://prove2.me/theorems/c1a9d767-393e-5972-8bb0-ab82b84691fe

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ed.hex_4c.Thm_AbelianCayleyHDX_section_2_4_relation_complex
 -- name    : AbelianCayleyHDX.section_2_4_relation_complex
 -- status  : Disproved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T22:35:43.2875+00:00
 -- url     : https://prove2.me/theorems/ed4c0bce-7502-479a-8ceb-3844dce4f034
 -- title:

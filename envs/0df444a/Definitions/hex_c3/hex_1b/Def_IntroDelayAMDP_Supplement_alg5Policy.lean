@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c3.hex_1b.Def_IntroDelayAMDP_Supplement_alg5Policy
 -- name    : IntroDelayAMDP_Supplement_alg5Policy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:52:43.696192+00:00
 -- url     : https://prove2.me/theorems/c31b8b37-7913-46f3-91d2-b063fb3f7cf2
 -- title:

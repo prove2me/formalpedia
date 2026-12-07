@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_dd.hex_ea.Def_TRSHolderKL_fstar
 -- name    : TRSHolderKL_fstar
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:50:59.932472+00:00
 -- url     : https://prove2.me/theorems/ddeab13d-3747-4fe6-a748-62dff94dafd8
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_49.hex_9e.Def_NadlerCLS_PNInstance
 -- name    : NadlerCLS_PNInstance
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T21:56:50.217709+00:00
 -- url     : https://prove2.me/theorems/499e9e7e-284f-4b64-9395-bf4c36dda4d5
 -- title:

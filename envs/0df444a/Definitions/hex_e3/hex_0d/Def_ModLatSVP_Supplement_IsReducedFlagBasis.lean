@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e3.hex_0d.Def_ModLatSVP_Supplement_IsReducedFlagBasis
 -- name    : ModLatSVP_Supplement_IsReducedFlagBasis
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:18:59.544324+00:00
 -- url     : https://prove2.me/theorems/e30dfc31-1e1c-4dea-849d-c3cfe2a05f04
 -- title:

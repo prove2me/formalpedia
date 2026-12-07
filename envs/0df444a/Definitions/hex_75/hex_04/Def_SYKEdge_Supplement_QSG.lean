@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_75.hex_04.Def_SYKEdge_Supplement_QSG
 -- name    : SYKEdge_Supplement_QSG
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:21:52.122139+00:00
 -- url     : https://prove2.me/theorems/750464d1-c085-424e-9890-264ea61f5d69
 -- title:

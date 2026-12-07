@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_ba.Thm_GlobalTheory_CoverSec_wtRed
 -- name    : GlobalTheory.CoverSec.wtRed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:05:10.78664+00:00
 -- url     : https://prove2.me/theorems/6fba1a2b-a273-5822-816e-c6fa89698c3c

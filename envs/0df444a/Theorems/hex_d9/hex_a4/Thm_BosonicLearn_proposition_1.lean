@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d9.hex_a4.Thm_BosonicLearn_proposition_1
 -- name    : BosonicLearn.proposition_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:40:45.014734+00:00
 -- url     : https://prove2.me/theorems/d9a4ce13-f895-4d72-aaee-13a8c583c089
 -- title:

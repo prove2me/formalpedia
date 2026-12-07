@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_04.hex_ce.Def_RepairSched_Model_kappa
 -- name    : RepairSched_Model_kappa
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:47:41.262668+00:00
 -- url     : https://prove2.me/theorems/04cef08f-fc25-4e1d-ac19-3f4cde3103f0
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e9.hex_68.Def_MemQueryFeas_IsValidNonAdaptive
 -- name    : MemQueryFeas_IsValidNonAdaptive
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:34:41.54917+00:00
 -- url     : https://prove2.me/theorems/e968341b-9898-4a43-8229-2fb58a9aff48
 -- title:

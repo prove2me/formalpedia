@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_72.Thm_GlobalTheory_RatMoveIop_iop_move
 -- name    : GlobalTheory.RatMoveIop.iop_move
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:54:58.169909+00:00
 -- url     : https://prove2.me/theorems/67722301-91d7-576c-ba2e-f317297be821

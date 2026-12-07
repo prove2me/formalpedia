@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b1.hex_45.Def_OptGaussTomo_purifiedDist
 -- name    : OptGaussTomo_purifiedDist
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:06:39.203283+00:00
 -- url     : https://prove2.me/theorems/b145a101-ab9f-414c-86e1-820f27d108b8
 -- title:

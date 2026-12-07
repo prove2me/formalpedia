@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7b.hex_9c.Def_CoverModular_Supplement_IsOptimalPrimal
 -- name    : CoverModular_Supplement_IsOptimalPrimal
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T01:15:57.777001+00:00
 -- url     : https://prove2.me/theorems/7b9cde3c-61ee-5f3f-bdfc-cb2d856d93c7
 -- title:

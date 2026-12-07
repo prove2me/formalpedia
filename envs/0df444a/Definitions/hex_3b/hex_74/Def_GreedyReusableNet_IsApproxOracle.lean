@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3b.hex_74.Def_GreedyReusableNet_IsApproxOracle
 -- name    : GreedyReusableNet_IsApproxOracle
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:35:33.898926+00:00
 -- url     : https://prove2.me/theorems/3b745f65-fb59-44a9-b3f6-1a7b39b0fc85
 -- title:

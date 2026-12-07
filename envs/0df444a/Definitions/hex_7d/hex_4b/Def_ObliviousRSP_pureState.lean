@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7d.hex_4b.Def_ObliviousRSP_pureState
 -- name    : ObliviousRSP_pureState
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T15:21:07.596959+00:00
 -- url     : https://prove2.me/theorems/7d4b51f6-c1f7-4cd5-b502-bc2deaad7209
 -- title:

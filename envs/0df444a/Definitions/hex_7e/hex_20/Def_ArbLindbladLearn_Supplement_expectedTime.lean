@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7e.hex_20.Def_ArbLindbladLearn_Supplement_expectedTime
 -- name    : ArbLindbladLearn_Supplement_expectedTime
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:21:40.963784+00:00
 -- url     : https://prove2.me/theorems/7e20a2ff-85c9-4bd3-bb77-32c0f47b0b57
 -- title:

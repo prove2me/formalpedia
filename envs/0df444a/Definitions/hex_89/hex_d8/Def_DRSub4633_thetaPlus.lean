@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_89.hex_d8.Def_DRSub4633_thetaPlus
 -- name    : DRSub4633_thetaPlus
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:04:48.384909+00:00
 -- url     : https://prove2.me/theorems/89d876ac-337d-4524-8c7a-606d61d8f179
 -- title:

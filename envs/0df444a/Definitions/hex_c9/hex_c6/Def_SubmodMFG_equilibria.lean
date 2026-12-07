@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c9.hex_c6.Def_SubmodMFG_equilibria
 -- name    : SubmodMFG_equilibria
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:16:36.927347+00:00
 -- url     : https://prove2.me/theorems/c9c65271-b75f-44a5-91a3-2af7926147cc
 -- title:

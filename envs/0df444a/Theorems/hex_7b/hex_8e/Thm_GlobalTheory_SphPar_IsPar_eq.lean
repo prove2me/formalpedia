@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_8e.Thm_GlobalTheory_SphPar_IsPar_eq
 -- name    : GlobalTheory.SphPar.IsPar.eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T01:34:12.252012+00:00
 -- url     : https://prove2.me/theorems/7b8ecb29-a603-5616-b68d-3c52756da60b

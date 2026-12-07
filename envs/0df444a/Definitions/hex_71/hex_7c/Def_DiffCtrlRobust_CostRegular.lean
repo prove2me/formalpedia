@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_71.hex_7c.Def_DiffCtrlRobust_CostRegular
 -- name    : DiffCtrlRobust_CostRegular
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:46:53.679367+00:00
 -- url     : https://prove2.me/theorems/717c4d50-9357-4263-bd51-51dd92f2828f
 -- title:

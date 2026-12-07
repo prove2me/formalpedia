@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_a2.Thm_ReciprocityTheory_DiscreteGroups_LocalClassField_normGrp_maxExp
 -- name    : ReciprocityTheory.DiscreteGroups.LocalClassField.normGrp_maxExp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T07:46:56.349291+00:00
 -- url     : https://prove2.me/theorems/f4a22566-8132-5e7a-ad42-2cceaac368fd

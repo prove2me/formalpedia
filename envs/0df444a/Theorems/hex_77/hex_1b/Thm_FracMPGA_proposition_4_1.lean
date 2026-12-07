@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_77.hex_1b.Thm_FracMPGA_proposition_4_1
 -- name    : FracMPGA.proposition_4_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:42:02.142986+00:00
 -- url     : https://prove2.me/theorems/771b8c27-e707-44d1-8a9c-56879669a408
 -- title:

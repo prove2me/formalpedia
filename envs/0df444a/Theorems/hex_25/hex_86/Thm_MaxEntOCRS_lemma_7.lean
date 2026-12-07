@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_25.hex_86.Thm_MaxEntOCRS_lemma_7
 -- name    : MaxEntOCRS.lemma_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:30:26.754209+00:00
 -- url     : https://prove2.me/theorems/2586bdf0-dcd2-402a-8446-b32ece281e4b
 -- title:

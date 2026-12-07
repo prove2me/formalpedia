@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5a.hex_98.Def_PRUPermLayer_Supplement_mixFinalState
 -- name    : PRUPermLayer_Supplement_mixFinalState
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T14:38:25.636825+00:00
 -- url     : https://prove2.me/theorems/5a9894f6-391d-4c52-8f69-2cc096d56b24
 -- title:

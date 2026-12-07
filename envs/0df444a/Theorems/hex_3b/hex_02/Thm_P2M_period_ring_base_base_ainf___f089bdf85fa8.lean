@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_02.Thm_P2M_period_ring_base_base_ainf___f089bdf85fa8
 -- name    : P2M_period_ring_base_base_ainf___f089bdf85fa8
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:16:26.613863+00:00
 -- url     : https://prove2.me/theorems/3b0291b4-0f42-5689-9dbc-74967eca0c56

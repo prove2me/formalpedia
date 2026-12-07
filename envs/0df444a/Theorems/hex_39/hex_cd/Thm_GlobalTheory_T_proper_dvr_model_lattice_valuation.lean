@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_cd.Thm_GlobalTheory_T_proper_dvr_model_lattice_valuation
 -- name    : GlobalTheory.T.proper_dvr_model_lattice_valuation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T19:11:25.267485+00:00
 -- url     : https://prove2.me/theorems/39cd016e-6d03-55b3-85a3-3d00fc264df5

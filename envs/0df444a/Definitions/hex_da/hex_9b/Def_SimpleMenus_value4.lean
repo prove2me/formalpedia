@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_da.hex_9b.Def_SimpleMenus_value4
 -- name    : SimpleMenus_value4
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:36:55.703026+00:00
 -- url     : https://prove2.me/theorems/da9bce0e-1aeb-484e-9d1c-af404f94ec1d
 -- title:

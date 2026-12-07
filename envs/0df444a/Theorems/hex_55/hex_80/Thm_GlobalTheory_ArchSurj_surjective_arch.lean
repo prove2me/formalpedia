@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_80.Thm_GlobalTheory_ArchSurj_surjective_arch
 -- name    : GlobalTheory.ArchSurj.surjective_arch
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:06:10.346483+00:00
 -- url     : https://prove2.me/theorems/5580467c-1b54-5c2a-9716-297b3e587649

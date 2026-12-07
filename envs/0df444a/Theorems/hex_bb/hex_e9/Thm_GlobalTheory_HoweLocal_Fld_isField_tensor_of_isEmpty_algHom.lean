@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_e9.Thm_GlobalTheory_HoweLocal_Fld_isField_tensor_of_isEmpty_algHom
 -- name    : GlobalTheory.HoweLocal.Fld.isField_tensor_of_isEmpty_algHom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:40:52.29005+00:00
 -- url     : https://prove2.me/theorems/bbe9864d-2801-524f-b3fd-dcb51570392b

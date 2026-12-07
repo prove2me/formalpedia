@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_08.Thm_GlobalTheory_ThK_Dbl_I_act
 -- name    : GlobalTheory.ThK.Dbl.I_act
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T21:17:14.745511+00:00
 -- url     : https://prove2.me/theorems/57084e85-6935-594b-9859-147216002cdb

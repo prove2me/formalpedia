@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bd.hex_67.Def_MaxMinFracSched_IsSchedule
 -- name    : MaxMinFracSched_IsSchedule
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:19:00.842497+00:00
 -- url     : https://prove2.me/theorems/bd67d752-843c-45a9-9829-8e1b76c2f06c
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_85.Thm_GlobalTheory_UnitaryToGl_transp_mul
 -- name    : GlobalTheory.UnitaryToGl.transp_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:19:38.082512+00:00
 -- url     : https://prove2.me/theorems/e3851d12-53f8-5d38-a027-9e6d7fc7214a

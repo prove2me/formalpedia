@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e6.hex_c0.Def_CondGeoVerif_projClass
 -- name    : CondGeoVerif_projClass
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:14:50.446391+00:00
 -- url     : https://prove2.me/theorems/e6c00753-62ac-44e4-8d80-e1727fb7a033
 -- title:

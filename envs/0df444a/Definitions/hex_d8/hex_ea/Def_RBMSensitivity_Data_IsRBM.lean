@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d8.hex_ea.Def_RBMSensitivity_Data_IsRBM
 -- name    : RBMSensitivity_Data_IsRBM
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:32:59.280884+00:00
 -- url     : https://prove2.me/theorems/d8ea9520-f74f-421f-8b4f-0efe40bd5735
 -- title:

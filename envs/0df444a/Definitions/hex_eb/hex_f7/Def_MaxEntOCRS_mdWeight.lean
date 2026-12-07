@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_eb.hex_f7.Def_MaxEntOCRS_mdWeight
 -- name    : MaxEntOCRS_mdWeight
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:30:22.277634+00:00
 -- url     : https://prove2.me/theorems/ebf76c72-4968-4a89-9748-cfaa413e2eb5
 -- title:

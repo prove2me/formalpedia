@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_11.hex_49.Def_PADMPriv_Adjacent
 -- name    : PADMPriv_Adjacent
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:07:08.755262+00:00
 -- url     : https://prove2.me/theorems/1149a485-cb77-48ef-8338-9b350f5f8d58
 -- title:

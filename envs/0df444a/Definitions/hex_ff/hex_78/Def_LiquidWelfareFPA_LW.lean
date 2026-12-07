@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ff.hex_78.Def_LiquidWelfareFPA_LW
 -- name    : LiquidWelfareFPA_LW
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:32:15.242571+00:00
 -- url     : https://prove2.me/theorems/ff78a354-cadc-465b-8d7f-4fb89ac0865c
 -- title:

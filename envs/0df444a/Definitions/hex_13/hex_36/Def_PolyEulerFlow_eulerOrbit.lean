@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_13.hex_36.Def_PolyEulerFlow_eulerOrbit
 -- name    : PolyEulerFlow_eulerOrbit
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:18:13.833553+00:00
 -- url     : https://prove2.me/theorems/13363217-7909-4dd4-b8cb-d83ca5f0d3e2
 -- title:

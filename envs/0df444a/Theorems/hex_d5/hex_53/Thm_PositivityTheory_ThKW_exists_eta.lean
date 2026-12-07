@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_53.Thm_PositivityTheory_ThKW_exists_eta
 -- name    : PositivityTheory.ThKW.exists_eta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:25:13.122088+00:00
 -- url     : https://prove2.me/theorems/d553494d-3525-51f5-bfc9-bb40e842c2f7

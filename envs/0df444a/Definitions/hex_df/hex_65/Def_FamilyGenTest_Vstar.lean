@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_df.hex_65.Def_FamilyGenTest_Vstar
 -- name    : FamilyGenTest_Vstar
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:12:48.498997+00:00
 -- url     : https://prove2.me/theorems/df651517-3aeb-4ae3-be6c-c5bdc311af18
 -- title:

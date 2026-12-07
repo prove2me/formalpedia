@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f9.hex_dc.Def_GrothendieckLB_p1Norm
 -- name    : GrothendieckLB_p1Norm
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:49:32.668203+00:00
 -- url     : https://prove2.me/theorems/f9dc8aa4-e3f8-40f9-a277-d2a2294c11d0
 -- title:

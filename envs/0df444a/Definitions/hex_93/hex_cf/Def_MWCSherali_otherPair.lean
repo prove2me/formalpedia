@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_93.hex_cf.Def_MWCSherali_otherPair
 -- name    : MWCSherali_otherPair
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:09:16.985191+00:00
 -- url     : https://prove2.me/theorems/93cf9fe4-cb09-4114-ba33-ec2da5d5d35f
 -- title:

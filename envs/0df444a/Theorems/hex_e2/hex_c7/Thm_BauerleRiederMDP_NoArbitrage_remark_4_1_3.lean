@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e2.hex_c7.Thm_BauerleRiederMDP_NoArbitrage_remark_4_1_3
 -- name    : BauerleRiederMDP.NoArbitrage.remark_4_1_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:27:00.795755+00:00
 -- url     : https://prove2.me/theorems/e2c7c4f1-66f9-4f14-ac9a-11c24ee0bfce
 -- title:

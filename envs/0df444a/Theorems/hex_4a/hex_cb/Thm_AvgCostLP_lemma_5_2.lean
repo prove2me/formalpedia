@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4a.hex_cb.Thm_AvgCostLP_lemma_5_2
 -- name    : AvgCostLP.lemma_5_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:29:20.972198+00:00
 -- url     : https://prove2.me/theorems/4acb2cb6-7bb4-49cc-beb1-12a1e71eb55c
 -- title:

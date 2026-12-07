@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_03.Thm_UpperTheory_V_Z_Sym_Sig_stabFin
 -- name    : UpperTheory.V.Z.Sym.Sig.stabFin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:22:42.764828+00:00
 -- url     : https://prove2.me/theorems/b903af60-7fc0-5db1-8333-0c218f139800

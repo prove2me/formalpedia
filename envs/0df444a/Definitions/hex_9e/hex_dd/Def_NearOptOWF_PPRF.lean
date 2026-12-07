@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9e.hex_dd.Def_NearOptOWF_PPRF
 -- name    : NearOptOWF_PPRF
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:14:15.069031+00:00
 -- url     : https://prove2.me/theorems/9edd1887-6a16-43ee-9197-911c8747c486
 -- title:

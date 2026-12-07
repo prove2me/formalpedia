@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_78.hex_ee.Def_ErasureQTanner_covered
 -- name    : ErasureQTanner_covered
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:05:39.050062+00:00
 -- url     : https://prove2.me/theorems/78eead34-494c-4903-bbcb-42b3c8156ad1
 -- title:

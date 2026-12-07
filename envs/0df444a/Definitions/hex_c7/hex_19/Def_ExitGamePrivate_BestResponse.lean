@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c7.hex_19.Def_ExitGamePrivate_BestResponse
 -- name    : ExitGamePrivate_BestResponse
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:24:38.116992+00:00
 -- url     : https://prove2.me/theorems/c719fde4-f863-42c5-bd26-badb436a68de
 -- title:

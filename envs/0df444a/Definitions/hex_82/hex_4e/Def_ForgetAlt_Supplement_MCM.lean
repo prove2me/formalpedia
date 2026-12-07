@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_82.hex_4e.Def_ForgetAlt_Supplement_MCM
 -- name    : ForgetAlt_Supplement_MCM
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:16:16.321012+00:00
 -- url     : https://prove2.me/theorems/824ea434-f4ca-4596-8b2f-d626f1dae6ad
 -- title:

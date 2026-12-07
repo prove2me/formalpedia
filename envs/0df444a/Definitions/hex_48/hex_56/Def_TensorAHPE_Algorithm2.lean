@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_48.hex_56.Def_TensorAHPE_Algorithm2
 -- name    : TensorAHPE_Algorithm2
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:26:46.321488+00:00
 -- url     : https://prove2.me/theorems/48560f07-118b-4dd1-8235-888eea1699ac
 -- title:

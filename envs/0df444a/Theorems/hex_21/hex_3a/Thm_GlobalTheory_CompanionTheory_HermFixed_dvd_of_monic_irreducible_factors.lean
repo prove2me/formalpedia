@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_3a.Thm_GlobalTheory_CompanionTheory_HermFixed_dvd_of_monic_irreducible_factors
 -- name    : GlobalTheory.CompanionTheory.HermFixed.dvd_of_monic_irreducible_factors
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:25:02.162426+00:00
 -- url     : https://prove2.me/theorems/213a0f51-4399-5f34-a72e-2e0becd44679

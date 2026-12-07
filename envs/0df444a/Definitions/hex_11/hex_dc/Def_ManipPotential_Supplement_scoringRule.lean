@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_11.hex_dc.Def_ManipPotential_Supplement_scoringRule
 -- name    : ManipPotential_Supplement_scoringRule
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:57:18.624834+00:00
 -- url     : https://prove2.me/theorems/11dc59a0-f49a-403e-8fae-cc28e4c21f86
 -- title:

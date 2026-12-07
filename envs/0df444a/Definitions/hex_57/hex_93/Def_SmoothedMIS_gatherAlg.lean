@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_57.hex_93.Def_SmoothedMIS_gatherAlg
 -- name    : SmoothedMIS_gatherAlg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:47:36.890635+00:00
 -- url     : https://prove2.me/theorems/57935c5f-375e-4f57-afd7-0c4401ef7d7e
 -- title:

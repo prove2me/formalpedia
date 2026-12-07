@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_dc.hex_21.Def_WalkTreeCluster_ComputeCorrelation
 -- name    : WalkTreeCluster_ComputeCorrelation
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:48:54.191621+00:00
 -- url     : https://prove2.me/theorems/dc21a66e-e1b9-4f8f-9e38-32fcc8d5c13b
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_8b.Thm_GlobalTheory_TripleCplxAt_compAt_mapW
 -- name    : GlobalTheory.TripleCplxAt.compAt_mapW
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:16:37.323595+00:00
 -- url     : https://prove2.me/theorems/cc8b739e-56cf-5ec1-ba31-337b39430020

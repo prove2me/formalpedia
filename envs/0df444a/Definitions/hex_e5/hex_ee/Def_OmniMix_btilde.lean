@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e5.hex_ee.Def_OmniMix_btilde
 -- name    : OmniMix_btilde
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:40:06.184349+00:00
 -- url     : https://prove2.me/theorems/e5ee0c7e-f0fb-45b1-b6e2-acc3c037edb8
 -- title:

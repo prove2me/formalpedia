@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c5.hex_b4.Def_ConeL2G_pMarg
 -- name    : ConeL2G_pMarg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:40:37.306567+00:00
 -- url     : https://prove2.me/theorems/c5b47d3f-d1eb-42ec-a554-283c0cfd1f3e
 -- title:

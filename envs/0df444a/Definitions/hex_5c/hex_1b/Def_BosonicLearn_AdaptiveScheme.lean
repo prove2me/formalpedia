@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5c.hex_1b.Def_BosonicLearn_AdaptiveScheme
 -- name    : BosonicLearn_AdaptiveScheme
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:20:25.859383+00:00
 -- url     : https://prove2.me/theorems/5c1b1c73-0276-485d-811d-a27045d1e9c8
 -- title:

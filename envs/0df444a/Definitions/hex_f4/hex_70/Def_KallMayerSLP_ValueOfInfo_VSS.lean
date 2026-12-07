@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f4.hex_70.Def_KallMayerSLP_ValueOfInfo_VSS
 -- name    : KallMayerSLP_ValueOfInfo_VSS
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:15:55.829995+00:00
 -- url     : https://prove2.me/theorems/f470ae16-f5eb-4d79-8d6b-e648dad4bed3
 -- title:

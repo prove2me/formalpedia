@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c2.hex_11.Thm_QSDMixing_GU_tMin_le_kMin_le_tMin
 -- name    : QSDMixing.GU.tMin_le_kMin_le_tMin
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:57:23.777948+00:00
 -- url     : https://prove2.me/theorems/c211c885-b32f-4341-9736-e3b4c8b3d66c
 -- title:

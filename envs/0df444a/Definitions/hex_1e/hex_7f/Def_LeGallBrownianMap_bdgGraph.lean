@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1e.hex_7f.Def_LeGallBrownianMap_bdgGraph
 -- name    : LeGallBrownianMap_bdgGraph
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:40:21.410708+00:00
 -- url     : https://prove2.me/theorems/1e7ff756-21a6-400e-a3ff-40920e0c6902
 -- title:

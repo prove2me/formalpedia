@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_15.hex_b5.Thm_RoundOptVSS_theorem_8_1
 -- name    : RoundOptVSS.theorem_8_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T05:06:38.681801+00:00
 -- url     : https://prove2.me/theorems/15b52c40-7eaf-43b6-83e8-4dda001f6153
 -- title:

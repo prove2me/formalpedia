@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_f5.Thm_GlobalTheory_SplitVacF_exists_vac_split
 -- name    : GlobalTheory.SplitVacF.exists_vac_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T07:21:45.604425+00:00
 -- url     : https://prove2.me/theorems/77f5fbfe-8744-50d1-b917-b9fd91072c4d

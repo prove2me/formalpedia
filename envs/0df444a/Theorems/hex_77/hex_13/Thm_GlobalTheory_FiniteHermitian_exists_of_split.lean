@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_13.Thm_GlobalTheory_FiniteHermitian_exists_of_split
 -- name    : GlobalTheory.FiniteHermitian.exists_of_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:32:55.547936+00:00
 -- url     : https://prove2.me/theorems/7713cb01-c193-525a-b504-92036afde755

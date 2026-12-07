@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_0a.Thm_GlobalTheory_T_exists_semistable_disc_cocycle
 -- name    : GlobalTheory.T.exists_semistable_disc_cocycle
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T06:31:28.352663+00:00
 -- url     : https://prove2.me/theorems/c10a7ef3-62fc-513e-b594-bad92b2172e7

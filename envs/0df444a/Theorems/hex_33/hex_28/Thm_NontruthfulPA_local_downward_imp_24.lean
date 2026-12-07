@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_33.hex_28.Thm_NontruthfulPA_local_downward_imp_24
 -- name    : NontruthfulPA.local_downward_imp_24
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:17:19.374901+00:00
 -- url     : https://prove2.me/theorems/33288e9a-ee08-44fd-aa15-2a2e7874019b
 -- title:

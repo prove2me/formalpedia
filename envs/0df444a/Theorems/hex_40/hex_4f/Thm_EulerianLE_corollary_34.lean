@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_40.hex_4f.Thm_EulerianLE_corollary_34
 -- name    : EulerianLE.corollary_34
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T17:02:35.954264+00:00
 -- url     : https://prove2.me/theorems/404f52ca-200b-4c88-b3e6-b7d737a1baae
 -- title:

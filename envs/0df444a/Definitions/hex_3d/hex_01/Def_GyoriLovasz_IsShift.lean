@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3d.hex_01.Def_GyoriLovasz_IsShift
 -- name    : GyoriLovasz_IsShift
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:48:33.032089+00:00
 -- url     : https://prove2.me/theorems/3d014cac-60c9-40df-ada1-6bf230ae37e6
 -- title:

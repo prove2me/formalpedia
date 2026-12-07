@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_db.hex_52.Def_SupplierLearning_Params_Standing
 -- name    : SupplierLearning_Params_Standing
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:43:28.743022+00:00
 -- url     : https://prove2.me/theorems/db5208d8-5827-4895-b015-136d3216dcf7
 -- title:

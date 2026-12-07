@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_21.hex_e3.Def_CEPolytopeHard_GCircuit
 -- name    : CEPolytopeHard_GCircuit
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:15:25.250366+00:00
 -- url     : https://prove2.me/theorems/21e38f95-ecce-4947-9256-2f0b8df77a09
 -- title:

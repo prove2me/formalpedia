@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8d.hex_bf.Def_StreamSubmod_Supplement_IsRounding
 -- name    : StreamSubmod_Supplement_IsRounding
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-26T21:42:45.925195+00:00
 -- url     : https://prove2.me/theorems/8dbf477a-21a9-551a-9cd9-bff16e43d8e6
 -- title:

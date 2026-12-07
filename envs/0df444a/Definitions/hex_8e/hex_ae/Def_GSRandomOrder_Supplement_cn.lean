@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8e.hex_ae.Def_GSRandomOrder_Supplement_cn
 -- name    : GSRandomOrder_Supplement_cn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:07:58.297602+00:00
 -- url     : https://prove2.me/theorems/8eae8e0f-9ab4-40d8-85bf-92c57110af10
 -- title:

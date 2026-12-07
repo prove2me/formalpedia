@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_22.hex_f0.Def_RiskAverseConsistency_riskOf
 -- name    : RiskAverseConsistency_riskOf
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:21:12.161941+00:00
 -- url     : https://prove2.me/theorems/22f0c3ed-a3e2-4b98-a1a8-6c28421d497a
 -- title:

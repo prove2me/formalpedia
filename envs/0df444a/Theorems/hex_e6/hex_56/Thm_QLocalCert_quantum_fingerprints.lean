@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e6.hex_56.Thm_QLocalCert_quantum_fingerprints
 -- name    : QLocalCert.quantum_fingerprints
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:40:31.029198+00:00
 -- url     : https://prove2.me/theorems/e65645a6-61ed-4cd5-b6ec-ed9328bb2d93
 -- title:

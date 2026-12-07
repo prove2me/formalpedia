@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_16.hex_a7.Thm_NontruthfulPA_local_envy_free_imp_25
 -- name    : NontruthfulPA.local_envy_free_imp_25
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:17:22.84373+00:00
 -- url     : https://prove2.me/theorems/16a75436-9252-46e6-9b7a-98326438aa34
 -- title:

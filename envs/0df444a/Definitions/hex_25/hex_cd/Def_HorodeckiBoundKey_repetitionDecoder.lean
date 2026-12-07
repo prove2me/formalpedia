@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_25.hex_cd.Def_HorodeckiBoundKey_repetitionDecoder
 -- name    : HorodeckiBoundKey_repetitionDecoder
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T03:14:18.44083+00:00
 -- url     : https://prove2.me/theorems/25cd8b25-4a55-4084-8cfa-42c2fa8501b0
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_75.hex_51.Def_DynHaussler_rho
 -- name    : DynHaussler_rho
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:34:41.502674+00:00
 -- url     : https://prove2.me/theorems/7551fe75-4e76-460c-b157-f37fa29e746c
 -- title:

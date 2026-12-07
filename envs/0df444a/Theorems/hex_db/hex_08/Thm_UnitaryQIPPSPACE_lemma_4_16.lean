@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_db.hex_08.Thm_UnitaryQIPPSPACE_lemma_4_16
 -- name    : UnitaryQIPPSPACE.lemma_4_16
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:35:18.189211+00:00
 -- url     : https://prove2.me/theorems/db083f85-c6e9-45a9-8289-bae595c9325d
 -- title:

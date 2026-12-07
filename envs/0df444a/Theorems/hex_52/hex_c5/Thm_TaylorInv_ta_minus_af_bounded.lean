@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_52.hex_c5.Thm_TaylorInv_ta_minus_af_bounded
 -- name    : TaylorInv.ta_minus_af_bounded
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:32:43.05618+00:00
 -- url     : https://prove2.me/theorems/52c538cf-9354-4a92-bc46-e739bbc712fe
 -- title:

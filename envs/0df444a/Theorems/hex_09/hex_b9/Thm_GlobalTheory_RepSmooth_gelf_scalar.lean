@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_b9.Thm_GlobalTheory_RepSmooth_gelf_scalar
 -- name    : GlobalTheory.RepSmooth.gelf_scalar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:53:34.443957+00:00
 -- url     : https://prove2.me/theorems/09b9a0b5-42f2-592b-8efe-38bf0007d26d

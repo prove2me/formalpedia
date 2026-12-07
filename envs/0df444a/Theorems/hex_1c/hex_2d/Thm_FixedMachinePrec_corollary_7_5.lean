@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1c.hex_2d.Thm_FixedMachinePrec_corollary_7_5
 -- name    : FixedMachinePrec.corollary_7_5
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:07:24.281901+00:00
 -- url     : https://prove2.me/theorems/1c2d5ade-af3b-4eef-9a91-f59a3cc49bbb
 -- title:

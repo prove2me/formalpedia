@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_85.hex_74.Def_QVolKLS_MixTime2Le
 -- name    : QVolKLS_MixTime2Le
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:38:31.399115+00:00
 -- url     : https://prove2.me/theorems/85743a16-6fe9-477a-aac2-bce8ffdf5d82
 -- title:

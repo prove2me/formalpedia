@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_40.hex_c1.Def_MFHeisGibbs_Supplement_Transfer
 -- name    : MFHeisGibbs_Supplement_Transfer
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T14:16:35.166365+00:00
 -- url     : https://prove2.me/theorems/40c14b95-e533-4952-832f-110cef2d0f7d
 -- title:

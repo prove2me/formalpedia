@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2d.hex_d0.Def_KTUnitary_Synth_emb
 -- name    : KTUnitary_Synth_emb
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:29:14.356464+00:00
 -- url     : https://prove2.me/theorems/2dd02384-92cb-4809-9c03-0a58e718e37a
 -- title:

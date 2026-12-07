@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_88.hex_bc.Def_FuchsVdGraaf_kolmogorov
 -- name    : FuchsVdGraaf_kolmogorov
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T03:14:16.920241+00:00
 -- url     : https://prove2.me/theorems/88bc2edb-f5b2-4f60-b063-171b757fe9dc
 -- title:

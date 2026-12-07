@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_0b.Thm_GlobalTheory_T_exists_generic_pair_flags_differing_one_step
 -- name    : GlobalTheory.T.exists_generic_pair_flags_differing_one_step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:04:04.755818+00:00
 -- url     : https://prove2.me/theorems/3b0b1f04-bf89-5349-ab13-0c2e668e5743

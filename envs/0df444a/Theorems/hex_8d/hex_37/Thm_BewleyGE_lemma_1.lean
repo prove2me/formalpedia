@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8d.hex_37.Thm_BewleyGE_lemma_1
 -- name    : BewleyGE.lemma_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:32:35.109978+00:00
 -- url     : https://prove2.me/theorems/8d37b7aa-e072-45c7-b359-113f30a4f00b
 -- title:

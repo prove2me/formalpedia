@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9b.hex_9b.Def_ErrAmpOV_kOV
 -- name    : ErrAmpOV_kOV
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:37:39.285824+00:00
 -- url     : https://prove2.me/theorems/9b9b161b-2f00-4671-ad5c-dfbc74c5163a
 -- title:

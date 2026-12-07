@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_1e.Thm_GlobalTheory_T_cuspidal_satake_almost_all
 -- name    : GlobalTheory.T.cuspidal_satake_almost_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T22:54:25.686681+00:00
 -- url     : https://prove2.me/theorems/5c1e3513-c039-5f85-818c-b8068e5a9370

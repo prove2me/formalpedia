@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_77.hex_2a.Def_FixpReciprocal_replaceSq
 -- name    : FixpReciprocal_replaceSq
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:51:27.624012+00:00
 -- url     : https://prove2.me/theorems/772ad689-1fea-467c-a345-faa419676098
 -- title:

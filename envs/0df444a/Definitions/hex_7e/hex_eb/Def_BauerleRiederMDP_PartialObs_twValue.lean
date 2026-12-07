@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7e.hex_eb.Def_BauerleRiederMDP_PartialObs_twValue
 -- name    : BauerleRiederMDP_PartialObs_twValue
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T07:04:11.986589+00:00
 -- url     : https://prove2.me/theorems/7eeb9bbd-d8d0-460a-98bd-ad5b3cc0c740
 -- title:

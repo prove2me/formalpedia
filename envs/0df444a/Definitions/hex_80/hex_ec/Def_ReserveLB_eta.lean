@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_80.hex_ec.Def_ReserveLB_eta
 -- name    : ReserveLB_eta
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:29:26.539103+00:00
 -- url     : https://prove2.me/theorems/80ec0311-1057-4901-8e28-f76fa4bdad72
 -- title:

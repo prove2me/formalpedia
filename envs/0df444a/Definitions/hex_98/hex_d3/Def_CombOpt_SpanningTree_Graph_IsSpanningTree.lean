@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_98.hex_d3.Def_CombOpt_SpanningTree_Graph_IsSpanningTree
 -- name    : CombOpt_SpanningTree_Graph_IsSpanningTree
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:05:26.228299+00:00
 -- url     : https://prove2.me/theorems/98d314e8-edc2-4d8a-a6a6-195a81905fac
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fa.hex_23.Def_TreeMultiflow_RatInstance_lpval
 -- name    : TreeMultiflow_RatInstance_lpval
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T23:58:54.784213+00:00
 -- url     : https://prove2.me/theorems/fa23f109-31cf-4ca2-90ab-40fdf7fa1b5c
 -- title:

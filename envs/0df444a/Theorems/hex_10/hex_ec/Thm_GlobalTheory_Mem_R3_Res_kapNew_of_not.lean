@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_ec.Thm_GlobalTheory_Mem_R3_Res_kapNew_of_not
 -- name    : GlobalTheory.Mem.R3.Res.kapNew_of_not
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:12:59.715986+00:00
 -- url     : https://prove2.me/theorems/10ecbca4-73df-5c06-bc8d-0ee330ac3b02

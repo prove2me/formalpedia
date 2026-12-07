@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b3.hex_ff.Thm_ChenMaxEnt_maxEnt_unique_groundState
 -- name    : ChenMaxEnt.maxEnt_unique_groundState
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:23:40.691953+00:00
 -- url     : https://prove2.me/theorems/b3ff46d2-a7c1-4e35-86f3-1f9142ab131a
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_bd.hex_cb.Thm_OfflineRLFastRates_btail_bound
 -- name    : OfflineRLFastRates.btail_bound
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:27:31.289507+00:00
 -- url     : https://prove2.me/theorems/bdcbf1a9-e289-47ca-a23d-d950ff479d16
 -- title:

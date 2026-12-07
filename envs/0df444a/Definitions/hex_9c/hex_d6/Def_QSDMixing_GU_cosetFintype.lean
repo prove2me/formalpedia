@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9c.hex_d6.Def_QSDMixing_GU_cosetFintype
 -- name    : QSDMixing_GU_cosetFintype
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:50:15.414472+00:00
 -- url     : https://prove2.me/theorems/9cd67866-d78d-4bd0-bd6e-d0df2be47d6b
 -- title:

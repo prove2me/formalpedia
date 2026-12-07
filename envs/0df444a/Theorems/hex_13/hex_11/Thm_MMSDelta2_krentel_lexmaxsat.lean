@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_13.hex_11.Thm_MMSDelta2_krentel_lexmaxsat
 -- name    : MMSDelta2.krentel_lexmaxsat
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:59:19.965147+00:00
 -- url     : https://prove2.me/theorems/13113add-71ae-4b58-a65b-be8e334e6ccd
 -- title:

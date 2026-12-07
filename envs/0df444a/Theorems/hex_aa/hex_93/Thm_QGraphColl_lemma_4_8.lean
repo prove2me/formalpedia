@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_aa.hex_93.Thm_QGraphColl_lemma_4_8
 -- name    : QGraphColl.lemma_4_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:11:49.022191+00:00
 -- url     : https://prove2.me/theorems/aa935d4f-9ff6-4201-9404-3d5c4c195bed
 -- title:

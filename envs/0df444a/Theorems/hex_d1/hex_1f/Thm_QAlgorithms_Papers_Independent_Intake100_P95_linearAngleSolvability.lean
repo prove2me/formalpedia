@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_1f.Thm_QAlgorithms_Papers_Independent_Intake100_P95_linearAngleSolvability
 -- name    : QAlgorithms.Papers.Independent.Intake100.P95.linearAngleSolvability
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-30T15:53:58.398207+00:00
 -- url     : https://prove2.me/theorems/d11f6c0f-8b0b-45f3-9030-9a5bd47f276b

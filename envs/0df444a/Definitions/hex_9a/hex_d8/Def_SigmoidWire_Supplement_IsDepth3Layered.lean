@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9a.hex_d8.Def_SigmoidWire_Supplement_IsDepth3Layered
 -- name    : SigmoidWire_Supplement_IsDepth3Layered
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T11:38:00.160042+00:00
 -- url     : https://prove2.me/theorems/9ad8041e-cdf2-481b-8bd0-1c2b923df409
 -- title:

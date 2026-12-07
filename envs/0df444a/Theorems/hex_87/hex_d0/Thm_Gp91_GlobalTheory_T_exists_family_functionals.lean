@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_d0.Thm_Gp91_GlobalTheory_T_exists_family_functionals
 -- name    : Gp91.GlobalTheory.T.exists_family_functionals
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T01:57:26.898107+00:00
 -- url     : https://prove2.me/theorems/87d00df8-46da-56aa-a4b3-7e88e2fe204b

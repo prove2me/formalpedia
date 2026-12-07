@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_46.hex_50.Def_SPFacilityGraph_MetricGraph_embed
 -- name    : SPFacilityGraph_MetricGraph_embed
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T21:58:27.666843+00:00
 -- url     : https://prove2.me/theorems/4650cb22-5756-49a1-9cc3-873f7c9cb3a8
 -- title:

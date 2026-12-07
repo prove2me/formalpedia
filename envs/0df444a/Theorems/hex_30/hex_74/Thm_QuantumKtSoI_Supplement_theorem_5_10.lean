@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_30.hex_74.Thm_QuantumKtSoI_Supplement_theorem_5_10
 -- name    : QuantumKtSoI.Supplement.theorem_5_10
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-22T04:41:37.289034+00:00
 -- url     : https://prove2.me/theorems/30745271-a75c-4230-8af8-582acecbd098
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_9e.Thm_GlobalTheory_LineDerWord_smooth_nd
 -- name    : GlobalTheory.LineDerWord.smooth_nd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:43:29.34762+00:00
 -- url     : https://prove2.me/theorems/129e8586-6165-509d-9d0d-74da55a9eaa3

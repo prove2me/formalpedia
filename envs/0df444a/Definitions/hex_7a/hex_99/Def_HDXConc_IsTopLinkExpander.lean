@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7a.hex_99.Def_HDXConc_IsTopLinkExpander
 -- name    : HDXConc_IsTopLinkExpander
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T15:59:10.171206+00:00
 -- url     : https://prove2.me/theorems/7a99f178-c7eb-418a-8e98-a67c7c1aea79
 -- title:

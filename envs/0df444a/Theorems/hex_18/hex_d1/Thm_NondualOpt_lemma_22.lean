@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_18.hex_d1.Thm_NondualOpt_lemma_22
 -- name    : NondualOpt.lemma_22
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:01:43.852089+00:00
 -- url     : https://prove2.me/theorems/18d1d62e-2214-4cbd-976c-83bee75c3002
 -- title:

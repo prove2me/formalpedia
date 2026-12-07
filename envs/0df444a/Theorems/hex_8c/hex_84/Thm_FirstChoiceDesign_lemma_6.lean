@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8c.hex_84.Thm_FirstChoiceDesign_lemma_6
 -- name    : FirstChoiceDesign.lemma_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:26:33.805988+00:00
 -- url     : https://prove2.me/theorems/8c841344-4c5f-4837-bbec-0c0e7328fe09
 -- title:

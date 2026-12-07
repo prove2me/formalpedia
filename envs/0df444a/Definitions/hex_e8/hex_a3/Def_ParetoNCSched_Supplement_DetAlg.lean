@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e8.hex_a3.Def_ParetoNCSched_Supplement_DetAlg
 -- name    : ParetoNCSched_Supplement_DetAlg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:25:59.252149+00:00
 -- url     : https://prove2.me/theorems/e8a3e17e-3612-4b26-8a7a-b3ca39fc3ed0
 -- title:

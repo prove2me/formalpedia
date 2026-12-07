@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_2b.Thm_GlobalTheory_CompanionTheory_UnitAEPair_main
 -- name    : GlobalTheory.CompanionTheory.UnitAEPair.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:25:43.56343+00:00
 -- url     : https://prove2.me/theorems/012bb4ba-ff77-5637-817d-1b7cb7a762a2

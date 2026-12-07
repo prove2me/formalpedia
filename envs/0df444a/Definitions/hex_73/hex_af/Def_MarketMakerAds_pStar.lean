@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_73.hex_af.Def_MarketMakerAds_pStar
 -- name    : MarketMakerAds_pStar
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:31:40.314012+00:00
 -- url     : https://prove2.me/theorems/73afee9a-d885-4644-b635-1b7c70436dcf
 -- title:

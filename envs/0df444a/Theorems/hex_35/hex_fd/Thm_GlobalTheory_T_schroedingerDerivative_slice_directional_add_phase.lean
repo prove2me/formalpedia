@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_fd.Thm_GlobalTheory_T_schroedingerDerivative_slice_directional_add_phase
 -- name    : GlobalTheory.T.schroedingerDerivative_slice_directional_add_phase
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:19:31.63058+00:00
 -- url     : https://prove2.me/theorems/35fd1152-7da7-5c1a-b1df-0a02e04ae85c

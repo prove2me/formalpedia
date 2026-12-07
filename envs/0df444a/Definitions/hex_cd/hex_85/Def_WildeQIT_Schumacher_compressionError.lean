@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cd.hex_85.Def_WildeQIT_Schumacher_compressionError
 -- name    : WildeQIT_Schumacher_compressionError
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T18:36:48.625743+00:00
 -- url     : https://prove2.me/theorems/cd852712-c515-4145-836b-f8b1538ce93b
 -- title:

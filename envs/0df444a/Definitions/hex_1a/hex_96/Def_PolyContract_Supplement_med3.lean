@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1a.hex_96.Def_PolyContract_Supplement_med3
 -- name    : PolyContract_Supplement_med3
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:59:04.607012+00:00
 -- url     : https://prove2.me/theorems/1a963381-b135-4f5e-8b3b-5433c074f7b7
 -- title:

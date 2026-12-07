@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_52.hex_a4.Thm_MinSumClust_lemma_17
 -- name    : MinSumClust.lemma_17
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:51:32.860983+00:00
 -- url     : https://prove2.me/theorems/52a4c0a3-6d34-4a0b-b724-c500ec20e4ef
 -- title:

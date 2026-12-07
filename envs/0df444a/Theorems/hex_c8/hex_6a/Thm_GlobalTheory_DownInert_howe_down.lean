@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_6a.Thm_GlobalTheory_DownInert_howe_down
 -- name    : GlobalTheory.DownInert.howe_down
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T06:05:55.718071+00:00
 -- url     : https://prove2.me/theorems/c86a3121-c822-5b25-8c43-32a1a82f2248

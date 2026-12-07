@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ea.hex_ec.Def_HighConfRobust_renyiDivergence
 -- name    : HighConfRobust_renyiDivergence
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T23:05:28.325217+00:00
 -- url     : https://prove2.me/theorems/eaec5bc5-935d-46d7-985f-fdedc00cc73d
 -- title:

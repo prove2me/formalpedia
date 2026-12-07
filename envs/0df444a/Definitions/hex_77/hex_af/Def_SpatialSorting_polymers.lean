@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_77.hex_af.Def_SpatialSorting_polymers
 -- name    : SpatialSorting_polymers
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:44:29.339442+00:00
 -- url     : https://prove2.me/theorems/77af4144-c338-4b40-b776-cd1accc255b9
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5d.hex_18.Def_ReplicableDecisions_Supplement_orderedProductExperiment
 -- name    : ReplicableDecisions_Supplement_orderedProductExperiment
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:00:59.126176+00:00
 -- url     : https://prove2.me/theorems/5d18f6ff-ab57-459e-b922-2debdd69f9d9
 -- title:

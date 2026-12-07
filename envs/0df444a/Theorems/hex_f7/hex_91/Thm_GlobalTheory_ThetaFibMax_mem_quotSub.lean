@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_91.Thm_GlobalTheory_ThetaFibMax_mem_quotSub
 -- name    : GlobalTheory.ThetaFibMax.mem_quotSub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:40:39.672511+00:00
 -- url     : https://prove2.me/theorems/f791e77c-1c76-591f-bb44-ebb5dbbc413a

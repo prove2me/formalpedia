@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_71.hex_73.Thm_AdvMultiplayer_proposition_21
 -- name    : AdvMultiplayer.proposition_21
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T21:17:03.306258+00:00
 -- url     : https://prove2.me/theorems/7173e94a-3bb0-453b-9020-257a53a26090
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1c.hex_31.Def_DepthOneQExp_kazhdan
 -- name    : DepthOneQExp_kazhdan
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T02:44:32.052579+00:00
 -- url     : https://prove2.me/theorems/1c31166b-57fb-4ee9-8db2-c8325626afa6
 -- title:

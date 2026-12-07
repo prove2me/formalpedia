@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b8.hex_c2.Def_QMAvsQCIP_epsInc
 -- name    : QMAvsQCIP_epsInc
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T02:44:35.119028+00:00
 -- url     : https://prove2.me/theorems/b8c22297-c9eb-4585-b683-28cf6613d553
 -- title:

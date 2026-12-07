@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_66.hex_90.Def_AggStatePG_wInner
 -- name    : AggStatePG_wInner
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T12:42:50.009762+00:00
 -- url     : https://prove2.me/theorems/6690464b-8438-4de5-9de8-a6fa61ab2301
 -- title:

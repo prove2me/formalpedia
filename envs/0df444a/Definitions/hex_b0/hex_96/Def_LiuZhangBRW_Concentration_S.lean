@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b0.hex_96.Def_LiuZhangBRW_Concentration_S
 -- name    : LiuZhangBRW_Concentration_S
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:18:34.563291+00:00
 -- url     : https://prove2.me/theorems/b096f2be-467a-4b0b-8d98-ab65eb30a731
 -- title:

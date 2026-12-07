@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_52.hex_5d.Def_PNormReg_Norms
 -- name    : PNormReg_Norms
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:38:15.515455+00:00
 -- url     : https://prove2.me/theorems/525d69ba-217a-475e-94e7-25229c9c48e8
 -- title:

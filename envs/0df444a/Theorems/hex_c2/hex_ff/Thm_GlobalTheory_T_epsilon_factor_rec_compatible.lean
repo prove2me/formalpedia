@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_ff.Thm_GlobalTheory_T_epsilon_factor_rec_compatible
 -- name    : GlobalTheory.T.epsilon_factor_rec_compatible
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:16:37.788639+00:00
 -- url     : https://prove2.me/theorems/c2ff04d1-8faa-50c4-b5b7-6a7e791b635a

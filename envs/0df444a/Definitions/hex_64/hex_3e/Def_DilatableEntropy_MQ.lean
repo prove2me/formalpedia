@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_64.hex_3e.Def_DilatableEntropy_MQ
 -- name    : DilatableEntropy_MQ
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T07:51:01.104769+00:00
 -- url     : https://prove2.me/theorems/643ece20-3ed9-4e90-bccd-e4e2f6a2ad45
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_83.Thm_GlobalTheory_GalTw_CharSec_exists_conj_point
 -- name    : GlobalTheory.GalTw.CharSec.exists_conj_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T05:55:34.548052+00:00
 -- url     : https://prove2.me/theorems/c3832572-f586-5518-8a6c-71b88c55b9c6

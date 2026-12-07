@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fa.hex_d0.Def_HardCoreBochner_dirP
 -- name    : HardCoreBochner_dirP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T17:31:10.712357+00:00
 -- url     : https://prove2.me/theorems/fad0c392-e5fc-49ae-b18d-292f5c16c247
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_15.hex_3d.Def_MultiThinkCoT_IsStrictAdversary
 -- name    : MultiThinkCoT_IsStrictAdversary
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-12T06:42:09.241044+00:00
 -- url     : https://prove2.me/theorems/153dc0d8-bcbf-466c-8416-0ed62686891f
 -- title:

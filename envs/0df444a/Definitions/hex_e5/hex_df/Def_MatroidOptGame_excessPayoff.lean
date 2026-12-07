@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e5.hex_df.Def_MatroidOptGame_excessPayoff
 -- name    : MatroidOptGame_excessPayoff
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:56:14.940483+00:00
 -- url     : https://prove2.me/theorems/e5df8d1e-ffe6-4ab3-af9f-08f0a9da597e
 -- title:

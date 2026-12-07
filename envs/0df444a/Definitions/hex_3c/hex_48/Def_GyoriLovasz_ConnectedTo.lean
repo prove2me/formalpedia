@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3c.hex_48.Def_GyoriLovasz_ConnectedTo
 -- name    : GyoriLovasz_ConnectedTo
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:50:13.85397+00:00
 -- url     : https://prove2.me/theorems/3c48e1cb-323c-47e3-b7fb-c8b6ae6024bc
 -- title:

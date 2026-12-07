@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_68.Thm_GlobalTheory_T_exists_good_schrodinger_model
 -- name    : GlobalTheory.T.exists_good_schrodinger_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T22:33:45.972436+00:00
 -- url     : https://prove2.me/theorems/ef68129a-aaa7-5083-aabd-d033a691f2c5

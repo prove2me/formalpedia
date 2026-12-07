@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_22.Thm_P2M_GlobalTheory_CoefInteg_prod_bound__4aefd12607d8
 -- name    : P2M_GlobalTheory_CoefInteg_prod_bound__4aefd12607d8
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:34:05.868869+00:00
 -- url     : https://prove2.me/theorems/2b22fd15-c797-50ee-b1ae-af3957471470

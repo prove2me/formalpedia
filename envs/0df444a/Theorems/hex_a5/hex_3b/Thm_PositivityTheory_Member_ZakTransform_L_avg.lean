@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_3b.Thm_PositivityTheory_Member_ZakTransform_L_avg
 -- name    : PositivityTheory.Member.ZakTransform.L_avg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:30:46.17377+00:00
 -- url     : https://prove2.me/theorems/a53b41ff-b73a-596a-bb00-18d67bebdb69

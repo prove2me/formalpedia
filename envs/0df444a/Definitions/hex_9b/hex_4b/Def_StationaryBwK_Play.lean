@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9b.hex_4b.Def_StationaryBwK_Play
 -- name    : StationaryBwK_Play
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:50:33.755668+00:00
 -- url     : https://prove2.me/theorems/9b4b78ce-4842-4f09-a0c3-8afa618c2773
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_a2.Thm_GlobalTheory_T_integral_charpolyKernel_eq_stableOrbitalIntegrals
 -- name    : GlobalTheory.T.integral_charpolyKernel_eq_stableOrbitalIntegrals
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:09:28.133492+00:00
 -- url     : https://prove2.me/theorems/bba29da1-58c2-5861-9068-c5ed5cbf6ee5

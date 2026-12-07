@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_74.hex_13.Thm_AvgWorstGap_theorem_3_2_distph_iff_gap
 -- name    : AvgWorstGap.theorem_3_2_distph_iff_gap
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:51:50.869984+00:00
 -- url     : https://prove2.me/theorems/7413ea2f-b13a-4537-8694-c6106fdaca4e
 -- title:

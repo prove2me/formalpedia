@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f4.hex_32.Thm_GradSuffice_ref4_theorem_50
 -- name    : GradSuffice.ref4_theorem_50
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:22:10.577193+00:00
 -- url     : https://prove2.me/theorems/f432fba5-df5f-4b9f-a9fe-5058a3fa5460
 -- title:

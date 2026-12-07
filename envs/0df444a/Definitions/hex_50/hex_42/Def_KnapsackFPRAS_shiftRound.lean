@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_50.hex_42.Def_KnapsackFPRAS_shiftRound
 -- name    : KnapsackFPRAS_shiftRound
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T08:29:51.153655+00:00
 -- url     : https://prove2.me/theorems/5042c8de-e267-4fce-8f3b-e83819a880ac
 -- title:

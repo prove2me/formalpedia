@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_e2.Thm_GlobalTheory_T_symplectic_pairing_rank_one
 -- name    : GlobalTheory.T.symplectic_pairing_rank_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:11:28.879889+00:00
 -- url     : https://prove2.me/theorems/84e2394e-e7f2-5df0-8165-9a2d78ab19b5

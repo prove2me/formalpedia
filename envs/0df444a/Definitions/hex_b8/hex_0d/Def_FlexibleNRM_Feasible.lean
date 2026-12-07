@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b8.hex_0d.Def_FlexibleNRM_Feasible
 -- name    : FlexibleNRM_Feasible
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:24:37.721748+00:00
 -- url     : https://prove2.me/theorems/b80d2af5-2dd2-4d8a-b7df-3aee76c5c9bb
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_01.hex_a5.Thm_PctDistortion_proposition_3
 -- name    : PctDistortion.proposition_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:41:47.276443+00:00
 -- url     : https://prove2.me/theorems/01a56318-baaf-4bd4-93cf-345addda41d6
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3a.hex_0d.Thm_DesignTest_mub_exists_prime_power
 -- name    : DesignTest.mub_exists_prime_power
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T04:13:29.810292+00:00
 -- url     : https://prove2.me/theorems/3a0dbfdc-20b8-41d8-8625-ece908a2020e
 -- title:

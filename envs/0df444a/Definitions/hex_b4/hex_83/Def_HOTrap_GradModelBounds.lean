@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b4.hex_83.Def_HOTrap_GradModelBounds
 -- name    : HOTrap_GradModelBounds
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:46:06.647206+00:00
 -- url     : https://prove2.me/theorems/b48372de-467f-41b5-b23a-bbfd6280e50b
 -- title:

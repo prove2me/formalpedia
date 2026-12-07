@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6e.hex_a7.Thm_QSDMixing_GU_sup_eq_tau
 -- name    : QSDMixing.GU.sup_eq_tau
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:55:29.433828+00:00
 -- url     : https://prove2.me/theorems/6ea7f8c9-4385-411e-83ff-92acde032f0a
 -- title:

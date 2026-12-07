@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3a.hex_d9.Def_FreeSpencer_Hyp72
 -- name    : FreeSpencer_Hyp72
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:09:28.731255+00:00
 -- url     : https://prove2.me/theorems/3ad95190-890b-4494-ac8f-33a985225462
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_50.hex_d0.Thm_ParallelHAC_Supplement_theorem_8_ward_cc_hard
 -- name    : ParallelHAC.Supplement.theorem_8_ward_cc_hard
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:35:29.144838+00:00
 -- url     : https://prove2.me/theorems/50d0fb98-3f79-4031-b287-537584b59f7e
 -- title:

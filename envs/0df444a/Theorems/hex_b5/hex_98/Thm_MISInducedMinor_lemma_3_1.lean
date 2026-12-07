@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b5.hex_98.Thm_MISInducedMinor_lemma_3_1
 -- name    : MISInducedMinor.lemma_3_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:20:43.880205+00:00
 -- url     : https://prove2.me/theorems/b5989b43-c8c9-4993-970e-9ad8a5c4dba1
 -- title:

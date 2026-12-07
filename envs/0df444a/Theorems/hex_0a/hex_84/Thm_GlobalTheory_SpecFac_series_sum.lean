@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_84.Thm_GlobalTheory_SpecFac_series_sum
 -- name    : GlobalTheory.SpecFac.series_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T21:05:36.809369+00:00
 -- url     : https://prove2.me/theorems/0a8429d4-cc18-56ff-a272-87a825af3b7b

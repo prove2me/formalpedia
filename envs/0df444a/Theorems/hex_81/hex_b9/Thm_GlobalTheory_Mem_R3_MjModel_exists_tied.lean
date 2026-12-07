@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_b9.Thm_GlobalTheory_Mem_R3_MjModel_exists_tied
 -- name    : GlobalTheory.Mem.R3.MjModel.exists_tied
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:23:14.044022+00:00
 -- url     : https://prove2.me/theorems/81b9b0bc-6998-5028-9465-955c3a5fe718

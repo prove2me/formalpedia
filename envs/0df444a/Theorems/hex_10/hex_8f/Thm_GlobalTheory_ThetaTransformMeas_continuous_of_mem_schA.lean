@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_8f.Thm_GlobalTheory_ThetaTransformMeas_continuous_of_mem_schA
 -- name    : GlobalTheory.ThetaTransformMeas.continuous_of_mem_schA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:32:00.986915+00:00
 -- url     : https://prove2.me/theorems/108f5090-b733-566c-9a76-0ddc80874933

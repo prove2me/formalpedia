@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c7.hex_9c.Def_MonoidProdQ_Supplement_rightIdealDepth
 -- name    : MonoidProdQ_Supplement_rightIdealDepth
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T11:07:38.505727+00:00
 -- url     : https://prove2.me/theorems/c79c246c-9d60-4e24-a3ad-43a3cff820f6
 -- title:

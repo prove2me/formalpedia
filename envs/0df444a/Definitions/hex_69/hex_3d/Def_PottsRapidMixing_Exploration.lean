@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_69.hex_3d.Def_PottsRapidMixing_Exploration
 -- name    : PottsRapidMixing_Exploration
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:52:25.523602+00:00
 -- url     : https://prove2.me/theorems/693d9259-d1ad-49b0-b052-25d6ab059ddb
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fc.hex_d6.Def_SybilClinch_Run_wealth
 -- name    : SybilClinch_Run_wealth
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:41:32.056633+00:00
 -- url     : https://prove2.me/theorems/fcd6b99e-e2c9-433b-892b-ce80f84d7c26
 -- title:

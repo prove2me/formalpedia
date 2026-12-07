@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_38.hex_ff.Thm_MonDepMW_lemma_5_9
 -- name    : MonDepMW.lemma_5_9
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:49:52.193402+00:00
 -- url     : https://prove2.me/theorems/38ff3336-bf27-40f1-87ac-4de27a9fb8c5
 -- title:

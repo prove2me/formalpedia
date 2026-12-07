@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3c.hex_eb.Def_FourMsgQMA_Supplement_BaseSoundAt
 -- name    : FourMsgQMA_Supplement_BaseSoundAt
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:25:00.407377+00:00
 -- url     : https://prove2.me/theorems/3cebc6b2-267b-42d3-8b52-cf8e078dba4e
 -- title:

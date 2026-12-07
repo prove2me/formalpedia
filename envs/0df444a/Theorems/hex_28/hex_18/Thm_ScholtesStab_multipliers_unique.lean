@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_28.hex_18.Thm_ScholtesStab_multipliers_unique
 -- name    : ScholtesStab.multipliers_unique
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:22:00.107504+00:00
 -- url     : https://prove2.me/theorems/2818a5ed-7b3f-4180-9c96-f2ddd54829cf
 -- title:

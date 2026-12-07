@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1e.hex_e9.Def_SongZhangKLS_appellPoly
 -- name    : SongZhangKLS_appellPoly
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T23:06:10.949201+00:00
 -- url     : https://prove2.me/theorems/1ee93064-6013-4195-816d-f1fde10eec86
 -- title:

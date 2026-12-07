@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_b8.Thm_RamseyLB_clique_mono_superpoly
 -- name    : RamseyLB.clique_mono_superpoly
--- status  : Open
+-- status  : Proved
 -- author  : @LG
 -- created : 2026-12-04T23:25:47.401899+00:00
 -- url     : https://prove2.me/theorems/b5b873d5-cecf-5bae-8e65-319a61b68c74

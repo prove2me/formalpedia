@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c2.hex_26.Thm_BFAlmostLinear_claim_4_10
 -- name    : BFAlmostLinear.claim_4_10
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:41:03.842091+00:00
 -- url     : https://prove2.me/theorems/c22661b6-5c8d-4f36-a55f-96c6d28bc3ca
 -- title:

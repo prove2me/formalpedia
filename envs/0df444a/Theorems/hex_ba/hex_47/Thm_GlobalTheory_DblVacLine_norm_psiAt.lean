@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_47.Thm_GlobalTheory_DblVacLine_norm_psiAt
 -- name    : GlobalTheory.DblVacLine.norm_psiAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:30:08.552752+00:00
 -- url     : https://prove2.me/theorems/ba478478-73fc-532d-a350-68c0ad2c9f3f

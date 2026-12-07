@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e8.hex_73.Def_GrothendieckLB_IsTernaryFn
 -- name    : GrothendieckLB_IsTernaryFn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:46:27.424377+00:00
 -- url     : https://prove2.me/theorems/e873dea0-e63b-48a9-953f-ab3747a71d1c
 -- title:

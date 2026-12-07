@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_75.hex_50.Thm_SYKEdge_lemma_4_12
 -- name    : SYKEdge.lemma_4_12
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T13:08:41.656895+00:00
 -- url     : https://prove2.me/theorems/75502512-ba32-4607-bfb6-f05b8f014cf3
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_c6.Thm_GlobalTheory_HeightCounting_FormsStep_universalCharacter_admissibleConductor_inertia_surjective
 -- name    : GlobalTheory.HeightCounting.FormsStep.universalCharacter_admissibleConductor_inertia_surjective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:40:26.066791+00:00
 -- url     : https://prove2.me/theorems/fdc65ddf-f588-5837-a9f5-048d4e3d850c

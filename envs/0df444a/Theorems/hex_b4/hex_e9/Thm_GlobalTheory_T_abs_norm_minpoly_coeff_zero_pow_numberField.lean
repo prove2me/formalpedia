@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_e9.Thm_GlobalTheory_T_abs_norm_minpoly_coeff_zero_pow_numberField
 -- name    : GlobalTheory.T.abs_norm_minpoly_coeff_zero_pow_numberField
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:03:37.317646+00:00
 -- url     : https://prove2.me/theorems/b4e94a21-7da9-57e4-8654-58de9fc2c6e5

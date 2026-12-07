@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_96.hex_ee.Def_CompNonlocal_Certificate_questionProb
 -- name    : CompNonlocal_Certificate_questionProb
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:45:10.782166+00:00
 -- url     : https://prove2.me/theorems/96eec998-97a7-47a9-b610-85f633dff4d3
 -- title:

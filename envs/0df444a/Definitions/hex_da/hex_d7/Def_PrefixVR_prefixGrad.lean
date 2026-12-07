@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_da.hex_d7.Def_PrefixVR_prefixGrad
 -- name    : PrefixVR_prefixGrad
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:34:48.638413+00:00
 -- url     : https://prove2.me/theorems/dad769f6-417b-46d5-82fe-9c5f6476fc3e
 -- title:

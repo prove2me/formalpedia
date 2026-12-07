@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2f.hex_e8.Thm_PolyContract_Supplement_theorem_b_12
 -- name    : PolyContract.Supplement.theorem_b_12
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:04:52.920116+00:00
 -- url     : https://prove2.me/theorems/2fe8e8f2-f2e3-4366-b2c7-942984d7b474
 -- title:

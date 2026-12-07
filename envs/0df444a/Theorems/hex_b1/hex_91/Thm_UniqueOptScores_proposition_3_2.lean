@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b1.hex_91.Thm_UniqueOptScores_proposition_3_2
 -- name    : UniqueOptScores.proposition_3_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:30:12.639341+00:00
 -- url     : https://prove2.me/theorems/b191f4dc-758d-44fa-8681-ec8e7ea67c59
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e8.hex_bd.Def_PrideGuilt_demand
 -- name    : PrideGuilt_demand
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:58:02.733532+00:00
 -- url     : https://prove2.me/theorems/e8bdaef6-3f2c-4bae-9c6a-b2647d912f9c
 -- title:

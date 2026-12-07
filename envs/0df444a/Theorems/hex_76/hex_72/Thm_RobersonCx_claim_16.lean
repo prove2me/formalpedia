@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_76.hex_72.Thm_RobersonCx_claim_16
 -- name    : RobersonCx.claim_16
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:13:35.227058+00:00
 -- url     : https://prove2.me/theorems/76727365-cb2c-4d87-98f3-2f3ac249488a
 -- title:

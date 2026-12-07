@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d5.hex_41.Def_CompDesignBFM_IsTruthful
 -- name    : CompDesignBFM_IsTruthful
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:34:07.183557+00:00
 -- url     : https://prove2.me/theorems/d541eee5-78a6-4dec-b6ea-d3944dbfee3a
 -- title:

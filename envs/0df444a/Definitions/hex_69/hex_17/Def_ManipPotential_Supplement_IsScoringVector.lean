@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_69.hex_17.Def_ManipPotential_Supplement_IsScoringVector
 -- name    : ManipPotential_Supplement_IsScoringVector
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:56:19.859903+00:00
 -- url     : https://prove2.me/theorems/69177e40-5247-4a87-8c76-6052ac68f6de
 -- title:

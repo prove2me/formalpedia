@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_a9.Thm_GlobalTheory_RealLiftComp_exists_comp
 -- name    : GlobalTheory.RealLiftComp.exists_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:54:10.846886+00:00
 -- url     : https://prove2.me/theorems/e0a9e56b-39b1-5af7-bd14-394fdd05b6ae

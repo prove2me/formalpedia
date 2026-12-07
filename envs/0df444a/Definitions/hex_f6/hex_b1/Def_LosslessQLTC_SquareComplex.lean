@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f6.hex_b1.Def_LosslessQLTC_SquareComplex
 -- name    : LosslessQLTC_SquareComplex
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:08:22.409564+00:00
 -- url     : https://prove2.me/theorems/f6b16e1c-2a14-4788-b880-973412e49644
 -- title:

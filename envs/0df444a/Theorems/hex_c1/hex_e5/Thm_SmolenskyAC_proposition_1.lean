@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c1.hex_e5.Thm_SmolenskyAC_proposition_1
 -- name    : SmolenskyAC.proposition_1
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:48:43.385566+00:00
 -- url     : https://prove2.me/theorems/c1e532e3-fa6b-4285-b986-3aa1b3747962
 -- title:

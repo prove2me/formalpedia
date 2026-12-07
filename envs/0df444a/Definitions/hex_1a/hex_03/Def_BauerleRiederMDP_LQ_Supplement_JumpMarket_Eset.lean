@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1a.hex_03.Def_BauerleRiederMDP_LQ_Supplement_JumpMarket_Eset
 -- name    : BauerleRiederMDP_LQ_Supplement_JumpMarket_Eset
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-26T23:11:34.460107+00:00
 -- url     : https://prove2.me/theorems/1a03fb2e-83c3-5fe8-8982-8c1d3bc8303e
 -- title:

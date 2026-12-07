@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6f.hex_dc.Def_GradSuffice_Thm8Data_noiseLaw
 -- name    : GradSuffice_Thm8Data_noiseLaw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:22:00.245111+00:00
 -- url     : https://prove2.me/theorems/6fdcecfd-8b71-4130-b6e0-6b1fd7a4120f
 -- title:

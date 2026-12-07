@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_05.hex_bb.Def_FractionalSpectralGP_IsStronglyContinuousOn
 -- name    : FractionalSpectralGP_IsStronglyContinuousOn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:26:54.883535+00:00
 -- url     : https://prove2.me/theorems/05bbaa93-a5c6-4710-a5a7-fcf0344ed4c0
 -- title:

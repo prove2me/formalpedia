@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b9.hex_9a.Def_RankingCertGap_CertifyingCapacity
 -- name    : RankingCertGap_CertifyingCapacity
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:52:13.749557+00:00
 -- url     : https://prove2.me/theorems/b99a7f27-86e1-4d59-9edd-ce89f0cfec27
 -- title:

@@ -1,0 +1,24 @@
+-- Prove2me | solution 2 for PositivityTheory.RgUd.AB.Pf.mem_supportedIn_iff
+-- status  : ACCEPTED   (prove)
+-- author  : @もち
+-- created : 2026-12-07T06:54:04.943133+00:00
+-- url     : https://prove2.me/submissions/d2e48b96-2341-4768-a686-14afa6822340
+
+import Definitions.hex_a3.hex_2c.Def_Development_WeilBound_RepresentationTheoryGL_UnitaryDualProof_TraceDistributionsGL_PhiIndep
+import Definitions.hex_0c.hex_5f.Def_Development_WeilBound_RepresentationTheoryGL_UnitaryDualProof_TraceDistributionsGL_IsLocallyConstantIndicatorOne
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open Matrix MeasureTheory GlobalTheory.PRep GlobalTheory.SmGL GlobalTheory.SplitWeil GlobalTheory.SplitWeil.FourierPi GlobalTheory.BZMir GroundTheory.Automorphic.Whittaker
+  GlobalTheory.SplitDict
+open PositivityTheory PositivityTheory.RgUd PositivityTheory.RgUd.AB PositivityTheory.RgUd.AB.Pf
+variable {k : Type} [Field k] [ValuativeRel k] [TopologicalSpace k] [IsNonarchimedeanLocalField k]
+theorem solution {X : Type*} [TopologicalSpace X] {U : Set X} {f : X → ℂ} :
+    f ∈ supportedIn U ↔ f ∈ SB X ∧ Function.support f ⊆ U := by 
+  exact Iff.rfl

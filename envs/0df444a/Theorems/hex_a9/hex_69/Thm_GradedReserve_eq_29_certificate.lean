@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a9.hex_69.Thm_GradedReserve_eq_29_certificate
 -- name    : GradedReserve.eq_29_certificate
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:35:55.117708+00:00
 -- url     : https://prove2.me/theorems/a9691a44-6a90-424d-a98f-fbdeb2d5a0ef
 -- title:

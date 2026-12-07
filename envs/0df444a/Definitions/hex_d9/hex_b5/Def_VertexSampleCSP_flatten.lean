@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d9.hex_b5.Def_VertexSampleCSP_flatten
 -- name    : VertexSampleCSP_flatten
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T15:55:41.421598+00:00
 -- url     : https://prove2.me/theorems/d9b58589-e0d1-4cf1-b901-22699170ea38
 -- title:

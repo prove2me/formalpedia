@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_29.Thm_GlobalTheory_DiagLagrMove_entry_eq
 -- name    : GlobalTheory.DiagLagrMove.entry_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:33:59.632761+00:00
 -- url     : https://prove2.me/theorems/292904b4-16cb-5032-8583-6ca3387f1c4e

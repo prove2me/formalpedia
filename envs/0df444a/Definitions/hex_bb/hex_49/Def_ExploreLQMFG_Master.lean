@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bb.hex_49.Def_ExploreLQMFG_Master
 -- name    : ExploreLQMFG_Master
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:12:46.337982+00:00
 -- url     : https://prove2.me/theorems/bb499499-b8fd-4629-a7ee-82f22e1b8ee9
 -- title:

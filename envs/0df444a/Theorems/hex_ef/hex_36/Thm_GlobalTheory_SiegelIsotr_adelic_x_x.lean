@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_36.Thm_GlobalTheory_SiegelIsotr_adelic_x_x
 -- name    : GlobalTheory.SiegelIsotr.adelic_x_x
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:58:52.018701+00:00
 -- url     : https://prove2.me/theorems/ef365886-b02a-501c-ba6c-10e7fe9b3610

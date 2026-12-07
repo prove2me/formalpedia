@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e4.hex_d1.Thm_CatalystQLB_Query_eq_104
 -- name    : CatalystQLB.Query.eq_104
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T20:25:54.775968+00:00
 -- url     : https://prove2.me/theorems/e4d1ab4a-0629-445e-9c46-4d05f26c189b
 -- title:

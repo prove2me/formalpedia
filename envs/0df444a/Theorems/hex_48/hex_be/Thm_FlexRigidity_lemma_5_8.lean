@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_48.hex_be.Thm_FlexRigidity_lemma_5_8
 -- name    : FlexRigidity.lemma_5_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:33:21.716347+00:00
 -- url     : https://prove2.me/theorems/48bed35d-f165-4fd7-b6a6-479034b8e88d
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a0.hex_3d.Thm_FastCore_truncWelfare_eq
 -- name    : FastCore.truncWelfare_eq
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:31:50.33129+00:00
 -- url     : https://prove2.me/theorems/a03d6b51-9976-4c6f-a9b9-0d1be13776e1
 -- title:

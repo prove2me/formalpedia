@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_da.Thm_GlobalTheory_T_prime_word_local_constants
 -- name    : GlobalTheory.T.prime_word_local_constants
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:09:34.606003+00:00
 -- url     : https://prove2.me/theorems/22daf6a2-1efe-526a-8fcb-c387636d9aca

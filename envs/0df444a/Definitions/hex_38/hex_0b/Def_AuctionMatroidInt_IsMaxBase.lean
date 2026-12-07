@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_38.hex_0b.Def_AuctionMatroidInt_IsMaxBase
 -- name    : AuctionMatroidInt_IsMaxBase
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:25:40.017973+00:00
 -- url     : https://prove2.me/theorems/380ba06e-2187-4ed4-8ac2-74c79a3450ec
 -- title:

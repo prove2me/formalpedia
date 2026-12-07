@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_57.Thm_GlobalTheory_FlagLeviProj_levi_proj
 -- name    : GlobalTheory.FlagLeviProj.levi_proj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:54:54.189016+00:00
 -- url     : https://prove2.me/theorems/3757b77b-4052-5053-82bc-f3256123de8d

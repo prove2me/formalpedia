@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e7.hex_ef.Def_CutRankSched_Instance_Valid
 -- name    : CutRankSched_Instance_Valid
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T13:31:21.837289+00:00
 -- url     : https://prove2.me/theorems/e7ef22b2-ea37-42e2-bc53-13ab2511c3f5
 -- title:

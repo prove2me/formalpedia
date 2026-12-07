@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_46.Thm_GlobalTheory_CompanionTheory_DenseKFin_le_closure_span
 -- name    : GlobalTheory.CompanionTheory.DenseKFin.le_closure_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T21:19:52.07374+00:00
 -- url     : https://prove2.me/theorems/c0461d64-c90a-591b-ade4-bd0cebe4b902

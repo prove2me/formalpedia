@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3a.hex_5e.Def_MatMulDS_UniformFamily
 -- name    : MatMulDS_UniformFamily
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:02:47.444858+00:00
 -- url     : https://prove2.me/theorems/3a5e7428-d3ba-41c4-81ac-ccdd2a5955d5
 -- title:

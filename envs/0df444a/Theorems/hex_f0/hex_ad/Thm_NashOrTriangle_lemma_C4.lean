@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f0.hex_ad.Thm_NashOrTriangle_lemma_C4
 -- name    : NashOrTriangle.lemma_C4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T21:45:23.752092+00:00
 -- url     : https://prove2.me/theorems/f0adba4d-ade2-4eb3-8941-e04058f1d549
 -- title:

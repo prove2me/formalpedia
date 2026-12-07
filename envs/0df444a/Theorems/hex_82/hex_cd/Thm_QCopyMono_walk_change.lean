@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_82.hex_cd.Thm_QCopyMono_walk_change
 -- name    : QCopyMono.walk_change
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:43:34.426598+00:00
 -- url     : https://prove2.me/theorems/82cdfdd1-633e-47a2-ba68-9abc5bed85f0
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_70.Thm_GlobalTheory_TorusPart_CharOf_pull_bijective_of_isAlgClosed
 -- name    : GlobalTheory.TorusPart.CharOf.pull_bijective_of_isAlgClosed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:44:10.401576+00:00
 -- url     : https://prove2.me/theorems/e470ffe6-c972-5f04-a322-6aca12471b62

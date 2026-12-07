@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_92.hex_2b.Def_SteinerNav_Supplement_BudgetedWalk
 -- name    : SteinerNav_Supplement_BudgetedWalk
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:12:37.45072+00:00
 -- url     : https://prove2.me/theorems/922b6f9b-c9d4-440c-bf8b-8776a4b829df
 -- title:

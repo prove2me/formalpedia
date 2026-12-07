@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_73.hex_d5.Def_SkipListConc_IsPromotionNoise
 -- name    : SkipListConc_IsPromotionNoise
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:51:06.340502+00:00
 -- url     : https://prove2.me/theorems/73d55a91-2c70-495b-acef-98f4fda562e5
 -- title:

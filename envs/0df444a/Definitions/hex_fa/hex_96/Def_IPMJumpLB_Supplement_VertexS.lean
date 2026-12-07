@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fa.hex_96.Def_IPMJumpLB_Supplement_VertexS
 -- name    : IPMJumpLB_Supplement_VertexS
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T17:48:26.935079+00:00
 -- url     : https://prove2.me/theorems/fa96e20f-13e8-456e-ab1a-bff9b4cc40b0
 -- title:

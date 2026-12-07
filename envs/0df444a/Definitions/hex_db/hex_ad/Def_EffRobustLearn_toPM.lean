@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_db.hex_ad.Def_EffRobustLearn_toPM
 -- name    : EffRobustLearn_toPM
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:30:58.106528+00:00
 -- url     : https://prove2.me/theorems/dbad38b8-df52-4286-9976-b414df3f528a
 -- title:

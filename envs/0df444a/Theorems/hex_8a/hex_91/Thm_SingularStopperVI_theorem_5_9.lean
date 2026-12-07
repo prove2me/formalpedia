@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8a.hex_91.Thm_SingularStopperVI_theorem_5_9
 -- name    : SingularStopperVI.theorem_5_9
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:40:07.137466+00:00
 -- url     : https://prove2.me/theorems/8a913444-6953-480c-9aae-edc187e9b906
 -- title:

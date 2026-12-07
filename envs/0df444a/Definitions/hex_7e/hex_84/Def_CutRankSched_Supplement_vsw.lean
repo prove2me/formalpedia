@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7e.hex_84.Def_CutRankSched_Supplement_vsw
 -- name    : CutRankSched_Supplement_vsw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:50:14.219846+00:00
 -- url     : https://prove2.me/theorems/7e844211-fe15-4996-937b-0a6da09c85de
 -- title:

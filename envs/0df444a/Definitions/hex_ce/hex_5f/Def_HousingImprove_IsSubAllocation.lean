@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ce.hex_5f.Def_HousingImprove_IsSubAllocation
 -- name    : HousingImprove_IsSubAllocation
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:26:52.84298+00:00
 -- url     : https://prove2.me/theorems/ce5f5b37-89a0-4732-896b-57b47ca4f2e2
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5e.hex_4e.Def_SpatialSorting_filled
 -- name    : SpatialSorting_filled
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:41:47.475212+00:00
 -- url     : https://prove2.me/theorems/5e4e270a-3b30-4827-ae3b-5ec39234a1ee
 -- title:

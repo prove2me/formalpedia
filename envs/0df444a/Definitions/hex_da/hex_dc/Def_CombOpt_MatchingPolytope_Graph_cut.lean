@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_da.hex_dc.Def_CombOpt_MatchingPolytope_Graph_cut
 -- name    : CombOpt_MatchingPolytope_Graph_cut
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:05:42.692301+00:00
 -- url     : https://prove2.me/theorems/dadc5caa-a094-4cc6-81bd-84f8f0e24075
 -- title:

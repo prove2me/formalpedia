@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b9.hex_f4.Thm_RouzeFranca_LearnGibbs_shadow_estimate_klocal
 -- name    : RouzeFranca.LearnGibbs.shadow_estimate_klocal
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:47:52.234614+00:00
 -- url     : https://prove2.me/theorems/b9f4871a-1062-4904-968d-64589d4c51f0
 -- title:

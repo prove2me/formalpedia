@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_08.Thm_GlobalTheory_MinorFrame_RowIrr_topMinors_mem
 -- name    : GlobalTheory.MinorFrame.RowIrr.topMinors_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:50:30.540217+00:00
 -- url     : https://prove2.me/theorems/5f08a08a-5767-529c-9b98-606e3bbe95cb

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fa.hex_22.Def_DynOracleConn_Supplement_Incremental
 -- name    : DynOracleConn_Supplement_Incremental
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T22:45:17.132201+00:00
 -- url     : https://prove2.me/theorems/fa22efa0-712b-4518-b40a-22a34fb772b9
 -- title:

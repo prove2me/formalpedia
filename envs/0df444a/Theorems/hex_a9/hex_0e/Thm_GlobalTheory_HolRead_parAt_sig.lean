@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_0e.Thm_GlobalTheory_HolRead_parAt_sig
 -- name    : GlobalTheory.HolRead.parAt_sig
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:41:50.012798+00:00
 -- url     : https://prove2.me/theorems/a90e9640-0de8-558b-aff9-9fc7a921edbb

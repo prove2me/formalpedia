@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d1.hex_bc.Def_GradedReserve_xStar
 -- name    : GradedReserve_xStar
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:33:13.146223+00:00
 -- url     : https://prove2.me/theorems/d1bc3248-45c9-4167-88ba-da770b15b4f3
 -- title:

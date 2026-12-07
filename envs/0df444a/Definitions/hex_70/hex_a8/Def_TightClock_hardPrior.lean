@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_70.hex_a8.Def_TightClock_hardPrior
 -- name    : TightClock_hardPrior
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T04:57:15.001851+00:00
 -- url     : https://prove2.me/theorems/70a8a5c2-dd1d-4d4b-96bd-df2d0efb981b
 -- title:

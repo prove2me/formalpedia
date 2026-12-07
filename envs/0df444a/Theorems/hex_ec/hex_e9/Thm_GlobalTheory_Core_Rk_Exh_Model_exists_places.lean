@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_e9.Thm_GlobalTheory_Core_Rk_Exh_Model_exists_places
 -- name    : GlobalTheory.Core.Rk.Exh.Model.exists_places
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:28:01.260645+00:00
 -- url     : https://prove2.me/theorems/ece95030-0212-5564-aca6-e1ffe6d3d062

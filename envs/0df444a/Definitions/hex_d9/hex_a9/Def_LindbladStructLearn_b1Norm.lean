@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d9.hex_a9.Def_LindbladStructLearn_b1Norm
 -- name    : LindbladStructLearn_b1Norm
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T21:47:30.796465+00:00
 -- url     : https://prove2.me/theorems/d9a99aef-fc44-474c-98ff-8776eefaee39
 -- title:

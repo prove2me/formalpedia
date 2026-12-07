@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_95.hex_03.Thm_SplayDynOpt_Supplement_theorem_48
 -- name    : SplayDynOpt.Supplement.theorem_48
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:10:16.68378+00:00
 -- url     : https://prove2.me/theorems/9503e9af-7138-4e3c-893a-e8bf7ea49dcd
 -- title:

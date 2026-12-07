@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_04.hex_12.Thm_FreeReplExchange_Supplement_theorem_1
 -- name    : FreeReplExchange.Supplement.theorem_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T02:34:04.874247+00:00
 -- url     : https://prove2.me/theorems/0412bb4a-726b-4126-8b06-55cad20af2be
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_03.Thm_GlobalTheory_MixedLagrX_mixed_lagrangian_plane_X
 -- name    : GlobalTheory.MixedLagrX.mixed_lagrangian_plane_X
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:16:22.6635+00:00
 -- url     : https://prove2.me/theorems/7e03a7c8-f7b8-5456-9f69-b60b942d9d60

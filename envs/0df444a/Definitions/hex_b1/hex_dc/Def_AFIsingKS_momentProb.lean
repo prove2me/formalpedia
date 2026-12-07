@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b1.hex_dc.Def_AFIsingKS_momentProb
 -- name    : AFIsingKS_momentProb
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T10:15:05.210195+00:00
 -- url     : https://prove2.me/theorems/b1dc2bb8-4f13-4aa7-aba1-85da16c78de9
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e6.hex_bf.Thm_EntangledPIR_proposition_5_6
 -- name    : EntangledPIR.proposition_5_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:14:32.46358+00:00
 -- url     : https://prove2.me/theorems/e6bf407d-36d4-4477-8ea3-cf68c9feed49
 -- title:

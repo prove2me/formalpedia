@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1c.hex_1b.Thm_DiagLinesLDT_lemma_5_2
 -- name    : DiagLinesLDT.lemma_5_2
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:56:47.719625+00:00
 -- url     : https://prove2.me/theorems/1c1ba045-bea6-47d8-b7f3-e056ea5b9712
 -- title:

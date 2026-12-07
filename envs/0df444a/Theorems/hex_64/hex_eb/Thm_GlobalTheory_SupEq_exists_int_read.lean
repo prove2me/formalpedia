@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_eb.Thm_GlobalTheory_SupEq_exists_int_read
 -- name    : GlobalTheory.SupEq.exists_int_read
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:03:25.176043+00:00
 -- url     : https://prove2.me/theorems/64eb0c15-1b3a-550b-b269-da227d986b37

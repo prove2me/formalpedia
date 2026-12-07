@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_08.hex_7e.Def_QThermalClassical_Supplement_epsClose
 -- name    : QThermalClassical_Supplement_epsClose
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:37:47.867409+00:00
 -- url     : https://prove2.me/theorems/087ec92a-404b-4eaa-a408-215b147c2f44
 -- title:

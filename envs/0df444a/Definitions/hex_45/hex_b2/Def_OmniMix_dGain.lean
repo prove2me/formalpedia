@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_45.hex_b2.Def_OmniMix_dGain
 -- name    : OmniMix_dGain
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:39:10.527195+00:00
 -- url     : https://prove2.me/theorems/45b272b1-120e-4e42-8761-3a7fe203be61
 -- title:

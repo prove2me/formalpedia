@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_2c.Thm_P2M_PositivityTheory_ThKEnd_Two_twoStep_of__aa61ab2231d5
 -- name    : P2M_PositivityTheory_ThKEnd_Two_twoStep_of__aa61ab2231d5
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T20:08:13.036705+00:00
 -- url     : https://prove2.me/theorems/8f2c9eab-6fee-5d12-a163-b2fc5a2fbd43

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b1.hex_7e.Thm_DSICHardRev_theorem_3_7
 -- name    : DSICHardRev.theorem_3_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:37:00.978764+00:00
 -- url     : https://prove2.me/theorems/b17edcc7-97dc-4e9a-a027-cb6c0a36112b
 -- title:

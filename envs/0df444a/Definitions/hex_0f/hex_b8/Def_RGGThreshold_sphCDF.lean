@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0f.hex_b8.Def_RGGThreshold_sphCDF
 -- name    : RGGThreshold_sphCDF
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:57:37.500197+00:00
 -- url     : https://prove2.me/theorems/0fb86695-4f90-473d-bfcc-c5667ac68a72
 -- title:

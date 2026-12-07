@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_90.hex_61.Def_FirstOrderFG_GammaA
 -- name    : FirstOrderFG_GammaA
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:48:36.637344+00:00
 -- url     : https://prove2.me/theorems/9061ea04-d4d5-47f9-ae41-6f3ad9469be6
 -- title:

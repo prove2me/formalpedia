@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ef.hex_e9.Def_QPACLarge_padFn
 -- name    : QPACLarge_padFn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:05:35.422189+00:00
 -- url     : https://prove2.me/theorems/efe9ea59-d7ec-4898-8fbe-2a263b361447
 -- title:

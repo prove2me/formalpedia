@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_86.hex_ac.Def_AdaDiscRL_polValue
 -- name    : AdaDiscRL_polValue
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:26:44.159702+00:00
 -- url     : https://prove2.me/theorems/86acc545-8853-4ef3-8202-b358d9721be9
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_ef.Thm_GlobalTheory_IntTerm_RecTerm_gval_fl
 -- name    : GlobalTheory.IntTerm.RecTerm.gval_fl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:45:27.852462+00:00
 -- url     : https://prove2.me/theorems/ebef49b2-2bee-517e-b627-08412699de0e

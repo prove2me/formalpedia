@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_18.hex_78.Def_MarkovEntanglementExact_Supplement_muEntanglementN
 -- name    : MarkovEntanglementExact_Supplement_muEntanglementN
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T00:48:41.094809+00:00
 -- url     : https://prove2.me/theorems/187828a0-d6c1-4ff2-8f7a-6e653ac4e958
 -- title:

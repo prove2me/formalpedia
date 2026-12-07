@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_99.hex_fb.Thm_CascadeCC_theorem_3_cc_log_loss
 -- name    : CascadeCC.theorem_3_cc_log_loss
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:35:25.43878+00:00
 -- url     : https://prove2.me/theorems/99fb9fe3-8047-4400-8ca4-c24e7a64c361
 -- title:

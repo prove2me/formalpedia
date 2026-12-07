@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_94.hex_c3.Thm_OMSRArbitrary_lemma_6
 -- name    : OMSRArbitrary.lemma_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:39:02.221577+00:00
 -- url     : https://prove2.me/theorems/94c398a9-1aef-40c1-b860-4e9c9f9583b7
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_42.hex_86.Thm_OptTwoSrcExt_corollary_3_32
 -- name    : OptTwoSrcExt.corollary_3_32
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T20:26:29.542129+00:00
 -- url     : https://prove2.me/theorems/4286dfea-dda0-4986-86ff-0eb8b6e959fd
 -- title:

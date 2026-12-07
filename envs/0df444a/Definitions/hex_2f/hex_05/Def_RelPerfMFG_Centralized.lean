@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2f.hex_05.Def_RelPerfMFG_Centralized
 -- name    : RelPerfMFG_Centralized
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:27:36.444231+00:00
 -- url     : https://prove2.me/theorems/2f051fb9-15eb-4555-8151-5c9b410990f2
 -- title:

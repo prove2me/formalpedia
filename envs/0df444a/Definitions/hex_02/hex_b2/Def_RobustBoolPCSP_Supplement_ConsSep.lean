@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_02.hex_b2.Def_RobustBoolPCSP_Supplement_ConsSep
 -- name    : RobustBoolPCSP_Supplement_ConsSep
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:24:05.467736+00:00
 -- url     : https://prove2.me/theorems/02b215fd-33c3-40f4-a70c-7bde506f3b25
 -- title:

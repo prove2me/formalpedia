@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1a.hex_13.Def_SkipListConc_Supplement_rsHeight
 -- name    : SkipListConc_Supplement_rsHeight
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:51:14.897333+00:00
 -- url     : https://prove2.me/theorems/1a1397ef-2fb3-4d77-896e-0e77e2e0fb49
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a2.hex_07.Def_HOTrap_interpolant
 -- name    : HOTrap_interpolant
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:46:03.304365+00:00
 -- url     : https://prove2.me/theorems/a2073e67-64dd-4d76-99b3-324500113bf8
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fa.hex_b9.Def_PolyEulerFlow_Supplement_IsCommonCertificate
 -- name    : PolyEulerFlow_Supplement_IsCommonCertificate
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:06:11.203311+00:00
 -- url     : https://prove2.me/theorems/fab92ab9-3406-4cdb-8634-03b39ffd7d8a
 -- title:

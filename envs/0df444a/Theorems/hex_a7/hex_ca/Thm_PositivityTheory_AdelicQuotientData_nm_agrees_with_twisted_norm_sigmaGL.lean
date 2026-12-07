@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_ca.Thm_PositivityTheory_AdelicQuotientData_nm_agrees_with_twisted_norm_sigmaGL
 -- name    : PositivityTheory.AdelicQuotientData.nm_agrees_with_twisted_norm_sigmaGL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:32:37.96067+00:00
 -- url     : https://prove2.me/theorems/a7ca9645-7957-573c-bec9-5bba09ec0f01

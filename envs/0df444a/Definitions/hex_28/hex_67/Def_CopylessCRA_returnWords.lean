@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_28.hex_67.Def_CopylessCRA_returnWords
 -- name    : CopylessCRA_returnWords
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:47:08.638192+00:00
 -- url     : https://prove2.me/theorems/2867c0a0-a987-428f-8941-2fa394040546
 -- title:

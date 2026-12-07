@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d9.hex_68.Thm_CoRSuccGap_Supplement_theorem_1_4
 -- name    : CoRSuccGap.Supplement.theorem_1_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T00:41:16.499856+00:00
 -- url     : https://prove2.me/theorems/d968401d-1c31-4d2a-a0c5-77b9665a8258
 -- title:

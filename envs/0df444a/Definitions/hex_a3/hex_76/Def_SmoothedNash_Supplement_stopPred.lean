@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a3.hex_76.Def_SmoothedNash_Supplement_stopPred
 -- name    : SmoothedNash_Supplement_stopPred
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T23:04:18.614037+00:00
 -- url     : https://prove2.me/theorems/a3766e9f-a3b4-4518-b081-6386a08da22d
 -- title:

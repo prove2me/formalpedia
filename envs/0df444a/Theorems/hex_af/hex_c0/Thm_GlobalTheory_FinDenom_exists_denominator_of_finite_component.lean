@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_c0.Thm_GlobalTheory_FinDenom_exists_denominator_of_finite_component
 -- name    : GlobalTheory.FinDenom.exists_denominator_of_finite_component
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T07:20:46.276157+00:00
 -- url     : https://prove2.me/theorems/afc0e98d-9cf3-5083-af19-d7c6aec4dff3

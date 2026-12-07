@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_73.hex_e8.Def_RelDecoding_norm2
 -- name    : RelDecoding_norm2
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T06:17:02.475064+00:00
 -- url     : https://prove2.me/theorems/73e8dbbe-b75d-4fe3-8a52-ac867504c692
 -- title:

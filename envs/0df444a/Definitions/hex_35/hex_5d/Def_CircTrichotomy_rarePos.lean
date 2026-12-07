@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_35.hex_5d.Def_CircTrichotomy_rarePos
 -- name    : CircTrichotomy_rarePos
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:59:10.319391+00:00
 -- url     : https://prove2.me/theorems/355d0d8c-b5e7-43dc-893b-1136c2b2d6b7
 -- title:

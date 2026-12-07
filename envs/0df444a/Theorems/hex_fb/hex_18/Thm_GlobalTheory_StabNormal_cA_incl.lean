@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_18.Thm_GlobalTheory_StabNormal_cA_incl
 -- name    : GlobalTheory.StabNormal.cA_incl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:15:31.91437+00:00
 -- url     : https://prove2.me/theorems/fb18ce61-a471-58ac-b773-ae30617903f3

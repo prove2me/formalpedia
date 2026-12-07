@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_94.hex_cb.Thm_PrideGuilt_optimal_price_profit_rewritten
 -- name    : PrideGuilt.optimal_price_profit_rewritten
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:01:47.842236+00:00
 -- url     : https://prove2.me/theorems/94cb82e9-8cfc-4603-b1c5-4550a1e9dc0a
 -- title:

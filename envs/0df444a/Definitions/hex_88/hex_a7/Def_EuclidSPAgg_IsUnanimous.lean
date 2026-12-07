@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_88.hex_a7.Def_EuclidSPAgg_IsUnanimous
 -- name    : EuclidSPAgg_IsUnanimous
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:40:42.143865+00:00
 -- url     : https://prove2.me/theorems/88a7ec3e-90ac-432b-8774-fc18df24c175
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7e.hex_df.Thm_PlanningProphet_theorem_4
 -- name    : PlanningProphet.theorem_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:12:48.248195+00:00
 -- url     : https://prove2.me/theorems/7edf90e0-909e-4d3d-9e3d-294af102dd0f
 -- title:

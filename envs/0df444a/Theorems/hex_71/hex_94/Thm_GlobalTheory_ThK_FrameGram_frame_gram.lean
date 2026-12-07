@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_94.Thm_GlobalTheory_ThK_FrameGram_frame_gram
 -- name    : GlobalTheory.ThK.FrameGram.frame_gram
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:13:53.603067+00:00
 -- url     : https://prove2.me/theorems/719424fe-2878-5c70-987b-52f6a78505ce

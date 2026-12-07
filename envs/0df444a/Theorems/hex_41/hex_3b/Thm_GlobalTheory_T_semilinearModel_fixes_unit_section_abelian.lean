@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_3b.Thm_GlobalTheory_T_semilinearModel_fixes_unit_section_abelian
 -- name    : GlobalTheory.T.semilinearModel_fixes_unit_section_abelian
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:09:34.598042+00:00
 -- url     : https://prove2.me/theorems/413baf89-1582-5812-bc79-61885f315fd9

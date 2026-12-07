@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_59.hex_6b.Def_QMAvsQCIP_gammaNO
 -- name    : QMAvsQCIP_gammaNO
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T02:48:54.291412+00:00
 -- url     : https://prove2.me/theorems/596bb64d-b7c8-4fe1-813e-af5b7246681f
 -- title:

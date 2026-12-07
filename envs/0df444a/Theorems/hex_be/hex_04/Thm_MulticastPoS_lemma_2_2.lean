@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_be.hex_04.Thm_MulticastPoS_lemma_2_2
 -- name    : MulticastPoS.lemma_2_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:40:39.95023+00:00
 -- url     : https://prove2.me/theorems/be04c0f3-8b68-4a4b-b239-4b78c9f5de2c
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_72.hex_86.Def_TangleStructTree_Supplement_IsFTree
 -- name    : TangleStructTree_Supplement_IsFTree
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:08:04.286088+00:00
 -- url     : https://prove2.me/theorems/72862924-883a-404f-a2fc-53d890a84fec
 -- title:

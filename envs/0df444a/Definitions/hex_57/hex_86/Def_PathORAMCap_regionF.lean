@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_57.hex_86.Def_PathORAMCap_regionF
 -- name    : PathORAMCap_regionF
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:50:32.825134+00:00
 -- url     : https://prove2.me/theorems/57869f83-9bcb-4271-864e-6b6f282581ee
 -- title:

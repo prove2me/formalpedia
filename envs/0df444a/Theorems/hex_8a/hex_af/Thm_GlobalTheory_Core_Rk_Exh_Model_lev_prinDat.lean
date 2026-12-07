@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_af.Thm_GlobalTheory_Core_Rk_Exh_Model_lev_prinDat
 -- name    : GlobalTheory.Core.Rk.Exh.Model.lev_prinDat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:27:22.243485+00:00
 -- url     : https://prove2.me/theorems/8aaf4568-c036-5993-8174-fab9c457d505

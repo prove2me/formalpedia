@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_79.hex_37.Thm_BauerleRiederMDP_Indifference_theorem_4_9_4
 -- name    : BauerleRiederMDP.Indifference.theorem_4_9_4
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:31:06.915734+00:00
 -- url     : https://prove2.me/theorems/7937b7f0-a8e0-4d4b-bda0-1e8566e74587
 -- title:

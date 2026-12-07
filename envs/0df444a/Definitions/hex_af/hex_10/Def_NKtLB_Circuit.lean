@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_af.hex_10.Def_NKtLB_Circuit
 -- name    : NKtLB_Circuit
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T06:02:40.087679+00:00
 -- url     : https://prove2.me/theorems/af105499-3e0e-49c3-95ba-5135291f96b6
 -- title:

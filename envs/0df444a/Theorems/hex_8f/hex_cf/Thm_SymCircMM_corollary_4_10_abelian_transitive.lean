@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8f.hex_cf.Thm_SymCircMM_corollary_4_10_abelian_transitive
 -- name    : SymCircMM.corollary_4_10_abelian_transitive
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T17:32:43.033281+00:00
 -- url     : https://prove2.me/theorems/8fcf7762-77b9-45b7-babc-b139fa34f311
 -- title:

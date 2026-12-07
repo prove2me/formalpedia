@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a6.hex_15.Thm_GevreyGibbsSep_theorem_3
 -- name    : GevreyGibbsSep.theorem_3
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T16:45:01.025106+00:00
 -- url     : https://prove2.me/theorems/a61543a5-207a-44ec-aae9-1d434eeb1d17
 -- title:

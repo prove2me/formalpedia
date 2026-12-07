@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_16.hex_fb.Def_SingleInteraction_xyInteraction
 -- name    : SingleInteraction_xyInteraction
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:54:18.770878+00:00
 -- url     : https://prove2.me/theorems/16fb8b79-16fc-4f88-b4ef-f5332295edac
 -- title:

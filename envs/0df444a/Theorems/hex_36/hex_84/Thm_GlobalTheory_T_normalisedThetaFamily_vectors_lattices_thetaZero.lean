@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_84.Thm_GlobalTheory_T_normalisedThetaFamily_vectors_lattices_thetaZero
 -- name    : GlobalTheory.T.normalisedThetaFamily_vectors_lattices_thetaZero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T18:48:20.916266+00:00
 -- url     : https://prove2.me/theorems/3684d5c9-5925-5acc-9a3f-90f0260c4c31

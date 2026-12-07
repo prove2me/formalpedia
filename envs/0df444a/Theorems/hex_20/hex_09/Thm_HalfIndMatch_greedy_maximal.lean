@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_20.hex_09.Thm_HalfIndMatch_greedy_maximal
 -- name    : HalfIndMatch.greedy_maximal
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:13:10.298658+00:00
 -- url     : https://prove2.me/theorems/2009d96f-6613-4c38-b342-c9a15500cb62
 -- title:

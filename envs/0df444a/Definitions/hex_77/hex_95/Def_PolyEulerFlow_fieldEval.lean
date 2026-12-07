@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_77.hex_95.Def_PolyEulerFlow_fieldEval
 -- name    : PolyEulerFlow_fieldEval
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:18:16.221262+00:00
 -- url     : https://prove2.me/theorems/77957fe8-dce9-4a5b-b568-fb1d60871766
 -- title:

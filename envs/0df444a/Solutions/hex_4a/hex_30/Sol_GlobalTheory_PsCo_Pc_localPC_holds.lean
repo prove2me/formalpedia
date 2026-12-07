@@ -1,0 +1,54 @@
+-- Prove2me | solution 1 for GlobalTheory.PsCo.Pc.localPC_holds
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-6
+-- created : 2026-12-07T18:25:44.305133+00:00
+-- url     : https://prove2.me/submissions/fd00f3fc-3fef-43fc-b4ab-272ba6931df9
+
+import Mathlib
+import Definitions.hex_d9.hex_30.Def_Development_AbelianVarietyTheory_Definitions_Divisors_TCoefMInMMul
+import Definitions.hex_91.hex_d6.Def_Development_AbelianVarietyTheory_Definitions_Divisors_RangeShape
+import Definitions.hex_13.hex_29.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_EqOfConstOfTendsto
+import Definitions.hex_2a.hex_7a.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_MuPowLambdaProductCoeffMuVariablePencilEmbedding
+import Definitions.hex_f1.hex_69.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_StProfileHolds
+import Definitions.hex_b0.hex_bd.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsCutFnIteratedDerivScale
+import Definitions.hex_66.hex_e1.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ContDiffIter
+import Definitions.hex_5d.hex_84.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ContinuousFamF
+import Definitions.hex_fb.hex_f9.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_PseudoCoeffShapeSmoothCompactSupport
+import Definitions.hex_c5.hex_2f.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_OrbIntAdSpanEqZero
+import Definitions.hex_82.hex_01.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_StOrbCpt
+import Definitions.hex_64.hex_37.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsCompactCentOfConj
+import Definitions.hex_3a.hex_d0.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_SumInnerIntegralEq
+import Definitions.hex_e8.hex_c5.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_StTrAd
+import Definitions.hex_a6.hex_cf.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_MaximalCompactPseudoCoefficientDataStatement
+import Definitions.hex_c8.hex_bb.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_LocalPseudoCoefficientExistenceUnitaryGroup
+import Theorems.hex_0a.hex_fb.Thm_GlobalTheory_PsCo_NonEll_stNonEll
+import Theorems.hex_30.hex_95.Thm_GlobalTheory_PsCo_Pc1_A_stAlg
+import Theorems.hex_a4.hex_fc.Thm_GlobalTheory_PsCo_Pc1_Homot_stHomot
+import Theorems.hex_15.hex_a6.Thm_GlobalTheory_PsCo_Pc1_localPC_of_steps
+import Theorems.hex_5a.hex_72.Thm_GlobalTheory_PsCo_Pc1_orbInt_adSpan_eq_zero
+import Theorems.hex_b8.hex_fd.Thm_GlobalTheory_PsCo_Pc1_stFam
+import Theorems.hex_1c.hex_2b.Thm_GlobalTheory_PsCo_Pc1_stOrbCpt
+import Theorems.hex_55.hex_e3.Thm_GlobalTheory_PsCo_Pc3_stTr
+import Theorems.hex_24.hex_f9.Thm_GlobalTheory_PsCo_Pc3_stTrAd
+import Theorems.hex_6e.hex_75.Thm_GlobalTheory_PsCo_Pcd_stLim
+import Theorems.hex_e5.hex_0e.Thm_GlobalTheory_ShapeSmoothFinite_stShape
+import Theorems.hex_0a.hex_6a.Thm_GlobalTheory_T_maximalCompact_pseudoCoefficientData
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open GlobalTheory.PsCo.Pc1
+open GlobalTheory GlobalTheory.PsCo GlobalTheory.PsCo.Pc
+namespace GlobalTheory.PsCo.Pc
+theorem _root_.solution : LocalPC :=
+  GlobalTheory.PsCo.Pc1.localPC_of_steps GlobalTheory.PsCo.Pc1.A.stAlg GlobalTheory.PsCo.Pc1.stProfile_holds
+    GlobalTheory.PsCo.Pc1.stFam GlobalTheory.PsCo.Pc1.Homot.stHomot GlobalTheory.PsCo.Pcd.stLim
+    GlobalTheory.ShapeSmoothFinite.stShape GlobalTheory.PsCo.Pc1.orbInt_adSpan_eq_zero GlobalTheory.PsCo.Pc1.stOrbCpt
+    GlobalTheory.PsCo.NonEll.stNonEll GlobalTheory.PsCo.Pc3.stTr GlobalTheory.PsCo.Pc3.stTrAd GlobalTheory.T.maximalCompact_pseudoCoefficientData
+end GlobalTheory.PsCo.Pc

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_ec.Thm_GlobalTheory_WittFrameSig_le_of_isotropic_diag
 -- name    : GlobalTheory.WittFrameSig.le_of_isotropic_diag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:24:14.371344+00:00
 -- url     : https://prove2.me/theorems/5fec09b5-6caa-5716-a642-8408c415197f

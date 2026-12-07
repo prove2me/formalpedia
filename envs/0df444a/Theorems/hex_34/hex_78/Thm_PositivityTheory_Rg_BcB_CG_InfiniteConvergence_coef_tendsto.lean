@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_78.Thm_PositivityTheory_Rg_BcB_CG_InfiniteConvergence_coef_tendsto
 -- name    : PositivityTheory.Rg.BcB.CG.InfiniteConvergence.coef_tendsto
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:52:31.599985+00:00
 -- url     : https://prove2.me/theorems/34784a38-a69a-583d-bdef-7a3728c43ab8

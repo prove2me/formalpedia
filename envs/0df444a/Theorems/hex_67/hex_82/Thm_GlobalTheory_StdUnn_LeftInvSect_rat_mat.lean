@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_82.Thm_GlobalTheory_StdUnn_LeftInvSect_rat_mat
 -- name    : GlobalTheory.StdUnn.LeftInvSect.rat_mat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:45:22.117525+00:00
 -- url     : https://prove2.me/theorems/67821bc1-c387-5e9d-b57a-7df1fd24baaf

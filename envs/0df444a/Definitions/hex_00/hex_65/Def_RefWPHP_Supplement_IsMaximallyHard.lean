@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_00.hex_65.Def_RefWPHP_Supplement_IsMaximallyHard
 -- name    : RefWPHP_Supplement_IsMaximallyHard
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T22:21:48.555546+00:00
 -- url     : https://prove2.me/theorems/006568d3-fa45-4b76-abf9-90adcc2a8508
 -- title:

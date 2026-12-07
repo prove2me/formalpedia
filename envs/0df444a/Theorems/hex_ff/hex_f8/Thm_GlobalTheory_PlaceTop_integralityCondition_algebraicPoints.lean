@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_f8.Thm_GlobalTheory_PlaceTop_integralityCondition_algebraicPoints
 -- name    : GlobalTheory.PlaceTop.integralityCondition_algebraicPoints
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:45:32.914598+00:00
 -- url     : https://prove2.me/theorems/fff8d978-ba4c-56af-a585-788ed60ec1c0

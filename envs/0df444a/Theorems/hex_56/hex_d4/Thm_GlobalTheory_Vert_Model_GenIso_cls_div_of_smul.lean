@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_d4.Thm_GlobalTheory_Vert_Model_GenIso_cls_div_of_smul
 -- name    : GlobalTheory.Vert.Model.GenIso.cls_div_of_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:48:26.582099+00:00
 -- url     : https://prove2.me/theorems/56d4e065-cc14-50d3-b4e3-26d7875fc904

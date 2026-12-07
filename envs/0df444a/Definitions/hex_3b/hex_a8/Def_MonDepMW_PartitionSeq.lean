@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3b.hex_a8.Def_MonDepMW_PartitionSeq
 -- name    : MonDepMW_PartitionSeq
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:49:35.374616+00:00
 -- url     : https://prove2.me/theorems/3ba86291-b85d-483f-b875-c6a0a1d3b54f
 -- title:

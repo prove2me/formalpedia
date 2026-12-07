@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_9d.Thm_GlobalTheory_ArchIntertw_ei_schr
 -- name    : GlobalTheory.ArchIntertw.ei_schr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:28:54.865691+00:00
 -- url     : https://prove2.me/theorems/449d32e6-18ab-5044-8c4d-0a8f74146738

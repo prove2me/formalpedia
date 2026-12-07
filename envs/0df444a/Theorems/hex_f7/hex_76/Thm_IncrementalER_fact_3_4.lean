@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f7.hex_76.Thm_IncrementalER_fact_3_4
 -- name    : IncrementalER.fact_3_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T17:07:46.581726+00:00
 -- url     : https://prove2.me/theorems/f7760c1a-858f-4c8a-a077-2a21ae202667
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8d.hex_51.Thm_DynSort_claim_26
 -- name    : DynSort.claim_26
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:41:02.574307+00:00
 -- url     : https://prove2.me/theorems/8d511ea3-6d5f-46a9-976c-966eed06fbc9
 -- title:

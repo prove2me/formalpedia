@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_55.hex_83.Def_BauerleRiederMDP_PartialObs_wealth
 -- name    : BauerleRiederMDP_PartialObs_wealth
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T07:00:31.606049+00:00
 -- url     : https://prove2.me/theorems/55835d61-8f1c-4e7a-9a4c-1ec89aaa903c
 -- title:

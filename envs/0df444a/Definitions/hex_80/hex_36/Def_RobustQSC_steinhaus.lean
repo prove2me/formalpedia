@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_80.hex_36.Def_RobustQSC_steinhaus
 -- name    : RobustQSC_steinhaus
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:47:25.93696+00:00
 -- url     : https://prove2.me/theorems/8036a113-bd62-4c20-97a7-79908c7bd30d
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_85.Thm_GlobalTheory_WittBound_quad_mulVec
 -- name    : GlobalTheory.WittBound.quad_mulVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:21:33.079154+00:00
 -- url     : https://prove2.me/theorems/7b85c28e-238f-5093-af8b-386cc34eb7ae

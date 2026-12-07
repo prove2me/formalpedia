@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8d.hex_fc.Thm_MaxCompForest_Supplement_theorem_5_3
 -- name    : MaxCompForest.Supplement.theorem_5_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:28:27.988205+00:00
 -- url     : https://prove2.me/theorems/8dfc53d1-7605-43fd-8b2e-d8256e5a3ee0
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_96.hex_23.Thm_WinLoseMinimax_theorem_2_11
 -- name    : WinLoseMinimax.theorem_2_11
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:27:11.263998+00:00
 -- url     : https://prove2.me/theorems/962338ea-b816-4f7d-9d66-760f66592001
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_58.hex_94.Def_FractionalSpectralGP_unitaryW
 -- name    : FractionalSpectralGP_unitaryW
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:24:53.507267+00:00
 -- url     : https://prove2.me/theorems/5894d4aa-8a61-47fd-9baf-35b8b90d3b47
 -- title:

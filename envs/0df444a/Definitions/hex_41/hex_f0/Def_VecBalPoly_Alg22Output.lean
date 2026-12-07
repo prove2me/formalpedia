@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_41.hex_f0.Def_VecBalPoly_Alg22Output
 -- name    : VecBalPoly_Alg22Output
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T23:18:35.494227+00:00
 -- url     : https://prove2.me/theorems/41f05315-59e2-400a-aa24-becb1f2043bc
 -- title:

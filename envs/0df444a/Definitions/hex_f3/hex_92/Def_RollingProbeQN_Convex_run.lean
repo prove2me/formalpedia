@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f3.hex_92.Def_RollingProbeQN_Convex_run
 -- name    : RollingProbeQN_Convex_run
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:25:39.365809+00:00
 -- url     : https://prove2.me/theorems/f392516e-41c4-4123-9ac8-7d4a47e97237
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6e.hex_36.Def_UnionVolEst_bodyStep
 -- name    : UnionVolEst_bodyStep
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T08:03:47.592113+00:00
 -- url     : https://prove2.me/theorems/6e364307-bbbe-424e-bcc2-3e6bfcec0c7b
 -- title:

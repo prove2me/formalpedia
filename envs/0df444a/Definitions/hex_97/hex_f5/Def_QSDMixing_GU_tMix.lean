@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_97.hex_f5.Def_QSDMixing_GU_tMix
 -- name    : QSDMixing_GU_tMix
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:51:54.35623+00:00
 -- url     : https://prove2.me/theorems/97f5ea89-910b-44e8-8db0-28cceb9237a5
 -- title:

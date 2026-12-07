@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ab.hex_3f.Def_TemporalVoter_TemporalGraph
 -- name    : TemporalVoter_TemporalGraph
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:10:20.180326+00:00
 -- url     : https://prove2.me/theorems/ab3f1f61-be1b-4379-94d0-462d94e8f576
 -- title:

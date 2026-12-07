@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cb.hex_23.Def_ReserveLB_roundColumn
 -- name    : ReserveLB_roundColumn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:33:49.375707+00:00
 -- url     : https://prove2.me/theorems/cb23fd33-253d-4adc-b900-42ed90980dc7
 -- title:

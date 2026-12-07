@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f8.hex_aa.Thm_XOSMax_lemma_12_sandwich
 -- name    : XOSMax.lemma_12_sandwich
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:25:20.32599+00:00
 -- url     : https://prove2.me/theorems/f8aa9544-bf8c-443e-81b3-18a6c2fb7983
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_76.hex_e1.Thm_ContAssortLogit_harmonic_bound
 -- name    : ContAssortLogit.harmonic_bound
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:34:25.753458+00:00
 -- url     : https://prove2.me/theorems/76e120d1-e143-4d9b-9e49-a26ffc99e195
 -- title:

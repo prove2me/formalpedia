@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_67.Thm_PositivityTheory_Rg_Sw_Glob_DCalcBH_gs_hasDeriv
 -- name    : PositivityTheory.Rg.Sw.Glob.DCalcBH.gs_hasDeriv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:32:56.952826+00:00
 -- url     : https://prove2.me/theorems/246792d3-7a5c-53b1-8fd2-e8c7c5786c44

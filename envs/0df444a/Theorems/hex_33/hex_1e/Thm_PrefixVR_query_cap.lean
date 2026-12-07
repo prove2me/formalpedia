@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_33.hex_1e.Thm_PrefixVR_query_cap
 -- name    : PrefixVR.query_cap
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:37:39.135848+00:00
 -- url     : https://prove2.me/theorems/331e359a-9af9-47c5-9447-3d375e8f5b6d
 -- title:

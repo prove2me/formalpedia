@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_12.hex_6c.Thm_DynChoiceJEO_corollary_1_primal_gap_bound
 -- name    : DynChoiceJEO.corollary_1_primal_gap_bound
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:39:45.429446+00:00
 -- url     : https://prove2.me/theorems/126c2d07-2ab2-4a0f-ab10-5f34f522f7d7
 -- title:

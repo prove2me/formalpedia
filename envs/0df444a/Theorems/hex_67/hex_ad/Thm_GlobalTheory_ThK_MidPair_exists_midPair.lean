@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_ad.Thm_GlobalTheory_ThK_MidPair_exists_midPair
 -- name    : GlobalTheory.ThK.MidPair.exists_midPair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:15:49.774489+00:00
 -- url     : https://prove2.me/theorems/67ad56bd-8434-5634-9f00-22f240d75fe8

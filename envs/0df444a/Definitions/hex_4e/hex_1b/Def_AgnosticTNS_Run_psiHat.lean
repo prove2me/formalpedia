@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4e.hex_1b.Def_AgnosticTNS_Run_psiHat
 -- name    : AgnosticTNS_Run_psiHat
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T16:37:53.296994+00:00
 -- url     : https://prove2.me/theorems/4e1b00a3-6b9a-46b5-b583-a387cf8401b4
 -- title:

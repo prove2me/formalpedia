@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_b3.Thm_GlobalTheory_FockJetBound_degree_exp
 -- name    : GlobalTheory.FockJetBound.degree_exp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T21:09:51.595365+00:00
 -- url     : https://prove2.me/theorems/6bb3f480-9e11-5454-8974-b25e8921b73c

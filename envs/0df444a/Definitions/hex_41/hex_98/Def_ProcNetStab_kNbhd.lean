@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_41.hex_98.Def_ProcNetStab_kNbhd
 -- name    : ProcNetStab_kNbhd
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T12:42:08.385495+00:00
 -- url     : https://prove2.me/theorems/41989767-7b01-413b-8c1f-4123e62f34d6
 -- title:

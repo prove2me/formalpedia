@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_54.hex_7a.Thm_CondGeoVerif_lemma_B_3
 -- name    : CondGeoVerif.lemma_B_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:40:29.021044+00:00
 -- url     : https://prove2.me/theorems/547a1b3a-9e4b-45d4-b89d-9bf2f2e0b018
 -- title:

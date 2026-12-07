@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_f9.Thm_GlobalTheory_DblVacSiegel_chr_det_eq_one
 -- name    : GlobalTheory.DblVacSiegel.chr_det_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:51:17.656621+00:00
 -- url     : https://prove2.me/theorems/cff91528-3245-5e28-934b-e63a6d19bac0

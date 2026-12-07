@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_86.hex_8f.Def_KnownFidelity_Rank_worstCopyComplexity
 -- name    : KnownFidelity_Rank_worstCopyComplexity
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T21:49:28.546496+00:00
 -- url     : https://prove2.me/theorems/868f5fdf-4f12-4dd6-a1b9-f34678d8ce49
 -- title:

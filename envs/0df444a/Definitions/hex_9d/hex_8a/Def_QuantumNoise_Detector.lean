@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9d.hex_8a.Def_QuantumNoise_Detector
 -- name    : QuantumNoise_Detector
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T04:25:53.399973+00:00
 -- url     : https://prove2.me/theorems/9d8a347c-3673-4a58-b507-659d235ebbc2
 -- title:

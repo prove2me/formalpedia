@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_75.hex_d0.Def_BeatingGV42_Hq
 -- name    : BeatingGV42_Hq
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:31:25.695182+00:00
 -- url     : https://prove2.me/theorems/75d0f9f4-6505-4415-9719-cc9db83b4045
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e8.hex_a0.Thm_FRouting_Supplement_theorem_7_10
 -- name    : FRouting.Supplement.theorem_7_10
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T14:24:29.390223+00:00
 -- url     : https://prove2.me/theorems/e8a08a8c-1839-4c4d-b691-d76ed5fbba99
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_a5.Thm_GlobalTheory_TotPosSign_eta_inert
 -- name    : GlobalTheory.TotPosSign.eta_inert
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T20:06:51.229959+00:00
 -- url     : https://prove2.me/theorems/dea589b4-c6f9-54cf-97c7-a9c9c93bd71c

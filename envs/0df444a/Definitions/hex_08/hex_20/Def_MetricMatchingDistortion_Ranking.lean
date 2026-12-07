@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_08.hex_20.Def_MetricMatchingDistortion_Ranking
 -- name    : MetricMatchingDistortion_Ranking
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:15:43.251795+00:00
 -- url     : https://prove2.me/theorems/0820b2d9-b483-4849-91f4-71f061095a3c
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2b.hex_e9.Def_MPBSelect_Problem
 -- name    : MPBSelect_Problem
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:25:38.896982+00:00
 -- url     : https://prove2.me/theorems/2be9bf3c-d428-40fd-8e28-046a318b635a
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4d.hex_62.Thm_ElimAgree_corollary_3_7
 -- name    : ElimAgree.corollary_3_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:23:21.512208+00:00
 -- url     : https://prove2.me/theorems/4d629c8b-d90e-44af-973e-813d20610526
 -- title:

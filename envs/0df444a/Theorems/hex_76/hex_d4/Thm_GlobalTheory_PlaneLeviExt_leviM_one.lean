@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_d4.Thm_GlobalTheory_PlaneLeviExt_leviM_one
 -- name    : GlobalTheory.PlaneLeviExt.leviM_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:50:10.417812+00:00
 -- url     : https://prove2.me/theorems/76d4e010-3ef5-5dbd-aeec-3cbd5d17ca0f

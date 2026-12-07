@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1a.hex_ab.Thm_GhostPenalty_subproblem_solution_is_kkt
 -- name    : GhostPenalty.subproblem_solution_is_kkt
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:39:21.108271+00:00
 -- url     : https://prove2.me/theorems/1aab3b2e-8f3b-45a4-8c41-7b4872b17ecc
 -- title:

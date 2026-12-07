@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_04.hex_05.Def_NearestDSM_Dual
 -- name    : NearestDSM_Dual
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:16:35.29698+00:00
 -- url     : https://prove2.me/theorems/0405aaab-4b21-4764-8619-08a788c622a1
 -- title:

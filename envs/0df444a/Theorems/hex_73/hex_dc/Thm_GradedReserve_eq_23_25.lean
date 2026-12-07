@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_73.hex_dc.Thm_GradedReserve_eq_23_25
 -- name    : GradedReserve.eq_23_25
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:35:31.789198+00:00
 -- url     : https://prove2.me/theorems/73dc2e54-1e1b-46a7-b9b6-ae3cd15edfe3
 -- title:

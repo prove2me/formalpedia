@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2e.hex_44.Thm_CosDensity_eq_37_38
 -- name    : CosDensity.eq_37_38
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:40:27.159347+00:00
 -- url     : https://prove2.me/theorems/2e4498e3-1b3b-4621-9858-af6441f4c84d
 -- title:

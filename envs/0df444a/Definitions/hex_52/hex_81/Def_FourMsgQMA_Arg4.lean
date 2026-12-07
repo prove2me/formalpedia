@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_52.hex_81.Def_FourMsgQMA_Arg4
 -- name    : FourMsgQMA_Arg4
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T08:34:59.647502+00:00
 -- url     : https://prove2.me/theorems/5281af39-ad8c-4cce-93c0-6732d747efb8
 -- title:

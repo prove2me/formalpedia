@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_55.hex_a5.Def_DSICCompComp_Supplement_IsOptimalDual
 -- name    : DSICCompComp_Supplement_IsOptimalDual
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T14:32:01.342464+00:00
 -- url     : https://prove2.me/theorems/55a55e92-56da-4eca-a988-7639be66dcb8
 -- title:

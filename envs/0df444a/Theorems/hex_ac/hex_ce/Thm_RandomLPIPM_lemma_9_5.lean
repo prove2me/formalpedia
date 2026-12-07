@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ac.hex_ce.Thm_RandomLPIPM_lemma_9_5
 -- name    : RandomLPIPM.lemma_9_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:09:29.212987+00:00
 -- url     : https://prove2.me/theorems/acce8f9c-fbff-4b3c-a123-89aed47b14e7
 -- title:

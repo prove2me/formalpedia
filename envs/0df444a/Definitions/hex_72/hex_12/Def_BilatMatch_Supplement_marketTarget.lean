@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_72.hex_12.Def_BilatMatch_Supplement_marketTarget
 -- name    : BilatMatch_Supplement_marketTarget
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:28:12.085147+00:00
 -- url     : https://prove2.me/theorems/7212f918-7bed-492e-bd27-458349b07c3c
 -- title:

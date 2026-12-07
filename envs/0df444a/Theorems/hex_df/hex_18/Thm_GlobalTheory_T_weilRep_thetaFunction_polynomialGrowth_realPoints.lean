@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_18.Thm_GlobalTheory_T_weilRep_thetaFunction_polynomialGrowth_realPoints
 -- name    : GlobalTheory.T.weilRep_thetaFunction_polynomialGrowth_realPoints
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:24:50.429752+00:00
 -- url     : https://prove2.me/theorems/df181095-77e8-5f9b-be2c-b39a2bfdd700

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_c0.Thm_GlobalTheory_SBTransl_transInv
 -- name    : GlobalTheory.SBTransl.transInv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:14:24.30197+00:00
 -- url     : https://prove2.me/theorems/5fc0749a-d163-5de5-90d2-fda329947a47

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_26.hex_1c.Def_QPSpinProfile_marg
 -- name    : QPSpinProfile_marg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T03:25:16.896342+00:00
 -- url     : https://prove2.me/theorems/261cd232-e4be-417b-b930-ac067760c0c9
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_16.hex_da.Def_QStateSearch_Supplement_QCircuit_Valid
 -- name    : QStateSearch_Supplement_QCircuit_Valid
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:07:46.513693+00:00
 -- url     : https://prove2.me/theorems/16da92f6-4d19-40ee-9361-c1d58e2abb68
 -- title:

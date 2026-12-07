@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_36.hex_50.Def_WICanon_PolyBounds
 -- name    : WICanon_PolyBounds
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:00:31.422994+00:00
 -- url     : https://prove2.me/theorems/3650389c-6d0a-45ba-97ac-e31b6c058f60
 -- title:

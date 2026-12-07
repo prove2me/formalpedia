@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_44.Thm_GlobalTheory_LeviLine_levi_unitary
 -- name    : GlobalTheory.LeviLine.levi_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T22:43:51.484263+00:00
 -- url     : https://prove2.me/theorems/6844d374-d997-5e92-84d2-0d2f2be4c2a3

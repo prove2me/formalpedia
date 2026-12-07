@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2c.hex_28.Def_ScutaruFid_IsKernelOperator
 -- name    : ScutaruFid_IsKernelOperator
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:56:51.029689+00:00
 -- url     : https://prove2.me/theorems/2c2846db-b498-48c2-9e1e-15a948fba3e4
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_97.hex_e3.Def_EuclidSPAgg_Supplement_IsMedianOperation
 -- name    : EuclidSPAgg_Supplement_IsMedianOperation
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:42:44.071449+00:00
 -- url     : https://prove2.me/theorems/97e3a682-0d4a-455e-81a1-1c63284bdf5f
 -- title:

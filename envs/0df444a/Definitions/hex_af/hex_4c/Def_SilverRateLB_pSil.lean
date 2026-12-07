@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_af.hex_4c.Def_SilverRateLB_pSil
 -- name    : SilverRateLB_pSil
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:20:10.128941+00:00
 -- url     : https://prove2.me/theorems/af4ccc1c-c536-4849-9ed4-c9e41c47ee66
 -- title:

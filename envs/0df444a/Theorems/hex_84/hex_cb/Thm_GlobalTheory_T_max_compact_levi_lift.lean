@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_cb.Thm_GlobalTheory_T_max_compact_levi_lift
 -- name    : GlobalTheory.T.max_compact_levi_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:29:53.889306+00:00
 -- url     : https://prove2.me/theorems/84cb559e-0e1c-5005-9d9d-c4ab480ca877

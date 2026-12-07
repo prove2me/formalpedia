@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a8.hex_a7.Thm_BlockchainNV_expected_sales_traditional
 -- name    : BlockchainNV.expected_sales_traditional
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:42:11.715118+00:00
 -- url     : https://prove2.me/theorems/a8a7898f-4229-497b-ac5d-7b7db131de44
 -- title:

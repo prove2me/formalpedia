@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ab.hex_5f.Def_CertRandQROM_QueryAlg
 -- name    : CertRandQROM_QueryAlg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:30:18.061427+00:00
 -- url     : https://prove2.me/theorems/ab5f11f6-772a-4f9c-8fc4-9dc2417cfd82
 -- title:

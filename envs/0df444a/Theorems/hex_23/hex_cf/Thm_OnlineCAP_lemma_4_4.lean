@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_23.hex_cf.Thm_OnlineCAP_lemma_4_4
 -- name    : OnlineCAP.lemma_4_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:24:53.011233+00:00
 -- url     : https://prove2.me/theorems/23cfc655-78f6-41c8-a367-4b13346c5c13
 -- title:

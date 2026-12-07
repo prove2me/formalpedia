@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_25.hex_68.Def_SeqHolevo_idArr
 -- name    : SeqHolevo_idArr
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:57:00.71991+00:00
 -- url     : https://prove2.me/theorems/25680e52-626b-4761-90e5-8fe330c2970a
 -- title:

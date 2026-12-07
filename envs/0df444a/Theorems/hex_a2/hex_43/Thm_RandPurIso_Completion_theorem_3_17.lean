@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a2.hex_43.Thm_RandPurIso_Completion_theorem_3_17
 -- name    : RandPurIso.Completion.theorem_3_17
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:29:44.088632+00:00
 -- url     : https://prove2.me/theorems/a243d723-e60e-46cf-833c-e8ff1dc4ee82
 -- title:

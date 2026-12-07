@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_90.hex_30.Thm_SqrtQueries_pure_traceDist_le
 -- name    : SqrtQueries.pure_traceDist_le
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T13:28:55.617941+00:00
 -- url     : https://prove2.me/theorems/9030a37d-ac50-4782-b3a8-98e1d702459f
 -- title:

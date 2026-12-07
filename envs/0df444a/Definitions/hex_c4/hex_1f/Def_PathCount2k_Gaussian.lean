@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c4.hex_1f.Def_PathCount2k_Gaussian
 -- name    : PathCount2k_Gaussian
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:43:37.463413+00:00
 -- url     : https://prove2.me/theorems/c41f56c2-8053-4dec-bebf-077a1efc34cb
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7d.hex_09.Def_IntroDelayAMDP_Supplement_regionOf
 -- name    : IntroDelayAMDP_Supplement_regionOf
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:47:04.525881+00:00
 -- url     : https://prove2.me/theorems/7d094ef8-aa67-45be-a561-b826bd9f04f1
 -- title:

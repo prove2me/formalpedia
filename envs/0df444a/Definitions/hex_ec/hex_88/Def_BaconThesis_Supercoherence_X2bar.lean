@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ec.hex_88.Def_BaconThesis_Supercoherence_X2bar
 -- name    : BaconThesis_Supercoherence_X2bar
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:16:50.202475+00:00
 -- url     : https://prove2.me/theorems/ec88e245-554f-4141-8059-2e9728f62b81
 -- title:

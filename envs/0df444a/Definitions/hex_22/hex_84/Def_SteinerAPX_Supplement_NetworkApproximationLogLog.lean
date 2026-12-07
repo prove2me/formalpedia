@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_22.hex_84.Def_SteinerAPX_Supplement_NetworkApproximationLogLog
 -- name    : SteinerAPX_Supplement_NetworkApproximationLogLog
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:11:47.571127+00:00
 -- url     : https://prove2.me/theorems/22845d7e-f17e-4700-857f-63c61a17e580
 -- title:

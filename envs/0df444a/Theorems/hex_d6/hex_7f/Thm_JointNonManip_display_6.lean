@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d6.hex_7f.Thm_JointNonManip_display_6
 -- name    : JointNonManip.display_6
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:11:14.985281+00:00
 -- url     : https://prove2.me/theorems/d67f8348-a578-438a-9622-8743c0d9aba2
 -- title:

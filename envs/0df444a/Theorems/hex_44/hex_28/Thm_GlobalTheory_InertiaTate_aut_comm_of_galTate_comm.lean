@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_28.Thm_GlobalTheory_InertiaTate_aut_comm_of_galTate_comm
 -- name    : GlobalTheory.InertiaTate.aut_comm_of_galTate_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:40:58.26534+00:00
 -- url     : https://prove2.me/theorems/44283880-a430-5f9c-a9e4-419d457fc521

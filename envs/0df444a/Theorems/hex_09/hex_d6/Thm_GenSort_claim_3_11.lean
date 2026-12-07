@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_09.hex_d6.Thm_GenSort_claim_3_11
 -- name    : GenSort.claim_3_11
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:38:58.223515+00:00
 -- url     : https://prove2.me/theorems/09d6937d-fb69-4eca-ad14-1d346ad7d845
 -- title:

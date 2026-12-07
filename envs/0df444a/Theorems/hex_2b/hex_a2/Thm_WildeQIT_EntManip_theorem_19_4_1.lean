@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2b.hex_a2.Thm_WildeQIT_EntManip_theorem_19_4_1
 -- name    : WildeQIT.EntManip.theorem_19_4_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T18:40:26.470979+00:00
 -- url     : https://prove2.me/theorems/2ba22dc4-3bc7-44ce-82b4-4e3537fb441c
 -- title:

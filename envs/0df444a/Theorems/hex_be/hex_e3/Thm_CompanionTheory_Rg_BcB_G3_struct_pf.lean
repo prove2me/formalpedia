@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_e3.Thm_CompanionTheory_Rg_BcB_G3_struct_pf
 -- name    : CompanionTheory.Rg.BcB.G3.struct_pf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T21:04:29.671283+00:00
 -- url     : https://prove2.me/theorems/bee31386-ed69-525f-9f07-759dd46a37bd

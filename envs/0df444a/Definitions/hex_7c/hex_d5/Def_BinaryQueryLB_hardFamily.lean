@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7c.hex_d5.Def_BinaryQueryLB_hardFamily
 -- name    : BinaryQueryLB_hardFamily
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:48:29.129081+00:00
 -- url     : https://prove2.me/theorems/7cd56077-1844-462b-9111-a86c9251d68f
 -- title:

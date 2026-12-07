@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_b2.Thm_GlobalTheory_T_residue_otherInstanceForm_frameStabilizer_mulVec
 -- name    : GlobalTheory.T.residue_otherInstanceForm_frameStabilizer_mulVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:10:39.806362+00:00
 -- url     : https://prove2.me/theorems/9db29a1f-966d-52a2-9828-0f948f309117

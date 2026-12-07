@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a1.hex_42.Def_ArbLindbladLearn_derivEst
 -- name    : ArbLindbladLearn_derivEst
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:22:45.080744+00:00
 -- url     : https://prove2.me/theorems/a14210bd-027f-4195-85d8-385ec3deb9f0
 -- title:

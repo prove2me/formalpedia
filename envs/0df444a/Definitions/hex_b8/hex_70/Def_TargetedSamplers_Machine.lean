@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b8.hex_70.Def_TargetedSamplers_Machine
 -- name    : TargetedSamplers_Machine
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T04:03:59.702614+00:00
 -- url     : https://prove2.me/theorems/b8704ecb-fd54-4c7b-ae28-e94e87a07a19
 -- title:

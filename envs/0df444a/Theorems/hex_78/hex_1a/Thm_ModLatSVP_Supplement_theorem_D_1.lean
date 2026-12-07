@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_78.hex_1a.Thm_ModLatSVP_Supplement_theorem_D_1
 -- name    : ModLatSVP.Supplement.theorem_D_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:26:49.921772+00:00
 -- url     : https://prove2.me/theorems/781a9022-8bcd-4426-90d7-9b45b176b9d7
 -- title:

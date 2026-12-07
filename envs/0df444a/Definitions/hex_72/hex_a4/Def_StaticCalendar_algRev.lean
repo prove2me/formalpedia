@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_72.hex_a4.Def_StaticCalendar_algRev
 -- name    : StaticCalendar_algRev
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T04:26:39.697197+00:00
 -- url     : https://prove2.me/theorems/72a4c288-e152-4394-91ca-317474d4d609
 -- title:

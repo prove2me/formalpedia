@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e1.hex_26.Def_MinrankTW_RelTriple
 -- name    : MinrankTW_RelTriple
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:32:53.937519+00:00
 -- url     : https://prove2.me/theorems/e1260e65-b5b6-4194-a5b3-fcafe7239428
 -- title:

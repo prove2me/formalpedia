@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d8.hex_4d.Def_SpatialSorting_contoursIn
 -- name    : SpatialSorting_contoursIn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:41:04.512087+00:00
 -- url     : https://prove2.me/theorems/d84d06c0-8a61-42cf-b568-6b80fe89ad22
 -- title:

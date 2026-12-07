@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_60.hex_3b.Thm_MinSumFPT_lemma_11
 -- name    : MinSumFPT.lemma_11
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:18:01.013817+00:00
 -- url     : https://prove2.me/theorems/603bea67-5720-44d6-b365-c98044413fd4
 -- title:

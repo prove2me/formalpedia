@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e7.hex_9c.Def_SecondBestMatch_gCoeff
 -- name    : SecondBestMatch_gCoeff
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:16:29.645217+00:00
 -- url     : https://prove2.me/theorems/e79c0de2-f694-462e-900b-eb2c4802ee86
 -- title:

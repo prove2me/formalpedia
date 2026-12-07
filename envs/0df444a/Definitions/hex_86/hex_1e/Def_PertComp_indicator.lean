@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_86.hex_1e.Def_PertComp_indicator
 -- name    : PertComp_indicator
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:12:21.468865+00:00
 -- url     : https://prove2.me/theorems/861ed053-19f5-42f9-9a7c-1e6272c66085
 -- title:

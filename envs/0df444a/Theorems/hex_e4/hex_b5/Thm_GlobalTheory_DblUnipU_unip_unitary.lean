@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_b5.Thm_GlobalTheory_DblUnipU_unip_unitary
 -- name    : GlobalTheory.DblUnipU.unip_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:35:23.662203+00:00
 -- url     : https://prove2.me/theorems/e4b5c337-dfbc-599d-965b-8d14bbd6e516

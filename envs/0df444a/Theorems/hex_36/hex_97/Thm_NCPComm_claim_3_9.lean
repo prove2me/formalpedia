@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_36.hex_97.Thm_NCPComm_claim_3_9
 -- name    : NCPComm.claim_3_9
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:02:43.911893+00:00
 -- url     : https://prove2.me/theorems/36971105-2ad7-42c8-bded-f4c7cde278e2
 -- title:

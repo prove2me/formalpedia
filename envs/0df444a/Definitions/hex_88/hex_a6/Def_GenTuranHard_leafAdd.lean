@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_88.hex_a6.Def_GenTuranHard_leafAdd
 -- name    : GenTuranHard_leafAdd
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:34:15.046292+00:00
 -- url     : https://prove2.me/theorems/88a6ba8a-a527-42a0-86ea-e5e23f107dd0
 -- title:

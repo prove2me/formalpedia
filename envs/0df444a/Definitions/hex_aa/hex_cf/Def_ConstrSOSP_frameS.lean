@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_aa.hex_cf.Def_ConstrSOSP_frameS
 -- name    : ConstrSOSP_frameS
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T21:00:49.339198+00:00
 -- url     : https://prove2.me/theorems/aacf53b3-5521-4d9c-9019-0b5ea026833c
 -- title:

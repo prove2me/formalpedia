@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e3.hex_a5.Def_RestrictedDec_PKE
 -- name    : RestrictedDec_PKE
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:51:00.320632+00:00
 -- url     : https://prove2.me/theorems/e3a51a3a-d334-4a82-b89f-4887921775ca
 -- title:

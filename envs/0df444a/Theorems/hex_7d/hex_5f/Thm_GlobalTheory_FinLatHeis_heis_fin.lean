@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_5f.Thm_GlobalTheory_FinLatHeis_heis_fin
 -- name    : GlobalTheory.FinLatHeis.heis_fin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:25:48.299044+00:00
 -- url     : https://prove2.me/theorems/7d5f2aa1-b12a-5e59-994c-dcb898ba1158

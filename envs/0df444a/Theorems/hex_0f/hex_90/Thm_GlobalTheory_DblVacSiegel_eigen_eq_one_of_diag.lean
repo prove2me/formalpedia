@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_90.Thm_GlobalTheory_DblVacSiegel_eigen_eq_one_of_diag
 -- name    : GlobalTheory.DblVacSiegel.eigen_eq_one_of_diag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:34:27.585307+00:00
 -- url     : https://prove2.me/theorems/0f90b6fb-67bd-5513-bfa9-882197282a0d

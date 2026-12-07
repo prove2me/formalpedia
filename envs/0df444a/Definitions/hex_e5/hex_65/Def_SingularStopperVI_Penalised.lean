@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e5.hex_65.Def_SingularStopperVI_Penalised
 -- name    : SingularStopperVI_Penalised
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:38:44.303811+00:00
 -- url     : https://prove2.me/theorems/e565beb7-4679-4410-be61-6ca888bea81d
 -- title:

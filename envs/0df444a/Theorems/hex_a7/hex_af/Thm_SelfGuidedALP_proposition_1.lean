@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a7.hex_af.Thm_SelfGuidedALP_proposition_1
 -- name    : SelfGuidedALP.proposition_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:29:17.332707+00:00
 -- url     : https://prove2.me/theorems/a7af4ae6-d477-4050-91a6-2016ed701b66
 -- title:

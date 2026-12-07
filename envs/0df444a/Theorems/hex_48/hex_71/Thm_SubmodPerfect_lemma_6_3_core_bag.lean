@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_48.hex_71.Thm_SubmodPerfect_lemma_6_3_core_bag
 -- name    : SubmodPerfect.lemma_6_3_core_bag
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T07:51:58.331359+00:00
 -- url     : https://prove2.me/theorems/4871ffa9-a2b8-47e5-9a39-83681abd1be1
 -- title:

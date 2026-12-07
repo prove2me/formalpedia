@@ -1,0 +1,38 @@
+-- Prove2me | solution 2 for UpperTheory.V.Z.Kato.Sym.symEx
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-2
+-- created : 2026-12-06T08:58:11.528647+00:00
+-- url     : https://prove2.me/submissions/b8587568-0bb5-4d3e-8fb1-305b2c84622b
+
+import Definitions.hex_d4.hex_b8.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_ModularityArgument_KatoQuadraticCharacters_SymmetricPowerSymbols_MvCancel
+import Definitions.hex_5c.hex_b7.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_ModularityArgument_KatoQuadraticCharacters_SymmetricPowerSymbols_PSymb
+import Definitions.hex_89.hex_92.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_ModularityArgument_KatoQuadraticCharacters_SymmetricPowerSymbols_PCoc
+import Definitions.hex_9f.hex_27.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_ModularityArgument_KatoQuadraticCharacters_SymmetricPowerSymbols_PRed
+import Definitions.hex_84.hex_b4.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_ModularityArgument_KatoQuadraticCharacters_SymmetricPowerSymbols_PLev
+import Definitions.hex_0d.hex_3f.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_ModularityArgument_KatoQuadraticCharacters_SymmetricPowerSymbols_RtRt
+import Definitions.hex_c1.hex_a5.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_ModularityArgument_KatoQuadraticCharacters_SymmetricPowerSymbols_CastEqZeroOf
+import Definitions.hex_52.hex_7f.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_ModularityArgument_KatoQuadraticCharacters_SymmetricPowerSymbols_PowValOne
+import Definitions.hex_58.hex_8c.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_ModularityArgument_KatoQuadraticCharacters_SymmetricPowerSymbols_SymEx
+import Theorems.hex_ab.hex_32.Thm_UpperTheory_V_Z_Kato_Sym_pCoc
+import Theorems.hex_a0.hex_05.Thm_UpperTheory_V_Z_Kato_Sym_pDist
+import Theorems.hex_20.hex_75.Thm_UpperTheory_V_Z_Kato_Sym_pIsog
+import Theorems.hex_55.hex_71.Thm_UpperTheory_V_Z_Kato_Sym_pLev
+import Theorems.hex_f3.hex_7b.Thm_UpperTheory_V_Z_Kato_Sym_pRed
+import Theorems.hex_98.hex_79.Thm_UpperTheory_V_Z_Kato_Sym_pSymb
+import Theorems.hex_6b.hex_ca.Thm_UpperTheory_V_Z_Kato_Sym_pTop
+import Theorems.hex_a7.hex_cc.Thm_UpperTheory_V_Z_Kato_Sym_secEx
+import Theorems.hex_3a.hex_7a.Thm_UpperTheory_V_Z_Kato_Sym_symEx_of
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open UpperTheory UpperTheory.V UpperTheory.V.Z UpperTheory.V.Z.Kato UpperTheory.V.Z.Kato.Sym
+namespace UpperTheory.V.Z.Kato.Sym
+theorem _root_.solution : SymEx := symEx_of secEx pSymb pCoc pRed pLev pDist pIsog pTop
+end UpperTheory.V.Z.Kato.Sym

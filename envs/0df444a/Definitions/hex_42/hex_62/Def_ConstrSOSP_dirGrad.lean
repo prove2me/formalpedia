@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_42.hex_62.Def_ConstrSOSP_dirGrad
 -- name    : ConstrSOSP_dirGrad
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:58:45.838889+00:00
 -- url     : https://prove2.me/theorems/4262f614-ed50-4e64-aa50-6fe928ea0ec1
 -- title:

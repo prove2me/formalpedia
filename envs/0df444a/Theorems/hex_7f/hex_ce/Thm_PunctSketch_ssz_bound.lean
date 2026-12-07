@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7f.hex_ce.Thm_PunctSketch_ssz_bound
 -- name    : PunctSketch.ssz_bound
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:46:10.231621+00:00
 -- url     : https://prove2.me/theorems/7fce45a1-087b-4fc5-b13c-7180b4c7f234
 -- title:

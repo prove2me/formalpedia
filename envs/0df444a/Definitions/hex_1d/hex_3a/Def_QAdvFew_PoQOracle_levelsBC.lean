@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1d.hex_3a.Def_QAdvFew_PoQOracle_levelsBC
 -- name    : QAdvFew_PoQOracle_levelsBC
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:52:40.900284+00:00
 -- url     : https://prove2.me/theorems/1d3acc24-2a60-4737-9cbd-d1af670b555e
 -- title:

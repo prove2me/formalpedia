@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_43.hex_24.Def_CombOpt_TJoin_IsPairedPathUnion
 -- name    : CombOpt_TJoin_IsPairedPathUnion
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:03:45.135981+00:00
 -- url     : https://prove2.me/theorems/4324496b-53cb-4291-99f7-a79ae59089a9
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f1.hex_25.Def_RollingProbeQN_Convex_epsReturns
 -- name    : RollingProbeQN_Convex_epsReturns
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:27:11.617065+00:00
 -- url     : https://prove2.me/theorems/f125def8-b82a-42f8-9d98-fe3eac48960e
 -- title:

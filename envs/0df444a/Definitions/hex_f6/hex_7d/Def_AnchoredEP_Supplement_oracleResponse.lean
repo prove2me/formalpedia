@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f6.hex_7d.Def_AnchoredEP_Supplement_oracleResponse
 -- name    : AnchoredEP_Supplement_oracleResponse
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:11:31.796191+00:00
 -- url     : https://prove2.me/theorems/f67d6432-f0d0-4b7e-9e6a-4b95ba19030f
 -- title:

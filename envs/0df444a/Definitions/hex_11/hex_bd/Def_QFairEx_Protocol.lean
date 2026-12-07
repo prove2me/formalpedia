@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_11.hex_bd.Def_QFairEx_Protocol
 -- name    : QFairEx_Protocol
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:21:03.692147+00:00
 -- url     : https://prove2.me/theorems/11bda42d-1df6-477c-8f55-8e3a8e3f6a9d
 -- title:

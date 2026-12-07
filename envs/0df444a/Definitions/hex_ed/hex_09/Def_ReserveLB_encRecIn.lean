@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ed.hex_09.Def_ReserveLB_encRecIn
 -- name    : ReserveLB_encRecIn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:30:24.954734+00:00
 -- url     : https://prove2.me/theorems/ed09187b-0d5a-418c-ab6a-3d6684483bfa
 -- title:

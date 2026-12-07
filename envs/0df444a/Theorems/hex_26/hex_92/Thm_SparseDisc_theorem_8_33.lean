@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_26.hex_92.Thm_SparseDisc_theorem_8_33
 -- name    : SparseDisc.theorem_8_33
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:55:56.828083+00:00
 -- url     : https://prove2.me/theorems/2692fc3e-1526-41ea-8429-9aa9cbd0bb78
 -- title:

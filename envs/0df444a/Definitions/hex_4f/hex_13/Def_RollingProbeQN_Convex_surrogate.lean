@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4f.hex_13.Def_RollingProbeQN_Convex_surrogate
 -- name    : RollingProbeQN_Convex_surrogate
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:20:39.694228+00:00
 -- url     : https://prove2.me/theorems/4f13f69a-d1ac-4c50-9a0c-1872d3af52ef
 -- title:

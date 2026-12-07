@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_88.hex_d4.Thm_RecursiveStopping_Infinite_gam_contraction
 -- name    : RecursiveStopping.Infinite.gam_contraction
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:43:58.689253+00:00
 -- url     : https://prove2.me/theorems/88d4c74a-ecc5-40ea-bc0a-406a5b954497
 -- title:

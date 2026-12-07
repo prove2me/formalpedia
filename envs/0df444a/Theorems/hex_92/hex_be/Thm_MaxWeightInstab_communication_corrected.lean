@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_92.hex_be.Thm_MaxWeightInstab_communication_corrected
 -- name    : MaxWeightInstab.communication_corrected
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:17:34.503995+00:00
 -- url     : https://prove2.me/theorems/92be147d-efe5-4f18-b2b4-a54fb240341b
 -- title:

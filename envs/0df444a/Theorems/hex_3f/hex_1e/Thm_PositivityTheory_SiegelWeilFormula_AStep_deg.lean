@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_1e.Thm_PositivityTheory_SiegelWeilFormula_AStep_deg
 -- name    : PositivityTheory.SiegelWeilFormula.AStep.deg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:36:20.370508+00:00
 -- url     : https://prove2.me/theorems/3f1ead5a-7c9d-5b39-8bb3-01d778115f80

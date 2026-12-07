@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b2.hex_2f.Def_LCAntiConc_IsStronglyLogConcave
 -- name    : LCAntiConc_IsStronglyLogConcave
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:47:00.324856+00:00
 -- url     : https://prove2.me/theorems/b22fb67f-bc69-4753-b6fb-8e7ed524c063
 -- title:

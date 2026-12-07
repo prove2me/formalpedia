@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_33.hex_85.Def_NonlinearPriority_indexI
 -- name    : NonlinearPriority_indexI
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:23:30.062005+00:00
 -- url     : https://prove2.me/theorems/338505eb-e9e5-43d5-a446-b9d6680a91b5
 -- title:

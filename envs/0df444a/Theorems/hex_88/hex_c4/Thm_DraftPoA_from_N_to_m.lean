@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_88.hex_c4.Thm_DraftPoA_from_N_to_m
 -- name    : DraftPoA.from_N_to_m
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:39:12.974917+00:00
 -- url     : https://prove2.me/theorems/88c4d4d9-5cc8-4a9d-8289-9f028d279079
 -- title:

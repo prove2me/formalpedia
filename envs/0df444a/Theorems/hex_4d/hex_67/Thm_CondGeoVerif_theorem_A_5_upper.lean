@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4d.hex_67.Thm_CondGeoVerif_theorem_A_5_upper
 -- name    : CondGeoVerif.theorem_A_5_upper
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:36:16.145206+00:00
 -- url     : https://prove2.me/theorems/4d67bbcd-cc04-4b97-b070-02a8ede8dfdb
 -- title:

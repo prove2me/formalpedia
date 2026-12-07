@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9c.hex_60.Thm_DissolveCDF_lemma_3_3
 -- name    : DissolveCDF.lemma_3_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:35:34.832111+00:00
 -- url     : https://prove2.me/theorems/9c6083b0-3635-4aec-8eb1-b0f03e31ea69
 -- title:

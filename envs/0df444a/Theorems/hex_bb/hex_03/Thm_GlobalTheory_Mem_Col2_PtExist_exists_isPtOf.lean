@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_03.Thm_GlobalTheory_Mem_Col2_PtExist_exists_isPtOf
 -- name    : GlobalTheory.Mem.Col2.PtExist.exists_isPtOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T23:35:20.370471+00:00
 -- url     : https://prove2.me/theorems/bb039f67-bfbe-5ad8-a3fb-df14b28e26ef

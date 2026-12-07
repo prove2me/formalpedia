@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ef.hex_37.Def_AgnHalfMem_Kfun
 -- name    : AgnHalfMem_Kfun
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:11:47.83859+00:00
 -- url     : https://prove2.me/theorems/ef37d427-d11d-49d3-866e-fa01efbb5c83
 -- title:

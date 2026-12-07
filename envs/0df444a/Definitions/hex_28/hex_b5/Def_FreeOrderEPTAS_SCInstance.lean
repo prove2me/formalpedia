@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_28.hex_b5.Def_FreeOrderEPTAS_SCInstance
 -- name    : FreeOrderEPTAS_SCInstance
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:23:37.193171+00:00
 -- url     : https://prove2.me/theorems/28b5bd96-ded0-4aad-a964-e21c698ecbc6
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a6.hex_2f.Thm_SelfSelReg_Supplement_theorem_6_3
 -- name    : SelfSelReg.Supplement.theorem_6_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-22T05:18:32.06892+00:00
 -- url     : https://prove2.me/theorems/a62f35b2-bf8a-46c4-a988-a2aca9e0c5b4
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_12.hex_6e.Thm_KallMayerSLP_GenConcave_theorem_2_9
 -- name    : KallMayerSLP.GenConcave.theorem_2_9
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:11:46.865767+00:00
 -- url     : https://prove2.me/theorems/126ee184-cd90-4929-a600-cb94a54ea5b3
 -- title:

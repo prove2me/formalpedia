@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4d.hex_e6.Thm_ParetoNCSched_lemma_B_1
 -- name    : ParetoNCSched.lemma_B_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:23:28.756201+00:00
 -- url     : https://prove2.me/theorems/4de628ca-4d62-4678-bd95-0b5844c729e3
 -- title:

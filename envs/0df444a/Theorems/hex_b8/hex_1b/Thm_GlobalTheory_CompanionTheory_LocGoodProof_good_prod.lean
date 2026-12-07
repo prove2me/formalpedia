@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_1b.Thm_GlobalTheory_CompanionTheory_LocGoodProof_good_prod
 -- name    : GlobalTheory.CompanionTheory.LocGoodProof.good_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:00:12.799847+00:00
 -- url     : https://prove2.me/theorems/b81b142f-bcfe-50b2-a3e3-5b5734a525bb

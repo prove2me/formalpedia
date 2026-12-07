@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8c.hex_70.Def_TZLevelsADO_Hierarchy
 -- name    : TZLevelsADO_Hierarchy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:49:31.267106+00:00
 -- url     : https://prove2.me/theorems/8c70e57b-9eac-4087-93df-19ea228ab242
 -- title:

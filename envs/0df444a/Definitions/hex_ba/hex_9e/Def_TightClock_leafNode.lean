@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ba.hex_9e.Def_TightClock_leafNode
 -- name    : TightClock_leafNode
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T05:04:28.352128+00:00
 -- url     : https://prove2.me/theorems/ba9e899f-075a-4a58-ad73-31858722b2b6
 -- title:

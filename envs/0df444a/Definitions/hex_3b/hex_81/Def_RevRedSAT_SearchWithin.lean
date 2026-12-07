@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3b.hex_81.Def_RevRedSAT_SearchWithin
 -- name    : RevRedSAT_SearchWithin
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:45:56.010207+00:00
 -- url     : https://prove2.me/theorems/3b815ede-09c0-40b6-834c-135cc803b3b3
 -- title:

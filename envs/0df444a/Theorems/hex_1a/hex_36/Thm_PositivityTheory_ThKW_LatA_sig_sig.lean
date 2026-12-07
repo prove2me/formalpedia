@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_36.Thm_PositivityTheory_ThKW_LatA_sig_sig
 -- name    : PositivityTheory.ThKW.LatA.sig_sig
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:48:24.443163+00:00
 -- url     : https://prove2.me/theorems/1a364cf9-4678-5479-a77b-4f26f036f4db

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_78.hex_96.Def_ScalarMultiRisk_payoffImage
 -- name    : ScalarMultiRisk_payoffImage
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:16:16.170522+00:00
 -- url     : https://prove2.me/theorems/78961b23-8788-42d0-9b5a-fb6c76ee8619
 -- title:

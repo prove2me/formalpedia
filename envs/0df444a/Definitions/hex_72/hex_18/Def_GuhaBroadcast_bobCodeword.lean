@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_72.hex_18.Def_GuhaBroadcast_bobCodeword
 -- name    : GuhaBroadcast_bobCodeword
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:24:40.777409+00:00
 -- url     : https://prove2.me/theorems/72189323-e052-4b20-baf9-171d7bcaede8
 -- title:

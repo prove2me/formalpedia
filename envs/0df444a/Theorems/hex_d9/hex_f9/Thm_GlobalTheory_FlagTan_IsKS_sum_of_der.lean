@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_f9.Thm_GlobalTheory_FlagTan_IsKS_sum_of_der
 -- name    : GlobalTheory.FlagTan.IsKS.sum_of_der
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:32:20.894669+00:00
 -- url     : https://prove2.me/theorems/d9f920af-9ab8-5543-bef6-91c44a376a55

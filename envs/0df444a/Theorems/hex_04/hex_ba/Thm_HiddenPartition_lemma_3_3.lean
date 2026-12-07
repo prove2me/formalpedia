@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_04.hex_ba.Thm_HiddenPartition_lemma_3_3
 -- name    : HiddenPartition.lemma_3_3
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:28:41.254359+00:00
 -- url     : https://prove2.me/theorems/04bae3be-17f3-4160-b7df-7f07a9e7b73c
 -- title:

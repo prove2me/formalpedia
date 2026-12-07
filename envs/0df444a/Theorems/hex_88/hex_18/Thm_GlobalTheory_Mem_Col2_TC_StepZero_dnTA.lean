@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_18.Thm_GlobalTheory_Mem_Col2_TC_StepZero_dnTA
 -- name    : GlobalTheory.Mem.Col2.TC.StepZero.dnTA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:44:37.577595+00:00
 -- url     : https://prove2.me/theorems/88183018-28c1-5c61-af39-eb31455d3115

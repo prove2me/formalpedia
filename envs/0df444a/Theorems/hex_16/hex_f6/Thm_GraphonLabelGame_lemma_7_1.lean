@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_16.hex_f6.Thm_GraphonLabelGame_lemma_7_1
 -- name    : GraphonLabelGame.lemma_7_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:23:25.083488+00:00
 -- url     : https://prove2.me/theorems/16f67ceb-24dc-4f58-be47-cbc8a5f6f832
 -- title:

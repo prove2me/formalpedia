@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9b.hex_7d.Thm_TolProdTest_theorem_3_4
 -- name    : TolProdTest.theorem_3_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T03:27:33.809435+00:00
 -- url     : https://prove2.me/theorems/9b7ddf22-7792-4ce7-b095-e4508c1f4a0b
 -- title:

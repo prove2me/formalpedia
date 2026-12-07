@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_30.hex_c7.Def_KallMayerSLP_RiskMeasures_rhoMADMinus
 -- name    : KallMayerSLP_RiskMeasures_rhoMADMinus
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:40:14.960508+00:00
 -- url     : https://prove2.me/theorems/30c7ed87-1cbf-4bab-ad21-6448938669c9
 -- title:

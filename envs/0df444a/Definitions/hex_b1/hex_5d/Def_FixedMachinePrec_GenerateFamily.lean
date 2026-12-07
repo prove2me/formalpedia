@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b1.hex_5d.Def_FixedMachinePrec_GenerateFamily
 -- name    : FixedMachinePrec_GenerateFamily
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:06:48.628823+00:00
 -- url     : https://prove2.me/theorems/b15daa23-14f3-433e-9c81-88443d75e166
 -- title:

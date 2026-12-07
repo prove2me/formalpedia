@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_49.hex_ba.Def_SkipListConc_Supplement_IsWeaklyBounded
 -- name    : SkipListConc_Supplement_IsWeaklyBounded
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:55:58.823046+00:00
 -- url     : https://prove2.me/theorems/49baf1b7-ba41-45b0-8b14-ec53fe737e55
 -- title:

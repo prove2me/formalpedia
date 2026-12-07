@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_95.hex_be.Def_GhostPenalty_EMFCQ
 -- name    : GhostPenalty_EMFCQ
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:35:44.041097+00:00
 -- url     : https://prove2.me/theorems/95be0052-8380-4fb2-8c8d-c5caa1942186
 -- title:

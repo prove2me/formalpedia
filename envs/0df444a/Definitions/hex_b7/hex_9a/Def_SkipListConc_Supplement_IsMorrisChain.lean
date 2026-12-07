@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b7.hex_9a.Def_SkipListConc_Supplement_IsMorrisChain
 -- name    : SkipListConc_Supplement_IsMorrisChain
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:48:46.437933+00:00
 -- url     : https://prove2.me/theorems/b79aa07d-9f8b-4f65-9b8a-e6c79b138f36
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_dd.hex_86.Thm_BilateralOptRegret_theorem_6_2
 -- name    : BilateralOptRegret.theorem_6_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:42:47.911541+00:00
 -- url     : https://prove2.me/theorems/dd868d43-9263-401e-b092-e8bfd05875ba
 -- title:

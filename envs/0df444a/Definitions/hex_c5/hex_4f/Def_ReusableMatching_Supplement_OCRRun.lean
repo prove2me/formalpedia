@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c5.hex_4f.Def_ReusableMatching_Supplement_OCRRun
 -- name    : ReusableMatching_Supplement_OCRRun
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-26T22:03:27.730154+00:00
 -- url     : https://prove2.me/theorems/c54faa3f-6ee6-4909-b293-21623e6ec908
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_84.hex_be.Thm_GOLiQ_lemma_5
 -- name    : GOLiQ.lemma_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:52:59.277768+00:00
 -- url     : https://prove2.me/theorems/84beff24-ec7f-40b8-b24f-c80002407421
 -- title:

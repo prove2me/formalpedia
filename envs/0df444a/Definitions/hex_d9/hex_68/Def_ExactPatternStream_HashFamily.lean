@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d9.hex_68.Def_ExactPatternStream_HashFamily
 -- name    : ExactPatternStream_HashFamily
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:03:13.540408+00:00
 -- url     : https://prove2.me/theorems/d9684978-0d33-4265-8850-b79fe3f78174
 -- title:

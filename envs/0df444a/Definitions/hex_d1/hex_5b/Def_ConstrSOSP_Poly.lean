@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d1.hex_5b.Def_ConstrSOSP_Poly
 -- name    : ConstrSOSP_Poly
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:57:22.177107+00:00
 -- url     : https://prove2.me/theorems/d15bfd82-2ca8-4d54-8117-f72389082791
 -- title:

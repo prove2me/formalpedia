@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_86.hex_f9.Def_StochAutoreg_e2eLaw
 -- name    : StochAutoreg_e2eLaw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:20:17.970708+00:00
 -- url     : https://prove2.me/theorems/86f9cbb8-c37e-42e2-a2f0-dec8535b22a7
 -- title:

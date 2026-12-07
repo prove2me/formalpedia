@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_61.hex_58.Thm_OLPRegret_lemma_4
 -- name    : OLPRegret.lemma_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T14:05:53.684843+00:00
 -- url     : https://prove2.me/theorems/61588962-40a0-433a-803c-5ef292314c95
 -- title:

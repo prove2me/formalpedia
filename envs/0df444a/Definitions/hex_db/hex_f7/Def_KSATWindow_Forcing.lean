@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_db.hex_f7.Def_KSATWindow_Forcing
 -- name    : KSATWindow_Forcing
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:31:10.141912+00:00
 -- url     : https://prove2.me/theorems/dbf71f1b-26f8-4709-b062-9b31fc6411c9
 -- title:

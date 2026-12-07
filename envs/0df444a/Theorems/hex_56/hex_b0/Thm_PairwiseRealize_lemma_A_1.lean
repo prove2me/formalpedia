@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_56.hex_b0.Thm_PairwiseRealize_lemma_A_1
 -- name    : PairwiseRealize.lemma_A_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:56:34.958204+00:00
 -- url     : https://prove2.me/theorems/56b048bc-cc0a-4515-910d-b9a27947be8c
 -- title:

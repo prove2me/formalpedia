@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_fc.Thm_GlobalTheory_TensorContraction_mem_range_map
 -- name    : GlobalTheory.TensorContraction.mem_range_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T19:12:00.768525+00:00
 -- url     : https://prove2.me/theorems/40fcddc9-3fb2-50d7-94a9-83b4bdc51241

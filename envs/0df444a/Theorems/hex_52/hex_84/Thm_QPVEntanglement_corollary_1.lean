@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_52.hex_84.Thm_QPVEntanglement_corollary_1
 -- name    : QPVEntanglement.corollary_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T08:32:48.193658+00:00
 -- url     : https://prove2.me/theorems/52848c2a-75fd-4c9c-b352-1aaf1cbcbc30
 -- title:

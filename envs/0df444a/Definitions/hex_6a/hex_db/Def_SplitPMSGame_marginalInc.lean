@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6a.hex_db.Def_SplitPMSGame_marginalInc
 -- name    : SplitPMSGame_marginalInc
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:13:00.810784+00:00
 -- url     : https://prove2.me/theorems/6adb04b7-b952-4168-a9c0-fba29416c6b5
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ae.hex_50.Def_SymTensorNet_FewLegs
 -- name    : SymTensorNet_FewLegs
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:19:15.192599+00:00
 -- url     : https://prove2.me/theorems/ae5080c2-7d73-4635-8f7c-e0acc8b24e7c
 -- title:

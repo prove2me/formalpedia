@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_ca.Thm_UpperTheory_V_X_Kato_conj
 -- name    : UpperTheory.V.X.Kato.conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:36:54.607718+00:00
 -- url     : https://prove2.me/theorems/cdcaeda4-947e-53ee-9cb7-85c60f84c836

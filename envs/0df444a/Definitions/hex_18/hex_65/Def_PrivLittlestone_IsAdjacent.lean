@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_18.hex_65.Def_PrivLittlestone_IsAdjacent
 -- name    : PrivLittlestone_IsAdjacent
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:22:51.853843+00:00
 -- url     : https://prove2.me/theorems/18651b56-6cf4-41cc-8751-cda4d93e7e5e
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_54.hex_e8.Def_LindbladStructLearn_mass
 -- name    : LindbladStructLearn_mass
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T22:02:18.5252+00:00
 -- url     : https://prove2.me/theorems/54e80b6d-fb21-4bf5-88ed-481aff4a410a
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_dc.hex_3b.Def_Max3CutHard_JVert
 -- name    : Max3CutHard_JVert
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:47:02.851474+00:00
 -- url     : https://prove2.me/theorems/dc3b2548-ea62-43dd-94b2-88c467dde1b9
 -- title:

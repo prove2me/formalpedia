@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_77.hex_b5.Def_LeGallBrownianMap_minLabel
 -- name    : LeGallBrownianMap_minLabel
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:36:13.071105+00:00
 -- url     : https://prove2.me/theorems/77b53f91-ff7b-4b2f-9521-e1c2f5731381
 -- title:

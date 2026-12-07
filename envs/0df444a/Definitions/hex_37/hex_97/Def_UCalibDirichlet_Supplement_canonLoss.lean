@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_37.hex_97.Def_UCalibDirichlet_Supplement_canonLoss
 -- name    : UCalibDirichlet_Supplement_canonLoss
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:09:17.546067+00:00
 -- url     : https://prove2.me/theorems/37974dd3-6159-4ead-a83f-1fac62a0ba0a
 -- title:

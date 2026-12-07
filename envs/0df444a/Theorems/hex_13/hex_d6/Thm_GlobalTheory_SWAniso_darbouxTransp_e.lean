@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_d6.Thm_GlobalTheory_SWAniso_darbouxTransp_e
 -- name    : GlobalTheory.SWAniso.darbouxTransp_e
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:14:36.340591+00:00
 -- url     : https://prove2.me/theorems/13d6f0a2-2607-5624-94a2-6809c4563de6

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_82.hex_8b.Def_NoStretch1PRS_sphereMeasure
 -- name    : NoStretch1PRS_sphereMeasure
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:05:28.156625+00:00
 -- url     : https://prove2.me/theorems/828b12b5-22ae-49a7-9fb7-167053d5972a
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_d8.Thm_GlobalTheory_IsoLineCT_isConstTerm_isoPlane
 -- name    : GlobalTheory.IsoLineCT.isConstTerm_isoPlane
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:22:34.588357+00:00
 -- url     : https://prove2.me/theorems/6cd82151-b191-5cae-b95c-3aa455a79f90

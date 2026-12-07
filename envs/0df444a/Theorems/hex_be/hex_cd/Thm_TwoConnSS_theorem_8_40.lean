@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_be.hex_cd.Thm_TwoConnSS_theorem_8_40
 -- name    : TwoConnSS.theorem_8_40
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:48:34.982632+00:00
 -- url     : https://prove2.me/theorems/becd81e1-9c3d-40b6-a2a5-04d4a785b293
 -- title:

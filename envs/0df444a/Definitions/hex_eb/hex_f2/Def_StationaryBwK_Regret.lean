@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_eb.hex_f2.Def_StationaryBwK_Regret
 -- name    : StationaryBwK_Regret
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:51:13.960258+00:00
 -- url     : https://prove2.me/theorems/ebf2933a-32a0-49b5-b08d-c2cc2c4da5bc
 -- title:

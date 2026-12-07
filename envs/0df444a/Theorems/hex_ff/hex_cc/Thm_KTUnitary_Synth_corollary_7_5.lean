@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ff.hex_cc.Thm_KTUnitary_Synth_corollary_7_5
 -- name    : KTUnitary.Synth.corollary_7_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:39:15.219179+00:00
 -- url     : https://prove2.me/theorems/ffccfb04-4a13-424f-8913-0c4d87f30ed5
 -- title:

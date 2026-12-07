@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ec.hex_47.Def_HMajConsensus_majLaw
 -- name    : HMajConsensus_majLaw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:12:57.106209+00:00
 -- url     : https://prove2.me/theorems/ec476b82-4079-4127-adb5-51563eddb3e0
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_54.hex_cb.Def_SeqExpDiffusion_payoff
 -- name    : SeqExpDiffusion_payoff
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:09:40.759991+00:00
 -- url     : https://prove2.me/theorems/54cb3b70-5968-4714-a39a-a60da6e3142a
 -- title:

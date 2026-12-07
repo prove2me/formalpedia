@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_05.Thm_GlobalTheory_T_exists_normalisedTupleData_over_rowField_conditions
 -- name    : GlobalTheory.T.exists_normalisedTupleData_over_rowField_conditions
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T19:10:28.024176+00:00
 -- url     : https://prove2.me/theorems/af05c1b6-685e-5ade-be0d-e1caa2d6a13b

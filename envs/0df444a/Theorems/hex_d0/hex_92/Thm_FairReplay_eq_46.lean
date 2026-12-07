@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d0.hex_92.Thm_FairReplay_eq_46
 -- name    : FairReplay.eq_46
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-12T06:46:30.243308+00:00
 -- url     : https://prove2.me/theorems/d0921684-5b06-4bb3-8c92-657478cf7df8
 -- title:

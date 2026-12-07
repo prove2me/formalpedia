@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ad.hex_72.Thm_GamblersFallacy_Supplement_theorem_5
 -- name    : GamblersFallacy.Supplement.theorem_5
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-27T00:16:39.128982+00:00
 -- url     : https://prove2.me/theorems/ad728fa7-d190-447e-b1c0-905b6c83cc63
 -- title:

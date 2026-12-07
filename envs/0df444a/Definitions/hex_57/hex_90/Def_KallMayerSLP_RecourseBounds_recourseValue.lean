@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_57.hex_90.Def_KallMayerSLP_RecourseBounds_recourseValue
 -- name    : KallMayerSLP_RecourseBounds_recourseValue
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:11:54.634887+00:00
 -- url     : https://prove2.me/theorems/57901917-aa42-4a36-b6e3-d58f95484c63
 -- title:

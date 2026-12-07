@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_4a.Thm_GlobalTheory_T_lattice_invariant_vector_local_support
 -- name    : GlobalTheory.T.lattice_invariant_vector_local_support
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:07:25.787976+00:00
 -- url     : https://prove2.me/theorems/5b4aecb9-957c-5563-a166-8cb5a736a462

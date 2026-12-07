@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4f.hex_7e.Def_MosonyiPetz_multiplicity
 -- name    : MosonyiPetz_multiplicity
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:43:07.148198+00:00
 -- url     : https://prove2.me/theorems/4f7e04c9-1ece-498c-b9fd-0c4dca844981
 -- title:

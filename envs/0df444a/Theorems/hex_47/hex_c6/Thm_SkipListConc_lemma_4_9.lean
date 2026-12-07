@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_47.hex_c6.Thm_SkipListConc_lemma_4_9
 -- name    : SkipListConc.lemma_4_9
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:53:27.856542+00:00
 -- url     : https://prove2.me/theorems/47c6cd5d-5730-4e57-b4b3-446b5eb0b11b
 -- title:

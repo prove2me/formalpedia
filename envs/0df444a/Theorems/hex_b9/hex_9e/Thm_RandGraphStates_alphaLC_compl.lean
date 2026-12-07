@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b9.hex_9e.Thm_RandGraphStates_alphaLC_compl
 -- name    : RandGraphStates.alphaLC_compl
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:02:03.193231+00:00
 -- url     : https://prove2.me/theorems/b99e7cf0-594a-4ab7-82f6-1f1bacefd7ef
 -- title:

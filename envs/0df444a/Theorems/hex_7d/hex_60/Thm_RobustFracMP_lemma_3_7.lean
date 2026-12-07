@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7d.hex_60.Thm_RobustFracMP_lemma_3_7
 -- name    : RobustFracMP.lemma_3_7
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:58:07.170208+00:00
 -- url     : https://prove2.me/theorems/7d601baf-9d35-4ffa-8f01-eb08981ccb54
 -- title:

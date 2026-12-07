@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_f9.Thm_PositivityTheory_AdelicQuotientData_EuclideanHeightMul_Vn_mem
 -- name    : PositivityTheory.AdelicQuotientData.EuclideanHeightMul.Vn_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:34:57.388203+00:00
 -- url     : https://prove2.me/theorems/24f955a8-581c-54a0-baae-225deb8eeab3

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_44.hex_50.Def_DRSub4633_LamFun
 -- name    : DRSub4633_LamFun
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T23:59:02.56921+00:00
 -- url     : https://prove2.me/theorems/445015b7-0693-49bf-84f0-c7e2abbf803f
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_00.hex_ce.Def_GeomRescale_numRounds
 -- name    : GeomRescale_numRounds
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:14:06.737995+00:00
 -- url     : https://prove2.me/theorems/00ce39c8-bbef-4502-bab4-0a3024a235f2
 -- title:

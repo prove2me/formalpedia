@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4b.hex_a0.Def_SpatialSorting_ZSN
 -- name    : SpatialSorting_ZSN
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:47:30.374865+00:00
 -- url     : https://prove2.me/theorems/4ba0be94-4853-4a72-93a6-92ed634e0664
 -- title:

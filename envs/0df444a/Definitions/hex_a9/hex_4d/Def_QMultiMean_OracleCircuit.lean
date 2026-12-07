@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a9.hex_4d.Def_QMultiMean_OracleCircuit
 -- name    : QMultiMean_OracleCircuit
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T04:10:01.214918+00:00
 -- url     : https://prove2.me/theorems/a94dfc17-ca50-4af1-a8e2-9899669cdb04
 -- title:

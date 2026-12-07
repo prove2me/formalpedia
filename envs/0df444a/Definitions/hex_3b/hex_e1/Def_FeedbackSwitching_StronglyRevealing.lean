@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3b.hex_e1.Def_FeedbackSwitching_StronglyRevealing
 -- name    : FeedbackSwitching_StronglyRevealing
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:39:08.218748+00:00
 -- url     : https://prove2.me/theorems/3be14e93-627a-4c67-a297-7bbf2a5cbfa1
 -- title:

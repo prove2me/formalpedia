@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7b.hex_37.Thm_ObsArrivalPricing_lemma_2
 -- name    : ObsArrivalPricing.lemma_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T12:43:57.807986+00:00
 -- url     : https://prove2.me/theorems/7b377a76-1ce2-4379-95db-995d203cea08
 -- title:

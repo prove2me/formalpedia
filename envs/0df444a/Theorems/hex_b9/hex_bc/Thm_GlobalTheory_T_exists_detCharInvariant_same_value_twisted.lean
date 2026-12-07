@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_bc.Thm_GlobalTheory_T_exists_detCharInvariant_same_value_twisted
 -- name    : GlobalTheory.T.exists_detCharInvariant_same_value_twisted
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:17:44.397601+00:00
 -- url     : https://prove2.me/theorems/b9bccbf8-51d3-59e9-a91d-179a02d8a5f0

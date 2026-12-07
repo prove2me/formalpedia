@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7b.hex_df.Def_ReserveLB_aOne
 -- name    : ReserveLB_aOne
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:29:24.990615+00:00
 -- url     : https://prove2.me/theorems/7bdfa08b-7095-4b95-8ea5-7721437c69a1
 -- title:

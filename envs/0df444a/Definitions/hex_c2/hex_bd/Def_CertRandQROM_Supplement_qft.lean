@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c2.hex_bd.Def_CertRandQROM_Supplement_qft
 -- name    : CertRandQROM_Supplement_qft
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-22T04:42:10.987861+00:00
 -- url     : https://prove2.me/theorems/c2bd3ed9-6012-4712-a27e-1687ea4b7443
 -- title:

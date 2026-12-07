@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_4d.Thm_GlobalTheory_CtTypGlob_eq_twAbs
 -- name    : GlobalTheory.CtTypGlob.eq_twAbs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T05:41:10.808683+00:00
 -- url     : https://prove2.me/theorems/324dc165-063c-5357-91ed-dc22adb43866

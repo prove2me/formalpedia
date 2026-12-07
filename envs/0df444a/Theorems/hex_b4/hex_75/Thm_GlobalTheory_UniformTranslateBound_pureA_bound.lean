@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_75.Thm_GlobalTheory_UniformTranslateBound_pureA_bound
 -- name    : GlobalTheory.UniformTranslateBound.pureA_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:06:24.010919+00:00
 -- url     : https://prove2.me/theorems/b4757185-c163-5e2a-8648-442ab9fe9ed2

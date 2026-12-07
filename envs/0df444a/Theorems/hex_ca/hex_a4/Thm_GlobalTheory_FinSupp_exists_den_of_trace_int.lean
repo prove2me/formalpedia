@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_a4.Thm_GlobalTheory_FinSupp_exists_den_of_trace_int
 -- name    : GlobalTheory.FinSupp.exists_den_of_trace_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:34:22.608927+00:00
 -- url     : https://prove2.me/theorems/caa43e77-366a-5c8c-b3d1-5a687667bd5e

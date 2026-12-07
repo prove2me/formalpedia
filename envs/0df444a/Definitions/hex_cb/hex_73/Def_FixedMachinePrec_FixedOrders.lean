@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cb.hex_73.Def_FixedMachinePrec_FixedOrders
 -- name    : FixedMachinePrec_FixedOrders
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:05:08.681487+00:00
 -- url     : https://prove2.me/theorems/cb73af7b-4a3a-4cdd-a2be-cba47ed9bb91
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c6.hex_e6.Def_OptGaussTomo_Supplement_stdPurif
 -- name    : OptGaussTomo_Supplement_stdPurif
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:45:19.834694+00:00
 -- url     : https://prove2.me/theorems/c6e68764-0767-496e-b4be-7b1fa0aff84e
 -- title:

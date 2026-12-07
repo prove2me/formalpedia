@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3b.hex_a1.Thm_GaussMixHH_proposition_19
 -- name    : GaussMixHH.proposition_19
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:34:20.854434+00:00
 -- url     : https://prove2.me/theorems/3ba14818-8864-4d1a-a3ce-29fc20f96468
 -- title:

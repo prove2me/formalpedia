@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_a1.Thm_GlobalTheory_EX_shiftOf_sgT
 -- name    : GlobalTheory.EX.shiftOf_sgT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:32:37.763053+00:00
 -- url     : https://prove2.me/theorems/52a1a998-cea9-588b-840a-067841a9f78b

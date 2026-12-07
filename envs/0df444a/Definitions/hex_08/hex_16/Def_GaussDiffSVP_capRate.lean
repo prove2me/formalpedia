@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_08.hex_16.Def_GaussDiffSVP_capRate
 -- name    : GaussDiffSVP_capRate
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:57:43.715637+00:00
 -- url     : https://prove2.me/theorems/0816ab8e-7daa-489c-8b42-09ae5c0d21bc
 -- title:

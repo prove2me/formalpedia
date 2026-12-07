@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9c.hex_5b.Def_HiddenPartition_Supplement_edgeDensity
 -- name    : HiddenPartition_Supplement_edgeDensity
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T18:58:49.944798+00:00
 -- url     : https://prove2.me/theorems/9c5ba2cf-7332-48f5-9677-b01ab0630e52
 -- title:

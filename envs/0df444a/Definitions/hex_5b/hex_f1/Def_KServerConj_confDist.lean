@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5b.hex_f1.Def_KServerConj_confDist
 -- name    : KServerConj_confDist
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:47:41.199739+00:00
 -- url     : https://prove2.me/theorems/5bf1693c-6806-41cb-b5f9-d7304375abc2
 -- title:

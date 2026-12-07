@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_73.hex_6c.Thm_SpikyCVP_claim_4_3
 -- name    : SpikyCVP.claim_4_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T04:49:30.173343+00:00
 -- url     : https://prove2.me/theorems/736cb7b0-93cd-4730-a6eb-b8b4d003c3b3
 -- title:

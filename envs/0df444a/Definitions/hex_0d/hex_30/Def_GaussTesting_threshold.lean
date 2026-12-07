@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0d.hex_30.Def_GaussTesting_threshold
 -- name    : GaussTesting_threshold
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:57:32.959655+00:00
 -- url     : https://prove2.me/theorems/0d30de88-084c-4c89-a2ff-c59439e9d0e0
 -- title:

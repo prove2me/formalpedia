@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_58.hex_06.Thm_LindenReversibility_relEntEnt_local_unitary
 -- name    : LindenReversibility.relEntEnt_local_unitary
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T03:18:25.342245+00:00
 -- url     : https://prove2.me/theorems/58069f31-1ccc-47ed-a2ed-578e6aed1431
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_0b.hex_35.Thm_PerspEpi_corollary_7_prox_lipschitz
 -- name    : PerspEpi.corollary_7_prox_lipschitz
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:51:35.310621+00:00
 -- url     : https://prove2.me/theorems/0b358cb5-9111-4141-89f4-b3c01fcf8e24
 -- title:

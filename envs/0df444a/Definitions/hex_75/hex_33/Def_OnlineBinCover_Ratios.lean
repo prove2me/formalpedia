@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_75.hex_33.Def_OnlineBinCover_Ratios
 -- name    : OnlineBinCover_Ratios
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:48:41.557073+00:00
 -- url     : https://prove2.me/theorems/7533dc14-4110-418c-84f1-f71f4ad92244
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d8.hex_f0.Def_KnodelPrimeCordial_knodel
 -- name    : KnodelPrimeCordial_knodel
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-12T05:59:04.873242+00:00
 -- url     : https://prove2.me/theorems/d8f0c0b2-aa00-462b-989b-e16279ff7680
 -- title:

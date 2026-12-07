@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c4.hex_77.Def_SQMeanEstimation_negPart
 -- name    : SQMeanEstimation_negPart
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:15:58.394513+00:00
 -- url     : https://prove2.me/theorems/c477f6e0-0b58-45ec-8109-77727baac1c3
 -- title:

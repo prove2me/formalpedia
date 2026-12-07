@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e6.hex_73.Def_SampleMechDesign_Supplement_boostedAllocs
 -- name    : SampleMechDesign_Supplement_boostedAllocs
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-26T22:47:04.234986+00:00
 -- url     : https://prove2.me/theorems/e673037b-9dcb-4719-bb16-daa68b332969
 -- title:

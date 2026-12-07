@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5d.hex_e6.Thm_ReplicableDecisions_eq_2_2
 -- name    : ReplicableDecisions.eq_2_2
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:04:31.09758+00:00
 -- url     : https://prove2.me/theorems/5de62844-52cb-4a5b-a92f-9fe136ddda75
 -- title:

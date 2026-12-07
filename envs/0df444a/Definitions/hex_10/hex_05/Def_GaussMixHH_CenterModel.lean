@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_10.hex_05.Def_GaussMixHH_CenterModel
 -- name    : GaussMixHH_CenterModel
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:32:54.261378+00:00
 -- url     : https://prove2.me/theorems/100572c7-5b4d-4439-b422-74a72c69feef
 -- title:

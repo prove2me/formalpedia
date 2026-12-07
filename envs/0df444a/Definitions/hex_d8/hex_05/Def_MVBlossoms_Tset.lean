@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d8.hex_05.Def_MVBlossoms_Tset
 -- name    : MVBlossoms_Tset
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:43:21.861279+00:00
 -- url     : https://prove2.me/theorems/d8051bd2-07a3-462e-89b7-560a5bdf233d
 -- title:

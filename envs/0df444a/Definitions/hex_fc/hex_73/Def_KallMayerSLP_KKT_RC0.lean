@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fc.hex_73.Def_KallMayerSLP_KKT_RC0
 -- name    : KallMayerSLP_KKT_RC0
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:10:31.664075+00:00
 -- url     : https://prove2.me/theorems/fc73cd28-0c4d-45e4-8d12-d3619ef85397
 -- title:

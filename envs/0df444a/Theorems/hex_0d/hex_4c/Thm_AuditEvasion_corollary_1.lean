@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_0d.hex_4c.Thm_AuditEvasion_corollary_1
 -- name    : AuditEvasion.corollary_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:29:29.283574+00:00
 -- url     : https://prove2.me/theorems/0d4c6a8a-094c-4449-b599-f18f5eac76ed
 -- title:

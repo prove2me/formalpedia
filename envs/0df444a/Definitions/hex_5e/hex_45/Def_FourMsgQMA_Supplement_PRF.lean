@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5e.hex_45.Def_FourMsgQMA_Supplement_PRF
 -- name    : FourMsgQMA_Supplement_PRF
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:22:33.73682+00:00
 -- url     : https://prove2.me/theorems/5e45cfbc-3d9d-4597-a251-f16c09e57b21
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d6.hex_2c.Def_DRAllocCV_expectedPayoff
 -- name    : DRAllocCV_expectedPayoff
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:12:47.966354+00:00
 -- url     : https://prove2.me/theorems/d62c3f14-5007-44dd-b812-80365b6abb99
 -- title:

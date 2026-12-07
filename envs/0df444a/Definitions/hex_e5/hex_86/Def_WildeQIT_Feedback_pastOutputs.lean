@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e5.hex_86.Def_WildeQIT_Feedback_pastOutputs
 -- name    : WildeQIT_Feedback_pastOutputs
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T18:35:54.952333+00:00
 -- url     : https://prove2.me/theorems/e58689e7-dda1-49ec-921f-3b80fdbf675a
 -- title:

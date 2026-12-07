@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ce.hex_2e.Def_StableVotingDistortion_Supplement_IsTournamentRule
 -- name    : StableVotingDistortion_Supplement_IsTournamentRule
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:55:59.153967+00:00
 -- url     : https://prove2.me/theorems/ce2e6ead-5a15-4a68-b5db-4d613a301280
 -- title:

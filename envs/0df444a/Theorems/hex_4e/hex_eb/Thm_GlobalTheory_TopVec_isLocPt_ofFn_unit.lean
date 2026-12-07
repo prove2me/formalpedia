@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_eb.Thm_GlobalTheory_TopVec_isLocPt_ofFn_unit
 -- name    : GlobalTheory.TopVec.isLocPt_ofFn_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:13:45.712122+00:00
 -- url     : https://prove2.me/theorems/4eebe933-3cfe-52dd-bc8d-57b3f7b16621

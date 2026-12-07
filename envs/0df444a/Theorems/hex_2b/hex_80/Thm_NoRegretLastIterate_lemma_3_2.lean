@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2b.hex_80.Thm_NoRegretLastIterate_lemma_3_2
 -- name    : NoRegretLastIterate.lemma_3_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:33:08.309752+00:00
 -- url     : https://prove2.me/theorems/2b804ee6-3f4a-4f03-8c90-09a79879e9db
 -- title:

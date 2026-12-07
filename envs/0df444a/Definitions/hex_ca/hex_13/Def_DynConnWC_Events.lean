@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ca.hex_13.Def_DynConnWC_Events
 -- name    : DynConnWC_Events
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:38:06.915323+00:00
 -- url     : https://prove2.me/theorems/ca132b7c-26fb-4ee6-a938-7e9eabe3e76f
 -- title:

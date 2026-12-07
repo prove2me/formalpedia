@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f5.hex_5a.Thm_QuerySampleRev_Supplement_theorem_27
 -- name    : QuerySampleRev.Supplement.theorem_27
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:26:27.777639+00:00
 -- url     : https://prove2.me/theorems/f55a96f1-9047-4813-b39d-ba78ba4c744b
 -- title:

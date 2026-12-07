@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b6.hex_f0.Thm_MinFracProphet_theorem_2_lower_bound_long_shot
 -- name    : MinFracProphet.theorem_2_lower_bound_long_shot
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:36:33.601627+00:00
 -- url     : https://prove2.me/theorems/b6f07012-fced-4172-8305-47a4452ea254
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_88.hex_48.Def_RSCapacity_Supplement_Defs
 -- name    : RSCapacity_Supplement_Defs
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:27:21.959226+00:00
 -- url     : https://prove2.me/theorems/8848f4c3-c11b-44f2-a4af-ddc99e292270
 -- title:

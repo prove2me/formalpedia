@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_69.Thm_PositivityTheory_SiegelWeilFormula_Act_C5_Meas_continuous_ins
 -- name    : PositivityTheory.SiegelWeilFormula.Act.C5.Meas.continuous_ins
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:43:51.593475+00:00
 -- url     : https://prove2.me/theorems/05698ecb-0ed4-5e92-93e5-800ca5112979

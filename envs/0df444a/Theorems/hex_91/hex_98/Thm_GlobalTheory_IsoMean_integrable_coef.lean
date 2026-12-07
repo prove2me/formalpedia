@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_98.Thm_GlobalTheory_IsoMean_integrable_coef
 -- name    : GlobalTheory.IsoMean.integrable_coef
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T20:17:38.102474+00:00
 -- url     : https://prove2.me/theorems/91983295-9662-53b0-b6fd-4fb341a8aa20

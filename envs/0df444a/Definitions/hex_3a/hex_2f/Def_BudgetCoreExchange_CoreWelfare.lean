@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3a.hex_2f.Def_BudgetCoreExchange_CoreWelfare
 -- name    : BudgetCoreExchange_CoreWelfare
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:25:08.126596+00:00
 -- url     : https://prove2.me/theorems/3a2f77fc-90f4-4bc5-9a89-b84f7d7cdb1d
 -- title:

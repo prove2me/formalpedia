@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2f.hex_dc.Thm_BlockchainMarketPower_effort_b
 -- name    : BlockchainMarketPower.effort_b
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:26:58.480491+00:00
 -- url     : https://prove2.me/theorems/2fdc83fe-913f-47f0-afa3-e82a243c3c93
 -- title:

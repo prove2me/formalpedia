@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_23.hex_1f.Def_LinSysAmp_figure3
 -- name    : LinSysAmp_figure3
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T15:59:29.60942+00:00
 -- url     : https://prove2.me/theorems/231f7b9e-1b9c-4ab7-a584-fcaaaff0b60d
 -- title:

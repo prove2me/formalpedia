@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_f9.Thm_ClassicalShadow_Linear_shadow_trace_unbiased
 -- name    : ClassicalShadow.Linear.shadow_trace_unbiased
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-18T20:11:45.204979+00:00
 -- url     : https://prove2.me/theorems/82f9a2c4-5b6e-4778-bd2e-a7395d0e1f2f

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_58.hex_12.Def_PPSLattice_SEPRF
 -- name    : PPSLattice_SEPRF
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T22:32:30.760005+00:00
 -- url     : https://prove2.me/theorems/58123092-b873-43c7-8409-5ca8e94787c9
 -- title:

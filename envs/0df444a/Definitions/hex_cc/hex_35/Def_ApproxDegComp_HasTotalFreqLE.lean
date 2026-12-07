@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cc.hex_35.Def_ApproxDegComp_HasTotalFreqLE
 -- name    : ApproxDegComp_HasTotalFreqLE
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:30:45.561236+00:00
 -- url     : https://prove2.me/theorems/cc357987-45dc-4298-8eda-41c9e6b267f8
 -- title:

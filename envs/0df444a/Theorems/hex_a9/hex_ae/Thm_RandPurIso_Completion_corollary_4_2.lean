@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a9.hex_ae.Thm_RandPurIso_Completion_corollary_4_2
 -- name    : RandPurIso.Completion.corollary_4_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:32:58.496774+00:00
 -- url     : https://prove2.me/theorems/a9ae27e1-f5b1-4b56-9388-d4c5ac4d2e54
 -- title:

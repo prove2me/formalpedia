@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_09.hex_d0.Thm_PercCubeCycles_lemma_5_1
 -- name    : PercCubeCycles.lemma_5_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:35:53.995899+00:00
 -- url     : https://prove2.me/theorems/09d0ded2-6028-4677-8daf-3de69f7dc6b8
 -- title:

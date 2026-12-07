@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_35.hex_26.Thm_LRTempElim_Supplement_theorem_3
 -- name    : LRTempElim.Supplement.theorem_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:38:36.493794+00:00
 -- url     : https://prove2.me/theorems/35262f06-c490-4ff6-9235-33fb45823749
 -- title:

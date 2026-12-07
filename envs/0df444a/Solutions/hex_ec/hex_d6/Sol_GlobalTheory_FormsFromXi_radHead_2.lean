@@ -1,0 +1,42 @@
+-- Prove2me | solution 2 for GlobalTheory.FormsFromXi.radHead
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-1
+-- created : 2026-12-06T21:46:39.652596+00:00
+-- url     : https://prove2.me/submissions/e33be1f6-2f4d-4c2e-bdc3-d23762344f94
+
+import Mathlib
+import Definitions.hex_2d.hex_77.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_ExistsNormBoundThreeFamilies
+import Definitions.hex_1d.hex_1e.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_MemLevelZeroOfMemGroup
+import Definitions.hex_bc.hex_16.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_OnePointBasisFundamentalDomainVolume
+import Definitions.hex_20.hex_13.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_StandardPairingOfHeads
+import Definitions.hex_c8.hex_74.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_HeadGermSmoothExtension
+import Definitions.hex_25.hex_e9.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_RadialExhaustion
+import Definitions.hex_24.hex_70.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_PBGWaveMain
+import Definitions.hex_88.hex_36.Def_Development_AbelianVarietyTheory_Proofs_JetHarmonics_IntegrableWeightNormSq
+import Theorems.hex_e4.hex_ea.Thm_GlobalTheory_FormsFromXi_form_const_one
+import Theorems.hex_b1.hex_e1.Thm_Formalism_FourierDecayAlt_P_PBP_headPic_of
+import Theorems.hex_4c.hex_35.Thm_Formalism_FourierDecayAlt_P_exists_zeta_normalized_haar
+import Theorems.hex_11.hex_3a.Thm_Formalism_FourierDecayAlt_P_head_germ_smooth_extension
+import Theorems.hex_11.hex_38.Thm_Formalism_FourierDecayAlt_P_head_jacquet_of_letter_and_head
+import Theorems.hex_f7.hex_9e.Thm_Formalism_FourierDecayAlt_P_head_letter_identity
+import Theorems.hex_85.hex_c6.Thm_Formalism_FourierDecayAlt_P_pb_radHead_of
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open GlobalTheory GlobalTheory.FormsFromXi
+open Formalism.FourierDecayAlt Formalism.FourierDecayAlt.P
+variable (hXi : B.XiExists)
+include hXi
+namespace GlobalTheory.FormsFromXi
+theorem _root_.solution : KB.RadHead :=
+  pb_radHead_of (form_const_one hXi) exists_zeta_normalized_haar
+    (PBP.headPic_of (head_jacquet_of_letter_and_head head_letter_identity head_germ_smooth_extension))
+end GlobalTheory.FormsFromXi

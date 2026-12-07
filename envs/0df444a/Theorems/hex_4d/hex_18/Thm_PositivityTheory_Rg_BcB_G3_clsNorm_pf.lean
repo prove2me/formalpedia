@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_18.Thm_PositivityTheory_Rg_BcB_G3_clsNorm_pf
 -- name    : PositivityTheory.Rg.BcB.G3.clsNorm_pf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T21:15:49.671856+00:00
 -- url     : https://prove2.me/theorems/4d1894a6-640c-5cd8-9a3a-0d6b8fe1c32a

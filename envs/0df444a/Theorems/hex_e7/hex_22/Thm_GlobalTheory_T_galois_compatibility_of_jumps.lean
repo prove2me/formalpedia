@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_22.Thm_GlobalTheory_T_galois_compatibility_of_jumps
 -- name    : GlobalTheory.T.galois_compatibility_of_jumps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:05:19.985353+00:00
 -- url     : https://prove2.me/theorems/e72273ee-71ba-5dbb-bcdc-a2694ae7cca3

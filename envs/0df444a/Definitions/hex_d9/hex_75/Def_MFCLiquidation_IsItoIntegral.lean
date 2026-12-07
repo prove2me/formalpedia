@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d9.hex_75.Def_MFCLiquidation_IsItoIntegral
 -- name    : MFCLiquidation_IsItoIntegral
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:23:46.318213+00:00
 -- url     : https://prove2.me/theorems/d975f94b-8e2b-48bc-a4e0-fbb84c6f4a2c
 -- title:

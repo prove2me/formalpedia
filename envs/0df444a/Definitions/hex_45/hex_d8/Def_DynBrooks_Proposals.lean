@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_45.hex_d8.Def_DynBrooks_Proposals
 -- name    : DynBrooks_Proposals
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T04:05:12.560441+00:00
 -- url     : https://prove2.me/theorems/45d8b87b-3333-4331-98fb-21e0fb742c9e
 -- title:

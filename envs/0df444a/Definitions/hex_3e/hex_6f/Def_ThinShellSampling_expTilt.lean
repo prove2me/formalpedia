@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3e.hex_6f.Def_ThinShellSampling_expTilt
 -- name    : ThinShellSampling_expTilt
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:45:25.648192+00:00
 -- url     : https://prove2.me/theorems/3e6f51bd-528b-45f1-a832-9475cf59d87b
 -- title:

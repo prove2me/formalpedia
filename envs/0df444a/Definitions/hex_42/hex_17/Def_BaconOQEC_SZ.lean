@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_42.hex_17.Def_BaconOQEC_SZ
 -- name    : BaconOQEC_SZ
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:23:56.565829+00:00
 -- url     : https://prove2.me/theorems/42172d24-dfc5-43c2-905f-d8a98afff613
 -- title:

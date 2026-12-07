@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5d.hex_27.Thm_SPFacilityGraph_lemma_Q_3
 -- name    : SPFacilityGraph.lemma_Q_3
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T22:05:28.799665+00:00
 -- url     : https://prove2.me/theorems/5d27979c-6a20-49e4-badb-f8ff00919589
 -- title:

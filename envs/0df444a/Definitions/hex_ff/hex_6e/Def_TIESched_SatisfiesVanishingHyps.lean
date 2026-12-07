@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ff.hex_6e.Def_TIESched_SatisfiesVanishingHyps
 -- name    : TIESched_SatisfiesVanishingHyps
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:44:12.651322+00:00
 -- url     : https://prove2.me/theorems/ff6e6341-4afc-41ae-a5ca-46550adf0c6a
 -- title:

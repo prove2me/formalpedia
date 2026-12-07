@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c4.hex_31.Def_BaconOQEC_weight
 -- name    : BaconOQEC_weight
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:23:36.914074+00:00
 -- url     : https://prove2.me/theorems/c43123f6-0dc7-49bf-be20-02ed83fa8d86
 -- title:

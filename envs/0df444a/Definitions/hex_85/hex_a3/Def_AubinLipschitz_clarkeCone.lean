@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_85.hex_a3.Def_AubinLipschitz_clarkeCone
 -- name    : AubinLipschitz_clarkeCone
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:50:06.279849+00:00
 -- url     : https://prove2.me/theorems/85a36e06-b0a9-4de1-b2ef-d94ca0d38df5
 -- title:

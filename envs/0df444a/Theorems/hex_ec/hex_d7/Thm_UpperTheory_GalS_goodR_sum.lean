@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_d7.Thm_UpperTheory_GalS_goodR_sum
 -- name    : UpperTheory.GalS.goodR_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:34:03.583773+00:00
 -- url     : https://prove2.me/theorems/ecd7129d-2489-53a5-a6cd-2df99fff5867

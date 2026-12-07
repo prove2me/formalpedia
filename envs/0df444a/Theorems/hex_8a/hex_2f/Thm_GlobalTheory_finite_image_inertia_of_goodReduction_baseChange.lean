@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_2f.Thm_GlobalTheory_finite_image_inertia_of_goodReduction_baseChange
 -- name    : GlobalTheory.finite_image_inertia_of_goodReduction_baseChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:24:07.994634+00:00
 -- url     : https://prove2.me/theorems/8a2f5688-5c84-5d41-a9a9-39f71c90ac43

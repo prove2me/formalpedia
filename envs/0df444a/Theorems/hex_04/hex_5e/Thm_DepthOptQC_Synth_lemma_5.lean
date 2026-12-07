@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_04.hex_5e.Thm_DepthOptQC_Synth_lemma_5
 -- name    : DepthOptQC.Synth.lemma_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T04:17:12.759487+00:00
 -- url     : https://prove2.me/theorems/045e7db7-8d9d-473d-855a-ee71d170a151
 -- title:

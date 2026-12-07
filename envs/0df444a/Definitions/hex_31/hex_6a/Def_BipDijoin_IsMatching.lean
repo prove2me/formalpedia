@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_31.hex_6a.Def_BipDijoin_IsMatching
 -- name    : BipDijoin_IsMatching
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T21:46:18.917567+00:00
 -- url     : https://prove2.me/theorems/316a36f4-b41e-475a-b945-36570efebca0
 -- title:

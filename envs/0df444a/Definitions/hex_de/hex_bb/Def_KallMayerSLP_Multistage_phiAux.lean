@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_de.hex_bb.Def_KallMayerSLP_Multistage_phiAux
 -- name    : KallMayerSLP_Multistage_phiAux
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:15:55.040993+00:00
 -- url     : https://prove2.me/theorems/debbfbc6-874e-4c6f-b000-84bce659440f
 -- title:

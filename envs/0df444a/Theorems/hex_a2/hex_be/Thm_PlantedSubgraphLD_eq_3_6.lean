@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a2.hex_be.Thm_PlantedSubgraphLD_eq_3_6
 -- name    : PlantedSubgraphLD.eq_3_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:22:44.138208+00:00
 -- url     : https://prove2.me/theorems/a2becf5d-513f-40bd-b5a1-674cbaeafd14
 -- title:

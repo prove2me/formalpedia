@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_43.Thm_GlobalTheory_CompanionTheory_Rodier_Bad_ne_zero_left
 -- name    : GlobalTheory.CompanionTheory.Rodier.Bad.ne_zero_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:24:25.815893+00:00
 -- url     : https://prove2.me/theorems/95432f86-9ba5-5a90-b5ff-437f36b6cc05

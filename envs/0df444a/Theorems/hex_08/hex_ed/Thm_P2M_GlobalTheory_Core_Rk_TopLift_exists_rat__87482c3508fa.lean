@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_ed.Thm_P2M_GlobalTheory_Core_Rk_TopLift_exists_rat__87482c3508fa
 -- name    : P2M_GlobalTheory_Core_Rk_TopLift_exists_rat__87482c3508fa
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:26:42.815566+00:00
 -- url     : https://prove2.me/theorems/08ed8380-6bc9-5206-95eb-2a7336641261

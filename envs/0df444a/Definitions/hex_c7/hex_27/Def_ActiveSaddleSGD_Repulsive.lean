@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c7.hex_27.Def_ActiveSaddleSGD_Repulsive
 -- name    : ActiveSaddleSGD_Repulsive
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:10:05.37897+00:00
 -- url     : https://prove2.me/theorems/c7273a12-312e-41d3-86b7-e58a5b9e4107
 -- title:

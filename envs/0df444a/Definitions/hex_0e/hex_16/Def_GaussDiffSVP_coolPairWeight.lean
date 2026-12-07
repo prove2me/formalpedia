@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0e.hex_16.Def_GaussDiffSVP_coolPairWeight
 -- name    : GaussDiffSVP_coolPairWeight
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T22:00:53.742289+00:00
 -- url     : https://prove2.me/theorems/0e165b11-eaf2-481a-957b-8b7f69184ba2
 -- title:

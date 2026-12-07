@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3e.hex_8a.Def_PlantedSubgraphLD_theta
 -- name    : PlantedSubgraphLD_theta
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:20:30.304426+00:00
 -- url     : https://prove2.me/theorems/3e8a8e8d-2631-4412-af29-3598e0bff9d7
 -- title:

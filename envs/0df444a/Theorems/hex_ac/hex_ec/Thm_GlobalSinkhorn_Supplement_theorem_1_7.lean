@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ac.hex_ec.Thm_GlobalSinkhorn_Supplement_theorem_1_7
 -- name    : GlobalSinkhorn.Supplement.theorem_1_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:57:40.066746+00:00
 -- url     : https://prove2.me/theorems/acec6e0d-0d69-4deb-abd1-5b555e0b81d6
 -- title:

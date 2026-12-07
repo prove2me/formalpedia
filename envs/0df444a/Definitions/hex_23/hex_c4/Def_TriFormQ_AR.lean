@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_23.hex_c4.Def_TriFormQ_AR
 -- name    : TriFormQ_AR
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T21:47:46.127076+00:00
 -- url     : https://prove2.me/theorems/23c45dad-f0a0-4550-9524-ed720236c940
 -- title:

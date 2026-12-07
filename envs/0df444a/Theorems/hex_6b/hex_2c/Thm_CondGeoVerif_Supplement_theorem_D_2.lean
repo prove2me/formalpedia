@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6b.hex_2c.Thm_CondGeoVerif_Supplement_theorem_D_2
 -- name    : CondGeoVerif.Supplement.theorem_D_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:15:16.7302+00:00
 -- url     : https://prove2.me/theorems/6b2cb3bc-8bab-4473-8f97-4bb77c6f98bc
 -- title:

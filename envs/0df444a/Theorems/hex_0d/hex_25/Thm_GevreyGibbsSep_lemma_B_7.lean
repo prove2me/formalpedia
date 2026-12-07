@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_0d.hex_25.Thm_GevreyGibbsSep_lemma_B_7
 -- name    : GevreyGibbsSep.lemma_B_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T16:37:06.848291+00:00
 -- url     : https://prove2.me/theorems/0d25d2b4-35d3-4853-9b73-6174baa34d7a
 -- title:

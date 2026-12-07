@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_96.hex_c3.Def_PrettyGoodCriterion_pushState
 -- name    : PrettyGoodCriterion_pushState
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T08:29:08.587904+00:00
 -- url     : https://prove2.me/theorems/96c32c06-d1ce-4b88-9222-15e87ca20b2f
 -- title:

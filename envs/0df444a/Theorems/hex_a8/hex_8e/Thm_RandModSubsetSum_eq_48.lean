@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a8.hex_8e.Thm_RandModSubsetSum_eq_48
 -- name    : RandModSubsetSum.eq_48
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:59:17.862253+00:00
 -- url     : https://prove2.me/theorems/a88e187f-d223-41eb-af2b-053960d47c5f
 -- title:

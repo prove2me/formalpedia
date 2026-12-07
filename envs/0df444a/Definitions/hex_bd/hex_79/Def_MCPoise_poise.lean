@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bd.hex_79.Def_MCPoise_poise
 -- name    : MCPoise_poise
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:26:54.063554+00:00
 -- url     : https://prove2.me/theorems/bd7958a0-5a3a-4a7c-9f5f-45d166aab13b
 -- title:

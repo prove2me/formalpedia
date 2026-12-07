@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8c.hex_0c.Def_CubeSampling_IsHammingBall
 -- name    : CubeSampling_IsHammingBall
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:15:28.275925+00:00
 -- url     : https://prove2.me/theorems/8c0c17c8-18e5-4fdb-9c32-7dcbd736d7d7
 -- title:

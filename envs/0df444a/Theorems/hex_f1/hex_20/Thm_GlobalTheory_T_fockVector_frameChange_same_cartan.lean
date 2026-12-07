@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_20.Thm_GlobalTheory_T_fockVector_frameChange_same_cartan
 -- name    : GlobalTheory.T.fockVector_frameChange_same_cartan
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:21:08.703116+00:00
 -- url     : https://prove2.me/theorems/f1200457-8954-566d-b08e-611b278bdba6

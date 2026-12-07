@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3d.hex_95.Thm_FTPLLinBandit_Supplement_theorem_15
 -- name    : FTPLLinBandit.Supplement.theorem_15
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T01:43:05.731774+00:00
 -- url     : https://prove2.me/theorems/3d9524cf-19fc-4202-a15d-9eab760a3548
 -- title:

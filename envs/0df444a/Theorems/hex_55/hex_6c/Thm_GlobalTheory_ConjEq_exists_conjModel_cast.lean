@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_6c.Thm_GlobalTheory_ConjEq_exists_conjModel_cast
 -- name    : GlobalTheory.ConjEq.exists_conjModel_cast
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:26:08.673492+00:00
 -- url     : https://prove2.me/theorems/556ce08f-0ce1-5877-826d-b2c7d205f350

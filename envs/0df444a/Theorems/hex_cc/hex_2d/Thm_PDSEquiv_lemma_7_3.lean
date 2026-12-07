@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_cc.hex_2d.Thm_PDSEquiv_lemma_7_3
 -- name    : PDSEquiv.lemma_7_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:02:33.820332+00:00
 -- url     : https://prove2.me/theorems/cc2d8cf1-bedf-4406-92c4-75857a268620
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_68.hex_1d.Def_LinfContractionFP_Contract1
 -- name    : LinfContractionFP_Contract1
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:14:19.517199+00:00
 -- url     : https://prove2.me/theorems/681dec6c-386e-4876-a28f-52fd7a094305
 -- title:

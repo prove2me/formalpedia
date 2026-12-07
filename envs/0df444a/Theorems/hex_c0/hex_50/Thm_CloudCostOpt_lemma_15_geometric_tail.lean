@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c0.hex_50.Thm_CloudCostOpt_lemma_15_geometric_tail
 -- name    : CloudCostOpt.lemma_15_geometric_tail
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T12:08:40.491792+00:00
 -- url     : https://prove2.me/theorems/c050541f-1ad4-4c2f-9562-ee53da8873b2
 -- title:

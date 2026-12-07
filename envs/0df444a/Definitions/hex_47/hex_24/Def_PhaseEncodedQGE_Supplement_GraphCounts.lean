@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_47.hex_24.Def_PhaseEncodedQGE_Supplement_GraphCounts
 -- name    : PhaseEncodedQGE_Supplement_GraphCounts
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T10:28:33.858081+00:00
 -- url     : https://prove2.me/theorems/47241657-4da6-4a70-9fb4-b4fceba2e9e3
 -- title:

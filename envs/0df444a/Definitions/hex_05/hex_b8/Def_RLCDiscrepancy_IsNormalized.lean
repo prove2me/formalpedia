@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_05.hex_b8.Def_RLCDiscrepancy_IsNormalized
 -- name    : RLCDiscrepancy_IsNormalized
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:52:14.973535+00:00
 -- url     : https://prove2.me/theorems/05b808b6-f692-40c1-bd77-84d9e74bfbb8
 -- title:

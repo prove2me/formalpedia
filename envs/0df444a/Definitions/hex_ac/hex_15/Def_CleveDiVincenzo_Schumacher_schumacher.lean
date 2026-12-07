@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ac.hex_15.Def_CleveDiVincenzo_Schumacher_schumacher
 -- name    : CleveDiVincenzo_Schumacher_schumacher
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:20:35.19385+00:00
 -- url     : https://prove2.me/theorems/ac15786e-239b-4583-98a4-8e04b04a0887
 -- title:

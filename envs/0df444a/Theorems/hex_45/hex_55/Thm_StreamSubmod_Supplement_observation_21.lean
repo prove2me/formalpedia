@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_45.hex_55.Thm_StreamSubmod_Supplement_observation_21
 -- name    : StreamSubmod.Supplement.observation_21
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-26T21:44:26.818082+00:00
 -- url     : https://prove2.me/theorems/4555b6ff-f6fb-5bd2-9a4b-4a275a6561d0
 -- title:

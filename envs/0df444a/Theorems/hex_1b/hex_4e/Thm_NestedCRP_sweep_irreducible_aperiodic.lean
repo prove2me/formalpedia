@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1b.hex_4e.Thm_NestedCRP_sweep_irreducible_aperiodic
 -- name    : NestedCRP.sweep_irreducible_aperiodic
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:30:51.432721+00:00
 -- url     : https://prove2.me/theorems/1b4eab48-0536-40bc-aec1-c08a9602bedf
 -- title:

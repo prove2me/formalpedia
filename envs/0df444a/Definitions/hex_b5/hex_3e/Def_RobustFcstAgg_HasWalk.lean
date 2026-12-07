@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b5.hex_3e.Def_RobustFcstAgg_HasWalk
 -- name    : RobustFcstAgg_HasWalk
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:41:08.042381+00:00
 -- url     : https://prove2.me/theorems/b53e8c3c-dc3d-4eca-9619-6db1ddb89336
 -- title:

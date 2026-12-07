@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_30.hex_dc.Def_FracTruthSched_IsSymmetricOn
 -- name    : FracTruthSched_IsSymmetricOn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:28:14.105404+00:00
 -- url     : https://prove2.me/theorems/30dcc500-37d2-4a75-a0b6-5189dabec71b
 -- title:

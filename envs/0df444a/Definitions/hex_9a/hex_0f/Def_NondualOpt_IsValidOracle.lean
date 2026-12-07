@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9a.hex_0f.Def_NondualOpt_IsValidOracle
 -- name    : NondualOpt_IsValidOracle
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:00:15.719292+00:00
 -- url     : https://prove2.me/theorems/9a0fe700-7e8c-4dba-96f1-e3c0350aee6b
 -- title:

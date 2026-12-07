@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_32.Thm_GlobalTheory_SplitDictHerm_at_atPlace
 -- name    : GlobalTheory.SplitDictHerm.at_atPlace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:15:23.685829+00:00
 -- url     : https://prove2.me/theorems/fd3263f9-b097-57d2-8be9-19fee5c6bc3c

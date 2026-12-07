@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f8.hex_df.Thm_FasterPrimeEnum_theorem_8_2
 -- name    : FasterPrimeEnum.theorem_8_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T10:38:42.388594+00:00
 -- url     : https://prove2.me/theorems/f8df546e-55a6-4e61-bf0c-4cdbd2b33ae5
 -- title:

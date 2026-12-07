@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_25.hex_cb.Def_SmoothBerr_Supplement_CondLe
 -- name    : SmoothBerr_Supplement_CondLe
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:51:40.730256+00:00
 -- url     : https://prove2.me/theorems/25cbb16e-7dd1-44a9-8062-cf528a3fed50
 -- title:

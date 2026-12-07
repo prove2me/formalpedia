@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_cb.hex_2d.Thm_SparseDisc_Supplement_theorem_3_10
 -- name    : SparseDisc.Supplement.theorem_3_10
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T03:11:52.834325+00:00
 -- url     : https://prove2.me/theorems/cb2db581-aedd-4547-be4e-fdf5e634a918
 -- title:

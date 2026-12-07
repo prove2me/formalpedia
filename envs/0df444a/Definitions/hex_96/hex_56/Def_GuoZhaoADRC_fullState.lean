@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_96.hex_56.Def_GuoZhaoADRC_fullState
 -- name    : GuoZhaoADRC_fullState
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:40:41.589313+00:00
 -- url     : https://prove2.me/theorems/96560ea3-3200-4879-bbe3-2ed8769e91a8
 -- title:

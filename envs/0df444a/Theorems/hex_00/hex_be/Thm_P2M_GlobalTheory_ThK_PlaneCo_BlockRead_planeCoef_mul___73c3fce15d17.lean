@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_be.Thm_P2M_GlobalTheory_ThK_PlaneCo_BlockRead_planeCoef_mul___73c3fce15d17
 -- name    : P2M_GlobalTheory_ThK_PlaneCo_BlockRead_planeCoef_mul___73c3fce15d17
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:40:59.144899+00:00
 -- url     : https://prove2.me/theorems/00be3e3e-3a89-5eb5-9968-f587461c8b0a

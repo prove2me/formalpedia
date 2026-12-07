@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b8.hex_52.Def_DetCCHard_Supplement_DaltA
 -- name    : DetCCHard_Supplement_DaltA
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:53:37.493713+00:00
 -- url     : https://prove2.me/theorems/b8520527-83f2-4c64-b351-c6c64188d697
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_d0.Thm_GlobalTheory_CarriedPart_witness_real
 -- name    : GlobalTheory.CarriedPart.witness_real
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T06:22:53.902047+00:00
 -- url     : https://prove2.me/theorems/6cd0a62e-8374-5ca9-ae3c-78c5efb87076

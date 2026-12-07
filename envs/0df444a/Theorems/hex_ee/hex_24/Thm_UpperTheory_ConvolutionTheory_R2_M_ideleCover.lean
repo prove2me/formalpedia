@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_24.Thm_UpperTheory_ConvolutionTheory_R2_M_ideleCover
 -- name    : UpperTheory.ConvolutionTheory.R2.M.ideleCover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:36:31.425564+00:00
 -- url     : https://prove2.me/theorems/ee243cff-c61b-54c0-9100-0deee9014a88

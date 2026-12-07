@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_30.hex_35.Thm_OfflineToOnline_theorem_1
 -- name    : OfflineToOnline.theorem_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:35:07.211302+00:00
 -- url     : https://prove2.me/theorems/30353273-30ad-41a9-8f49-bf6b68b5d28f
 -- title:

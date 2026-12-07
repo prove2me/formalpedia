@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d4.hex_07.Thm_LCAntiConc_lemma_4_12
 -- name    : LCAntiConc.lemma_4_12
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:51:30.598868+00:00
 -- url     : https://prove2.me/theorems/d407fbd1-a381-417c-864c-ba8e2979dd86
 -- title:

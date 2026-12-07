@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c1.hex_3a.Thm_HardyFLocal_superoperator_space_dim
 -- name    : HardyFLocal.superoperator_space_dim
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:38:57.936085+00:00
 -- url     : https://prove2.me/theorems/c13adb41-689b-4a61-94bd-5bef69e71501
 -- title:

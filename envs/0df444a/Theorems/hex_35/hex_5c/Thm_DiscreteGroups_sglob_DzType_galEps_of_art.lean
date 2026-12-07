@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_5c.Thm_DiscreteGroups_sglob_DzType_galEps_of_art
 -- name    : DiscreteGroups.sglob.DzType.galEps_of_art
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T22:47:58.171006+00:00
 -- url     : https://prove2.me/theorems/355c5e78-7cd5-52b6-8ed6-54a03bf76d82

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_61.hex_0e.Def_PPSLattice_PPTSampler
 -- name    : PPSLattice_PPTSampler
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T22:32:33.530266+00:00
 -- url     : https://prove2.me/theorems/610e9c90-d4b8-4e60-8d16-2110d47cd7eb
 -- title:

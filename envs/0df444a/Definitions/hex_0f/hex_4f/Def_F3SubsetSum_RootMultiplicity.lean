@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0f.hex_4f.Def_F3SubsetSum_RootMultiplicity
 -- name    : F3SubsetSum_RootMultiplicity
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:28:09.938201+00:00
 -- url     : https://prove2.me/theorems/0f4f4e4b-992d-455c-99d6-2411e8086d15
 -- title:

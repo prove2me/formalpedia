@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_16.hex_71.Def_EulerSparsify_IsEulerianApprox
 -- name    : EulerSparsify_IsEulerianApprox
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:35:41.207172+00:00
 -- url     : https://prove2.me/theorems/167118cd-99a2-4e4e-802d-741d831265d3
 -- title:

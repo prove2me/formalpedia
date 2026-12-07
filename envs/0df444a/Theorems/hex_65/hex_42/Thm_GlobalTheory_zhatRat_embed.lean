@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_42.Thm_GlobalTheory_zhatRat_embed
 -- name    : GlobalTheory.zhatRat_embed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:26:46.112286+00:00
 -- url     : https://prove2.me/theorems/6542207c-0d68-50b4-8d29-45aaa47aebc1

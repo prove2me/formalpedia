@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ed.hex_a3.Def_DynHaussler_errClass
 -- name    : DynHaussler_errClass
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:34:39.0562+00:00
 -- url     : https://prove2.me/theorems/eda3fe3f-73ac-450f-a191-24cc4302ba28
 -- title:

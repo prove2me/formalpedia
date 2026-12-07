@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_55.Thm_GlobalTheory_TrEll_finite_of_eventually_eq_one
 -- name    : GlobalTheory.TrEll.finite_of_eventually_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:17:02.450941+00:00
 -- url     : https://prove2.me/theorems/2c5581b2-7008-5001-afb5-23c74261202d

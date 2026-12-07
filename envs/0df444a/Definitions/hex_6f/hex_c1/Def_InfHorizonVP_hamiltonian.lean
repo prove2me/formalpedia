@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6f.hex_c1.Def_InfHorizonVP_hamiltonian
 -- name    : InfHorizonVP_hamiltonian
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:16:45.037923+00:00
 -- url     : https://prove2.me/theorems/6fc167e0-6c9c-482e-84ab-58cb78431ffb
 -- title:

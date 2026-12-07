@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5b.hex_3a.Def_NondetConn_ndcc
 -- name    : NondetConn_ndcc
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T06:24:22.672743+00:00
 -- url     : https://prove2.me/theorems/5b3a6f31-6996-436a-bc0f-c1fd1825f391
 -- title:

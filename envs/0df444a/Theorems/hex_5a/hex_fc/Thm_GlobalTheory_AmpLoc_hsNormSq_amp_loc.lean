@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_fc.Thm_GlobalTheory_AmpLoc_hsNormSq_amp_loc
 -- name    : GlobalTheory.AmpLoc.hsNormSq_amp_loc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T01:38:49.482232+00:00
 -- url     : https://prove2.me/theorems/5afc7c60-b891-5798-96a9-660866ff585f

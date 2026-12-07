@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_e0.Thm_UpperTheory_V_Fb_uTR_mem_Zalg
 -- name    : UpperTheory.V.Fb.uTR_mem_Zalg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:35:31.378964+00:00
 -- url     : https://prove2.me/theorems/cde00dd7-660b-551c-890d-ad390ead5e18

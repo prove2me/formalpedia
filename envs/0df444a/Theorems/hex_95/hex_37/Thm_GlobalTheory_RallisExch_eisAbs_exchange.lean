@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_37.Thm_GlobalTheory_RallisExch_eisAbs_exchange
 -- name    : GlobalTheory.RallisExch.eisAbs_exchange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:52:50.591584+00:00
 -- url     : https://prove2.me/theorems/9537e8a1-17f9-5900-9e54-2a9a520681fb

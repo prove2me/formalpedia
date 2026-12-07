@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f2.hex_61.Thm_ElimAgree_lemma_3_3
 -- name    : ElimAgree.lemma_3_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:20:09.223998+00:00
 -- url     : https://prove2.me/theorems/f2619761-f448-4d3f-9942-93cad71fd3e0
 -- title:

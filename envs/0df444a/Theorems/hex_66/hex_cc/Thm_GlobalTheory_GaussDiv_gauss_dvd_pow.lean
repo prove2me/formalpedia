@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_cc.Thm_GlobalTheory_GaussDiv_gauss_dvd_pow
 -- name    : GlobalTheory.GaussDiv.gauss_dvd_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:09:20.156476+00:00
 -- url     : https://prove2.me/theorems/66ccefe3-b374-5b5c-b1e6-721b68c2de12

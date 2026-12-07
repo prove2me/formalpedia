@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0e.hex_0f.Def_HolevoCQ_genInvSqrt
 -- name    : HolevoCQ_genInvSqrt
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T03:14:46.576031+00:00
 -- url     : https://prove2.me/theorems/0e0faef2-9b05-44f7-a6e8-8bee16ea31fd
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_87.hex_df.Def_OnlineCAP_FracOnlineAlg
 -- name    : OnlineCAP_FracOnlineAlg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:23:32.052649+00:00
 -- url     : https://prove2.me/theorems/87dfe68e-6035-42cd-8f0b-7758ffa782f1
 -- title:

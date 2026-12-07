@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_29.hex_11.Def_RainsSep_Distill_polyB
 -- name    : RainsSep_Distill_polyB
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T16:00:09.990383+00:00
 -- url     : https://prove2.me/theorems/29119c2e-6b94-487a-a042-3fa592516c68
 -- title:

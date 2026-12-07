@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_49.hex_17.Def_BindingEntChannels_q2
 -- name    : BindingEntChannels_q2
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:38:41.037814+00:00
 -- url     : https://prove2.me/theorems/491701da-3c62-44d7-b6aa-96b5427bf60c
 -- title:

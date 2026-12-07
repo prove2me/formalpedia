@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_96.Thm_GlobalTheory_ThetaSobolevBase_memLp_pureA
 -- name    : GlobalTheory.ThetaSobolevBase.memLp_pureA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:02:46.04679+00:00
 -- url     : https://prove2.me/theorems/33968ce4-152b-5d2d-8dbd-81f157008253

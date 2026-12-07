@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_e8.Thm_GlobalTheory_T_semistable_periods_galois_fixing_flat
 -- name    : GlobalTheory.T.semistable_periods_galois_fixing_flat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T05:01:04.601738+00:00
 -- url     : https://prove2.me/theorems/15e848ff-3457-5b9c-926e-3a7690bb28af

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_65.hex_e9.Def_ICSCompute_splitQ
 -- name    : ICSCompute_splitQ
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:45:47.714501+00:00
 -- url     : https://prove2.me/theorems/65e902c4-9840-4026-8704-d2aeb58e2f1a
 -- title:

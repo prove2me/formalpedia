@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6d.hex_87.Thm_ApproxGKR_eq_C_1_lagrange
 -- name    : ApproxGKR.eq_C_1_lagrange
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:28:41.101791+00:00
 -- url     : https://prove2.me/theorems/6d8744f5-9988-4eac-a907-31ef39e88402
 -- title:

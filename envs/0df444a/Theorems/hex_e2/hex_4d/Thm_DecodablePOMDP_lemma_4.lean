@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e2.hex_4d.Thm_DecodablePOMDP_lemma_4
 -- name    : DecodablePOMDP.lemma_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:27:56.032694+00:00
 -- url     : https://prove2.me/theorems/e24dcc10-d0d5-46c7-8375-51688f8e73ed
 -- title:

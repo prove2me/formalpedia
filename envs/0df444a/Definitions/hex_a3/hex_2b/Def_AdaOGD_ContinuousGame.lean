@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a3.hex_2b.Def_AdaOGD_ContinuousGame
 -- name    : AdaOGD_ContinuousGame
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:19:23.068994+00:00
 -- url     : https://prove2.me/theorems/a32b67e6-9a53-44cb-aaf0-cf1beded2551
 -- title:

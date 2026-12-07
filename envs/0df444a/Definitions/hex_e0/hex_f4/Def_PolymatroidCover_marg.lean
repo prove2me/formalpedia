@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e0.hex_f4.Def_PolymatroidCover_marg
 -- name    : PolymatroidCover_marg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:18:23.988877+00:00
 -- url     : https://prove2.me/theorems/e0f4ee2a-62a2-4ad8-8023-8aafb900f80b
 -- title:

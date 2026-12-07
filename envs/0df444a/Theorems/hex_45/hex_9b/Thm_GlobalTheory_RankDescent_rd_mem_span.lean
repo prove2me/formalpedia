@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_9b.Thm_GlobalTheory_RankDescent_rd_mem_span
 -- name    : GlobalTheory.RankDescent.rd_mem_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:54:34.736213+00:00
 -- url     : https://prove2.me/theorems/459b0bad-d922-5d08-b270-0982027438f8

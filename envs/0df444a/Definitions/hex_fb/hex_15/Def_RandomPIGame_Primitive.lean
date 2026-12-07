@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fb.hex_15.Def_RandomPIGame_Primitive
 -- name    : RandomPIGame_Primitive
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T20:23:51.380454+00:00
 -- url     : https://prove2.me/theorems/fb151eb7-688a-4faa-95b8-97fb81d734fe
 -- title:

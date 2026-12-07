@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1b.hex_17.Thm_MultiSelectPandora_lemma_3_7
 -- name    : MultiSelectPandora.lemma_3_7
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:15:44.388825+00:00
 -- url     : https://prove2.me/theorems/1b1731da-5d12-49eb-a7d9-d24806ad4fab
 -- title:

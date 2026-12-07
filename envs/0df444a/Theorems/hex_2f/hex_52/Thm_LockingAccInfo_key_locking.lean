@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2f.hex_52.Thm_LockingAccInfo_key_locking
 -- name    : LockingAccInfo.key_locking
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:43:10.082502+00:00
 -- url     : https://prove2.me/theorems/2f520c20-3467-4521-a208-4c28ac16f924
 -- title:

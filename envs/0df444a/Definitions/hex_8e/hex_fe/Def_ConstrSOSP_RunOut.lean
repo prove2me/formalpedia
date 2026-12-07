@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8e.hex_fe.Def_ConstrSOSP_RunOut
 -- name    : ConstrSOSP_RunOut
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T21:00:29.578337+00:00
 -- url     : https://prove2.me/theorems/8efe313c-0629-446e-9856-5d7ee9e4dafe
 -- title:

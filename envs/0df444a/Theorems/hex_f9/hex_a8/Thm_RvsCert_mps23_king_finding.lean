@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f9.hex_a8.Thm_RvsCert_mps23_king_finding
 -- name    : RvsCert.mps23_king_finding
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-12T06:43:18.027202+00:00
 -- url     : https://prove2.me/theorems/f9a8c3f4-5804-4c52-80a3-83a94b8cd63e
 -- title:

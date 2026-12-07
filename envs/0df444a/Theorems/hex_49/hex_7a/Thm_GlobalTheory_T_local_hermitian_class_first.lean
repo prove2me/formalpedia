@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_7a.Thm_GlobalTheory_T_local_hermitian_class_first
 -- name    : GlobalTheory.T.local_hermitian_class_first
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T05:12:06.011894+00:00
 -- url     : https://prove2.me/theorems/497abe7c-0cbb-5b6a-a049-813df45c35ba

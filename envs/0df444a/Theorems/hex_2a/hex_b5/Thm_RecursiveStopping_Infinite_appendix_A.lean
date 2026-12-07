@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2a.hex_b5.Thm_RecursiveStopping_Infinite_appendix_A
 -- name    : RecursiveStopping.Infinite.appendix_A
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:42:23.704351+00:00
 -- url     : https://prove2.me/theorems/2ab5dc41-1de6-4055-8b7e-4105cf248770
 -- title:

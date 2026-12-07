@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_64.hex_78.Thm_ReplParity_lemma_3_2
 -- name    : ReplParity.lemma_3_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:41:59.85942+00:00
 -- url     : https://prove2.me/theorems/6478119b-30bd-474f-8b3e-884152b22738
 -- title:

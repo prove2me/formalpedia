@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b6.hex_f9.Thm_HyperCheeger_theorem_3_1
 -- name    : HyperCheeger.theorem_3_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:03:47.040973+00:00
 -- url     : https://prove2.me/theorems/b6f9414f-46cd-4c6f-961e-fb891b8139f9
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_18.hex_81.Thm_MemoryRegret_lemma_6_1_bayes_block
 -- name    : MemoryRegret.lemma_6_1_bayes_block
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:40:26.267331+00:00
 -- url     : https://prove2.me/theorems/1881d99a-6fbc-4a46-97d9-7b9f20e2c537
 -- title:

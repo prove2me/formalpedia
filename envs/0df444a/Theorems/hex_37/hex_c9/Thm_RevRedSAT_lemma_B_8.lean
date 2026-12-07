@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_37.hex_c9.Thm_RevRedSAT_lemma_B_8
 -- name    : RevRedSAT.lemma_B_8
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:47:34.328875+00:00
 -- url     : https://prove2.me/theorems/37c97163-8509-4cb8-8b78-e9a702540d46
 -- title:

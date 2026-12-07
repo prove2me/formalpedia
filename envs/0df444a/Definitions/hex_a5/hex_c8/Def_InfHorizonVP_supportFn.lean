@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a5.hex_c8.Def_InfHorizonVP_supportFn
 -- name    : InfHorizonVP_supportFn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:17:12.238303+00:00
 -- url     : https://prove2.me/theorems/a5c8e4a4-c72f-4ad2-9575-a34ea3a2e25c
 -- title:

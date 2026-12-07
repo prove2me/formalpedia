@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3d.hex_6d.Def_CombOpt_MinCostFlow_Digraph_SatisfiesOptimalityConditions
 -- name    : CombOpt_MinCostFlow_Digraph_SatisfiesOptimalityConditions
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:01:50.248807+00:00
 -- url     : https://prove2.me/theorems/3d6d0152-fd94-4294-ab90-66e4eb59db62
 -- title:

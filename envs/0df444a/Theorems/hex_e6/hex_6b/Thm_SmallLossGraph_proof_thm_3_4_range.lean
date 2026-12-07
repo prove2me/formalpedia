@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e6.hex_6b.Thm_SmallLossGraph_proof_thm_3_4_range
 -- name    : SmallLossGraph.proof_thm_3_4_range
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T07:54:48.992253+00:00
 -- url     : https://prove2.me/theorems/e66b1df7-5d8e-4696-b987-69a35733b63e
 -- title:

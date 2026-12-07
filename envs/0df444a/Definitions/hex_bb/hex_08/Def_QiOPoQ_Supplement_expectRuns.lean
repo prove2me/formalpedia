@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bb.hex_08.Def_QiOPoQ_Supplement_expectRuns
 -- name    : QiOPoQ_Supplement_expectRuns
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:06:20.271975+00:00
 -- url     : https://prove2.me/theorems/bb0842fa-448c-4472-9927-3cd0cee464db
 -- title:

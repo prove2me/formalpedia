@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_44.Thm_GlobalTheory_RaiseGen_fis_X_mul
 -- name    : GlobalTheory.RaiseGen.fis_X_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:53:53.389991+00:00
 -- url     : https://prove2.me/theorems/5a44d411-dc3b-5823-9d48-6a5754b42eb0

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_14.hex_f1.Def_MLManagesComplexity_PolyMaxEntropy
 -- name    : MLManagesComplexity_PolyMaxEntropy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-12T06:40:30.021213+00:00
 -- url     : https://prove2.me/theorems/14f1e4af-2214-4ddd-91aa-f939a4423aa0
 -- title:

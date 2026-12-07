@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_9b.Thm_GlobalTheory_ClassSumIdentity_sub_orthProj_perp_mem
 -- name    : GlobalTheory.ClassSumIdentity.sub_orthProj_perp_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:22:42.479485+00:00
 -- url     : https://prove2.me/theorems/fa9b57c6-f7b3-53d7-84b2-f8989beb842c

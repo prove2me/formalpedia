@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_73.hex_9d.Def_FourColorLinear_IsRegion
 -- name    : FourColorLinear_IsRegion
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:54:52.196203+00:00
 -- url     : https://prove2.me/theorems/739dcf26-6058-4739-b488-8c98b441186e
 -- title:

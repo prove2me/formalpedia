@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_71.Thm_GlobalTheory_SeriesTie_rdK_specU_grpSum
 -- name    : GlobalTheory.SeriesTie.rdK_specU_grpSum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:59:28.928818+00:00
 -- url     : https://prove2.me/theorems/1471425c-0dc8-58b5-bb6b-39b51b613c1a

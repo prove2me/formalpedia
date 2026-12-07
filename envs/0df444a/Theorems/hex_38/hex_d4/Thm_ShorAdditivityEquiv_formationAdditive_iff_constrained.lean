@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_38.hex_d4.Thm_ShorAdditivityEquiv_formationAdditive_iff_constrained
 -- name    : ShorAdditivityEquiv.formationAdditive_iff_constrained
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:32:34.35317+00:00
 -- url     : https://prove2.me/theorems/38d46d9b-b2fa-499b-8bd4-791e5a605d1b
 -- title:

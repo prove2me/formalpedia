@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_df.Thm_GlobalTheory_Mem_Th_finiteDimensional_CC
 -- name    : GlobalTheory.Mem.Th.finiteDimensional_CC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:45:59.379485+00:00
 -- url     : https://prove2.me/theorems/f5dfbc7b-2092-5b59-83df-04fa93a17a3c

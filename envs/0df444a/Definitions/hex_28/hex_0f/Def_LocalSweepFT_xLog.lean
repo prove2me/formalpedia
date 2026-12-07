@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_28.hex_0f.Def_LocalSweepFT_xLog
 -- name    : LocalSweepFT_xLog
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T08:39:46.5732+00:00
 -- url     : https://prove2.me/theorems/280f0ae6-c3a6-4dfe-8f9e-dff7b22b15c9
 -- title:

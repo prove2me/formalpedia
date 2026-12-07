@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_05.hex_6e.Def_SparseBatchBandit_regret
 -- name    : SparseBatchBandit_regret
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:23:55.424401+00:00
 -- url     : https://prove2.me/theorems/056e9d1b-3537-4973-bea5-71826381fe05
 -- title:

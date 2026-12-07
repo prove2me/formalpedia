@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_53.hex_e7.Def_DoublyEffIP_InTISP
 -- name    : DoublyEffIP_InTISP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:18:04.091016+00:00
 -- url     : https://prove2.me/theorems/53e7a2f9-51f7-47be-888a-16c7a7ffd8c1
 -- title:

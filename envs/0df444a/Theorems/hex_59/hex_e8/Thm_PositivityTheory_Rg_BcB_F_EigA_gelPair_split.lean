@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_e8.Thm_PositivityTheory_Rg_BcB_F_EigA_gelPair_split
 -- name    : PositivityTheory.Rg.BcB.F.EigA.gelPair_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:33:38.929997+00:00
 -- url     : https://prove2.me/theorems/59e8ff02-988f-5c81-ba85-2d96eac303c0

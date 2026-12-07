@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_6a.Thm_GlobalTheory_GoodFactor_eq_of_sum_ne_zero
 -- name    : GlobalTheory.GoodFactor.eq_of_sum_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:38:14.445937+00:00
 -- url     : https://prove2.me/theorems/d16acf20-d1ae-528a-af06-870d39ec3422

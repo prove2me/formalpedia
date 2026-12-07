@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_71.Thm_Formalism_L2_SG_Pf_BlockCounting_bd_mat
 -- name    : Formalism.L2.SG.Pf.BlockCounting.bd_mat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:00:42.085935+00:00
 -- url     : https://prove2.me/theorems/e771b581-1b36-592f-96db-41d8af3df103

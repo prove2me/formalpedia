@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_9b.Thm_GlobalTheory_TypeAsm_PairsPf_datBd_nonneg
 -- name    : GlobalTheory.TypeAsm.PairsPf.datBd_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:20:08.665603+00:00
 -- url     : https://prove2.me/theorems/379b43cd-1beb-59b2-93e1-3beb4e2306f0

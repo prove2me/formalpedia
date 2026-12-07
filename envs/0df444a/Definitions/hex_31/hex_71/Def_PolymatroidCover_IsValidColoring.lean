@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_31.hex_71.Def_PolymatroidCover_IsValidColoring
 -- name    : PolymatroidCover_IsValidColoring
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:19:11.157015+00:00
 -- url     : https://prove2.me/theorems/31713c68-d6b9-4547-9953-a9ca7459a439
 -- title:

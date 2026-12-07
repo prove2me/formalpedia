@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1c.hex_60.Def_PPSLattice_Garb_Efficient
 -- name    : PPSLattice_Garb_Efficient
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T22:34:09.341519+00:00
 -- url     : https://prove2.me/theorems/1c60772c-b59f-4f34-bcb9-588aa47bebcf
 -- title:

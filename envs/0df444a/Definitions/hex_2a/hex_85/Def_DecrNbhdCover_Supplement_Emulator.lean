@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2a.hex_85.Def_DecrNbhdCover_Supplement_Emulator
 -- name    : DecrNbhdCover_Supplement_Emulator
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-22T04:25:50.630714+00:00
 -- url     : https://prove2.me/theorems/2a8588dc-02b3-45ec-bfa4-f8fabbfd46e9
 -- title:

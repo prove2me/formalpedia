@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4b.hex_13.Thm_ARTreeCover_Supplement_theorem_38
 -- name    : ARTreeCover.Supplement.theorem_38
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:12:13.242433+00:00
 -- url     : https://prove2.me/theorems/4b13c612-1c1e-42fd-8bbb-8ea9ca58d75e
 -- title:

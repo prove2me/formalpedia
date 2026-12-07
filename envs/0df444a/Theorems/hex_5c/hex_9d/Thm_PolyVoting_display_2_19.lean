@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5c.hex_9d.Thm_PolyVoting_display_2_19
 -- name    : PolyVoting.display_2_19
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:50:24.000648+00:00
 -- url     : https://prove2.me/theorems/5c9d4874-2462-4af8-a121-b8d7a5bad869
 -- title:

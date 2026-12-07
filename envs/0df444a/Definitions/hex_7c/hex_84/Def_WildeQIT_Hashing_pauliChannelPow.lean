@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7c.hex_84.Def_WildeQIT_Hashing_pauliChannelPow
 -- name    : WildeQIT_Hashing_pauliChannelPow
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:22:19.129023+00:00
 -- url     : https://prove2.me/theorems/7c8406f2-c95e-4d19-9a92-073f0e642d2a
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_dd.hex_ea.Def_VAS5Reach_Supplement_IsTransArea
 -- name    : VAS5Reach_Supplement_IsTransArea
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:48:13.139103+00:00
 -- url     : https://prove2.me/theorems/ddeaa4f3-b754-4eec-b245-e99ce4269667
 -- title:

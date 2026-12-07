@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_83.hex_89.Thm_NearestDSM_theorem_3_10
 -- name    : NearestDSM.theorem_3_10
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:21:24.576164+00:00
 -- url     : https://prove2.me/theorems/83896a70-849c-4a94-a880-6f30ffa902da
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_01.hex_7d.Def_NearOptOWF_AgreeIO
 -- name    : NearOptOWF_AgreeIO
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:12:02.095052+00:00
 -- url     : https://prove2.me/theorems/017d10c6-12b8-41fd-9ab8-1dc8d7cea1db
 -- title:

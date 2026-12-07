@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_45.hex_b3.Def_SurrogateOps_UnifBddNear
 -- name    : SurrogateOps_UnifBddNear
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:50:01.952576+00:00
 -- url     : https://prove2.me/theorems/45b30901-cc1c-4f04-8be9-4f97d704d523
 -- title:

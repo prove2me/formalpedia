@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_ce.Thm_GlobalTheory_LvT_Built_UK_above_image
 -- name    : GlobalTheory.LvT.Built.UK.above_image
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T21:07:37.089525+00:00
 -- url     : https://prove2.me/theorems/02ce4a00-5296-5a5c-99da-a5d8a7ac41e5

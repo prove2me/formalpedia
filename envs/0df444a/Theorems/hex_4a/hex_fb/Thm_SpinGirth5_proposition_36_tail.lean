@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4a.hex_fb.Thm_SpinGirth5_proposition_36_tail
 -- name    : SpinGirth5.proposition_36_tail
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:12:58.326166+00:00
 -- url     : https://prove2.me/theorems/4afbf0bc-cc96-4f44-aac7-e7c92fdffd3f
 -- title:

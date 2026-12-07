@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_30.hex_a1.Def_BiasVarianceMinimax_xi
 -- name    : BiasVarianceMinimax_xi
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:30:43.973366+00:00
 -- url     : https://prove2.me/theorems/30a135e7-8db3-4044-94fb-59c9e2422ae9
 -- title:

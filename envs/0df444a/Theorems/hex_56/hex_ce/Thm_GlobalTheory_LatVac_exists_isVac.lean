@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_ce.Thm_GlobalTheory_LatVac_exists_isVac
 -- name    : GlobalTheory.LatVac.exists_isVac
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:22:08.802554+00:00
 -- url     : https://prove2.me/theorems/56ce5c2f-7559-5089-96b2-1e24e0b085b6

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ce.hex_8d.Def_SkipListConc_Mp
 -- name    : SkipListConc_Mp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:49:58.69584+00:00
 -- url     : https://prove2.me/theorems/ce8dd228-8c54-4baa-b60a-76b7c325dbd1
 -- title:

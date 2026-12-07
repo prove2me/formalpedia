@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_e3.Thm_GlobalTheory_T_exists_selfDual_orientedModel_conjugate_hermitian
 -- name    : GlobalTheory.T.exists_selfDual_orientedModel_conjugate_hermitian
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T05:14:13.971982+00:00
 -- url     : https://prove2.me/theorems/80e35ebe-c071-52c5-8410-89d7ac84c3a4

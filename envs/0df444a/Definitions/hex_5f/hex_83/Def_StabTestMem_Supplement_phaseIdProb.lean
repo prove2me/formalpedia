@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5f.hex_83.Def_StabTestMem_Supplement_phaseIdProb
 -- name    : StabTestMem_Supplement_phaseIdProb
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T22:41:34.887195+00:00
 -- url     : https://prove2.me/theorems/5f83774f-c5a2-4ba3-930c-3e7b2a052a68
 -- title:

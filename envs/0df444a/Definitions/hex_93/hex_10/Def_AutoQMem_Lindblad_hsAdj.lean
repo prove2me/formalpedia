@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_93.hex_10.Def_AutoQMem_Lindblad_hsAdj
 -- name    : AutoQMem_Lindblad_hsAdj
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:52:51.086553+00:00
 -- url     : https://prove2.me/theorems/93106148-880c-431c-8d35-1515367704fe
 -- title:

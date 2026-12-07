@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b8.hex_f6.Def_ReplicableOL_covJ
 -- name    : ReplicableOL_covJ
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:47:58.066992+00:00
 -- url     : https://prove2.me/theorems/b8f6ee75-ef39-48c6-aa06-5fc9db991bc0
 -- title:

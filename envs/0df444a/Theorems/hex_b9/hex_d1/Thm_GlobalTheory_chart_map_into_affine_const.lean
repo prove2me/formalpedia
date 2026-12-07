@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_d1.Thm_GlobalTheory_chart_map_into_affine_const
 -- name    : GlobalTheory.chart_map_into_affine_const
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T19:14:31.767811+00:00
 -- url     : https://prove2.me/theorems/b9d1322c-ee0c-511e-b3ff-8c7a9171007e

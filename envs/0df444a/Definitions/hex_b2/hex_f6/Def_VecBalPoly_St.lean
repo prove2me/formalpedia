@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b2.hex_f6.Def_VecBalPoly_St
 -- name    : VecBalPoly_St
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T23:09:38.773589+00:00
 -- url     : https://prove2.me/theorems/b2f6ea20-bc30-4e2e-b47e-a83b01491ef9
 -- title:

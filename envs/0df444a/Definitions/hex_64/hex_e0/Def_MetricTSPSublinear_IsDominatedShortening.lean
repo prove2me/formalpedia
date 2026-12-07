@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_64.hex_e0.Def_MetricTSPSublinear_IsDominatedShortening
 -- name    : MetricTSPSublinear_IsDominatedShortening
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T22:26:05.591288+00:00
 -- url     : https://prove2.me/theorems/64e0f120-933d-404e-8f20-5c74be1bfc4a
 -- title:

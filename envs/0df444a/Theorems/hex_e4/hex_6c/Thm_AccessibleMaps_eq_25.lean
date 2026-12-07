@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e4.hex_6c.Thm_AccessibleMaps_eq_25
 -- name    : AccessibleMaps.eq_25
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T16:08:59.616452+00:00
 -- url     : https://prove2.me/theorems/e46ce806-f41c-49c6-9f8e-91bef3562d1f
 -- title:

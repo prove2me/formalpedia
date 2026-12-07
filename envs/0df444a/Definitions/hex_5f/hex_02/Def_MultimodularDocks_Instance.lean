@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5f.hex_02.Def_MultimodularDocks_Instance
 -- name    : MultimodularDocks_Instance
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:34:52.025782+00:00
 -- url     : https://prove2.me/theorems/5f028ec0-5c83-44e5-8f08-bd0922420190
 -- title:

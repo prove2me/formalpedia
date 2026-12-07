@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fa.hex_67.Def_AsymSpecConn_interp
 -- name    : AsymSpecConn_interp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:39:55.397768+00:00
 -- url     : https://prove2.me/theorems/fa67245c-3a6b-43d9-bf10-9c7de4ce0909
 -- title:

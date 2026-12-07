@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f9.hex_bc.Def_SKWeakPoincare_OmegaEnd
 -- name    : SKWeakPoincare_OmegaEnd
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:39:23.761566+00:00
 -- url     : https://prove2.me/theorems/f9bc0184-837d-489b-9d29-6ff6be83913f
 -- title:

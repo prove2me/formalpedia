@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_11.Thm_GlobalTheory_T_thetaLiftVector_isThetaFunction_twoStepModel
 -- name    : GlobalTheory.T.thetaLiftVector_isThetaFunction_twoStepModel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:37:25.881081+00:00
 -- url     : https://prove2.me/theorems/49111a33-5395-5c9a-b0d1-44f474a74b04

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_60.hex_22.Thm_RelaxedIndexability_Supplement_theorem_1
 -- name    : RelaxedIndexability.Supplement.theorem_1
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-27T03:04:15.008813+00:00
 -- url     : https://prove2.me/theorems/6022809a-6e7c-422a-b1bb-8f691fa5e7b4
 -- title:

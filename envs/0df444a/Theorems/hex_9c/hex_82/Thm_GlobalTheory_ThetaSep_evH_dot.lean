@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_82.Thm_GlobalTheory_ThetaSep_evH_dot
 -- name    : GlobalTheory.ThetaSep.evH_dot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:15:47.076486+00:00
 -- url     : https://prove2.me/theorems/9c82d47a-e6fe-5fdf-b31a-d49f92b1e57f

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_36.hex_f0.Def_EntangledPIR_PrivateAgainstA
 -- name    : EntangledPIR_PrivateAgainstA
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:13:35.349525+00:00
 -- url     : https://prove2.me/theorems/36f00f1b-317c-4bc8-a756-f3d12d1cde7e
 -- title:

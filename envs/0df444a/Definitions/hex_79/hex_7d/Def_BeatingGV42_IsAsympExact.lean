@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_79.hex_7d.Def_BeatingGV42_IsAsympExact
 -- name    : BeatingGV42_IsAsympExact
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:33:08.942391+00:00
 -- url     : https://prove2.me/theorems/797d60b6-9f9d-4fa4-80b6-c9ee3b873934
 -- title:

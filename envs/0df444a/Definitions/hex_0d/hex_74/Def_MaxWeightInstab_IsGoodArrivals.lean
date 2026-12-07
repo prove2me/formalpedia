@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0d.hex_74.Def_MaxWeightInstab_IsGoodArrivals
 -- name    : MaxWeightInstab_IsGoodArrivals
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:13:39.62844+00:00
 -- url     : https://prove2.me/theorems/0d746613-220e-4b36-a62a-4ac95a0397b0
 -- title:

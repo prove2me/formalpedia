@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_95.hex_60.Def_GeomRescale_Sigma
 -- name    : GeomRescale_Sigma
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:14:35.091966+00:00
 -- url     : https://prove2.me/theorems/95603bf9-1be7-46eb-8ef0-9e60e97c1f1e
 -- title:

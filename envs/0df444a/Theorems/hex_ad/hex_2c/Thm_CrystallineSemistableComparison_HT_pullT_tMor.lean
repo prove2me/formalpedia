@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_2c.Thm_CrystallineSemistableComparison_HT_pullT_tMor
 -- name    : CrystallineSemistableComparison.HT.pullT_tMor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T22:59:18.469029+00:00
 -- url     : https://prove2.me/theorems/ad2c4baa-985d-51f9-a810-17fd13c8b422

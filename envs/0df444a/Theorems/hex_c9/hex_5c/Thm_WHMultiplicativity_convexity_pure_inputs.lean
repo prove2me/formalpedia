@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c9.hex_5c.Thm_WHMultiplicativity_convexity_pure_inputs
 -- name    : WHMultiplicativity.convexity_pure_inputs
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T15:23:40.706102+00:00
 -- url     : https://prove2.me/theorems/c95c32f4-6c74-403b-bab7-f5a365826116
 -- title:

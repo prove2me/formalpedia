@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_73.hex_71.Thm_FairExplore_lemma_4
 -- name    : FairExplore.lemma_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:15:50.225337+00:00
 -- url     : https://prove2.me/theorems/7371e151-009d-499e-b259-bb8315a08351
 -- title:

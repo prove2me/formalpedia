@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_be.hex_80.Thm_MultiParamQEC_jnt_derivative
 -- name    : MultiParamQEC.jnt_derivative
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:38:49.436026+00:00
 -- url     : https://prove2.me/theorems/be807a5d-41a7-42fb-9a5d-5575eaf1bec6
 -- title:

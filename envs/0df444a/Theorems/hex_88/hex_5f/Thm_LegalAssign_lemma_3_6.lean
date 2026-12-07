@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_88.hex_5f.Thm_LegalAssign_lemma_3_6
 -- name    : LegalAssign.lemma_3_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T20:23:09.293001+00:00
 -- url     : https://prove2.me/theorems/885f233e-1e38-4b50-9a60-a00f914ed95d
 -- title:

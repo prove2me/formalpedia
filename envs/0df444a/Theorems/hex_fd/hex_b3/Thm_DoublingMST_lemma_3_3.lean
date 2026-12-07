@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fd.hex_b3.Thm_DoublingMST_lemma_3_3
 -- name    : DoublingMST.lemma_3_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:39:26.825466+00:00
 -- url     : https://prove2.me/theorems/fdb3144c-35b9-4616-81d8-a96b40a5405f
 -- title:

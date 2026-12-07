@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3d.hex_b1.Def_PRUPermLayer_FwdAlg
 -- name    : PRUPermLayer_FwdAlg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:26:02.801576+00:00
 -- url     : https://prove2.me/theorems/3db1654c-3160-4052-960f-b6148494bfb8
 -- title:

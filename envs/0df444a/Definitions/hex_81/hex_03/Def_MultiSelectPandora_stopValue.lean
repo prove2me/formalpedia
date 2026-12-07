@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_81.hex_03.Def_MultiSelectPandora_stopValue
 -- name    : MultiSelectPandora_stopValue
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:03:29.961203+00:00
 -- url     : https://prove2.me/theorems/81036959-58a1-466e-b892-da07fde933e3
 -- title:

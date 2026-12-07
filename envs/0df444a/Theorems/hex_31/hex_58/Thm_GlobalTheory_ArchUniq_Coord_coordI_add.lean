@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_58.Thm_GlobalTheory_ArchUniq_Coord_coordI_add
 -- name    : GlobalTheory.ArchUniq.Coord.coordI_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:34:40.723628+00:00
 -- url     : https://prove2.me/theorems/3158ac40-c6e7-5505-86ef-3728ca7051cf

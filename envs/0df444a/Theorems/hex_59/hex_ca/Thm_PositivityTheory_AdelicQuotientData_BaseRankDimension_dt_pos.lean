@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_ca.Thm_PositivityTheory_AdelicQuotientData_BaseRankDimension_dt_pos
 -- name    : PositivityTheory.AdelicQuotientData.BaseRankDimension.dt_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:28:33.529393+00:00
 -- url     : https://prove2.me/theorems/59cae53e-82d8-5a6e-b74e-8ee2abd40b44

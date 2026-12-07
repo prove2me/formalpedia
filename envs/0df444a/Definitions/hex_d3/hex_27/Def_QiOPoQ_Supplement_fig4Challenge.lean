@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d3.hex_27.Def_QiOPoQ_Supplement_fig4Challenge
 -- name    : QiOPoQ_Supplement_fig4Challenge
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:46:13.364121+00:00
 -- url     : https://prove2.me/theorems/d327147e-0bdb-4733-99e9-8df1f79fc1b1
 -- title:

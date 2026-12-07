@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_df.hex_cd.Def_SparseDisc_subdivide
 -- name    : SparseDisc_subdivide
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:50:08.949578+00:00
 -- url     : https://prove2.me/theorems/dfcd727c-045a-4602-9722-22c31a9ced56
 -- title:

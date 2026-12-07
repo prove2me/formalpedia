@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3f.hex_22.Def_MetricMinTest_gapMetric
 -- name    : MetricMinTest_gapMetric
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:06:21.433194+00:00
 -- url     : https://prove2.me/theorems/3f22235b-ba9e-4c39-82be-83fae78506d0
 -- title:

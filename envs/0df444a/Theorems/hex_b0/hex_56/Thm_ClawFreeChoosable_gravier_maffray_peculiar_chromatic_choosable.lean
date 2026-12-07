@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b0.hex_56.Thm_ClawFreeChoosable_gravier_maffray_peculiar_chromatic_choosable
 -- name    : ClawFreeChoosable.gravier_maffray_peculiar_chromatic_choosable
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:48:13.009113+00:00
 -- url     : https://prove2.me/theorems/b056f92a-74fe-487d-970f-24f792391f06
 -- title:

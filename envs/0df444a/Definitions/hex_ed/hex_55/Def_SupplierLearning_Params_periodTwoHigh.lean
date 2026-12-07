@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ed.hex_55.Def_SupplierLearning_Params_periodTwoHigh
 -- name    : SupplierLearning_Params_periodTwoHigh
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:46:02.779515+00:00
 -- url     : https://prove2.me/theorems/ed552bd8-8604-46e1-bbcf-b8b1cc608a20
 -- title:

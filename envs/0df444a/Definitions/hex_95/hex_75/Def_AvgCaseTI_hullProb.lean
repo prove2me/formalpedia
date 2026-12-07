@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_95.hex_75.Def_AvgCaseTI_hullProb
 -- name    : AvgCaseTI_hullProb
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:42:19.284952+00:00
 -- url     : https://prove2.me/theorems/95751185-1b1e-44f4-aaec-9cfb4fcd87cf
 -- title:

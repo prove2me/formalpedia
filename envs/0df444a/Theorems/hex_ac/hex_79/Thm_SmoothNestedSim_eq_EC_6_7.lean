@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ac.hex_79.Thm_SmoothNestedSim_eq_EC_6_7
 -- name    : SmoothNestedSim.eq_EC_6_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:41:11.161413+00:00
 -- url     : https://prove2.me/theorems/ac79a25a-6871-4c05-8dca-624b2ecc87f0
 -- title:

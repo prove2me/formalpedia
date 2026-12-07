@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_be.hex_a3.Def_PFRelease_filterLaw
 -- name    : PFRelease_filterLaw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:46:23.82418+00:00
 -- url     : https://prove2.me/theorems/bea3ecf2-30be-468e-be2c-7f7126e7fa12
 -- title:

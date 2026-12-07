@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_0b.Thm_GlobalTheory_T_bijective_infinite_part_of_restricted_product
 -- name    : GlobalTheory.T.bijective_infinite_part_of_restricted_product
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:19:44.166855+00:00
 -- url     : https://prove2.me/theorems/2c0b3d9a-8a46-557a-8fbe-4760e0c05030

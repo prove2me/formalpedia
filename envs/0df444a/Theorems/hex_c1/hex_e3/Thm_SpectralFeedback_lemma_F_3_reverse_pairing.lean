@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c1.hex_e3.Thm_SpectralFeedback_lemma_F_3_reverse_pairing
 -- name    : SpectralFeedback.lemma_F_3_reverse_pairing
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T20:28:48.450691+00:00
 -- url     : https://prove2.me/theorems/c1e3c3c6-18ea-4efa-95b6-52d774aaa773
 -- title:

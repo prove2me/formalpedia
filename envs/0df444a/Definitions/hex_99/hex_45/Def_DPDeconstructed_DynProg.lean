@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_99.hex_45.Def_DPDeconstructed_DynProg
 -- name    : DPDeconstructed_DynProg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:46:31.061986+00:00
 -- url     : https://prove2.me/theorems/9945e839-5d80-4ce8-bbaf-bf6f64fa40bf
 -- title:

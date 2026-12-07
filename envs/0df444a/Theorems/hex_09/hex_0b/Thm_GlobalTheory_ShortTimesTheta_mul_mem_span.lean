@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_0b.Thm_GlobalTheory_ShortTimesTheta_mul_mem_span
 -- name    : GlobalTheory.ShortTimesTheta.mul_mem_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T10:53:46.241877+00:00
 -- url     : https://prove2.me/theorems/090b0451-85d5-5a80-a024-104135abc2e0

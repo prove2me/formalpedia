@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_48.hex_3d.Thm_ProdMixedTomo_fact_2_3
 -- name    : ProdMixedTomo.fact_2_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:14:46.129067+00:00
 -- url     : https://prove2.me/theorems/483dbef2-bb63-4c9b-bcde-cf98b29d80ce
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_9a.Thm_GlobalTheory_UnitaryToGl_transp_torus
 -- name    : GlobalTheory.UnitaryToGl.transp_torus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:20:43.71625+00:00
 -- url     : https://prove2.me/theorems/329ac776-cb31-5218-a3aa-09f570c933db

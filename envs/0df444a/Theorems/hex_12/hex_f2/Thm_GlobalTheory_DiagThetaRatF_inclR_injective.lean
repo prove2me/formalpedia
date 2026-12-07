@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_f2.Thm_GlobalTheory_DiagThetaRatF_inclR_injective
 -- name    : GlobalTheory.DiagThetaRatF.inclR_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:32:25.34248+00:00
 -- url     : https://prove2.me/theorems/12f23bfd-9b09-5dfb-8d6f-70d020c5b248

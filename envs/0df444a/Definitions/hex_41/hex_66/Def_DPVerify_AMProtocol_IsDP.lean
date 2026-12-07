@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_41.hex_66.Def_DPVerify_AMProtocol_IsDP
 -- name    : DPVerify_AMProtocol_IsDP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:53:12.370047+00:00
 -- url     : https://prove2.me/theorems/41662937-8b4d-4a79-a7e0-1f2b4b47e983
 -- title:

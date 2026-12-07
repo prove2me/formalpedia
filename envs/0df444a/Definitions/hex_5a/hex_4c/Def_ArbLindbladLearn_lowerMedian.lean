@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5a.hex_4c.Def_ArbLindbladLearn_lowerMedian
 -- name    : ArbLindbladLearn_lowerMedian
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:21:22.547719+00:00
 -- url     : https://prove2.me/theorems/5a4c3da8-9b60-4cee-96ec-04d986608785
 -- title:

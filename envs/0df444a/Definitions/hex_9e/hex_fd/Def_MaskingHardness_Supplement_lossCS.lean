@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9e.hex_fd.Def_MaskingHardness_Supplement_lossCS
 -- name    : MaskingHardness_Supplement_lossCS
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:28:43.391405+00:00
 -- url     : https://prove2.me/theorems/9efd756b-be61-4f4d-ae66-2464caedbda6
 -- title:

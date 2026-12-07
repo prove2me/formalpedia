@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b8.hex_8c.Def_FourColorLinear_Occurrence
 -- name    : FourColorLinear_Occurrence
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:55:49.543547+00:00
 -- url     : https://prove2.me/theorems/b88c2627-10ab-41e8-948d-ef83ca89280f
 -- title:

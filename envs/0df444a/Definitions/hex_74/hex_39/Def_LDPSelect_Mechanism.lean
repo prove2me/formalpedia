@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_74.hex_39.Def_LDPSelect_Mechanism
 -- name    : LDPSelect_Mechanism
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T15:55:20.703192+00:00
 -- url     : https://prove2.me/theorems/7439eed1-8195-4063-aa55-3adebb984001
 -- title:

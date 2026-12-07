@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9e.hex_ca.Def_FDivToolkit_weibullH
 -- name    : FDivToolkit_weibullH
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:21:08.894145+00:00
 -- url     : https://prove2.me/theorems/9eca82b4-88de-4901-9215-8451be8b21b3
 -- title:

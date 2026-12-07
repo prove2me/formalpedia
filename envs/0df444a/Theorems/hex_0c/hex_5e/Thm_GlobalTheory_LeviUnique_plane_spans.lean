@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_5e.Thm_GlobalTheory_LeviUnique_plane_spans
 -- name    : GlobalTheory.LeviUnique.plane_spans
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:45:42.020195+00:00
 -- url     : https://prove2.me/theorems/0c5e8ac8-40a2-5737-a8f8-5454fb5e4d80

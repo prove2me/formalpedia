@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_66.Thm_PositivityTheory_ThKCT_Line_dom_int
 -- name    : PositivityTheory.ThKCT.Line.dom_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T05:15:22.757132+00:00
 -- url     : https://prove2.me/theorems/9e66cd21-936f-5356-8151-23c3fd16c4dc

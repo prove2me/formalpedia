@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_49.hex_f6.Def_IntroDelayAMDP_Coord
 -- name    : IntroDelayAMDP_Coord
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:44:01.034052+00:00
 -- url     : https://prove2.me/theorems/49f6df11-04b9-426e-b1bf-ae074fb1d2bc
 -- title:

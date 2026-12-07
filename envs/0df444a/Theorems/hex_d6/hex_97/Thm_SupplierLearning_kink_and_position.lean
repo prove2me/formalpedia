@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d6.hex_97.Thm_SupplierLearning_kink_and_position
 -- name    : SupplierLearning.kink_and_position
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:51:25.682759+00:00
 -- url     : https://prove2.me/theorems/d69704cf-1c48-40f9-9951-ef672c25aa3c
 -- title:

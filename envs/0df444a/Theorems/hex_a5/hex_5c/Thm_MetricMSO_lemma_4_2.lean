@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a5.hex_5c.Thm_MetricMSO_lemma_4_2
 -- name    : MetricMSO.lemma_4_2
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:43:22.18031+00:00
 -- url     : https://prove2.me/theorems/a55c74be-c34d-4944-a350-b83079d6c00d
 -- title:

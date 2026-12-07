@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_f4.Thm_UpperTheory_ConvolutionTheory_Tf_sliceAct
 -- name    : UpperTheory.ConvolutionTheory.Tf.sliceAct
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:36:21.190649+00:00
 -- url     : https://prove2.me/theorems/8bf43e94-1cd8-57b4-abbc-a15a804e6cf9

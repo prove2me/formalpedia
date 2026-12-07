@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fb.hex_0f.Thm_MarketplaceScalability_piS_eq
 -- name    : MarketplaceScalability.piS_eq
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:52:23.677744+00:00
 -- url     : https://prove2.me/theorems/fb0f6099-8dcc-416d-bc0c-6e53e2a062b1
 -- title:

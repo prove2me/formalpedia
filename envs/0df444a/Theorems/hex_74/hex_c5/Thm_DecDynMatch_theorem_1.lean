@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_74.hex_c5.Thm_DecDynMatch_theorem_1
 -- name    : DecDynMatch.theorem_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T10:00:54.891517+00:00
 -- url     : https://prove2.me/theorems/74c57067-3f46-4812-a7a1-f3ebd2568b66
 -- title:

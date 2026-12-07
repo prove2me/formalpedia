@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9e.hex_48.Thm_ConsModCount_modular_nand_gadget
 -- name    : ConsModCount.modular_nand_gadget
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:29:17.969068+00:00
 -- url     : https://prove2.me/theorems/9e48edb9-d9e1-416d-ad37-20b405fd9c59
 -- title:

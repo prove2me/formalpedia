@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_1d.Thm_GlobalTheory_WeilContF_realCh_fin
 -- name    : GlobalTheory.WeilContF.realCh_fin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T23:12:05.777744+00:00
 -- url     : https://prove2.me/theorems/f01d56a3-c56f-5538-9c9d-ae8869569090

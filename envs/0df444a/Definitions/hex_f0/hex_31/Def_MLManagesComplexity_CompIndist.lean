@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f0.hex_31.Def_MLManagesComplexity_CompIndist
 -- name    : MLManagesComplexity_CompIndist
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-12T06:40:35.486973+00:00
 -- url     : https://prove2.me/theorems/f031fa85-3bd2-404f-aaab-3040e2596f0d
 -- title:

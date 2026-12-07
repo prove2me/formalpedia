@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_58.hex_40.Def_VecBalPoly_q
 -- name    : VecBalPoly_q
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T23:10:48.829692+00:00
 -- url     : https://prove2.me/theorems/5840de6b-19d7-46ca-a3e1-89b5b59de416
 -- title:

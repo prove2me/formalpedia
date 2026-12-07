@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4d.hex_41.Def_HypRecov_twoSection
 -- name    : HypRecov_twoSection
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T16:35:48.245187+00:00
 -- url     : https://prove2.me/theorems/4d416581-a973-46e7-be78-fb76525c87d9
 -- title:

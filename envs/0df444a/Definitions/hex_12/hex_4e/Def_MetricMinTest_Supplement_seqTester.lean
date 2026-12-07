@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_12.hex_4e.Def_MetricMinTest_Supplement_seqTester
 -- name    : MetricMinTest_Supplement_seqTester
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:28:16.075972+00:00
 -- url     : https://prove2.me/theorems/124e12dc-4ea9-4d6f-a6be-910ac4feb98e
 -- title:

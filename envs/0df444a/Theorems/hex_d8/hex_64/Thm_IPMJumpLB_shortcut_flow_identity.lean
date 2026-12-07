@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d8.hex_64.Thm_IPMJumpLB_shortcut_flow_identity
 -- name    : IPMJumpLB.shortcut_flow_identity
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:30:52.167558+00:00
 -- url     : https://prove2.me/theorems/d864e281-ecd1-4115-9f9f-2ff2b1683f89
 -- title:

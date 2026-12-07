@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6d.hex_ed.Thm_QDSGibbs_proposition_3_2
 -- name    : QDSGibbs.proposition_3_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:36:34.6638+00:00
 -- url     : https://prove2.me/theorems/6ded77bd-1f01-46d1-8b3d-68b83308fdcb
 -- title:

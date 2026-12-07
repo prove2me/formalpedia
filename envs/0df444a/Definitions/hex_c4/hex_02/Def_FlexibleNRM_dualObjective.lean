@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c4.hex_02.Def_FlexibleNRM_dualObjective
 -- name    : FlexibleNRM_dualObjective
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:24:41.968903+00:00
 -- url     : https://prove2.me/theorems/c4021700-3f4a-4f82-9b7c-fb7bc78064dc
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_76.hex_f2.Def_MantriCVQ_Supplement_leafOracle
 -- name    : MantriCVQ_Supplement_leafOracle
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:06:29.80783+00:00
 -- url     : https://prove2.me/theorems/76f2f1c3-8d81-4ed9-ad5b-1146575d1f29
 -- title:

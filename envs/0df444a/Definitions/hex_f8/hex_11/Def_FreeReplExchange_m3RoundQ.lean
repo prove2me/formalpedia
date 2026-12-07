@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f8.hex_11.Def_FreeReplExchange_m3RoundQ
 -- name    : FreeReplExchange_m3RoundQ
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:18:19.651812+00:00
 -- url     : https://prove2.me/theorems/f8113f93-64ba-4f3c-b894-2eaf867c29f4
 -- title:

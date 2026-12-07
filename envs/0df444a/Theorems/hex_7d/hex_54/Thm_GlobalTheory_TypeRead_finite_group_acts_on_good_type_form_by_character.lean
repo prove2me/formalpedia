@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_54.Thm_GlobalTheory_TypeRead_finite_group_acts_on_good_type_form_by_character
 -- name    : GlobalTheory.TypeRead.finite_group_acts_on_good_type_form_by_character
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:19:17.610278+00:00
 -- url     : https://prove2.me/theorems/7d5413e4-86da-593d-ab45-7c236bccf7f8

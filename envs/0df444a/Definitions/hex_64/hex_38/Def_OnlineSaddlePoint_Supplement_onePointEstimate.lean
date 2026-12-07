@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_64.hex_38.Def_OnlineSaddlePoint_Supplement_onePointEstimate
 -- name    : OnlineSaddlePoint_Supplement_onePointEstimate
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-26T21:51:47.95436+00:00
 -- url     : https://prove2.me/theorems/6438b49d-7f8f-54ea-8626-9bca2b6a1238
 -- title:

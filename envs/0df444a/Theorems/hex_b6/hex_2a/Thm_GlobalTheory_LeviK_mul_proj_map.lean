@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_2a.Thm_GlobalTheory_LeviK_mul_proj_map
 -- name    : GlobalTheory.LeviK.mul_proj_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:43:14.240501+00:00
 -- url     : https://prove2.me/theorems/b62a173f-1c16-58aa-b018-f546c6de3281

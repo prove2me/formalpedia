@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f3.hex_fa.Def_BlockSSM_Supplement_coveringWidth
 -- name    : BlockSSM_Supplement_coveringWidth
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:02:16.34792+00:00
 -- url     : https://prove2.me/theorems/f3fafedf-6692-4cec-9e1c-ef23f9bc3768
 -- title:

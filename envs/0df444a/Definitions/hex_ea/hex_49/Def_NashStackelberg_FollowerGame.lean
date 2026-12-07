@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ea.hex_49.Def_NashStackelberg_FollowerGame
 -- name    : NashStackelberg_FollowerGame
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:14:10.621093+00:00
 -- url     : https://prove2.me/theorems/ea49aa16-33a0-4e4e-84f5-8f0821634255
 -- title:

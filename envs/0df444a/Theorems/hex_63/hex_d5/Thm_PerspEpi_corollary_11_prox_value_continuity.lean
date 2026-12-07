@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_63.hex_d5.Thm_PerspEpi_corollary_11_prox_value_continuity
 -- name    : PerspEpi.corollary_11_prox_value_continuity
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:51:52.522326+00:00
 -- url     : https://prove2.me/theorems/63d50810-b5ed-4678-a234-4178cb6b9090
 -- title:

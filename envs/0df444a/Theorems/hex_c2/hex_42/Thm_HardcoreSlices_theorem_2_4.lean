@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c2.hex_42.Thm_HardcoreSlices_theorem_2_4
 -- name    : HardcoreSlices.theorem_2_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:36:41.845725+00:00
 -- url     : https://prove2.me/theorems/c242d664-0436-49ce-9ce4-2f85c867984f
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_bd.hex_6b.Thm_QuadPTFLearn_lemma_9_2
 -- name    : QuadPTFLearn.lemma_9_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:25:29.512195+00:00
 -- url     : https://prove2.me/theorems/bd6ba53d-1f0a-41f4-8a59-36528de413c0
 -- title:

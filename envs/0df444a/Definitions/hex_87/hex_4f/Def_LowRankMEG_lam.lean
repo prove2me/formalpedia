@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_87.hex_4f.Def_LowRankMEG_lam
 -- name    : LowRankMEG_lam
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:49:27.996448+00:00
 -- url     : https://prove2.me/theorems/874f55a2-52e2-483e-bcdb-964201ed7e73
 -- title:

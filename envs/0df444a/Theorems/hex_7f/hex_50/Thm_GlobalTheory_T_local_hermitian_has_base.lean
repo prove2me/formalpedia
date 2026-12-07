@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_50.Thm_GlobalTheory_T_local_hermitian_has_base
 -- name    : GlobalTheory.T.local_hermitian_has_base
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:07:24.145058+00:00
 -- url     : https://prove2.me/theorems/7f50992b-d5ce-5fbf-9365-dd20ceb7eb44

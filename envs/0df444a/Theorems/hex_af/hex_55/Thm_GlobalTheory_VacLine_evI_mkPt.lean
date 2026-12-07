@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_55.Thm_GlobalTheory_VacLine_evI_mkPt
 -- name    : GlobalTheory.VacLine.evI_mkPt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:17:49.925489+00:00
 -- url     : https://prove2.me/theorems/af55db72-6790-5a27-9839-66eebb4e3f7a

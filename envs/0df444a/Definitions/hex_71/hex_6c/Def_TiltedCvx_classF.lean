@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_71.hex_6c.Def_TiltedCvx_classF
 -- name    : TiltedCvx_classF
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:42:29.284592+00:00
 -- url     : https://prove2.me/theorems/716c4d31-06ad-4383-87e6-0b49ac9a6b81
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_33.hex_0b.Thm_CircTrichotomy_lemma_B_13
 -- name    : CircTrichotomy.lemma_B_13
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T22:02:13.644895+00:00
 -- url     : https://prove2.me/theorems/330beda5-1bef-4434-acbe-a41cf65d5563
 -- title:

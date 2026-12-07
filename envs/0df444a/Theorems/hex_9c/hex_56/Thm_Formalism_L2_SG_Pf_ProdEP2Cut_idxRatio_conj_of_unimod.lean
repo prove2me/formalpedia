@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_56.Thm_Formalism_L2_SG_Pf_ProdEP2Cut_idxRatio_conj_of_unimod
 -- name    : Formalism.L2.SG.Pf.ProdEP2Cut.idxRatio_conj_of_unimod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:20:24.551599+00:00
 -- url     : https://prove2.me/theorems/9c566daa-a5c0-5242-878e-4143aeaca80a

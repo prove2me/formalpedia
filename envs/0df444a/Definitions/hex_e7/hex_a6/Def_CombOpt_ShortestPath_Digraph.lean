@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e7.hex_a6.Def_CombOpt_ShortestPath_Digraph
 -- name    : CombOpt_ShortestPath_Digraph
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:00:22.556643+00:00
 -- url     : https://prove2.me/theorems/e7a6cec3-6278-4833-8fff-27a17089ee94
 -- title:

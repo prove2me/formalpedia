@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_73.hex_59.Thm_OptRobustCD_lemma_4_12
 -- name    : OptRobustCD.lemma_4_12
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:52:37.059111+00:00
 -- url     : https://prove2.me/theorems/7359a42f-6f90-4949-b5c4-096d6077bfe1
 -- title:

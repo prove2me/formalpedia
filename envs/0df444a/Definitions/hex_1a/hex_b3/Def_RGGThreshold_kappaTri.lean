@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1a.hex_b3.Def_RGGThreshold_kappaTri
 -- name    : RGGThreshold_kappaTri
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:58:08.971204+00:00
 -- url     : https://prove2.me/theorems/1ab316a9-946b-4ad9-883c-10d9a928d650
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_68.hex_5f.Thm_UnionVolEst_theorem_7
 -- name    : UnionVolEst.theorem_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T08:06:19.438181+00:00
 -- url     : https://prove2.me/theorems/685f899d-f494-42b6-a629-1b8a922377ec
 -- title:

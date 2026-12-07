@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ae.hex_76.Thm_CtxSearchTSR_eq_31
 -- name    : CtxSearchTSR.eq_31
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:34:59.548967+00:00
 -- url     : https://prove2.me/theorems/ae7689c1-08dc-4f9f-aa1b-95c347886980
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_bb.Thm_PositivityTheory_ThKEnd_Comp_map_piInf
 -- name    : PositivityTheory.ThKEnd.Comp.map_piInf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:35:06.724487+00:00
 -- url     : https://prove2.me/theorems/efbb1d6e-2cc1-5de3-80e4-42c0be6ac5be

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a5.hex_02.Def_QNoiseStab_Supplement_SpaceBoundedAlg
 -- name    : QNoiseStab_Supplement_SpaceBoundedAlg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:18:07.167051+00:00
 -- url     : https://prove2.me/theorems/a5023ba5-8317-4635-8c20-79ec97474176
 -- title:

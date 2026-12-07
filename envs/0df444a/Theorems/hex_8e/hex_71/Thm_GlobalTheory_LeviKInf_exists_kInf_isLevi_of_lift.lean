@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_71.Thm_GlobalTheory_LeviKInf_exists_kInf_isLevi_of_lift
 -- name    : GlobalTheory.LeviKInf.exists_kInf_isLevi_of_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:22:59.20155+00:00
 -- url     : https://prove2.me/theorems/8e716689-72a1-5acc-abcd-78f86bd0168f

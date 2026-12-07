@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_cc.Thm_UnequalHuffman_NPC_suppression
 -- name    : UnequalHuffman.NPC.suppression
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T05:44:34.015729+00:00
 -- url     : https://prove2.me/theorems/66cc8af1-1e5f-424e-a085-bc50a5f11c46

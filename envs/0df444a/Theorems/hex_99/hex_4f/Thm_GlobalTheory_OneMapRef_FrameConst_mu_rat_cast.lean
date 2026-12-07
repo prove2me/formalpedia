@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_4f.Thm_GlobalTheory_OneMapRef_FrameConst_mu_rat_cast
 -- name    : GlobalTheory.OneMapRef.FrameConst.mu_rat_cast
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:59:47.715184+00:00
 -- url     : https://prove2.me/theorems/994f6a80-1731-5102-9728-999864b4f4a4

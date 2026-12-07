@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_52.hex_d1.Def_SybilClinch_Run_Terminates
 -- name    : SybilClinch_Run_Terminates
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:42:42.533017+00:00
 -- url     : https://prove2.me/theorems/52d1d551-684a-4b8c-909f-1ea0a5d4d4aa
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_bf.hex_31.Thm_TaylorInv_theorem_1
 -- name    : TaylorInv.theorem_1
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:32:51.612066+00:00
 -- url     : https://prove2.me/theorems/bf314749-f2b5-4abc-9a46-c730a083762f
 -- title:

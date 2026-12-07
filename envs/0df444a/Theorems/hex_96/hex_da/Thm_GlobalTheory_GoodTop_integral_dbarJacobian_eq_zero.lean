@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_da.Thm_GlobalTheory_GoodTop_integral_dbarJacobian_eq_zero
 -- name    : GlobalTheory.GoodTop.integral_dbarJacobian_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:34:55.017997+00:00
 -- url     : https://prove2.me/theorems/96da5f3d-3e8d-5b04-b6be-1fe0d6874854

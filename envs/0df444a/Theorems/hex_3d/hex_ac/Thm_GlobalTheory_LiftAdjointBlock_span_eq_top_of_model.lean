@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_ac.Thm_GlobalTheory_LiftAdjointBlock_span_eq_top_of_model
 -- name    : GlobalTheory.LiftAdjointBlock.span_eq_top_of_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:44:09.393777+00:00
 -- url     : https://prove2.me/theorems/3dac2c4b-a367-50cc-88dd-285d3e1aa651

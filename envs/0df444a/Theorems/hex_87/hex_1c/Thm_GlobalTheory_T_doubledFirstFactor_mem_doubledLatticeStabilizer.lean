@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_1c.Thm_GlobalTheory_T_doubledFirstFactor_mem_doubledLatticeStabilizer
 -- name    : GlobalTheory.T.doubledFirstFactor_mem_doubledLatticeStabilizer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T06:37:14.393043+00:00
 -- url     : https://prove2.me/theorems/871cf38d-38eb-59b7-8bbb-1d5dcab4e0f7

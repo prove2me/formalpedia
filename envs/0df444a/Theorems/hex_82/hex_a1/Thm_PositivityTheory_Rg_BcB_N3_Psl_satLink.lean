@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_a1.Thm_PositivityTheory_Rg_BcB_N3_Psl_satLink
 -- name    : PositivityTheory.Rg.BcB.N3.Psl.satLink
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:33:29.571106+00:00
 -- url     : https://prove2.me/theorems/82a1d733-b127-5c12-9248-de38e3666b18

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_38.Thm_GlobalTheory_LeviRatSkew_exists_rat_isLevi_one_skew
 -- name    : GlobalTheory.LeviRatSkew.exists_rat_isLevi_one_skew
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:43:12.802488+00:00
 -- url     : https://prove2.me/theorems/2c3858d7-8925-5e2c-b520-9968a71559bd

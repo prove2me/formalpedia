@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_88.hex_00.Def_ExactAmpDich_Coord
 -- name    : ExactAmpDich_Coord
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:29:33.235921+00:00
 -- url     : https://prove2.me/theorems/880010d7-3ac1-49da-a5ae-f64b99ff2aed
 -- title:

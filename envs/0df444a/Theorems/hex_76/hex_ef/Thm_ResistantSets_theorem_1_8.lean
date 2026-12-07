@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_76.hex_ef.Thm_ResistantSets_theorem_1_8
 -- name    : ResistantSets.theorem_1_8
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:28:28.808985+00:00
 -- url     : https://prove2.me/theorems/76ef24dd-ee6f-4a11-9b5b-2141ce8230d8
 -- title:

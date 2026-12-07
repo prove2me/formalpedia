@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ee.hex_39.Def_SatisficingTS_hist
 -- name    : SatisficingTS_hist
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:23:28.076573+00:00
 -- url     : https://prove2.me/theorems/ee392c74-4e81-4e14-92cb-efca5321c07f
 -- title:

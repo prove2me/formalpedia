@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c0.hex_7a.Thm_KMPMixing_theorem_4_11
 -- name    : KMPMixing.theorem_4_11
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:11:36.179357+00:00
 -- url     : https://prove2.me/theorems/c07a5add-0982-4435-8735-feb57dd83f64
 -- title:

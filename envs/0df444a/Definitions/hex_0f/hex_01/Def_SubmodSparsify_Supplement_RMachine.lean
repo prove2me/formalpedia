@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0f.hex_01.Def_SubmodSparsify_Supplement_RMachine
 -- name    : SubmodSparsify_Supplement_RMachine
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:10:30.477213+00:00
 -- url     : https://prove2.me/theorems/0f010b7f-d50e-4760-bcda-df7769481fbd
 -- title:

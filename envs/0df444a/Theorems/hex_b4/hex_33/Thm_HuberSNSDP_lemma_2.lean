@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b4.hex_33.Thm_HuberSNSDP_lemma_2
 -- name    : HuberSNSDP.lemma_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:23:40.141684+00:00
 -- url     : https://prove2.me/theorems/b433938b-a67b-409c-aa2c-4653e043a636
 -- title:

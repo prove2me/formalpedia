@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_17.Thm_GlobalTheory_LeviSplit_leviOne_prod
 -- name    : GlobalTheory.LeviSplit.leviOne_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:33:45.739584+00:00
 -- url     : https://prove2.me/theorems/80176047-1cf3-5694-82be-c23e189145cc

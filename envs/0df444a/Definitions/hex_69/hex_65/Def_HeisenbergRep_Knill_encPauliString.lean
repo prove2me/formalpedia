@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_69.hex_65.Def_HeisenbergRep_Knill_encPauliString
 -- name    : HeisenbergRep_Knill_encPauliString
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:59:35.497784+00:00
 -- url     : https://prove2.me/theorems/69658019-bee7-4474-8b49-c0338bd2b77d
 -- title:

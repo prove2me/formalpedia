@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_f9.Thm_GlobalTheory_CompanionTheory_Ar_RT_Move_slice_mem
 -- name    : GlobalTheory.CompanionTheory.Ar.RT.Move.slice_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:04:14.411535+00:00
 -- url     : https://prove2.me/theorems/44f9ca81-5430-5e99-8c34-f3481228b1d9

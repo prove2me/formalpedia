@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_05.hex_52.Def_FDivToolkit_fDiv
 -- name    : FDivToolkit_fDiv
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:21:46.507166+00:00
 -- url     : https://prove2.me/theorems/05527792-d3cd-4d1a-9b29-66e1ef3df1ae
 -- title:

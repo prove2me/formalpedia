@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_12.hex_1a.Thm_FewExperts_Supplement_theorem_7_adaptive_lower_bound
 -- name    : FewExperts.Supplement.theorem_7_adaptive_lower_bound
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T22:57:06.680239+00:00
 -- url     : https://prove2.me/theorems/121abca0-5462-4e6c-b44f-22d148c65f5c
 -- title:

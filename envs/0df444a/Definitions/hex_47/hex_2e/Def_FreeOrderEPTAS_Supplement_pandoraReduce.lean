@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_47.hex_2e.Def_FreeOrderEPTAS_Supplement_pandoraReduce
 -- name    : FreeOrderEPTAS_Supplement_pandoraReduce
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-26T22:39:30.270462+00:00
 -- url     : https://prove2.me/theorems/472ee187-4eb8-4303-9300-b5febea18ecf
 -- title:

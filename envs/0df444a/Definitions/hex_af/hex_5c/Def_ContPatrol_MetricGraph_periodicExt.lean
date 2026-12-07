@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_af.hex_5c.Def_ContPatrol_MetricGraph_periodicExt
 -- name    : ContPatrol_MetricGraph_periodicExt
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:12:55.639153+00:00
 -- url     : https://prove2.me/theorems/af5ce802-f932-4058-bc70-7e925a339114
 -- title:

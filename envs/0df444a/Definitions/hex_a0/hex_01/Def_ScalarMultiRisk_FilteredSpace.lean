@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a0.hex_01.Def_ScalarMultiRisk_FilteredSpace
 -- name    : ScalarMultiRisk_FilteredSpace
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:15:15.111349+00:00
 -- url     : https://prove2.me/theorems/a001a946-35aa-410a-9732-bf14dc16ac9a
 -- title:

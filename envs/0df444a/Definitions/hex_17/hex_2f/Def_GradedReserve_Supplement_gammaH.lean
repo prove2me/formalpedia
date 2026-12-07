@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_17.hex_2f.Def_GradedReserve_Supplement_gammaH
 -- name    : GradedReserve_Supplement_gammaH
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:46:25.111848+00:00
 -- url     : https://prove2.me/theorems/172fb3f3-8b6b-40bc-8d18-0a655325b860
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b3.hex_59.Thm_HopRamsey_lemma_2_ineq_sharp
 -- name    : HopRamsey.lemma_2_ineq_sharp
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T21:45:03.228653+00:00
 -- url     : https://prove2.me/theorems/b359e983-6814-4099-9fd7-33abb0da7234
 -- title:

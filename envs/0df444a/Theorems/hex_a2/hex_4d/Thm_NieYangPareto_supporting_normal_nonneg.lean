@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a2.hex_4d.Thm_NieYangPareto_supporting_normal_nonneg
 -- name    : NieYangPareto.supporting_normal_nonneg
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:03:29.946276+00:00
 -- url     : https://prove2.me/theorems/a24de01b-5f53-4503-87e3-c91edb880b28
 -- title:

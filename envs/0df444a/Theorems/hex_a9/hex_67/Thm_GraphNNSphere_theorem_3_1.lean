@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a9.hex_67.Thm_GraphNNSphere_theorem_3_1
 -- name    : GraphNNSphere.theorem_3_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:44:45.558715+00:00
 -- url     : https://prove2.me/theorems/a967b0b5-605b-48ed-8217-e446c6ab5129
 -- title:

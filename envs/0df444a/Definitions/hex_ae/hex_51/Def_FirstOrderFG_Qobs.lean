@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ae.hex_51.Def_FirstOrderFG_Qobs
 -- name    : FirstOrderFG_Qobs
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:44:22.661679+00:00
 -- url     : https://prove2.me/theorems/ae519d21-f35b-4834-bfcd-dcbb8361e6fe
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c4.hex_78.Def_TeleportGates_Ck_teleportOutput
 -- name    : TeleportGates_Ck_teleportOutput
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T03:14:18.477486+00:00
 -- url     : https://prove2.me/theorems/c4787bca-dac1-4d8d-87bb-02e32cab4225
 -- title:

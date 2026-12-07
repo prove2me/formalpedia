@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_29.Thm_GlobalTheory_GaussFockJ_exists_complex_structure
 -- name    : GlobalTheory.GaussFockJ.exists_complex_structure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:49:40.79783+00:00
 -- url     : https://prove2.me/theorems/a7291447-64ed-5d5c-8b7b-a73d881d2e12

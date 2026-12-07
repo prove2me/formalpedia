@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_42.hex_80.Def_ModLatSVP_lam1
 -- name    : ModLatSVP_lam1
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:10:31.620222+00:00
 -- url     : https://prove2.me/theorems/4280f5d7-fbac-4ad0-9308-5492bd666922
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f9.hex_69.Def_FirstOrderFG_Fmap
 -- name    : FirstOrderFG_Fmap
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:46:49.189676+00:00
 -- url     : https://prove2.me/theorems/f969d7ec-b5ee-42bb-a1b5-40167e2c37f7
 -- title:

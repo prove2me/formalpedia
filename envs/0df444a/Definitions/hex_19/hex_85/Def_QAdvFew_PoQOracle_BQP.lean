@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_19.hex_85.Def_QAdvFew_PoQOracle_BQP
 -- name    : QAdvFew_PoQOracle_BQP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:51:03.155801+00:00
 -- url     : https://prove2.me/theorems/1985b0ae-e6cd-48f1-8a2d-33d695b2e646
 -- title:

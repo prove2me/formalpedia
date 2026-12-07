@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ae.hex_88.Def_OrderedExperts_Supplement_Algorithm3Run
 -- name    : OrderedExperts_Supplement_Algorithm3Run
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-18T06:47:33.006021+00:00
 -- url     : https://prove2.me/theorems/ae881429-96a8-49ce-968c-4315ff5d8a48
 -- title:

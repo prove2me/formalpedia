@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0b.hex_ae.Def_AuctionMatroidInt_utility
 -- name    : AuctionMatroidInt_utility
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:26:14.052592+00:00
 -- url     : https://prove2.me/theorems/0baefe63-1b94-4487-b842-3421b83afb36
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ca.hex_7e.Thm_RestrictedDec_wrap_scheme_prechallenge_secure
 -- name    : RestrictedDec.wrap_scheme_prechallenge_secure
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:56:45.87365+00:00
 -- url     : https://prove2.me/theorems/ca7e00b6-3d12-4012-98b1-ec3a6f272399
 -- title:

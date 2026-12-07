@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_31.hex_7c.Def_TightClock_condExpect
 -- name    : TightClock_condExpect
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T05:13:28.425368+00:00
 -- url     : https://prove2.me/theorems/317cc3fe-643b-4d58-a94a-2932d703e5e4
 -- title:

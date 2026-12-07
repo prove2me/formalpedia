@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_02.hex_d7.Def_PolySphereLP_hdim
 -- name    : PolySphereLP_hdim
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:56:20.890331+00:00
 -- url     : https://prove2.me/theorems/02d702c8-de69-4366-b4a3-37288aee7b07
 -- title:

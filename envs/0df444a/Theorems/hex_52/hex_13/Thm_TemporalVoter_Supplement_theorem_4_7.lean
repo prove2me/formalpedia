@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_52.hex_13.Thm_TemporalVoter_Supplement_theorem_4_7
 -- name    : TemporalVoter.Supplement.theorem_4_7
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T23:33:51.562851+00:00
 -- url     : https://prove2.me/theorems/521333a3-a4de-466a-bdf6-bbb31ca8430b
 -- title:

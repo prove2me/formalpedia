@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_66.Thm_GlobalTheory_ThK_UnipDom_PlaneMat_fA_smul_right
 -- name    : GlobalTheory.ThK.UnipDom.PlaneMat.fA_smul_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:12:58.741509+00:00
 -- url     : https://prove2.me/theorems/3466bba9-f5a5-5e7a-92de-8a2f43015f5d

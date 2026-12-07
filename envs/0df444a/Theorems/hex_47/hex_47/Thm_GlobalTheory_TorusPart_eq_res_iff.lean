@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_47.Thm_GlobalTheory_TorusPart_eq_res_iff
 -- name    : GlobalTheory.TorusPart.eq_res_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:45:08.045074+00:00
 -- url     : https://prove2.me/theorems/4747e4e6-b852-56a1-aaa9-77ebd1caf4f5

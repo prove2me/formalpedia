@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_49.hex_77.Def_KServerConj_initCols
 -- name    : KServerConj_initCols
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:48:21.360506+00:00
 -- url     : https://prove2.me/theorems/49776561-cea3-43fa-9b4a-86109e7b0b86
 -- title:

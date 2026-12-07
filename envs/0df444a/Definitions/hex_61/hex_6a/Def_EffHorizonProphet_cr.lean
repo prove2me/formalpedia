@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_61.hex_6a.Def_EffHorizonProphet_cr
 -- name    : EffHorizonProphet_cr
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:45:07.874213+00:00
 -- url     : https://prove2.me/theorems/616a109d-7858-4f70-8b26-4652d3c916bb
 -- title:

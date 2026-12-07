@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_69.hex_ac.Def_RandLatEnum_Supplement_IsTwoBlockBasis
 -- name    : RandLatEnum_Supplement_IsTwoBlockBasis
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:59:15.372755+00:00
 -- url     : https://prove2.me/theorems/69acf338-c383-4077-b75e-2813cd2e854a
 -- title:

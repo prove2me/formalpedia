@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_47.hex_21.Def_TractableComposite_vertQ
 -- name    : TractableComposite_vertQ
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:50:40.803436+00:00
 -- url     : https://prove2.me/theorems/47216ca3-1a02-4f57-bae5-9e8dbcdc2e3b
 -- title:

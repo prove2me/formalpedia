@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6d.hex_7d.Def_DeltaSLearning_cycleGrad
 -- name    : DeltaSLearning_cycleGrad
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:06:47.034099+00:00
 -- url     : https://prove2.me/theorems/6d7d22ea-4514-4810-89c3-ae6b1d002b9f
 -- title:

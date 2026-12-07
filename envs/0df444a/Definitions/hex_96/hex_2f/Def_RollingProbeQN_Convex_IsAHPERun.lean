@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_96.hex_2f.Def_RollingProbeQN_Convex_IsAHPERun
 -- name    : RollingProbeQN_Convex_IsAHPERun
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:20:34.749892+00:00
 -- url     : https://prove2.me/theorems/962fe9f5-8d3d-42d7-9275-234b1479870f
 -- title:

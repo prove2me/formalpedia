@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_d1.Thm_GlobalTheory_HwTransfer_defect_map
 -- name    : GlobalTheory.HwTransfer.defect_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:37:04.590127+00:00
 -- url     : https://prove2.me/theorems/a3d18d7b-9458-58d3-92ec-d1a668b4d3a7

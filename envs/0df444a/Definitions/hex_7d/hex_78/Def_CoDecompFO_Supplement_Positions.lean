@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7d.hex_78.Def_CoDecompFO_Supplement_Positions
 -- name    : CoDecompFO_Supplement_Positions
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:45:58.622116+00:00
 -- url     : https://prove2.me/theorems/7d78cbd3-f7ec-49ee-9f06-b81553f6d359
 -- title:

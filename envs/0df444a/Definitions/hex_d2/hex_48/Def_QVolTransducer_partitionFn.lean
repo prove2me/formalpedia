@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d2.hex_48.Def_QVolTransducer_partitionFn
 -- name    : QVolTransducer_partitionFn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:22:10.011334+00:00
 -- url     : https://prove2.me/theorems/d24894d6-55df-4acf-8d66-b30d508091f9
 -- title:

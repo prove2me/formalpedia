@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_aa.hex_a8.Def_MetricMinTest_Supplement_certCoverOpt
 -- name    : MetricMinTest_Supplement_certCoverOpt
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:36:54.238056+00:00
 -- url     : https://prove2.me/theorems/aaa8c70b-dc50-4cf0-9e51-6784e358eb38
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c2.hex_3a.Thm_ChowFormsCH_Supplement_theorem_1_2
 -- name    : ChowFormsCH.Supplement.theorem_1_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T21:21:27.12629+00:00
 -- url     : https://prove2.me/theorems/c23ac7c3-d533-4224-9ef6-91f4a836b461
 -- title:

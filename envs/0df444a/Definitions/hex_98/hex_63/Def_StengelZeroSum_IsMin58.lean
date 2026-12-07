@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_98.hex_63.Def_StengelZeroSum_IsMin58
 -- name    : StengelZeroSum_IsMin58
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:03:45.344233+00:00
 -- url     : https://prove2.me/theorems/9863a367-bb4b-4479-adf3-4cc91de1fbc8
 -- title:

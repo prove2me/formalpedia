@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_5e.Thm_GlobalTheory_SourceOperatorLemmas_inv_tgt
 -- name    : GlobalTheory.SourceOperatorLemmas.inv_tgt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:00:08.03455+00:00
 -- url     : https://prove2.me/theorems/145e73a0-c32d-5974-8e77-42cf84e63e80

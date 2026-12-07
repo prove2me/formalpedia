@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_41.hex_05.Def_MinCostMaj_TreePattern
 -- name    : MinCostMaj_TreePattern
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T06:13:48.393551+00:00
 -- url     : https://prove2.me/theorems/4105b6ad-9b13-4027-a63d-fa3531fe9621
 -- title:

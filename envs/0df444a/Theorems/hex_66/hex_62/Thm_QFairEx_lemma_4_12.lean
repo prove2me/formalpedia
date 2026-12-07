@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_66.hex_62.Thm_QFairEx_lemma_4_12
 -- name    : QFairEx.lemma_4_12
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:27:56.394415+00:00
 -- url     : https://prove2.me/theorems/66629350-b869-48c6-9729-141df9c2bb3a
 -- title:

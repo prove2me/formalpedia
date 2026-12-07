@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_85.Thm_P2M_PositivityTheory_RgBcC_Bridge_rd_along__4ea1a177810e
 -- name    : P2M_PositivityTheory_RgBcC_Bridge_rd_along__4ea1a177810e
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:24:17.669633+00:00
 -- url     : https://prove2.me/theorems/e785298d-7844-5e27-866e-06c4bc823a34

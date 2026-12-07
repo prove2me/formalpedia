@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_bf.Thm_GlobalTheory_JointDict_jointTop_of_lowestKType
 -- name    : GlobalTheory.JointDict.jointTop_of_lowestKType
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:40:19.570971+00:00
 -- url     : https://prove2.me/theorems/f7bfe08d-9034-55e6-942d-8ab5c2afcea7

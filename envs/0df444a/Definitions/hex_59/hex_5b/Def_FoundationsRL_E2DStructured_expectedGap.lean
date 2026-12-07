@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_59.hex_5b.Def_FoundationsRL_E2DStructured_expectedGap
 -- name    : FoundationsRL_E2DStructured_expectedGap
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:20:50.512326+00:00
 -- url     : https://prove2.me/theorems/595b115d-c17d-4136-a2ff-d88fd70ee235
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3d.hex_95.Def_MatchedUCLB_Gam
 -- name    : MatchedUCLB_Gam
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:28:28.243778+00:00
 -- url     : https://prove2.me/theorems/3d951132-e937-450e-ae5c-6c98f9214ca1
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_28.hex_ea.Def_StretchDepth_Supplement_IsPRFConstruction
 -- name    : StretchDepth_Supplement_IsPRFConstruction
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:10:24.024432+00:00
 -- url     : https://prove2.me/theorems/28eaf8ca-ea0e-4336-be27-dcb32f16ba6c
 -- title:

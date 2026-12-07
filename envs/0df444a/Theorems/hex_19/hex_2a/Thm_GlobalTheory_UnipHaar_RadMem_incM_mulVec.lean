@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_2a.Thm_GlobalTheory_UnipHaar_RadMem_incM_mulVec
 -- name    : GlobalTheory.UnipHaar.RadMem.incM_mulVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:19:22.98486+00:00
 -- url     : https://prove2.me/theorems/192a9e79-16e8-57ec-b35f-a3e1d7710f81

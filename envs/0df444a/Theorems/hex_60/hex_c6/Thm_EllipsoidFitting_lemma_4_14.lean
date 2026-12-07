@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_60.hex_c6.Thm_EllipsoidFitting_lemma_4_14
 -- name    : EllipsoidFitting.lemma_4_14
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:45:21.059588+00:00
 -- url     : https://prove2.me/theorems/60c68c72-f68a-4f43-911b-beb2f19140e0
 -- title:

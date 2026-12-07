@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_27.Thm_PositivityTheory_AdelicQuotientData_DeterminantHeight_adeleAbs_pos
 -- name    : PositivityTheory.AdelicQuotientData.DeterminantHeight.adeleAbs_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:34:26.796404+00:00
 -- url     : https://prove2.me/theorems/ef272fca-378c-55c3-9670-aa6d0b19e300

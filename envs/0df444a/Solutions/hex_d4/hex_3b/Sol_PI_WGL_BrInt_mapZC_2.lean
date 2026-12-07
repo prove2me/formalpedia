@@ -1,0 +1,29 @@
+-- Prove2me | solution 2 for PI.WGL.BrInt.mapZC
+-- status  : ACCEPTED   (prove)
+-- author  : @もち
+-- created : 2026-12-07T14:49:50.703992+00:00
+-- url     : https://prove2.me/submissions/9233feb9-f86f-40fa-8b94-1b54b45b775d
+
+import Definitions.hex_61.hex_09.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_GelfandTsetlinLowering_ZScalarVanish
+import Definitions.hex_01.hex_dd.Def_Formalism_PeriodIntegrals_HwIrred
+import Definitions.hex_34.hex_6a.Def_Formalism_GradedWeylDivisibility_FinalB
+import Definitions.hex_b4.hex_73.Def_Formalism_GradedWeylDivisibility_FinalD
+import Definitions.hex_6c.hex_be.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_GelfandTsetlinLowering_ConstructionBrInt
+import Theorems.hex_47.hex_50.Thm_Formalism_GradedWeylDivisibility_CoeffHom_algebraMap
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open PI PI.WGL
+open Formalism.BasicNotions MvPolynomial
+open PI.WGL.BrInt
+open Formalism.REAL Formalism.GradedWeylDivisibility
+theorem solution {σ : Type*} (f : MvPolynomial σ ℤ) :
+    map (Int.castRingHom ℂ) f = map (algebraMap ℚ ℂ) (map (Int.castRingHom ℚ) f) := by 
+  first | rfl | exact Iff.rfl | (ext; rfl) | simp

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_4a.Thm_GlobalTheory_T_autConj_translates_detCharacter_markings
 -- name    : GlobalTheory.T.autConj_translates_detCharacter_markings
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T05:52:24.510409+00:00
 -- url     : https://prove2.me/theorems/9c4a3253-e4be-55fc-82c1-c5b223414dfb

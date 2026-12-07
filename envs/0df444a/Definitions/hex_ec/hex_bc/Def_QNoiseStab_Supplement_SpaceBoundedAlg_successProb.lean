@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ec.hex_bc.Def_QNoiseStab_Supplement_SpaceBoundedAlg_successProb
 -- name    : QNoiseStab_Supplement_SpaceBoundedAlg_successProb
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:19:59.091511+00:00
 -- url     : https://prove2.me/theorems/ecbc27f8-a0e6-4776-85f1-bf110edef483
 -- title:

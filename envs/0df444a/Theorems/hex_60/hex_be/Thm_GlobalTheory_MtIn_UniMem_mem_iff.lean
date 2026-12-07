@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_be.Thm_GlobalTheory_MtIn_UniMem_mem_iff
 -- name    : GlobalTheory.MtIn.UniMem.mem_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:50:25.515592+00:00
 -- url     : https://prove2.me/theorems/60bec3c5-ca5c-54f5-b106-afa08e127597

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_40.Thm_QAlgorithms_Papers_Independent_Intake100_P95_individualZTensorProducts
 -- name    : QAlgorithms.Papers.Independent.Intake100.P95.individualZTensorProducts
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-30T15:53:24.705551+00:00
 -- url     : https://prove2.me/theorems/ff40cd5c-c132-4a74-9218-997163593a17

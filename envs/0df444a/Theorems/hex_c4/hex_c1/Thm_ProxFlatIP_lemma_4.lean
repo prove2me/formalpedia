@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c4.hex_c1.Thm_ProxFlatIP_lemma_4
 -- name    : ProxFlatIP.lemma_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:13:32.487504+00:00
 -- url     : https://prove2.me/theorems/c4c1781c-00ae-40b9-97cc-eb92356100a9
 -- title:

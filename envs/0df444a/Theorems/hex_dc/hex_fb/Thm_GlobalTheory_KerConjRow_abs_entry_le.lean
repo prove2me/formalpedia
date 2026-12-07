@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_fb.Thm_GlobalTheory_KerConjRow_abs_entry_le
 -- name    : GlobalTheory.KerConjRow.abs_entry_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:42:22.076085+00:00
 -- url     : https://prove2.me/theorems/dcfb11aa-b0d2-5ef7-93e8-9398d450cc06

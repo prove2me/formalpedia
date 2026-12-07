@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_24.Thm_GlobalTheory_ArchIsom_restriction_at_standard_point
 -- name    : GlobalTheory.ArchIsom.restriction_at_standard_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:47:29.137807+00:00
 -- url     : https://prove2.me/theorems/71249c8d-6b2a-538d-a9bf-c302ca4bb999

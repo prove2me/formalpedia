@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_fc.Thm_GlobalTheory_GoodDescW_inv_sq
 -- name    : GlobalTheory.GoodDescW.inv_sq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:37:42.661688+00:00
 -- url     : https://prove2.me/theorems/69fc53bb-a997-52f2-907e-517a8a1bbf8b

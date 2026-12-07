@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_db.hex_26.Def_LawLocalComp_IsCondMean
 -- name    : LawLocalComp_IsCondMean
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:11:24.361878+00:00
 -- url     : https://prove2.me/theorems/db26667d-4a30-4907-a7d2-c87e75aa7dce
 -- title:

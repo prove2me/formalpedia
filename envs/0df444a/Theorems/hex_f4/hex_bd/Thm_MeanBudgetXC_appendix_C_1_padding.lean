@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f4.hex_bd.Thm_MeanBudgetXC_appendix_C_1_padding
 -- name    : MeanBudgetXC.appendix_C_1_padding
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:38:43.769229+00:00
 -- url     : https://prove2.me/theorems/f4bde245-a6fb-406b-b646-58b8b68e3cf2
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_43.Thm_GlobalTheory_CuspFrechet_exists_frechet
 -- name    : GlobalTheory.CuspFrechet.exists_frechet
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T06:19:32.165012+00:00
 -- url     : https://prove2.me/theorems/8a435cd9-fd3a-51a4-8b37-1067e06d2424

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6c.hex_14.Def_LosslessQLTC_normC
 -- name    : LosslessQLTC_normC
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:15:40.687115+00:00
 -- url     : https://prove2.me/theorems/6c14280f-e64a-47df-870d-715247ed5116
 -- title:

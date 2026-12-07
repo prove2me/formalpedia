@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a6.hex_62.Def_FractionalSpectralGP_kondWeight
 -- name    : FractionalSpectralGP_kondWeight
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:23:20.456114+00:00
 -- url     : https://prove2.me/theorems/a662a731-8e40-4d53-9d6b-c056f9a08bc4
 -- title:

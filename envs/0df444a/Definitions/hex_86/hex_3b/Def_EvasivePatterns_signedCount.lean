@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_86.hex_3b.Def_EvasivePatterns_signedCount
 -- name    : EvasivePatterns_signedCount
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T22:27:15.536848+00:00
 -- url     : https://prove2.me/theorems/863b1ca2-a0ca-4431-bfec-bb5c7c3a678a
 -- title:

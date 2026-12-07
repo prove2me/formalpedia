@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_87.Thm_GlobalTheory_EvAdm_boxS
 -- name    : GlobalTheory.EvAdm.boxS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T07:18:48.781277+00:00
 -- url     : https://prove2.me/theorems/bc87ae93-c27b-5375-80f7-180700b9615a

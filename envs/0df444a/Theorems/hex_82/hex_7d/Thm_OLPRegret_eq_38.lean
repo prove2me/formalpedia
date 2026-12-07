@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_82.hex_7d.Thm_OLPRegret_eq_38
 -- name    : OLPRegret.eq_38
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T14:04:34.357972+00:00
 -- url     : https://prove2.me/theorems/827d3798-94a7-4f65-9318-1315bcc7ef32
 -- title:

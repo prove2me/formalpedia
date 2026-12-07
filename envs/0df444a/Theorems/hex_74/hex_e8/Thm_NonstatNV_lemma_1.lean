@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_74.hex_e8.Thm_NonstatNV_lemma_1
 -- name    : NonstatNV.lemma_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T14:04:25.519488+00:00
 -- url     : https://prove2.me/theorems/74e8ab2b-49d9-4939-8a60-e5b735763138
 -- title:

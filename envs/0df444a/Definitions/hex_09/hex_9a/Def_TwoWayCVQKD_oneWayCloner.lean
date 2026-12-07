@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_09.hex_9a.Def_TwoWayCVQKD_oneWayCloner
 -- name    : TwoWayCVQKD_oneWayCloner
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:45:02.024012+00:00
 -- url     : https://prove2.me/theorems/099a926d-33c1-4d0f-8383-fb1e279f6cea
 -- title:

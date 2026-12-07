@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_58.hex_94.Def_SelfCorrect3D_Memory_decoding
 -- name    : SelfCorrect3D_Memory_decoding
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:36:02.976264+00:00
 -- url     : https://prove2.me/theorems/5894fd73-fe37-4ed4-8558-dd1101e6eca8
 -- title:

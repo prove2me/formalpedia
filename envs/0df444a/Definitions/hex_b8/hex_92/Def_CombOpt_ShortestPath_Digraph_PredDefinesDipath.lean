@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b8.hex_92.Def_CombOpt_ShortestPath_Digraph_PredDefinesDipath
 -- name    : CombOpt_ShortestPath_Digraph_PredDefinesDipath
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:02:04.407045+00:00
 -- url     : https://prove2.me/theorems/b892b49a-133a-4046-9fb4-3b05b6bc6ad9
 -- title:

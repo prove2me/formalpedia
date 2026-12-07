@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_35.hex_a0.Def_SupplierLearning_SupplierType
 -- name    : SupplierLearning_SupplierType
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:42:38.931354+00:00
 -- url     : https://prove2.me/theorems/35a0d02a-7851-441b-8021-01019d4f03b0
 -- title:

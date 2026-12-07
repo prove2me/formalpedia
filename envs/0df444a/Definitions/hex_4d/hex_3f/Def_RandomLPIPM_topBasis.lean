@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4d.hex_3f.Def_RandomLPIPM_topBasis
 -- name    : RandomLPIPM_topBasis
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:05:44.666609+00:00
 -- url     : https://prove2.me/theorems/4d3fda06-02ce-4c5c-a03e-a19b5358d8d3
 -- title:

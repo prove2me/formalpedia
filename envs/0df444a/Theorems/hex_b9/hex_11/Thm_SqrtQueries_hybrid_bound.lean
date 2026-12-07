@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b9.hex_11.Thm_SqrtQueries_hybrid_bound
 -- name    : SqrtQueries.hybrid_bound
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T13:31:18.446209+00:00
 -- url     : https://prove2.me/theorems/b91155d3-cae9-4e98-b01b-6fe783eeb10e
 -- title:

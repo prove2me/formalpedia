@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_61.hex_5c.Def_RadioInitBits_IsType1Phase
 -- name    : RadioInitBits_IsType1Phase
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:10:13.999832+00:00
 -- url     : https://prove2.me/theorems/615c12ea-710e-4ea2-9cb8-8d69982f1921
 -- title:

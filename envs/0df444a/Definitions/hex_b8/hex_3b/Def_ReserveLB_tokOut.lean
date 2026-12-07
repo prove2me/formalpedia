@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b8.hex_3b.Def_ReserveLB_tokOut
 -- name    : ReserveLB_tokOut
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:30:28.547484+00:00
 -- url     : https://prove2.me/theorems/b83b1e90-5472-4184-9559-23f3325df9a9
 -- title:

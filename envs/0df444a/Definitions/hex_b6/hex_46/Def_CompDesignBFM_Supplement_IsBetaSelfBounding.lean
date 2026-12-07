@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b6.hex_46.Def_CompDesignBFM_Supplement_IsBetaSelfBounding
 -- name    : CompDesignBFM_Supplement_IsBetaSelfBounding
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T21:04:05.081084+00:00
 -- url     : https://prove2.me/theorems/b6464bf0-0e00-48f6-8607-b0a8ca135fd0
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9e.hex_32.Def_HDXHitting_Supplement_kFaceMean
 -- name    : HDXHitting_Supplement_kFaceMean
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T23:50:54.243196+00:00
 -- url     : https://prove2.me/theorems/9e325a55-7822-4dc6-ac2c-432e3adfd024
 -- title:

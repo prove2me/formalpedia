@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_41.hex_48.Thm_NestedCRP_level_conditional
 -- name    : NestedCRP.level_conditional
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:30:51.019685+00:00
 -- url     : https://prove2.me/theorems/41488c07-3e89-49ff-8b96-61a3cf7b245d
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_29.hex_d0.Def_MosonyiPetz_alpha
 -- name    : MosonyiPetz_alpha
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:42:16.354922+00:00
 -- url     : https://prove2.me/theorems/29d0387a-a17e-4635-a234-31e0a5fc4cf6
 -- title:

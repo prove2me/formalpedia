@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_14.Thm_P2M_GlobalTheory_CompanionTheory_Ar_abelian__LamModel_hyps_inhabited_bdb0d40302ee
 -- name    : P2M_GlobalTheory_CompanionTheory_Ar_abelian__LamModel_hyps_inhabited_bdb0d40302ee
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:41:58.397634+00:00
 -- url     : https://prove2.me/theorems/d014792c-1bbd-5a4b-bb43-6a9b9e58740f

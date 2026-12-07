@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d7.hex_69.Def_SambaPG_IsLeaderRule
 -- name    : SambaPG_IsLeaderRule
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:37:02.844737+00:00
 -- url     : https://prove2.me/theorems/d7696841-db0c-49b6-af1f-cec8a7efb5db
 -- title:

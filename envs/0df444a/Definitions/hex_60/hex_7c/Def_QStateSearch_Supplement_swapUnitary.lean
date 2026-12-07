@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_60.hex_7c.Def_QStateSearch_Supplement_swapUnitary
 -- name    : QStateSearch_Supplement_swapUnitary
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:21:44.996557+00:00
 -- url     : https://prove2.me/theorems/607ca6b2-6f5f-46ef-a327-3d73ba6ed7b1
 -- title:

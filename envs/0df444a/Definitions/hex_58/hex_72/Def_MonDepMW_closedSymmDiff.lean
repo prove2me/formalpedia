@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_58.hex_72.Def_MonDepMW_closedSymmDiff
 -- name    : MonDepMW_closedSymmDiff
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:47:54.52024+00:00
 -- url     : https://prove2.me/theorems/58720272-9de0-464d-b8c7-8b0555e39e68
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_94.hex_3d.Def_DuanCV_Gauss_localIsometryImage
 -- name    : DuanCV_Gauss_localIsometryImage
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T15:55:44.076357+00:00
 -- url     : https://prove2.me/theorems/943d0fc9-030a-4aa8-9aa8-b2fe42faa031
 -- title:

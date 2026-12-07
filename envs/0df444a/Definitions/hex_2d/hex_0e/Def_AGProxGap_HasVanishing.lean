@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2d.hex_0e.Def_AGProxGap_HasVanishing
 -- name    : AGProxGap_HasVanishing
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:38:55.950045+00:00
 -- url     : https://prove2.me/theorems/2d0eb233-574e-49f5-aa64-d5522309ac06
 -- title:

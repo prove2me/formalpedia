@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1a.hex_66.Def_FoundationsRL_OnlineLearning_Mixable
 -- name    : FoundationsRL_OnlineLearning_Mixable
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:17:49.05306+00:00
 -- url     : https://prove2.me/theorems/1a669675-5057-4181-80be-3eaa54068bc4
 -- title:

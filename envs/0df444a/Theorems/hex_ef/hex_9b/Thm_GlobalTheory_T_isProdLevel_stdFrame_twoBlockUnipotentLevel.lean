@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_9b.Thm_GlobalTheory_T_isProdLevel_stdFrame_twoBlockUnipotentLevel
 -- name    : GlobalTheory.T.isProdLevel_stdFrame_twoBlockUnipotentLevel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:08:10.928485+00:00
 -- url     : https://prove2.me/theorems/ef9bd568-88d0-5a00-acd4-f194acc840ed

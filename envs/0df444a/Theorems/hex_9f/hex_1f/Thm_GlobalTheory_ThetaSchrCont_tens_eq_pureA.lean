@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_1f.Thm_GlobalTheory_ThetaSchrCont_tens_eq_pureA
 -- name    : GlobalTheory.ThetaSchrCont.tens_eq_pureA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:17:10.957681+00:00
 -- url     : https://prove2.me/theorems/9f1f92bc-77f2-5b3c-aed3-5119db3556d4

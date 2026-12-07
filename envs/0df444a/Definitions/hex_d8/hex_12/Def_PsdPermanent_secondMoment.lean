@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d8.hex_12.Def_PsdPermanent_secondMoment
 -- name    : PsdPermanent_secondMoment
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:30:53.35022+00:00
 -- url     : https://prove2.me/theorems/d81247ed-ac76-4d74-952f-44093649c7c0
 -- title:

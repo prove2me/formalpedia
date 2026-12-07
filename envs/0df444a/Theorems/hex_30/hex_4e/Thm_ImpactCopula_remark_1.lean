@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_30.hex_4e.Thm_ImpactCopula_remark_1
 -- name    : ImpactCopula.remark_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:55:00.965411+00:00
 -- url     : https://prove2.me/theorems/304ec4a5-e876-4a8e-a022-033c42446bc3
 -- title:

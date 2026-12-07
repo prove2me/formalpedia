@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_13.hex_1a.Thm_ConicBlackwell_norm_recursion
 -- name    : ConicBlackwell.norm_recursion
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T12:45:36.736139+00:00
 -- url     : https://prove2.me/theorems/131a4326-337f-4e36-a481-d66d95d167d5
 -- title:

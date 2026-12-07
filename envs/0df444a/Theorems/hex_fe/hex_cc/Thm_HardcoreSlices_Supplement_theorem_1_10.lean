@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fe.hex_cc.Thm_HardcoreSlices_Supplement_theorem_1_10
 -- name    : HardcoreSlices.Supplement.theorem_1_10
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:28:51.90978+00:00
 -- url     : https://prove2.me/theorems/fecce81a-b951-4c5b-b41e-453104134e99
 -- title:

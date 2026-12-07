@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2c.hex_02.Def_StochHiddenConvex_Model_GlobalModel
 -- name    : StochHiddenConvex_Model_GlobalModel
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:51:09.567206+00:00
 -- url     : https://prove2.me/theorems/2c0235bd-c3a3-48ee-bd91-5568dc2e7683
 -- title:

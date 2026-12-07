@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_17.hex_75.Thm_LiquidWelfareFPA_lambda2_mem_Ioo
 -- name    : LiquidWelfareFPA.lambda2_mem_Ioo
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:32:25.407646+00:00
 -- url     : https://prove2.me/theorems/1775d34d-cc9a-460d-a252-d1fd3a303d43
 -- title:

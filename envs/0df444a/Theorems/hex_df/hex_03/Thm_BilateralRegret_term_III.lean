@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_df.hex_03.Thm_BilateralRegret_term_III
 -- name    : BilateralRegret.term_III
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:14:24.06143+00:00
 -- url     : https://prove2.me/theorems/df03ffe7-bcdc-476e-b467-d791cbc76bec
 -- title:

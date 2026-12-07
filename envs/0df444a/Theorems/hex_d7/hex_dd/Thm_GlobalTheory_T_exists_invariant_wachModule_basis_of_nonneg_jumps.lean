@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_dd.Thm_GlobalTheory_T_exists_invariant_wachModule_basis_of_nonneg_jumps
 -- name    : GlobalTheory.T.exists_invariant_wachModule_basis_of_nonneg_jumps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T19:14:41.7484+00:00
 -- url     : https://prove2.me/theorems/d7dd3412-e8f2-526c-9428-d3e8bf9accb0

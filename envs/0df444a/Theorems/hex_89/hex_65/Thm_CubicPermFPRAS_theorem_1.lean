@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_89.hex_65.Thm_CubicPermFPRAS_theorem_1
 -- name    : CubicPermFPRAS.theorem_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:59:43.573748+00:00
 -- url     : https://prove2.me/theorems/89653183-d88e-447a-80cf-4f5012a0cd7c
 -- title:

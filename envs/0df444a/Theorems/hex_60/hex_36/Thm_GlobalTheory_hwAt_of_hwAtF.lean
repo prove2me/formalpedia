@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_36.Thm_GlobalTheory_hwAt_of_hwAtF
 -- name    : GlobalTheory.hwAt_of_hwAtF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:23:25.782569+00:00
 -- url     : https://prove2.me/theorems/6036f084-c5df-55ce-88c3-09e825f2bc7c

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c4.hex_09.Def_TwoStageMatch_Bipartite
 -- name    : TwoStageMatch_Bipartite
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:29:56.752545+00:00
 -- url     : https://prove2.me/theorems/c409670f-2b9d-4a4e-9b90-1106e59d9642
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_eb.Thm_GlobalTheory_LeviNorm_integral_phase_sandwich
 -- name    : GlobalTheory.LeviNorm.integral_phase_sandwich
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:45:54.251548+00:00
 -- url     : https://prove2.me/theorems/5deb7d41-0fa2-5172-b662-6a055df66465

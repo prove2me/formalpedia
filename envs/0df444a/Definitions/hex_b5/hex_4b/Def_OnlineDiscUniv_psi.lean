@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b5.hex_4b.Def_OnlineDiscUniv_psi
 -- name    : OnlineDiscUniv_psi
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:14:48.638737+00:00
 -- url     : https://prove2.me/theorems/b54b7216-b8e9-4483-aa0a-e6b0d30ab0ab
 -- title:

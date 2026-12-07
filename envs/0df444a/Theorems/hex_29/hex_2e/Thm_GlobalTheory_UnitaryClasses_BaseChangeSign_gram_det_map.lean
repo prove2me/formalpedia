@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_2e.Thm_GlobalTheory_UnitaryClasses_BaseChangeSign_gram_det_map
 -- name    : GlobalTheory.UnitaryClasses.BaseChangeSign.gram_det_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T20:10:20.426751+00:00
 -- url     : https://prove2.me/theorems/292e48e0-108f-5889-b551-cf54c280d515

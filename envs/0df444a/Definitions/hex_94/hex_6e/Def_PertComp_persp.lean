@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_94.hex_6e.Def_PertComp_persp
 -- name    : PertComp_persp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:12:59.850061+00:00
 -- url     : https://prove2.me/theorems/946e1627-6d06-4831-8785-af57688dc445
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f7.hex_5d.Def_NewtonLCP_Supplement_Complexity
 -- name    : NewtonLCP_Supplement_Complexity
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T12:15:59.520384+00:00
 -- url     : https://prove2.me/theorems/f75d766f-28c5-4911-a72b-3614d11c6809
 -- title:

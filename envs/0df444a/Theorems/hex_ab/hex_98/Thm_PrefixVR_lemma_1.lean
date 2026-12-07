@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ab.hex_98.Thm_PrefixVR_lemma_1
 -- name    : PrefixVR.lemma_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:37:56.625367+00:00
 -- url     : https://prove2.me/theorems/ab9809fa-827e-4fe9-b632-665cdbf41a34
 -- title:

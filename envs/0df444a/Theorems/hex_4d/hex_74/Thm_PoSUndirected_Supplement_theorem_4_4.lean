@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4d.hex_74.Thm_PoSUndirected_Supplement_theorem_4_4
 -- name    : PoSUndirected.Supplement.theorem_4_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T00:34:27.224207+00:00
 -- url     : https://prove2.me/theorems/4d7400c8-0730-4a66-a0c8-c4d5f5ef59f5
 -- title:

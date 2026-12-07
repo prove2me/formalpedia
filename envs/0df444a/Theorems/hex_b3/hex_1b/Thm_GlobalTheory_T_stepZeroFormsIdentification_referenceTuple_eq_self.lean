@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_1b.Thm_GlobalTheory_T_stepZeroFormsIdentification_referenceTuple_eq_self
 -- name    : GlobalTheory.T.stepZeroFormsIdentification_referenceTuple_eq_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:10:23.124269+00:00
 -- url     : https://prove2.me/theorems/b31b247c-6b36-55b9-9b60-fc009bb8df35

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f8.hex_5b.Def_ProcNetStab_ValidChoice
 -- name    : ProcNetStab_ValidChoice
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T12:42:41.209244+00:00
 -- url     : https://prove2.me/theorems/f85b28e0-ebdf-46d0-bd98-968906dbbd97
 -- title:

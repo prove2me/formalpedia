@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_46.hex_17.Thm_PADMPriv_eq_73
 -- name    : PADMPriv.eq_73
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:10:51.614316+00:00
 -- url     : https://prove2.me/theorems/46174e5d-cfc8-4600-b48d-bc5b4411344a
 -- title:

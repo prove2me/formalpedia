@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b6.hex_51.Thm_CopylessCRA_lemma_16
 -- name    : CopylessCRA.lemma_16
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:47:51.021774+00:00
 -- url     : https://prove2.me/theorems/b6515015-0965-479a-a476-f88966d8a942
 -- title:

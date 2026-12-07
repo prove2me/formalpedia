@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_8b.Thm_GlobalTheory_ExpandsPullOne_main
 -- name    : GlobalTheory.ExpandsPullOne.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T22:46:49.69439+00:00
 -- url     : https://prove2.me/theorems/8b8b76e5-2572-5913-808d-fd2fdd1e7c46

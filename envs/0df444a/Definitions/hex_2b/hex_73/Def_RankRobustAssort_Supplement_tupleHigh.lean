@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2b.hex_73.Def_RankRobustAssort_Supplement_tupleHigh
 -- name    : RankRobustAssort_Supplement_tupleHigh
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T03:31:15.552502+00:00
 -- url     : https://prove2.me/theorems/2b7390d5-5d25-4df0-8ad8-77daa9252699
 -- title:

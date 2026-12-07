@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_49.hex_fd.Def_FairShares_Feasible
 -- name    : FairShares_Feasible
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:13:12.183271+00:00
 -- url     : https://prove2.me/theorems/49fdf829-c62e-4900-9a17-8d874396413e
 -- title:

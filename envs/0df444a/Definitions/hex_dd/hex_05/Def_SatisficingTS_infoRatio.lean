@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_dd.hex_05.Def_SatisficingTS_infoRatio
 -- name    : SatisficingTS_infoRatio
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:25:22.512624+00:00
 -- url     : https://prove2.me/theorems/dd059b80-eadc-4b07-a4e7-bac7fe2f1c70
 -- title:

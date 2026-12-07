@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_81.hex_d8.Thm_ReviewInfoShare_commission_prices
 -- name    : ReviewInfoShare.commission_prices
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:40:31.138874+00:00
 -- url     : https://prove2.me/theorems/81d8eafe-8bc5-4a2b-bb1f-c6ee09e4f503
 -- title:

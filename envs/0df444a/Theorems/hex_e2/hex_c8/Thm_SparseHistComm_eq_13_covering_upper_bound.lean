@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e2.hex_c8.Thm_SparseHistComm_eq_13_covering_upper_bound
 -- name    : SparseHistComm.eq_13_covering_upper_bound
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:41:39.766221+00:00
 -- url     : https://prove2.me/theorems/e2c8f243-b47d-4cc2-b2a7-3889692d181f
 -- title:

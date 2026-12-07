@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7c.hex_34.Thm_DualTwoStageRO_primalValue_eq_dualValue
 -- name    : DualTwoStageRO.primalValue_eq_dualValue
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:51:18.102974+00:00
 -- url     : https://prove2.me/theorems/7c3460e0-c819-4e4d-a731-ed6a86500371
 -- title:

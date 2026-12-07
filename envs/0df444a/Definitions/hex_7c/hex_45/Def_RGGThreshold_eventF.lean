@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7c.hex_45.Def_RGGThreshold_eventF
 -- name    : RGGThreshold_eventF
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:58:58.260208+00:00
 -- url     : https://prove2.me/theorems/7c458585-d279-41c1-8d77-fa3c03c326b4
 -- title:

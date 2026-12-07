@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_00.Thm_GlobalTheory_HwTransfer_defect_eq_zero_iff
 -- name    : GlobalTheory.HwTransfer.defect_eq_zero_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:38:38.461763+00:00
 -- url     : https://prove2.me/theorems/8c004e0a-ee21-561e-8548-b3a8d157230a

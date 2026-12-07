@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_31.hex_ce.Def_ParallelSmallWorlds_SEU_RefEvents
 -- name    : ParallelSmallWorlds_SEU_RefEvents
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:49:58.663855+00:00
 -- url     : https://prove2.me/theorems/31ce8bb5-008e-4904-bdb9-1c2a7f8c46f4
 -- title:

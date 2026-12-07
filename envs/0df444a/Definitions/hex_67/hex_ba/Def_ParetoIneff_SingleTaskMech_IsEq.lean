@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_67.hex_ba.Def_ParetoIneff_SingleTaskMech_IsEq
 -- name    : ParetoIneff_SingleTaskMech_IsEq
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:25:29.76377+00:00
 -- url     : https://prove2.me/theorems/67ba5fb0-f391-4b36-888c-b896691170ac
 -- title:

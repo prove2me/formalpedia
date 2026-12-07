@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c0.hex_c1.Def_VAS5Reach_vasSize
 -- name    : VAS5Reach_vasSize
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T22:26:17.7215+00:00
 -- url     : https://prove2.me/theorems/c0c12916-bb14-49a6-87f9-6b60f5e3b390
 -- title:

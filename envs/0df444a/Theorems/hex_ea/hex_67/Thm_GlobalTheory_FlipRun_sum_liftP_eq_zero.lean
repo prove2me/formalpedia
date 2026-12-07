@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_67.Thm_GlobalTheory_FlipRun_sum_liftP_eq_zero
 -- name    : GlobalTheory.FlipRun.sum_liftP_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:33:02.972623+00:00
 -- url     : https://prove2.me/theorems/ea671c09-4e14-5f3f-b693-b3f3065b6880

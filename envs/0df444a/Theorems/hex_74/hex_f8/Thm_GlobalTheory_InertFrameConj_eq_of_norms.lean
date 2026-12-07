@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_f8.Thm_GlobalTheory_InertFrameConj_eq_of_norms
 -- name    : GlobalTheory.InertFrameConj.eq_of_norms
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:44:57.449615+00:00
 -- url     : https://prove2.me/theorems/74f8248a-a7df-59eb-ba05-7ca1268cdd69

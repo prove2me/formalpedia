@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3d.hex_fa.Def_FourierEntropyApprox_Supplement_cubeSet
 -- name    : FourierEntropyApprox_Supplement_cubeSet
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T10:03:38.481913+00:00
 -- url     : https://prove2.me/theorems/3dfa3050-371c-4254-9306-2c5cc42c735b
 -- title:

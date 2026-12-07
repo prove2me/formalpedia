@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d8.hex_a0.Def_HighVarianceRM_Instance
 -- name    : HighVarianceRM_Instance
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:12:07.070932+00:00
 -- url     : https://prove2.me/theorems/d8a0976b-50b2-4882-97e2-c179cc5871ac
 -- title:

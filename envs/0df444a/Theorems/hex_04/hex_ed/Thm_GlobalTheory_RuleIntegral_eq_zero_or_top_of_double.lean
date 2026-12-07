@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_ed.Thm_GlobalTheory_RuleIntegral_eq_zero_or_top_of_double
 -- name    : GlobalTheory.RuleIntegral.eq_zero_or_top_of_double
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:56:35.891523+00:00
 -- url     : https://prove2.me/theorems/04ed1f7f-6fe8-5176-9358-b0bff40c9885

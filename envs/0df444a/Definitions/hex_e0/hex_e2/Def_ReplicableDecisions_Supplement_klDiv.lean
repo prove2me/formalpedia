@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e0.hex_e2.Def_ReplicableDecisions_Supplement_klDiv
 -- name    : ReplicableDecisions_Supplement_klDiv
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:00:26.118807+00:00
 -- url     : https://prove2.me/theorems/e0e2854a-317a-40ff-8042-5cf59edc84b5
 -- title:

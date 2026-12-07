@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d3.hex_47.Def_PrefixVR_Supplement_run2
 -- name    : PrefixVR_Supplement_run2
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:51:05.280504+00:00
 -- url     : https://prove2.me/theorems/d3471da8-2494-4654-b7c6-8cfcb81d0376
 -- title:

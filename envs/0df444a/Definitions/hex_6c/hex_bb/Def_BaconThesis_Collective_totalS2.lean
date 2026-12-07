@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6c.hex_bb.Def_BaconThesis_Collective_totalS2
 -- name    : BaconThesis_Collective_totalS2
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:13:58.057322+00:00
 -- url     : https://prove2.me/theorems/6cbb58f2-580a-4e19-8159-60e44fdcb794
 -- title:

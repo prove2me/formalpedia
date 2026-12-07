@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2b.hex_bc.Def_AgnGaussTomo_IsWilliamson
 -- name    : AgnGaussTomo_IsWilliamson
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T20:20:28.919445+00:00
 -- url     : https://prove2.me/theorems/2bbcebfe-0d09-4e42-986d-8af5e58a7235
 -- title:

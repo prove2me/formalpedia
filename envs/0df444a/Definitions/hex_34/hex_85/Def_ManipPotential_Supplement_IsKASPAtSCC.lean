@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_34.hex_85.Def_ManipPotential_Supplement_IsKASPAtSCC
 -- name    : ManipPotential_Supplement_IsKASPAtSCC
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:55:28.269558+00:00
 -- url     : https://prove2.me/theorems/3485d881-16ab-499d-b416-815aa930815b
 -- title:

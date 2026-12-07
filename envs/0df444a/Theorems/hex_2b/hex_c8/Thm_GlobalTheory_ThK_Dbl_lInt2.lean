@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_c8.Thm_GlobalTheory_ThK_Dbl_lInt2
 -- name    : GlobalTheory.ThK.Dbl.lInt2
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T18:47:42.787944+00:00
 -- url     : https://prove2.me/theorems/2bc8fd4d-81de-5c01-a91d-b8a43a136030

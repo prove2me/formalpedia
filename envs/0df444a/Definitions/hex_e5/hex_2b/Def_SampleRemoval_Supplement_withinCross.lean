@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e5.hex_2b.Def_SampleRemoval_Supplement_withinCross
 -- name    : SampleRemoval_Supplement_withinCross
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T02:13:13.903558+00:00
 -- url     : https://prove2.me/theorems/e52b84f9-24f2-42e6-8349-d0e27ee1c150
 -- title:

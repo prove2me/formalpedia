@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_68.hex_07.Def_SecondBestBT_gridGFT
 -- name    : SecondBestBT_gridGFT
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:42:47.296702+00:00
 -- url     : https://prove2.me/theorems/6807f178-bdb9-4982-87e6-5b41f365784b
 -- title:

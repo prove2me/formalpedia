@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fe.hex_73.Def_LocalDOvS_SUS_SUSState
 -- name    : LocalDOvS_SUS_SUSState
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:24:08.044102+00:00
 -- url     : https://prove2.me/theorems/fe7307af-a820-4c83-a90f-818d9302aab7
 -- title:

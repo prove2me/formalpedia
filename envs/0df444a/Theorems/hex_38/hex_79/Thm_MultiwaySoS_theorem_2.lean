@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_38.hex_79.Thm_MultiwaySoS_theorem_2
 -- name    : MultiwaySoS.theorem_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:20:01.615278+00:00
 -- url     : https://prove2.me/theorems/3879a064-bfad-4359-92b5-63a67c3fad1e
 -- title:

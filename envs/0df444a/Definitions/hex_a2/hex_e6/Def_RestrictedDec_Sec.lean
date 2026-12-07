@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a2.hex_e6.Def_RestrictedDec_Sec
 -- name    : RestrictedDec_Sec
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:54:43.782195+00:00
 -- url     : https://prove2.me/theorems/a2e6f76c-0b44-4227-8bfb-2ff8ccc63d1e
 -- title:

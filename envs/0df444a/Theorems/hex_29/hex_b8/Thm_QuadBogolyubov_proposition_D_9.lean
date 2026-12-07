@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_29.hex_b8.Thm_QuadBogolyubov_proposition_D_9
 -- name    : QuadBogolyubov.proposition_D_9
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:10:02.621605+00:00
 -- url     : https://prove2.me/theorems/29b89a7e-2aa2-4c18-9245-4450356c44af
 -- title:

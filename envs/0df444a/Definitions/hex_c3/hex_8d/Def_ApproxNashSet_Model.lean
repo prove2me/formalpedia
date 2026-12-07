@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c3.hex_8d.Def_ApproxNashSet_Model
 -- name    : ApproxNashSet_Model
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:17:05.496951+00:00
 -- url     : https://prove2.me/theorems/c38d965e-8e80-4a84-b23f-5b1bbe669387
 -- title:

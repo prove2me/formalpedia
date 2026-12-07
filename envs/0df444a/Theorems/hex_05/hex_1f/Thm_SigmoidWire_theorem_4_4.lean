@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_05.hex_1f.Thm_SigmoidWire_theorem_4_4
 -- name    : SigmoidWire.theorem_4_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:07:36.496049+00:00
 -- url     : https://prove2.me/theorems/051f4cff-009c-4a29-bd3e-f35bd4c0b0cf
 -- title:

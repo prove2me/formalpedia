@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_2e.Thm_GlobalTheory_LogPair_cstOn_comp_spMap_const
 -- name    : GlobalTheory.LogPair.cstOn_comp_spMap_const
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:42:50.058947+00:00
 -- url     : https://prove2.me/theorems/132e88b0-c4c9-5cc1-927f-0fc0df115109

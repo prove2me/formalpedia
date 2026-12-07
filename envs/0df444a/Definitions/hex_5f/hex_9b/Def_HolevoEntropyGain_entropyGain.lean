@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5f.hex_9b.Def_HolevoEntropyGain_entropyGain
 -- name    : HolevoEntropyGain_entropyGain
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:17:01.621634+00:00
 -- url     : https://prove2.me/theorems/5f9bf865-6497-4a3e-81f7-ff5e42018c34
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c0.hex_3c.Def_SampleRemoval_ind
 -- name    : SampleRemoval_ind
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T05:05:46.953659+00:00
 -- url     : https://prove2.me/theorems/c03cbb22-6544-4e2d-a708-2ffa900575b7
 -- title:

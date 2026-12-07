@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_34.Thm_GlobalTheory_LeviTorusExists_sesq_torusMat
 -- name    : GlobalTheory.LeviTorusExists.sesq_torusMat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:46:07.306733+00:00
 -- url     : https://prove2.me/theorems/6c344b12-cb7c-5be3-8c27-174aecedaa24

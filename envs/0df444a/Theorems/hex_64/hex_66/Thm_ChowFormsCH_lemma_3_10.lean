@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_64.hex_66.Thm_ChowFormsCH_lemma_3_10
 -- name    : ChowFormsCH.lemma_3_10
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T22:02:40.277196+00:00
 -- url     : https://prove2.me/theorems/646644fe-6f39-4eed-9880-454927a8c83e
 -- title:

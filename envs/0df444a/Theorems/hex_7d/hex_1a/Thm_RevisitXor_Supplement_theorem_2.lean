@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7d.hex_1a.Thm_RevisitXor_Supplement_theorem_2
 -- name    : RevisitXor.Supplement.theorem_2
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-17T00:53:36.416847+00:00
 -- url     : https://prove2.me/theorems/7d1a08e4-6072-4e65-96f9-5b28807b6dd1
 -- title:

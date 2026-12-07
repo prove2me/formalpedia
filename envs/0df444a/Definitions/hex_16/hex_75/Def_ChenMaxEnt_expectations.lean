@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_16.hex_75.Def_ChenMaxEnt_expectations
 -- name    : ChenMaxEnt_expectations
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:20:31.538186+00:00
 -- url     : https://prove2.me/theorems/167580d6-2ac2-40e8-b492-31247933fa59
 -- title:

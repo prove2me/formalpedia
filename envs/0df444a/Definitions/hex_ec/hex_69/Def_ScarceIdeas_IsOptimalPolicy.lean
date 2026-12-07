@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ec.hex_69.Def_ScarceIdeas_IsOptimalPolicy
 -- name    : ScarceIdeas_IsOptimalPolicy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:17:59.231175+00:00
 -- url     : https://prove2.me/theorems/ec6921aa-bac0-447f-b3c4-7b13a38485b1
 -- title:

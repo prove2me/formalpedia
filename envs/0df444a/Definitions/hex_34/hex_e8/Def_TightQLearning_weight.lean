@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_34.hex_e8.Def_TightQLearning_weight
 -- name    : TightQLearning_weight
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:30:26.591222+00:00
 -- url     : https://prove2.me/theorems/34e8e2b3-ebe6-4e24-b93f-498e6738a154
 -- title:

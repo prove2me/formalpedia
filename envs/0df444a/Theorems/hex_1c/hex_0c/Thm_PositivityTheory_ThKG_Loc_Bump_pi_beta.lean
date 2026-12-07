@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_0c.Thm_PositivityTheory_ThKG_Loc_Bump_pi_beta
 -- name    : PositivityTheory.ThKG.Loc.Bump.pi_beta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:33:11.568392+00:00
 -- url     : https://prove2.me/theorems/1c0cbd04-d115-5f89-b3e4-920f97b5e805

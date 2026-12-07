@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_68.hex_18.Def_MantriCVQ_C1
 -- name    : MantriCVQ_C1
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:08:08.24888+00:00
 -- url     : https://prove2.me/theorems/68186b41-e485-476e-af46-46f66b132174
 -- title:

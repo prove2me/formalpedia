@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_39.hex_60.Thm_TIESched_lemma_5_12
 -- name    : TIESched.lemma_5_12
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:47:40.09259+00:00
 -- url     : https://prove2.me/theorems/3960de0e-6ba3-4ae1-91a4-6d6e58badb9a
 -- title:

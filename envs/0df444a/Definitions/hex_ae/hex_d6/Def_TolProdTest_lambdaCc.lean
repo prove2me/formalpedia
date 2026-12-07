@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ae.hex_d6.Def_TolProdTest_lambdaCc
 -- name    : TolProdTest_lambdaCc
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T03:26:14.578711+00:00
 -- url     : https://prove2.me/theorems/aed6e9c9-c14e-4b13-a39e-c126341a5672
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_13.hex_cd.Def_DecrNbhdCover_Supplement_TreeCover
 -- name    : DecrNbhdCover_Supplement_TreeCover
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-22T04:31:12.111292+00:00
 -- url     : https://prove2.me/theorems/13cd27ab-1aee-4694-b876-057c18617bf1
 -- title:

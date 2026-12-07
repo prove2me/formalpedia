@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ba.hex_b3.Thm_QuantumKtSoI_Supplement_theorem_7_10
 -- name    : QuantumKtSoI.Supplement.theorem_7_10
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-22T04:46:29.114879+00:00
 -- url     : https://prove2.me/theorems/bab3e455-8f6d-4db3-af30-3da86f015e27
 -- title:

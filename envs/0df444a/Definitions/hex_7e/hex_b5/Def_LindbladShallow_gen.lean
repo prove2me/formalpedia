@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7e.hex_b5.Def_LindbladShallow_gen
 -- name    : LindbladShallow_gen
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T04:18:43.639736+00:00
 -- url     : https://prove2.me/theorems/7eb59b09-c66a-47ed-9f0a-23dbd41e8718
 -- title:

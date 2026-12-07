@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5e.hex_49.Def_PrivLittlestone_IsWitnessAssignment
 -- name    : PrivLittlestone_IsWitnessAssignment
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:38:16.717274+00:00
 -- url     : https://prove2.me/theorems/5e49511d-2c24-41ac-968b-bcd9405474d3
 -- title:

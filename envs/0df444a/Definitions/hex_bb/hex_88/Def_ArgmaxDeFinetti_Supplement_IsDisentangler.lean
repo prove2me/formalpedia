@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bb.hex_88.Def_ArgmaxDeFinetti_Supplement_IsDisentangler
 -- name    : ArgmaxDeFinetti_Supplement_IsDisentangler
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:41:33.546045+00:00
 -- url     : https://prove2.me/theorems/bb884fee-b6ee-4c67-9b5b-3a1ebbb9e94f
 -- title:

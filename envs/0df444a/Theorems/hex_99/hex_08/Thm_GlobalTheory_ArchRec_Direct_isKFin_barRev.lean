@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_08.Thm_GlobalTheory_ArchRec_Direct_isKFin_barRev
 -- name    : GlobalTheory.ArchRec.Direct.isKFin_barRev
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T21:18:35.190721+00:00
 -- url     : https://prove2.me/theorems/99084a25-52fe-59f4-b9e7-4ef7ea6874a6

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_98.hex_45.Thm_PCNonBool_observation_5_15
 -- name    : PCNonBool.observation_5_15
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:30:56.589982+00:00
 -- url     : https://prove2.me/theorems/9845d2e7-02e6-4ab8-adfb-b89282a88926
 -- title:

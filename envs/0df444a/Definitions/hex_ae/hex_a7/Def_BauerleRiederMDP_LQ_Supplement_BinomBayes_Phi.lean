@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ae.hex_a7.Def_BauerleRiederMDP_LQ_Supplement_BinomBayes_Phi
 -- name    : BauerleRiederMDP_LQ_Supplement_BinomBayes_Phi
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-26T23:02:05.298199+00:00
 -- url     : https://prove2.me/theorems/aea77603-226f-4e54-8e2e-7d434d27e7ef
 -- title:

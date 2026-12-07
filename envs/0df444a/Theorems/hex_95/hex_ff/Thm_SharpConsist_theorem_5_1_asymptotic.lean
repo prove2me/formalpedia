@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_95.hex_ff.Thm_SharpConsist_theorem_5_1_asymptotic
 -- name    : SharpConsist.theorem_5_1_asymptotic
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:14:40.980719+00:00
 -- url     : https://prove2.me/theorems/95ffee37-79c3-450e-b718-55fa950ed489
 -- title:

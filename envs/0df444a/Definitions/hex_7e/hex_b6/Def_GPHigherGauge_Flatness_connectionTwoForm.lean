@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7e.hex_b6.Def_GPHigherGauge_Flatness_connectionTwoForm
 -- name    : GPHigherGauge_Flatness_connectionTwoForm
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:55:40.945181+00:00
 -- url     : https://prove2.me/theorems/7eb695f5-9c91-40e9-ae94-949bb12fe53b
 -- title:

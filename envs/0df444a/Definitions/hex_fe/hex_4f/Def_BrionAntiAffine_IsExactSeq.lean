@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fe.hex_4f.Def_BrionAntiAffine_IsExactSeq
 -- name    : BrionAntiAffine_IsExactSeq
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:32:40.121566+00:00
 -- url     : https://prove2.me/theorems/fe4f28b0-4112-488c-9a25-45c17573c37c
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_2f.Thm_GlobalTheory_T_adapted_plane_skew_ideal_coprime_lt
 -- name    : GlobalTheory.T.adapted_plane_skew_ideal_coprime_lt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T19:58:39.514652+00:00
 -- url     : https://prove2.me/theorems/dd2f65fb-cd64-5586-8909-b0b0f0b907e9

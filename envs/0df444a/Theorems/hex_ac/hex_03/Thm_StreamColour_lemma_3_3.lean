@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ac.hex_03.Thm_StreamColour_lemma_3_3
 -- name    : StreamColour.lemma_3_3
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:52:45.148776+00:00
 -- url     : https://prove2.me/theorems/ac032b8b-03ce-4bfa-a9c2-010404735ead
 -- title:

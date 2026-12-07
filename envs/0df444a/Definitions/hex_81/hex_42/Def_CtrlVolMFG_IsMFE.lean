@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_81.hex_42.Def_CtrlVolMFG_IsMFE
 -- name    : CtrlVolMFG_IsMFE
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:21:36.36098+00:00
 -- url     : https://prove2.me/theorems/8142f927-dd62-4de6-b8dc-f381abb7dbbf
 -- title:

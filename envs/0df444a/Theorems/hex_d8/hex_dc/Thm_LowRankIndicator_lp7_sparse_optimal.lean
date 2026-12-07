@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d8.hex_dc.Thm_LowRankIndicator_lp7_sparse_optimal
 -- name    : LowRankIndicator.lp7_sparse_optimal
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:18:49.325994+00:00
 -- url     : https://prove2.me/theorems/d8dc1163-e5ef-4c57-91dd-1b9f6771542e
 -- title:

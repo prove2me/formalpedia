@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1b.hex_fa.Thm_FixpReciprocal_SLReduces_trans
 -- name    : FixpReciprocal.SLReduces_trans
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:49:12.162473+00:00
 -- url     : https://prove2.me/theorems/1bfa6344-cee3-4184-8fc3-b55cad31419c
 -- title:

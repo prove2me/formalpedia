@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_66.hex_68.Def_PPSLattice_circDepth
 -- name    : PPSLattice_circDepth
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T22:32:49.942964+00:00
 -- url     : https://prove2.me/theorems/66682d08-aa27-44f5-9d79-aa5ad639b7bf
 -- title:

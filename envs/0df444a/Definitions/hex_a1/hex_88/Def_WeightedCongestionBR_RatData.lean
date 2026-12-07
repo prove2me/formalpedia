@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a1.hex_88.Def_WeightedCongestionBR_RatData
 -- name    : WeightedCongestionBR_RatData
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:16:07.385916+00:00
 -- url     : https://prove2.me/theorems/a188347c-29ed-434b-bc95-55596c98987c
 -- title:

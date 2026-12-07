@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_12.hex_92.Def_MatroidSensOracle_AlgRAM
 -- name    : MatroidSensOracle_AlgRAM
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:47:59.412217+00:00
 -- url     : https://prove2.me/theorems/12928831-82e7-449c-a99f-a8d0e6b853d3
 -- title:

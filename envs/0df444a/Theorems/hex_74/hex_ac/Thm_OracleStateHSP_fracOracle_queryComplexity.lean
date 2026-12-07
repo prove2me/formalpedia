@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_74.hex_ac.Thm_OracleStateHSP_fracOracle_queryComplexity
 -- name    : OracleStateHSP.fracOracle_queryComplexity
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T11:35:11.75584+00:00
 -- url     : https://prove2.me/theorems/74ac4072-de9f-460a-b8f9-292da8dbdc6b
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ba.hex_f1.Def_HypRecov_Safe
 -- name    : HypRecov_Safe
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T16:36:33.059203+00:00
 -- url     : https://prove2.me/theorems/baf1f456-c7fc-42b1-ae38-5a7bfd775882
 -- title:

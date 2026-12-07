@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cd.hex_61.Def_KramerSaglam_Model
 -- name    : KramerSaglam_Model
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:03:30.937652+00:00
 -- url     : https://prove2.me/theorems/cd611cf7-8f4b-466d-9216-f202ef5f8826
 -- title:

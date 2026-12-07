@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b1.hex_b2.Thm_EulerSparsify_lemma_5_8
 -- name    : EulerSparsify.lemma_5_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:38:36.572561+00:00
 -- url     : https://prove2.me/theorems/b1b2f10d-fb37-4d43-813d-bd86d135dce0
 -- title:

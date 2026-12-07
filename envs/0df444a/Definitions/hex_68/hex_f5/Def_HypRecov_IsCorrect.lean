@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_68.hex_f5.Def_HypRecov_IsCorrect
 -- name    : HypRecov_IsCorrect
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T16:38:57.608349+00:00
 -- url     : https://prove2.me/theorems/68f51649-1802-4707-af53-090c91073f0c
 -- title:

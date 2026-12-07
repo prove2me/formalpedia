@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fb.hex_ae.Thm_LowErrExt_corollary_3_16
 -- name    : LowErrExt.corollary_3_16
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:54:43.241007+00:00
 -- url     : https://prove2.me/theorems/fbae9f46-83c3-41fd-883a-6594d2c4ed18
 -- title:

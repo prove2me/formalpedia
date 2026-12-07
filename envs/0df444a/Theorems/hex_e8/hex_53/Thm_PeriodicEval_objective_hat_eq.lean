@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e8.hex_53.Thm_PeriodicEval_objective_hat_eq
 -- name    : PeriodicEval.objective_hat_eq
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:09:08.569004+00:00
 -- url     : https://prove2.me/theorems/e8533828-01fc-44ad-8d11-15f8c4a88622
 -- title:

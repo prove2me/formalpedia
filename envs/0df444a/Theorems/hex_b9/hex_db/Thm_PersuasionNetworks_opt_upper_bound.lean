@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b9.hex_db.Thm_PersuasionNetworks_opt_upper_bound
 -- name    : PersuasionNetworks.opt_upper_bound
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:29:53.961252+00:00
 -- url     : https://prove2.me/theorems/b9dbc6cb-e41a-4e49-9ec4-af1fe3fdb801
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c4.hex_81.Def_ErasureQTanner_HX
 -- name    : ErasureQTanner_HX
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:08:17.309057+00:00
 -- url     : https://prove2.me/theorems/c481bcdf-4850-442f-8eda-70adbde2da7c
 -- title:

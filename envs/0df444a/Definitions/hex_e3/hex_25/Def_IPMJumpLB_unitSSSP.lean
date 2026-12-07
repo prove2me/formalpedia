@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e3.hex_25.Def_IPMJumpLB_unitSSSP
 -- name    : IPMJumpLB_unitSSSP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:29:17.505206+00:00
 -- url     : https://prove2.me/theorems/e325dcea-6e64-4456-80e1-37f27e1f394e
 -- title:

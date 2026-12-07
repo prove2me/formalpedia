@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e4.hex_aa.Thm_EffRobustLearn_lemma_C_5
 -- name    : EffRobustLearn.lemma_C_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:34:59.49619+00:00
 -- url     : https://prove2.me/theorems/e4aa8f50-db7f-4b74-9cbc-73954eb52862
 -- title:

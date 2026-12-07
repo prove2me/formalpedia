@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_57.hex_4d.Def_QKPSDP_QG
 -- name    : QKPSDP_QG
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:47:49.426804+00:00
 -- url     : https://prove2.me/theorems/574d3cd6-75b1-446e-b3d0-97c84b06c6a1
 -- title:

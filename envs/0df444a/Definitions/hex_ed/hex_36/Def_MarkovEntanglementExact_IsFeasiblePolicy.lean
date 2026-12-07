@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ed.hex_36.Def_MarkovEntanglementExact_IsFeasiblePolicy
 -- name    : MarkovEntanglementExact_IsFeasiblePolicy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T20:20:09.546461+00:00
 -- url     : https://prove2.me/theorems/ed36bd9f-2cec-446b-9331-7e896283a7b3
 -- title:

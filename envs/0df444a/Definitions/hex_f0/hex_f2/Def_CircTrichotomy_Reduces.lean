@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f0.hex_f2.Def_CircTrichotomy_Reduces
 -- name    : CircTrichotomy_Reduces
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:59:04.10223+00:00
 -- url     : https://prove2.me/theorems/f0f20cfc-074e-4930-a988-cf8dba8eddc0
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c3.hex_0b.Thm_LinfContractionFP_eq_16
 -- name    : LinfContractionFP.eq_16
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:14:18.956852+00:00
 -- url     : https://prove2.me/theorems/c30b8c48-57f2-4624-bea2-146ad982734b
 -- title:

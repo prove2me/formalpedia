@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_42.hex_ba.Def_F3SubsetSum_QutritCircuit
 -- name    : F3SubsetSum_QutritCircuit
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:28:38.593193+00:00
 -- url     : https://prove2.me/theorems/42ba174d-6409-43b7-b183-9d48ecff03a4
 -- title:

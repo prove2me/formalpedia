@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9e.hex_52.Def_SelfGuidedALP_ELPFeasible
 -- name    : SelfGuidedALP_ELPFeasible
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:23:24.84038+00:00
 -- url     : https://prove2.me/theorems/9e52e045-4c0c-4ce8-9b27-c2c22b5165ec
 -- title:

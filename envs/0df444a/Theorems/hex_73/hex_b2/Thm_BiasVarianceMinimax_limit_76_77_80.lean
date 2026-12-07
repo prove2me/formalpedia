@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_73.hex_b2.Thm_BiasVarianceMinimax_limit_76_77_80
 -- name    : BiasVarianceMinimax.limit_76_77_80
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:34:12.454661+00:00
 -- url     : https://prove2.me/theorems/73b2a354-bf88-4911-b0a8-fb75dcc1a102
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_68.hex_9c.Thm_WindowedMatching_dual_feasible
 -- name    : WindowedMatching.dual_feasible
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:27:41.037164+00:00
 -- url     : https://prove2.me/theorems/689c223c-51d0-4981-804e-08b742f86135
 -- title:

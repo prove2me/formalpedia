@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7b.hex_1c.Thm_AgnHalfMem_claim_B_16
 -- name    : AgnHalfMem.claim_B_16
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:14:53.644443+00:00
 -- url     : https://prove2.me/theorems/7b1c5ea4-c1a7-476b-a17d-3e1527e8576d
 -- title:

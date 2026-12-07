@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cf.hex_42.Def_RainsSep_Distill_depolarizing
 -- name    : RainsSep_Distill_depolarizing
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T15:56:14.046537+00:00
 -- url     : https://prove2.me/theorems/cf429d24-b342-4b02-aa51-23ec5d781e0c
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f9.hex_a7.Def_NoisyOWMPC_symEnc
 -- name    : NoisyOWMPC_symEnc
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:40:04.872257+00:00
 -- url     : https://prove2.me/theorems/f9a7c062-be30-4d85-9a1d-94ccd9574c95
 -- title:

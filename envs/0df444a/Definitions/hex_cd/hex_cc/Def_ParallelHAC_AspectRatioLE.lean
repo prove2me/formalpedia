@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cd.hex_cc.Def_ParallelHAC_AspectRatioLE
 -- name    : ParallelHAC_AspectRatioLE
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:26:34.21593+00:00
 -- url     : https://prove2.me/theorems/cdcc761a-dcb8-418c-a879-abb9afc66d55
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2b.hex_41.Def_RobustFcstAgg_InfoStruct_varY
 -- name    : RobustFcstAgg_InfoStruct_varY
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:45:56.063211+00:00
 -- url     : https://prove2.me/theorems/2b41a598-6237-483d-9572-8cd0b741b10d
 -- title:

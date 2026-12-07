@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e2.hex_df.Def_NSWBetter_nsw
 -- name    : NSWBetter_nsw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:52:09.0513+00:00
 -- url     : https://prove2.me/theorems/e2dfed30-b4ea-471c-a818-0653c3b7a856
 -- title:

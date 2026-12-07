@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_0b.Thm_GlobalTheory_KInfVac_gaussD_of_kInf
 -- name    : GlobalTheory.KInfVac.gaussD_of_kInf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T06:27:01.953417+00:00
 -- url     : https://prove2.me/theorems/080bf02d-92ff-5b75-85c4-5b4c11c3ee5e

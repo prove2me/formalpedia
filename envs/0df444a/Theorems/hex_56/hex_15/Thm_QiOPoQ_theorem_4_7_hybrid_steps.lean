@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_56.hex_15.Thm_QiOPoQ_theorem_4_7_hybrid_steps
 -- name    : QiOPoQ.theorem_4_7_hybrid_steps
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:08:22.087167+00:00
 -- url     : https://prove2.me/theorems/5615b565-f279-437e-b8f6-85e3492b38cd
 -- title:

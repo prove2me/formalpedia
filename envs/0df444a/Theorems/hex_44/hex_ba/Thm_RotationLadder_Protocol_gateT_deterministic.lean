@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_44.hex_ba.Thm_RotationLadder_Protocol_gateT_deterministic
 -- name    : RotationLadder.Protocol.gateT_deterministic
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:34:46.728081+00:00
 -- url     : https://prove2.me/theorems/44bae49d-0c8f-4271-b7c0-c64dccd220bd
 -- title:

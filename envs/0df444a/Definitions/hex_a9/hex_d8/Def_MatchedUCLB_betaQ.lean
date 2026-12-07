@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a9.hex_d8.Def_MatchedUCLB_betaQ
 -- name    : MatchedUCLB_betaQ
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:30:35.344115+00:00
 -- url     : https://prove2.me/theorems/a9d8f250-45b5-4904-b177-7b4cf3d6aa27
 -- title:

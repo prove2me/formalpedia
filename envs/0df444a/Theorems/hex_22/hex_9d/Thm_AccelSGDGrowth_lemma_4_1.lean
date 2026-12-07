@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_22.hex_9d.Thm_AccelSGDGrowth_lemma_4_1
 -- name    : AccelSGDGrowth.lemma_4_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:32:59.729675+00:00
 -- url     : https://prove2.me/theorems/229df367-fd5e-41ce-9bd0-e8ebad192b7d
 -- title:

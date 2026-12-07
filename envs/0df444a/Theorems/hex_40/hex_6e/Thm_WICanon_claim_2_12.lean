@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_40.hex_6e.Thm_WICanon_claim_2_12
 -- name    : WICanon.claim_2_12
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:06:33.995988+00:00
 -- url     : https://prove2.me/theorems/406e27ef-2c89-4a47-8041-e4dd014584cb
 -- title:

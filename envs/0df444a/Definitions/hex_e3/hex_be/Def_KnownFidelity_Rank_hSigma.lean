@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e3.hex_be.Def_KnownFidelity_Rank_hSigma
 -- name    : KnownFidelity_Rank_hSigma
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T21:45:25.574338+00:00
 -- url     : https://prove2.me/theorems/e3be5185-2e41-48fa-8e77-847dcc0e1679
 -- title:

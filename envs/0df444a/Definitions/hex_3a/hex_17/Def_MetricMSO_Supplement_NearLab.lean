@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3a.hex_17.Def_MetricMSO_Supplement_NearLab
 -- name    : MetricMSO_Supplement_NearLab
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:55:57.378886+00:00
 -- url     : https://prove2.me/theorems/3a1704a6-4eef-42d8-b947-65b274ceb650
 -- title:

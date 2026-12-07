@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e4.hex_34.Def_FoundationsRL_DECExamples_HasCoveringGrowth
 -- name    : FoundationsRL_DECExamples_HasCoveringGrowth
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:19:44.640991+00:00
 -- url     : https://prove2.me/theorems/e434bc03-b7ad-4064-a002-b586c7078afc
 -- title:

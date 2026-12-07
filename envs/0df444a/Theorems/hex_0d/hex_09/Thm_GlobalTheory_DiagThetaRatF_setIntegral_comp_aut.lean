@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_09.Thm_GlobalTheory_DiagThetaRatF_setIntegral_comp_aut
 -- name    : GlobalTheory.DiagThetaRatF.setIntegral_comp_aut
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:06:09.310473+00:00
 -- url     : https://prove2.me/theorems/0d092181-6087-56c1-80a0-6f8c4d640704

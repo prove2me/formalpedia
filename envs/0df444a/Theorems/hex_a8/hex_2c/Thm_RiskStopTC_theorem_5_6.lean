@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a8.hex_2c.Thm_RiskStopTC_theorem_5_6
 -- name    : RiskStopTC.theorem_5_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:37:19.466791+00:00
 -- url     : https://prove2.me/theorems/a82c8a21-c31c-410f-a8ed-e48c51949fc2
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7a.hex_84.Def_KAQROM_Supplement_CStage
 -- name    : KAQROM_Supplement_CStage
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:47:07.749177+00:00
 -- url     : https://prove2.me/theorems/7a84e6a4-d086-43dd-84f8-ba80acf7fa53
 -- title:

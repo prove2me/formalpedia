@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c4.hex_de.Def_MonoTestDAG_Supplement_explicitPMRSGraph
 -- name    : MonoTestDAG_Supplement_explicitPMRSGraph
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T02:47:47.181832+00:00
 -- url     : https://prove2.me/theorems/c4dec458-3e91-459e-8091-050a02d92921
 -- title:

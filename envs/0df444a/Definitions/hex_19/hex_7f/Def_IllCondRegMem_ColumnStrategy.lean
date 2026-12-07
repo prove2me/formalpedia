@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_19.hex_7f.Def_IllCondRegMem_ColumnStrategy
 -- name    : IllCondRegMem_ColumnStrategy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:55:33.784123+00:00
 -- url     : https://prove2.me/theorems/197f1a13-671f-4ce2-9304-0e3879a89501
 -- title:

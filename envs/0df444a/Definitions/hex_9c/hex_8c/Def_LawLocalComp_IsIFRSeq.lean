@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9c.hex_8c.Def_LawLocalComp_IsIFRSeq
 -- name    : LawLocalComp_IsIFRSeq
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:09:58.75947+00:00
 -- url     : https://prove2.me/theorems/9c8cc19a-b52f-465d-984e-ed37aa435976
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_12.Thm_GlobalTheory_InertiaFixedSH_vs_inv_mem_of_not_mem_nonunits
 -- name    : GlobalTheory.InertiaFixedSH.vs_inv_mem_of_not_mem_nonunits
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:41:19.987922+00:00
 -- url     : https://prove2.me/theorems/6612d643-04ce-5eae-b49b-960078d85d3e

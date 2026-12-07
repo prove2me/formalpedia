@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_14.hex_f7.Def_HybridXorLift_likelihood
 -- name    : HybridXorLift_likelihood
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:17:38.423785+00:00
 -- url     : https://prove2.me/theorems/14f71457-66bf-48c5-95aa-21dfc2a65b43
 -- title:

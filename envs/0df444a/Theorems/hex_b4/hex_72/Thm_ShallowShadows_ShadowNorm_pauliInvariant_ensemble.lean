@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b4.hex_72.Thm_ShallowShadows_ShadowNorm_pauliInvariant_ensemble
 -- name    : ShallowShadows.ShadowNorm.pauliInvariant_ensemble
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:35:32.902485+00:00
 -- url     : https://prove2.me/theorems/b47203f7-2144-4a58-ae5c-20f6d2f1bfa9
 -- title:

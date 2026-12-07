@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_83.Thm_GlobalTheory_BigDat_boxGraph_graph_heis
 -- name    : GlobalTheory.BigDat.boxGraph_graph_heis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T19:55:17.93253+00:00
 -- url     : https://prove2.me/theorems/2a83a8e0-cd34-5ae2-89f9-dc5d30d3b1ed

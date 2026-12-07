@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b6.hex_bf.Thm_ComplementarySourcing_Supplement_theorem_4
 -- name    : ComplementarySourcing.Supplement.theorem_4
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-27T03:49:00.371224+00:00
 -- url     : https://prove2.me/theorems/b6bf8c58-1e78-4965-a3d8-7aa015c7bccb
 -- title:

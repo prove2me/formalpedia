@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_cc.Thm_GlobalTheory_LieInt_colDer_neg
 -- name    : GlobalTheory.LieInt.colDer_neg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:47:04.543587+00:00
 -- url     : https://prove2.me/theorems/74ccd694-3947-58ec-ac84-952aa0011f6e

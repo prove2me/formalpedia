@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_fc.Thm_GlobalTheory_T_exists_integral_element_char_poly_nonsplit
 -- name    : GlobalTheory.T.exists_integral_element_char_poly_nonsplit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T07:17:44.889478+00:00
 -- url     : https://prove2.me/theorems/ccfc7976-dc8c-5f09-ab1c-f1ccab69ceb5

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_11.hex_81.Thm_RISRO_display_60_block_identity
 -- name    : RISRO.display_60_block_identity
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T10:31:46.609598+00:00
 -- url     : https://prove2.me/theorems/1181b8ef-6d8c-4d04-821e-ed23ef8caa20
 -- title:

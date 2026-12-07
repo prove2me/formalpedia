@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6c.hex_e0.Def_SpencerEight_CodingAmplitude
 -- name    : SpencerEight_CodingAmplitude
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:11:39.838573+00:00
 -- url     : https://prove2.me/theorems/6ce0f9a4-0661-4c61-92de-09e0358fc4fb
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ad.hex_fc.Def_EntangledPIR_CopyB
 -- name    : EntangledPIR_CopyB
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:08:45.94643+00:00
 -- url     : https://prove2.me/theorems/adfc319b-8945-484e-939f-92ed576419bf
 -- title:

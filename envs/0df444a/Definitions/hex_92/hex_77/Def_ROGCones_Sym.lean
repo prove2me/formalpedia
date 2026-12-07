@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_92.hex_77.Def_ROGCones_Sym
 -- name    : ROGCones_Sym
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T20:20:05.041793+00:00
 -- url     : https://prove2.me/theorems/9277fb7f-6490-4e9f-ad39-228b2836bcba
 -- title:

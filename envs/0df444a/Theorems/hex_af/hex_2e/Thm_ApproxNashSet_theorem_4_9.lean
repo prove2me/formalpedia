@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_af.hex_2e.Thm_ApproxNashSet_theorem_4_9
 -- name    : ApproxNashSet.theorem_4_9
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:19:11.034203+00:00
 -- url     : https://prove2.me/theorems/af2edc24-9cfa-49a3-acc4-7d68f1ad78ea
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e8.hex_de.Def_DRSub4633_field
 -- name    : DRSub4633_field
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:09:35.921121+00:00
 -- url     : https://prove2.me/theorems/e8de0ccd-6e6b-4925-a236-9b82d1238e60
 -- title:

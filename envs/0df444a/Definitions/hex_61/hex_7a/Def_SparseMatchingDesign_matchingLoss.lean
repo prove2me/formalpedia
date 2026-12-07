@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_61.hex_7a.Def_SparseMatchingDesign_matchingLoss
 -- name    : SparseMatchingDesign_matchingLoss
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:17:38.991321+00:00
 -- url     : https://prove2.me/theorems/617acb28-3a1e-4f8b-a313-9306ce682bff
 -- title:

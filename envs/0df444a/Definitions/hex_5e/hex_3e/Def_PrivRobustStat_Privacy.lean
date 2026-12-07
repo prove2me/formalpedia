@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5e.hex_3e.Def_PrivRobustStat_Privacy
 -- name    : PrivRobustStat_Privacy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:48:27.240399+00:00
 -- url     : https://prove2.me/theorems/5e3e3515-9836-46f8-a8d3-67adabf8fa63
 -- title:

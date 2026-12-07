@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ee.hex_da.Def_HOTrap_Unreachable
 -- name    : HOTrap_Unreachable
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:46:55.7642+00:00
 -- url     : https://prove2.me/theorems/eeda1244-6624-4842-acef-7c8fa0ff52ba
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_68.hex_35.Def_MultiphaseDisj_Params
 -- name    : MultiphaseDisj_Params
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:27:41.935195+00:00
 -- url     : https://prove2.me/theorems/68357847-cfbd-4728-91c0-d914a50f172a
 -- title:

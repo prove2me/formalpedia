@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8a.hex_fb.Def_DiffCtrlRobust_relaxed
 -- name    : DiffCtrlRobust_relaxed
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:46:14.191993+00:00
 -- url     : https://prove2.me/theorems/8afbf7ec-0e2b-4c4e-b23a-eddbe4cbdb10
 -- title:

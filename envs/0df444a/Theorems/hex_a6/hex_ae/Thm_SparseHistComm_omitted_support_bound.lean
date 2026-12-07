@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a6.hex_ae.Thm_SparseHistComm_omitted_support_bound
 -- name    : SparseHistComm.omitted_support_bound
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:38:26.577303+00:00
 -- url     : https://prove2.me/theorems/a6aea55c-bb79-4366-bfdd-94409218a927
 -- title:

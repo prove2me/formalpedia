@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d2.hex_d7.Thm_HypClass1_Supplement_theorem_C_5
 -- name    : HypClass1.Supplement.theorem_C_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:02:23.450019+00:00
 -- url     : https://prove2.me/theorems/d2d754e7-4b51-474c-be61-2dda23227d23
 -- title:

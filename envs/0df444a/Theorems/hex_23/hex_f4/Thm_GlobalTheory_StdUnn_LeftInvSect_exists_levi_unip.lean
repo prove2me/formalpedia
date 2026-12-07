@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_f4.Thm_GlobalTheory_StdUnn_LeftInvSect_exists_levi_unip
 -- name    : GlobalTheory.StdUnn.LeftInvSect.exists_levi_unip
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:46:16.387966+00:00
 -- url     : https://prove2.me/theorems/23f4a635-4e98-59c3-a7c4-5df0afab940b

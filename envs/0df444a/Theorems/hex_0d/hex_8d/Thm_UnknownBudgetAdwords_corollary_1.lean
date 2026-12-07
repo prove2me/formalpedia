@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_0d.hex_8d.Thm_UnknownBudgetAdwords_corollary_1
 -- name    : UnknownBudgetAdwords.corollary_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:20:47.974902+00:00
 -- url     : https://prove2.me/theorems/0d8d7775-765f-42f3-b1d6-fa6e7b5adbeb
 -- title:

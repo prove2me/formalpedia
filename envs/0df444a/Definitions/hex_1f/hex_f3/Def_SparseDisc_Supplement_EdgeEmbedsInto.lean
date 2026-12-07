@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1f.hex_f3.Def_SparseDisc_Supplement_EdgeEmbedsInto
 -- name    : SparseDisc_Supplement_EdgeEmbedsInto
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T03:06:04.168514+00:00
 -- url     : https://prove2.me/theorems/1ff376c9-0313-4fea-878c-7ef81c162e37
 -- title:

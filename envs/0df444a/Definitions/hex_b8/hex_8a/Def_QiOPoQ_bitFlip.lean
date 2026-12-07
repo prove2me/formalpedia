@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b8.hex_8a.Def_QiOPoQ_bitFlip
 -- name    : QiOPoQ_bitFlip
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:00:11.470322+00:00
 -- url     : https://prove2.me/theorems/b88a8e1d-a390-4cf8-9917-bf30f316d5e7
 -- title:

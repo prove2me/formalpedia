@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_82.hex_54.Def_FTPLLinBandit_fisherScalar
 -- name    : FTPLLinBandit_fisherScalar
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:00:58.698205+00:00
 -- url     : https://prove2.me/theorems/8254773e-3a4a-4e42-9806-e02608495bb3
 -- title:

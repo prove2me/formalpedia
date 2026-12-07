@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d6.hex_f4.Def_BoundEntGauss_sigmaTilde
 -- name    : BoundEntGauss_sigmaTilde
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:48:12.206939+00:00
 -- url     : https://prove2.me/theorems/d6f45363-f744-4e29-94e8-c07e462666bb
 -- title:

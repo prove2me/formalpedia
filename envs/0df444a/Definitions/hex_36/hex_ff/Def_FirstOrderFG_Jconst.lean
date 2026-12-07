@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_36.hex_ff.Def_FirstOrderFG_Jconst
 -- name    : FirstOrderFG_Jconst
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:47:31.004571+00:00
 -- url     : https://prove2.me/theorems/36ff1904-61a0-45a2-8ed7-16ecf5676e29
 -- title:

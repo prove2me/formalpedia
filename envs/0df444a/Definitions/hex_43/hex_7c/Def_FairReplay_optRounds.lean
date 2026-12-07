@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_43.hex_7c.Def_FairReplay_optRounds
 -- name    : FairReplay_optRounds
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-12T06:49:30.655008+00:00
 -- url     : https://prove2.me/theorems/437c2c63-b4ff-45d8-b88e-b0223452552f
 -- title:

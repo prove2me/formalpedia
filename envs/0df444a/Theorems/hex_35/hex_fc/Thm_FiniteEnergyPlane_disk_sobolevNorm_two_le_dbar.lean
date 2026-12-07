@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_fc.Thm_FiniteEnergyPlane_disk_sobolevNorm_two_le_dbar
 -- name    : FiniteEnergyPlane.disk_sobolevNorm_two_le_dbar
--- status  : Open
+-- status  : Proved
 -- author  : @Mazecto
 -- created : 2026-12-05T22:01:30.627201+00:00
 -- url     : https://prove2.me/theorems/35fc8b42-9065-5da9-8462-ab2511f146df

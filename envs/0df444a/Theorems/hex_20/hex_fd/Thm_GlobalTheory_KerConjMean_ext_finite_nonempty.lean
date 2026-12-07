@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_fd.Thm_GlobalTheory_KerConjMean_ext_finite_nonempty
 -- name    : GlobalTheory.KerConjMean.ext_finite_nonempty
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:41:22.111522+00:00
 -- url     : https://prove2.me/theorems/20fdeec2-a6a8-59f2-b50c-6038aece1255

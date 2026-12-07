@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_61.Thm_UpperTheory_V_U3_corGK
 -- name    : UpperTheory.V.U3.corGK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:36:59.948001+00:00
 -- url     : https://prove2.me/theorems/c161e970-3d95-5933-b2fd-0623fa602b07

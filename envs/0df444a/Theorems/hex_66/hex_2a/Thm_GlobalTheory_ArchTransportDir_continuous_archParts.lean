@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_2a.Thm_GlobalTheory_ArchTransportDir_continuous_archParts
 -- name    : GlobalTheory.ArchTransportDir.continuous_archParts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T23:29:06.530163+00:00
 -- url     : https://prove2.me/theorems/662a1049-ef2c-55bc-bca8-2e4e86436cab

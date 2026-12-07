@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_30.hex_e6.Thm_WildeQIT_HSW_corollary_16_5_1
 -- name    : WildeQIT.HSW.corollary_16_5_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T19:12:44.978925+00:00
 -- url     : https://prove2.me/theorems/30e654e4-65b8-4d5a-a385-d80dd3a615d8
 -- title:

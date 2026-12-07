@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_4f.Thm_GlobalTheory_VacCharAtPlace_vacuum_char_at_place
 -- name    : GlobalTheory.VacCharAtPlace.vacuum_char_at_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:52:31.636383+00:00
 -- url     : https://prove2.me/theorems/0b4fdeda-ff1b-5594-9933-95a5df5b7bee

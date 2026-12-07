@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_09.Thm_GlobalTheory_ThetaLawMoved_finRat_frame_mem_latO_sd
 -- name    : GlobalTheory.ThetaLawMoved.finRat_frame_mem_latO_sd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:16:45.317343+00:00
 -- url     : https://prove2.me/theorems/96095bae-7e0b-5065-b93a-d13056bc7701

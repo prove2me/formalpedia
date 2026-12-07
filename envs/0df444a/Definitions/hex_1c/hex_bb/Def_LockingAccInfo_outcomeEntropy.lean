@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1c.hex_bb.Def_LockingAccInfo_outcomeEntropy
 -- name    : LockingAccInfo_outcomeEntropy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:41:15.669621+00:00
 -- url     : https://prove2.me/theorems/1cbb4e78-e56c-473c-ac9e-07fe5ed2a093
 -- title:

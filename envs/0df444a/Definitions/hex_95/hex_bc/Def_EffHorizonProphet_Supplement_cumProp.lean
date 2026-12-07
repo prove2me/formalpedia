@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_95.hex_bc.Def_EffHorizonProphet_Supplement_cumProp
 -- name    : EffHorizonProphet_Supplement_cumProp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:59:37.237387+00:00
 -- url     : https://prove2.me/theorems/95bc5fdf-80b5-457d-a97d-1d67a24382ac
 -- title:

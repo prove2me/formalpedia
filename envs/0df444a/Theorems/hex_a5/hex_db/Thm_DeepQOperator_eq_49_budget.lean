@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a5.hex_db.Thm_DeepQOperator_eq_49_budget
 -- name    : DeepQOperator.eq_49_budget
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-12T06:08:58.03772+00:00
 -- url     : https://prove2.me/theorems/a5db5593-c5b1-4ffd-bfe3-af327e4dbeb5
 -- title:

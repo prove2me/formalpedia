@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_5c.Thm_P2M_GlobalTheory_ThK_PlaneCo_Rat_incM_mul__8f1f665112ad
 -- name    : P2M_GlobalTheory_ThK_PlaneCo_Rat_incM_mul__8f1f665112ad
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:34:38.394745+00:00
 -- url     : https://prove2.me/theorems/595c36ec-c71b-5059-bca0-8291c8e0e8ee

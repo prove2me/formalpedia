@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_25.Thm_GlobalTheory_T_normInf_isometryConj_le_const_mul
 -- name    : GlobalTheory.T.normInf_isometryConj_le_const_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:07:54.315721+00:00
 -- url     : https://prove2.me/theorems/3e25e0f0-0c45-5f0b-b3e5-b318435c6bb9

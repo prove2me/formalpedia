@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0c.hex_58.Def_MSetBandit_IsAlgRun
 -- name    : MSetBandit_IsAlgRun
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:44:45.239802+00:00
 -- url     : https://prove2.me/theorems/0c58201c-24ad-484b-9137-d09552c22a15
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f0.hex_88.Def_ArgmaxDeFinetti_hM
 -- name    : ArgmaxDeFinetti_hM
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:40:40.951208+00:00
 -- url     : https://prove2.me/theorems/f088787a-418d-4407-a9f0-eebeb99533f5
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b9.hex_8c.Def_ReplicableOL_canonical
 -- name    : ReplicableOL_canonical
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:43:46.817468+00:00
 -- url     : https://prove2.me/theorems/b98c87bb-95fc-4d4e-b643-106f3b0c6d8d
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_83.hex_60.Thm_PairwiseRealize_Supplement_theorem_2_3
 -- name    : PairwiseRealize.Supplement.theorem_2_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T14:27:02.180179+00:00
 -- url     : https://prove2.me/theorems/8360cbfc-6203-4d44-9886-b99b930f7fba
 -- title:

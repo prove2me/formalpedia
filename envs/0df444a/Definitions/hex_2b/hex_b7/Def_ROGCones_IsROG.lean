@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2b.hex_b7.Def_ROGCones_IsROG
 -- name    : ROGCones_IsROG
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T20:20:09.061055+00:00
 -- url     : https://prove2.me/theorems/2bb780c7-5b6f-4526-874e-5cd3c9b99494
 -- title:

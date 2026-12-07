@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_15.hex_0c.Def_LEDPCount_EdgeNeighbors
 -- name    : LEDPCount_EdgeNeighbors
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:05:29.924183+00:00
 -- url     : https://prove2.me/theorems/150cdf3f-3dab-4a96-9ed3-1ff03244ac8b
 -- title:

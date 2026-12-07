@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_19.Thm_GlobalTheory_PMon_RatioTransport_ratio_integral
 -- name    : GlobalTheory.PMon.RatioTransport.ratio_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T20:46:13.682428+00:00
 -- url     : https://prove2.me/theorems/291939ba-ae09-5cf9-9066-f92709a6a648

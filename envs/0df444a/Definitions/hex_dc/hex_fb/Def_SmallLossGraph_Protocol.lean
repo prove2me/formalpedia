@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_dc.hex_fb.Def_SmallLossGraph_Protocol
 -- name    : SmallLossGraph_Protocol
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T07:52:50.606729+00:00
 -- url     : https://prove2.me/theorems/dcfb9b6f-a40d-4970-bb1d-4b3ab6d6bef1
 -- title:

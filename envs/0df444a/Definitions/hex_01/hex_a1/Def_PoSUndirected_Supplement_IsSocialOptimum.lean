@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_01.hex_a1.Def_PoSUndirected_Supplement_IsSocialOptimum
 -- name    : PoSUndirected_Supplement_IsSocialOptimum
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T00:29:20.299695+00:00
 -- url     : https://prove2.me/theorems/01a1377d-310d-490f-8083-db3dbad0e4ef
 -- title:

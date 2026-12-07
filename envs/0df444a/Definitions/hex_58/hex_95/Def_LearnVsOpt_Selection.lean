@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_58.hex_95.Def_LearnVsOpt_Selection
 -- name    : LearnVsOpt_Selection
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:03:13.59468+00:00
 -- url     : https://prove2.me/theorems/589517a1-41b5-41ab-bb2e-a96e9c5f0880
 -- title:

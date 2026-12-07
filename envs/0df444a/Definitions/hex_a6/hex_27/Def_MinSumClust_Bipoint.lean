@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a6.hex_27.Def_MinSumClust_Bipoint
 -- name    : MinSumClust_Bipoint
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:47:30.646279+00:00
 -- url     : https://prove2.me/theorems/a627dedd-0376-4910-9f0a-4698a7ca9ab9
 -- title:

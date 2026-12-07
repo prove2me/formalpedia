@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_6e.Thm_GlobalTheory_T_elliptic_local_identity
 -- name    : GlobalTheory.T.elliptic_local_identity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:06:30.21459+00:00
 -- url     : https://prove2.me/theorems/366e2547-a435-5b95-8488-1c208828434a

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_81.hex_6b.Thm_DesignTest_Supplement_theorem_6_3
 -- name    : DesignTest.Supplement.theorem_6_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:17:38.5442+00:00
 -- url     : https://prove2.me/theorems/816bb3d1-6dac-41d6-a55f-9e70137a69b2
 -- title:

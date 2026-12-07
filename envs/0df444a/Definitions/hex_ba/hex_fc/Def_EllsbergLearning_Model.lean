@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ba.hex_fc.Def_EllsbergLearning_Model
 -- name    : EllsbergLearning_Model
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T20:21:21.952474+00:00
 -- url     : https://prove2.me/theorems/bafc5430-ee28-4117-9cc1-9cc7eeeb3b76
 -- title:

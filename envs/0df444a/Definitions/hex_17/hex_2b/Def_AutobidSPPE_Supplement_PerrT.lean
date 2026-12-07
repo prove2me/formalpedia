@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_17.hex_2b.Def_AutobidSPPE_Supplement_PerrT
 -- name    : AutobidSPPE_Supplement_PerrT
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:56:30.999991+00:00
 -- url     : https://prove2.me/theorems/172b8a1b-6bed-4e4e-9b95-48499d8569be
 -- title:

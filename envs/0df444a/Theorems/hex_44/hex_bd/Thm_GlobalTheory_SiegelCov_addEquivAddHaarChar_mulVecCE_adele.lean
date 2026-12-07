@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_bd.Thm_GlobalTheory_SiegelCov_addEquivAddHaarChar_mulVecCE_adele
 -- name    : GlobalTheory.SiegelCov.addEquivAddHaarChar_mulVecCE_adele
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:55:35.414459+00:00
 -- url     : https://prove2.me/theorems/44bdbfdb-7386-5257-ba54-97f25710d565

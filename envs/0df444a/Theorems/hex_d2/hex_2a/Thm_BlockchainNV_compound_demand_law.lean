@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d2.hex_2a.Thm_BlockchainNV_compound_demand_law
 -- name    : BlockchainNV.compound_demand_law
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:42:09.520201+00:00
 -- url     : https://prove2.me/theorems/d22acb39-3838-4979-800b-26cdd38f1519
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_1a.Thm_GlobalTheory_T_exists_goodPatch_of_complexPoint_openPart
 -- name    : GlobalTheory.T.exists_goodPatch_of_complexPoint_openPart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:04:41.576352+00:00
 -- url     : https://prove2.me/theorems/1e1acfca-5bfd-5e75-bf42-6a68ada9300f

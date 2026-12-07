@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3b.hex_5d.Def_AvgValueAlloc_pathProb
 -- name    : AvgValueAlloc_pathProb
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:37:09.950064+00:00
 -- url     : https://prove2.me/theorems/3b5d362e-da83-4cd9-89fb-efcf3e821f46
 -- title:

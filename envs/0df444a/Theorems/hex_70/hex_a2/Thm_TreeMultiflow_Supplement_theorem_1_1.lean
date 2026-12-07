@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_70.hex_a2.Thm_TreeMultiflow_Supplement_theorem_1_1
 -- name    : TreeMultiflow.Supplement.theorem_1_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:53:26.152923+00:00
 -- url     : https://prove2.me/theorems/70a22bad-4e0e-453e-a090-cf7f55b7b697
 -- title:

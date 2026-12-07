@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7b.hex_df.Def_WeightedCongestionBR_cfgMovers
 -- name    : WeightedCongestionBR_cfgMovers
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:17:19.795105+00:00
 -- url     : https://prove2.me/theorems/7bdf4695-b14d-411c-adbb-ac96cb98e971
 -- title:

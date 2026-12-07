@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4f.hex_72.Def_CompDesignBFM_smoothed
 -- name    : CompDesignBFM_smoothed
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:32:35.708854+00:00
 -- url     : https://prove2.me/theorems/4f72ca00-8145-44fb-8bba-7395aabfd5a8
 -- title:

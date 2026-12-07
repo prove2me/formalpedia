@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c3.hex_33.Thm_QuantumKtSoI_lemma_3_12
 -- name    : QuantumKtSoI.lemma_3_12
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T08:41:13.89519+00:00
 -- url     : https://prove2.me/theorems/c3339f30-5f71-4a88-ab42-ed76c8099032
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1d.hex_85.Def_AnchoredEP_trialAnchor
 -- name    : AnchoredEP_trialAnchor
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:35:47.251064+00:00
 -- url     : https://prove2.me/theorems/1d85c192-4cff-4b2f-9c38-33b5072cc016
 -- title:

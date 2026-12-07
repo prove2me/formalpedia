@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0b.hex_8a.Def_NNPartTree_Machine
 -- name    : NNPartTree_Machine
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:07:10.886274+00:00
 -- url     : https://prove2.me/theorems/0b8a140b-fcb3-478c-b0bf-73cdb6afdf83
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_97.Thm_PositivityTheory_Member_ZakTransform_piW_inc
 -- name    : PositivityTheory.Member.ZakTransform.piW_inc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:38:43.905143+00:00
 -- url     : https://prove2.me/theorems/8b9724e1-271a-5ea6-8c37-fd16c9816046

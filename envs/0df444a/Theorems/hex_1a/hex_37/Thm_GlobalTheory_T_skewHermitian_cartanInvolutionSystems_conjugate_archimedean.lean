@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_37.Thm_GlobalTheory_T_skewHermitian_cartanInvolutionSystems_conjugate_archimedean
 -- name    : GlobalTheory.T.skewHermitian_cartanInvolutionSystems_conjugate_archimedean
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:56:03.624893+00:00
 -- url     : https://prove2.me/theorems/1a3730ed-2067-57fa-9113-a0619822c8ff

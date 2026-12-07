@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f0.hex_3d.Thm_ReviewProvision_proposition_3
 -- name    : ReviewProvision.proposition_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:58:12.502854+00:00
 -- url     : https://prove2.me/theorems/f03dbcf7-ad85-4b2a-87a4-6a7fd721b554
 -- title:

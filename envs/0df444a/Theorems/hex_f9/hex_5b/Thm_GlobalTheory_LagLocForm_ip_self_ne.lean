@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_5b.Thm_GlobalTheory_LagLocForm_ip_self_ne
 -- name    : GlobalTheory.LagLocForm.ip_self_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:42:39.350536+00:00
 -- url     : https://prove2.me/theorems/f95b0c93-a749-56af-acb7-ba35c50ca38b

@@ -9585,7 +9585,7 @@
 {"parent": "QEC.Coding.BDL26UniformRXTail.lower_syndrome_z_zero", "child": "QEC.Coding.BDL26UniformRXTail.lower_input_raw_z_zero", "via": ["solution"]}
 {"parent": "QEC.Coding.BDL26UniformRXTail.lower_syndrome_z_zero", "child": "QEC_Coding_FiniteAlternatingConstruction_OwnerIncidenceMasks_UniformRXTail_Input", "via": ["solution", "statement"]}
 {"parent": "QEC.Coding.BDL26UniformRXTail.lower_syndrome_z_zero", "child": "QEC_Coding_FiniteAlternatingConstruction_OwnerIncidenceMasks_UniformRXTail_Normalization", "via": ["solution", "statement"]}
-{"parent": "QEC.Coding.BDL26UniformTopOwnerIsolation.markedAdjacent_iff", "child": "QEC.Coding.BDL26TopOwnerIsolation.markedAdjacent_iff", "via": ["statement"]}
+{"parent": "QEC.Coding.BDL26UniformTopOwnerIsolation.markedAdjacent_iff", "child": "QEC.Coding.BDL26TopOwnerIsolation.markedAdjacent_iff", "via": ["solution", "statement"]}
 {"parent": "QEC.Coding.BDL26UniformTopOwnerIsolation.markedAdjacent_iff", "child": "QEC_Coding_FiniteAlternatingConstruction_OwnerIncidenceMasks_UniformIsolation", "via": ["solution", "statement"]}
 {"parent": "QEC.Coding.BDL26UniformTopOwnerIsolation.markedAdjacent_iff", "child": "QEC_Coding_FiniteAlternatingConstruction_TopOwnerIsolation", "via": ["solution", "statement"]}
 {"parent": "QEC.Coding.BDL26UniformTopOwnerIsolation.markedComponent_eq_singleton", "child": "QEC.Coding.BDL26DecodingGraph.correctionRegion_mem", "via": ["solution"]}

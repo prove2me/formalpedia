@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4d.hex_4f.Thm_PCNonBool_fact_5_3
 -- name    : PCNonBool.fact_5_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:31:46.458614+00:00
 -- url     : https://prove2.me/theorems/4d4f625a-294b-4fad-8bed-b648cd77ebe8
 -- title:

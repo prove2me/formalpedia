@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_99.Thm_GlobalTheory_TwInputs_Move_fmOf_restrict
 -- name    : GlobalTheory.TwInputs.Move.fmOf_restrict
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T23:12:53.321824+00:00
 -- url     : https://prove2.me/theorems/0d99b6ef-9ee9-5c80-866a-42441d420515

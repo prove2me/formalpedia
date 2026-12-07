@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_ae.Thm_GlobalTheory_LiftAdjointBlock_eigSum_le_span_ZH
 -- name    : GlobalTheory.LiftAdjointBlock.eigSum_le_span_ZH
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:43:35.62566+00:00
 -- url     : https://prove2.me/theorems/74aeac02-9c86-5fef-8330-f93edcb2b783

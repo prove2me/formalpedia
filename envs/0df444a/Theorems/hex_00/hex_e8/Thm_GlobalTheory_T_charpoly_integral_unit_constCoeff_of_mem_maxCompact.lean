@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_e8.Thm_GlobalTheory_T_charpoly_integral_unit_constCoeff_of_mem_maxCompact
 -- name    : GlobalTheory.T.charpoly_integral_unit_constCoeff_of_mem_maxCompact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:05:03.804869+00:00
 -- url     : https://prove2.me/theorems/00e8529b-e5f0-5cb3-9234-088fc9174e19

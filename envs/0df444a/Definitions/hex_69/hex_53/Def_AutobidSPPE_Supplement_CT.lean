@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_69.hex_53.Def_AutobidSPPE_Supplement_CT
 -- name    : AutobidSPPE_Supplement_CT
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:47:20.889193+00:00
 -- url     : https://prove2.me/theorems/69535816-481d-43fd-925f-2888b1374609
 -- title:

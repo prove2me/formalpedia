@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_cc.Thm_GlobalTheory_CompanionTheory_RapidDecay_Mean_mean_value
 -- name    : GlobalTheory.CompanionTheory.RapidDecay.Mean.mean_value
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:48:54.474523+00:00
 -- url     : https://prove2.me/theorems/48cc1eb3-5ba2-5407-9a4a-2c26b02cf348

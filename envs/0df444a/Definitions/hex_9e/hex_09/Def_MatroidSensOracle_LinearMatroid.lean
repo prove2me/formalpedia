@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9e.hex_09.Def_MatroidSensOracle_LinearMatroid
 -- name    : MatroidSensOracle_LinearMatroid
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:48:27.6719+00:00
 -- url     : https://prove2.me/theorems/9e091acc-47a4-406e-903c-8576f3b396b9
 -- title:

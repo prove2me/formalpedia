@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_05.hex_79.Def_GaussianSweep_gaussLabel
 -- name    : GaussianSweep_gaussLabel
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:56:06.399202+00:00
 -- url     : https://prove2.me/theorems/057918b3-5993-4b0b-bab7-7b2f6692a6d7
 -- title:

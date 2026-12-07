@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b6.hex_52.Thm_GuoZhaoADRC_lyapunov_derivative_3_15
 -- name    : GuoZhaoADRC.lyapunov_derivative_3_15
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:42:39.356914+00:00
 -- url     : https://prove2.me/theorems/b6526a0b-3265-4b0d-8d35-fad8e405e672
 -- title:

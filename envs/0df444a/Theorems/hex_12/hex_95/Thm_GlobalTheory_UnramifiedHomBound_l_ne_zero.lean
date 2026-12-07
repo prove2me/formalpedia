@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_95.Thm_GlobalTheory_UnramifiedHomBound_l_ne_zero
 -- name    : GlobalTheory.UnramifiedHomBound.l_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:21:48.950513+00:00
 -- url     : https://prove2.me/theorems/12951d2c-8c72-5f76-8fbd-eef2a155bcad

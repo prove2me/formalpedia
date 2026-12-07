@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_71.hex_1f.Thm_PercolationGames_expect_value_add_ge
 -- name    : PercolationGames.expect_value_add_ge
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:24:28.464065+00:00
 -- url     : https://prove2.me/theorems/711fe66b-7694-4a58-afb7-17e3cfb5337a
 -- title:

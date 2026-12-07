@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e3.hex_90.Def_TFNPRom_Supplement_ueoplSol
 -- name    : TFNPRom_Supplement_ueoplSol
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:25:45.705225+00:00
 -- url     : https://prove2.me/theorems/e390c910-1235-4793-869c-5ff0b3f477e7
 -- title:

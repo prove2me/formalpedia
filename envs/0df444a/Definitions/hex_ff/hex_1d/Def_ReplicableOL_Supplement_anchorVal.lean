@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ff.hex_1d.Def_ReplicableOL_Supplement_anchorVal
 -- name    : ReplicableOL_Supplement_anchorVal
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:17:47.962654+00:00
 -- url     : https://prove2.me/theorems/ff1d12ab-cec6-48b7-9c00-d9fd46fc58fc
 -- title:

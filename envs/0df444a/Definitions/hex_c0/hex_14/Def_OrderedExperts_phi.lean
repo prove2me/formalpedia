@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c0.hex_14.Def_OrderedExperts_phi
 -- name    : OrderedExperts_phi
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:33:43.278736+00:00
 -- url     : https://prove2.me/theorems/c0142cc9-0e4a-40d5-b382-72a62ecc6afc
 -- title:

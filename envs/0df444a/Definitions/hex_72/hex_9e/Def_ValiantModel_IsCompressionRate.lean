@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_72.hex_9e.Def_ValiantModel_IsCompressionRate
 -- name    : ValiantModel_IsCompressionRate
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:36:47.343142+00:00
 -- url     : https://prove2.me/theorems/729e2030-dd10-463a-a710-8cb6e8bf1088
 -- title:

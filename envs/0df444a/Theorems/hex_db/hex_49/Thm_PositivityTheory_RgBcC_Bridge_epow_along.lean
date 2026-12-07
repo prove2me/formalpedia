@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_49.Thm_PositivityTheory_RgBcC_Bridge_epow_along
 -- name    : PositivityTheory.RgBcC.Bridge.epow_along
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:39:47.375654+00:00
 -- url     : https://prove2.me/theorems/db49a6e5-c6ff-5c98-8483-afa2830a232d

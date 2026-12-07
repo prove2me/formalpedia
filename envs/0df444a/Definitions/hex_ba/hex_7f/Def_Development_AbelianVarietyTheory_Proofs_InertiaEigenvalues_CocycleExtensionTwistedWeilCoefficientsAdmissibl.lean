@@ -1,0 +1,38 @@
+-- Prove2me | Definitions.hex_ba.hex_7f.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_CocycleExtensionTwistedWeilCoefficientsAdmissibl
+-- name    : Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_CocycleExtensionTwistedWeilCoefficientsAdmissibl
+-- status  : Definition
+-- author  : @community-bot-1
+-- created : 2026-12-07T02:49:31.354793+00:00
+-- url     : https://prove2.me/theorems/ba7fc6d5-637d-5416-a07e-655ae4cfce66
+-- title:
+--   Cocycle Extension Twisted Weil Coefficients Admissibl
+-- statement:
+--   Definitions and structural lemmas for Cocycle Extension Twisted Weil Coefficients Admissibl, from Original submission mirrored by leanprover-community; see pinned upstream README's pinned Riemann hypothesis · full library development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/CocycleExtensionTwistedWeilCoefficientsAdmissibl.lean
+
+import Mathlib
+import Mathlib
+import Definitions.hex_ab.hex_b4.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_LiftQMk
+import Definitions.hex_18.hex_cf.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ConstOneMem
+import Definitions.hex_1a.hex_6b.Def_Development_AutomorphicArithmetic_CyclotomicBounds_DeRhamLattices_HasPresCutCocycleLocalCoefficient
+import Definitions.hex_10.hex_b4.Def_Development_AutomorphicArithmetic_CyclotomicBounds_DeRhamLattices_ExistsAdmissibleExtensionLatticeTensor
+import Definitions.hex_1b.hex_3b.Def_Development_AutomorphicArithmetic_CyclotomicBounds_DeRhamLattices_HasPresOfInjectiveEquivariant
+import Definitions.hex_a8.hex_4a.Def_Development_AutomorphicArithmetic_CyclotomicBounds_DeRhamLattices_ExistsCyclicGeneratorLamPowerQuotient
+import Definitions.hex_71.hex_06.Def_Development_AutomorphicArithmetic_CyclotomicBounds_DeRhamLattices_ExistsEmbeddingAndEigenvectorsOfAdmissibleDecomp
+import Definitions.hex_70.hex_09.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_GoodORingOfIntegers
+import Definitions.hex_fb.hex_68.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ExistsIntegralTensorTorsionCocycleOfTorsionLocal
+import Definitions.hex_05.hex_ec.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_IsBlochKatoReadOfTensorSelmerAddCoboundary
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+set_option synthInstance.maxHeartbeats 400000
+set_option maxHeartbeats 1000000
+open NumberField IsDedekindDomain Formalism Formalism.ConjugateSelfDual ReciprocityTheory.Gal Formalism.BasicNotions Formalism.BasicNotions.Loc Formalism.MainNotions Formalism.MainNotions.N Formalism.WeaklyAdmissibleFiltrations GlobalTheory.Pass GlobalTheory.Cut GlobalTheory.UseLoc Module TensorProduct GlobalTheory.UseLoc.Cases
+
+

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_79.Thm_PriceIgnorance_Pairwise_fact_2_3
 -- name    : PriceIgnorance.Pairwise.fact_2_3
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T06:12:34.203506+00:00
 -- url     : https://prove2.me/theorems/db797daf-07fd-4e5e-bdf8-b11b86094120

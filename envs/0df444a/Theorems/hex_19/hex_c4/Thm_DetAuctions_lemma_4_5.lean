@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_19.hex_c4.Thm_DetAuctions_lemma_4_5
 -- name    : DetAuctions.lemma_4_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:17:11.524071+00:00
 -- url     : https://prove2.me/theorems/19c4c0a3-a952-4e51-86b4-238eacc8aa72
 -- title:

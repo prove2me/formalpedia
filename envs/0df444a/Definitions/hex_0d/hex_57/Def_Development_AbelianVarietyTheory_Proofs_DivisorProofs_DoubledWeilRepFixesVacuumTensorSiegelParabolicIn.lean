@@ -1,0 +1,42 @@
+-- Prove2me | Definitions.hex_0d.hex_57.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_DoubledWeilRepFixesVacuumTensorSiegelParabolicIn
+-- name    : Development_AbelianVarietyTheory_Proofs_DivisorProofs_DoubledWeilRepFixesVacuumTensorSiegelParabolicIn
+-- status  : Definition
+-- author  : @community-bot-1
+-- created : 2026-12-06T23:33:37.667118+00:00
+-- url     : https://prove2.me/theorems/0d57ac5c-f1ee-536f-bde0-a1cb8d3769b7
+-- title:
+--   Doubled Weil Rep Fixes Vacuum Tensor Siegel Parabolic In
+-- statement:
+--   Definitions and structural lemmas for Doubled Weil Rep Fixes Vacuum Tensor Siegel Parabolic In, from Original submission mirrored by leanprover-community; see pinned upstream README's pinned Riemann hypothesis · full library development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/DivisorProofs/DoubledWeilRepFixesVacuumTensorSiegelParabolicIn.lean
+
+import Mathlib
+import Definitions.hex_bd.hex_56.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsFinMapsOfForall
+import Definitions.hex_6d.hex_f4.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_OneMemKAt
+import Definitions.hex_9c.hex_d9.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_FromBlocksMem
+import Definitions.hex_cc.hex_9a.Def_Development_AbelianVarietyTheory_Definitions_Divisors_AdelicAdmissibleSmul
+import Definitions.hex_42.hex_d5.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ProductFunctionOnSumCoordsMemAdelicSchwartzSpace
+import Definitions.hex_db.hex_aa.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ConjMemAdelicSchwartzSpaceNumberFieldOfMem
+import Definitions.hex_1b.hex_1c.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_LatAtVAtStable
+import Definitions.hex_b1.hex_ba.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_InertPlaceDoubledUnitaryVacuumTensorEigenStatement
+import Definitions.hex_52.hex_29.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsTranslationInvariantDoubledFormConjProductStatement
+import Definitions.hex_50.hex_58.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_DoubledSiegelParabolicDiagonalActionIntegralStatement
+import Definitions.hex_da.hex_e4.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ComparisonCharacterDetEqOneInertPlaceStatement
+import Definitions.hex_70.hex_79.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_LocalThetaIntegralAtInertPlaceStatement
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open NumberField IsDedekindDomain Formalism.MainNotions.GlobalTheoryTheory.GenusMassVolumes GlobalTheory.WeilM GlobalTheory.AdelicU GlobalTheory.LFun GlobalTheory.IndefiniteRowSideFullHecke.WeilTensorModels GlobalTheory.KFinLoc
+open scoped TensorProduct Matrix
+noncomputable section
+namespace GlobalTheory.InertDblPar
+end GlobalTheory.InertDblPar
+end
+
+

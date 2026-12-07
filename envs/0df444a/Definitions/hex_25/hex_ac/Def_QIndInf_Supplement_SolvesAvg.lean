@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_25.hex_ac.Def_QIndInf_Supplement_SolvesAvg
 -- name    : QIndInf_Supplement_SolvesAvg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:24:25.981366+00:00
 -- url     : https://prove2.me/theorems/25ac3995-06bb-4f28-9078-0fa2ef4b64cc
 -- title:

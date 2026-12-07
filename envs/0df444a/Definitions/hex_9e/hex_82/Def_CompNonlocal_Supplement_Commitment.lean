@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9e.hex_82.Def_CompNonlocal_Supplement_Commitment
 -- name    : CompNonlocal_Supplement_Commitment
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:02:17.709141+00:00
 -- url     : https://prove2.me/theorems/9e8283a0-1e2e-4295-af1b-22bc258e6c89
 -- title:

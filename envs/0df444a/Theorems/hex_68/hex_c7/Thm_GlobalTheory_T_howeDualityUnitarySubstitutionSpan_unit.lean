@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_c7.Thm_GlobalTheory_T_howeDualityUnitarySubstitutionSpan_unit
 -- name    : GlobalTheory.T.howeDualityUnitarySubstitutionSpan_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:05:58.627186+00:00
 -- url     : https://prove2.me/theorems/68c7892d-a963-5be4-8e88-8e591635017d

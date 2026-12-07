@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_f9.Thm_GlobalTheory_CountBridge_count_typed_of_volumeStep
 -- name    : GlobalTheory.CountBridge.count_typed_of_volumeStep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:30:02.231199+00:00
 -- url     : https://prove2.me/theorems/6cf9f32b-e066-5b7e-9111-131cb4314902

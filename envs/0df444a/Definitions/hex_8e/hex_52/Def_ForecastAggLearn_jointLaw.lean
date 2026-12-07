@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8e.hex_52.Def_ForecastAggLearn_jointLaw
 -- name    : ForecastAggLearn_jointLaw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:25:15.933339+00:00
 -- url     : https://prove2.me/theorems/8e5285e6-25ed-4f44-8520-3416db8a53f5
 -- title:

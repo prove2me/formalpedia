@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_39.hex_72.Def_LearnManip_V
 -- name    : LearnManip_V
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:03:38.308592+00:00
 -- url     : https://prove2.me/theorems/3972efa7-6772-427a-b2d4-ae616472bb90
 -- title:

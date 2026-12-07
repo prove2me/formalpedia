@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_37.hex_a8.Def_RelPerfMFG_Setup
 -- name    : RelPerfMFG_Setup
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:26:59.398136+00:00
 -- url     : https://prove2.me/theorems/37a84785-35b1-415d-821c-a037376a10df
 -- title:

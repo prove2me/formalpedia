@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cb.hex_e0.Def_HZTractability_Supplement_PCPforPPAD
 -- name    : HZTractability_Supplement_PCPforPPAD
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:27:50.001128+00:00
 -- url     : https://prove2.me/theorems/cbe00ea2-4422-4dcb-82bc-0e3e02003267
 -- title:

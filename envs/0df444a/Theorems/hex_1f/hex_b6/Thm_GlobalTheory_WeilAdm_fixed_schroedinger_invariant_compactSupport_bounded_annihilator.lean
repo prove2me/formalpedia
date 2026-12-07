@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_b6.Thm_GlobalTheory_WeilAdm_fixed_schroedinger_invariant_compactSupport_bounded_annihilator
 -- name    : GlobalTheory.WeilAdm.fixed_schroedinger_invariant_compactSupport_bounded_annihilator
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T23:12:02.005597+00:00
 -- url     : https://prove2.me/theorems/1fb60b39-81f5-5aa0-a5f5-3c3ec7f20f2e

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1c.hex_d8.Thm_GaussianGLOCC_symplectic_spectrum_blocks_eq
 -- name    : GaussianGLOCC.symplectic_spectrum_blocks_eq
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:24:42.3368+00:00
 -- url     : https://prove2.me/theorems/1cd85687-0f26-4435-93c5-489e77bcda1d
 -- title:

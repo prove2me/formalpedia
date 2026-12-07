@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5c.hex_6c.Def_SparseDisc_Cube
 -- name    : SparseDisc_Cube
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:51:38.655871+00:00
 -- url     : https://prove2.me/theorems/5c6c228f-5e2f-44a3-a880-157d90598b7b
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_18.hex_f1.Def_ProactiveUpgrade_etaThr
 -- name    : ProactiveUpgrade_etaThr
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T07:50:37.352546+00:00
 -- url     : https://prove2.me/theorems/18f18893-8d25-4757-a9e2-3b053002aea3
 -- title:

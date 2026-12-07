@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5b.hex_51.Def_PertComp_parSum
 -- name    : PertComp_parSum
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:12:19.178839+00:00
 -- url     : https://prove2.me/theorems/5b511225-c8c3-44c6-a90e-7bac1edb44a6
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_87.hex_f7.Def_RankOneSK_condGivenX
 -- name    : RankOneSK_condGivenX
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:28:44.106417+00:00
 -- url     : https://prove2.me/theorems/87f7b78e-9e3e-4180-aff6-7f00b7e5c62b
 -- title:

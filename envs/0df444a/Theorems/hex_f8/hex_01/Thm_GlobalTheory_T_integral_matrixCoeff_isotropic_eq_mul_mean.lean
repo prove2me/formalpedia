@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_01.Thm_GlobalTheory_T_integral_matrixCoeff_isotropic_eq_mul_mean
 -- name    : GlobalTheory.T.integral_matrixCoeff_isotropic_eq_mul_mean
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T19:11:09.998337+00:00
 -- url     : https://prove2.me/theorems/f8013c70-7bbf-5162-b01e-6dea6330d34e

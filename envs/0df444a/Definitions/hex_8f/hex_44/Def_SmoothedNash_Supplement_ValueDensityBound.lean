@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8f.hex_44.Def_SmoothedNash_Supplement_ValueDensityBound
 -- name    : SmoothedNash_Supplement_ValueDensityBound
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T22:58:44.839017+00:00
 -- url     : https://prove2.me/theorems/8f448ed7-8e8f-4159-adb3-ff9ff5be410b
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4d.hex_4a.Def_MinrankTW_NiceTree
 -- name    : MinrankTW_NiceTree
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:31:48.340553+00:00
 -- url     : https://prove2.me/theorems/4d4afd11-716d-4d34-b448-3814f7476822
 -- title:

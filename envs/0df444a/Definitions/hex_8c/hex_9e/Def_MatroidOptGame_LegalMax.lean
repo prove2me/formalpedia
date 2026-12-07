@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8c.hex_9e.Def_MatroidOptGame_LegalMax
 -- name    : MatroidOptGame_LegalMax
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:55:59.672774+00:00
 -- url     : https://prove2.me/theorems/8c9e1ea5-fa7a-4a39-b248-603340545b2f
 -- title:

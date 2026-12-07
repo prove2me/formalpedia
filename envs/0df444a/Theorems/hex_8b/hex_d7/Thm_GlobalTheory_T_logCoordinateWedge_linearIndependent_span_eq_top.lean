@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_d7.Thm_GlobalTheory_T_logCoordinateWedge_linearIndependent_span_eq_top
 -- name    : GlobalTheory.T.logCoordinateWedge_linearIndependent_span_eq_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T21:13:39.421611+00:00
 -- url     : https://prove2.me/theorems/8bd7dfd0-08c4-5f3b-b05d-bcb51b0b68cd

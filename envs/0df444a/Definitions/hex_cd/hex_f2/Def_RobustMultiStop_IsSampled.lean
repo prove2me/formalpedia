@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cd.hex_f2.Def_RobustMultiStop_IsSampled
 -- name    : RobustMultiStop_IsSampled
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:29:25.987194+00:00
 -- url     : https://prove2.me/theorems/cdf22d10-79ff-4c9d-a7b4-31af5673ceb0
 -- title:

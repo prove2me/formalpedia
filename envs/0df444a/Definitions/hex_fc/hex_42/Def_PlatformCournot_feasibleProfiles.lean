@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fc.hex_42.Def_PlatformCournot_feasibleProfiles
 -- name    : PlatformCournot_feasibleProfiles
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:23:13.090535+00:00
 -- url     : https://prove2.me/theorems/fc425e81-c255-4fc2-b1e9-2aed23c5577d
 -- title:

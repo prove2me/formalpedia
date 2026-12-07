@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6a.hex_6c.Def_ImpactCopula_mpddTilde
 -- name    : ImpactCopula_mpddTilde
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:54:46.71833+00:00
 -- url     : https://prove2.me/theorems/6a6cf2aa-0673-487d-8023-9cb0fa518a72
 -- title:

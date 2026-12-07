@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_15.hex_dd.Thm_PerturbedWF_remark_after_lemma_3_2
 -- name    : PerturbedWF.remark_after_lemma_3_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T08:41:52.311385+00:00
 -- url     : https://prove2.me/theorems/15dd7cfc-9f70-468e-8428-62a066139a0c
 -- title:

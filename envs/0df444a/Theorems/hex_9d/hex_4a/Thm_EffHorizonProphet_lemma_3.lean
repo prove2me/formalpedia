@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9d.hex_4a.Thm_EffHorizonProphet_lemma_3
 -- name    : EffHorizonProphet.lemma_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:43:05.757755+00:00
 -- url     : https://prove2.me/theorems/9d4aaf09-ff10-4a6c-a1e4-6088bfd2e374
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_57.hex_f2.Thm_QMultiMean_theorem_3_5_euclidean_estimator
 -- name    : QMultiMean.theorem_3_5_euclidean_estimator
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T04:13:33.858429+00:00
 -- url     : https://prove2.me/theorems/57f2ab0b-eb80-45dc-b62e-9ab1b51fa2f3
 -- title:

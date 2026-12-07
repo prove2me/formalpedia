@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ad.hex_0a.Def_KawasakiSOS_Threshold_topColumn
 -- name    : KawasakiSOS_Threshold_topColumn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T21:00:12.881194+00:00
 -- url     : https://prove2.me/theorems/ad0a0177-95dc-4680-935d-4ddbac4210bb
 -- title:

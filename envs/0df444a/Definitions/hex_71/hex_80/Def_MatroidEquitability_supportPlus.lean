@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_71.hex_80.Def_MatroidEquitability_supportPlus
 -- name    : MatroidEquitability_supportPlus
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:30:52.287009+00:00
 -- url     : https://prove2.me/theorems/7180e068-cd79-4789-ad7c-a90f127c5742
 -- title:

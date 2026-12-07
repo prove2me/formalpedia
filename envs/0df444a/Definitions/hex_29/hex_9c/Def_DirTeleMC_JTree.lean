@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_29.hex_9c.Def_DirTeleMC_JTree
 -- name    : DirTeleMC_JTree
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T11:29:14.830162+00:00
 -- url     : https://prove2.me/theorems/299c49df-f398-4ade-bba7-8af3a549cbdd
 -- title:

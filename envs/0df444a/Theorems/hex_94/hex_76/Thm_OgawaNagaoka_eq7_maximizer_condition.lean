@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_94.hex_76.Thm_OgawaNagaoka_eq7_maximizer_condition
 -- name    : OgawaNagaoka.eq7_maximizer_condition
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T15:24:16.429988+00:00
 -- url     : https://prove2.me/theorems/94768bdd-d0fa-470e-9dde-458936c6f122
 -- title:

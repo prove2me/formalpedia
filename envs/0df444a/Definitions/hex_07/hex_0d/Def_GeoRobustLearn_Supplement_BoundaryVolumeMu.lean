@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_07.hex_0d.Def_GeoRobustLearn_Supplement_BoundaryVolumeMu
 -- name    : GeoRobustLearn_Supplement_BoundaryVolumeMu
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:38:33.775686+00:00
 -- url     : https://prove2.me/theorems/070d5e7c-450a-499b-a7d5-7a46202e3c7d
 -- title:

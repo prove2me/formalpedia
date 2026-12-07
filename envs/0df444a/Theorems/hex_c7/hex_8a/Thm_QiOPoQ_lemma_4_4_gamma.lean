@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c7.hex_8a.Thm_QiOPoQ_lemma_4_4_gamma
 -- name    : QiOPoQ.lemma_4_4_gamma
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:07:40.356966+00:00
 -- url     : https://prove2.me/theorems/c78ab140-1587-4e57-b983-a6ae9b6c9a42
 -- title:

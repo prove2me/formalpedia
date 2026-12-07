@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_e1.Thm_GlobalTheory_T_doubledVacuum_twistedVacuumCondition_doubledLattice
 -- name    : GlobalTheory.T.doubledVacuum_twistedVacuumCondition_doubledLattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:05:24.516672+00:00
 -- url     : https://prove2.me/theorems/3de1a763-cf1a-5f1d-ad43-28603fba6b0a

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_70.hex_03.Def_RelaxRoundPoA_IsSmoothHalf
 -- name    : RelaxRoundPoA_IsSmoothHalf
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T07:50:30.39726+00:00
 -- url     : https://prove2.me/theorems/7003fd58-c340-4fe1-b6f4-becfae9d424f
 -- title:

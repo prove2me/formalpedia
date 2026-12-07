@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_d5.Thm_GlobalTheory_ChrLocal_chrW_piW_eq
 -- name    : GlobalTheory.ChrLocal.chrW_piW_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:34:40.265478+00:00
 -- url     : https://prove2.me/theorems/bfd53600-7d4e-580e-a88d-671f9e3319c4

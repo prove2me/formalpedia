@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_66.hex_6c.Thm_MinimalAccess_start_not_stable
 -- name    : MinimalAccess.start_not_stable
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:44:09.13553+00:00
 -- url     : https://prove2.me/theorems/666cda40-1ae6-4645-b5f6-c9e7ad350aa7
 -- title:

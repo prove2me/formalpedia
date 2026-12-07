@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_92.hex_85.Def_BrownianEnergyRep_IsRightItoMap
 -- name    : BrownianEnergyRep_IsRightItoMap
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T07:02:37.556819+00:00
 -- url     : https://prove2.me/theorems/92855b81-b6ee-47c9-bf00-27edab913c37
 -- title:

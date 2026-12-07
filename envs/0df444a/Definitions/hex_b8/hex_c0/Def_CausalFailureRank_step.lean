@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b8.hex_c0.Def_CausalFailureRank_step
 -- name    : CausalFailureRank_step
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:13:40.164385+00:00
 -- url     : https://prove2.me/theorems/b8c03d34-3d66-495f-8953-efc2cdc1df8a
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_43.hex_5f.Thm_PreprocOWS_Supplement_theorem_11_2
 -- name    : PreprocOWS.Supplement.theorem_11_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:17:24.162196+00:00
 -- url     : https://prove2.me/theorems/435fc0d0-a240-42ef-a851-69b6590f6e74
 -- title:

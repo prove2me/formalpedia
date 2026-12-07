@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_76.hex_f4.Def_IntroDelayAMDP_bonus
 -- name    : IntroDelayAMDP_bonus
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:42:57.227956+00:00
 -- url     : https://prove2.me/theorems/76f459e8-a954-495d-bc7f-1a712400c564
 -- title:

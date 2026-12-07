@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f8.hex_bf.Def_SATotalCoeffLB_Supplement_substQ
 -- name    : SATotalCoeffLB_Supplement_substQ
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:30:08.416201+00:00
 -- url     : https://prove2.me/theorems/f8bf1c1c-7f01-4963-bc7a-3bd42fa1688b
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_23.hex_87.Def_SKWeakPoincare_IsWienerMeasure
 -- name    : SKWeakPoincare_IsWienerMeasure
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:40:19.011202+00:00
 -- url     : https://prove2.me/theorems/2387fd52-af7b-4bd2-8de2-0a702a83ffc8
 -- title:

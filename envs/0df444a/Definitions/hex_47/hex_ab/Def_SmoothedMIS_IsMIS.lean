@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_47.hex_ab.Def_SmoothedMIS_IsMIS
 -- name    : SmoothedMIS_IsMIS
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:46:39.836602+00:00
 -- url     : https://prove2.me/theorems/47ab7dde-b05b-4ce9-8dff-1304d43b7d47
 -- title:

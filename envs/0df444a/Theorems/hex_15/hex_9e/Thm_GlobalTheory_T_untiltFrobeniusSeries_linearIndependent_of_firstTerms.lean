@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_9e.Thm_GlobalTheory_T_untiltFrobeniusSeries_linearIndependent_of_firstTerms
 -- name    : GlobalTheory.T.untiltFrobeniusSeries_linearIndependent_of_firstTerms
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T20:08:27.86599+00:00
 -- url     : https://prove2.me/theorems/159eecc2-eabb-5e51-aabe-31ec6f451c28

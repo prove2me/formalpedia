@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_15.hex_fb.Def_IntroDelayAMDP_Supplement_IsLinearAMDP
 -- name    : IntroDelayAMDP_Supplement_IsLinearAMDP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:44:59.040939+00:00
 -- url     : https://prove2.me/theorems/15fbdc42-843b-4277-b3b7-983b31d617bd
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e2.hex_dd.Def_RobustBoolPCSP_ModeProperty
 -- name    : RobustBoolPCSP_ModeProperty
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:21:49.389585+00:00
 -- url     : https://prove2.me/theorems/e2dda88d-d6c5-41be-9392-bc8a81e3b54a
 -- title:

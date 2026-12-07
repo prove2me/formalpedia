@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9e.hex_15.Def_OptHedgeGames_Interpolation
 -- name    : OptHedgeGames_Interpolation
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:41:29.600571+00:00
 -- url     : https://prove2.me/theorems/9e15c72f-5902-4da0-b1db-c085ad138382
 -- title:

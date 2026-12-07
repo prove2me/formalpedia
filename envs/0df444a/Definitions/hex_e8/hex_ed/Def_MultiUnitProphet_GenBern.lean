@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e8.hex_ed.Def_MultiUnitProphet_GenBern
 -- name    : MultiUnitProphet_GenBern
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:13:10.467999+00:00
 -- url     : https://prove2.me/theorems/e8ed8639-a4f7-4391-a060-d07c391837c5
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_2a.Thm_GlobalTheory_LocFin_hKA
 -- name    : GlobalTheory.LocFin.hKA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:49:07.893735+00:00
 -- url     : https://prove2.me/theorems/8e2af9eb-53be-58eb-a906-e639afa03d9d

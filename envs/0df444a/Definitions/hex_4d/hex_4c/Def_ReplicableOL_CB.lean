@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4d.hex_4c.Def_ReplicableOL_CB
 -- name    : ReplicableOL_CB
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:44:18.304509+00:00
 -- url     : https://prove2.me/theorems/4d4c9cd2-8299-4f72-aec1-8866de2caf6a
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e2.hex_de.Def_SATotalCoeffLB_Supplement_marginal
 -- name    : SATotalCoeffLB_Supplement_marginal
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:26:32.20221+00:00
 -- url     : https://prove2.me/theorems/e2def67b-964d-4e4c-badd-b4007cbd8609
 -- title:

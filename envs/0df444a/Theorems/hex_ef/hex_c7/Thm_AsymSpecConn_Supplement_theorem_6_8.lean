@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ef.hex_c7.Thm_AsymSpecConn_Supplement_theorem_6_8
 -- name    : AsymSpecConn.Supplement.theorem_6_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T01:26:09.453036+00:00
 -- url     : https://prove2.me/theorems/efc74f7e-921c-4a17-9472-c873f5893c9d
 -- title:

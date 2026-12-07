@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a0.hex_26.Def_QBFBackdoor_toCNF
 -- name    : QBFBackdoor_toCNF
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:32:58.031398+00:00
 -- url     : https://prove2.me/theorems/a026c13f-997c-43bc-89b6-82490fbedfda
 -- title:

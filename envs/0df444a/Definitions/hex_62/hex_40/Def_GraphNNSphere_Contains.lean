@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_62.hex_40.Def_GraphNNSphere_Contains
 -- name    : GraphNNSphere_Contains
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:38:12.566236+00:00
 -- url     : https://prove2.me/theorems/62406c94-315e-4955-9abf-ebad57412070
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_41.hex_ad.Def_PPSLattice_kronG
 -- name    : PPSLattice_kronG
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T22:33:35.386009+00:00
 -- url     : https://prove2.me/theorems/41ada445-402b-4d02-b0c8-8761b1a985fe
 -- title:

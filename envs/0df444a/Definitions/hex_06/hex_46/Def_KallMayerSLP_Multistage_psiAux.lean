@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_06.hex_46.Def_KallMayerSLP_Multistage_psiAux
 -- name    : KallMayerSLP_Multistage_psiAux
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:18:36.552676+00:00
 -- url     : https://prove2.me/theorems/06465553-822d-4532-b1ca-8c65dbd0949f
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_39.Thm_PositivityTheory_ThKF_A_tb_smul_left
 -- name    : PositivityTheory.ThKF.A.tb_smul_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:35:32.397384+00:00
 -- url     : https://prove2.me/theorems/ab397a87-0379-54b8-9e74-08e8550d5b13

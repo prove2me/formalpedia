@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f4.hex_e5.Thm_FoundationsRL_StatLearning_lemma_1
 -- name    : FoundationsRL.StatLearning.lemma_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:19:04.407857+00:00
 -- url     : https://prove2.me/theorems/f4e57b4b-2fc3-40cc-bdb1-fd1f0da9b4cf
 -- title:

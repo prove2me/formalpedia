@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_65.hex_58.Def_SponsoredAssort_pointEps
 -- name    : SponsoredAssort_pointEps
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:49:53.462329+00:00
 -- url     : https://prove2.me/theorems/6558842e-7b8d-4d5b-b5db-95c0fc170e07
 -- title:

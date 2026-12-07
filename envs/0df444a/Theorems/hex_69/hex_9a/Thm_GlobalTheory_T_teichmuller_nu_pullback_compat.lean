@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_9a.Thm_GlobalTheory_T_teichmuller_nu_pullback_compat
 -- name    : GlobalTheory.T.teichmuller_nu_pullback_compat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T23:44:42.495631+00:00
 -- url     : https://prove2.me/theorems/699accee-72d9-5676-9899-94b2fb228287

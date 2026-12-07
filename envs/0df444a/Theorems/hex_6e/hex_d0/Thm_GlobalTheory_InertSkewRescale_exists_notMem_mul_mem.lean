@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_d0.Thm_GlobalTheory_InertSkewRescale_exists_notMem_mul_mem
 -- name    : GlobalTheory.InertSkewRescale.exists_notMem_mul_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:43:04.710878+00:00
 -- url     : https://prove2.me/theorems/6ed03fcf-337f-5cf3-992e-da77587f6929

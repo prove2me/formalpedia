@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_90.hex_d9.Def_RankRobustAssort_Acyclic
 -- name    : RankRobustAssort_Acyclic
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:27:39.525281+00:00
 -- url     : https://prove2.me/theorems/90d94072-1f6b-4478-8086-f7a5535ab481
 -- title:

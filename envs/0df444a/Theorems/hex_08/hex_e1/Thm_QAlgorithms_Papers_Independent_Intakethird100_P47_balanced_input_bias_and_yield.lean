@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_e1.Thm_QAlgorithms_Papers_Independent_Intakethird100_P47_balanced_input_bias_and_yield
 -- name    : QAlgorithms.Papers.Independent.Intakethird100.P47.balanced_input_bias_and_yield
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-11-01T05:37:27.893832+00:00
 -- url     : https://prove2.me/theorems/08e10df1-cb17-41e9-98af-a33fafde95ac

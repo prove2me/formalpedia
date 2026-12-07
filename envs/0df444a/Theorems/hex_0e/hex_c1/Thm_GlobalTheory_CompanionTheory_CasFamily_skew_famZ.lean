@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_c1.Thm_GlobalTheory_CompanionTheory_CasFamily_skew_famZ
 -- name    : GlobalTheory.CompanionTheory.CasFamily.skew_famZ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T20:14:56.151594+00:00
 -- url     : https://prove2.me/theorems/0ec176e3-5978-5b94-aaa0-5963484311cd

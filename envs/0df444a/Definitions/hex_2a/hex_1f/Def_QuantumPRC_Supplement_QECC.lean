@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2a.hex_1f.Def_QuantumPRC_Supplement_QECC
 -- name    : QuantumPRC_Supplement_QECC
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:33:44.418876+00:00
 -- url     : https://prove2.me/theorems/2a1f46a2-bda8-4476-b321-c419ef02af5f
 -- title:

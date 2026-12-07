@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_70.hex_52.Def_MultitaskContracts_Instance_StrongestIndicator
 -- name    : MultitaskContracts_Instance_StrongestIndicator
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T22:32:33.242447+00:00
 -- url     : https://prove2.me/theorems/70525660-d5e6-480e-8bf2-7d78e51f6472
 -- title:

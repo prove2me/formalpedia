@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_31.Thm_GlobalTheory_DoubledPlaneEmb_extM_diag
 -- name    : GlobalTheory.DoubledPlaneEmb.extM_diag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:30:00.475312+00:00
 -- url     : https://prove2.me/theorems/dc31e484-c676-5b97-84a4-3d3bde2a86d5

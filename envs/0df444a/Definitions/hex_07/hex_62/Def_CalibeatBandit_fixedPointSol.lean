@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_07.hex_62.Def_CalibeatBandit_fixedPointSol
 -- name    : CalibeatBandit_fixedPointSol
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:39:32.690142+00:00
 -- url     : https://prove2.me/theorems/07624057-be4b-4492-9b7e-35ae28de92c0
 -- title:

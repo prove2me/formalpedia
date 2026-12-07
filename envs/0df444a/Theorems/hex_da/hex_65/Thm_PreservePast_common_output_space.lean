@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_da.hex_65.Thm_PreservePast_common_output_space
 -- name    : PreservePast.common_output_space
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T10:41:18.867201+00:00
 -- url     : https://prove2.me/theorems/da652528-e7f5-468a-93e8-a87bb2c96130
 -- title:

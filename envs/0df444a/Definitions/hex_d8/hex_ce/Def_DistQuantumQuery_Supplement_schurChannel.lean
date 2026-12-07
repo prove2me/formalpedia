@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d8.hex_ce.Def_DistQuantumQuery_Supplement_schurChannel
 -- name    : DistQuantumQuery_Supplement_schurChannel
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:44:43.671949+00:00
 -- url     : https://prove2.me/theorems/d8cec7c3-3d3b-4037-b784-963dc5657a79
 -- title:

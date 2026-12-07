@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_97.hex_bd.Def_LinfContractionFP_amplify
 -- name    : LinfContractionFP_amplify
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:14:45.162668+00:00
 -- url     : https://prove2.me/theorems/97bd7c12-0ad0-4dd4-b2ec-31ff87e9519d
 -- title:

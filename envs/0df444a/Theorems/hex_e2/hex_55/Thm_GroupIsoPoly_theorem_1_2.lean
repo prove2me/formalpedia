@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e2.hex_55.Thm_GroupIsoPoly_theorem_1_2
 -- name    : GroupIsoPoly.theorem_1_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T02:54:53.007625+00:00
 -- url     : https://prove2.me/theorems/e255a355-aa2d-45ec-896a-614ef6d76d44
 -- title:

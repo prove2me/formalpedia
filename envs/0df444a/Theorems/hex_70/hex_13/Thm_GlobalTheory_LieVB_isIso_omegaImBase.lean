@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_13.Thm_GlobalTheory_LieVB_isIso_omegaImBase
 -- name    : GlobalTheory.LieVB.isIso_omegaImBase
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:42:42.864055+00:00
 -- url     : https://prove2.me/theorems/70136ba4-dadd-5caf-bcc4-95a81c279813

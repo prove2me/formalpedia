@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_80.hex_8d.Thm_MultiwaySoS_virtual_queue_zero_entry
 -- name    : MultiwaySoS.virtual_queue_zero_entry
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:18:40.365769+00:00
 -- url     : https://prove2.me/theorems/808db9c1-c98c-408a-8a11-0057f851737b
 -- title:

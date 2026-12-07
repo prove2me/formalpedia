@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7f.hex_20.Def_NCPComm_Supplement_IsTolerantIdentityVerifier
 -- name    : NCPComm_Supplement_IsTolerantIdentityVerifier
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:17:51.631345+00:00
 -- url     : https://prove2.me/theorems/7f20d743-c3a8-4eac-b4c3-2ccf427841c4
 -- title:

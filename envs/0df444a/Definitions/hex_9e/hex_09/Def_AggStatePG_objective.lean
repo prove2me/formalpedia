@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9e.hex_09.Def_AggStatePG_objective
 -- name    : AggStatePG_objective
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T12:43:03.170773+00:00
 -- url     : https://prove2.me/theorems/9e09e158-2630-442d-a6d1-9e04c02e45c3
 -- title:

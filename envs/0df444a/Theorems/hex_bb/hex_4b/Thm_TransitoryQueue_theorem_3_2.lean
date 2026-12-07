@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_bb.hex_4b.Thm_TransitoryQueue_theorem_3_2
 -- name    : TransitoryQueue.theorem_3_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:01:26.330004+00:00
 -- url     : https://prove2.me/theorems/bb4bfa5d-0be1-4284-a2e8-665603c66d56
 -- title:

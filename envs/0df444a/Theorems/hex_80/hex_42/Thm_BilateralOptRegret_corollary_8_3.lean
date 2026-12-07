@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_80.hex_42.Thm_BilateralOptRegret_corollary_8_3
 -- name    : BilateralOptRegret.corollary_8_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:44:19.343608+00:00
 -- url     : https://prove2.me/theorems/8042e0fa-cbdc-4062-aa38-d07e8fd5c41a
 -- title:

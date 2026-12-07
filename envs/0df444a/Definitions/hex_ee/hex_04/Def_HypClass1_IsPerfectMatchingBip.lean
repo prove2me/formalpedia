@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ee.hex_04.Def_HypClass1_IsPerfectMatchingBip
 -- name    : HypClass1_IsPerfectMatchingBip
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:25:48.098197+00:00
 -- url     : https://prove2.me/theorems/ee044747-36ce-4f92-a8cd-d9bdb93ff702
 -- title:

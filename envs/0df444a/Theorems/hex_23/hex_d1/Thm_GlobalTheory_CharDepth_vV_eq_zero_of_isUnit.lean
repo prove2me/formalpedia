@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_d1.Thm_GlobalTheory_CharDepth_vV_eq_zero_of_isUnit
 -- name    : GlobalTheory.CharDepth.vV_eq_zero_of_isUnit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:32:24.109645+00:00
 -- url     : https://prove2.me/theorems/23d1aff7-c612-5ceb-b9bb-784729c2dfb7

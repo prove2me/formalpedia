@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c8.hex_a9.Def_GSCoord_Model
 -- name    : GSCoord_Model
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:23:16.729023+00:00
 -- url     : https://prove2.me/theorems/c8a91fe3-6737-4d68-b42e-e8f042978c87
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_74.Thm_GlobalTheory_SplitLatSelfDual_latAtV_selfDual_split
 -- name    : GlobalTheory.SplitLatSelfDual.latAtV_selfDual_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:06:32.649492+00:00
 -- url     : https://prove2.me/theorems/ff74c698-b39f-5425-b4b7-9bad7521663b

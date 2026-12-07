@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2f.hex_f3.Def_CombOpt_MinCostFlow_Digraph_netInflow
 -- name    : CombOpt_MinCostFlow_Digraph_netInflow
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:00:57.590023+00:00
 -- url     : https://prove2.me/theorems/2ff3b065-5dd3-4b3e-95e1-c9077d7f69d1
 -- title:

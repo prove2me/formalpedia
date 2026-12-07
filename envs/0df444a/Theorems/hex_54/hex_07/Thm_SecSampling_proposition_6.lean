@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_54.hex_07.Thm_SecSampling_proposition_6
 -- name    : SecSampling.proposition_6
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:32:21.283817+00:00
 -- url     : https://prove2.me/theorems/5407387d-ad05-420e-904f-a354c1c7feee
 -- title:

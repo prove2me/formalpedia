@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f9.hex_d7.Thm_HWMaskLeak_theorem_2
 -- name    : HWMaskLeak.theorem_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:36:48.97876+00:00
 -- url     : https://prove2.me/theorems/f9d7bbeb-a501-4ed0-a06a-fcf0e773b314
 -- title:

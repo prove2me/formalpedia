@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fb.hex_29.Def_SubmodMFG_Supplement_ConstrainedFlows
 -- name    : SubmodMFG_Supplement_ConstrainedFlows
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T01:20:12.837824+00:00
 -- url     : https://prove2.me/theorems/fb290af5-3584-5ce5-8f57-954c4833140c
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_65.Thm_DealerDissem_RankFree_proof_thm2_point3
 -- name    : DealerDissem.RankFree.proof_thm2_point3
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-21T05:02:31.920977+00:00
 -- url     : https://prove2.me/theorems/c3655f9d-f9a8-4a6d-8ab8-63227621313b

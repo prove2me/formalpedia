@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ca.hex_cc.Def_LinfContractionFP_SubSolverSpec
 -- name    : LinfContractionFP_SubSolverSpec
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:14:11.4441+00:00
 -- url     : https://prove2.me/theorems/cacc7344-d26e-4fce-8e4a-4b0782ccfe98
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_53.hex_f5.Def_BernoulliPoA_IsBNE
 -- name    : BernoulliPoA_IsBNE
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T12:44:07.721396+00:00
 -- url     : https://prove2.me/theorems/53f5b79a-8459-4961-8f2e-d27c3b3e693a
 -- title:

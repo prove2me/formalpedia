@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cf.hex_c5.Def_PrivLittlestone_gameMistakes
 -- name    : PrivLittlestone_gameMistakes
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:29:26.312738+00:00
 -- url     : https://prove2.me/theorems/cfc52499-9a51-4a10-b663-24514249fa4f
 -- title:

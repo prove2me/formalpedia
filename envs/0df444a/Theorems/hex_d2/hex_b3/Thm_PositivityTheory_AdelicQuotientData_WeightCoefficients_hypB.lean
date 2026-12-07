@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_b3.Thm_PositivityTheory_AdelicQuotientData_WeightCoefficients_hypB
 -- name    : PositivityTheory.AdelicQuotientData.WeightCoefficients.hypB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:32:29.847015+00:00
 -- url     : https://prove2.me/theorems/d2b34421-3d68-561e-9a3f-77b9c12bddf8

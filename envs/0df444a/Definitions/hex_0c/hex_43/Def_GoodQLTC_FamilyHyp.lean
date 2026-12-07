@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0c.hex_43.Def_GoodQLTC_FamilyHyp
 -- name    : GoodQLTC_FamilyHyp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:52:04.746312+00:00
 -- url     : https://prove2.me/theorems/0c43823f-ade5-490d-bff1-7b10ad972207
 -- title:

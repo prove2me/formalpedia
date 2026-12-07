@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_22.Thm_GlobalTheory_T_isIntegral_matrix_iff_bounded_powers
 -- name    : GlobalTheory.T.isIntegral_matrix_iff_bounded_powers
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:08:25.053432+00:00
 -- url     : https://prove2.me/theorems/4a222e25-6703-53fd-93c3-16323cf0f468

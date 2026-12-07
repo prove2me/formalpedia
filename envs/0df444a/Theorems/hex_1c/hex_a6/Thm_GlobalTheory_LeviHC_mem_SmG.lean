@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_a6.Thm_GlobalTheory_LeviHC_mem_SmG
 -- name    : GlobalTheory.LeviHC.mem_SmG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:21:35.137809+00:00
 -- url     : https://prove2.me/theorems/1ca68722-cf45-52be-9ff9-b5919c1fb1a8

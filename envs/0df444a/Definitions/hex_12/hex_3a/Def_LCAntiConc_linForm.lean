@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_12.hex_3a.Def_LCAntiConc_linForm
 -- name    : LCAntiConc_linForm
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:46:51.644485+00:00
 -- url     : https://prove2.me/theorems/123ad9e2-5522-49b0-b41d-81bab6fa638c
 -- title:

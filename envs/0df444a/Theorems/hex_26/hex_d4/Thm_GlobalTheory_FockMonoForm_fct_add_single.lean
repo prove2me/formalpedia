@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_d4.Thm_GlobalTheory_FockMonoForm_fct_add_single
 -- name    : GlobalTheory.FockMonoForm.fct_add_single
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:35:36.88937+00:00
 -- url     : https://prove2.me/theorems/26d439ec-031d-5538-817b-654a88e82526

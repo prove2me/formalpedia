@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_38.hex_9c.Def_MinSumFPT_labD
 -- name    : MinSumFPT_labD
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:18:58.372903+00:00
 -- url     : https://prove2.me/theorems/389cf7cb-6415-411b-86dc-9357bf29e29e
 -- title:

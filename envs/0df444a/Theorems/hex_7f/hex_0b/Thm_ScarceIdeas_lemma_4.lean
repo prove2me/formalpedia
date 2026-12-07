@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7f.hex_0b.Thm_ScarceIdeas_lemma_4
 -- name    : ScarceIdeas.lemma_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:16:37.609982+00:00
 -- url     : https://prove2.me/theorems/7f0bca1d-a228-4fc4-970d-01330eb1f155
 -- title:

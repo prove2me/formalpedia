@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_de.hex_d7.Def_RelaxRoundPoA_ExpFinite
 -- name    : RelaxRoundPoA_ExpFinite
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T07:49:50.002801+00:00
 -- url     : https://prove2.me/theorems/ded74b7e-8a39-4585-8228-d0a7376c3ed5
 -- title:

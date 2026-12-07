@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2f.hex_fe.Def_ConstrSOSP_epsF
 -- name    : ConstrSOSP_epsF
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:59:21.399863+00:00
 -- url     : https://prove2.me/theorems/2ffec17f-2ab5-4d7e-9a00-75602f5650f9
 -- title:

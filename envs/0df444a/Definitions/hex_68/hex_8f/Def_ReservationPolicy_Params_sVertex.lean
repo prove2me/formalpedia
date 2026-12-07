@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_68.hex_8f.Def_ReservationPolicy_Params_sVertex
 -- name    : ReservationPolicy_Params_sVertex
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T20:24:08.308691+00:00
 -- url     : https://prove2.me/theorems/688fa7e7-2973-4ed8-93b4-054383ea82ff
 -- title:

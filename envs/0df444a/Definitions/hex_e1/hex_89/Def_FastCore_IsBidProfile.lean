@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e1.hex_89.Def_FastCore_IsBidProfile
 -- name    : FastCore_IsBidProfile
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:28:57.659147+00:00
 -- url     : https://prove2.me/theorems/e189d332-d8ea-4552-bf59-0aed25e6d508
 -- title:

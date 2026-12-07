@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_12.hex_0c.Def_MWCSherali_Cnorm
 -- name    : MWCSherali_Cnorm
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:09:15.115327+00:00
 -- url     : https://prove2.me/theorems/120cf317-e99e-4038-b8c6-407249f77cc4
 -- title:

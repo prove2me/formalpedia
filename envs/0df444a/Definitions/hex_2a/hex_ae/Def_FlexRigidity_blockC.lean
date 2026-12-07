@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2a.hex_ae.Def_FlexRigidity_blockC
 -- name    : FlexRigidity_blockC
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:14:58.228203+00:00
 -- url     : https://prove2.me/theorems/2aae0343-15fa-428c-8790-49223e947cce
 -- title:

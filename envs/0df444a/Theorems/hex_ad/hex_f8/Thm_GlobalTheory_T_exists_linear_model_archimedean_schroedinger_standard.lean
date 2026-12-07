@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_f8.Thm_GlobalTheory_T_exists_linear_model_archimedean_schroedinger_standard
 -- name    : GlobalTheory.T.exists_linear_model_archimedean_schroedinger_standard
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:17:29.546984+00:00
 -- url     : https://prove2.me/theorems/adf8233e-0881-59c9-a1e0-00b62117596f

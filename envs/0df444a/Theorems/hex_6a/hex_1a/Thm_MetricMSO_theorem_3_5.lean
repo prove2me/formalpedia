@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6a.hex_1a.Thm_MetricMSO_theorem_3_5
 -- name    : MetricMSO.theorem_3_5
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:43:05.91702+00:00
 -- url     : https://prove2.me/theorems/6a1af85e-eb77-4269-8c5a-a815451191ef
 -- title:

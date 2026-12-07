@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_78.hex_3f.Def_AvoidPlast_Supplement_AvoidHardDet
 -- name    : AvoidPlast_Supplement_AvoidHardDet
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:58:54.161632+00:00
 -- url     : https://prove2.me/theorems/783f7b5d-4ea1-49ab-909e-4372fe38b335
 -- title:

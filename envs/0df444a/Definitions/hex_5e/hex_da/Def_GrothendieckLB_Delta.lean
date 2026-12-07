@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5e.hex_da.Def_GrothendieckLB_Delta
 -- name    : GrothendieckLB_Delta
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:46:38.994582+00:00
 -- url     : https://prove2.me/theorems/5eda1e59-1041-4082-a540-81771fa436e6
 -- title:

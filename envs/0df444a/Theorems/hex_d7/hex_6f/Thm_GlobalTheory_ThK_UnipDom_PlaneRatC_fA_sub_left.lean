@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_6f.Thm_GlobalTheory_ThK_UnipDom_PlaneRatC_fA_sub_left
 -- name    : GlobalTheory.ThK.UnipDom.PlaneRatC.fA_sub_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:13:23.306356+00:00
 -- url     : https://prove2.me/theorems/d76f8153-ca72-5a12-85ec-9354ad5f6bed

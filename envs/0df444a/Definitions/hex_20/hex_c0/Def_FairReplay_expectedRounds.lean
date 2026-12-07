@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_20.hex_c0.Def_FairReplay_expectedRounds
 -- name    : FairReplay_expectedRounds
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-12T06:46:28.95883+00:00
 -- url     : https://prove2.me/theorems/20c07687-fcad-4d3d-9506-0907c854dc67
 -- title:

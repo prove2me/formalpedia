@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bd.hex_2f.Def_PopRAM_Duels
 -- name    : PopRAM_Duels
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:22:19.043028+00:00
 -- url     : https://prove2.me/theorems/bd2f656d-b86e-4d39-b03d-6145ccddfcbe
 -- title:

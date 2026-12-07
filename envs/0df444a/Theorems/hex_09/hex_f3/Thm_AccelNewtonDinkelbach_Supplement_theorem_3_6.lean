@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_09.hex_f3.Thm_AccelNewtonDinkelbach_Supplement_theorem_3_6
 -- name    : AccelNewtonDinkelbach.Supplement.theorem_3_6
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-27T01:02:06.72571+00:00
 -- url     : https://prove2.me/theorems/09f329bb-dcd0-507e-8b6c-b14880db23f4
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_39.Thm_PositivityTheory_AdelicQuotientData_localHeckeAlgebra_statement
 -- name    : PositivityTheory.AdelicQuotientData.localHeckeAlgebra_statement
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:31:58.433861+00:00
 -- url     : https://prove2.me/theorems/2c3944f8-a314-5d07-8f94-eda546b1d979

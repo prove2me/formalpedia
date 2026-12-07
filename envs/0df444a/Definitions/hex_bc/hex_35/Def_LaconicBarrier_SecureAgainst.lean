@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bc.hex_35.Def_LaconicBarrier_SecureAgainst
 -- name    : LaconicBarrier_SecureAgainst
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:41:06.119206+00:00
 -- url     : https://prove2.me/theorems/bc35e1e8-f951-4c0e-aca3-799a27c84341
 -- title:

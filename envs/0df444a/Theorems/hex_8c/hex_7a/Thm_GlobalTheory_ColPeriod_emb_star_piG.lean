@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_7a.Thm_GlobalTheory_ColPeriod_emb_star_piG
 -- name    : GlobalTheory.ColPeriod.emb_star_piG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:25:47.445635+00:00
 -- url     : https://prove2.me/theorems/8c7a7974-9a26-5691-a256-b701bb69d827

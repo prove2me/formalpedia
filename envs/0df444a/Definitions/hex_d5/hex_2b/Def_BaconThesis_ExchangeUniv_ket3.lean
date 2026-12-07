@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d5.hex_2b.Def_BaconThesis_ExchangeUniv_ket3
 -- name    : BaconThesis_ExchangeUniv_ket3
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:50:11.009617+00:00
 -- url     : https://prove2.me/theorems/d52bd48f-4d24-492f-865f-57c762b4d25c
 -- title:

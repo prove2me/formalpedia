@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7d.hex_c6.Thm_ROGCones_lemma_15
 -- name    : ROGCones.lemma_15
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T20:22:01.033326+00:00
 -- url     : https://prove2.me/theorems/7dc6c7af-8ff6-4cc8-a9d0-eff8d07b22e9
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e6.hex_f7.Def_KMSHolder_modPowGraph
 -- name    : KMSHolder_modPowGraph
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:39:56.309195+00:00
 -- url     : https://prove2.me/theorems/e6f76e9b-66cf-4440-8468-72eea5e67384
 -- title:

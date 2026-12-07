@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_34.hex_89.Def_CNFLearnMQ_Supplement_randomCNF
 -- name    : CNFLearnMQ_Supplement_randomCNF
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:01:48.379566+00:00
 -- url     : https://prove2.me/theorems/34896ffd-9c5c-4489-a6a9-bb82f2a2c96d
 -- title:

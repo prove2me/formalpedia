@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_9a.Thm_GlobalTheory_SeeConjAdj_cjS_oToS
 -- name    : GlobalTheory.SeeConjAdj.cjS_oToS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:56:25.069866+00:00
 -- url     : https://prove2.me/theorems/ec9a6638-3588-5d4c-a716-16d1dd439a5e

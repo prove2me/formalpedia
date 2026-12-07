@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3c.hex_7c.Def_QubitPhaseEst_infidCost
 -- name    : QubitPhaseEst_infidCost
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:18:23.591985+00:00
 -- url     : https://prove2.me/theorems/3c7cbd65-84b3-4932-8c3c-85b39b4f5a00
 -- title:

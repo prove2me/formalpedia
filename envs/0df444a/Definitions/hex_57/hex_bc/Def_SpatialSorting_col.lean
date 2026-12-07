@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_57.hex_bc.Def_SpatialSorting_col
 -- name    : SpatialSorting_col
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:41:03.175777+00:00
 -- url     : https://prove2.me/theorems/57bce445-b2ce-4e23-b499-edf47c076eb5
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0d.hex_7b.Def_AvgPHETH_oJoin
 -- name    : AvgPHETH_oJoin
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:25:15.670235+00:00
 -- url     : https://prove2.me/theorems/0d7b46be-b037-4df9-b584-a53e1e838a1c
 -- title:

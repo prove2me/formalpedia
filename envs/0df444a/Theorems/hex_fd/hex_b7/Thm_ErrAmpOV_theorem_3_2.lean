@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fd.hex_b7.Thm_ErrAmpOV_theorem_3_2
 -- name    : ErrAmpOV.theorem_3_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:39:29.638408+00:00
 -- url     : https://prove2.me/theorems/fdb7a5ce-0134-487e-a7d3-ee5a78ccc16b
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f2.hex_92.Def_SaglamGV_Code
 -- name    : SaglamGV_Code
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-12T06:46:10.071192+00:00
 -- url     : https://prove2.me/theorems/f292bd64-5b07-4790-847e-d124d0728fca
 -- title:

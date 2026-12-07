@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ab.hex_70.Def_GoodProphets_Instance
 -- name    : GoodProphets_Instance
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:22:46.420091+00:00
 -- url     : https://prove2.me/theorems/ab702250-7355-4831-8047-906ab385f15f
 -- title:

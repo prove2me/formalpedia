@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e7.hex_d0.Def_AutobidSPPE_Supplement_thetaT
 -- name    : AutobidSPPE_Supplement_thetaT
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:56:02.604891+00:00
 -- url     : https://prove2.me/theorems/e7d065de-2af6-4c98-805a-0a1f87553882
 -- title:

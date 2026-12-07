@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_17.hex_c8.Thm_SupplierLearning_reduced_value_concave
 -- name    : SupplierLearning.reduced_value_concave
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:51:42.802094+00:00
 -- url     : https://prove2.me/theorems/17c8100d-e07b-4b30-ac1c-380e4195a5b3
 -- title:

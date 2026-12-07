@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d4.hex_2d.Def_PWDB_StrictSlaterDB
 -- name    : PWDB_StrictSlaterDB
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:36:58.53109+00:00
 -- url     : https://prove2.me/theorems/d42df95e-7c4c-410d-80ea-c8f72838eec8
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_89.hex_33.Def_MeanBudgetXC_Supplement_IsSparseFamily
 -- name    : MeanBudgetXC_Supplement_IsSparseFamily
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:11:28.234507+00:00
 -- url     : https://prove2.me/theorems/8933b68a-6646-40c2-8ab5-939048e812b1
 -- title:

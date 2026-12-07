@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3e.hex_53.Def_PersuadeFly_raiRadius
 -- name    : PersuadeFly_raiRadius
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:28:11.481986+00:00
 -- url     : https://prove2.me/theorems/3e53ed7a-e9ad-4195-b2c4-abef9ce49b8b
 -- title:

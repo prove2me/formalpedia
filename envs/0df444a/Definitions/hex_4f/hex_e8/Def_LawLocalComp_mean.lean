@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4f.hex_e8.Def_LawLocalComp_mean
 -- name    : LawLocalComp_mean
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:11:32.944195+00:00
 -- url     : https://prove2.me/theorems/4fe8f6de-cb4d-4059-bb1b-881935c7b2bc
 -- title:

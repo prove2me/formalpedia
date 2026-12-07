@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_a0.Thm_GlobalTheory_T_finiteDimensional_kummerFieldOfPowerIdealRoots
 -- name    : GlobalTheory.T.finiteDimensional_kummerFieldOfPowerIdealRoots
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T19:08:27.942458+00:00
 -- url     : https://prove2.me/theorems/83a0cabc-2857-5b59-beaf-ca8c11c94519

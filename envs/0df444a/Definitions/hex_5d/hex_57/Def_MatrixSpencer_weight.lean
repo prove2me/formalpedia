@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5d.hex_57.Def_MatrixSpencer_weight
 -- name    : MatrixSpencer_weight
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:43:03.210902+00:00
 -- url     : https://prove2.me/theorems/5d57847c-7ef2-42ea-8c07-4a88d32da3d9
 -- title:

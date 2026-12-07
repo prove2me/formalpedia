@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7c.hex_7c.Def_FracTruthSched_HasUniqueZeros
 -- name    : FracTruthSched_HasUniqueZeros
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:32:02.933794+00:00
 -- url     : https://prove2.me/theorems/7c7cc1ce-0900-4daa-bc91-2fbe8c3676ef
 -- title:

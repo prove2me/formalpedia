@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cf.hex_f5.Def_NoPerfectRandComp_Supplement_Rstar
 -- name    : NoPerfectRandComp_Supplement_Rstar
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T10:20:50.176507+00:00
 -- url     : https://prove2.me/theorems/cff505f4-9c04-4d3d-bc7c-37deb3f343a9
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_f7.Thm_GlobalTheory_EX_conjFn_actP
 -- name    : GlobalTheory.EX.conjFn_actP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:40:06.306475+00:00
 -- url     : https://prove2.me/theorems/e6f76300-bc05-5ed1-98e4-0dfbad3b3bad

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bf.hex_c9.Def_MaxCompForest_Supplement_cube
 -- name    : MaxCompForest_Supplement_cube
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:14:05.755006+00:00
 -- url     : https://prove2.me/theorems/bfc9b0c5-21dc-432f-80d2-a10bab48a209
 -- title:

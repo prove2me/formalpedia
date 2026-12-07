@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5f.hex_69.Thm_OptLocalHamSim_lemma_15
 -- name    : OptLocalHamSim.lemma_15
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:34:10.615881+00:00
 -- url     : https://prove2.me/theorems/5f69e7bd-e2b3-4863-804f-8b8e6ab7c7b5
 -- title:

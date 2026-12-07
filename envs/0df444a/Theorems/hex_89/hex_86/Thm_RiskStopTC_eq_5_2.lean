@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_89.hex_86.Thm_RiskStopTC_eq_5_2
 -- name    : RiskStopTC.eq_5_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:35:33.093769+00:00
 -- url     : https://prove2.me/theorems/89860a5c-9dc2-4b60-bdcb-490037263705
 -- title:

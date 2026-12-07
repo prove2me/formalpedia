@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_98.Thm_GlobalTheory_SWAniso_darbouxTransp_rational
 -- name    : GlobalTheory.SWAniso.darbouxTransp_rational
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:59:15.445488+00:00
 -- url     : https://prove2.me/theorems/2d980ff9-3df3-54af-9466-186a6ef7ad56

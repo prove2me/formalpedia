@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f6.hex_fa.Thm_EllsbergLearning_zbar_increasing
 -- name    : EllsbergLearning.zbar_increasing
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T20:23:31.904957+00:00
 -- url     : https://prove2.me/theorems/f6fa5ac8-b2f8-44fb-b8e8-d82ed6a628f4
 -- title:

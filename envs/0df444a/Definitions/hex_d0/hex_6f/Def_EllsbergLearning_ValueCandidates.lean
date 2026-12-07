@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d0.hex_6f.Def_EllsbergLearning_ValueCandidates
 -- name    : EllsbergLearning_ValueCandidates
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T20:21:43.987797+00:00
 -- url     : https://prove2.me/theorems/d06f86ae-090e-43aa-ad41-77d8e06c77df
 -- title:

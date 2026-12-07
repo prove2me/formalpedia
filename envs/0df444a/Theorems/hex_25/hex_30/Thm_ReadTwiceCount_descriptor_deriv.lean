@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_25.hex_30.Thm_ReadTwiceCount_descriptor_deriv
 -- name    : ReadTwiceCount.descriptor_deriv
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:39:42.015058+00:00
 -- url     : https://prove2.me/theorems/2530d749-76fd-4ee8-b367-d2a44b5d3ba5
 -- title:

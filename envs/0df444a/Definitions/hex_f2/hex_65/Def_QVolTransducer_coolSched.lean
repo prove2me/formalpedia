@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f2.hex_65.Def_QVolTransducer_coolSched
 -- name    : QVolTransducer_coolSched
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:22:47.985356+00:00
 -- url     : https://prove2.me/theorems/f2655baa-d7d6-4156-b395-09080d50b4fa
 -- title:

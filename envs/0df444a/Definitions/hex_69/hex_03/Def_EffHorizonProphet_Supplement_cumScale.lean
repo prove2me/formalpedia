@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_69.hex_03.Def_EffHorizonProphet_Supplement_cumScale
 -- name    : EffHorizonProphet_Supplement_cumScale
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:59:17.797802+00:00
 -- url     : https://prove2.me/theorems/69031757-e265-48b4-bb28-ab762735d96f
 -- title:

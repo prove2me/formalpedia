@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e5.hex_4b.Thm_FiniteMemPOMDP_lemma_6_5
 -- name    : FiniteMemPOMDP.lemma_6_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:33:47.466158+00:00
 -- url     : https://prove2.me/theorems/e54bf256-b478-4b97-93f5-ba3e7ab04e35
 -- title:

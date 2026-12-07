@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_23.hex_d3.Def_GevreyGibbsSep_bumpZ
 -- name    : GevreyGibbsSep_bumpZ
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T16:34:50.040367+00:00
 -- url     : https://prove2.me/theorems/23d3da0d-bf6b-49e2-bcdd-aa27b52cc0fb
 -- title:

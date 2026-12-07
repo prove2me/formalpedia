@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ef.hex_c3.Def_SplayDynOpt_splayCost
 -- name    : SplayDynOpt_splayCost
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T15:57:23.032664+00:00
 -- url     : https://prove2.me/theorems/efc3d4df-5860-4868-8623-7b2423ca4358
 -- title:

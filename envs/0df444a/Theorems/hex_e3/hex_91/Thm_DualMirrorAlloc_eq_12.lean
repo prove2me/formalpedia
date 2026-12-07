@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e3.hex_91.Thm_DualMirrorAlloc_eq_12
 -- name    : DualMirrorAlloc.eq_12
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T14:03:24.159083+00:00
 -- url     : https://prove2.me/theorems/e391c967-786b-44e8-82d3-8c9f6f7c42b8
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1d.hex_97.Def_OracleStateHSP_Supplement_alg2Law
 -- name    : OracleStateHSP_Supplement_alg2Law
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:10:50.168082+00:00
 -- url     : https://prove2.me/theorems/1d979d15-84db-43a8-b0bf-a0908b4c6409
 -- title:

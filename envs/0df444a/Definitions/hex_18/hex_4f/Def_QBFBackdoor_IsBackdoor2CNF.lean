@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_18.hex_4f.Def_QBFBackdoor_IsBackdoor2CNF
 -- name    : QBFBackdoor_IsBackdoor2CNF
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:33:13.804995+00:00
 -- url     : https://prove2.me/theorems/184f5c57-87e7-4d4d-b0cc-c0ae1c23a1d6
 -- title:

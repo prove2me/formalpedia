@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a7.hex_6c.Thm_SpacePropTest_theorem_36
 -- name    : SpacePropTest.theorem_36
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:57:09.118387+00:00
 -- url     : https://prove2.me/theorems/a76caf84-242b-48e6-bce0-8f54d502f4fb
 -- title:

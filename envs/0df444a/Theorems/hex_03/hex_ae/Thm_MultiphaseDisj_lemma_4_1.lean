@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_03.hex_ae.Thm_MultiphaseDisj_lemma_4_1
 -- name    : MultiphaseDisj.lemma_4_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:29:17.553238+00:00
 -- url     : https://prove2.me/theorems/03ae2f91-66bd-4474-afec-9bc084c3ec3a
 -- title:

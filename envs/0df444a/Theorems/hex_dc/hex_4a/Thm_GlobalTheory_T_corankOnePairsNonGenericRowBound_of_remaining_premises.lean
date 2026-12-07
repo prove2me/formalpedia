@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_4a.Thm_GlobalTheory_T_corankOnePairsNonGenericRowBound_of_remaining_premises
 -- name    : GlobalTheory.T.corankOnePairsNonGenericRowBound_of_remaining_premises
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:05:02.567908+00:00
 -- url     : https://prove2.me/theorems/dc4a75cf-9160-5dec-b3b9-60c9fe63348b

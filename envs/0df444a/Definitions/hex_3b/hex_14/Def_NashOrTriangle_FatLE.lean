@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3b.hex_14.Def_NashOrTriangle_FatLE
 -- name    : NashOrTriangle_FatLE
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T21:43:47.169177+00:00
 -- url     : https://prove2.me/theorems/3b142078-a5ff-4a15-9011-782009afd71b
 -- title:

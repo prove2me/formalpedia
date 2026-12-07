@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e8.hex_46.Def_PrideGuilt_benchPrice
 -- name    : PrideGuilt_benchPrice
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:54:44.178968+00:00
 -- url     : https://prove2.me/theorems/e8462831-bdc8-4bdb-be69-3a4f319c58db
 -- title:

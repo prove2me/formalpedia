@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_f4.Thm_GlobalTheory_VMetric_isometric_det_dual
 -- name    : GlobalTheory.VMetric.isometric_det_dual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T18:45:40.506196+00:00
 -- url     : https://prove2.me/theorems/23f43e0e-9377-5c77-aee5-90884436c22e

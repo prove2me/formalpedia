@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e0.hex_99.Def_ScalarMultiRisk_phiS
 -- name    : ScalarMultiRisk_phiS
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:23:47.871989+00:00
 -- url     : https://prove2.me/theorems/e09979c6-71bc-4034-8c9c-777cc3306ce7
 -- title:

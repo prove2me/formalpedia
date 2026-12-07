@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_1e.Thm_PositivityTheory_Rg_Rs_SliceClasses_E_aT_right
 -- name    : PositivityTheory.Rg.Rs.SliceClasses.E_aT_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:32:37.311643+00:00
 -- url     : https://prove2.me/theorems/fb1e6805-97ac-5088-a254-82e252b77c62

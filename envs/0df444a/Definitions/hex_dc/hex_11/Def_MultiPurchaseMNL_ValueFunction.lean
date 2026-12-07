@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_dc.hex_11.Def_MultiPurchaseMNL_ValueFunction
 -- name    : MultiPurchaseMNL_ValueFunction
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:13:02.92503+00:00
 -- url     : https://prove2.me/theorems/dc11fbb1-3442-4255-8bb1-784a0b09cddb
 -- title:

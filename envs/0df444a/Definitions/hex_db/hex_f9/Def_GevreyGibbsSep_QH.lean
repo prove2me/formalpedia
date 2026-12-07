@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_db.hex_f9.Def_GevreyGibbsSep_QH
 -- name    : GevreyGibbsSep_QH
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T16:41:19.835705+00:00
 -- url     : https://prove2.me/theorems/dbf93f97-50eb-4520-8827-c565005694d2
 -- title:

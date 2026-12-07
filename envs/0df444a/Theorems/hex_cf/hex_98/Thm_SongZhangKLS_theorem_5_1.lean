@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_cf.hex_98.Thm_SongZhangKLS_theorem_5_1
 -- name    : SongZhangKLS.theorem_5_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T23:08:56.741783+00:00
 -- url     : https://prove2.me/theorems/cf985508-02a5-4a29-8f19-8b2eeb6788e6
 -- title:

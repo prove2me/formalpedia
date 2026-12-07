@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6a.hex_92.Def_UnknownBudgetAdwords_GPG
 -- name    : UnknownBudgetAdwords_GPG
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:19:45.595341+00:00
 -- url     : https://prove2.me/theorems/6a9245d0-6fa8-4a9b-ac14-f0badd2bf554
 -- title:

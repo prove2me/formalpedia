@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_65.hex_ec.Def_FirstOrderFG_StronglyObservable
 -- name    : FirstOrderFG_StronglyObservable
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:44:18.148217+00:00
 -- url     : https://prove2.me/theorems/65ecc37c-b027-4d07-aadb-831ce7e6610d
 -- title:

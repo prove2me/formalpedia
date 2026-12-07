@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_b1.Thm_PositivityTheory_ThKF0_rel_pure
 -- name    : PositivityTheory.ThKF0.rel_pure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:15:39.195885+00:00
 -- url     : https://prove2.me/theorems/43b1894e-5553-5dcb-a06a-4548680ef68f

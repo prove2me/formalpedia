@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_16.Thm_GlobalTheory_T_frobenius_unitary_char_unique
 -- name    : GlobalTheory.T.frobenius_unitary_char_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:18:56.058721+00:00
 -- url     : https://prove2.me/theorems/a816b6a4-1f59-5da0-b42d-f7ae61787611

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_09.hex_93.Def_HyperCheeger_Hypergraph
 -- name    : HyperCheeger_Hypergraph
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:01:59.239207+00:00
 -- url     : https://prove2.me/theorems/09939450-b394-433b-b16d-52428c4e5a18
 -- title:

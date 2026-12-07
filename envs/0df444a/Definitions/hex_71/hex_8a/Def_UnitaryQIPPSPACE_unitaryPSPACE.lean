@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_71.hex_8a.Def_UnitaryQIPPSPACE_unitaryPSPACE
 -- name    : UnitaryQIPPSPACE_unitaryPSPACE
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:35:12.408778+00:00
 -- url     : https://prove2.me/theorems/718a8561-1116-4e9d-98ae-78d443e1068b
 -- title:

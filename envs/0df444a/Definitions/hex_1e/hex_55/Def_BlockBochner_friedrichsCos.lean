@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1e.hex_55.Def_BlockBochner_friedrichsCos
 -- name    : BlockBochner_friedrichsCos
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:35:43.826793+00:00
 -- url     : https://prove2.me/theorems/1e55e772-9568-4031-9b45-dc0503a73e1b
 -- title:

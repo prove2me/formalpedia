@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ea.hex_ff.Thm_LEDPCount_thm_1_1_sensitivity
 -- name    : LEDPCount.thm_1_1_sensitivity
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:07:59.724724+00:00
 -- url     : https://prove2.me/theorems/eaffaa95-08d9-4499-807c-e570367ba62c
 -- title:

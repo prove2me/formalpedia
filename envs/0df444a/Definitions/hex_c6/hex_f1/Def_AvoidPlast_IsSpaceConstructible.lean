@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c6.hex_f1.Def_AvoidPlast_IsSpaceConstructible
 -- name    : AvoidPlast_IsSpaceConstructible
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:47:33.722431+00:00
 -- url     : https://prove2.me/theorems/c6f155a4-a648-4e01-9b38-8288fdb6f1b5
 -- title:

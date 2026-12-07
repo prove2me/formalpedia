@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0d.hex_7a.Def_WildeQIT_Wiretap_WiretapChannel
 -- name    : WildeQIT_Wiretap_WiretapChannel
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T04:27:01.077331+00:00
 -- url     : https://prove2.me/theorems/0d7a840f-297f-4d03-b5d8-22d06ea4c9bb
 -- title:

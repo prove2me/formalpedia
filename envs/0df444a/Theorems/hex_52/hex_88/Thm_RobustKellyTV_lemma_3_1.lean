@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_52.hex_88.Thm_RobustKellyTV_lemma_3_1
 -- name    : RobustKellyTV.lemma_3_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:33:59.021127+00:00
 -- url     : https://prove2.me/theorems/52887c59-9cfa-4549-a7d7-c04d664d69e8
 -- title:

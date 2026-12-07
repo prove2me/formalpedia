@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d5.hex_4b.Def_CondBasedProd_CountingProcess
 -- name    : CondBasedProd_CountingProcess
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:29:53.276561+00:00
 -- url     : https://prove2.me/theorems/d54b1f3e-37f1-408f-bd36-4aaf74faf902
 -- title:

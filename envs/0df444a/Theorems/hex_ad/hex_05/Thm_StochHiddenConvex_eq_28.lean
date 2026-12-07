@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ad.hex_05.Thm_StochHiddenConvex_eq_28
 -- name    : StochHiddenConvex.eq_28
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:54:17.319131+00:00
 -- url     : https://prove2.me/theorems/ad05fafa-8662-43d5-962f-e6d848a284f6
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_db.hex_f0.Thm_RobustCtxPricing_theorem_4_2
 -- name    : RobustCtxPricing.theorem_4_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T23:59:47.009663+00:00
 -- url     : https://prove2.me/theorems/dbf0bac7-91eb-41a6-93c1-46501c8bfafc
 -- title:

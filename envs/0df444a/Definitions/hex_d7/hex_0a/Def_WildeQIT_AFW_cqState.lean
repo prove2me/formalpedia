@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d7.hex_0a.Def_WildeQIT_AFW_cqState
 -- name    : WildeQIT_AFW_cqState
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T18:35:57.282993+00:00
 -- url     : https://prove2.me/theorems/d70a6aab-eaf6-4eb0-9347-daadc08aff39
 -- title:

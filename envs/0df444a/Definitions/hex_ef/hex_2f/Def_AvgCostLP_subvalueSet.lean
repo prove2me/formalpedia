@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ef.hex_2f.Def_AvgCostLP_subvalueSet
 -- name    : AvgCostLP_subvalueSet
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:29:29.385739+00:00
 -- url     : https://prove2.me/theorems/ef2f5ee5-7724-48c5-98ef-bec14281b8ee
 -- title:

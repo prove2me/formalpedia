@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f5.hex_ed.Def_AvoidPlast_Supplement_EvaluableInTimeSpace
 -- name    : AvoidPlast_Supplement_EvaluableInTimeSpace
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:02:08.760417+00:00
 -- url     : https://prove2.me/theorems/f5edf9a2-bb8e-488b-bd40-814a80b435ce
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a9.hex_f5.Thm_GL2QFT_theorem_6_13
 -- name    : GL2QFT.theorem_6_13
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:23:19.552709+00:00
 -- url     : https://prove2.me/theorems/a9f55939-ae1b-48b8-b0ef-b3fde292266c
 -- title:

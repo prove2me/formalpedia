@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7b.hex_15.Def_SmallLossGraph_Freezing
 -- name    : SmallLossGraph_Freezing
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T07:53:31.78522+00:00
 -- url     : https://prove2.me/theorems/7b15b749-3c77-407d-b43c-af12ea4c2a7c
 -- title:

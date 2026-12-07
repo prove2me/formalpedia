@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_68.hex_3c.Def_MultiServerAppt_waitAlpha
 -- name    : MultiServerAppt_waitAlpha
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:01:24.303316+00:00
 -- url     : https://prove2.me/theorems/683c4062-67a6-479f-8f57-ed6cb54e294c
 -- title:

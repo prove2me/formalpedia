@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_3e.Thm_GlobalTheory_LiftScalarL_chr_core
 -- name    : GlobalTheory.LiftScalarL.chr_core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:44:05.166858+00:00
 -- url     : https://prove2.me/theorems/3f3e3e28-1b20-5edd-9ee4-a9d263d939d5

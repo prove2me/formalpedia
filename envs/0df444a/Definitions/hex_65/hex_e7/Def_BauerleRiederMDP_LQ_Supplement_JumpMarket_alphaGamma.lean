@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_65.hex_e7.Def_BauerleRiederMDP_LQ_Supplement_JumpMarket_alphaGamma
 -- name    : BauerleRiederMDP_LQ_Supplement_JumpMarket_alphaGamma
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-26T23:20:28.986271+00:00
 -- url     : https://prove2.me/theorems/65e72f6a-8e6f-47ef-bcad-4ea5dde043e3
 -- title:

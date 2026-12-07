@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_a4.Thm_GlobalTheory_T_archimedeanStandardChar_eq_exp_realLinear
 -- name    : GlobalTheory.T.archimedeanStandardChar_eq_exp_realLinear
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:04:04.906515+00:00
 -- url     : https://prove2.me/theorems/33a48f7e-0631-5770-b8c3-3c8d3719f65a

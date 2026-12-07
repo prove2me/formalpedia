@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_0a.Thm_GlobalTheory_TypeRead_rd_mul_lift
 -- name    : GlobalTheory.TypeRead.rd_mul_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:19:30.418865+00:00
 -- url     : https://prove2.me/theorems/700a0e87-4337-5c12-8122-4f65e2380b4b

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d8.hex_dd.Thm_BindingEntChannels_exists_filter_singlet
 -- name    : BindingEntChannels.exists_filter_singlet
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:39:22.243695+00:00
 -- url     : https://prove2.me/theorems/d8ddf4ba-201f-4a7a-9daf-33098db52a08
 -- title:

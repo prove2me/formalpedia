@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_67.hex_46.Def_RollingProbeQN_Convex_allQueries
 -- name    : RollingProbeQN_Convex_allQueries
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:29:44.308857+00:00
 -- url     : https://prove2.me/theorems/6746ff18-3ffa-4ff8-bbb1-55355603b676
 -- title:

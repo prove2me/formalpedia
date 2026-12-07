@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_70.hex_37.Def_AgnosticTNS_Supplement_TreeCutDecomp
 -- name    : AgnosticTNS_Supplement_TreeCutDecomp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:35:17.898608+00:00
 -- url     : https://prove2.me/theorems/70374470-5c7c-4c59-ac7b-fcd87e912a18
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_be.hex_f9.Thm_NoSignalPA_lemma_1
 -- name    : NoSignalPA.lemma_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T16:04:53.697493+00:00
 -- url     : https://prove2.me/theorems/bef9cc61-ad11-488d-93a6-6e2ba735b352
 -- title:

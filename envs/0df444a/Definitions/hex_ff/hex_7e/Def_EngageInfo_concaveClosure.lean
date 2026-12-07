@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ff.hex_7e.Def_EngageInfo_concaveClosure
 -- name    : EngageInfo_concaveClosure
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:17:00.856606+00:00
 -- url     : https://prove2.me/theorems/ff7ed4dd-b942-4f23-87ed-9427ba879b85
 -- title:

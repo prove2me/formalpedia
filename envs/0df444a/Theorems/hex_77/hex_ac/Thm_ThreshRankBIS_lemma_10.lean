@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_77.hex_ac.Thm_ThreshRankBIS_lemma_10
 -- name    : ThreshRankBIS.lemma_10
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T06:13:15.139239+00:00
 -- url     : https://prove2.me/theorems/77ac92bc-deb3-4787-bcaf-383f2d25e1bc
 -- title:

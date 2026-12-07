@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1d.hex_d9.Thm_MatchedUCLB_lemma_4_4
 -- name    : MatchedUCLB.lemma_4_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:37:16.387198+00:00
 -- url     : https://prove2.me/theorems/1dd936d1-06db-43c6-842a-7264b1a39a08
 -- title:

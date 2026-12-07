@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_c9.Thm_GlobalTheory_HeisLineF_trace_cAF
 -- name    : GlobalTheory.HeisLineF.trace_cAF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:39:53.062008+00:00
 -- url     : https://prove2.me/theorems/c3c9d5fe-cc60-51f3-adbf-7b6ba7f62258

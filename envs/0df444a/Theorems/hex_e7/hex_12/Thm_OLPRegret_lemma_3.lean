@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e7.hex_12.Thm_OLPRegret_lemma_3
 -- name    : OLPRegret.lemma_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T14:04:36.84454+00:00
 -- url     : https://prove2.me/theorems/e7121716-7583-48b2-9e96-c84423e6e8ce
 -- title:

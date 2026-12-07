@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_14.hex_c9.Def_StreamColour_SampledPalette
 -- name    : StreamColour_SampledPalette
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:53:00.169704+00:00
 -- url     : https://prove2.me/theorems/14c910bd-40cc-4a9c-8e57-538227975152
 -- title:

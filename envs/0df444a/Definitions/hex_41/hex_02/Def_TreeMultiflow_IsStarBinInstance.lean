@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_41.hex_02.Def_TreeMultiflow_IsStarBinInstance
 -- name    : TreeMultiflow_IsStarBinInstance
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T23:59:11.3929+00:00
 -- url     : https://prove2.me/theorems/4102c89d-0935-4fab-870d-58197c44b392
 -- title:

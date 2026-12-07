@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5d.hex_ab.Def_RestrictedDec_Supplement_CorrectM
 -- name    : RestrictedDec_Supplement_CorrectM
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T13:21:20.551584+00:00
 -- url     : https://prove2.me/theorems/5dabfa6d-a250-4d55-82d9-a39e6f4a3edf
 -- title:

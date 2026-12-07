@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_96.hex_8f.Def_FullPriceTime_IsOptimalPlan
 -- name    : FullPriceTime_IsOptimalPlan
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:48:15.480784+00:00
 -- url     : https://prove2.me/theorems/968f153f-8c1d-4e41-b04b-29ddb06661d5
 -- title:

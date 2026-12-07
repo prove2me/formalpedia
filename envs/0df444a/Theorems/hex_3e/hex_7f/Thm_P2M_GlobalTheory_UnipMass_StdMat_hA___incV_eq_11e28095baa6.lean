@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_7f.Thm_P2M_GlobalTheory_UnipMass_StdMat_hA___incV_eq_11e28095baa6
 -- name    : P2M_GlobalTheory_UnipMass_StdMat_hA___incV_eq_11e28095baa6
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:48:24.11286+00:00
 -- url     : https://prove2.me/theorems/3e7fae1a-c09d-5e0a-9d83-50548e5292d9

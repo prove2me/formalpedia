@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d4.hex_7a.Def_TRSHolderKL_xtilde
 -- name    : TRSHolderKL_xtilde
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:49:55.235992+00:00
 -- url     : https://prove2.me/theorems/d47aac56-68be-4899-a648-527109efdc1d
 -- title:

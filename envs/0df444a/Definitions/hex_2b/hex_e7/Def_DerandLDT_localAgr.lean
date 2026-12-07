@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2b.hex_e7.Def_DerandLDT_localAgr
 -- name    : DerandLDT_localAgr
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T23:06:51.390016+00:00
 -- url     : https://prove2.me/theorems/2be77d10-23d5-4cc9-98c4-441b479eb60f
 -- title:

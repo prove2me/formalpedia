@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_47.hex_bf.Def_CausalFailureRank_Event
 -- name    : CausalFailureRank_Event
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:12:53.351351+00:00
 -- url     : https://prove2.me/theorems/47bf3be1-008e-4e21-a334-43287b1d1095
 -- title:

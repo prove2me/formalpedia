@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_9c.Thm_GlobalTheory_T_rec_transport_field_iso
 -- name    : GlobalTheory.T.rec_transport_field_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T19:07:18.076062+00:00
 -- url     : https://prove2.me/theorems/5d9c1694-c958-5b9c-894f-ade0d81254a2

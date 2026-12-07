@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b7.hex_78.Def_HZTractability_ThresholdDeg2
 -- name    : HZTractability_ThresholdDeg2
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T04:10:20.419287+00:00
 -- url     : https://prove2.me/theorems/b7785ff4-3b50-4589-898d-7789b69a9890
 -- title:

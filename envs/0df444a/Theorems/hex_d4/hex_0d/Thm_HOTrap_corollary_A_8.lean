@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d4.hex_0d.Thm_HOTrap_corollary_A_8
 -- name    : HOTrap.corollary_A_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:48:17.152383+00:00
 -- url     : https://prove2.me/theorems/d40d4fb4-952e-4721-ab9d-43c5dd8ef15a
 -- title:

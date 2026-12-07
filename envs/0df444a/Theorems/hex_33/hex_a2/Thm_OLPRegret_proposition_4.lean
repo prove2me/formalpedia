@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_33.hex_a2.Thm_OLPRegret_proposition_4
 -- name    : OLPRegret.proposition_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T14:04:16.132719+00:00
 -- url     : https://prove2.me/theorems/33a27032-c940-4052-a09a-156c4e21fcd8
 -- title:

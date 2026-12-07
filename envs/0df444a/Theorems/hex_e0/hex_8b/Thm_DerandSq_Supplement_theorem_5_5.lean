@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e0.hex_8b.Thm_DerandSq_Supplement_theorem_5_5
 -- name    : DerandSq.Supplement.theorem_5_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T20:10:44.923422+00:00
 -- url     : https://prove2.me/theorems/e08bac30-60b7-4ca9-8292-51140bb7115a
 -- title:

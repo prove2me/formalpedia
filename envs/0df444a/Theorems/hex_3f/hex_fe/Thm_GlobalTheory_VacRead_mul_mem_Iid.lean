@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_fe.Thm_GlobalTheory_VacRead_mul_mem_Iid
 -- name    : GlobalTheory.VacRead.mul_mem_Iid
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:49:44.577304+00:00
 -- url     : https://prove2.me/theorems/3ffe1657-a96e-5618-8940-5132a91f30d5

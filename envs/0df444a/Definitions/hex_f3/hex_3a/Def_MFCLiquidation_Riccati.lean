@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f3.hex_3a.Def_MFCLiquidation_Riccati
 -- name    : MFCLiquidation_Riccati
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:24:26.717975+00:00
 -- url     : https://prove2.me/theorems/f33ab5fb-00eb-4447-8895-3186b36f5881
 -- title:

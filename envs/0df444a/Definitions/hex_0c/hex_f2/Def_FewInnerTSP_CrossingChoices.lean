@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0c.hex_f2.Def_FewInnerTSP_CrossingChoices
 -- name    : FewInnerTSP_CrossingChoices
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:32:30.798643+00:00
 -- url     : https://prove2.me/theorems/0cf286f6-8bba-447f-9245-20d33d004da8
 -- title:

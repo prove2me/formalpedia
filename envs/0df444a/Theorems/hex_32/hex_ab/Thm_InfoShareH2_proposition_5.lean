@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_32.hex_ab.Thm_InfoShareH2_proposition_5
 -- name    : InfoShareH2.proposition_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:29:51.036498+00:00
 -- url     : https://prove2.me/theorems/32aba108-4681-4b50-864f-380bb47f4d5d
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_9f.Thm_GlobalTheory_DefiniteFrame_cT_conj_eq
 -- name    : GlobalTheory.DefiniteFrame.cT_conj_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:30:23.709909+00:00
 -- url     : https://prove2.me/theorems/249f0bf1-e406-53c5-89e6-3f3213717df9

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_60.hex_f5.Def_ProofCryptoSynergy_SubexpIOExists
 -- name    : ProofCryptoSynergy_SubexpIOExists
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:05:44.821912+00:00
 -- url     : https://prove2.me/theorems/60f52961-7cbe-4c09-a4a2-3cd805d76548
 -- title:

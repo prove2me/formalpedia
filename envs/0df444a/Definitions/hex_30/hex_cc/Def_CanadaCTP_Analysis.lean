@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_30.hex_cc.Def_CanadaCTP_Analysis
 -- name    : CanadaCTP_Analysis
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:22:38.085843+00:00
 -- url     : https://prove2.me/theorems/30cc4653-35bf-420b-ba63-c6c39d91b3b4
 -- title:

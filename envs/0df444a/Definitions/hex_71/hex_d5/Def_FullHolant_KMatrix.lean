@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_71.hex_d5.Def_FullHolant_KMatrix
 -- name    : FullHolant_KMatrix
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:58:10.522077+00:00
 -- url     : https://prove2.me/theorems/71d53edf-41d1-41f8-b144-1b08f54c6c4e
 -- title:

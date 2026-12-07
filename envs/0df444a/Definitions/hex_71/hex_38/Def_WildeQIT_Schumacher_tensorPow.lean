@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_71.hex_38.Def_WildeQIT_Schumacher_tensorPow
 -- name    : WildeQIT_Schumacher_tensorPow
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T18:35:51.881686+00:00
 -- url     : https://prove2.me/theorems/713805d2-a0ec-4f6d-b7f3-13b0aefc4145
 -- title:

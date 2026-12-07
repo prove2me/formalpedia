@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_f5.Thm_GlobalTheory_PSerExist_exists_zeros
 -- name    : GlobalTheory.PSerExist.exists_zeros
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:00:05.973616+00:00
 -- url     : https://prove2.me/theorems/15f56584-e0a2-502e-be04-f588bf77fde6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_b3.Thm_GlobalTheory_Core_Rk_Exh_Model_form_ne_zero
 -- name    : GlobalTheory.Core.Rk.Exh.Model.form_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:37:02.054859+00:00
 -- url     : https://prove2.me/theorems/7ab315a1-7830-5302-8c34-ee3f070a4945

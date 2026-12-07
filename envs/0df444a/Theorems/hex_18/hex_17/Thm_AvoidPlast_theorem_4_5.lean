@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_18.hex_17.Thm_AvoidPlast_theorem_4_5
 -- name    : AvoidPlast.theorem_4_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:50:16.920404+00:00
 -- url     : https://prove2.me/theorems/18177973-d668-4838-9d81-6291fb872a4e
 -- title:

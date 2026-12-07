@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c4.hex_d8.Thm_SpectralFeedback_Supplement_theorem_G_5_spike_and_dip
 -- name    : SpectralFeedback.Supplement.theorem_G_5_spike_and_dip
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T14:01:46.481995+00:00
 -- url     : https://prove2.me/theorems/c4d85ed4-82f3-4fd8-a5b4-3004b9323962
 -- title:

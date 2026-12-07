@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_36.hex_47.Def_SubmodSparsify_SFMTime
 -- name    : SubmodSparsify_SFMTime
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:22:04.240192+00:00
 -- url     : https://prove2.me/theorems/3647c2e4-9e63-4c10-aef7-560fef4ebde2
 -- title:

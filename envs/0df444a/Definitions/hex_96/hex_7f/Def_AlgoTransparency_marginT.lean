@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_96.hex_7f.Def_AlgoTransparency_marginT
 -- name    : AlgoTransparency_marginT
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:50:34.837529+00:00
 -- url     : https://prove2.me/theorems/967f8213-6798-4f28-bd5e-a316dd4ce91d
 -- title:

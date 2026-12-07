@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d5.hex_12.Def_OnlineShadow_LogRate_OnlineProtocol
 -- name    : OnlineShadow_LogRate_OnlineProtocol
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T04:03:47.300376+00:00
 -- url     : https://prove2.me/theorems/d5128d6a-cd0e-4c4b-a097-8c3c95f7e057
 -- title:

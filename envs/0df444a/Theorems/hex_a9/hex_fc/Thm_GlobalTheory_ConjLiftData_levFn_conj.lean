@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_fc.Thm_GlobalTheory_ConjLiftData_levFn_conj
 -- name    : GlobalTheory.ConjLiftData.levFn_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:27:40.079051+00:00
 -- url     : https://prove2.me/theorems/a9fc5632-84f7-5ed9-89c7-613d1c996a92

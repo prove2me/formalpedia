@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3f.hex_b6.Def_UnionVolEst_estBad
 -- name    : UnionVolEst_estBad
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T08:04:43.914198+00:00
 -- url     : https://prove2.me/theorems/3fb60094-d20e-413b-891e-550166dfe037
 -- title:

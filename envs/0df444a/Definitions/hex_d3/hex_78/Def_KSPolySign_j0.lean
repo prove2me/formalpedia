@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d3.hex_78.Def_KSPolySign_j0
 -- name    : KSPolySign_j0
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T22:28:25.8682+00:00
 -- url     : https://prove2.me/theorems/d3785cde-9936-44b4-9807-7b45798bdb5c
 -- title:

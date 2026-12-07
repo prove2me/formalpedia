@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c6.hex_ec.Def_ResetInventory_form28
 -- name    : ResetInventory_form28
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:21:02.056993+00:00
 -- url     : https://prove2.me/theorems/c6ec8d04-cda9-4679-a06e-249e88cdb757
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_dc.hex_8c.Def_GaussianSweep_dirDist
 -- name    : GaussianSweep_dirDist
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:53:09.391254+00:00
 -- url     : https://prove2.me/theorems/dc8c848f-be15-430b-87e5-f5a8fb17e0d2
 -- title:

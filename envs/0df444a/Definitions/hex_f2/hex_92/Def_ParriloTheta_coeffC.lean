@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f2.hex_92.Def_ParriloTheta_coeffC
 -- name    : ParriloTheta_coeffC
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:27:23.052982+00:00
 -- url     : https://prove2.me/theorems/f292ae35-9606-47b6-96f5-ff1e7f65331e
 -- title:

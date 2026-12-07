@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_17.Thm_PositivityTheory_ThKG_Loc_Bump_lf_surj
 -- name    : PositivityTheory.ThKG.Loc.Bump.lf_surj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:41:48.343408+00:00
 -- url     : https://prove2.me/theorems/601785c4-a377-562c-b83a-b240ee05d016

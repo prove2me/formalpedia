@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d2.hex_7d.Def_MonoidProdQ_Supplement_CallTree
 -- name    : MonoidProdQ_Supplement_CallTree
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T11:06:54.678333+00:00
 -- url     : https://prove2.me/theorems/d27dbd18-199e-4fcc-ba2a-303aa3d560f4
 -- title:

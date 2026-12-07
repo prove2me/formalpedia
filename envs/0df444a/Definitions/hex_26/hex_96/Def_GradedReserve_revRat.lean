@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_26.hex_96.Def_GradedReserve_revRat
 -- name    : GradedReserve_revRat
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:32:26.980591+00:00
 -- url     : https://prove2.me/theorems/2696c85a-6523-431e-8def-045954913855
 -- title:

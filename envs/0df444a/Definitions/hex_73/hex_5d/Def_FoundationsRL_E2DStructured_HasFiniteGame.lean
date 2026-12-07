@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_73.hex_5d.Def_FoundationsRL_E2DStructured_HasFiniteGame
 -- name    : FoundationsRL_E2DStructured_HasFiniteGame
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:19:45.741038+00:00
 -- url     : https://prove2.me/theorems/735df536-7067-4abe-b161-aef06d0dfcac
 -- title:

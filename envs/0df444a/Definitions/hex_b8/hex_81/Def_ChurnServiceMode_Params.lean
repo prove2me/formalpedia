@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b8.hex_81.Def_ChurnServiceMode_Params
 -- name    : ChurnServiceMode_Params
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:51:48.102836+00:00
 -- url     : https://prove2.me/theorems/b8815cb2-b26c-47c0-a1ac-e3b17b511a9a
 -- title:

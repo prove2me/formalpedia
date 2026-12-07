@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_18.Thm_GlobalTheory_OrthW_evC_single
 -- name    : GlobalTheory.OrthW.evC_single
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:52:40.851567+00:00
 -- url     : https://prove2.me/theorems/e9182dbf-db7b-5b59-af10-59100333bc6d

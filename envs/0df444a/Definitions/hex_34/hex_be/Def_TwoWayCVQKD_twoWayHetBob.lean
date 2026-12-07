@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_34.hex_be.Def_TwoWayCVQKD_twoWayHetBob
 -- name    : TwoWayCVQKD_twoWayHetBob
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:47:21.494034+00:00
 -- url     : https://prove2.me/theorems/34be7493-a67c-48ff-b468-06cc5341e38d
 -- title:

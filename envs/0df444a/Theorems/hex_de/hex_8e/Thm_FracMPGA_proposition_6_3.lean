@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_de.hex_8e.Thm_FracMPGA_proposition_6_3
 -- name    : FracMPGA.proposition_6_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:42:57.697376+00:00
 -- url     : https://prove2.me/theorems/de8e2012-312f-4c50-a485-faba776358a2
 -- title:

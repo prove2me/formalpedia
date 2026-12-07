@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_36.hex_58.Def_SVFAppt_DilationOrder
 -- name    : SVFAppt_DilationOrder
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:21:17.137913+00:00
 -- url     : https://prove2.me/theorems/3658d6b7-4383-4b51-82ed-81bcb67f8c45
 -- title:

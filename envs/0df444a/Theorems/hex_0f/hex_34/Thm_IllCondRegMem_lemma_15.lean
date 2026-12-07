@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_0f.hex_34.Thm_IllCondRegMem_lemma_15
 -- name    : IllCondRegMem.lemma_15
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:58:06.637134+00:00
 -- url     : https://prove2.me/theorems/0f34b846-33ae-41e8-9128-b735c4330fad
 -- title:

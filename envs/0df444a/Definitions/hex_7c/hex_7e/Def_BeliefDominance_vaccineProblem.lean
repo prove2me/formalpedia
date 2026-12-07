@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7c.hex_7e.Def_BeliefDominance_vaccineProblem
 -- name    : BeliefDominance_vaccineProblem
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T04:25:48.334721+00:00
 -- url     : https://prove2.me/theorems/7c7ee9fb-2a60-426a-bfb8-d72df4de8ebf
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4c.hex_f1.Thm_LipStableCA_lemma_4_4
 -- name    : LipStableCA.lemma_4_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:51:05.5577+00:00
 -- url     : https://prove2.me/theorems/4cf1a771-d4a6-4736-9ee9-9d5f67b31d90
 -- title:

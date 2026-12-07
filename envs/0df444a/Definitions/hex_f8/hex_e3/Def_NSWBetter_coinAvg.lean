@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f8.hex_e3.Def_NSWBetter_coinAvg
 -- name    : NSWBetter_coinAvg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:48:34.264848+00:00
 -- url     : https://prove2.me/theorems/f8e31a54-f714-4aa8-93e2-d7174830a0e5
 -- title:

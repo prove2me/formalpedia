@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_ae.Thm_GlobalTheory_CompanionTheory_LkSegSocle_ncard_perm_dec_le_one
 -- name    : GlobalTheory.CompanionTheory.LkSegSocle.ncard_perm_dec_le_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:24:20.278144+00:00
 -- url     : https://prove2.me/theorems/ffae5db7-23a3-50fd-9eb0-fb8a1d44d84e

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c9.hex_93.Thm_MatMulDS_theorem_1_1
 -- name    : MatMulDS.theorem_1_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:09:07.920656+00:00
 -- url     : https://prove2.me/theorems/c993f044-cbcc-4c53-a20b-fd02f2f0ff84
 -- title:

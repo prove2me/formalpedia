@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_24.hex_ac.Def_SkipListConc_levelC
 -- name    : SkipListConc_levelC
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:53:32.34421+00:00
 -- url     : https://prove2.me/theorems/24ac4b49-fc2f-4d11-8fa5-6cee2666928d
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9c.hex_60.Thm_NKtLB_eq_30
 -- name    : NKtLB.eq_30
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T06:16:42.066443+00:00
 -- url     : https://prove2.me/theorems/9c609bca-fccc-4bf9-8e82-3ddc9569ba1a
 -- title:

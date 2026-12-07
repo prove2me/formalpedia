@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_a1.Thm_RoughSurfaceScattering_lower_ansatz_boundary_limit
 -- name    : RoughSurfaceScattering.lower_ansatz_boundary_limit
--- status  : Open
+-- status  : Proved
 -- author  : @もち
 -- created : 2026-12-04T01:26:01.163947+00:00
 -- url     : https://prove2.me/theorems/81a17b69-3f58-5035-8a6a-fa7d865c9c0e

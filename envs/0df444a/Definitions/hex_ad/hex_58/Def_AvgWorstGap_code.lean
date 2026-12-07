@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ad.hex_58.Def_AvgWorstGap_code
 -- name    : AvgWorstGap_code
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:46:02.603069+00:00
 -- url     : https://prove2.me/theorems/ad58fb53-e781-44ea-83b7-7af56f700dbe
 -- title:

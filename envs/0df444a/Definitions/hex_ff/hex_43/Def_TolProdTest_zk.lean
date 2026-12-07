@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ff.hex_43.Def_TolProdTest_zk
 -- name    : TolProdTest_zk
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T03:26:21.587584+00:00
 -- url     : https://prove2.me/theorems/ff435ab3-0515-4dc1-b5ac-c60fbb3e390e
 -- title:

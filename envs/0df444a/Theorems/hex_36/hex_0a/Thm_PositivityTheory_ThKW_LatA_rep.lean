@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_0a.Thm_PositivityTheory_ThKW_LatA_rep
 -- name    : PositivityTheory.ThKW.LatA.rep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:47:05.695604+00:00
 -- url     : https://prove2.me/theorems/360a448d-2500-5307-8d38-7efabe995f6e

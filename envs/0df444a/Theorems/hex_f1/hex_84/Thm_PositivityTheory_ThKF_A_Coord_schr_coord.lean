@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_84.Thm_PositivityTheory_ThKF_A_Coord_schr_coord
 -- name    : PositivityTheory.ThKF.A.Coord.schr_coord
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T23:13:11.769402+00:00
 -- url     : https://prove2.me/theorems/f18476a5-0e10-589e-bd48-58b25f9d1789

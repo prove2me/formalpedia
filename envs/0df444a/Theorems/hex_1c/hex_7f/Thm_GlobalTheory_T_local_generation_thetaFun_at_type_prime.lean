@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_7f.Thm_GlobalTheory_T_local_generation_thetaFun_at_type_prime
 -- name    : GlobalTheory.T.local_generation_thetaFun_at_type_prime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:30:02.884242+00:00
 -- url     : https://prove2.me/theorems/1c7f142d-5bb1-5d74-9ab9-ff9e952e7f48

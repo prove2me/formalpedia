@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c6.hex_eb.Thm_MultiUnitProphet_eq_4_3
 -- name    : MultiUnitProphet.eq_4_3
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:13:26.766239+00:00
 -- url     : https://prove2.me/theorems/c6eb78cf-762b-4755-b292-d2c524f1ad6a
 -- title:

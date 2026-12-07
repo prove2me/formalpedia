@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_0e.Thm_GlobalTheory_CompanionTheory_Ar_Flat_CptIn_exists_orders
 -- name    : GlobalTheory.CompanionTheory.Ar.Flat.CptIn.exists_orders
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T20:17:54.712592+00:00
 -- url     : https://prove2.me/theorems/ba0e792b-6158-526f-8caa-72993bb3351e

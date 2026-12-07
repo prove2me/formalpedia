@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5d.hex_0c.Thm_CertRandQROM_claim_7_5_few_heavy_codewords
 -- name    : CertRandQROM.claim_7_5_few_heavy_codewords
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:34:29.846006+00:00
 -- url     : https://prove2.me/theorems/5d0cc921-a7fc-4671-9a3e-df9b7cd221b2
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_eb.hex_ff.Def_CommodityCPC_BayesianGame
 -- name    : CommodityCPC_BayesianGame
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:50:03.590817+00:00
 -- url     : https://prove2.me/theorems/ebff0186-d244-410e-afdb-7c90bde72513
 -- title:

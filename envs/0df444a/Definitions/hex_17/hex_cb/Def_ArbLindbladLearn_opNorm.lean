@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_17.hex_cb.Def_ArbLindbladLearn_opNorm
 -- name    : ArbLindbladLearn_opNorm
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:21:28.277774+00:00
 -- url     : https://prove2.me/theorems/17cb3f74-5810-4473-8165-c371a8b3b955
 -- title:

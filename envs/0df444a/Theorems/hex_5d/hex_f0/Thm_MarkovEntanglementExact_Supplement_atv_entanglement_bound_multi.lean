@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5d.hex_f0.Thm_MarkovEntanglementExact_Supplement_atv_entanglement_bound_multi
 -- name    : MarkovEntanglementExact.Supplement.atv_entanglement_bound_multi
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-27T00:53:44.052664+00:00
 -- url     : https://prove2.me/theorems/5df045c6-707a-48fd-a4ef-8cc742e5670f
 -- title:

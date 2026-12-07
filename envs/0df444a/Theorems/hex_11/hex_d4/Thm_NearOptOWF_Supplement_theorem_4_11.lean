@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_11.hex_d4.Thm_NearOptOWF_Supplement_theorem_4_11
 -- name    : NearOptOWF.Supplement.theorem_4_11
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:13:42.970327+00:00
 -- url     : https://prove2.me/theorems/11d4ba03-a32b-48a1-9dea-4d9646789ee8
 -- title:

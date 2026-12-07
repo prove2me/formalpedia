@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_80.hex_a6.Thm_UnknownBudgetAdwords_theorem_3
 -- name    : UnknownBudgetAdwords.theorem_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:22:34.557108+00:00
 -- url     : https://prove2.me/theorems/80a69f16-c324-4056-bcce-9dca30d82f0d
 -- title:

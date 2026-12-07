@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_cc.Thm_GlobalTheory_Vert_Flag_nonempty_gr_ofBiprod
 -- name    : GlobalTheory.Vert.Flag.nonempty_gr_ofBiprod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:19:55.184642+00:00
 -- url     : https://prove2.me/theorems/59cc1ea2-535f-534e-8d2b-edae4d043390

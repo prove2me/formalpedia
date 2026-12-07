@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_83.Thm_GlobalTheory_LineZeroForm_exists_sum_box
 -- name    : GlobalTheory.LineZeroForm.exists_sum_box
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:00:28.173277+00:00
 -- url     : https://prove2.me/theorems/9f831fe2-c2bd-5c6b-af16-a26de69f6c8d

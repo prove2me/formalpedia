@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_cf.hex_c0.Thm_HypRecov_Supplement_theorem_F_1
 -- name    : HypRecov.Supplement.theorem_F_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T03:31:50.109404+00:00
 -- url     : https://prove2.me/theorems/cfc0d558-37b4-4e6c-9ae5-d7cb44cbf6ec
 -- title:

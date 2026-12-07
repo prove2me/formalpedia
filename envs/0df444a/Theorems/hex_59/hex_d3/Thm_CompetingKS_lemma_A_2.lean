@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_59.hex_d3.Thm_CompetingKS_lemma_A_2
 -- name    : CompetingKS.lemma_A_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:17:23.867237+00:00
 -- url     : https://prove2.me/theorems/59d339ce-972b-47fd-9d20-e45f9c51f01a
 -- title:

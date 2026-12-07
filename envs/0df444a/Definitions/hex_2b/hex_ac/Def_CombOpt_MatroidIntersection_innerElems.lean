@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2b.hex_ac.Def_CombOpt_MatroidIntersection_innerElems
 -- name    : CombOpt_MatroidIntersection_innerElems
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:07:27.388+00:00
 -- url     : https://prove2.me/theorems/2baca668-b8fa-48c2-a3d2-541f3c22a8ae
 -- title:

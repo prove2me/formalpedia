@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_3e.Thm_GlobalTheory_HeckeEx_hkPt_along
 -- name    : GlobalTheory.HeckeEx.hkPt_along
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:08:38.511059+00:00
 -- url     : https://prove2.me/theorems/483e0e4b-eb8d-5d24-8821-7803f472c53d

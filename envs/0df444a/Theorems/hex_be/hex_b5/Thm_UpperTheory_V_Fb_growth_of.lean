@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_b5.Thm_UpperTheory_V_Fb_growth_of
 -- name    : UpperTheory.V.Fb.growth_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:35:23.97419+00:00
 -- url     : https://prove2.me/theorems/beb5c9d2-93da-55ce-8456-c694e7f37b94

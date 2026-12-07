@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_c4.Thm_GlobalTheory_EulerTw_Transport_dcMap_bij
 -- name    : GlobalTheory.EulerTw.Transport.dcMap_bij
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:31:47.330816+00:00
 -- url     : https://prove2.me/theorems/0ec4d7ba-aa32-55aa-a7f2-4fdc50ef62fc

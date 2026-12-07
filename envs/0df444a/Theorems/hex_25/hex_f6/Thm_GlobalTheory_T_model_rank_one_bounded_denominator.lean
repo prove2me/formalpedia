@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_f6.Thm_GlobalTheory_T_model_rank_one_bounded_denominator
 -- name    : GlobalTheory.T.model_rank_one_bounded_denominator
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:08:37.75658+00:00
 -- url     : https://prove2.me/theorems/25f62e01-0083-56db-b936-76e667758b40

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1f.hex_7f.Thm_ParetoDDO_eq_E_3
 -- name    : ParetoDDO.eq_E_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:35:24.638986+00:00
 -- url     : https://prove2.me/theorems/1f7f007b-6769-4659-a9ad-fe57e11be584
 -- title:

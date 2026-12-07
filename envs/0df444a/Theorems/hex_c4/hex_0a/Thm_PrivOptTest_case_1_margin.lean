@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c4.hex_0a.Thm_PrivOptTest_case_1_margin
 -- name    : PrivOptTest.case_1_margin
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:57:48.133954+00:00
 -- url     : https://prove2.me/theorems/c40a3b09-3c9d-4e4b-a728-e60f05aa8f35
 -- title:

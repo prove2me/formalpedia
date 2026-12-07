@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_08.hex_21.Thm_AutobidSPPE_section_2_2_fixed_points
 -- name    : AutobidSPPE.section_2_2_fixed_points
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T18:03:01.633802+00:00
 -- url     : https://prove2.me/theorems/0821e686-2da0-410f-9e50-3f5714818ffb
 -- title:

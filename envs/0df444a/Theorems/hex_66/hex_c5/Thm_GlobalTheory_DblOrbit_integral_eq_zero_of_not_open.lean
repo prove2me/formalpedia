@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_c5.Thm_GlobalTheory_DblOrbit_integral_eq_zero_of_not_open
 -- name    : GlobalTheory.DblOrbit.integral_eq_zero_of_not_open
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:48:07.741681+00:00
 -- url     : https://prove2.me/theorems/66c5c373-76d7-52db-9510-03e01ca283de

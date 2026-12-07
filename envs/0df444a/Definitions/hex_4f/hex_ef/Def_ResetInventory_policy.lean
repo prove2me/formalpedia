@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4f.hex_ef.Def_ResetInventory_policy
 -- name    : ResetInventory_policy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:19:43.755031+00:00
 -- url     : https://prove2.me/theorems/4fef1499-77a1-4361-994e-d2b7d1fa2ce6
 -- title:

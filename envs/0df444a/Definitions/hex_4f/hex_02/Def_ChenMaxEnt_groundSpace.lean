@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4f.hex_02.Def_ChenMaxEnt_groundSpace
 -- name    : ChenMaxEnt_groundSpace
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:21:13.824057+00:00
 -- url     : https://prove2.me/theorems/4f022bc2-38f0-47d8-b418-0c0d9e9d3d52
 -- title:

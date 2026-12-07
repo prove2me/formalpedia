@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_97.hex_92.Thm_BrionAntiAffine_classification
 -- name    : BrionAntiAffine.classification
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:34:00.859534+00:00
 -- url     : https://prove2.me/theorems/97924624-1e48-4f4d-9fdf-bab1bc2f765b
 -- title:

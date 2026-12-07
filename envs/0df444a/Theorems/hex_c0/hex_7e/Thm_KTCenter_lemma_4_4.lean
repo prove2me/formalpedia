@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c0.hex_7e.Thm_KTCenter_lemma_4_4
 -- name    : KTCenter.lemma_4_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:28:31.458932+00:00
 -- url     : https://prove2.me/theorems/c07e15cf-07fe-4bf7-8f5e-2109ce4bd914
 -- title:

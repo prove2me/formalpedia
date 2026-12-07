@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_94.hex_27.Def_CloudCostOpt_rateX
 -- name    : CloudCostOpt_rateX
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T12:07:35.840491+00:00
 -- url     : https://prove2.me/theorems/94271798-1112-4e2d-807f-3b2fea0f28d6
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b0.hex_c0.Def_PlantedIQP_IsIndependentSpace
 -- name    : PlantedIQP_IsIndependentSpace
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:21:18.359191+00:00
 -- url     : https://prove2.me/theorems/b0c0471b-8e2b-4437-8de0-bda5abe2fca5
 -- title:

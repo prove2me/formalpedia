@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_95.Thm_PositivityTheory_Rg_BcB_F_Eig_IndexUAAux_wexp_anti
 -- name    : PositivityTheory.Rg.BcB.F.Eig.IndexUAAux.wexp_anti
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T23:12:14.664401+00:00
 -- url     : https://prove2.me/theorems/1595a069-7280-5b80-a67b-452bf18394b9

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_04.hex_10.Thm_MeanOnlyProphet_lemma_A_8
 -- name    : MeanOnlyProphet.lemma_A_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:26:26.761739+00:00
 -- url     : https://prove2.me/theorems/04108d01-c209-454e-8c0b-6e028633b7c6
 -- title:

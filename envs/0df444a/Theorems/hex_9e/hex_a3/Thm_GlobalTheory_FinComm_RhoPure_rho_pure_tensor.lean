@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_a3.Thm_GlobalTheory_FinComm_RhoPure_rho_pure_tensor
 -- name    : GlobalTheory.FinComm.RhoPure.rho_pure_tensor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:33:24.630251+00:00
 -- url     : https://prove2.me/theorems/9ea33d12-c98e-57cb-ab5e-359393740b2d

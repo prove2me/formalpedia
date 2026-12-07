@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d2.hex_07.Def_MinSumFPT_labCost
 -- name    : MinSumFPT_labCost
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:15:53.391669+00:00
 -- url     : https://prove2.me/theorems/d207de1d-d28b-4edf-b4b8-6a2b4b2233ad
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cf.hex_5b.Def_NeebLieExt_IsContDerAction
 -- name    : NeebLieExt_IsContDerAction
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:17:21.868235+00:00
 -- url     : https://prove2.me/theorems/cf5bffcf-3254-411e-97d0-611c07ce942b
 -- title:

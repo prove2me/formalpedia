@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ae.hex_d3.Def_WeakStrongMSR_Draws
 -- name    : WeakStrongMSR_Draws
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T08:25:33.096416+00:00
 -- url     : https://prove2.me/theorems/aed3d95c-2dcf-4682-ba4c-c17f165279bc
 -- title:

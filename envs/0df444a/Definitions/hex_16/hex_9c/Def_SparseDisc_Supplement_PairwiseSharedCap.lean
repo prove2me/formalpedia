@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_16.hex_9c.Def_SparseDisc_Supplement_PairwiseSharedCap
 -- name    : SparseDisc_Supplement_PairwiseSharedCap
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T03:04:38.584499+00:00
 -- url     : https://prove2.me/theorems/169c1b5d-5b0e-45e0-a3eb-26dd2d82657d
 -- title:

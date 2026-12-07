@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_34.hex_01.Thm_PottsRapidMixing_lemma_3_11
 -- name    : PottsRapidMixing.lemma_3_11
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:55:57.946694+00:00
 -- url     : https://prove2.me/theorems/34016579-9fee-41c1-b5e0-ac6b848014bb
 -- title:

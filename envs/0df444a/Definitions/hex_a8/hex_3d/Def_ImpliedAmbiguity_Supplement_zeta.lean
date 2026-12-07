@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a8.hex_3d.Def_ImpliedAmbiguity_Supplement_zeta
 -- name    : ImpliedAmbiguity_Supplement_zeta
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T02:02:11.075034+00:00
 -- url     : https://prove2.me/theorems/a83d186f-5be8-4c9e-a3b8-b1eaade5f080
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_b7.Thm_GlobalTheory_FlipRun_arrow_sb
 -- name    : GlobalTheory.FlipRun.arrow_sb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:36:52.77599+00:00
 -- url     : https://prove2.me/theorems/92b798ac-1aad-5df7-8b10-09a62d8eb0f1

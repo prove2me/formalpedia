@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3b.hex_6b.Thm_EdgeworthCore_lemma_3_5
 -- name    : EdgeworthCore.lemma_3_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:14:55.587381+00:00
 -- url     : https://prove2.me/theorems/3b6b65de-bace-460c-9bea-db1f10297b79
 -- title:

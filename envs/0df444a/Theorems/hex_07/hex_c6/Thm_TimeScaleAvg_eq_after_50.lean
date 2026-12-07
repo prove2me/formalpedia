@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_07.hex_c6.Thm_TimeScaleAvg_eq_after_50
 -- name    : TimeScaleAvg.eq_after_50
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:10:52.211878+00:00
 -- url     : https://prove2.me/theorems/07c65c8a-ec71-4e3a-bedd-eb59fced3a47
 -- title:

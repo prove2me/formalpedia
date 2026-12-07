@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b4.hex_b7.Def_WinterExtrinsic_povmPow
 -- name    : WinterExtrinsic_povmPow
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T03:18:05.889199+00:00
 -- url     : https://prove2.me/theorems/b4b7856f-46e0-458e-900a-efa2a99757a6
 -- title:

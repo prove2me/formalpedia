@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b9.hex_ce.Def_NCQuadLB_Circuit
 -- name    : NCQuadLB_Circuit
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T20:27:19.537548+00:00
 -- url     : https://prove2.me/theorems/b9cec939-5d30-478e-9b2f-d04368ff5cd0
 -- title:

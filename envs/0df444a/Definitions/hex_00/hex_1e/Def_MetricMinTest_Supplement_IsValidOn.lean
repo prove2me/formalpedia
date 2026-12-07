@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_00.hex_1e.Def_MetricMinTest_Supplement_IsValidOn
 -- name    : MetricMinTest_Supplement_IsValidOn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:25:56.233199+00:00
 -- url     : https://prove2.me/theorems/001e1b20-2a4c-4445-ba4f-4e0077633e4e
 -- title:

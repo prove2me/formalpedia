@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_25.hex_c8.Thm_MaskingHardness_Supplement_theorem_6_7
 -- name    : MaskingHardness.Supplement.theorem_6_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:38:52.942173+00:00
 -- url     : https://prove2.me/theorems/25c80c5d-9f2d-40aa-9886-4b37efe79956
 -- title:

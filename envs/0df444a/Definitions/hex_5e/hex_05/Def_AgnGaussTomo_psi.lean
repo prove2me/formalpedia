@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5e.hex_05.Def_AgnGaussTomo_psi
 -- name    : AgnGaussTomo_psi
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T20:22:54.986587+00:00
 -- url     : https://prove2.me/theorems/5e05e4aa-74c2-417d-9ae8-02a5fbf4f702
 -- title:

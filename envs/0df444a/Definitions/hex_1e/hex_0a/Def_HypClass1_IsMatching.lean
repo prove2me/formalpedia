@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1e.hex_0a.Def_HypClass1_IsMatching
 -- name    : HypClass1_IsMatching
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:15:48.447216+00:00
 -- url     : https://prove2.me/theorems/1e0a32a5-979f-4244-8a6e-d5b02cb8e6c0
 -- title:

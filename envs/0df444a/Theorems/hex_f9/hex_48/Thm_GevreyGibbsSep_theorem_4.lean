@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f9.hex_48.Thm_GevreyGibbsSep_theorem_4
 -- name    : GevreyGibbsSep.theorem_4
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T16:45:29.524194+00:00
 -- url     : https://prove2.me/theorems/f948daca-c705-49de-baa7-2e536784827a
 -- title:

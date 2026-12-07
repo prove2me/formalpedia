@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cd.hex_0c.Def_BipDijoin_IsPartialDecomp
 -- name    : BipDijoin_IsPartialDecomp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T21:48:07.155897+00:00
 -- url     : https://prove2.me/theorems/cd0c3c86-2832-4514-a70f-4c551a7a7b59
 -- title:

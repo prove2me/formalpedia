@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2f.hex_3b.Thm_FuchsThesis_Broadcast_fidelity_range
 -- name    : FuchsThesis.Broadcast.fidelity_range
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T15:55:37.680986+00:00
 -- url     : https://prove2.me/theorems/2f3b8941-976b-4780-a094-d89c3a360564
 -- title:

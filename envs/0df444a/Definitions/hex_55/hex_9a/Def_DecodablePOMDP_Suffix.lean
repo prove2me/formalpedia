@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_55.hex_9a.Def_DecodablePOMDP_Suffix
 -- name    : DecodablePOMDP_Suffix
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:24:42.060412+00:00
 -- url     : https://prove2.me/theorems/559a5437-3748-4f5f-9f9a-0255027052c0
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_35.Thm_GlobalTheory_T_levelZeroForm_diagonal_bigCell_im_eq_zero
 -- name    : GlobalTheory.T.levelZeroForm_diagonal_bigCell_im_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:08:02.794682+00:00
 -- url     : https://prove2.me/theorems/5f35e74b-734d-52e6-9d0d-d5666aa7edf9

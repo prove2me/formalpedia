@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6d.hex_69.Def_ProcessingNetworks_EntropyIneq_outflow
 -- name    : ProcessingNetworks_EntropyIneq_outflow
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:27:59.452998+00:00
 -- url     : https://prove2.me/theorems/6d69718c-acb7-4f57-aeaa-c7758725d1b6
 -- title:

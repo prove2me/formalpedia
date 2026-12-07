@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_94.hex_c0.Def_SchmidtKPos_IsMaxEntangledRank
 -- name    : SchmidtKPos_IsMaxEntangledRank
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:47:31.781747+00:00
 -- url     : https://prove2.me/theorems/94c0916c-713f-4d45-8ade-cb3676cab03c
 -- title:

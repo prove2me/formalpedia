@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_01.hex_b5.Thm_HomotopyProxVM_eq_62
 -- name    : HomotopyProxVM.eq_62
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:37:45.236607+00:00
 -- url     : https://prove2.me/theorems/01b55af3-deda-4ee5-ba1b-96cbf8a2d8e2
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_39.hex_3d.Thm_AdditiveConvexity_theorem_1
 -- name    : AdditiveConvexity.theorem_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T07:51:18.978554+00:00
 -- url     : https://prove2.me/theorems/393d9a31-b122-46dd-bcd5-a0ec834d4327
 -- title:

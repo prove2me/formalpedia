@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0f.hex_be.Def_DisjointPathsDAG_Supplement_Undirected
 -- name    : DisjointPathsDAG_Supplement_Undirected
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:59:45.863978+00:00
 -- url     : https://prove2.me/theorems/0fbed652-6353-4649-8441-fd6eeb61690f
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_77.Thm_GlobalTheory_GoodPlaces_eventually_coeffs_integral
 -- name    : GlobalTheory.GoodPlaces.eventually_coeffs_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:38:26.555479+00:00
 -- url     : https://prove2.me/theorems/df779db8-0818-53c6-8cdc-c48200a730ef

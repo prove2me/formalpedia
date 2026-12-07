@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_dd.Thm_GlobalTheory_TypeAsm_covTC_holds
 -- name    : GlobalTheory.TypeAsm.covTC_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T19:14:03.879177+00:00
 -- url     : https://prove2.me/theorems/41dd8bb1-a75d-5d0b-a2f8-edc4970b3a0d

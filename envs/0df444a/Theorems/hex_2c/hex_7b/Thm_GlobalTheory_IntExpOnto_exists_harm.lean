@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_7b.Thm_GlobalTheory_IntExpOnto_exists_harm
 -- name    : GlobalTheory.IntExpOnto.exists_harm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:45:40.133981+00:00
 -- url     : https://prove2.me/theorems/2c7bc566-9c70-5368-a299-4aa9889e4113

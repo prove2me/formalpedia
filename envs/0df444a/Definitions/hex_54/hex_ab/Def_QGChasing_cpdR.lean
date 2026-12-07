@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_54.hex_ab.Def_QGChasing_cpdR
 -- name    : QGChasing_cpdR
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:24:56.631269+00:00
 -- url     : https://prove2.me/theorems/54abd034-a959-4d14-953f-c60d54e1b690
 -- title:

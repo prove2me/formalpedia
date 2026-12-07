@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_a3.Thm_GlobalTheory_ThetaSep_evH_arch
 -- name    : GlobalTheory.ThetaSep.evH_arch
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:16:47.227484+00:00
 -- url     : https://prove2.me/theorems/57a3824f-7b73-5b27-9471-ef1ed4dbcd53

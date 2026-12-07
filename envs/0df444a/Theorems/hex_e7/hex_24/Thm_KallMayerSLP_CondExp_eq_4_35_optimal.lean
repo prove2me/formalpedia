@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e7.hex_24.Thm_KallMayerSLP_CondExp_eq_4_35_optimal
 -- name    : KallMayerSLP.CondExp.eq_4_35_optimal
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:12:06.38999+00:00
 -- url     : https://prove2.me/theorems/e7249043-278c-4aaf-a1ce-4bdb234b17ba
 -- title:

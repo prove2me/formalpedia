@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_91.hex_07.Thm_SybilClinch_theorem_4_11
 -- name    : SybilClinch.theorem_4_11
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:45:13.322985+00:00
 -- url     : https://prove2.me/theorems/9107368c-61a0-4171-9993-752e26be1c24
 -- title:

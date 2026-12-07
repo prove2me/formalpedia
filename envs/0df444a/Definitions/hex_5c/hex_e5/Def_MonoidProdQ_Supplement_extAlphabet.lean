@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5c.hex_e5.Def_MonoidProdQ_Supplement_extAlphabet
 -- name    : MonoidProdQ_Supplement_extAlphabet
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T11:09:52.578983+00:00
 -- url     : https://prove2.me/theorems/5ce5cbf9-4ff9-4c17-a430-fb928b9d5c91
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_27.hex_2f.Def_SelfAdaptingFNR_FeasibilityNetwork
 -- name    : SelfAdaptingFNR_FeasibilityNetwork
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:37:53.134012+00:00
 -- url     : https://prove2.me/theorems/272fc19a-76de-4874-84b8-ec2357f6f6c2
 -- title:

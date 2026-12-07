@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_42.hex_3c.Def_BaconThesis_Control_StationaryControlMixed
 -- name    : BaconThesis_Control_StationaryControlMixed
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:58:48.862005+00:00
 -- url     : https://prove2.me/theorems/423c9c0b-dd6b-4a61-9ef0-0001bd484895
 -- title:

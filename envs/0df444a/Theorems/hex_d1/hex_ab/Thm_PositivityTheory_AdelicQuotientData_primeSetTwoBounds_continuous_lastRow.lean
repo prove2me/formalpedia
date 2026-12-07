@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_ab.Thm_PositivityTheory_AdelicQuotientData_primeSetTwoBounds_continuous_lastRow
 -- name    : PositivityTheory.AdelicQuotientData.primeSetTwoBounds.continuous_lastRow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:40:09.001622+00:00
 -- url     : https://prove2.me/theorems/d1abbbe9-fb86-5efc-8071-b7f076fc6850

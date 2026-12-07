@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fc.hex_7d.Def_TightClock_clockValue
 -- name    : TightClock_clockValue
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T05:12:18.746033+00:00
 -- url     : https://prove2.me/theorems/fc7d6690-5313-4d2e-8e45-73d2ae2e265b
 -- title:

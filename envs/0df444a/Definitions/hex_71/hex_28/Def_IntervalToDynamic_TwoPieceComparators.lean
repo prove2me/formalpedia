@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_71.hex_28.Def_IntervalToDynamic_TwoPieceComparators
 -- name    : IntervalToDynamic_TwoPieceComparators
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:20:58.793247+00:00
 -- url     : https://prove2.me/theorems/71287891-402e-4305-a20b-202a9edd815b
 -- title:

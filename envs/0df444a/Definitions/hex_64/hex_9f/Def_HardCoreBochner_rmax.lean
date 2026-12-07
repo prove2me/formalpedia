@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_64.hex_9f.Def_HardCoreBochner_rmax
 -- name    : HardCoreBochner_rmax
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T17:31:04.106012+00:00
 -- url     : https://prove2.me/theorems/649f8a80-90bd-4a06-8d76-ce00c465ce3c
 -- title:

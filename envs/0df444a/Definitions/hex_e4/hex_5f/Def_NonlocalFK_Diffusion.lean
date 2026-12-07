@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e4.hex_5f.Def_NonlocalFK_Diffusion
 -- name    : NonlocalFK_Diffusion
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:40:48.222279+00:00
 -- url     : https://prove2.me/theorems/e45f74cd-bbb2-47cc-a850-314b596c1371
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_00.Thm_GlobalTheory_PSer_Lam_indep_of_first_terms
 -- name    : GlobalTheory.PSer.Lam_indep_of_first_terms
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T19:02:49.10765+00:00
 -- url     : https://prove2.me/theorems/f800e4f1-e6b7-5b2b-a682-16a969b1ed31

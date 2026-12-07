@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ea.hex_4e.Def_QuasiStrictNE_Supplement_NGame_IsZeroSum
 -- name    : QuasiStrictNE_Supplement_NGame_IsZeroSum
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:41:03.356361+00:00
 -- url     : https://prove2.me/theorems/ea4e6d32-8a64-4ed4-af9f-4a6252b4cd51
 -- title:

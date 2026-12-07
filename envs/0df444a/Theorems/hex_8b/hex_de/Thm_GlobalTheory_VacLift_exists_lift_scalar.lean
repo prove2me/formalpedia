@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_de.Thm_GlobalTheory_VacLift_exists_lift_scalar
 -- name    : GlobalTheory.VacLift.exists_lift_scalar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:27:42.00941+00:00
 -- url     : https://prove2.me/theorems/8bde2288-da02-520c-b5aa-21cebb8242ce

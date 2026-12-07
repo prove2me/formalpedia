@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_00.hex_89.Def_PCNonBool_parityAxioms
 -- name    : PCNonBool_parityAxioms
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:29:50.421031+00:00
 -- url     : https://prove2.me/theorems/00895f0f-a1cb-462f-b316-90aadf36698a
 -- title:

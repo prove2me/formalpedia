@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3b.hex_bf.Def_FuchsVdGraaf_IsProbDist
 -- name    : FuchsVdGraaf_IsProbDist
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T03:14:13.889993+00:00
 -- url     : https://prove2.me/theorems/3bbfa7e9-d89d-40a0-ab3c-7533a869957e
 -- title:

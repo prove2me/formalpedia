@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f3.hex_a1.Def_AFIsingKS_Matching
 -- name    : AFIsingKS_Matching
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T10:14:24.861459+00:00
 -- url     : https://prove2.me/theorems/f3a184cc-406e-4cb0-820c-06aeba182658
 -- title:

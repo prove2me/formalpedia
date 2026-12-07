@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_bb.hex_32.Thm_RecursiveStopping_Infinite_display_9
 -- name    : RecursiveStopping.Infinite.display_9
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:43:18.71401+00:00
 -- url     : https://prove2.me/theorems/bb32663a-dfb0-4328-9c88-54347ba837ae
 -- title:

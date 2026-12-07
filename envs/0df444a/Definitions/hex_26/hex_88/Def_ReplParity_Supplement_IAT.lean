@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_26.hex_88.Def_ReplParity_Supplement_IAT
 -- name    : ReplParity_Supplement_IAT
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T14:56:01.929143+00:00
 -- url     : https://prove2.me/theorems/26886085-f0cc-42bc-9b78-4693893a132c
 -- title:

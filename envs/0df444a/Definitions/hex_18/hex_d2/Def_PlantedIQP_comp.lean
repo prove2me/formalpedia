@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_18.hex_d2.Def_PlantedIQP_comp
 -- name    : PlantedIQP_comp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:20:13.316578+00:00
 -- url     : https://prove2.me/theorems/18d2c3d1-6415-482e-865d-2ecda0f10d97
 -- title:

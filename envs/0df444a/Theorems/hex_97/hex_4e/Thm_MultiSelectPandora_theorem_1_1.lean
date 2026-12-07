@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_97.hex_4e.Thm_MultiSelectPandora_theorem_1_1
 -- name    : MultiSelectPandora.theorem_1_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:09:54.542518+00:00
 -- url     : https://prove2.me/theorems/974e0776-857c-4d29-a0d4-d53d8adcdc0a
 -- title:

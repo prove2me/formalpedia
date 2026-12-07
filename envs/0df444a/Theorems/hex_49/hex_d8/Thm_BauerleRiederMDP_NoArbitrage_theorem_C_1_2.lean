@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_49.hex_d8.Thm_BauerleRiederMDP_NoArbitrage_theorem_C_1_2
 -- name    : BauerleRiederMDP.NoArbitrage.theorem_C_1_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:28:48.886199+00:00
 -- url     : https://prove2.me/theorems/49d87859-8e4a-460c-98b4-616a0100a354
 -- title:

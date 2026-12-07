@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_46.hex_e3.Thm_StationaryBwK_azuma_Z
 -- name    : StationaryBwK.azuma_Z
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:52:14.958748+00:00
 -- url     : https://prove2.me/theorems/46e3d903-466f-41d2-b4d8-58812444a64f
 -- title:

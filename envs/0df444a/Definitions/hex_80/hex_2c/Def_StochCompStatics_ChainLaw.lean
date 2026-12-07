@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_80.hex_2c.Def_StochCompStatics_ChainLaw
 -- name    : StochCompStatics_ChainLaw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:30:52.637365+00:00
 -- url     : https://prove2.me/theorems/802c8293-c156-4922-9d81-d718f70a5c17
 -- title:

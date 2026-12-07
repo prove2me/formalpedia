@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6d.hex_63.Thm_BeyondDS_lemma_5_1
 -- name    : BeyondDS.lemma_5_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:14:21.963284+00:00
 -- url     : https://prove2.me/theorems/6d63ac3c-2edc-4c71-983c-c482d237ffc5
 -- title:

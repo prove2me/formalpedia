@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7e.hex_f5.Def_QPACLarge_Supplement_omqSuccess
 -- name    : QPACLarge_Supplement_omqSuccess
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:24:32.140809+00:00
 -- url     : https://prove2.me/theorems/7ef5c4ce-9dfb-434a-a556-bc24192c704d
 -- title:

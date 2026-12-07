@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2d.hex_f1.Def_IllCondRegMem_avgKernel
 -- name    : IllCondRegMem_avgKernel
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:56:01.098221+00:00
 -- url     : https://prove2.me/theorems/2df1651c-c93f-4f41-95b9-e91849713d9b
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_76.Thm_GlobalTheory_DepthZeroSer_serFix_of_locS
 -- name    : GlobalTheory.DepthZeroSer.serFix_of_locS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:30:46.484817+00:00
 -- url     : https://prove2.me/theorems/1f761315-4612-523f-9227-12e0cb3a6914

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ce.hex_be.Def_CoCoNet_Hfair
 -- name    : CoCoNet_Hfair
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:27:47.102161+00:00
 -- url     : https://prove2.me/theorems/cebe375f-03bd-4b2b-bcf6-b1326953e0b1
 -- title:

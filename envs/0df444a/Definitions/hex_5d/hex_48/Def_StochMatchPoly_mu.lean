@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5d.hex_48.Def_StochMatchPoly_mu
 -- name    : StochMatchPoly_mu
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:14:01.226852+00:00
 -- url     : https://prove2.me/theorems/5d48310d-8f11-41fb-ac28-6d5d0ca00921
 -- title:

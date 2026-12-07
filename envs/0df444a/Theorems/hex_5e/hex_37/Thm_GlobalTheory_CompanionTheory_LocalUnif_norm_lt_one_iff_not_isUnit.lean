@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_37.Thm_GlobalTheory_CompanionTheory_LocalUnif_norm_lt_one_iff_not_isUnit
 -- name    : GlobalTheory.CompanionTheory.LocalUnif.norm_lt_one_iff_not_isUnit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:26:35.576197+00:00
 -- url     : https://prove2.me/theorems/5e375640-2896-52f0-88b4-00d151902a0f

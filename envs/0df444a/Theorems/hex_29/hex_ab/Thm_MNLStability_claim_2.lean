@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_29.hex_ab.Thm_MNLStability_claim_2
 -- name    : MNLStability.claim_2
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:31:19.301753+00:00
 -- url     : https://prove2.me/theorems/29ab1813-236f-4336-a339-d5e191831270
 -- title:

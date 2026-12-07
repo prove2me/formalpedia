@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8b.hex_ca.Thm_CodedSorting_partial_swaps_16_17
 -- name    : CodedSorting.partial_swaps_16_17
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T23:06:28.188299+00:00
 -- url     : https://prove2.me/theorems/8bca0b29-d1ec-4ad1-9073-c261de397953
 -- title:

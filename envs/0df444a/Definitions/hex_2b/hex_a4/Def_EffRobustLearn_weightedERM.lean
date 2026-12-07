@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2b.hex_a4.Def_EffRobustLearn_weightedERM
 -- name    : EffRobustLearn_weightedERM
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:32:51.696609+00:00
 -- url     : https://prove2.me/theorems/2ba4bdd5-23ed-4686-83cc-4aaddf3a3b1f
 -- title:

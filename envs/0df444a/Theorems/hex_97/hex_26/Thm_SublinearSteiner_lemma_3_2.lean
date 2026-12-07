@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_97.hex_26.Thm_SublinearSteiner_lemma_3_2
 -- name    : SublinearSteiner.lemma_3_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:44:37.732232+00:00
 -- url     : https://prove2.me/theorems/972624f6-d891-46e9-bded-3868e247a1ec
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_bb.hex_87.Thm_SKAnnealing_Sampling_display_7
 -- name    : SKAnnealing.Sampling.display_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:16:30.264875+00:00
 -- url     : https://prove2.me/theorems/bb877702-7704-42de-8ab0-64f5606b786e
 -- title:

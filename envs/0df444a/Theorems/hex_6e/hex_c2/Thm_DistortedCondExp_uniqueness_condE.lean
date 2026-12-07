@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6e.hex_c2.Thm_DistortedCondExp_uniqueness_condE
 -- name    : DistortedCondExp.uniqueness_condE
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:59:36.411129+00:00
 -- url     : https://prove2.me/theorems/6ec29d90-1eb9-48da-8130-99e621a74f64
 -- title:

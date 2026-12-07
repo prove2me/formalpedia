@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3d.hex_e4.Thm_RegevRecon_linear_distance
 -- name    : RegevRecon.linear_distance
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:02:52.952112+00:00
 -- url     : https://prove2.me/theorems/3de47121-c962-42ac-9851-c8f3f881712c
 -- title:

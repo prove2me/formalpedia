@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_d7.Thm_GlobalTheory_DenseHt_selfInter_le_of_dense
 -- name    : GlobalTheory.DenseHt.selfInter_le_of_dense
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T20:15:37.954366+00:00
 -- url     : https://prove2.me/theorems/8dd74e0b-38a6-5cd2-b594-bf674fc12300

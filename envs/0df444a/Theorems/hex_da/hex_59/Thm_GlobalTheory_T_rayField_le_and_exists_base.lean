@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_59.Thm_GlobalTheory_T_rayField_le_and_exists_base
 -- name    : GlobalTheory.T.rayField_le_and_exists_base
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:10:07.669012+00:00
 -- url     : https://prove2.me/theorems/da5995dc-0249-5f55-9ce3-2bf1c37b2e46

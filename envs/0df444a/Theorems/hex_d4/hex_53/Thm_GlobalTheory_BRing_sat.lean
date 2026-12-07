@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_53.Thm_GlobalTheory_BRing_sat
 -- name    : GlobalTheory.BRing.sat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:02:30.024823+00:00
 -- url     : https://prove2.me/theorems/d45399d5-a482-5811-8505-8f12eae9d7bd

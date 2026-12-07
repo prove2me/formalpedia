@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_86.Thm_GlobalTheory_WittIso_unitary_of_form
 -- name    : GlobalTheory.WittIso.unitary_of_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:21:28.128691+00:00
 -- url     : https://prove2.me/theorems/4c863be8-4eb8-5e4b-ab4d-9e689caf0fcc

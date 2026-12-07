@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5e.hex_b0.Def_PWDB_conj
 -- name    : PWDB_conj
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:36:14.905973+00:00
 -- url     : https://prove2.me/theorems/5eb01394-589e-443c-8e9a-8701372fa11b
 -- title:

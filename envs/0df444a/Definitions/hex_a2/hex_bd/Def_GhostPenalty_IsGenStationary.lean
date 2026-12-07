@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a2.hex_bd.Def_GhostPenalty_IsGenStationary
 -- name    : GhostPenalty_IsGenStationary
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:37:09.837624+00:00
 -- url     : https://prove2.me/theorems/a2bd2f5a-997b-4893-9039-3ee6d4c8ad34
 -- title:

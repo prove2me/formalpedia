@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_87.hex_ec.Def_CEPolytopeHard_MLGame
 -- name    : CEPolytopeHard_MLGame
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:15:23.192695+00:00
 -- url     : https://prove2.me/theorems/87ece332-44b9-4d8e-80db-3da7cdef6822
 -- title:

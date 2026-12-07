@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3f.hex_3c.Def_ConstrSOSP_Circuit_eval
 -- name    : ConstrSOSP_Circuit_eval
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:59:27.949685+00:00
 -- url     : https://prove2.me/theorems/3f3cea63-ea50-4ae6-b6dc-0cb91380bf82
 -- title:

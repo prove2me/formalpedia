@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_06.Thm_GlobalTheory_TwInputs_Move_KsIso_stab_iff
 -- name    : GlobalTheory.TwInputs.Move.KsIso.stab_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:21:25.186388+00:00
 -- url     : https://prove2.me/theorems/7206d536-a68f-5b6d-ad8d-0d530a82a21c

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ce.hex_e0.Def_JencovaRenyi_IsNormingDual
 -- name    : JencovaRenyi_IsNormingDual
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:44:18.273774+00:00
 -- url     : https://prove2.me/theorems/cee0c636-734f-426b-a25e-9d3c8f9b16be
 -- title:

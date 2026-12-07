@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e0.hex_b7.Thm_SigmoidWire_Supplement_theorem_5_10
 -- name    : SigmoidWire.Supplement.theorem_5_10
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T11:42:52.113183+00:00
 -- url     : https://prove2.me/theorems/e0b7f389-7076-4435-9451-be77a195042f
 -- title:

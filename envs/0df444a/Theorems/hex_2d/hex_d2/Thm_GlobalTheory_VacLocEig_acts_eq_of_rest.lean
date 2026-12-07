@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_d2.Thm_GlobalTheory_VacLocEig_acts_eq_of_rest
 -- name    : GlobalTheory.VacLocEig.acts_eq_of_rest
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:24:16.746086+00:00
 -- url     : https://prove2.me/theorems/2dd24337-b3cf-5489-9137-d04ee25f4cb5

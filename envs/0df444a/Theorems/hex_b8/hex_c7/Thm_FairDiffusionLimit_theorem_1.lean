@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b8.hex_c7.Thm_FairDiffusionLimit_theorem_1
 -- name    : FairDiffusionLimit.theorem_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:29:36.303987+00:00
 -- url     : https://prove2.me/theorems/b8c72be7-070b-4f75-b82e-9ff4179e199e
 -- title:

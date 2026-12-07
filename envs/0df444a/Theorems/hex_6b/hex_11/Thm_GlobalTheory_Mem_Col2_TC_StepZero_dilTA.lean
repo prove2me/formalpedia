@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_11.Thm_GlobalTheory_Mem_Col2_TC_StepZero_dilTA
 -- name    : GlobalTheory.Mem.Col2.TC.StepZero.dilTA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:44:43.744804+00:00
 -- url     : https://prove2.me/theorems/6b117423-de53-5c05-8d71-d8ba598781b2

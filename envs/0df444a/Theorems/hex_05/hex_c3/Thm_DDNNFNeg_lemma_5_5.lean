@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_05.hex_c3.Thm_DDNNFNeg_lemma_5_5
 -- name    : DDNNFNeg.lemma_5_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:23:41.486196+00:00
 -- url     : https://prove2.me/theorems/05c33545-8338-424c-804c-6fc591bb53a2
 -- title:

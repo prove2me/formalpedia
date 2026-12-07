@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_d6.Thm_GlobalTheory_restrictScalars_mem_inertia_of_mem
 -- name    : GlobalTheory.restrictScalars_mem_inertia_of_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:26:00.86596+00:00
 -- url     : https://prove2.me/theorems/74d691a7-f30a-5f17-9ad4-c0f3cc51b6e7

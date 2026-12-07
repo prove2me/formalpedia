@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7d.hex_b9.Def_CollectiveDFS_LegalJ
 -- name    : CollectiveDFS_LegalJ
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T16:01:13.195208+00:00
 -- url     : https://prove2.me/theorems/7db9752d-c754-467b-86ca-a62cc580814f
 -- title:

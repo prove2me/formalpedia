@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_c9.Thm_GlobalTheory_T_adelic_evaluation_preserves_schwartz
 -- name    : GlobalTheory.T.adelic_evaluation_preserves_schwartz
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T07:17:54.955432+00:00
 -- url     : https://prove2.me/theorems/d8c9e131-fdf7-51f3-812a-009e012d31f2

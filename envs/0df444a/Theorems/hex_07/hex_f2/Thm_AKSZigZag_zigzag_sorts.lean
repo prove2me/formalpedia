@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_07.hex_f2.Thm_AKSZigZag_zigzag_sorts
 -- name    : AKSZigZag.zigzag_sorts
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:21:46.120479+00:00
 -- url     : https://prove2.me/theorems/07f2d7be-bd30-4b3f-b727-c65170acf27c
 -- title:

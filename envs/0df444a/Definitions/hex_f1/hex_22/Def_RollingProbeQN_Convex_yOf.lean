@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f1.hex_22.Def_RollingProbeQN_Convex_yOf
 -- name    : RollingProbeQN_Convex_yOf
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:19:48.482741+00:00
 -- url     : https://prove2.me/theorems/f122fbf8-d12e-4c6c-b43e-1bad793e9fdc
 -- title:

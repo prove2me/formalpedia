@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d8.hex_cb.Thm_GnpColoring_theorem_3_3
 -- name    : GnpColoring.theorem_3_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:36:19.546723+00:00
 -- url     : https://prove2.me/theorems/d8cb4ddb-fb09-4f3b-b744-bb693a4f0ce2
 -- title:

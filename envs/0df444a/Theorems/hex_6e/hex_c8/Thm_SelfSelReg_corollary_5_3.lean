@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6e.hex_c8.Thm_SelfSelReg_corollary_5_3
 -- name    : SelfSelReg.corollary_5_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:48:23.617665+00:00
 -- url     : https://prove2.me/theorems/6ec8d55e-8069-4865-90e4-f349a4edfc99
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_72.Thm_GlobalTheory_T_open_cell_unipotent_uniqueness_closed
 -- name    : GlobalTheory.T.open_cell_unipotent_uniqueness_closed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:56:49.05274+00:00
 -- url     : https://prove2.me/theorems/ec72bc51-5aa1-5361-a657-ab81922457e6

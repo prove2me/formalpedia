@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b8.hex_ec.Def_FreeOrderEPTAS_Instance
 -- name    : FreeOrderEPTAS_Instance
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:23:34.682484+00:00
 -- url     : https://prove2.me/theorems/b8ec6ee8-203a-4669-b299-4b048a306e43
 -- title:

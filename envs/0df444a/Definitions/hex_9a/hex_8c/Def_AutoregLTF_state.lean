@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9a.hex_8c.Def_AutoregLTF_state
 -- name    : AutoregLTF_state
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:52:42.268546+00:00
 -- url     : https://prove2.me/theorems/9a8c97b4-7ab9-409b-a706-691c0ab571db
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_75.Thm_GlobalTheory_WeilSchrodinger_triple_sum_comm_reverse
 -- name    : GlobalTheory.WeilSchrodinger.triple_sum_comm_reverse
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:27:49.557773+00:00
 -- url     : https://prove2.me/theorems/137597cb-aba0-5893-aba8-f66fa67e1f2e

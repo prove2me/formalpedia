@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_18.Thm_GlobalTheory_JacSubst_chi_AF_split
 -- name    : GlobalTheory.JacSubst.chi_AF_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:41:28.806483+00:00
 -- url     : https://prove2.me/theorems/1c18bd89-efd2-5198-b515-47dc6cfc498a

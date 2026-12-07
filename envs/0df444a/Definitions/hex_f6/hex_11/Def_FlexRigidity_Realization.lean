@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f6.hex_11.Def_FlexRigidity_Realization
 -- name    : FlexRigidity_Realization
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:22:45.456387+00:00
 -- url     : https://prove2.me/theorems/f611aa9d-0195-4fcb-8b07-60703ad779fe
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_23.Thm_GlobalTheory_NormEq_hermUnit_eq_norm
 -- name    : GlobalTheory.NormEq.hermUnit_eq_norm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:49:39.719007+00:00
 -- url     : https://prove2.me/theorems/fe234803-1573-5f1d-9e2f-bbe02ce68b36

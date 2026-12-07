@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_49.hex_8f.Thm_ShortBroadcastDom_theorem_6_1_initial_cover
 -- name    : ShortBroadcastDom.theorem_6_1_initial_cover
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:27:28.412882+00:00
 -- url     : https://prove2.me/theorems/498fcaba-073a-4ca5-9402-63e7df5140b1
 -- title:

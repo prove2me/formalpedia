@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_53.hex_31.Def_MissionAbort_hazard
 -- name    : MissionAbort_hazard
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:48:03.800555+00:00
 -- url     : https://prove2.me/theorems/53315393-a2f5-4f33-afef-7fc52a5028f9
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_28.hex_c1.Thm_MCPoise_theorem_1_1
 -- name    : MCPoise.theorem_1_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:30:59.22398+00:00
 -- url     : https://prove2.me/theorems/28c13752-e893-4117-b86b-c7c1b65656b0
 -- title:

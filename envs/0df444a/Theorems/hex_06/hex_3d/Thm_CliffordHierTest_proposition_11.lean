@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_06.hex_3d.Thm_CliffordHierTest_proposition_11
 -- name    : CliffordHierTest.proposition_11
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:24:09.090004+00:00
 -- url     : https://prove2.me/theorems/063dd5cb-358a-48ed-b6d8-f33cf1ac78b7
 -- title:

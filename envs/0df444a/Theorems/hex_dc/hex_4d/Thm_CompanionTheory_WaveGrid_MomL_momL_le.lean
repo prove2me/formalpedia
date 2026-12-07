@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_4d.Thm_CompanionTheory_WaveGrid_MomL_momL_le
 -- name    : CompanionTheory.WaveGrid.MomL.momL_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:52:20.941074+00:00
 -- url     : https://prove2.me/theorems/dc4d7ae3-de94-5af1-a0b6-8202338feafe

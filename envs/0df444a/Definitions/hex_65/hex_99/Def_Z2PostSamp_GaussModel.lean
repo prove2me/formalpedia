@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_65.hex_99.Def_Z2PostSamp_GaussModel
 -- name    : Z2PostSamp_GaussModel
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T13:08:34.495449+00:00
 -- url     : https://prove2.me/theorems/6599e44c-39a2-4a6b-8742-deeef39c951b
 -- title:

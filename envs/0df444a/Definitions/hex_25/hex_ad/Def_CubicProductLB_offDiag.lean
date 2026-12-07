@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_25.hex_ad.Def_CubicProductLB_offDiag
 -- name    : CubicProductLB_offDiag
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:13:10.793464+00:00
 -- url     : https://prove2.me/theorems/25ade4b6-ac89-4335-9290-efe4322cd581
 -- title:

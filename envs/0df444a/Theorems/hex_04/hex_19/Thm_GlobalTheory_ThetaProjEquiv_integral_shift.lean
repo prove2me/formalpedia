@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_19.Thm_GlobalTheory_ThetaProjEquiv_integral_shift
 -- name    : GlobalTheory.ThetaProjEquiv.integral_shift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:41:31.320158+00:00
 -- url     : https://prove2.me/theorems/0419a1a5-8fe5-5e0c-a232-d2a74ff47142

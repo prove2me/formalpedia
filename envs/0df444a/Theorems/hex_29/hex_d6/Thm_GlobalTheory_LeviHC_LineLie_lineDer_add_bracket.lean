@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_d6.Thm_GlobalTheory_LeviHC_LineLie_lineDer_add_bracket
 -- name    : GlobalTheory.LeviHC.LineLie.lineDer_add_bracket
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:37:13.585928+00:00
 -- url     : https://prove2.me/theorems/29d69500-d84b-59c0-bdb1-63c0b6671bc9

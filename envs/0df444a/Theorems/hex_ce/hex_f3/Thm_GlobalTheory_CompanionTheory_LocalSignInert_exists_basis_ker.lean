@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_f3.Thm_GlobalTheory_CompanionTheory_LocalSignInert_exists_basis_ker
 -- name    : GlobalTheory.CompanionTheory.LocalSignInert.exists_basis_ker
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:25:02.618766+00:00
 -- url     : https://prove2.me/theorems/cef39a6b-57cf-5c07-819c-0169dae3d83c

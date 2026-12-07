@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_1d.Thm_PositivityTheory_AdelicQuotientData_LogNormEstimates_re_eq
 -- name    : PositivityTheory.AdelicQuotientData.LogNormEstimates.re_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:34:26.117485+00:00
 -- url     : https://prove2.me/theorems/cb1d0f58-f857-5b4d-a865-efa0e8dc4040

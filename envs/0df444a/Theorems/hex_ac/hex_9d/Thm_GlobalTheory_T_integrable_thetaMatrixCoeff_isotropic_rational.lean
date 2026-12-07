@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_9d.Thm_GlobalTheory_T_integrable_thetaMatrixCoeff_isotropic_rational
 -- name    : GlobalTheory.T.integrable_thetaMatrixCoeff_isotropic_rational
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:08:08.424672+00:00
 -- url     : https://prove2.me/theorems/ac9db4fe-0771-5b23-884b-3c816144552d

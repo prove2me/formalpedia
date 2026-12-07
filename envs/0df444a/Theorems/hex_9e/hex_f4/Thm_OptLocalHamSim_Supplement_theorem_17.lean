@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9e.hex_f4.Thm_OptLocalHamSim_Supplement_theorem_17
 -- name    : OptLocalHamSim.Supplement.theorem_17
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T14:18:04.610433+00:00
 -- url     : https://prove2.me/theorems/9ef4b488-659c-47c7-b350-04daa681cea3
 -- title:

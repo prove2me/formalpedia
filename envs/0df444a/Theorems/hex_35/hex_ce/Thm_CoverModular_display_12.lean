@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_35.hex_ce.Thm_CoverModular_display_12
 -- name    : CoverModular.display_12
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:15:49.609209+00:00
 -- url     : https://prove2.me/theorems/35ce64da-dce3-4b8f-9e0d-d1cb840cff75
 -- title:

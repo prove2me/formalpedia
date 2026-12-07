@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ef.hex_07.Thm_IntADSat_Supplement_theorem_A_8
 -- name    : IntADSat.Supplement.theorem_A_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:56:36.668241+00:00
 -- url     : https://prove2.me/theorems/ef07ce77-97dc-46d4-9e00-f8cabd9d4038
 -- title:

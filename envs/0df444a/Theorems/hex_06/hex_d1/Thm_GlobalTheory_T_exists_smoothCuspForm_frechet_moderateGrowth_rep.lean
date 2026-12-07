@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_d1.Thm_GlobalTheory_T_exists_smoothCuspForm_frechet_moderateGrowth_rep
 -- name    : GlobalTheory.T.exists_smoothCuspForm_frechet_moderateGrowth_rep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T06:20:48.350069+00:00
 -- url     : https://prove2.me/theorems/06d1a60e-4ddd-536e-ad1e-59c9837ece74

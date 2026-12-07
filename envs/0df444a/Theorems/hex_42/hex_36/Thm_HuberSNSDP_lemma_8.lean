@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_42.hex_36.Thm_HuberSNSDP_lemma_8
 -- name    : HuberSNSDP.lemma_8
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:24:04.809972+00:00
 -- url     : https://prove2.me/theorems/4236c853-ad97-457d-8e45-2fc57bbf151a
 -- title:

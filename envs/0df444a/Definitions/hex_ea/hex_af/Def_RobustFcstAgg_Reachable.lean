@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ea.hex_af.Def_RobustFcstAgg_Reachable
 -- name    : RobustFcstAgg_Reachable
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:41:09.872194+00:00
 -- url     : https://prove2.me/theorems/eaafbb53-8999-40cc-9b7d-a6c3d32e1f9b
 -- title:

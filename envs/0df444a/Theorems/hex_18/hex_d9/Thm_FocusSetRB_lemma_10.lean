@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_18.hex_d9.Thm_FocusSetRB_lemma_10
 -- name    : FocusSetRB.lemma_10
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:19:24.957994+00:00
 -- url     : https://prove2.me/theorems/18d943b0-334d-44a6-9563-be46f01538df
 -- title:

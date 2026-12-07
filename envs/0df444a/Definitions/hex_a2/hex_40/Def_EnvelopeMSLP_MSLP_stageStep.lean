@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a2.hex_40.Def_EnvelopeMSLP_MSLP_stageStep
 -- name    : EnvelopeMSLP_MSLP_stageStep
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:26:22.366653+00:00
 -- url     : https://prove2.me/theorems/a24004ad-af31-4f1a-ad06-855fde23c29d
 -- title:

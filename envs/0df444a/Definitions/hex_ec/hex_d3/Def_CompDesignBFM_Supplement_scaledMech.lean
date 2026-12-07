@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ec.hex_d3.Def_CompDesignBFM_Supplement_scaledMech
 -- name    : CompDesignBFM_Supplement_scaledMech
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T21:04:48.01057+00:00
 -- url     : https://prove2.me/theorems/ecd36606-10cb-42aa-8f30-53794dd258ad
 -- title:

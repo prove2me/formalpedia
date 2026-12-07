@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4e.hex_fc.Def_CodeSW_worm
 -- name    : CodeSW_worm
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:25:38.889337+00:00
 -- url     : https://prove2.me/theorems/4efc484f-4678-4b52-9dd8-0353be02e8bb
 -- title:

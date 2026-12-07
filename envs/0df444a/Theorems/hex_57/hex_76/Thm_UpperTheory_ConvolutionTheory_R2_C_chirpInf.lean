@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_76.Thm_UpperTheory_ConvolutionTheory_R2_C_chirpInf
 -- name    : UpperTheory.ConvolutionTheory.R2.C.chirpInf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:36:40.78981+00:00
 -- url     : https://prove2.me/theorems/577644d3-4815-58ca-b63e-d1dc63099c44

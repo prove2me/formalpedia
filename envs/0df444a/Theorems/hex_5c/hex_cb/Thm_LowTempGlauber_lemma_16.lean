@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5c.hex_cb.Thm_LowTempGlauber_lemma_16
 -- name    : LowTempGlauber.lemma_16
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:26:57.784972+00:00
 -- url     : https://prove2.me/theorems/5ccb2e4d-db2e-47a0-85de-88f26f6eb997
 -- title:

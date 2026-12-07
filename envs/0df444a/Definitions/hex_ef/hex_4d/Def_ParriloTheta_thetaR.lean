@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ef.hex_4d.Def_ParriloTheta_thetaR
 -- name    : ParriloTheta_thetaR
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:28:52.002019+00:00
 -- url     : https://prove2.me/theorems/ef4dad15-a22d-4d8c-b8e5-71e6a4414ef6
 -- title:

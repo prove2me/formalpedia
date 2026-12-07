@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8d.hex_f4.Def_MomentSearch_SolvesCorrection
 -- name    : MomentSearch_SolvesCorrection
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:08:47.290203+00:00
 -- url     : https://prove2.me/theorems/8df4e93b-49fd-47f9-9ee3-c701082d375f
 -- title:

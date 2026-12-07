@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_32.hex_78.Thm_L22EigEst_theorem_4
 -- name    : L22EigEst.theorem_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T06:15:54.303656+00:00
 -- url     : https://prove2.me/theorems/327860d2-8256-40f4-a921-1639d7bc6752
 -- title:

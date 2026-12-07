@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_7c.Thm_GlobalTheory_TameTau_tauTame
 -- name    : GlobalTheory.TameTau.tauTame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T19:10:32.041548+00:00
 -- url     : https://prove2.me/theorems/cd7c8fbd-97f7-56da-914c-350ddf2f6748

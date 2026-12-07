@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b4.hex_a9.Thm_RockafellianRelax_proposition_3_3_d
 -- name    : RockafellianRelax.proposition_3_3_d
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:37:23.02492+00:00
 -- url     : https://prove2.me/theorems/b4a9b0cc-e3a8-4796-b558-f598de51bfdd
 -- title:

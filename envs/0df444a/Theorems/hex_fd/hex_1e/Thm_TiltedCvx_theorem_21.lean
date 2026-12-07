@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fd.hex_1e.Thm_TiltedCvx_theorem_21
 -- name    : TiltedCvx.theorem_21
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:43:29.258208+00:00
 -- url     : https://prove2.me/theorems/fd1e8d09-a0fb-4018-8ef7-55bf1213e840
 -- title:

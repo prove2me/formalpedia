@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7c.hex_07.Thm_WeightedEdgeColor_theorem_3_1
 -- name    : WeightedEdgeColor.theorem_3_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T02:49:51.327302+00:00
 -- url     : https://prove2.me/theorems/7c0758aa-cf39-4078-9493-05e30a7a3910
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_33.hex_eb.Thm_SYKEdge_lemma_5_1
 -- name    : SYKEdge.lemma_5_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T13:06:50.451307+00:00
 -- url     : https://prove2.me/theorems/33eb5ebf-10f3-4817-b5ba-b3651979d6bc
 -- title:

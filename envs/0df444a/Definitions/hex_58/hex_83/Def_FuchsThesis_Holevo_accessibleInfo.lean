@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_58.hex_83.Def_FuchsThesis_Holevo_accessibleInfo
 -- name    : FuchsThesis_Holevo_accessibleInfo
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T15:57:01.583033+00:00
 -- url     : https://prove2.me/theorems/58839719-8d53-4575-80d6-097f1fa9b7c6
 -- title:

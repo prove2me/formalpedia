@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_0e.Thm_GlobalTheory_CutAtGood_onMt_smul
 -- name    : GlobalTheory.CutAtGood.onMt_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:39:50.160041+00:00
 -- url     : https://prove2.me/theorems/7b0ed966-d14d-5151-94bc-ef7c517fe452

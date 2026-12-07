@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_10.hex_10.Def_MaxMinFracSched_Supplement_sortedFrac
 -- name    : MaxMinFracSched_Supplement_sortedFrac
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T19:12:21.109185+00:00
 -- url     : https://prove2.me/theorems/10102929-704e-4c82-ae62-6943b353fecd
 -- title:

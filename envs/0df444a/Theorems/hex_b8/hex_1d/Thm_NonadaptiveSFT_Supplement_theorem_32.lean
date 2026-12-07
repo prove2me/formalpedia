@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b8.hex_1d.Thm_NonadaptiveSFT_Supplement_theorem_32
 -- name    : NonadaptiveSFT.Supplement.theorem_32
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:03:24.106213+00:00
 -- url     : https://prove2.me/theorems/b81df50b-d5e1-4aff-8eee-d7decfc5ea04
 -- title:

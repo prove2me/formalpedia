@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_72.hex_c6.Def_RevisitXor_corr
 -- name    : RevisitXor_corr
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T17:03:30.075549+00:00
 -- url     : https://prove2.me/theorems/72c6d33f-3311-4120-a267-37af228516e4
 -- title:

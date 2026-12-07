@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5b.hex_8e.Def_FRouting_Supplement_PauliSparse
 -- name    : FRouting_Supplement_PauliSparse
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T14:21:04.642751+00:00
 -- url     : https://prove2.me/theorems/5b8e6533-92cf-4378-bb12-e3a10cd24cc9
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e1.hex_14.Def_SysBathGibbs_KMS
 -- name    : SysBathGibbs_KMS
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:34:41.9438+00:00
 -- url     : https://prove2.me/theorems/e114a62d-989c-4787-8752-5bd9849f347d
 -- title:

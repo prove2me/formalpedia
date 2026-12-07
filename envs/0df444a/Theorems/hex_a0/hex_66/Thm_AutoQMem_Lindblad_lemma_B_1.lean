@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a0.hex_66.Thm_AutoQMem_Lindblad_lemma_B_1
 -- name    : AutoQMem.Lindblad.lemma_B_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:59:24.035536+00:00
 -- url     : https://prove2.me/theorems/a066ef7d-6603-4c1a-a4f9-336c92884e47
 -- title:

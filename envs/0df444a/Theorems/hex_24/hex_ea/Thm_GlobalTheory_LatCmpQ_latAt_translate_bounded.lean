@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_ea.Thm_GlobalTheory_LatCmpQ_latAt_translate_bounded
 -- name    : GlobalTheory.LatCmpQ.latAt_translate_bounded
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:12:11.654123+00:00
 -- url     : https://prove2.me/theorems/24eade74-29a6-59c2-a0dc-c62aedf790ef

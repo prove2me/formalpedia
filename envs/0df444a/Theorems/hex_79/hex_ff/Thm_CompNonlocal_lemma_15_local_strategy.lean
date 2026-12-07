@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_79.hex_ff.Thm_CompNonlocal_lemma_15_local_strategy
 -- name    : CompNonlocal.lemma_15_local_strategy
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:49:22.412223+00:00
 -- url     : https://prove2.me/theorems/79ffc9f0-1be7-4ffb-89f0-13c8e9868443
 -- title:

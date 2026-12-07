@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_73.hex_f3.Thm_QuasiStrictNE_vertex_maps_extend
 -- name    : QuasiStrictNE.vertex_maps_extend
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T13:11:10.742682+00:00
 -- url     : https://prove2.me/theorems/73f3308c-eb93-49ba-9348-2405c15b47d3
 -- title:

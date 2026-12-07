@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_20.hex_13.Thm_QCollLB_lemma_5_22
 -- name    : QCollLB.lemma_5_22
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:19:22.07121+00:00
 -- url     : https://prove2.me/theorems/20133bbf-d794-4822-b0ae-017381b2a62d
 -- title:

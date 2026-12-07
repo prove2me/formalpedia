@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6e.hex_f5.Def_QMAPlusGap_highProj
 -- name    : QMAPlusGap_highProj
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T04:05:51.600215+00:00
 -- url     : https://prove2.me/theorems/6ef5b84e-3e20-47e2-a0b5-c66797f144dc
 -- title:

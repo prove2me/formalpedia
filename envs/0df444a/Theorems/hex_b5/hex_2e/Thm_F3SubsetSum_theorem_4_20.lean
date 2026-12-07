@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b5.hex_2e.Thm_F3SubsetSum_theorem_4_20
 -- name    : F3SubsetSum.theorem_4_20
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:31:11.550303+00:00
 -- url     : https://prove2.me/theorems/b52e39c7-abed-42b8-9a9f-38ff79eeee42
 -- title:

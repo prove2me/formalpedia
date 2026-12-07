@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1c.hex_e2.Def_TIESched_convL
 -- name    : TIESched_convL
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:44:26.178063+00:00
 -- url     : https://prove2.me/theorems/1ce20fa3-8566-42bb-b47f-f5e2531ca6e2
 -- title:

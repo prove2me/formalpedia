@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fa.hex_72.Def_TSDRiem_RiemSetting
 -- name    : TSDRiem_RiemSetting
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:25:32.886619+00:00
 -- url     : https://prove2.me/theorems/fa72b53f-2fda-4c28-b3e2-1983a0cb29b8
 -- title:

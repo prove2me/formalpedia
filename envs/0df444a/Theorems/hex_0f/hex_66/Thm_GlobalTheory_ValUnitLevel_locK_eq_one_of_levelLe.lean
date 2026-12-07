@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_66.Thm_GlobalTheory_ValUnitLevel_locK_eq_one_of_levelLe
 -- name    : GlobalTheory.ValUnitLevel.locK_eq_one_of_levelLe
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:21:01.351793+00:00
 -- url     : https://prove2.me/theorems/0f66b822-bd82-5545-aca5-942000fdac22

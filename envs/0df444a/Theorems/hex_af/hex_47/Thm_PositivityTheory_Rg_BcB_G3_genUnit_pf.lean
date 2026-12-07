@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_47.Thm_PositivityTheory_Rg_BcB_G3_genUnit_pf
 -- name    : PositivityTheory.Rg.BcB.G3.genUnit_pf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:31:59.309777+00:00
 -- url     : https://prove2.me/theorems/af47fd3a-f56f-5800-aa7b-a57fce9987b1

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_48.hex_bb.Thm_ToricMemory_torus_sap_count
 -- name    : ToricMemory.torus_sap_count
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:22:42.32099+00:00
 -- url     : https://prove2.me/theorems/48bb40eb-26cc-4b53-917f-1751095828bb
 -- title:

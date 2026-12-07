@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_27.hex_59.Thm_ShorAdditivityEquiv_constrainedHolevo_dual
 -- name    : ShorAdditivityEquiv.constrainedHolevo_dual
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:30:57.397093+00:00
 -- url     : https://prove2.me/theorems/2759db71-98a0-482e-9d61-865efedf6285
 -- title:

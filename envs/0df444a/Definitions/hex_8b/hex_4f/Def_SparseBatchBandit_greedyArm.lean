@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8b.hex_4f.Def_SparseBatchBandit_greedyArm
 -- name    : SparseBatchBandit_greedyArm
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:23:02.205231+00:00
 -- url     : https://prove2.me/theorems/8b4f5836-5ccf-421a-a07e-f3b3891182a5
 -- title:

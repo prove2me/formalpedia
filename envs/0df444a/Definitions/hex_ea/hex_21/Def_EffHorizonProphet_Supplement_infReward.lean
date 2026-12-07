@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ea.hex_21.Def_EffHorizonProphet_Supplement_infReward
 -- name    : EffHorizonProphet_Supplement_infReward
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:56:59.709492+00:00
 -- url     : https://prove2.me/theorems/ea21e2d4-2b75-4996-8d6d-478d0e340a7c
 -- title:

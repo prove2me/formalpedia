@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a4.hex_10.Def_HeilmanMax3Cut_mulForm
 -- name    : HeilmanMax3Cut_mulForm
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:28:13.295212+00:00
 -- url     : https://prove2.me/theorems/a410e2eb-9cf4-4a86-9921-53c63d24e586
 -- title:

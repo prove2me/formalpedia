@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9f.hex_48.Def_ABPOnline_Estar
 -- name    : ABPOnline_Estar
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:56:03.748964+00:00
 -- url     : https://prove2.me/theorems/9f48020b-da5a-4390-b196-83e3e41f2e9e
 -- title:

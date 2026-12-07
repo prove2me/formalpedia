@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_79.hex_d6.Thm_KMPMixing_theorem_A_6
 -- name    : KMPMixing.theorem_A_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:11:23.590551+00:00
 -- url     : https://prove2.me/theorems/79d66fdb-ae3a-40e3-8e8c-f9b8d111f239
 -- title:

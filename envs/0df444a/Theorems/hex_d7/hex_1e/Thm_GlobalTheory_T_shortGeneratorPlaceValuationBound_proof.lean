@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_1e.Thm_GlobalTheory_T_shortGeneratorPlaceValuationBound_proof
 -- name    : GlobalTheory.T.shortGeneratorPlaceValuationBound_proof
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:28:38.600807+00:00
 -- url     : https://prove2.me/theorems/d71e5cb9-5cfc-5a84-b480-56460d779983

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3d.hex_b1.Def_SmallBiasPRF_IsSpectralExpander
 -- name    : SmallBiasPRF_IsSpectralExpander
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:09:42.265431+00:00
 -- url     : https://prove2.me/theorems/3db10d16-1940-4c38-8023-47d87e762a33
 -- title:

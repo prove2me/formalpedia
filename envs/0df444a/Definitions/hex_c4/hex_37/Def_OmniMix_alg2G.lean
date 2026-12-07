@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c4.hex_37.Def_OmniMix_alg2G
 -- name    : OmniMix_alg2G
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:43:43.557439+00:00
 -- url     : https://prove2.me/theorems/c4377a6f-1186-4dab-b83f-446b998be03d
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9d.hex_ee.Thm_AltRegret_Supplement_theorem_8
 -- name    : AltRegret.Supplement.theorem_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T00:11:44.74888+00:00
 -- url     : https://prove2.me/theorems/9deeac0a-427b-4a74-9a58-75ed4c4ac955
 -- title:

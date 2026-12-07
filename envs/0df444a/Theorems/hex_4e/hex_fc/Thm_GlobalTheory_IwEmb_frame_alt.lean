@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_fc.Thm_GlobalTheory_IwEmb_frame_alt
 -- name    : GlobalTheory.IwEmb.frame_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:08:18.304787+00:00
 -- url     : https://prove2.me/theorems/4efc223e-1a2a-58b6-a86a-688b1de0ae2d

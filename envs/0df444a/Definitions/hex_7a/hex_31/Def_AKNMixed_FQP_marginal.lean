@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7a.hex_31.Def_AKNMixed_FQP_marginal
 -- name    : AKNMixed_FQP_marginal
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T03:15:02.858564+00:00
 -- url     : https://prove2.me/theorems/7a31f724-586e-4bf7-89e5-afacd3e7d225
 -- title:

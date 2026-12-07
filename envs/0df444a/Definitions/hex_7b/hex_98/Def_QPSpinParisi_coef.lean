@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7b.hex_98.Def_QPSpinParisi_coef
 -- name    : QPSpinParisi_coef
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:01:56.881403+00:00
 -- url     : https://prove2.me/theorems/7b98e793-2452-47fb-82b4-b0c06fbac574
 -- title:

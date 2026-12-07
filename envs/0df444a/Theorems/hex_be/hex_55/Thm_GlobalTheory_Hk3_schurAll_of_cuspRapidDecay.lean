@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_55.Thm_GlobalTheory_Hk3_schurAll_of_cuspRapidDecay
 -- name    : GlobalTheory.Hk3.schurAll_of_cuspRapidDecay
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:39:39.400854+00:00
 -- url     : https://prove2.me/theorems/be55d81a-16b3-5092-aacf-ba0888a3c517

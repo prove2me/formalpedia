@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_72.hex_df.Def_SelfGuidedALP_vfa
 -- name    : SelfGuidedALP_vfa
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:23:36.582641+00:00
 -- url     : https://prove2.me/theorems/72dfc36b-1432-4a84-9658-13299de8dac5
 -- title:

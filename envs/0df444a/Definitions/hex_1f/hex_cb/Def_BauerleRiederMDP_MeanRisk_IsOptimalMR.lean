@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1f.hex_cb.Def_BauerleRiederMDP_MeanRisk_IsOptimalMR
 -- name    : BauerleRiederMDP_MeanRisk_IsOptimalMR
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:28:07.053893+00:00
 -- url     : https://prove2.me/theorems/1fcbe384-bf80-4466-94cc-c9792c05977d
 -- title:

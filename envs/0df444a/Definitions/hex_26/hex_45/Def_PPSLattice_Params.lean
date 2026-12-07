@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_26.hex_45.Def_PPSLattice_Params
 -- name    : PPSLattice_Params
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T22:33:51.941296+00:00
 -- url     : https://prove2.me/theorems/264517ce-f65b-42a5-8648-7858a4878fff
 -- title:

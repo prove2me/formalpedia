@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ea.hex_13.Thm_PrivLittlestone_adaptive_advanced_composition
 -- name    : PrivLittlestone.adaptive_advanced_composition
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:30:25.857807+00:00
 -- url     : https://prove2.me/theorems/ea13c262-b448-454c-ac0e-bf86d52f47f4
 -- title:

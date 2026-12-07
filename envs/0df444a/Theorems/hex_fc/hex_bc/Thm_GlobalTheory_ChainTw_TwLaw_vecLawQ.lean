@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_bc.Thm_GlobalTheory_ChainTw_TwLaw_vecLawQ
 -- name    : GlobalTheory.ChainTw.TwLaw.vecLawQ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:23:07.99935+00:00
 -- url     : https://prove2.me/theorems/fcbc6dfc-fa81-5f50-97f5-085a65837954

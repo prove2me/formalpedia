@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_99.hex_6d.Thm_LocalPush_Supplement_theorem_6_1
 -- name    : LocalPush.Supplement.theorem_6_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:20:29.622191+00:00
 -- url     : https://prove2.me/theorems/996d84ed-f7fb-4fc4-b938-75ec2dc7af45
 -- title:

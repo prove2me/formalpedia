@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4d.hex_4a.Thm_MaskedLinx_theorem_4_1_linear_gap_optimal_scaling
 -- name    : MaskedLinx.theorem_4_1_linear_gap_optimal_scaling
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:41:46.21673+00:00
 -- url     : https://prove2.me/theorems/4d4ac48e-8676-4ddd-873e-860971d071cc
 -- title:

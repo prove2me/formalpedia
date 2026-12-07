@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_e4.Thm_GlobalTheory_eval_center_eq_circleIntegral_shifted_order
 -- name    : GlobalTheory.eval_center_eq_circleIntegral_shifted_order
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:21:58.490395+00:00
 -- url     : https://prove2.me/theorems/c4e45175-0f66-575f-b76b-faf5db6fed53

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d3.hex_59.Thm_SquashedKey_theorem_2
 -- name    : SquashedKey.theorem_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:33:17.945842+00:00
 -- url     : https://prove2.me/theorems/d359485d-55b6-485c-87fc-711a8e569bab
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e2.hex_0b.Def_BosonicLearn_Supplement_KCopyScheme
 -- name    : BosonicLearn_Supplement_KCopyScheme
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:00:34.269925+00:00
 -- url     : https://prove2.me/theorems/e20bfb7d-f994-4dd7-be43-d6c7d460a162
 -- title:

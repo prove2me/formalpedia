@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_98.hex_1c.Thm_FoundationsRL_EluderUCB_regret_le_sum_width
 -- name    : FoundationsRL.EluderUCB.regret_le_sum_width
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:22:44.165777+00:00
 -- url     : https://prove2.me/theorems/981c9b54-dd12-4883-a199-9575c7350103
 -- title:

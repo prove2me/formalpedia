@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f7.hex_ef.Thm_GoodQLTC_lemma_9_2
 -- name    : GoodQLTC.lemma_9_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:51:50.71031+00:00
 -- url     : https://prove2.me/theorems/f7efd753-b609-487e-af7c-b34b4766810e
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_9c.Thm_GlobalTheory_TwLat_twCent_iff_gram
 -- name    : GlobalTheory.TwLat.twCent_iff_gram
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:21:11.492556+00:00
 -- url     : https://prove2.me/theorems/bf9c55e6-7b47-54e6-934e-b4cdbdd6b5bd

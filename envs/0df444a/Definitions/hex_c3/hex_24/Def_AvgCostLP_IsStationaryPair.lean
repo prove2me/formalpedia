@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c3.hex_24.Def_AvgCostLP_IsStationaryPair
 -- name    : AvgCostLP_IsStationaryPair
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:30:28.528999+00:00
 -- url     : https://prove2.me/theorems/c3242721-c170-49f1-b753-e0dad9c70dc2
 -- title:

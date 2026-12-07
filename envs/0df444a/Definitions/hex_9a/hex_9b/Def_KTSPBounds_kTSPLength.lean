@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9a.hex_9b.Def_KTSPBounds_kTSPLength
 -- name    : KTSPBounds_kTSPLength
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:37:17.81317+00:00
 -- url     : https://prove2.me/theorems/9a9b0719-6212-43fc-ab9c-bda7429a2647
 -- title:

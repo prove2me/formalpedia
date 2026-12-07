@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e7.hex_fe.Def_NondetConn_Supplement_IPPCAliceInput
 -- name    : NondetConn_Supplement_IPPCAliceInput
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T04:06:23.013648+00:00
 -- url     : https://prove2.me/theorems/e7fe6d1c-e590-48df-b4c0-54e35aeb36e1
 -- title:

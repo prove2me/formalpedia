@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c1.hex_6e.Def_ProxGapTight_amp
 -- name    : ProxGapTight_amp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:45:05.590563+00:00
 -- url     : https://prove2.me/theorems/c16e84ea-57d6-470a-81f7-f9caa935e9fa
 -- title:

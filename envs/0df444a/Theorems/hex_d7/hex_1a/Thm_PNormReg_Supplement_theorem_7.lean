@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d7.hex_1a.Thm_PNormReg_Supplement_theorem_7
 -- name    : PNormReg.Supplement.theorem_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T17:56:42.936718+00:00
 -- url     : https://prove2.me/theorems/d71a8073-b3bf-4451-8360-391122a27775
 -- title:

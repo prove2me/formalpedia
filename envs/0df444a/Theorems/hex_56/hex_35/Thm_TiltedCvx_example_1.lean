@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_56.hex_35.Thm_TiltedCvx_example_1
 -- name    : TiltedCvx.example_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:43:46.1594+00:00
 -- url     : https://prove2.me/theorems/5635a85d-ccd3-432a-8a91-37290c8b4877
 -- title:

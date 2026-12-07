@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_ef.Thm_UpperTheory_V_Z_Sym_Sig_orbZ
 -- name    : UpperTheory.V.Z.Sym.Sig.orbZ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T07:40:00.926403+00:00
 -- url     : https://prove2.me/theorems/4fefea74-1911-5ec2-a9a0-1b36b3f209d5

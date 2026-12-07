@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1a.hex_ba.Def_SupplierLearning_Params_slopeRight
 -- name    : SupplierLearning_Params_slopeRight
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:44:30.817788+00:00
 -- url     : https://prove2.me/theorems/1aba8fac-86c7-4272-87cb-a7ca73f88a28
 -- title:

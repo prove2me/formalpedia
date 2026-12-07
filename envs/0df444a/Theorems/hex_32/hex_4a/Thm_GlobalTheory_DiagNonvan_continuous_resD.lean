@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_4a.Thm_GlobalTheory_DiagNonvan_continuous_resD
 -- name    : GlobalTheory.DiagNonvan.continuous_resD
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:31:55.671631+00:00
 -- url     : https://prove2.me/theorems/324a20e1-646b-5f62-a26f-bb982f535af7

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_27.hex_b7.Def_EntangledPIR_serialize
 -- name    : EntangledPIR_serialize
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:10:05.602681+00:00
 -- url     : https://prove2.me/theorems/27b70d93-a719-47dd-ab85-7a059ba89d38
 -- title:

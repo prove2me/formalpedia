@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fa.hex_1c.Thm_BSCvsBEC_corollary_4_5_ii
 -- name    : BSCvsBEC.corollary_4_5_ii
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T08:33:29.347023+00:00
 -- url     : https://prove2.me/theorems/fa1c0bbc-656b-4207-a3ef-a3bd496e4345
 -- title:

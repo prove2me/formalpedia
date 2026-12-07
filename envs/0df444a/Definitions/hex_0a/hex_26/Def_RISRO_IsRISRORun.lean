@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0a.hex_26.Def_RISRO_IsRISRORun
 -- name    : RISRO_IsRISRORun
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T10:32:46.503983+00:00
 -- url     : https://prove2.me/theorems/0a260c6a-e9f5-40a3-a483-df3398a453da
 -- title:

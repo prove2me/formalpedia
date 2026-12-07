@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1c.hex_49.Def_AbelianCayleyHDX_Supplement_wLinkWeight
 -- name    : AbelianCayleyHDX_Supplement_wLinkWeight
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T10:03:38.70761+00:00
 -- url     : https://prove2.me/theorems/1c496e65-3e56-4262-8587-f9fa8a8887cf
 -- title:

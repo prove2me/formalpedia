@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_b8.Thm_GlobalTheory_CovDom_main
 -- name    : GlobalTheory.CovDom.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:24:55.781148+00:00
 -- url     : https://prove2.me/theorems/f9b808f7-38c4-5a85-bad7-85db9d479665

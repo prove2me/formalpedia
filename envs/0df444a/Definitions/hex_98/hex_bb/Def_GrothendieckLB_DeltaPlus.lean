@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_98.hex_bb.Def_GrothendieckLB_DeltaPlus
 -- name    : GrothendieckLB_DeltaPlus
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:48:31.579508+00:00
 -- url     : https://prove2.me/theorems/98bb60f6-eb5a-44d1-9758-beacdeab3652
 -- title:

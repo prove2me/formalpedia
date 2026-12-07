@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_20.Thm_PositivityTheory_Rg_Sw_Glob_GaussH_epsT_pos
 -- name    : PositivityTheory.Rg.Sw.Glob.GaussH.epsT_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:33:37.388488+00:00
 -- url     : https://prove2.me/theorems/1e205b41-74b7-5b5c-8234-48ccd5ffecff

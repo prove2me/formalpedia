@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e7.hex_d4.Thm_ScholtesStab_theorem_1
 -- name    : ScholtesStab.theorem_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:24:21.186518+00:00
 -- url     : https://prove2.me/theorems/e7d4a374-0383-4f3a-887d-102cd2b479a2
 -- title:

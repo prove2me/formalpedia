@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_56.hex_3c.Def_ShapleyNV_transportCost
 -- name    : ShapleyNV_transportCost
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:51:26.919412+00:00
 -- url     : https://prove2.me/theorems/563c9b05-f81f-4f9f-81ca-ea1feb671576
 -- title:

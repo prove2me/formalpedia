@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_78.Thm_GlobalTheory_DatumJets_map_jetSum
 -- name    : GlobalTheory.DatumJets.map_jetSum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T22:35:28.699485+00:00
 -- url     : https://prove2.me/theorems/f678abc8-1ed9-5908-828b-98608ce339d4

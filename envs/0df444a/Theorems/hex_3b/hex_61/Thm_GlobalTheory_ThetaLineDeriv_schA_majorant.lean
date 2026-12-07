@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_61.Thm_GlobalTheory_ThetaLineDeriv_schA_majorant
 -- name    : GlobalTheory.ThetaLineDeriv.schA_majorant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T19:20:36.098497+00:00
 -- url     : https://prove2.me/theorems/3b613522-7cba-582e-ae44-6f2b537c08a3

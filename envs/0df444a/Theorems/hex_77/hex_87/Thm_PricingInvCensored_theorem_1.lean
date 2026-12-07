@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_77.hex_87.Thm_PricingInvCensored_theorem_1
 -- name    : PricingInvCensored.theorem_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:52:10.997598+00:00
 -- url     : https://prove2.me/theorems/7787ddee-3670-4553-b3cb-a538ad6fa1a7
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_11.hex_13.Thm_ReadTwiceCount_lemma_6_1
 -- name    : ReadTwiceCount.lemma_6_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:43:06.65682+00:00
 -- url     : https://prove2.me/theorems/1113b2bd-8497-45c5-a125-68a012f2cd08
 -- title:

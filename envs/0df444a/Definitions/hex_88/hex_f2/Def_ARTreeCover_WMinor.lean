@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_88.hex_f2.Def_ARTreeCover_WMinor
 -- name    : ARTreeCover_WMinor
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:52:51.370261+00:00
 -- url     : https://prove2.me/theorems/88f2fc17-26b9-4c90-ba6a-8bad6455e2f9
 -- title:

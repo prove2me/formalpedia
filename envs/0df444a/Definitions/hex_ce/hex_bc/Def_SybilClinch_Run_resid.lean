@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ce.hex_bc.Def_SybilClinch_Run_resid
 -- name    : SybilClinch_Run_resid
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:40:19.689245+00:00
 -- url     : https://prove2.me/theorems/cebc630e-4385-4088-93fb-16ee065d65d3
 -- title:

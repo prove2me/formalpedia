@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_65.hex_64.Def_LiquidWelfareFPA_IsTieRule
 -- name    : LiquidWelfareFPA_IsTieRule
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:33:13.60173+00:00
 -- url     : https://prove2.me/theorems/65641d94-38d7-41f2-b828-d2f6cddba31e
 -- title:

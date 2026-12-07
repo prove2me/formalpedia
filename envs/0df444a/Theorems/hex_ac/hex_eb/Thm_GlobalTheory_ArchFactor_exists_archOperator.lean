@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_eb.Thm_GlobalTheory_ArchFactor_exists_archOperator
 -- name    : GlobalTheory.ArchFactor.exists_archOperator
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:52:03.375244+00:00
 -- url     : https://prove2.me/theorems/acebc9d2-d808-51b4-a915-6cbe6358d3ec

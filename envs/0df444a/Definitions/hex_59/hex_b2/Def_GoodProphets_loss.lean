@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_59.hex_b2.Def_GoodProphets_loss
 -- name    : GoodProphets_loss
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:24:21.296585+00:00
 -- url     : https://prove2.me/theorems/59b2d2f2-02dc-4e3f-a749-5fb976b547b9
 -- title:

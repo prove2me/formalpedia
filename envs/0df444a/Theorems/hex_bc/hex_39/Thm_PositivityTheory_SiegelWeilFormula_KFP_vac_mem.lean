@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_39.Thm_PositivityTheory_SiegelWeilFormula_KFP_vac_mem
 -- name    : PositivityTheory.SiegelWeilFormula.KFP.vac_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:34:37.187934+00:00
 -- url     : https://prove2.me/theorems/bc395b16-96b6-5843-8486-9aec1fcc2347

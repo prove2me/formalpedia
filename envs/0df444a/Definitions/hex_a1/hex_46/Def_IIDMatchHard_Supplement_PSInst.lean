@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a1.hex_46.Def_IIDMatchHard_Supplement_PSInst
 -- name    : IIDMatchHard_Supplement_PSInst
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T00:20:13.471777+00:00
 -- url     : https://prove2.me/theorems/a1463cae-f297-490e-954b-9edc1d20cd3a
 -- title:

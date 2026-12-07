@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_89.hex_4b.Def_TightClock_a
 -- name    : TightClock_a
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T04:38:31.775633+00:00
 -- url     : https://prove2.me/theorems/894bc1b8-6c26-435c-bbc1-9c6edc4640d7
 -- title:

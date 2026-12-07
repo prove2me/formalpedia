@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1f.hex_87.Thm_DIObliviousTransfer_lemma_29
 -- name    : DIObliviousTransfer.lemma_29
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T09:05:57.245191+00:00
 -- url     : https://prove2.me/theorems/1f87d981-2099-414d-9beb-9ec299b7a12b
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_55.Thm_GlobalTheory_InertSph_exists_rest_tens_ne_zero
 -- name    : GlobalTheory.InertSph.exists_rest_tens_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:43:05.870654+00:00
 -- url     : https://prove2.me/theorems/fd556bac-275e-5d04-8235-37affb067dfe

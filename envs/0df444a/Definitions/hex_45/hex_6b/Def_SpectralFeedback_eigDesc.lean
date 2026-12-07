@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_45.hex_6b.Def_SpectralFeedback_eigDesc
 -- name    : SpectralFeedback_eigDesc
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T20:25:50.534297+00:00
 -- url     : https://prove2.me/theorems/456bdb14-ca98-4c1f-adb1-66127b8d982a
 -- title:

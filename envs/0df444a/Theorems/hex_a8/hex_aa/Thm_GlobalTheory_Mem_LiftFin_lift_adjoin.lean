@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_aa.Thm_GlobalTheory_Mem_LiftFin_lift_adjoin
 -- name    : GlobalTheory.Mem.LiftFin.lift_adjoin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:46:59.239142+00:00
 -- url     : https://prove2.me/theorems/a8aada54-5923-5180-8a94-7eca204b19ff

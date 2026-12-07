@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_82.hex_e9.Thm_ProcessingNetworks_CTMCFoster_theorem_C_19
 -- name    : ProcessingNetworks.CTMCFoster.theorem_C_19
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:27:46.154522+00:00
 -- url     : https://prove2.me/theorems/82e9b166-abbb-419e-9034-83232017f467
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_7a.Thm_UpperTheory_Zero_LLC_nameCentral
 -- name    : UpperTheory.Zero.LLC.nameCentral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:39:53.828071+00:00
 -- url     : https://prove2.me/theorems/3f7ac3b6-c482-5ec5-8c0e-6cea542be70e

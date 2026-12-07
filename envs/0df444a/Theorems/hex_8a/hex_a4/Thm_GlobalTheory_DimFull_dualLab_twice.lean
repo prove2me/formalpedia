@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_a4.Thm_GlobalTheory_DimFull_dualLab_twice
 -- name    : GlobalTheory.DimFull.dualLab_twice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:06:09.889829+00:00
 -- url     : https://prove2.me/theorems/8aa4f1da-8702-53a2-a40d-70a66ad848f4

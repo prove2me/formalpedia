@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_cc.Thm_PositivityTheory_Rg_BcB_F_Eig_IndexUAAux_cone_anti
 -- name    : PositivityTheory.Rg.BcB.F.Eig.IndexUAAux.cone_anti
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:35:16.5157+00:00
 -- url     : https://prove2.me/theorems/afcc2da6-89c3-5e92-b442-4734a07b29d6

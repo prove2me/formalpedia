@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_46.hex_fd.Def_DelayedGamesMAO_IsAllocationSchedule
 -- name    : DelayedGamesMAO_IsAllocationSchedule
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:25:33.927057+00:00
 -- url     : https://prove2.me/theorems/46fdc336-c6c9-41d2-8042-b844a9e57a0a
 -- title:

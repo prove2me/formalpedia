@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_40.Thm_PositivityTheory_ThKW_LatA_cont
 -- name    : PositivityTheory.ThKW.LatA.cont
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:47:55.627691+00:00
 -- url     : https://prove2.me/theorems/b940c31e-3a71-5969-8a85-65520ac600b9

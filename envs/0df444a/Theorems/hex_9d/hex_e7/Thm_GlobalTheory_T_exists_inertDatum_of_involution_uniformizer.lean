@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_e7.Thm_GlobalTheory_T_exists_inertDatum_of_involution_uniformizer
 -- name    : GlobalTheory.T.exists_inertDatum_of_involution_uniformizer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:06:15.262878+00:00
 -- url     : https://prove2.me/theorems/9de79084-9465-587f-ac7d-32c0a1270220

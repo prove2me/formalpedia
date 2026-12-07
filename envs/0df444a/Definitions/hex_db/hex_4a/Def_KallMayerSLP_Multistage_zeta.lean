@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_db.hex_4a.Def_KallMayerSLP_Multistage_zeta
 -- name    : KallMayerSLP_Multistage_zeta
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:14:05.623254+00:00
 -- url     : https://prove2.me/theorems/db4a2e41-816b-4093-98b2-4e702e3dd33d
 -- title:

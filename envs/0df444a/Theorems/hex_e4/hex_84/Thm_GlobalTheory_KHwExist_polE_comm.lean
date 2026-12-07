@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_84.Thm_GlobalTheory_KHwExist_polE_comm
 -- name    : GlobalTheory.KHwExist.polE_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:10:07.777193+00:00
 -- url     : https://prove2.me/theorems/e48460d2-a0e1-5143-9ef7-70ee03b3462f

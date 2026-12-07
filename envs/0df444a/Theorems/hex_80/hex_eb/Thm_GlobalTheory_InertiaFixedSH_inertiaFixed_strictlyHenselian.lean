@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_eb.Thm_GlobalTheory_InertiaFixedSH_inertiaFixed_strictlyHenselian
 -- name    : GlobalTheory.InertiaFixedSH.inertiaFixed_strictlyHenselian
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:41:24.76692+00:00
 -- url     : https://prove2.me/theorems/80eb7a1b-2096-5882-b28f-9958f35c865a

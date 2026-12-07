@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2c.hex_52.Thm_OptGaussTomo_lemma_C_3
 -- name    : OptGaussTomo.lemma_C_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:06:37.744048+00:00
 -- url     : https://prove2.me/theorems/2c5283b3-a1af-420a-b6f4-7763d3e99cfd
 -- title:

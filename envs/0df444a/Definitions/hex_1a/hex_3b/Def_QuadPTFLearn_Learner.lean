@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1a.hex_3b.Def_QuadPTFLearn_Learner
 -- name    : QuadPTFLearn_Learner
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:23:20.149626+00:00
 -- url     : https://prove2.me/theorems/1a3bd3cf-5c28-4436-aa7d-9e0a0cdd1d65
 -- title:

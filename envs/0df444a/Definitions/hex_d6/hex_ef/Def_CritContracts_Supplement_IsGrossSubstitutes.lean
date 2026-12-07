@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d6.hex_ef.Def_CritContracts_Supplement_IsGrossSubstitutes
 -- name    : CritContracts_Supplement_IsGrossSubstitutes
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:54:55.414839+00:00
 -- url     : https://prove2.me/theorems/d6efe8e9-30f1-4f18-a8a3-1b6ddb0acedb
 -- title:

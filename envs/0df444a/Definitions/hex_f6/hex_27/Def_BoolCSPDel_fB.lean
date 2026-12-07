@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f6.hex_27.Def_BoolCSPDel_fB
 -- name    : BoolCSPDel_fB
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T15:55:24.965407+00:00
 -- url     : https://prove2.me/theorems/f627157d-6801-4600-8f8b-2cc91ebae96e
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c4.hex_cf.Def_SchmidtKPos_schmidtClass
 -- name    : SchmidtKPos_schmidtClass
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:49:36.467738+00:00
 -- url     : https://prove2.me/theorems/c4cf5800-a388-45e9-8de7-9e87c43d4f38
 -- title:

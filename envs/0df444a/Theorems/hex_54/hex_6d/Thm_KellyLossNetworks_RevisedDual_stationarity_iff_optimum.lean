@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_6d.Thm_KellyLossNetworks_RevisedDual_stationarity_iff_optimum
 -- name    : KellyLossNetworks.RevisedDual.stationarity_iff_optimum
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-06T11:09:12.493266+00:00
 -- url     : https://prove2.me/theorems/546d1bdd-9a36-4805-8ddf-fe54b7543ab6

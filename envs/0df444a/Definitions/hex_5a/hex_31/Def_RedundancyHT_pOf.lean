@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5a.hex_31.Def_RedundancyHT_pOf
 -- name    : RedundancyHT_pOf
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:23:44.217954+00:00
 -- url     : https://prove2.me/theorems/5a317719-26d1-40d3-ac3f-43c2ef619b93
 -- title:

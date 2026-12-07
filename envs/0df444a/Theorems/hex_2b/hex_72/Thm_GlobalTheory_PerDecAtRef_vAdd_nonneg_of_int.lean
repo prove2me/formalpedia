@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_72.Thm_GlobalTheory_PerDecAtRef_vAdd_nonneg_of_int
 -- name    : GlobalTheory.PerDecAtRef.vAdd_nonneg_of_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:53:43.676919+00:00
 -- url     : https://prove2.me/theorems/2b72cf5e-3147-5522-bf6d-876896f60842

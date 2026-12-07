@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_4a.Thm_GlobalTheory_AdelicPlaceDecomp_mul_transpose_mem_iff
 -- name    : GlobalTheory.AdelicPlaceDecomp.mul_transpose_mem_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T23:31:12.088173+00:00
 -- url     : https://prove2.me/theorems/744a2e91-b3e6-55b7-8754-ae0562f17677

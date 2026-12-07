@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3c.hex_99.Def_MetricMSO_arcBeta
 -- name    : MetricMSO_arcBeta
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:42:16.617205+00:00
 -- url     : https://prove2.me/theorems/3c990f0f-8ace-47cb-bbe2-e6ebceeeb3ec
 -- title:

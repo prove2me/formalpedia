@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_84.hex_dd.Def_AutoQMem_Lindblad_LogicalQubit_effective
 -- name    : AutoQMem_Lindblad_LogicalQubit_effective
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:57:59.648095+00:00
 -- url     : https://prove2.me/theorems/84dd708f-770d-4576-8693-2489d1aa9c40
 -- title:

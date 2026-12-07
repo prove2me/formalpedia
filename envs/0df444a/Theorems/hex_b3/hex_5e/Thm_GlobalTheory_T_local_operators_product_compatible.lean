@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_5e.Thm_GlobalTheory_T_local_operators_product_compatible
 -- name    : GlobalTheory.T.local_operators_product_compatible
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:20:54.655933+00:00
 -- url     : https://prove2.me/theorems/b35ed33a-37ca-5011-9427-492b163086e6

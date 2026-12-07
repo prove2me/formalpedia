@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bc.hex_e3.Def_CutRankSched_cross
 -- name    : CutRankSched_cross
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T13:32:43.711314+00:00
 -- url     : https://prove2.me/theorems/bce31b2e-eccb-4f83-a468-927421a6b478
 -- title:

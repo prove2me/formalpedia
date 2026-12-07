@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_95.hex_b7.Def_DelaunayStretch_IsDelaunayTriangulation
 -- name    : DelaunayStretch_IsDelaunayTriangulation
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T02:47:21.660385+00:00
 -- url     : https://prove2.me/theorems/95b7f5bb-39e5-4533-9d03-5174b951dd58
 -- title:

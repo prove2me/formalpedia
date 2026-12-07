@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c9.hex_24.Thm_ReviewProvision_lemma_8
 -- name    : ReviewProvision.lemma_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:58:06.035981+00:00
 -- url     : https://prove2.me/theorems/c9240ded-4aa2-402a-8345-09b5290945aa
 -- title:

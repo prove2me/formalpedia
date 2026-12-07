@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d7.hex_f9.Def_SybilClinch_Dir
 -- name    : SybilClinch_Dir
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:36:57.831363+00:00
 -- url     : https://prove2.me/theorems/d7f9ea66-4533-4514-8e67-5b6e09c090ed
 -- title:

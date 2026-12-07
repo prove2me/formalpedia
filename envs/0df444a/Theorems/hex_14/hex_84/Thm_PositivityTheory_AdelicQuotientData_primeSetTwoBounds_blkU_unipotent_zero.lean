@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_84.Thm_PositivityTheory_AdelicQuotientData_primeSetTwoBounds_blkU_unipotent_zero
 -- name    : PositivityTheory.AdelicQuotientData.primeSetTwoBounds.blkU_unipotent_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T20:02:26.37999+00:00
 -- url     : https://prove2.me/theorems/1484df3d-df8a-55fc-8ddd-f4ce6ba905a3

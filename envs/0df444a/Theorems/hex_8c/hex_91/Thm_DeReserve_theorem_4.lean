@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8c.hex_91.Thm_DeReserve_theorem_4
 -- name    : DeReserve.theorem_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T20:23:26.328615+00:00
 -- url     : https://prove2.me/theorems/8c915f85-9406-44e1-ab72-d2cc58f7973f
 -- title:

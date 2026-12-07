@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3e.hex_36.Thm_PCNonBool_corollary_5_4
 -- name    : PCNonBool.corollary_5_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:31:43.364748+00:00
 -- url     : https://prove2.me/theorems/3e36cf63-b59d-4544-b1ce-ec25e7ded038
 -- title:

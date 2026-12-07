@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_38.Thm_GlobalTheory_T_good_model_evaluation_bijective_schwartz
 -- name    : GlobalTheory.T.good_model_evaluation_bijective_schwartz
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:27:21.538537+00:00
 -- url     : https://prove2.me/theorems/34388052-b8ca-5ff7-9351-1d3c799bf2bf

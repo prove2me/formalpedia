@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_ac.Thm_GlobalTheory_DblVacSiegelAny_eigen_eq_one_of_diag_any
 -- name    : GlobalTheory.DblVacSiegelAny.eigen_eq_one_of_diag_any
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T05:12:51.956084+00:00
 -- url     : https://prove2.me/theorems/87acff26-2526-5746-88fa-1fa0653ee5d7

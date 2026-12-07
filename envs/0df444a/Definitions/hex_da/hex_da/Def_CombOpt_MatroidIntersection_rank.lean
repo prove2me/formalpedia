@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_da.hex_da.Def_CombOpt_MatroidIntersection_rank
 -- name    : CombOpt_MatroidIntersection_rank
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:06:39.987702+00:00
 -- url     : https://prove2.me/theorems/dada80c7-a1f6-4a8d-ba84-7b9b8281f59d
 -- title:

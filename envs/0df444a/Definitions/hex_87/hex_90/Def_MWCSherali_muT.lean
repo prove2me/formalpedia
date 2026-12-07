@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_87.hex_90.Def_MWCSherali_muT
 -- name    : MWCSherali_muT
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:10:45.459527+00:00
 -- url     : https://prove2.me/theorems/87909287-4b2c-46a6-b8a7-02722d9468e0
 -- title:

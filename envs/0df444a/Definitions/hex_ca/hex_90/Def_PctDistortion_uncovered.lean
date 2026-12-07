@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ca.hex_90.Def_PctDistortion_uncovered
 -- name    : PctDistortion_uncovered
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:40:14.7672+00:00
 -- url     : https://prove2.me/theorems/ca90acf2-af0c-4d0e-a3d5-0bbe4b42c9c5
 -- title:

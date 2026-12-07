@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c6.hex_3e.Def_BauerleRiederMDP_Indifference_Claim
 -- name    : BauerleRiederMDP_Indifference_Claim
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:27:12.487861+00:00
 -- url     : https://prove2.me/theorems/c63edca3-4aca-49fe-9693-39417f3165d1
 -- title:

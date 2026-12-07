@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_8f.Thm_GlobalTheory_LeviIdeleHom_levM_one
 -- name    : GlobalTheory.LeviIdeleHom.levM_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:11:58.562582+00:00
 -- url     : https://prove2.me/theorems/ab8f235f-d20a-5465-8b75-243ef1a2f21b

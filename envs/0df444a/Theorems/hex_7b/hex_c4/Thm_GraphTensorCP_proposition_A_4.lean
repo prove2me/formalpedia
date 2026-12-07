@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7b.hex_c4.Thm_GraphTensorCP_proposition_A_4
 -- name    : GraphTensorCP.proposition_A_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T17:05:46.63062+00:00
 -- url     : https://prove2.me/theorems/7bc4aa2f-d7a3-4c2d-a444-35b0e286cbc3
 -- title:

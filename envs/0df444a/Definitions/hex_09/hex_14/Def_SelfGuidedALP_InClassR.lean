@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_09.hex_14.Def_SelfGuidedALP_InClassR
 -- name    : SelfGuidedALP_InClassR
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:27:55.724997+00:00
 -- url     : https://prove2.me/theorems/0914f4db-27eb-4eee-b8e2-f6e738600857
 -- title:

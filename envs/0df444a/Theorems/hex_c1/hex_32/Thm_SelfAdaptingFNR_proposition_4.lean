@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c1.hex_32.Thm_SelfAdaptingFNR_proposition_4
 -- name    : SelfAdaptingFNR.proposition_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:39:27.999203+00:00
 -- url     : https://prove2.me/theorems/c13299aa-7262-47af-80e4-7bb4fa3281cf
 -- title:

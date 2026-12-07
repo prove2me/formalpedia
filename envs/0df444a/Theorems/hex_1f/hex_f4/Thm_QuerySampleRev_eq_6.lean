@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1f.hex_f4.Thm_QuerySampleRev_eq_6
 -- name    : QuerySampleRev.eq_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:38:16.141193+00:00
 -- url     : https://prove2.me/theorems/1ff4c364-d977-4db3-ad5c-df1f81df8655
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_da.hex_0b.Def_BauerleRiederMDP_LQ_Supplement_markovJMStrategy
 -- name    : BauerleRiederMDP_LQ_Supplement_markovJMStrategy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-26T23:45:00.512735+00:00
 -- url     : https://prove2.me/theorems/da0b3baa-1a3d-47a9-85e6-6cd3e919c5e0
 -- title:

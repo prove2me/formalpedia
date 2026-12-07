@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_5f.Thm_GlobalTheory_ThK_EvAt0_Coef_form_swap
 -- name    : GlobalTheory.ThK.EvAt0.Coef.form_swap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:12:27.030322+00:00
 -- url     : https://prove2.me/theorems/8b5f943c-e178-5a47-8160-c11904be62f6

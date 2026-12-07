@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_8d.Thm_GlobalTheory_InertBridgeVac_vac_locVac
 -- name    : GlobalTheory.InertBridgeVac.vac_locVac
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:39:04.584439+00:00
 -- url     : https://prove2.me/theorems/1e8d04f0-7c49-5f31-9198-a1cbfe41ee73

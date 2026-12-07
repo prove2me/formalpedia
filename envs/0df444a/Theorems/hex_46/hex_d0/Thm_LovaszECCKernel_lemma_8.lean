@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_46.hex_d0.Thm_LovaszECCKernel_lemma_8
 -- name    : LovaszECCKernel.lemma_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:58:04.489168+00:00
 -- url     : https://prove2.me/theorems/46d09175-7061-4f7d-b7da-7ab70c0e6691
 -- title:

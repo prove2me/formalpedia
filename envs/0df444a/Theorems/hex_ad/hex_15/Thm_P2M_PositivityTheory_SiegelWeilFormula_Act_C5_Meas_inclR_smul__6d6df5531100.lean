@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_15.Thm_P2M_PositivityTheory_SiegelWeilFormula_Act_C5_Meas_inclR_smul__6d6df5531100
 -- name    : P2M_PositivityTheory_SiegelWeilFormula_Act_C5_Meas_inclR_smul__6d6df5531100
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:45:27.551483+00:00
 -- url     : https://prove2.me/theorems/ad15659c-5c73-59c7-b280-7e10a88e888d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_f4.Thm_GlobalTheory_T_continuous_linear_height_form
 -- name    : GlobalTheory.T.continuous_linear_height_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:06:36.879213+00:00
 -- url     : https://prove2.me/theorems/16f4877b-40f9-5317-82e6-fde5caa48e97

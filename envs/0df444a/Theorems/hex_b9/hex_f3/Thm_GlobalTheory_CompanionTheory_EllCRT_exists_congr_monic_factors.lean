@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_f3.Thm_GlobalTheory_CompanionTheory_EllCRT_exists_congr_monic_factors
 -- name    : GlobalTheory.CompanionTheory.EllCRT.exists_congr_monic_factors
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:28:09.103247+00:00
 -- url     : https://prove2.me/theorems/b9f3ebec-cbc8-55a7-b275-ba4382c13df4

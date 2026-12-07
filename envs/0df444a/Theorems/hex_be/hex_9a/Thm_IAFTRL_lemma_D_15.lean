@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_be.hex_9a.Thm_IAFTRL_lemma_D_15
 -- name    : IAFTRL.lemma_D_15
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:50:24.743101+00:00
 -- url     : https://prove2.me/theorems/be9a6bdd-4bf8-473e-8d9a-4d36a20f7d92
 -- title:

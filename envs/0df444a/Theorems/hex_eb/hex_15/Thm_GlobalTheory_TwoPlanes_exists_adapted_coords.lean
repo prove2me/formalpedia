@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_15.Thm_GlobalTheory_TwoPlanes_exists_adapted_coords
 -- name    : GlobalTheory.TwoPlanes.exists_adapted_coords
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:22:10.414404+00:00
 -- url     : https://prove2.me/theorems/eb1513f9-11b3-5613-8626-c413d0d49b87

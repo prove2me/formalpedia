@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_c3.Thm_GlobalTheory_BSP_seed_frob_inverse
 -- name    : GlobalTheory.BSP.seed_frob_inverse
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T06:30:57.224743+00:00
 -- url     : https://prove2.me/theorems/02c3194e-bd13-5ca0-9afb-b7c0d68592de

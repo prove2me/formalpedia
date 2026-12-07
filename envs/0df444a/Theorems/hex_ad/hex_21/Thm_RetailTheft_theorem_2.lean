@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ad.hex_21.Thm_RetailTheft_theorem_2
 -- name    : RetailTheft.theorem_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:14:01.928139+00:00
 -- url     : https://prove2.me/theorems/ad21b600-9637-4846-9011-87810bedceab
 -- title:

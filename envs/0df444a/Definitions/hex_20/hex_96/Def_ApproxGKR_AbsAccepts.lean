@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_20.hex_96.Def_ApproxGKR_AbsAccepts
 -- name    : ApproxGKR_AbsAccepts
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:29:46.294937+00:00
 -- url     : https://prove2.me/theorems/20960f10-c957-4e88-b0e8-0cbf144ebe6e
 -- title:

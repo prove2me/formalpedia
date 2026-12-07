@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_df.hex_ef.Def_EulerSparsify_DiGraph_boundary
 -- name    : EulerSparsify_DiGraph_boundary
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:32:15.660596+00:00
 -- url     : https://prove2.me/theorems/dfef2661-d8f7-4a31-bee3-ad8dd4a9ae3a
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_4d.Thm_GlobalTheory_T_heisenbergIntertwiner_eq_twisted_weilOperator
 -- name    : GlobalTheory.T.heisenbergIntertwiner_eq_twisted_weilOperator
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T07:29:05.200708+00:00
 -- url     : https://prove2.me/theorems/a94df150-71b4-5f1a-a116-17272a8b4109

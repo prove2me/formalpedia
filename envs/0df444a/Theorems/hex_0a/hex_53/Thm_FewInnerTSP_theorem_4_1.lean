@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_0a.hex_53.Thm_FewInnerTSP_theorem_4_1
 -- name    : FewInnerTSP.theorem_4_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:34:35.465614+00:00
 -- url     : https://prove2.me/theorems/0a538527-bfbb-4aa4-a8cf-4d8d5a136d58
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7d.hex_c2.Def_JinMaoSubsetSum_GAPOut
 -- name    : JinMaoSubsetSum_GAPOut
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T10:38:11.334757+00:00
 -- url     : https://prove2.me/theorems/7dc22ba6-e35f-47dc-9614-073cbd34907c
 -- title:

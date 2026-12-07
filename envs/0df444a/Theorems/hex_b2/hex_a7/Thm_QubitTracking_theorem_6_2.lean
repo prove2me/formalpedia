@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b2.hex_a7.Thm_QubitTracking_theorem_6_2
 -- name    : QubitTracking.theorem_6_2
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T08:32:51.165956+00:00
 -- url     : https://prove2.me/theorems/b2a73581-144a-4fca-84dd-73c357a8041a
 -- title:

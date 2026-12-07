@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_47.hex_ce.Def_QStateSearch_Supplement_blockAt
 -- name    : QStateSearch_Supplement_blockAt
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:21:29.517194+00:00
 -- url     : https://prove2.me/theorems/47cedd36-1b85-4678-a840-26a6f378c1cd
 -- title:

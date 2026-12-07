@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a1.hex_d4.Def_LPResolvingRM_Assumption2
 -- name    : LPResolvingRM_Assumption2
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T14:40:05.495849+00:00
 -- url     : https://prove2.me/theorems/a1d42d3f-f6db-4101-8ecf-c455b54cd7ca
 -- title:

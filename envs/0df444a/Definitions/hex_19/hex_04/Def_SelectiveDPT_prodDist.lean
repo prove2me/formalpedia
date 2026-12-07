@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_19.hex_04.Def_SelectiveDPT_prodDist
 -- name    : SelectiveDPT_prodDist
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:49:31.671841+00:00
 -- url     : https://prove2.me/theorems/1904f999-28ea-468e-be72-dc0aa0b093d2
 -- title:

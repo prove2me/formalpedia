@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_a3.Thm_GlobalTheory_CompanionTheory_LocGoodProof_good_pair
 -- name    : GlobalTheory.CompanionTheory.LocGoodProof.good_pair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:00:35.09951+00:00
 -- url     : https://prove2.me/theorems/70a3d361-4f43-54ab-bdd9-a6bb690b1c0c

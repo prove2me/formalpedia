@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9c.hex_96.Thm_SampleMechDesign_Supplement_theorem_A_21
 -- name    : SampleMechDesign.Supplement.theorem_A_21
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-26T22:54:45.694713+00:00
 -- url     : https://prove2.me/theorems/9c96303f-4b3d-429c-83ed-c597363845fc
 -- title:

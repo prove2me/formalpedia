@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2b.hex_60.Def_SteinerCutDominants_IsRoot
 -- name    : SteinerCutDominants_IsRoot
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:16:50.887556+00:00
 -- url     : https://prove2.me/theorems/2b60ff25-91e4-44c0-b26e-c20ca23d9110
 -- title:

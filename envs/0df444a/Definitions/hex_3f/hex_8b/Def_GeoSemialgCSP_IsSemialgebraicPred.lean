@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3f.hex_8b.Def_GeoSemialgCSP_IsSemialgebraicPred
 -- name    : GeoSemialgCSP_IsSemialgebraicPred
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:47:40.583205+00:00
 -- url     : https://prove2.me/theorems/3f8b8e66-a750-412e-b2f6-dedd073a92ec
 -- title:

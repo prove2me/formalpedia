@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_68.hex_9e.Thm_SkewMatching_energy_bound
 -- name    : SkewMatching.energy_bound
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:13:12.920906+00:00
 -- url     : https://prove2.me/theorems/689ecea4-826d-403e-a021-5d492cfc7e9d
 -- title:

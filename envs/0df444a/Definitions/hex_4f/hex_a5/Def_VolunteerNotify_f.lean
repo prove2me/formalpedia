@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4f.hex_a5.Def_VolunteerNotify_f
 -- name    : VolunteerNotify_f
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:37:35.589724+00:00
 -- url     : https://prove2.me/theorems/4fa51795-5a20-4309-b483-f9336c80de61
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9c.hex_fb.Thm_AgnHalfMem_Supplement_theorem_5_2
 -- name    : AgnHalfMem.Supplement.theorem_5_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:58:47.386201+00:00
 -- url     : https://prove2.me/theorems/9cfb380d-8513-45db-ac8c-1f7acd97ece7
 -- title:

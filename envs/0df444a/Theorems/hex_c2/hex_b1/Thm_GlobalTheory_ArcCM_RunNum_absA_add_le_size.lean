@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_b1.Thm_GlobalTheory_ArcCM_RunNum_absA_add_le_size
 -- name    : GlobalTheory.ArcCM.RunNum.absA_add_le_size
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T22:48:34.314206+00:00
 -- url     : https://prove2.me/theorems/c2b1ba10-21a4-5672-8103-88489ef9edcb

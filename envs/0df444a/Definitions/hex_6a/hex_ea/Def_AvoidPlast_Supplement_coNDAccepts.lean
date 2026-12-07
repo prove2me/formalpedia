@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6a.hex_ea.Def_AvoidPlast_Supplement_coNDAccepts
 -- name    : AvoidPlast_Supplement_coNDAccepts
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:12:38.085199+00:00
 -- url     : https://prove2.me/theorems/6aeabcbd-c995-4e92-936b-fa543f276752
 -- title:

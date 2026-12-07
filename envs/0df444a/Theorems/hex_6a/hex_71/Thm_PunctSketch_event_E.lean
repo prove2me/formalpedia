@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6a.hex_71.Thm_PunctSketch_event_E
 -- name    : PunctSketch.event_E
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:47:32.839014+00:00
 -- url     : https://prove2.me/theorems/6a71ac5f-ea90-4670-b13a-6fd075c46f36
 -- title:

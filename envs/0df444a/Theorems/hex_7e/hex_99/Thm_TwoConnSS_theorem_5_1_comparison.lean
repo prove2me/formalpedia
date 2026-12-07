@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7e.hex_99.Thm_TwoConnSS_theorem_5_1_comparison
 -- name    : TwoConnSS.theorem_5_1_comparison
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:44:04.599206+00:00
 -- url     : https://prove2.me/theorems/7e99da60-88cc-40c8-9d4b-5010d39ed9f6
 -- title:

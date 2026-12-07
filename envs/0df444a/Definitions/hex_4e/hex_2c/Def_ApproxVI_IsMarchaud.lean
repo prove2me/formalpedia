@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4e.hex_2c.Def_ApproxVI_IsMarchaud
 -- name    : ApproxVI_IsMarchaud
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:14:19.320801+00:00
 -- url     : https://prove2.me/theorems/4e2cbb00-dbd3-41cc-86db-f758ecedb3d1
 -- title:

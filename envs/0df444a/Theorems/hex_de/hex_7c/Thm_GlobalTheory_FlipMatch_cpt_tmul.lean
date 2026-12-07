@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_7c.Thm_GlobalTheory_FlipMatch_cpt_tmul
 -- name    : GlobalTheory.FlipMatch.cpt_tmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:08:15.433152+00:00
 -- url     : https://prove2.me/theorems/de7c929e-84b8-5e59-bb49-9c6aebd68069

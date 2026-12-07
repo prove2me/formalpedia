@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8c.hex_18.Def_LinearZeroSumMG_MarkovGame
 -- name    : LinearZeroSumMG_MarkovGame
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:50:00.740982+00:00
 -- url     : https://prove2.me/theorems/8c186849-5c08-41a0-9f2e-fbbcd8e4ae24
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_02.Thm_GlobalTheory_KerConjMean_ratTopAt_big
 -- name    : GlobalTheory.KerConjMean.ratTopAt_big
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:42:36.635771+00:00
 -- url     : https://prove2.me/theorems/8e0298a4-c38c-52be-ad83-763011a79e29

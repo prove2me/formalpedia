@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ef.hex_bc.Thm_NNPartTree_Supplement_theorem_2
 -- name    : NNPartTree.Supplement.theorem_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:11:22.712991+00:00
 -- url     : https://prove2.me/theorems/efbc866a-b8d5-484b-adcf-ac8a1fb664d9
 -- title:

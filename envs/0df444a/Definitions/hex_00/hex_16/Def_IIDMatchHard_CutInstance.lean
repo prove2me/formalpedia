@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_00.hex_16.Def_IIDMatchHard_CutInstance
 -- name    : IIDMatchHard_CutInstance
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T08:05:13.605392+00:00
 -- url     : https://prove2.me/theorems/0016401b-1048-4eb0-aac3-222412a1fa2f
 -- title:

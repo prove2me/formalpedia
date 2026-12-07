@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5f.hex_5f.Def_TwoFoldOPI_uniformState
 -- name    : TwoFoldOPI_uniformState
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:43:47.901906+00:00
 -- url     : https://prove2.me/theorems/5f5fefc5-8660-477c-a12d-0306c4e60e1c
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5f.hex_75.Def_IntQuotHNP_XiN
 -- name    : IntQuotHNP_XiN
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:52:13.972191+00:00
 -- url     : https://prove2.me/theorems/5f755b46-6cb3-4748-a742-938d69995ecf
 -- title:

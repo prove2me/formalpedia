@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_e9.Thm_AlwaysValidInference_Efficiency_theorem_2
 -- name    : AlwaysValidInference.Efficiency.theorem_2
--- status  : Open
+-- status  : Disproved
 -- author  : @Shuze Chen
 -- created : 2026-10-30T14:41:30.107897+00:00
 -- url     : https://prove2.me/theorems/8ce95845-7175-4cf8-91da-4b8fc96e5ee7

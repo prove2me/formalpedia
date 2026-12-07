@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_24.Thm_GlobalTheory_ArcCM_Exist_exists_cmIn_tie
 -- name    : GlobalTheory.ArcCM.Exist.exists_cmIn_tie
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T19:47:20.110032+00:00
 -- url     : https://prove2.me/theorems/6924cdee-0e7b-50dd-9c3f-1bacfa57dbdd

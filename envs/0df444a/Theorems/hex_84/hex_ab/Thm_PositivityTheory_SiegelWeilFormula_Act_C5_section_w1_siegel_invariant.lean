@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_ab.Thm_PositivityTheory_SiegelWeilFormula_Act_C5_section_w1_siegel_invariant
 -- name    : PositivityTheory.SiegelWeilFormula.Act.C5.section_w1_siegel_invariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T06:52:05.860563+00:00
 -- url     : https://prove2.me/theorems/84abddbd-ffe2-5a68-83d3-62ff20053b24

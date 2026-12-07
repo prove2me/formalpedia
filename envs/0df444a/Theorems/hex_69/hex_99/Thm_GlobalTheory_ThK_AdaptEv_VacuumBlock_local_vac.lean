@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_99.Thm_GlobalTheory_ThK_AdaptEv_VacuumBlock_local_vac
 -- name    : GlobalTheory.ThK.AdaptEv.VacuumBlock.local_vac
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T05:20:48.384274+00:00
 -- url     : https://prove2.me/theorems/69998b34-bf2f-516b-9e57-9e803dc1b39c

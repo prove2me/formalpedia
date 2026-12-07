@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2e.hex_8a.Thm_GaussTesting_Supplement_theorem_5_12
 -- name    : GaussTesting.Supplement.theorem_5_12
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:28:12.310537+00:00
 -- url     : https://prove2.me/theorems/2e8adc10-e2e4-41f4-aa2c-43d2efac629a
 -- title:

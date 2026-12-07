@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e7.hex_45.Def_DynHaussler_schedules
 -- name    : DynHaussler_schedules
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:34:36.622198+00:00
 -- url     : https://prove2.me/theorems/e745d20c-345d-4a79-8420-89b581a4fc2e
 -- title:

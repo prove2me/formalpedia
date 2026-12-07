@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_81.hex_7f.Thm_QAdvFew_PoQOracle_corollary_4_13
 -- name    : QAdvFew.PoQOracle.corollary_4_13
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:56:11.845705+00:00
 -- url     : https://prove2.me/theorems/817f0d72-221b-4296-a729-3243226b6752
 -- title:

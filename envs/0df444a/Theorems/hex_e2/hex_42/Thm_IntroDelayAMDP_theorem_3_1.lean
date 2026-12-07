@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e2.hex_42.Thm_IntroDelayAMDP_theorem_3_1
 -- name    : IntroDelayAMDP.theorem_3_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:53:40.374186+00:00
 -- url     : https://prove2.me/theorems/e2420c7e-8fc9-4f80-aa0a-998cafa4b745
 -- title:

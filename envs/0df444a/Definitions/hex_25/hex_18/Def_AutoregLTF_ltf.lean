@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_25.hex_18.Def_AutoregLTF_ltf
 -- name    : AutoregLTF_ltf
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:52:40.53592+00:00
 -- url     : https://prove2.me/theorems/25188ceb-9209-43a6-86d6-0a4d3fff0c15
 -- title:

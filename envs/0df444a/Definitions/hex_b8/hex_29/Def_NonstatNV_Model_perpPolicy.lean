@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b8.hex_29.Def_NonstatNV_Model_perpPolicy
 -- name    : NonstatNV_Model_perpPolicy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T14:03:18.898603+00:00
 -- url     : https://prove2.me/theorems/b8290642-b395-47f6-9cb1-759b374b489e
 -- title:

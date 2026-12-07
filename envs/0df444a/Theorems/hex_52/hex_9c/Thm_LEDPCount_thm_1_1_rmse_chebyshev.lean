@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_52.hex_9c.Thm_LEDPCount_thm_1_1_rmse_chebyshev
 -- name    : LEDPCount.thm_1_1_rmse_chebyshev
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:08:05.458147+00:00
 -- url     : https://prove2.me/theorems/529ce1ad-4f4a-440f-b441-de9268d46c49
 -- title:

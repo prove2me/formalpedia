@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fd.hex_b6.Thm_TargetSupplyChain_proposition_8
 -- name    : TargetSupplyChain.proposition_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T20:22:11.325766+00:00
 -- url     : https://prove2.me/theorems/fdb644ea-db64-4bbd-99bc-cc6ea33a5a2b
 -- title:

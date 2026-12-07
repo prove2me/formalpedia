@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4f.hex_6c.Thm_OnlineMatchFrameworks_Supplement_theorem_4
 -- name    : OnlineMatchFrameworks.Supplement.theorem_4
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-27T00:26:53.199044+00:00
 -- url     : https://prove2.me/theorems/4f6c6705-5cb3-48a9-b9cf-993f5aa681b4
 -- title:

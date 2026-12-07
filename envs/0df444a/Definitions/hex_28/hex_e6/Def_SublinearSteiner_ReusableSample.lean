@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_28.hex_e6.Def_SublinearSteiner_ReusableSample
 -- name    : SublinearSteiner_ReusableSample
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:39:29.695121+00:00
 -- url     : https://prove2.me/theorems/28e65616-1098-46f2-a55e-6de6bea8eb64
 -- title:

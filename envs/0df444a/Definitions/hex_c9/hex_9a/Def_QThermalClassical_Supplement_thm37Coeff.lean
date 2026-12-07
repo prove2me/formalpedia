@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c9.hex_9a.Def_QThermalClassical_Supplement_thm37Coeff
 -- name    : QThermalClassical_Supplement_thm37Coeff
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:38:47.985881+00:00
 -- url     : https://prove2.me/theorems/c99a27cd-ed3c-41e1-81eb-f9d95ad0cdc8
 -- title:

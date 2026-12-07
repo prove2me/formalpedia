@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b0.hex_a0.Def_RegimeDRCVaR_feasEC7
 -- name    : RegimeDRCVaR_feasEC7
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:23:22.759202+00:00
 -- url     : https://prove2.me/theorems/b0a07911-d8c8-48d0-ab08-3cbccad4d417
 -- title:

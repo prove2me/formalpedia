@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_dc.hex_d8.Def_SparseDisc_IsThick
 -- name    : SparseDisc_IsThick
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:54:10.764636+00:00
 -- url     : https://prove2.me/theorems/dcd897ea-33b7-499c-8e63-2cacc4039628
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2e.hex_54.Def_AutobidSPPE_Supplement_epsT
 -- name    : AutobidSPPE_Supplement_epsT
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:53:25.651628+00:00
 -- url     : https://prove2.me/theorems/2e544542-0626-461f-83bc-3ae33de3de5d
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_86.hex_5b.Def_GevreyGibbsSep_Torus
 -- name    : GevreyGibbsSep_Torus
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T16:34:43.059992+00:00
 -- url     : https://prove2.me/theorems/865b4f0b-14f2-41cd-a524-28b7e3cc1053
 -- title:

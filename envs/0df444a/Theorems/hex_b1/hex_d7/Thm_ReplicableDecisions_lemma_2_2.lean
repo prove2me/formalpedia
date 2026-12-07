@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b1.hex_d7.Thm_ReplicableDecisions_lemma_2_2
 -- name    : ReplicableDecisions.lemma_2_2
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:07:36.836192+00:00
 -- url     : https://prove2.me/theorems/b1d75f75-469e-4bdf-b5da-bbc15c495bfb
 -- title:

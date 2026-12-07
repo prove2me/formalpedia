@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_50.hex_5f.Thm_HierADA_proposition_3_5
 -- name    : HierADA.proposition_3_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T18:06:50.777364+00:00
 -- url     : https://prove2.me/theorems/505fb7ee-bf52-4cdd-8ee6-648c7cc3d6f1
 -- title:

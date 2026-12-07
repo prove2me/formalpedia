@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_ba.Thm_UpperTheory_ConvolutionTheory_R2_C_resBig
 -- name    : UpperTheory.ConvolutionTheory.R2.C.resBig
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:36:20.115358+00:00
 -- url     : https://prove2.me/theorems/79ba1e67-7d29-5884-9a9c-6a7182568ffc

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_e5.Thm_P2M_GlobalTheory_PlaneLevi_vecMulVec_mulVec__ef6f6f80cd1b
 -- name    : P2M_GlobalTheory_PlaneLevi_vecMulVec_mulVec__ef6f6f80cd1b
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:31:41.978564+00:00
 -- url     : https://prove2.me/theorems/7de52933-83c0-515e-adf5-fd39b7994718

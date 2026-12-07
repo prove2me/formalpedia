@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6f.hex_1c.Thm_BFAlmostLinear_subclaim_2_6
 -- name    : BFAlmostLinear.subclaim_2_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:37:54.015188+00:00
 -- url     : https://prove2.me/theorems/6f1cd140-afe3-4260-8264-7c5fc808362c
 -- title:

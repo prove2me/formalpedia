@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bd.hex_d2.Def_TRSHolderKL_degree
 -- name    : TRSHolderKL_degree
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:55:29.082999+00:00
 -- url     : https://prove2.me/theorems/bdd233be-16bb-4dfe-917d-d3d239ceb540
 -- title:

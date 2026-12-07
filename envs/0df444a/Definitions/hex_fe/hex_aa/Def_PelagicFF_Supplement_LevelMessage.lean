@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fe.hex_aa.Def_PelagicFF_Supplement_LevelMessage
 -- name    : PelagicFF_Supplement_LevelMessage
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T21:27:41.518331+00:00
 -- url     : https://prove2.me/theorems/feaab9e1-9664-4336-b05d-124c3f64389c
 -- title:

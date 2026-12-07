@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_57.hex_f5.Def_ConstrSOSP_cornerVal
 -- name    : ConstrSOSP_cornerVal
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T21:04:01.206676+00:00
 -- url     : https://prove2.me/theorems/57f5cb01-fa7b-4664-9734-c50cfdb7ab34
 -- title:

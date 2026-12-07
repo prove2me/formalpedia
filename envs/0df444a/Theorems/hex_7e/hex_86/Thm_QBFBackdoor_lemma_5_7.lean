@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7e.hex_86.Thm_QBFBackdoor_lemma_5_7
 -- name    : QBFBackdoor.lemma_5_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:35:37.384345+00:00
 -- url     : https://prove2.me/theorems/7e86cab0-91d6-4fab-98ee-965297f3686e
 -- title:

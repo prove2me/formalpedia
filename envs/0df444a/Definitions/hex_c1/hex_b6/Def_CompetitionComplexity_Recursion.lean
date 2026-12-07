@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c1.hex_b6.Def_CompetitionComplexity_Recursion
 -- name    : CompetitionComplexity_Recursion
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:27:46.554595+00:00
 -- url     : https://prove2.me/theorems/c1b69ccf-dd2a-44d6-a2c5-7238e6015f09
 -- title:

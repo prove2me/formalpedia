@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8d.hex_0e.Thm_EuclidSPAgg_theorem_4_1
 -- name    : EuclidSPAgg.theorem_4_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:41:46.374199+00:00
 -- url     : https://prove2.me/theorems/8d0efc05-f29f-4add-afdb-f8779ead5114
 -- title:

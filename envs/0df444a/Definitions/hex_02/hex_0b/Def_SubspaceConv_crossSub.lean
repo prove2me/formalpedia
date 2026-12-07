@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_02.hex_0b.Def_SubspaceConv_crossSub
 -- name    : SubspaceConv_crossSub
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:15:17.364167+00:00
 -- url     : https://prove2.me/theorems/020b1961-2702-4ebd-9bbe-a54a0ee2b775
 -- title:

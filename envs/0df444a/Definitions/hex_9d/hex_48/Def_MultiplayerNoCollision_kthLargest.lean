@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9d.hex_48.Def_MultiplayerNoCollision_kthLargest
 -- name    : MultiplayerNoCollision_kthLargest
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:22:18.88226+00:00
 -- url     : https://prove2.me/theorems/9d48b19c-8ac2-414e-ae0b-bd45de88e6ae
 -- title:

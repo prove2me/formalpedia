@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_31.hex_36.Def_ModLatSVP_IsStar
 -- name    : ModLatSVP_IsStar
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:10:28.839734+00:00
 -- url     : https://prove2.me/theorems/31369e4e-ecb2-484a-ba64-3d09c61a7fd6
 -- title:

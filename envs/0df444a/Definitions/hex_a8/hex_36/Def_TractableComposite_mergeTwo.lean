@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a8.hex_36.Def_TractableComposite_mergeTwo
 -- name    : TractableComposite_mergeTwo
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:51:12.296474+00:00
 -- url     : https://prove2.me/theorems/a836c767-9e7b-4ddc-9207-8dc55b62f49b
 -- title:

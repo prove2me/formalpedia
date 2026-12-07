@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_54.hex_ec.Thm_LosslessQLTC_eq_2_2
 -- name    : LosslessQLTC.eq_2_2
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:18:20.172724+00:00
 -- url     : https://prove2.me/theorems/54ec7942-d45a-4ae5-accc-e31cb1f952c0
 -- title:

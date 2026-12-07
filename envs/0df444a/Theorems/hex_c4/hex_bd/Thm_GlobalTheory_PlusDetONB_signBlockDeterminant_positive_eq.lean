@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_bd.Thm_GlobalTheory_PlusDetONB_signBlockDeterminant_positive_eq
 -- name    : GlobalTheory.PlusDetONB.signBlockDeterminant_positive_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:50:57.712489+00:00
 -- url     : https://prove2.me/theorems/c4bd89bc-6b86-5299-baeb-72e9a93765bb

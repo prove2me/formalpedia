@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_18.hex_d0.Def_QCopyMono_Influence
 -- name    : QCopyMono_Influence
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:42:05.796504+00:00
 -- url     : https://prove2.me/theorems/18d0541a-a114-45b4-a0ae-d1f86e5f212f
 -- title:

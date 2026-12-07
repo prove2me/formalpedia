@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b8.hex_30.Thm_MISInducedMinor_not_isInducedMinor_of_threeSeparatedCycles
 -- name    : MISInducedMinor.not_isInducedMinor_of_threeSeparatedCycles
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:20:22.035225+00:00
 -- url     : https://prove2.me/theorems/b8308f90-e7f0-4bd6-a5f1-ff83c1f2b8f3
 -- title:

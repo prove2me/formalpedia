@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_69.hex_f4.Thm_LosslessCond_theorem_5_4
 -- name    : LosslessCond.theorem_5_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:33:52.628682+00:00
 -- url     : https://prove2.me/theorems/69f4088c-8f75-412a-9b35-df5c65957031
 -- title:

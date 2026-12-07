@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5f.hex_62.Def_MinCostMaj_Struct
 -- name    : MinCostMaj_Struct
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T06:06:05.331201+00:00
 -- url     : https://prove2.me/theorems/5f6257fc-3b89-4405-9150-bf5607a0bb0c
 -- title:

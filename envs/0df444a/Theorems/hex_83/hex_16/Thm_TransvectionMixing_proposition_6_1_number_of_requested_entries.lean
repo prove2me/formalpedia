@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_83.hex_16.Thm_TransvectionMixing_proposition_6_1_number_of_requested_entries
 -- name    : TransvectionMixing.proposition_6_1_number_of_requested_entries
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:21:27.414541+00:00
 -- url     : https://prove2.me/theorems/8316cee4-a0a2-4a90-a5a9-13c56b38a771
 -- title:

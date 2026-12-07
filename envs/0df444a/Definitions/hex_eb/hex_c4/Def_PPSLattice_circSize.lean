@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_eb.hex_c4.Def_PPSLattice_circSize
 -- name    : PPSLattice_circSize
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T22:32:28.372018+00:00
 -- url     : https://prove2.me/theorems/ebc4f48e-ba1d-4366-a8c5-594e4b7a2c4a
 -- title:

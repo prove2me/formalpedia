@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_45.hex_3b.Thm_EffHorizonProphet_Supplement_theorem_19
 -- name    : EffHorizonProphet.Supplement.theorem_19
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T10:08:22.150839+00:00
 -- url     : https://prove2.me/theorems/453b0ee4-d6e5-4361-b315-68291ce4236e
 -- title:

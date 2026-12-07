@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_42.hex_07.Def_DuanCV_Gauss_eprU
 -- name    : DuanCV_Gauss_eprU
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T15:55:37.55023+00:00
 -- url     : https://prove2.me/theorems/4207d49e-639c-417f-be0d-61eecfed4d51
 -- title:

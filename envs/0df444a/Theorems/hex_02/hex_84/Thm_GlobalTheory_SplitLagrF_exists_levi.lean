@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_84.Thm_GlobalTheory_SplitLagrF_exists_levi
 -- name    : GlobalTheory.SplitLagrF.exists_levi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T07:45:50.093044+00:00
 -- url     : https://prove2.me/theorems/02841047-716e-54d2-ae11-edd2666127c6

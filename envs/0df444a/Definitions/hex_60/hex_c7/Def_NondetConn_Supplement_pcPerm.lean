@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_60.hex_c7.Def_NondetConn_Supplement_pcPerm
 -- name    : NondetConn_Supplement_pcPerm
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T04:08:28.420258+00:00
 -- url     : https://prove2.me/theorems/60c7929b-93ee-4179-9d7d-e5859bacf38f
 -- title:

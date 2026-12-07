@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_33.hex_c6.Thm_PolySphereLP_lemma_3_3_top_harmonic_power
 -- name    : PolySphereLP.lemma_3_3_top_harmonic_power
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:59:11.525419+00:00
 -- url     : https://prove2.me/theorems/33c6a449-2047-4a95-a9bf-f65685418e11
 -- title:

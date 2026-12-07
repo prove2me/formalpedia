@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6c.hex_a1.Def_FourierRankQLB_AQ
 -- name    : FourierRankQLB_AQ
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:41:48.435815+00:00
 -- url     : https://prove2.me/theorems/6ca15434-e348-4dfd-8753-605bfd9dec29
 -- title:

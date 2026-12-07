@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_c1.Thm_PositivityTheory_ThKG_Loc_Bump_mix_un
 -- name    : PositivityTheory.ThKG.Loc.Bump.mix_un
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:20:33.714261+00:00
 -- url     : https://prove2.me/theorems/24c1398c-9406-57b7-83ac-57d6337dd856

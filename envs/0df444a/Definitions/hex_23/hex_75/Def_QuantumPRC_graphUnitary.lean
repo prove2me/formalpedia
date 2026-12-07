@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_23.hex_75.Def_QuantumPRC_graphUnitary
 -- name    : QuantumPRC_graphUnitary
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:34:22.566341+00:00
 -- url     : https://prove2.me/theorems/23752ba3-d712-4906-8c3c-fae66dd4ee68
 -- title:

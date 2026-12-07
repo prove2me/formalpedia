@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_a6.Thm_GlobalTheory_CompanionTheory_IsoTypes_enoughCompact_of_testFn
 -- name    : GlobalTheory.CompanionTheory.IsoTypes.enoughCompact_of_testFn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T21:23:07.68337+00:00
 -- url     : https://prove2.me/theorems/dba6939f-16d7-5f2f-9afc-6a527666fc69

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ac.hex_68.Def_FracTruthSched_Supplement_ebsAssign
 -- name    : FracTruthSched_Supplement_ebsAssign
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T21:15:42.698357+00:00
 -- url     : https://prove2.me/theorems/ac683175-d55d-4389-a1b4-180b8a50f93f
 -- title:

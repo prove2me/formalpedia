@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f0.hex_21.Thm_IncrementalER_lemma_4_8
 -- name    : IncrementalER.lemma_4_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T17:08:15.320205+00:00
 -- url     : https://prove2.me/theorems/f021d731-1f1a-459f-8bfc-c09dea1179c4
 -- title:

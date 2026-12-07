@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_55.hex_4f.Def_DoublingMST_Supplement_IsApproxTree
 -- name    : DoublingMST_Supplement_IsApproxTree
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:16:49.331199+00:00
 -- url     : https://prove2.me/theorems/554f91ee-12cc-456c-8c48-753fea6ef4c6
 -- title:

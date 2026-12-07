@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_ba.Thm_PositivityTheory_SiegelWeilFormula_KFP_exists_lift
 -- name    : PositivityTheory.SiegelWeilFormula.KFP.exists_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:37:04.395885+00:00
 -- url     : https://prove2.me/theorems/2aba92dd-381e-54b7-86af-81a6b1caa581

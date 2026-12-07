@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a5.hex_92.Def_NAMatchEst_dHbar
 -- name    : NAMatchEst_dHbar
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T02:51:03.787168+00:00
 -- url     : https://prove2.me/theorems/a5920046-2fab-4000-9028-40aca689961b
 -- title:

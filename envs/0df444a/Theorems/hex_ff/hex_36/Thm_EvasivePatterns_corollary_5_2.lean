@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ff.hex_36.Thm_EvasivePatterns_corollary_5_2
 -- name    : EvasivePatterns.corollary_5_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T22:28:35.21859+00:00
 -- url     : https://prove2.me/theorems/ff36e1f1-e181-45b4-a003-691f9aba76b5
 -- title:

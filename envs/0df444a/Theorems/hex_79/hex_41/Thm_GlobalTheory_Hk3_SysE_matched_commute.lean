@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_41.Thm_GlobalTheory_Hk3_SysE_matched_commute
 -- name    : GlobalTheory.Hk3.SysE.matched_commute
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:41:57.353703+00:00
 -- url     : https://prove2.me/theorems/79415d5e-0b8f-5ea0-86d7-afd2f99b964f

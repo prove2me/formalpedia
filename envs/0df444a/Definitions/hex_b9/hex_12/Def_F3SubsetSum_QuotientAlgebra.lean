@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b9.hex_12.Def_F3SubsetSum_QuotientAlgebra
 -- name    : F3SubsetSum_QuotientAlgebra
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:27:46.258244+00:00
 -- url     : https://prove2.me/theorems/b9123d0f-1f2b-4a5f-a6f4-c91346dacaaf
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cf.hex_84.Def_FasterPrimeEnum_IsSquarePrime
 -- name    : FasterPrimeEnum_IsSquarePrime
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T10:37:50.001973+00:00
 -- url     : https://prove2.me/theorems/cf841588-f52a-4638-b9c2-71996cb74d4d
 -- title:

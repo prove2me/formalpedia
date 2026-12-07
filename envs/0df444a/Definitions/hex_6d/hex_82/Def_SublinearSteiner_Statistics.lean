@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6d.hex_82.Def_SublinearSteiner_Statistics
 -- name    : SublinearSteiner_Statistics
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:44:15.553026+00:00
 -- url     : https://prove2.me/theorems/6d82729b-04a1-4590-96a0-4d96d5ef6bea
 -- title:

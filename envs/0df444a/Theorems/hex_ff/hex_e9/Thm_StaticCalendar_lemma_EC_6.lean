@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ff.hex_e9.Thm_StaticCalendar_lemma_EC_6
 -- name    : StaticCalendar.lemma_EC_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T04:26:36.099218+00:00
 -- url     : https://prove2.me/theorems/ffe9064f-f420-4cfd-a26b-23108b6a0942
 -- title:

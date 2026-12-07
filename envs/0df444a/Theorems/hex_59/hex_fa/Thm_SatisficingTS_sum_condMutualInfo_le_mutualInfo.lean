@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_59.hex_fa.Thm_SatisficingTS_sum_condMutualInfo_le_mutualInfo
 -- name    : SatisficingTS.sum_condMutualInfo_le_mutualInfo
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:24:27.550626+00:00
 -- url     : https://prove2.me/theorems/59fa2671-6ba1-4ae9-89f6-4de8a45bef61
 -- title:

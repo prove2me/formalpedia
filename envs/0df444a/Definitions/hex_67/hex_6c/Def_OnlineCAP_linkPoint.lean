@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_67.hex_6c.Def_OnlineCAP_linkPoint
 -- name    : OnlineCAP_linkPoint
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:23:35.124074+00:00
 -- url     : https://prove2.me/theorems/676cf2bf-3dd0-4499-b222-b9d7fb117bcc
 -- title:

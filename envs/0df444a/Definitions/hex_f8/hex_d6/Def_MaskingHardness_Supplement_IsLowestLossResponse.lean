@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f8.hex_d6.Def_MaskingHardness_Supplement_IsLowestLossResponse
 -- name    : MaskingHardness_Supplement_IsLowestLossResponse
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:30:26.966555+00:00
 -- url     : https://prove2.me/theorems/f8d69f09-eaa1-4e41-9ed6-e9fab876cea7
 -- title:

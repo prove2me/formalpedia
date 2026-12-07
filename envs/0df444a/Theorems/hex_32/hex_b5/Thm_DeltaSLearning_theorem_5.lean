@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_32.hex_b5.Thm_DeltaSLearning_theorem_5
 -- name    : DeltaSLearning.theorem_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:05:46.053994+00:00
 -- url     : https://prove2.me/theorems/32b533c8-f8b1-46fe-a1d1-457bb0e3c74c
 -- title:

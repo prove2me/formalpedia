@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_42.hex_d6.Thm_UnitalMIP_proposition_3_8
 -- name    : UnitalMIP.proposition_3_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T10:40:59.32893+00:00
 -- url     : https://prove2.me/theorems/42d6573b-5abb-4697-8c11-7de1189ef84c
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_da.hex_5b.Thm_MatMulDS_corollary_7_2
 -- name    : MatMulDS.corollary_7_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:05:25.003199+00:00
 -- url     : https://prove2.me/theorems/da5b2777-2c01-4f92-a225-1c9bf7219590
 -- title:

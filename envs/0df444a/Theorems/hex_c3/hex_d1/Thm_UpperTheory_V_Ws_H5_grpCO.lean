@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_d1.Thm_UpperTheory_V_Ws_H5_grpCO
 -- name    : UpperTheory.V.Ws.H5.grpCO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:36:36.804705+00:00
 -- url     : https://prove2.me/theorems/c3d1758e-807f-5577-a087-deb5261267fc

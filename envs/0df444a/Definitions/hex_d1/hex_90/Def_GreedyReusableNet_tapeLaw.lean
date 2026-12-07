@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d1.hex_90.Def_GreedyReusableNet_tapeLaw
 -- name    : GreedyReusableNet_tapeLaw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:33:00.655059+00:00
 -- url     : https://prove2.me/theorems/d1904fb8-6721-4649-b75a-62495e28debd
 -- title:

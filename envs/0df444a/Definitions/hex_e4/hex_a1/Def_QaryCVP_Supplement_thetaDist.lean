@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e4.hex_a1.Def_QaryCVP_Supplement_thetaDist
 -- name    : QaryCVP_Supplement_thetaDist
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:12:55.683127+00:00
 -- url     : https://prove2.me/theorems/e4a1c3ab-6ab2-4576-8b99-cd035aed548c
 -- title:

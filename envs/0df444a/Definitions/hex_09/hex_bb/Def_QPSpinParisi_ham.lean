@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_09.hex_bb.Def_QPSpinParisi_ham
 -- name    : QPSpinParisi_ham
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:03:33.898212+00:00
 -- url     : https://prove2.me/theorems/09bb99b9-257f-4a35-80d1-cd633579747f
 -- title:

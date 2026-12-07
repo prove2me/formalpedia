@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ca.hex_74.Thm_QuantumPRC_theorem_6_6
 -- name    : QuantumPRC.theorem_6_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:38:42.559807+00:00
 -- url     : https://prove2.me/theorems/ca74621d-990d-4210-9d44-57f0ec6c1ce2
 -- title:

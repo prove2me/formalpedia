@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_bc.hex_11.Thm_RevRedSAT_Supplement_theorem_10_1
 -- name    : RevRedSAT.Supplement.theorem_10_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T11:05:55.491672+00:00
 -- url     : https://prove2.me/theorems/bc116ee5-c9fa-45c5-b169-ba4cb9d7e92c
 -- title:

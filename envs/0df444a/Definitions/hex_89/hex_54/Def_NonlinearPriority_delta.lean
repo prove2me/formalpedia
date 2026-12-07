@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_89.hex_54.Def_NonlinearPriority_delta
 -- name    : NonlinearPriority_delta
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:22:42.75403+00:00
 -- url     : https://prove2.me/theorems/895456ef-fb53-4668-bf76-b7acbe4ca471
 -- title:

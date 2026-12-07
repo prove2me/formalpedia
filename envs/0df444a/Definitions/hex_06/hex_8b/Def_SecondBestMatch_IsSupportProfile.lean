@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_06.hex_8b.Def_SecondBestMatch_IsSupportProfile
 -- name    : SecondBestMatch_IsSupportProfile
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:16:32.72211+00:00
 -- url     : https://prove2.me/theorems/068bcf89-dfb0-4a2a-b19d-fe1871f58562
 -- title:

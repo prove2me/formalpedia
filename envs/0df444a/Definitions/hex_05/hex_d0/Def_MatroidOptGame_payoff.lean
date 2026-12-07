@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_05.hex_d0.Def_MatroidOptGame_payoff
 -- name    : MatroidOptGame_payoff
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:54:33.611049+00:00
 -- url     : https://prove2.me/theorems/05d0743b-38ad-4e50-8fbb-6c90b7c85f2c
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_9b.Thm_GlobalTheory_KerRel_thMoved_move_left
 -- name    : GlobalTheory.KerRel.thMoved_move_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:41:03.656939+00:00
 -- url     : https://prove2.me/theorems/c09b612c-4b19-5028-ba87-1084eeb788e9

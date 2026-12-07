@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_37.Thm_GlobalTheory_WeilSchrodinger_matchPair_map_cA
 -- name    : GlobalTheory.WeilSchrodinger.matchPair_map_cA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T21:17:01.607637+00:00
 -- url     : https://prove2.me/theorems/7337eb75-20a9-57e3-b900-4001a1eb10de

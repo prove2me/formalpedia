@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_11.hex_e0.Def_FowlerLSQC_Steane_logicalOne
 -- name    : FowlerLSQC_Steane_logicalOne
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:36:50.042253+00:00
 -- url     : https://prove2.me/theorems/11e0d828-f89d-4394-96be-ada0e650e78a
 -- title:

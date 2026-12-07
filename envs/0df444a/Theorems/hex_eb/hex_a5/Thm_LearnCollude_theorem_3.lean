@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_eb.hex_a5.Thm_LearnCollude_theorem_3
 -- name    : LearnCollude.theorem_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T14:05:07.901962+00:00
 -- url     : https://prove2.me/theorems/eba56fd8-cdfd-4d55-a7f9-9ca2e8bd77be
 -- title:

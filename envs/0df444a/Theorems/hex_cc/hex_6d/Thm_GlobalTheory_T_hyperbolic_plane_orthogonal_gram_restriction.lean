@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_6d.Thm_GlobalTheory_T_hyperbolic_plane_orthogonal_gram_restriction
 -- name    : GlobalTheory.T.hyperbolic_plane_orthogonal_gram_restriction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:27:36.231804+00:00
 -- url     : https://prove2.me/theorems/cc6d2374-8ac7-5bfa-a04c-88f3b40490c1

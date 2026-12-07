@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f1.hex_cd.Thm_FracMPGA_proposition_6_1
 -- name    : FracMPGA.proposition_6_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:41:55.548764+00:00
 -- url     : https://prove2.me/theorems/f1cdc078-b711-435d-9e70-05e3e19d985a
 -- title:

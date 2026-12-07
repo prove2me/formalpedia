@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ce.hex_f8.Def_TIESched_utilityInteraction
 -- name    : TIESched_utilityInteraction
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:46:44.561413+00:00
 -- url     : https://prove2.me/theorems/cef82d62-be3a-4b86-84d8-c28daeac55a6
 -- title:

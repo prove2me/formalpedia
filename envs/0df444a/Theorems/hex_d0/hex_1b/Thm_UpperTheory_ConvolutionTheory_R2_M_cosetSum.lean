@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_1b.Thm_UpperTheory_ConvolutionTheory_R2_M_cosetSum
 -- name    : UpperTheory.ConvolutionTheory.R2.M.cosetSum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:35:54.880513+00:00
 -- url     : https://prove2.me/theorems/d01b395f-41a4-54d2-9a85-2ae1c3e747c6

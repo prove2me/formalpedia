@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_77.hex_ab.Def_DivideChooseBayes_algOutput
 -- name    : DivideChooseBayes_algOutput
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:29:01.553171+00:00
 -- url     : https://prove2.me/theorems/77ab92b1-a6d9-4ba4-9663-835dd5eecac9
 -- title:

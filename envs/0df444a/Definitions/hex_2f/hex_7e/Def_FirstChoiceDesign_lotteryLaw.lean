@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2f.hex_7e.Def_FirstChoiceDesign_lotteryLaw
 -- name    : FirstChoiceDesign_lotteryLaw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:23:45.776471+00:00
 -- url     : https://prove2.me/theorems/2f7ede27-f013-4ac7-9916-d4711bfe1eb8
 -- title:

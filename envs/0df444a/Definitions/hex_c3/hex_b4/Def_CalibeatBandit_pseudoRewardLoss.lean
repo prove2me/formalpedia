@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c3.hex_b4.Def_CalibeatBandit_pseudoRewardLoss
 -- name    : CalibeatBandit_pseudoRewardLoss
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:39:32.64792+00:00
 -- url     : https://prove2.me/theorems/c3b44adc-2d6c-461b-92be-0e1a7edf6d82
 -- title:

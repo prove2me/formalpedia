@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a8.hex_67.Thm_GamblersFallacy_proposition_2_derivative
 -- name    : GamblersFallacy.proposition_2_derivative
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:25:53.003869+00:00
 -- url     : https://prove2.me/theorems/a8673547-c2ba-4dda-a496-6d77ce93bbc2
 -- title:

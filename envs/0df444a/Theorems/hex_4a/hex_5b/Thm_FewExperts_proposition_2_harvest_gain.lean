@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4a.hex_5b.Thm_FewExperts_proposition_2_harvest_gain
 -- name    : FewExperts.proposition_2_harvest_gain
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:54:21.129665+00:00
 -- url     : https://prove2.me/theorems/4a5b1d9f-4c5d-47f5-9c6d-33f7bfb4b06b
 -- title:

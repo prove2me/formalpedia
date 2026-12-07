@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_71.Thm_GlobalTheory_LieVB_dlogChar_apply
 -- name    : GlobalTheory.LieVB.dlogChar_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:42:42.955108+00:00
 -- url     : https://prove2.me/theorems/1671bdbb-dab9-5ba1-924c-77db77788e3c

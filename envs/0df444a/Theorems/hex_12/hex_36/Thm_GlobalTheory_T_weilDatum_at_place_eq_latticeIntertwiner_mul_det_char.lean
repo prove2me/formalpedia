@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_36.Thm_GlobalTheory_T_weilDatum_at_place_eq_latticeIntertwiner_mul_det_char
 -- name    : GlobalTheory.T.weilDatum_at_place_eq_latticeIntertwiner_mul_det_char
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T21:17:20.847111+00:00
 -- url     : https://prove2.me/theorems/1236a992-1baa-5944-b65b-f89defddbca1

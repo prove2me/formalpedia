@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_14.hex_13.Def_IllCondRegMem_pruningMap
 -- name    : IllCondRegMem_pruningMap
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:56:56.659076+00:00
 -- url     : https://prove2.me/theorems/141357e1-7ce1-46a7-8943-a7eabb356c96
 -- title:

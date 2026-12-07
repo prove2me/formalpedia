@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_c0.Thm_UpperTheory_Dv_LagrForm_integral_schr_zero
 -- name    : UpperTheory.Dv.LagrForm.integral_schr_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:36:30.824579+00:00
 -- url     : https://prove2.me/theorems/82c0a23a-e866-5ca8-9764-f02e7ba02744

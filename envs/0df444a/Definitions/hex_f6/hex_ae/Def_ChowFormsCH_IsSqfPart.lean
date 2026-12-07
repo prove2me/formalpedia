@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f6.hex_ae.Def_ChowFormsCH_IsSqfPart
 -- name    : ChowFormsCH_IsSqfPart
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:56:28.642777+00:00
 -- url     : https://prove2.me/theorems/f6ae0ecd-ef0a-4b25-94df-6065d50010ff
 -- title:

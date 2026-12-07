@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_33.hex_b6.Thm_KallMayerSLP_RecourseBounds_lemma_2_8
 -- name    : KallMayerSLP.RecourseBounds.lemma_2_8
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:14:52.838988+00:00
 -- url     : https://prove2.me/theorems/33b6e555-9698-4b9a-a3dc-be4850c7bbf0
 -- title:

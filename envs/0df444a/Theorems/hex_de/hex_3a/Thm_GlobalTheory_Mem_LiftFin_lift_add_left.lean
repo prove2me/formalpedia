@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_3a.Thm_GlobalTheory_Mem_LiftFin_lift_add_left
 -- name    : GlobalTheory.Mem.LiftFin.lift_add_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T23:05:20.790403+00:00
 -- url     : https://prove2.me/theorems/de3a36a2-ecc1-5203-ad16-48d1dc24ec3e

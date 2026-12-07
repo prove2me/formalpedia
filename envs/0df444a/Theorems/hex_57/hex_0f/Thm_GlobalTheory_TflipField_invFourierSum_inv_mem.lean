@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_0f.Thm_GlobalTheory_TflipField_invFourierSum_inv_mem
 -- name    : GlobalTheory.TflipField.invFourierSum_inv_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:18:50.557253+00:00
 -- url     : https://prove2.me/theorems/570fc2d4-3801-5801-b093-570493e32ef8

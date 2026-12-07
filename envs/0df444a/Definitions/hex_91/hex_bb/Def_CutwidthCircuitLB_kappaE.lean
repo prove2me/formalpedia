@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_91.hex_bb.Def_CutwidthCircuitLB_kappaE
 -- name    : CutwidthCircuitLB_kappaE
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:24:30.287436+00:00
 -- url     : https://prove2.me/theorems/91bb173f-468b-4581-bc02-7f3eb5f84b22
 -- title:

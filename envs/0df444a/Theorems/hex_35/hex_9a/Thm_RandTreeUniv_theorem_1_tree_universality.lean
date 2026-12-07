@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_35.hex_9a.Thm_RandTreeUniv_theorem_1_tree_universality
 -- name    : RandTreeUniv.theorem_1_tree_universality
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:11:10.824206+00:00
 -- url     : https://prove2.me/theorems/359a25ef-dbc3-4478-bcbd-944093924949
 -- title:

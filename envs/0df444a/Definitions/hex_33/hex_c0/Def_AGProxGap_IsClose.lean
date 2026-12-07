@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_33.hex_c0.Def_AGProxGap_IsClose
 -- name    : AGProxGap_IsClose
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:35:19.023946+00:00
 -- url     : https://prove2.me/theorems/33c0f94f-b2e3-463b-8bb9-5bfb5052c109
 -- title:

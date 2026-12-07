@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_87.hex_f2.Thm_DQILocal_Recon_lemma_5_1
 -- name    : DQILocal.Recon.lemma_5_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:05:59.506678+00:00
 -- url     : https://prove2.me/theorems/87f23a10-70d9-429e-99cd-154650f06420
 -- title:

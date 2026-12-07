@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6b.hex_df.Thm_PrettyGoodShadow_data_processing_Splus
 -- name    : PrettyGoodShadow.data_processing_Splus
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:26:47.322206+00:00
 -- url     : https://prove2.me/theorems/6bdf0e57-b11c-4b7d-9720-3ab9d24ff4f4
 -- title:

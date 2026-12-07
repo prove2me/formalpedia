@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9a.hex_b1.Def_FirstOrderFG_baseUpdate
 -- name    : FirstOrderFG_baseUpdate
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:47:06.448751+00:00
 -- url     : https://prove2.me/theorems/9ab182b7-af6b-4e11-ab91-d7b40346d637
 -- title:

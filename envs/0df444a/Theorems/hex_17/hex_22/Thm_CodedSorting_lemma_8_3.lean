@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_17.hex_22.Thm_CodedSorting_lemma_8_3
 -- name    : CodedSorting.lemma_8_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T23:06:54.843044+00:00
 -- url     : https://prove2.me/theorems/1722d5bb-25ba-46ba-aed9-9102edf1081d
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_43.Thm_GlobalTheory_FlagZ_exists_eq_flagPt_of_isLocalRing
 -- name    : GlobalTheory.FlagZ.exists_eq_flagPt_of_isLocalRing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:34:46.953487+00:00
 -- url     : https://prove2.me/theorems/3843f3c8-0dbb-525b-b93f-6cd5ce095522

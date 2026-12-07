@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_fa.Thm_PositivityTheory_ThKG_Loc_at_mul_right
 -- name    : PositivityTheory.ThKG.Loc.at_mul_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:24:12.533482+00:00
 -- url     : https://prove2.me/theorems/5dfa1d72-57ae-5c63-9b14-98083fb73929

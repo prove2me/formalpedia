@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e6.hex_0c.Def_ReusableMatching_dualBeta
 -- name    : ReusableMatching_dualBeta
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:33:01.579196+00:00
 -- url     : https://prove2.me/theorems/e60cf3f9-88da-4d40-bd98-28668d0e3dcd
 -- title:

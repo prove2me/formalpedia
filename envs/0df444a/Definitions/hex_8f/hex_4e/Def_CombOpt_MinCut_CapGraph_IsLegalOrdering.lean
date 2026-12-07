@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8f.hex_4e.Def_CombOpt_MinCut_CapGraph_IsLegalOrdering
 -- name    : CombOpt_MinCut_CapGraph_IsLegalOrdering
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:01:44.931985+00:00
 -- url     : https://prove2.me/theorems/8f4e5e54-7bc7-457b-8835-2a6d70a3d007
 -- title:

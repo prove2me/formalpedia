@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_60.hex_d1.Def_KawasakiSOS_Threshold_perimeter
 -- name    : KawasakiSOS_Threshold_perimeter
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:58:59.894968+00:00
 -- url     : https://prove2.me/theorems/60d18330-380a-45a3-b404-c86cb974e618
 -- title:

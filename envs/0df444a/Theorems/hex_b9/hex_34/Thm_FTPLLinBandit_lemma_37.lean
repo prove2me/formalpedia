@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b9.hex_34.Thm_FTPLLinBandit_lemma_37
 -- name    : FTPLLinBandit.lemma_37
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:02:45.624436+00:00
 -- url     : https://prove2.me/theorems/b934db51-bfae-4ddc-b0b0-b62b8c0f1eff
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f3.hex_70.Thm_GraphonCheeger_Supplement_theorem_5_10
 -- name    : GraphonCheeger.Supplement.theorem_5_10
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:34:34.887667+00:00
 -- url     : https://prove2.me/theorems/f370c1b0-5da1-43da-8eca-bd57dd12e3c3
 -- title:

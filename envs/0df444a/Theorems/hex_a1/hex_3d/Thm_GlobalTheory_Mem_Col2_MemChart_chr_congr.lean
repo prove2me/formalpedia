@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_3d.Thm_GlobalTheory_Mem_Col2_MemChart_chr_congr
 -- name    : GlobalTheory.Mem.Col2.MemChart.chr_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T19:57:26.119363+00:00
 -- url     : https://prove2.me/theorems/a13d1fdf-42cc-5865-8c88-9549f968ef7a

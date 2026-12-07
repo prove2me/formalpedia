@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b8.hex_f7.Thm_GaussTesting_theorem_3_5
 -- name    : GaussTesting.theorem_3_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T17:00:48.693635+00:00
 -- url     : https://prove2.me/theorems/b8f7e39d-f3d5-46e1-8d77-761611c0f380
 -- title:

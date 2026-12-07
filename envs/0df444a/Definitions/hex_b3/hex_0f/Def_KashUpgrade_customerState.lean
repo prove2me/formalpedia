@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b3.hex_0f.Def_KashUpgrade_customerState
 -- name    : KashUpgrade_customerState
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:21:57.137583+00:00
 -- url     : https://prove2.me/theorems/b30f892f-27c3-4389-a3cf-c7018142ef98
 -- title:

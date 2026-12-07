@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f0.hex_d5.Thm_OneOfManyCC_Supplement_theorem_6_6
 -- name    : OneOfManyCC.Supplement.theorem_6_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:24:31.461667+00:00
 -- url     : https://prove2.me/theorems/f0d5c2aa-32b3-422c-a381-0016573b887c
 -- title:

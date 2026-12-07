@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_6b.Thm_GlobalTheory_ThK_PlaneForm_incM_plane
 -- name    : GlobalTheory.ThK.PlaneForm.incM_plane
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:13:04.746308+00:00
 -- url     : https://prove2.me/theorems/d76b47a6-392d-5be9-861a-1e0b65cd7970

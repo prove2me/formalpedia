@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_85.Thm_GlobalTheory_NHwExist_purify
 -- name    : GlobalTheory.NHwExist.purify
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:50:43.092558+00:00
 -- url     : https://prove2.me/theorems/2a856382-1b51-5143-983e-ddbd3ef65810

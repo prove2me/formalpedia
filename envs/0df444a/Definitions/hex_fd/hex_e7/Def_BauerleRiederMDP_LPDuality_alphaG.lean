@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fd.hex_e7.Def_BauerleRiederMDP_LPDuality_alphaG
 -- name    : BauerleRiederMDP_LPDuality_alphaG
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:30:51.033399+00:00
 -- url     : https://prove2.me/theorems/fde706aa-7c41-474b-b9c3-111d3bba0bb2
 -- title:

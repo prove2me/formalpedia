@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_92.hex_86.Def_LinearChoresCLS_Params
 -- name    : LinearChoresCLS_Params
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T21:45:42.44564+00:00
 -- url     : https://prove2.me/theorems/9286bd5e-2ee9-45ea-ab15-3f41fcf0ca63
 -- title:

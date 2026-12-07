@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e0.hex_1a.Thm_QubitPhaseEst_costs_through_cosine
 -- name    : QubitPhaseEst.costs_through_cosine
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:20:27.710156+00:00
 -- url     : https://prove2.me/theorems/e01a693f-1c16-47e0-913b-2d31487de92d
 -- title:

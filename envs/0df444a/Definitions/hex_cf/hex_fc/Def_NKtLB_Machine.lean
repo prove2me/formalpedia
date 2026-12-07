@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cf.hex_fc.Def_NKtLB_Machine
 -- name    : NKtLB_Machine
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T05:54:15.127512+00:00
 -- url     : https://prove2.me/theorems/cffc7a2a-241c-496f-bb59-4f25e4a81a95
 -- title:

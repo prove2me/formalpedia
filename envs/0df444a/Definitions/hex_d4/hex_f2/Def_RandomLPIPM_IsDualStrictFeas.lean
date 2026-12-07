@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d4.hex_f2.Def_RandomLPIPM_IsDualStrictFeas
 -- name    : RandomLPIPM_IsDualStrictFeas
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:05:15.974065+00:00
 -- url     : https://prove2.me/theorems/d4f24ec5-c909-476f-b3eb-e62e20389ff4
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_8f.Thm_PositivityTheory_Member_ZakTransform_Z_re_mul_fi
 -- name    : PositivityTheory.Member.ZakTransform.Z.re_mul_fi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:32:11.917238+00:00
 -- url     : https://prove2.me/theorems/858fd64b-0bae-5712-803b-5259f0a494d3

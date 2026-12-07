@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_23.Thm_GlobalTheory_CompanionTheory_GunrResCard_redCoord_surjective
 -- name    : GlobalTheory.CompanionTheory.GunrResCard.redCoord_surjective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:23:03.548488+00:00
 -- url     : https://prove2.me/theorems/33231afe-b370-5ce0-9f3b-92fc96b3a33a

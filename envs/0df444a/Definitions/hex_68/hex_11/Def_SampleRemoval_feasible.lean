@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_68.hex_11.Def_SampleRemoval_feasible
 -- name    : SampleRemoval_feasible
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T05:10:28.063333+00:00
 -- url     : https://prove2.me/theorems/6811e679-50b8-4eb7-a9c9-85c3e53df3aa
 -- title:

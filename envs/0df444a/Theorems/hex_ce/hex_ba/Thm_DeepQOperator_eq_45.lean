@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ce.hex_ba.Thm_DeepQOperator_eq_45
 -- name    : DeepQOperator.eq_45
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-12T06:08:31.060956+00:00
 -- url     : https://prove2.me/theorems/ceba587c-822c-4817-8f4e-226aef13611a
 -- title:

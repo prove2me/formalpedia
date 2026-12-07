@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_27.Thm_GlobalTheory_ThK_PlaneCo_Std_incM_smul
 -- name    : GlobalTheory.ThK.PlaneCo.Std.incM_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:13:10.584432+00:00
 -- url     : https://prove2.me/theorems/1d27a2cf-0d39-5352-83d1-ac0a6117411a

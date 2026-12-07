@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3b.hex_e8.Def_StretchDepth_IsConstruction
 -- name    : StretchDepth_IsConstruction
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:04:02.480193+00:00
 -- url     : https://prove2.me/theorems/3be867f8-cb4c-49c3-aaff-f7e2c1ea02c2
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_23.Thm_GlobalTheory_T_saturatedOrdIdeal_points_isLCrystalline
 -- name    : GlobalTheory.T.saturatedOrdIdeal_points_isLCrystalline
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:09:24.058849+00:00
 -- url     : https://prove2.me/theorems/1523a55c-1cf3-5ff7-aa58-cfbd05d72115

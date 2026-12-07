@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e2.hex_0c.Def_JinMaoSubsetSum_subsetSums
 -- name    : JinMaoSubsetSum_subsetSums
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T10:38:06.830861+00:00
 -- url     : https://prove2.me/theorems/e20c8885-108b-4cf0-ba60-be30819ba56a
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_44.hex_f8.Thm_KingDiagonal_eq_29
 -- name    : KingDiagonal.eq_29
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T03:16:12.713354+00:00
 -- url     : https://prove2.me/theorems/44f8dc73-b03d-4259-867b-f3f7dc7c7c38
 -- title:

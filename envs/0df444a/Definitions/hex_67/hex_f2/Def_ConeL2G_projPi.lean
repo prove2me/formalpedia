@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_67.hex_f2.Def_ConeL2G_projPi
 -- name    : ConeL2G_projPi
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:43:01.66124+00:00
 -- url     : https://prove2.me/theorems/67f23c94-18b5-47dc-8383-60a4f314caac
 -- title:

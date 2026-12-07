@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_53.hex_f7.Def_ArbSlowFP_IsAddData
 -- name    : ArbSlowFP_IsAddData
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:51:11.705112+00:00
 -- url     : https://prove2.me/theorems/53f70d75-d8bd-4b8d-9f76-ea002eac02d0
 -- title:

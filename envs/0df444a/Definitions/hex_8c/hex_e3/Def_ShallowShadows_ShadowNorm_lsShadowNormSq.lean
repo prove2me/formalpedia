@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8c.hex_e3.Def_ShallowShadows_ShadowNorm_lsShadowNormSq
 -- name    : ShallowShadows_ShadowNorm_lsShadowNormSq
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:32:31.323845+00:00
 -- url     : https://prove2.me/theorems/8ce3afaf-61b7-4981-ba8a-476aa2fbda2f
 -- title:

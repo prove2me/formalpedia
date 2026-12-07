@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_0a.hex_2b.Thm_ShapleyNV_lemma_1_ii
 -- name    : ShapleyNV.lemma_1_ii
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:54:09.897983+00:00
 -- url     : https://prove2.me/theorems/0a2bd1a0-79c2-4847-a46e-060ef83f191c
 -- title:

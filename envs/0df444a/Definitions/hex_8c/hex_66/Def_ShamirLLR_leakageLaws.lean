@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8c.hex_66.Def_ShamirLLR_leakageLaws
 -- name    : ShamirLLR_leakageLaws
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T08:25:59.352624+00:00
 -- url     : https://prove2.me/theorems/8c662881-51ef-4bab-9371-c57f862ab6db
 -- title:

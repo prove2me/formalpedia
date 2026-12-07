@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cb.hex_95.Def_GraphNNSphere_capRadius
 -- name    : GraphNNSphere_capRadius
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:41:30.300624+00:00
 -- url     : https://prove2.me/theorems/cb954330-96bd-4ddd-ae82-b4fe4ec5982a
 -- title:

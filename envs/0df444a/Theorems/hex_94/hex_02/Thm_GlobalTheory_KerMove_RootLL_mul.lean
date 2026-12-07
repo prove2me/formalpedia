@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_02.Thm_GlobalTheory_KerMove_RootLL_mul
 -- name    : GlobalTheory.KerMove.RootLL.mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:25:57.44582+00:00
 -- url     : https://prove2.me/theorems/9402cfc5-2a6e-5a0b-901f-9987369bfb8a

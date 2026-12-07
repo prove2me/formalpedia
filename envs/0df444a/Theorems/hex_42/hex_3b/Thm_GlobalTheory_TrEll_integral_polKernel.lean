@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_3b.Thm_GlobalTheory_TrEll_integral_polKernel
 -- name    : GlobalTheory.TrEll.integral_polKernel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:14:32.881235+00:00
 -- url     : https://prove2.me/theorems/423bb7d3-ba64-5d9e-86ef-72057fc6fe49

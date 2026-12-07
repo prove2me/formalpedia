@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_ff.Thm_GlobalTheory_ThetaTrCont_pure_cont
 -- name    : GlobalTheory.ThetaTrCont.pure_cont
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:16:36.825172+00:00
 -- url     : https://prove2.me/theorems/0cffd7a0-a8f8-5d5e-98bb-02bbdfcb9d8b

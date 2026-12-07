@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_65.hex_45.Def_PSDPolyApprox_lpNorm
 -- name    : PSDPolyApprox_lpNorm
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T07:50:56.262066+00:00
 -- url     : https://prove2.me/theorems/6545c14c-cd70-401d-8dfd-e80b9f1b88aa
 -- title:

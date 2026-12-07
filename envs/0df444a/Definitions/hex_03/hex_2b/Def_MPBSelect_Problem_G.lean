@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_03.hex_2b.Def_MPBSelect_Problem_G
 -- name    : MPBSelect_Problem_G
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:26:38.674935+00:00
 -- url     : https://prove2.me/theorems/032b0bda-bba8-44df-b3f5-9aa79db4c28e
 -- title:

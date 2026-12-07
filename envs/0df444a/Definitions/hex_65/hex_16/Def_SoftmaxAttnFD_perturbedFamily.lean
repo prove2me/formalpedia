@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_65.hex_16.Def_SoftmaxAttnFD_perturbedFamily
 -- name    : SoftmaxAttnFD_perturbedFamily
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:02:29.194695+00:00
 -- url     : https://prove2.me/theorems/6516d784-2157-4af1-aa23-f308842f24ba
 -- title:

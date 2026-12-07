@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cc.hex_25.Def_MonDepMW_ComputesSelector
 -- name    : MonDepMW_ComputesSelector
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:52:03.128195+00:00
 -- url     : https://prove2.me/theorems/cc257711-3840-4cfa-a600-f0c6260212d5
 -- title:

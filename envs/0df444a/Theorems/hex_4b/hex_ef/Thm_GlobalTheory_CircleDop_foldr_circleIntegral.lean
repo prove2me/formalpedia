@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_ef.Thm_GlobalTheory_CircleDop_foldr_circleIntegral
 -- name    : GlobalTheory.CircleDop.foldr_circleIntegral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:24:38.361843+00:00
 -- url     : https://prove2.me/theorems/4bef80cb-2f4f-5b30-9597-f6484b700875

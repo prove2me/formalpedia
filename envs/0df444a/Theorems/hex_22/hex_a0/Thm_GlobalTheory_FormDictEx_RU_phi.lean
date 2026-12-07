@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_a0.Thm_GlobalTheory_FormDictEx_RU_phi
 -- name    : GlobalTheory.FormDictEx.RU_phi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T20:58:21.622323+00:00
 -- url     : https://prove2.me/theorems/22a04b8e-7eb5-5f62-a82c-bed86612336c

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c6.hex_d9.Def_StrategicNRM_Virtual
 -- name    : StrategicNRM_Virtual
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:28:31.337911+00:00
 -- url     : https://prove2.me/theorems/c6d9952f-920f-49e0-ab39-b9afb3fa2b9f
 -- title:

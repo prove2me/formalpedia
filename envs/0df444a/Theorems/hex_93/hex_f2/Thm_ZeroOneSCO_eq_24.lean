@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_93.hex_f2.Thm_ZeroOneSCO_eq_24
 -- name    : ZeroOneSCO.eq_24
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:52:25.238246+00:00
 -- url     : https://prove2.me/theorems/93f2706c-69a9-4705-8641-1d8fa05fa41d
 -- title:

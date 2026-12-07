@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_95.hex_8d.Thm_IncentiveFinNet_Supplement_theorem_8
 -- name    : IncentiveFinNet.Supplement.theorem_8
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-27T02:35:10.441824+00:00
 -- url     : https://prove2.me/theorems/958df4b7-cc11-4f18-93e1-418e5483e518
 -- title:

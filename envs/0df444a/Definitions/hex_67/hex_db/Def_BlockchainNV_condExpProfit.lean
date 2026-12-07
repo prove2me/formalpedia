@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_67.hex_db.Def_BlockchainNV_condExpProfit
 -- name    : BlockchainNV_condExpProfit
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:41:27.397188+00:00
 -- url     : https://prove2.me/theorems/67db3580-ed9a-4440-b703-3e31d3db0042
 -- title:

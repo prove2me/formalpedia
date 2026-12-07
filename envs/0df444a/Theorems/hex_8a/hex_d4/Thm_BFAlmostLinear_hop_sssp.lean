@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8a.hex_d4.Thm_BFAlmostLinear_hop_sssp
 -- name    : BFAlmostLinear.hop_sssp
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:41:46.597261+00:00
 -- url     : https://prove2.me/theorems/8ad48d30-be86-43d1-884e-df985d68ee19
 -- title:

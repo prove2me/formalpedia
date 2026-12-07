@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_51.hex_b8.Thm_FreeOrderEPTAS_claim_2_5
 -- name    : FreeOrderEPTAS.claim_2_5
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:26:24.746243+00:00
 -- url     : https://prove2.me/theorems/51b8f342-0a14-49b8-9613-dc656d22896b
 -- title:

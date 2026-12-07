@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9b.hex_33.Def_TimeSpaceMA_keyPairCount
 -- name    : TimeSpaceMA_keyPairCount
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:58:03.370265+00:00
 -- url     : https://prove2.me/theorems/9b33c49b-66ec-4de1-8747-a99cdec10d6c
 -- title:

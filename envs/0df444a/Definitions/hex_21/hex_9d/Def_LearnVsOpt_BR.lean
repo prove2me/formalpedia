@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_21.hex_9d.Def_LearnVsOpt_BR
 -- name    : LearnVsOpt_BR
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:01:58.213059+00:00
 -- url     : https://prove2.me/theorems/219d006f-205b-48a0-af40-907a161a0a3a
 -- title:

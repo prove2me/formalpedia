@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1e.hex_96.Def_UniqueOptScores_supportOracle
 -- name    : UniqueOptScores_supportOracle
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:25:22.660957+00:00
 -- url     : https://prove2.me/theorems/1e96636a-b709-4b30-9af0-162f80a29e4d
 -- title:

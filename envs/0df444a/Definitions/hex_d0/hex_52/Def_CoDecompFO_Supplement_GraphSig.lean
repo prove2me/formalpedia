@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d0.hex_52.Def_CoDecompFO_Supplement_GraphSig
 -- name    : CoDecompFO_Supplement_GraphSig
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:48:27.853198+00:00
 -- url     : https://prove2.me/theorems/d0528dee-5700-4e7d-88a9-ec42320259c1
 -- title:

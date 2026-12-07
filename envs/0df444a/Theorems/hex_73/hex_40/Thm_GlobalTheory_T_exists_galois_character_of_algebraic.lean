@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_40.Thm_GlobalTheory_T_exists_galois_character_of_algebraic
 -- name    : GlobalTheory.T.exists_galois_character_of_algebraic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T21:06:06.837484+00:00
 -- url     : https://prove2.me/theorems/73402bb0-9250-5a01-9c3b-b436194e1aa0

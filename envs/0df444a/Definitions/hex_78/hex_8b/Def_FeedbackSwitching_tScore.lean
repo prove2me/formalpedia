@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_78.hex_8b.Def_FeedbackSwitching_tScore
 -- name    : FeedbackSwitching_tScore
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:40:49.848356+00:00
 -- url     : https://prove2.me/theorems/788b2bf1-50e4-405e-839a-653c2f183b9c
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f9.hex_4b.Def_KarpLiptonOM_IsStrictLinearOn
 -- name    : KarpLiptonOM_IsStrictLinearOn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:38:27.537204+00:00
 -- url     : https://prove2.me/theorems/f94b070f-7649-4968-897a-714e4e985514
 -- title:

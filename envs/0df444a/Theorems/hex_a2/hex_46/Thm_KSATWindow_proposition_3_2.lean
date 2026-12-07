@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a2.hex_46.Thm_KSATWindow_proposition_3_2
 -- name    : KSATWindow.proposition_3_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:33:48.646645+00:00
 -- url     : https://prove2.me/theorems/a2469a62-d985-4633-b076-b8630becfced
 -- title:

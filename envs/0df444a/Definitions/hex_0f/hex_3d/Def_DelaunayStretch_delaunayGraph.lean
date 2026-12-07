@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0f.hex_3d.Def_DelaunayStretch_delaunayGraph
 -- name    : DelaunayStretch_delaunayGraph
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T02:47:44.526405+00:00
 -- url     : https://prove2.me/theorems/0f3d4e46-fb9e-4ab3-9d23-38a047f0a9fb
 -- title:

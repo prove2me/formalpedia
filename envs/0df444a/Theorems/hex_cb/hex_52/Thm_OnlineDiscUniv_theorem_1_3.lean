@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_cb.hex_52.Thm_OnlineDiscUniv_theorem_1_3
 -- name    : OnlineDiscUniv.theorem_1_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:15:28.406517+00:00
 -- url     : https://prove2.me/theorems/cb52eb4e-ed25-4bff-8b55-d0fad5c3b2b3
 -- title:

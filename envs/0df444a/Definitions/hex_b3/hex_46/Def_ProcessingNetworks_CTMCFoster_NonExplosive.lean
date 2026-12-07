@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b3.hex_46.Def_ProcessingNetworks_CTMCFoster_NonExplosive
 -- name    : ProcessingNetworks_CTMCFoster_NonExplosive
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:26:42.800405+00:00
 -- url     : https://prove2.me/theorems/b3467519-5cbf-4a5e-8795-ab1b2ddae574
 -- title:

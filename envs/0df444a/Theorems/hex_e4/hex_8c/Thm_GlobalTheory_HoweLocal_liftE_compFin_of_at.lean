@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_8c.Thm_GlobalTheory_HoweLocal_liftE_compFin_of_at
 -- name    : GlobalTheory.HoweLocal.liftE_compFin_of_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:38:49.083371+00:00
 -- url     : https://prove2.me/theorems/e48c0ac8-85e4-563f-9b0d-744814efff09

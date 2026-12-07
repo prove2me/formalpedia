@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_32.hex_a7.Def_ChowFormsCH_AffSp
 -- name    : ChowFormsCH_AffSp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:56:28.739514+00:00
 -- url     : https://prove2.me/theorems/32a749e4-a01b-49eb-9c7f-102e192a24c4
 -- title:

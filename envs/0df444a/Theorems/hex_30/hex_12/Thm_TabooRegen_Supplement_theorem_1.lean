@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_30.hex_12.Thm_TabooRegen_Supplement_theorem_1
 -- name    : TabooRegen.Supplement.theorem_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T01:43:13.089701+00:00
 -- url     : https://prove2.me/theorems/30124364-05f4-47b5-81db-bfb115c526ff
 -- title:

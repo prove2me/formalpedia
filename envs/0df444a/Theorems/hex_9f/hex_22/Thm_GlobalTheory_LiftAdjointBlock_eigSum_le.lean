@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_22.Thm_GlobalTheory_LiftAdjointBlock_eigSum_le
 -- name    : GlobalTheory.LiftAdjointBlock.eigSum_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:44:23.936167+00:00
 -- url     : https://prove2.me/theorems/9f22e9d7-b2e0-5ab1-b71f-dfa2c8553fea

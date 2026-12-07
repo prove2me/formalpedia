@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f2.hex_c7.Thm_LawLocalComp_Supplement_theorem_6_1
 -- name    : LawLocalComp.Supplement.theorem_6_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T14:08:10.886428+00:00
 -- url     : https://prove2.me/theorems/f2c76224-355f-4a16-ac64-500ccde63cd3
 -- title:

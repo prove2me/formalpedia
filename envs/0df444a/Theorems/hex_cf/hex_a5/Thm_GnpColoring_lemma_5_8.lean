@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_cf.hex_a5.Thm_GnpColoring_lemma_5_8
 -- name    : GnpColoring.lemma_5_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:33:37.403711+00:00
 -- url     : https://prove2.me/theorems/cfa58f36-4c57-4bbb-aaac-b46cd3bb1198
 -- title:

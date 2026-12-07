@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ea.hex_0d.Def_HedgePSNV_Numeraire
 -- name    : HedgePSNV_Numeraire
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T12:03:42.177359+00:00
 -- url     : https://prove2.me/theorems/ea0dab0b-dc50-45ba-abd1-bf8ff6e768e6
 -- title:

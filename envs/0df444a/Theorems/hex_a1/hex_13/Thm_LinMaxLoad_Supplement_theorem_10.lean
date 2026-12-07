@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a1.hex_13.Thm_LinMaxLoad_Supplement_theorem_10
 -- name    : LinMaxLoad.Supplement.theorem_10
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:22:47.925715+00:00
 -- url     : https://prove2.me/theorems/a113945c-8e24-4380-89ed-d3cc163df478
 -- title:

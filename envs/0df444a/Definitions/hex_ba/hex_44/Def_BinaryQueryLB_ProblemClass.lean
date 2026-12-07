@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ba.hex_44.Def_BinaryQueryLB_ProblemClass
 -- name    : BinaryQueryLB_ProblemClass
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:43:45.895071+00:00
 -- url     : https://prove2.me/theorems/ba442694-c9da-4024-9061-93be752da5bd
 -- title:

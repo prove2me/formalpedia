@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_95.hex_d2.Def_EffHorizonProphet_Rule_Accepts
 -- name    : EffHorizonProphet_Rule_Accepts
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:41:35.164454+00:00
 -- url     : https://prove2.me/theorems/95d2767b-f403-47fd-a22b-1b8d69699b41
 -- title:

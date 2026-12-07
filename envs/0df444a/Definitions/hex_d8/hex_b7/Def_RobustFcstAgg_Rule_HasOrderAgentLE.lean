@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d8.hex_b7.Def_RobustFcstAgg_Rule_HasOrderAgentLE
 -- name    : RobustFcstAgg_Rule_HasOrderAgentLE
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:55:58.56981+00:00
 -- url     : https://prove2.me/theorems/d8b706e4-acda-4db2-ac4f-45d320c008e6
 -- title:

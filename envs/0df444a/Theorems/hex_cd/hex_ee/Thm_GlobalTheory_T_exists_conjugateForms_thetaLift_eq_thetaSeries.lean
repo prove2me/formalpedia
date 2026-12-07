@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_ee.Thm_GlobalTheory_T_exists_conjugateForms_thetaLift_eq_thetaSeries
 -- name    : GlobalTheory.T.exists_conjugateForms_thetaLift_eq_thetaSeries
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T06:17:06.028+00:00
 -- url     : https://prove2.me/theorems/cdeed75b-e7bf-5c15-aaa7-60118ef1765f

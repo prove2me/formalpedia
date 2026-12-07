@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_4a.Thm_GlobalTheory_LatUniq_mem_scaledInt_iff
 -- name    : GlobalTheory.LatUniq.mem_scaledInt_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:44:58.714882+00:00
 -- url     : https://prove2.me/theorems/9c4ac97c-7260-55ba-855d-ce8dd1f63d49

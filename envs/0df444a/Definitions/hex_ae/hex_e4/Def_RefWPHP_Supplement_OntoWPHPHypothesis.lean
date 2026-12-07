@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ae.hex_e4.Def_RefWPHP_Supplement_OntoWPHPHypothesis
 -- name    : RefWPHP_Supplement_OntoWPHPHypothesis
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T22:23:22.978693+00:00
 -- url     : https://prove2.me/theorems/aee472f7-4274-49d4-9f3f-280daed5ce62
 -- title:

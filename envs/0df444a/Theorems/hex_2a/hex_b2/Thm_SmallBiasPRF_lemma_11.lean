@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2a.hex_b2.Thm_SmallBiasPRF_lemma_11
 -- name    : SmallBiasPRF.lemma_11
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:12:29.984133+00:00
 -- url     : https://prove2.me/theorems/2ab26692-c379-404d-aed6-d3ffdaa726f5
 -- title:

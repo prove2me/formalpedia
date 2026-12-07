@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_08.Thm_GlobalTheory_SpecFac_coord_open
 -- name    : GlobalTheory.SpecFac.coord_open
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:59:39.598744+00:00
 -- url     : https://prove2.me/theorems/e508723f-078a-5006-889a-c60b2551b4c0

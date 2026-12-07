@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c5.hex_16.Def_NSWBetter_artificial
 -- name    : NSWBetter_artificial
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:51:27.452203+00:00
 -- url     : https://prove2.me/theorems/c5162ef3-90a1-44ba-b3ca-2d0ecb0d4c34
 -- title:

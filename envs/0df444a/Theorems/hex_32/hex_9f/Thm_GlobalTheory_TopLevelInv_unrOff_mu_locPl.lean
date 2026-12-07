@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_9f.Thm_GlobalTheory_TopLevelInv_unrOff_mu_locPl
 -- name    : GlobalTheory.TopLevelInv.unrOff_mu_locPl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:14:14.821173+00:00
 -- url     : https://prove2.me/theorems/329f6052-fdab-511e-a89d-ac4cd02bab40

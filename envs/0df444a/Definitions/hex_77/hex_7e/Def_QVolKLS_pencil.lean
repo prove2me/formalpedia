@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_77.hex_7e.Def_QVolKLS_pencil
 -- name    : QVolKLS_pencil
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:38:35.231944+00:00
 -- url     : https://prove2.me/theorems/777ea0cb-a75c-4c2a-9b82-050b57281a0d
 -- title:

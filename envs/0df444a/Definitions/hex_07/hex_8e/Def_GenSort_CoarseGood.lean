@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_07.hex_8e.Def_GenSort_CoarseGood
 -- name    : GenSort_CoarseGood
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:25:59.966994+00:00
 -- url     : https://prove2.me/theorems/078ef72b-49d5-4fc1-8b67-b463c87d15c2
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_63.Thm_GlobalTheory_LeviElem_conj_eq
 -- name    : GlobalTheory.LeviElem.conj_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:42:53.80048+00:00
 -- url     : https://prove2.me/theorems/1263b45a-873d-53c8-a3e3-d03b77db4328

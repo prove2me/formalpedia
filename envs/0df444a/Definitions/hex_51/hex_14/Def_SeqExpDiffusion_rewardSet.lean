@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_51.hex_14.Def_SeqExpDiffusion_rewardSet
 -- name    : SeqExpDiffusion_rewardSet
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:09:03.421857+00:00
 -- url     : https://prove2.me/theorems/51144568-4a98-4169-a982-c321ff7d3199
 -- title:

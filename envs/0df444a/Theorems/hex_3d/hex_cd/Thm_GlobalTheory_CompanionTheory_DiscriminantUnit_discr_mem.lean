@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_cd.Thm_GlobalTheory_CompanionTheory_DiscriminantUnit_discr_mem
 -- name    : GlobalTheory.CompanionTheory.DiscriminantUnit.discr_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:28:29.548954+00:00
 -- url     : https://prove2.me/theorems/3dcd4f65-6e6b-5a94-89b4-e76a7eb54cd6

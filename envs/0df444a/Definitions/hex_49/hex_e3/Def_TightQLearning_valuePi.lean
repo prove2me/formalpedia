@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_49.hex_e3.Def_TightQLearning_valuePi
 -- name    : TightQLearning_valuePi
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:31:16.419682+00:00
 -- url     : https://prove2.me/theorems/49e3f443-20e1-42c5-8bb2-de39fc18537c
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_07.hex_f9.Def_PlanarDFVSKernel_mxy
 -- name    : PlanarDFVSKernel_mxy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:34:26.333275+00:00
 -- url     : https://prove2.me/theorems/07f9b570-5bcd-4f5f-9408-759d0ad02b71
 -- title:

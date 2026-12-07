@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3a.hex_1b.Thm_NestedCRP_path_conditional
 -- name    : NestedCRP.path_conditional
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:30:37.056986+00:00
 -- url     : https://prove2.me/theorems/3a1bb223-2fdd-409d-940b-af8f7cc0cb24
 -- title:

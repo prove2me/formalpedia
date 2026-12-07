@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_44.hex_df.Def_KawasakiSOS_Threshold_IsSiteSequence
 -- name    : KawasakiSOS_Threshold_IsSiteSequence
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T21:04:47.539996+00:00
 -- url     : https://prove2.me/theorems/44dfa294-b9fb-4377-9340-525e13a636b0
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_8d.Thm_GlobalTheory_LocFin_relIndex_ne_zero_of_isOpen
 -- name    : GlobalTheory.LocFin.relIndex_ne_zero_of_isOpen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:47:52.979695+00:00
 -- url     : https://prove2.me/theorems/ab8d6628-c240-57df-84e0-a807cc0decfc

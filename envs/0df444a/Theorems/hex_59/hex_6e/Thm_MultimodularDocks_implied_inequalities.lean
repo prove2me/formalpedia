@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_59.hex_6e.Thm_MultimodularDocks_implied_inequalities
 -- name    : MultimodularDocks.implied_inequalities
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:35:31.013273+00:00
 -- url     : https://prove2.me/theorems/596eb7d7-8d4f-4b9d-9f77-7403fcb4321a
 -- title:

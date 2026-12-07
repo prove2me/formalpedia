@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_61.hex_85.Thm_LocalBreadth_Supplement_theorem_7_7
 -- name    : LocalBreadth.Supplement.theorem_7_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:27:02.429772+00:00
 -- url     : https://prove2.me/theorems/61853260-5cd7-403e-bb1e-f0cfd78285ae
 -- title:

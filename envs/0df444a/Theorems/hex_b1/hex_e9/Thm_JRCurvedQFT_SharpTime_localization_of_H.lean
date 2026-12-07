@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b1.hex_e9.Thm_JRCurvedQFT_SharpTime_localization_of_H
 -- name    : JRCurvedQFT.SharpTime.localization_of_H
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T18:39:59.339495+00:00
 -- url     : https://prove2.me/theorems/b1e9e1b2-fd41-43ec-9fec-c1e226e080c0
 -- title:

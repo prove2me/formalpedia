@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a0.hex_5c.Def_GapAgnosticGS_Supplement_descEigenvalues
 -- name    : GapAgnosticGS_Supplement_descEigenvalues
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:30:18.521451+00:00
 -- url     : https://prove2.me/theorems/a05cb5f2-9349-431b-bed9-4fb494c15e8e
 -- title:

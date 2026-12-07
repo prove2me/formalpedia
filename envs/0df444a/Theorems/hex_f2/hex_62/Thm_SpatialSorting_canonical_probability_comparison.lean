@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f2.hex_62.Thm_SpatialSorting_canonical_probability_comparison
 -- name    : SpatialSorting.canonical_probability_comparison
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:55:19.235171+00:00
 -- url     : https://prove2.me/theorems/f2623324-e5cb-4cfe-aed9-b65874ee6332
 -- title:

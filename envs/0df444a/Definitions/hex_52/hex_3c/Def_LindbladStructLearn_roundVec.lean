@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_52.hex_3c.Def_LindbladStructLearn_roundVec
 -- name    : LindbladStructLearn_roundVec
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T21:49:46.491855+00:00
 -- url     : https://prove2.me/theorems/523cd10c-654f-49f8-b6d2-6dcdddbec281
 -- title:

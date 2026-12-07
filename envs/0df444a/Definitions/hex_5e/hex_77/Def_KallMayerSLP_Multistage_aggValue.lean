@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5e.hex_77.Def_KallMayerSLP_Multistage_aggValue
 -- name    : KallMayerSLP_Multistage_aggValue
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:19:44.250262+00:00
 -- url     : https://prove2.me/theorems/5e77e25a-0c67-46c7-9ffe-5dcc09864f9a
 -- title:

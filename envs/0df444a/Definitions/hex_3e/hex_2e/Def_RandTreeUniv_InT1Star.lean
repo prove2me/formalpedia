@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3e.hex_2e.Def_RandTreeUniv_InT1Star
 -- name    : RandTreeUniv_InT1Star
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:11:07.23625+00:00
 -- url     : https://prove2.me/theorems/3e2ebafc-fc5f-4e3a-810c-9a8a8557054b
 -- title:

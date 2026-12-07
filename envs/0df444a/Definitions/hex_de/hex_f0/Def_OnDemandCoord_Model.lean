@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_de.hex_f0.Def_OnDemandCoord_Model
 -- name    : OnDemandCoord_Model
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:19:42.975588+00:00
 -- url     : https://prove2.me/theorems/def0e756-8f2a-4e40-885d-e9052e1e4783
 -- title:

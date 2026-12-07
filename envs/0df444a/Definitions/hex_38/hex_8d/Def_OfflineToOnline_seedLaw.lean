@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_38.hex_8d.Def_OfflineToOnline_seedLaw
 -- name    : OfflineToOnline_seedLaw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:33:29.44382+00:00
 -- url     : https://prove2.me/theorems/388d4aca-d4f0-47e0-a989-8b53098b46e7
 -- title:

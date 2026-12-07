@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1d.hex_c8.Thm_OptimalSpectrum_Entangled_proposition_6_1
 -- name    : OptimalSpectrum.Entangled.proposition_6_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:22:41.21047+00:00
 -- url     : https://prove2.me/theorems/1dc8670d-3a05-4886-bb0b-f85d748b990d
 -- title:

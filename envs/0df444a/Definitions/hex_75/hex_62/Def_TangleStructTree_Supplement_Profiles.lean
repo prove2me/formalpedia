@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_75.hex_62.Def_TangleStructTree_Supplement_Profiles
 -- name    : TangleStructTree_Supplement_Profiles
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:10:10.750028+00:00
 -- url     : https://prove2.me/theorems/75623236-8b21-47ab-8901-3f9f34f333b7
 -- title:

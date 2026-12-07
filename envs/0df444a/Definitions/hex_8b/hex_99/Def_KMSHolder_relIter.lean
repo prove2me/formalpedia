@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8b.hex_99.Def_KMSHolder_relIter
 -- name    : KMSHolder_relIter
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:39:04.486049+00:00
 -- url     : https://prove2.me/theorems/8b9933d7-62a8-4d8b-9daa-2736dcdbb7c4
 -- title:

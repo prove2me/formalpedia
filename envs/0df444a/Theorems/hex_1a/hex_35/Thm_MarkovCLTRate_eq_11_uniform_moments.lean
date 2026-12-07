@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1a.hex_35.Thm_MarkovCLTRate_eq_11_uniform_moments
 -- name    : MarkovCLTRate.eq_11_uniform_moments
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:28:10.364778+00:00
 -- url     : https://prove2.me/theorems/1a35b8f3-2a58-49aa-9abf-290d6cc63fd9
 -- title:

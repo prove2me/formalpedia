@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_49.Thm_GlobalTheory_T_phiC_le_normalized_valuation_product_form_algebraic
 -- name    : GlobalTheory.T.phiC_le_normalized_valuation_product_form_algebraic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T19:11:46.053275+00:00
 -- url     : https://prove2.me/theorems/9349d585-f9f4-5a27-96c8-72fb33eccc89

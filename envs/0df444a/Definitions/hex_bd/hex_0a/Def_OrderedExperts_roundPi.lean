@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bd.hex_0a.Def_OrderedExperts_roundPi
 -- name    : OrderedExperts_roundPi
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:35:59.617015+00:00
 -- url     : https://prove2.me/theorems/bd0a5fe6-2c99-4b05-86ea-acdcba91a582
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ce.hex_9c.Thm_FairFacilityLoc_proposition_3_11
 -- name    : FairFacilityLoc.proposition_3_11
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:13:13.343082+00:00
 -- url     : https://prove2.me/theorems/ce9cc3f7-fe1e-4437-a2f4-3adfbc8f459c
 -- title:

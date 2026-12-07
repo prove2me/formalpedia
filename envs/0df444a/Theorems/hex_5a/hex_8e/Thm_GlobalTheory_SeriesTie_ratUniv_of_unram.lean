@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_8e.Thm_GlobalTheory_SeriesTie_ratUniv_of_unram
 -- name    : GlobalTheory.SeriesTie.ratUniv_of_unram
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:42:12.638297+00:00
 -- url     : https://prove2.me/theorems/5a8e05c3-3495-5b4f-866f-9e4d4bac8772

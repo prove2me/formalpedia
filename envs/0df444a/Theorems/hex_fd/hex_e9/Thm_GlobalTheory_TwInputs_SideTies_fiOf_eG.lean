@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_e9.Thm_GlobalTheory_TwInputs_SideTies_fiOf_eG
 -- name    : GlobalTheory.TwInputs.SideTies.fiOf_eG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:26:27.345605+00:00
 -- url     : https://prove2.me/theorems/fde96e32-da23-5288-9839-01ed438bc36f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_7a.Thm_GlobalTheory_LocalPure_ip_heis_wAt
 -- name    : GlobalTheory.LocalPure.ip_heis_wAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:44:18.225579+00:00
 -- url     : https://prove2.me/theorems/a37aec76-13d0-5fc5-86a3-c6d16ad92b6a

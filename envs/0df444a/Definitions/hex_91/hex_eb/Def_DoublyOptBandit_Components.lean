@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_91.hex_eb.Def_DoublyOptBandit_Components
 -- name    : DoublyOptBandit_Components
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:26:50.745118+00:00
 -- url     : https://prove2.me/theorems/91ebb025-2c4c-499f-839a-6f4b45602e4e
 -- title:

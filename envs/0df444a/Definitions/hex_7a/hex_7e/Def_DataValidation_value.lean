@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7a.hex_7e.Def_DataValidation_value
 -- name    : DataValidation_value
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:48:57.681932+00:00
 -- url     : https://prove2.me/theorems/7a7e70d8-1979-49be-87c5-3831994f90df
 -- title:

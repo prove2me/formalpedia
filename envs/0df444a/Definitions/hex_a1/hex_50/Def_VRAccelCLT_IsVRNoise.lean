@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a1.hex_50.Def_VRAccelCLT_IsVRNoise
 -- name    : VRAccelCLT_IsVRNoise
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:20:07.965906+00:00
 -- url     : https://prove2.me/theorems/a15082dc-6739-4c17-a92b-0c7e0b2b6be2
 -- title:

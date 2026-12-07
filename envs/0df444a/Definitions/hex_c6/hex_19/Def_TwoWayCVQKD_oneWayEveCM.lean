@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c6.hex_19.Def_TwoWayCVQKD_oneWayEveCM
 -- name    : TwoWayCVQKD_oneWayEveCM
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:44:55.926647+00:00
 -- url     : https://prove2.me/theorems/c6190c69-daa7-455f-bbfa-909d2104a06f
 -- title:

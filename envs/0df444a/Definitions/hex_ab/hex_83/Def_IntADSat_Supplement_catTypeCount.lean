@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ab.hex_83.Def_IntADSat_Supplement_catTypeCount
 -- name    : IntADSat_Supplement_catTypeCount
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:54:37.802638+00:00
 -- url     : https://prove2.me/theorems/ab83cf6a-bac9-40d7-b810-76fcbc26ee4a
 -- title:

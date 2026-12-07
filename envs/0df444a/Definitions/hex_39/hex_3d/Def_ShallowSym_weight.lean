@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_39.hex_3d.Def_ShallowSym_weight
 -- name    : ShallowSym_weight
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:58:20.412356+00:00
 -- url     : https://prove2.me/theorems/393dfd44-983a-41ef-9cbe-c305ebdf88a3
 -- title:

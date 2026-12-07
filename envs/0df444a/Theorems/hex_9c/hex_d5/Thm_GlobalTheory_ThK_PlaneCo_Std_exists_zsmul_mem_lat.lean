@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_d5.Thm_GlobalTheory_ThK_PlaneCo_Std_exists_zsmul_mem_lat
 -- name    : GlobalTheory.ThK.PlaneCo.Std.exists_zsmul_mem_lat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:12:49.826483+00:00
 -- url     : https://prove2.me/theorems/9cd51321-9b47-5143-a3b3-3b5eccf5ad86

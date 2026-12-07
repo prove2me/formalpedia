@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_83.hex_fc.Def_NKtLB_NTIME
 -- name    : NKtLB_NTIME
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T06:01:21.188829+00:00
 -- url     : https://prove2.me/theorems/83fce5fa-c18b-44d3-b575-33095def770b
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_92.Thm_GlobalTheory_RankCoinv_OffDiagAssemble_boxFn_mem_fullRk
 -- name    : GlobalTheory.RankCoinv.OffDiagAssemble.boxFn_mem_fullRk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:51:58.756546+00:00
 -- url     : https://prove2.me/theorems/44925161-0ebf-55c0-852e-5601456ac100

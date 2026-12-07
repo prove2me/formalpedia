@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cf.hex_21.Def_TightQLB_Fourier
 -- name    : TightQLB_Fourier
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T01:59:45.78022+00:00
 -- url     : https://prove2.me/theorems/cf21c008-2ae9-4af6-900a-fcd4b9388399
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_e6.Thm_GlobalTheory_ThetaDerivQuasi_deriv_heis_quasi
 -- name    : GlobalTheory.ThetaDerivQuasi.deriv_heis_quasi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:17:22.330768+00:00
 -- url     : https://prove2.me/theorems/efe67bfd-2bf7-5b7e-b249-f216178ffb76

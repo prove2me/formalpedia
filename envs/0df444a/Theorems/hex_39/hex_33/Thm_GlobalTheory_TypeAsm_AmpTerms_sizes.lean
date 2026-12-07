@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_33.Thm_GlobalTheory_TypeAsm_AmpTerms_sizes
 -- name    : GlobalTheory.TypeAsm.AmpTerms.sizes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:19:47.586027+00:00
 -- url     : https://prove2.me/theorems/3933ddd4-b260-589d-a7b8-b271aa52f2e8

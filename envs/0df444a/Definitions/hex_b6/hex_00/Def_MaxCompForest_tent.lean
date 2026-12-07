@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b6.hex_00.Def_MaxCompForest_tent
 -- name    : MaxCompForest_tent
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:33:11.6538+00:00
 -- url     : https://prove2.me/theorems/b6003ccb-5739-4fc5-9a69-68c825dbc2e2
 -- title:

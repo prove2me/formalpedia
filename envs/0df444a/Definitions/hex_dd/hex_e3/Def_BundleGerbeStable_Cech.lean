@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_dd.hex_e3.Def_BundleGerbeStable_Cech
 -- name    : BundleGerbeStable_Cech
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:45:07.757197+00:00
 -- url     : https://prove2.me/theorems/dde393b4-61bf-41fb-9b4e-ab5fe4bdd278
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_22.hex_31.Thm_ElimAgree_Supplement_theorem_B_4
 -- name    : ElimAgree.Supplement.theorem_B_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:41:59.121259+00:00
 -- url     : https://prove2.me/theorems/2231f588-82e4-489b-b4f8-954632e83d00
 -- title:

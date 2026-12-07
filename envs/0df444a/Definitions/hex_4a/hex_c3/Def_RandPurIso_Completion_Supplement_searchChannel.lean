@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4a.hex_c3.Def_RandPurIso_Completion_Supplement_searchChannel
 -- name    : RandPurIso_Completion_Supplement_searchChannel
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:51:14.072546+00:00
 -- url     : https://prove2.me/theorems/4ac33bdd-f5af-41d2-b64f-70eda2dfae05
 -- title:

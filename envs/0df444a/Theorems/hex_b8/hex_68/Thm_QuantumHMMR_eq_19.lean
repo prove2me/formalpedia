@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b8.hex_68.Thm_QuantumHMMR_eq_19
 -- name    : QuantumHMMR.eq_19
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:35:21.6272+00:00
 -- url     : https://prove2.me/theorems/b86876bb-f795-4bd1-950a-53ddae01244a
 -- title:

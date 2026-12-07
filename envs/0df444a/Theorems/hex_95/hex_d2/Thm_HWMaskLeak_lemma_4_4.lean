@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_95.hex_d2.Thm_HWMaskLeak_lemma_4_4
 -- name    : HWMaskLeak.lemma_4_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:34:07.672281+00:00
 -- url     : https://prove2.me/theorems/95d2e557-f324-4eb2-a7c7-1ee3b10d54f7
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_5c.Thm_GlobalTheory_CompanionTheory_SegTwo_cell_cases
 -- name    : GlobalTheory.CompanionTheory.SegTwo.cell_cases
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:26:13.2093+00:00
 -- url     : https://prove2.me/theorems/1b5c1a90-db61-5fb3-8ffd-b863637b060f

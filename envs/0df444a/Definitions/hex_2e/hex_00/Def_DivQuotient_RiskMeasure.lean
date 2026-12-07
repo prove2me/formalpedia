@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2e.hex_00.Def_DivQuotient_RiskMeasure
 -- name    : DivQuotient_RiskMeasure
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T07:51:42.058041+00:00
 -- url     : https://prove2.me/theorems/2e0042de-5422-487a-a225-eb376279554b
 -- title:

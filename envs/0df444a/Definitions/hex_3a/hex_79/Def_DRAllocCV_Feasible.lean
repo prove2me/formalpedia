@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3a.hex_79.Def_DRAllocCV_Feasible
 -- name    : DRAllocCV_Feasible
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:13:08.936266+00:00
 -- url     : https://prove2.me/theorems/3a7909da-1451-4c02-9a91-226c9c94a7cc
 -- title:

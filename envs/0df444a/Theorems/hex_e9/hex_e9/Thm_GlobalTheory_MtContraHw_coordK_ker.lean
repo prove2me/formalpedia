@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_e9.Thm_GlobalTheory_MtContraHw_coordK_ker
 -- name    : GlobalTheory.MtContraHw.coordK_ker
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:14:25.959374+00:00
 -- url     : https://prove2.me/theorems/e9e9ebaa-3e01-5b8e-a791-202f38967680

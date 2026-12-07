@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b8.hex_3c.Thm_MaxCompForest_lemma_2_3
 -- name    : MaxCompForest.lemma_2_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:37:42.399213+00:00
 -- url     : https://prove2.me/theorems/b83ceda0-ee3d-463b-9449-cb651407fb86
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d4.hex_78.Thm_StochHiddenConvex_eq_23
 -- name    : StochHiddenConvex.eq_23
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:55:03.136343+00:00
 -- url     : https://prove2.me/theorems/d4780531-e7b2-4bb7-96a2-c344e0103042
 -- title:

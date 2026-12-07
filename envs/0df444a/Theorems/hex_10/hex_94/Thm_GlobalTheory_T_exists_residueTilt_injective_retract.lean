@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_94.Thm_GlobalTheory_T_exists_residueTilt_injective_retract
 -- name    : GlobalTheory.T.exists_residueTilt_injective_retract
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:33:39.9755+00:00
 -- url     : https://prove2.me/theorems/1094a5af-abb3-51a4-83e1-b62f808ccbaf

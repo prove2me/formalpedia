@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_39.hex_24.Def_BeyondDS_execFrom
 -- name    : BeyondDS_execFrom
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:08:55.900216+00:00
 -- url     : https://prove2.me/theorems/3924b3da-6eb6-4239-92f7-a4f470d7c5fe
 -- title:

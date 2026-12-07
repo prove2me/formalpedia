@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_ea.Thm_GlobalTheory_T_cmIdeleConj_mem_congruenceUnitIdeles_conj_places
 -- name    : GlobalTheory.T.cmIdeleConj_mem_congruenceUnitIdeles_conj_places
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:04:54.752337+00:00
 -- url     : https://prove2.me/theorems/cdeae9a8-647e-5b44-8773-d756a63f333a

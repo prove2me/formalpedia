@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_ce.Thm_GlobalTheory_MomT_CosetSum_prodsum
 -- name    : GlobalTheory.MomT.CosetSum.prodsum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T04:20:53.378374+00:00
 -- url     : https://prove2.me/theorems/2dce46c6-e641-51b6-a726-d204d1831d3d

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2d.hex_15.Thm_PersuadeFly_proposition_2
 -- name    : PersuadeFly.proposition_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:32:06.310812+00:00
 -- url     : https://prove2.me/theorems/2d15499e-6554-4951-8dba-168939d45a04
 -- title:

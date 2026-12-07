@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_98.hex_9b.Thm_GoldProxGap_corollary_5_2
 -- name    : GoldProxGap.corollary_5_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:23:41.692263+00:00
 -- url     : https://prove2.me/theorems/989b269d-5e07-408e-97ee-3a326b203b16
 -- title:

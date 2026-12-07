@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_cf.Thm_GlobalTheory_T_twist_ample_globally_generated
 -- name    : GlobalTheory.T.twist_ample_globally_generated
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:10:07.717605+00:00
 -- url     : https://prove2.me/theorems/5ecf605d-0119-541d-8da8-7351317a6fd5

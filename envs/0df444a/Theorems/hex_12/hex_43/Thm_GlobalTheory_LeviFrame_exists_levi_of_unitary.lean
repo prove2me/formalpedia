@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_43.Thm_GlobalTheory_LeviFrame_exists_levi_of_unitary
 -- name    : GlobalTheory.LeviFrame.exists_levi_of_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:42:32.139632+00:00
 -- url     : https://prove2.me/theorems/1243b0c4-c7c6-5838-bcd8-4c6110997bbf

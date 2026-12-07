@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_85.hex_85.Def_SQMeanEstimation_ringInf
 -- name    : SQMeanEstimation_ringInf
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:16:02.109046+00:00
 -- url     : https://prove2.me/theorems/8585eb1f-4c6c-4dca-ae2a-561d3f704ffe
 -- title:

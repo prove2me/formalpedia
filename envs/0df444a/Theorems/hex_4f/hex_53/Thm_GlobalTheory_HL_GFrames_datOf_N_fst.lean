@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_53.Thm_GlobalTheory_HL_GFrames_datOf_N_fst
 -- name    : GlobalTheory.HL.GFrames.datOf_N_fst
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:38:35.375151+00:00
 -- url     : https://prove2.me/theorems/4f53251d-64d9-5905-b06d-0174537cd7b5

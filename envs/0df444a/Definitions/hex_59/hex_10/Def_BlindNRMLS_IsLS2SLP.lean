@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_59.hex_10.Def_BlindNRMLS_IsLS2SLP
 -- name    : BlindNRMLS_IsLS2SLP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:48:12.789405+00:00
 -- url     : https://prove2.me/theorems/591065f2-8462-43f9-9019-95b08538e278
 -- title:

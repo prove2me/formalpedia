@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_83.hex_0f.Def_DCAExtrap_IsCriticalPoint
 -- name    : DCAExtrap_IsCriticalPoint
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:23:13.606595+00:00
 -- url     : https://prove2.me/theorems/830fd14e-3f3e-4bd8-99a5-80a707ad95b9
 -- title:

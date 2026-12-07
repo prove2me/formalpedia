@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_44.Thm_DoublingThetaSums_GlobalTheory_CompanionTheory_DblTheta_thetaTr_ddr_boxFun
 -- name    : DoublingThetaSums.GlobalTheory.CompanionTheory.DblTheta.thetaTr_ddr_boxFun
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T23:29:28.819013+00:00
 -- url     : https://prove2.me/theorems/c844c648-23e7-5f6c-a2f2-926a9a273696

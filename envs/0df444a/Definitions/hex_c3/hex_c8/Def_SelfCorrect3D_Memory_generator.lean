@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c3.hex_c8.Def_SelfCorrect3D_Memory_generator
 -- name    : SelfCorrect3D_Memory_generator
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:33:17.589539+00:00
 -- url     : https://prove2.me/theorems/c3c82e62-8e15-4b22-8af8-c4df3b3c47b9
 -- title:

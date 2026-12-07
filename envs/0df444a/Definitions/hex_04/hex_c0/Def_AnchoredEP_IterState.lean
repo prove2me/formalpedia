@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_04.hex_c0.Def_AnchoredEP_IterState
 -- name    : AnchoredEP_IterState
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:34:57.764195+00:00
 -- url     : https://prove2.me/theorems/04c08b27-bf7b-44a4-8060-e6cd9997bff0
 -- title:

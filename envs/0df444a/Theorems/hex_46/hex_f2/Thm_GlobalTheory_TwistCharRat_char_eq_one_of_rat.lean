@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_f2.Thm_GlobalTheory_TwistCharRat_char_eq_one_of_rat
 -- name    : GlobalTheory.TwistCharRat.char_eq_one_of_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:21:18.436524+00:00
 -- url     : https://prove2.me/theorems/46f23067-6d38-5ab9-abed-4e66718d9ff5

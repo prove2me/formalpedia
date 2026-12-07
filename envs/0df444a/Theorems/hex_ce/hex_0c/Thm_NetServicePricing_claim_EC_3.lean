@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ce.hex_0c.Thm_NetServicePricing_claim_EC_3
 -- name    : NetServicePricing.claim_EC_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:39:18.131757+00:00
 -- url     : https://prove2.me/theorems/ce0c7cc1-0084-4b3e-8d16-e7ba90db0fb7
 -- title:

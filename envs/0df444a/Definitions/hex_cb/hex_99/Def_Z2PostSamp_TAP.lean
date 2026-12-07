@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cb.hex_99.Def_Z2PostSamp_TAP
 -- name    : Z2PostSamp_TAP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T13:07:54.364358+00:00
 -- url     : https://prove2.me/theorems/cb99c1a4-aeaa-4cd7-88ba-3de83388a1fd
 -- title:

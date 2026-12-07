@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_76.hex_4e.Thm_ProcessingNetworks_EntropyIneq_Supplement_theorem_D_11
 -- name    : ProcessingNetworks.EntropyIneq.Supplement.theorem_D_11
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-27T01:08:15.19673+00:00
 -- url     : https://prove2.me/theorems/764ece61-1159-4ab9-b0a7-88e550f63d89
 -- title:

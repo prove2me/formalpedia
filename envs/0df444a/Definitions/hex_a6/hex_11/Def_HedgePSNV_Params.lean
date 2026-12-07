@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a6.hex_11.Def_HedgePSNV_Params
 -- name    : HedgePSNV_Params
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T12:00:27.825011+00:00
 -- url     : https://prove2.me/theorems/a611774e-da49-4e7a-a965-6ccc976d1598
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_10.hex_12.Def_DRBaseline_noProgramCost
 -- name    : DRBaseline_noProgramCost
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:39:52.04636+00:00
 -- url     : https://prove2.me/theorems/1012423d-4ab8-427d-9a8f-c0d8231aea0a
 -- title:

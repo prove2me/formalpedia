@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e0.hex_4b.Def_QuantumLTF_Membership_IsFp
 -- name    : QuantumLTF_Membership_IsFp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:33:01.045083+00:00
 -- url     : https://prove2.me/theorems/e04b2aed-9a3b-45cd-af97-2e28a14dc821
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_38.Thm_GlobalTheory_T_character_at_uniformizer_not_root_of_unity
 -- name    : GlobalTheory.T.character_at_uniformizer_not_root_of_unity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T20:56:04.56949+00:00
 -- url     : https://prove2.me/theorems/4538ff8c-932e-5b76-8856-521b37567572

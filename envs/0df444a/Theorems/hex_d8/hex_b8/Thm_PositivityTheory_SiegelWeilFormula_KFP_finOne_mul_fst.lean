@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_b8.Thm_PositivityTheory_SiegelWeilFormula_KFP_finOne_mul_fst
 -- name    : PositivityTheory.SiegelWeilFormula.KFP.finOne_mul_fst
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:47:08.776258+00:00
 -- url     : https://prove2.me/theorems/d8b8f704-00d3-585e-a403-bb4ff9512b82

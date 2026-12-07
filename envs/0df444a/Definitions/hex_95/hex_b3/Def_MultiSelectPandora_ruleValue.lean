@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_95.hex_b3.Def_MultiSelectPandora_ruleValue
 -- name    : MultiSelectPandora_ruleValue
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:08:42.645854+00:00
 -- url     : https://prove2.me/theorems/95b3a1fd-59f1-4583-94b8-d48c809d3e35
 -- title:

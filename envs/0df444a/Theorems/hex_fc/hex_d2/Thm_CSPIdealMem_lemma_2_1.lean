@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fc.hex_d2.Thm_CSPIdealMem_lemma_2_1
 -- name    : CSPIdealMem.lemma_2_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T08:28:32.391744+00:00
 -- url     : https://prove2.me/theorems/fcd2b51b-b775-42f3-ab6f-f0266f1c1ab3
 -- title:

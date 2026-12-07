@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9f.hex_ef.Def_HZTractability_PhiIdeal
 -- name    : HZTractability_PhiIdeal
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T04:18:46.226568+00:00
 -- url     : https://prove2.me/theorems/9fefd40a-becd-41fb-bfba-dcbd16494bf4
 -- title:

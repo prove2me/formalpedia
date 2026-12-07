@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_24.Thm_GlobalTheory_StdUnn_Model_continuous_levi
 -- name    : GlobalTheory.StdUnn.Model.continuous_levi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:02:50.383629+00:00
 -- url     : https://prove2.me/theorems/b524d450-40ce-51a7-a1d2-8557af4f8198

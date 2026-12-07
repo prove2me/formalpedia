@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_78.hex_c2.Def_FracTruthSched_IsTruthfulOn
 -- name    : FracTruthSched_IsTruthfulOn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:29:32.646694+00:00
 -- url     : https://prove2.me/theorems/78c26342-5229-4f17-8ab6-6369c9eafe17
 -- title:

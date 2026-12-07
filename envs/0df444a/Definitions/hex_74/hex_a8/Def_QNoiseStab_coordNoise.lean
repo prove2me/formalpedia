@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_74.hex_a8.Def_QNoiseStab_coordNoise
 -- name    : QNoiseStab_coordNoise
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T20:20:41.958185+00:00
 -- url     : https://prove2.me/theorems/74a80ef7-963e-42c9-93d1-45e8722468b9
 -- title:

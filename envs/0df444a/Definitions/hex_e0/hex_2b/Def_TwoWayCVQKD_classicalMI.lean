@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e0.hex_2b.Def_TwoWayCVQKD_classicalMI
 -- name    : TwoWayCVQKD_classicalMI
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:45:36.924607+00:00
 -- url     : https://prove2.me/theorems/e02b7e4c-8892-4d34-8484-9024d56da7d6
 -- title:

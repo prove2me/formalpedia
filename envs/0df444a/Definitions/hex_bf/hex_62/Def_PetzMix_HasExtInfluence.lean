@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bf.hex_62.Def_PetzMix_HasExtInfluence
 -- name    : PetzMix_HasExtInfluence
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T04:12:45.284198+00:00
 -- url     : https://prove2.me/theorems/bf6294c0-69bf-459d-992d-c5a02c04a0cb
 -- title:

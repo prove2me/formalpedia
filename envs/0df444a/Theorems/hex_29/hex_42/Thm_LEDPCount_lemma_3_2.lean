@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_29.hex_42.Thm_LEDPCount_lemma_3_2
 -- name    : LEDPCount.lemma_3_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:08:15.044197+00:00
 -- url     : https://prove2.me/theorems/29421ad1-27f2-47b8-8204-e2aae4cbddac
 -- title:

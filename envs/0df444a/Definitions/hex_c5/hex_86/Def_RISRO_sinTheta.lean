@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c5.hex_86.Def_RISRO_sinTheta
 -- name    : RISRO_sinTheta
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T10:30:46.508473+00:00
 -- url     : https://prove2.me/theorems/c586819d-1c21-4469-a267-b9208c6a131f
 -- title:

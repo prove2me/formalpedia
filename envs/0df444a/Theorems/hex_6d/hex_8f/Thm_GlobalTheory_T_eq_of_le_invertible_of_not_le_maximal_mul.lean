@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_8f.Thm_GlobalTheory_T_eq_of_le_invertible_of_not_le_maximal_mul
 -- name    : GlobalTheory.T.eq_of_le_invertible_of_not_le_maximal_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:03:32.319557+00:00
 -- url     : https://prove2.me/theorems/6d8f0803-7e21-5dd5-baae-e6cdaad8dcac

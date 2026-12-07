@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a8.hex_7b.Def_MarkovSA_IsNormFun
 -- name    : MarkovSA_IsNormFun
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:49:10.899979+00:00
 -- url     : https://prove2.me/theorems/a87b4a91-c5d8-4f39-aabc-a9741fa8be4c
 -- title:

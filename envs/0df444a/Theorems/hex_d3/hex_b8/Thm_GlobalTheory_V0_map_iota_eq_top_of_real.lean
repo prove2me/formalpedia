@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_b8.Thm_GlobalTheory_V0_map_iota_eq_top_of_real
 -- name    : GlobalTheory.V0_map_iota_eq_top_of_real
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:29:57.833276+00:00
 -- url     : https://prove2.me/theorems/d3b8fe34-9455-5984-a5cd-7dc23c8c83e9

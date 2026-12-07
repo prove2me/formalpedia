@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c0.hex_e3.Thm_DynPricingCov_proposition_1
 -- name    : DynPricingCov.proposition_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T14:04:20.898108+00:00
 -- url     : https://prove2.me/theorems/c0e30a02-19b9-4f59-ba1a-4b065dab1068
 -- title:

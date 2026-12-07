@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_66.hex_72.Def_TightClock_Strategy
 -- name    : TightClock_Strategy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T04:49:08.874555+00:00
 -- url     : https://prove2.me/theorems/6672f340-fd75-4472-a2a8-692670a93965
 -- title:

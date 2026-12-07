@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_e9.Thm_GlobalTheory_CompanionTheory_WeilSiegel_FreeOpen_lip_of_artinian_reduced
 -- name    : GlobalTheory.CompanionTheory.WeilSiegel.FreeOpen.lip_of_artinian_reduced
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T22:48:28.468845+00:00
 -- url     : https://prove2.me/theorems/90e9b975-76a4-5239-87a9-e2896efc87dd

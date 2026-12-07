@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d4.hex_47.Def_LinSysAmp_Supplement_OMv
 -- name    : LinSysAmp_Supplement_OMv
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:48:03.794202+00:00
 -- url     : https://prove2.me/theorems/d447ea1b-d496-46d0-a3cd-e0f6d169f108
 -- title:

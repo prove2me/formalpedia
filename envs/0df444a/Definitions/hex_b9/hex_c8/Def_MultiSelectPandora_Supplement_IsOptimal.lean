@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b9.hex_c8.Def_MultiSelectPandora_Supplement_IsOptimal
 -- name    : MultiSelectPandora_Supplement_IsOptimal
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:31:22.781926+00:00
 -- url     : https://prove2.me/theorems/b9c8ad23-a0dc-4fa3-8ba5-35eca2504122
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9c.hex_b7.Def_KarpLiptonOM_PC
 -- name    : KarpLiptonOM_PC
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:47:33.604198+00:00
 -- url     : https://prove2.me/theorems/9cb7ce7d-da34-4d91-b16a-7cb06080b074
 -- title:

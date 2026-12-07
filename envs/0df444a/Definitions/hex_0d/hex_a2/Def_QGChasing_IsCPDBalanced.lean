@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0d.hex_a2.Def_QGChasing_IsCPDBalanced
 -- name    : QGChasing_IsCPDBalanced
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:28:11.533619+00:00
 -- url     : https://prove2.me/theorems/0da2cdd1-63cf-4ca8-8c94-e40754f79e38
 -- title:

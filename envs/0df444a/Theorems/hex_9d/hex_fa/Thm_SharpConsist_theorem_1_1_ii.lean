@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9d.hex_fa.Thm_SharpConsist_theorem_1_1_ii
 -- name    : SharpConsist.theorem_1_1_ii
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:12:49.53304+00:00
 -- url     : https://prove2.me/theorems/9dfa5be8-180a-48b8-a492-f3612984c3fd
 -- title:

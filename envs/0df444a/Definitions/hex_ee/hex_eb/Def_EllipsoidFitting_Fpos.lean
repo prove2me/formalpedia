@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ee.hex_eb.Def_EllipsoidFitting_Fpos
 -- name    : EllipsoidFitting_Fpos
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:42:12.454495+00:00
 -- url     : https://prove2.me/theorems/eeebb86f-b084-4369-b2f9-c3369aa0d3fa
 -- title:

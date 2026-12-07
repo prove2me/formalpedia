@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_85.hex_3e.Thm_GenSort_lemma_2_2
 -- name    : GenSort.lemma_2_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:28:49.688718+00:00
 -- url     : https://prove2.me/theorems/853ef35f-c68a-4f9b-9ff5-5e6c4a55a5d4
 -- title:

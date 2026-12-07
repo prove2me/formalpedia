@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_cd.hex_63.Thm_LaconicBarrier_theorem_5_1_two_round
 -- name    : LaconicBarrier.theorem_5_1_two_round
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:42:56.138015+00:00
 -- url     : https://prove2.me/theorems/cd637d00-c95c-4c41-9a8c-86897d999bf2
 -- title:

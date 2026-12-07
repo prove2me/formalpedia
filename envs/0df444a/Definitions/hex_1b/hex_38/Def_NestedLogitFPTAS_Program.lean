@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1b.hex_38.Def_NestedLogitFPTAS_Program
 -- name    : NestedLogitFPTAS_Program
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:27:41.699958+00:00
 -- url     : https://prove2.me/theorems/1b38f1c6-a70c-4932-9ebe-bb6033923b2f
 -- title:

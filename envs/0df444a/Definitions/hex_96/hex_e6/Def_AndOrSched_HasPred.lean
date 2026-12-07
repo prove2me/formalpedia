@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_96.hex_e6.Def_AndOrSched_HasPred
 -- name    : AndOrSched_HasPred
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:28:11.371125+00:00
 -- url     : https://prove2.me/theorems/96e6687c-0e70-49b2-91c9-ee85026b444e
 -- title:

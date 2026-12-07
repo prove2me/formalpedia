@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_c1.Thm_DealerDissem_RankFree_theorem_1_lipschitz_monotone
 -- name    : DealerDissem.RankFree.theorem_1_lipschitz_monotone
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-21T05:02:20.67909+00:00
 -- url     : https://prove2.me/theorems/bfc1d1ce-2c34-41cd-9449-db75a01cbf5c

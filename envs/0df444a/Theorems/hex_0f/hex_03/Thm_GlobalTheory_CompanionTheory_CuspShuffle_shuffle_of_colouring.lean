@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_03.Thm_GlobalTheory_CompanionTheory_CuspShuffle_shuffle_of_colouring
 -- name    : GlobalTheory.CompanionTheory.CuspShuffle.shuffle_of_colouring
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:28:43.035788+00:00
 -- url     : https://prove2.me/theorems/0f03bb6d-1185-53f2-a17b-100a9292f03a

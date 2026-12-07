@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d0.hex_be.Def_TractableComposite_gammaJ
 -- name    : TractableComposite_gammaJ
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:49:50.159982+00:00
 -- url     : https://prove2.me/theorems/d0be535c-eb9d-49e3-8c24-00728182be7c
 -- title:

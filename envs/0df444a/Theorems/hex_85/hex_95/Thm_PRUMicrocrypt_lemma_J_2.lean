@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_85.hex_95.Thm_PRUMicrocrypt_lemma_J_2
 -- name    : PRUMicrocrypt.lemma_J_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T22:28:07.008885+00:00
 -- url     : https://prove2.me/theorems/85956c32-8adc-4ba0-b3a4-26e15fce0a0b
 -- title:

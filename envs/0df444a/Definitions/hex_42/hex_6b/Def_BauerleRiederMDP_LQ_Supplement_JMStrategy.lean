@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_42.hex_6b.Def_BauerleRiederMDP_LQ_Supplement_JMStrategy
 -- name    : BauerleRiederMDP_LQ_Supplement_JMStrategy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-26T23:10:54.459962+00:00
 -- url     : https://prove2.me/theorems/426be187-723e-50de-a220-a9fff4ecbee5
 -- title:

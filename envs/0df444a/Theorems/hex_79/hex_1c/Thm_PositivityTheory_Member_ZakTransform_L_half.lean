@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_1c.Thm_PositivityTheory_Member_ZakTransform_L_half
 -- name    : PositivityTheory.Member.ZakTransform.L_half
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:31:00.968185+00:00
 -- url     : https://prove2.me/theorems/791c201b-14ba-58c4-a1f5-c4be1cdb30ff

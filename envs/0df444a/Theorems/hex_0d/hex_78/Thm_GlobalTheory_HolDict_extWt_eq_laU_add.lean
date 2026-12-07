@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_78.Thm_GlobalTheory_HolDict_extWt_eq_laU_add
 -- name    : GlobalTheory.HolDict.extWt_eq_laU_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:41:34.424111+00:00
 -- url     : https://prove2.me/theorems/0d788470-e777-5ac9-b48b-ee3d3d5532c5

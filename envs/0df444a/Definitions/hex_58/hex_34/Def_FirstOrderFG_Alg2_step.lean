@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_58.hex_34.Def_FirstOrderFG_Alg2_step
 -- name    : FirstOrderFG_Alg2_step
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:51:48.554935+00:00
 -- url     : https://prove2.me/theorems/5834aa0c-d005-40b4-b817-d19ec762568c
 -- title:

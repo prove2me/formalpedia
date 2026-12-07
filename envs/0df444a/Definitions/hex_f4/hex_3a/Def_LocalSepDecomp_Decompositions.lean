@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f4.hex_3a.Def_LocalSepDecomp_Decompositions
 -- name    : LocalSepDecomp_Decompositions
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:41:15.154692+00:00
 -- url     : https://prove2.me/theorems/f43ad30b-1741-4a2a-a9a8-d69340cc5dc9
 -- title:

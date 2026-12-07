@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d6.hex_c9.Def_MeanBudgetXC_rltPolytope
 -- name    : MeanBudgetXC_rltPolytope
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:40:49.761519+00:00
 -- url     : https://prove2.me/theorems/d6c90458-e4e5-432e-a092-e781f43e9640
 -- title:

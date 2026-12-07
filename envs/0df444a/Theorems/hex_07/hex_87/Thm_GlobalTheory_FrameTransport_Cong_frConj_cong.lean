@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_87.Thm_GlobalTheory_FrameTransport_Cong_frConj_cong
 -- name    : GlobalTheory.FrameTransport.Cong.frConj_cong
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:04:37.667671+00:00
 -- url     : https://prove2.me/theorems/078734ca-8d79-54c1-8fe8-2bfa85f4bc73

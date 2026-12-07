@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ab.hex_44.Def_WildeQIT_AFW_recoveryDist
 -- name    : WildeQIT_AFW_recoveryDist
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T18:36:59.987459+00:00
 -- url     : https://prove2.me/theorems/ab444aec-de38-4edf-9b1e-d8d7bacc46d1
 -- title:

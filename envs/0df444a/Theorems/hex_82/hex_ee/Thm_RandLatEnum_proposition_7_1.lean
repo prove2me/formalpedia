@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_82.hex_ee.Thm_RandLatEnum_proposition_7_1
 -- name    : RandLatEnum.proposition_7_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:15:53.417434+00:00
 -- url     : https://prove2.me/theorems/82eebd91-9d32-4bd5-ad68-9f3bda645a46
 -- title:

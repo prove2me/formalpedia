@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_99.hex_89.Def_RandPurIso_Completion_phaseOracleMat
 -- name    : RandPurIso_Completion_phaseOracleMat
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:27:15.211893+00:00
 -- url     : https://prove2.me/theorems/99890de7-7b37-4ace-9d3c-cba98c0c6c1c
 -- title:

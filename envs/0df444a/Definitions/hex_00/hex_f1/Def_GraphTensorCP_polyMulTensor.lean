@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_00.hex_f1.Def_GraphTensorCP_polyMulTensor
 -- name    : GraphTensorCP_polyMulTensor
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T17:04:14.999519+00:00
 -- url     : https://prove2.me/theorems/00f15215-07d6-48d8-ad5e-88b537e58e9e
 -- title:

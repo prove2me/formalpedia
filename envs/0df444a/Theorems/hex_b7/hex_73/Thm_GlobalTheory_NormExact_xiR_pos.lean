@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_73.Thm_GlobalTheory_NormExact_xiR_pos
 -- name    : GlobalTheory.NormExact.xiR_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:27:16.526349+00:00
 -- url     : https://prove2.me/theorems/b7739bbc-f31e-529f-9642-ff2bc5275b50

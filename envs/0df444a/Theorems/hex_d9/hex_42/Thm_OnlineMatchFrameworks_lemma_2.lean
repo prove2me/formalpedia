@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d9.hex_42.Thm_OnlineMatchFrameworks_lemma_2
 -- name    : OnlineMatchFrameworks.lemma_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:31:55.1607+00:00
 -- url     : https://prove2.me/theorems/d9424b87-5304-4d26-99b0-c24bf029439c
 -- title:

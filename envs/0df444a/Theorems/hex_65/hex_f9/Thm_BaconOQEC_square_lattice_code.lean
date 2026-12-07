@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_65.hex_f9.Thm_BaconOQEC_square_lattice_code
 -- name    : BaconOQEC.square_lattice_code
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:26:45.07533+00:00
 -- url     : https://prove2.me/theorems/65f911c9-c31e-494d-9f2b-f951876493f3
 -- title:

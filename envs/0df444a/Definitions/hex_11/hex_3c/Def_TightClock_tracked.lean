@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_11.hex_3c.Def_TightClock_tracked
 -- name    : TightClock_tracked
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T05:25:25.177054+00:00
 -- url     : https://prove2.me/theorems/113c1083-aeaf-41ca-b46d-fa7b3fbc6b5d
 -- title:

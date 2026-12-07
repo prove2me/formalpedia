@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_c7.Thm_GlobalTheory_EX_levIs_iff_topLev
 -- name    : GlobalTheory.EX.levIs_iff_topLev
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:40:31.450646+00:00
 -- url     : https://prove2.me/theorems/d0c7735c-4160-5cb3-a4e6-c3a1528f068d

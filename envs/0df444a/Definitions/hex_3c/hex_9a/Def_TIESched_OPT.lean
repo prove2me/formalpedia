@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3c.hex_9a.Def_TIESched_OPT
 -- name    : TIESched_OPT
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:44:03.556568+00:00
 -- url     : https://prove2.me/theorems/3c9ae0ba-55f5-491a-84a5-208c1d7d4bcd
 -- title:

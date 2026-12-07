@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_24.Thm_GlobalTheory_DblWitt_rot_diag
 -- name    : GlobalTheory.DblWitt.rot_diag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:35:24.648661+00:00
 -- url     : https://prove2.me/theorems/c82415fa-0e57-509d-a4da-becbc2b29a44

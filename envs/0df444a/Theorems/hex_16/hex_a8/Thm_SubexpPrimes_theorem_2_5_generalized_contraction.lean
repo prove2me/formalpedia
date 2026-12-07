@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_16.hex_a8.Thm_SubexpPrimes_theorem_2_5_generalized_contraction
 -- name    : SubexpPrimes.theorem_2_5_generalized_contraction
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:02:39.723746+00:00
 -- url     : https://prove2.me/theorems/16a8b79b-271e-47cc-b9f7-807d34da0dac
 -- title:

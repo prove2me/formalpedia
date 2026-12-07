@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c5.hex_a2.Def_QDSGibbs_Supplement_fermiInfluence
 -- name    : QDSGibbs_Supplement_fermiInfluence
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T14:26:57.865528+00:00
 -- url     : https://prove2.me/theorems/c5a29f9f-315c-41eb-9281-cb04c0ca60f1
 -- title:

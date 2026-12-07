@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_10.hex_48.Def_LocalPush_Supplement_Inputs
 -- name    : LocalPush_Supplement_Inputs
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:17:57.401656+00:00
 -- url     : https://prove2.me/theorems/1048034a-2928-4963-9919-0d11ddbde3c4
 -- title:

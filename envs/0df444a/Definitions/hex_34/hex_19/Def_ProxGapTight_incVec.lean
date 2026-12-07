@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_34.hex_19.Def_ProxGapTight_incVec
 -- name    : ProxGapTight_incVec
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:48:59.168541+00:00
 -- url     : https://prove2.me/theorems/3419f001-06b1-4ffd-ae0d-4ee6a98a82d6
 -- title:

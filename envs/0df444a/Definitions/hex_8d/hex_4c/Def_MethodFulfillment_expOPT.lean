@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8d.hex_4c.Def_MethodFulfillment_expOPT
 -- name    : MethodFulfillment_expOPT
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:12:05.401614+00:00
 -- url     : https://prove2.me/theorems/8d4ca917-34fd-4d80-b58a-54c37150df3b
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c5.hex_01.Thm_MaxEntOCRS_proposition_5
 -- name    : MaxEntOCRS.proposition_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:35:44.382881+00:00
 -- url     : https://prove2.me/theorems/c5014228-a1d2-44ad-881d-378ee116266d
 -- title:

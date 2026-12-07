@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_10.Thm_GlobalTheory_Adopt_away_from_places_bound
 -- name    : GlobalTheory.Adopt.away_from_places_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T20:16:36.968717+00:00
 -- url     : https://prove2.me/theorems/3c10a080-fac5-56ff-b42f-0ec4cea69cd2

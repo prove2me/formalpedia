@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_da.hex_95.Def_OnlineJRP_LinearDelay_InvAt
 -- name    : OnlineJRP_LinearDelay_InvAt
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:55:59.200603+00:00
 -- url     : https://prove2.me/theorems/da95c349-0f16-4b7c-b265-04c6180b43b0
 -- title:

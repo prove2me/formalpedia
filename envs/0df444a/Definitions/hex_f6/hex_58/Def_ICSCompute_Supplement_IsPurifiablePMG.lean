@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f6.hex_58.Def_ICSCompute_Supplement_IsPurifiablePMG
 -- name    : ICSCompute_Supplement_IsPurifiablePMG
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T15:02:47.301491+00:00
 -- url     : https://prove2.me/theorems/f658e588-2b48-4a0b-bc50-3fb5101cf9de
 -- title:

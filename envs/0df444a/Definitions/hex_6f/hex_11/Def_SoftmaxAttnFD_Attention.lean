@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6f.hex_11.Def_SoftmaxAttnFD_Attention
 -- name    : SoftmaxAttnFD_Attention
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:02:24.244218+00:00
 -- url     : https://prove2.me/theorems/6f114d80-66bc-469e-b2b8-3b0745835e51
 -- title:

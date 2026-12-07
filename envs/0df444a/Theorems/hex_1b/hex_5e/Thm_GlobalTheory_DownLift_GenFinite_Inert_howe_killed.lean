@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_5e.Thm_GlobalTheory_DownLift_GenFinite_Inert_howe_killed
 -- name    : GlobalTheory.DownLift.GenFinite.Inert.howe_killed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:32:08.828711+00:00
 -- url     : https://prove2.me/theorems/1b5e2e67-1454-5b0a-aabf-91891a9803ec

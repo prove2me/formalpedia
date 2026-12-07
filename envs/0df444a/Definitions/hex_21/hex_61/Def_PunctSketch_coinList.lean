@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_21.hex_61.Def_PunctSketch_coinList
 -- name    : PunctSketch_coinList
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:41:33.082402+00:00
 -- url     : https://prove2.me/theorems/21610a91-8432-4f2e-bfc8-fdd54a5ad26e
 -- title:

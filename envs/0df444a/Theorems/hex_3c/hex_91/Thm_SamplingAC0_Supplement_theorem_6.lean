@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3c.hex_91.Thm_SamplingAC0_Supplement_theorem_6
 -- name    : SamplingAC0.Supplement.theorem_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T13:41:26.395284+00:00
 -- url     : https://prove2.me/theorems/3c91b507-d27b-42c0-9305-e434b04a5728
 -- title:

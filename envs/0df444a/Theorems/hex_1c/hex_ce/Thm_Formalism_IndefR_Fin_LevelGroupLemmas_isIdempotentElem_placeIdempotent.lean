@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_ce.Thm_Formalism_IndefR_Fin_LevelGroupLemmas_isIdempotentElem_placeIdempotent
 -- name    : Formalism.IndefR.Fin.LevelGroupLemmas.isIdempotentElem_placeIdempotent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T21:17:26.757308+00:00
 -- url     : https://prove2.me/theorems/1cce6f6c-596d-521c-b583-b6af20114770

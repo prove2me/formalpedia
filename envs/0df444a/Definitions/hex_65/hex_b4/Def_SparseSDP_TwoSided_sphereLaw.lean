@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_65.hex_b4.Def_SparseSDP_TwoSided_sphereLaw
 -- name    : SparseSDP_TwoSided_sphereLaw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:54:14.609602+00:00
 -- url     : https://prove2.me/theorems/65b486f6-6ca1-4794-911f-af4215b62c59
 -- title:

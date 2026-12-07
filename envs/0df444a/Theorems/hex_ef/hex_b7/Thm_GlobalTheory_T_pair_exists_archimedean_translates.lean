@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_b7.Thm_GlobalTheory_T_pair_exists_archimedean_translates
 -- name    : GlobalTheory.T.pair_exists_archimedean_translates
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:30:07.708329+00:00
 -- url     : https://prove2.me/theorems/efb77f43-2327-5dae-87ef-1c926b222421

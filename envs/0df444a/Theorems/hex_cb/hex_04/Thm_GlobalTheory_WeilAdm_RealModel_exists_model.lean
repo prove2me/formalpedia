@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_04.Thm_GlobalTheory_WeilAdm_RealModel_exists_model
 -- name    : GlobalTheory.WeilAdm.RealModel.exists_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T22:40:00.019864+00:00
 -- url     : https://prove2.me/theorems/cb043d58-321a-57a2-8199-8b997527404b

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9b.hex_c6.Def_GoodQLTC_esym
 -- name    : GoodQLTC_esym
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:41:40.8772+00:00
 -- url     : https://prove2.me/theorems/9bc65355-1f5d-4606-bb1c-069e23bde565
 -- title:

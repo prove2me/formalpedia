@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_11.Thm_GlobalTheory_UnitaryClasses_BaseChangeSign_hform_eq_mat
 -- name    : GlobalTheory.UnitaryClasses.BaseChangeSign.hform_eq_mat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:19:43.229267+00:00
 -- url     : https://prove2.me/theorems/e411360f-84ac-5aab-90e5-fe1c074dc56d

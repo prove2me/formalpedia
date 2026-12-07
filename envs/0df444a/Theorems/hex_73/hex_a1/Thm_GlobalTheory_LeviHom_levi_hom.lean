@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_a1.Thm_GlobalTheory_LeviHom_levi_hom
 -- name    : GlobalTheory.LeviHom.levi_hom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:43:45.222948+00:00
 -- url     : https://prove2.me/theorems/73a142e0-cef7-5da3-ab76-d0540dbd52c9

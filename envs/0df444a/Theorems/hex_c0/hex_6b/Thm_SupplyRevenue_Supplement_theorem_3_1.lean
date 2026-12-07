@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c0.hex_6b.Thm_SupplyRevenue_Supplement_theorem_3_1
 -- name    : SupplyRevenue.Supplement.theorem_3_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T13:34:55.961721+00:00
 -- url     : https://prove2.me/theorems/c06bc88c-73cd-4b76-ad58-ff5f6d35affe
 -- title:

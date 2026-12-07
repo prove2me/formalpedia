@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_50.hex_4f.Def_SATotalCoeffLB_andCheck
 -- name    : SATotalCoeffLB_andCheck
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:19:38.747247+00:00
 -- url     : https://prove2.me/theorems/504f5f4d-ea39-44a4-b24a-5f95b0d077c4
 -- title:

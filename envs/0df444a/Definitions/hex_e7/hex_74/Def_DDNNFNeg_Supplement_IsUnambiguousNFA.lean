@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e7.hex_74.Def_DDNNFNeg_Supplement_IsUnambiguousNFA
 -- name    : DDNNFNeg_Supplement_IsUnambiguousNFA
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T21:44:39.498582+00:00
 -- url     : https://prove2.me/theorems/e7748bfe-144d-487f-9a60-16392a549cd9
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ec.hex_9d.Def_InvMarketMaking_LOB_lobRound
 -- name    : InvMarketMaking_LOB_lobRound
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:19:43.554297+00:00
 -- url     : https://prove2.me/theorems/ec9d833b-a1ce-4627-9347-5c8d81cb9d02
 -- title:

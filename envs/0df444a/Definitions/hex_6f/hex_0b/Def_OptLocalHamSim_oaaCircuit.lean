@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6f.hex_0b.Def_OptLocalHamSim_oaaCircuit
 -- name    : OptLocalHamSim_oaaCircuit
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:32:43.924001+00:00
 -- url     : https://prove2.me/theorems/6f0b8b06-3846-44b9-8e31-e8445e86e335
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_7a.Thm_PositivityTheory_ThKEnd_Cusp_wh_two
 -- name    : PositivityTheory.ThKEnd.Cusp.wh_two
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:18:28.967709+00:00
 -- url     : https://prove2.me/theorems/287a5aa5-dc36-503b-befa-99beae626d0c

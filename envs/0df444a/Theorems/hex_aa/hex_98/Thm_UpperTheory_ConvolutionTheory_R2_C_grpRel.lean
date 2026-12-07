@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_98.Thm_UpperTheory_ConvolutionTheory_R2_C_grpRel
 -- name    : UpperTheory.ConvolutionTheory.R2.C.grpRel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:36:51.513607+00:00
 -- url     : https://prove2.me/theorems/aa98b143-c4c5-5c2d-ae00-f0735cf248e3

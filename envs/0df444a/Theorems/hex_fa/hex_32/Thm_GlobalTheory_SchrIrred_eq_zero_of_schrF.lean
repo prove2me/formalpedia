@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_32.Thm_GlobalTheory_SchrIrred_eq_zero_of_schrF
 -- name    : GlobalTheory.SchrIrred.eq_zero_of_schrF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:14:12.296011+00:00
 -- url     : https://prove2.me/theorems/fa32db3a-d514-55f6-bc11-e1028b686215

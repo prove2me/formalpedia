@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2b.hex_85.Thm_SATotalCoeffLB_Supplement_theorem_4
 -- name    : SATotalCoeffLB.Supplement.theorem_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:27:49.736199+00:00
 -- url     : https://prove2.me/theorems/2b85306f-0b2a-42fb-9a5e-ee62637d55c4
 -- title:

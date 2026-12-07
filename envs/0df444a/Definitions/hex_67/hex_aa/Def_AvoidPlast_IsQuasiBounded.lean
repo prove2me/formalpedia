@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_67.hex_aa.Def_AvoidPlast_IsQuasiBounded
 -- name    : AvoidPlast_IsQuasiBounded
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:38:10.006232+00:00
 -- url     : https://prove2.me/theorems/67aa8f1a-cdee-4962-8ac9-479851e577d9
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cb.hex_99.Def_MetricMinTest_Supplement_IsRegionalCover
 -- name    : MetricMinTest_Supplement_IsRegionalCover
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:31:05.610711+00:00
 -- url     : https://prove2.me/theorems/cb998b7f-0b38-44ab-92e8-98e49500d33b
 -- title:

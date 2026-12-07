@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_14.Thm_UpperTheory_V_Pa_norm
 -- name    : UpperTheory.V.Pa.norm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:44:02.533069+00:00
 -- url     : https://prove2.me/theorems/2d147655-3cde-5bc4-ad44-cfea72d2563a

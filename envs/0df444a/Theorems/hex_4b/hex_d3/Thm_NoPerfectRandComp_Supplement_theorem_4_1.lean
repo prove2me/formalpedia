@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4b.hex_d3.Thm_NoPerfectRandComp_Supplement_theorem_4_1
 -- name    : NoPerfectRandComp.Supplement.theorem_4_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T10:22:48.46414+00:00
 -- url     : https://prove2.me/theorems/4bd365d7-c48a-4b92-94c0-61a51c78386d
 -- title:

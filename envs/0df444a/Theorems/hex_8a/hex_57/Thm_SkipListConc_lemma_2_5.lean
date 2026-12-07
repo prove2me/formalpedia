@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8a.hex_57.Thm_SkipListConc_lemma_2_5
 -- name    : SkipListConc.lemma_2_5
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:52:46.460996+00:00
 -- url     : https://prove2.me/theorems/8a57a112-56aa-4997-86cd-d5cd0bc02fa4
 -- title:

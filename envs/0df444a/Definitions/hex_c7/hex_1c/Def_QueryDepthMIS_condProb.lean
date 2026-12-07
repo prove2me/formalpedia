@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c7.hex_1c.Def_QueryDepthMIS_condProb
 -- name    : QueryDepthMIS_condProb
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T22:31:02.954969+00:00
 -- url     : https://prove2.me/theorems/c71c34de-2f6b-4aca-be04-8cf3fc35133d
 -- title:

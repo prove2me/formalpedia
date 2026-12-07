@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_88.hex_ee.Def_BaconThesis_DFS_IsDFS
 -- name    : BaconThesis_DFS_IsDFS
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:59:28.855501+00:00
 -- url     : https://prove2.me/theorems/88eee06f-daec-464f-a8b7-42d8cc561977
 -- title:

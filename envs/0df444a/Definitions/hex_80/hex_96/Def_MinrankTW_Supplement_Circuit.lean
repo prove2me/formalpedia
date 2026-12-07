@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_80.hex_96.Def_MinrankTW_Supplement_Circuit
 -- name    : MinrankTW_Supplement_Circuit
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T13:03:59.817446+00:00
 -- url     : https://prove2.me/theorems/8096d0a0-4240-4eb0-b04a-9d4ea321de85
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_14.Thm_GlobalTheory_CircleDop_dop_circleIntegral
 -- name    : GlobalTheory.CircleDop.dop_circleIntegral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:23:36.392394+00:00
 -- url     : https://prove2.me/theorems/48140b77-4c12-5f96-9b3e-8eb6fb18bc7c

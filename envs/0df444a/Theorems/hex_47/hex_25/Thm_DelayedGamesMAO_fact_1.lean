@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_47.hex_25.Thm_DelayedGamesMAO_fact_1
 -- name    : DelayedGamesMAO.fact_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:27:52.196881+00:00
 -- url     : https://prove2.me/theorems/47257f83-ef85-4d18-8b59-0efb5f0e6a41
 -- title:

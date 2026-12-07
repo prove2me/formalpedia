@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e0.hex_37.Thm_MetricMatchingDistortion_Supplement_theorem_8
 -- name    : MetricMatchingDistortion.Supplement.theorem_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:04:57.990409+00:00
 -- url     : https://prove2.me/theorems/e0374c0d-f714-4465-9cde-b2dac7f1514f
 -- title:

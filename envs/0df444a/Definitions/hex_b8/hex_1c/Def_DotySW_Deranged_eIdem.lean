@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b8.hex_1c.Def_DotySW_Deranged_eIdem
 -- name    : DotySW_Deranged_eIdem
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:33:49.679184+00:00
 -- url     : https://prove2.me/theorems/b81cc813-c239-4ff1-bed0-575fc9442e38
 -- title:

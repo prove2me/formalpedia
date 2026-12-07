@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d6.hex_90.Thm_ImpactCopula_theorem_2
 -- name    : ImpactCopula.theorem_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:57:19.515212+00:00
 -- url     : https://prove2.me/theorems/d6902be0-6802-48d1-a259-aea72920a66e
 -- title:

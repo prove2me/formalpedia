@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_38.hex_b9.Thm_PsdPermanent_lemma_3
 -- name    : PsdPermanent.lemma_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:32:40.661202+00:00
 -- url     : https://prove2.me/theorems/38b96ba8-a9f3-4040-8985-3bd089438535
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d9.hex_e0.Def_DetCCHard_DeletionBounds
 -- name    : DetCCHard_DeletionBounds
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:36:41.095841+00:00
 -- url     : https://prove2.me/theorems/d9e0de52-8c8a-438c-9c23-180333efeff0
 -- title:

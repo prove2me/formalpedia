@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2c.hex_19.Def_CalibeatBandit_Supplement_IsQCalibeating
 -- name    : CalibeatBandit_Supplement_IsQCalibeating
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:27:24.045062+00:00
 -- url     : https://prove2.me/theorems/2c19461d-9644-4990-b5ad-dbac30a61ec7
 -- title:

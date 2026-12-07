@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_48.hex_9e.Def_PConeEB_IsNontrivialFace
 -- name    : PConeEB_IsNontrivialFace
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:31:14.068517+00:00
 -- url     : https://prove2.me/theorems/489e18c6-0d25-4cf7-8ec3-abe2ff9e7c1e
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_9e.Thm_GlobalTheory_RestAnyFactor_sb_shift
 -- name    : GlobalTheory.RestAnyFactor.sb_shift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:59:35.733165+00:00
 -- url     : https://prove2.me/theorems/f29e8bdf-549b-575c-a9ff-d2f3a089d200

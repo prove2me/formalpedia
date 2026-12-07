@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9b.hex_2b.Def_RandomLPIPM_Supplement_surfMeasure
 -- name    : RandomLPIPM_Supplement_surfMeasure
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:50:14.931204+00:00
 -- url     : https://prove2.me/theorems/9b2b7b23-de4a-4684-bdff-7cac8200528a
 -- title:

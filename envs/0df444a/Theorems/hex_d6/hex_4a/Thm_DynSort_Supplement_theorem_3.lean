@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d6.hex_4a.Thm_DynSort_Supplement_theorem_3
 -- name    : DynSort.Supplement.theorem_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T23:39:33.227414+00:00
 -- url     : https://prove2.me/theorems/d64a18f7-2e23-439a-bf9b-61b60e1f6a82
 -- title:

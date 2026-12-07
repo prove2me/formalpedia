@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8e.hex_11.Def_FasterPrimeEnum_Supplement_TransformScheme
 -- name    : FasterPrimeEnum_Supplement_TransformScheme
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:47:34.286868+00:00
 -- url     : https://prove2.me/theorems/8e1136e4-0cd2-4b79-bbb2-fc8282786c1e
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_5e.Thm_GlobalTheory_WeilAdm_infPart_add
 -- name    : GlobalTheory.WeilAdm.infPart_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:27:34.36648+00:00
 -- url     : https://prove2.me/theorems/335eb4a5-36e0-56e4-a80f-ac99ac7952b5

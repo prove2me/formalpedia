@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_76.hex_73.Def_NeebLieExt_IsTopLieAlgebra
 -- name    : NeebLieExt_IsTopLieAlgebra
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:17:17.909402+00:00
 -- url     : https://prove2.me/theorems/7673fbe0-3986-4e57-9ab4-fe6448dde90f
 -- title:

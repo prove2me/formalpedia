@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ed.hex_c9.Thm_TwoBoxMemory_Supplement_theorem_C_6
 -- name    : TwoBoxMemory.Supplement.theorem_C_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T10:15:28.002102+00:00
 -- url     : https://prove2.me/theorems/edc900b7-4839-436e-87c7-69154923f432
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_e4.Thm_GlobalTheory_HorFrame_exists_ksComb_eq_single
 -- name    : GlobalTheory.HorFrame.exists_ksComb_eq_single
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T07:21:54.670873+00:00
 -- url     : https://prove2.me/theorems/69e4a6b3-86d4-5eb7-8188-f3f1f3dfb7a8

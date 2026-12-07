@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_07.hex_1b.Thm_QubitPhaseEst_eq_10
 -- name    : QubitPhaseEst.eq_10
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:19:41.024719+00:00
 -- url     : https://prove2.me/theorems/071b17b8-7240-4567-a8d0-876601e12422
 -- title:

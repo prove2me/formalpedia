@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_66.Thm_GlobalTheory_ThKCtFin_LeftInvLevi_levi_unique
 -- name    : GlobalTheory.ThKCtFin.LeftInvLevi.levi_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:50:45.787626+00:00
 -- url     : https://prove2.me/theorems/0c6621be-212a-5e78-bc87-bf7eb87b6b6f

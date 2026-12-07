@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_22.hex_12.Def_FirstOrderFG_Supplement_Alg2_boundA
 -- name    : FirstOrderFG_Supplement_Alg2_boundA
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T03:49:47.78117+00:00
 -- url     : https://prove2.me/theorems/22128054-f268-4716-9038-3b65bdb0b9cb
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_24.hex_d2.Thm_UnitaryQIPPSPACE_theorem_3_1
 -- name    : UnitaryQIPPSPACE.theorem_3_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:35:13.456022+00:00
 -- url     : https://prove2.me/theorems/24d28d04-29df-4f30-83fc-b228ba37b81a
 -- title:

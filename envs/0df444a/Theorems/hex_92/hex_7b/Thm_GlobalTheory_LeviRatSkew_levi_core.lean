@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_7b.Thm_GlobalTheory_LeviRatSkew_levi_core
 -- name    : GlobalTheory.LeviRatSkew.levi_core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:46:44.185271+00:00
 -- url     : https://prove2.me/theorems/927b1f45-6c0c-5a53-a7e5-2e6c60da6c64

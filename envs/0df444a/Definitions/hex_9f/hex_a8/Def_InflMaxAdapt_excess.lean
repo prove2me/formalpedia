@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9f.hex_a8.Def_InflMaxAdapt_excess
 -- name    : InflMaxAdapt_excess
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T16:38:03.005725+00:00
 -- url     : https://prove2.me/theorems/9fa8c1c7-bf67-45b8-81a6-70f3a451f9de
 -- title:

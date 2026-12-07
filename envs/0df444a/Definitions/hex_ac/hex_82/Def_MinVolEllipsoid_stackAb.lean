@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ac.hex_82.Def_MinVolEllipsoid_stackAb
 -- name    : MinVolEllipsoid_stackAb
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:43:44.851985+00:00
 -- url     : https://prove2.me/theorems/ac828b44-4703-49af-bcbb-04b50b90e8a5
 -- title:

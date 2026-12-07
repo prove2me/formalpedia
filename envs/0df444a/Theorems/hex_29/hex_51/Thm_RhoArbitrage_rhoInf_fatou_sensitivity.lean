@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_29.hex_51.Thm_RhoArbitrage_rhoInf_fatou_sensitivity
 -- name    : RhoArbitrage.rhoInf_fatou_sensitivity
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T04:25:39.834612+00:00
 -- url     : https://prove2.me/theorems/2951de71-882a-41f1-9335-e4fcf0515fb3
 -- title:

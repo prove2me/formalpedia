@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_74.Thm_GlobalTheory_HTW_RecS_famJ_ez_pos
 -- name    : GlobalTheory.HTW.RecS.famJ_ez_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:38:23.741185+00:00
 -- url     : https://prove2.me/theorems/2c748c94-8c66-55fa-86cb-091cab4b46a2

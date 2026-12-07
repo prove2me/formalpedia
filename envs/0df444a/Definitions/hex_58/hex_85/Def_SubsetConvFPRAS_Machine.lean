@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_58.hex_85.Def_SubsetConvFPRAS_Machine
 -- name    : SubsetConvFPRAS_Machine
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:18:57.111129+00:00
 -- url     : https://prove2.me/theorems/5885f20a-67e1-483c-aac2-0e609e974f04
 -- title:

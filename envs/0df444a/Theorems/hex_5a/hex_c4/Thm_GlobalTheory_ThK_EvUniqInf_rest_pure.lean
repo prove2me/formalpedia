@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_c4.Thm_GlobalTheory_ThK_EvUniqInf_rest_pure
 -- name    : GlobalTheory.ThK.EvUniqInf.rest_pure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:30:47.90473+00:00
 -- url     : https://prove2.me/theorems/5ac42637-a595-5638-a31c-b330dea26cb7

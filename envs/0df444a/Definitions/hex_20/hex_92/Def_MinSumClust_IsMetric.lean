@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_20.hex_92.Def_MinSumClust_IsMetric
 -- name    : MinSumClust_IsMetric
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:46:37.479494+00:00
 -- url     : https://prove2.me/theorems/20921742-1346-49c1-8d88-15956b357ee2
 -- title:

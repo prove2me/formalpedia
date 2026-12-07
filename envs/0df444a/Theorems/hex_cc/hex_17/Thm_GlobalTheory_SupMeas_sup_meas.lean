@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_17.Thm_GlobalTheory_SupMeas_sup_meas
 -- name    : GlobalTheory.SupMeas.sup_meas
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T20:54:24.734113+00:00
 -- url     : https://prove2.me/theorems/cc17a4b3-4da2-5725-836b-f440fcd74aca

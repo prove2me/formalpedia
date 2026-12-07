@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_75.hex_07.Thm_WildeQIT_EntManip_proposition_19_2_1
 -- name    : WildeQIT.EntManip.proposition_19_2_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T18:37:21.780488+00:00
 -- url     : https://prove2.me/theorems/75070c31-1d04-4739-91a6-5c9fceab0488
 -- title:

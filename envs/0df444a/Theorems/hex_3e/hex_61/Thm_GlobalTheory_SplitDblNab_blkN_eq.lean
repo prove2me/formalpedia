@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_61.Thm_GlobalTheory_SplitDblNab_blkN_eq
 -- name    : GlobalTheory.SplitDblNab.blkN_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:00:34.264564+00:00
 -- url     : https://prove2.me/theorems/3e6174c0-6a09-55c6-9a59-870db89f5250

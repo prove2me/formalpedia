@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8f.hex_d5.Def_OptQJunta_Supplement_IsJuntaU
 -- name    : OptQJunta_Supplement_IsJuntaU
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:12:11.177596+00:00
 -- url     : https://prove2.me/theorems/8fd53c7b-8b88-4506-b5a9-964261e92b02
 -- title:

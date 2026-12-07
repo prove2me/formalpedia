@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_62.hex_ba.Def_AvgValueAlloc_iidE
 -- name    : AvgValueAlloc_iidE
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:38:03.404148+00:00
 -- url     : https://prove2.me/theorems/62ba2702-aa10-4ac6-ae1a-9bcde7f47ba9
 -- title:

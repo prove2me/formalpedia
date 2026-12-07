@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4c.hex_7a.Def_RiskDistMDP_DPP_BorelMDP
 -- name    : RiskDistMDP_DPP_BorelMDP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:52:41.107299+00:00
 -- url     : https://prove2.me/theorems/4c7ab7d1-7beb-49cb-b82d-35b5999afca9
 -- title:

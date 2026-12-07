@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_58.hex_02.Def_TractableComposite_IsMultilinear
 -- name    : TractableComposite_IsMultilinear
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:50:38.818442+00:00
 -- url     : https://prove2.me/theorems/5802e874-209b-4001-a3ac-53c593659e63
 -- title:

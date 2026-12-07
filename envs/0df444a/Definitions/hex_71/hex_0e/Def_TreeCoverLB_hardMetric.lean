@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_71.hex_0e.Def_TreeCoverLB_hardMetric
 -- name    : TreeCoverLB_hardMetric
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:25:05.997346+00:00
 -- url     : https://prove2.me/theorems/710e6973-9198-45d7-92db-cc3d042d359d
 -- title:

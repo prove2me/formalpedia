@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_75.hex_56.Def_ArcFlowBPP_IsAcyclic
 -- name    : ArcFlowBPP_IsAcyclic
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:06:36.985103+00:00
 -- url     : https://prove2.me/theorems/7556f2b7-3d0d-4046-a338-ca21a0ff3e47
 -- title:

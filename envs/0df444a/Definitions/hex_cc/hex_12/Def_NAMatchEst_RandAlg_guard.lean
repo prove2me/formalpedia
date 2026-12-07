@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cc.hex_12.Def_NAMatchEst_RandAlg_guard
 -- name    : NAMatchEst_RandAlg_guard
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T02:52:41.112204+00:00
 -- url     : https://prove2.me/theorems/cc1281ab-f86f-4956-adcd-f503835602ad
 -- title:

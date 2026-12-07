@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_cd.hex_78.Thm_MPBSelect_theorem_3_kkt
 -- name    : MPBSelect.theorem_3_kkt
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:29:47.163774+00:00
 -- url     : https://prove2.me/theorems/cd78c6c0-c16c-48e4-8e74-95288be8e460
 -- title:

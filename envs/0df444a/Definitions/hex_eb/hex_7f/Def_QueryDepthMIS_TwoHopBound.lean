@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_eb.hex_7f.Def_QueryDepthMIS_TwoHopBound
 -- name    : QueryDepthMIS_TwoHopBound
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T22:35:16.745549+00:00
 -- url     : https://prove2.me/theorems/eb7f72be-bfde-413a-b058-4b611de61953
 -- title:

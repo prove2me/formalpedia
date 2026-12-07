@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8d.hex_e3.Thm_MultiwayCut_lemma_2_2
 -- name    : MultiwayCut.lemma_2_2
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:15:01.33439+00:00
 -- url     : https://prove2.me/theorems/8de37a10-ca93-403b-b218-8d396affef7a
 -- title:

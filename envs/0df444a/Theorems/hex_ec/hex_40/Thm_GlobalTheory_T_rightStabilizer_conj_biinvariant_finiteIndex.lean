@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_40.Thm_GlobalTheory_T_rightStabilizer_conj_biinvariant_finiteIndex
 -- name    : GlobalTheory.T.rightStabilizer_conj_biinvariant_finiteIndex
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:09:45.924109+00:00
 -- url     : https://prove2.me/theorems/ec401b10-ad64-571c-b160-b27c1cadf83a

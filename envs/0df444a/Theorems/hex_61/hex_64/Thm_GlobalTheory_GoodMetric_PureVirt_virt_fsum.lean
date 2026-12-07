@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_64.Thm_GlobalTheory_GoodMetric_PureVirt_virt_fsum
 -- name    : GlobalTheory.GoodMetric.PureVirt.virt_fsum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:36:18.918486+00:00
 -- url     : https://prove2.me/theorems/6164296a-d850-5bbf-a156-7ad3fe9196b6

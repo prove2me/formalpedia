@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0e.hex_b4.Def_PersistQMem_drift
 -- name    : PersistQMem_drift
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T08:42:29.968568+00:00
 -- url     : https://prove2.me/theorems/0eb4428f-d8d0-4acb-a9a5-10f9484440e3
 -- title:

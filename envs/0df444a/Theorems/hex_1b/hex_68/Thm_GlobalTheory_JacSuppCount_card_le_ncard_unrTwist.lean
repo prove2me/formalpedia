@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_68.Thm_GlobalTheory_JacSuppCount_card_le_ncard_unrTwist
 -- name    : GlobalTheory.JacSuppCount.card_le_ncard_unrTwist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T03:10:53.125132+00:00
 -- url     : https://prove2.me/theorems/1b68fa06-8638-5446-96cf-97cd508ac714

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7a.hex_e7.Thm_KnillLaflammeQEC_theorem_3_1
 -- name    : KnillLaflammeQEC.theorem_3_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T15:22:59.860975+00:00
 -- url     : https://prove2.me/theorems/7ae7ecc3-06b2-4116-a030-41baa133dcbe
 -- title:

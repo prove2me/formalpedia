@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_93.hex_7c.Thm_RobustMultiStop_lemma_2_2
 -- name    : RobustMultiStop.lemma_2_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:30:40.284262+00:00
 -- url     : https://prove2.me/theorems/937c332e-5ea4-4f63-a361-43bc01b62351
 -- title:

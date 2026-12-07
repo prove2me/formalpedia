@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_54.hex_ec.Thm_WindowedMatching_status_alternates
 -- name    : WindowedMatching.status_alternates
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:26:48.32178+00:00
 -- url     : https://prove2.me/theorems/54ec2d42-76b6-4edd-bc9d-f76db10a62d4
 -- title:

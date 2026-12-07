@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_cb.Thm_GlobalTheory_FullRankCoinv_form_vanish_of_smallF_vanish
 -- name    : GlobalTheory.FullRankCoinv.form_vanish_of_smallF_vanish
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:35:13.304192+00:00
 -- url     : https://prove2.me/theorems/9acbcc9f-9be0-512a-bc30-2e360d3e3508

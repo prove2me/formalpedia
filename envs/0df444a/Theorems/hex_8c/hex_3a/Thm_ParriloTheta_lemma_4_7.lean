@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8c.hex_3a.Thm_ParriloTheta_lemma_4_7
 -- name    : ParriloTheta.lemma_4_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:31:10.637406+00:00
 -- url     : https://prove2.me/theorems/8c3add0e-8645-4cea-8849-c21a754c620f
 -- title:

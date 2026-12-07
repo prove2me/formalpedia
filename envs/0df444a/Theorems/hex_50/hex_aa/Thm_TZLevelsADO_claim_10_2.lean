@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_50.hex_aa.Thm_TZLevelsADO_claim_10_2
 -- name    : TZLevelsADO.claim_10_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:51:33.452931+00:00
 -- url     : https://prove2.me/theorems/50aa9cc2-5736-49b7-9396-126b07c787c3
 -- title:

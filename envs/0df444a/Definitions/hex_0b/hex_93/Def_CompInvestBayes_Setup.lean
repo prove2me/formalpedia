@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0b.hex_93.Def_CompInvestBayes_Setup
 -- name    : CompInvestBayes_Setup
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:02:58.779059+00:00
 -- url     : https://prove2.me/theorems/0b93115d-7a36-4c15-ad1d-f74eda91b460
 -- title:

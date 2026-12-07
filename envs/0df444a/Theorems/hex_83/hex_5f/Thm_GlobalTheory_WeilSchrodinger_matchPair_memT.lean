@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_5f.Thm_GlobalTheory_WeilSchrodinger_matchPair_memT
 -- name    : GlobalTheory.WeilSchrodinger.matchPair_memT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:27:41.368229+00:00
 -- url     : https://prove2.me/theorems/835f4686-a92d-5709-b5ec-01c86e2c6612

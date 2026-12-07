@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_3d.Thm_GlobalTheory_DownLift_SplitGen_sympl_down_up
 -- name    : GlobalTheory.DownLift.SplitGen.sympl_down_up
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:54:07.535582+00:00
 -- url     : https://prove2.me/theorems/d73d030d-9381-5be4-a692-68a6ef3a8ac4

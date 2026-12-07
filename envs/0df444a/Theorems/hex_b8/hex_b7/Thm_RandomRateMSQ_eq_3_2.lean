@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b8.hex_b7.Thm_RandomRateMSQ_eq_3_2
 -- name    : RandomRateMSQ.eq_3_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T08:28:10.57866+00:00
 -- url     : https://prove2.me/theorems/b8b716d0-7bed-46a2-99da-630f04678bae
 -- title:

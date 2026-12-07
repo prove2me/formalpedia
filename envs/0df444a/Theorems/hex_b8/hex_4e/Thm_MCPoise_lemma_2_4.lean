@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b8.hex_4e.Thm_MCPoise_lemma_2_4
 -- name    : MCPoise.lemma_2_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:33:24.959845+00:00
 -- url     : https://prove2.me/theorems/b84e9920-6777-4981-ab17-b3a5ebb8d0ae
 -- title:

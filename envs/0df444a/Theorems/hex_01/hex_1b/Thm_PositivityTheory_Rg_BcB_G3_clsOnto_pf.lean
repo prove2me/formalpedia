@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_1b.Thm_PositivityTheory_Rg_BcB_G3_clsOnto_pf
 -- name    : PositivityTheory.Rg.BcB.G3.clsOnto_pf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:33:04.540958+00:00
 -- url     : https://prove2.me/theorems/011bbf9a-2153-5001-b507-273e6b9edca6

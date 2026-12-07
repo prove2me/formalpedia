@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d4.hex_7c.Thm_QThermalClassical_eq_414
 -- name    : QThermalClassical.eq_414
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:10:51.163272+00:00
 -- url     : https://prove2.me/theorems/d47ce78d-563c-4651-8827-6c1ed324690d
 -- title:

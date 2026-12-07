@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_85.hex_fc.Thm_Z2PostSamp_lemma_2_2
 -- name    : Z2PostSamp.lemma_2_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T13:07:51.167216+00:00
 -- url     : https://prove2.me/theorems/85fc5bd0-cbeb-4017-80a8-6a8d8b71ea16
 -- title:

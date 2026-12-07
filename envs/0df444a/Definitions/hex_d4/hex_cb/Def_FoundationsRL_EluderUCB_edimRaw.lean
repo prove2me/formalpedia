@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d4.hex_cb.Def_FoundationsRL_EluderUCB_edimRaw
 -- name    : FoundationsRL_EluderUCB_edimRaw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:20:28.459222+00:00
 -- url     : https://prove2.me/theorems/d4cb678e-1aef-472f-ba98-554288601005
 -- title:

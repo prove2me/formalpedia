@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_35.hex_f0.Def_OneOfManyCC_OneOut
 -- name    : OneOfManyCC_OneOut
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:52:07.998524+00:00
 -- url     : https://prove2.me/theorems/35f094db-074e-4c64-9db9-48c2a4831afe
 -- title:

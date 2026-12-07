@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_11.hex_96.Def_GeomDRSub_Supplement_ellN
 -- name    : GeomDRSub_Supplement_ellN
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T18:47:57.18881+00:00
 -- url     : https://prove2.me/theorems/1196bd13-25b7-4190-a005-c0ebb72f2ba7
 -- title:

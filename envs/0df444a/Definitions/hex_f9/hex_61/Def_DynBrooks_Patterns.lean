@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f9.hex_61.Def_DynBrooks_Patterns
 -- name    : DynBrooks_Patterns
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T04:05:10.564367+00:00
 -- url     : https://prove2.me/theorems/f96151b5-7999-45fb-950a-c38887297908
 -- title:

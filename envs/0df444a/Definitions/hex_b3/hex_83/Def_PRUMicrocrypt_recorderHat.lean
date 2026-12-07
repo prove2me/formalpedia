@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b3.hex_83.Def_PRUMicrocrypt_recorderHat
 -- name    : PRUMicrocrypt_recorderHat
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T22:28:41.325977+00:00
 -- url     : https://prove2.me/theorems/b383a63e-26ff-4894-bbdc-e23c03b29aec
 -- title:

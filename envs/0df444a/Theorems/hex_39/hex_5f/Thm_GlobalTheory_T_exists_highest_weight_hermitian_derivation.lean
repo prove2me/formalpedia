@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_5f.Thm_GlobalTheory_T_exists_highest_weight_hermitian_derivation
 -- name    : GlobalTheory.T.exists_highest_weight_hermitian_derivation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T05:15:53.361913+00:00
 -- url     : https://prove2.me/theorems/395f0fb0-8a2d-57d7-8b4b-1260cc85e6de

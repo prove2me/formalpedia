@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e1.hex_18.Thm_OptimalSpectrum_Entangled_corollary_7_2
 -- name    : OptimalSpectrum.Entangled.corollary_7_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:25:27.521506+00:00
 -- url     : https://prove2.me/theorems/e118b498-55e3-41fe-bc93-f6a544d0192d
 -- title:

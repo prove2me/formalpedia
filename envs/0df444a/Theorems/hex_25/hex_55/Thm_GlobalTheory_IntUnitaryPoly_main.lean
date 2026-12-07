@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_55.Thm_GlobalTheory_IntUnitaryPoly_main
 -- name    : GlobalTheory.IntUnitaryPoly.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:07:45.557102+00:00
 -- url     : https://prove2.me/theorems/25556d82-6a02-5f22-96d3-c876b1430af8

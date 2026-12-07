@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_40.hex_dd.Def_ThinShellSampling_muAnneal
 -- name    : ThinShellSampling_muAnneal
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:47:13.539202+00:00
 -- url     : https://prove2.me/theorems/40dd6cb8-eefc-40ca-9bba-c05bf8e3bf1b
 -- title:

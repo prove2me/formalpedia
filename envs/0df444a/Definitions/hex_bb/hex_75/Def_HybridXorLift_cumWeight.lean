@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bb.hex_75.Def_HybridXorLift_cumWeight
 -- name    : HybridXorLift_cumWeight
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:17:18.090022+00:00
 -- url     : https://prove2.me/theorems/bb75598c-f573-447d-a003-3b9d9c2be8a6
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_17.hex_41.Def_SparseHistComm_l1
 -- name    : SparseHistComm_l1
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:36:49.274193+00:00
 -- url     : https://prove2.me/theorems/17419151-7d64-4d7f-823e-3fd5c6d4a9b5
 -- title:

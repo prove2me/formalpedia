@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_84.hex_38.Def_WildeQIT_Feedback_IsAchievableWithFeedback
 -- name    : WildeQIT_Feedback_IsAchievableWithFeedback
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T18:37:21.366242+00:00
 -- url     : https://prove2.me/theorems/8438f9c4-0580-4efd-bd90-9777d0689626
 -- title:

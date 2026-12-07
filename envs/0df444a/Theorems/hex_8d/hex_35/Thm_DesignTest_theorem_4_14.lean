@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8d.hex_35.Thm_DesignTest_theorem_4_14
 -- name    : DesignTest.theorem_4_14
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T04:12:28.253198+00:00
 -- url     : https://prove2.me/theorems/8d35b0c3-69e8-4847-90c6-b33bda57b28e
 -- title:

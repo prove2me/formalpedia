@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3c.hex_ad.Thm_TransvectionMixing_lemma_2_1_extension_of_uniform_bounds
 -- name    : TransvectionMixing.lemma_2_1_extension_of_uniform_bounds
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:18:30.858924+00:00
 -- url     : https://prove2.me/theorems/3caddaf4-40fb-417b-842e-1a738b50a2a3
 -- title:

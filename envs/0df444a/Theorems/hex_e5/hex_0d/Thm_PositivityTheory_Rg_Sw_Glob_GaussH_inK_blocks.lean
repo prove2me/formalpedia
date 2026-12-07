@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_0d.Thm_PositivityTheory_Rg_Sw_Glob_GaussH_inK_blocks
 -- name    : PositivityTheory.Rg.Sw.Glob.GaussH.inK_blocks
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:32:55.755702+00:00
 -- url     : https://prove2.me/theorems/e50d7c83-0dba-51ef-9084-89896a5bacba

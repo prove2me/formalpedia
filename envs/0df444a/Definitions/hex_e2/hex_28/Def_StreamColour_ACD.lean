@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e2.hex_28.Def_StreamColour_ACD
 -- name    : StreamColour_ACD
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:52:51.341184+00:00
 -- url     : https://prove2.me/theorems/e2287d29-5373-44de-b940-651e336031bd
 -- title:

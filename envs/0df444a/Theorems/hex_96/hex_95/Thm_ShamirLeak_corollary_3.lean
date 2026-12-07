@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_96.hex_95.Thm_ShamirLeak_corollary_3
 -- name    : ShamirLeak.corollary_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:13:16.891367+00:00
 -- url     : https://prove2.me/theorems/96954eb6-2993-4f01-9be1-835e9752f0b8
 -- title:

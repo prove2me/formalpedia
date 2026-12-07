@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5c.hex_94.Thm_GhostPenalty_proposition_2
 -- name    : GhostPenalty.proposition_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:36:06.506877+00:00
 -- url     : https://prove2.me/theorems/5c94a131-10b7-4da8-ae45-2f9186ab65ac
 -- title:

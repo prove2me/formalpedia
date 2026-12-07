@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_29.hex_c3.Def_BinaryQueryLB_Supplement_StrongQueriesInBox
 -- name    : BinaryQueryLB_Supplement_StrongQueriesInBox
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T14:51:50.615249+00:00
 -- url     : https://prove2.me/theorems/29c33a4f-7644-4ada-8128-49e4ba1b232e
 -- title:

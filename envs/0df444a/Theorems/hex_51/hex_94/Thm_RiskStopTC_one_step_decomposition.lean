@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_51.hex_94.Thm_RiskStopTC_one_step_decomposition
 -- name    : RiskStopTC.one_step_decomposition
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:35:22.831809+00:00
 -- url     : https://prove2.me/theorems/51948071-e417-49b4-9708-bb260ec45201
 -- title:

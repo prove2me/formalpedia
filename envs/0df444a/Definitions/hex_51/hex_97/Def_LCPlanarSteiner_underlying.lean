@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_51.hex_97.Def_LCPlanarSteiner_underlying
 -- name    : LCPlanarSteiner_underlying
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T17:03:28.573224+00:00
 -- url     : https://prove2.me/theorems/519743c6-6b26-44b8-bc35-436853881795
 -- title:

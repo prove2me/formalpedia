@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_7d.Thm_GlobalTheory_SWLit_tamagawa_eq_map_pi
 -- name    : GlobalTheory.SWLit.tamagawa_eq_map_pi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:58:57.606379+00:00
 -- url     : https://prove2.me/theorems/1c7db0a3-074b-50f7-b557-2c7b49671773

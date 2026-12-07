@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e0.hex_5e.Thm_RandomLPIPM_lemma_6_11
 -- name    : RandomLPIPM.lemma_6_11
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:09:52.907606+00:00
 -- url     : https://prove2.me/theorems/e05e0696-6625-4516-8ea8-d9fc48c18870
 -- title:

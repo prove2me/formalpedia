@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9e.hex_26.Def_CompNonlocal_encICirc
 -- name    : CompNonlocal_encICirc
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:40:25.764736+00:00
 -- url     : https://prove2.me/theorems/9e26c024-046c-4819-8b53-d605c1c3a8ee
 -- title:

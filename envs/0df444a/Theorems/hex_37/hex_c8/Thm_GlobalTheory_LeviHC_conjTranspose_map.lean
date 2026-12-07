@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_c8.Thm_GlobalTheory_LeviHC_conjTranspose_map
 -- name    : GlobalTheory.LeviHC.conjTranspose_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:22:28.068199+00:00
 -- url     : https://prove2.me/theorems/37c8385d-e232-5d2f-9235-25c519cff018

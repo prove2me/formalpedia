@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b8.hex_31.Def_OnlineCAP_IsFracCompetitive
 -- name    : OnlineCAP_IsFracCompetitive
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:26:04.329078+00:00
 -- url     : https://prove2.me/theorems/b8312cf1-3496-47bd-97fd-12133cfcecca
 -- title:

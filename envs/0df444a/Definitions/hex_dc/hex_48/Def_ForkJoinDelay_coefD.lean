@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_dc.hex_48.Def_ForkJoinDelay_coefD
 -- name    : ForkJoinDelay_coefD
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:30:11.468296+00:00
 -- url     : https://prove2.me/theorems/dc48f701-b613-4385-8856-063fbd680ed6
 -- title:

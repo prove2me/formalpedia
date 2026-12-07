@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a4.hex_f0.Def_MultiServerAppt_State
 -- name    : MultiServerAppt_State
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:56:55.604867+00:00
 -- url     : https://prove2.me/theorems/a4f06ce1-2b34-4aea-ad06-52150660d17e
 -- title:

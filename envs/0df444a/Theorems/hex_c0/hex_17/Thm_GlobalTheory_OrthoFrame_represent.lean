@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_17.Thm_GlobalTheory_OrthoFrame_represent
 -- name    : GlobalTheory.OrthoFrame.represent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:50:09.808631+00:00
 -- url     : https://prove2.me/theorems/c017640d-687e-5041-8b15-99d92d4fbeaa

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_08.hex_81.Thm_OptTwoSrcExt_theorem_3_33
 -- name    : OptTwoSrcExt.theorem_3_33
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T20:26:38.519373+00:00
 -- url     : https://prove2.me/theorems/08814a4f-91eb-4b11-83eb-4b96b4f04854
 -- title:

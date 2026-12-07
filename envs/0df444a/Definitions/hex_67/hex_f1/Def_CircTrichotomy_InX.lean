@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_67.hex_f1.Def_CircTrichotomy_InX
 -- name    : CircTrichotomy_InX
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:59:37.174034+00:00
 -- url     : https://prove2.me/theorems/67f18bb1-0f44-4ba6-b684-7fbce22c34a9
 -- title:

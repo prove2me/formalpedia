@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_48.hex_84.Def_OptGaussTomo_IsFermiGaussUnitary
 -- name    : OptGaussTomo_IsFermiGaussUnitary
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:05:45.163196+00:00
 -- url     : https://prove2.me/theorems/4884bc6c-f9d3-4d1a-b933-228a14d17a21
 -- title:

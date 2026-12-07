@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0f.hex_74.Def_KarpLiptonOM_Ppoly
 -- name    : KarpLiptonOM_Ppoly
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:40:15.190999+00:00
 -- url     : https://prove2.me/theorems/0f74ed58-491c-4bf5-9b50-ae746141301a
 -- title:

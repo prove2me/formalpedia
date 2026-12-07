@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_85.hex_68.Def_MSetBandit_ind
 -- name    : MSetBandit_ind
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:38:40.495198+00:00
 -- url     : https://prove2.me/theorems/8568a50f-5274-4955-b20d-dedf3a1160f2
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_e3.Thm_GlobalTheory_TorusPart_Cochar_pull_left
 -- name    : GlobalTheory.TorusPart.Cochar.pull_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:16:42.800767+00:00
 -- url     : https://prove2.me/theorems/08e3525e-5dc9-5e6d-8974-ee953e1017ae

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_2c.Thm_GlobalTheory_T_kType_le_kFiniteVectors_finiteDimensional
 -- name    : GlobalTheory.T.kType_le_kFiniteVectors_finiteDimensional
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T20:07:33.046112+00:00
 -- url     : https://prove2.me/theorems/0e2cc38a-a270-5c65-979e-6e14385e03dd

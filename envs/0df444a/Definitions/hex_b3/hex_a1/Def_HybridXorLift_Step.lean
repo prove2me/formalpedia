@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b3.hex_a1.Def_HybridXorLift_Step
 -- name    : HybridXorLift_Step
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:11:48.539518+00:00
 -- url     : https://prove2.me/theorems/b3a1ae1c-ea07-4772-8401-487c97a10443
 -- title:

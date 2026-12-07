@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_af.hex_d4.Thm_PsdPermanent_gibbs_admissible
 -- name    : PsdPermanent.gibbs_admissible
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:33:19.136877+00:00
 -- url     : https://prove2.me/theorems/afd4f422-84f6-4cdf-951d-38d8205597b6
 -- title:

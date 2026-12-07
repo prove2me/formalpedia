@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f4.hex_5e.Thm_GraphNNSphere_Supplement_theorem_4_8
 -- name    : GraphNNSphere.Supplement.theorem_4_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:54:30.806643+00:00
 -- url     : https://prove2.me/theorems/f45e5788-0c4f-4360-b5ce-08a2346f5408
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_65.hex_cf.Def_MetricMSO_gcw
 -- name    : MetricMSO_gcw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:42:14.695435+00:00
 -- url     : https://prove2.me/theorems/65cf24fb-8702-40fe-9827-374bca506982
 -- title:

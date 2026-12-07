@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_22.Thm_GlobalTheory_Cyc_ClassBound_scalar_of_isCob
 -- name    : GlobalTheory.Cyc.ClassBound.scalar_of_isCob
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T05:07:27.559007+00:00
 -- url     : https://prove2.me/theorems/a822b614-750e-560a-9886-9bd03ef122b2

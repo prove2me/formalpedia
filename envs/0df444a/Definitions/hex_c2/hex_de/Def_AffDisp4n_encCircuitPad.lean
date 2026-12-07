@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c2.hex_de.Def_AffDisp4n_encCircuitPad
 -- name    : AffDisp4n_encCircuitPad
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:59:23.331871+00:00
 -- url     : https://prove2.me/theorems/c2def2d0-1265-46b0-8ef8-e42cd08a8119
 -- title:

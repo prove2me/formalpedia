@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_50.Thm_GlobalTheory_T_petersson_norm_component_add_le_of_gramFrame
 -- name    : GlobalTheory.T.petersson_norm_component_add_le_of_gramFrame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T20:08:24.171278+00:00
 -- url     : https://prove2.me/theorems/3d507d6a-5334-50ad-a5fc-130b4a33f8df

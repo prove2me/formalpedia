@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6b.hex_da.Thm_ImplicitParityWL_Supplement_theorem_7_3
 -- name    : ImplicitParityWL.Supplement.theorem_7_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:30:22.684583+00:00
 -- url     : https://prove2.me/theorems/6bdac296-6c10-49a2-9bcb-38170e4eeade
 -- title:

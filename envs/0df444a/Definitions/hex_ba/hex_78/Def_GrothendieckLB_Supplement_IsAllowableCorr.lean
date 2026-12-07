@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ba.hex_78.Def_GrothendieckLB_Supplement_IsAllowableCorr
 -- name    : GrothendieckLB_Supplement_IsAllowableCorr
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T14:36:02.827999+00:00
 -- url     : https://prove2.me/theorems/ba784ca3-b59d-475a-ae41-aeb25f179eb3
 -- title:

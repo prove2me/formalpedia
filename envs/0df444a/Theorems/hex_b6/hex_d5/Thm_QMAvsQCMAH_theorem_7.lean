@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b6.hex_d5.Thm_QMAvsQCMAH_theorem_7
 -- name    : QMAvsQCMAH.theorem_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:20:45.208284+00:00
 -- url     : https://prove2.me/theorems/b6d56b13-5a5b-498a-9602-b2e25ba38173
 -- title:

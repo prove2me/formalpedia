@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_5e.Thm_GlobalTheory_T_norm_teichmullerTiltMinusOne_le
 -- name    : GlobalTheory.T.norm_teichmullerTiltMinusOne_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:07:51.053317+00:00
 -- url     : https://prove2.me/theorems/ea5e0d51-3f77-5125-9492-3790060a45e5

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f0.hex_14.Def_SpatialSorting_Ncol
 -- name    : SpatialSorting_Ncol
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:40:45.310765+00:00
 -- url     : https://prove2.me/theorems/f01413a4-5e82-4cdf-8339-04cd8f13b00b
 -- title:

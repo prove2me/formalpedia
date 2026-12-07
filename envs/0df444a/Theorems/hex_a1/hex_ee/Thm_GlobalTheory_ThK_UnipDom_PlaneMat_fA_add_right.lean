@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_ee.Thm_GlobalTheory_ThK_UnipDom_PlaneMat_fA_add_right
 -- name    : GlobalTheory.ThK.UnipDom.PlaneMat.fA_add_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:12:39.261095+00:00
 -- url     : https://prove2.me/theorems/a1ee3a12-e7f0-5134-beb3-06c5f59996f2

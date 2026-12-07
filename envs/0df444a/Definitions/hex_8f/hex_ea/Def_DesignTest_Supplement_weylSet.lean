@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8f.hex_ea.Def_DesignTest_Supplement_weylSet
 -- name    : DesignTest_Supplement_weylSet
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:07:08.021681+00:00
 -- url     : https://prove2.me/theorems/8fea6eb6-1e87-4581-b41c-fb71e2ae4fe2
 -- title:

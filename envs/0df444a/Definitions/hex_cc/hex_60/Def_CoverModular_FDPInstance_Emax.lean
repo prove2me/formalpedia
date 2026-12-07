@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cc.hex_60.Def_CoverModular_FDPInstance_Emax
 -- name    : CoverModular_FDPInstance_Emax
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:15:39.856631+00:00
 -- url     : https://prove2.me/theorems/cc603d78-e1b3-414d-bb05-f9be9d61e148
 -- title:

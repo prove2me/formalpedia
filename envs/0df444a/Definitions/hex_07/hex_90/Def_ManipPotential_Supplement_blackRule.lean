@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_07.hex_90.Def_ManipPotential_Supplement_blackRule
 -- name    : ManipPotential_Supplement_blackRule
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:06:09.048214+00:00
 -- url     : https://prove2.me/theorems/0790a8d3-41a1-4526-96ef-322f61af14d4
 -- title:

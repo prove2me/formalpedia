@@ -55865,7 +55865,7 @@
 {"parent": "Reformulated.AutPerF.Bst.mem_fil_iff", "child": "Development_AutomorphicArithmetic_IntegralCasts_CrystallinePeriods_Comparison", "via": ["solution", "statement"]}
 {"parent": "Reformulated.AutPerF.Bst.mem_fil_iff", "child": "Development_AutomorphicArithmetic_IntegralCasts_CrystallinePeriods_CrisTheta", "via": ["solution", "statement"]}
 {"parent": "Reformulated.AutPerF.Bst.mem_fil_iff", "child": "Development_AutomorphicArithmetic_IntegralCasts_CrystallinePeriods_DeRhamLog", "via": ["solution", "statement"]}
-{"parent": "Reformulated.AutPerF.Bst.mem_fil_iff", "child": "Reformulated.AutPerF.BdR.mem_fil_iff", "via": ["statement"]}
+{"parent": "Reformulated.AutPerF.Bst.mem_fil_iff", "child": "Reformulated.AutPerF.BdR.mem_fil_iff", "via": ["solution", "statement"]}
 {"parent": "P2M_Formalism_MainNotions_N_KTate_finrank_Ff__f757d711c2a8", "child": "Formalism_AdmissibleDesigns_EKSymmCont", "via": ["solution", "statement"]}
 {"parent": "P2M_Formalism_MainNotions_N_KTate_finrank_Ff__f757d711c2a8", "child": "Formalism.GradedWeylDivisibility.CoeffHom.algebraMap", "via": ["solution", "statement"]}
 {"parent": "P2M_Formalism_MainNotions_N_KTate_finrank_Ff__f757d711c2a8", "child": "Formalism_SharpRestriction_LevelLetterCocycles_IsobaricMultiplicityOne", "via": ["solution", "statement"]}
@@ -81760,7 +81760,7 @@
 {"parent": "Reformulated.AutPerF.Bcris.mem_fil_iff", "child": "Development_AutomorphicArithmetic_IntegralCasts_CrystallinePeriods_Comparison", "via": ["solution", "statement"]}
 {"parent": "Reformulated.AutPerF.Bcris.mem_fil_iff", "child": "Development_AutomorphicArithmetic_IntegralCasts_CrystallinePeriods_CrisTheta", "via": ["solution", "statement"]}
 {"parent": "Reformulated.AutPerF.Bcris.mem_fil_iff", "child": "Development_AutomorphicArithmetic_IntegralCasts_CrystallinePeriods_DeRhamLog", "via": ["solution", "statement"]}
-{"parent": "Reformulated.AutPerF.Bcris.mem_fil_iff", "child": "Reformulated.AutPerF.BdR.mem_fil_iff", "via": ["statement"]}
+{"parent": "Reformulated.AutPerF.Bcris.mem_fil_iff", "child": "Reformulated.AutPerF.BdR.mem_fil_iff", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.IntClLocal.isLocalRing_of_isIntegral_of_henselian", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_IsLocalRingOfIsIntegralOfHenselian", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.IntClLocal.isLocalRing_of_isIntegral_of_henselian", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_DivisorSupportCondition", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.IntClLocal.isLocalRing_of_isIntegral_of_henselian", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_GaloisOfPrimePowerDegree", "via": ["solution", "statement"]}

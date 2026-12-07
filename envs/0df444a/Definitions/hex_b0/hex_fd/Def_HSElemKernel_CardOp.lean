@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b0.hex_fd.Def_HSElemKernel_CardOp
 -- name    : HSElemKernel_CardOp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:22:59.93866+00:00
 -- url     : https://prove2.me/theorems/b0fd56c2-6631-44e1-a595-92cdf594ebf7
 -- title:

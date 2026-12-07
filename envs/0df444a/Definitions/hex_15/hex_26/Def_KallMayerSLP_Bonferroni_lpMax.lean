@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_15.hex_26.Def_KallMayerSLP_Bonferroni_lpMax
 -- name    : KallMayerSLP_Bonferroni_lpMax
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:14:40.767519+00:00
 -- url     : https://prove2.me/theorems/152630dd-7553-49a8-8b05-09644b53e196
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_00.hex_1c.Thm_ContractionLemma_lemma_A_5_properties_of_Phi
 -- name    : ContractionLemma.lemma_A_5_properties_of_Phi
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:02:51.422408+00:00
 -- url     : https://prove2.me/theorems/001c1d8a-6a2f-4364-9cb8-fb300d70a314
 -- title:

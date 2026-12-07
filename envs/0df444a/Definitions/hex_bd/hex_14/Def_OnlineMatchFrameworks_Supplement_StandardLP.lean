@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bd.hex_14.Def_OnlineMatchFrameworks_Supplement_StandardLP
 -- name    : OnlineMatchFrameworks_Supplement_StandardLP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T00:23:02.760014+00:00
 -- url     : https://prove2.me/theorems/bd1485a1-6b32-5186-a93f-790644873642
 -- title:

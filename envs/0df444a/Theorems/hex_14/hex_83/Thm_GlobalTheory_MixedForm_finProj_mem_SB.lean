@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_83.Thm_GlobalTheory_MixedForm_finProj_mem_SB
 -- name    : GlobalTheory.MixedForm.finProj_mem_SB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:51:50.624708+00:00
 -- url     : https://prove2.me/theorems/14830250-14aa-5b2a-9b12-3dcdf10a3cd2

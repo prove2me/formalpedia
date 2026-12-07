@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2e.hex_f4.Thm_GrothendieckLB_Supplement_theorem_3_9
 -- name    : GrothendieckLB.Supplement.theorem_3_9
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T14:42:27.664858+00:00
 -- url     : https://prove2.me/theorems/2ef45e25-06fa-4b67-be68-885fa942dcc7
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_16.hex_78.Thm_SilverRateLB_theorem_1_1
 -- name    : SilverRateLB.theorem_1_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:22:09.104795+00:00
 -- url     : https://prove2.me/theorems/16780422-8f1b-424a-bf85-eb6b8b4243f6
 -- title:

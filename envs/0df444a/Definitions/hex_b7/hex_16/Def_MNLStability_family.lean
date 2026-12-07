@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b7.hex_16.Def_MNLStability_family
 -- name    : MNLStability_family
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:27:13.659512+00:00
 -- url     : https://prove2.me/theorems/b71684a7-7310-464e-a826-b92ca32acbfd
 -- title:

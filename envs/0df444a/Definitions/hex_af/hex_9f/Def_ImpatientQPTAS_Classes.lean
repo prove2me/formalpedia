@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_af.hex_9f.Def_ImpatientQPTAS_Classes
 -- name    : ImpatientQPTAS_Classes
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:59:35.765207+00:00
 -- url     : https://prove2.me/theorems/af9f2ed6-43fa-4611-b3bd-959ba74fb0b2
 -- title:

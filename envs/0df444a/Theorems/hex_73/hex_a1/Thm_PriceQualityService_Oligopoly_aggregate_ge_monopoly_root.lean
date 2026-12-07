@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_a1.Thm_PriceQualityService_Oligopoly_aggregate_ge_monopoly_root
 -- name    : PriceQualityService.Oligopoly.aggregate_ge_monopoly_root
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-09T19:17:56.12845+00:00
 -- url     : https://prove2.me/theorems/73a164a7-e587-4c20-bb84-1eddae59e5b1

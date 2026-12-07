@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_24.hex_b4.Thm_QPVEntanglement_footnote_26
 -- name    : QPVEntanglement.footnote_26
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T08:33:24.610643+00:00
 -- url     : https://prove2.me/theorems/24b4f125-3bd0-4535-b4d1-dfea285a0e68
 -- title:

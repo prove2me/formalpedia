@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ef.hex_cc.Thm_BiasVarianceMinimax_theorem_8
 -- name    : BiasVarianceMinimax.theorem_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:34:16.271946+00:00
 -- url     : https://prove2.me/theorems/efcc4f26-1e8c-4225-a252-3201e0fa9506
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1c.hex_be.Def_QuasiStrictNE_IsPolyhedralComplex
 -- name    : QuasiStrictNE_IsPolyhedralComplex
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T13:06:29.907651+00:00
 -- url     : https://prove2.me/theorems/1cbea635-5f9a-4ce0-a4d6-2016255c8e08
 -- title:

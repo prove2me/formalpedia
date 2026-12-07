@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_73.hex_6c.Def_LocalDOvS_SUS_histAt
 -- name    : LocalDOvS_SUS_histAt
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:25:58.746044+00:00
 -- url     : https://prove2.me/theorems/736cef22-8870-47c7-8baa-cf2a4531ae93
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ed.hex_c1.Thm_TetraOT_thm_4_1_alice_view
 -- name    : TetraOT.thm_4_1_alice_view
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T22:27:28.997286+00:00
 -- url     : https://prove2.me/theorems/edc13d5f-12f6-4451-b9cc-ccc6a218b788
 -- title:

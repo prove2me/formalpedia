@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_51.hex_49.Thm_BlockBochner_Supplement_theorem_5
 -- name    : BlockBochner.Supplement.theorem_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:33:30.605189+00:00
 -- url     : https://prove2.me/theorems/51499d44-a391-49d7-9c9d-fa11c8157a5b
 -- title:

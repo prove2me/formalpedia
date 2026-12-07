@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ec.hex_c0.Def_AlgoTransparency_Params
 -- name    : AlgoTransparency_Params
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:48:22.64117+00:00
 -- url     : https://prove2.me/theorems/ecc0a3e2-cff0-4b3c-bc29-9bb0fff1bde7
 -- title:

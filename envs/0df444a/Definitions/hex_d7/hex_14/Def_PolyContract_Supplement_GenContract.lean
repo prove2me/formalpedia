@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d7.hex_14.Def_PolyContract_Supplement_GenContract
 -- name    : PolyContract_Supplement_GenContract
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:58:09.693479+00:00
 -- url     : https://prove2.me/theorems/d7142039-b7c6-4bd5-a26c-eacf29376d0f
 -- title:

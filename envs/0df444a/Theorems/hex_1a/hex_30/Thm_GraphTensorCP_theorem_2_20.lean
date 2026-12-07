@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1a.hex_30.Thm_GraphTensorCP_theorem_2_20
 -- name    : GraphTensorCP.theorem_2_20
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T17:05:55.796671+00:00
 -- url     : https://prove2.me/theorems/1a307bef-e3ea-4459-8b21-e8680488be9d
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_5c.Thm_GlobalTheory_DefPt_Model_archFr_unique
 -- name    : GlobalTheory.DefPt.Model.archFr_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:58:31.829477+00:00
 -- url     : https://prove2.me/theorems/f45c5eeb-199a-59ce-8c00-8aed046d78a5

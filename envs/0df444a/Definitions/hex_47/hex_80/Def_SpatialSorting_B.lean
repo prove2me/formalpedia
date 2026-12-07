@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_47.hex_80.Def_SpatialSorting_B
 -- name    : SpatialSorting_B
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:40:30.917294+00:00
 -- url     : https://prove2.me/theorems/47803f7a-92b0-4914-b0f1-20ab0ee226d2
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_7c.Thm_GlobalTheory_TwLat_IntCpt_isCompact_intGL
 -- name    : GlobalTheory.TwLat.IntCpt.isCompact_intGL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:24:24.094109+00:00
 -- url     : https://prove2.me/theorems/b57c135d-3fde-5657-a05b-c6f9b35aeb77

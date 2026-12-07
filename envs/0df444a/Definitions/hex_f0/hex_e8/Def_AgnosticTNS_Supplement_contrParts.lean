@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f0.hex_e8.Def_AgnosticTNS_Supplement_contrParts
 -- name    : AgnosticTNS_Supplement_contrParts
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:26:41.112253+00:00
 -- url     : https://prove2.me/theorems/f0e8d8cf-5df6-4289-b7d4-b0dfc75e35b5
 -- title:

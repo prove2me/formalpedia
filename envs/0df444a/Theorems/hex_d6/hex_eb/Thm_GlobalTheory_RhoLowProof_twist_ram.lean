@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_eb.Thm_GlobalTheory_RhoLowProof_twist_ram
 -- name    : GlobalTheory.RhoLowProof.twist_ram
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:56:33.760608+00:00
 -- url     : https://prove2.me/theorems/d6ebefeb-7095-5acc-95fb-d72518030044

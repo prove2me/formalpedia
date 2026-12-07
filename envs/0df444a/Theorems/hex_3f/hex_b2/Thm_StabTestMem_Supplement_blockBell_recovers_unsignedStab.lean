@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3f.hex_b2.Thm_StabTestMem_Supplement_blockBell_recovers_unsignedStab
 -- name    : StabTestMem.Supplement.blockBell_recovers_unsignedStab
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T22:43:21.678956+00:00
 -- url     : https://prove2.me/theorems/3fb209e4-d0ba-4904-b58f-7c14b794b4f3
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_37.hex_c3.Def_QStateSearch_Supplement_QGate
 -- name    : QStateSearch_Supplement_QGate
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:06:35.60682+00:00
 -- url     : https://prove2.me/theorems/37c33bcc-92f8-4307-ad27-873965f31971
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2c.hex_da.Def_CommitFrontRun_Model_IsEquilibrium
 -- name    : CommitFrontRun_Model_IsEquilibrium
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:43:50.252586+00:00
 -- url     : https://prove2.me/theorems/2cdac620-534c-405c-9633-edfba8b1688a
 -- title:

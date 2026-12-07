@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_12.hex_2f.Def_KawasakiSOS_Threshold_Stage
 -- name    : KawasakiSOS_Threshold_Stage
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:59:38.684455+00:00
 -- url     : https://prove2.me/theorems/122fd106-98eb-4770-9275-35e10a98047c
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_57.hex_7d.Thm_MaxEntOCRS_eq_4
 -- name    : MaxEntOCRS.eq_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:37:37.351024+00:00
 -- url     : https://prove2.me/theorems/577dadb8-88e3-4659-8770-b025eb4ec759
 -- title:

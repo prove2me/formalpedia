@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_49.hex_5f.Thm_WildeQIT_QErasure_exercise_13_5_2
 -- name    : WildeQIT.QErasure.exercise_13_5_2
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T18:37:50.214668+00:00
 -- url     : https://prove2.me/theorems/495f55d6-a2f0-44b1-a8c1-5758efe96a3b
 -- title:

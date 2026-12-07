@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_22.hex_02.Def_HellmanLevy_Bayes_assocMeasure
 -- name    : HellmanLevy_Bayes_assocMeasure
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:57:17.406653+00:00
 -- url     : https://prove2.me/theorems/22026ea7-93d7-4283-a128-d4fbef15dc5d
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f4.hex_7a.Def_BFAlmostLinear_shortcut
 -- name    : BFAlmostLinear_shortcut
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:39:59.208194+00:00
 -- url     : https://prove2.me/theorems/f47ab623-d629-4079-85c2-3f44b1bd32db
 -- title:

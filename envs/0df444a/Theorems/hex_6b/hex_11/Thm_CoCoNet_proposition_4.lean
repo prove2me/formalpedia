@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6b.hex_11.Thm_CoCoNet_proposition_4
 -- name    : CoCoNet.proposition_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:27:53.351116+00:00
 -- url     : https://prove2.me/theorems/6b11033c-b483-45ba-8029-4405665afcb5
 -- title:

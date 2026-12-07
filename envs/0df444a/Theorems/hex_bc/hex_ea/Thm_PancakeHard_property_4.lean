@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_bc.hex_ea.Thm_PancakeHard_property_4
 -- name    : PancakeHard.property_4
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T07:02:18.576009+00:00
 -- url     : https://prove2.me/theorems/bcea71f7-3399-4eba-a4d8-920b61d306c5
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e0.hex_79.Def_DecDynMatch_LState
 -- name    : DecDynMatch_LState
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:56:25.225015+00:00
 -- url     : https://prove2.me/theorems/e0796223-445f-47b9-b2f2-07f24a4d1874
 -- title:

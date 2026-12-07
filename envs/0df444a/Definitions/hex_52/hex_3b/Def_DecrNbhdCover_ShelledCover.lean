@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_52.hex_3b.Def_DecrNbhdCover_ShelledCover
 -- name    : DecrNbhdCover_ShelledCover
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:02:59.097693+00:00
 -- url     : https://prove2.me/theorems/523bec91-01f5-4113-a0e1-3eb3aa08ad24
 -- title:

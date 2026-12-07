@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4a.hex_b4.Def_DCAExtrap_convexSubdiff
 -- name    : DCAExtrap_convexSubdiff
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:22:17.489114+00:00
 -- url     : https://prove2.me/theorems/4ab43102-b588-4598-ab17-82d69e491650
 -- title:

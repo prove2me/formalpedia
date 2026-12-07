@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_21.hex_89.Def_DeepQOperator_Supplement_LipschitzRows
 -- name    : DeepQOperator_Supplement_LipschitzRows
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T13:40:52.338784+00:00
 -- url     : https://prove2.me/theorems/21894eee-28b6-4a54-95d9-ee0e5007c831
 -- title:

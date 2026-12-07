@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_70.Thm_GlobalTheory_RankDescent_mem_span_of_faithful
 -- name    : GlobalTheory.RankDescent.mem_span_of_faithful
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:53:38.869634+00:00
 -- url     : https://prove2.me/theorems/5d70d17d-2858-55ef-ba3c-99de5748fc82

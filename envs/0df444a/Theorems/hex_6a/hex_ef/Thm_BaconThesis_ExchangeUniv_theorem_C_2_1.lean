@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6a.hex_ef.Thm_BaconThesis_ExchangeUniv_theorem_C_2_1
 -- name    : BaconThesis.ExchangeUniv.theorem_C_2_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:53:21.917201+00:00
 -- url     : https://prove2.me/theorems/6aef209a-9468-4f63-9b5c-1af042f6152a
 -- title:

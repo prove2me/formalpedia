@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_f6.Thm_GlobalTheory_LvT_Built_SplitPts_exists_ufGL
 -- name    : GlobalTheory.LvT.Built.SplitPts.exists_ufGL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:46:11.260017+00:00
 -- url     : https://prove2.me/theorems/2bf625d9-7fbe-569e-b40f-81d72a4cdc7c

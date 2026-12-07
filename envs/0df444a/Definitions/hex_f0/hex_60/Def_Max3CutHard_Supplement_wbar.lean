@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f0.hex_60.Def_Max3CutHard_Supplement_wbar
 -- name    : Max3CutHard_Supplement_wbar
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T10:46:27.731712+00:00
 -- url     : https://prove2.me/theorems/f0606a0f-5c52-4ec8-8e13-45507314788d
 -- title:

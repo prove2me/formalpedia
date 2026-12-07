@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fa.hex_ba.Def_DissolveCDF_LXc
 -- name    : DissolveCDF_LXc
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:33:09.581019+00:00
 -- url     : https://prove2.me/theorems/faba4186-7c3e-4b99-931d-7d4832e8b36a
 -- title:

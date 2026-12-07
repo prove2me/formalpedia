@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_69.hex_9e.Def_MantriCVQ_dimsRange
 -- name    : MantriCVQ_dimsRange
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:08:19.509004+00:00
 -- url     : https://prove2.me/theorems/699e93fb-fbb4-4cd5-8080-fc297fc18066
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_1d.Thm_GlobalTheory_T_triangular_system_monomial_products_basis
 -- name    : GlobalTheory.T.triangular_system_monomial_products_basis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:10:05.960299+00:00
 -- url     : https://prove2.me/theorems/471dc2c1-597a-5fab-a132-112452e8c8af

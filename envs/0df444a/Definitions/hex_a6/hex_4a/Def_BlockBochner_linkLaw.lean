@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a6.hex_4a.Def_BlockBochner_linkLaw
 -- name    : BlockBochner_linkLaw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:35:27.372418+00:00
 -- url     : https://prove2.me/theorems/a64af9ee-850d-46b4-942d-28a27b527223
 -- title:

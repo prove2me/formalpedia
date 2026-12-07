@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_80.hex_c1.Def_QAdvFew_PoQOracle_OQFamily
 -- name    : QAdvFew_PoQOracle_OQFamily
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:49:59.936886+00:00
 -- url     : https://prove2.me/theorems/80c1d5b7-1105-40ee-8237-e10add2d1e05
 -- title:

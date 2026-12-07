@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_87.hex_e9.Thm_PottsRapidMixing_theorem_5_1
 -- name    : PottsRapidMixing.theorem_5_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:54:39.242202+00:00
 -- url     : https://prove2.me/theorems/87e9ae97-4127-4083-adda-2fc46261642b
 -- title:

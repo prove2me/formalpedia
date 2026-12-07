@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_cf.Thm_GlobalTheory_Eis_SimplePoleModel_eisPoleLE_zero_of_lt
 -- name    : GlobalTheory.Eis.SimplePoleModel.eisPoleLE_zero_of_lt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:31:26.373965+00:00
 -- url     : https://prove2.me/theorems/abcf3b13-12fe-5f97-a97a-852bb04d70d8

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bd.hex_dc.Def_TiltedCvx_TiltDefined
 -- name    : TiltedCvx_TiltDefined
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:39:10.824938+00:00
 -- url     : https://prove2.me/theorems/bddc053c-0853-4555-8b44-ae2df3e56c53
 -- title:

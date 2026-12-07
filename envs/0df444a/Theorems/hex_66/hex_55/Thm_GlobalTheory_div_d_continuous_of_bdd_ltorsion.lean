@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_55.Thm_GlobalTheory_div_d_continuous_of_bdd_ltorsion
 -- name    : GlobalTheory.div_d_continuous_of_bdd_ltorsion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:20:47.02242+00:00
 -- url     : https://prove2.me/theorems/66559a72-7f9c-519f-a4cc-ee1bd2136fe1

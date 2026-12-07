@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c8.hex_ce.Def_BauerleRiederMDP_Contracting_Treal
 -- name    : BauerleRiederMDP_Contracting_Treal
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:27:45.98852+00:00
 -- url     : https://prove2.me/theorems/c8cea7e8-9bfc-4fad-80b9-cc3de37da71a
 -- title:

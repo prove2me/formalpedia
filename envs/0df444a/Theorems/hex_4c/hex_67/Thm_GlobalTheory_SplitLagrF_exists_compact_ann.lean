@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_67.Thm_GlobalTheory_SplitLagrF_exists_compact_ann
 -- name    : GlobalTheory.SplitLagrF.exists_compact_ann
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T07:46:21.775245+00:00
 -- url     : https://prove2.me/theorems/4c67d68c-9a92-5f8f-a0ba-2944e6260049

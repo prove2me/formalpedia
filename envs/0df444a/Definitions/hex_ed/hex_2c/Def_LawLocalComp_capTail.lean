@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ed.hex_2c.Def_LawLocalComp_capTail
 -- name    : LawLocalComp_capTail
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:11:32.399209+00:00
 -- url     : https://prove2.me/theorems/ed2cf186-ccdd-462e-9226-85bc7c31a123
 -- title:

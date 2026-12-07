@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f7.hex_1d.Def_HDXHitting_IsOneSidedHDX
 -- name    : HDXHitting_IsOneSidedHDX
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:57:44.362587+00:00
 -- url     : https://prove2.me/theorems/f71d1a15-2792-46bf-aef6-8f2a0c4117b4
 -- title:

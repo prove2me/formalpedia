@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_99.hex_b3.Thm_SYKLearn_lemma_A_4
 -- name    : SYKLearn.lemma_A_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:16:35.996994+00:00
 -- url     : https://prove2.me/theorems/99b37b1f-ca46-4590-a002-184906169412
 -- title:

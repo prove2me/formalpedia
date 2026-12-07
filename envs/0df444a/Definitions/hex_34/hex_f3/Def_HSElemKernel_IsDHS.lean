@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_34.hex_f3.Def_HSElemKernel_IsDHS
 -- name    : HSElemKernel_IsDHS
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:23:40.755482+00:00
 -- url     : https://prove2.me/theorems/34f3c84b-d7f5-4a34-b761-ab0cba788971
 -- title:

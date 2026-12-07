@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_26.hex_1f.Def_BoolCSPDel_inputWord
 -- name    : BoolCSPDel_inputWord
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T15:55:06.254567+00:00
 -- url     : https://prove2.me/theorems/261f27ac-d735-48a1-bbab-7ed852636791
 -- title:

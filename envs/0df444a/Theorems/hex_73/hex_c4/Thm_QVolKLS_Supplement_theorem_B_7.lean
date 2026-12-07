@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_73.hex_c4.Thm_QVolKLS_Supplement_theorem_B_7
 -- name    : QVolKLS.Supplement.theorem_B_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T03:37:19.162214+00:00
 -- url     : https://prove2.me/theorems/73c4f256-f728-4d25-a05d-f48872d08619
 -- title:

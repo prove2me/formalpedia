@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a9.hex_89.Def_CubicProductLB_minCost
 -- name    : CubicProductLB_minCost
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:20:36.084135+00:00
 -- url     : https://prove2.me/theorems/a9891f5f-c87e-45aa-9019-42bef0cc6b25
 -- title:

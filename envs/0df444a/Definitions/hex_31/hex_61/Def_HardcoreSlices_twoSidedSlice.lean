@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_31.hex_61.Def_HardcoreSlices_twoSidedSlice
 -- name    : HardcoreSlices_twoSidedSlice
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:37:43.730218+00:00
 -- url     : https://prove2.me/theorems/316115bd-d868-4cd1-8cc8-b6e617962bd8
 -- title:

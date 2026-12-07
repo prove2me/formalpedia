@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_95.Thm_GlobalTheory_T_crystalline_extension_class_bound
 -- name    : GlobalTheory.T.crystalline_extension_class_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T05:09:17.671037+00:00
 -- url     : https://prove2.me/theorems/46951dfa-20e7-5f45-90d7-2f4787ca4806

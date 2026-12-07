@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_27.hex_c1.Thm_SPQPoly_coercive_nonneg_iff_critical
 -- name    : SPQPoly.coercive_nonneg_iff_critical
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:36:14.911989+00:00
 -- url     : https://prove2.me/theorems/27c1f2e3-12e7-4295-87a2-08542ae4410e
 -- title:

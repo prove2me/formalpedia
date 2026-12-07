@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_52.Thm_GlobalTheory_JointDict_sop_apply
 -- name    : GlobalTheory.JointDict.sop_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:44:10.749546+00:00
 -- url     : https://prove2.me/theorems/26529153-000a-509f-95f6-d491e76054b7

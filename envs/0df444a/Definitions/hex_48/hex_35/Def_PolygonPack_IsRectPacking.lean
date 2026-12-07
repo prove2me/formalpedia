@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_48.hex_35.Def_PolygonPack_IsRectPacking
 -- name    : PolygonPack_IsRectPacking
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:54:15.68267+00:00
 -- url     : https://prove2.me/theorems/48358931-51cd-4151-9cc6-ebb82e790d6a
 -- title:

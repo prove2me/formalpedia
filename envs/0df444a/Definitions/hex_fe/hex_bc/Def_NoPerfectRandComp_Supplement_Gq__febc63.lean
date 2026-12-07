@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fe.hex_bc.Def_NoPerfectRandComp_Supplement_Gq__febc63
 -- name    : NoPerfectRandComp_Supplement_Gq
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T10:09:50.739724+00:00
 -- url     : https://prove2.me/theorems/febc6338-c10e-46b9-a6d0-2e9f232e3246
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ab.hex_31.Thm_EDPMBandit_theorem_4
 -- name    : EDPMBandit.theorem_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:03:17.105782+00:00
 -- url     : https://prove2.me/theorems/ab3155f6-ea9f-4a06-b39a-3dc466501eed
 -- title:

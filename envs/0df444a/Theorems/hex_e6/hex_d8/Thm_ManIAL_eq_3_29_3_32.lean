@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e6.hex_d8.Thm_ManIAL_eq_3_29_3_32
 -- name    : ManIAL.eq_3_29_3_32
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:13:10.010987+00:00
 -- url     : https://prove2.me/theorems/e6d81562-cb09-425e-9d7e-e9907eec34bb
 -- title:

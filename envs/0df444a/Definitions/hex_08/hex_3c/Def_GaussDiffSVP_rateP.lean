@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_08.hex_3c.Def_GaussDiffSVP_rateP
 -- name    : GaussDiffSVP_rateP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:57:44.781965+00:00
 -- url     : https://prove2.me/theorems/083ca950-3c85-4cd0-a60f-dcddb2733f67
 -- title:

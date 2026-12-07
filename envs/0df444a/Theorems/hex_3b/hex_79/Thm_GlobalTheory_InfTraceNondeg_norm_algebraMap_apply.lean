@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_79.Thm_GlobalTheory_InfTraceNondeg_norm_algebraMap_apply
 -- name    : GlobalTheory.InfTraceNondeg.norm_algebraMap_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:42:27.15031+00:00
 -- url     : https://prove2.me/theorems/3b7911bd-620c-560f-bbeb-0f48714462ab

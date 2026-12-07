@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fd.hex_a2.Def_SKAnnealing_Sampling_IsWeakPoincare
 -- name    : SKAnnealing_Sampling_IsWeakPoincare
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:16:30.964353+00:00
 -- url     : https://prove2.me/theorems/fda2aaaa-dc4d-456f-b079-6f05fc18e9e3
 -- title:

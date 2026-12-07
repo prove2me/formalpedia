@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f6.hex_37.Def_SampleRemoval_Supplement_minPlus
 -- name    : SampleRemoval_Supplement_minPlus
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T02:14:45.397929+00:00
 -- url     : https://prove2.me/theorems/f6374dd8-326a-452d-bf0a-005883ec8390
 -- title:

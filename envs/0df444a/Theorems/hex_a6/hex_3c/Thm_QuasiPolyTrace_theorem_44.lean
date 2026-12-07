@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a6.hex_3c.Thm_QuasiPolyTrace_theorem_44
 -- name    : QuasiPolyTrace.theorem_44
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:31:26.356325+00:00
 -- url     : https://prove2.me/theorems/a63c2af8-97e4-478c-a815-53835cec3a7a
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bd.hex_73.Def_QRetrieval_Adaptive_Supplement_productPhaseOracle
 -- name    : QRetrieval_Adaptive_Supplement_productPhaseOracle
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:58:14.41535+00:00
 -- url     : https://prove2.me/theorems/bd73a84c-1c4f-438a-8896-3c33a92159cb
 -- title:

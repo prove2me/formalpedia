@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_77.hex_6c.Thm_SplitPMSGame_pmsGame_totallyBalanced
 -- name    : SplitPMSGame.pmsGame_totallyBalanced
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:13:18.202295+00:00
 -- url     : https://prove2.me/theorems/776ca63a-3a3b-48ed-915a-da650012dc43
 -- title:

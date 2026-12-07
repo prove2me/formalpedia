@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bd.hex_a6.Def_QThermalClassical_IsLongRangePauli
 -- name    : QThermalClassical_IsLongRangePauli
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:11:32.04151+00:00
 -- url     : https://prove2.me/theorems/bda6a3de-ea9c-4509-9844-71efd27fcb0c
 -- title:

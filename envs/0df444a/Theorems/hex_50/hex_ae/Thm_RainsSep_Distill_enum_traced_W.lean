@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_50.hex_ae.Thm_RainsSep_Distill_enum_traced_W
 -- name    : RainsSep.Distill.enum_traced_W
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T16:01:19.611781+00:00
 -- url     : https://prove2.me/theorems/50aed6b7-0b68-4ae8-aae3-7cf804249255
 -- title:

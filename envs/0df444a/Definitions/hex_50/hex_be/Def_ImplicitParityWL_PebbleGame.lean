@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_50.hex_be.Def_ImplicitParityWL_PebbleGame
 -- name    : ImplicitParityWL_PebbleGame
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:10:37.432272+00:00
 -- url     : https://prove2.me/theorems/50bedd7b-3c3f-49dd-9d8c-4cd095cb56f9
 -- title:

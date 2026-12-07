@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_85.Thm_P2M_ChowFormHeightComparison__CF_V_interNum_eq_sum_84fb9d25d3ad
 -- name    : P2M_ChowFormHeightComparison__CF_V_interNum_eq_sum_84fb9d25d3ad
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T11:51:47.235848+00:00
 -- url     : https://prove2.me/theorems/cb857dbc-4a0f-5910-be91-2263a6387a93

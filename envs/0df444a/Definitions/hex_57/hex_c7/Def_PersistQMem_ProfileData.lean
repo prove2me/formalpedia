@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_57.hex_c7.Def_PersistQMem_ProfileData
 -- name    : PersistQMem_ProfileData
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T08:31:51.159707+00:00
 -- url     : https://prove2.me/theorems/57c7449e-b547-4275-923e-e80c30602025
 -- title:

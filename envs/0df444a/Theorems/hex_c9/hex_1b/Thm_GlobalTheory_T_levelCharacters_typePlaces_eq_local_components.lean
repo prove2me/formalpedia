@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_1b.Thm_GlobalTheory_T_levelCharacters_typePlaces_eq_local_components
 -- name    : GlobalTheory.T.levelCharacters_typePlaces_eq_local_components
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:32:37.631718+00:00
 -- url     : https://prove2.me/theorems/c91b13c9-9911-5917-b335-002b13281361

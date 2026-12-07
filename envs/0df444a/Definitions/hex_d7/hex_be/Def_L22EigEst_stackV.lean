@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d7.hex_be.Def_L22EigEst_stackV
 -- name    : L22EigEst_stackV
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T06:14:35.303435+00:00
 -- url     : https://prove2.me/theorems/d7beec4a-9661-42e6-89bc-5eaf77970555
 -- title:

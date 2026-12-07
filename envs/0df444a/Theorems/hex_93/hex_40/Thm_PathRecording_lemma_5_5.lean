@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_93.hex_40.Thm_PathRecording_lemma_5_5
 -- name    : PathRecording.lemma_5_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T08:09:35.7451+00:00
 -- url     : https://prove2.me/theorems/9340b5fd-1643-4a22-b65c-eef1e6d32695
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_27.Thm_GlobalTheory_Mem_R3_LiftInertChi_levChi_eq_one_of_isLocElt
 -- name    : GlobalTheory.Mem.R3.LiftInertChi.levChi_eq_one_of_isLocElt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:53:32.796423+00:00
 -- url     : https://prove2.me/theorems/6227b75b-4f7e-5e9a-9974-4121dd47e7ae

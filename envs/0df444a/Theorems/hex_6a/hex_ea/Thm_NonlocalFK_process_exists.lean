@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6a.hex_ea.Thm_NonlocalFK_process_exists
 -- name    : NonlocalFK.process_exists
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:44:35.52678+00:00
 -- url     : https://prove2.me/theorems/6aea7b66-fb70-4d98-ab93-1c9578f75c5a
 -- title:

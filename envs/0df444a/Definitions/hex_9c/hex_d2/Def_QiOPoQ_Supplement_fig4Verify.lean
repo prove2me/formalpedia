@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9c.hex_d2.Def_QiOPoQ_Supplement_fig4Verify
 -- name    : QiOPoQ_Supplement_fig4Verify
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:46:39.046211+00:00
 -- url     : https://prove2.me/theorems/9cd2fcea-bf5c-42c2-879c-4de87238440d
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a5.hex_b3.Thm_RobustRiskOpt_budget_binding
 -- name    : RobustRiskOpt.budget_binding
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:43:03.851187+00:00
 -- url     : https://prove2.me/theorems/a5b333aa-aef9-41e9-ba54-46d06e738314
 -- title:

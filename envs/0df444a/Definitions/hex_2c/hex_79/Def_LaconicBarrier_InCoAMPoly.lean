@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2c.hex_79.Def_LaconicBarrier_InCoAMPoly
 -- name    : LaconicBarrier_InCoAMPoly
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:42:54.651335+00:00
 -- url     : https://prove2.me/theorems/2c79544c-33ae-4418-86d0-72006bca0a53
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_86.hex_51.Def_ReplicableOL_hist
 -- name    : ReplicableOL_hist
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:46:18.329565+00:00
 -- url     : https://prove2.me/theorems/86511083-7f5f-44ca-94b6-aad1d5284963
 -- title:

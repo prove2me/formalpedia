@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_80.hex_0c.Thm_OnlineCAP_Supplement_theorem_1_4
 -- name    : OnlineCAP.Supplement.theorem_1_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:21:31.225874+00:00
 -- url     : https://prove2.me/theorems/800c06e8-2958-45db-9cdc-bfb37f0a6de4
 -- title:

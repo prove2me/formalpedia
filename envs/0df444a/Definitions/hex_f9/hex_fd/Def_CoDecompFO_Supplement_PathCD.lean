@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f9.hex_fd.Def_CoDecompFO_Supplement_PathCD
 -- name    : CoDecompFO_Supplement_PathCD
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:49:17.005187+00:00
 -- url     : https://prove2.me/theorems/f9fdf7ac-8c7b-46df-8a14-d8218bb674a7
 -- title:

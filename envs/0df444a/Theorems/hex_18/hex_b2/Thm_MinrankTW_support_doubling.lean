@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_18.hex_b2.Thm_MinrankTW_support_doubling
 -- name    : MinrankTW.support_doubling
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:34:48.075453+00:00
 -- url     : https://prove2.me/theorems/18b2fbd8-3b30-4493-b92d-bde00f8924a2
 -- title:

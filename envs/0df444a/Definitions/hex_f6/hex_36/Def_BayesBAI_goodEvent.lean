@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f6.hex_36.Def_BayesBAI_goodEvent
 -- name    : BayesBAI_goodEvent
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T07:56:10.075729+00:00
 -- url     : https://prove2.me/theorems/f63626d7-3b80-41cf-aeea-420af0a4b938
 -- title:

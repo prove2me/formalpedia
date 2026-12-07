@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_d8.Thm_GlobalTheory_lagrangian_doubling_exists
 -- name    : GlobalTheory.lagrangian_doubling_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:23:40.480277+00:00
 -- url     : https://prove2.me/theorems/54d82a48-2a59-5823-8148-277d9b58fa43

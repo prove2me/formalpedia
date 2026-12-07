@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0c.hex_22.Def_QuantumLTF_Membership_Supplement_bandWeight
 -- name    : QuantumLTF_Membership_Supplement_bandWeight
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T10:37:35.349206+00:00
 -- url     : https://prove2.me/theorems/0c2279a8-080e-4582-a128-f8a8c96bc1c5
 -- title:

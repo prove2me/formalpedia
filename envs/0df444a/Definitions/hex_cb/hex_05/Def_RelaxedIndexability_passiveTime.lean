@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cb.hex_05.Def_RelaxedIndexability_passiveTime
 -- name    : RelaxedIndexability_passiveTime
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:20:55.549789+00:00
 -- url     : https://prove2.me/theorems/cb0511d2-47b0-4a98-a5cb-6a4181f422da
 -- title:

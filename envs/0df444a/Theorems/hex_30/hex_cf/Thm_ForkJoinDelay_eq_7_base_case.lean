@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_30.hex_cf.Thm_ForkJoinDelay_eq_7_base_case
 -- name    : ForkJoinDelay.eq_7_base_case
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:31:16.317196+00:00
 -- url     : https://prove2.me/theorems/30cff0a6-a044-4eae-9824-0f8f397de4c8
 -- title:

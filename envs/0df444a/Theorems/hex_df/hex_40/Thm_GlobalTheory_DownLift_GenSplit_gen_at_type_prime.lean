@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_40.Thm_GlobalTheory_DownLift_GenSplit_gen_at_type_prime
 -- name    : GlobalTheory.DownLift.GenSplit.gen_at_type_prime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:24:48.10168+00:00
 -- url     : https://prove2.me/theorems/df40fd6f-2b84-5d7b-a48c-b2f295b7b881

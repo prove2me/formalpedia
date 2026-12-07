@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_75.hex_54.Def_StableVotingDistortion_scorePrimitives
 -- name    : StableVotingDistortion_scorePrimitives
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:00:13.698793+00:00
 -- url     : https://prove2.me/theorems/75541b6f-7db2-4cdf-a4c3-44ab27b2b095
 -- title:

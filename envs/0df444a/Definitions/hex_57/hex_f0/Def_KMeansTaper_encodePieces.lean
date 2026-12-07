@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_57.hex_f0.Def_KMeansTaper_encodePieces
 -- name    : KMeansTaper_encodePieces
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T17:05:26.5822+00:00
 -- url     : https://prove2.me/theorems/57f03a67-9a86-4ec8-9ba7-9386b7fccd37
 -- title:

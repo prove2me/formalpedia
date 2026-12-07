@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_13.hex_12.Thm_DRBaseline_lemma_4
 -- name    : DRBaseline.lemma_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:43:52.240093+00:00
 -- url     : https://prove2.me/theorems/1312e861-098c-4885-9b5a-a30ed1a20bfd
 -- title:

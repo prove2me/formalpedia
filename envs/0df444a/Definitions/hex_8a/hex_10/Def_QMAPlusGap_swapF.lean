@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8a.hex_10.Def_QMAPlusGap_swapF
 -- name    : QMAPlusGap_swapF
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T04:06:15.411318+00:00
 -- url     : https://prove2.me/theorems/8a104cd6-fd60-4afb-91bc-dd7c6cc98a2a
 -- title:

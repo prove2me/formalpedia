@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ab.hex_87.Def_ReplicableOL_hazard
 -- name    : ReplicableOL_hazard
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:48:09.312544+00:00
 -- url     : https://prove2.me/theorems/ab87f593-408b-4256-97a7-fe051057486e
 -- title:

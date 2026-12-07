@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_10.hex_1e.Thm_MultiUnitProphet_claim_2
 -- name    : MultiUnitProphet.claim_2
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:13:19.622199+00:00
 -- url     : https://prove2.me/theorems/101eef8a-c1c5-40ce-956b-3e8953135776
 -- title:

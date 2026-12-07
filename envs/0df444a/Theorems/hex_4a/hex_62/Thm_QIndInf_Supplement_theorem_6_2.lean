@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4a.hex_62.Thm_QIndInf_Supplement_theorem_6_2
 -- name    : QIndInf.Supplement.theorem_6_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:31:19.164061+00:00
 -- url     : https://prove2.me/theorems/4a62bce3-cb26-4cc2-8549-fc8c30567839
 -- title:

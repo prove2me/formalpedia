@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8c.hex_a8.Def_ToricMemory_IsMLDecoder
 -- name    : ToricMemory_IsMLDecoder
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:21:33.762533+00:00
 -- url     : https://prove2.me/theorems/8ca89c8b-99e5-4c29-b2bd-255da23fd2fb
 -- title:

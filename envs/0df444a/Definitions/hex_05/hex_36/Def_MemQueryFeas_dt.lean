@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_05.hex_36.Def_MemQueryFeas_dt
 -- name    : MemQueryFeas_dt
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:32:45.424195+00:00
 -- url     : https://prove2.me/theorems/0536153b-dfb1-47ce-abe7-fd3276e61572
 -- title:

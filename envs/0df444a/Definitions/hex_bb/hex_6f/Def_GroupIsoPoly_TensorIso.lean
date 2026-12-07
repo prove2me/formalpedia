@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bb.hex_6f.Def_GroupIsoPoly_TensorIso
 -- name    : GroupIsoPoly_TensorIso
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T02:51:22.631765+00:00
 -- url     : https://prove2.me/theorems/bb6f7fdd-6845-4439-8191-5fa1d0bf489a
 -- title:

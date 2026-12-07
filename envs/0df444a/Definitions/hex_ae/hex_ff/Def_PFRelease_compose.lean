@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ae.hex_ff.Def_PFRelease_compose
 -- name    : PFRelease_compose
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:44:44.631611+00:00
 -- url     : https://prove2.me/theorems/aeff989d-82d6-4d9c-bcd0-79b8b539553d
 -- title:

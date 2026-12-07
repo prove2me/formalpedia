@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_95.hex_d2.Thm_OmniThreshold_fulfillment_increment_monotone
 -- name    : OmniThreshold.fulfillment_increment_monotone
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:37:18.206192+00:00
 -- url     : https://prove2.me/theorems/95d22353-9841-4648-91ff-99a3c48d5aba
 -- title:

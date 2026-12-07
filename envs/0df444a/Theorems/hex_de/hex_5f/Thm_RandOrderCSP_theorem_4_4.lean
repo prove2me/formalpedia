@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_de.hex_5f.Thm_RandOrderCSP_theorem_4_4
 -- name    : RandOrderCSP.theorem_4_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:11:46.69901+00:00
 -- url     : https://prove2.me/theorems/de5f115e-3dec-4b0d-975d-aeacd3a174c5
 -- title:

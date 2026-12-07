@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6f.hex_57.Thm_WICanon_claim_3_9
 -- name    : WICanon.claim_3_9
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:06:18.262192+00:00
 -- url     : https://prove2.me/theorems/6f57c33b-98d1-4ffe-85f2-67a328b4f709
 -- title:

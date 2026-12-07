@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_f3.Thm_GlobalTheory_ConeSmallCT_exists_isReps
 -- name    : GlobalTheory.ConeSmallCT.exists_isReps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:46:23.495916+00:00
 -- url     : https://prove2.me/theorems/4ef32f31-e4a5-562b-b585-4718649a3456

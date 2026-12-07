@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ea.hex_0c.Def_PolySphereLP_Zg
 -- name    : PolySphereLP_Zg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T17:00:58.580694+00:00
 -- url     : https://prove2.me/theorems/ea0cfb11-023e-4209-bdc3-41b731808ab4
 -- title:

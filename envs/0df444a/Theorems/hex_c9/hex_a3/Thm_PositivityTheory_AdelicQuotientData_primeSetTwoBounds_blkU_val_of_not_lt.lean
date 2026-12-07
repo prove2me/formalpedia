@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_a3.Thm_PositivityTheory_AdelicQuotientData_primeSetTwoBounds_blkU_val_of_not_lt
 -- name    : PositivityTheory.AdelicQuotientData.primeSetTwoBounds.blkU_val_of_not_lt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:39:46.57749+00:00
 -- url     : https://prove2.me/theorems/c9a33575-efa1-5a4f-849f-7908bf06a9ef

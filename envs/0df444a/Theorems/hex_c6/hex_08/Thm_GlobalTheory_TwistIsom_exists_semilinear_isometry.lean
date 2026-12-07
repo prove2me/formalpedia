@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_08.Thm_GlobalTheory_TwistIsom_exists_semilinear_isometry
 -- name    : GlobalTheory.TwistIsom.exists_semilinear_isometry
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T06:50:29.691426+00:00
 -- url     : https://prove2.me/theorems/c608f19b-61f7-5ae9-a362-d8150adef294

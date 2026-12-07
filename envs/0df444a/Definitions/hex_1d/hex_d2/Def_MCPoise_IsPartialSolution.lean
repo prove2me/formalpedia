@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1d.hex_d2.Def_MCPoise_IsPartialSolution
 -- name    : MCPoise_IsPartialSolution
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:27:41.060179+00:00
 -- url     : https://prove2.me/theorems/1dd28b84-a2cd-4198-a7d9-31f93ab828cf
 -- title:

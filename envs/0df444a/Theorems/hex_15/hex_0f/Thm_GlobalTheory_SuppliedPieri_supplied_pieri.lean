@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_0f.Thm_GlobalTheory_SuppliedPieri_supplied_pieri
 -- name    : GlobalTheory.SuppliedPieri.supplied_pieri
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T20:55:49.379808+00:00
 -- url     : https://prove2.me/theorems/150f080f-41a7-59f8-81dd-5b1b19db78d8

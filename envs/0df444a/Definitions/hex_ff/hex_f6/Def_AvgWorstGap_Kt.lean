@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ff.hex_f6.Def_AvgWorstGap_Kt
 -- name    : AvgWorstGap_Kt
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:47:44.695552+00:00
 -- url     : https://prove2.me/theorems/fff6f5e6-c92e-49ff-897b-1747c700c652
 -- title:

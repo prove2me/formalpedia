@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1a.hex_0c.Def_GraphNNSphere_StandingAsymp
 -- name    : GraphNNSphere_StandingAsymp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:37:12.131974+00:00
 -- url     : https://prove2.me/theorems/1a0c1feb-3c4f-44c1-9360-b3a187ce6bf8
 -- title:

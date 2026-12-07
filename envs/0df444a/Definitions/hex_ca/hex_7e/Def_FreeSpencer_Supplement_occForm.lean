@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ca.hex_7e.Def_FreeSpencer_Supplement_occForm
 -- name    : FreeSpencer_Supplement_occForm
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:32:18.643103+00:00
 -- url     : https://prove2.me/theorems/ca7e8bfd-1b62-488e-8b2d-3b2d31c0463d
 -- title:

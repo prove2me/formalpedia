@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5f.hex_4e.Def_SPQPoly_IsSPQ
 -- name    : SPQPoly_IsSPQ
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:37:10.377975+00:00
 -- url     : https://prove2.me/theorems/5f4ee966-39f9-4027-ace0-f79a8e2c1f15
 -- title:

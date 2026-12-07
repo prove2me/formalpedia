@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_06.hex_82.Thm_SConvexGS_theorem_3_submodular_conjugate_s_convex
 -- name    : SConvexGS.theorem_3_submodular_conjugate_s_convex
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:29:31.106281+00:00
 -- url     : https://prove2.me/theorems/0682ffc2-c48d-4d95-aa03-4ad804df8f0c
 -- title:

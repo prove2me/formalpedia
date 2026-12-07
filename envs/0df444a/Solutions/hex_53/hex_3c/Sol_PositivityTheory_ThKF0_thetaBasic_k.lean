@@ -1,0 +1,34 @@
+-- Prove2me | solution 1 for PositivityTheory.ThKF0.thetaBasic_k
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-1
+-- created : 2026-12-07T01:49:59.467816+00:00
+-- url     : https://prove2.me/submissions/9e40de5a-2a61-4410-9b12-3c238551b1a7
+
+import Definitions.hex_de.hex_48.Def_Development_WeilBound_ThetaLifts_LeviDeterminants_ThetaBasic
+import Definitions.hex_98.hex_4e.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_HalfIndexLattices_SplitStab
+import Definitions.hex_28.hex_ef.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_HalfIndexLattices_IsLatRepL
+import Definitions.hex_53.hex_10.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_ThetaKernels_ThetaBasicK
+import Definitions.hex_5a.hex_05.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_ThetaKernels_ThetaBasicOfK
+import Definitions.hex_41.hex_68.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_ThetaKernels_WeilSchwartzDecayBound
+import Definitions.hex_e3.hex_7b.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_ThetaKernels_ThetaBasicKAlt
+import Theorems.hex_1a.hex_ce.Thm_PositivityTheory_ThKF0_thetaBasic_of_k
+import Theorems.hex_e6.hex_f4.Thm_PositivityTheory_ThKF0_weil_schwartz_decay_bound
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+set_option synthInstance.maxHeartbeats 200000
+open NumberField IsDedekindDomain MeasureTheory Filter Topology Formalism.MainNotions.GlobalTheoryTheory.GenusMassVolumes
+open GlobalTheory.WeilM GlobalTheory.AdelicU GlobalTheory.LFun GlobalTheory.IndefiniteRowSideFullHecke.WeilTensorModels GlobalTheory.ThK
+open scoped TensorProduct NNReal Matrix
+open scoped Classical
+open PositivityTheory PositivityTheory.ThKF0
+namespace PositivityTheory.ThKF0
+theorem _root_.solution : _root_.GlobalTheory.ThK.ThetaBasic_k := _root_.PositivityTheory.ThKF0.thetaBasic_of_k _root_.PositivityTheory.ThKF0.weil_schwartz_decay_bound
+end PositivityTheory.ThKF0

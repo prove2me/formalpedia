@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_d5.Thm_GlobalTheory_WeilM_schA_integrable
 -- name    : GlobalTheory.WeilM.schA_integrable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:15:13.65636+00:00
 -- url     : https://prove2.me/theorems/32d54ba5-857e-56b7-b57f-c9b5ec864f29

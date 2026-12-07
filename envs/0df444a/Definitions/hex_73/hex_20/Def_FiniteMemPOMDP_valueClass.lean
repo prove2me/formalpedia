@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_73.hex_20.Def_FiniteMemPOMDP_valueClass
 -- name    : FiniteMemPOMDP_valueClass
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:31:52.94182+00:00
 -- url     : https://prove2.me/theorems/73206b91-548a-4e0d-996d-b032be083682
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_57.hex_1b.Thm_OracleStateHSP_fracOracle_unitary_prepares
 -- name    : OracleStateHSP.fracOracle_unitary_prepares
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T11:33:11.884503+00:00
 -- url     : https://prove2.me/theorems/571b8b2a-7b45-4474-892b-a2227573a427
 -- title:

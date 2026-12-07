@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a4.hex_ec.Def_DirTeleMC_Supplement_TEArb
 -- name    : DirTeleMC_Supplement_TEArb
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:37:57.476471+00:00
 -- url     : https://prove2.me/theorems/a4ecf20f-1a40-492b-9570-9967fc87643f
 -- title:

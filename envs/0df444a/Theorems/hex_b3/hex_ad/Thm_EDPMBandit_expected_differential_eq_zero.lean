@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b3.hex_ad.Thm_EDPMBandit_expected_differential_eq_zero
 -- name    : EDPMBandit.expected_differential_eq_zero
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:02:28.123664+00:00
 -- url     : https://prove2.me/theorems/b3adb88c-df3f-47c6-a272-69756b3e4031
 -- title:

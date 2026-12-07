@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_13.Thm_PositivityTheory_AdelicQuotientData_LastRowIntegral_continuous_sFin
 -- name    : PositivityTheory.AdelicQuotientData.LastRowIntegral.continuous_sFin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:28:58.272517+00:00
 -- url     : https://prove2.me/theorems/8313b79d-1ac2-541c-94d0-683c72d91055

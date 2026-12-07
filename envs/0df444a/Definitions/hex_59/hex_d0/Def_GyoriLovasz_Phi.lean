@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_59.hex_d0.Def_GyoriLovasz_Phi
 -- name    : GyoriLovasz_Phi
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:53:39.934072+00:00
 -- url     : https://prove2.me/theorems/59d0272f-7c78-4df6-bb51-083560ecc2a4
 -- title:

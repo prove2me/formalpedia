@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c3.hex_1b.Thm_OnlineShadow_LogRate_eq_8
 -- name    : OnlineShadow.LogRate.eq_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T04:04:58.262513+00:00
 -- url     : https://prove2.me/theorems/c31b09c8-fc21-446c-9d02-1b3441177ffb
 -- title:

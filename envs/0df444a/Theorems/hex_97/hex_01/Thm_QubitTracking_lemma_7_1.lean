@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_97.hex_01.Thm_QubitTracking_lemma_7_1
 -- name    : QubitTracking.lemma_7_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T08:33:31.806191+00:00
 -- url     : https://prove2.me/theorems/9701702c-0d42-4337-a608-cf61791288e5
 -- title:

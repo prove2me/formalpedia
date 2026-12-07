@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_59.hex_f3.Thm_SteinerCutDominants_lemma_1
 -- name    : SteinerCutDominants.lemma_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:16:20.444469+00:00
 -- url     : https://prove2.me/theorems/59f37885-9f7f-4424-9e8d-a923f657125e
 -- title:

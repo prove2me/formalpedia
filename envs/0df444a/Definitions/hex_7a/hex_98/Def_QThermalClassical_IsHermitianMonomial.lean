@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7a.hex_98.Def_QThermalClassical_IsHermitianMonomial
 -- name    : QThermalClassical_IsHermitianMonomial
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:12:20.013247+00:00
 -- url     : https://prove2.me/theorems/7a98be2a-dd82-4e8d-900a-43b842d24532
 -- title:

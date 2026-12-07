@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_02.hex_29.Def_PCNonBool_IsDerivation
 -- name    : PCNonBool_IsDerivation
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:27:02.243236+00:00
 -- url     : https://prove2.me/theorems/0229942f-1efc-430f-8df9-f7d505e346cb
 -- title:

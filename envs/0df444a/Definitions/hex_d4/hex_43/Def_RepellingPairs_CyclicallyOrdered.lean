@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d4.hex_43.Def_RepellingPairs_CyclicallyOrdered
 -- name    : RepellingPairs_CyclicallyOrdered
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:00:40.109487+00:00
 -- url     : https://prove2.me/theorems/d4436817-2c32-4467-80da-a72cfbc9a41b
 -- title:

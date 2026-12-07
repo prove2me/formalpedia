@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8b.hex_a8.Def_FirstOrderFG_binner
 -- name    : FirstOrderFG_binner
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:47:27.729365+00:00
 -- url     : https://prove2.me/theorems/8ba86302-70f0-42bc-8760-80ad7618dbbd
 -- title:

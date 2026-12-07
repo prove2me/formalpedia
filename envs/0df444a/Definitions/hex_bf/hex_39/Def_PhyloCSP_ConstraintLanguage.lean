@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bf.hex_39.Def_PhyloCSP_ConstraintLanguage
 -- name    : PhyloCSP_ConstraintLanguage
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:24:57.750347+00:00
 -- url     : https://prove2.me/theorems/bf392cf2-78e1-44b3-8ced-0779a806e3e9
 -- title:

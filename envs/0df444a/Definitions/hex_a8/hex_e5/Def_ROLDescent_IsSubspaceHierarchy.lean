@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a8.hex_e5.Def_ROLDescent_IsSubspaceHierarchy
 -- name    : ROLDescent_IsSubspaceHierarchy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T21:44:13.158889+00:00
 -- url     : https://prove2.me/theorems/a8e580a5-cf4a-4c86-9cb4-e7cbfd766d69
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d9.hex_71.Thm_EDPMBandit_lemma_6
 -- name    : EDPMBandit.lemma_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:01:59.654992+00:00
 -- url     : https://prove2.me/theorems/d9719124-cbd1-46c2-af8b-8504953cb73d
 -- title:

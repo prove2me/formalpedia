@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_85.hex_64.Def_ZOGlobalLB_Params
 -- name    : ZOGlobalLB_Params
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:48:20.485295+00:00
 -- url     : https://prove2.me/theorems/85647ed3-0fcd-47c0-9d47-830398c31f7e
 -- title:

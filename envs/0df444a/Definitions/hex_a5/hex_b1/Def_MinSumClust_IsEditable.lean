@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a5.hex_b1.Def_MinSumClust_IsEditable
 -- name    : MinSumClust_IsEditable
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:48:26.314277+00:00
 -- url     : https://prove2.me/theorems/a5b11b1f-c3e5-4628-9c52-ddb7f2c03759
 -- title:

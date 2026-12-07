@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_70.Thm_GlobalTheory_FockMonoForm_fct_pos
 -- name    : GlobalTheory.FockMonoForm.fct_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:33:43.72049+00:00
 -- url     : https://prove2.me/theorems/a9704946-beef-5e5d-82e4-b5b5d0b6cb82

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ef.hex_9f.Def_RobustCtxPricing_Supplement_Algorithm1
 -- name    : RobustCtxPricing_Supplement_Algorithm1
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:02:57.702215+00:00
 -- url     : https://prove2.me/theorems/ef9fd7f7-822c-40da-be9a-508f31ad5c29
 -- title:

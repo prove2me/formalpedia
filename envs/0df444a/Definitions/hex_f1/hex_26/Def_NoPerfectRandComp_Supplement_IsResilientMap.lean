@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f1.hex_26.Def_NoPerfectRandComp_Supplement_IsResilientMap
 -- name    : NoPerfectRandComp_Supplement_IsResilientMap
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T10:06:29.011128+00:00
 -- url     : https://prove2.me/theorems/f1264cd1-9f9a-40d3-868a-d220cc254cee
 -- title:

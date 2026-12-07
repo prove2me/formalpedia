@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_90.Thm_GlobalTheory_T_exists_classSum_schwartzProducts_gridPath
 -- name    : GlobalTheory.T.exists_classSum_schwartzProducts_gridPath
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:28:40.530375+00:00
 -- url     : https://prove2.me/theorems/fc9051cd-ff21-5b71-86ea-1940e8f1adfa

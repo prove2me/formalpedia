@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3e.hex_c8.Def_RockafellianRelax_Supplement_IsProper
 -- name    : RockafellianRelax_Supplement_IsProper
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T03:10:26.265918+00:00
 -- url     : https://prove2.me/theorems/3ec80bf5-7a6b-4299-8ee6-49b6c2fb2a1a
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4a.hex_d8.Thm_BayesClock_lemma_2
 -- name    : BayesClock.lemma_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:14:23.239734+00:00
 -- url     : https://prove2.me/theorems/4ad87044-d1fb-4bf9-920a-fa32a20ef940
 -- title:

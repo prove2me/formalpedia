@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_9f.Thm_GlobalTheory_T_gkMapCuspForms_extends_to_smoothVectors
 -- name    : GlobalTheory.T.gkMapCuspForms_extends_to_smoothVectors
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T06:36:03.692654+00:00
 -- url     : https://prove2.me/theorems/c09f3996-5926-504a-bc92-99ee0b0b455e

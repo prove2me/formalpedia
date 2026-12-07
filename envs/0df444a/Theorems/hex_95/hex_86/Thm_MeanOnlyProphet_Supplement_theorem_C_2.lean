@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_95.hex_86.Thm_MeanOnlyProphet_Supplement_theorem_C_2
 -- name    : MeanOnlyProphet.Supplement.theorem_C_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:29:51.74005+00:00
 -- url     : https://prove2.me/theorems/958650ac-27d9-471a-a319-346e2f2ef58b
 -- title:

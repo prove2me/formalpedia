@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e4.hex_30.Thm_GuardedSSSP_Supplement_theorem_C_1
 -- name    : GuardedSSSP.Supplement.theorem_C_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:22:17.811219+00:00
 -- url     : https://prove2.me/theorems/e4302ffa-a1a8-4b24-b168-0c2bed4eddd3
 -- title:

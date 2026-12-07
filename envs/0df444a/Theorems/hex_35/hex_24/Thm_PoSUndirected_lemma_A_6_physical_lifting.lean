@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_35.hex_24.Thm_PoSUndirected_lemma_A_6_physical_lifting
 -- name    : PoSUndirected.lemma_A_6_physical_lifting
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:58:37.944125+00:00
 -- url     : https://prove2.me/theorems/3524f70a-c407-48d1-8583-ad8ca9635204
 -- title:

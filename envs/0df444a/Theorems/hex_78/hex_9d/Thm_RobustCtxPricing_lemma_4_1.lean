@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_78.hex_9d.Thm_RobustCtxPricing_lemma_4_1
 -- name    : RobustCtxPricing.lemma_4_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T23:59:56.662343+00:00
 -- url     : https://prove2.me/theorems/789d3072-dffb-40c6-92c5-3de6659884ad
 -- title:

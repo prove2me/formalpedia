@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_51.hex_31.Thm_RobustMultiStop_bellman_principle
 -- name    : RobustMultiStop.bellman_principle
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:31:33.245137+00:00
 -- url     : https://prove2.me/theorems/513182e3-7465-49af-b3b1-a7260f5b851c
 -- title:

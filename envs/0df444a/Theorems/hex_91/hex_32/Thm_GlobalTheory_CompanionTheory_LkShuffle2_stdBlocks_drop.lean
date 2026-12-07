@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_32.Thm_GlobalTheory_CompanionTheory_LkShuffle2_stdBlocks_drop
 -- name    : GlobalTheory.CompanionTheory.LkShuffle2.stdBlocks_drop
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T22:46:43.494483+00:00
 -- url     : https://prove2.me/theorems/9132b34f-2bac-5704-9026-70c3fcaf1f5b

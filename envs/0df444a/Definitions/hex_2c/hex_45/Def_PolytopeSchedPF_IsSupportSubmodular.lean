@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2c.hex_45.Def_PolytopeSchedPF_IsSupportSubmodular
 -- name    : PolytopeSchedPF_IsSupportSubmodular
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:18:33.154772+00:00
 -- url     : https://prove2.me/theorems/2c455961-a756-4c74-a33a-ea42c6d2425b
 -- title:

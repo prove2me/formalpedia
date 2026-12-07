@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_4b.Thm_GlobalTheory_T_exists_weilRep_good_twist
 -- name    : GlobalTheory.T.exists_weilRep_good_twist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:05:06.21162+00:00
 -- url     : https://prove2.me/theorems/1b4b51b5-e219-58ed-973d-aca68fa5384c

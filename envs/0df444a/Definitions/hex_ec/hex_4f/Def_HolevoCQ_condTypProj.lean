@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ec.hex_4f.Def_HolevoCQ_condTypProj
 -- name    : HolevoCQ_condTypProj
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T03:16:18.02113+00:00
 -- url     : https://prove2.me/theorems/ec4f5983-6b9e-4cd0-ab75-ef403292153d
 -- title:

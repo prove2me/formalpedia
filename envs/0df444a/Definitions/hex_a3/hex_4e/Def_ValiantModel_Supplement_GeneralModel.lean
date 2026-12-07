@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a3.hex_4e.Def_ValiantModel_Supplement_GeneralModel
 -- name    : ValiantModel_Supplement_GeneralModel
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:21:20.544054+00:00
 -- url     : https://prove2.me/theorems/a34e94c2-71be-44ae-a0b2-6631fd4ceb5b
 -- title:

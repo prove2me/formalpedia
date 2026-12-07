@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_03.Thm_GlobalTheory_T_finrank_baseRows_isotypic_eq_goodForms_isotypic
 -- name    : GlobalTheory.T.finrank_baseRows_isotypic_eq_goodForms_isotypic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:12:56.918232+00:00
 -- url     : https://prove2.me/theorems/aa0395c5-347b-57c0-9ae3-9c8e1ae91a9a

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ca.hex_4c.Def_DegenNRM_IsQuantOpt
 -- name    : DegenNRM_IsQuantOpt
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:35:51.053732+00:00
 -- url     : https://prove2.me/theorems/ca4c87b0-f467-4f95-ae44-ea8017f7b502
 -- title:

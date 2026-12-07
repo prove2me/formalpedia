@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e4.hex_43.Thm_PDSEquiv_lemma_8_2
 -- name    : PDSEquiv.lemma_8_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:05:11.985115+00:00
 -- url     : https://prove2.me/theorems/e443d41e-d56c-467d-a8d7-cdc9171e8843
 -- title:

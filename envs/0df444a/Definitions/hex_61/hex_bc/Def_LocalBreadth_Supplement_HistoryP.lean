@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_61.hex_bc.Def_LocalBreadth_Supplement_HistoryP
 -- name    : LocalBreadth_Supplement_HistoryP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:19:56.6922+00:00
 -- url     : https://prove2.me/theorems/61bc16e0-d3b2-486e-85a0-622e7b22371d
 -- title:

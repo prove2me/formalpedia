@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_0d.Thm_GlobalTheory_UnipHaar_RadMem_mem_unip_iff_raise
 -- name    : GlobalTheory.UnipHaar.RadMem.mem_unip_iff_raise
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:18:52.268603+00:00
 -- url     : https://prove2.me/theorems/e90deadc-4680-5e5c-8809-293f6c16dd90

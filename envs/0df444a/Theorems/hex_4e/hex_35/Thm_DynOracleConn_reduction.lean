@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4e.hex_35.Thm_DynOracleConn_reduction
 -- name    : DynOracleConn.reduction
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:51:45.636202+00:00
 -- url     : https://prove2.me/theorems/4e35aac1-b593-4cb4-a3a9-234c7aa8042f
 -- title:

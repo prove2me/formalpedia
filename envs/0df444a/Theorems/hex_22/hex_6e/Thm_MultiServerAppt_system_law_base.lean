@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_22.hex_6e.Thm_MultiServerAppt_system_law_base
 -- name    : MultiServerAppt.system_law_base
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:05:29.591982+00:00
 -- url     : https://prove2.me/theorems/226e7e95-cc85-4062-a5dc-1cba6d150e0a
 -- title:

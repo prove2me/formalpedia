@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c4.hex_c3.Def_IntADSat_Supplement_level
 -- name    : IntADSat_Supplement_level
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:44:16.156275+00:00
 -- url     : https://prove2.me/theorems/c4c3c171-a697-4ac4-b99a-f3f45ca0aa26
 -- title:

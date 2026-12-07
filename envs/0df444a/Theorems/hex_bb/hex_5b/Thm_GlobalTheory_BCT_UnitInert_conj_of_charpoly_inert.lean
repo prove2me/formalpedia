@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_5b.Thm_GlobalTheory_BCT_UnitInert_conj_of_charpoly_inert
 -- name    : GlobalTheory.BCT.UnitInert.conj_of_charpoly_inert
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T21:17:54.85123+00:00
 -- url     : https://prove2.me/theorems/bb5b5136-f66a-58fd-9898-21535c315ee2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_06.Thm_UpperTheory_ConvolutionTheory_R2_Fo_vacForm
 -- name    : UpperTheory.ConvolutionTheory.R2.Fo.vacForm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:36:14.71721+00:00
 -- url     : https://prove2.me/theorems/cf06d355-7f21-5afd-b1b5-9f469b490e6e

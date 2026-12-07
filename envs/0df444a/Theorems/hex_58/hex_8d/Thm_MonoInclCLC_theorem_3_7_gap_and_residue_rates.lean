@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_58.hex_8d.Thm_MonoInclCLC_theorem_3_7_gap_and_residue_rates
 -- name    : MonoInclCLC.theorem_3_7_gap_and_residue_rates
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:20:25.229864+00:00
 -- url     : https://prove2.me/theorems/588d9867-214b-490b-ba71-b2279fcb6a9e
 -- title:

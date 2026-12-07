@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_bb.hex_77.Thm_QuarticGap_corollary_3_6
 -- name    : QuarticGap.corollary_3_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:45:34.956933+00:00
 -- url     : https://prove2.me/theorems/bb779d73-c492-40f8-a7ce-4f7165a609d1
 -- title:

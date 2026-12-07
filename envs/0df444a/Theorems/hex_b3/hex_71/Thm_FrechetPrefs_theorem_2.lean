@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b3.hex_71.Thm_FrechetPrefs_theorem_2
 -- name    : FrechetPrefs.theorem_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:04:03.809969+00:00
 -- url     : https://prove2.me/theorems/b3711ba5-5c32-4bcc-8845-6e281e8583ff
 -- title:

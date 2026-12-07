@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_67.hex_d1.Def_SupplyRevenue_Local
 -- name    : SupplyRevenue_Local
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:46:51.621259+00:00
 -- url     : https://prove2.me/theorems/67d17c01-847f-4426-9554-06d4bc921dcd
 -- title:

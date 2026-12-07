@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_83.hex_0c.Def_TightClock_potential
 -- name    : TightClock_potential
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T05:32:52.730904+00:00
 -- url     : https://prove2.me/theorems/830c4dc8-cd87-4ded-9eaa-e9184c9d7cb7
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e1.hex_39.Def_HeilmanMax3Cut_alpha3
 -- name    : HeilmanMax3Cut_alpha3
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:28:02.162881+00:00
 -- url     : https://prove2.me/theorems/e1397309-a5c8-4f36-a2c7-53cf7bbc7bd5
 -- title:

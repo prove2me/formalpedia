@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0a.hex_4c.Def_ProofCryptoSynergy_InIoSubexpSIZE
 -- name    : ProofCryptoSynergy_InIoSubexpSIZE
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:04:51.208124+00:00
 -- url     : https://prove2.me/theorems/0a4c5d24-113d-41e7-a6d3-195008462ec1
 -- title:

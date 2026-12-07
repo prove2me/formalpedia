@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c8.hex_31.Def_SeededShannon_Supplement_CIHash
 -- name    : SeededShannon_Supplement_CIHash
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:38:47.982441+00:00
 -- url     : https://prove2.me/theorems/c83166bb-49b5-4eae-82d5-1950a54f385d
 -- title:

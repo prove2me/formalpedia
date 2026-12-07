@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f5.hex_b8.Def_QuadSDE_OracleModel
 -- name    : QuadSDE_OracleModel
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:15:06.170817+00:00
 -- url     : https://prove2.me/theorems/f5b8048f-5819-4c31-8a31-6c1b25bfb0e5
 -- title:

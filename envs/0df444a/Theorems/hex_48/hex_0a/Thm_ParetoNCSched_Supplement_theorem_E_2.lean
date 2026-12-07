@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_48.hex_0a.Thm_ParetoNCSched_Supplement_theorem_E_2
 -- name    : ParetoNCSched.Supplement.theorem_E_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:45:27.00498+00:00
 -- url     : https://prove2.me/theorems/480a5ab6-27ff-4fcc-8ec5-55a4504a70e2
 -- title:

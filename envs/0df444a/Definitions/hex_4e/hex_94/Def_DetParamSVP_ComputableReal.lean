@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4e.hex_94.Def_DetParamSVP_ComputableReal
 -- name    : DetParamSVP_ComputableReal
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:49:34.201076+00:00
 -- url     : https://prove2.me/theorems/4e94c602-9a60-42b9-8e88-5956b28a3e3b
 -- title:

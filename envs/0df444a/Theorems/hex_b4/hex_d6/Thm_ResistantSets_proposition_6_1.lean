@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b4.hex_d6.Thm_ResistantSets_proposition_6_1
 -- name    : ResistantSets.proposition_6_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:28:12.595781+00:00
 -- url     : https://prove2.me/theorems/b4d6a2d3-621b-447e-9366-2d4a09309776
 -- title:

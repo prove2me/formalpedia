@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_4b.Thm_GlobalTheory_LocDisj_frMapAdj_mul_frame_eq
 -- name    : GlobalTheory.LocDisj.frMapAdj_mul_frame_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T20:47:51.677477+00:00
 -- url     : https://prove2.me/theorems/144b242d-91d5-51b2-befb-df341c5fca08

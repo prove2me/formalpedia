@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_6b.Thm_GlobalTheory_FinComm_RhoPure_rho_pure
 -- name    : GlobalTheory.FinComm.RhoPure.rho_pure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:34:38.115512+00:00
 -- url     : https://prove2.me/theorems/306b7c60-d9da-541d-afab-7b8bfda6cc8c

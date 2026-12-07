@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e7.hex_85.Def_SelectiveDPT_selRel
 -- name    : SelectiveDPT_selRel
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:49:41.09481+00:00
 -- url     : https://prove2.me/theorems/e7852ba6-cdd4-47f2-a83d-ed18a792baf5
 -- title:

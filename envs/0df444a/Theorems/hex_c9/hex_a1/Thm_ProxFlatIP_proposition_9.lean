@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c9.hex_a1.Thm_ProxFlatIP_proposition_9
 -- name    : ProxFlatIP.proposition_9
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:13:13.684301+00:00
 -- url     : https://prove2.me/theorems/c9a11a69-f7fa-4a23-9263-165d22f7af29
 -- title:

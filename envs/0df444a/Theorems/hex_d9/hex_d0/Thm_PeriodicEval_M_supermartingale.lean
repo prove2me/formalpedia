@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d9.hex_d0.Thm_PeriodicEval_M_supermartingale
 -- name    : PeriodicEval.M_supermartingale
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:09:39.410467+00:00
 -- url     : https://prove2.me/theorems/d9d01efc-a1ec-4a82-b671-dc17053f631d
 -- title:

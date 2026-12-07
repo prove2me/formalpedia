@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_4c.Thm_GlobalTheory_LeviDesc_cavg_conj_KGL
 -- name    : GlobalTheory.LeviDesc.cavg_conj_KGL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:43:15.277755+00:00
 -- url     : https://prove2.me/theorems/784ca72d-9acf-56d8-b723-86c8d699a495

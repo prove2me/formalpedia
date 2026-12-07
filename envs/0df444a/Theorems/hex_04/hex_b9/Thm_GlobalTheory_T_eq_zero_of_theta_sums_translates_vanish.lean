@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_b9.Thm_GlobalTheory_T_eq_zero_of_theta_sums_translates_vanish
 -- name    : GlobalTheory.T.eq_zero_of_theta_sums_translates_vanish
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:15:42.453485+00:00
 -- url     : https://prove2.me/theorems/04b9a9b1-3602-5c13-9cef-d9456a5af69c

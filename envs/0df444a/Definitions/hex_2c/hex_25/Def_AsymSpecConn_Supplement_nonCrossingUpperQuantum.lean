@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2c.hex_25.Def_AsymSpecConn_Supplement_nonCrossingUpperQuantum
 -- name    : AsymSpecConn_Supplement_nonCrossingUpperQuantum
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T01:24:20.88993+00:00
 -- url     : https://prove2.me/theorems/2c25bbbc-3462-4c52-b8b0-9953a1209cfa
 -- title:

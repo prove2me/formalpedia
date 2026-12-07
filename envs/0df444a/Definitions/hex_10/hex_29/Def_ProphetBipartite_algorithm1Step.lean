@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_10.hex_29.Def_ProphetBipartite_algorithm1Step
 -- name    : ProphetBipartite_algorithm1Step
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:49:16.814322+00:00
 -- url     : https://prove2.me/theorems/10298bf1-deb3-4790-9c79-fdefbf8b82fa
 -- title:

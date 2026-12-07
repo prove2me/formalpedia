@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_00.hex_11.Thm_SpectralParab_theorem_5_8
 -- name    : SpectralParab.theorem_5_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:46:40.638969+00:00
 -- url     : https://prove2.me/theorems/001181ae-a9ad-478d-9087-663ca9168267
 -- title:

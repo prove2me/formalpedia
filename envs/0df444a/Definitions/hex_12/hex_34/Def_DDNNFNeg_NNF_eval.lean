@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_12.hex_34.Def_DDNNFNeg_NNF_eval
 -- name    : DDNNFNeg_NNF_eval
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:20:08.502823+00:00
 -- url     : https://prove2.me/theorems/1234c82b-b1b6-4fb7-a7ec-df2311eb6fe1
 -- title:

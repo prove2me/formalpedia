@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_59.hex_29.Thm_RBMSensitivity_eq_9_1_lemma_9_1
 -- name    : RBMSensitivity.eq_9_1_lemma_9_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:37:45.115712+00:00
 -- url     : https://prove2.me/theorems/59297bb6-44e9-46ef-b8ac-4c13299a7d3d
 -- title:

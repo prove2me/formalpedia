@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b6.hex_a3.Thm_PrefDeals_theorem_2
 -- name    : PrefDeals.theorem_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:23:02.950451+00:00
 -- url     : https://prove2.me/theorems/b6a3d26b-eab1-43d1-b5c4-15a1b48db798
 -- title:

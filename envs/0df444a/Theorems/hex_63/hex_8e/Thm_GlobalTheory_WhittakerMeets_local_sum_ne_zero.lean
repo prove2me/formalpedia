@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_8e.Thm_GlobalTheory_WhittakerMeets_local_sum_ne_zero
 -- name    : GlobalTheory.WhittakerMeets.local_sum_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:22:01.644827+00:00
 -- url     : https://prove2.me/theorems/638e7b8b-7ad6-56c4-b8d3-ed89752eb7a4

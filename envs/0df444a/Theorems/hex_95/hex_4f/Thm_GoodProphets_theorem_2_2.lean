@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_95.hex_4f.Thm_GoodProphets_theorem_2_2
 -- name    : GoodProphets.theorem_2_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:26:18.616557+00:00
 -- url     : https://prove2.me/theorems/954f2dc7-9780-435e-bc2a-fcddce669d27
 -- title:

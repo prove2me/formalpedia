@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0c.hex_6d.Def_LaconicBarrier_InIP
 -- name    : LaconicBarrier_InIP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:41:38.401677+00:00
 -- url     : https://prove2.me/theorems/0c6db6c9-5384-4dd2-a0ee-193bc13ef208
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_28.hex_93.Def_NondualOpt_Supplement_polarDist
 -- name    : NondualOpt_Supplement_polarDist
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:13:03.865115+00:00
 -- url     : https://prove2.me/theorems/28932132-23d9-4f73-a2ab-312258bd024f
 -- title:

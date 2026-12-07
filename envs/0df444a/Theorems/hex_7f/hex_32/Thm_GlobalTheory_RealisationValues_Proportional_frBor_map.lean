@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_32.Thm_GlobalTheory_RealisationValues_Proportional_frBor_map
 -- name    : GlobalTheory.RealisationValues.Proportional.frBor_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:56:36.18154+00:00
 -- url     : https://prove2.me/theorems/7f32eeee-0b44-5854-802b-b8c3163a318b

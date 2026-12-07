@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8e.hex_65.Thm_ParallelHAC_Supplement_theorem_4_height_lower_bound
 -- name    : ParallelHAC.Supplement.theorem_4_height_lower_bound
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:34:41.086075+00:00
 -- url     : https://prove2.me/theorems/8e65c5d8-784e-44aa-953b-5870e233837a
 -- title:

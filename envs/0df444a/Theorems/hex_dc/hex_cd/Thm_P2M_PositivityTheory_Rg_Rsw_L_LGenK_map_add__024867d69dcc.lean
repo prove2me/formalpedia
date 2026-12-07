@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_cd.Thm_P2M_PositivityTheory_Rg_Rsw_L_LGenK_map_add__024867d69dcc
 -- name    : P2M_PositivityTheory_Rg_Rsw_L_LGenK_map_add__024867d69dcc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:28:10.283595+00:00
 -- url     : https://prove2.me/theorems/dccd2e58-6461-585a-a6e6-0b0ad9c3640b

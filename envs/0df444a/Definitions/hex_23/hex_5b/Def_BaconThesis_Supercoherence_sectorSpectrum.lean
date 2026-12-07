@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_23.hex_5b.Def_BaconThesis_Supercoherence_sectorSpectrum
 -- name    : BaconThesis_Supercoherence_sectorSpectrum
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:18:14.273542+00:00
 -- url     : https://prove2.me/theorems/235ba266-e41f-42a2-a1c8-985b90315d9a
 -- title:

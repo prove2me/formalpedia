@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_65.hex_91.Def_ALAVI_Standing
 -- name    : ALAVI_Standing
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:39:41.089347+00:00
 -- url     : https://prove2.me/theorems/6591f532-9b85-4a75-8cf5-0e4262305033
 -- title:

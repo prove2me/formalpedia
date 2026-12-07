@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_86.hex_93.Def_AbelianCayleyHDX_IsExplicitFamily
 -- name    : AbelianCayleyHDX_IsExplicitFamily
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T22:29:40.324222+00:00
 -- url     : https://prove2.me/theorems/86939b56-12ef-4245-8d90-6d1ec5a0fbad
 -- title:

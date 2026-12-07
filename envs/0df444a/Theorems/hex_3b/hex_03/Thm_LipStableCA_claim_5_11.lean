@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3b.hex_03.Thm_LipStableCA_claim_5_11
 -- name    : LipStableCA.claim_5_11
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:56:00.428754+00:00
 -- url     : https://prove2.me/theorems/3b03ee8d-e55b-440b-bf8d-ed85f46988d8
 -- title:

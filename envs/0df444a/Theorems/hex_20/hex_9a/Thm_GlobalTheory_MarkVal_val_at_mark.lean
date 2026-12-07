@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_9a.Thm_GlobalTheory_MarkVal_val_at_mark
 -- name    : GlobalTheory.MarkVal.val_at_mark
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T06:06:20.070478+00:00
 -- url     : https://prove2.me/theorems/209a6e9e-6e9d-5f56-869e-4ec9f40c4e81

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_25.hex_ac.Def_BauerleRiederMDP_MeanRisk_VaR
 -- name    : BauerleRiederMDP_MeanRisk_VaR
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:26:43.604188+00:00
 -- url     : https://prove2.me/theorems/25ac7eb5-c1e3-4680-ab16-c25725fae985
 -- title:

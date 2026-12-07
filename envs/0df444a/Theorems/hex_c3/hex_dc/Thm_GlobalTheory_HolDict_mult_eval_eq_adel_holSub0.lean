@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_dc.Thm_GlobalTheory_HolDict_mult_eval_eq_adel_holSub0
 -- name    : GlobalTheory.HolDict.mult_eval_eq_adel_holSub0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:39:51.908244+00:00
 -- url     : https://prove2.me/theorems/c3dcab74-73ee-5ead-9695-1565c7f32af6

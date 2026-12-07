@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_92.hex_86.Def_DeltaSLearning_leader
 -- name    : DeltaSLearning_leader
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:06:35.41713+00:00
 -- url     : https://prove2.me/theorems/9286e8bb-10aa-46a0-93d0-396ad5b1272f
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2d.hex_96.Thm_ConstDepthUnitary_exact_boost
 -- name    : ConstDepthUnitary.exact_boost
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:49:44.539961+00:00
 -- url     : https://prove2.me/theorems/2d964c94-a80c-47da-a962-9e188dfbc3d5
 -- title:

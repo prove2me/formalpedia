@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_33.Thm_GlobalTheory_ThetaLevel_uniform_locConst
 -- name    : GlobalTheory.ThetaLevel.uniform_locConst
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:15:45.248921+00:00
 -- url     : https://prove2.me/theorems/b033d109-fe65-5383-bb9e-f6e04f5030dd

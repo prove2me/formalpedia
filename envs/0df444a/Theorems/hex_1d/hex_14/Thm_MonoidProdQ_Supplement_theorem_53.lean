@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1d.hex_14.Thm_MonoidProdQ_Supplement_theorem_53
 -- name    : MonoidProdQ.Supplement.theorem_53
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T11:23:57.112416+00:00
 -- url     : https://prove2.me/theorems/1d14d342-c7dd-449c-b4f2-9a493acf80d6
 -- title:

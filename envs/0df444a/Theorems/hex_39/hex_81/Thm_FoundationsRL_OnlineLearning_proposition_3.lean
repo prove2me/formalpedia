@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_39.hex_81.Thm_FoundationsRL_OnlineLearning_proposition_3
 -- name    : FoundationsRL.OnlineLearning.proposition_3
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:19:41.504879+00:00
 -- url     : https://prove2.me/theorems/39817788-8d90-48c4-88ac-9135301e6f6e
 -- title:

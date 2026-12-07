@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_08.hex_45.Def_WildeQIT_EntManip_schmidtVec
 -- name    : WildeQIT_EntManip_schmidtVec
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T18:36:24.881563+00:00
 -- url     : https://prove2.me/theorems/08459eba-b1be-46ae-9dfb-33338283f58e
 -- title:

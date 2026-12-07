@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_e1.Thm_GlobalTheory_TowU_FourWeyl_isOp_fourier
 -- name    : GlobalTheory.TowU.FourWeyl.isOp_fourier
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:21:37.883563+00:00
 -- url     : https://prove2.me/theorems/d4e1ae7b-f3e6-5ca9-8694-bae7b0e18e40

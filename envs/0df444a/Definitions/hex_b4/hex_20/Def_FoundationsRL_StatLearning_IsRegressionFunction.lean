@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b4.hex_20.Def_FoundationsRL_StatLearning_IsRegressionFunction
 -- name    : FoundationsRL_StatLearning_IsRegressionFunction
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:17:30.635994+00:00
 -- url     : https://prove2.me/theorems/b4206efb-e1c3-4d0a-a383-a0249eb91a8b
 -- title:

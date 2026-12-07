@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c5.hex_44.Def_KTUnitary_Synth_UColumn
 -- name    : KTUnitary_Synth_UColumn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:29:37.384749+00:00
 -- url     : https://prove2.me/theorems/c54429a5-d23d-4de8-8e46-0c9d2441fc1e
 -- title:

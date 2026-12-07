@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ab.hex_6b.Def_AgnHalfMem_Supplement_marginErr
 -- name    : AgnHalfMem_Supplement_marginErr
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:54:45.639415+00:00
 -- url     : https://prove2.me/theorems/ab6bf21e-abb9-4f8b-97ba-ab963f42257e
 -- title:

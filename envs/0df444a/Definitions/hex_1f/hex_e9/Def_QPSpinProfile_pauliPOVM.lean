@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1f.hex_e9.Def_QPSpinProfile_pauliPOVM
 -- name    : QPSpinProfile_pauliPOVM
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T03:26:03.67847+00:00
 -- url     : https://prove2.me/theorems/1fe97e90-8dca-4696-8618-b7a4708ad1a2
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_26.hex_a4.Thm_EntangledPIR_lemma_5_2
 -- name    : EntangledPIR.lemma_5_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:11:32.738329+00:00
 -- url     : https://prove2.me/theorems/26a45c9d-b3d3-43c4-af90-b7308cf42b5b
 -- title:

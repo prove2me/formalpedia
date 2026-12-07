@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_71.Thm_GlobalTheory_T_basic_character_unramified
 -- name    : GlobalTheory.T.basic_character_unramified
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:03:45.415592+00:00
 -- url     : https://prove2.me/theorems/e971839a-78b3-5c36-80f3-7d318b485f08

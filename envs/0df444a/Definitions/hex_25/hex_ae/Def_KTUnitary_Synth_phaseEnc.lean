@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_25.hex_ae.Def_KTUnitary_Synth_phaseEnc
 -- name    : KTUnitary_Synth_phaseEnc
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:29:12.68088+00:00
 -- url     : https://prove2.me/theorems/25aed658-39e9-483f-8b41-6a03194bb678
 -- title:

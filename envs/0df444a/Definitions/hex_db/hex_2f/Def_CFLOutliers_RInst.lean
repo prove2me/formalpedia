@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_db.hex_2f.Def_CFLOutliers_RInst
 -- name    : CFLOutliers_RInst
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:36:17.771577+00:00
 -- url     : https://prove2.me/theorems/db2f7a5f-758a-433f-9810-ee6091658a79
 -- title:

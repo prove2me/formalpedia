@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2d.hex_2f.Def_WildeQIT_QMemory_vonNeumann
 -- name    : WildeQIT_QMemory_vonNeumann
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:56:12.31793+00:00
 -- url     : https://prove2.me/theorems/2d2fa1ba-218e-4f71-8ea9-e43db5a4e5e5
 -- title:

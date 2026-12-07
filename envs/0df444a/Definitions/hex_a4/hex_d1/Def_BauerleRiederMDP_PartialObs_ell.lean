@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a4.hex_d1.Def_BauerleRiederMDP_PartialObs_ell
 -- name    : BauerleRiederMDP_PartialObs_ell
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T07:02:01.702235+00:00
 -- url     : https://prove2.me/theorems/a4d158d3-3a7f-4b88-a898-9e71021f1487
 -- title:

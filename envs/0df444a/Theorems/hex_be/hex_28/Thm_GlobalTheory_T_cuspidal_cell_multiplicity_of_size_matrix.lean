@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_28.Thm_GlobalTheory_T_cuspidal_cell_multiplicity_of_size_matrix
 -- name    : GlobalTheory.T.cuspidal_cell_multiplicity_of_size_matrix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T19:08:01.750899+00:00
 -- url     : https://prove2.me/theorems/be287acc-d1da-5db8-a19d-350c4258b15a

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f6.hex_ca.Thm_RobustSPUA_robust_ratio_conditional_form
 -- name    : RobustSPUA.robust_ratio_conditional_form
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T12:43:14.485345+00:00
 -- url     : https://prove2.me/theorems/f6ca5a74-e623-4d20-8add-dc2bdc95e029
 -- title:

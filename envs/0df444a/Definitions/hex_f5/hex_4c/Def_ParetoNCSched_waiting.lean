@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f5.hex_4c.Def_ParetoNCSched_waiting
 -- name    : ParetoNCSched_waiting
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:06:38.231557+00:00
 -- url     : https://prove2.me/theorems/f54c62fd-026c-4cc8-a5a8-3f5c78b5d354
 -- title:

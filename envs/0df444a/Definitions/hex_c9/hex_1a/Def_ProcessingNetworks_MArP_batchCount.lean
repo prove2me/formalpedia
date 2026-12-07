@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c9.hex_1a.Def_ProcessingNetworks_MArP_batchCount
 -- name    : ProcessingNetworks_MArP_batchCount
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:33:25.932548+00:00
 -- url     : https://prove2.me/theorems/c91a4d22-3b32-4a3c-8eea-ddbc27ff1106
 -- title:

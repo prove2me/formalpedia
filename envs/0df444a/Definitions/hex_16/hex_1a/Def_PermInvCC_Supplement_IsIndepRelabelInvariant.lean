@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_16.hex_1a.Def_PermInvCC_Supplement_IsIndepRelabelInvariant
 -- name    : PermInvCC_Supplement_IsIndepRelabelInvariant
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:54:52.746129+00:00
 -- url     : https://prove2.me/theorems/161ac4dc-a64b-4079-b7cd-6044ea4df24a
 -- title:

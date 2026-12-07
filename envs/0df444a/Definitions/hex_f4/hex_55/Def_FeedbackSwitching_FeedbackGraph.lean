@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f4.hex_55.Def_FeedbackSwitching_FeedbackGraph
 -- name    : FeedbackSwitching_FeedbackGraph
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:38:15.650496+00:00
 -- url     : https://prove2.me/theorems/f4558aa4-7b8a-4252-9f48-d785cdf4da36
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_d0.Thm_PositivityTheory_Member_ZakTransform_Z_contDiff_ch
 -- name    : PositivityTheory.Member.ZakTransform.Z.contDiff_ch
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:31:33.08902+00:00
 -- url     : https://prove2.me/theorems/8bd04679-7868-56f6-a234-e22a6cbbc83e

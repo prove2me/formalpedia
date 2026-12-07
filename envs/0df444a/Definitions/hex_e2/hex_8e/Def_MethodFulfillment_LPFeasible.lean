@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e2.hex_8e.Def_MethodFulfillment_LPFeasible
 -- name    : MethodFulfillment_LPFeasible
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:11:53.006411+00:00
 -- url     : https://prove2.me/theorems/e28e7279-2c63-404e-b1ab-f332a0714df7
 -- title:

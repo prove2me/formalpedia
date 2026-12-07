@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_42.hex_7b.Thm_ParetoIneff_lemma_3
 -- name    : ParetoIneff.lemma_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:28:17.498679+00:00
 -- url     : https://prove2.me/theorems/427bd7bb-b35e-4d1e-8c65-332019b3e5c0
 -- title:

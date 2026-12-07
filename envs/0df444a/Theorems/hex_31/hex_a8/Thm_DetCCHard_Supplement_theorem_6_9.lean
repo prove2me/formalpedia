@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_31.hex_a8.Thm_DetCCHard_Supplement_theorem_6_9
 -- name    : DetCCHard.Supplement.theorem_6_9
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:58:34.76375+00:00
 -- url     : https://prove2.me/theorems/31a871ea-4557-4c2d-a0c4-695001acc200
 -- title:

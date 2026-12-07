@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ae.hex_cc.Def_MixScale_Laws
 -- name    : MixScale_Laws
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:11:38.268607+00:00
 -- url     : https://prove2.me/theorems/aecc83ed-3dc8-4607-9f26-f32a7387354e
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_12.Thm_GlobalTheory_DblDatumBox_box_intertwine
 -- name    : GlobalTheory.DblDatumBox.box_intertwine
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:37:15.221296+00:00
 -- url     : https://prove2.me/theorems/1e121df6-dc4a-5598-88da-89d0fb520d10

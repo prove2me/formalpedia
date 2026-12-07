@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4f.hex_0c.Def_GL2QFT_QFT
 -- name    : GL2QFT_QFT
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:18:44.812184+00:00
 -- url     : https://prove2.me/theorems/4f0c0eb9-d05e-4e2b-ad33-58ecd761e6cc
 -- title:

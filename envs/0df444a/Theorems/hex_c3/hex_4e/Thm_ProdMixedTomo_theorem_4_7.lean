@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c3.hex_4e.Thm_ProdMixedTomo_theorem_4_7
 -- name    : ProdMixedTomo.theorem_4_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:17:37.372541+00:00
 -- url     : https://prove2.me/theorems/c34eb51a-cc09-4784-87ae-9f53272b6336
 -- title:

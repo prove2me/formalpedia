@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a7.hex_49.Def_CombOpt_SpanningTree_Graph_IsForest
 -- name    : CombOpt_SpanningTree_Graph_IsForest
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:04:18.811454+00:00
 -- url     : https://prove2.me/theorems/a7491b35-90c8-42b8-9fd8-03dffe945568
 -- title:

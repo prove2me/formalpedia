@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_64.hex_76.Def_AvgValueAlloc_CausalLearner
 -- name    : AvgValueAlloc_CausalLearner
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:40:17.04279+00:00
 -- url     : https://prove2.me/theorems/647626d7-7f65-4ec7-b854-d4391c2fd5fc
 -- title:

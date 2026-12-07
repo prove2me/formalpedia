@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_95.Thm_GlobalTheory_FinComm_RhoPure_eq_single_of_ann
 -- name    : GlobalTheory.FinComm.RhoPure.eq_single_of_ann
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:34:51.397619+00:00
 -- url     : https://prove2.me/theorems/db959eed-1413-5601-88a3-b5ae104ec88a

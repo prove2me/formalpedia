@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8f.hex_31.Def_KallMayerSLP_ICC_HJ
 -- name    : KallMayerSLP_ICC_HJ
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:10:48.369293+00:00
 -- url     : https://prove2.me/theorems/8f313c5e-4974-4d85-825a-e5c6f77ad410
 -- title:

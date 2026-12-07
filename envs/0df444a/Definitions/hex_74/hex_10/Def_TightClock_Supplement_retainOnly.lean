@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_74.hex_10.Def_TightClock_Supplement_retainOnly
 -- name    : TightClock_Supplement_retainOnly
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T18:07:28.353073+00:00
 -- url     : https://prove2.me/theorems/7410bafa-a14b-428d-9bec-6b909a2b4b89
 -- title:

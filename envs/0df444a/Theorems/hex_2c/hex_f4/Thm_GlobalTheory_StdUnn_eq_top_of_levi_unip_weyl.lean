@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_f4.Thm_GlobalTheory_StdUnn_eq_top_of_levi_unip_weyl
 -- name    : GlobalTheory.StdUnn.eq_top_of_levi_unip_weyl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:38:06.738091+00:00
 -- url     : https://prove2.me/theorems/2cf4faab-48fe-5162-bf19-4637e99c451c

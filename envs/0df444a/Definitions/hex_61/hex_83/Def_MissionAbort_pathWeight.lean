@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_61.hex_83.Def_MissionAbort_pathWeight
 -- name    : MissionAbort_pathWeight
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:47:57.547415+00:00
 -- url     : https://prove2.me/theorems/618310ab-a8ee-43b6-9357-07ec1dd9538d
 -- title:

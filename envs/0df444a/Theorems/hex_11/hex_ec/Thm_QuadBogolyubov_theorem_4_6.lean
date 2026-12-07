@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_11.hex_ec.Thm_QuadBogolyubov_theorem_4_6
 -- name    : QuadBogolyubov.theorem_4_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:06:42.278256+00:00
 -- url     : https://prove2.me/theorems/11ec5632-4d1a-40d1-b46c-141fd9bcfd6a
 -- title:

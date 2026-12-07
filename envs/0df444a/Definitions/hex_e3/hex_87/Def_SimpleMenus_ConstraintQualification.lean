@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e3.hex_87.Def_SimpleMenus_ConstraintQualification
 -- name    : SimpleMenus_ConstraintQualification
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:36:56.174381+00:00
 -- url     : https://prove2.me/theorems/e3878671-2d2b-495f-be3e-cc24a9cb101e
 -- title:

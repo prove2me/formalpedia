@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_50.hex_84.Def_NeebLieExt_IsCentral
 -- name    : NeebLieExt_IsCentral
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:17:19.780969+00:00
 -- url     : https://prove2.me/theorems/50846be2-b06f-4f66-985e-5de5569cca12
 -- title:

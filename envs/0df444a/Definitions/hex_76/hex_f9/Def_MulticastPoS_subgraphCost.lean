@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_76.hex_f9.Def_MulticastPoS_subgraphCost
 -- name    : MulticastPoS_subgraphCost
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:38:50.830779+00:00
 -- url     : https://prove2.me/theorems/76f9b4d5-d8b2-47fa-b8b6-caf55979a8a0
 -- title:

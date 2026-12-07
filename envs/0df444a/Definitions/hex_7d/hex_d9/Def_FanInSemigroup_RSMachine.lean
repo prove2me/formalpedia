@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7d.hex_d9.Def_FanInSemigroup_RSMachine
 -- name    : FanInSemigroup_RSMachine
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:31:08.397505+00:00
 -- url     : https://prove2.me/theorems/7dd98ae4-5a45-44dc-8082-1e57f67aa0af
 -- title:

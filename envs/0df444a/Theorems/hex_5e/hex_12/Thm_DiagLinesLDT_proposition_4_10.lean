@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5e.hex_12.Thm_DiagLinesLDT_proposition_4_10
 -- name    : DiagLinesLDT.proposition_4_10
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:57:37.671087+00:00
 -- url     : https://prove2.me/theorems/5e12bd05-4ec3-4fe2-a6ef-b103cd1b0c13
 -- title:

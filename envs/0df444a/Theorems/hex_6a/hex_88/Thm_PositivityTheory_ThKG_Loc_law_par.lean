@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_88.Thm_PositivityTheory_ThKG_Loc_law_par
 -- name    : PositivityTheory.ThKG.Loc.law_par
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:42:47.685361+00:00
 -- url     : https://prove2.me/theorems/6a887ce9-fac2-58b1-a360-5d5adb49523a

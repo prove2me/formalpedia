@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_23.hex_15.Def_CutRankSched_encInstance
 -- name    : CutRankSched_encInstance
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T13:31:24.57952+00:00
 -- url     : https://prove2.me/theorems/23158559-db26-43af-a0f6-0dbb73fcb05e
 -- title:

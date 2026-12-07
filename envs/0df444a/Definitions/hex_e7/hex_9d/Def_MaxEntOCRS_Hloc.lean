@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e7.hex_9d.Def_MaxEntOCRS_Hloc
 -- name    : MaxEntOCRS_Hloc
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:35:49.515899+00:00
 -- url     : https://prove2.me/theorems/e79d9689-765c-400c-87af-b394883e64f4
 -- title:

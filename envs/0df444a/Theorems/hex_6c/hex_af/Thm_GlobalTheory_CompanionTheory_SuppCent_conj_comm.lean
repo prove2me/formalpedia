@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_af.Thm_GlobalTheory_CompanionTheory_SuppCent_conj_comm
 -- name    : GlobalTheory.CompanionTheory.SuppCent.conj_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:28:16.671072+00:00
 -- url     : https://prove2.me/theorems/6caf5936-17b6-5de1-ad8f-56a318793c34

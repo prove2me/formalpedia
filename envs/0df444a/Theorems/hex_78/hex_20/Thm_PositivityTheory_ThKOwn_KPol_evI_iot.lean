@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_20.Thm_PositivityTheory_ThKOwn_KPol_evI_iot
 -- name    : PositivityTheory.ThKOwn.KPol.evI_iot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:44:36.117627+00:00
 -- url     : https://prove2.me/theorems/7820c90a-d9c5-5681-9ab2-331b944b22e7

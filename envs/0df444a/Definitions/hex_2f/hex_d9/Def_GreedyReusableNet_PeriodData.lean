@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2f.hex_d9.Def_GreedyReusableNet_PeriodData
 -- name    : GreedyReusableNet_PeriodData
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:33:03.671502+00:00
 -- url     : https://prove2.me/theorems/2fd9d786-5406-44e4-9c28-84985f138828
 -- title:

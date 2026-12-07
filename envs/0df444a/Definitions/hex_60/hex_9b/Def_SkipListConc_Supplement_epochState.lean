@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_60.hex_9b.Def_SkipListConc_Supplement_epochState
 -- name    : SkipListConc_Supplement_epochState
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:50:08.110545+00:00
 -- url     : https://prove2.me/theorems/609b79b7-1742-4f20-87ee-c9e4a34b42f7
 -- title:

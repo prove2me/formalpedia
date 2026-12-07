@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_13.Thm_PositivityTheory_ThKR_PMod_conjC_mul
 -- name    : PositivityTheory.ThKR.PMod.conjC_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:39:50.119671+00:00
 -- url     : https://prove2.me/theorems/d01326ab-907e-55fa-8fd2-04f1100bbf73

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_85.hex_3a.Def_DNNProj_Problem9
 -- name    : DNNProj_Problem9
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:15:28.774896+00:00
 -- url     : https://prove2.me/theorems/853a052d-d9b3-4547-b587-d44862966076
 -- title:

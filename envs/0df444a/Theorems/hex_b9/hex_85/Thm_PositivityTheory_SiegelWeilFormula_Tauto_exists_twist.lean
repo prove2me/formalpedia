@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_85.Thm_PositivityTheory_SiegelWeilFormula_Tauto_exists_twist
 -- name    : PositivityTheory.SiegelWeilFormula.Tauto.exists_twist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:32:00.189949+00:00
 -- url     : https://prove2.me/theorems/b9856d19-34f1-5599-8916-9455bc08d2b0

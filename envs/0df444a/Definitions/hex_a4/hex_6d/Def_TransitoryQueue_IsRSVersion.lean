@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a4.hex_6d.Def_TransitoryQueue_IsRSVersion
 -- name    : TransitoryQueue_IsRSVersion
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:01:34.88281+00:00
 -- url     : https://prove2.me/theorems/a46dd678-9c75-4821-a2aa-d870c276fdb1
 -- title:

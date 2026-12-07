@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b4.hex_21.Thm_KashUpgrade_slice_decomposition
 -- name    : KashUpgrade.slice_decomposition
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:26:05.320776+00:00
 -- url     : https://prove2.me/theorems/b421342f-77b3-4fca-929b-756f56af9f46
 -- title:

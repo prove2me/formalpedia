@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3c.hex_55.Def_BaconOQEC_SGroup
 -- name    : BaconOQEC_SGroup
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:24:46.592953+00:00
 -- url     : https://prove2.me/theorems/3c55fca5-87e6-4633-97a0-26bfb37a5a4f
 -- title:

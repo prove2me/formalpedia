@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_49.hex_a7.Thm_LindbladStructLearn_Supplement_theorem_6_1
 -- name    : LindbladStructLearn.Supplement.theorem_6_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:48:03.658742+00:00
 -- url     : https://prove2.me/theorems/49a77206-2df8-4441-bb46-35ac1ca0136b
 -- title:

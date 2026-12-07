@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c2.hex_9f.Def_GenSort_dPar
 -- name    : GenSort_dPar
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:24:21.947813+00:00
 -- url     : https://prove2.me/theorems/c29f4ce3-0120-4ac4-bb20-963b45a6b181
 -- title:

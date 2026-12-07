@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c3.hex_96.Thm_ContractionLemma_Supplement_theorem_10_2_linear_advice
 -- name    : ContractionLemma.Supplement.theorem_10_2_linear_advice
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:29:47.390376+00:00
 -- url     : https://prove2.me/theorems/c3962c4c-a7b0-402d-921a-b706ae6941c7
 -- title:

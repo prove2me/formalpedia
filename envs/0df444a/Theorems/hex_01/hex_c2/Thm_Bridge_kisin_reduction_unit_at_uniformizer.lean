@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_c2.Thm_Bridge_kisin_reduction_unit_at_uniformizer
 -- name    : Bridge.kisin_reduction_unit_at_uniformizer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:00:18.410555+00:00
 -- url     : https://prove2.me/theorems/01c2513d-f0c5-509d-b11d-2b33b81deeaa

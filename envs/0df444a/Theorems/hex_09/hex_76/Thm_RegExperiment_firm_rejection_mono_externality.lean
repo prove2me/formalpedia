@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_09.hex_76.Thm_RegExperiment_firm_rejection_mono_externality
 -- name    : RegExperiment.firm_rejection_mono_externality
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:46:35.75114+00:00
 -- url     : https://prove2.me/theorems/09767009-9d8b-4d2e-9c87-d4d44f9114c5
 -- title:

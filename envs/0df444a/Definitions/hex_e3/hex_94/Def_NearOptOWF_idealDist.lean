@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e3.hex_94.Def_NearOptOWF_idealDist
 -- name    : NearOptOWF_idealDist
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:12:37.04568+00:00
 -- url     : https://prove2.me/theorems/e39441f6-3521-4b4a-9238-6888a0869609
 -- title:

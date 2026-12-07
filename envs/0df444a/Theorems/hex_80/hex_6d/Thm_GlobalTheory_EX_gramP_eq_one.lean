@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_6d.Thm_GlobalTheory_EX_gramP_eq_one
 -- name    : GlobalTheory.EX.gramP_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:12:31.549623+00:00
 -- url     : https://prove2.me/theorems/806d4ed7-f6f5-5789-a63e-631e9634e423

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a3.hex_9c.Def_CircTrichotomy_thrModEq
 -- name    : CircTrichotomy_thrModEq
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:57:55.602215+00:00
 -- url     : https://prove2.me/theorems/a39c785a-16f9-4abe-9e34-a37c30f0c08e
 -- title:

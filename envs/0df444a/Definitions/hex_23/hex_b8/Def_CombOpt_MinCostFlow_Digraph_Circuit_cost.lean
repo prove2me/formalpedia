@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_23.hex_b8.Def_CombOpt_MinCostFlow_Digraph_Circuit_cost
 -- name    : CombOpt_MinCostFlow_Digraph_Circuit_cost
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:02:00.998481+00:00
 -- url     : https://prove2.me/theorems/23b8ecb9-3279-454e-ada2-4964eb450d00
 -- title:

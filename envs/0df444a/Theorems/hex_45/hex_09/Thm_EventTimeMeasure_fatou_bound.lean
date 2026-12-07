@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_45.hex_09.Thm_EventTimeMeasure_fatou_bound
 -- name    : EventTimeMeasure.fatou_bound
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T20:25:26.109334+00:00
 -- url     : https://prove2.me/theorems/450998dc-4e34-4653-89bc-5392171bd567
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_d8.Thm_GlobalTheory_CompanionTheory_WeilSiegel_FreeLocal_gramR_ratTup_eq
 -- name    : GlobalTheory.CompanionTheory.WeilSiegel.FreeLocal.gramR_ratTup_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:25:26.881765+00:00
 -- url     : https://prove2.me/theorems/8bd872db-6bb4-5f48-a083-c03e0f86d102

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_a2.Thm_GlobalTheory_RankDescent_fullRk_of_le
 -- name    : GlobalTheory.RankDescent.fullRk_of_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:52:48.217627+00:00
 -- url     : https://prove2.me/theorems/bca2f20d-d258-52a8-a6ca-76e86a6e9a1c

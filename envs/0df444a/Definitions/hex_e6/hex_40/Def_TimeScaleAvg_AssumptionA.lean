@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e6.hex_40.Def_TimeScaleAvg_AssumptionA
 -- name    : TimeScaleAvg_AssumptionA
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:09:53.045594+00:00
 -- url     : https://prove2.me/theorems/e6404f55-34d6-4a4a-8258-f8116e7e5fcf
 -- title:

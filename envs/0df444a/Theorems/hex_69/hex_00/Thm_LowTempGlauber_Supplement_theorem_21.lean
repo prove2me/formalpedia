@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_69.hex_00.Thm_LowTempGlauber_Supplement_theorem_21
 -- name    : LowTempGlauber.Supplement.theorem_21
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:30:23.345193+00:00
 -- url     : https://prove2.me/theorems/6900715a-46ae-4d57-a85e-363b65b6a25e
 -- title:

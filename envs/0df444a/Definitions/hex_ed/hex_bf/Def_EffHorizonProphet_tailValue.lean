@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ed.hex_bf.Def_EffHorizonProphet_tailValue
 -- name    : EffHorizonProphet_tailValue
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:42:40.999726+00:00
 -- url     : https://prove2.me/theorems/edbfbdfc-2d01-4efa-b649-0f08bea79a77
 -- title:

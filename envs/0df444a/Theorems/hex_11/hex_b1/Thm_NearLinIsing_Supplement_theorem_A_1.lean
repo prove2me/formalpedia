@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_11.hex_b1.Thm_NearLinIsing_Supplement_theorem_A_1
 -- name    : NearLinIsing.Supplement.theorem_A_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:41:14.334118+00:00
 -- url     : https://prove2.me/theorems/11b1ef60-67ea-4a59-8639-3b8100d82acd
 -- title:

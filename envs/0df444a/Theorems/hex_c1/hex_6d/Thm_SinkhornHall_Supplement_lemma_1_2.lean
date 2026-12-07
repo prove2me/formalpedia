@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c1.hex_6d.Thm_SinkhornHall_Supplement_lemma_1_2
 -- name    : SinkhornHall.Supplement.lemma_1_2
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T02:04:43.606804+00:00
 -- url     : https://prove2.me/theorems/c16d1bce-1910-4255-90b4-9766b78c0113
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6c.hex_1a.Thm_RouzeFranca_LearnGibbs_prop_A2
 -- name    : RouzeFranca.LearnGibbs.prop_A2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:47:35.175491+00:00
 -- url     : https://prove2.me/theorems/6c1a7d06-c41c-41db-92ed-424e6b8b5388
 -- title:

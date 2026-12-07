@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_4e.Thm_GlobalTheory_BCT_TrKer_phiFun_mul_fin
 -- name    : GlobalTheory.BCT.TrKer.phiFun_mul_fin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:01:54.752555+00:00
 -- url     : https://prove2.me/theorems/e74e5af4-d8c9-5507-a9e0-98c304d92933

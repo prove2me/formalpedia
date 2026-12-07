@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_30.hex_3b.Thm_HiddenConvexSO_convex_iff_line_sections
 -- name    : HiddenConvexSO.convex_iff_line_sections
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:29:34.188226+00:00
 -- url     : https://prove2.me/theorems/303b3c32-2c9f-47a8-a7d1-4ae785fbf84d
 -- title:

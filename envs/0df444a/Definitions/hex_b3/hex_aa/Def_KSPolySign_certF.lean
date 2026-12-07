@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b3.hex_aa.Def_KSPolySign_certF
 -- name    : KSPolySign_certF
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T22:36:00.427919+00:00
 -- url     : https://prove2.me/theorems/b3aa5d7b-7c55-4617-80b1-bc278ae082a5
 -- title:

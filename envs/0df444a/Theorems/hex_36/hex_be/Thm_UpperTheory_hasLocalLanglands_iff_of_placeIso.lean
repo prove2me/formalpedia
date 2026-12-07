@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_be.Thm_UpperTheory_hasLocalLanglands_iff_of_placeIso
 -- name    : UpperTheory.hasLocalLanglands_iff_of_placeIso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:38:30.255372+00:00
 -- url     : https://prove2.me/theorems/36beecdb-f753-594e-a71c-67a24c81cd59

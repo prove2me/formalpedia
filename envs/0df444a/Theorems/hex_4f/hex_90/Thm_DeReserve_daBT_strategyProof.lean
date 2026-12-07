@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4f.hex_90.Thm_DeReserve_daBT_strategyProof
 -- name    : DeReserve.daBT_strategyProof
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T20:22:10.833686+00:00
 -- url     : https://prove2.me/theorems/4f90139c-5133-45ab-8a75-a18d63956603
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_59.Thm_PositivityTheory_BCUSide_HermitianLocalForms_Lem_exists_plus
 -- name    : PositivityTheory.BCUSide.HermitianLocalForms.Lem.exists_plus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T05:44:03.080002+00:00
 -- url     : https://prove2.me/theorems/97592165-26db-515c-b1eb-01711652932d

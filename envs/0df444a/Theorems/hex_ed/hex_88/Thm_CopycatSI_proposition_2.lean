@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ed.hex_88.Thm_CopycatSI_proposition_2
 -- name    : CopycatSI.proposition_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:47:03.349638+00:00
 -- url     : https://prove2.me/theorems/ed8828e1-b9e9-49b7-bbb7-c83e613cd030
 -- title:

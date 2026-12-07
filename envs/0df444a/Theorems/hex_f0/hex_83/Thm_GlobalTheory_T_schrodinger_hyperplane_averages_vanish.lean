@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_83.Thm_GlobalTheory_T_schrodinger_hyperplane_averages_vanish
 -- name    : GlobalTheory.T.schrodinger_hyperplane_averages_vanish
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T19:11:17.951391+00:00
 -- url     : https://prove2.me/theorems/f0834276-cc36-54a8-9692-1943f012e083

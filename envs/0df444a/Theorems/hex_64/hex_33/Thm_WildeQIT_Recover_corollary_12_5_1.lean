@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_64.hex_33.Thm_WildeQIT_Recover_corollary_12_5_1
 -- name    : WildeQIT.Recover.corollary_12_5_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:22:16.570372+00:00
 -- url     : https://prove2.me/theorems/64333f1d-b4a2-4aa5-af8f-20cac637f7ea
 -- title:

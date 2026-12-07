@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b1.hex_14.Thm_BinaryQueryLB_proposition_3_1
 -- name    : BinaryQueryLB.proposition_3_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:50:49.947194+00:00
 -- url     : https://prove2.me/theorems/b114a9ac-684b-45b3-a7a5-0c15a646db29
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_23.hex_08.Def_FoundationsRL_StatLearning_popLoss
 -- name    : FoundationsRL_StatLearning_popLoss
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:17:15.704162+00:00
 -- url     : https://prove2.me/theorems/23084787-0df4-4579-b3ae-43cfd9ede677
 -- title:

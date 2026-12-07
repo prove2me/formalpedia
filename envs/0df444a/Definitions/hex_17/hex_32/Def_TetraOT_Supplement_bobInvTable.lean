@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_17.hex_32.Def_TetraOT_Supplement_bobInvTable
 -- name    : TetraOT_Supplement_bobInvTable
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:36:04.817012+00:00
 -- url     : https://prove2.me/theorems/1732ac4f-2565-4940-9e7e-18a6eb8b2814
 -- title:

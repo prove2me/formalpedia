@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_14.hex_13.Thm_RobustBoolPCSP_theorem_2_2
 -- name    : RobustBoolPCSP.theorem_2_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:25:56.585313+00:00
 -- url     : https://prove2.me/theorems/14132103-75cb-4ae7-817a-d405f035d7fb
 -- title:

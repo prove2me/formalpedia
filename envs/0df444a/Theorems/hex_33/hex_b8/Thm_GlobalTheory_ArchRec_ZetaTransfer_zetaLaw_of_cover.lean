@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_b8.Thm_GlobalTheory_ArchRec_ZetaTransfer_zetaLaw_of_cover
 -- name    : GlobalTheory.ArchRec.ZetaTransfer.zetaLaw_of_cover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T21:18:37.331477+00:00
 -- url     : https://prove2.me/theorems/33b8f0eb-6237-556a-a660-b8d2999bac13

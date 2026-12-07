@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_64.hex_42.Def_LipStableCA_discountIndex
 -- name    : LipStableCA_discountIndex
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:51:00.084345+00:00
 -- url     : https://prove2.me/theorems/644215e5-88e8-4070-92bc-c678fb2749e1
 -- title:

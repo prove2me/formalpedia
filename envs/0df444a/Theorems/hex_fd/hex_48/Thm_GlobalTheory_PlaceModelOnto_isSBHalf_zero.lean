@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_48.Thm_GlobalTheory_PlaceModelOnto_isSBHalf_zero
 -- name    : GlobalTheory.PlaceModelOnto.isSBHalf_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:51:16.323687+00:00
 -- url     : https://prove2.me/theorems/fd482f79-8d9b-5b52-b15d-e8df9cd10d1a

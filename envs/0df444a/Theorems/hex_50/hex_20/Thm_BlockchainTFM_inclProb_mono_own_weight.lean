@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_50.hex_20.Thm_BlockchainTFM_inclProb_mono_own_weight
 -- name    : BlockchainTFM.inclProb_mono_own_weight
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T14:02:42.404906+00:00
 -- url     : https://prove2.me/theorems/50200d37-48bc-44ed-9788-10cd25ef1121
 -- title:

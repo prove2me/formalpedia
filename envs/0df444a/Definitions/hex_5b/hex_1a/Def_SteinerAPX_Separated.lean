@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5b.hex_1a.Def_SteinerAPX_Separated
 -- name    : SteinerAPX_Separated
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:35:58.143202+00:00
 -- url     : https://prove2.me/theorems/5b1a1117-f86e-4b32-a25a-bf7bbf034e57
 -- title:

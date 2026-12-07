@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_47.Thm_PositivityTheory_Rg_BcB_CV_LocP_exists_diag
 -- name    : PositivityTheory.Rg.BcB.CV.LocP.exists_diag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:31:21.33067+00:00
 -- url     : https://prove2.me/theorems/eb47700c-9ae7-51f8-b516-54c65638fd34

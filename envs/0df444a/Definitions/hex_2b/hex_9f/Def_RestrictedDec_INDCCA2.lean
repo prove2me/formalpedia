@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2b.hex_9f.Def_RestrictedDec_INDCCA2
 -- name    : RestrictedDec_INDCCA2
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:55:35.277144+00:00
 -- url     : https://prove2.me/theorems/2b9fbdec-56f1-427d-83a8-57d3f0ed1907
 -- title:

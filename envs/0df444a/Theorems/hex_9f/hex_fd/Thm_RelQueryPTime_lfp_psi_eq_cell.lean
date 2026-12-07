@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9f.hex_fd.Thm_RelQueryPTime_lfp_psi_eq_cell
 -- name    : RelQueryPTime.lfp_psi_eq_cell
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:41:11.34742+00:00
 -- url     : https://prove2.me/theorems/9ffdd2e0-d9a0-40d2-919b-e1b7c7a9fcd8
 -- title:

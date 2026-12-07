@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f5.hex_95.Def_WildeQIT_EntBreaking_IsQuantumChannel
 -- name    : WildeQIT_EntBreaking_IsQuantumChannel
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T04:26:08.321962+00:00
 -- url     : https://prove2.me/theorems/f595dc40-ae7e-4e7c-93bb-2f53ed5b03ce
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_48.hex_29.Thm_AuditEvasion_cyclic_indifferent
 -- name    : AuditEvasion.cyclic_indifferent
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:29:27.770111+00:00
 -- url     : https://prove2.me/theorems/4829fa5c-f905-4a74-8e85-e3d29d09c0ad
 -- title:

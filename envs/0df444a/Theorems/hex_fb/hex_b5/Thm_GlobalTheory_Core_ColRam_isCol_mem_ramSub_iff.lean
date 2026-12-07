@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_b5.Thm_GlobalTheory_Core_ColRam_isCol_mem_ramSub_iff
 -- name    : GlobalTheory.Core.ColRam.isCol_mem_ramSub_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:27:23.798682+00:00
 -- url     : https://prove2.me/theorems/fbb5902b-3277-5041-adea-e2d5e3270cdd

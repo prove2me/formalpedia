@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_34.hex_40.Def_QBFBackdoor_encCNF
 -- name    : QBFBackdoor_encCNF
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:34:32.754027+00:00
 -- url     : https://prove2.me/theorems/34407353-344a-4402-b1a3-201ecc110fd5
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_32.hex_8b.Def_GeomDRSub_Supplement_alphaOracle
 -- name    : GeomDRSub_Supplement_alphaOracle
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T18:44:22.934952+00:00
 -- url     : https://prove2.me/theorems/328b95c2-500e-4baf-a9bb-0a7147b22045
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_3f.Thm_GlobalTheory_SqfreeCuspProd_isCuspProdChar_of_squarefree
 -- name    : GlobalTheory.SqfreeCuspProd.isCuspProdChar_of_squarefree
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:01:13.617565+00:00
 -- url     : https://prove2.me/theorems/253f2ddd-fc28-5913-bee9-8324571f3647

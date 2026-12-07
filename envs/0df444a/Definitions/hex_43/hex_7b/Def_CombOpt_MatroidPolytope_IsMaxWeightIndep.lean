@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_43.hex_7b.Def_CombOpt_MatroidPolytope_IsMaxWeightIndep
 -- name    : CombOpt_MatroidPolytope_IsMaxWeightIndep
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:07:37.355083+00:00
 -- url     : https://prove2.me/theorems/437bcbdd-a2e3-4e83-b7b1-7162ae546a4c
 -- title:

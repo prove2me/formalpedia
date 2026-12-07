@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_54.Thm_GlobalTheory_SplitConj_exists_idem_coeffs
 -- name    : GlobalTheory.SplitConj.exists_idem_coeffs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:04:17.694378+00:00
 -- url     : https://prove2.me/theorems/0654fb42-aebb-596d-aba5-009b31f720a9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_93.Thm_GlobalTheory_CompanionTheory_Shuffle2_nonempty_jac_equiv
 -- name    : GlobalTheory.CompanionTheory.Shuffle2.nonempty_jac_equiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:24:57.712696+00:00
 -- url     : https://prove2.me/theorems/75933961-a110-5709-b21e-d012b83f80b1

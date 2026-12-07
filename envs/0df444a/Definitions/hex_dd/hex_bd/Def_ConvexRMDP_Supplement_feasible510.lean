@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_dd.hex_bd.Def_ConvexRMDP_Supplement_feasible510
 -- name    : ConvexRMDP_Supplement_feasible510
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T01:52:36.931046+00:00
 -- url     : https://prove2.me/theorems/ddbd493a-8bd2-5eff-94e9-671d1482ea99
 -- title:

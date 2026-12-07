@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_81.hex_bd.Def_PancakeHard_Hook
 -- name    : PancakeHard_Hook
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T07:01:11.889751+00:00
 -- url     : https://prove2.me/theorems/81bd6981-58f0-41d5-b84f-197d23f8e961
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_85.hex_4b.Thm_KawasakiSOS_Threshold_low_energy_paths
 -- name    : KawasakiSOS.Threshold.low_energy_paths
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T21:02:53.873612+00:00
 -- url     : https://prove2.me/theorems/854b4538-5732-4371-a040-83c07853460e
 -- title:

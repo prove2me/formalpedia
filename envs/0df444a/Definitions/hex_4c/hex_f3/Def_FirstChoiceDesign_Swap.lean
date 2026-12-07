@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4c.hex_f3.Def_FirstChoiceDesign_Swap
 -- name    : FirstChoiceDesign_Swap
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:23:38.82842+00:00
 -- url     : https://prove2.me/theorems/4cf38c11-1671-420f-bd11-5e0e9fb9aa92
 -- title:

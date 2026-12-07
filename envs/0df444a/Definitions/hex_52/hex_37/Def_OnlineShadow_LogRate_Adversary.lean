@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_52.hex_37.Def_OnlineShadow_LogRate_Adversary
 -- name    : OnlineShadow_LogRate_Adversary
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T04:04:15.010312+00:00
 -- url     : https://prove2.me/theorems/52372573-f065-4156-b3a2-d96ddd84ef87
 -- title:

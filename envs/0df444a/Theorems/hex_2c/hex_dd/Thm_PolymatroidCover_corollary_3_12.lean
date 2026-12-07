@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2c.hex_dd.Thm_PolymatroidCover_corollary_3_12
 -- name    : PolymatroidCover.corollary_3_12
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:22:45.277963+00:00
 -- url     : https://prove2.me/theorems/2cddf07e-c066-4f42-b40b-e722e29686b0
 -- title:

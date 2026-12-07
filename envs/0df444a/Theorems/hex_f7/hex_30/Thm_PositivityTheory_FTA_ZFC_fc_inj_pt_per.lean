@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_30.Thm_PositivityTheory_FTA_ZFC_fc_inj_pt_per
 -- name    : PositivityTheory.FTA.ZFC.fc_inj_pt_per
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:21:36.573082+00:00
 -- url     : https://prove2.me/theorems/f7309d4e-adfd-5095-998e-7488efda8b67

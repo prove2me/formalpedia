@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_42.hex_50.Thm_LearningBasedRO_Supplement_display_EC_6
 -- name    : LearningBasedRO.Supplement.display_EC_6
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-27T02:16:21.339936+00:00
 -- url     : https://prove2.me/theorems/42502fd4-4452-4e67-9fc0-87dcec708d45
 -- title:

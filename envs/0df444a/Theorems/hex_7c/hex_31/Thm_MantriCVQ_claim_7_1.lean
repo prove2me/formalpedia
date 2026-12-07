@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7c.hex_31.Thm_MantriCVQ_claim_7_1
 -- name    : MantriCVQ.claim_7_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:10:22.157628+00:00
 -- url     : https://prove2.me/theorems/7c31db17-dfbb-4d6e-a6dd-8f3c6a08bad2
 -- title:

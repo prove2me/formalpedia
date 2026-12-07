@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2e.hex_3d.Def_SkipListConc_presentAt
 -- name    : SkipListConc_presentAt
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:49:53.926318+00:00
 -- url     : https://prove2.me/theorems/2e3d3e17-02c9-4572-bd8a-f25b3ee2a518
 -- title:

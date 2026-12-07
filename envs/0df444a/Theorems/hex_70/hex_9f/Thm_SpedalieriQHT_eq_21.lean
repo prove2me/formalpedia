@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_70.hex_9f.Thm_SpedalieriQHT_eq_21
 -- name    : SpedalieriQHT.eq_21
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:47:56.39781+00:00
 -- url     : https://prove2.me/theorems/709f6a70-7e8e-49f7-9767-c2a28efa15a5
 -- title:

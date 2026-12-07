@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f9.hex_ef.Thm_DynSort_Supplement_theorem_4
 -- name    : DynSort.Supplement.theorem_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T23:40:32.61395+00:00
 -- url     : https://prove2.me/theorems/f9efcfe8-8baa-4aee-93f2-2c06f11b2c7c
 -- title:

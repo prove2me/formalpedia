@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5e.hex_d7.Def_LegalAssign_Rotation
 -- name    : LegalAssign_Rotation
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T20:20:51.328997+00:00
 -- url     : https://prove2.me/theorems/5ed759cd-25a1-4df2-bf56-cdef973be67f
 -- title:

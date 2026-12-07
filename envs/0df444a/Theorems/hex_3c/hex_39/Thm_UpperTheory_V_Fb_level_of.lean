@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_39.Thm_UpperTheory_V_Fb_level_of
 -- name    : UpperTheory.V.Fb.level_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:36:50.11702+00:00
 -- url     : https://prove2.me/theorems/3c39bdcf-9638-55c9-88f3-1255686cbc02

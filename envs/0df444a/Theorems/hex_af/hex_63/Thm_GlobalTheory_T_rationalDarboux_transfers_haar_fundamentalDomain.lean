@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_63.Thm_GlobalTheory_T_rationalDarboux_transfers_haar_fundamentalDomain
 -- name    : GlobalTheory.T.rationalDarboux_transfers_haar_fundamentalDomain
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:10:23.350816+00:00
 -- url     : https://prove2.me/theorems/af638afd-9436-5a28-981f-17a0193f5d87

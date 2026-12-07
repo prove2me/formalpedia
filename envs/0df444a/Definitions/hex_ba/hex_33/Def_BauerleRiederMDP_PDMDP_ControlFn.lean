@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ba.hex_33.Def_BauerleRiederMDP_PDMDP_ControlFn
 -- name    : BauerleRiederMDP_PDMDP_ControlFn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:29:10.963806+00:00
 -- url     : https://prove2.me/theorems/ba339251-4612-4b78-ad52-e52eb5e56b58
 -- title:

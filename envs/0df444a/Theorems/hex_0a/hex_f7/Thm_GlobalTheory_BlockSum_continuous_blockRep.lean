@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_f7.Thm_GlobalTheory_BlockSum_continuous_blockRep
 -- name    : GlobalTheory.BlockSum.continuous_blockRep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:20:31.115031+00:00
 -- url     : https://prove2.me/theorems/0af71fe6-439f-5c8d-8e40-9c215c45d382

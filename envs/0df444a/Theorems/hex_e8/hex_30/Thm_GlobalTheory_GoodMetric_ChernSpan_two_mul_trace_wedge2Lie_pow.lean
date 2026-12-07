@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_30.Thm_GlobalTheory_GoodMetric_ChernSpan_two_mul_trace_wedge2Lie_pow
 -- name    : GlobalTheory.GoodMetric.ChernSpan.two_mul_trace_wedge2Lie_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:37:51.538301+00:00
 -- url     : https://prove2.me/theorems/e8306ad9-8bb2-59c6-a50d-6af9346e19c7

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_95.hex_bb.Def_TightClock_Supplement_maxSample
 -- name    : TightClock_Supplement_maxSample
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T18:08:46.761344+00:00
 -- url     : https://prove2.me/theorems/95bbacc0-9d52-40cf-972c-2dd192f8c7cf
 -- title:

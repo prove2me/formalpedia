@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1a.hex_a3.Def_WeakStrongMSR_Machine
 -- name    : WeakStrongMSR_Machine
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T08:26:53.712599+00:00
 -- url     : https://prove2.me/theorems/1aa3bd8a-3991-4f9f-9fe8-ecd4b8c5d9c2
 -- title:

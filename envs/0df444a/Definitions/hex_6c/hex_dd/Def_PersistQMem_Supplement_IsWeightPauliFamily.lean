@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6c.hex_dd.Def_PersistQMem_Supplement_IsWeightPauliFamily
 -- name    : PersistQMem_Supplement_IsWeightPauliFamily
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T00:14:17.722975+00:00
 -- url     : https://prove2.me/theorems/6cddbb58-899e-4fa9-a538-ea152da78d27
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8b.hex_2b.Def_BlockSSM_Supplement_bmTrackerDim
 -- name    : BlockSSM_Supplement_bmTrackerDim
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:01:44.378897+00:00
 -- url     : https://prove2.me/theorems/8b2b039d-2139-4d48-a52d-fc93cda78b19
 -- title:

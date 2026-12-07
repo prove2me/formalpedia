@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_18.Thm_PositivityTheory_Rg_BcB_N3_Psl_injective_of_irred
 -- name    : PositivityTheory.Rg.BcB.N3.Psl.injective_of_irred
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:33:24.937058+00:00
 -- url     : https://prove2.me/theorems/3b1876b3-afac-51aa-bdc6-f31bf3205e7b

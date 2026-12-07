@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e4.hex_af.Def_ProdMixedTomo_Machine
 -- name    : ProdMixedTomo_Machine
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:17:31.347628+00:00
 -- url     : https://prove2.me/theorems/e4af52d1-bb75-4250-becc-10f2bdeae603
 -- title:

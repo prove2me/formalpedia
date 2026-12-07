@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_d2.Thm_GlobalTheory_InducedLeft_left_invariant
 -- name    : GlobalTheory.InducedLeft.left_invariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:56:15.343581+00:00
 -- url     : https://prove2.me/theorems/f2d24d0a-eebe-5e27-abd6-0d4a64ada09e

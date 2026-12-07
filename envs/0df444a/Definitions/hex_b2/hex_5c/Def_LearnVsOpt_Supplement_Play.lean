@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b2.hex_5c.Def_LearnVsOpt_Supplement_Play
 -- name    : LearnVsOpt_Supplement_Play
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:20:25.403228+00:00
 -- url     : https://prove2.me/theorems/b25cddf3-1cf5-4c3a-a47a-ba91a3d092ab
 -- title:

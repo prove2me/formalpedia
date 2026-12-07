@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1a.hex_5a.Def_KMSHolder_IsArakiContinuation
 -- name    : KMSHolder_IsArakiContinuation
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:40:16.762025+00:00
 -- url     : https://prove2.me/theorems/1a5a5532-3f12-4afa-8b85-95986d1cefbb
 -- title:

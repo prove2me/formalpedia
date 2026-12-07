@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_79.hex_db.Thm_FourColorLinear_greedy_survivors
 -- name    : FourColorLinear.greedy_survivors
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:52:58.699197+00:00
 -- url     : https://prove2.me/theorems/79dbbe02-f541-4527-b008-b6a5d5210da7
 -- title:

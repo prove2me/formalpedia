@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d6.hex_1d.Def_VDCyclePack_WR
 -- name    : VDCyclePack_WR
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T13:06:14.304648+00:00
 -- url     : https://prove2.me/theorems/d61d0d13-c9ab-4530-a23d-b254a6d648e7
 -- title:

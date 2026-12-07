@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_bb.Thm_GlobalTheory_ValUnitLevel_exists_pow_sub_one_mem_pow
 -- name    : GlobalTheory.ValUnitLevel.exists_pow_sub_one_mem_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:23:41.666625+00:00
 -- url     : https://prove2.me/theorems/ebbb73c1-68a6-5326-887e-de3ba9c27949

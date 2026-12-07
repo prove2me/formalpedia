@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_94.Thm_GlobalTheory_ThK_Dbl_isCT_of_cusp
 -- name    : GlobalTheory.ThK.Dbl.isCT_of_cusp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:18:44.550333+00:00
 -- url     : https://prove2.me/theorems/e994617d-0465-5c3c-b5c4-4da96fbd9f31

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b5.hex_ea.Def_PandoraComb_Bernoulli
 -- name    : PandoraComb_Bernoulli
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:09:34.052402+00:00
 -- url     : https://prove2.me/theorems/b5ea03d1-43ff-41ac-8007-495ee88e69ac
 -- title:

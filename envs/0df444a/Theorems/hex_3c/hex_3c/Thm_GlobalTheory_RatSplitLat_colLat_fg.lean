@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_3c.Thm_GlobalTheory_RatSplitLat_colLat_fg
 -- name    : GlobalTheory.RatSplitLat.colLat_fg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:55:06.600143+00:00
 -- url     : https://prove2.me/theorems/3c3c9ab8-554b-5f6f-b494-1341920d265c

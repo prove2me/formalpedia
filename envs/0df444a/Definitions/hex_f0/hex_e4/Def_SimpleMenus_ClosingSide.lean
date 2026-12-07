@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f0.hex_e4.Def_SimpleMenus_ClosingSide
 -- name    : SimpleMenus_ClosingSide
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:35:59.1915+00:00
 -- url     : https://prove2.me/theorems/f0e40b63-f083-46dd-8274-939509196d3e
 -- title:

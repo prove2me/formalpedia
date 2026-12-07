@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a9.hex_a8.Def_DRORSEquiv_IsFeasible
 -- name    : DRORSEquiv_IsFeasible
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:36:13.983407+00:00
 -- url     : https://prove2.me/theorems/a9a87ef0-425f-4015-b562-9d74f3d41506
 -- title:

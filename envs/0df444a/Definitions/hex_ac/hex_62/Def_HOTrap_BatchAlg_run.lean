@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ac.hex_62.Def_HOTrap_BatchAlg_run
 -- name    : HOTrap_BatchAlg_run
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:47:56.626196+00:00
 -- url     : https://prove2.me/theorems/ac624e36-d78f-48a5-bc87-07e945b74b89
 -- title:

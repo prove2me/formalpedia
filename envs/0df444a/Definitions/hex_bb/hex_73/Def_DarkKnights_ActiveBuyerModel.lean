@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bb.hex_73.Def_DarkKnights_ActiveBuyerModel
 -- name    : DarkKnights_ActiveBuyerModel
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:41:44.66699+00:00
 -- url     : https://prove2.me/theorems/bb738a3e-4efe-4bfb-884d-0d9a263b6da8
 -- title:

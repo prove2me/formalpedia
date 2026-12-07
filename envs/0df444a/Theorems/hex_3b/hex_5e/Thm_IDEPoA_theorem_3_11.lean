@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3b.hex_5e.Thm_IDEPoA_theorem_3_11
 -- name    : IDEPoA.theorem_3_11
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T07:52:25.120918+00:00
 -- url     : https://prove2.me/theorems/3b5eb09f-f4c8-4c9b-b655-b8de25ff1dc6
 -- title:

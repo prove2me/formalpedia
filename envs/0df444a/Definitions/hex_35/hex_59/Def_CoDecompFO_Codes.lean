@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_35.hex_59.Def_CoDecompFO_Codes
 -- name    : CoDecompFO_Codes
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:47:42.677416+00:00
 -- url     : https://prove2.me/theorems/35596dbd-6cc7-4541-8515-42f57a4285f2
 -- title:

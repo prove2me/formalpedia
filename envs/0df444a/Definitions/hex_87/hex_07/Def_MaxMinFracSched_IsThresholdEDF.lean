@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_87.hex_07.Def_MaxMinFracSched_IsThresholdEDF
 -- name    : MaxMinFracSched_IsThresholdEDF
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:19:58.561318+00:00
 -- url     : https://prove2.me/theorems/8707b4c0-8631-4ff5-8036-e63f90a46ce5
 -- title:

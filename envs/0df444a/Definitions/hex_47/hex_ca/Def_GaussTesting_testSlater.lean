@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_47.hex_ca.Def_GaussTesting_testSlater
 -- name    : GaussTesting_testSlater
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:59:47.435003+00:00
 -- url     : https://prove2.me/theorems/47cae292-6545-4beb-8ee2-cb3aca67e3b9
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_e0.Thm_PositivityTheory_BCUSide_HermitianLocalForms_Lem_finite_ref_sign
 -- name    : PositivityTheory.BCUSide.HermitianLocalForms.Lem.finite_ref_sign
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T05:44:19.943686+00:00
 -- url     : https://prove2.me/theorems/33e0e3fd-5ae7-54c0-962e-2c2f0e9b63f7

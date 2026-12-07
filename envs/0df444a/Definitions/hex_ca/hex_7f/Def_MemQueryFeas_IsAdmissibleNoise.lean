@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ca.hex_7f.Def_MemQueryFeas_IsAdmissibleNoise
 -- name    : MemQueryFeas_IsAdmissibleNoise
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:37:36.266098+00:00
 -- url     : https://prove2.me/theorems/ca7f4d2f-bb35-46ff-9e7f-7e4459a649a2
 -- title:

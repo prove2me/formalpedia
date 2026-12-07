@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7f.hex_82.Thm_BanditExpDesign_unbiased
 -- name    : BanditExpDesign.unbiased
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:36:11.583202+00:00
 -- url     : https://prove2.me/theorems/7f82e064-5019-4706-8030-e745b2e0cabe
 -- title:

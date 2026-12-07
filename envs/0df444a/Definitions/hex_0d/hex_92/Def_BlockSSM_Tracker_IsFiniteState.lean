@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0d.hex_92.Def_BlockSSM_Tracker_IsFiniteState
 -- name    : BlockSSM_Tracker_IsFiniteState
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:21:20.356112+00:00
 -- url     : https://prove2.me/theorems/0d92ccd6-acc1-43c1-9c0e-a2c8e49265cd
 -- title:

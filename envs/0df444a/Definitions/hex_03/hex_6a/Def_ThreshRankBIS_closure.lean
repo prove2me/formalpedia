@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_03.hex_6a.Def_ThreshRankBIS_closure
 -- name    : ThreshRankBIS_closure
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T05:57:15.712276+00:00
 -- url     : https://prove2.me/theorems/036a07f8-1908-47a1-8217-44b01ea409bb
 -- title:

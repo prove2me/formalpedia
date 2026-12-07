@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_69.Thm_GlobalTheory_Mem_Col2_StepZero_majAt_eq_classSum
 -- name    : GlobalTheory.Mem.Col2.StepZero.majAt_eq_classSum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:44:53.903453+00:00
 -- url     : https://prove2.me/theorems/cd692fd6-c918-5a9d-a889-ece80ae77711

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c2.hex_7f.Thm_SmoothedNash_theorem_2_2
 -- name    : SmoothedNash.theorem_2_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:55:58.445053+00:00
 -- url     : https://prove2.me/theorems/c27f7e8b-bb21-4220-9eba-b3c4837ae3b0
 -- title:

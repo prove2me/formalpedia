@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bd.hex_93.Def_KashUpgrade_discountedRevenue
 -- name    : KashUpgrade_discountedRevenue
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:24:20.254136+00:00
 -- url     : https://prove2.me/theorems/bd937641-a133-4a01-bc2d-0c657d532541
 -- title:

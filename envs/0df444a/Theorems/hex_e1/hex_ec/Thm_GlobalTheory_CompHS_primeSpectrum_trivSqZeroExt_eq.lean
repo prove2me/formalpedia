@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_ec.Thm_GlobalTheory_CompHS_primeSpectrum_trivSqZeroExt_eq
 -- name    : GlobalTheory.CompHS.primeSpectrum_trivSqZeroExt_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:03:59.028981+00:00
 -- url     : https://prove2.me/theorems/e1ec20e5-9ab2-5bf5-92ac-d4101a6a7e7d

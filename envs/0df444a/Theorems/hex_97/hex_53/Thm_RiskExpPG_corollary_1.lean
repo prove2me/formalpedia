@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_97.hex_53.Thm_RiskExpPG_corollary_1
 -- name    : RiskExpPG.corollary_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T20:25:32.910631+00:00
 -- url     : https://prove2.me/theorems/9753c561-e075-4362-91c9-a10de38fdc98
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b6.hex_c0.Thm_SublinearSteiner_theorem_1_1
 -- name    : SublinearSteiner.theorem_1_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:41:08.52736+00:00
 -- url     : https://prove2.me/theorems/b6c07c13-b22f-4264-897b-051a84b51d3f
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_83.hex_fc.Def_AvgCaseTI_Supplement_alphaM
 -- name    : AvgCaseTI_Supplement_alphaM
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T11:33:34.36788+00:00
 -- url     : https://prove2.me/theorems/83fcd54e-3961-4c7d-bd91-55d7e3854c3a
 -- title:

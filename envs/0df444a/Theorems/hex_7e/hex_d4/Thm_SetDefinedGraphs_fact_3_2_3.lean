@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7e.hex_d4.Thm_SetDefinedGraphs_fact_3_2_3
 -- name    : SetDefinedGraphs.fact_3_2_3
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T22:26:54.440956+00:00
 -- url     : https://prove2.me/theorems/7ed481d1-97c0-449b-bed4-1c75a2373d06
 -- title:

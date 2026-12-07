@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_bc.hex_19.Thm_QMAPlusGap_lemma_8
 -- name    : QMAPlusGap.lemma_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T04:07:21.648614+00:00
 -- url     : https://prove2.me/theorems/bc19c73a-1c2a-4a60-ab9c-191d9296e0a9
 -- title:

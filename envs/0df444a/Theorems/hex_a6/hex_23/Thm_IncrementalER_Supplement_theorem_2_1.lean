@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a6.hex_23.Thm_IncrementalER_Supplement_theorem_2_1
 -- name    : IncrementalER.Supplement.theorem_2_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T04:51:21.898112+00:00
 -- url     : https://prove2.me/theorems/a6234ed4-6c2a-4ca9-ad7c-a2fe5cb3c697
 -- title:

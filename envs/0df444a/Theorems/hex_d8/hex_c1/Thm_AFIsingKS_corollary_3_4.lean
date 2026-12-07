@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d8.hex_c1.Thm_AFIsingKS_corollary_3_4
 -- name    : AFIsingKS.corollary_3_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T10:16:52.938803+00:00
 -- url     : https://prove2.me/theorems/d8c128fd-0b58-4c42-be8c-e07e3c3ab65e
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_61.hex_64.Def_DimFreeShadow_labelRecovery
 -- name    : DimFreeShadow_labelRecovery
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:02:28.052195+00:00
 -- url     : https://prove2.me/theorems/61648c0c-0d76-4870-9efd-05d36f6a897f
 -- title:

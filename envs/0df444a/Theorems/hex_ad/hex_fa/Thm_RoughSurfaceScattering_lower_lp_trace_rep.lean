@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_fa.Thm_RoughSurfaceScattering_lower_lp_trace_rep
 -- name    : RoughSurfaceScattering.lower_lp_trace_rep
--- status  : Open
+-- status  : Proved
 -- author  : @もち
 -- created : 2026-12-04T00:37:10.950489+00:00
 -- url     : https://prove2.me/theorems/adfaffc3-a993-5248-885c-1825c8fcd2ed

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_8a.Thm_GlobalTheory_AdIsomObj_frames_exist
 -- name    : GlobalTheory.AdIsomObj.frames_exist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T21:18:55.907639+00:00
 -- url     : https://prove2.me/theorems/ef8a5b6a-91a1-5e52-aa62-0f4959bcdcf8

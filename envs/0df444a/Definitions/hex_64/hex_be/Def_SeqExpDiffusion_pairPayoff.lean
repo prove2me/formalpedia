@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_64.hex_be.Def_SeqExpDiffusion_pairPayoff
 -- name    : SeqExpDiffusion_pairPayoff
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:09:40.736984+00:00
 -- url     : https://prove2.me/theorems/64be1fd0-8013-43bb-8ba0-e0b63836091a
 -- title:

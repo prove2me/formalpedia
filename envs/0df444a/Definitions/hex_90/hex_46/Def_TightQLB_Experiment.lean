@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_90.hex_46.Def_TightQLB_Experiment
 -- name    : TightQLB_Experiment
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:02:13.707198+00:00
 -- url     : https://prove2.me/theorems/90462601-de65-4c42-ad7c-f137658273ec
 -- title:

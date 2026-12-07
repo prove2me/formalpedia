@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a8.hex_9b.Def_GaussPart_decodeFinder
 -- name    : GaussPart_decodeFinder
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:28:14.84269+00:00
 -- url     : https://prove2.me/theorems/a89bd392-2167-49f2-b6b5-b6504ddaafa6
 -- title:

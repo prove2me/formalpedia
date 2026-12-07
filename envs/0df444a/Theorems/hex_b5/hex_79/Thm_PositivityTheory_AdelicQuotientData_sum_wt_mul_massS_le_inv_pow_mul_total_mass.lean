@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_79.Thm_PositivityTheory_AdelicQuotientData_sum_wt_mul_massS_le_inv_pow_mul_total_mass
 -- name    : PositivityTheory.AdelicQuotientData.sum_wt_mul_massS_le_inv_pow_mul_total_mass
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:31:08.494731+00:00
 -- url     : https://prove2.me/theorems/b5797d85-89db-5af5-b5e6-342e17e2cb03

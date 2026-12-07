@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_61.hex_18.Def_QMAvsQCIP_CTree
 -- name    : QMAvsQCIP_CTree
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T02:44:39.443385+00:00
 -- url     : https://prove2.me/theorems/61181795-a669-4a00-be9c-d42a96a6ca30
 -- title:

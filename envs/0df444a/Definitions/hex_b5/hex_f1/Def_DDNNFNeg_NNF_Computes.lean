@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b5.hex_f1.Def_DDNNFNeg_NNF_Computes
 -- name    : DDNNFNeg_NNF_Computes
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:21:17.802231+00:00
 -- url     : https://prove2.me/theorems/b5f17ae6-e902-4525-81b2-fe450c4568be
 -- title:

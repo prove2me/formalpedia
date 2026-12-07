@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c5.hex_01.Def_SPQPoly_NPoly
 -- name    : SPQPoly_NPoly
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:36:12.413004+00:00
 -- url     : https://prove2.me/theorems/c5019d30-a198-4b7b-b723-faeb0e8660e8
 -- title:

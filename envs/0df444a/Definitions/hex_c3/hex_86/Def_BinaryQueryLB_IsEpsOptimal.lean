@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c3.hex_86.Def_BinaryQueryLB_IsEpsOptimal
 -- name    : BinaryQueryLB_IsEpsOptimal
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:43:45.628726+00:00
 -- url     : https://prove2.me/theorems/c386578f-4fa5-45d2-b10b-c4bcdd11ef07
 -- title:

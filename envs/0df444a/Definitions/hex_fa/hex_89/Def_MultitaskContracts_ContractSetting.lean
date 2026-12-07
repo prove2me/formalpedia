@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fa.hex_89.Def_MultitaskContracts_ContractSetting
 -- name    : MultitaskContracts_ContractSetting
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T22:30:45.549539+00:00
 -- url     : https://prove2.me/theorems/fa898d54-95e6-46d6-a2d1-1fc7b89862d9
 -- title:

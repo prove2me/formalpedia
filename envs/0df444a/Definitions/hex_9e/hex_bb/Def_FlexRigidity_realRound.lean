@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9e.hex_bb.Def_FlexRigidity_realRound
 -- name    : FlexRigidity_realRound
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:24:39.952203+00:00
 -- url     : https://prove2.me/theorems/9ebb23b2-569b-47ed-af83-4d516af964c7
 -- title:

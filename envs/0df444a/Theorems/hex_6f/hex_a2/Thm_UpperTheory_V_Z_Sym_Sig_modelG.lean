@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_a2.Thm_UpperTheory_V_Z_Sym_Sig_modelG
 -- name    : UpperTheory.V.Z.Sym.Sig.modelG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:37:37.096593+00:00
 -- url     : https://prove2.me/theorems/6fa2e713-8270-501c-a859-acf3567dea1d

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_50.hex_cb.Def_LoPopescuCC_Dilution_coeffMatrix
 -- name    : LoPopescuCC_Dilution_coeffMatrix
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:40:59.987969+00:00
 -- url     : https://prove2.me/theorems/50cbf60a-b5ab-4832-a94c-9d5b47be6b9f
 -- title:

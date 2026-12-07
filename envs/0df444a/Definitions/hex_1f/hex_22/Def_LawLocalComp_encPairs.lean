@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1f.hex_22.Def_LawLocalComp_encPairs
 -- name    : LawLocalComp_encPairs
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:10:35.158195+00:00
 -- url     : https://prove2.me/theorems/1f22a592-6155-4ce1-8a0b-ae3aaae2589d
 -- title:

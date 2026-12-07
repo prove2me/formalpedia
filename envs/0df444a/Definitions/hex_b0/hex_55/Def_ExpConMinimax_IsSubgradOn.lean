@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b0.hex_55.Def_ExpConMinimax_IsSubgradOn
 -- name    : ExpConMinimax_IsSubgradOn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:49:46.08847+00:00
 -- url     : https://prove2.me/theorems/b0554d10-e54f-4430-bfb6-1fb429b4948f
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_87.hex_aa.Def_DRORSEquiv_thetaBar
 -- name    : DRORSEquiv_thetaBar
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:35:22.349062+00:00
 -- url     : https://prove2.me/theorems/87aacadb-ef4f-46f6-8831-f1a45aea4193
 -- title:

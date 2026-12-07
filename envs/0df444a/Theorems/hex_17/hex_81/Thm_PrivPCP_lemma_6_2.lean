@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_17.hex_81.Thm_PrivPCP_lemma_6_2
 -- name    : PrivPCP.lemma_6_2
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T21:46:45.153401+00:00
 -- url     : https://prove2.me/theorems/1781b6c1-10a9-4231-bef8-ad5486e291f3
 -- title:

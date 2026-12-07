@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_86.hex_cb.Def_QuadBogolyubov_PhiW
 -- name    : QuadBogolyubov_PhiW
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:08:33.312632+00:00
 -- url     : https://prove2.me/theorems/86cb4985-4046-4235-98b7-404d2677f09e
 -- title:

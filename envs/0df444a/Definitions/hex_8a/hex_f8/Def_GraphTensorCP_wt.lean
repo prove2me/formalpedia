@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8a.hex_f8.Def_GraphTensorCP_wt
 -- name    : GraphTensorCP_wt
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T17:04:11.225655+00:00
 -- url     : https://prove2.me/theorems/8af82209-a37b-414e-a5ce-24e153239fea
 -- title:

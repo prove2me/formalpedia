@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_d6.Thm_GlobalTheory_OrthW_inner_wp3_eq_zero_of_ne
 -- name    : GlobalTheory.OrthW.inner_wp3_eq_zero_of_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:54:31.629491+00:00
 -- url     : https://prove2.me/theorems/aed6e867-ec2b-5ff8-89cc-deaa84949de4

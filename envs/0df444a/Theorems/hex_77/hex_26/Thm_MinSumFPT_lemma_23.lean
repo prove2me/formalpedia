@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_77.hex_26.Thm_MinSumFPT_lemma_23
 -- name    : MinSumFPT.lemma_23
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:21:51.174215+00:00
 -- url     : https://prove2.me/theorems/772663f5-fb0b-49fe-9bdf-752c66e05146
 -- title:

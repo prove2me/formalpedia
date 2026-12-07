@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c5.hex_1b.Def_EulerSparsify_routingMat
 -- name    : EulerSparsify_routingMat
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:35:09.18353+00:00
 -- url     : https://prove2.me/theorems/c51bbc48-2c4c-4dcb-8a23-6e1e91eec79b
 -- title:

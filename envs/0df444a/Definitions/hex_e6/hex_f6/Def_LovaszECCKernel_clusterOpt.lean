@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e6.hex_f6.Def_LovaszECCKernel_clusterOpt
 -- name    : LovaszECCKernel_clusterOpt
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:55:47.489872+00:00
 -- url     : https://prove2.me/theorems/e6f63475-71e0-4e87-9659-0597a10efd8a
 -- title:

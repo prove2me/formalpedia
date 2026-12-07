@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7a.hex_91.Def_GradSuffice_DetAlg
 -- name    : GradSuffice_DetAlg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:18:18.994044+00:00
 -- url     : https://prove2.me/theorems/7a912d98-1a5a-404e-972e-024c3c7e6ef4
 -- title:

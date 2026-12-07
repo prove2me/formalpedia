@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_ae.Thm_GlobalTheory_CutAtGood_onMt_prod
 -- name    : GlobalTheory.CutAtGood.onMt_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:40:04.186715+00:00
 -- url     : https://prove2.me/theorems/5fae4549-f9ea-5e79-896a-53ccc8800e6e

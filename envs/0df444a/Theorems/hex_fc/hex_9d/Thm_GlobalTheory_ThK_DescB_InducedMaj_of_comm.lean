@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_9d.Thm_GlobalTheory_ThK_DescB_InducedMaj_of_comm
 -- name    : GlobalTheory.ThK.DescB.InducedMaj.of_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:13:16.696577+00:00
 -- url     : https://prove2.me/theorems/fc9de29c-2da1-504d-a5e4-11048fc5a45b

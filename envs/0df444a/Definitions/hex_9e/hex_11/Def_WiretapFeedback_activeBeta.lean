@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9e.hex_11.Def_WiretapFeedback_activeBeta
 -- name    : WiretapFeedback_activeBeta
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T16:01:38.496984+00:00
 -- url     : https://prove2.me/theorems/9e112288-58eb-4e55-8ff3-2d7e7216ded8
 -- title:

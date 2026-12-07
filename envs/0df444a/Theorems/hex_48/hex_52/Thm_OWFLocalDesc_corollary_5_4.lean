@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_48.hex_52.Thm_OWFLocalDesc_corollary_5_4
 -- name    : OWFLocalDesc.corollary_5_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:50:45.217109+00:00
 -- url     : https://prove2.me/theorems/4852bb0f-e231-4761-bd3e-7209db185351
 -- title:

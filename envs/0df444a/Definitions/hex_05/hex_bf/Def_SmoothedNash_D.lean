@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_05.hex_bf.Def_SmoothedNash_D
 -- name    : SmoothedNash_D
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:46:43.737594+00:00
 -- url     : https://prove2.me/theorems/05bf65f4-1828-494d-81e7-b6d3fcad439c
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_6e.Thm_GlobalTheory_VacBridge_at_mkD
 -- name    : GlobalTheory.VacBridge.at_mkD
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:17:51.84279+00:00
 -- url     : https://prove2.me/theorems/4d6ea57a-f748-5fd6-8b5c-4cd082c659ac

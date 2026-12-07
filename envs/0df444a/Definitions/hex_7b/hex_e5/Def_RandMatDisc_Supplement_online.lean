@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7b.hex_e5.Def_RandMatDisc_Supplement_online
 -- name    : RandMatDisc_Supplement_online
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T10:10:13.853475+00:00
 -- url     : https://prove2.me/theorems/7be56b62-ee8d-4efa-8a53-650992e9118e
 -- title:

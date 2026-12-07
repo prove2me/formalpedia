@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_49.Thm_GlobalTheory_RowPointLoc_main_alt_alt
 -- name    : GlobalTheory.RowPointLoc.main_alt_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:32:01.513017+00:00
 -- url     : https://prove2.me/theorems/d049db87-8697-53ea-8a7a-4bbbbb20fc28

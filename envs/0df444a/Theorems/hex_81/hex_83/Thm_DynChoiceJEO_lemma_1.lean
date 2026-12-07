@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_81.hex_83.Thm_DynChoiceJEO_lemma_1
 -- name    : DynChoiceJEO.lemma_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:39:57.254546+00:00
 -- url     : https://prove2.me/theorems/8183bad2-ea3d-4cfb-8c64-478fed833f87
 -- title:

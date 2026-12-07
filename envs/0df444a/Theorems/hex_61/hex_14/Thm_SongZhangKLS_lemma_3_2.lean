@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_61.hex_14.Thm_SongZhangKLS_lemma_3_2
 -- name    : SongZhangKLS.lemma_3_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T23:07:32.076196+00:00
 -- url     : https://prove2.me/theorems/6114e474-9b81-4fd4-8956-9800287fa9a2
 -- title:

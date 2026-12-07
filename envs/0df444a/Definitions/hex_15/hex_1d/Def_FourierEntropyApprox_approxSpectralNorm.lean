@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_15.hex_1d.Def_FourierEntropyApprox_approxSpectralNorm
 -- name    : FourierEntropyApprox_approxSpectralNorm
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:45:17.554646+00:00
 -- url     : https://prove2.me/theorems/151ded51-c80a-4807-b970-61afdc201002
 -- title:

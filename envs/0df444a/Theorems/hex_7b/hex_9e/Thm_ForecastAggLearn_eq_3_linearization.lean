@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7b.hex_9e.Thm_ForecastAggLearn_eq_3_linearization
 -- name    : ForecastAggLearn.eq_3_linearization
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:26:12.557808+00:00
 -- url     : https://prove2.me/theorems/7b9ef441-6767-4f7a-8493-dedbc86cef28
 -- title:

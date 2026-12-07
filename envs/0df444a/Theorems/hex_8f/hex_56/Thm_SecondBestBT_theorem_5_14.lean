@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8f.hex_56.Thm_SecondBestBT_theorem_5_14
 -- name    : SecondBestBT.theorem_5_14
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:49:11.494444+00:00
 -- url     : https://prove2.me/theorems/8f5682bf-dd39-48ca-bf5a-b4ef7adf6300
 -- title:

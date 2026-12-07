@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_10.hex_1f.Def_PrivLittlestone_cumLoss
 -- name    : PrivLittlestone_cumLoss
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:27:27.861731+00:00
 -- url     : https://prove2.me/theorems/101f57af-b7b2-44e8-8fac-1be8fae6b927
 -- title:

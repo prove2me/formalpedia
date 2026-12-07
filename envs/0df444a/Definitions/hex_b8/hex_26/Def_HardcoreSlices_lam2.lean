@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b8.hex_26.Def_HardcoreSlices_lam2
 -- name    : HardcoreSlices_lam2
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:35:58.128592+00:00
 -- url     : https://prove2.me/theorems/b826cc95-d4a2-4719-866d-49d1984036dc
 -- title:

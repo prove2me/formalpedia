@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_56.hex_59.Def_GenSort_passPMF
 -- name    : GenSort_passPMF
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:31:07.787255+00:00
 -- url     : https://prove2.me/theorems/56598bef-5955-4d9f-bdcc-a514ef7fa3e7
 -- title:

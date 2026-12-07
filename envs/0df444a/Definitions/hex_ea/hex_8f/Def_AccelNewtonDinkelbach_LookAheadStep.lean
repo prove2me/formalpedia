@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ea.hex_8f.Def_AccelNewtonDinkelbach_LookAheadStep
 -- name    : AccelNewtonDinkelbach_LookAheadStep
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:15:46.277078+00:00
 -- url     : https://prove2.me/theorems/ea8fcfe9-ae92-408b-be47-6315ffb80b8e
 -- title:

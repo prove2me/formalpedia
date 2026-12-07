@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_17.hex_75.Def_BSCvsBEC_Supplement_pErr
 -- name    : BSCvsBEC_Supplement_pErr
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:34:09.255661+00:00
 -- url     : https://prove2.me/theorems/1775b04e-0aa6-4b48-938a-3d5248c43add
 -- title:

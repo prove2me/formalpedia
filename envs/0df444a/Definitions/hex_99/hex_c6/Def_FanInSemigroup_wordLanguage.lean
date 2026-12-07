@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_99.hex_c6.Def_FanInSemigroup_wordLanguage
 -- name    : FanInSemigroup_wordLanguage
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:31:46.570094+00:00
 -- url     : https://prove2.me/theorems/99c62db3-37cd-4ad0-b7fd-c5a7b05c7289
 -- title:

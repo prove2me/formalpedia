@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ba.hex_10.Def_GOLiQ_loynesBusy
 -- name    : GOLiQ_loynesBusy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:50:23.990768+00:00
 -- url     : https://prove2.me/theorems/ba10ae89-5b52-4ab3-92e6-60df5c4dcaea
 -- title:

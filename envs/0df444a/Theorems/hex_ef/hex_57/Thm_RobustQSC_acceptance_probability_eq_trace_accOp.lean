@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ef.hex_57.Thm_RobustQSC_acceptance_probability_eq_trace_accOp
 -- name    : RobustQSC.acceptance_probability_eq_trace_accOp
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:56:49.657199+00:00
 -- url     : https://prove2.me/theorems/ef57af25-541f-45d9-86f0-1d2e1b08acc1
 -- title:

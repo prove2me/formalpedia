@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_2a.Thm_GlobalTheory_FrameChange_ptF_sub
 -- name    : GlobalTheory.FrameChange.ptF_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:38:19.476557+00:00
 -- url     : https://prove2.me/theorems/382aaa76-dec5-5e6c-960e-82010fa69bf9

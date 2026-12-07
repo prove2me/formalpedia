@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e6.hex_8c.Thm_QCollLB_claim_7_2
 -- name    : QCollLB.claim_7_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:18:16.613194+00:00
 -- url     : https://prove2.me/theorems/e68ceb11-f257-4d7f-a62f-80599e42b3f1
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_34.hex_98.Def_QGChasing_Supplement_HasQuadGrowthOn
 -- name    : QGChasing_Supplement_HasQuadGrowthOn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:24:43.319737+00:00
 -- url     : https://prove2.me/theorems/34983250-af4a-4f1b-a527-7afe97ff2686
 -- title:

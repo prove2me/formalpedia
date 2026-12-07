@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fe.hex_1f.Thm_LocalSweepFT_lemma_6_2
 -- name    : LocalSweepFT.lemma_6_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T08:45:28.645384+00:00
 -- url     : https://prove2.me/theorems/fe1f8b8b-bcee-462b-ae31-518aa9ee49bf
 -- title:

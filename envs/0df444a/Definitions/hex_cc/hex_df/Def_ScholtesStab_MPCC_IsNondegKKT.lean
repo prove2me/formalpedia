@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cc.hex_df.Def_ScholtesStab_MPCC_IsNondegKKT
 -- name    : ScholtesStab_MPCC_IsNondegKKT
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:22:29.302519+00:00
 -- url     : https://prove2.me/theorems/ccdf800c-ddd7-4005-b45f-141802e6dc24
 -- title:

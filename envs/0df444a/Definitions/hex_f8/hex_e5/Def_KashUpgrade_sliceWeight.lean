@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f8.hex_e5.Def_KashUpgrade_sliceWeight
 -- name    : KashUpgrade_sliceWeight
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:21:05.700006+00:00
 -- url     : https://prove2.me/theorems/f8e53230-2b18-4b95-969d-18e2fe078bdc
 -- title:

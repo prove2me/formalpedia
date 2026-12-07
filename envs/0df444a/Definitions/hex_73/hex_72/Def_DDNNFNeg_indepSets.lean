@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_73.hex_72.Def_DDNNFNeg_indepSets
 -- name    : DDNNFNeg_indepSets
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:18:05.820012+00:00
 -- url     : https://prove2.me/theorems/7372dcb2-6841-4f71-a1d9-0c3200c8e5d8
 -- title:

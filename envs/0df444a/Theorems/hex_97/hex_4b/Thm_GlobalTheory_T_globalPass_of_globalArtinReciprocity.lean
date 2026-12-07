@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_4b.Thm_GlobalTheory_T_globalPass_of_globalArtinReciprocity
 -- name    : GlobalTheory.T.globalPass_of_globalArtinReciprocity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:35:05.63454+00:00
 -- url     : https://prove2.me/theorems/974b1c0d-2c2f-573b-b1b2-f6365d98b2a6

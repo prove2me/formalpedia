@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_38.hex_21.Thm_SpectralFeedback_Supplement_theorem_C_5_overlap_regime
 -- name    : SpectralFeedback.Supplement.theorem_C_5_overlap_regime
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T13:57:34.386218+00:00
 -- url     : https://prove2.me/theorems/38210444-acb3-42d1-aeb3-fb819ecdbc8d
 -- title:

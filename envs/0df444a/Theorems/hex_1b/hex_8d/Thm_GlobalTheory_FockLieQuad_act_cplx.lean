@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_8d.Thm_GlobalTheory_FockLieQuad_act_cplx
 -- name    : GlobalTheory.FockLieQuad.act_cplx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:37:43.926929+00:00
 -- url     : https://prove2.me/theorems/1b8d8ae4-b06e-5871-85cb-c3dc2b1f1943

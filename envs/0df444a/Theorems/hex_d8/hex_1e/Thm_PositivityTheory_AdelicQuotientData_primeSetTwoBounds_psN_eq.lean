@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_1e.Thm_PositivityTheory_AdelicQuotientData_primeSetTwoBounds_psN_eq
 -- name    : PositivityTheory.AdelicQuotientData.primeSetTwoBounds.psN_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:29:54.149333+00:00
 -- url     : https://prove2.me/theorems/d81e5439-2314-558c-b0b5-7a4dc0480a2c

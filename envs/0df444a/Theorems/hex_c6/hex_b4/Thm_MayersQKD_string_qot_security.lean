@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c6.hex_b4.Thm_MayersQKD_string_qot_security
 -- name    : MayersQKD.string_qot_security
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:45:58.148071+00:00
 -- url     : https://prove2.me/theorems/c6b44fa1-0e73-416c-95fb-dbf96a0b432f
 -- title:

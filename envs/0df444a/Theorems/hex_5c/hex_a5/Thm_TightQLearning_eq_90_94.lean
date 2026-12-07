@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5c.hex_a5.Thm_TightQLearning_eq_90_94
 -- name    : TightQLearning.eq_90_94
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:32:11.159538+00:00
 -- url     : https://prove2.me/theorems/5ca55586-b356-4f40-83f2-b4e840fb50d3
 -- title:

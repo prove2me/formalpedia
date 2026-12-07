@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2f.hex_da.Def_SpikyCVP_encInst
 -- name    : SpikyCVP_encInst
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T04:38:00.212479+00:00
 -- url     : https://prove2.me/theorems/2fdad6c0-cd94-4cc6-93a1-45a89076afe3
 -- title:

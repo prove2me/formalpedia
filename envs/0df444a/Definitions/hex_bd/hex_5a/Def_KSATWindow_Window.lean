@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bd.hex_5a.Def_KSATWindow_Window
 -- name    : KSATWindow_Window
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:31:08.312825+00:00
 -- url     : https://prove2.me/theorems/bd5a8ceb-4fca-4c8c-a70f-af58f0b84644
 -- title:

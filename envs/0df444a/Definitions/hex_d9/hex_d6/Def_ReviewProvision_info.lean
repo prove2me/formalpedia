@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d9.hex_d6.Def_ReviewProvision_info
 -- name    : ReviewProvision_info
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:53:29.329995+00:00
 -- url     : https://prove2.me/theorems/d9d688fe-be9b-496e-aff4-42c8e35fd102
 -- title:

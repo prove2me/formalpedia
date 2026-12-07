@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3e.hex_8a.Def_CongestionTaxes_Assumption1
 -- name    : CongestionTaxes_Assumption1
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:31:47.26853+00:00
 -- url     : https://prove2.me/theorems/3e8adc9c-41f5-4b9a-bb75-260f7b7ec8ef
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_ab.Thm_GlobalTheory_CoefLatIso_mem_tauLat_iff
 -- name    : GlobalTheory.CoefLatIso.mem_tauLat_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:22:53.898458+00:00
 -- url     : https://prove2.me/theorems/62ab5f6e-bc66-5801-af4c-ce9c107174f7

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_74.hex_8c.Thm_FasterSFM_lemma_21
 -- name    : FasterSFM.lemma_21
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:36:26.902016+00:00
 -- url     : https://prove2.me/theorems/748c82e6-537f-4d7a-98ca-d203c2f0578c
 -- title:

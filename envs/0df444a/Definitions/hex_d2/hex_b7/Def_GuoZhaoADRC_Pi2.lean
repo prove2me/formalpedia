@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d2.hex_b7.Def_GuoZhaoADRC_Pi2
 -- name    : GuoZhaoADRC_Pi2
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:38:18.384695+00:00
 -- url     : https://prove2.me/theorems/d2b7b8ab-36ba-48e9-9009-28241922227f
 -- title:

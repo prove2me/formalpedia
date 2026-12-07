@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bf.hex_cd.Def_QLocalCert_Supplement_PathDQMA
 -- name    : QLocalCert_Supplement_PathDQMA
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:39:59.383214+00:00
 -- url     : https://prove2.me/theorems/bfcd2bb3-e872-4999-b3a7-34794f50ccaa
 -- title:

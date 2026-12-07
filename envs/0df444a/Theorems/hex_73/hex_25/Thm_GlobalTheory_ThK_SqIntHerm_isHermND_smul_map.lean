@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_25.Thm_GlobalTheory_ThK_SqIntHerm_isHermND_smul_map
 -- name    : GlobalTheory.ThK.SqIntHerm.isHermND_smul_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:32:49.879288+00:00
 -- url     : https://prove2.me/theorems/7325032a-e938-5ffc-a7d7-cd9b102f13f5

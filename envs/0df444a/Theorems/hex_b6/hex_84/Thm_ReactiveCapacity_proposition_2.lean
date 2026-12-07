@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b6.hex_84.Thm_ReactiveCapacity_proposition_2
 -- name    : ReactiveCapacity.proposition_2
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:19:14.809559+00:00
 -- url     : https://prove2.me/theorems/b68429e5-919e-4d07-9eca-04a3d9ac70f5
 -- title:

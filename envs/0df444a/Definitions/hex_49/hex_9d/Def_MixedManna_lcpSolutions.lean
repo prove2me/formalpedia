@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_49.hex_9d.Def_MixedManna_lcpSolutions
 -- name    : MixedManna_lcpSolutions
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:15:15.290771+00:00
 -- url     : https://prove2.me/theorems/499d1f4e-d32e-423c-9b1d-b4b04a45a0a3
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6b.hex_8d.Def_LawLocalComp_PolyLawMap
 -- name    : LawLocalComp_PolyLawMap
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:12:58.462097+00:00
 -- url     : https://prove2.me/theorems/6b8d1c3c-c836-4755-87e5-b6212cec326f
 -- title:

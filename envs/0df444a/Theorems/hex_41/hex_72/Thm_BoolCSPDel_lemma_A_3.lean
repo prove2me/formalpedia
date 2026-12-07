@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_41.hex_72.Thm_BoolCSPDel_lemma_A_3
 -- name    : BoolCSPDel.lemma_A_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T15:58:25.357282+00:00
 -- url     : https://prove2.me/theorems/41720b60-3554-4714-bdc4-54b40438655a
 -- title:

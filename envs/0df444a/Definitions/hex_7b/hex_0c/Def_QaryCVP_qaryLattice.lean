@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7b.hex_0c.Def_QaryCVP_qaryLattice
 -- name    : QaryCVP_qaryLattice
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:58:18.258198+00:00
 -- url     : https://prove2.me/theorems/7b0c62b4-b0d0-4fd3-b13b-62754d4aedf4
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_94.hex_02.Def_ObliviousRSP_IsObliviousRSP
 -- name    : ObliviousRSP_IsObliviousRSP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T15:22:36.741012+00:00
 -- url     : https://prove2.me/theorems/9402481b-6594-4174-91d6-a695f2158699
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_b7.Thm_GlobalTheory_T_realPoint_acts_on_thetaFockVacua_by_det_power
 -- name    : GlobalTheory.T.realPoint_acts_on_thetaFockVacua_by_det_power
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:10:51.569771+00:00
 -- url     : https://prove2.me/theorems/23b7f747-9ba6-54d0-95ed-61a9f8d07617

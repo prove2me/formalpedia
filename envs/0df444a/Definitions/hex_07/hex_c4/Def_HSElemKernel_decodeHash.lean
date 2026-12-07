@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_07.hex_c4.Def_HSElemKernel_decodeHash
 -- name    : HSElemKernel_decodeHash
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:23:50.632493+00:00
 -- url     : https://prove2.me/theorems/07c4bfe1-5ae8-464e-b8a0-c2d4eb776ebd
 -- title:

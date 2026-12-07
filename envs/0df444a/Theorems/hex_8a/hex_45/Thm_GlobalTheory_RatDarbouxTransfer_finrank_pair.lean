@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_45.Thm_GlobalTheory_RatDarbouxTransfer_finrank_pair
 -- name    : GlobalTheory.RatDarbouxTransfer.finrank_pair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:53:51.073304+00:00
 -- url     : https://prove2.me/theorems/8a45525a-a779-5109-9c6a-c633234eadb2

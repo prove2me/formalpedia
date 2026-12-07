@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_90.hex_57.Def_BauerleRiederMDP_AmericanPut_BinomialMarket_markovValue
 -- name    : BauerleRiederMDP_AmericanPut_BinomialMarket_markovValue
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:33:37.356783+00:00
 -- url     : https://prove2.me/theorems/9057428a-dc45-4f42-b7cd-048fc749cb3a
 -- title:

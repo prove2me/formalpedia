@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_4f.Thm_GlobalTheory_ExportSeries_DualType_om_tgt_of_red
 -- name    : GlobalTheory.ExportSeries.DualType.om_tgt_of_red
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:42:27.105985+00:00
 -- url     : https://prove2.me/theorems/474fad78-0200-5f92-acfc-982e8226c46e

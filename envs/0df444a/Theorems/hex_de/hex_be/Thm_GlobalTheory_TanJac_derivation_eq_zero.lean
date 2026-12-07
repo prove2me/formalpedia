@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_be.Thm_GlobalTheory_TanJac_derivation_eq_zero
 -- name    : GlobalTheory.TanJac.derivation_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:16:39.241781+00:00
 -- url     : https://prove2.me/theorems/debe1b37-9079-58cd-8f91-8eb7c5178c74

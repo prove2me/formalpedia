@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_40.hex_fe.Def_PrefixVR_Supplement_compositeObj
 -- name    : PrefixVR_Supplement_compositeObj
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:49:22.282234+00:00
 -- url     : https://prove2.me/theorems/40fef3c4-9d06-441b-8522-ae94b8c73a8a
 -- title:

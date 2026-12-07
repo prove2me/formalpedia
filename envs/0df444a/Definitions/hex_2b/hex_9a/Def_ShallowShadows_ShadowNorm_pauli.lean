@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2b.hex_9a.Def_ShallowShadows_ShadowNorm_pauli
 -- name    : ShallowShadows_ShadowNorm_pauli
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:31:00.267358+00:00
 -- url     : https://prove2.me/theorems/2b9aae28-168d-477f-8dd8-406451f3f13d
 -- title:

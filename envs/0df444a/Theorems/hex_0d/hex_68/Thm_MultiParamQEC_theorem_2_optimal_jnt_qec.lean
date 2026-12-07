@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_0d.hex_68.Thm_MultiParamQEC_theorem_2_optimal_jnt_qec
 -- name    : MultiParamQEC.theorem_2_optimal_jnt_qec
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:39:44.741684+00:00
 -- url     : https://prove2.me/theorems/0d683308-41ac-4ad8-8c35-ee711c3a8ac9
 -- title:

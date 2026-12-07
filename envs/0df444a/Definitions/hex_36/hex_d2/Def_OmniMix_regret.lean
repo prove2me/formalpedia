@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_36.hex_d2.Def_OmniMix_regret
 -- name    : OmniMix_regret
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:41:18.987173+00:00
 -- url     : https://prove2.me/theorems/36d2b1f7-62dc-480d-8b87-bd2642addd7f
 -- title:

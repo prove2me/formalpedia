@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_13.hex_b0.Thm_SinkhornHall_Supplement_theorem_2_10
 -- name    : SinkhornHall.Supplement.theorem_2_10
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-27T02:06:43.216474+00:00
 -- url     : https://prove2.me/theorems/13b03fb7-9be1-5c35-bdf5-1d3179660b8a
 -- title:

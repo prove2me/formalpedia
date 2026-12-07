@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7b.hex_1f.Def_TermCycDich_HasRedGrid
 -- name    : TermCycDich_HasRedGrid
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T21:43:46.795574+00:00
 -- url     : https://prove2.me/theorems/7b1ff51d-67d3-40b1-b606-64c452a09e31
 -- title:

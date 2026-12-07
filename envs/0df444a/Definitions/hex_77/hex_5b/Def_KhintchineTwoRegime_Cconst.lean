@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_77.hex_5b.Def_KhintchineTwoRegime_Cconst
 -- name    : KhintchineTwoRegime_Cconst
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:33:50.311191+00:00
 -- url     : https://prove2.me/theorems/775bc1d0-1819-45a7-8db5-807053fcb78c
 -- title:

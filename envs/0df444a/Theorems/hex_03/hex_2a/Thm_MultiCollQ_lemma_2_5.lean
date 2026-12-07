@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_03.hex_2a.Thm_MultiCollQ_lemma_2_5
 -- name    : MultiCollQ.lemma_2_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:16:20.130215+00:00
 -- url     : https://prove2.me/theorems/032adff6-427a-4864-943a-0ae449872cf7
 -- title:

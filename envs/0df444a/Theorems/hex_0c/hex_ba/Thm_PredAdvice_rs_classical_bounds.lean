@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_0c.hex_ba.Thm_PredAdvice_rs_classical_bounds
 -- name    : PredAdvice.rs_classical_bounds
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:34:11.198344+00:00
 -- url     : https://prove2.me/theorems/0cba4620-0241-40f1-bfe4-d19437753123
 -- title:

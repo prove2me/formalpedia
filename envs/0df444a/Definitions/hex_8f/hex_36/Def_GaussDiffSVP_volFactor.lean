@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8f.hex_36.Def_GaussDiffSVP_volFactor
 -- name    : GaussDiffSVP_volFactor
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:57:43.036367+00:00
 -- url     : https://prove2.me/theorems/8f36c972-838c-4ed7-81e2-af804828420d
 -- title:

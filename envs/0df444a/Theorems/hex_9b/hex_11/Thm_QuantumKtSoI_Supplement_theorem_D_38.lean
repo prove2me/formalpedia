@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9b.hex_11.Thm_QuantumKtSoI_Supplement_theorem_D_38
 -- name    : QuantumKtSoI.Supplement.theorem_D_38
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-22T04:53:31.554285+00:00
 -- url     : https://prove2.me/theorems/9b119c78-e601-468e-a297-3abf80e3945c
 -- title:

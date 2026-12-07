@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fb.hex_47.Thm_SubmodOrder_single_threshold
 -- name    : SubmodOrder.single_threshold
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:38:07.498452+00:00
 -- url     : https://prove2.me/theorems/fb476d67-5028-4a64-9cbd-f4d55840c0db
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_24.hex_d2.Thm_FoundationsRL_PosteriorSampling_expectedInfoGain_eq_entropy_drop
 -- name    : FoundationsRL.PosteriorSampling.expectedInfoGain_eq_entropy_drop
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:22:57.75969+00:00
 -- url     : https://prove2.me/theorems/24d20066-bb73-4370-ab63-6550a60ff268
 -- title:

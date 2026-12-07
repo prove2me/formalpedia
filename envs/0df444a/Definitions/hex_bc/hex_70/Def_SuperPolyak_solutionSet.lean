@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bc.hex_70.Def_SuperPolyak_solutionSet
 -- name    : SuperPolyak_solutionSet
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:11:59.468985+00:00
 -- url     : https://prove2.me/theorems/bc701d54-2c34-47ad-8379-2ef5d4175282
 -- title:

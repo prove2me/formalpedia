@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_34.hex_5a.Def_GradedReserve_Supplement_spReserveMech
 -- name    : GradedReserve_Supplement_spReserveMech
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:41:05.103569+00:00
 -- url     : https://prove2.me/theorems/345a7c37-3044-47f6-8cbf-fd0aa7035860
 -- title:

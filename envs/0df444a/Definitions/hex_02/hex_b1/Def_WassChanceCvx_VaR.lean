@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_02.hex_b1.Def_WassChanceCvx_VaR
 -- name    : WassChanceCvx_VaR
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T08:24:56.842619+00:00
 -- url     : https://prove2.me/theorems/02b1f7a0-ebf5-40ce-903e-aa25060d0b05
 -- title:

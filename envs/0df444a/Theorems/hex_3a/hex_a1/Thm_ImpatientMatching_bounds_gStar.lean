@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3a.hex_a1.Thm_ImpatientMatching_bounds_gStar
 -- name    : ImpatientMatching.bounds_gStar
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:49:29.333389+00:00
 -- url     : https://prove2.me/theorems/3aa1ee91-7db2-4e58-944a-a9f70d212208
 -- title:

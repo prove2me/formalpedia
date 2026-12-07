@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a5.hex_98.Def_MultiwayCut_ExpClocks
 -- name    : MultiwayCut_ExpClocks
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:14:03.497186+00:00
 -- url     : https://prove2.me/theorems/a598c3dd-8814-40ff-ac08-64fa860f20e6
 -- title:

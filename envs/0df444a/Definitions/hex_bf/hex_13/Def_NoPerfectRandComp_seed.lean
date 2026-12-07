@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bf.hex_13.Def_NoPerfectRandComp_seed
 -- name    : NoPerfectRandComp_seed
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:43:21.574194+00:00
 -- url     : https://prove2.me/theorems/bf138fa7-cd68-46f2-a6aa-fde44560607e
 -- title:

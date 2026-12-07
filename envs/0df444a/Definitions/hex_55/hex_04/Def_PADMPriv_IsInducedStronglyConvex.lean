@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_55.hex_04.Def_PADMPriv_IsInducedStronglyConvex
 -- name    : PADMPriv_IsInducedStronglyConvex
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:07:08.040354+00:00
 -- url     : https://prove2.me/theorems/550496d3-07eb-4225-b433-f4b0a8576b34
 -- title:

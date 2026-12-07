@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b2.hex_09.Thm_SpectralFeedback_Supplement_theorem_D_2_spectral_modulus
 -- name    : SpectralFeedback.Supplement.theorem_D_2_spectral_modulus
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T13:58:44.361343+00:00
 -- url     : https://prove2.me/theorems/b2090016-38f6-4a01-97ee-49d93a30a389
 -- title:

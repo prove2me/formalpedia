@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_72.Thm_GlobalTheory_CompanionTheory_IntDec_finite_lev
 -- name    : GlobalTheory.CompanionTheory.IntDec.finite_lev
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T21:07:13.104165+00:00
 -- url     : https://prove2.me/theorems/167243f5-2731-5ce5-a9f8-d6dda8a3b7eb

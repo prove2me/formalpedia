@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ec.hex_a5.Def_TrDegJac_evalCombination
 -- name    : TrDegJac_evalCombination
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:35:43.073718+00:00
 -- url     : https://prove2.me/theorems/eca536ab-56d5-4073-aa01-542e9fb99f7a
 -- title:

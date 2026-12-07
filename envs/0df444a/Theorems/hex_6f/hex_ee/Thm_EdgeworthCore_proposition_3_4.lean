@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6f.hex_ee.Thm_EdgeworthCore_proposition_3_4
 -- name    : EdgeworthCore.proposition_3_4
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:14:37.425986+00:00
 -- url     : https://prove2.me/theorems/6fee938b-893d-4f9e-92a0-c59c0e0ec03f
 -- title:

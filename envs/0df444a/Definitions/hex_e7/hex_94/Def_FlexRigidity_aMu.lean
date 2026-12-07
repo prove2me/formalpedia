@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e7.hex_94.Def_FlexRigidity_aMu
 -- name    : FlexRigidity_aMu
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:16:25.480411+00:00
 -- url     : https://prove2.me/theorems/e794a104-1f07-4f03-9cf6-60008e8c6073
 -- title:

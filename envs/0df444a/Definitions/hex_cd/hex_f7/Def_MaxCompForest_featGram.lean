@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cd.hex_f7.Def_MaxCompForest_featGram
 -- name    : MaxCompForest_featGram
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:33:09.261365+00:00
 -- url     : https://prove2.me/theorems/cdf72cc4-ddef-415e-9fa7-53f993832fd1
 -- title:

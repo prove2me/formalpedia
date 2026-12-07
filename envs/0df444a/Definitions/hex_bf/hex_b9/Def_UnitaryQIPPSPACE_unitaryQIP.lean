@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bf.hex_b9.Def_UnitaryQIPPSPACE_unitaryQIP
 -- name    : UnitaryQIPPSPACE_unitaryQIP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:37:00.456204+00:00
 -- url     : https://prove2.me/theorems/bfb934d0-1004-4a8f-b538-646c5edb0352
 -- title:

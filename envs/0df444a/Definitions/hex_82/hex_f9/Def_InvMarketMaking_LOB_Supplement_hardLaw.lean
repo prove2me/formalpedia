@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_82.hex_f9.Def_InvMarketMaking_LOB_Supplement_hardLaw
 -- name    : InvMarketMaking_LOB_Supplement_hardLaw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T12:31:14.952206+00:00
 -- url     : https://prove2.me/theorems/82f94fc7-5332-4516-b8f2-94cea53d1510
 -- title:

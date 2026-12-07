@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_49.hex_d8.Def_NoRegretLastIterate_Game
 -- name    : NoRegretLastIterate_Game
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:31:27.754206+00:00
 -- url     : https://prove2.me/theorems/49d8d0a5-5418-496c-b2ec-1a2624710109
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_73.Thm_GlobalTheory_TowU_WeylModel_conj_psi
 -- name    : GlobalTheory.TowU.WeylModel.conj_psi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:20:24.573945+00:00
 -- url     : https://prove2.me/theorems/77733c80-7c7d-5967-99b0-5fb70cfc0703

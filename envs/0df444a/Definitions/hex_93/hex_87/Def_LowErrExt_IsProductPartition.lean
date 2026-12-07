@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_93.hex_87.Def_LowErrExt_IsProductPartition
 -- name    : LowErrExt_IsProductPartition
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:52:35.390729+00:00
 -- url     : https://prove2.me/theorems/93872258-e8b8-406b-adf4-4350c8a9bc03
 -- title:

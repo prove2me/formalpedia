@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_9b.Thm_PositivityTheory_RgGu_SRC_SrMult_cl_injective
 -- name    : PositivityTheory.RgGu.SRC.SrMult.cl_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:35:44.764703+00:00
 -- url     : https://prove2.me/theorems/3d9b5f8c-4762-556e-97ef-19ce139367b5

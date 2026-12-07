@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_01.hex_30.Def_SNPTreedepth_treedepth
 -- name    : SNPTreedepth_treedepth
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:26:08.279208+00:00
 -- url     : https://prove2.me/theorems/0130f69a-0d5e-4c09-b748-32cb10ee6324
 -- title:

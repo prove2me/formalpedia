@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_a3.Thm_GlobalTheory_RealCharF_psi_symplOHF_iotaVF
 -- name    : GlobalTheory.RealCharF.psi_symplOHF_iotaVF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:54:56.283177+00:00
 -- url     : https://prove2.me/theorems/78a3b44e-0714-5c13-a7ed-37b8ddebe6da

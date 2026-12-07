@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_2c.Thm_PositivityTheory_Rg_BcB_CG_Slice_FA_eq_act
 -- name    : PositivityTheory.Rg.BcB.CG.Slice.FA_eq_act
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:01:12.303852+00:00
 -- url     : https://prove2.me/theorems/182ca8fe-e047-5fe0-a4f8-aa845dbc6f31

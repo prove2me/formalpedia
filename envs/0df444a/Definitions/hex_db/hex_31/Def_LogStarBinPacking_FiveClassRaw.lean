@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_db.hex_31.Def_LogStarBinPacking_FiveClassRaw
 -- name    : LogStarBinPacking_FiveClassRaw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:29:20.572269+00:00
 -- url     : https://prove2.me/theorems/db3119ad-75e4-45a3-9b53-8ef75df4f5f9
 -- title:

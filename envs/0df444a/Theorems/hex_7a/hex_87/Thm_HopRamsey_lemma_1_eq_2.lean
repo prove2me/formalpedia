@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7a.hex_87.Thm_HopRamsey_lemma_1_eq_2
 -- name    : HopRamsey.lemma_1_eq_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T21:45:15.333208+00:00
 -- url     : https://prove2.me/theorems/7a87658e-9410-4574-b134-dfb7747a1ad3
 -- title:

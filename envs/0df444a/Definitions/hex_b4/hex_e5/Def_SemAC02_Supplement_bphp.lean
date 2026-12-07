@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b4.hex_e5.Def_SemAC02_Supplement_bphp
 -- name    : SemAC02_Supplement_bphp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T19:42:30.72006+00:00
 -- url     : https://prove2.me/theorems/b4e5c747-638e-4ad8-8831-94cf2c422ee8
 -- title:

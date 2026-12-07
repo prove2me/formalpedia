@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_87.Thm_GlobalTheory_SingleDatum_vacPair_of_good
 -- name    : GlobalTheory.SingleDatum.vacPair_of_good
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:41:26.20215+00:00
 -- url     : https://prove2.me/theorems/f587dec5-4adc-593a-acb8-cc64d99d8bdd

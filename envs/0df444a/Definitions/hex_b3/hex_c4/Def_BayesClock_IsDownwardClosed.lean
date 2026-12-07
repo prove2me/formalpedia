@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b3.hex_c4.Def_BayesClock_IsDownwardClosed
 -- name    : BayesClock_IsDownwardClosed
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:12:09.808066+00:00
 -- url     : https://prove2.me/theorems/b3c4dd0d-844e-4b40-91f7-d8c7a7c1e9a7
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_87.hex_d0.Thm_MultiServerAppt_mean_overtime
 -- name    : MultiServerAppt.mean_overtime
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:01:59.698331+00:00
 -- url     : https://prove2.me/theorems/87d0a921-d300-442f-9023-c885dc1ba88d
 -- title:

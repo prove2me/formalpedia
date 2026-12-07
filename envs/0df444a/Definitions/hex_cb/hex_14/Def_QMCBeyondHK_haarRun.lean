@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cb.hex_14.Def_QMCBeyondHK_haarRun
 -- name    : QMCBeyondHK_haarRun
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:36:50.327199+00:00
 -- url     : https://prove2.me/theorems/cb14dfa1-1500-4a6b-9f5e-3095e66e0f8c
 -- title:

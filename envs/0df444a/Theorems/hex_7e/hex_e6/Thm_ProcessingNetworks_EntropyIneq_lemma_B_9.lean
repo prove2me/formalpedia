@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7e.hex_e6.Thm_ProcessingNetworks_EntropyIneq_lemma_B_9
 -- name    : ProcessingNetworks.EntropyIneq.lemma_B_9
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:29:42.187565+00:00
 -- url     : https://prove2.me/theorems/7ee62f31-62e4-43de-88d7-d3b680e48b01
 -- title:

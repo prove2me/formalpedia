@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_b1.Thm_GlobalTheory_HatIdealCarry_incl_add
 -- name    : GlobalTheory.HatIdealCarry.incl_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:38:26.908487+00:00
 -- url     : https://prove2.me/theorems/d7b1b2e8-2f48-593f-a9bb-11f246f6fd0a

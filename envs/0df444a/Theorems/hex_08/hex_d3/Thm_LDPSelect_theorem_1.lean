@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_08.hex_d3.Thm_LDPSelect_theorem_1
 -- name    : LDPSelect.theorem_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T15:58:16.784376+00:00
 -- url     : https://prove2.me/theorems/08d36c2c-aa1f-48b2-96b6-9351f7f9d3f9
 -- title:

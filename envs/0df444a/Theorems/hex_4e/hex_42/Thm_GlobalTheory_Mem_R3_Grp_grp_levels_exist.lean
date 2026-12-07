@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_42.Thm_GlobalTheory_Mem_R3_Grp_grp_levels_exist
 -- name    : GlobalTheory.Mem.R3.Grp.grp_levels_exist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:47:29.712965+00:00
 -- url     : https://prove2.me/theorems/4e42b22c-1968-5796-976b-a072df03f415

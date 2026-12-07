@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_e0.Thm_GlobalTheory_ThetaLinePure_norm_le_mul
 -- name    : GlobalTheory.ThetaLinePure.norm_le_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:19:49.000605+00:00
 -- url     : https://prove2.me/theorems/82e0eebd-6fbc-5abd-b216-d7815b098d39

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8f.hex_1e.Thm_IncentiveFinNet_theorem_1
 -- name    : IncentiveFinNet.theorem_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:19:46.22527+00:00
 -- url     : https://prove2.me/theorems/8f1e7b53-0514-4d21-8c8c-bec7bca2acd5
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a9.hex_73.Def_CubeSampling_cubeProb
 -- name    : CubeSampling_cubeProb
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:16:01.392069+00:00
 -- url     : https://prove2.me/theorems/a973844b-7741-4b10-9c49-2b7a694befd2
 -- title:

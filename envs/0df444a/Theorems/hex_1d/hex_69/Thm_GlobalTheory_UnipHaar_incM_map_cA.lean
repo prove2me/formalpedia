@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_69.Thm_GlobalTheory_UnipHaar_incM_map_cA
 -- name    : GlobalTheory.UnipHaar.incM_map_cA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:20:34.114702+00:00
 -- url     : https://prove2.me/theorems/1d69737b-85cd-5c1f-90b8-91a83e3721e5

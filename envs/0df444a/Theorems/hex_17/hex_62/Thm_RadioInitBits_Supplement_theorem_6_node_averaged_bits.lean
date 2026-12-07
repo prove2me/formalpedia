@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_17.hex_62.Thm_RadioInitBits_Supplement_theorem_6_node_averaged_bits
 -- name    : RadioInitBits.Supplement.theorem_6_node_averaged_bits
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:06:22.902009+00:00
 -- url     : https://prove2.me/theorems/176234ae-c55e-42e7-a2c3-23e4071733d6
 -- title:

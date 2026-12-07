@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2b.hex_7b.Def_FuchsThesis_Chernoff_errorProbN
 -- name    : FuchsThesis_Chernoff_errorProbN
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T15:56:06.131393+00:00
 -- url     : https://prove2.me/theorems/2b7b26be-6864-4e2c-a962-69e6555fcea1
 -- title:

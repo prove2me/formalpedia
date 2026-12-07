@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_d3.Thm_UpperTheory_rankOne_character_isdR_and_jumps_zero
 -- name    : UpperTheory.rankOne_character_isdR_and_jumps_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:38:56.328278+00:00
 -- url     : https://prove2.me/theorems/e5d3eb96-3673-5a1e-8d1a-3dd379dbb946

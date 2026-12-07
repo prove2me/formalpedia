@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_53.hex_74.Thm_FastCore_coreSearch_exit
 -- name    : FastCore.coreSearch_exit
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:34:23.431183+00:00
 -- url     : https://prove2.me/theorems/5374c502-e632-4c90-b4e2-0354b423e184
 -- title:

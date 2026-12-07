@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_24.hex_f5.Def_NondetConn_Supplement_bpcPerm
 -- name    : NondetConn_Supplement_bpcPerm
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T04:08:59.566204+00:00
 -- url     : https://prove2.me/theorems/24f5ff29-399d-4cc2-a662-2eee814a463a
 -- title:

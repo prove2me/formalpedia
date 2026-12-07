@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_28.hex_20.Def_OnlineReviewPricing_closedFormValue
 -- name    : OnlineReviewPricing_closedFormValue
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T04:26:51.946386+00:00
 -- url     : https://prove2.me/theorems/28205128-0ec2-42fe-8e2e-71bb558c39f0
 -- title:

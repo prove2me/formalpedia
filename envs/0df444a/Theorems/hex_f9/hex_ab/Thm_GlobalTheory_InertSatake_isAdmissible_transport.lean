@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_ab.Thm_GlobalTheory_InertSatake_isAdmissible_transport
 -- name    : GlobalTheory.InertSatake.isAdmissible_transport
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:42:07.650497+00:00
 -- url     : https://prove2.me/theorems/f9abdd49-dd68-5cab-a894-eaa12e1ff3b9

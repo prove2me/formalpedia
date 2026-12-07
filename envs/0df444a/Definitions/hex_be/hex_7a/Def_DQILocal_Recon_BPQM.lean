@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_be.hex_7a.Def_DQILocal_Recon_BPQM
 -- name    : DQILocal_Recon_BPQM
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:07:56.799843+00:00
 -- url     : https://prove2.me/theorems/be7abcb0-985c-480e-9887-2b760a070697
 -- title:

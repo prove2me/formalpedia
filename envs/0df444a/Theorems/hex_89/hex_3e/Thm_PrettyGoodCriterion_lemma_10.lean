@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_89.hex_3e.Thm_PrettyGoodCriterion_lemma_10
 -- name    : PrettyGoodCriterion.lemma_10
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T08:36:16.338572+00:00
 -- url     : https://prove2.me/theorems/893ec390-4c37-425a-ac15-21df3d360e82
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_e6.Thm_PositivityTheory_ThKR_PMod_projP_adMat
 -- name    : PositivityTheory.ThKR.PMod.projP_adMat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:36:04.372832+00:00
 -- url     : https://prove2.me/theorems/fbe68b6f-b05b-5beb-8ef3-9312ca0081c1

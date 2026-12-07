@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_10.hex_9a.Def_AlmostMMS_bp
 -- name    : AlmostMMS_bp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:47:40.785721+00:00
 -- url     : https://prove2.me/theorems/109a6651-7dac-4c21-94f5-26bb89b15927
 -- title:

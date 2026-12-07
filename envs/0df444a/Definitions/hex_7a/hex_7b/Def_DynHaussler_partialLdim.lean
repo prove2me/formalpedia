@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7a.hex_7b.Def_DynHaussler_partialLdim
 -- name    : DynHaussler_partialLdim
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:34:48.611434+00:00
 -- url     : https://prove2.me/theorems/7a7baf6c-ecbb-49e6-9baf-62e0b942dd23
 -- title:

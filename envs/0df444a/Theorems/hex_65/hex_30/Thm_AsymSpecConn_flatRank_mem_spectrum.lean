@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_65.hex_30.Thm_AsymSpecConn_flatRank_mem_spectrum
 -- name    : AsymSpecConn.flatRank_mem_spectrum
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:40:47.815294+00:00
 -- url     : https://prove2.me/theorems/6530ee01-b6dd-4acd-9511-2c21be19b8b5
 -- title:

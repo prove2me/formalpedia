@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8e.hex_22.Def_DelayedGamesMAO_Qrun
 -- name    : DelayedGamesMAO_Qrun
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:26:52.444216+00:00
 -- url     : https://prove2.me/theorems/8e2237d0-8c07-430e-ba14-c489d8ff7370
 -- title:

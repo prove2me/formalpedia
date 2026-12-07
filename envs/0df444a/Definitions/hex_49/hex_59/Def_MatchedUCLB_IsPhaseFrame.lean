@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_49.hex_59.Def_MatchedUCLB_IsPhaseFrame
 -- name    : MatchedUCLB_IsPhaseFrame
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:31:07.863759+00:00
 -- url     : https://prove2.me/theorems/4959ba9e-319c-4c4f-be62-0a8461b26452
 -- title:

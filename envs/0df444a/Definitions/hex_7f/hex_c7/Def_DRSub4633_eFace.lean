@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7f.hex_c7.Def_DRSub4633_eFace
 -- name    : DRSub4633_eFace
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:05:19.967411+00:00
 -- url     : https://prove2.me/theorems/7fc7e054-4845-4c3d-a327-ea588c394c98
 -- title:

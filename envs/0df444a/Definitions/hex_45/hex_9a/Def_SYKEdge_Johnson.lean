@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_45.hex_9a.Def_SYKEdge_Johnson
 -- name    : SYKEdge_Johnson
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T13:05:40.909198+00:00
 -- url     : https://prove2.me/theorems/459aa79a-de7f-4bd6-845a-85d105f05317
 -- title:

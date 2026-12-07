@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_31.hex_cc.Thm_GoodQLTC_theorem_6_1
 -- name    : GoodQLTC.theorem_6_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:53:18.417478+00:00
 -- url     : https://prove2.me/theorems/31cc69fe-250a-4c42-b147-3c9d97ca5384
 -- title:

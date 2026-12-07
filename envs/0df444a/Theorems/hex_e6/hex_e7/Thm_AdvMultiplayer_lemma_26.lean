@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e6.hex_e7.Thm_AdvMultiplayer_lemma_26
 -- name    : AdvMultiplayer.lemma_26
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:56:01.239296+00:00
 -- url     : https://prove2.me/theorems/e6e7f35d-2d91-4906-9dd6-7ea1591581ee
 -- title:

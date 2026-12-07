@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_43.hex_fe.Def_TiltedCvx_TiltedMonotone
 -- name    : TiltedCvx_TiltedMonotone
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:40:10.268882+00:00
 -- url     : https://prove2.me/theorems/43fe596c-e3b7-4d0b-bffb-9dd484190cd1
 -- title:

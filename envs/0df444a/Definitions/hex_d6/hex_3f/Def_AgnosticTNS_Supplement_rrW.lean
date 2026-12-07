@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d6.hex_3f.Def_AgnosticTNS_Supplement_rrW
 -- name    : AgnosticTNS_Supplement_rrW
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:24:26.07021+00:00
 -- url     : https://prove2.me/theorems/d63f6396-7d74-4b0d-9e08-9d9f5036e96c
 -- title:

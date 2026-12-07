@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_76.hex_e7.Thm_CombOpt_HeldKarp_subtourBound_eq_iSup_heldKarpBound
 -- name    : CombOpt.HeldKarp.subtourBound_eq_iSup_heldKarpBound
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:15:24.47498+00:00
 -- url     : https://prove2.me/theorems/76e785b6-f853-474e-940b-2d65cae3e7e0
 -- title:

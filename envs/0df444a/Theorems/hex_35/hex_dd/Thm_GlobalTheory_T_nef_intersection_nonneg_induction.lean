@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_dd.Thm_GlobalTheory_T_nef_intersection_nonneg_induction
 -- name    : GlobalTheory.T.nef_intersection_nonneg_induction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:07:36.896524+00:00
 -- url     : https://prove2.me/theorems/35ddf530-5d7c-5c61-8300-dfe166c6b5a5

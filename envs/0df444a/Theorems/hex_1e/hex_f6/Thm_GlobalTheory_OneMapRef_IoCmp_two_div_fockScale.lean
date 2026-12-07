@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_f6.Thm_GlobalTheory_OneMapRef_IoCmp_two_div_fockScale
 -- name    : GlobalTheory.OneMapRef.IoCmp.two_div_fockScale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:50:08.393927+00:00
 -- url     : https://prove2.me/theorems/1ef6596b-0468-59fd-88fa-dd795205af5e

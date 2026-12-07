@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cb.hex_f3.Def_FiniteMemPOMDP_superSupp
 -- name    : FiniteMemPOMDP_superSupp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:32:53.401627+00:00
 -- url     : https://prove2.me/theorems/cbf3395d-6310-4d80-abbb-a22571442431
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b0.hex_2c.Thm_ImpliedAmbiguity_lemma_4
 -- name    : ImpliedAmbiguity.lemma_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:05:46.245668+00:00
 -- url     : https://prove2.me/theorems/b02c9b44-8f46-4b4b-94a4-6a7990ad432f
 -- title:

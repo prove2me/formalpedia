@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f5.hex_ac.Thm_SalesforceComp_lemma_2
 -- name    : SalesforceComp.lemma_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:25:27.651822+00:00
 -- url     : https://prove2.me/theorems/f5ac0bfd-9288-4633-a45b-0f613d741651
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_5c.Thm_GlobalTheory_LowForm_conjLift_lower
 -- name    : GlobalTheory.LowForm.conjLift_lower
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:27:39.77566+00:00
 -- url     : https://prove2.me/theorems/115cc868-30c1-5e69-889d-0bf25b2aa840

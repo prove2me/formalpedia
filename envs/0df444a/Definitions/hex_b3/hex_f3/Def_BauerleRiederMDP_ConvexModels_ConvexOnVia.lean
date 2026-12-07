@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b3.hex_f3.Def_BauerleRiederMDP_ConvexModels_ConvexOnVia
 -- name    : BauerleRiederMDP_ConvexModels_ConvexOnVia
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:22:48.1852+00:00
 -- url     : https://prove2.me/theorems/b3f3c5f9-4f01-4dd1-83b2-e8bbc2957788
 -- title:

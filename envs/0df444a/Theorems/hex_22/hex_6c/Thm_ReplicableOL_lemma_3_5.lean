@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_22.hex_6c.Thm_ReplicableOL_lemma_3_5
 -- name    : ReplicableOL.lemma_3_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:52:42.609193+00:00
 -- url     : https://prove2.me/theorems/226cb38f-c4d6-4ae9-a780-eceaeb69b108
 -- title:

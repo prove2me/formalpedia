@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f4.hex_e8.Def_JRCurvedQFT_Symmetries_IsSymmetricLocalSemigroup
 -- name    : JRCurvedQFT_Symmetries_IsSymmetricLocalSemigroup
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T07:01:47.94642+00:00
 -- url     : https://prove2.me/theorems/f4e82ba9-239e-4fa8-b612-8b90687904d2
 -- title:

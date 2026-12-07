@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_09.hex_7a.Def_DRSub4633_rho1
 -- name    : DRSub4633_rho1
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:03:46.776012+00:00
 -- url     : https://prove2.me/theorems/097ae5bd-0fb3-4e35-a908-13aa4383c7a4
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_cd.Thm_GlobalTheory_MtIn_ext_vals
 -- name    : GlobalTheory.MtIn.ext_vals
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:48:54.222477+00:00
 -- url     : https://prove2.me/theorems/8dcd3ddb-6a5f-54b0-9010-fb15eea6df61

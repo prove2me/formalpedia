@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6a.hex_84.Def_HDXConc_topVar
 -- name    : HDXConc_topVar
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T15:58:35.116295+00:00
 -- url     : https://prove2.me/theorems/6a844698-294b-4adf-8709-9e693e400744
 -- title:

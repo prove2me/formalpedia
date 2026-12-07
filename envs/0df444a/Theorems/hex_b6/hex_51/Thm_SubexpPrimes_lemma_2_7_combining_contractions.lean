@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b6.hex_51.Thm_SubexpPrimes_lemma_2_7_combining_contractions
 -- name    : SubexpPrimes.lemma_2_7_combining_contractions
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:03:14.662333+00:00
 -- url     : https://prove2.me/theorems/b651e416-94c5-4601-a8b0-3ca818d1cf32
 -- title:

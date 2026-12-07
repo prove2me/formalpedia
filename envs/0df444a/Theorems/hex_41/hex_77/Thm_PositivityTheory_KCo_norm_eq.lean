@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_77.Thm_PositivityTheory_KCo_norm_eq
 -- name    : PositivityTheory.KCo.norm_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:47:34.254998+00:00
 -- url     : https://prove2.me/theorems/41773f18-8ef9-5269-997f-f668cf455488

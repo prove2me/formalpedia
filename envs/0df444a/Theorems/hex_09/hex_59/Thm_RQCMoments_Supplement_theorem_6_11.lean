@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_09.hex_59.Thm_RQCMoments_Supplement_theorem_6_11
 -- name    : RQCMoments.Supplement.theorem_6_11
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:53:19.241849+00:00
 -- url     : https://prove2.me/theorems/0959d2e1-86bf-427e-823e-34be97356177
 -- title:

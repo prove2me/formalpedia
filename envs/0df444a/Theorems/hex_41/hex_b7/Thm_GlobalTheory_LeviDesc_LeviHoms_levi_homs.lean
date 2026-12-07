@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_b7.Thm_GlobalTheory_LeviDesc_LeviHoms_levi_homs
 -- name    : GlobalTheory.LeviDesc.LeviHoms.levi_homs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T19:49:42.126885+00:00
 -- url     : https://prove2.me/theorems/41b76e0f-c5ac-5bac-a200-4770498e39bc

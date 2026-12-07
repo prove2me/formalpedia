@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_80.Thm_GlobalTheory_EvAdm_indicator_cosetBoxV_mem_SB
 -- name    : GlobalTheory.EvAdm.indicator_cosetBoxV_mem_SB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:30:14.20678+00:00
 -- url     : https://prove2.me/theorems/6c80bfc7-c34c-5e29-954c-88a087b37a73

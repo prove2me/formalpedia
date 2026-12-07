@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0a.hex_d4.Def_ArbLindbladLearn_bellVec
 -- name    : ArbLindbladLearn_bellVec
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:21:43.171038+00:00
 -- url     : https://prove2.me/theorems/0ad42554-cda2-4dbb-a281-05a7d2edd814
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_79.Thm_PositivityTheory_AdelicQuotientData_PKEq1_pos_mir
 -- name    : PositivityTheory.AdelicQuotientData.PKEq1.pos_mir
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:29:45.16442+00:00
 -- url     : https://prove2.me/theorems/8e7941e7-478b-53b2-af9a-8dd7a3688dd9

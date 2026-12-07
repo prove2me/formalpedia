@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_62.hex_9b.Def_RecruitSmaller_betaDens
 -- name    : RecruitSmaller_betaDens
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:08:56.810444+00:00
 -- url     : https://prove2.me/theorems/629b9508-eed5-47d5-905b-452cd4a63160
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_c9.Thm_GlobalTheory_T_hyperbolic_plane_complement_fourth
 -- name    : GlobalTheory.T.hyperbolic_plane_complement_fourth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:50:16.105347+00:00
 -- url     : https://prove2.me/theorems/06c93659-2a3a-5202-a742-4b6ee4abffab

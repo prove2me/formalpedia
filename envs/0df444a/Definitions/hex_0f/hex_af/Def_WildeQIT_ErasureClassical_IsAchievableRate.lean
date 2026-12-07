@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0f.hex_af.Def_WildeQIT_ErasureClassical_IsAchievableRate
 -- name    : WildeQIT_ErasureClassical_IsAchievableRate
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T18:37:14.16011+00:00
 -- url     : https://prove2.me/theorems/0faf557a-681f-42a2-85d9-2b280f865841
 -- title:

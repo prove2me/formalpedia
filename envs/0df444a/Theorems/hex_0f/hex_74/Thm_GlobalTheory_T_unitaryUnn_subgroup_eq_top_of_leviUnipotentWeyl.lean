@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_74.Thm_GlobalTheory_T_unitaryUnn_subgroup_eq_top_of_leviUnipotentWeyl
 -- name    : GlobalTheory.T.unitaryUnn_subgroup_eq_top_of_leviUnipotentWeyl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:48:23.055128+00:00
 -- url     : https://prove2.me/theorems/0f74ade6-bcef-5873-9cae-5808e81121d2

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0c.hex_fc.Def_CombOpt_TJoin_Graph_IsSimplePath
 -- name    : CombOpt_TJoin_Graph_IsSimplePath
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:04:32.985981+00:00
 -- url     : https://prove2.me/theorems/0cfcaa14-859a-48fd-a913-2076cd0eaf9e
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_50.Thm_PositivityTheory_AdelicQuotientData_primeSetTwoBounds_sd_cut
 -- name    : PositivityTheory.AdelicQuotientData.primeSetTwoBounds.sd_cut
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:28:34.30794+00:00
 -- url     : https://prove2.me/theorems/de50960c-9311-5a69-bc14-09ca67354d9a

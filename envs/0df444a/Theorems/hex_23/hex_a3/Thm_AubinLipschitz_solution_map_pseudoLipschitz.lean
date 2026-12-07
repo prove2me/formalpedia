@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_23.hex_a3.Thm_AubinLipschitz_solution_map_pseudoLipschitz
 -- name    : AubinLipschitz.solution_map_pseudoLipschitz
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:54:37.237527+00:00
 -- url     : https://prove2.me/theorems/23a37a02-cf0b-4e12-9d22-5eef01c1d35f
 -- title:

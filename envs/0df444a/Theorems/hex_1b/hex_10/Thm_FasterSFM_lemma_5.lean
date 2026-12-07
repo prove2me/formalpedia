@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1b.hex_10.Thm_FasterSFM_lemma_5
 -- name    : FasterSFM.lemma_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:34:33.802394+00:00
 -- url     : https://prove2.me/theorems/1b108d7b-ed29-4f52-9e4d-5a072048e7bc
 -- title:

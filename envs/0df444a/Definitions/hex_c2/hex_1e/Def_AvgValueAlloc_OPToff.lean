@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c2.hex_1e.Def_AvgValueAlloc_OPToff
 -- name    : AvgValueAlloc_OPToff
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:38:12.069005+00:00
 -- url     : https://prove2.me/theorems/c21e55b2-5f1d-446b-b3d2-59ad44f12332
 -- title:

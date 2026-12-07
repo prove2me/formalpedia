@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a6.hex_c9.Def_ReservationPolicy_Benchmark_rhoX
 -- name    : ReservationPolicy_Benchmark_rhoX
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T20:22:27.288589+00:00
 -- url     : https://prove2.me/theorems/a6c93e8c-346f-4667-9df2-e282e9bc2e35
 -- title:

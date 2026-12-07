@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_ed.Thm_GlobalTheory_T_semistablePeriod_span_frobenius_stable
 -- name    : GlobalTheory.T.semistablePeriod_span_frobenius_stable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T06:34:49.797856+00:00
 -- url     : https://prove2.me/theorems/dded943e-7857-5c83-8746-9872b3045d2d

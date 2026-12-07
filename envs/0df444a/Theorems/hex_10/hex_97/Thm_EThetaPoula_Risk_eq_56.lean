@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_10.hex_97.Thm_EThetaPoula_Risk_eq_56
 -- name    : EThetaPoula.Risk.eq_56
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:24:24.379611+00:00
 -- url     : https://prove2.me/theorems/1097dde4-f972-41a9-b404-d7ee874a9531
 -- title:

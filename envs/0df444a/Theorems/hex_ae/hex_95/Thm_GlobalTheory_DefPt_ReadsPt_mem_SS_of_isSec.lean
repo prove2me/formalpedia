@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_95.Thm_GlobalTheory_DefPt_ReadsPt_mem_SS_of_isSec
 -- name    : GlobalTheory.DefPt.ReadsPt.mem_SS_of_isSec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:31:48.540949+00:00
 -- url     : https://prove2.me/theorems/ae95d871-2ed7-5e8d-8d5c-efeb046d0579

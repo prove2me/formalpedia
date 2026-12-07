@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_0f.hex_00.Thm_HopRamsey_Supplement_theorem_4
 -- name    : HopRamsey.Supplement.theorem_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:08:53.122278+00:00
 -- url     : https://prove2.me/theorems/0f008a83-47a9-4e67-a66e-bacd36885256
 -- title:

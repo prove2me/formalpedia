@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7f.hex_de.Def_ParetoNCSched_Supplement_robOf
 -- name    : ParetoNCSched_Supplement_robOf
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:31:30.341184+00:00
 -- url     : https://prove2.me/theorems/7fde8b1f-c445-4c45-948a-ac270e613d5c
 -- title:

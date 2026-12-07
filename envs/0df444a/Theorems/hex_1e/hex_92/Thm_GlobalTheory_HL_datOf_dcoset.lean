@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_92.Thm_GlobalTheory_HL_datOf_dcoset
 -- name    : GlobalTheory.HL.datOf_dcoset
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:47:51.879523+00:00
 -- url     : https://prove2.me/theorems/1e92a3b7-ca72-5b5b-b63f-00b41361d1c4

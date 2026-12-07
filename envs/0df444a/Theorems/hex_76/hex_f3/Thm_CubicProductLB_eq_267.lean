@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_76.hex_f3.Thm_CubicProductLB_eq_267
 -- name    : CubicProductLB.eq_267
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:19:23.533149+00:00
 -- url     : https://prove2.me/theorems/76f3b805-b2e0-4643-93ac-cc781a80fd00
 -- title:

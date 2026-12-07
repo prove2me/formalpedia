@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_78.hex_b6.Def_DecodablePOMDP_Instance
 -- name    : DecodablePOMDP_Instance
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:23:49.684193+00:00
 -- url     : https://prove2.me/theorems/78b67e89-1b8b-427e-bd35-b7a4728353a8
 -- title:

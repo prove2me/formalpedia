@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_61.hex_ec.Def_SetDefinedGraphs_VectorSets
 -- name    : SetDefinedGraphs_VectorSets
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T22:24:48.880581+00:00
 -- url     : https://prove2.me/theorems/61ec71dd-31df-4a0e-9fee-0c1916309877
 -- title:

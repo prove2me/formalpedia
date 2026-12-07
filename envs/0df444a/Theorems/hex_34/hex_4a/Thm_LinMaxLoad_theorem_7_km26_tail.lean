@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_34.hex_4a.Thm_LinMaxLoad_theorem_7_km26_tail
 -- name    : LinMaxLoad.theorem_7_km26_tail
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T16:35:38.554767+00:00
 -- url     : https://prove2.me/theorems/344a61de-30e8-4a20-ab6c-9614e800e4f1
 -- title:

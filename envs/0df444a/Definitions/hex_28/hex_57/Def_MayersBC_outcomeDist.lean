@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_28.hex_57.Def_MayersBC_outcomeDist
 -- name    : MayersBC_outcomeDist
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T15:56:13.244561+00:00
 -- url     : https://prove2.me/theorems/2857e201-1a7d-4700-ba51-e3d7e7869437
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_84.Thm_GlobalTheory_T_latticeIntertwinerRep_normalizes_heisenberg_finite
 -- name    : GlobalTheory.T.latticeIntertwinerRep_normalizes_heisenberg_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:39:12.523126+00:00
 -- url     : https://prove2.me/theorems/c38462ad-78b8-5c17-8b0e-ec041369cf20

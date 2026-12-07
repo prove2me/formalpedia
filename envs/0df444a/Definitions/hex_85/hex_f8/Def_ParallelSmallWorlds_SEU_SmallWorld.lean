@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_85.hex_f8.Def_ParallelSmallWorlds_SEU_SmallWorld
 -- name    : ParallelSmallWorlds_SEU_SmallWorld
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:51:12.07599+00:00
 -- url     : https://prove2.me/theorems/85f80442-afb9-4cf1-8a73-749dd43c8b7d
 -- title:

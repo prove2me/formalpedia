@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9e.hex_14.Thm_KramerSaglam_lemma_3_9
 -- name    : KramerSaglam.lemma_3_9
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:06:08.586493+00:00
 -- url     : https://prove2.me/theorems/9e140eef-1d29-4cc2-a6e5-790099aee348
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_91.Thm_GlobalTheory_Core_Ht2_factors_leS
 -- name    : GlobalTheory.Core.Ht2.factors_leS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:27:46.479138+00:00
 -- url     : https://prove2.me/theorems/a39196ac-ee90-5fb1-9271-d584f70ebf8f

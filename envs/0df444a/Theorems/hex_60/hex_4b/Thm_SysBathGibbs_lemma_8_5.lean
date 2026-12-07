@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_60.hex_4b.Thm_SysBathGibbs_lemma_8_5
 -- name    : SysBathGibbs.lemma_8_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:38:24.094196+00:00
 -- url     : https://prove2.me/theorems/604bc87d-2d16-483e-b016-0797e929432a
 -- title:

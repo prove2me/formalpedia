@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_41.hex_44.Thm_TensorAHPE_lemma_3_1
 -- name    : TensorAHPE.lemma_3_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:26:43.048835+00:00
 -- url     : https://prove2.me/theorems/4144cbe9-071b-456c-80b4-aae93815a1f7
 -- title:

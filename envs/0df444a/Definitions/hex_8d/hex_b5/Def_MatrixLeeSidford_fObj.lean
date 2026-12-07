@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8d.hex_b5.Def_MatrixLeeSidford_fObj
 -- name    : MatrixLeeSidford_fObj
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:32:51.450525+00:00
 -- url     : https://prove2.me/theorems/8db57043-70b2-4e97-ae48-acfe77f95a03
 -- title:

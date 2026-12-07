@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_69.Thm_GlobalTheory_T_frameMatrix_component_sub_one_eq_zero_off_idempotent
 -- name    : GlobalTheory.T.frameMatrix_component_sub_one_eq_zero_off_idempotent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:10:08.52143+00:00
 -- url     : https://prove2.me/theorems/1b699238-0a76-5ea2-91f9-76a61a07ca71

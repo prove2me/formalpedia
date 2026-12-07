@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e6.hex_d6.Def_NoPerfectRandComp_IsNonconst
 -- name    : NoPerfectRandComp_IsNonconst
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:42:04.966947+00:00
 -- url     : https://prove2.me/theorems/e6d63ea0-ba9f-4e7b-84dd-0570f7c05ff0
 -- title:

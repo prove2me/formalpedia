@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_65.Thm_GlobalTheory_CompanionTheory_UnitAEPair_eventually_one
 -- name    : GlobalTheory.CompanionTheory.UnitAEPair.eventually_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T22:26:54.726699+00:00
 -- url     : https://prove2.me/theorems/7a65260c-934d-5701-8bc5-64836130c791

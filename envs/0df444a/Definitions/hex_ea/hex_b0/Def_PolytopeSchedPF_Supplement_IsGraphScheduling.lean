@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ea.hex_b0.Def_PolytopeSchedPF_Supplement_IsGraphScheduling
 -- name    : PolytopeSchedPF_Supplement_IsGraphScheduling
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:20:26.881429+00:00
 -- url     : https://prove2.me/theorems/eab01f22-b21a-4426-adf6-c9c1d7362b04
 -- title:

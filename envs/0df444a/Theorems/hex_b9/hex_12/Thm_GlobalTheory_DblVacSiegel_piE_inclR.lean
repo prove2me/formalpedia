@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_12.Thm_GlobalTheory_DblVacSiegel_piE_inclR
 -- name    : GlobalTheory.DblVacSiegel.piE_inclR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:30:32.113584+00:00
 -- url     : https://prove2.me/theorems/b9126f97-326b-5aa6-b564-14fa229ac7b9

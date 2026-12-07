@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5b.hex_75.Thm_TZLevelsADO_lemma_3
 -- name    : TZLevelsADO.lemma_3
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:50:39.27255+00:00
 -- url     : https://prove2.me/theorems/5b75cd53-495a-4dcc-acdc-1f89656ed134
 -- title:

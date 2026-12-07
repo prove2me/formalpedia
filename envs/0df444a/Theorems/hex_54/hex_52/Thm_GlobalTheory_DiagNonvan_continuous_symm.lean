@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_52.Thm_GlobalTheory_DiagNonvan_continuous_symm
 -- name    : GlobalTheory.DiagNonvan.continuous_symm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:32:05.980162+00:00
 -- url     : https://prove2.me/theorems/5452afb3-7a1b-54cb-bcfd-08a77fd7bd72

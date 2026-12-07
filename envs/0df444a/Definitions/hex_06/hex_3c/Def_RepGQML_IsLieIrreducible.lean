@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_06.hex_3c.Def_RepGQML_IsLieIrreducible
 -- name    : RepGQML_IsLieIrreducible
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:43:35.356677+00:00
 -- url     : https://prove2.me/theorems/063c88b8-f8c3-4bba-b09f-24dba1e90eed
 -- title:

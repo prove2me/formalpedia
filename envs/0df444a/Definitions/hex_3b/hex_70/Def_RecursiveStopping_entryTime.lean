@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3b.hex_70.Def_RecursiveStopping_entryTime
 -- name    : RecursiveStopping_entryTime
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:39:59.662004+00:00
 -- url     : https://prove2.me/theorems/3b700562-d575-4fc6-a811-bc69bc4e2479
 -- title:

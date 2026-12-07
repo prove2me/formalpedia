@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_65.hex_1a.Def_FoundationsRL_E2DStructured_cumSqError
 -- name    : FoundationsRL_E2DStructured_cumSqError
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:20:44.572588+00:00
 -- url     : https://prove2.me/theorems/651ac9bf-0162-4856-9541-1062595e8640
 -- title:

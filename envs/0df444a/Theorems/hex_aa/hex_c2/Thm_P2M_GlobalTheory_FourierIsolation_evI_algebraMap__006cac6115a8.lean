@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_c2.Thm_P2M_GlobalTheory_FourierIsolation_evI_algebraMap__006cac6115a8
 -- name    : P2M_GlobalTheory_FourierIsolation_evI_algebraMap__006cac6115a8
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:31:00.246137+00:00
 -- url     : https://prove2.me/theorems/aac2d373-5724-52f9-818a-92a28759a02c

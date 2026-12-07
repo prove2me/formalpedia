@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_58.hex_a5.Def_BipDijoin_Supplement_cadWords
 -- name    : BipDijoin_Supplement_cadWords
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:52:08.278252+00:00
 -- url     : https://prove2.me/theorems/58a5852b-86b9-48d2-9439-ff1e8f4aa80d
 -- title:

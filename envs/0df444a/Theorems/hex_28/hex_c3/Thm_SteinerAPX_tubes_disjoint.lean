@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_28.hex_c3.Thm_SteinerAPX_tubes_disjoint
 -- name    : SteinerAPX.tubes_disjoint
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:38:07.876231+00:00
 -- url     : https://prove2.me/theorems/28c35e00-d722-4374-990e-429ab44d1239
 -- title:

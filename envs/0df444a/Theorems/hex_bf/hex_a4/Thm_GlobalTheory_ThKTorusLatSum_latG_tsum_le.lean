@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_a4.Thm_GlobalTheory_ThKTorusLatSum_latG_tsum_le
 -- name    : GlobalTheory.ThKTorusLatSum.latG_tsum_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T06:19:55.323136+00:00
 -- url     : https://prove2.me/theorems/bfa43b85-fe4a-5f9b-8eab-63bc4ea225fa

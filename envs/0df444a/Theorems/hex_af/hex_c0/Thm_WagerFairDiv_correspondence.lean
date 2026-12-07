@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_af.hex_c0.Thm_WagerFairDiv_correspondence
 -- name    : WagerFairDiv.correspondence
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:15:53.292903+00:00
 -- url     : https://prove2.me/theorems/afc0d8c7-c71a-46ec-a925-82454f4930a0
 -- title:

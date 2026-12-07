@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_96.hex_fe.Def_DerandSq_Supplement_permModelAdj
 -- name    : DerandSq_Supplement_permModelAdj
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T20:01:39.551258+00:00
 -- url     : https://prove2.me/theorems/96fe0701-615e-48ce-af09-d08612fa1c18
 -- title:

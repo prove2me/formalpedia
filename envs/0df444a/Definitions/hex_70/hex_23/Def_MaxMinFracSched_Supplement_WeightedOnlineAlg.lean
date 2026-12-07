@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_70.hex_23.Def_MaxMinFracSched_Supplement_WeightedOnlineAlg
 -- name    : MaxMinFracSched_Supplement_WeightedOnlineAlg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T19:11:59.337943+00:00
 -- url     : https://prove2.me/theorems/70238164-feb4-4d7f-bb17-4507a2a3cdf7
 -- title:

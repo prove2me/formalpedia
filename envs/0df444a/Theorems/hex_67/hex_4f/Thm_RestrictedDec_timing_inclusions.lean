@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_67.hex_4f.Thm_RestrictedDec_timing_inclusions
 -- name    : RestrictedDec.timing_inclusions
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:55:49.760679+00:00
 -- url     : https://prove2.me/theorems/674fcaa8-47d1-4fc1-ba32-32ae0d30f47c
 -- title:

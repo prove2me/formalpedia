@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0f.hex_42.Def_FirstOrderFG_Reg
 -- name    : FirstOrderFG_Reg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:02:25.514556+00:00
 -- url     : https://prove2.me/theorems/0f42ca0c-cb5c-4844-b5f8-ee20c4ba0aec
 -- title:

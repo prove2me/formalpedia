@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_9c.Thm_GlobalTheory_T_polarisedTopChernCoeff_update_smul
 -- name    : GlobalTheory.T.polarisedTopChernCoeff_update_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:08:43.460481+00:00
 -- url     : https://prove2.me/theorems/d99ce0c8-9b1c-57b7-9120-98d1e9fff6b8

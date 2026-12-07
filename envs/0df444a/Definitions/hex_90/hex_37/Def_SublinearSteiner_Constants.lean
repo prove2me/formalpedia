@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_90.hex_37.Def_SublinearSteiner_Constants
 -- name    : SublinearSteiner_Constants
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:39:10.59711+00:00
 -- url     : https://prove2.me/theorems/90372797-d6ad-4142-958c-3e7f5c99907e
 -- title:

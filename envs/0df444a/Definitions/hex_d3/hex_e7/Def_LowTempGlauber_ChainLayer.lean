@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d3.hex_e7.Def_LowTempGlauber_ChainLayer
 -- name    : LowTempGlauber_ChainLayer
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:25:55.669758+00:00
 -- url     : https://prove2.me/theorems/d3e7fa4e-b325-4958-bbcd-1151542a43e8
 -- title:

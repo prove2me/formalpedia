@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7d.hex_50.Def_MultiSelectPandora_IsSortedState
 -- name    : MultiSelectPandora_IsSortedState
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:01:54.586883+00:00
 -- url     : https://prove2.me/theorems/7d50dd30-8774-49dc-b5cd-27264ad267a0
 -- title:

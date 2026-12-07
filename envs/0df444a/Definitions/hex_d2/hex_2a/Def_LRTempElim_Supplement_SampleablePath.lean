@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d2.hex_2a.Def_LRTempElim_Supplement_SampleablePath
 -- name    : LRTempElim_Supplement_SampleablePath
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:37:08.480864+00:00
 -- url     : https://prove2.me/theorems/d22abc52-c8ee-4286-a570-6464956e442a
 -- title:

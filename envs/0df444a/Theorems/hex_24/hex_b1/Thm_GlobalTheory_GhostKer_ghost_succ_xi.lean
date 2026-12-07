@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_b1.Thm_GlobalTheory_GhostKer_ghost_succ_xi
 -- name    : GlobalTheory.GhostKer.ghost_succ_xi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:33:54.037883+00:00
 -- url     : https://prove2.me/theorems/24b14c3e-f395-575a-81c8-75221bd71804

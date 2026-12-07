@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8d.hex_b9.Thm_RegExperiment_firm_rejection_mono_liability
 -- name    : RegExperiment.firm_rejection_mono_liability
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:46:36.896123+00:00
 -- url     : https://prove2.me/theorems/8db9e2ab-3c45-4770-ac5a-cba7ce9ccc3b
 -- title:

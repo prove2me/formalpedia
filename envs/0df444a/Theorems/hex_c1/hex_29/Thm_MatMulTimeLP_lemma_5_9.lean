@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c1.hex_29.Thm_MatMulTimeLP_lemma_5_9
 -- name    : MatMulTimeLP.lemma_5_9
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:51:31.261277+00:00
 -- url     : https://prove2.me/theorems/c12916f9-55ed-419f-bafd-a2e6a12bb51f
 -- title:

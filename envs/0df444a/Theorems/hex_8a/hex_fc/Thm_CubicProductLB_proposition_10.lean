@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8a.hex_fc.Thm_CubicProductLB_proposition_10
 -- name    : CubicProductLB.proposition_10
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:21:07.934692+00:00
 -- url     : https://prove2.me/theorems/8afcb2a4-3d14-4256-b28e-f43efa73d374
 -- title:

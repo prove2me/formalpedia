@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_a8.Thm_GlobalTheory_T_nonreal_char_functional_unique
 -- name    : GlobalTheory.T.nonreal_char_functional_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:07:05.686281+00:00
 -- url     : https://prove2.me/theorems/44a89ef1-e436-57e8-8b81-7ebe06d0daff

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_76.hex_7b.Def_SingleInteraction_Gadget_Kocc
 -- name    : SingleInteraction_Gadget_Kocc
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:55:20.307048+00:00
 -- url     : https://prove2.me/theorems/767b81a1-b7f4-42ea-8e23-5f1d7a10b4a2
 -- title:

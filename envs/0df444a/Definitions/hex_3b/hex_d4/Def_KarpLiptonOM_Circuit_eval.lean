@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3b.hex_d4.Def_KarpLiptonOM_Circuit_eval
 -- name    : KarpLiptonOM_Circuit_eval
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:40:13.790699+00:00
 -- url     : https://prove2.me/theorems/3bd44f61-f040-417f-967c-94f616973bff
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c8.hex_54.Def_SparseDisc_Supplement_K
 -- name    : SparseDisc_Supplement_K
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T03:03:31.736378+00:00
 -- url     : https://prove2.me/theorems/c854c3e2-053d-4671-9983-8ee56d1e39fb
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7b.hex_00.Def_LindbladStructLearn_initState
 -- name    : LindbladStructLearn_initState
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T21:49:22.141192+00:00
 -- url     : https://prove2.me/theorems/7b00bc09-5701-4346-b2e3-9ee372423b8c
 -- title:

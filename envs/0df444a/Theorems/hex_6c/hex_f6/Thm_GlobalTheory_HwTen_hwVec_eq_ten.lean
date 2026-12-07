@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_f6.Thm_GlobalTheory_HwTen_hwVec_eq_ten
 -- name    : GlobalTheory.HwTen.hwVec_eq_ten
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T07:45:10.778998+00:00
 -- url     : https://prove2.me/theorems/6cf6af11-cf21-57d8-9946-62a8142cbf0d

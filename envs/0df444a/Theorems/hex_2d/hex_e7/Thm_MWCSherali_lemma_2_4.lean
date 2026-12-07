@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2d.hex_e7.Thm_MWCSherali_lemma_2_4
 -- name    : MWCSherali.lemma_2_4
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:16:38.230438+00:00
 -- url     : https://prove2.me/theorems/2de7accc-63c5-4f8e-a529-97b3d8853e84
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_51.hex_ff.Def_NKtLB_Supplement_GapMrnKtP
 -- name    : NKtLB_Supplement_GapMrnKtP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:24:23.137916+00:00
 -- url     : https://prove2.me/theorems/51fffb92-10b1-408a-9c9e-faf88621064d
 -- title:

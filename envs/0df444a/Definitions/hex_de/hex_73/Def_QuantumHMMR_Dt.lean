@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_de.hex_73.Def_QuantumHMMR_Dt
 -- name    : QuantumHMMR_Dt
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:34:29.660197+00:00
 -- url     : https://prove2.me/theorems/de732a76-9e79-4c72-bfeb-90b3b20829d1
 -- title:

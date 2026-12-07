@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_88.hex_74.Def_ComplementarySourcing_Supplement_RecourseM_game
 -- name    : ComplementarySourcing_Supplement_RecourseM_game
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T03:46:27.365833+00:00
 -- url     : https://prove2.me/theorems/8874747f-98c8-48a6-81ec-48091e438791
 -- title:

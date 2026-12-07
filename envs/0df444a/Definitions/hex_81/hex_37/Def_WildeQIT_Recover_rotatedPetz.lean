@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_81.hex_37.Def_WildeQIT_Recover_rotatedPetz
 -- name    : WildeQIT_Recover_rotatedPetz
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:21:15.352755+00:00
 -- url     : https://prove2.me/theorems/8137ccdf-7de7-4c14-afee-d66c96f8ead2
 -- title:

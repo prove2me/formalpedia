@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_93.hex_ad.Def_LindbladShallow_activity
 -- name    : LindbladShallow_activity
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T04:10:21.653817+00:00
 -- url     : https://prove2.me/theorems/93ad3f77-4643-4748-a741-501e4c35a355
 -- title:

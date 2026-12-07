@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_83.hex_15.Thm_UnbiasedTimeAvg_proposition_B_1
 -- name    : UnbiasedTimeAvg.proposition_B_1
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:21:26.067896+00:00
 -- url     : https://prove2.me/theorems/83158372-cece-48a1-8adb-e3fb1f26e741
 -- title:

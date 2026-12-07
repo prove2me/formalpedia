@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ec.hex_13.Def_TIEMaximin_Bihierarchy
 -- name    : TIEMaximin_Bihierarchy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:38:17.318767+00:00
 -- url     : https://prove2.me/theorems/ec13b5b5-e772-4462-b2a7-d17409db0d2c
 -- title:

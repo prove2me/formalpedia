@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_a9.Thm_GlobalTheory_LvT_Built_SplitPts_sameOff_gmap
 -- name    : GlobalTheory.LvT.Built.SplitPts.sameOff_gmap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:45:09.283042+00:00
 -- url     : https://prove2.me/theorems/29a93ef7-1b84-5969-adf6-1f647a444c1c

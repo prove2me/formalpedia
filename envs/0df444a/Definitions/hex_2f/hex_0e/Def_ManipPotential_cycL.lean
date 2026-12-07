@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2f.hex_0e.Def_ManipPotential_cycL
 -- name    : ManipPotential_cycL
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T21:44:57.701416+00:00
 -- url     : https://prove2.me/theorems/2f0eee18-7e77-4a61-b285-84a5437d5e45
 -- title:

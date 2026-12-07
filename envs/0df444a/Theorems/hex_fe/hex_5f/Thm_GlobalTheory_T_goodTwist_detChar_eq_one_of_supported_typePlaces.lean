@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_5f.Thm_GlobalTheory_T_goodTwist_detChar_eq_one_of_supported_typePlaces
 -- name    : GlobalTheory.T.goodTwist_detChar_eq_one_of_supported_typePlaces
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:48:51.254295+00:00
 -- url     : https://prove2.me/theorems/fe5f6fd7-6f15-56cc-9dee-de1843e3312d

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cb.hex_bb.Def_SPFacilityGraph_MetricGraph_carrier
 -- name    : SPFacilityGraph_MetricGraph_carrier
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T21:47:34.244405+00:00
 -- url     : https://prove2.me/theorems/cbbbd5ed-8599-4c3c-bc57-b5bd76c1240f
 -- title:

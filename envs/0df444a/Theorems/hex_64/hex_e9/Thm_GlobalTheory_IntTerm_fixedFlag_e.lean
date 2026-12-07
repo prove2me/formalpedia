@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_e9.Thm_GlobalTheory_IntTerm_fixedFlag_e
 -- name    : GlobalTheory.IntTerm.fixedFlag_e
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:42:34.435062+00:00
 -- url     : https://prove2.me/theorems/64e9dbbb-2f14-5eba-998e-bc8cc455770c

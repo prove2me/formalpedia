@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_ad.Thm_GlobalTheory_XTermFinParts_exists_cosets
 -- name    : GlobalTheory.XTermFinParts.exists_cosets
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:50:25.363934+00:00
 -- url     : https://prove2.me/theorems/3badbf9a-0345-5314-9c4f-42905d74e983

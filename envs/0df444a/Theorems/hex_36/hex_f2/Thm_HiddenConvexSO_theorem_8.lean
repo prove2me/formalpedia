@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_36.hex_f2.Thm_HiddenConvexSO_theorem_8
 -- name    : HiddenConvexSO.theorem_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:30:27.100036+00:00
 -- url     : https://prove2.me/theorems/36f231ec-cc6d-4e46-b29e-90b8224e9845
 -- title:

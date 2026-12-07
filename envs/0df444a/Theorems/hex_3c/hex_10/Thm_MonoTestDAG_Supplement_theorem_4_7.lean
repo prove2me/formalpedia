@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3c.hex_10.Thm_MonoTestDAG_Supplement_theorem_4_7
 -- name    : MonoTestDAG.Supplement.theorem_4_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T02:48:31.187568+00:00
 -- url     : https://prove2.me/theorems/3c1088cd-a4de-42d8-821b-d134a5e93f68
 -- title:

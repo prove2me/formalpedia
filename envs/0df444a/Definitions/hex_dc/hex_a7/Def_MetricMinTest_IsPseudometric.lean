@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_dc.hex_a7.Def_MetricMinTest_IsPseudometric
 -- name    : MetricMinTest_IsPseudometric
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:04:37.78221+00:00
 -- url     : https://prove2.me/theorems/dca7e8c3-0d29-4b0d-8ded-84dc45805643
 -- title:

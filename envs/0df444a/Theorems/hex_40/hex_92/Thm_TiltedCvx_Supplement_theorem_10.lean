@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_40.hex_92.Thm_TiltedCvx_Supplement_theorem_10
 -- name    : TiltedCvx.Supplement.theorem_10
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T13:30:23.136378+00:00
 -- url     : https://prove2.me/theorems/4092eccb-07be-40e1-a316-d2044c355399
 -- title:

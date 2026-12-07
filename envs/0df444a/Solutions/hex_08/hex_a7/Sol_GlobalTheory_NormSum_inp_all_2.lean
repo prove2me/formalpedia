@@ -1,0 +1,101 @@
+-- Prove2me | solution 2 for GlobalTheory.NormSum.inp_all
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-1
+-- created : 2026-12-06T21:46:20.611666+00:00
+-- url     : https://prove2.me/submissions/73e4e3ee-a106-4a69-a2d4-32782d1c336c
+
+import Mathlib
+import Definitions.hex_bc.hex_e7.Def_Development_AbelianVarietyTheory_Definitions_Foundations_NormSumPairRankZeroOfCurveCoordNorm
+import Definitions.hex_7d.hex_10.Def_Development_AbelianVarietyTheory_Proofs_FoundationProofs_InducedTypeThetaGenusOnePermutesStatement
+import Definitions.hex_f6.hex_64.Def_Development_AbelianVarietyTheory_Proofs_FoundationProofs_ThetaTranslationIntertwinerUnitaryStatement
+import Definitions.hex_e2.hex_cf.Def_Development_AbelianVarietyTheory_Proofs_FoundationProofs_AdmissibleCharactersExistStatement
+import Definitions.hex_67.hex_b2.Def_Development_AbelianVarietyTheory_Proofs_FoundationProofs_ConjugateCurveDatumLatticeIsCurveLatticeStatement
+import Definitions.hex_29.hex_f1.Def_Development_AbelianVarietyTheory_Proofs_FoundationProofs_ThetaTranslateGaloisRationalityCmPointsStatement
+import Definitions.hex_48.hex_2c.Def_Development_AbelianVarietyTheory_Proofs_FoundationProofs_GaloisDataExistsStatement
+import Definitions.hex_fa.hex_24.Def_Development_AbelianVarietyTheory_Proofs_FoundationProofs_CmThetaComplexConjugationCompatibleStatement
+import Definitions.hex_11.hex_f0.Def_Development_AbelianVarietyTheory_Proofs_FoundationProofs_ExistsTwoTorsionCMPointAllConjugatesStatement
+import Definitions.hex_9c.hex_a1.Def_Development_AbelianVarietyTheory_Proofs_FoundationProofs_CmThetaTaylorCoeffAlgebraicAndConjugateStatement
+import Definitions.hex_93.hex_fe.Def_Development_AbelianVarietyTheory_Proofs_FoundationProofs_ThetaTaylorCoeffsAlgebraicAtComplexMultiplicatioStatement
+import Definitions.hex_bc.hex_e3.Def_Development_AbelianVarietyTheory_Proofs_FoundationProofs_ThetaVacuaConjugatesCmPointsStatement
+import Definitions.hex_ac.hex_9a.Def_Development_AbelianVarietyTheory_Proofs_FoundationProofs_VacuumNormConjCmPointsAllEmbeddingsStatement
+import Definitions.hex_41.hex_53.Def_Development_AbelianVarietyTheory_Proofs_FoundationProofs_WeilRepresentationVacuumSignInertPlacesStatement
+import Definitions.hex_04.hex_b4.Def_Development_AbelianVarietyTheory_Proofs_FoundationProofs_OddnessConditionHoldsStatement
+import Definitions.hex_09.hex_5b.Def_Development_AbelianVarietyTheory_Proofs_FoundationProofs_ExistsUnitaryClassRepTrivialAtCmStatement
+import Definitions.hex_eb.hex_b5.Def_Development_AbelianVarietyTheory_Proofs_FoundationProofs_DatumCurveIntegralUnitDiscModelStatement
+import Definitions.hex_34.hex_7b.Def_Development_AbelianVarietyTheory_Proofs_FoundationProofs_CmThetaTorsionTranslateIntegralSeriesStatement
+import Definitions.hex_d4.hex_7e.Def_Development_AbelianVarietyTheory_Proofs_FoundationProofs_CmThetaValuesVanishAtOddSplitPrimeStatement
+import Definitions.hex_92.hex_5c.Def_Development_AbelianVarietyTheory_Proofs_FoundationProofs_CmThetaFunctionsOverTwoUnitAndIntegralStatement
+import Definitions.hex_a9.hex_c6.Def_Development_AbelianVarietyTheory_Proofs_FoundationProofs_CmNormalizedThetaJetsIntegralStatement
+import Definitions.hex_db.hex_e8.Def_Development_AbelianVarietyTheory_Proofs_FoundationProofs_InertPrimeOrderParitySignRadicalIntegralForm
+import Definitions.hex_f4.hex_7b.Def_Development_AbelianVarietyTheory_Proofs_FoundationProofs_CmThetaNormBoundHypothesesSatisfied
+import Theorems.hex_13.hex_3a.Thm_Formalism_FrobeniusOrbits_Final_conj
+import Theorems.hex_b6.hex_47.Thm_Formalism_L2_Th1_D_FAux_model
+import Theorems.hex_c2.hex_de.Thm_Formalism_L2_Th1_D_TwoPlaceCoordinateLemmas_two
+import Theorems.hex_a5.hex_a7.Thm_Formalism_L2_Th1_F_Hk4_split
+import Theorems.hex_b4.hex_31.Thm_Formalism_L2_Th1_Top_DiscriminantSevenGaussModels_split
+import Theorems.hex_9b.hex_5e.Thm_GlobalTheory_NormSum_Denom_InCodiff_gal
+import Theorems.hex_5c.hex_cd.Thm_GlobalTheory_NormSum_Pair_eqv
+import Theorems.hex_a1.hex_8f.Thm_GlobalTheory_OddRank_exact_equivariance
+import Theorems.hex_09.hex_e3.Thm_GlobalTheory_T_admissible_characters_exist
+import Theorems.hex_ac.hex_e2.Thm_GlobalTheory_T_cmTheta_complexConjugation_compatible
+import Theorems.hex_3b.hex_2e.Thm_GlobalTheory_T_cm_normalized_theta_jets_integral
+import Theorems.hex_e1.hex_e7.Thm_GlobalTheory_T_cm_theta_functions_over_two_unit_and_integral
+import Theorems.hex_78.hex_d4.Thm_GlobalTheory_T_cm_theta_torsion_translate_integral_series
+import Theorems.hex_ce.hex_c9.Thm_GlobalTheory_T_cm_theta_values_vanish_at_odd_split_prime
+import Theorems.hex_ac.hex_f4.Thm_GlobalTheory_T_conjugate_curveDatum_lattice_isCurveLattice
+import Theorems.hex_81.hex_50.Thm_GlobalTheory_T_datum_curve_integral_unitDisc_model
+import Theorems.hex_a8.hex_10.Thm_GlobalTheory_T_exists_twoTorsionCMPoint_all_conjugates
+import Theorems.hex_01.hex_89.Thm_GlobalTheory_T_exists_unitaryClass_rep_trivial_at_cm
+import Theorems.hex_ee.hex_39.Thm_GlobalTheory_T_forall_use1
+import Theorems.hex_0b.hex_0d.Thm_GlobalTheory_T_galois_data_exists
+import Theorems.hex_1a.hex_90.Thm_GlobalTheory_T_inducedType_thetaGenusOne_permutes
+import Theorems.hex_35.hex_be.Thm_GlobalTheory_T_intertwinerUnitary_all
+import Theorems.hex_4d.hex_f4.Thm_GlobalTheory_T_oddness_condition_holds
+import Theorems.hex_55.hex_43.Thm_GlobalTheory_T_thetaTaylorCoeffs_algebraic_at_complexMultiplication
+import Theorems.hex_87.hex_aa.Thm_GlobalTheory_T_thetaTranslate_galoisRationality_cmPoints
+import Theorems.hex_7d.hex_b0.Thm_GlobalTheory_T_thetaVacua_conjugates_cmPoints
+import Theorems.hex_b8.hex_8d.Thm_GlobalTheory_T_vacuumNorm_conj_cmPoints_all_embeddings
+import Theorems.hex_14.hex_e8.Thm_GlobalTheory_T_weilRepresentation_vacuum_sign_inert_places
+import Theorems.hex_71.hex_91.Thm_GlobalTheory_ThetaAlgebraic_Good_transl
+import Theorems.hex_6f.hex_87.Thm_GlobalTheory_ThetaConj_CjF_bar
+import Theorems.hex_2e.hex_3d.Thm_GlobalTheory_ThetaConj_GalRel_bar
+import Theorems.hex_e2.hex_86.Thm_GlobalTheory_ThetaConj_IsLat_conj
+import Theorems.hex_55.hex_bd.Thm_UpperTheory_MUQ_mu
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open NumberField Classical Formalism.BasicNotions Formalism.MainNotions Formalism.MainNotions.TaylorLogMetric Formalism.MainNotions.StandardLatticesGL3 GlobalTheory.NormSum
+open scoped BigOperators
+open GlobalTheory GlobalTheory.NormSum
+namespace GlobalTheory.NormSum
+theorem _root_.solution : ∀ D, Inp D := fun D =>
+  { g1 := (GlobalTheory.T.inducedType_thetaGenusOne_permutes D).1
+    perm := (GlobalTheory.T.inducedType_thetaGenusOne_permutes D).2
+    uni := GlobalTheory.T.intertwinerUnitary_all D
+    mu := GlobalTheory.T.admissible_characters_exist D
+    curve := GlobalTheory.T.conjugate_curveDatum_lattice_isCurveLattice D
+    gal := GlobalTheory.T.thetaTranslate_galoisRationality_cmPoints D
+    galEx := GlobalTheory.T.galois_data_exists D
+    t0Ex := GlobalTheory.T.exists_twoTorsionCMPoint_all_conjugates D
+    use1 := GlobalTheory.T.forall_use1 D
+    alg := GlobalTheory.T.thetaTaylorCoeffs_algebraic_at_complexMultiplication D
+    conj := GlobalTheory.T.thetaVacua_conjugates_cmPoints D
+    nrm := GlobalTheory.T.vacuumNorm_conj_cmPoints_all_embeddings D
+    bar := GlobalTheory.T.cmTheta_complexConjugation_compatible D
+    odd3 := GlobalTheory.T.weilRepresentation_vacuum_sign_inert_places D
+    odd4 := GlobalTheory.T.oddness_condition_holds D
+    rep := GlobalTheory.T.exists_unitaryClass_rep_trivial_at_cm D
+    model := GlobalTheory.T.datum_curve_integral_unitDisc_model D
+    transl := GlobalTheory.T.cm_theta_torsion_translate_integral_series D
+    two := GlobalTheory.T.cm_theta_functions_over_two_unit_and_integral D
+    jets := GlobalTheory.T.cm_normalized_theta_jets_integral D
+    split := GlobalTheory.T.cm_theta_values_vanish_at_odd_split_prime D
+    eqv := GlobalTheory.OddRank.exact_equivariance D }
+end GlobalTheory.NormSum

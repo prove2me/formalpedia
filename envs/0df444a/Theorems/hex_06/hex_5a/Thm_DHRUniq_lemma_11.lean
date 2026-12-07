@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_06.hex_5a.Thm_DHRUniq_lemma_11
 -- name    : DHRUniq.lemma_11
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:37:12.99577+00:00
 -- url     : https://prove2.me/theorems/065a02c9-add4-4c01-86cf-816ea0b19310
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_6a.Thm_GlobalTheory_ThK_PlaneForm_sum_repr_mul
 -- name    : GlobalTheory.ThK.PlaneForm.sum_repr_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:15:23.540693+00:00
 -- url     : https://prove2.me/theorems/1d6a9cb7-f92d-5fb0-94e5-550d47975d68

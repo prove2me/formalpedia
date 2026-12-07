@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ca.hex_8f.Thm_ArgmaxDeFinetti_Supplement_theorem_5_2
 -- name    : ArgmaxDeFinetti.Supplement.theorem_5_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:45:32.472241+00:00
 -- url     : https://prove2.me/theorems/ca8fcf93-d333-45f3-9e89-f4f5c0549118
 -- title:

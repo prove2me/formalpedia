@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e5.hex_6d.Def_GeomDRSub_OracleUnbiased
 -- name    : GeomDRSub_OracleUnbiased
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:17:14.920242+00:00
 -- url     : https://prove2.me/theorems/e56da65f-f9ea-4a07-a71f-affe6b6a6ff4
 -- title:

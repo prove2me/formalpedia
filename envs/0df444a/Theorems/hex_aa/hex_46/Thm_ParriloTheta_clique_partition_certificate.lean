@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_aa.hex_46.Thm_ParriloTheta_clique_partition_certificate
 -- name    : ParriloTheta.clique_partition_certificate
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:31:42.062644+00:00
 -- url     : https://prove2.me/theorems/aa46a0c4-6fcb-4c88-b176-61b93e5ff367
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_b6.Thm_GlobalTheory_FlipRun_kerA_sum_of_grid
 -- name    : GlobalTheory.FlipRun.kerA_sum_of_grid
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:37:23.872776+00:00
 -- url     : https://prove2.me/theorems/8fb63eec-f4b0-58e4-8497-93aac9139014

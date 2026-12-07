@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f1.hex_e0.Def_FourierRankQLB_padObj
 -- name    : FourierRankQLB_padObj
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:39:13.568772+00:00
 -- url     : https://prove2.me/theorems/f1e00b38-94d7-45a2-972c-ed35d235fc25
 -- title:

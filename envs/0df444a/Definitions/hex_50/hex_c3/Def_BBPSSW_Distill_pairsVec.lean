@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_50.hex_c3.Def_BBPSSW_Distill_pairsVec
 -- name    : BBPSSW_Distill_pairsVec
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T03:15:22.469299+00:00
 -- url     : https://prove2.me/theorems/50c3a7b8-2d3c-4d27-998a-72baedf3fc70
 -- title:

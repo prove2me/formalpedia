@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c5.hex_89.Def_RecursiveStopping_IsStrongMarkovFlow
 -- name    : RecursiveStopping_IsStrongMarkovFlow
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:39:49.504999+00:00
 -- url     : https://prove2.me/theorems/c58956e5-66f9-46b2-aaf6-0295cd8e0e34
 -- title:

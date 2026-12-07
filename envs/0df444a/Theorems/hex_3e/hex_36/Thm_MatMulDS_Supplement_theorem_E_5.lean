@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3e.hex_36.Thm_MatMulDS_Supplement_theorem_E_5
 -- name    : MatMulDS.Supplement.theorem_E_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T20:24:56.6732+00:00
 -- url     : https://prove2.me/theorems/3e367652-8462-4b79-ad98-ab2be2e91b64
 -- title:

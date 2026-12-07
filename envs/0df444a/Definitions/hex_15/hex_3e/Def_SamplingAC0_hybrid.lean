@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_15.hex_3e.Def_SamplingAC0_hybrid
 -- name    : SamplingAC0_hybrid
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:46:30.5021+00:00
 -- url     : https://prove2.me/theorems/153ef15c-eb54-4d52-a0c2-19f609b5afb5
 -- title:

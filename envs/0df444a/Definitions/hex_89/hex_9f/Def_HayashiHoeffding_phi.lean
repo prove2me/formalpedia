@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_89.hex_9f.Def_HayashiHoeffding_phi
 -- name    : HayashiHoeffding_phi
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T03:15:25.275357+00:00
 -- url     : https://prove2.me/theorems/899fe68b-7c6a-4a77-80cd-8f2d6f2ed6c0
 -- title:

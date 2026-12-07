@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_96.Thm_PositivityTheory_AdelicQuotientData_tableDegreeOneUnipotent_mul_le_sq_add
 -- name    : PositivityTheory.AdelicQuotientData.tableDegreeOneUnipotent.mul_le_sq_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:30:41.838808+00:00
 -- url     : https://prove2.me/theorems/2b9658c8-d142-56fe-b129-721782ebe7a6

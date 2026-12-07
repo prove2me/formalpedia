@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5d.hex_ff.Thm_ParallelSmallWorlds_SEU_calibration_exists_unique
 -- name    : ParallelSmallWorlds.SEU.calibration_exists_unique
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:53:18.140821+00:00
 -- url     : https://prove2.me/theorems/5dff1cb4-6db8-4a5c-b128-1b9c4487c493
 -- title:

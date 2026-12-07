@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_56.hex_cc.Thm_OrderedExperts_lemma_4
 -- name    : OrderedExperts.lemma_4
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:34:58.420246+00:00
 -- url     : https://prove2.me/theorems/56cc0f7d-4c9b-4173-a573-769877b75c3e
 -- title:

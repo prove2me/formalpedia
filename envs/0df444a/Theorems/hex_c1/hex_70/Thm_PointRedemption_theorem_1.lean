@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c1.hex_70.Thm_PointRedemption_theorem_1
 -- name    : PointRedemption.theorem_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:13:27.949765+00:00
 -- url     : https://prove2.me/theorems/c1700d21-cf17-436f-aa14-7f0d0526a622
 -- title:

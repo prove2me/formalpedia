@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_79.hex_3c.Thm_CompetingAgents_lemma_33_corrected
 -- name    : CompetingAgents.lemma_33_corrected
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:26:56.81249+00:00
 -- url     : https://prove2.me/theorems/793c95e0-5016-4b4b-be40-32e7725988da
 -- title:

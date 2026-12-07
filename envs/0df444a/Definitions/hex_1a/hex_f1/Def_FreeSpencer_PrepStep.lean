@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1a.hex_f1.Def_FreeSpencer_PrepStep
 -- name    : FreeSpencer_PrepStep
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:08:26.174028+00:00
 -- url     : https://prove2.me/theorems/1af17001-f2e2-4a8f-96ac-50d4aa6f7762
 -- title:

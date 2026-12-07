@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4c.hex_06.Thm_SemiBanditSOO_lemma_5_6
 -- name    : SemiBanditSOO.lemma_5_6
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T23:58:00.163684+00:00
 -- url     : https://prove2.me/theorems/4c0664de-281d-4660-8e14-fedebcc7a51b
 -- title:

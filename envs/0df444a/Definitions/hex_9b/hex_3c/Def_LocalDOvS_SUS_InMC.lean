@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9b.hex_3c.Def_LocalDOvS_SUS_InMC
 -- name    : LocalDOvS_SUS_InMC
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:26:19.342097+00:00
 -- url     : https://prove2.me/theorems/9b3c4455-7d03-4ea7-8fae-24225a98c6c3
 -- title:

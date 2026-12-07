@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9c.hex_8a.Def_FoundationsRL_PosteriorSampling_BanditModel
 -- name    : FoundationsRL_PosteriorSampling_BanditModel
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:18:35.574993+00:00
 -- url     : https://prove2.me/theorems/9c8ae79f-4e62-4129-821b-108d9512dc00
 -- title:

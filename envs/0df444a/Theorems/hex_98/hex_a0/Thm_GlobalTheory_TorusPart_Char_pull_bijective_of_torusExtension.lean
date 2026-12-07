@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_a0.Thm_GlobalTheory_TorusPart_Char_pull_bijective_of_torusExtension
 -- name    : GlobalTheory.TorusPart.Char.pull_bijective_of_torusExtension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:15:57.741591+00:00
 -- url     : https://prove2.me/theorems/98a044e1-275a-5bec-805d-7c673384f6e4

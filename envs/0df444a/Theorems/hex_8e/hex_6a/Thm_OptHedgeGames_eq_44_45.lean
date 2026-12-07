@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8e.hex_6a.Thm_OptHedgeGames_eq_44_45
 -- name    : OptHedgeGames.eq_44_45
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:42:31.051201+00:00
 -- url     : https://prove2.me/theorems/8e6a52a9-ed54-4084-90fc-553644e0e49c
 -- title:

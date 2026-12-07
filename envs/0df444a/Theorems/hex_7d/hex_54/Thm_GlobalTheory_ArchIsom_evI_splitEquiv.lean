@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_54.Thm_GlobalTheory_ArchIsom_evI_splitEquiv
 -- name    : GlobalTheory.ArchIsom.evI_splitEquiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:45:21.953989+00:00
 -- url     : https://prove2.me/theorems/7d54623d-b33b-5fda-a22c-28c9143eafbb

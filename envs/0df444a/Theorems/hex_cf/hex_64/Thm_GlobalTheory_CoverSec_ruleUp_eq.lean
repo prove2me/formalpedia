@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_64.Thm_GlobalTheory_CoverSec_ruleUp_eq
 -- name    : GlobalTheory.CoverSec.ruleUp_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:06:56.479758+00:00
 -- url     : https://prove2.me/theorems/cf64617d-7894-5cc2-8b40-43a1a779e83f

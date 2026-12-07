@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_45.hex_d8.Def_GraphNNSphere_Supplement_critDeg
 -- name    : GraphNNSphere_Supplement_critDeg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:41:21.7062+00:00
 -- url     : https://prove2.me/theorems/45d8bb63-f005-4f7b-b7b4-253ed2e3ae11
 -- title:

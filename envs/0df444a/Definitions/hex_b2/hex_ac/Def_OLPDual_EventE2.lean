@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b2.hex_ac.Def_OLPDual_EventE2
 -- name    : OLPDual_EventE2
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:21:17.172638+00:00
 -- url     : https://prove2.me/theorems/b2ac9656-3a4c-462f-97f4-3f6131876bb1
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_be.hex_d8.Thm_TwoBoxMemory_eq_B15_rational_separation
 -- name    : TwoBoxMemory.eq_B15_rational_separation
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:36:10.761113+00:00
 -- url     : https://prove2.me/theorems/bed82c86-822a-4e73-a856-8e561c270887
 -- title:

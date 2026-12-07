@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ae.hex_f3.Def_ReusableMatching_fBound
 -- name    : ReusableMatching_fBound
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:31:22.411709+00:00
 -- url     : https://prove2.me/theorems/aef3c8c8-f3b5-48c7-a34b-83ca4c178b88
 -- title:

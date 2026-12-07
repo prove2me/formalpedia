@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6d.hex_83.Def_TSDRiem_TSDRun
 -- name    : TSDRiem_TSDRun
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:26:25.734988+00:00
 -- url     : https://prove2.me/theorems/6d83f2f5-cc07-4686-921e-ed19abeedb5e
 -- title:

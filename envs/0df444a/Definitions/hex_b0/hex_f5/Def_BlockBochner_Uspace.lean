@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b0.hex_f5.Def_BlockBochner_Uspace
 -- name    : BlockBochner_Uspace
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:37:44.310961+00:00
 -- url     : https://prove2.me/theorems/b0f502e6-90f3-4022-a96d-a3785e6b9a3a
 -- title:

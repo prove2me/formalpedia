@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_17.hex_67.Def_HardCoreBochner_avail
 -- name    : HardCoreBochner_avail
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T17:30:10.711788+00:00
 -- url     : https://prove2.me/theorems/1767ef37-e14c-48fa-9bae-76e8b6b3b4bb
 -- title:

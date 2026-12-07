@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_19.hex_42.Def_NAMatchEst_edgeTest
 -- name    : NAMatchEst_edgeTest
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T02:55:15.518229+00:00
 -- url     : https://prove2.me/theorems/19424af5-e20d-4bee-b845-484efbf9bdd0
 -- title:

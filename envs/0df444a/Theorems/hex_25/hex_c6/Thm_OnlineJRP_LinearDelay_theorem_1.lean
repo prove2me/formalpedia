@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_25.hex_c6.Thm_OnlineJRP_LinearDelay_theorem_1
 -- name    : OnlineJRP.LinearDelay.theorem_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:57:24.589575+00:00
 -- url     : https://prove2.me/theorems/25c60254-c7ca-46e3-961c-0aa4f4a261f0
 -- title:

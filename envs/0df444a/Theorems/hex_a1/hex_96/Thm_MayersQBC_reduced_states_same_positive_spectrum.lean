@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a1.hex_96.Thm_MayersQBC_reduced_states_same_positive_spectrum
 -- name    : MayersQBC.reduced_states_same_positive_spectrum
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:26:10.445125+00:00
 -- url     : https://prove2.me/theorems/a196be58-06ea-4ae9-aafd-f260ba60528b
 -- title:

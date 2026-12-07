@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_bb.hex_ed.Thm_OmniThreshold_marginal_cost_monotone
 -- name    : OmniThreshold.marginal_cost_monotone
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:35:57.816915+00:00
 -- url     : https://prove2.me/theorems/bbedb4a5-4987-419b-bc55-3d45eaa4626c
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e1.hex_a5.Def_LogStarBinPacking_tower
 -- name    : LogStarBinPacking_tower
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:29:11.712815+00:00
 -- url     : https://prove2.me/theorems/e1a5ebe6-6e8f-4d55-a3d9-35130041836a
 -- title:

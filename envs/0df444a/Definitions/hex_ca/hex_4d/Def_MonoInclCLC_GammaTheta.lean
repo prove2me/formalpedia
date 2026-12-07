@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ca.hex_4d.Def_MonoInclCLC_GammaTheta
 -- name    : MonoInclCLC_GammaTheta
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:19:20.529149+00:00
 -- url     : https://prove2.me/theorems/ca4d1457-5561-482b-894b-c48247e4c6a0
 -- title:

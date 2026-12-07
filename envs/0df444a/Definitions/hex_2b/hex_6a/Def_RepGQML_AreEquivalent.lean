@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2b.hex_6a.Def_RepGQML_AreEquivalent
 -- name    : RepGQML_AreEquivalent
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:44:19.684848+00:00
 -- url     : https://prove2.me/theorems/2b6ad2c2-88a3-48bc-bb8a-28d007a32cca
 -- title:

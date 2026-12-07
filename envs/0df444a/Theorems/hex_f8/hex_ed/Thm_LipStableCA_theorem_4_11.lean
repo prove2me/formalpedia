@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f8.hex_ed.Thm_LipStableCA_theorem_4_11
 -- name    : LipStableCA.theorem_4_11
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:50:37.633046+00:00
 -- url     : https://prove2.me/theorems/f8ed502b-2528-4b8b-a18c-a4a35d1f067b
 -- title:

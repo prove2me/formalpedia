@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_29.hex_89.Def_FirstOrderFG_Alg2_init
 -- name    : FirstOrderFG_Alg2_init
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:47:21.10434+00:00
 -- url     : https://prove2.me/theorems/298935ce-7c41-45c8-b4d4-432b3a1e6e5c
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_81.hex_2d.Thm_MomentSearch_opt_le_of_peak
 -- name    : MomentSearch.opt_le_of_peak
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:11:22.4371+00:00
 -- url     : https://prove2.me/theorems/812d8730-18ab-48ef-afce-ebaec7fc342b
 -- title:

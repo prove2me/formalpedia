@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_df.hex_31.Def_OracleStateHSP_K
 -- name    : OracleStateHSP_K
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T11:28:28.459301+00:00
 -- url     : https://prove2.me/theorems/df31aa9c-3994-4666-b458-32241c312813
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3c.hex_f3.Def_ScalarMultiRisk_piS
 -- name    : ScalarMultiRisk_piS
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:22:19.035978+00:00
 -- url     : https://prove2.me/theorems/3cf34e39-c7de-4d3d-a8e7-52ff7face278
 -- title:

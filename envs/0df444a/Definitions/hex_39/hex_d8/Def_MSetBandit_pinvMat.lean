@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_39.hex_d8.Def_MSetBandit_pinvMat
 -- name    : MSetBandit_pinvMat
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:38:07.177802+00:00
 -- url     : https://prove2.me/theorems/39d87495-116f-4289-81ab-909473a1b5ab
 -- title:

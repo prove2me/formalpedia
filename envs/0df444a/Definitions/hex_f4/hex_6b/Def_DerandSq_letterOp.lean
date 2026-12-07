@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f4.hex_6b.Def_DerandSq_letterOp
 -- name    : DerandSq_letterOp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T05:53:22.439864+00:00
 -- url     : https://prove2.me/theorems/f46b5eed-ba70-4a8b-90b5-dbaa36c94095
 -- title:

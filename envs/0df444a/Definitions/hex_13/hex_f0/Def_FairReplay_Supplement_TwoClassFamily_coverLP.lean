@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_13.hex_f0.Def_FairReplay_Supplement_TwoClassFamily_coverLP
 -- name    : FairReplay_Supplement_TwoClassFamily_coverLP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T13:48:09.7612+00:00
 -- url     : https://prove2.me/theorems/13f020ff-1c6c-4d53-85dc-aa9da57dd6ce
 -- title:

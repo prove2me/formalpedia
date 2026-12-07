@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fb.hex_d2.Thm_UnitaryQIPPSPACE_theorem_4_6
 -- name    : UnitaryQIPPSPACE.theorem_4_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:34:10.599891+00:00
 -- url     : https://prove2.me/theorems/fbd253f4-6c4e-4594-a10c-e7de37255efb
 -- title:

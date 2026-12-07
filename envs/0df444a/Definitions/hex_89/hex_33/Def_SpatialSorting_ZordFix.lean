@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_89.hex_33.Def_SpatialSorting_ZordFix
 -- name    : SpatialSorting_ZordFix
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:43:34.614999+00:00
 -- url     : https://prove2.me/theorems/89334bbb-545f-4beb-8445-605e609602b5
 -- title:

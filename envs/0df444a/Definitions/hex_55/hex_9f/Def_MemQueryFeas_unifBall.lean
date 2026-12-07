@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_55.hex_9f.Def_MemQueryFeas_unifBall
 -- name    : MemQueryFeas_unifBall
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:36:30.734125+00:00
 -- url     : https://prove2.me/theorems/559f2c32-60b5-4b2e-9e93-e2494422223d
 -- title:

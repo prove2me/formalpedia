@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a9.hex_16.Thm_FastMinority_section_3_4_hitting_good
 -- name    : FastMinority.section_3_4_hitting_good
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:08:09.263355+00:00
 -- url     : https://prove2.me/theorems/a9169f01-b430-4c7e-8683-3ea7d82cd48d
 -- title:

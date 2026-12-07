@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c5.hex_36.Def_GradSuffice_Thm8Data_ftruncBar
 -- name    : GradSuffice_Thm8Data_ftruncBar
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:25:45.517213+00:00
 -- url     : https://prove2.me/theorems/c536c505-5e61-494c-88a9-8f9d79b7bf2f
 -- title:

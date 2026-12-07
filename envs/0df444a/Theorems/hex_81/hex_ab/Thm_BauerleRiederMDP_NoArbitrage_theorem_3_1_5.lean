@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_81.hex_ab.Thm_BauerleRiederMDP_NoArbitrage_theorem_3_1_5
 -- name    : BauerleRiederMDP.NoArbitrage.theorem_3_1_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:28:56.071367+00:00
 -- url     : https://prove2.me/theorems/81ab80ad-2365-420b-b2a3-f06aa3939ec3
 -- title:

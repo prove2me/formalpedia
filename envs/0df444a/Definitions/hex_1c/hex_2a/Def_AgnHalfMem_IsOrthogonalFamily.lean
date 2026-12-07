@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1c.hex_2a.Def_AgnHalfMem_IsOrthogonalFamily
 -- name    : AgnHalfMem_IsOrthogonalFamily
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:10:43.228778+00:00
 -- url     : https://prove2.me/theorems/1c2a84e0-9cc8-453b-ad5d-707239970cf1
 -- title:

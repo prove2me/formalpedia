@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_58.Thm_GlobalTheory_DefU_CoefSp_coef_space
 -- name    : GlobalTheory.DefU.CoefSp.coef_space
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:27:35.873485+00:00
 -- url     : https://prove2.me/theorems/92588af0-95a4-56fe-ae50-fe94fb1df43f

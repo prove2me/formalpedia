@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_12.hex_f5.Thm_DesignTest_lemma_4_12
 -- name    : DesignTest.lemma_4_12
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T04:12:41.217499+00:00
 -- url     : https://prove2.me/theorems/12f5f7fe-bc2d-4943-8b76-13b44b19ce3f
 -- title:

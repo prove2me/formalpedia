@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_19.hex_3f.Def_SNPTreedepth_Supplement_ESOSentence
 -- name    : SNPTreedepth_Supplement_ESOSentence
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:53:59.796702+00:00
 -- url     : https://prove2.me/theorems/193f950b-b733-4597-900d-8f1ddcbf3320
 -- title:

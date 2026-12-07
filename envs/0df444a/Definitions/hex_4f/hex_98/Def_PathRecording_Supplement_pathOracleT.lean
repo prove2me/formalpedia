@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4f.hex_98.Def_PathRecording_Supplement_pathOracleT
 -- name    : PathRecording_Supplement_pathOracleT
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:31:01.141599+00:00
 -- url     : https://prove2.me/theorems/4f98e77b-ba6f-4fe5-b54d-93df5885f29b
 -- title:

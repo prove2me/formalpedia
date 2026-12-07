@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_30.hex_93.Def_NKtLB_Supplement_AM
 -- name    : NKtLB_Supplement_AM
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:28:05.515074+00:00
 -- url     : https://prove2.me/theorems/309382dc-99e1-4246-b51a-89b1cabc1089
 -- title:

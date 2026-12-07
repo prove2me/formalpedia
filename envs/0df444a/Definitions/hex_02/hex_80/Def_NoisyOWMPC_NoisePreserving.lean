@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_02.hex_80.Def_NoisyOWMPC_NoisePreserving
 -- name    : NoisyOWMPC_NoisePreserving
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:45:53.033999+00:00
 -- url     : https://prove2.me/theorems/02809178-d886-4ef5-9706-27376d443ffc
 -- title:

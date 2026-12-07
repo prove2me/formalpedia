@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_2f.Thm_GlobalTheory_LiftScalarL_adjoint_eH
 -- name    : GlobalTheory.LiftScalarL.adjoint_eH
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T22:53:07.242482+00:00
 -- url     : https://prove2.me/theorems/582fe800-ec29-5449-9ed2-c2afe81cc0af

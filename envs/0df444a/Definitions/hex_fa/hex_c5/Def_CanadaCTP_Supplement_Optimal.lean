@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fa.hex_c5.Def_CanadaCTP_Supplement_Optimal
 -- name    : CanadaCTP_Supplement_Optimal
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T17:34:52.1131+00:00
 -- url     : https://prove2.me/theorems/fac5ba26-4a5e-47d0-bb91-746161b1dda9
 -- title:

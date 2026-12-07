@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4d.hex_e8.Def_Chi2QEC_IsNondegenerate
 -- name    : Chi2QEC_IsNondegenerate
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:42:47.651818+00:00
 -- url     : https://prove2.me/theorems/4de8e8a4-dd2d-4d1c-b571-48f3f26bd1ef
 -- title:

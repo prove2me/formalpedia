@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_94.hex_4f.Def_AvgPHETH_Supplement_Formula_IsLayeredAlt
 -- name    : AvgPHETH_Supplement_Formula_IsLayeredAlt
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-22T04:29:05.504464+00:00
 -- url     : https://prove2.me/theorems/944f37c5-94bc-4758-a0a5-2ee08a93be87
 -- title:

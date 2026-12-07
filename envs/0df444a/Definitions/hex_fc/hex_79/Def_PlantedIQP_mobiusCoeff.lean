@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fc.hex_79.Def_PlantedIQP_mobiusCoeff
 -- name    : PlantedIQP_mobiusCoeff
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:19:01.807724+00:00
 -- url     : https://prove2.me/theorems/fc79fb10-fafa-4f4c-ac44-1b5f7c1cda8a
 -- title:

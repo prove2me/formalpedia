@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0b.hex_6e.Def_SingleFactorPricing_LogBound_AssumptionA0
 -- name    : SingleFactorPricing_LogBound_AssumptionA0
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:16:28.370906+00:00
 -- url     : https://prove2.me/theorems/0b6e5030-f047-4acc-8c91-59510b67907a
 -- title:

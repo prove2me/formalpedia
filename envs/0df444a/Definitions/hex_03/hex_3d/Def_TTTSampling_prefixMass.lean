@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_03.hex_3d.Def_TTTSampling_prefixMass
 -- name    : TTTSampling_prefixMass
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:36:13.672545+00:00
 -- url     : https://prove2.me/theorems/033d77e6-074a-43ed-8469-5ff07abfc2ee
 -- title:

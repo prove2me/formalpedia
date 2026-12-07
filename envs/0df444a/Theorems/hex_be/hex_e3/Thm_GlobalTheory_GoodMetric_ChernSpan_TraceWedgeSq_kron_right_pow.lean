@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_e3.Thm_GlobalTheory_GoodMetric_ChernSpan_TraceWedgeSq_kron_right_pow
 -- name    : GlobalTheory.GoodMetric.ChernSpan.TraceWedgeSq.kron_right_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:39:00.177355+00:00
 -- url     : https://prove2.me/theorems/bee3d17c-d536-5c68-9bdb-480f242f8c49

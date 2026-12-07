@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_0a.hex_ea.Thm_StengelZeroSum_theorem_8_eq_72
 -- name    : StengelZeroSum.theorem_8_eq_72
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:04:41.596945+00:00
 -- url     : https://prove2.me/theorems/0aeaf399-6edc-41da-916d-71abc2828afd
 -- title:

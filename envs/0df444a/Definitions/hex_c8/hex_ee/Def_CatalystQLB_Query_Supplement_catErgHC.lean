@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c8.hex_ee.Def_CatalystQLB_Query_Supplement_catErgHC
 -- name    : CatalystQLB_Query_Supplement_catErgHC
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T22:02:41.044993+00:00
 -- url     : https://prove2.me/theorems/c8ee4d41-fb8b-4b1e-8941-ddcd4ba3b9a0
 -- title:

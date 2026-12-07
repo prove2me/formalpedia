@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_20.hex_51.Thm_DynOracleConn_gadget_isAcyclic
 -- name    : DynOracleConn.gadget_isAcyclic
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:51:50.059705+00:00
 -- url     : https://prove2.me/theorems/205173c4-1abd-4944-8175-104b34251449
 -- title:

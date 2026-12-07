@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_57.Thm_GlobalTheory_DivSum_prod_sub_dvd
 -- name    : GlobalTheory.DivSum.prod_sub_dvd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:05:20.979078+00:00
 -- url     : https://prove2.me/theorems/af57cc95-5eb0-5b4e-9b81-fa418a7558e8

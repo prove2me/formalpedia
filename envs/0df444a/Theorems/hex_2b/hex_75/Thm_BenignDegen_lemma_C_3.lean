@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2b.hex_75.Thm_BenignDegen_lemma_C_3
 -- name    : BenignDegen.lemma_C_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:56:54.687017+00:00
 -- url     : https://prove2.me/theorems/2b75b1e4-19dd-419b-9633-907f10307ee8
 -- title:

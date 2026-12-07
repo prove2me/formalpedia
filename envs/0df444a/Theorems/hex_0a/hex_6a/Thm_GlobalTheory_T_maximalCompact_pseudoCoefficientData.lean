@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_6a.Thm_GlobalTheory_T_maximalCompact_pseudoCoefficientData
 -- name    : GlobalTheory.T.maximalCompact_pseudoCoefficientData
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:10:30.965306+00:00
 -- url     : https://prove2.me/theorems/0a6a650f-404e-55ea-8b94-98659be91d46

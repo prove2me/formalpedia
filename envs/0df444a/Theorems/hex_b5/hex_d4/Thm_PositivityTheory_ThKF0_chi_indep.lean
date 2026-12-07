@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_d4.Thm_PositivityTheory_ThKF0_chi_indep
 -- name    : PositivityTheory.ThKF0.chi_indep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:41:35.978455+00:00
 -- url     : https://prove2.me/theorems/b5d490a7-a505-55fe-82b9-f506c569c919

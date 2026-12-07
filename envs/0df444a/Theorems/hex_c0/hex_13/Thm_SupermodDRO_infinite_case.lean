@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c0.hex_13.Thm_SupermodDRO_infinite_case
 -- name    : SupermodDRO.infinite_case
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:36:30.327516+00:00
 -- url     : https://prove2.me/theorems/c013c56b-6d45-4d7f-aaee-ccc8a74dea9d
 -- title:

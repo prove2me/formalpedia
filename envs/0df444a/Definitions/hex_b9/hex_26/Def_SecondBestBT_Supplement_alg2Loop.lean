@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b9.hex_26.Def_SecondBestBT_Supplement_alg2Loop
 -- name    : SecondBestBT_Supplement_alg2Loop
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:37:21.621251+00:00
 -- url     : https://prove2.me/theorems/b926d247-45fc-4e84-a169-4addf0576374
 -- title:

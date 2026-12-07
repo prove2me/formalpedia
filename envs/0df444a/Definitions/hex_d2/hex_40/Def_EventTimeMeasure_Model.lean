@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d2.hex_40.Def_EventTimeMeasure_Model
 -- name    : EventTimeMeasure_Model
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T20:24:03.891108+00:00
 -- url     : https://prove2.me/theorems/d240191f-6c86-46eb-9821-ae1984f6ba5f
 -- title:

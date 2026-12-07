@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_1e.Thm_GlobalTheory_T_exists_split_place_outside
 -- name    : GlobalTheory.T.exists_split_place_outside
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:07:32.574892+00:00
 -- url     : https://prove2.me/theorems/971eecab-c541-5690-b925-71850e07faa9

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_87.hex_ff.Thm_PerturbedWF_theorem_4_3
 -- name    : PerturbedWF.theorem_4_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T08:47:05.882364+00:00
 -- url     : https://prove2.me/theorems/87ff826a-ca85-44c6-8383-e88712374c02
 -- title:

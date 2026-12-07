@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_49.hex_fe.Thm_GenCountSampleLLL_lemma_3_2
 -- name    : GenCountSampleLLL.lemma_3_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T04:39:30.341206+00:00
 -- url     : https://prove2.me/theorems/49fe33ee-1108-47ce-92c1-8e71911d0250
 -- title:

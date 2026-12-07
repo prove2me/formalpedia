@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ec.hex_bc.Thm_CtxSearchTSR_eq_32
 -- name    : CtxSearchTSR.eq_32
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:35:01.017037+00:00
 -- url     : https://prove2.me/theorems/ecbc3ae1-20a0-4d7a-8b02-a7d3308d6ad9
 -- title:

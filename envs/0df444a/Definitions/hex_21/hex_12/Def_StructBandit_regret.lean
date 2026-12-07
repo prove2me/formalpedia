@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_21.hex_12.Def_StructBandit_regret
 -- name    : StructBandit_regret
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:32:58.368117+00:00
 -- url     : https://prove2.me/theorems/21129561-17fa-4103-a4f1-c95092965fff
 -- title:

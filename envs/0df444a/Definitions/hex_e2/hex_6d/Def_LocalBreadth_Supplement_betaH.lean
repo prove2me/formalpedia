@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e2.hex_6d.Def_LocalBreadth_Supplement_betaH
 -- name    : LocalBreadth_Supplement_betaH
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:18:59.411853+00:00
 -- url     : https://prove2.me/theorems/e26d5f39-2a9a-47a2-9c55-d42f1d71ace0
 -- title:

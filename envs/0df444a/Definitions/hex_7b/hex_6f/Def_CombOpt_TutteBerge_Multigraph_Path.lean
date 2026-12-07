@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7b.hex_6f.Def_CombOpt_TutteBerge_Multigraph_Path
 -- name    : CombOpt_TutteBerge_Multigraph_Path
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:04:05.750782+00:00
 -- url     : https://prove2.me/theorems/7b6f3f96-18cd-453f-a5c7-c2e4759ac3e5
 -- title:

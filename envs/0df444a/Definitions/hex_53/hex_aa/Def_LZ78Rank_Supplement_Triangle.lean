@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_53.hex_aa.Def_LZ78Rank_Supplement_Triangle
 -- name    : LZ78Rank_Supplement_Triangle
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:56:44.472563+00:00
 -- url     : https://prove2.me/theorems/53aa9325-f9c0-4df8-8172-8c546924c0d3
 -- title:

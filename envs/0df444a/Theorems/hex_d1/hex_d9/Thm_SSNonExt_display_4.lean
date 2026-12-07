@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d1.hex_d9.Thm_SSNonExt_display_4
 -- name    : SSNonExt.display_4
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-08T06:04:18.585219+00:00
 -- url     : https://prove2.me/theorems/d1d9de1a-8630-4b3b-81a8-cf5373c9cd1c
 -- title:

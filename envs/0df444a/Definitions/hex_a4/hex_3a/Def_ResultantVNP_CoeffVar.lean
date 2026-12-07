@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a4.hex_3a.Def_ResultantVNP_CoeffVar
 -- name    : ResultantVNP_CoeffVar
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T22:25:15.99682+00:00
 -- url     : https://prove2.me/theorems/a43a9291-0e41-493b-9198-07de54ba25d5
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8c.hex_dd.Thm_SmoothNestedSim_eq_6_krr_closed_form
 -- name    : SmoothNestedSim.eq_6_krr_closed_form
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:40:30.878664+00:00
 -- url     : https://prove2.me/theorems/8cdd0a39-ea0b-483c-9f8f-3b116432a663
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f2.hex_d3.Def_FourierRankQLB_Supplement_epsN
 -- name    : FourierRankQLB_Supplement_epsN
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T23:16:35.168101+00:00
 -- url     : https://prove2.me/theorems/f2d399c5-6960-4a94-8c3d-fa9a648f9fc5
 -- title:

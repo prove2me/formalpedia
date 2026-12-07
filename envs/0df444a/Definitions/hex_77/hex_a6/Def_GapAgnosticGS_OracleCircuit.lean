@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_77.hex_a6.Def_GapAgnosticGS_OracleCircuit
 -- name    : GapAgnosticGS_OracleCircuit
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:28:29.0509+00:00
 -- url     : https://prove2.me/theorems/77a65137-2ce7-4f1f-aa72-c242a0e62132
 -- title:

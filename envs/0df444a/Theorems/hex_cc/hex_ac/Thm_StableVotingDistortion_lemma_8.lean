@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_cc.hex_ac.Thm_StableVotingDistortion_lemma_8
 -- name    : StableVotingDistortion.lemma_8
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:07:11.786625+00:00
 -- url     : https://prove2.me/theorems/ccaca65d-568d-40e8-b9c6-a4dd7fc4d5ae
 -- title:

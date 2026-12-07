@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_48.hex_8c.Def_AggCG_Supplement_MILP
 -- name    : AggCG_Supplement_MILP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T23:22:02.826716+00:00
 -- url     : https://prove2.me/theorems/488cd59e-9795-4f6e-beba-449048aec152
 -- title:

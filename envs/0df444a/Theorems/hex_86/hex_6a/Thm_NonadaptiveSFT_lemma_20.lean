@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_86.hex_6a.Thm_NonadaptiveSFT_lemma_20
 -- name    : NonadaptiveSFT.lemma_20
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:25:12.834021+00:00
 -- url     : https://prove2.me/theorems/866a49dd-455a-4213-a62a-ae2b0a9f816b
 -- title:

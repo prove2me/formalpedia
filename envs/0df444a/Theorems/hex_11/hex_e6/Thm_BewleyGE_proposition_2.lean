@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_11.hex_e6.Thm_BewleyGE_proposition_2
 -- name    : BewleyGE.proposition_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:35:44.70901+00:00
 -- url     : https://prove2.me/theorems/11e6cff1-4ee1-4dc3-8c5c-5b9921726d2d
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fe.hex_71.Thm_VAS5Reach_lemma_7_3
 -- name    : VAS5Reach.lemma_7_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T22:30:04.055048+00:00
 -- url     : https://prove2.me/theorems/fe715b59-a303-4577-851d-2219937284f2
 -- title:

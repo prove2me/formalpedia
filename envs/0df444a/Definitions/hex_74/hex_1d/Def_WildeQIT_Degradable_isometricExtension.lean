@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_74.hex_1d.Def_WildeQIT_Degradable_isometricExtension
 -- name    : WildeQIT_Degradable_isometricExtension
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:56:25.204762+00:00
 -- url     : https://prove2.me/theorems/741d62ea-3c6c-46c9-8b98-15dabdf9a404
 -- title:

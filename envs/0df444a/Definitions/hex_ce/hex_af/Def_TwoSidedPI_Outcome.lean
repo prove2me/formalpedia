@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ce.hex_af.Def_TwoSidedPI_Outcome
 -- name    : TwoSidedPI_Outcome
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:11:46.420106+00:00
 -- url     : https://prove2.me/theorems/ceaf2510-dbb1-480a-bc7a-ddac41a50f1a
 -- title:

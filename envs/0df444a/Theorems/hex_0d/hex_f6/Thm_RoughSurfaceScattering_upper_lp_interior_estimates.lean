@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_f6.Thm_RoughSurfaceScattering_upper_lp_interior_estimates
 -- name    : RoughSurfaceScattering.upper_lp_interior_estimates
--- status  : Open
+-- status  : Proved
 -- author  : @もち
 -- created : 2026-12-04T08:09:19.265492+00:00
 -- url     : https://prove2.me/theorems/0df6610d-2816-56bc-a38f-c79a03a065d3

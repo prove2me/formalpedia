@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b0.hex_37.Thm_DecrNbhdCover_Supplement_theorem_5_3
 -- name    : DecrNbhdCover.Supplement.theorem_5_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-22T04:36:09.104332+00:00
 -- url     : https://prove2.me/theorems/b037efe5-2a99-4d70-a67f-47c094c8b596
 -- title:

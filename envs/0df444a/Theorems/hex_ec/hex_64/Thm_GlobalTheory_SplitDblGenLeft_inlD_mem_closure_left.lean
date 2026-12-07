@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_64.Thm_GlobalTheory_SplitDblGenLeft_inlD_mem_closure_left
 -- name    : GlobalTheory.SplitDblGenLeft.inlD_mem_closure_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T05:21:33.024385+00:00
 -- url     : https://prove2.me/theorems/ec64ceed-70e9-56e3-81c0-8ef946d7ecbd

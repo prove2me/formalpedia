@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_f1.Thm_UpperTheory_exists_algebraic_vector_spanning_subspace
 -- name    : UpperTheory.exists_algebraic_vector_spanning_subspace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:37:37.730462+00:00
 -- url     : https://prove2.me/theorems/0bf13eef-a181-5e2e-82b4-264ea5b72904

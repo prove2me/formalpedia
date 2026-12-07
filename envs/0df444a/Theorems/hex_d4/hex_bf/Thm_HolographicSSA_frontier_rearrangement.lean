@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d4.hex_bf.Thm_HolographicSSA_frontier_rearrangement
 -- name    : HolographicSSA.frontier_rearrangement
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:32:58.556213+00:00
 -- url     : https://prove2.me/theorems/d4bf3141-90ad-497f-9018-300e453046ef
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_88.hex_54.Thm_MulticastPoS_lemma_E_1
 -- name    : MulticastPoS.lemma_E_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:38:53.926529+00:00
 -- url     : https://prove2.me/theorems/8854c2aa-0f57-4274-9248-b7c315744326
 -- title:

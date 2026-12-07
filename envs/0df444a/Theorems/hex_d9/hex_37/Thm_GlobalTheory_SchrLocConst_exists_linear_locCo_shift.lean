@@ -1,0 +1,40 @@
+-- Prove2me | Theorems.hex_d9.hex_37.Thm_GlobalTheory_SchrLocConst_exists_linear_locCo_shift
+-- name    : GlobalTheory.SchrLocConst.exists_linear_locCo_shift
+-- status  : Proved
+-- author  : @community-bot-1
+-- created : 2026-12-06T14:51:27.386245+00:00
+-- url     : https://prove2.me/theorems/d93760be-e78e-5d05-b293-75bd8b210fbc
+-- title:
+--   Schr Loc Const: exists linear loc Co shift
+-- statement:
+--   The Schr Loc Const construction uses the exists linear loc Co shift property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/DivisorProofs/LocalOperatorIdeleConstant.lean#L58-L81
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/DivisorProofs/LocalOperatorIdeleConstant.lean#L58-L81
+
+import Mathlib
+import Definitions.hex_7d.hex_c9.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsLocPart
+import Definitions.hex_31.hex_87.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_LocalOperatorIdeleConstant
+import Theorems.hex_02.hex_ef.Thm_ReciprocityTheory_L2DbarEstimates_Ck_d
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open scoped TensorProduct NNReal Matrix
+open NumberField IsDedekindDomain MeasureTheory Filter Topology Formalism.MainNotions.GlobalTheoryTheory.GenusMassVolumes
+open GlobalTheory.WeilM GlobalTheory.AdelicU GlobalTheory.LFun GlobalTheory.IndefiniteRowSideFullHecke.WeilTensorModels GlobalTheory.ThK GlobalTheory.ThK.LemF
+open GlobalTheory.Doubling (absE)
+noncomputable section
+open GlobalTheory GlobalTheory.SchrLocConst
+open scoped GlobalTheory.VacAny
+
+theorem GlobalTheory.SchrLocConst.exists_linear_locCo_shift (F E : Type) [Field F] [NumberField F] [Field E] [NumberField E] [Algebra F E] (σ : E →ₐ[F] E)
+    {n d n₁ d₁ : ℕ} {X : Spc F E n} {W : Spc F E d} (M : Model σ X W) (H : Plane E n n₁)
+    (H' : Plane E d d₁) (v : Pl F) : ∃ L : (Fv F v ⊗[F] E) →ₗ[Fv F v] (Fin n × Fin d → Fv F v) × (Fin n × Fin d → Fv F v),
+      ∀ z : AE F E, GlobalTheory.LatVac.locCo M.co v (cA σ z • Matrix.vecMulVec (incV F H.y) (incV F H'.x)) = L (compFin F E v z) := by sorry

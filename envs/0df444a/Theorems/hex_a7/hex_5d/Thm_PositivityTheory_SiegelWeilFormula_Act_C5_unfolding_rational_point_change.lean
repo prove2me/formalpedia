@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_5d.Thm_PositivityTheory_SiegelWeilFormula_Act_C5_unfolding_rational_point_change
 -- name    : PositivityTheory.SiegelWeilFormula.Act.C5.unfolding_rational_point_change
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T06:59:02.409694+00:00
 -- url     : https://prove2.me/theorems/a75d57dd-53f3-5bfd-9cde-e05393105f2d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_d2.Thm_GlobalTheory_DownLift_SplitGen_off_levels
 -- name    : GlobalTheory.DownLift.SplitGen.off_levels
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:31:44.591353+00:00
 -- url     : https://prove2.me/theorems/fdd26941-d4a0-592a-bc57-b7ac49b71eb2

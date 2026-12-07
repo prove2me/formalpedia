@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_78.Thm_GlobalTheory_DomValInt_split_rel
 -- name    : GlobalTheory.DomValInt.split_rel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:33:48.498631+00:00
 -- url     : https://prove2.me/theorems/99785411-a20b-51c8-913e-34b7351142f7

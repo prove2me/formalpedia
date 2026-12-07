@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_4a.Thm_GlobalTheory_UnipEvLaw_symp_eq_zero
 -- name    : GlobalTheory.UnipEvLaw.symp_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:00:10.891982+00:00
 -- url     : https://prove2.me/theorems/9f4a6fbf-b012-5348-9a92-ac537447a3ba

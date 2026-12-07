@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_45.hex_77.Def_DSICHardRev_ReductionClass
 -- name    : DSICHardRev_ReductionClass
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:35:46.201231+00:00
 -- url     : https://prove2.me/theorems/457771bd-2a50-4ec6-84dc-63d8d171e19e
 -- title:

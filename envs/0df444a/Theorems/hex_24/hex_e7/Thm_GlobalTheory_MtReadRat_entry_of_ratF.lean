@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_e7.Thm_GlobalTheory_MtReadRat_entry_of_ratF
 -- name    : GlobalTheory.MtReadRat.entry_of_ratF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:54:18.597393+00:00
 -- url     : https://prove2.me/theorems/24e7714e-55e7-596e-bbe9-fe9756e2d5cd

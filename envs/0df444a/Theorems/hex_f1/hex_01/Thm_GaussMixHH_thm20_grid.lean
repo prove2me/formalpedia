@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f1.hex_01.Thm_GaussMixHH_thm20_grid
 -- name    : GaussMixHH.thm20_grid
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:34:22.849299+00:00
 -- url     : https://prove2.me/theorems/f101de16-5869-4183-8ffe-13c43a62c840
 -- title:

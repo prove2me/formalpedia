@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_b6.Thm_GlobalTheory_T_heisenberg_derivative_preserves_schwartz
 -- name    : GlobalTheory.T.heisenberg_derivative_preserves_schwartz
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T07:41:35.886034+00:00
 -- url     : https://prove2.me/theorems/43b63c56-1d37-5b6d-8446-44f7701dfc84

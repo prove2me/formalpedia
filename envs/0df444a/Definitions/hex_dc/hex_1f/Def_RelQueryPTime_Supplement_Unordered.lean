@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_dc.hex_1f.Def_RelQueryPTime_Supplement_Unordered
 -- name    : RelQueryPTime_Supplement_Unordered
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:44:09.274566+00:00
 -- url     : https://prove2.me/theorems/dc1ff9c3-58e9-4280-9ae6-a3f78993d59a
 -- title:

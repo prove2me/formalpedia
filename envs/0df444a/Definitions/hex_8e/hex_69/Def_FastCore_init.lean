@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8e.hex_69.Def_FastCore_init
 -- name    : FastCore_init
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:30:29.97799+00:00
 -- url     : https://prove2.me/theorems/8e69dc45-1333-447f-9404-103d7465806f
 -- title:

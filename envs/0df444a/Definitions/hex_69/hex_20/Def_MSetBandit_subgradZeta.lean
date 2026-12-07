@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_69.hex_20.Def_MSetBandit_subgradZeta
 -- name    : MSetBandit_subgradZeta
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:41:10.61821+00:00
 -- url     : https://prove2.me/theorems/69209383-1172-43b5-bb2a-3eb077232118
 -- title:

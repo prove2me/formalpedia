@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_50.hex_88.Thm_ShallowShadows_ShadowNorm_lemma_1
 -- name    : ShallowShadows.ShadowNorm.lemma_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:35:58.077292+00:00
 -- url     : https://prove2.me/theorems/50885d43-174e-45ab-a7ca-836df7156a26
 -- title:

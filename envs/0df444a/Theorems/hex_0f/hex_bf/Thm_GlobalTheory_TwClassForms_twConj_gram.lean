@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_bf.Thm_GlobalTheory_TwClassForms_twConj_gram
 -- name    : GlobalTheory.TwClassForms.twConj_gram
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:17:08.60393+00:00
 -- url     : https://prove2.me/theorems/0fbf9cd9-1ed7-522a-b8a8-6605aad20f45

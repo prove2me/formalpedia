@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_31.hex_40.Def_AutoQMem_Lindblad_Supplement_toricCode
 -- name    : AutoQMem_Lindblad_Supplement_toricCode
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:42:17.16112+00:00
 -- url     : https://prove2.me/theorems/31408fa4-0048-403c-96b7-ce239a3b3bef
 -- title:

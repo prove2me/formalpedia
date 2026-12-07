@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ef.hex_33.Def_AvgPHETH_IsSigmaComplete
 -- name    : AvgPHETH_IsSigmaComplete
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:33:12.480814+00:00
 -- url     : https://prove2.me/theorems/ef33be1c-9509-42f3-813a-5a95eb5efd7d
 -- title:

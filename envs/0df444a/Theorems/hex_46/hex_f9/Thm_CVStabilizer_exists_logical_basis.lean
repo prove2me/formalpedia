@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_46.hex_f9.Thm_CVStabilizer_exists_logical_basis
 -- name    : CVStabilizer.exists_logical_basis
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:21:20.836394+00:00
 -- url     : https://prove2.me/theorems/46f90ab8-56cd-4916-98f7-729495a540df
 -- title:

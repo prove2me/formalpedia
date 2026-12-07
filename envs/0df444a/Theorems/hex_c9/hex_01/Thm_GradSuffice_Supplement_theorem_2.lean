@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c9.hex_01.Thm_GradSuffice_Supplement_theorem_2
 -- name    : GradSuffice.Supplement.theorem_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T20:28:46.061969+00:00
 -- url     : https://prove2.me/theorems/c9014b9a-4776-4938-865f-eda7310181aa
 -- title:

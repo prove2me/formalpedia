@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d7.hex_b7.Thm_TucciCIT_eq_2_5_svd
 -- name    : TucciCIT.eq_2_5_svd
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:28:23.574609+00:00
 -- url     : https://prove2.me/theorems/d7b76392-aef8-403e-aa14-c680e2fc37b4
 -- title:

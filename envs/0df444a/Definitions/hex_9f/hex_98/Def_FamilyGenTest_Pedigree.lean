@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9f.hex_98.Def_FamilyGenTest_Pedigree
 -- name    : FamilyGenTest_Pedigree
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:12:08.050702+00:00
 -- url     : https://prove2.me/theorems/9f980667-462f-4009-b748-3e0fd0f45911
 -- title:

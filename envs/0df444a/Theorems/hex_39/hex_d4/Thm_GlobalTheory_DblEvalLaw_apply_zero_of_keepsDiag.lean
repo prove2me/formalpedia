@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_d4.Thm_GlobalTheory_DblEvalLaw_apply_zero_of_keepsDiag
 -- name    : GlobalTheory.DblEvalLaw.apply_zero_of_keepsDiag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:45:14.605495+00:00
 -- url     : https://prove2.me/theorems/39d49b9f-11cc-51ae-a8e8-e20dedd5e4fa

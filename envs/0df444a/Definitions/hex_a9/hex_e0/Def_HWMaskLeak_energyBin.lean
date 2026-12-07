@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a9.hex_e0.Def_HWMaskLeak_energyBin
 -- name    : HWMaskLeak_energyBin
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:31:53.577147+00:00
 -- url     : https://prove2.me/theorems/a9e0c109-e13b-41c5-8010-ea1cf5f5ffd0
 -- title:

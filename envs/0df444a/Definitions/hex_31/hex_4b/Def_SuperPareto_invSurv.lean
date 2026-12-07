@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_31.hex_4b.Def_SuperPareto_invSurv
 -- name    : SuperPareto_invSurv
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:15:19.113995+00:00
 -- url     : https://prove2.me/theorems/314b8ccf-7a56-4e54-a87a-d98ec417dfa4
 -- title:

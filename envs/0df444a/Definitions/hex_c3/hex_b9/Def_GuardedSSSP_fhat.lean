@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c3.hex_b9.Def_GuardedSSSP_fhat
 -- name    : GuardedSSSP_fhat
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:47:06.494567+00:00
 -- url     : https://prove2.me/theorems/c3b9c736-e2f9-4754-9fec-d040bbe6dd60
 -- title:

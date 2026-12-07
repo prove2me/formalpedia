@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9b.hex_fc.Def_MSetBandit_Supplement_ActionLossesIn01
 -- name    : MSetBandit_Supplement_ActionLossesIn01
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T23:46:51.950239+00:00
 -- url     : https://prove2.me/theorems/9bfc5625-2ac0-4a6e-b152-8b8bb5dd6870
 -- title:

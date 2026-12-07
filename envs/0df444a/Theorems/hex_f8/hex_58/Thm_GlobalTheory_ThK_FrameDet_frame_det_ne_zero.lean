@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_58.Thm_GlobalTheory_ThK_FrameDet_frame_det_ne_zero
 -- name    : GlobalTheory.ThK.FrameDet.frame_det_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:13:03.815116+00:00
 -- url     : https://prove2.me/theorems/f858bd83-c4b4-59b1-852a-db359996f29c

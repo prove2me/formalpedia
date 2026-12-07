@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4e.hex_15.Thm_GMFGLearn_theorem_1
 -- name    : GMFGLearn.theorem_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:54:23.782397+00:00
 -- url     : https://prove2.me/theorems/4e155f7d-636d-4f6f-a7c4-8dc8eb88462a
 -- title:

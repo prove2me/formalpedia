@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2e.hex_2b.Thm_RankRobustAssort_claim_EC_1
 -- name    : RankRobustAssort.claim_EC_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:30:00.988667+00:00
 -- url     : https://prove2.me/theorems/2e2b9768-f928-4920-b3cc-8816663a6f02
 -- title:

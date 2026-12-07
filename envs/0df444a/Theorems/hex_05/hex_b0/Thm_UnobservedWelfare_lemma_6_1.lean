@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_05.hex_b0.Thm_UnobservedWelfare_lemma_6_1
 -- name    : UnobservedWelfare.lemma_6_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:33:07.819192+00:00
 -- url     : https://prove2.me/theorems/05b0bed4-a1c2-474f-b9ac-3274be5369ce
 -- title:

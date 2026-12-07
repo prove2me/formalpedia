@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_76.hex_42.Def_ICSCompute_BoolCircuit
 -- name    : ICSCompute_BoolCircuit
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:45:33.765977+00:00
 -- url     : https://prove2.me/theorems/7642e854-3237-4647-9a86-18aae586474b
 -- title:

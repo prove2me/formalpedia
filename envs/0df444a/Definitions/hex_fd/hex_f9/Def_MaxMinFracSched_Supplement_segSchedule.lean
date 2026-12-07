@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fd.hex_f9.Def_MaxMinFracSched_Supplement_segSchedule
 -- name    : MaxMinFracSched_Supplement_segSchedule
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T19:22:39.678136+00:00
 -- url     : https://prove2.me/theorems/fdf931f2-0f1a-4c27-86f5-8aba5f66123d
 -- title:

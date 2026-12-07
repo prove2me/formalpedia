@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_0b.Thm_GlobalTheory_BRing_exists_bFrame
 -- name    : GlobalTheory.BRing.exists_bFrame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:21:23.222181+00:00
 -- url     : https://prove2.me/theorems/140ba30b-554e-5ae2-b97e-d53d74a06b26

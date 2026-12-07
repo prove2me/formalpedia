@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d1.hex_40.Thm_ProcessingNetworks_PathCompact_lemma_A_10_pointwise
 -- name    : ProcessingNetworks.PathCompact.lemma_A_10_pointwise
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:30:00.127331+00:00
 -- url     : https://prove2.me/theorems/d140332b-8a7e-4080-95c5-2023cbda3db1
 -- title:

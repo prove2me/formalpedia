@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_ce.Thm_GlobalTheory_MultFinite_hcFinite_and_schurMult
 -- name    : GlobalTheory.MultFinite.hcFinite_and_schurMult
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:32:22.958946+00:00
 -- url     : https://prove2.me/theorems/e3ce90ee-2077-5f3e-ba54-bbc6250b538a

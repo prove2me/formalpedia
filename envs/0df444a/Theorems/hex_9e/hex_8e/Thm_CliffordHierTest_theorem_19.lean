@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9e.hex_8e.Thm_CliffordHierTest_theorem_19
 -- name    : CliffordHierTest.theorem_19
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:24:06.81962+00:00
 -- url     : https://prove2.me/theorems/9e8eec10-5699-4ea3-be1a-8aa884163073
 -- title:

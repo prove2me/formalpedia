@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c2.hex_4f.Def_QubitFreqSensing_Supplement_PurifiedProtocol
 -- name    : QubitFreqSensing_Supplement_PurifiedProtocol
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:59:22.097199+00:00
 -- url     : https://prove2.me/theorems/c24f995d-5986-48d7-9ecd-6ea716c5539e
 -- title:

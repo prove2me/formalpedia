@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_26.hex_3d.Thm_GaussToomCook_eq_92
 -- name    : GaussToomCook.eq_92
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:45:15.492197+00:00
 -- url     : https://prove2.me/theorems/263dbf79-4690-42c2-8553-ff9cd73ff5dd
 -- title:

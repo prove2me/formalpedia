@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8f.hex_ed.Thm_MatrixSpencer_eq_2_9_2_10
 -- name    : MatrixSpencer.eq_2_9_2_10
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:47:58.257223+00:00
 -- url     : https://prove2.me/theorems/8fed6f23-6948-40d5-a159-58e31f8dd412
 -- title:

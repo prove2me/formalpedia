@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_04.Thm_GlobalTheory_T_constant_term_unipotent_integral_bis
 -- name    : GlobalTheory.T.constant_term_unipotent_integral_bis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T07:06:47.767654+00:00
 -- url     : https://prove2.me/theorems/5604d11f-cd05-573c-90e4-2eaf5f8e9660

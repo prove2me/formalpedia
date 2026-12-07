@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_bf.Thm_PositivityTheory_Mix_pure_tensor_estimates_holds
 -- name    : PositivityTheory.Mix.pure_tensor_estimates_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T06:20:10.549183+00:00
 -- url     : https://prove2.me/theorems/fcbfcdbc-7dab-5a29-83c5-fd73d5584d3b

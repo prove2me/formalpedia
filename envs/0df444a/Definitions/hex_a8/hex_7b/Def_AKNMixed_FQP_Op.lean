@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a8.hex_7b.Def_AKNMixed_FQP_Op
 -- name    : AKNMixed_FQP_Op
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T03:16:43.257285+00:00
 -- url     : https://prove2.me/theorems/a87b7801-c865-4abb-9951-360899135c82
 -- title:

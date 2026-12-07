@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e2.hex_53.Def_ConstDepthUnitary_OGate
 -- name    : ConstDepthUnitary_OGate
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:44:48.601916+00:00
 -- url     : https://prove2.me/theorems/e25346c7-7182-46b6-835b-ea95d7aaef8e
 -- title:

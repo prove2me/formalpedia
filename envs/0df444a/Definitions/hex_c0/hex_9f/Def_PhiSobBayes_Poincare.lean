@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c0.hex_9f.Def_PhiSobBayes_Poincare
 -- name    : PhiSobBayes_Poincare
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T23:06:36.353895+00:00
 -- url     : https://prove2.me/theorems/c09f0724-4359-41cf-bd65-587bb15a370c
 -- title:

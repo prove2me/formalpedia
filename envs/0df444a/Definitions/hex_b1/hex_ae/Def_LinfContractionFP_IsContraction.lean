@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b1.hex_ae.Def_LinfContractionFP_IsContraction
 -- name    : LinfContractionFP_IsContraction
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:12:50.78995+00:00
 -- url     : https://prove2.me/theorems/b1ae3d0f-e7c3-4334-b473-c29bc6e0ef06
 -- title:

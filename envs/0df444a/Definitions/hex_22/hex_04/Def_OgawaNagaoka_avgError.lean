@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_22.hex_04.Def_OgawaNagaoka_avgError
 -- name    : OgawaNagaoka_avgError
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T15:22:43.259585+00:00
 -- url     : https://prove2.me/theorems/22049fc1-4fa2-41f9-952e-406937303331
 -- title:

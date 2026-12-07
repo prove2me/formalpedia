@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ee.hex_c3.Def_RSSubspaceDesign_IsConjugateSet
 -- name    : RSSubspaceDesign_IsConjugateSet
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T22:25:33.912625+00:00
 -- url     : https://prove2.me/theorems/eec31b2c-7e93-4321-b64d-8dca3fa05ec7
 -- title:

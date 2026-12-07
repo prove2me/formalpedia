@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_48.hex_3a.Def_UnivAccel_IsCorrectionOutput
 -- name    : UnivAccel_IsCorrectionOutput
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:18:04.885014+00:00
 -- url     : https://prove2.me/theorems/483ab48e-6b29-4b3f-ad60-aa300e88297a
 -- title:

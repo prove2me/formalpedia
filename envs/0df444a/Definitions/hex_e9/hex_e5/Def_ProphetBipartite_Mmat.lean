@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e9.hex_e5.Def_ProphetBipartite_Mmat
 -- name    : ProphetBipartite_Mmat
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:49:14.877477+00:00
 -- url     : https://prove2.me/theorems/e9e59b2f-3ee1-44db-87c8-a57505da0fcc
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1b.hex_13.Thm_MultiThinkCoT_Supplement_theorem_4
 -- name    : MultiThinkCoT.Supplement.theorem_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:58:52.382738+00:00
 -- url     : https://prove2.me/theorems/1b138c31-7895-41a2-b1fe-2f412a7ffe21
 -- title:

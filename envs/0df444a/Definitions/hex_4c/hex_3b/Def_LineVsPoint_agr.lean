@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4c.hex_3b.Def_LineVsPoint_agr
 -- name    : LineVsPoint_agr
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T08:03:03.125334+00:00
 -- url     : https://prove2.me/theorems/4c3b104b-a40d-41dc-bed7-695f30144b62
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2b.hex_b7.Thm_CosDensity_theorem_8_1
 -- name    : CosDensity.theorem_8_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:38:41.959248+00:00
 -- url     : https://prove2.me/theorems/2bb70183-e700-4481-a4a4-5da3ef870d47
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_5f.Thm_GlobalTheory_IdeleAtPlace_at_tv
 -- name    : GlobalTheory.IdeleAtPlace.at_tv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:40:58.350096+00:00
 -- url     : https://prove2.me/theorems/ba5f31f7-251b-5593-86f3-75424752b4c8

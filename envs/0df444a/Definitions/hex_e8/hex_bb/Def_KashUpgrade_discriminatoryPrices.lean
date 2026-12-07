@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e8.hex_bb.Def_KashUpgrade_discriminatoryPrices
 -- name    : KashUpgrade_discriminatoryPrices
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:23:28.931713+00:00
 -- url     : https://prove2.me/theorems/e8bb128d-b715-4d26-9000-5ae6db32b7a8
 -- title:

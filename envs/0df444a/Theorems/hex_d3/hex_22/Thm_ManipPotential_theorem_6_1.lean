@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d3.hex_22.Thm_ManipPotential_theorem_6_1
 -- name    : ManipPotential.theorem_6_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T21:47:42.930809+00:00
 -- url     : https://prove2.me/theorems/d322bb73-5182-4bd0-9e8a-213ed886b48c
 -- title:

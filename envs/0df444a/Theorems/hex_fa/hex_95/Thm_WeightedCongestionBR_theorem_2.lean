@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fa.hex_95.Thm_WeightedCongestionBR_theorem_2
 -- name    : WeightedCongestionBR.theorem_2
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:17:43.398379+00:00
 -- url     : https://prove2.me/theorems/fa953fbd-bad2-4abc-a334-42a6b69ddda1
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2a.hex_4c.Def_QuantumLTF_Membership_Supplement_probMixed
 -- name    : QuantumLTF_Membership_Supplement_probMixed
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T10:41:36.472817+00:00
 -- url     : https://prove2.me/theorems/2a4c1b76-6c38-403c-a107-8926d697e8fe
 -- title:

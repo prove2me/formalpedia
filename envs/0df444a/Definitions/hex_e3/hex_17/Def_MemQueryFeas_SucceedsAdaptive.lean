@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e3.hex_17.Def_MemQueryFeas_SucceedsAdaptive
 -- name    : MemQueryFeas_SucceedsAdaptive
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:35:44.742234+00:00
 -- url     : https://prove2.me/theorems/e3175170-a048-4f6e-9e62-e026ddf08496
 -- title:

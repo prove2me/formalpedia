@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_56.hex_fa.Thm_PolySphereLP_eq_35_spherical_hypercontractivity
 -- name    : PolySphereLP.eq_35_spherical_hypercontractivity
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:56:37.576098+00:00
 -- url     : https://prove2.me/theorems/56fa587c-d93b-4e0c-8e4f-3cf6df44aab4
 -- title:

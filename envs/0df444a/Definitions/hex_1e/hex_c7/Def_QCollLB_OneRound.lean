@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1e.hex_c7.Def_QCollLB_OneRound
 -- name    : QCollLB_OneRound
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:12:23.669323+00:00
 -- url     : https://prove2.me/theorems/1ec721b2-00be-4e76-a7c1-3a52c39febcc
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3d.hex_92.Def_MultiUnitProphet_PoissonBinomial
 -- name    : MultiUnitProphet_PoissonBinomial
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:12:30.699323+00:00
 -- url     : https://prove2.me/theorems/3d92cc7a-b1d0-4199-8417-0574ff3593d5
 -- title:

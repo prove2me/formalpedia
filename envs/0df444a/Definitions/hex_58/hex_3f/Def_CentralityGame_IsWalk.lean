@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_58.hex_3f.Def_CentralityGame_IsWalk
 -- name    : CentralityGame_IsWalk
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:11:44.508409+00:00
 -- url     : https://prove2.me/theorems/583f748e-8c2c-4f93-8bf8-33b4f2b87771
 -- title:

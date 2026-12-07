@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_38.hex_63.Def_BBPSSW_Distill_wernerState
 -- name    : BBPSSW_Distill_wernerState
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T03:16:44.345671+00:00
 -- url     : https://prove2.me/theorems/386325d9-f276-4dda-b46c-f3070115e301
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_67.hex_ea.Thm_SubexpPrimes_proposition_6_1_prime_mass
 -- name    : SubexpPrimes.proposition_6_1_prime_mass
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:01:53.688437+00:00
 -- url     : https://prove2.me/theorems/67ea1da1-6076-4efd-9732-003cfbbad9e2
 -- title:

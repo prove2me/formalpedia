@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_dc.hex_12.Thm_ParallelSmallWorlds_SEU_lemma_1_a
 -- name    : ParallelSmallWorlds.SEU.lemma_1_a
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:53:23.916736+00:00
 -- url     : https://prove2.me/theorems/dc12da07-22de-4642-a43c-220b2705e9ef
 -- title:

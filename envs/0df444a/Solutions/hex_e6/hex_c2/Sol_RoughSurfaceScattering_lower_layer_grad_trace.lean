@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for RoughSurfaceScattering.lower_layer_grad_trace
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @もち
 -- created : 2026-12-04T02:53:57.958005+00:00
 -- url     : https://prove2.me/submissions/0d9fca96-cc4a-43e2-9191-08f64d3a3082
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Definitions.hex_93.hex_e2.Def_RoughSurfaceScattering_Basic

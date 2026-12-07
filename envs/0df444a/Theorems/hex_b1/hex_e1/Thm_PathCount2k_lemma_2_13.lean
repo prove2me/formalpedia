@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b1.hex_e1.Thm_PathCount2k_lemma_2_13
 -- name    : PathCount2k.lemma_2_13
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:46:28.460814+00:00
 -- url     : https://prove2.me/theorems/b1e1b000-6ee0-4a6d-a542-3db801804107
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_7e.Thm_GlobalTheory_PeriodicIterated_countable_ratVec
 -- name    : GlobalTheory.PeriodicIterated.countable_ratVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:12:45.267484+00:00
 -- url     : https://prove2.me/theorems/ea7e9484-222c-5ca8-8ff2-ea046991956c

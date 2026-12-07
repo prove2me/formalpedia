@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_62.hex_49.Def_FairTeamContracts_IsSuccessFn
 -- name    : FairTeamContracts_IsSuccessFn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:30:09.747164+00:00
 -- url     : https://prove2.me/theorems/6249ae6e-504f-446b-bc26-752416679335
 -- title:

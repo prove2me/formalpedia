@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_18.hex_e2.Def_FlexRigidity_dsOut
 -- name    : FlexRigidity_dsOut
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:20:35.535629+00:00
 -- url     : https://prove2.me/theorems/18e206d4-39f2-4091-bfa5-043ba842675e
 -- title:

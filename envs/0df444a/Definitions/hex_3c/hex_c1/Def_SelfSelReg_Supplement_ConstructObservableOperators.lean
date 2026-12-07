@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3c.hex_c1.Def_SelfSelReg_Supplement_ConstructObservableOperators
 -- name    : SelfSelReg_Supplement_ConstructObservableOperators
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-22T05:16:35.014899+00:00
 -- url     : https://prove2.me/theorems/3cc199a7-7e1b-4672-abc8-9089cb66eb7c
 -- title:

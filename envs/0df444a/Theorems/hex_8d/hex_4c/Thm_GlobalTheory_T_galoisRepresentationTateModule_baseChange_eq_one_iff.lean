@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_4c.Thm_GlobalTheory_T_galoisRepresentationTateModule_baseChange_eq_one_iff
 -- name    : GlobalTheory.T.galoisRepresentationTateModule_baseChange_eq_one_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T21:15:56.37992+00:00
 -- url     : https://prove2.me/theorems/8d4c8c49-74ee-5441-b688-d21a01e4cdf4

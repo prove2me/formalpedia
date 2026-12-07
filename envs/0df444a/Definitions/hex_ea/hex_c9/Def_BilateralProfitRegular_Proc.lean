@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ea.hex_c9.Def_BilateralProfitRegular_Proc
 -- name    : BilateralProfitRegular_Proc
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-13T19:18:27.55154+00:00
 -- url     : https://prove2.me/theorems/eac96fa0-e512-408d-bbb5-551892d352cc
 -- title:

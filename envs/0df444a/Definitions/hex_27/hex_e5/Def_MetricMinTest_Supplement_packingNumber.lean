@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_27.hex_e5.Def_MetricMinTest_Supplement_packingNumber
 -- name    : MetricMinTest_Supplement_packingNumber
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:33:46.352757+00:00
 -- url     : https://prove2.me/theorems/27e5a0a7-71f1-449e-91d2-1a1b9af8b3c7
 -- title:

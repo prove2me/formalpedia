@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0a.hex_47.Def_BauerleRiederMDP_RegimeSwitching_policyValue
 -- name    : BauerleRiederMDP_RegimeSwitching_policyValue
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:26:00.19427+00:00
 -- url     : https://prove2.me/theorems/0a47ffb0-9f46-450a-9ae3-44958280dc7c
 -- title:

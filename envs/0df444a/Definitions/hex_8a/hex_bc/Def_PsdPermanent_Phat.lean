@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8a.hex_bc.Def_PsdPermanent_Phat
 -- name    : PsdPermanent_Phat
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:32:37.636148+00:00
 -- url     : https://prove2.me/theorems/8abc46c7-68ae-4909-99e8-4ec42b438c02
 -- title:

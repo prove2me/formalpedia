@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2d.hex_69.Def_GenTuranHard_cutR
 -- name    : GenTuranHard_cutR
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:34:19.489731+00:00
 -- url     : https://prove2.me/theorems/2d69d42b-7b95-43f0-9c06-5c39fcbf9c02
 -- title:

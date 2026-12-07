@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_32.hex_0d.Thm_TolProdTest_eq_40
 -- name    : TolProdTest.eq_40
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T03:27:20.863454+00:00
 -- url     : https://prove2.me/theorems/320d3d34-469c-4a49-b2b1-bdcb483a1c98
 -- title:

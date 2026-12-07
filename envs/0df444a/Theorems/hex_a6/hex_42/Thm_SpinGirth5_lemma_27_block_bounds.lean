@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a6.hex_42.Thm_SpinGirth5_lemma_27_block_bounds
 -- name    : SpinGirth5.lemma_27_block_bounds
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:13:17.383263+00:00
 -- url     : https://prove2.me/theorems/a642d188-fcc3-4b1b-96a9-23aaa232b48b
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_13.Thm_GlobalTheory_Mem_Col2_KerRat_sum_low
 -- name    : GlobalTheory.Mem.Col2.KerRat.sum_low
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:10:07.811929+00:00
 -- url     : https://prove2.me/theorems/93136389-70d4-58ae-9996-424924d367d1

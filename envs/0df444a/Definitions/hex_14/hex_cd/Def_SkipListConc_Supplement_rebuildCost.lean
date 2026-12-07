@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_14.hex_cd.Def_SkipListConc_Supplement_rebuildCost
 -- name    : SkipListConc_Supplement_rebuildCost
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:52:23.94364+00:00
 -- url     : https://prove2.me/theorems/14cd1563-b259-44e6-862f-9dbd6e807e92
 -- title:

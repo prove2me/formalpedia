@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cb.hex_d9.Def_TRSHolderKL_IsSingularSystem
 -- name    : TRSHolderKL_IsSingularSystem
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:51:57.74599+00:00
 -- url     : https://prove2.me/theorems/cbd9720a-68a5-45d9-970b-9de8c60a50a5
 -- title:

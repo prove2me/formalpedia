@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_46.hex_15.Def_GMFGLearn_FiniteMDP
 -- name    : GMFGLearn_FiniteMDP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:52:37.514009+00:00
 -- url     : https://prove2.me/theorems/4615ea59-dfd1-4c4e-a56f-8b624f2cdf52
 -- title:

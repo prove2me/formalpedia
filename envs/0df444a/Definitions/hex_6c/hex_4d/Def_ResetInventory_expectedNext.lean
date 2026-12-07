@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6c.hex_4d.Def_ResetInventory_expectedNext
 -- name    : ResetInventory_expectedNext
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:19:42.207987+00:00
 -- url     : https://prove2.me/theorems/6c4d5e5c-6a89-4b04-bd31-ba942e0c3778
 -- title:

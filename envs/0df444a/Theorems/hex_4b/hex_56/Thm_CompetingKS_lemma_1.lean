@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4b.hex_56.Thm_CompetingKS_lemma_1
 -- name    : CompetingKS.lemma_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:16:28.98148+00:00
 -- url     : https://prove2.me/theorems/4b569c1d-cc37-4cd3-9623-3caa6986c246
 -- title:

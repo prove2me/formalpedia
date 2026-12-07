@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_85.Thm_UpperTheory_One_M_New_sphAt_iso
 -- name    : UpperTheory.One.M.New.sphAt_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:45:12.679663+00:00
 -- url     : https://prove2.me/theorems/47851f1d-36be-523e-82bc-5608eb07bb28

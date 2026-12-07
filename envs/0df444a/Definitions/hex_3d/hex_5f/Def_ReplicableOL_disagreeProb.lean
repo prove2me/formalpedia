@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3d.hex_5f.Def_ReplicableOL_disagreeProb
 -- name    : ReplicableOL_disagreeProb
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:45:26.076552+00:00
 -- url     : https://prove2.me/theorems/3d5fb7b6-c346-472b-86bb-c8f6215f6b88
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_0c.hex_a2.Thm_AsymSpecConn_theorem_3_1
 -- name    : AsymSpecConn.theorem_3_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:40:56.043209+00:00
 -- url     : https://prove2.me/theorems/0ca2e959-3d42-449f-ab6f-fd6d38e36e43
 -- title:

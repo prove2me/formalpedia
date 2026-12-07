@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d5.hex_69.Def_PredAdvice_dist
 -- name    : PredAdvice_dist
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:33:16.274565+00:00
 -- url     : https://prove2.me/theorems/d569df29-7461-435c-99af-189c390def44
 -- title:

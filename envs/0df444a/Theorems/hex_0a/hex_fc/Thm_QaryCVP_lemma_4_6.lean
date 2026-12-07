@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_0a.hex_fc.Thm_QaryCVP_lemma_4_6
 -- name    : QaryCVP.lemma_4_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T10:01:04.032189+00:00
 -- url     : https://prove2.me/theorems/0afc6df1-882b-444b-abd7-0cfe0997338a
 -- title:

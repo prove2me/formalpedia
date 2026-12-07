@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_ae.Thm_GlobalTheory_SchrCyclic_mem_of_sep
 -- name    : GlobalTheory.SchrCyclic.mem_of_sep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:55:50.925481+00:00
 -- url     : https://prove2.me/theorems/f9ae8c9a-0bbf-5537-b403-81fa7f0402cc

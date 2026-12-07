@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_cc.hex_b5.Thm_RandGraphStates_proposition_4_12
 -- name    : RandGraphStates.proposition_4_12
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:02:19.027391+00:00
 -- url     : https://prove2.me/theorems/ccb52b6a-716f-478a-819f-2feceeef9ea4
 -- title:

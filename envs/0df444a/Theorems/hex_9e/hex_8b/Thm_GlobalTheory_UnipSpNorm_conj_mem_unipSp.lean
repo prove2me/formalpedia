@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_8b.Thm_GlobalTheory_UnipSpNorm_conj_mem_unipSp
 -- name    : GlobalTheory.UnipSpNorm.conj_mem_unipSp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:19:37.476419+00:00
 -- url     : https://prove2.me/theorems/9e8b4913-f252-5c33-a434-a5d62ac5cc72

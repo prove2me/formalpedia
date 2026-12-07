@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_54.hex_07.Def_UnbiasedTimeAvg_AssumptionA1
 -- name    : UnbiasedTimeAvg_AssumptionA1
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:20:41.312811+00:00
 -- url     : https://prove2.me/theorems/54076d82-7a7e-46ef-8b38-4442a537f77a
 -- title:

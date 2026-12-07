@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_38.hex_24.Def_MultiSelectPandora_Admissible
 -- name    : MultiSelectPandora_Admissible
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:07:30.574573+00:00
 -- url     : https://prove2.me/theorems/38240cc8-4df0-4ab3-ac21-9b75c8bdec96
 -- title:

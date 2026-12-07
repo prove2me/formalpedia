@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_99.hex_7a.Thm_RelQueryPTime_initial_tape_fo
 -- name    : RelQueryPTime.initial_tape_fo
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:41:29.553711+00:00
 -- url     : https://prove2.me/theorems/997aa563-6e22-4bfe-a178-42694930dc95
 -- title:

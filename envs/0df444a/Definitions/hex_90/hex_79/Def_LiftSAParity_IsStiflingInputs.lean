@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_90.hex_79.Def_LiftSAParity_IsStiflingInputs
 -- name    : LiftSAParity_IsStiflingInputs
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T13:06:31.033737+00:00
 -- url     : https://prove2.me/theorems/9079a12f-db5f-453b-be3c-9bed90abf77e
 -- title:

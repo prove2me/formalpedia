@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0b.hex_0c.Def_WeldedPath_bEdge
 -- name    : WeldedPath_bEdge
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T06:00:04.48026+00:00
 -- url     : https://prove2.me/theorems/0b0c5f62-e57c-49ad-85c3-463e8b968774
 -- title:

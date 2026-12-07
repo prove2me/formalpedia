@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c9.hex_6e.Thm_CNFLearnMQ_lemma_4_3
 -- name    : CNFLearnMQ.lemma_4_3
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:12:17.701361+00:00
 -- url     : https://prove2.me/theorems/c96ef6ac-4011-4cea-b3b9-a78d8c52c002
 -- title:

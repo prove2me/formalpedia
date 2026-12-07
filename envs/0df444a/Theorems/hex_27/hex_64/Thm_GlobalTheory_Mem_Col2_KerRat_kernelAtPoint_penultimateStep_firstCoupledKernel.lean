@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_64.Thm_GlobalTheory_Mem_Col2_KerRat_kernelAtPoint_penultimateStep_firstCoupledKernel
 -- name    : GlobalTheory.Mem.Col2.KerRat.kernelAtPoint_penultimateStep_firstCoupledKernel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:12:03.817354+00:00
 -- url     : https://prove2.me/theorems/276437a5-359d-5813-a324-dea055cb755b

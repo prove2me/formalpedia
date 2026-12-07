@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d4.hex_33.Thm_MinrankTW_eq_16_18
 -- name    : MinrankTW.eq_16_18
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:34:04.250198+00:00
 -- url     : https://prove2.me/theorems/d43314d4-9edd-47d3-a255-2227ea56a02e
 -- title:

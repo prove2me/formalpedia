@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3c.hex_3e.Thm_BauerleRiederMDP_MeanRisk_example_C_2_2_b
 -- name    : BauerleRiederMDP.MeanRisk.example_C_2_2_b
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:28:13.206887+00:00
 -- url     : https://prove2.me/theorems/3c3e0c0d-7f77-4ae7-9169-a072764a105d
 -- title:

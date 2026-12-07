@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d5.hex_d8.Thm_AuctionsOfAuctions_claim_1
 -- name    : AuctionsOfAuctions.claim_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:27:26.079969+00:00
 -- url     : https://prove2.me/theorems/d5d88d44-4ade-4c17-be1e-38a59f14b293
 -- title:

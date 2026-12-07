@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4c.hex_d4.Thm_LowDimMeanEst_lemma_24
 -- name    : LowDimMeanEst.lemma_24
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T04:58:49.232199+00:00
 -- url     : https://prove2.me/theorems/4cd4ed8d-0654-46f3-981d-890d245b83ad
 -- title:

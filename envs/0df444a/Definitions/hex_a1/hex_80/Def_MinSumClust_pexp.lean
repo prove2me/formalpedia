@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a1.hex_80.Def_MinSumClust_pexp
 -- name    : MinSumClust_pexp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:46:38.194382+00:00
 -- url     : https://prove2.me/theorems/a1808285-9bf9-4693-b161-428dcf7e1b14
 -- title:

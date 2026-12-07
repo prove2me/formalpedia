@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4d.hex_1a.Thm_RegExperiment_critical_externality
 -- name    : RegExperiment.critical_externality
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:46:22.475998+00:00
 -- url     : https://prove2.me/theorems/4d1a8d9e-e74e-4cee-b07f-bdd0e5d3d3a3
 -- title:

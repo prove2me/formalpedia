@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_94.Thm_GlobalTheory_DoubledPlaneEmb_conj_conj_of_cm
 -- name    : GlobalTheory.DoubledPlaneEmb.conj_conj_of_cm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:31:10.363452+00:00
 -- url     : https://prove2.me/theorems/e7946a21-8f82-5a2f-a8a9-dab1ae8f2214

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_57.Thm_PositivityTheory_ThKW_LatA_idem_add
 -- name    : PositivityTheory.ThKW.LatA.idem_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:45:39.252328+00:00
 -- url     : https://prove2.me/theorems/7a5781ee-3731-5ec0-bb44-0e94a28162e5

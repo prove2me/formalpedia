@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_30.Thm_GlobalTheory_T_exists_sphericalOperators_rows_normal_eigenspaces
 -- name    : GlobalTheory.T.exists_sphericalOperators_rows_normal_eigenspaces
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T22:35:10.25597+00:00
 -- url     : https://prove2.me/theorems/ab30c56f-eb79-58f5-a8d7-24d026902f8a

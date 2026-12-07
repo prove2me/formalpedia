@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d4.hex_b6.Thm_StableCount_lemma_8_3
 -- name    : StableCount.lemma_8_3
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:53:04.948651+00:00
 -- url     : https://prove2.me/theorems/d4b642b3-39ae-4ba4-a760-87ff84123265
 -- title:

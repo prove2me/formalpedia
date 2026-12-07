@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_05.Thm_GlobalTheory_T_gammaSemisimpleQuotientD_statement
 -- name    : GlobalTheory.T.gammaSemisimpleQuotientD_statement
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T18:29:16.488295+00:00
 -- url     : https://prove2.me/theorems/5c05354e-5bba-5c00-8467-8b0445fe2fce

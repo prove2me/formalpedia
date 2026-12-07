@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3d.hex_bd.Def_LCPlanarSteiner_Inst
 -- name    : LCPlanarSteiner_Inst
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T17:03:29.702907+00:00
 -- url     : https://prove2.me/theorems/3dbd67ac-f7d3-4a53-892a-746cc181509a
 -- title:

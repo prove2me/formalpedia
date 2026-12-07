@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5c.hex_6d.Def_TwoFoldOPI_Supplement_prefixState
 -- name    : TwoFoldOPI_Supplement_prefixState
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T13:53:05.263209+00:00
 -- url     : https://prove2.me/theorems/5c6d5738-4ed9-4218-8184-70525a123636
 -- title:

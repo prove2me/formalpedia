@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cb.hex_9b.Def_ForestBackdoorFPT_RawGraph
 -- name    : ForestBackdoorFPT_RawGraph
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:29:35.457309+00:00
 -- url     : https://prove2.me/theorems/cb9bc12b-d078-49cc-bca3-57d1747e61f6
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a6.hex_fc.Def_FracMPGA_IsMPGARun
 -- name    : FracMPGA_IsMPGARun
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:40:53.513921+00:00
 -- url     : https://prove2.me/theorems/a6fcb570-08a5-43de-9918-269875dea655
 -- title:

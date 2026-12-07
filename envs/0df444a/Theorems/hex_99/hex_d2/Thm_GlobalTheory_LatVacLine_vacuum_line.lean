@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_d2.Thm_GlobalTheory_LatVacLine_vacuum_line
 -- name    : GlobalTheory.LatVacLine.vacuum_line
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:45:02.072642+00:00
 -- url     : https://prove2.me/theorems/99d20a15-5be8-57f0-af70-80110492b82e

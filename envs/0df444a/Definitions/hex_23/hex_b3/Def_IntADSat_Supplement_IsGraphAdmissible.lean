@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_23.hex_b3.Def_IntADSat_Supplement_IsGraphAdmissible
 -- name    : IntADSat_Supplement_IsGraphAdmissible
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:49:00.802203+00:00
 -- url     : https://prove2.me/theorems/23b3c1dd-d6ab-4ad1-aa40-48083272267f
 -- title:

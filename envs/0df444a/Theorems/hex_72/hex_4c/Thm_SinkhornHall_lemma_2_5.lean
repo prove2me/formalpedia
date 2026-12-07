@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_72.hex_4c.Thm_SinkhornHall_lemma_2_5
 -- name    : SinkhornHall.lemma_2_5
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:38:42.693042+00:00
 -- url     : https://prove2.me/theorems/724c41aa-b8b7-4f85-aab1-251c01a9997c
 -- title:

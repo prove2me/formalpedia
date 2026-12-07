@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_bd.hex_86.Thm_RealAPSP_theorem_4_7
 -- name    : RealAPSP.theorem_4_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:58:34.162928+00:00
 -- url     : https://prove2.me/theorems/bd867892-d83a-46e7-9e00-e4da7d31ffee
 -- title:

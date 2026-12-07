@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d7.hex_33.Def_MatSemiBurnside_Supplement_ABPSet
 -- name    : MatSemiBurnside_Supplement_ABPSet
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:45:57.171947+00:00
 -- url     : https://prove2.me/theorems/d733ef38-5125-48db-9d50-e8e18009cbdf
 -- title:

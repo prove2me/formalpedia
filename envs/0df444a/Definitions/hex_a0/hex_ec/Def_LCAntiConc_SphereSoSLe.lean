@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a0.hex_ec.Def_LCAntiConc_SphereSoSLe
 -- name    : LCAntiConc_SphereSoSLe
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:47:50.497728+00:00
 -- url     : https://prove2.me/theorems/a0ec9982-d780-4cd2-8beb-f0009c43205b
 -- title:

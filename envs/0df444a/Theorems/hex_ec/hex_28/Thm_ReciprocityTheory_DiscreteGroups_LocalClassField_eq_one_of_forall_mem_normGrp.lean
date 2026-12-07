@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_28.Thm_ReciprocityTheory_DiscreteGroups_LocalClassField_eq_one_of_forall_mem_normGrp
 -- name    : ReciprocityTheory.DiscreteGroups.LocalClassField.eq_one_of_forall_mem_normGrp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T07:47:08.715619+00:00
 -- url     : https://prove2.me/theorems/ec28922d-527d-5c30-bebc-643cda717d7b

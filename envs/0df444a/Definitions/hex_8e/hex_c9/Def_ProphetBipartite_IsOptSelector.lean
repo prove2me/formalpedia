@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8e.hex_c9.Def_ProphetBipartite_IsOptSelector
 -- name    : ProphetBipartite_IsOptSelector
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:50:58.903537+00:00
 -- url     : https://prove2.me/theorems/8ec9eca3-1698-4f54-b70e-9982a6b7a109
 -- title:

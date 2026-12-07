@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_13.Thm_GlobalTheory_MassNorm_mass_eq_of_charpoly
 -- name    : GlobalTheory.MassNorm.mass_eq_of_charpoly
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T20:46:42.513019+00:00
 -- url     : https://prove2.me/theorems/881384cc-843a-5bfb-866a-9319315f1cbd

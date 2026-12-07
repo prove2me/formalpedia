@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4d.hex_b0.Def_SupplierLearning_Params_poolingThreshold
 -- name    : SupplierLearning_Params_poolingThreshold
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:46:04.589908+00:00
 -- url     : https://prove2.me/theorems/4db0282a-8f20-46f8-8775-5372d9996db4
 -- title:

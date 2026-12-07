@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_01.hex_d8.Def_ParetoNCSched_xiT
 -- name    : ParetoNCSched_xiT
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:04:29.393878+00:00
 -- url     : https://prove2.me/theorems/01d87535-6dc5-452d-b1d4-561f79d45278
 -- title:

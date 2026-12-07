@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5c.hex_60.Def_FirstOrderFG_Alg4_epochReg
 -- name    : FirstOrderFG_Alg4_epochReg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:00:17.948138+00:00
 -- url     : https://prove2.me/theorems/5c6052be-c3b8-4968-a794-86b6154e1d7f
 -- title:

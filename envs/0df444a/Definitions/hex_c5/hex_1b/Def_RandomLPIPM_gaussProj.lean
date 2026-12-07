@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c5.hex_1b.Def_RandomLPIPM_gaussProj
 -- name    : RandomLPIPM_gaussProj
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:06:12.406767+00:00
 -- url     : https://prove2.me/theorems/c51bc1d3-d9e1-4d98-9546-dd3bf754b7fb
 -- title:

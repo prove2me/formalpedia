@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_6c.Thm_GlobalTheory_ResDivBound_divisor_terms_bounded
 -- name    : GlobalTheory.ResDivBound.divisor_terms_bounded
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:54:22.896435+00:00
 -- url     : https://prove2.me/theorems/176cbff8-e181-58c2-bb8d-26c056113da7

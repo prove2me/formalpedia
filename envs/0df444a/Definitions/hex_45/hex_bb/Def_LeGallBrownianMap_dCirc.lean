@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_45.hex_bb.Def_LeGallBrownianMap_dCirc
 -- name    : LeGallBrownianMap_dCirc
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:36:11.832894+00:00
 -- url     : https://prove2.me/theorems/45bba480-50a6-40a3-b3e0-5cde06df7faa
 -- title:

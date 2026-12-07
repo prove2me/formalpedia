@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_69.Thm_PositivityTheory_Rg_BcB_CG_Slice_conv_slice
 -- name    : PositivityTheory.Rg.BcB.CG.Slice.conv_slice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:20:33.71137+00:00
 -- url     : https://prove2.me/theorems/ab6992ce-74ba-5d61-8a04-c889b6d039f1

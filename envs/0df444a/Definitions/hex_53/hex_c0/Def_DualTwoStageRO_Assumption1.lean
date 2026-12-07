@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_53.hex_c0.Def_DualTwoStageRO_Assumption1
 -- name    : DualTwoStageRO_Assumption1
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:49:01.989691+00:00
 -- url     : https://prove2.me/theorems/53c0801a-4fe2-4c94-8d9a-38bd6f1cde8d
 -- title:

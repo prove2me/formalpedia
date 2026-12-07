@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8b.hex_ca.Def_ContinualCounting_IsApproxDP
 -- name    : ContinualCounting_IsApproxDP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:40:58.252237+00:00
 -- url     : https://prove2.me/theorems/8bcae554-ec15-4534-9569-00574acef935
 -- title:

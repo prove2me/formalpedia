@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e2.hex_59.Def_QubitPhaseEst_avgCost
 -- name    : QubitPhaseEst_avgCost
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:18:31.243664+00:00
 -- url     : https://prove2.me/theorems/e2593915-4627-4517-a42c-4d1f85822b35
 -- title:

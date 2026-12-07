@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6f.hex_51.Def_SQMeanEstimation_NonadaptiveSQ
 -- name    : SQMeanEstimation_NonadaptiveSQ
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:16:00.024132+00:00
 -- url     : https://prove2.me/theorems/6f5110cb-f803-4013-8ebb-c83a2d31870a
 -- title:

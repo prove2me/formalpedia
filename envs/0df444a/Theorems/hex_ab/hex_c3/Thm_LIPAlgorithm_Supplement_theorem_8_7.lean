@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ab.hex_c3.Thm_LIPAlgorithm_Supplement_theorem_8_7
 -- name    : LIPAlgorithm.Supplement.theorem_8_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T18:55:25.608007+00:00
 -- url     : https://prove2.me/theorems/abc3e767-3c63-4abc-9341-380abdd76bfe
 -- title:

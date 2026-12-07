@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_0b.Thm_GlobalTheory_AdelicPlaceDecomp_idemAt_smul_of_mem_latAtV
 -- name    : GlobalTheory.AdelicPlaceDecomp.idemAt_smul_of_mem_latAtV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T23:29:58.420603+00:00
 -- url     : https://prove2.me/theorems/c10b2378-6e01-5c2f-93ad-10869bd77e02

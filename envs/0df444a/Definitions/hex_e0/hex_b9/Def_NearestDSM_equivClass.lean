@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e0.hex_b9.Def_NearestDSM_equivClass
 -- name    : NearestDSM_equivClass
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:19:04.84058+00:00
 -- url     : https://prove2.me/theorems/e0b9594a-0b09-489b-8d15-3e631ae76fd5
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_18.hex_44.Def_ApproxGKR_SCAccepts
 -- name    : ApproxGKR_SCAccepts
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:27:44.578373+00:00
 -- url     : https://prove2.me/theorems/1844f84b-f86d-4e1d-8e49-b2ddd2c220d0
 -- title:

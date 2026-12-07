@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_68.Thm_GlobalTheory_LeviNormal_conj_mem_gen
 -- name    : GlobalTheory.LeviNormal.conj_mem_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:42:12.219803+00:00
 -- url     : https://prove2.me/theorems/bb68f121-4c50-5a38-b765-8fb0ae4e48bb

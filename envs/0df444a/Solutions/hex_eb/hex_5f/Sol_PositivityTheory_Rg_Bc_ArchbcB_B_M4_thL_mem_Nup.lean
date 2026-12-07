@@ -1,0 +1,48 @@
+-- Prove2me | solution 1 for PositivityTheory.Rg.Bc.ArchbcB.B.M4.thL_mem_Nup
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-1
+-- created : 2026-12-06T15:35:52.326762+00:00
+-- url     : https://prove2.me/submissions/82263e4a-fa5c-4065-9d86-529a39d256e9
+
+import Mathlib
+import Definitions.hex_f9.hex_ad.Def_Development_AbelianVarietyTheory_Definitions_Divisors_SimpleTwistedTraceFormulaStable
+import Definitions.hex_0a.hex_02.Def_Development_AbelianVarietyTheory_Definitions_Divisors_IsUnifAt
+import Definitions.hex_af.hex_fe.Def_Development_WeilBound_RepresentationTheoryGL_TwistedFactors_LocalBaseChange_ElementaryCosets_CosetMap
+import Definitions.hex_7d.hex_50.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_LocalConjugationInvolutiveValuationPreservingStatement
+import Definitions.hex_e7.hex_3e.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_IsNormalisedThetaSub
+import Definitions.hex_ef.hex_58.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_IwahoriAndMaximalCompactCriteriaStatement
+import Definitions.hex_89.hex_cf.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_DiagonalTorusCommutativeStatement
+import Definitions.hex_ad.hex_23.Def_Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_IwahoriFactorisation_TwistedConjugationNorms_HilbertNinetyNorms_ThetaFacts
+import Theorems.hex_85.hex_6f.Thm_PositivityTheory_Rg_Bc_ArchbcB_B_M4_thL_apply
+import Theorems.hex_26.hex_77.Thm_PositivityTheory_Rg_Bc_ArchbcB_B_M4_nup_entries
+import Theorems.hex_d8.hex_5e.Thm_P2M_PositivityTheory_Rg_Bc_ArchbcB_B_M4_mem_Nup_of__5fbb0e4b749f
+import Theorems.hex_ef.hex_ad.Thm_PositivityTheory_Rg_Bc_ArchbcB_B_M4_neg_one_pow_add_self
+import Theorems.hex_2f.hex_e0.Thm_Formalism_L2_NT_IsTeich_map_zero
+import Theorems.hex_eb.hex_10.Thm_GlobalTheory_LocalData_isLocalField
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open NumberField IsDedekindDomain Polynomial Matrix
+open GlobalTheory.BCT GlobalTheory.UnitaryBC Formalism.UG GlobalTheory.PRep GlobalTheory.SmGL
+open scoped Classical
+attribute [local instance] GlobalTheory.LocalData.complRel GlobalTheory.LocalData.isLocalField
+open PositivityTheory PositivityTheory.Rg PositivityTheory.Rg.Bc PositivityTheory.Rg.Bc.ArchbcB PositivityTheory.Rg.Bc.ArchbcB.B PositivityTheory.Rg.Bc.ArchbcB.B.M4
+variable {E : Type} [Field E] [NumberField E] [IsCMField E]
+namespace PositivityTheory.Rg.Bc.ArchbcB.B.M4
+theorem _root_.solution (w : Pl E) (hw : ¬ IsSplitAt w) (n : ℕ) {g : GLw n w}
+    (hg : g ∈ PositivityTheory.Lbc.Nup (w.adicCompletion E) n) : thL n w g ∈ PositivityTheory.Lbc.Nup (w.adicCompletion E) n := by
+  obtain ⟨h0, h1⟩ := nup_entries (inv_mem hg)
+  refine mem_Nup_of' _ (fun i j hij => ?_) (fun i => ?_)
+  · show (thL n w g).val i j = 0
+    rw [thL_apply w hw, h0 _ _ (Fin.rev_lt_rev.2 hij), map_zero, mul_zero]
+  · show (thL n w g).val i i = 1
+    rw [thL_apply w hw, h1, map_one, mul_one, neg_one_pow_add_self]
+end PositivityTheory.Rg.Bc.ArchbcB.B.M4

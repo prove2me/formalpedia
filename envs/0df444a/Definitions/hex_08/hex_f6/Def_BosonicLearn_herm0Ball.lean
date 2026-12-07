@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_08.hex_f6.Def_BosonicLearn_herm0Ball
 -- name    : BosonicLearn_herm0Ball
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:22:42.453193+00:00
 -- url     : https://prove2.me/theorems/08f631ce-65ab-4c52-83e8-09e517707215
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3f.hex_57.Def_QuasiStrictNE_IsPLFP
 -- name    : QuasiStrictNE_IsPLFP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T13:08:25.690517+00:00
 -- url     : https://prove2.me/theorems/3f5705ca-8659-4034-9083-9de6ba025225
 -- title:

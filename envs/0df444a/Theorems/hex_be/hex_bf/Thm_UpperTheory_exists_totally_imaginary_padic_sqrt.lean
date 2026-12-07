@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_bf.Thm_UpperTheory_exists_totally_imaginary_padic_sqrt
 -- name    : UpperTheory.exists_totally_imaginary_padic_sqrt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:38:16.149537+00:00
 -- url     : https://prove2.me/theorems/bebff0ba-8eb4-5ba0-987c-6b1413aa09c3

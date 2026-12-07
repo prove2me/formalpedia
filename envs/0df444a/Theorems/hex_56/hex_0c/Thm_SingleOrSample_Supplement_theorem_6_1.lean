@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_56.hex_0c.Thm_SingleOrSample_Supplement_theorem_6_1
 -- name    : SingleOrSample.Supplement.theorem_6_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:36:47.054568+00:00
 -- url     : https://prove2.me/theorems/560c02b3-80e5-43ab-914d-6d252f3898e9
 -- title:

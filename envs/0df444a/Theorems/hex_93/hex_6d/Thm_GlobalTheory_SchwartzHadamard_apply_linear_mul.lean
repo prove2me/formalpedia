@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_6d.Thm_GlobalTheory_SchwartzHadamard_apply_linear_mul
 -- name    : GlobalTheory.SchwartzHadamard.apply_linear_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:56:12.798294+00:00
 -- url     : https://prove2.me/theorems/936d3b77-dff8-5a8a-b27e-03d5c91c37ad

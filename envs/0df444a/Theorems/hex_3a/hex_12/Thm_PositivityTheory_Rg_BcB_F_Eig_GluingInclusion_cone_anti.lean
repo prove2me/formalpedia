@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_12.Thm_PositivityTheory_Rg_BcB_F_Eig_GluingInclusion_cone_anti
 -- name    : PositivityTheory.Rg.BcB.F.Eig.GluingInclusion.cone_anti
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:32:36.180351+00:00
 -- url     : https://prove2.me/theorems/3a122bf5-9772-561f-8556-e2efc1fef246

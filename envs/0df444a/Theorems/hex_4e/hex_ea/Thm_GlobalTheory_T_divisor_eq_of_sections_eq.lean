@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_ea.Thm_GlobalTheory_T_divisor_eq_of_sections_eq
 -- name    : GlobalTheory.T.divisor_eq_of_sections_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:03:56.605749+00:00
 -- url     : https://prove2.me/theorems/4eea227b-13db-5f7d-bc17-ba0e06a9cc89

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4f.hex_1e.Def_SparseBatchBandit_coordScale
 -- name    : SparseBatchBandit_coordScale
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:23:02.360239+00:00
 -- url     : https://prove2.me/theorems/4f1eda8a-06f5-4aa4-bb84-adaf3e451413
 -- title:

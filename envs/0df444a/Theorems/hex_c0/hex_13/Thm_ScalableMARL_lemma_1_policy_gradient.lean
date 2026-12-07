@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c0.hex_13.Thm_ScalableMARL_lemma_1_policy_gradient
 -- name    : ScalableMARL.lemma_1_policy_gradient
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:47:38.519187+00:00
 -- url     : https://prove2.me/theorems/c013ac4d-938b-4de7-996f-09e44d368ae2
 -- title:

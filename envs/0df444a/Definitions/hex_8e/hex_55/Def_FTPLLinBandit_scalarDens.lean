@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8e.hex_55.Def_FTPLLinBandit_scalarDens
 -- name    : FTPLLinBandit_scalarDens
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:01:25.802701+00:00
 -- url     : https://prove2.me/theorems/8e550315-5972-446b-9128-38bf7eb5eb46
 -- title:

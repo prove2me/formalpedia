@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ed.hex_13.Def_StabTestMem_prefixMass
 -- name    : StabTestMem_prefixMass
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:13:44.042971+00:00
 -- url     : https://prove2.me/theorems/ed13d110-8312-4e3e-ae1f-f920b06b92ce
 -- title:

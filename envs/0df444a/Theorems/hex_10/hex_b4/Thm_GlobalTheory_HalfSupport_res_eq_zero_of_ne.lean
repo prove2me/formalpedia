@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_b4.Thm_GlobalTheory_HalfSupport_res_eq_zero_of_ne
 -- name    : GlobalTheory.HalfSupport.res_eq_zero_of_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:34:54.674566+00:00
 -- url     : https://prove2.me/theorems/10b43877-9354-55d9-a8c9-18044ca6efa8

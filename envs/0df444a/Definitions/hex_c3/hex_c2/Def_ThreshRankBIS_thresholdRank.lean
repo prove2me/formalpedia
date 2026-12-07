@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c3.hex_c2.Def_ThreshRankBIS_thresholdRank
 -- name    : ThreshRankBIS_thresholdRank
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T06:00:21.600832+00:00
 -- url     : https://prove2.me/theorems/c3c2c1ec-a602-4c9f-aaa6-cc3e262ef7ea
 -- title:

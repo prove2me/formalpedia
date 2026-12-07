@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2e.hex_54.Thm_SplayDynOpt_Supplement_theorem_47
 -- name    : SplayDynOpt.Supplement.theorem_47
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:09:38.33558+00:00
 -- url     : https://prove2.me/theorems/2e54428e-1223-4e28-b179-3069cdccd5b8
 -- title:

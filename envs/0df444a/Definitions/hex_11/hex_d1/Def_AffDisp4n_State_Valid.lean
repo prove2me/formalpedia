@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_11.hex_d1.Def_AffDisp4n_State_Valid
 -- name    : AffDisp4n_State_Valid
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T08:01:51.425282+00:00
 -- url     : https://prove2.me/theorems/11d144ad-4661-4df3-9553-5fac9313d1db
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_36.hex_73.Def_RockafellianRelax_minValue
 -- name    : RockafellianRelax_minValue
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:35:06.825987+00:00
 -- url     : https://prove2.me/theorems/36735ba0-8062-4d27-88e8-9e19a9a7dd17
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_8a.Thm_GlobalTheory_RowVertexInv_colK_update
 -- name    : GlobalTheory.RowVertexInv.colK_update
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:59:32.563691+00:00
 -- url     : https://prove2.me/theorems/de8a9bb6-0681-5963-9ae0-baf61a165928

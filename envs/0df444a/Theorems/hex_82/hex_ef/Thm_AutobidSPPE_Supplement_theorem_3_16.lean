@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_82.hex_ef.Thm_AutobidSPPE_Supplement_theorem_3_16
 -- name    : AutobidSPPE.Supplement.theorem_3_16
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:04:26.345189+00:00
 -- url     : https://prove2.me/theorems/82ef51f1-d537-4b3b-a187-3441587108d3
 -- title:

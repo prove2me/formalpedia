@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a4.hex_c7.Thm_MPBSelect_theorem_3_positivity
 -- name    : MPBSelect.theorem_3_positivity
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:29:51.505872+00:00
 -- url     : https://prove2.me/theorems/a4c77884-6953-40d3-a2bf-387dacec9b1c
 -- title:

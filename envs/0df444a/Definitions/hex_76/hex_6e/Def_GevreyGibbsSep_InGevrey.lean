@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_76.hex_6e.Def_GevreyGibbsSep_InGevrey
 -- name    : GevreyGibbsSep_InGevrey
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T16:36:59.797512+00:00
 -- url     : https://prove2.me/theorems/766e0f92-921a-487b-92c9-8db256bc8db7
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_00.Thm_GlobalTheory_T_exists_vacuum_family_eventually_indicator_ev_eq
 -- name    : GlobalTheory.T.exists_vacuum_family_eventually_indicator_ev_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T07:41:27.249451+00:00
 -- url     : https://prove2.me/theorems/1a0002d2-dc1e-5f2a-83ce-8e9ad0484b9d

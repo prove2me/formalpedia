@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1c.hex_35.Def_PhyloCSP_IsFraisseLimit
 -- name    : PhyloCSP_IsFraisseLimit
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:23:52.524211+00:00
 -- url     : https://prove2.me/theorems/1c357b84-2ebc-4314-8407-dd77f128992d
 -- title:

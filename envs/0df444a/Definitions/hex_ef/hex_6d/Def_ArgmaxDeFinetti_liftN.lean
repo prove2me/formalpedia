@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ef.hex_6d.Def_ArgmaxDeFinetti_liftN
 -- name    : ArgmaxDeFinetti_liftN
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:40:24.351422+00:00
 -- url     : https://prove2.me/theorems/ef6d66ee-f34a-4c87-bed8-09af92ce19d8
 -- title:

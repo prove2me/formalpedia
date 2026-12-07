@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_e9.Thm_GlobalTheory_T_exists_short_generators_of_short_spanning_family
 -- name    : GlobalTheory.T.exists_short_generators_of_short_spanning_family
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T20:08:52.331152+00:00
 -- url     : https://prove2.me/theorems/30e9e0de-1ff4-5d33-bbb9-c3b8a7cd27be

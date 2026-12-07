@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4b.hex_32.Def_AvgValueAlloc_tapeDec
 -- name    : AvgValueAlloc_tapeDec
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:38:31.881314+00:00
 -- url     : https://prove2.me/theorems/4b32ad76-1fde-4e50-891d-084818ed4eb2
 -- title:

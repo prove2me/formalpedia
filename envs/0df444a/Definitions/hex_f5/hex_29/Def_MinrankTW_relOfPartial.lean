@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f5.hex_29.Def_MinrankTW_relOfPartial
 -- name    : MinrankTW_relOfPartial
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:31:52.961686+00:00
 -- url     : https://prove2.me/theorems/f529b030-4868-4396-a03a-8abad2c16d47
 -- title:

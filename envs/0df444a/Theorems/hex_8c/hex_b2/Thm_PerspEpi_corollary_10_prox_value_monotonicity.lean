@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8c.hex_b2.Thm_PerspEpi_corollary_10_prox_value_monotonicity
 -- name    : PerspEpi.corollary_10_prox_value_monotonicity
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:51:13.480172+00:00
 -- url     : https://prove2.me/theorems/8cb24eb1-33e7-4589-b75d-0b0c3a4ced57
 -- title:

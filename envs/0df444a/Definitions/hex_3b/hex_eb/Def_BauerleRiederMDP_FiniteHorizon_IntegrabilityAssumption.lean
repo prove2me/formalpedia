@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3b.hex_eb.Def_BauerleRiederMDP_FiniteHorizon_IntegrabilityAssumption
 -- name    : BauerleRiederMDP_FiniteHorizon_IntegrabilityAssumption
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:26:12.651138+00:00
 -- url     : https://prove2.me/theorems/3beb61c6-3983-456e-b271-e4dfc3f301d4
 -- title:

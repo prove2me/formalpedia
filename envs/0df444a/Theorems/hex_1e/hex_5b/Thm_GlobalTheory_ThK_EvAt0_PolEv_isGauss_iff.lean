@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_5b.Thm_GlobalTheory_ThK_EvAt0_PolEv_isGauss_iff
 -- name    : GlobalTheory.ThK.EvAt0.PolEv.isGauss_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T06:23:15.770598+00:00
 -- url     : https://prove2.me/theorems/1e5bd4dd-74e7-5c80-babd-874be949fa10

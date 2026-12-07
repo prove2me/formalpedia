@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6a.hex_9e.Thm_StabTestMem_Supplement_phaseState_learning_lower_bound
 -- name    : StabTestMem.Supplement.phaseState_learning_lower_bound
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T22:44:35.793014+00:00
 -- url     : https://prove2.me/theorems/6a9ec670-9cda-4c9d-80c2-e1049a298a77
 -- title:

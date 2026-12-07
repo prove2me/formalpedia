@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_b9.Thm_PositivityTheory_Rg_BcB_G3_FactorFieldP_totReal
 -- name    : PositivityTheory.Rg.BcB.G3.FactorFieldP.totReal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:32:10.261931+00:00
 -- url     : https://prove2.me/theorems/4db97887-5122-549b-bca5-96f886a3ab8d

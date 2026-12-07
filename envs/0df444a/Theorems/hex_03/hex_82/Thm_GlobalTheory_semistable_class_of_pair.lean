@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_82.Thm_GlobalTheory_semistable_class_of_pair
 -- name    : GlobalTheory.semistable_class_of_pair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:26:10.967624+00:00
 -- url     : https://prove2.me/theorems/03829cdb-6561-55d0-b7b7-aff37d52b71d

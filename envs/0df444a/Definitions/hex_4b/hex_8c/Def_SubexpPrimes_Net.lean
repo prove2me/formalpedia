@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4b.hex_8c.Def_SubexpPrimes_Net
 -- name    : SubexpPrimes_Net
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:56:29.299667+00:00
 -- url     : https://prove2.me/theorems/4b8ca9f7-65fe-40da-9982-a62d2c012e86
 -- title:

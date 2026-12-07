@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_04.Thm_GlobalTheory_TSetDenom_le_exp_neg_one_of_lt_one
 -- name    : GlobalTheory.TSetDenom.le_exp_neg_one_of_lt_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:24:05.548961+00:00
 -- url     : https://prove2.me/theorems/7a041660-9b7a-5958-a345-8e9c8cd5510e

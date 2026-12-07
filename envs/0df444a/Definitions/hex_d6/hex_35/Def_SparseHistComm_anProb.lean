@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d6.hex_35.Def_SparseHistComm_anProb
 -- name    : SparseHistComm_anProb
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:38:58.647058+00:00
 -- url     : https://prove2.me/theorems/d6354cd5-4757-47e5-8743-9abfbb90f3b0
 -- title:

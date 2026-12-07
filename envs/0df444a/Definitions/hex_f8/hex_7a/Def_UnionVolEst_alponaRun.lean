@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f8.hex_7a.Def_UnionVolEst_alponaRun
 -- name    : UnionVolEst_alponaRun
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T08:04:45.796721+00:00
 -- url     : https://prove2.me/theorems/f87a2401-bde3-44dc-a07a-c6371376a318
 -- title:

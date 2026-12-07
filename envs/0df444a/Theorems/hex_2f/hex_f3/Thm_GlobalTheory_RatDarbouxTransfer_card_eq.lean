@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_f3.Thm_GlobalTheory_RatDarbouxTransfer_card_eq
 -- name    : GlobalTheory.RatDarbouxTransfer.card_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:53:51.010573+00:00
 -- url     : https://prove2.me/theorems/2ff3ad23-0dc8-5959-a895-f11ed22ab7f5

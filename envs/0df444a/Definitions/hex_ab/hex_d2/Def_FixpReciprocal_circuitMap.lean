@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ab.hex_d2.Def_FixpReciprocal_circuitMap
 -- name    : FixpReciprocal_circuitMap
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:49:41.35234+00:00
 -- url     : https://prove2.me/theorems/abd2d3e4-d0ed-4624-820d-e1b93576e4f8
 -- title:

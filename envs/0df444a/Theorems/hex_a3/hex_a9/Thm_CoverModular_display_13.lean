@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a3.hex_a9.Thm_CoverModular_display_13
 -- name    : CoverModular.display_13
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:16:53.154807+00:00
 -- url     : https://prove2.me/theorems/a3a9ac5f-5863-40ce-9b7e-269a9ca71e3e
 -- title:

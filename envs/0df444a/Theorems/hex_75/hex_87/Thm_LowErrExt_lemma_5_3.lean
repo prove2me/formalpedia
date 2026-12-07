@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_75.hex_87.Thm_LowErrExt_lemma_5_3
 -- name    : LowErrExt.lemma_5_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:54:49.346651+00:00
 -- url     : https://prove2.me/theorems/7587adbf-9634-426f-b73f-de7da93cb850
 -- title:

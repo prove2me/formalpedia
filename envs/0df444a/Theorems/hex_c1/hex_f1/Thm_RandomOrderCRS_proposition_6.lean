@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c1.hex_f1.Thm_RandomOrderCRS_proposition_6
 -- name    : RandomOrderCRS.proposition_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:22:59.968682+00:00
 -- url     : https://prove2.me/theorems/c1f1470c-6a1e-4524-9d96-a150a7dc0209
 -- title:

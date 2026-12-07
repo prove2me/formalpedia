@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7f.hex_cd.Def_ReactiveCapacity_Model
 -- name    : ReactiveCapacity_Model
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:17:53.396184+00:00
 -- url     : https://prove2.me/theorems/7fcddb2c-88a7-4596-9460-db0d76231791
 -- title:

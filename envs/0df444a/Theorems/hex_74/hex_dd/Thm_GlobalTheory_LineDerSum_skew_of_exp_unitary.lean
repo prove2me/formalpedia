@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_dd.Thm_GlobalTheory_LineDerSum_skew_of_exp_unitary
 -- name    : GlobalTheory.LineDerSum.skew_of_exp_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:10:21.152817+00:00
 -- url     : https://prove2.me/theorems/74dd4d41-f71d-5568-8eec-6038dc708574

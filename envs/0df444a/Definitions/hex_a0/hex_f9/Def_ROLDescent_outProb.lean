@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a0.hex_f9.Def_ROLDescent_outProb
 -- name    : ROLDescent_outProb
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T21:45:23.179198+00:00
 -- url     : https://prove2.me/theorems/a0f9e6ac-948a-4e6b-8fa6-39985ee30d22
 -- title:

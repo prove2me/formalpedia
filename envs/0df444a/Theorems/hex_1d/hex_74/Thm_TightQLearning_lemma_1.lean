@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1d.hex_74.Thm_TightQLearning_lemma_1
 -- name    : TightQLearning.lemma_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:33:21.868142+00:00
 -- url     : https://prove2.me/theorems/1d749bdb-a1f0-4945-bc96-1c52a872beb8
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_38.hex_54.Def_TalagrandThinning_liftL
 -- name    : TalagrandThinning_liftL
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-12T06:43:39.654195+00:00
 -- url     : https://prove2.me/theorems/3854815b-0063-48e9-9e96-20c1711b2060
 -- title:

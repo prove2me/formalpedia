@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_19.hex_35.Thm_MinFracProphet_lemma_3
 -- name    : MinFracProphet.lemma_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:35:34.473739+00:00
 -- url     : https://prove2.me/theorems/1935f116-f25c-4581-8dc7-ca76950098f7
 -- title:

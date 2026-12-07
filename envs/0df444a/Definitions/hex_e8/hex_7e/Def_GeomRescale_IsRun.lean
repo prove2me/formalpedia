@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e8.hex_7e.Def_GeomRescale_IsRun
 -- name    : GeomRescale_IsRun
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:20:07.760998+00:00
 -- url     : https://prove2.me/theorems/e87ee7ee-b43d-442b-b07d-3451e21847ac
 -- title:

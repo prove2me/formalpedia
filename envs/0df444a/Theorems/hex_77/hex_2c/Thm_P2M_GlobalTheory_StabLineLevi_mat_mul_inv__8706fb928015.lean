@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_2c.Thm_P2M_GlobalTheory_StabLineLevi_mat_mul_inv__8706fb928015
 -- name    : P2M_GlobalTheory_StabLineLevi_mat_mul_inv__8706fb928015
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:46:15.694822+00:00
 -- url     : https://prove2.me/theorems/772c5e74-0445-5529-9790-f1d491880d11

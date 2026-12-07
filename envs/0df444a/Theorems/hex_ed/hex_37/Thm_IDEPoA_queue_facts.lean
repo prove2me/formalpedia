@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ed.hex_37.Thm_IDEPoA_queue_facts
 -- name    : IDEPoA.queue_facts
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T07:51:06.192881+00:00
 -- url     : https://prove2.me/theorems/ed378d40-d51e-4466-a11c-2733a67e1191
 -- title:

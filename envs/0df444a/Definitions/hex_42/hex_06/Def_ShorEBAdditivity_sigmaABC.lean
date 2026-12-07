@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_42.hex_06.Def_ShorEBAdditivity_sigmaABC
 -- name    : ShorEBAdditivity_sigmaABC
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T03:17:53.177194+00:00
 -- url     : https://prove2.me/theorems/4206c75e-346b-4223-97c0-282ad36442e2
 -- title:

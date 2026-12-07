@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1a.hex_28.Def_OWFLocalDesc_Supplement_gridSucc
 -- name    : OWFLocalDesc_Supplement_gridSucc
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T16:57:40.059837+00:00
 -- url     : https://prove2.me/theorems/1a284c5c-07bc-4c94-a822-45d08451fb07
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_68.hex_aa.Thm_DDNNFNeg_proposition_5_1_obdd
 -- name    : DDNNFNeg.proposition_5_1_obdd
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:24:38.777757+00:00
 -- url     : https://prove2.me/theorems/68aacfd7-1d92-4a21-af4d-0b4a186eff17
 -- title:

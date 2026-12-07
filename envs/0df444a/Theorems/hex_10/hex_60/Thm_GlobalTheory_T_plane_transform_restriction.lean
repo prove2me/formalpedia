@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_60.Thm_GlobalTheory_T_plane_transform_restriction
 -- name    : GlobalTheory.T.plane_transform_restriction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:47:58.161975+00:00
 -- url     : https://prove2.me/theorems/106056c1-c1f6-5c03-8473-72c0f3eb2a2c

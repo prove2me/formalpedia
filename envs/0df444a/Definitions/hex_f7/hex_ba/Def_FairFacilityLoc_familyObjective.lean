@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f7.hex_ba.Def_FairFacilityLoc_familyObjective
 -- name    : FairFacilityLoc_familyObjective
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:10:50.559603+00:00
 -- url     : https://prove2.me/theorems/f7ba8f4c-9f88-447a-a742-a79cd1a5b343
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_de.Thm_GlobalTheory_CptTorus_twCent_commute
 -- name    : GlobalTheory.CptTorus.twCent_commute
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:34:53.913712+00:00
 -- url     : https://prove2.me/theorems/dcdeb0b5-89dc-5b20-8567-add6c926e022

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_28.hex_af.Def_KarpLiptonOM_PromiseProblem
 -- name    : KarpLiptonOM_PromiseProblem
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:37:05.448724+00:00
 -- url     : https://prove2.me/theorems/28af4c49-3821-406f-b2f0-6e3e7de0adb3
 -- title:

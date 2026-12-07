@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d0.hex_14.Def_KallMayerSLP_RiskMeasures_rhoJicMinus
 -- name    : KallMayerSLP_RiskMeasures_rhoJicMinus
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:40:44.291981+00:00
 -- url     : https://prove2.me/theorems/d0143b2a-1ec3-46c7-85c6-67b9fb98bad1
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_f9.Thm_GlobalTheory_FinPartIrrAdm_irreducible
 -- name    : GlobalTheory.FinPartIrrAdm.irreducible
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T07:17:37.824119+00:00
 -- url     : https://prove2.me/theorems/c1f91a7a-a047-5472-8fae-0a6b5873425f

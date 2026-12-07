@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_06.hex_5c.Def_ALAVI_IsConeConvexOn
 -- name    : ALAVI_IsConeConvexOn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:38:44.013076+00:00
 -- url     : https://prove2.me/theorems/065c2ef2-803f-4863-9179-1e9c5d85b23a
 -- title:

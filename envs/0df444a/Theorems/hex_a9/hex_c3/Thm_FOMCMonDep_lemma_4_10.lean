@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a9.hex_c3.Thm_FOMCMonDep_lemma_4_10
 -- name    : FOMCMonDep.lemma_4_10
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:27:52.761115+00:00
 -- url     : https://prove2.me/theorems/a9c3727a-f1db-438e-ac83-bd11ea633237
 -- title:

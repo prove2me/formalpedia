@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_6b.Thm_GlobalTheory_T_hyperbolic_fibre_free_extension
 -- name    : GlobalTheory.T.hyperbolic_fibre_free_extension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:47:12.851604+00:00
 -- url     : https://prove2.me/theorems/3f6b0705-a236-5e1f-971f-7a894aca9acc

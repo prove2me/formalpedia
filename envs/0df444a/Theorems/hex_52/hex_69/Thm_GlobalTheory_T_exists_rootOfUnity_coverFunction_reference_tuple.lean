@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_69.Thm_GlobalTheory_T_exists_rootOfUnity_coverFunction_reference_tuple
 -- name    : GlobalTheory.T.exists_rootOfUnity_coverFunction_reference_tuple
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T06:02:25.053725+00:00
 -- url     : https://prove2.me/theorems/526941b2-35b8-5848-a81f-9c624a5e5551

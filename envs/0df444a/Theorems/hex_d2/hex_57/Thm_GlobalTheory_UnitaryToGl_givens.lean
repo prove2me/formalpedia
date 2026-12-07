@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_57.Thm_GlobalTheory_UnitaryToGl_givens
 -- name    : GlobalTheory.UnitaryToGl.givens
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:20:20.422599+00:00
 -- url     : https://prove2.me/theorems/d2578c3d-911d-5ae9-bf10-5161cbe74904

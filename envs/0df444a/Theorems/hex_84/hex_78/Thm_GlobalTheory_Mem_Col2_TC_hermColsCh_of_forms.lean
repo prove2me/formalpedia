@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_78.Thm_GlobalTheory_Mem_Col2_TC_hermColsCh_of_forms
 -- name    : GlobalTheory.Mem.Col2.TC.hermColsCh_of_forms
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T20:45:58.140599+00:00
 -- url     : https://prove2.me/theorems/847824ad-f304-52e5-b7cc-01fdb3e2ec61

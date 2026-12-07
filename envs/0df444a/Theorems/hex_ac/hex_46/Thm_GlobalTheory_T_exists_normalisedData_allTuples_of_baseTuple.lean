@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_46.Thm_GlobalTheory_T_exists_normalisedData_allTuples_of_baseTuple
 -- name    : GlobalTheory.T.exists_normalisedData_allTuples_of_baseTuple
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T19:10:07.331208+00:00
 -- url     : https://prove2.me/theorems/ac460b90-99c6-51b7-80e7-4c9b806b8c30

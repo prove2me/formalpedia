@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_7a.Thm_GlobalTheory_CompHS_homFac_frBor
 -- name    : GlobalTheory.CompHS.homFac_frBor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:36:40.461025+00:00
 -- url     : https://prove2.me/theorems/017a0f55-8bc3-5df3-b97a-75673615b61c

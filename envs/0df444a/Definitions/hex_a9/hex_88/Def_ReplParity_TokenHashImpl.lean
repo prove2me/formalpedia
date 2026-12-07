@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a9.hex_88.Def_ReplParity_TokenHashImpl
 -- name    : ReplParity_TokenHashImpl
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:37:30.103599+00:00
 -- url     : https://prove2.me/theorems/a988c159-3571-445d-99e3-05aa01515fea
 -- title:

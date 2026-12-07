@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2a.hex_cc.Thm_NashOrTriangle_Supplement_theorem_4_1
 -- name    : NashOrTriangle.Supplement.theorem_4_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:49:35.416908+00:00
 -- url     : https://prove2.me/theorems/2acccd72-d616-4021-9fae-313e35e40fd0
 -- title:

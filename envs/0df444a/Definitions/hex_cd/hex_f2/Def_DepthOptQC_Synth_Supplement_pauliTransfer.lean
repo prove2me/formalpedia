@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cd.hex_f2.Def_DepthOptQC_Synth_Supplement_pauliTransfer
 -- name    : DepthOptQC_Synth_Supplement_pauliTransfer
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T00:45:33.177824+00:00
 -- url     : https://prove2.me/theorems/cdf2285d-0bf4-4ce8-ac0c-08594f835b5a
 -- title:

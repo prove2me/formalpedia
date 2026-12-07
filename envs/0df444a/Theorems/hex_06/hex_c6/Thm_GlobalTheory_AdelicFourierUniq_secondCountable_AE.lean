@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_c6.Thm_GlobalTheory_AdelicFourierUniq_secondCountable_AE
 -- name    : GlobalTheory.AdelicFourierUniq.secondCountable_AE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:19:33.497239+00:00
 -- url     : https://prove2.me/theorems/06c65dec-7072-5718-9c82-f2afa26c635c

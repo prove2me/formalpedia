@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_31.Thm_GlobalTheory_Vert_Model_genEquiv_resG
 -- name    : GlobalTheory.Vert.Model.genEquiv_resG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:15:42.283498+00:00
 -- url     : https://prove2.me/theorems/91317f6c-d137-5125-8b11-55027fe889c1

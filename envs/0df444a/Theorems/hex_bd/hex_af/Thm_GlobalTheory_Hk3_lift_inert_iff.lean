@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_af.Thm_GlobalTheory_Hk3_lift_inert_iff
 -- name    : GlobalTheory.Hk3.lift_inert_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T07:05:21.757175+00:00
 -- url     : https://prove2.me/theorems/bdaf7a7e-5cde-5bf2-9a53-8871f4a40aff

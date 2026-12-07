@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_29.hex_75.Def_SpectrumLB_sortedTV
 -- name    : SpectrumLB_sortedTV
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:36:20.201947+00:00
 -- url     : https://prove2.me/theorems/2975e984-7686-494b-a635-9636b008d71b
 -- title:

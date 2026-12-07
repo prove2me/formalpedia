@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e6.hex_5f.Def_MeanBudgetXC_topSum
 -- name    : MeanBudgetXC_topSum
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:40:43.076126+00:00
 -- url     : https://prove2.me/theorems/e65f4d32-8b7c-4af7-8131-bbd0f3557c9a
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c2.hex_57.Thm_CentralStrQ_lemma_9_13
 -- name    : CentralStrQ.lemma_9_13
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:22:40.374251+00:00
 -- url     : https://prove2.me/theorems/c2573f39-d139-45ef-a703-2f6d80993325
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fa.hex_8c.Def_RandLatEnum_rGH
 -- name    : RandLatEnum_rGH
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:14:20.727666+00:00
 -- url     : https://prove2.me/theorems/fa8c28d8-aa3b-49d1-a6c3-d9e35f9dddfc
 -- title:

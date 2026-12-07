@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6b.hex_b2.Def_LockingAccInfo_lockState
 -- name    : LockingAccInfo_lockState
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:40:53.088535+00:00
 -- url     : https://prove2.me/theorems/6bb2c7bf-22be-4581-8f9c-7dbca7ce1961
 -- title:

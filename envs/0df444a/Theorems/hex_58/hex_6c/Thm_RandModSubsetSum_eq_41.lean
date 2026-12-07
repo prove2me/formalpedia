@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_58.hex_6c.Thm_RandModSubsetSum_eq_41
 -- name    : RandModSubsetSum.eq_41
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T22:03:34.442698+00:00
 -- url     : https://prove2.me/theorems/586cc37f-d203-4006-8176-63a6b2bd05fc
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_aa.hex_62.Thm_ReviewProvision_lemma_11
 -- name    : ReviewProvision.lemma_11
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:58:04.652555+00:00
 -- url     : https://prove2.me/theorems/aa6260a8-1215-4ea1-ae43-d6857aab6e24
 -- title:

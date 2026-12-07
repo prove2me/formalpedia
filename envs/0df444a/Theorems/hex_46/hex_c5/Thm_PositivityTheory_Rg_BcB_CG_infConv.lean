@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_c5.Thm_PositivityTheory_Rg_BcB_CG_infConv
 -- name    : PositivityTheory.Rg.BcB.CG.infConv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:51:46.013484+00:00
 -- url     : https://prove2.me/theorems/46c5ebe6-0876-55de-8c50-b96c9e2f82b8

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d8.hex_18.Def_ModFormPIR_Expansion
 -- name    : ModFormPIR_Expansion
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:58:42.478196+00:00
 -- url     : https://prove2.me/theorems/d8186f0c-0ed3-4e6e-829d-650da772bff8
 -- title:

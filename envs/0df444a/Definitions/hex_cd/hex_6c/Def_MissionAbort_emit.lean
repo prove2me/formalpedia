@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cd.hex_6c.Def_MissionAbort_emit
 -- name    : MissionAbort_emit
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:49:05.255349+00:00
 -- url     : https://prove2.me/theorems/cd6c92d8-cdc2-4020-9bef-92078b91c3ea
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4f.hex_fc.Def_RobustCtxPricing_Algorithm4
 -- name    : RobustCtxPricing_Algorithm4
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T23:58:47.203203+00:00
 -- url     : https://prove2.me/theorems/4ffcd0b4-5a79-4813-be18-9901abd215c9
 -- title:

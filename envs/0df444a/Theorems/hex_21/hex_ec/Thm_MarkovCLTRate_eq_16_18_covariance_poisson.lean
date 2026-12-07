@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_21.hex_ec.Thm_MarkovCLTRate_eq_16_18_covariance_poisson
 -- name    : MarkovCLTRate.eq_16_18_covariance_poisson
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:28:06.126323+00:00
 -- url     : https://prove2.me/theorems/21ec4a26-f015-4a88-9ce1-d096ff892f22
 -- title:

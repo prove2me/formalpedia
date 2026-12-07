@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ff.hex_63.Def_SparseHistComm_Supplement_algorithm1Work
 -- name    : SparseHistComm_Supplement_algorithm1Work
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T02:42:11.569561+00:00
 -- url     : https://prove2.me/theorems/ff63dbe2-bc1a-400d-94a3-6bf74cbf1c4e
 -- title:

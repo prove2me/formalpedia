@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_0e.hex_ea.Thm_UnbiasedTimeAvg_theorem_3_2_unbiased_work_normalized_variance
 -- name    : UnbiasedTimeAvg.theorem_3_2_unbiased_work_normalized_variance
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:22:48.89907+00:00
 -- url     : https://prove2.me/theorems/0eeae81f-572f-4118-b554-6b0ceb70e099
 -- title:

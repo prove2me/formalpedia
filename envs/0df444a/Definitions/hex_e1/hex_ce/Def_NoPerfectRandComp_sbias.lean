@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e1.hex_ce.Def_NoPerfectRandComp_sbias
 -- name    : NoPerfectRandComp_sbias
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:43:14.50222+00:00
 -- url     : https://prove2.me/theorems/e1ce9610-88ef-43ad-83a7-dfaa0e231056
 -- title:

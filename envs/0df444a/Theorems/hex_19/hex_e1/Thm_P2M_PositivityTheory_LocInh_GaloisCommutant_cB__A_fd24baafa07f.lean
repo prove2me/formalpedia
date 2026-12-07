@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_e1.Thm_P2M_PositivityTheory_LocInh_GaloisCommutant_cB__A_fd24baafa07f
 -- name    : P2M_PositivityTheory_LocInh_GaloisCommutant_cB__A_fd24baafa07f
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:25:49.263792+00:00
 -- url     : https://prove2.me/theorems/19e19c23-d686-5e48-8005-e81a7dfaeaa9

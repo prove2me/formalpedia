@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_96.Thm_PositivityTheory_AdelicQuotientData_LogBallEstimates_re_lt_of_ball
 -- name    : PositivityTheory.AdelicQuotientData.LogBallEstimates.re_lt_of_ball
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:34:07.714076+00:00
 -- url     : https://prove2.me/theorems/e496fd41-c94e-5b9c-9746-f0d608b46526

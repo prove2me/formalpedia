@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_77.hex_5c.Def_LindbladStructLearn_FinDist_uniform
 -- name    : LindbladStructLearn_FinDist_uniform
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T21:48:28.464921+00:00
 -- url     : https://prove2.me/theorems/775c6d7e-301f-459f-83b3-85aad0b6c973
 -- title:

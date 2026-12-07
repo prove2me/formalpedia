@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f2.hex_e1.Thm_ZeroExtensionGap_theorem_4_retraction
 -- name    : ZeroExtensionGap.theorem_4_retraction
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:01:19.599108+00:00
 -- url     : https://prove2.me/theorems/f2e1611e-5310-4e4e-8aa6-5002f6c9e5cf
 -- title:

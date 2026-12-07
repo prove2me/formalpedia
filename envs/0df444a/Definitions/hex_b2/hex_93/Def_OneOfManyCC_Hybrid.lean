@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b2.hex_93.Def_OneOfManyCC_Hybrid
 -- name    : OneOfManyCC_Hybrid
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:53:57.312097+00:00
 -- url     : https://prove2.me/theorems/b293dc77-3b1a-47ff-9e25-fcb026470a53
 -- title:

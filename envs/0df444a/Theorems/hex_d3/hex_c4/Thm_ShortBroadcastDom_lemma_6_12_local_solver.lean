@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d3.hex_c4.Thm_ShortBroadcastDom_lemma_6_12_local_solver
 -- name    : ShortBroadcastDom.lemma_6_12_local_solver
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:27:05.536203+00:00
 -- url     : https://prove2.me/theorems/d3c47f3b-b740-4654-ae14-2b4ca938fcfd
 -- title:

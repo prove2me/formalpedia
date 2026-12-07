@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c9.hex_9a.Thm_MixedManna_lemma_7
 -- name    : MixedManna.lemma_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:14:37.752117+00:00
 -- url     : https://prove2.me/theorems/c99af447-1bc3-420f-be75-2b66a5aeaaa0
 -- title:

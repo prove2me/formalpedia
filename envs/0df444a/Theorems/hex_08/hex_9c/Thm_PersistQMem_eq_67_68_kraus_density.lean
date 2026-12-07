@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_08.hex_9c.Thm_PersistQMem_eq_67_68_kraus_density
 -- name    : PersistQMem.eq_67_68_kraus_density
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T08:36:36.183784+00:00
 -- url     : https://prove2.me/theorems/089cf7c8-4701-4e1b-b422-f44212701443
 -- title:

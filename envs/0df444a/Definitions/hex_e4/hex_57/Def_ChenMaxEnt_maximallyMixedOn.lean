@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e4.hex_57.Def_ChenMaxEnt_maximallyMixedOn
 -- name    : ChenMaxEnt_maximallyMixedOn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:20:34.613094+00:00
 -- url     : https://prove2.me/theorems/e4578436-f184-4f18-96ea-06ae8a6a3ca3
 -- title:

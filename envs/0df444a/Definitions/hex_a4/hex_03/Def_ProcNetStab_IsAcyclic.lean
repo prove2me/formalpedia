@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a4.hex_03.Def_ProcNetStab_IsAcyclic
 -- name    : ProcNetStab_IsAcyclic
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T12:42:45.36513+00:00
 -- url     : https://prove2.me/theorems/a4031246-a549-4c8d-8ef5-9e78f4c4c6eb
 -- title:

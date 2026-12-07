@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_b4.Thm_GlobalTheory_T_breuilKisinHom_image_X_delta_zero_lifts_uniformizer
 -- name    : GlobalTheory.T.breuilKisinHom_image_X_delta_zero_lifts_uniformizer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:02:25.732565+00:00
 -- url     : https://prove2.me/theorems/a5b4a9c6-7d03-50ac-8233-2e0cfc25362c

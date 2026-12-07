@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_69.hex_98.Def_PrivLittlestone_gibbsExp
 -- name    : PrivLittlestone_gibbsExp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:35:32.382202+00:00
 -- url     : https://prove2.me/theorems/69984486-0591-4df2-9d10-7d3d5e76a218
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5b.hex_34.Thm_IntADSat_theorem_S2_1
 -- name    : IntADSat.theorem_S2_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:52:21.736259+00:00
 -- url     : https://prove2.me/theorems/5b34844a-9983-43c3-8039-1799c83e6263
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_33.hex_9f.Def_SmoothedNash_Supplement_alg3Level
 -- name    : SmoothedNash_Supplement_alg3Level
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T23:00:12.164685+00:00
 -- url     : https://prove2.me/theorems/339f7f9c-861f-442c-8440-b9eeda5ee844
 -- title:

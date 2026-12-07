@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_22.Thm_RoughSurfaceScattering_singleLayer_bc1_bound_lower
 -- name    : RoughSurfaceScattering.singleLayer_bc1_bound_lower
--- status  : Open
+-- status  : Proved
 -- author  : @もち
 -- created : 2026-12-04T01:18:21.160452+00:00
 -- url     : https://prove2.me/theorems/fa22f15c-26c8-5485-bae1-4fa284be4155

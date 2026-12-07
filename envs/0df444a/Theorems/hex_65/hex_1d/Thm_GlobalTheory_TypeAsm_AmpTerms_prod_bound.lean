@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_1d.Thm_GlobalTheory_TypeAsm_AmpTerms_prod_bound
 -- name    : GlobalTheory.TypeAsm.AmpTerms.prod_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:22:11.563482+00:00
 -- url     : https://prove2.me/theorems/651dfd25-7854-5759-a61d-99e674af67b5

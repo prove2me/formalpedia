@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5a.hex_56.Def_PunctSketch_IsValidStream
 -- name    : PunctSketch_IsValidStream
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:42:53.724702+00:00
 -- url     : https://prove2.me/theorems/5a563c7c-f805-4f7d-b556-61dbdacd3093
 -- title:

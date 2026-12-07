@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_c5.Thm_GlobalTheory_ConjMark_exists_matrix_split
 -- name    : GlobalTheory.ConjMark.exists_matrix_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:28:23.226392+00:00
 -- url     : https://prove2.me/theorems/f4c53a14-bfae-5feb-a20c-a9dd39af63fb

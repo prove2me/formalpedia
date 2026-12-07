@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_e7.Thm_GlobalTheory_WittBound_quad_neg
 -- name    : GlobalTheory.WittBound.quad_neg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:21:30.70278+00:00
 -- url     : https://prove2.me/theorems/63e74e16-0452-52d5-b81b-3bb0dc99c341

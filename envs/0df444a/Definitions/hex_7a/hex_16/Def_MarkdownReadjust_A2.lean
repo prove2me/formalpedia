@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7a.hex_16.Def_MarkdownReadjust_A2
 -- name    : MarkdownReadjust_A2
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:16:03.695021+00:00
 -- url     : https://prove2.me/theorems/7a1674f9-a1d3-4217-94f1-eec8a4a32ded
 -- title:

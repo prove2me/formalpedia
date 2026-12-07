@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_af.hex_a7.Def_QPACLarge_mN
 -- name    : QPACLarge_mN
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:05:29.040289+00:00
 -- url     : https://prove2.me/theorems/afa7f088-f672-4a43-bfe7-69d1239d93c1
 -- title:

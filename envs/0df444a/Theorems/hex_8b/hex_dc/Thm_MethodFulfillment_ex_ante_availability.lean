@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8b.hex_dc.Thm_MethodFulfillment_ex_ante_availability
 -- name    : MethodFulfillment.ex_ante_availability
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:14:53.850127+00:00
 -- url     : https://prove2.me/theorems/8bdcf513-e796-42f1-9f2d-91f37bb6f69c
 -- title:

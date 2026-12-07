@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_fc.Thm_GlobalTheory_Mem_Col2_TC_StepZero_dnA
 -- name    : GlobalTheory.Mem.Col2.TC.StepZero.dnA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:44:48.568152+00:00
 -- url     : https://prove2.me/theorems/adfcff42-70ef-50bd-b804-127d24f848fa

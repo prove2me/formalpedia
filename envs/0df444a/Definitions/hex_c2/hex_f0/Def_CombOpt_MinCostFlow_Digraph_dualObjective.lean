@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c2.hex_f0.Def_CombOpt_MinCostFlow_Digraph_dualObjective
 -- name    : CombOpt_MinCostFlow_Digraph_dualObjective
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:01:08.816955+00:00
 -- url     : https://prove2.me/theorems/c2f029cc-a797-43ed-8652-d9c3662ae47e
 -- title:

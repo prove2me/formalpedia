@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e9.hex_ff.Def_ShallowShadows_ShadowNorm_stateShadowNormSq
 -- name    : ShallowShadows_ShadowNorm_stateShadowNormSq
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:31:11.209244+00:00
 -- url     : https://prove2.me/theorems/e9ffa7f6-9425-4ad3-8882-c1a9662f15c3
 -- title:

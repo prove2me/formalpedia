@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_87.hex_8e.Def_SeqHolevo_smoothedSeqSuccess
 -- name    : SeqHolevo_smoothedSeqSuccess
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:58:51.885636+00:00
 -- url     : https://prove2.me/theorems/878ee907-2e2f-4d1c-92c9-8ba68aa89689
 -- title:

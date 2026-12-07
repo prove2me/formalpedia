@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_f3.Thm_UpperTheory_hasLocalLanglands_of_isLocalArtin_of_CMDatum
 -- name    : UpperTheory.hasLocalLanglands_of_isLocalArtin_of_CMDatum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:39:29.871862+00:00
 -- url     : https://prove2.me/theorems/27f37371-8d1a-5c07-bd96-4de9d2708814

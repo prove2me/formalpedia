@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_c3.Thm_Formalism_L2_GlobalTheoryTheory_Br_normClsAt_holds
 -- name    : Formalism.L2.GlobalTheoryTheory.Br.normClsAt_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:18:58.091935+00:00
 -- url     : https://prove2.me/theorems/42c387cc-4b17-5147-a6b7-bfa8b9db46d3

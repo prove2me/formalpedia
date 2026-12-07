@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d3.hex_c2.Thm_BaconOQEC_syndProj_props
 -- name    : BaconOQEC.syndProj_props
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:26:25.144114+00:00
 -- url     : https://prove2.me/theorems/d3c21d28-bf61-471f-a10f-57345ccb172d
 -- title:

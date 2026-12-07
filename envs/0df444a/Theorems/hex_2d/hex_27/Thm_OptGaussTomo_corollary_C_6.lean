@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2d.hex_27.Thm_OptGaussTomo_corollary_C_6
 -- name    : OptGaussTomo.corollary_C_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:09:09.946674+00:00
 -- url     : https://prove2.me/theorems/2d278b2d-ca03-4048-8ebd-1ced4ef644b4
 -- title:

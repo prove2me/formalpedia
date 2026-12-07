@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_11.hex_0e.Def_BlockSSM_IrrepDegreesLE
 -- name    : BlockSSM_IrrepDegreesLE
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:19:24.431511+00:00
 -- url     : https://prove2.me/theorems/110ebe6f-b75a-4720-9641-f3c8fd53e4d9
 -- title:

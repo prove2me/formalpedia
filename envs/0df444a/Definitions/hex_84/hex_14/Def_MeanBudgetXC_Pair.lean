@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_84.hex_14.Def_MeanBudgetXC_Pair
 -- name    : MeanBudgetXC_Pair
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:38:36.873074+00:00
 -- url     : https://prove2.me/theorems/8414e387-1890-4a81-a304-cc2a6f5895fe
 -- title:

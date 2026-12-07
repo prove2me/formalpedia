@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0e.hex_4d.Def_NestedCRP_Corpus
 -- name    : NestedCRP_Corpus
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:27:45.587356+00:00
 -- url     : https://prove2.me/theorems/0e4d8bf1-3635-40ff-8018-46984bf1a3fa
 -- title:

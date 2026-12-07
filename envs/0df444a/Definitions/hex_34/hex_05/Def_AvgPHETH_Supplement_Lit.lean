@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_34.hex_05.Def_AvgPHETH_Supplement_Lit
 -- name    : AvgPHETH_Supplement_Lit
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-22T04:26:52.511563+00:00
 -- url     : https://prove2.me/theorems/34054986-f36d-4186-956c-d658b5da75fa
 -- title:

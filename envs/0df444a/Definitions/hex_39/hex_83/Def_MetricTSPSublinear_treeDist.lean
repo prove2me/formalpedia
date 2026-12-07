@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_39.hex_83.Def_MetricTSPSublinear_treeDist
 -- name    : MetricTSPSublinear_treeDist
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T22:23:57.181598+00:00
 -- url     : https://prove2.me/theorems/3983a8cb-5373-4f6b-ad7f-cf8ab136d980
 -- title:

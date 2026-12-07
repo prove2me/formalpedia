@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_af.Thm_GlobalTheory_CompanionTheory_GE_UV_uniformVanishing
 -- name    : GlobalTheory.CompanionTheory.GE.UV.uniformVanishing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T20:15:26.931212+00:00
 -- url     : https://prove2.me/theorems/5bafb29c-52db-54ab-90a9-a8c28d98c672

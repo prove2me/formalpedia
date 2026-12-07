@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fb.hex_8e.Def_TightClock_Supplement_sizeRestricted
 -- name    : TightClock_Supplement_sizeRestricted
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T18:13:28.076633+00:00
 -- url     : https://prove2.me/theorems/fb8efc56-5966-4ef5-8295-7cf268fadafc
 -- title:

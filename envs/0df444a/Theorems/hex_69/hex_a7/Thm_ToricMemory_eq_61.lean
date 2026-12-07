@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_69.hex_a7.Thm_ToricMemory_eq_61
 -- name    : ToricMemory.eq_61
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:21:44.66739+00:00
 -- url     : https://prove2.me/theorems/69a79469-84c9-4650-9c15-e06e2887b510
 -- title:

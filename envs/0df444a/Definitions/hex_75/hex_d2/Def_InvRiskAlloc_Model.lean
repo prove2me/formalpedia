@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_75.hex_d2.Def_InvRiskAlloc_Model
 -- name    : InvRiskAlloc_Model
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:18:30.233015+00:00
 -- url     : https://prove2.me/theorems/75d25e79-920d-44ba-955c-040057026423
 -- title:

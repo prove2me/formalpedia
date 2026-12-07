@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2a.hex_bb.Thm_PolarizedLearning_theorem_2
 -- name    : PolarizedLearning.theorem_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:18:50.012765+00:00
 -- url     : https://prove2.me/theorems/2abb8273-c0db-46fb-b85a-d9e8a04c31f2
 -- title:

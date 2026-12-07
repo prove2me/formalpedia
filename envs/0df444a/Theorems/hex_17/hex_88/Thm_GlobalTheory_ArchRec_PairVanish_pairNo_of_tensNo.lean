@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_88.Thm_GlobalTheory_ArchRec_PairVanish_pairNo_of_tensNo
 -- name    : GlobalTheory.ArchRec.PairVanish.pairNo_of_tensNo
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:20:42.866778+00:00
 -- url     : https://prove2.me/theorems/1788eb55-1708-5264-814d-e3c5b4892db9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_f8.Thm_GlobalTheory_TripleAssembly_vac_fixed_of_pure_fixed
 -- name    : GlobalTheory.TripleAssembly.vac_fixed_of_pure_fixed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:15:42.835991+00:00
 -- url     : https://prove2.me/theorems/2af8655b-dc9c-57bd-a584-511d4988057f

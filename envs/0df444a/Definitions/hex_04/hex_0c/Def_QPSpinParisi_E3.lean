@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_04.hex_0c.Def_QPSpinParisi_E3
 -- name    : QPSpinParisi_E3
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:00:44.195951+00:00
 -- url     : https://prove2.me/theorems/040c5a98-ef45-4da6-be53-5a3045e0b70e
 -- title:

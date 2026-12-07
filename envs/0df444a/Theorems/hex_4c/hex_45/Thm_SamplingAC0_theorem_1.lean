@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4c.hex_45.Thm_SamplingAC0_theorem_1
 -- name    : SamplingAC0.theorem_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:45:56.585798+00:00
 -- url     : https://prove2.me/theorems/4c4582c0-76e7-474f-98a1-6b7b762a5c9b
 -- title:

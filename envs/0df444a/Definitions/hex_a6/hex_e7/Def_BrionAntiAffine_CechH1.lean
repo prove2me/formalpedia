@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a6.hex_e7.Def_BrionAntiAffine_CechH1
 -- name    : BrionAntiAffine_CechH1
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:32:39.001502+00:00
 -- url     : https://prove2.me/theorems/a6e78ebd-eb5a-43df-b1e3-d334ce12dad8
 -- title:

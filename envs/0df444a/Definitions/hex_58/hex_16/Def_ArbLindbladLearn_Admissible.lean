@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_58.hex_16.Def_ArbLindbladLearn_Admissible
 -- name    : ArbLindbladLearn_Admissible
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:23:28.912597+00:00
 -- url     : https://prove2.me/theorems/5816794a-7de3-4e5c-b9e2-9d840610e7c0
 -- title:

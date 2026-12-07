@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_9d.Thm_GlobalTheory_IsotropicWitt_exists_rat_unitary_isotropic
 -- name    : GlobalTheory.IsotropicWitt.exists_rat_unitary_isotropic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:41:15.803244+00:00
 -- url     : https://prove2.me/theorems/639d2332-81bb-5122-9eee-2fd2bb89b1f3

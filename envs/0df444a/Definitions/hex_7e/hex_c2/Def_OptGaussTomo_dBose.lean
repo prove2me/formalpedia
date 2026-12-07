@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7e.hex_c2.Def_OptGaussTomo_dBose
 -- name    : OptGaussTomo_dBose
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:05:38.308462+00:00
 -- url     : https://prove2.me/theorems/7ec2d8e4-eed9-4ee6-b17e-0cab8761db23
 -- title:

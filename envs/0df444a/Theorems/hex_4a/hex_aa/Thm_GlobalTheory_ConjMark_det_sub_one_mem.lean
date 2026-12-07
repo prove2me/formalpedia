@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_aa.Thm_GlobalTheory_ConjMark_det_sub_one_mem
 -- name    : GlobalTheory.ConjMark.det_sub_one_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:29:32.906774+00:00
 -- url     : https://prove2.me/theorems/4aaa959d-327e-51ef-a8ab-ec87cf337079

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e1.hex_16.Def_OmniMix_Supplement_regretPost
 -- name    : OmniMix_Supplement_regretPost
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:33:33.031304+00:00
 -- url     : https://prove2.me/theorems/e116b163-af20-41b3-a5d8-f692ef97192c
 -- title:

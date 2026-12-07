@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_7a.Thm_GlobalTheory_T_basis_of_congr_basis_mod_nilpotent_ideal
 -- name    : GlobalTheory.T.basis_of_congr_basis_mod_nilpotent_ideal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:01:44.84985+00:00
 -- url     : https://prove2.me/theorems/d27aea7b-dde5-5aa1-aa75-0b6f137fdfb5

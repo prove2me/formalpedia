@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_91.Thm_P2M_GlobalTheory_GoodMetric_ChernSpan_kron_pow__98a3f1af684d
 -- name    : P2M_GlobalTheory_GoodMetric_ChernSpan_kron_pow__98a3f1af684d
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:30:29.804842+00:00
 -- url     : https://prove2.me/theorems/5491abdd-6ab1-599f-8205-cb3f36f8220f

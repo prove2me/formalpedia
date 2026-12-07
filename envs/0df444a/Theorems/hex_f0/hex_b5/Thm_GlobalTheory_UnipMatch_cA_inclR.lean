@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_b5.Thm_GlobalTheory_UnipMatch_cA_inclR
 -- name    : GlobalTheory.UnipMatch.cA_inclR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:19:30.23947+00:00
 -- url     : https://prove2.me/theorems/f0b5b170-dd45-5261-b17f-1025bca86e5c

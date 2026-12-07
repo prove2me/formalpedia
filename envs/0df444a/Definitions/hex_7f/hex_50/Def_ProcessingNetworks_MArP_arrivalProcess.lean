@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7f.hex_50.Def_ProcessingNetworks_MArP_arrivalProcess
 -- name    : ProcessingNetworks_MArP_arrivalProcess
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:34:34.01821+00:00
 -- url     : https://prove2.me/theorems/7f507405-19b9-47f5-ba59-daf4b81ff2ff
 -- title:

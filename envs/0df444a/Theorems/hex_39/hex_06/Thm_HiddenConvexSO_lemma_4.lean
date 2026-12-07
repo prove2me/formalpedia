@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_39.hex_06.Thm_HiddenConvexSO_lemma_4
 -- name    : HiddenConvexSO.lemma_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:29:49.634196+00:00
 -- url     : https://prove2.me/theorems/3906cae8-63a4-40ec-8ec8-dd32ac74421e
 -- title:

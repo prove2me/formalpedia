@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d5.hex_0a.Def_SalesforceComp_Model
 -- name    : SalesforceComp_Model
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:24:41.361717+00:00
 -- url     : https://prove2.me/theorems/d50a0758-ff53-4bfc-a4fd-3eced22d1824
 -- title:

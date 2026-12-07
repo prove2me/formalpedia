@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_06.hex_df.Def_QSDMixing_GU_gram
 -- name    : QSDMixing_GU_gram
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:52:41.808214+00:00
 -- url     : https://prove2.me/theorems/06df6900-37b5-415c-bf09-1ea7c3276e07
 -- title:

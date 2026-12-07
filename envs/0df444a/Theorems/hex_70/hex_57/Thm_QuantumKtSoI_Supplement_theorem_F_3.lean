@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_70.hex_57.Thm_QuantumKtSoI_Supplement_theorem_F_3
 -- name    : QuantumKtSoI.Supplement.theorem_F_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-22T04:58:16.496493+00:00
 -- url     : https://prove2.me/theorems/7057a3b7-9b71-496d-9b13-512b2f3fb86b
 -- title:

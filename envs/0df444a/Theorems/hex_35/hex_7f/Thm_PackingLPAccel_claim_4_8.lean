@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_35.hex_7f.Thm_PackingLPAccel_claim_4_8
 -- name    : PackingLPAccel.claim_4_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:42:13.300679+00:00
 -- url     : https://prove2.me/theorems/357f2783-8b44-4801-b1d1-92edafced005
 -- title:

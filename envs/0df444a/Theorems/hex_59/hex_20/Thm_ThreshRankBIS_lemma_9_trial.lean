@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_59.hex_20.Thm_ThreshRankBIS_lemma_9_trial
 -- name    : ThreshRankBIS.lemma_9_trial
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T05:57:13.504521+00:00
 -- url     : https://prove2.me/theorems/59207f36-af94-4a9d-b1c7-5e016b461615
 -- title:

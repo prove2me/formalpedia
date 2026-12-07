@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_10.hex_99.Def_AccelNewtonDinkelbach_Supplement_M2VPIFractional
 -- name    : AccelNewtonDinkelbach_Supplement_M2VPIFractional
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T00:59:58.706249+00:00
 -- url     : https://prove2.me/theorems/1099873f-1f10-5537-b9fb-031a638321f5
 -- title:

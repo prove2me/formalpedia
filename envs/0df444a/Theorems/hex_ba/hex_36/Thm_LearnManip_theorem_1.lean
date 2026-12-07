@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ba.hex_36.Thm_LearnManip_theorem_1
 -- name    : LearnManip.theorem_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:01:34.486282+00:00
 -- url     : https://prove2.me/theorems/ba36e682-49b2-48ac-b8db-ca6097b2875e
 -- title:

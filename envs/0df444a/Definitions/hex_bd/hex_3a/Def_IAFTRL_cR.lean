@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bd.hex_3a.Def_IAFTRL_cR
 -- name    : IAFTRL_cR
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:44:52.455102+00:00
 -- url     : https://prove2.me/theorems/bd3a8448-e3f9-46d0-96f6-60fc58a3e7af
 -- title:

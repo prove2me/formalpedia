@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_6d.Thm_PositivityTheory_SiegelWeilFormula_Gunr_two_of
 -- name    : PositivityTheory.SiegelWeilFormula.Gunr.two_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:35:59.017345+00:00
 -- url     : https://prove2.me/theorems/ca6df739-27eb-5b65-8787-c89715fd0d40

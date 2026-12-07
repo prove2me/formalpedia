@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e5.hex_8e.Thm_ClusterDecomp_claim_3_5
 -- name    : ClusterDecomp.claim_3_5
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:09:27.706274+00:00
 -- url     : https://prove2.me/theorems/e58e7188-932b-42df-9f43-ddc70f67d962
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_61.hex_24.Def_ROLDescent_Supplement_condLaw
 -- name    : ROLDescent_Supplement_condLaw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:53:43.191079+00:00
 -- url     : https://prove2.me/theorems/61242ffd-dea6-43c4-9a09-c3f5d503bfdc
 -- title:

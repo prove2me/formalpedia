@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9a.hex_0e.Def_MaxCompForest_Phi
 -- name    : MaxCompForest_Phi
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:35:46.094097+00:00
 -- url     : https://prove2.me/theorems/9a0e8ddb-039d-4a2b-9641-2b72a45e92ac
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5a.hex_12.Def_MinrankTW_interiorRank
 -- name    : MinrankTW_interiorRank
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:31:52.101348+00:00
 -- url     : https://prove2.me/theorems/5a12544a-b60c-4806-9816-7be769f6d538
 -- title:

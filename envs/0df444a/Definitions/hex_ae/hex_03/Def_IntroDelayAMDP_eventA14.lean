@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ae.hex_03.Def_IntroDelayAMDP_eventA14
 -- name    : IntroDelayAMDP_eventA14
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:53:30.628894+00:00
 -- url     : https://prove2.me/theorems/ae039d8c-77d8-4f6c-b6ef-135e30df972b
 -- title:

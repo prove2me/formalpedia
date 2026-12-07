@@ -1,0 +1,38 @@
+-- Prove2me | solution 1 for CompanionTheory.WaveGrid.Coef.global_regularity_jacobi
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-1
+-- created : 2026-12-06T18:41:55.475489+00:00
+-- url     : https://prove2.me/submissions/05fb051e-0786-4f85-acc0-b8ac718cafe2
+
+import Definitions.hex_c9.hex_5a.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_TransferSmoothAtBuiltPlace
+import Definitions.hex_69.hex_76.Def_CompanionTheory_AutomorphicTheory_BesselWaveGrids_CoefFacts
+import Definitions.hex_50.hex_6f.Def_CompanionTheory_AutomorphicTheory_BesselWaveGrids_SmoothCoefficientBessel
+import Theorems.hex_c3.hex_0a.Thm_Formalism_FourierDecayAlt_P_CutMP_JfS_symbol_nilpotent_holds
+import Theorems.hex_c3.hex_7e.Thm_Formalism_FourierDecayAlt_P_CutMP_SmoothTransferRegularity_chart_equations_holds
+import Theorems.hex_a3.hex_ff.Thm_Formalism_FourierDecayAlt_P_CutMP_SmoothTransferRegularity_classical_to_weak_solution
+import Theorems.hex_ac.hex_5b.Thm_Formalism_FourierDecayAlt_P_CutMP_SmoothTransferRegularity_elliptic_regularity_weighted
+import Theorems.hex_2a.hex_da.Thm_Formalism_FourierDecayAlt_P_CutMP_SmoothTransferRegularity_gRegJ_of
+import Theorems.hex_29.hex_94.Thm_Formalism_FourierDecayAlt_P_CutMP_SmoothTransferRegularity_gRegScalar_of
+import Theorems.hex_9e.hex_02.Thm_Formalism_FourierDecayAlt_P_CutMP_SmoothTransferRegularity_group_chart_holds
+import Theorems.hex_c5.hex_6b.Thm_Formalism_FourierDecayAlt_P_CutMP_SmoothTransferRegularity_group_equations_post_holds
+import Theorems.hex_5f.hex_be.Thm_Formalism_FourierDecayAlt_P_CutMP_SmoothTransferRegularity_lie_stabilizer_splitting
+import Theorems.hex_08.hex_67.Thm_Formalism_FourierDecayAlt_P_CutMP_SmoothTransferRegularity_nilpotent_derivative
+import Theorems.hex_b9.hex_55.Thm_Formalism_FourierDecayAlt_P_CutMP_SmoothTransferRegularity_smooth_of_coefficients_holds
+import Theorems.hex_9e.hex_7b.Thm_Formalism_FourierDecayAlt_P_CutMP_SmoothTransferRegularity_unitary_capelli_holds
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open CompanionTheory CompanionTheory.WaveGrid CompanionTheory.WaveGrid.Coef
+open Formalism.FourierDecayAlt Formalism.FourierDecayAlt.P Formalism.FourierDecayAlt.P.CutMP Formalism.FourierDecayAlt.P.CutMP.SmoothTransferRegularity Formalism.QuantumDeterminants MeasureTheory
+namespace CompanionTheory.WaveGrid.Coef
+theorem _root_.solution : GRegJ :=
+  gRegJ_of nilpotent_derivative unitary_capelli_holds group_equations_post_holds smooth_of_coefficients_holds
+    (gRegScalar_of group_chart_holds chart_equations_holds classical_to_weak_solution elliptic_regularity_weighted JfS.symbol_nilpotent_holds lie_stabilizer_splitting)
+end CompanionTheory.WaveGrid.Coef

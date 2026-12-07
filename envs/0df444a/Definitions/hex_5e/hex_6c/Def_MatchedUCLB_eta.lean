@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5e.hex_6c.Def_MatchedUCLB_eta
 -- name    : MatchedUCLB_eta
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:31:28.334047+00:00
 -- url     : https://prove2.me/theorems/5e6c9a4f-be40-4a15-ad89-a305e3df42a9
 -- title:

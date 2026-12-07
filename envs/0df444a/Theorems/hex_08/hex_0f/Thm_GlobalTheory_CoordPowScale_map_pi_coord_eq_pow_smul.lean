@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_0f.Thm_GlobalTheory_CoordPowScale_map_pi_coord_eq_pow_smul
 -- name    : GlobalTheory.CoordPowScale.map_pi_coord_eq_pow_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:34:38.256984+00:00
 -- url     : https://prove2.me/theorems/080f1e67-7bb5-5756-af26-bb601dcd9e22

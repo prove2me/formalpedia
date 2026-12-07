@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_71.Thm_GlobalTheory_LiftAdjointBlock_hk_splitC
 -- name    : GlobalTheory.LiftAdjointBlock.hk_splitC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:43:23.005681+00:00
 -- url     : https://prove2.me/theorems/f5714ff2-29bb-5ef3-a9be-b84517c4c156

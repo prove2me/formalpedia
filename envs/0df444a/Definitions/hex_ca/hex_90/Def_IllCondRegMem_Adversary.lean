@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ca.hex_90.Def_IllCondRegMem_Adversary
 -- name    : IllCondRegMem_Adversary
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:56:37.023163+00:00
 -- url     : https://prove2.me/theorems/ca90688d-a012-4d6e-ab4c-8aa9a9dbfb07
 -- title:

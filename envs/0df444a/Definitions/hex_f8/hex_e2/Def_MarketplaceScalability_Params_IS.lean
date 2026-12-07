@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f8.hex_e2.Def_MarketplaceScalability_Params_IS
 -- name    : MarketplaceScalability_Params_IS
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:52:10.252068+00:00
 -- url     : https://prove2.me/theorems/f8e2a4fb-1339-4b22-aa58-e15b28179947
 -- title:

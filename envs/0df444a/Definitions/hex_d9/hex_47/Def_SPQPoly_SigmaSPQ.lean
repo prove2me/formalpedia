@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d9.hex_47.Def_SPQPoly_SigmaSPQ
 -- name    : SPQPoly_SigmaSPQ
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:38:09.348335+00:00
 -- url     : https://prove2.me/theorems/d94758e1-fb5d-4222-92af-ec532fd61084
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_b0.Thm_GlobalTheory_DefPt_ReadsPt_map_rdVal
 -- name    : GlobalTheory.DefPt.ReadsPt.map_rdVal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T23:02:14.948853+00:00
 -- url     : https://prove2.me/theorems/4cb0c9f3-cc43-5552-b4b6-69da29ccb42f

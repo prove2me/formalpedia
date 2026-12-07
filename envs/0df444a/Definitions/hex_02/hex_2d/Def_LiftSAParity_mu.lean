@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_02.hex_2d.Def_LiftSAParity_mu
 -- name    : LiftSAParity_mu
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T13:09:59.1339+00:00
 -- url     : https://prove2.me/theorems/022dc042-a3ec-4ed6-85f8-eb203b2d6e22
 -- title:

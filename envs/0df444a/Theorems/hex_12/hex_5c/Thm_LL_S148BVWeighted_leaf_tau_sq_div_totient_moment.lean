@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_5c.Thm_LL_S148BVWeighted_leaf_tau_sq_div_totient_moment
 -- name    : LL_S148BVWeighted.leaf_tau_sq_div_totient_moment
--- status  : Open
+-- status  : Proved
 -- author  : @sthubbar
 -- created : 2026-12-04T21:26:45.00036+00:00
 -- url     : https://prove2.me/theorems/125ca0bd-c856-5a1f-a59c-d3899f4a5268

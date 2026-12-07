@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a2.hex_bc.Def_ResistantSets_IsHypercube
 -- name    : ResistantSets_IsHypercube
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:25:41.674599+00:00
 -- url     : https://prove2.me/theorems/a2bc6310-e9b6-4b5c-9555-50dfab281aed
 -- title:

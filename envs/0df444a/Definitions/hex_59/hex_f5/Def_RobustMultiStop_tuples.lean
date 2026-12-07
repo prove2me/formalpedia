@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_59.hex_f5.Def_RobustMultiStop_tuples
 -- name    : RobustMultiStop_tuples
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:29:51.69412+00:00
 -- url     : https://prove2.me/theorems/59f57311-3846-4f07-b3ea-488fb50fa97a
 -- title:

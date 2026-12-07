@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e0.hex_17.Thm_HardcoreSlices_sampling_cases
 -- name    : HardcoreSlices.sampling_cases
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:41:06.835211+00:00
 -- url     : https://prove2.me/theorems/e017cf82-467e-4a73-b1ba-8c232b8a215b
 -- title:

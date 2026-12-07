@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_62.hex_91.Def_RandomQueryXOR_piTwo
 -- name    : RandomQueryXOR_piTwo
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T06:03:07.085267+00:00
 -- url     : https://prove2.me/theorems/62910077-1cf9-4f9c-8943-4e6ae0d15cea
 -- title:

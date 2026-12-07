@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_41.Thm_GlobalTheory_MixEvAdm_pullback_adm
 -- name    : GlobalTheory.MixEvAdm.pullback_adm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:50:57.429869+00:00
 -- url     : https://prove2.me/theorems/0941682e-3191-551b-ad00-1939345bf668

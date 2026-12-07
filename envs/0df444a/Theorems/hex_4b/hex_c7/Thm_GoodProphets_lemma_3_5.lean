@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4b.hex_c7.Thm_GoodProphets_lemma_3_5
 -- name    : GoodProphets.lemma_3_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:26:08.742392+00:00
 -- url     : https://prove2.me/theorems/4bc7283d-8ec4-4ff8-a324-f566d4793007
 -- title:

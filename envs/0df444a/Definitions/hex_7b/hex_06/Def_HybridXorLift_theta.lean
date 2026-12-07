@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7b.hex_06.Def_HybridXorLift_theta
 -- name    : HybridXorLift_theta
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:18:46.439935+00:00
 -- url     : https://prove2.me/theorems/7b06fc1a-4ef4-49df-a132-e6c6eb0672d1
 -- title:

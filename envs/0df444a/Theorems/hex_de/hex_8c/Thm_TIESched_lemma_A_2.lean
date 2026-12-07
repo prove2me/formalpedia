@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_de.hex_8c.Thm_TIESched_lemma_A_2
 -- name    : TIESched.lemma_A_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:48:06.81892+00:00
 -- url     : https://prove2.me/theorems/de8c69ab-9628-4e2d-941d-c8fb692eaa9f
 -- title:

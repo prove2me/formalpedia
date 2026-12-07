@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_17.hex_ab.Def_AnytimeAdaVR_checkpointPoint
 -- name    : AnytimeAdaVR_checkpointPoint
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:35:52.534972+00:00
 -- url     : https://prove2.me/theorems/17ab9438-9f28-440a-bb3e-8de3a02efeeb
 -- title:

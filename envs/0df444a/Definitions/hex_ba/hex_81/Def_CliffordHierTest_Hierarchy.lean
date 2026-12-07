@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ba.hex_81.Def_CliffordHierTest_Hierarchy
 -- name    : CliffordHierTest_Hierarchy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:22:55.90129+00:00
 -- url     : https://prove2.me/theorems/ba813643-8ac1-46a2-8054-25d084d58868
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_0b.hex_33.Thm_DDNNFNeg_proposition_5_2_exists
 -- name    : DDNNFNeg.proposition_5_2_exists
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:22:47.592195+00:00
 -- url     : https://prove2.me/theorems/0b33b1e4-e964-4b7b-af4a-814e71ef93d2
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2c.hex_1a.Def_MomentSearch_Supplement_cdf
 -- name    : MomentSearch_Supplement_cdf
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:29:31.425391+00:00
 -- url     : https://prove2.me/theorems/2c1affe6-3ad2-4070-864a-1cc47402cdd2
 -- title:

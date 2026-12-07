@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_69.hex_2b.Thm_RegExperiment_lenient_high_externality
 -- name    : RegExperiment.lenient_high_externality
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:46:31.172453+00:00
 -- url     : https://prove2.me/theorems/692bf40c-d9c4-4057-9cea-af1ace2ed7f0
 -- title:

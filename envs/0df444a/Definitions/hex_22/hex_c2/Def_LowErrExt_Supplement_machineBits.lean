@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_22.hex_c2.Def_LowErrExt_Supplement_machineBits
 -- name    : LowErrExt_Supplement_machineBits
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:32:13.009584+00:00
 -- url     : https://prove2.me/theorems/22c2a754-6c83-452d-a2d7-6f4d4142ae32
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3f.hex_f8.Thm_LiquidWelfareFPA_regret_factor_bound
 -- name    : LiquidWelfareFPA.regret_factor_bound
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:32:53.439494+00:00
 -- url     : https://prove2.me/theorems/3ff8c861-8e41-4082-9201-84923d3d1ed4
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_57.Thm_GlobalTheory_FixAllGood_unrPl_chrStep
 -- name    : GlobalTheory.FixAllGood.unrPl_chrStep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:32:51.681644+00:00
 -- url     : https://prove2.me/theorems/ae576365-496b-5861-8c04-951b86b6c68c

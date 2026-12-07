@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_46.Thm_GlobalTheory_T_hyperbolic_plane_orthogonal_split
 -- name    : GlobalTheory.T.hyperbolic_plane_orthogonal_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:43:06.00572+00:00
 -- url     : https://prove2.me/theorems/6e468e27-e926-5832-b8f9-e8169e442b77

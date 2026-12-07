@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2d.hex_59.Thm_PolyEulerFlow_lemma_25
 -- name    : PolyEulerFlow.lemma_25
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:20:09.291673+00:00
 -- url     : https://prove2.me/theorems/2d592045-2326-4271-b660-0197428f856b
 -- title:

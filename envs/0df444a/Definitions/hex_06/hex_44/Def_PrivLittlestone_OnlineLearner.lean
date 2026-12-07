@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_06.hex_44.Def_PrivLittlestone_OnlineLearner
 -- name    : PrivLittlestone_OnlineLearner
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:22:49.35106+00:00
 -- url     : https://prove2.me/theorems/064484c5-6274-4fb5-9d94-222828fb223d
 -- title:

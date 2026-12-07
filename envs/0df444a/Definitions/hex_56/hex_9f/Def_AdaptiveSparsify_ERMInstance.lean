@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_56.hex_9f.Def_AdaptiveSparsify_ERMInstance
 -- name    : AdaptiveSparsify_ERMInstance
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:44:52.167684+00:00
 -- url     : https://prove2.me/theorems/569f803d-78a6-40dd-8215-0e5c916e6181
 -- title:

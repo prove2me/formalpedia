@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_95.hex_12.Thm_OrderedExperts_Supplement_theorem_6
 -- name    : OrderedExperts.Supplement.theorem_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-18T07:05:57.171835+00:00
 -- url     : https://prove2.me/theorems/9512c3c2-e474-42b6-a1cc-4dc420c6d4cf
 -- title:

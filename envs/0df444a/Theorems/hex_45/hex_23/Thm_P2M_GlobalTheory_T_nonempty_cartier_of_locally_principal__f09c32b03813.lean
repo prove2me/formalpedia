@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_23.Thm_P2M_GlobalTheory_T_nonempty_cartier_of_locally_principal__f09c32b03813
 -- name    : P2M_GlobalTheory_T_nonempty_cartier_of_locally_principal__f09c32b03813
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:39:41.942019+00:00
 -- url     : https://prove2.me/theorems/45239115-8cdc-51ad-bf3d-0337ee2b4cdd

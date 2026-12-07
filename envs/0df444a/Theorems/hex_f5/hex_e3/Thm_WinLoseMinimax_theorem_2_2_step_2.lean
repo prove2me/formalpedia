@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f5.hex_e3.Thm_WinLoseMinimax_theorem_2_2_step_2
 -- name    : WinLoseMinimax.theorem_2_2_step_2
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:25:45.953449+00:00
 -- url     : https://prove2.me/theorems/f5e33a26-7bd3-48bf-a3ca-c1f7e4d7c553
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1e.hex_2d.Def_TwoWayCVQKD_cloner
 -- name    : TwoWayCVQKD_cloner
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:43:41.866393+00:00
 -- url     : https://prove2.me/theorems/1e2ddfde-557d-412f-9a0d-f741d518c2ac
 -- title:

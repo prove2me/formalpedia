@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c8.hex_30.Def_UCalibDirichlet_VF
 -- name    : UCalibDirichlet_VF
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:24:06.981387+00:00
 -- url     : https://prove2.me/theorems/c83067c7-0903-4d2a-a581-147d169ee460
 -- title:

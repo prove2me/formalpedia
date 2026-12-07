@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_09.hex_26.Thm_SubmodSparsify_claim_4_3_time
 -- name    : SubmodSparsify.claim_4_3_time
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:23:20.977434+00:00
 -- url     : https://prove2.me/theorems/09268e3c-5eb9-424a-b97f-c23b7049cc3c
 -- title:

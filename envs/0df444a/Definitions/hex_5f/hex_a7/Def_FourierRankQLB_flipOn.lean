@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5f.hex_a7.Def_FourierRankQLB_flipOn
 -- name    : FourierRankQLB_flipOn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:39:30.910187+00:00
 -- url     : https://prove2.me/theorems/5fa75536-cf22-4efd-ad50-252125f3b8a0
 -- title:

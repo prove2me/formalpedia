@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_dc.hex_8c.Def_DoublyEffIP_Supplement_implShape
 -- name    : DoublyEffIP_Supplement_implShape
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:28:05.500973+00:00
 -- url     : https://prove2.me/theorems/dc8c3dfb-3a64-44d0-8c73-e6d8cb930c84
 -- title:

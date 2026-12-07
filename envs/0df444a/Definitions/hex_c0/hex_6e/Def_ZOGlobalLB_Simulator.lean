@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c0.hex_6e.Def_ZOGlobalLB_Simulator
 -- name    : ZOGlobalLB_Simulator
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:50:34.356433+00:00
 -- url     : https://prove2.me/theorems/c06e9af2-84b3-4150-a2b7-2554b9167b44
 -- title:

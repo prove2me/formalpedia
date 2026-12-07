@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ac.hex_94.Def_VertexSampleCSP_Instance_sub
 -- name    : VertexSampleCSP_Instance_sub
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T15:54:35.022335+00:00
 -- url     : https://prove2.me/theorems/ac94adf3-f401-4730-8639-cd9f52d8c624
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_df.hex_6a.Def_DQIShattered_Thresholds
 -- name    : DQIShattered_Thresholds
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T20:27:44.08072+00:00
 -- url     : https://prove2.me/theorems/df6a3fda-2d85-472b-aca2-49712364fced
 -- title:

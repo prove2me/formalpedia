@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4d.hex_99.Def_AvoidPlast_Lpad
 -- name    : AvoidPlast_Lpad
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:38:58.022063+00:00
 -- url     : https://prove2.me/theorems/4d999f29-0363-44a1-bebd-c0124e7c4745
 -- title:

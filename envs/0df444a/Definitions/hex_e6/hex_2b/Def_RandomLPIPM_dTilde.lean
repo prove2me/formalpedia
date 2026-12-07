@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e6.hex_2b.Def_RandomLPIPM_dTilde
 -- name    : RandomLPIPM_dTilde
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:06:36.946203+00:00
 -- url     : https://prove2.me/theorems/e62bdd22-6a6d-4773-ae83-d6979bd3504e
 -- title:

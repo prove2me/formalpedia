@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a2.hex_39.Def_RobustFcstAgg_vertexVal
 -- name    : RobustFcstAgg_vertexVal
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:48:36.769464+00:00
 -- url     : https://prove2.me/theorems/a239a1da-d816-4366-9cd5-3e5ec8d7e272
 -- title:

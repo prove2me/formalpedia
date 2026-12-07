@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b9.hex_d4.Thm_TestScoreSubmod_lemma_2
 -- name    : TestScoreSubmod.lemma_2
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:47:20.675987+00:00
 -- url     : https://prove2.me/theorems/b9d49b2e-2b7d-4f7b-9e85-4a8d39eff618
 -- title:

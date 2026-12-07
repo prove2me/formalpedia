@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_19.hex_59.Thm_ObsArrivalPricing_buyer_problem_solvable
 -- name    : ObsArrivalPricing.buyer_problem_solvable
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T12:42:54.012743+00:00
 -- url     : https://prove2.me/theorems/1959390d-ed6c-44e2-b90e-1304412f515c
 -- title:

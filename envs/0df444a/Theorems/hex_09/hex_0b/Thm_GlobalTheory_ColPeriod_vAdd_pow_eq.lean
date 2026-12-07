@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_0b.Thm_GlobalTheory_ColPeriod_vAdd_pow_eq
 -- name    : GlobalTheory.ColPeriod.vAdd_pow_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:26:35.964081+00:00
 -- url     : https://prove2.me/theorems/090b715d-64fc-5afa-8535-a6b5481be67e

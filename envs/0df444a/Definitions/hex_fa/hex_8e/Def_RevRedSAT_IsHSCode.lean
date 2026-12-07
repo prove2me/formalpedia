@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fa.hex_8e.Def_RevRedSAT_IsHSCode
 -- name    : RevRedSAT_IsHSCode
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:46:39.729455+00:00
 -- url     : https://prove2.me/theorems/fa8e15d3-50f9-49ff-9d79-c0ac94ada9b9
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fe.hex_ac.Thm_MaxMinFracSched_waste_bound_4_3
 -- name    : MaxMinFracSched.waste_bound_4_3
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:18:12.48265+00:00
 -- url     : https://prove2.me/theorems/feac6d34-9e45-425e-a55a-3bb50e860304
 -- title:

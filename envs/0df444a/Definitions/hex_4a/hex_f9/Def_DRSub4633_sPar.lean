@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4a.hex_f9.Def_DRSub4633_sPar
 -- name    : DRSub4633_sPar
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T23:58:15.040532+00:00
 -- url     : https://prove2.me/theorems/4af93470-f88f-48c0-b715-d8e2c9d9e7fc
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_be.hex_ad.Def_DynHaussler_Hd
 -- name    : DynHaussler_Hd
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:35:54.771996+00:00
 -- url     : https://prove2.me/theorems/beadde3f-d5dd-4829-8f44-e2c4014d791e
 -- title:

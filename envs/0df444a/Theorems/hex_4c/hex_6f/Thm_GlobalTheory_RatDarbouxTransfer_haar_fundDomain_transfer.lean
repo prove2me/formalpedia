@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_6f.Thm_GlobalTheory_RatDarbouxTransfer_haar_fundDomain_transfer
 -- name    : GlobalTheory.RatDarbouxTransfer.haar_fundDomain_transfer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:54:31.509056+00:00
 -- url     : https://prove2.me/theorems/4c6f704e-06c3-540f-9fd5-d2b3fdb556a2

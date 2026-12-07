@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_0a.hex_50.Thm_ShamirLLR_eq_2
 -- name    : ShamirLLR.eq_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T08:27:57.36805+00:00
 -- url     : https://prove2.me/theorems/0a50da1c-b73e-48b4-a55d-02cbda315de3
 -- title:

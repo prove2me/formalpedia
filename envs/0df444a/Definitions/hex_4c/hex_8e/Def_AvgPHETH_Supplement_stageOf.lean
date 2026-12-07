@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4c.hex_8e.Def_AvgPHETH_Supplement_stageOf
 -- name    : AvgPHETH_Supplement_stageOf
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-22T04:35:12.958142+00:00
 -- url     : https://prove2.me/theorems/4c8e4189-d63d-4d90-8666-f5f9a18ea84f
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_57.hex_33.Thm_TwoWayCVQKD_rateDR_het2_limit
 -- name    : TwoWayCVQKD.rateDR_het2_limit
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:51:24.002198+00:00
 -- url     : https://prove2.me/theorems/5733709b-5e0f-49f0-b48a-7e9e0ab80527
 -- title:

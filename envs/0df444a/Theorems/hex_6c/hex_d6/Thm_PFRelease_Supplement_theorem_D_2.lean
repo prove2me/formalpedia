@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6c.hex_d6.Thm_PFRelease_Supplement_theorem_D_2
 -- name    : PFRelease.Supplement.theorem_D_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T14:46:21.481616+00:00
 -- url     : https://prove2.me/theorems/6cd67013-4944-4276-9e5b-ab6cb9ae03e5
 -- title:

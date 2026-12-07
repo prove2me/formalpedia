@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_66.Thm_GlobalTheory_T_traceFormGram_asymmetry_forces_beta_relation
 -- name    : GlobalTheory.T.traceFormGram_asymmetry_forces_beta_relation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:10:30.585614+00:00
 -- url     : https://prove2.me/theorems/4466b55a-6f1e-5da9-bda4-0b8e0a7a482d

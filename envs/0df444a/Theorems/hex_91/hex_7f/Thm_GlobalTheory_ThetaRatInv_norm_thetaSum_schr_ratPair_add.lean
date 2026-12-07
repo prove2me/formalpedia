@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_7f.Thm_GlobalTheory_ThetaRatInv_norm_thetaSum_schr_ratPair_add
 -- name    : GlobalTheory.ThetaRatInv.norm_thetaSum_schr_ratPair_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:15:30.882075+00:00
 -- url     : https://prove2.me/theorems/917ff5d8-92c2-5564-bf23-35b0e35c7a03

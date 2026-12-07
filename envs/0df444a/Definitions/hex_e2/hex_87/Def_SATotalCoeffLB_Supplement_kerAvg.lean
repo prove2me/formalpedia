@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e2.hex_87.Def_SATotalCoeffLB_Supplement_kerAvg
 -- name    : SATotalCoeffLB_Supplement_kerAvg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:29:12.045338+00:00
 -- url     : https://prove2.me/theorems/e2877883-4b88-4cfe-871c-7790c3a662b8
 -- title:

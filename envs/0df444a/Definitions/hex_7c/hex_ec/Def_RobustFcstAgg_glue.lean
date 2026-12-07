@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7c.hex_ec.Def_RobustFcstAgg_glue
 -- name    : RobustFcstAgg_glue
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:45:00.528875+00:00
 -- url     : https://prove2.me/theorems/7cec443a-1313-438c-9cd6-6fd5b44f55af
 -- title:

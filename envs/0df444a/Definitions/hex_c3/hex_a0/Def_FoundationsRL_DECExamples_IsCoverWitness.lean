@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c3.hex_a0.Def_FoundationsRL_DECExamples_IsCoverWitness
 -- name    : FoundationsRL_DECExamples_IsCoverWitness
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:19:48.112756+00:00
 -- url     : https://prove2.me/theorems/c3a09fed-a2a9-4a27-85bd-2d36333b8109
 -- title:

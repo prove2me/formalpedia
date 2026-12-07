@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_0e.Thm_GlobalTheory_CompHS_exists_tanLift
 -- name    : GlobalTheory.CompHS.exists_tanLift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T22:38:14.535928+00:00
 -- url     : https://prove2.me/theorems/990ed963-706f-5ccd-8bfe-37be622b5110

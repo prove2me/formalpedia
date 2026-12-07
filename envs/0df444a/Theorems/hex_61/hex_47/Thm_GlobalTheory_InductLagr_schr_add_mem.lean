@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_47.Thm_GlobalTheory_InductLagr_schr_add_mem
 -- name    : GlobalTheory.InductLagr.schr_add_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:40:35.273947+00:00
 -- url     : https://prove2.me/theorems/6147cc6b-8a0b-50ba-a1c5-4e482a9e21a1

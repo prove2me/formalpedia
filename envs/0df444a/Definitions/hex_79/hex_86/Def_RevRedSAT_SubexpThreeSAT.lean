@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_79.hex_86.Def_RevRedSAT_SubexpThreeSAT
 -- name    : RevRedSAT_SubexpThreeSAT
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:46:38.005129+00:00
 -- url     : https://prove2.me/theorems/7986f2e3-7768-4205-ae6d-2895700fce72
 -- title:

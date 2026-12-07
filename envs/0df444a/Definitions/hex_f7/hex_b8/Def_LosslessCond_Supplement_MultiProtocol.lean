@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f7.hex_b8.Def_LosslessCond_Supplement_MultiProtocol
 -- name    : LosslessCond_Supplement_MultiProtocol
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:24:28.491798+00:00
 -- url     : https://prove2.me/theorems/f7b8b704-56b3-41e5-8235-f68357387e84
 -- title:

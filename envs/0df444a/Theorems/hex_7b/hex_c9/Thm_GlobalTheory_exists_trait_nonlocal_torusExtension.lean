@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_c9.Thm_GlobalTheory_exists_trait_nonlocal_torusExtension
 -- name    : GlobalTheory.exists_trait_nonlocal_torusExtension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:19:51.000301+00:00
 -- url     : https://prove2.me/theorems/7bc9ca4c-a553-5f71-87f5-6365d923d131

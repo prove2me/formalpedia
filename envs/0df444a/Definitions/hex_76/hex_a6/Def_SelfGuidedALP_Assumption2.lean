@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_76.hex_a6.Def_SelfGuidedALP_Assumption2
 -- name    : SelfGuidedALP_Assumption2
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:28:32.227614+00:00
 -- url     : https://prove2.me/theorems/76a63421-18f7-4d77-ba0b-03d4a12d964a
 -- title:

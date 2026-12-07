@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5d.hex_dc.Thm_AgnosticTNS_Supplement_theorem_6_11
 -- name    : AgnosticTNS.Supplement.theorem_6_11
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:47:48.579019+00:00
 -- url     : https://prove2.me/theorems/5ddcb681-63df-45de-8693-d0e5fcc0edf6
 -- title:

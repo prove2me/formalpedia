@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_83.Thm_GlobalTheory_T_collisionAbsSum_bound_of_two_rowBounds
 -- name    : GlobalTheory.T.collisionAbsSum_bound_of_two_rowBounds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:04:20.06059+00:00
 -- url     : https://prove2.me/theorems/ba8347bc-a531-5605-9bb9-745898c2a4d2

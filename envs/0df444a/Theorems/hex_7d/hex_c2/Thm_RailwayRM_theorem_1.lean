@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7d.hex_c2.Thm_RailwayRM_theorem_1
 -- name    : RailwayRM.theorem_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:35:22.818989+00:00
 -- url     : https://prove2.me/theorems/7dc2f498-e951-4cec-bdcf-b428211b1801
 -- title:

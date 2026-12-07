@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_8b.Thm_GlobalTheory_T_good_form_reading_eq_good_model_vector_evaluation
 -- name    : GlobalTheory.T.good_form_reading_eq_good_model_vector_evaluation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:09:48.745303+00:00
 -- url     : https://prove2.me/theorems/358bb1b4-d413-5fc4-91e4-19e8ee9b0c0b

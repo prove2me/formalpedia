@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d6.hex_e2.Thm_CubicPermFPRAS_lemma_50
 -- name    : CubicPermFPRAS.lemma_50
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:57:35.78811+00:00
 -- url     : https://prove2.me/theorems/d6e2a77b-58ad-476c-9b5e-ab92af64b924
 -- title:

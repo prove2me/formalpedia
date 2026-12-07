@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_90.hex_81.Def_DecodablePOMDP_Killed
 -- name    : DecodablePOMDP_Killed
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:25:54.59608+00:00
 -- url     : https://prove2.me/theorems/9081f33a-c5f0-4e5f-baaa-bd3e0e4ea150
 -- title:

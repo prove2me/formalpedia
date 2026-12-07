@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_e5.Thm_GlobalTheory_Core_Rk_IP_Model_up_smul
 -- name    : GlobalTheory.Core.Rk.IP.Model.up_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:37:34.704485+00:00
 -- url     : https://prove2.me/theorems/c8e51db3-c9b9-50b0-9f95-40263914489c

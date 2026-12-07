@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2d.hex_58.Def_ElimAgree_Supplement_Hyp35
 -- name    : ElimAgree_Supplement_Hyp35
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:34:38.775741+00:00
 -- url     : https://prove2.me/theorems/2d583bf8-7f0e-487f-9434-a4811afcc25a
 -- title:

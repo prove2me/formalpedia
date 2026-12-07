@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c8.hex_a6.Def_FocusSetRB_SingleArmMDP
 -- name    : FocusSetRB_SingleArmMDP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:15:26.35399+00:00
 -- url     : https://prove2.me/theorems/c8a6fbfe-f3c2-4e86-8c06-5aecdf246cb7
 -- title:

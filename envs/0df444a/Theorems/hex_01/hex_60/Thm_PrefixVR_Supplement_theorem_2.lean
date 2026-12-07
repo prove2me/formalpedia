@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_01.hex_60.Thm_PrefixVR_Supplement_theorem_2
 -- name    : PrefixVR.Supplement.theorem_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:51:51.577305+00:00
 -- url     : https://prove2.me/theorems/0160e6cd-5190-433b-b2b9-69c652f0c3cb
 -- title:

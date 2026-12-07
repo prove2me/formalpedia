@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_c9.Thm_GlobalTheory_ThKCtFin_LeftInvLevi_conj_mem_unip
 -- name    : GlobalTheory.ThKCtFin.LeftInvLevi.conj_mem_unip
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:50:54.933089+00:00
 -- url     : https://prove2.me/theorems/37c9ec27-856a-5023-8810-db891a5adfb8

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_93.hex_93.Def_LocalDOvS_SUS_sampleMean
 -- name    : LocalDOvS_SUS_sampleMean
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:24:09.938477+00:00
 -- url     : https://prove2.me/theorems/93934a08-b33d-4da1-ade8-b0cd039379ee
 -- title:

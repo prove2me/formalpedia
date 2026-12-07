@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b9.hex_62.Def_SweepingDesing_IsACOrbit
 -- name    : SweepingDesing_IsACOrbit
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:15:51.948+00:00
 -- url     : https://prove2.me/theorems/b962b204-7686-4768-a556-dd7fa33ecb3f
 -- title:

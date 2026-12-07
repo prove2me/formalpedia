@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_40.Thm_GlobalTheory_VacBridge_exists_at_map
 -- name    : GlobalTheory.VacBridge.exists_at_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:17:32.642331+00:00
 -- url     : https://prove2.me/theorems/2840ec94-5bfe-579f-84ce-f64aabffbac4

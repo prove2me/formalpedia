@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_80.hex_b3.Def_AvgPHETH_Supplement_SigmaKTime
 -- name    : AvgPHETH_Supplement_SigmaKTime
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-22T04:25:52.145803+00:00
 -- url     : https://prove2.me/theorems/80b3b564-5cfe-46b7-8b17-3922704d9cf2
 -- title:

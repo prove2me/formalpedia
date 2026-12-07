@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_48.Thm_GlobalTheory_T_rationalClassTerm_eq_volume_mul_prod_orbitalIntegrals
 -- name    : GlobalTheory.T.rationalClassTerm_eq_volume_mul_prod_orbitalIntegrals
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:09:36.084572+00:00
 -- url     : https://prove2.me/theorems/ef487029-d7d8-5e4a-a3b5-4f0c8f6fa463

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_95.hex_5a.Thm_GraphonLabelGame_eq_6_1
 -- name    : GraphonLabelGame.eq_6_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:22:38.562827+00:00
 -- url     : https://prove2.me/theorems/955a922e-a5e8-4ea4-b77f-30ffa1e06888
 -- title:

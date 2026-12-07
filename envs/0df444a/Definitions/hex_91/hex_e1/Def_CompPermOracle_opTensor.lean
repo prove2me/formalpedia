@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_91.hex_e1.Def_CompPermOracle_opTensor
 -- name    : CompPermOracle_opTensor
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:46:41.918584+00:00
 -- url     : https://prove2.me/theorems/91e15336-1d64-4839-91ab-8bfbde1dad3c
 -- title:

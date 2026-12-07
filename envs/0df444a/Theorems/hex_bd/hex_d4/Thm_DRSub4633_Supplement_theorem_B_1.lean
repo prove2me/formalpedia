@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_bd.hex_d4.Thm_DRSub4633_Supplement_theorem_B_1
 -- name    : DRSub4633.Supplement.theorem_B_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T18:36:54.147198+00:00
 -- url     : https://prove2.me/theorems/bdd4d753-6804-4fb3-a1f3-1fead460a398
 -- title:

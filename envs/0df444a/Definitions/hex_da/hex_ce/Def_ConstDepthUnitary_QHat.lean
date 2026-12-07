@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_da.hex_ce.Def_ConstDepthUnitary_QHat
 -- name    : ConstDepthUnitary_QHat
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:45:09.980573+00:00
 -- url     : https://prove2.me/theorems/dacec44b-60bc-4b31-a520-8e131d030c5b
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_12.hex_32.Def_AdaOGD_IsMAAdaOGDRun
 -- name    : AdaOGD_IsMAAdaOGDRun
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:19:58.085986+00:00
 -- url     : https://prove2.me/theorems/123261ec-c24c-4516-b82a-dffd13657470
 -- title:

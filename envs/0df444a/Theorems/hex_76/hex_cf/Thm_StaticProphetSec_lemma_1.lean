@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_76.hex_cf.Thm_StaticProphetSec_lemma_1
 -- name    : StaticProphetSec.lemma_1
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:11:38.515994+00:00
 -- url     : https://prove2.me/theorems/76cf34c6-753c-453c-91f3-96ee601873ac
 -- title:

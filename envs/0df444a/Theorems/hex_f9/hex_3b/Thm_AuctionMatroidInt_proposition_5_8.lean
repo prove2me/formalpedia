@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f9.hex_3b.Thm_AuctionMatroidInt_proposition_5_8
 -- name    : AuctionMatroidInt.proposition_5_8
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:29:59.58451+00:00
 -- url     : https://prove2.me/theorems/f93ba7d0-a871-44a9-bba9-b15a13b09a66
 -- title:

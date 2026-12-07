@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_93.Thm_GlobalTheory_UnipMass_ProdFormula_cA_cA_of_invol
 -- name    : GlobalTheory.UnipMass.ProdFormula.cA_cA_of_invol
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:18:43.430616+00:00
 -- url     : https://prove2.me/theorems/87934488-1335-5ad8-af1f-c43b71e6b690

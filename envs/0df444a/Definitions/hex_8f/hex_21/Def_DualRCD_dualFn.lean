@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8f.hex_21.Def_DualRCD_dualFn
 -- name    : DualRCD_dualFn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:46:22.583061+00:00
 -- url     : https://prove2.me/theorems/8f2162ec-1b98-4a1f-a960-4d51b44188f4
 -- title:

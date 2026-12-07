@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b2.hex_f7.Def_KawasakiSOS_Threshold_IsPiecewiseMonotone
 -- name    : KawasakiSOS_Threshold_IsPiecewiseMonotone
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:59:54.219197+00:00
 -- url     : https://prove2.me/theorems/b2f729a7-bd72-4a74-8f21-5825143abeea
 -- title:

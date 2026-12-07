@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_db.hex_d4.Def_RelaxRoundPoA_vcgPay
 -- name    : RelaxRoundPoA_vcgPay
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T07:49:59.007393+00:00
 -- url     : https://prove2.me/theorems/dbd404f5-5168-450a-8e86-7546eac68160
 -- title:

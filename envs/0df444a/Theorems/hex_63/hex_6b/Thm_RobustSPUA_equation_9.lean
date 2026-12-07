@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_63.hex_6b.Thm_RobustSPUA_equation_9
 -- name    : RobustSPUA.equation_9
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T12:44:17.013609+00:00
 -- url     : https://prove2.me/theorems/636b1bc0-d4ca-46f4-8414-70e0498f43b8
 -- title:

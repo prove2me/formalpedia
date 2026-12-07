@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_38.Thm_GlobalTheory_KFourier_integral_norm_sq_ker_le
 -- name    : GlobalTheory.KFourier.integral_norm_sq_ker_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:41:10.345378+00:00
 -- url     : https://prove2.me/theorems/e4389535-fcc2-5329-8d0f-ef65759c413f

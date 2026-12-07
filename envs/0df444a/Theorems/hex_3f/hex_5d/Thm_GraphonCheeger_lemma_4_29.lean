@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3f.hex_5d.Thm_GraphonCheeger_lemma_4_29
 -- name    : GraphonCheeger.lemma_4_29
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T04:58:27.581424+00:00
 -- url     : https://prove2.me/theorems/3f5df6fd-b2c4-437c-aaa7-7b5f8f746637
 -- title:

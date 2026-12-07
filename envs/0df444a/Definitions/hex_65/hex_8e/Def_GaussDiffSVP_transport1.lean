@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_65.hex_8e.Def_GaussDiffSVP_transport1
 -- name    : GaussDiffSVP_transport1
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:57:47.637284+00:00
 -- url     : https://prove2.me/theorems/658ed953-706b-47eb-9bf6-7c13d2781a79
 -- title:

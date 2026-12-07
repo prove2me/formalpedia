@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_5d.Thm_GlobalTheory_MtRed_phiR_i
 -- name    : GlobalTheory.MtRed.phiR_i
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T20:08:18.26463+00:00
 -- url     : https://prove2.me/theorems/395d66b1-440f-5858-9fef-34a8b664c2b0

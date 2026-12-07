@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_72.hex_8b.Def_HypercliqueFalse_firstCorr
 -- name    : HypercliqueFalse_firstCorr
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T17:30:55.264126+00:00
 -- url     : https://prove2.me/theorems/728bbbde-9c9b-4dc3-bd70-6a2b1c98988b
 -- title:

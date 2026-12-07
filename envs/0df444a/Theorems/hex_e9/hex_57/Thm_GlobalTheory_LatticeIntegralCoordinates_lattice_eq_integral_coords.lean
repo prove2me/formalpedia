@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_57.Thm_GlobalTheory_LatticeIntegralCoordinates_lattice_eq_integral_coords
 -- name    : GlobalTheory.LatticeIntegralCoordinates.lattice_eq_integral_coords
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:42:25.841404+00:00
 -- url     : https://prove2.me/theorems/e9577375-0bb2-56b1-ad37-3d0ff35ad6fd

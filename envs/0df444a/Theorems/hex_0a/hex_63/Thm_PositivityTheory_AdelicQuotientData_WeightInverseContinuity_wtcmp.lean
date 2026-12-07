@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_63.Thm_PositivityTheory_AdelicQuotientData_WeightInverseContinuity_wtcmp
 -- name    : PositivityTheory.AdelicQuotientData.WeightInverseContinuity.wtcmp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:29:37.8135+00:00
 -- url     : https://prove2.me/theorems/0a634957-f8e0-5f46-811a-2ee877f9192e

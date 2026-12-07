@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ec.hex_62.Def_QuantumKtSoI_Supplement_QSOWF
 -- name    : QuantumKtSoI_Supplement_QSOWF
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-22T04:31:04.556035+00:00
 -- url     : https://prove2.me/theorems/ec62a642-2ca3-441b-834c-c01cf2bb529a
 -- title:

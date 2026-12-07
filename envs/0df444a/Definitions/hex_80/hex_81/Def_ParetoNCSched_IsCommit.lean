@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_80.hex_81.Def_ParetoNCSched_IsCommit
 -- name    : ParetoNCSched_IsCommit
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:07:22.65438+00:00
 -- url     : https://prove2.me/theorems/8081930e-5d80-43be-ac22-1af73e7bdf74
 -- title:

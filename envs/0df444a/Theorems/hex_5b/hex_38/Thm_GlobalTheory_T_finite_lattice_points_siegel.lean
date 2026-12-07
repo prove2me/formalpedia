@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_38.Thm_GlobalTheory_T_finite_lattice_points_siegel
 -- name    : GlobalTheory.T.finite_lattice_points_siegel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:06:21.465433+00:00
 -- url     : https://prove2.me/theorems/5b387e16-eae7-53e4-8170-d6315d8c3cf7

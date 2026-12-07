@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_17.hex_f7.Thm_MantriCVQ_Supplement_theorem_A_3
 -- name    : MantriCVQ.Supplement.theorem_A_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:10:24.053878+00:00
 -- url     : https://prove2.me/theorems/17f7edb3-e505-4ba0-ac2f-c1d16b6be6a1
 -- title:

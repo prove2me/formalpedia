@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_14.hex_31.Thm_BetheKS_corollary_5_4
 -- name    : BetheKS.corollary_5_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:37:47.753701+00:00
 -- url     : https://prove2.me/theorems/1431ffb4-aeed-41d9-bca9-06276099ce23
 -- title:

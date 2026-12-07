@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_78.hex_45.Def_LinMaxLoad_probLin
 -- name    : LinMaxLoad_probLin
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T16:34:40.599214+00:00
 -- url     : https://prove2.me/theorems/7845f5d4-0f6c-4b15-816d-44662af88e76
 -- title:

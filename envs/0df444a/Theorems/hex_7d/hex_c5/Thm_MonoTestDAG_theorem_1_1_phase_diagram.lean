@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7d.hex_c5.Thm_MonoTestDAG_theorem_1_1_phase_diagram
 -- name    : MonoTestDAG.theorem_1_1_phase_diagram
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:11:01.425874+00:00
 -- url     : https://prove2.me/theorems/7dc5696c-a33e-4281-934b-769b51698d75
 -- title:

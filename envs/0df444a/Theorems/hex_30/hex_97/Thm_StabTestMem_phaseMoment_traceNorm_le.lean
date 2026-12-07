@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_30.hex_97.Thm_StabTestMem_phaseMoment_traceNorm_le
 -- name    : StabTestMem.phaseMoment_traceNorm_le
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:13:27.999849+00:00
 -- url     : https://prove2.me/theorems/30979aca-1ee6-4d5e-935c-319cc95a7b42
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9c.hex_fa.Def_AutoQMem_Lindblad_Supplement_SyndromeChannel
 -- name    : AutoQMem_Lindblad_Supplement_SyndromeChannel
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:38:47.73447+00:00
 -- url     : https://prove2.me/theorems/9cfa34d9-23af-428d-8094-b0b938f2953a
 -- title:

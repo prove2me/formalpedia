@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_f6.Thm_GlobalTheory_T_rowLevelMatchAt_of_levelConjugation
 -- name    : GlobalTheory.T.rowLevelMatchAt_of_levelConjugation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T19:11:14.898417+00:00
 -- url     : https://prove2.me/theorems/35f6d7aa-2557-5409-ac50-30281579c1be

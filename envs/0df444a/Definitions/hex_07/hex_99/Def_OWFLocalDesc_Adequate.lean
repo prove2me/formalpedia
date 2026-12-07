@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_07.hex_99.Def_OWFLocalDesc_Adequate
 -- name    : OWFLocalDesc_Adequate
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:43:31.091872+00:00
 -- url     : https://prove2.me/theorems/079921dc-4f15-4af9-ab24-6e7026856400
 -- title:

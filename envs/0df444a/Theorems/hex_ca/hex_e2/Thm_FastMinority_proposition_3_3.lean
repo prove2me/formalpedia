@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ca.hex_e2.Thm_FastMinority_proposition_3_3
 -- name    : FastMinority.proposition_3_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:06:15.037439+00:00
 -- url     : https://prove2.me/theorems/cae2e820-646b-4f53-98ee-6e3fce802ac4
 -- title:

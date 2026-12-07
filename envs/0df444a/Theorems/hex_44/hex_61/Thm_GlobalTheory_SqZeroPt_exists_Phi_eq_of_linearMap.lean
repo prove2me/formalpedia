@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_61.Thm_GlobalTheory_SqZeroPt_exists_Phi_eq_of_linearMap
 -- name    : GlobalTheory.SqZeroPt.exists_Phi_eq_of_linearMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T05:56:44.948481+00:00
 -- url     : https://prove2.me/theorems/4461f2dd-f982-5340-9748-8b894952e42b

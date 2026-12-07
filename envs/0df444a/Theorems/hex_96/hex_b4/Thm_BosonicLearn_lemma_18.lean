@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_96.hex_b4.Thm_BosonicLearn_lemma_18
 -- name    : BosonicLearn.lemma_18
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:33:00.32419+00:00
 -- url     : https://prove2.me/theorems/96b4f76a-d3ad-4681-9653-a60d479c4406
 -- title:

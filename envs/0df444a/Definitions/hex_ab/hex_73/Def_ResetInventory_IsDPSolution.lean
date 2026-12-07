@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ab.hex_73.Def_ResetInventory_IsDPSolution
 -- name    : ResetInventory_IsDPSolution
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:21:32.231125+00:00
 -- url     : https://prove2.me/theorems/ab7365dc-377a-4aaa-a58a-598271d7a1e5
 -- title:

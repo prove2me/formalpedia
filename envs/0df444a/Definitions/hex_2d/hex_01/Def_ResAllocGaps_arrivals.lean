@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2d.hex_01.Def_ResAllocGaps_arrivals
 -- name    : ResAllocGaps_arrivals
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:30:12.375382+00:00
 -- url     : https://prove2.me/theorems/2d01b65a-68bd-4995-aa03-5b5127cd13f9
 -- title:

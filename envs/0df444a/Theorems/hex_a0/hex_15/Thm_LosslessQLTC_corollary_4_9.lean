@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a0.hex_15.Thm_LosslessQLTC_corollary_4_9
 -- name    : LosslessQLTC.corollary_4_9
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:24:02.463914+00:00
 -- url     : https://prove2.me/theorems/a015a7dc-f751-4a12-b6ea-cf27d7e9c313
 -- title:

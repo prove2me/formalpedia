@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8d.hex_49.Def_SetMultCost_imm
 -- name    : SetMultCost_imm
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T15:52:53.027186+00:00
 -- url     : https://prove2.me/theorems/8d4963c8-6d9d-4450-bf2b-b219449e0844
 -- title:

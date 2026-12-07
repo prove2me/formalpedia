@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6d.hex_8d.Def_OracleStateHSP_Supplement_phiS
 -- name    : OracleStateHSP_Supplement_phiS
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:11:18.731182+00:00
 -- url     : https://prove2.me/theorems/6d8d23a5-87b5-4c68-8748-46a2a11b9ead
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d5.hex_e3.Thm_PrefDeals_lemma_7
 -- name    : PrefDeals.lemma_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:19:27.583674+00:00
 -- url     : https://prove2.me/theorems/d5e3b4b9-46c8-4951-935b-917047eed0cb
 -- title:

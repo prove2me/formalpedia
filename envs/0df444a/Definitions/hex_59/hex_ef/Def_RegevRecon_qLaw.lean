@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_59.hex_ef.Def_RegevRecon_qLaw
 -- name    : RegevRecon_qLaw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:03:43.195195+00:00
 -- url     : https://prove2.me/theorems/59ef808f-e704-4b30-b908-7eb0a419d7c5
 -- title:

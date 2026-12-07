@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_0d.Thm_GlobalTheory_T_exists_torsionMap_uniformisation_generic
 -- name    : GlobalTheory.T.exists_torsionMap_uniformisation_generic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:35:24.835712+00:00
 -- url     : https://prove2.me/theorems/fe0d68b3-604a-5859-87b6-475902aee0e9

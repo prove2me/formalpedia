@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fc.hex_c8.Def_CloudCostOpt_IsStable
 -- name    : CloudCostOpt_IsStable
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T12:07:19.311982+00:00
 -- url     : https://prove2.me/theorems/fcc88505-9b12-40f1-b3cd-228270399d63
 -- title:

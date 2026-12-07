@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_df.Thm_GlobalTheory_SepCommutant_exists_eq_sum_pow_of_commute
 -- name    : GlobalTheory.SepCommutant.exists_eq_sum_pow_of_commute
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:57:12.358914+00:00
 -- url     : https://prove2.me/theorems/83df5ddc-40a4-5e57-a41f-ec6367361f1e

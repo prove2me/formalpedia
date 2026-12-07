@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_61.hex_b5.Def_MatroidOptGame_Supplement_pairBaseIndep
 -- name    : MatroidOptGame_Supplement_pairBaseIndep
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:48:39.458188+00:00
 -- url     : https://prove2.me/theorems/61b5a3ea-dd9f-4350-bc52-34edd31288fe
 -- title:

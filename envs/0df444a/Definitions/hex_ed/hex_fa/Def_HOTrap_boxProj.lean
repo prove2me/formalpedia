@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ed.hex_fa.Def_HOTrap_boxProj
 -- name    : HOTrap_boxProj
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:46:05.718296+00:00
 -- url     : https://prove2.me/theorems/edfa0444-036b-4d59-a399-588b335c418f
 -- title:

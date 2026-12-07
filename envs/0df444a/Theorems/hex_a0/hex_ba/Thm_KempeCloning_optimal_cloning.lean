@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a0.hex_ba.Thm_KempeCloning_optimal_cloning
 -- name    : KempeCloning.optimal_cloning
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T15:28:17.491905+00:00
 -- url     : https://prove2.me/theorems/a0ba42ba-2416-4b2b-94d1-a147c64e025a
 -- title:

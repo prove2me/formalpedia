@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9e.hex_20.Def_AuctionMatroidInt_Supplement_StreamAlg
 -- name    : AuctionMatroidInt_Supplement_StreamAlg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:21:32.747294+00:00
 -- url     : https://prove2.me/theorems/9e202053-504f-4a49-8083-91353c207c80
 -- title:

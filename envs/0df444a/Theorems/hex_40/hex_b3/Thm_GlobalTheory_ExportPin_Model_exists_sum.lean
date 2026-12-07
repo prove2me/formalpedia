@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_b3.Thm_GlobalTheory_ExportPin_Model_exists_sum
 -- name    : GlobalTheory.ExportPin.Model.exists_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:35:20.241305+00:00
 -- url     : https://prove2.me/theorems/40b37270-b9a6-5cd0-a7c4-d8d74cb29b58

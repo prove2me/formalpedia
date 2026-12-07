@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1c.hex_9b.Thm_DraftPoA_claim_B_5
 -- name    : DraftPoA.claim_B_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:39:13.695772+00:00
 -- url     : https://prove2.me/theorems/1c9b1377-6dc6-4b9b-9943-06bb50e0f549
 -- title:

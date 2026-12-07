@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5f.hex_df.Def_StaticCalendar_rho
 -- name    : StaticCalendar_rho
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T04:25:58.603621+00:00
 -- url     : https://prove2.me/theorems/5fdff571-2b79-4e28-b7c6-49674e7f5a9c
 -- title:

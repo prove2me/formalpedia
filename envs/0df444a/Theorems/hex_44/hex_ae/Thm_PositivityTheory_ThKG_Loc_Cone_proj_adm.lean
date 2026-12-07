@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_ae.Thm_PositivityTheory_ThKG_Loc_Cone_proj_adm
 -- name    : PositivityTheory.ThKG.Loc.Cone.proj_adm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:41:51.564702+00:00
 -- url     : https://prove2.me/theorems/44ae7093-0e97-582a-91df-9ff810b3c806

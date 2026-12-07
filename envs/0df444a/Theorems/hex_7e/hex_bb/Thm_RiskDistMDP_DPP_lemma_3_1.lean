@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7e.hex_bb.Thm_RiskDistMDP_DPP_lemma_3_1
 -- name    : RiskDistMDP.DPP.lemma_3_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:56:33.225978+00:00
 -- url     : https://prove2.me/theorems/7ebb9854-deb3-4d24-85d9-f43dbb72937f
 -- title:

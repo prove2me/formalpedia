@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_75.hex_05.Def_SPQPoly_NSPQle
 -- name    : SPQPoly_NSPQle
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:37:58.850698+00:00
 -- url     : https://prove2.me/theorems/75052013-7929-4045-82aa-784696f2efa7
 -- title:

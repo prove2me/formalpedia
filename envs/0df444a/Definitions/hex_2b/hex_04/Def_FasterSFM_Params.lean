@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2b.hex_04.Def_FasterSFM_Params
 -- name    : FasterSFM_Params
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:33:48.26617+00:00
 -- url     : https://prove2.me/theorems/2b04c16a-ce5e-4aa8-acdd-94afe808a647
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c1.hex_f8.Def_EuclidSPAgg_InA
 -- name    : EuclidSPAgg_InA
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:41:42.8767+00:00
 -- url     : https://prove2.me/theorems/c1f81f5d-df2e-4a1f-a6b5-4de89da02bf3
 -- title:

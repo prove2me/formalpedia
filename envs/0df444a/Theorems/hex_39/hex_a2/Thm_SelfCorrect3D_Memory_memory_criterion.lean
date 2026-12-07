@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_39.hex_a2.Thm_SelfCorrect3D_Memory_memory_criterion
 -- name    : SelfCorrect3D.Memory.memory_criterion
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:37:27.144195+00:00
 -- url     : https://prove2.me/theorems/39a2438b-8af5-49c5-8b86-5d2390663521
 -- title:

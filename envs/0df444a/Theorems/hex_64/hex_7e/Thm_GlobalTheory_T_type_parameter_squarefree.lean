@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_7e.Thm_GlobalTheory_T_type_parameter_squarefree
 -- name    : GlobalTheory.T.type_parameter_squarefree
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:12:07.488246+00:00
 -- url     : https://prove2.me/theorems/647eeb53-b22f-5536-b5ac-5693ed7202f0

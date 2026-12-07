@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_65.Thm_UpperTheory_V_Hi_JEx_eq_on_tors
 -- name    : UpperTheory.V.Hi.JEx.eq_on_tors
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T21:15:58.536036+00:00
 -- url     : https://prove2.me/theorems/f665064d-7bbf-5a50-8a7e-ea5d9dbe7892

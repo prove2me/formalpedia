@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_43.hex_f0.Def_DoublingMST_children
 -- name    : DoublingMST_children
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:33:09.988227+00:00
 -- url     : https://prove2.me/theorems/43f0f7a4-849d-401e-9eb1-67f45edd342c
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_b5.Thm_GlobalTheory_FlipMatch_valued_complEquiv_symm
 -- name    : GlobalTheory.FlipMatch.valued_complEquiv_symm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:08:33.231004+00:00
 -- url     : https://prove2.me/theorems/37b51e81-872d-54a8-9c1d-9347b6db4ff3

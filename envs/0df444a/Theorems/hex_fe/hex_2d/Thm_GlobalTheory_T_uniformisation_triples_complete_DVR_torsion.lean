@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_2d.Thm_GlobalTheory_T_uniformisation_triples_complete_DVR_torsion
 -- name    : GlobalTheory.T.uniformisation_triples_complete_DVR_torsion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T08:36:58.523404+00:00
 -- url     : https://prove2.me/theorems/fe2d1e0b-d2f1-55b4-952b-f423a0d046d4

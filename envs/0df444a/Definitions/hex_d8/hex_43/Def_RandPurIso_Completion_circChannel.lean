@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d8.hex_43.Def_RandPurIso_Completion_circChannel
 -- name    : RandPurIso_Completion_circChannel
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:28:41.670639+00:00
 -- url     : https://prove2.me/theorems/d843e182-d0ff-434f-b1df-24f5dbb7aa0f
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_37.hex_dd.Def_Max3CutHard_maxCutR
 -- name    : Max3CutHard_maxCutR
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:45:32.765297+00:00
 -- url     : https://prove2.me/theorems/37ddbd02-538b-4100-885a-beb0ed0a63ac
 -- title:

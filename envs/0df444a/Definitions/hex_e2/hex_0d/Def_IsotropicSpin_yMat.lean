@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e2.hex_0d.Def_IsotropicSpin_yMat
 -- name    : IsotropicSpin_yMat
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T04:25:28.104231+00:00
 -- url     : https://prove2.me/theorems/e20d03fb-0a04-4fac-aa4c-0ba813b13b81
 -- title:

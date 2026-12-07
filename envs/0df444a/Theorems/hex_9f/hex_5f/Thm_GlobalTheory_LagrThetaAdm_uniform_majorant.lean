@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_5f.Thm_GlobalTheory_LagrThetaAdm_uniform_majorant
 -- name    : GlobalTheory.LagrThetaAdm.uniform_majorant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T06:24:38.196664+00:00
 -- url     : https://prove2.me/theorems/9f5f1690-4334-5ddf-abaa-127448e9bed2

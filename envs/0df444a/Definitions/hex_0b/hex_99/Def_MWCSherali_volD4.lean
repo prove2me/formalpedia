@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0b.hex_99.Def_MWCSherali_volD4
 -- name    : MWCSherali_volD4
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:09:07.772205+00:00
 -- url     : https://prove2.me/theorems/0b99c78a-54f4-4ce8-bf76-3a394b539da9
 -- title:

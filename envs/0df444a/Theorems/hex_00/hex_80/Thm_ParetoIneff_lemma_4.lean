@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_00.hex_80.Thm_ParetoIneff_lemma_4
 -- name    : ParetoIneff.lemma_4
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:23:58.836983+00:00
 -- url     : https://prove2.me/theorems/008070f8-740d-442a-bd2f-95b351011e32
 -- title:

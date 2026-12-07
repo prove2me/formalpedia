@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_a6.Thm_GlobalTheory_GalOne_integral_theta_chi
 -- name    : GlobalTheory.GalOne.integral_theta_chi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:29:50.65772+00:00
 -- url     : https://prove2.me/theorems/b9a6ea39-f54f-5c8d-90bd-e6afc68e9e38

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e9.hex_50.Thm_RandomOrderCRS_proposition_10
 -- name    : RandomOrderCRS.proposition_10
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:21:07.003245+00:00
 -- url     : https://prove2.me/theorems/e950659f-7df0-4ca4-b3f5-2871d4a94005
 -- title:

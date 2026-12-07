@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_07.hex_9c.Def_MatrixLewis_slack
 -- name    : MatrixLewis_slack
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:05:30.524204+00:00
 -- url     : https://prove2.me/theorems/079c8a01-fdb7-4bfc-b48c-5c85664764a3
 -- title:

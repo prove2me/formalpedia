@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_a7.Thm_GlobalTheory_PlaceAbove_places
 -- name    : GlobalTheory.PlaceAbove.places
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:51:29.374482+00:00
 -- url     : https://prove2.me/theorems/74a72e06-f9f3-53dd-b37a-1a0b1aa4b3bd

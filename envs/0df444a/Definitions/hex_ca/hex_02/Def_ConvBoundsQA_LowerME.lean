@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ca.hex_02.Def_ConvBoundsQA_LowerME
 -- name    : ConvBoundsQA_LowerME
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:27:03.081731+00:00
 -- url     : https://prove2.me/theorems/ca02ae11-b817-455f-b5ca-db67e24fd9f2
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_34.hex_9c.Def_KallMayerSLP_Bonferroni_jointCDF
 -- name    : KallMayerSLP_Bonferroni_jointCDF
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:13:04.841018+00:00
 -- url     : https://prove2.me/theorems/349c371c-975b-449c-b1c5-baee6a7662f2
 -- title:

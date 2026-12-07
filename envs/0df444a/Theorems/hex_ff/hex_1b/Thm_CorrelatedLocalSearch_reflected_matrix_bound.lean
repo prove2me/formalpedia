@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ff.hex_1b.Thm_CorrelatedLocalSearch_reflected_matrix_bound
 -- name    : CorrelatedLocalSearch.reflected_matrix_bound
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:39:22.645075+00:00
 -- url     : https://prove2.me/theorems/ff1b8528-099f-44dc-89b7-af032e1c96ad
 -- title:

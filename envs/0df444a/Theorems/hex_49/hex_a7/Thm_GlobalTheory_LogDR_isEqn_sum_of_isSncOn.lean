@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_a7.Thm_GlobalTheory_LogDR_isEqn_sum_of_isSncOn
 -- name    : GlobalTheory.LogDR.isEqn_sum_of_isSncOn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:42:20.92477+00:00
 -- url     : https://prove2.me/theorems/49a77cd4-9851-542a-8bea-c5fe1021bee1

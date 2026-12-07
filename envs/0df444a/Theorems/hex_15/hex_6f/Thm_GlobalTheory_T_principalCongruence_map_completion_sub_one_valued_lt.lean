@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_6f.Thm_GlobalTheory_T_principalCongruence_map_completion_sub_one_valued_lt
 -- name    : GlobalTheory.T.principalCongruence_map_completion_sub_one_valued_lt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:09:20.353488+00:00
 -- url     : https://prove2.me/theorems/156fe167-b492-5c6a-90e8-8f8301c04c49

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_db.hex_66.Def_RobustQSC_Compatible
 -- name    : RobustQSC_Compatible
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:47:40.52007+00:00
 -- url     : https://prove2.me/theorems/db66c916-6c5c-4aa0-b463-568270044b40
 -- title:

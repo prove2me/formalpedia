@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_a2.Thm_GlobalTheory_ThK_SqIntMaxCpt_exists_frame
 -- name    : GlobalTheory.ThK.SqIntMaxCpt.exists_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:17:06.261791+00:00
 -- url     : https://prove2.me/theorems/a8a2265a-7c9c-5e85-bb11-ebd6618b6e49

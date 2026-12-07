@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_40.Thm_GlobalTheory_UnipCocptForm_cocompact_unip_form
 -- name    : GlobalTheory.UnipCocptForm.cocompact_unip_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:42:15.063767+00:00
 -- url     : https://prove2.me/theorems/c740dec7-798b-5add-baaa-554f0bb62a76

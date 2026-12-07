@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_c2.Thm_GlobalTheory_T_schrodingerModel_coordinates_bijOn_and_weil_linear
 -- name    : GlobalTheory.T.schrodingerModel_coordinates_bijOn_and_weil_linear
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T05:07:35.567531+00:00
 -- url     : https://prove2.me/theorems/66c2e679-f9e9-514b-b22a-d9beeaf4966c

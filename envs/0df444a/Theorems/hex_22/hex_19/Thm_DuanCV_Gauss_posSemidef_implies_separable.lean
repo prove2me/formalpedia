@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_22.hex_19.Thm_DuanCV_Gauss_posSemidef_implies_separable
 -- name    : DuanCV.Gauss.posSemidef_implies_separable
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T15:56:53.72353+00:00
 -- url     : https://prove2.me/theorems/2219b68d-92c4-4d1d-bc15-ec36bf132801
 -- title:

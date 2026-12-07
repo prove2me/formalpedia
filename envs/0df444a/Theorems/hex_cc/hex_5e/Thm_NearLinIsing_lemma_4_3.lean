@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_cc.hex_5e.Thm_NearLinIsing_lemma_4_3
 -- name    : NearLinIsing.lemma_4_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:43:43.03021+00:00
 -- url     : https://prove2.me/theorems/cc5e95c0-a1e5-48c9-98d9-ce96679042ad
 -- title:

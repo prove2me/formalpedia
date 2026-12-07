@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_42.Thm_GlobalTheory_CompanionTheory_Shuffle2_parab_drop
 -- name    : GlobalTheory.CompanionTheory.Shuffle2.parab_drop
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:25:42.013484+00:00
 -- url     : https://prove2.me/theorems/3942d506-c268-5c48-bada-f489561c864f

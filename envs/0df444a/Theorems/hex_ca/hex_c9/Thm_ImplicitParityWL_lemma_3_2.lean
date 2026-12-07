@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ca.hex_c9.Thm_ImplicitParityWL_lemma_3_2
 -- name    : ImplicitParityWL.lemma_3_2
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:14:07.743473+00:00
 -- url     : https://prove2.me/theorems/cac9d8f5-c6c8-4f63-99f5-2e47e7dba2df
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_30.hex_57.Def_RockafellianRelax_tilt
 -- name    : RockafellianRelax_tilt
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:35:10.788124+00:00
 -- url     : https://prove2.me/theorems/305713ac-3820-435f-8355-3ab5d45dbfe8
 -- title:

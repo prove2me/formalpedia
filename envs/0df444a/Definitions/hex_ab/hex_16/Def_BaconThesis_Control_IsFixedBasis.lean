@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ab.hex_16.Def_BaconThesis_Control_IsFixedBasis
 -- name    : BaconThesis_Control_IsFixedBasis
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:58:07.089223+00:00
 -- url     : https://prove2.me/theorems/ab160f7b-ae81-4af0-b908-ca35a6b4890f
 -- title:

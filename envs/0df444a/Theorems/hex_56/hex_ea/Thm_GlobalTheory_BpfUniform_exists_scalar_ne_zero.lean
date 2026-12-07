@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_ea.Thm_GlobalTheory_BpfUniform_exists_scalar_ne_zero
 -- name    : GlobalTheory.BpfUniform.exists_scalar_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T23:30:37.488161+00:00
 -- url     : https://prove2.me/theorems/56eaef41-1f9e-5c8e-ba66-a35db0ce7c44

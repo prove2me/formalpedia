@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_13.hex_90.Thm_AnchoredEP_eq_96
 -- name    : AnchoredEP.eq_96
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:46:43.759647+00:00
 -- url     : https://prove2.me/theorems/13906e91-7a40-48c5-99a1-420b02ce698d
 -- title:

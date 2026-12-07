@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_a1.Thm_GlobalTheory_SplitConj_liftV_algebraMap_mul
 -- name    : GlobalTheory.SplitConj.liftV_algebraMap_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:00:09.272364+00:00
 -- url     : https://prove2.me/theorems/02a1d724-23b1-5e7c-b9a2-063ee94a2af3

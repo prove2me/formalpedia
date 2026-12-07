@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_50.Thm_GlobalTheory_InertNbr_exists_hecke
 -- name    : GlobalTheory.InertNbr.exists_hecke
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T14:34:32.626427+00:00
 -- url     : https://prove2.me/theorems/f7501d03-a8e5-5faf-94b6-c42528b2cd43

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_98.Thm_GlobalTheory_T_isCuspOn_translate_mem_sm
 -- name    : GlobalTheory.T.isCuspOn_translate_mem_sm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T06:54:45.048667+00:00
 -- url     : https://prove2.me/theorems/7498f047-1c6c-5fc4-a757-0f682c7a1c7a

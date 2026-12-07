@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_28.hex_b9.Def_FreeReplExchange_M3
 -- name    : FreeReplExchange_M3
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:18:24.981666+00:00
 -- url     : https://prove2.me/theorems/28b9ada6-668a-4009-9142-e9be8fa172bc
 -- title:

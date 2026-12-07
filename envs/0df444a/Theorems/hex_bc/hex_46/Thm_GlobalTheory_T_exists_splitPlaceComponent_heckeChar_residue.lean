@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_46.Thm_GlobalTheory_T_exists_splitPlaceComponent_heckeChar_residue
 -- name    : GlobalTheory.T.exists_splitPlaceComponent_heckeChar_residue
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T23:08:26.946171+00:00
 -- url     : https://prove2.me/theorems/bc46ab5e-894d-5a63-ab05-36a49130ce1e

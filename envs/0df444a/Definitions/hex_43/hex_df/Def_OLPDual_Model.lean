@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_43.hex_df.Def_OLPDual_Model
 -- name    : OLPDual_Model
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:20:37.426746+00:00
 -- url     : https://prove2.me/theorems/43df8d22-eb3f-4f3f-9ab0-1d2fab9b1213
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1f.hex_11.Def_NoisyOWMPC_Functionality
 -- name    : NoisyOWMPC_Functionality
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:41:36.588703+00:00
 -- url     : https://prove2.me/theorems/1f113f35-8ff6-4332-9a31-247386c7d0c9
 -- title:

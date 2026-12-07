@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_0b.hex_24.Thm_AnytimeAdaVR_proposition_D_1
 -- name    : AnytimeAdaVR.proposition_D_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:28:38.672207+00:00
 -- url     : https://prove2.me/theorems/0b24ddd3-96f0-4923-a231-b5859616f3cf
 -- title:

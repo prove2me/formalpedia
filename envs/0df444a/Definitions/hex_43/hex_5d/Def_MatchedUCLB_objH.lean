@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_43.hex_5d.Def_MatchedUCLB_objH
 -- name    : MatchedUCLB_objH
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:33:51.196235+00:00
 -- url     : https://prove2.me/theorems/435def70-f5b3-4f34-8286-2ea23f882b24
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_76.hex_62.Def_GeomDRSub_Supplement_OracleStrategy_call
 -- name    : GeomDRSub_Supplement_OracleStrategy_call
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T18:39:20.861207+00:00
 -- url     : https://prove2.me/theorems/7662253b-847d-4e9c-afd8-f7f50762977a
 -- title:

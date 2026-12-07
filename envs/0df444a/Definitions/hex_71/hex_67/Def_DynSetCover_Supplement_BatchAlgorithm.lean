@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_71.hex_67.Def_DynSetCover_Supplement_BatchAlgorithm
 -- name    : DynSetCover_Supplement_BatchAlgorithm
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T10:56:10.940196+00:00
 -- url     : https://prove2.me/theorems/716708fc-14ec-4e7d-82d0-eb8ec8676ced
 -- title:

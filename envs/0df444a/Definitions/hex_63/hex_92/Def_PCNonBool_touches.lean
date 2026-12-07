@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_63.hex_92.Def_PCNonBool_touches
 -- name    : PCNonBool_touches
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:30:21.787526+00:00
 -- url     : https://prove2.me/theorems/63920555-6853-4e91-9eb6-61827645c640
 -- title:

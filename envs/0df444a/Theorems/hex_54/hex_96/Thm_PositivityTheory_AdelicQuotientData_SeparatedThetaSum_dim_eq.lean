@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_96.Thm_PositivityTheory_AdelicQuotientData_SeparatedThetaSum_dim_eq
 -- name    : PositivityTheory.AdelicQuotientData.SeparatedThetaSum.dim_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:31:58.515651+00:00
 -- url     : https://prove2.me/theorems/549694d4-feec-58d1-b2b2-1e208e25b2bb

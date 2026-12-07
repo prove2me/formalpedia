@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e9.hex_41.Thm_AgnHalfMem_lemma_4_5
 -- name    : AgnHalfMem.lemma_4_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:13:07.060991+00:00
 -- url     : https://prove2.me/theorems/e941b00f-d74c-41a8-97e9-4f6bb96bfe97
 -- title:

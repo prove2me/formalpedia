@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_94.Thm_GlobalTheory_HoweRealKer_exists_equiv
 -- name    : GlobalTheory.HoweRealKer.exists_equiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:38:43.268836+00:00
 -- url     : https://prove2.me/theorems/0f94ddc6-bdeb-508c-a9d6-36edc42bcea3

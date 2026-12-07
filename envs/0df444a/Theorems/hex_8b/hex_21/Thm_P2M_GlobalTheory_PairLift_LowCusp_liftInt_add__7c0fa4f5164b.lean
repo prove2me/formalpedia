@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_21.Thm_P2M_GlobalTheory_PairLift_LowCusp_liftInt_add__7c0fa4f5164b
 -- name    : P2M_GlobalTheory_PairLift_LowCusp_liftInt_add__7c0fa4f5164b
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:30:54.885779+00:00
 -- url     : https://prove2.me/theorems/8b21fa84-afcb-5ba1-8661-afb58e63c2b7

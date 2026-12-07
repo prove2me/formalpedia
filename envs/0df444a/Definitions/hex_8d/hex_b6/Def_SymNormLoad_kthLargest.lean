@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8d.hex_b6.Def_SymNormLoad_kthLargest
 -- name    : SymNormLoad_kthLargest
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:28:46.565564+00:00
 -- url     : https://prove2.me/theorems/8db67ac4-a175-4865-8e8a-f79a8e120f3e
 -- title:

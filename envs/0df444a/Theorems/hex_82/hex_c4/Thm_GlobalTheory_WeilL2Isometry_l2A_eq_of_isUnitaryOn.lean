@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_c4.Thm_GlobalTheory_WeilL2Isometry_l2A_eq_of_isUnitaryOn
 -- name    : GlobalTheory.WeilL2Isometry.l2A_eq_of_isUnitaryOn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:16:49.29666+00:00
 -- url     : https://prove2.me/theorems/82c465d1-4d0d-54d0-97fe-923e0404b8a3

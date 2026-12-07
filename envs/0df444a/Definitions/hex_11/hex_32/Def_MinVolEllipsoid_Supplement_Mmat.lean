@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_11.hex_32.Def_MinVolEllipsoid_Supplement_Mmat
 -- name    : MinVolEllipsoid_Supplement_Mmat
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-26T22:33:13.352272+00:00
 -- url     : https://prove2.me/theorems/11328b1c-9f44-4af1-b93e-8356fd758f5e
 -- title:

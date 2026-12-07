@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_8b.Thm_GlobalTheory_T_lintegral_idele_majorant_finite
 -- name    : GlobalTheory.T.lintegral_idele_majorant_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:22:29.707332+00:00
 -- url     : https://prove2.me/theorems/e58b5460-2bd9-553f-a431-b55c68c29fb3

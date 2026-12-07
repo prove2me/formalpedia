@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d6.hex_df.Def_QStateSearch_Supplement_testBlock
 -- name    : QStateSearch_Supplement_testBlock
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:22:15.359425+00:00
 -- url     : https://prove2.me/theorems/d6dfa0d5-e1f8-463b-a726-62fe87d4c90e
 -- title:

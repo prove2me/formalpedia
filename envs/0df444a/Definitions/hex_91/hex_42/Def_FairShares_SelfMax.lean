@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_91.hex_42.Def_FairShares_SelfMax
 -- name    : FairShares_SelfMax
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:14:39.356619+00:00
 -- url     : https://prove2.me/theorems/91424300-3aab-4e13-acee-3c35a5abb11c
 -- title:

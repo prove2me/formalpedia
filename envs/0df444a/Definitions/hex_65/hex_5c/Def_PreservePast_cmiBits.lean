@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_65.hex_5c.Def_PreservePast_cmiBits
 -- name    : PreservePast_cmiBits
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T10:39:42.315494+00:00
 -- url     : https://prove2.me/theorems/655ce3c5-13a3-4a23-81d3-9bd820b9b0bf
 -- title:

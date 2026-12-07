@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6e.hex_47.Def_NadlerCLS_dp
 -- name    : NadlerCLS_dp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T21:52:02.78036+00:00
 -- url     : https://prove2.me/theorems/6e47158d-c108-40d8-b767-77f7caffdea0
 -- title:

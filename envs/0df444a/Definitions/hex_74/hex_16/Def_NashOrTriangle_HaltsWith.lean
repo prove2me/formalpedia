@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_74.hex_16.Def_NashOrTriangle_HaltsWith
 -- name    : NashOrTriangle_HaltsWith
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T21:48:27.558829+00:00
 -- url     : https://prove2.me/theorems/741639c1-0f9b-46d4-8320-8fd60dfcff34
 -- title:

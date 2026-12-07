@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ef.hex_69.Def_MemQueryFeas_RandMemAlg
 -- name    : MemQueryFeas_RandMemAlg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:33:34.483193+00:00
 -- url     : https://prove2.me/theorems/ef690df3-8d83-4c14-9589-a055989b1097
 -- title:

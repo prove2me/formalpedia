@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2e.hex_e7.Thm_TangleStructTree_closure_eq
 -- name    : TangleStructTree.closure_eq
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:55:39.179922+00:00
 -- url     : https://prove2.me/theorems/2ee71a62-5cb8-47bb-ad81-badaa4b1205c
 -- title:

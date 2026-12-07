@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ad.hex_c5.Thm_BewleyGE_lemma_4
 -- name    : BewleyGE.lemma_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:36:03.35983+00:00
 -- url     : https://prove2.me/theorems/adc513eb-7e23-40fe-83c2-bdf815214040
 -- title:

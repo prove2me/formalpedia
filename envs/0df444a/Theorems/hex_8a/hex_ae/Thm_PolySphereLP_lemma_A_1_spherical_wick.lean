@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8a.hex_ae.Thm_PolySphereLP_lemma_A_1_spherical_wick
 -- name    : PolySphereLP.lemma_A_1_spherical_wick
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:57:24.590881+00:00
 -- url     : https://prove2.me/theorems/8aaebc8d-8f07-4a50-9267-12147128bba4
 -- title:

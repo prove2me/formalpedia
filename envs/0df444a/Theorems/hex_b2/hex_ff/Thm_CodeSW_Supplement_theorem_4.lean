@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b2.hex_ff.Thm_CodeSW_Supplement_theorem_4
 -- name    : CodeSW.Supplement.theorem_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:50:26.741606+00:00
 -- url     : https://prove2.me/theorems/b2ff411e-9ab7-4dee-9d11-f269a67e884f
 -- title:

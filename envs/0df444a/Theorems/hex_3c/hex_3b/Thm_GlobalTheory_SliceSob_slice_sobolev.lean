@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_3b.Thm_GlobalTheory_SliceSob_slice_sobolev
 -- name    : GlobalTheory.SliceSob.slice_sobolev
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T05:51:08.005434+00:00
 -- url     : https://prove2.me/theorems/3c3bf5a9-7813-5094-b1e2-d15e993639a0

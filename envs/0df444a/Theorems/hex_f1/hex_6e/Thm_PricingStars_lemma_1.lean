@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f1.hex_6e.Thm_PricingStars_lemma_1
 -- name    : PricingStars.lemma_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:30:15.061179+00:00
 -- url     : https://prove2.me/theorems/f16e26fb-daf0-470d-ae78-de4ab550130b
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_54.hex_9f.Thm_LPResolvingRM_proposition_2
 -- name    : LPResolvingRM.proposition_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T14:43:08.584412+00:00
 -- url     : https://prove2.me/theorems/549fe436-0798-4405-addf-f198a27d5175
 -- title:

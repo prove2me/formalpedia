@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cb.hex_8a.Def_OptHedgeGames_Supplement_Cascade
 -- name    : OptHedgeGames_Supplement_Cascade
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:20:50.279167+00:00
 -- url     : https://prove2.me/theorems/cb8ab66a-18e0-4bc2-a430-991905420443
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_86.Thm_GlobalTheory_TorusHeight_opNorm_le_of_shape
 -- name    : GlobalTheory.TorusHeight.opNorm_le_of_shape
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:14:39.607702+00:00
 -- url     : https://prove2.me/theorems/c786d95e-5820-54ba-af46-ed941ecc4687

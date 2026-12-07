@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_41.hex_19.Thm_AddXnor_lemma_5
 -- name    : AddXnor.lemma_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:57:40.026034+00:00
 -- url     : https://prove2.me/theorems/4119460b-ecca-4357-85a2-0511b5f08fb5
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_0a.hex_99.Thm_FixpReciprocal_circuitMap_spec
 -- name    : FixpReciprocal.circuitMap_spec
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:53:22.046194+00:00
 -- url     : https://prove2.me/theorems/0a99a91a-33f8-433c-8fd9-d467a3164073
 -- title:

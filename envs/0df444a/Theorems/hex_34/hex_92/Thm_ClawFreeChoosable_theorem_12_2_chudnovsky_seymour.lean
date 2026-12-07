@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_34.hex_92.Thm_ClawFreeChoosable_theorem_12_2_chudnovsky_seymour
 -- name    : ClawFreeChoosable.theorem_12_2_chudnovsky_seymour
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:47:35.429623+00:00
 -- url     : https://prove2.me/theorems/34927d6a-504e-40bb-83cb-570db4d23e19
 -- title:

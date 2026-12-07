@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_52.hex_da.Def_DepthOptQC_Synth_phaseSdg
 -- name    : DepthOptQC_Synth_phaseSdg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T04:12:23.464713+00:00
 -- url     : https://prove2.me/theorems/52da2c76-42e9-43bf-b7a6-9042117c866b
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6b.hex_99.Thm_ThreshRankBIS_lemma_5
 -- name    : ThreshRankBIS.lemma_5
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T06:04:45.148837+00:00
 -- url     : https://prove2.me/theorems/6b99c90a-4be1-4494-8d6c-dff9441bca19
 -- title:

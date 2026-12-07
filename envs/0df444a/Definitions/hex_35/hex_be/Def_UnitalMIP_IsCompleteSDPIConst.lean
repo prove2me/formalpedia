@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_35.hex_be.Def_UnitalMIP_IsCompleteSDPIConst
 -- name    : UnitalMIP_IsCompleteSDPIConst
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T10:40:54.572835+00:00
 -- url     : https://prove2.me/theorems/35beb5ff-4a6f-48d5-982d-8844777e1fb5
 -- title:

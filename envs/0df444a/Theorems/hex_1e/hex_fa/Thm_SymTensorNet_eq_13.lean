@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1e.hex_fa.Thm_SymTensorNet_eq_13
 -- name    : SymTensorNet.eq_13
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:20:25.920882+00:00
 -- url     : https://prove2.me/theorems/1efabc40-15c0-4132-b5d5-9b7f89b88fef
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_77.hex_a7.Thm_CosDensity_Supplement_theorem_4_3
 -- name    : CosDensity.Supplement.theorem_4_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T03:18:55.409619+00:00
 -- url     : https://prove2.me/theorems/77a75ad4-6a22-4bfe-9f02-6c05d9a2e1e2
 -- title:

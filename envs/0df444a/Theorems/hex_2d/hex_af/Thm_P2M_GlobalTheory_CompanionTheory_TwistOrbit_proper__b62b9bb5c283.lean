@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_af.Thm_P2M_GlobalTheory_CompanionTheory_TwistOrbit_proper__b62b9bb5c283
 -- name    : P2M_GlobalTheory_CompanionTheory_TwistOrbit_proper__b62b9bb5c283
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:26:31.699278+00:00
 -- url     : https://prove2.me/theorems/2daf7b9b-d082-5266-97b0-a1ec16178384

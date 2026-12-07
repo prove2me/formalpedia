@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_84.hex_f4.Def_FoundationsRL_E2DStructured_upperConf
 -- name    : FoundationsRL_E2DStructured_upperConf
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:20:02.285731+00:00
 -- url     : https://prove2.me/theorems/84f41b2f-f0f9-405f-888f-712c334a3ae8
 -- title:

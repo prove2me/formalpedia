@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d5.hex_71.Thm_MatroidSensOracle_lemma_2_2
 -- name    : MatroidSensOracle.lemma_2_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:48:48.887419+00:00
 -- url     : https://prove2.me/theorems/d57100d2-180b-4b7f-83ce-9fdfa145234a
 -- title:

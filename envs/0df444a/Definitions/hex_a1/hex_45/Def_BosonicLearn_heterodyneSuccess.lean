@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a1.hex_45.Def_BosonicLearn_heterodyneSuccess
 -- name    : BosonicLearn_heterodyneSuccess
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:28:29.428442+00:00
 -- url     : https://prove2.me/theorems/a14520a3-6a5e-4612-9fcd-fc5be65457c2
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b8.hex_13.Thm_SteinerAPX_lemma_15
 -- name    : SteinerAPX.lemma_15
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:37:14.745705+00:00
 -- url     : https://prove2.me/theorems/b813ff9d-99c0-4f66-aef1-51df558b76db
 -- title:

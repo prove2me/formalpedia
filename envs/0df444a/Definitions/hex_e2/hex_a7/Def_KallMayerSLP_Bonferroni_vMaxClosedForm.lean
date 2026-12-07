@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e2.hex_a7.Def_KallMayerSLP_Bonferroni_vMaxClosedForm
 -- name    : KallMayerSLP_Bonferroni_vMaxClosedForm
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:13:02.995152+00:00
 -- url     : https://prove2.me/theorems/e2a7ea3d-4d91-4d89-84c2-5385fe2cfb78
 -- title:

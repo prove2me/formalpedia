@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_18.hex_29.Def_PolySphereLP_powLP
 -- name    : PolySphereLP_powLP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:57:30.631203+00:00
 -- url     : https://prove2.me/theorems/1829b3aa-9299-4bfa-b3d5-cf7a02c78641
 -- title:

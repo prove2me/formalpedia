@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b1.hex_1d.Def_PrettyGoodCriterion_Supplement_shangguanYang3
 -- name    : PrettyGoodCriterion_Supplement_shangguanYang3
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T20:32:00.768536+00:00
 -- url     : https://prove2.me/theorems/b11d32a6-ce42-49cd-b0d5-f70c5c0c4028
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5e.hex_3c.Def_BorelRobustMDP_Assumption21
 -- name    : BorelRobustMDP_Assumption21
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:10:54.783128+00:00
 -- url     : https://prove2.me/theorems/5e3cef0f-4465-4b50-b10c-9cde48f12227
 -- title:

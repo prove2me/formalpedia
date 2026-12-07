@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_f4.Thm_GlobalTheory_IwEmb_block_matrix_mulVec_basis
 -- name    : GlobalTheory.IwEmb.block_matrix_mulVec_basis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:42:28.450366+00:00
 -- url     : https://prove2.me/theorems/caf4b028-39c1-525e-abe9-b99ba419f47c

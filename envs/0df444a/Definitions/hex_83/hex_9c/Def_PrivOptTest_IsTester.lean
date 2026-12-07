@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_83.hex_9c.Def_PrivOptTest_IsTester
 -- name    : PrivOptTest_IsTester
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:58:23.479435+00:00
 -- url     : https://prove2.me/theorems/839c107d-13be-4b1c-a28c-16d70ac98663
 -- title:

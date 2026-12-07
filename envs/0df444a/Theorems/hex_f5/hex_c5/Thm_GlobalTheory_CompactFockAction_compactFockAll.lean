@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_c5.Thm_GlobalTheory_CompactFockAction_compactFockAll
 -- name    : GlobalTheory.CompactFockAction.compactFockAll
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T20:48:33.853405+00:00
 -- url     : https://prove2.me/theorems/f5c57de1-e6a1-5a00-961b-bfdaff9196bb

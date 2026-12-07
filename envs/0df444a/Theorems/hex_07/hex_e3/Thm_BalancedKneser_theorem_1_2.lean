@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_07.hex_e3.Thm_BalancedKneser_theorem_1_2
 -- name    : BalancedKneser.theorem_1_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:45:20.771331+00:00
 -- url     : https://prove2.me/theorems/07e330a5-b303-4fce-afd3-606d743140a9
 -- title:

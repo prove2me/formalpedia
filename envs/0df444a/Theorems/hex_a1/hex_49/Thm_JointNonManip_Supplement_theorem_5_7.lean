@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a1.hex_49.Thm_JointNonManip_Supplement_theorem_5_7
 -- name    : JointNonManip.Supplement.theorem_5_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:30:09.820172+00:00
 -- url     : https://prove2.me/theorems/a14916f4-bd7d-4e2a-912a-a83afdbdda94
 -- title:

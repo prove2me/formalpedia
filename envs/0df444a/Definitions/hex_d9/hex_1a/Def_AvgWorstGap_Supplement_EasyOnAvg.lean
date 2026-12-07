@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d9.hex_1a.Def_AvgWorstGap_Supplement_EasyOnAvg
 -- name    : AvgWorstGap_Supplement_EasyOnAvg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:06:52.623211+00:00
 -- url     : https://prove2.me/theorems/d91aa8af-6f67-4bb9-8242-d4b76fe18d4c
 -- title:

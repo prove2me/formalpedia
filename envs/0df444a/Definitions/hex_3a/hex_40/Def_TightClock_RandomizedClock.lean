@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3a.hex_40.Def_TightClock_RandomizedClock
 -- name    : TightClock_RandomizedClock
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T05:08:17.704397+00:00
 -- url     : https://prove2.me/theorems/3a40fbad-0cf4-4df1-9254-c99de86dfe6d
 -- title:

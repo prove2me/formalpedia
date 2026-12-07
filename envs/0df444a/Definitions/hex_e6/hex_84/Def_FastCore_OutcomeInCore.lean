@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e6.hex_84.Def_FastCore_OutcomeInCore
 -- name    : FastCore_OutcomeInCore
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:30:10.449994+00:00
 -- url     : https://prove2.me/theorems/e684cfbc-1fd2-4f7f-9fc3-4de932e70c7c
 -- title:

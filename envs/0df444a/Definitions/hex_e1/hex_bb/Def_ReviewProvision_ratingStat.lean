@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e1.hex_bb.Def_ReviewProvision_ratingStat
 -- name    : ReviewProvision_ratingStat
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:52:27.545039+00:00
 -- url     : https://prove2.me/theorems/e1bbdcb5-ef7c-47cd-a1b6-a5cee288ba99
 -- title:

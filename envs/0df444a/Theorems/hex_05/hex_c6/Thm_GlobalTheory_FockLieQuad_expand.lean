@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_c6.Thm_GlobalTheory_FockLieQuad_expand
 -- name    : GlobalTheory.FockLieQuad.expand
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:38:30.870586+00:00
 -- url     : https://prove2.me/theorems/05c6f0b7-f907-5a54-9f25-ce3026bf55d9

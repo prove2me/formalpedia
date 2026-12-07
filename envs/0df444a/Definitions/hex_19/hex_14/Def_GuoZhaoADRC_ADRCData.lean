@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_19.hex_14.Def_GuoZhaoADRC_ADRCData
 -- name    : GuoZhaoADRC_ADRCData
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:36:42.216535+00:00
 -- url     : https://prove2.me/theorems/1914cfd6-bfc8-48b0-9f65-8d17dc744a45
 -- title:

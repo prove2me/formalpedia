@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_29.hex_73.Thm_FDivToolkit_lemma_4
 -- name    : FDivToolkit.lemma_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:24:53.946432+00:00
 -- url     : https://prove2.me/theorems/29736de8-9db7-4d03-adcf-fc852eb6d869
 -- title:

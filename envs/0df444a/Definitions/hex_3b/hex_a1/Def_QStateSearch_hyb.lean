@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3b.hex_a1.Def_QStateSearch_hyb
 -- name    : QStateSearch_hyb
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:16:22.961212+00:00
 -- url     : https://prove2.me/theorems/3ba14d59-9e69-45e5-b9dd-be0d8beb7040
 -- title:

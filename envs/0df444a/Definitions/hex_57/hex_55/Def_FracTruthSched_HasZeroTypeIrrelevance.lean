@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_57.hex_55.Def_FracTruthSched_HasZeroTypeIrrelevance
 -- name    : FracTruthSched_HasZeroTypeIrrelevance
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:32:07.800206+00:00
 -- url     : https://prove2.me/theorems/575547cf-1410-47b7-a327-2c65bcf6625d
 -- title:

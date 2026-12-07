@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a4.hex_b7.Def_GL2QFT_Supplement_TotalA
 -- name    : GL2QFT_Supplement_TotalA
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:40:17.417033+00:00
 -- url     : https://prove2.me/theorems/a4b71030-7268-4b81-8c7b-544a7ed3410a
 -- title:

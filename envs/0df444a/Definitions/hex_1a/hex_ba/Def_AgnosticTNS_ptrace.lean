@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1a.hex_ba.Def_AgnosticTNS_ptrace
 -- name    : AgnosticTNS_ptrace
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T16:33:10.35955+00:00
 -- url     : https://prove2.me/theorems/1aba34fc-e1cc-469d-b6e6-f5d8b71aea71
 -- title:

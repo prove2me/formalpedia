@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_77.hex_b4.Thm_LowErrExt_theorem_1_1
 -- name    : LowErrExt.theorem_1_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:55:50.073832+00:00
 -- url     : https://prove2.me/theorems/77b490a2-63af-4624-ac9d-03c300107072
 -- title:

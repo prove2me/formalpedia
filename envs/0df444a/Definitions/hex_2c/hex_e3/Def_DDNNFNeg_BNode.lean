@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2c.hex_e3.Def_DDNNFNeg_BNode
 -- name    : DDNNFNeg_BNode
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:18:09.167396+00:00
 -- url     : https://prove2.me/theorems/2ce3c95e-6709-4c3a-b90c-eb70737083d6
 -- title:

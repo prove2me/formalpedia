@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1a.hex_d5.Def_LiqPremiaEq_Gam
 -- name    : LiqPremiaEq_Gam
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:01:02.916081+00:00
 -- url     : https://prove2.me/theorems/1ad58553-2c99-42da-9b36-a6a926d26420
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_35.hex_43.Def_FriedgutCoalition_wProb
 -- name    : FriedgutCoalition_wProb
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:33:41.724368+00:00
 -- url     : https://prove2.me/theorems/35439c51-2773-4629-82f0-7fb77c44b788
 -- title:

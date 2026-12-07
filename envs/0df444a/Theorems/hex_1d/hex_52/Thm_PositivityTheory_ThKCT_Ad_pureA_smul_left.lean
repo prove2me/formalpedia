@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_52.Thm_PositivityTheory_ThKCT_Ad_pureA_smul_left
 -- name    : PositivityTheory.ThKCT.Ad.pureA_smul_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:31:53.475545+00:00
 -- url     : https://prove2.me/theorems/1d52206e-4066-5a4f-a138-bf266c0f0b31

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_40.hex_7b.Def_ChowFormsCH_ProjSpace
 -- name    : ChowFormsCH_ProjSpace
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:57:15.693044+00:00
 -- url     : https://prove2.me/theorems/407b5379-0633-4397-9050-0f133ae96dd6
 -- title:

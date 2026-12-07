@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_73.hex_8f.Def_KnownFidelity_Rank_vecOf
 -- name    : KnownFidelity_Rank_vecOf
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T21:45:44.461416+00:00
 -- url     : https://prove2.me/theorems/738f0b71-5b19-435f-a036-47da836c67f2
 -- title:

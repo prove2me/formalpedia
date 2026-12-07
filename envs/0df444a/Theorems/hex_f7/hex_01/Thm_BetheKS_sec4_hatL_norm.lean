@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f7.hex_01.Thm_BetheKS_sec4_hatL_norm
 -- name    : BetheKS.sec4_hatL_norm
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:36:11.337427+00:00
 -- url     : https://prove2.me/theorems/f701aafe-8c63-4c28-914d-9d441d780086
 -- title:

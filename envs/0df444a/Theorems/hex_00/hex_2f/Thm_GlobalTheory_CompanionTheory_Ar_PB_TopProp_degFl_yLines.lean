@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_2f.Thm_GlobalTheory_CompanionTheory_Ar_PB_TopProp_degFl_yLines
 -- name    : GlobalTheory.CompanionTheory.Ar.PB.TopProp.degFl_yLines
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:22:38.371632+00:00
 -- url     : https://prove2.me/theorems/002f8de0-e23d-5f9d-9bc2-c0534335a4a8

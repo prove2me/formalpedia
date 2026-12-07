@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_83.hex_fe.Def_UnitalMIP_EntriesPolyTime
 -- name    : UnitalMIP_EntriesPolyTime
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T10:38:23.096111+00:00
 -- url     : https://prove2.me/theorems/83fe3bd5-a0f4-43e8-ae21-834474341260
 -- title:

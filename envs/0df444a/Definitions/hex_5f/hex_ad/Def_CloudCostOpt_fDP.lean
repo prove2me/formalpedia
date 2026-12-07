@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5f.hex_ad.Def_CloudCostOpt_fDP
 -- name    : CloudCostOpt_fDP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T12:03:49.506898+00:00
 -- url     : https://prove2.me/theorems/5fad52ea-94de-49d8-af2a-cbf1ccd2c626
 -- title:

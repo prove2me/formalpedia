@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_07.Thm_GlobalTheory_QuantumMinorCharts_qminor_perm
 -- name    : GlobalTheory.QuantumMinorCharts.qminor_perm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T20:46:24.298652+00:00
 -- url     : https://prove2.me/theorems/9d075833-963e-568b-8469-1fae4b5fdd58

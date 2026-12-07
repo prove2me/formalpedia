@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_70.hex_a0.Def_QSDMixing_GU_Supplement_TriangularWalk
 -- name    : QSDMixing_GU_Supplement_TriangularWalk
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T04:39:56.648808+00:00
 -- url     : https://prove2.me/theorems/70a0d9a9-283f-4812-8aa2-a5d2beab54ad
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_58.hex_e8.Def_ContractionLemma_Supplement_Classes
 -- name    : ContractionLemma_Supplement_Classes
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:19:52.853855+00:00
 -- url     : https://prove2.me/theorems/58e8a5b1-2327-4fa1-887e-9a2f7fe7597b
 -- title:

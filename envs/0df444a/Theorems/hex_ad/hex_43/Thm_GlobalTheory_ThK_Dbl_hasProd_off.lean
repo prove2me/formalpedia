@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_43.Thm_GlobalTheory_ThK_Dbl_hasProd_off
 -- name    : GlobalTheory.ThK.Dbl.hasProd_off
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:16:18.527521+00:00
 -- url     : https://prove2.me/theorems/ad43049b-5d6c-5a5a-8ef4-07b04f4b6e76

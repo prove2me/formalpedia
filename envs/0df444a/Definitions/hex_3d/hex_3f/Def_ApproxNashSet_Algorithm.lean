@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3d.hex_3f.Def_ApproxNashSet_Algorithm
 -- name    : ApproxNashSet_Algorithm
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:18:18.706738+00:00
 -- url     : https://prove2.me/theorems/3d3f5854-b227-463a-8d83-5338bcd3c9f2
 -- title:

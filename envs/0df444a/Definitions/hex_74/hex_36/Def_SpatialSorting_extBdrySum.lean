@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_74.hex_36.Def_SpatialSorting_extBdrySum
 -- name    : SpatialSorting_extBdrySum
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:42:31.913194+00:00
 -- url     : https://prove2.me/theorems/7436e016-14b7-46b5-b686-363a39657d74
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7a.hex_49.Def_StretchDepth_Supplement_IsNonuniformReduction
 -- name    : StretchDepth_Supplement_IsNonuniformReduction
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:11:00.349003+00:00
 -- url     : https://prove2.me/theorems/7a49af7f-5153-49ad-9e4f-5f1e6973f5c0
 -- title:

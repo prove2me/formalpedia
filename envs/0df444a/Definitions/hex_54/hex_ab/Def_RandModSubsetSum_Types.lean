@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_54.hex_ab.Def_RandModSubsetSum_Types
 -- name    : RandModSubsetSum_Types
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:58:18.619716+00:00
 -- url     : https://prove2.me/theorems/54abba9c-080c-4f32-938f-c26d62bf5e50
 -- title:

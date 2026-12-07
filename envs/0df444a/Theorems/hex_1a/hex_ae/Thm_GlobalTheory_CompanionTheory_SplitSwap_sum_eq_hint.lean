@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_ae.Thm_GlobalTheory_CompanionTheory_SplitSwap_sum_eq_hint
 -- name    : GlobalTheory.CompanionTheory.SplitSwap.sum_eq_hint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:27:15.64154+00:00
 -- url     : https://prove2.me/theorems/1aae93e7-921a-5119-936c-811b3bfd11b9

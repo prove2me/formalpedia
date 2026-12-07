@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ed.hex_cc.Def_CompNonlocal_TwoMsg
 -- name    : CompNonlocal_TwoMsg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:43:05.204492+00:00
 -- url     : https://prove2.me/theorems/edccaf6c-aba4-4632-82be-6746397f96fe
 -- title:

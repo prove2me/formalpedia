@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_4f.Thm_GlobalTheory_T_localData_globalTerm_independent_of_representative
 -- name    : GlobalTheory.T.localData_globalTerm_independent_of_representative
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T06:50:34.37353+00:00
 -- url     : https://prove2.me/theorems/584ff9eb-1e6f-5e5c-b0cf-d996f061f1f7

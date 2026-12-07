@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_35.hex_12.Def_SparseHistComm_prior
 -- name    : SparseHistComm_prior
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:36:49.447991+00:00
 -- url     : https://prove2.me/theorems/351249d2-9528-4e88-8196-2f34a84408a4
 -- title:

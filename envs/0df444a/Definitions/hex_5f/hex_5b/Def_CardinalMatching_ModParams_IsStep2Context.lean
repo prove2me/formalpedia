@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5f.hex_5b.Def_CardinalMatching_ModParams_IsStep2Context
 -- name    : CardinalMatching_ModParams_IsStep2Context
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:28:56.603002+00:00
 -- url     : https://prove2.me/theorems/5f5bad2f-582d-44cb-be63-523b75c4b8f2
 -- title:

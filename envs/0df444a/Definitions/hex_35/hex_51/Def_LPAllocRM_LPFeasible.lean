@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_35.hex_51.Def_LPAllocRM_LPFeasible
 -- name    : LPAllocRM_LPFeasible
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:05:02.506928+00:00
 -- url     : https://prove2.me/theorems/3551f70e-b9b3-46b5-a851-7d5673fec9df
 -- title:

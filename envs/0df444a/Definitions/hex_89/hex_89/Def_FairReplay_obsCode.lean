@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_89.hex_89.Def_FairReplay_obsCode
 -- name    : FairReplay_obsCode
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-12T06:46:13.732134+00:00
 -- url     : https://prove2.me/theorems/89892947-ebd1-47bb-8d76-ebc9dae38bbf
 -- title:

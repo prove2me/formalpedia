@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a9.hex_80.Thm_BlockBochner_theorem_21
 -- name    : BlockBochner.theorem_21
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:38:14.360424+00:00
 -- url     : https://prove2.me/theorems/a980395b-3191-4d14-90a9-0197946376b9
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_91.Thm_GlobalTheory_WeilM_symp_fromBlocks_hyperbolic
 -- name    : GlobalTheory.WeilM.symp_fromBlocks_hyperbolic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:26:09.964808+00:00
 -- url     : https://prove2.me/theorems/d791adf0-95a4-569a-b99e-1372c082ced9

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e1.hex_f6.Thm_SubmodPerfect_theorem_5_6_paw_forcer
 -- name    : SubmodPerfect.theorem_5_6_paw_forcer
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T07:51:03.994996+00:00
 -- url     : https://prove2.me/theorems/e1f6a850-44c3-4adb-b0f8-1a98bc81def2
 -- title:

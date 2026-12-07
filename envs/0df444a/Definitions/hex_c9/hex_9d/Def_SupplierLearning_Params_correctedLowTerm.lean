@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c9.hex_9d.Def_SupplierLearning_Params_correctedLowTerm
 -- name    : SupplierLearning_Params_correctedLowTerm
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:48:14.571881+00:00
 -- url     : https://prove2.me/theorems/c99da2f9-48cf-4480-9702-e2823e16482d
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_04.hex_0f.Thm_CNFLearnMQ_Supplement_theorem_6_1
 -- name    : CNFLearnMQ.Supplement.theorem_6_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:05:06.526095+00:00
 -- url     : https://prove2.me/theorems/040ff725-8cc3-4869-95b9-fa0dbd6d1aa8
 -- title:

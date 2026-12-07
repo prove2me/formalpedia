@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_be.Thm_GlobalTheory_Mem_Top_ColOwe_errOf_piG
 -- name    : GlobalTheory.Mem.Top.ColOwe.errOf_piG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:47:09.100968+00:00
 -- url     : https://prove2.me/theorems/76be3ef8-2f3f-58c8-94a0-45d49bbd613d

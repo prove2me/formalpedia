@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e9.hex_04.Def_RandLatEnum_gC
 -- name    : RandLatEnum_gC
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:14:21.481499+00:00
 -- url     : https://prove2.me/theorems/e90422fa-6b21-463d-af7a-7e155555462e
 -- title:

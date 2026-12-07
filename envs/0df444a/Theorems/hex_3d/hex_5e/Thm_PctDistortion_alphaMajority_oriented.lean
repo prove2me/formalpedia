@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3d.hex_5e.Thm_PctDistortion_alphaMajority_oriented
 -- name    : PctDistortion.alphaMajority_oriented
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:42:30.16023+00:00
 -- url     : https://prove2.me/theorems/3d5eb47a-2827-4c56-ad4b-e11ad629700f
 -- title:

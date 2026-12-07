@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_c7.Thm_GlobalTheory_T_exists_sectionsHaveSameZeroScheme_of_lineBundleIso
 -- name    : GlobalTheory.T.exists_sectionsHaveSameZeroScheme_of_lineBundleIso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:04:02.450591+00:00
 -- url     : https://prove2.me/theorems/a7c7d7d3-4209-5d29-bf03-fc6f985acb1e

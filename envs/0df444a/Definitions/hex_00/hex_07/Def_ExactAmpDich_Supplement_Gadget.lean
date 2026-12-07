@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_00.hex_07.Def_ExactAmpDich_Supplement_Gadget
 -- name    : ExactAmpDich_Supplement_Gadget
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:20:31.179196+00:00
 -- url     : https://prove2.me/theorems/00073d30-f0ef-41c8-940f-e92cb8a25a28
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_22.hex_19.Thm_MatroidSensOracle_Supplement_theorem_7_2
 -- name    : MatroidSensOracle.Supplement.theorem_7_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:16:19.573801+00:00
 -- url     : https://prove2.me/theorems/2219cf82-4511-4063-aece-26dd57f815ad
 -- title:

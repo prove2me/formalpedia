@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_b4.Thm_RoughSurfaceScattering_upper_layer_potential_jump_regularity
 -- name    : RoughSurfaceScattering.upper_layer_potential_jump_regularity
--- status  : Open
+-- status  : Proved
 -- author  : @もち
 -- created : 2026-12-04T03:56:09.322486+00:00
 -- url     : https://prove2.me/theorems/10b40354-2ae6-583d-a15d-124069b1ee00

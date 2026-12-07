@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_49.Thm_GlobalTheory_UnipMass_StdMat_cA_inclR_eq
 -- name    : GlobalTheory.UnipMass.StdMat.cA_inclR_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:19:11.974509+00:00
 -- url     : https://prove2.me/theorems/1549d6e4-ea0b-58e6-a0f8-f8af951fde2d

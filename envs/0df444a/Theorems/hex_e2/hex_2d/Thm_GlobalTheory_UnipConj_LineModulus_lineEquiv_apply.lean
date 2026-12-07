@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_2d.Thm_GlobalTheory_UnipConj_LineModulus_lineEquiv_apply
 -- name    : GlobalTheory.UnipConj.LineModulus.lineEquiv_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:18:44.009261+00:00
 -- url     : https://prove2.me/theorems/e22d808a-c43e-5f30-aa76-09cd5ece817c

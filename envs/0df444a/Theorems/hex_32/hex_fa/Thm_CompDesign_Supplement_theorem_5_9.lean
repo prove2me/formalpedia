@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_32.hex_fa.Thm_CompDesign_Supplement_theorem_5_9
 -- name    : CompDesign.Supplement.theorem_5_9
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T20:58:19.100566+00:00
 -- url     : https://prove2.me/theorems/32fa3fa6-f514-4f91-b0b0-8513e5d34eb7
 -- title:

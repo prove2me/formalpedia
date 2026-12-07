@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_ee.Thm_P2M_GlobalTheory_SeeConjChar_hT_add__67fd8e9f9c33
 -- name    : P2M_GlobalTheory_SeeConjChar_hT_add__67fd8e9f9c33
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:29:01.463255+00:00
 -- url     : https://prove2.me/theorems/4fee9af2-a3f7-51f9-a98d-77167cd13f09

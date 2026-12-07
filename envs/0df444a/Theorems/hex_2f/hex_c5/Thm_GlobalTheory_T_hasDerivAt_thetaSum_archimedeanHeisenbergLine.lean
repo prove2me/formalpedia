@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_c5.Thm_GlobalTheory_T_hasDerivAt_thetaSum_archimedeanHeisenbergLine
 -- name    : GlobalTheory.T.hasDerivAt_thetaSum_archimedeanHeisenbergLine
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T23:11:02.204795+00:00
 -- url     : https://prove2.me/theorems/2fc54f1f-6f42-5f71-8b3c-ab66bc748808

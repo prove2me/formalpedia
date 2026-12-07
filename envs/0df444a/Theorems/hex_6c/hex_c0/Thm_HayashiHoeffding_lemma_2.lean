@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6c.hex_c0.Thm_HayashiHoeffding_lemma_2
 -- name    : HayashiHoeffding.lemma_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T03:16:38.254779+00:00
 -- url     : https://prove2.me/theorems/6cc02976-b794-483c-8ed0-65303aa64f8e
 -- title:

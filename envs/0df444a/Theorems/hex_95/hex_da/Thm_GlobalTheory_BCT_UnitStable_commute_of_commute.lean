@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_da.Thm_GlobalTheory_BCT_UnitStable_commute_of_commute
 -- name    : GlobalTheory.BCT.UnitStable.commute_of_commute
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:21:15.0619+00:00
 -- url     : https://prove2.me/theorems/95da4e23-98f8-5879-89a8-20b1b3ff849a

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5a.hex_4a.Def_GoodProphets_Selection
 -- name    : GoodProphets_Selection
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:25:14.698882+00:00
 -- url     : https://prove2.me/theorems/5a4aea78-1367-4d3a-b6bd-3dad57f63cf2
 -- title:

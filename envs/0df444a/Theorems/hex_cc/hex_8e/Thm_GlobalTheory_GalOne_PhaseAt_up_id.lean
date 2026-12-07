@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_8e.Thm_GlobalTheory_GalOne_PhaseAt_up_id
 -- name    : GlobalTheory.GalOne.PhaseAt.up_id
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:37:12.961197+00:00
 -- url     : https://prove2.me/theorems/cc8e7173-9612-5bcb-b32d-809ec0e24285

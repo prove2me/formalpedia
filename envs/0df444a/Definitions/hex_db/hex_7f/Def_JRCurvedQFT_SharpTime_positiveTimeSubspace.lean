@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_db.hex_7f.Def_JRCurvedQFT_SharpTime_positiveTimeSubspace
 -- name    : JRCurvedQFT_SharpTime_positiveTimeSubspace
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T18:37:37.798102+00:00
 -- url     : https://prove2.me/theorems/db7f832a-ef33-47fa-bd82-fa8f8894544d
 -- title:

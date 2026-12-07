@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_b4.Thm_PositivityTheory_SiegelWeilFormula_Act_C1_fc_dom
 -- name    : PositivityTheory.SiegelWeilFormula.Act.C1.fc_dom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:33:06.626931+00:00
 -- url     : https://prove2.me/theorems/73b444f2-a5e1-5d2c-a6d2-8888008c64b0

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_94.hex_eb.Thm_MultiUnitProphet_theorem_1
 -- name    : MultiUnitProphet.theorem_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:13:35.67161+00:00
 -- url     : https://prove2.me/theorems/94eb90ee-c02c-44a2-8175-a7f042f2aabd
 -- title:

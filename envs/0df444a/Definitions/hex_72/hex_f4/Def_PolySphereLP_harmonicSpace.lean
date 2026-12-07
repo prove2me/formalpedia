@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_72.hex_f4.Def_PolySphereLP_harmonicSpace
 -- name    : PolySphereLP_harmonicSpace
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:56:23.373674+00:00
 -- url     : https://prove2.me/theorems/72f4086e-5256-46ed-872a-5e0ddec2ad29
 -- title:

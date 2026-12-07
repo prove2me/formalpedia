@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1b.hex_85.Thm_CompInvestBayes_lemma_EC_8_b
 -- name    : CompInvestBayes.lemma_EC_8_b
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:04:39.533993+00:00
 -- url     : https://prove2.me/theorems/1b85a81e-0458-45e8-b2b4-42059e85a113
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_1c.Thm_GlobalTheory_T_topFormIntegral_add
 -- name    : GlobalTheory.T.topFormIntegral_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:09:43.515254+00:00
 -- url     : https://prove2.me/theorems/521c839d-59c5-56dc-bf00-7145370c5cd6

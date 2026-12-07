@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_14.hex_e1.Thm_LowRankMEG_theorem_2
 -- name    : LowRankMEG.theorem_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:51:37.341594+00:00
 -- url     : https://prove2.me/theorems/14e1b4e2-d3c7-4d55-9e4a-2d707507dc94
 -- title:

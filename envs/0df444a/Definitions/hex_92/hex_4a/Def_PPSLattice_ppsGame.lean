@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_92.hex_4a.Def_PPSLattice_ppsGame
 -- name    : PPSLattice_ppsGame
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T22:37:11.606551+00:00
 -- url     : https://prove2.me/theorems/924aca00-d49e-4df0-8c77-70618f7dd8fe
 -- title:

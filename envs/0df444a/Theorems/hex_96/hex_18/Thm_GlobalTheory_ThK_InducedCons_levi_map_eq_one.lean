@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_18.Thm_GlobalTheory_ThK_InducedCons_levi_map_eq_one
 -- name    : GlobalTheory.ThK.InducedCons.levi_map_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:41:33.901491+00:00
 -- url     : https://prove2.me/theorems/9618abaa-15db-5cea-817e-9eb9ce784f53

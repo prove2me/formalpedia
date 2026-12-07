@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6b.hex_6d.Thm_DecrNbhdCover_theorem_3_28
 -- name    : DecrNbhdCover.theorem_3_28
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:04:27.462537+00:00
 -- url     : https://prove2.me/theorems/6b6d0938-bd3b-44e0-8a2d-5dca7380dd9c
 -- title:

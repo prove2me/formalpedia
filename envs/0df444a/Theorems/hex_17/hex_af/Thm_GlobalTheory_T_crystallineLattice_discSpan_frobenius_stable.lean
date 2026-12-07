@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_af.Thm_GlobalTheory_T_crystallineLattice_discSpan_frobenius_stable
 -- name    : GlobalTheory.T.crystallineLattice_discSpan_frobenius_stable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T06:32:52.120746+00:00
 -- url     : https://prove2.me/theorems/17af78c1-4991-5409-8ad4-a8bd15cf2f24

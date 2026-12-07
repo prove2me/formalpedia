@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_85.hex_c0.Def_CloudCostOpt_orderValue
 -- name    : CloudCostOpt_orderValue
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T12:02:10.830764+00:00
 -- url     : https://prove2.me/theorems/85c08bcf-6092-488b-b79b-4f45c10b4a37
 -- title:

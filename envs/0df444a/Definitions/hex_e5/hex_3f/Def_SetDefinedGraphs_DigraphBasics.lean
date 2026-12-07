@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e5.hex_3f.Def_SetDefinedGraphs_DigraphBasics
 -- name    : SetDefinedGraphs_DigraphBasics
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T22:24:49.392408+00:00
 -- url     : https://prove2.me/theorems/e53f9a11-013a-4941-81b4-7f19ee269d36
 -- title:

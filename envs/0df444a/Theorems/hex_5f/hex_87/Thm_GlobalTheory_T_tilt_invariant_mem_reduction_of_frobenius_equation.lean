@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_87.Thm_GlobalTheory_T_tilt_invariant_mem_reduction_of_frobenius_equation
 -- name    : GlobalTheory.T.tilt_invariant_mem_reduction_of_frobenius_equation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:53:17.914675+00:00
 -- url     : https://prove2.me/theorems/5f87f4ce-8eb0-5f97-bdd1-fa305dd332da

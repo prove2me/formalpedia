@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e0.hex_9b.Thm_LaconicBarrier_Supplement_theorem_8_3
 -- name    : LaconicBarrier.Supplement.theorem_8_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:38:13.883202+00:00
 -- url     : https://prove2.me/theorems/e09bb207-e5b0-4680-b8bb-f62a4d0d8418
 -- title:

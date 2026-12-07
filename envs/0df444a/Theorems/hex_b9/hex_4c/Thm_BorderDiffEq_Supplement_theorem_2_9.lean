@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b9.hex_4c.Thm_BorderDiffEq_Supplement_theorem_2_9
 -- name    : BorderDiffEq.Supplement.theorem_2_9
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:58:59.652198+00:00
 -- url     : https://prove2.me/theorems/b94ca3a0-2ebb-4272-b2cc-5e2e3c73fba9
 -- title:

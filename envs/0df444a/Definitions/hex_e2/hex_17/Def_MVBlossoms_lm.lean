@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e2.hex_17.Def_MVBlossoms_lm
 -- name    : MVBlossoms_lm
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:37:57.639271+00:00
 -- url     : https://prove2.me/theorems/e217d457-96b6-44a0-aff8-f18506a0975e
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_91.Thm_GlobalTheory_BottomWeights_isBottom_n_eq
 -- name    : GlobalTheory.BottomWeights.isBottom_n_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T23:29:36.282291+00:00
 -- url     : https://prove2.me/theorems/11914a67-9fc8-5303-ae6a-e2a05facdabe

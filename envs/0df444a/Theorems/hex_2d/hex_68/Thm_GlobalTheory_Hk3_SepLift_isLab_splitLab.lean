@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_68.Thm_GlobalTheory_Hk3_SepLift_isLab_splitLab
 -- name    : GlobalTheory.Hk3.SepLift.isLab_splitLab
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T06:19:58.992738+00:00
 -- url     : https://prove2.me/theorems/2d683a1a-3c7d-50e7-9849-48bf9b54cd77

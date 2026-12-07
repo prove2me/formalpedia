@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_33.hex_9f.Def_IntervalToDynamic_SatisfiesAssumptions
 -- name    : IntervalToDynamic_SatisfiesAssumptions
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:20:46.853193+00:00
 -- url     : https://prove2.me/theorems/339f7857-df4b-4960-8be4-8ca0248e6dbf
 -- title:

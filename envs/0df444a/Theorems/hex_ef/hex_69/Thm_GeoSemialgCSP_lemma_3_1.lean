@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ef.hex_69.Thm_GeoSemialgCSP_lemma_3_1
 -- name    : GeoSemialgCSP.lemma_3_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:51:34.196542+00:00
 -- url     : https://prove2.me/theorems/ef692eed-1a28-479e-8c0b-1bf24896d5ae
 -- title:

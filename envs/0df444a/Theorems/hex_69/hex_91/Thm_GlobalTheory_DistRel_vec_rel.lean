@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_91.Thm_GlobalTheory_DistRel_vec_rel
 -- name    : GlobalTheory.DistRel.vec_rel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:26:29.895247+00:00
 -- url     : https://prove2.me/theorems/6991f647-a0c3-59c5-b253-9342bc564f3b

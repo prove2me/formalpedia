@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_da.Thm_GlobalTheory_FockCoeffSplit_fockPure_any
 -- name    : GlobalTheory.FockCoeffSplit.fockPure_any
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:32:23.25266+00:00
 -- url     : https://prove2.me/theorems/cdda2466-ce61-5c45-b317-f73ea585f754

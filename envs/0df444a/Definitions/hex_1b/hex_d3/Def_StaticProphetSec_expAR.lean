@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1b.hex_d3.Def_StaticProphetSec_expAR
 -- name    : StaticProphetSec_expAR
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:10:21.719655+00:00
 -- url     : https://prove2.me/theorems/1bd3a102-d9c6-4643-a537-26a502f45944
 -- title:

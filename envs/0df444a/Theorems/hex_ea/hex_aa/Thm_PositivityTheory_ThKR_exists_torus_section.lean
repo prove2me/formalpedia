@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_aa.Thm_PositivityTheory_ThKR_exists_torus_section
 -- name    : PositivityTheory.ThKR.exists_torus_section
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:38:03.410667+00:00
 -- url     : https://prove2.me/theorems/eaaa0486-7577-5d32-b106-6f8e8575a0a9

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_09.hex_25.Thm_BauerleRiederMDP_Contracting_remark_7_3_2_b
 -- name    : BauerleRiederMDP.Contracting.remark_7_3_2_b
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:28:28.922376+00:00
 -- url     : https://prove2.me/theorems/0925cd4b-8abd-4a7d-9c24-d0aecdf58732
 -- title:

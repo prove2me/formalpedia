@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_58.hex_6e.Thm_RobustBoolPCSP_proposition_4_21
 -- name    : RobustBoolPCSP.proposition_4_21
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:22:33.023129+00:00
 -- url     : https://prove2.me/theorems/586ea10d-c55f-445d-83be-ac70d924780f
 -- title:

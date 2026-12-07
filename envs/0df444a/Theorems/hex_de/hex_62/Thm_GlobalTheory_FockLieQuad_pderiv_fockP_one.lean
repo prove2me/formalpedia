@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_62.Thm_GlobalTheory_FockLieQuad_pderiv_fockP_one
 -- name    : GlobalTheory.FockLieQuad.pderiv_fockP_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:34:33.104136+00:00
 -- url     : https://prove2.me/theorems/de62d1cc-0062-5e3c-9594-e491d3e8a2ac

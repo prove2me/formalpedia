@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c1.hex_b7.Thm_FewInnerTSP_theorem_1_1
 -- name    : FewInnerTSP.theorem_1_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:26:39.568657+00:00
 -- url     : https://prove2.me/theorems/c1b7bb03-6d86-430f-8608-b1ec098b6d15
 -- title:

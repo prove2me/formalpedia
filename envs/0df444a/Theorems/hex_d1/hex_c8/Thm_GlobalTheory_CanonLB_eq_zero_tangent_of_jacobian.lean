@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_c8.Thm_GlobalTheory_CanonLB_eq_zero_tangent_of_jacobian
 -- name    : GlobalTheory.CanonLB.eq_zero_tangent_of_jacobian
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:21:48.43154+00:00
 -- url     : https://prove2.me/theorems/d1c814f8-8bab-5d2d-890a-273462f093f2

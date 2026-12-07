@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b8.hex_e7.Thm_RandModSubsetSum_theorem_1_1
 -- name    : RandModSubsetSum.theorem_1_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T22:02:50.075195+00:00
 -- url     : https://prove2.me/theorems/b8e7dac9-ca2b-4bee-8ec1-6da64e4ad2c1
 -- title:

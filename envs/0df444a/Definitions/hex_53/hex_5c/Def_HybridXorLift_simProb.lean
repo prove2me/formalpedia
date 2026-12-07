@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_53.hex_5c.Def_HybridXorLift_simProb
 -- name    : HybridXorLift_simProb
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:21:48.39246+00:00
 -- url     : https://prove2.me/theorems/535c0683-7346-4eb7-9808-dfe372e2a5d6
 -- title:

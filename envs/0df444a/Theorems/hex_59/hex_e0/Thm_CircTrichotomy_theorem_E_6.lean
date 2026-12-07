@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_59.hex_e0.Thm_CircTrichotomy_theorem_E_6
 -- name    : CircTrichotomy.theorem_E_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T22:00:29.658539+00:00
 -- url     : https://prove2.me/theorems/59e0460e-4304-40e8-9cd1-1f44550c3829
 -- title:

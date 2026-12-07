@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7b.hex_ac.Def_AutobidSPPE_T0
 -- name    : AutobidSPPE_T0
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:57:46.63745+00:00
 -- url     : https://prove2.me/theorems/7bacf2ca-7064-4a89-a004-8efcb8eb7e1d
 -- title:

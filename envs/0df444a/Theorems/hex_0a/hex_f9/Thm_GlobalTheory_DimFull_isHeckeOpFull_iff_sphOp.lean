@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_f9.Thm_GlobalTheory_DimFull_isHeckeOpFull_iff_sphOp
 -- name    : GlobalTheory.DimFull.isHeckeOpFull_iff_sphOp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:31:15.820424+00:00
 -- url     : https://prove2.me/theorems/0af98a48-a71b-5e11-b359-67a08cdec640

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4c.hex_21.Thm_LiquidWelfareFPA_payment_bound
 -- name    : LiquidWelfareFPA.payment_bound
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:36:09.58631+00:00
 -- url     : https://prove2.me/theorems/4c2169bc-e353-481a-a523-533f70c94aa1
 -- title:

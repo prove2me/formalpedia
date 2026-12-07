@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_32.hex_e7.Def_EllsbergLearning_Ellsberg
 -- name    : EllsbergLearning_Ellsberg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T20:21:01.589502+00:00
 -- url     : https://prove2.me/theorems/32e77c6c-596d-49b7-9811-865ebe133c1a
 -- title:

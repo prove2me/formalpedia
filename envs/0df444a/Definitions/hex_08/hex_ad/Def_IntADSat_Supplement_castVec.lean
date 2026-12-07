@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_08.hex_ad.Def_IntADSat_Supplement_castVec
 -- name    : IntADSat_Supplement_castVec
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:40:18.250132+00:00
 -- url     : https://prove2.me/theorems/08ad6aee-b900-4f2a-8051-a25794de085e
 -- title:

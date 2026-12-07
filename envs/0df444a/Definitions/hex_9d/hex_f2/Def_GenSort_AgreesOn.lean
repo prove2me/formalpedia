@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9d.hex_f2.Def_GenSort_AgreesOn
 -- name    : GenSort_AgreesOn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:25:42.310137+00:00
 -- url     : https://prove2.me/theorems/9df2fc1a-3c25-4309-a504-6a9ef898a63f
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_47.Thm_GlobalTheory_TowU_UnipOp_quad_rat
 -- name    : GlobalTheory.TowU.UnipOp.quad_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:16:20.448069+00:00
 -- url     : https://prove2.me/theorems/22472c05-d3f3-52fc-88b5-e5058f08e1da

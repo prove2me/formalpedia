@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fc.hex_65.Def_ContinualCounting_median3
 -- name    : ContinualCounting_median3
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:40:57.983254+00:00
 -- url     : https://prove2.me/theorems/fc652eac-da29-406a-84b9-644df8b7e4ce
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ff.hex_73.Thm_PandoraComb_lemma_3_3
 -- name    : PandoraComb.lemma_3_3
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:09:35.800351+00:00
 -- url     : https://prove2.me/theorems/ff73a3dc-4530-46d5-b8d2-044330440140
 -- title:

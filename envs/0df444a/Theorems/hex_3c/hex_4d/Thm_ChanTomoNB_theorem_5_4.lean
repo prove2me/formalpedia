@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3c.hex_4d.Thm_ChanTomoNB_theorem_5_4
 -- name    : ChanTomoNB.theorem_5_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T11:30:30.665746+00:00
 -- url     : https://prove2.me/theorems/3c4d67e4-0ce9-43dd-8b2a-e9c2d3fa00c2
 -- title:

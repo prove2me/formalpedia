@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8d.hex_f2.Def_UnitaryQIPPSPACE_Supplement_unitaryQIPpoly
 -- name    : UnitaryQIPPSPACE_Supplement_unitaryQIPpoly
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:44:52.018664+00:00
 -- url     : https://prove2.me/theorems/8df29e57-c194-43b4-a6a0-b549b621f9ec
 -- title:

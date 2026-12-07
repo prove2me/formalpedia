@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b5.hex_3a.Def_ForecastAggLearn_dynamicLaw
 -- name    : ForecastAggLearn_dynamicLaw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:26:11.897223+00:00
 -- url     : https://prove2.me/theorems/b53a72e2-e6ae-4114-96c3-d4bc41621981
 -- title:

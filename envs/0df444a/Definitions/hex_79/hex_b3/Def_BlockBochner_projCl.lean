@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_79.hex_b3.Def_BlockBochner_projCl
 -- name    : BlockBochner_projCl
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:35:29.512742+00:00
 -- url     : https://prove2.me/theorems/79b3a343-ad88-411a-8be5-1c7763d64871
 -- title:

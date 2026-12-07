@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d1.hex_62.Thm_DSICCompComp_lemma_B_2
 -- name    : DSICCompComp.lemma_B_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T13:32:04.497203+00:00
 -- url     : https://prove2.me/theorems/d162739a-b4e4-4e44-9a3e-5291243c3812
 -- title:

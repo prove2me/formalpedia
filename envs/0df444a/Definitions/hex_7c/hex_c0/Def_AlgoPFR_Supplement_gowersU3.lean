@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7c.hex_c0.Def_AlgoPFR_Supplement_gowersU3
 -- name    : AlgoPFR_Supplement_gowersU3
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T22:35:16.782498+00:00
 -- url     : https://prove2.me/theorems/7cc07c79-360b-4991-a637-724ec4c71775
 -- title:

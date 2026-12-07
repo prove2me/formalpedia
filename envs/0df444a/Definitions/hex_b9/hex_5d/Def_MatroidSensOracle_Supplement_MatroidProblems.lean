@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b9.hex_5d.Def_MatroidSensOracle_Supplement_MatroidProblems
 -- name    : MatroidSensOracle_Supplement_MatroidProblems
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:04:55.225086+00:00
 -- url     : https://prove2.me/theorems/b95d5ed9-6351-4023-ae3d-1c2d89718d8c
 -- title:

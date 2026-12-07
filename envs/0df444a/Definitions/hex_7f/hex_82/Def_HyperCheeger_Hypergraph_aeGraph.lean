@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7f.hex_82.Def_HyperCheeger_Hypergraph_aeGraph
 -- name    : HyperCheeger_Hypergraph_aeGraph
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:02:38.602929+00:00
 -- url     : https://prove2.me/theorems/7f82119f-88c6-4686-bf9e-eeec412072dc
 -- title:

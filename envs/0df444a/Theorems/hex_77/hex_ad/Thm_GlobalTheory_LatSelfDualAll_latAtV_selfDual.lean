@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_ad.Thm_GlobalTheory_LatSelfDualAll_latAtV_selfDual
 -- name    : GlobalTheory.LatSelfDualAll.latAtV_selfDual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T22:34:27.717994+00:00
 -- url     : https://prove2.me/theorems/77adfc74-822b-5e06-aef5-6e793472e036

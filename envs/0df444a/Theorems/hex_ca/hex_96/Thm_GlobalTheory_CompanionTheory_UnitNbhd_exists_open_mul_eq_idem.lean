@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_96.Thm_GlobalTheory_CompanionTheory_UnitNbhd_exists_open_mul_eq_idem
 -- name    : GlobalTheory.CompanionTheory.UnitNbhd.exists_open_mul_eq_idem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T22:24:59.340492+00:00
 -- url     : https://prove2.me/theorems/ca96f21a-f269-58a4-9864-b47b525a1425

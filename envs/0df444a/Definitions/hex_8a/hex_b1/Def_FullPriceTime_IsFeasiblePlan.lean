@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8a.hex_b1.Def_FullPriceTime_IsFeasiblePlan
 -- name    : FullPriceTime_IsFeasiblePlan
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:46:43.622205+00:00
 -- url     : https://prove2.me/theorems/8ab17745-b9a2-4cc3-9b8b-59b750364e81
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_3a.Thm_GlobalTheory_SquareAgree_exists_darboux_transpose_mul
 -- name    : GlobalTheory.SquareAgree.exists_darboux_transpose_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T20:58:05.517627+00:00
 -- url     : https://prove2.me/theorems/a43aa51d-16b0-5195-b208-c49fdd2e9627

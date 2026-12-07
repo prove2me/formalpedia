@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8a.hex_18.Def_AvoidPlast_InPrDSpace
 -- name    : AvoidPlast_InPrDSpace
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:47:31.271729+00:00
 -- url     : https://prove2.me/theorems/8a188710-6c09-4e1e-a034-4898a1c9961d
 -- title:

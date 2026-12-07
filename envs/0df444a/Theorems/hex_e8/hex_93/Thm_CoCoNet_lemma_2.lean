@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e8.hex_93.Thm_CoCoNet_lemma_2
 -- name    : CoCoNet.lemma_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:28:50.59975+00:00
 -- url     : https://prove2.me/theorems/e893d4d2-5f20-4e00-adaf-c9d457a88649
 -- title:

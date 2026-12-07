@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_45.hex_c9.Def_MaxEntOCRS_localPF
 -- name    : MaxEntOCRS_localPF
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:32:16.821088+00:00
 -- url     : https://prove2.me/theorems/45c9c5b4-c05b-4d79-b18a-64c03dde60ca
 -- title:

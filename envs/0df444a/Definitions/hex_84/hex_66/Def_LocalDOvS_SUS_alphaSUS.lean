@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_84.hex_66.Def_LocalDOvS_SUS_alphaSUS
 -- name    : LocalDOvS_SUS_alphaSUS
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:24:09.831628+00:00
 -- url     : https://prove2.me/theorems/8466a918-93d7-4bc3-a80b-1d43c1ca40df
 -- title:

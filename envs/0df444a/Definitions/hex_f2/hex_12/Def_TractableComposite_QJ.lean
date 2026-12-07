@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f2.hex_12.Def_TractableComposite_QJ
 -- name    : TractableComposite_QJ
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:49:49.420989+00:00
 -- url     : https://prove2.me/theorems/f2120d7e-671b-46e9-8dc6-2b642eea04eb
 -- title:

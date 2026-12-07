@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f8.hex_50.Thm_RiskDistMDP_DPP_proposition_5_2
 -- name    : RiskDistMDP.DPP.proposition_5_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T21:00:30.282815+00:00
 -- url     : https://prove2.me/theorems/f8506260-02e7-43ae-ac61-8ca141aa1f2b
 -- title:

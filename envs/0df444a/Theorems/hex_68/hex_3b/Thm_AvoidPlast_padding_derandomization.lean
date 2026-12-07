@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_68.hex_3b.Thm_AvoidPlast_padding_derandomization
 -- name    : AvoidPlast.padding_derandomization
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:50:04.273912+00:00
 -- url     : https://prove2.me/theorems/683b4403-0711-4394-800b-e26050650d9d
 -- title:

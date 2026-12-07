@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_31.hex_9c.Def_RecursiveStopping_discPayoff
 -- name    : RecursiveStopping_discPayoff
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:40:00.560876+00:00
 -- url     : https://prove2.me/theorems/319cda20-04fa-43bf-b82f-956f9f5531dd
 -- title:

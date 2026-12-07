@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_88.hex_d9.Thm_RobustRiskOpt_perturbation_tendsto
 -- name    : RobustRiskOpt.perturbation_tendsto
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:42:53.765046+00:00
 -- url     : https://prove2.me/theorems/88d90129-da25-4484-a829-51d922e3ec6a
 -- title:

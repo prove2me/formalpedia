@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0a.hex_5a.Def_FuchsVdGraaf_qShannonDist
 -- name    : FuchsVdGraaf_qShannonDist
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T03:16:22.381071+00:00
 -- url     : https://prove2.me/theorems/0a5aea9c-9d39-4f21-8816-00568638ccf1
 -- title:

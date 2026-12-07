@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7e.hex_af.Def_ARTreeCover_Supplement_DoublingDimLE
 -- name    : ARTreeCover_Supplement_DoublingDimLE
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:02:07.927212+00:00
 -- url     : https://prove2.me/theorems/7eafcf43-9d71-41be-8641-97b002ed4693
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_8e.Thm_GlobalTheory_DiagTens_finprod_indicator
 -- name    : GlobalTheory.DiagTens.finprod_indicator
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:30:10.156685+00:00
 -- url     : https://prove2.me/theorems/bd8ea16c-b597-563b-ab04-9773a466c8a5

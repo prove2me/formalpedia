@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_48.hex_d6.Def_CompDesign_Supplement_demand
 -- name    : CompDesign_Supplement_demand
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T20:51:21.947301+00:00
 -- url     : https://prove2.me/theorems/48d6cf94-f70b-4997-818f-8eda731ea45a
 -- title:

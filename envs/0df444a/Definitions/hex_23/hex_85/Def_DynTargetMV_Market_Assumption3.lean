@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_23.hex_85.Def_DynTargetMV_Market_Assumption3
 -- name    : DynTargetMV_Market_Assumption3
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:39:23.264498+00:00
 -- url     : https://prove2.me/theorems/2385cb06-3dc3-4fae-b699-04a941f51551
 -- title:

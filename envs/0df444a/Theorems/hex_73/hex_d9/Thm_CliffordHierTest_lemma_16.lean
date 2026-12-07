@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_73.hex_d9.Thm_CliffordHierTest_lemma_16
 -- name    : CliffordHierTest.lemma_16
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:23:05.243065+00:00
 -- url     : https://prove2.me/theorems/73d9c1ab-c774-43f5-a449-701747c6c84b
 -- title:

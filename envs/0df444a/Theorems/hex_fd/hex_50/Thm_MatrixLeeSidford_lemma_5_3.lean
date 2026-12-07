@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fd.hex_50.Thm_MatrixLeeSidford_lemma_5_3
 -- name    : MatrixLeeSidford.lemma_5_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:31:12.953426+00:00
 -- url     : https://prove2.me/theorems/fd50624f-96dc-4308-9b13-1f140fa239fb
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_21.hex_f4.Thm_BilateralOptRegret_theorem_3_1
 -- name    : BilateralOptRegret.theorem_3_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:44:34.076499+00:00
 -- url     : https://prove2.me/theorems/21f49c2c-96b1-4846-8c34-8ef1e2d25b22
 -- title:

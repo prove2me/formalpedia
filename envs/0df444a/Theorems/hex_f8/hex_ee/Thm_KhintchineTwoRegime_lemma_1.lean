@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f8.hex_ee.Thm_KhintchineTwoRegime_lemma_1
 -- name    : KhintchineTwoRegime.lemma_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:34:54.040195+00:00
 -- url     : https://prove2.me/theorems/f8eed33f-85d1-4dc0-9428-3cb37e51f047
 -- title:

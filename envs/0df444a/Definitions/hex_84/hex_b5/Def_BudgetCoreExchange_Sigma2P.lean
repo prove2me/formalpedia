@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_84.hex_b5.Def_BudgetCoreExchange_Sigma2P
 -- name    : BudgetCoreExchange_Sigma2P
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:23:32.611828+00:00
 -- url     : https://prove2.me/theorems/84b53964-4061-43ff-97af-aee012e8e941
 -- title:

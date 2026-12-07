@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_64.hex_4e.Def_SymNormLoad_OnlineAlgorithm
 -- name    : SymNormLoad_OnlineAlgorithm
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:28:46.130492+00:00
 -- url     : https://prove2.me/theorems/644ea020-655c-4593-9186-f7aff1be594f
 -- title:

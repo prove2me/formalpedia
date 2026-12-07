@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_21.Thm_GlobalTheory_AlgWtHW_sqRep_intertwines_of_unitary
 -- name    : GlobalTheory.AlgWtHW.sqRep_intertwines_of_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:19:19.723496+00:00
 -- url     : https://prove2.me/theorems/3a212950-a6fb-5173-8781-64571c4f6dd4

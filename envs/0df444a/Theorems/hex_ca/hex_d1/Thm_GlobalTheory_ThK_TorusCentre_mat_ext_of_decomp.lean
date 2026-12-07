@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_d1.Thm_GlobalTheory_ThK_TorusCentre_mat_ext_of_decomp
 -- name    : GlobalTheory.ThK.TorusCentre.mat_ext_of_decomp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:12:29.548799+00:00
 -- url     : https://prove2.me/theorems/cad11ecd-2171-5a42-8679-c4707d6ab126

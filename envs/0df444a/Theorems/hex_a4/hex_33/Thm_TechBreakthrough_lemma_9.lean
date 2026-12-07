@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a4.hex_33.Thm_TechBreakthrough_lemma_9
 -- name    : TechBreakthrough.lemma_9
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:37:04.71199+00:00
 -- url     : https://prove2.me/theorems/a4334af3-ff6a-4477-9092-343a93023705
 -- title:

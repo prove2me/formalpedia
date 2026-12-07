@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_76.hex_99.Thm_PolygonPack_lemma_C_6
 -- name    : PolygonPack.lemma_C_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:58:15.434593+00:00
 -- url     : https://prove2.me/theorems/76997c5a-5bcb-47fc-a795-2a85af6476c0
 -- title:

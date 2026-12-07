@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_97.Thm_P2M_GlobalTheory_CompanionTheory_Ar_abelian__LamModel_logOm_indep_77819f5c9db6
 -- name    : P2M_GlobalTheory_CompanionTheory_Ar_abelian__LamModel_logOm_indep_77819f5c9db6
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:41:20.187584+00:00
 -- url     : https://prove2.me/theorems/c9974002-416c-55fe-aea1-4b7ad6625921

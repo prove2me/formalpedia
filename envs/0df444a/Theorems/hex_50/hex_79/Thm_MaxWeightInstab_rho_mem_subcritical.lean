@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_50.hex_79.Thm_MaxWeightInstab_rho_mem_subcritical
 -- name    : MaxWeightInstab.rho_mem_subcritical
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:15:34.384562+00:00
 -- url     : https://prove2.me/theorems/50799e9c-1db3-4740-9ba4-3b1b34a0f3a8
 -- title:

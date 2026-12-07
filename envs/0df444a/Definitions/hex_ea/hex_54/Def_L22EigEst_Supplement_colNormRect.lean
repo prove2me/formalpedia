@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ea.hex_54.Def_L22EigEst_Supplement_colNormRect
 -- name    : L22EigEst_Supplement_colNormRect
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T12:36:42.071202+00:00
 -- url     : https://prove2.me/theorems/ea540275-eebb-4c9d-8f12-d3d0776f70d4
 -- title:

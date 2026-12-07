@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a5.hex_32.Def_GaussianSweep_outerFrontier
 -- name    : GaussianSweep_outerFrontier
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:53:05.787207+00:00
 -- url     : https://prove2.me/theorems/a53290f1-a22f-4e19-b9ec-5277d3f48dd1
 -- title:

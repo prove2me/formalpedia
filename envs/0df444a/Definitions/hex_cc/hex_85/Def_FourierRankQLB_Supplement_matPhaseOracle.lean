@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cc.hex_85.Def_FourierRankQLB_Supplement_matPhaseOracle
 -- name    : FourierRankQLB_Supplement_matPhaseOracle
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T23:13:15.15809+00:00
 -- url     : https://prove2.me/theorems/cc8579f9-2ee2-4279-8af5-271dff95256f
 -- title:

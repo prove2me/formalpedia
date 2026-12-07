@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7e.hex_59.Def_GOLiQ_Assumption3
 -- name    : GOLiQ_Assumption3
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:52:44.22151+00:00
 -- url     : https://prove2.me/theorems/7e59272e-56bd-4510-a15e-e82c0cb173da
 -- title:

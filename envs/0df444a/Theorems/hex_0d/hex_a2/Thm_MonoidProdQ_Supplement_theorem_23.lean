@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_0d.hex_a2.Thm_MonoidProdQ_Supplement_theorem_23
 -- name    : MonoidProdQ.Supplement.theorem_23
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T11:17:52.100212+00:00
 -- url     : https://prove2.me/theorems/0da21b0e-dc48-43f0-a557-4b74ab97619c
 -- title:

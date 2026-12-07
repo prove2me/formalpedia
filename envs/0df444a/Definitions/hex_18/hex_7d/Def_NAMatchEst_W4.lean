@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_18.hex_7d.Def_NAMatchEst_W4
 -- name    : NAMatchEst_W4
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T02:55:07.93869+00:00
 -- url     : https://prove2.me/theorems/187da283-1244-4ae9-991a-e8e87b2345be
 -- title:

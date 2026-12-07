@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d1.hex_b4.Def_AndOrSched_andRel
 -- name    : AndOrSched_andRel
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:27:17.270983+00:00
 -- url     : https://prove2.me/theorems/d1b4409e-c7f1-49b9-b41f-84dc5c28526c
 -- title:

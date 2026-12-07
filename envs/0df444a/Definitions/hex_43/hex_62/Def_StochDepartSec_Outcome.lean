@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_43.hex_62.Def_StochDepartSec_Outcome
 -- name    : StochDepartSec_Outcome
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:55:02.290661+00:00
 -- url     : https://prove2.me/theorems/436259f4-5cba-4f0f-8475-0f68623ebd11
 -- title:

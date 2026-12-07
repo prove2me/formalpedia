@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5f.hex_42.Def_ImpatientQPTAS_Coupling
 -- name    : ImpatientQPTAS_Coupling
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T21:01:45.679201+00:00
 -- url     : https://prove2.me/theorems/5f429eea-347d-4663-906b-35b93e53511f
 -- title:

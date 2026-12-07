@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_70.Thm_TwistAwayFromPlace_GlobalTheory_CompanionTheory_Twist_away_k
 -- name    : TwistAwayFromPlace.GlobalTheory.CompanionTheory.Twist.away_k
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:37:52.253721+00:00
 -- url     : https://prove2.me/theorems/9b70f3d3-f8bd-5913-b78a-2309d80e6ed6

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cc.hex_17.Def_QuadSDE_Fock
 -- name    : QuadSDE_Fock
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:15:11.271195+00:00
 -- url     : https://prove2.me/theorems/cc171aa6-dc9f-42c7-947b-d26d833818e6
 -- title:

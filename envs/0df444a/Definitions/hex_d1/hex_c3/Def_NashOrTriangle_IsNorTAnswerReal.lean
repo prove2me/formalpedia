@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d1.hex_c3.Def_NashOrTriangle_IsNorTAnswerReal
 -- name    : NashOrTriangle_IsNorTAnswerReal
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T21:53:56.641823+00:00
 -- url     : https://prove2.me/theorems/d1c341af-0212-42ec-b43e-89bf68005c40
 -- title:

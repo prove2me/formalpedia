@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_37.hex_02.Def_MultiplayerNoCollision_algorithm1
 -- name    : MultiplayerNoCollision_algorithm1
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:23:44.232565+00:00
 -- url     : https://prove2.me/theorems/370220da-a1dd-4c8f-a1e9-a6a10eb23e31
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_86.Thm_GlobalTheory_T_orbitalIntegral_eq_weighted_lattice_orbit_count
 -- name    : GlobalTheory.T.orbitalIntegral_eq_weighted_lattice_orbit_count
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:09:39.104529+00:00
 -- url     : https://prove2.me/theorems/3e86a4bf-d837-56d9-8a6b-7867a0b1a232

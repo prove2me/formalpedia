@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a1.hex_3f.Def_LeGallBrownianMap_lambdaP
 -- name    : LeGallBrownianMap_lambdaP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:36:38.927479+00:00
 -- url     : https://prove2.me/theorems/a13ff4aa-15b8-4416-b2d1-953daccc60dc
 -- title:

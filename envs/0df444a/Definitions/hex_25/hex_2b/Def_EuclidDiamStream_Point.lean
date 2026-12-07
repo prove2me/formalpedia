@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_25.hex_2b.Def_EuclidDiamStream_Point
 -- name    : EuclidDiamStream_Point
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:55:28.053563+00:00
 -- url     : https://prove2.me/theorems/252be560-f572-46cd-8d2b-8fa320162ad0
 -- title:

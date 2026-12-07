@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8d.hex_42.Def_TangleStructTree_SepTree
 -- name    : TangleStructTree_SepTree
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:52:18.007195+00:00
 -- url     : https://prove2.me/theorems/8d42d768-b0c3-4ef6-9fec-548846542a93
 -- title:

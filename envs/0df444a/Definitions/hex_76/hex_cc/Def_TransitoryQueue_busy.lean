@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_76.hex_cc.Def_TransitoryQueue_busy
 -- name    : TransitoryQueue_busy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:02:26.920215+00:00
 -- url     : https://prove2.me/theorems/76cc9a75-168d-47f1-81d5-48bc256ff88c
 -- title:

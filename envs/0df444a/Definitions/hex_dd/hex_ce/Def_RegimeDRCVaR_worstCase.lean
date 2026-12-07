@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_dd.hex_ce.Def_RegimeDRCVaR_worstCase
 -- name    : RegimeDRCVaR_worstCase
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:24:20.415813+00:00
 -- url     : https://prove2.me/theorems/ddce10b7-5201-40c2-9345-0885aa0c7977
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3d.hex_3b.Def_BorderD4_IsEpsUnit
 -- name    : BorderD4_IsEpsUnit
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T15:58:16.738468+00:00
 -- url     : https://prove2.me/theorems/3d3bbac6-46cf-4bdf-810b-ac33a13543ca
 -- title:

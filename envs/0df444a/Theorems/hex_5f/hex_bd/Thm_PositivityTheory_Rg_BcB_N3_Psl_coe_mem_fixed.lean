@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_bd.Thm_PositivityTheory_Rg_BcB_N3_Psl_coe_mem_fixed
 -- name    : PositivityTheory.Rg.BcB.N3.Psl.coe_mem_fixed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:31:50.772693+00:00
 -- url     : https://prove2.me/theorems/5fbd015c-55be-597b-a9cb-61dce6b7a307

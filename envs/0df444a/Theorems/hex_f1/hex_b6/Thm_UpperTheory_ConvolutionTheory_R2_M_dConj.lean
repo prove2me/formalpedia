@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_b6.Thm_UpperTheory_ConvolutionTheory_R2_M_dConj
 -- name    : UpperTheory.ConvolutionTheory.R2.M.dConj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:36:29.34359+00:00
 -- url     : https://prove2.me/theorems/f1b6892f-c005-5408-8caf-4a9588a402fa

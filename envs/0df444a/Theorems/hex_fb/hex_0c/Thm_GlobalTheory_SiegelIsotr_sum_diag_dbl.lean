@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_0c.Thm_GlobalTheory_SiegelIsotr_sum_diag_dbl
 -- name    : GlobalTheory.SiegelIsotr.sum_diag_dbl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:58:45.871727+00:00
 -- url     : https://prove2.me/theorems/fb0c4581-5e84-59dd-acff-e358e92562d4

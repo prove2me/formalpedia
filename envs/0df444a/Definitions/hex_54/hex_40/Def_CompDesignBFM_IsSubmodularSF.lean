@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_54.hex_40.Def_CompDesignBFM_IsSubmodularSF
 -- name    : CompDesignBFM_IsSubmodularSF
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:32:30.771263+00:00
 -- url     : https://prove2.me/theorems/5440930b-cdc9-4d4b-8857-bcf242aee38b
 -- title:

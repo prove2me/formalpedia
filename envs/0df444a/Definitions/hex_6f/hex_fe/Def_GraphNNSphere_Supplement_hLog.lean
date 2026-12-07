@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6f.hex_fe.Def_GraphNNSphere_Supplement_hLog
 -- name    : GraphNNSphere_Supplement_hLog
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:44:22.303847+00:00
 -- url     : https://prove2.me/theorems/6ffe3c69-cefd-4056-9fe1-9d53369a35cd
 -- title:

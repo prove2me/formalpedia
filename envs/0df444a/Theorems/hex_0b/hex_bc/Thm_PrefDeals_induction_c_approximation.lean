@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_0b.hex_bc.Thm_PrefDeals_induction_c_approximation
 -- name    : PrefDeals.induction_c_approximation
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:23:33.985984+00:00
 -- url     : https://prove2.me/theorems/0bbc74b8-4164-4982-8ba5-780e58447554
 -- title:

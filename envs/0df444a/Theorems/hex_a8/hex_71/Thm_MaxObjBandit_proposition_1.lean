@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a8.hex_71.Thm_MaxObjBandit_proposition_1
 -- name    : MaxObjBandit.proposition_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:34:39.607189+00:00
 -- url     : https://prove2.me/theorems/a87150ad-45a3-436a-b291-e76d340db39b
 -- title:

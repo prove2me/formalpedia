@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d4.hex_18.Def_SecondBestMatch_InUnitCube
 -- name    : SecondBestMatch_InUnitCube
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:15:45.932814+00:00
 -- url     : https://prove2.me/theorems/d418eec4-49c6-4865-82a7-35ae5f1f211e
 -- title:

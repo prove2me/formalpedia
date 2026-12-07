@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e1.hex_7e.Thm_CombOpt_MatroidIntersection_contraction
 -- name    : CombOpt.MatroidIntersection.contraction
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:08:17.099585+00:00
 -- url     : https://prove2.me/theorems/e17e3de9-96e3-4a4e-a750-e3dc8512da1f
 -- title:

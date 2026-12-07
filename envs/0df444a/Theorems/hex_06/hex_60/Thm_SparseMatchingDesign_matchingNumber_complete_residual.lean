@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_06.hex_60.Thm_SparseMatchingDesign_matchingNumber_complete_residual
 -- name    : SparseMatchingDesign.matchingNumber_complete_residual
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:14:49.433427+00:00
 -- url     : https://prove2.me/theorems/0660d8dc-9e07-42ed-983e-7c8c4d73dc82
 -- title:

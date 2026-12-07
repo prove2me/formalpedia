@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1b.hex_a6.Thm_HardcoreSlices_theorem_1_8
 -- name    : HardcoreSlices.theorem_1_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:38:37.958203+00:00
 -- url     : https://prove2.me/theorems/1ba61ac8-0e6c-48af-8659-e7f757e77d63
 -- title:

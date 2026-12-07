@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_aa.hex_da.Def_TwoBoxMemory_Saddle
 -- name    : TwoBoxMemory_Saddle
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:33:48.821392+00:00
 -- url     : https://prove2.me/theorems/aada3552-d0b3-4ac9-a9dc-bd0fb2197d0c
 -- title:

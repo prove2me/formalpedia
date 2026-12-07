@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_7b.Thm_PositivityTheory_Rg_BcB_CG_PMul_isMult_cts
 -- name    : PositivityTheory.Rg.BcB.CG.PMul.isMult_cts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:47:00.502733+00:00
 -- url     : https://prove2.me/theorems/aa7b0bca-b8cb-5f92-8beb-480028bccef4

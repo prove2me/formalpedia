@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9c.hex_97.Def_ThinShellSampling_renyi
 -- name    : ThinShellSampling_renyi
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:45:26.50735+00:00
 -- url     : https://prove2.me/theorems/9c977cc1-2ce5-4682-8277-e3c0795c4af5
 -- title:

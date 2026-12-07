@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3d.hex_21.Thm_QuasiStrictNE_tprime_cond2
 -- name    : QuasiStrictNE.tprime_cond2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T13:13:30.582199+00:00
 -- url     : https://prove2.me/theorems/3d217ce4-5054-46d5-bc25-cfdd689a34c7
 -- title:

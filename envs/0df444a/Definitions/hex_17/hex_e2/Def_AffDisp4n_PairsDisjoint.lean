@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_17.hex_e2.Def_AffDisp4n_PairsDisjoint
 -- name    : AffDisp4n_PairsDisjoint
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:55:30.081995+00:00
 -- url     : https://prove2.me/theorems/17e2ca0a-48ba-4f9c-ab66-d97d9052cfe0
 -- title:

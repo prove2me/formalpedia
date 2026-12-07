@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_0b.Thm_GlobalTheory_SqStepArith_condExp_comp_eq_two
 -- name    : GlobalTheory.SqStepArith.condExp_comp_eq_two
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:10:46.74185+00:00
 -- url     : https://prove2.me/theorems/7b0bb25f-34e3-5688-a70c-2941337755b7

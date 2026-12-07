@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7b.hex_a6.Def_StaticProphetSec_UT
 -- name    : StaticProphetSec_UT
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:09:07.068337+00:00
 -- url     : https://prove2.me/theorems/7ba62460-88a3-43b9-b43b-ed8dd9303dcc
 -- title:

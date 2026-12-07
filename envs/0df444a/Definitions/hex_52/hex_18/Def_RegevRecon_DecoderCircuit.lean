@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_52.hex_18.Def_RegevRecon_DecoderCircuit
 -- name    : RegevRecon_DecoderCircuit
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:06:43.499974+00:00
 -- url     : https://prove2.me/theorems/5218af6f-8644-42a8-85a7-12cc188bf6a5
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a1.hex_33.Thm_QMultiMean_proposition_3_2
 -- name    : QMultiMean.proposition_3_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T04:12:26.247997+00:00
 -- url     : https://prove2.me/theorems/a1336a5b-5b2f-42ca-bedb-2a8e10ce0db0
 -- title:

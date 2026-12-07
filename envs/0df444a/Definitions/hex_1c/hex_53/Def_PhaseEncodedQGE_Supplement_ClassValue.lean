@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1c.hex_53.Def_PhaseEncodedQGE_Supplement_ClassValue
 -- name    : PhaseEncodedQGE_Supplement_ClassValue
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T10:28:56.033215+00:00
 -- url     : https://prove2.me/theorems/1c5351f6-9efd-4ee4-a00c-67704f4f8d67
 -- title:

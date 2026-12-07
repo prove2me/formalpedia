@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b5.hex_2e.Def_AdvMultiplayer_DecoderFailure
 -- name    : AdvMultiplayer_DecoderFailure
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T21:13:40.752766+00:00
 -- url     : https://prove2.me/theorems/b52e5a51-dbb7-488f-8ff6-8b614406771b
 -- title:

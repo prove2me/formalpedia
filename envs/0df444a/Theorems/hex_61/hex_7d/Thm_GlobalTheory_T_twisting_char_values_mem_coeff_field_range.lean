@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_7d.Thm_GlobalTheory_T_twisting_char_values_mem_coeff_field_range
 -- name    : GlobalTheory.T.twisting_char_values_mem_coeff_field_range
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:10:37.156477+00:00
 -- url     : https://prove2.me/theorems/617db5af-498d-502d-a144-6d654a57aaef

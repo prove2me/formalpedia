@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_38.hex_08.Thm_SalesforceComp_propositions_2_3_CD
 -- name    : SalesforceComp.propositions_2_3_CD
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:25:28.885897+00:00
 -- url     : https://prove2.me/theorems/38086eb9-6c25-4c3d-899b-a2d7820b0507
 -- title:

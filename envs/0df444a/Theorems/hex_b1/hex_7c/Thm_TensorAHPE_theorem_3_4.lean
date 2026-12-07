@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b1.hex_7c.Thm_TensorAHPE_theorem_3_4
 -- name    : TensorAHPE.theorem_3_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:27:26.233649+00:00
 -- url     : https://prove2.me/theorems/b17cc78e-637a-4f18-b726-d82b0863bc29
 -- title:

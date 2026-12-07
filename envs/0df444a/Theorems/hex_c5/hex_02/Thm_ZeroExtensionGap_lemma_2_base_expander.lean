@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c5.hex_02.Thm_ZeroExtensionGap_lemma_2_base_expander
 -- name    : ZeroExtensionGap.lemma_2_base_expander
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:04:49.731035+00:00
 -- url     : https://prove2.me/theorems/c502d548-4400-4bc7-b096-ce70fea48df0
 -- title:

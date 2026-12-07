@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_11.hex_8b.Def_OWFLocalDesc_Negligible
 -- name    : OWFLocalDesc_Negligible
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:42:02.585212+00:00
 -- url     : https://prove2.me/theorems/118b76f1-4148-4f5c-b452-9c63a3cb613e
 -- title:

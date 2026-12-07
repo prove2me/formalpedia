@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_1e.Thm_GlobalTheory_UnipEvLaw_heis_stabP
 -- name    : GlobalTheory.UnipEvLaw.heis_stabP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:19:23.027812+00:00
 -- url     : https://prove2.me/theorems/8f1e57d9-de92-5d26-914f-a42962db9c07

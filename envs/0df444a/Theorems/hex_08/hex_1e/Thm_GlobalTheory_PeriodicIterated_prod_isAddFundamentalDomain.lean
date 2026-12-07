@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_1e.Thm_GlobalTheory_PeriodicIterated_prod_isAddFundamentalDomain
 -- name    : GlobalTheory.PeriodicIterated.prod_isAddFundamentalDomain
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:14:53.315854+00:00
 -- url     : https://prove2.me/theorems/081e60b5-81da-5996-8838-c5f65cd90870

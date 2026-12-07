@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_23.hex_09.Def_CNFEncComplexity_encMassIn
 -- name    : CNFEncComplexity_encMassIn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:32:23.849865+00:00
 -- url     : https://prove2.me/theorems/23095e4c-94d2-4f71-9850-5497b1984a62
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_60.hex_a3.Thm_RepellingPairs_step_1_maximal_switching
 -- name    : RepellingPairs.step_1_maximal_switching
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:07:01.613694+00:00
 -- url     : https://prove2.me/theorems/60a3fefd-da96-4993-93d1-be9b974e7aff
 -- title:

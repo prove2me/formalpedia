@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b3.hex_68.Thm_ABPOnline_corollary_3_3
 -- name    : ABPOnline.corollary_3_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:57:47.958202+00:00
 -- url     : https://prove2.me/theorems/b368e896-e549-40bd-8428-70c06408ce4f
 -- title:

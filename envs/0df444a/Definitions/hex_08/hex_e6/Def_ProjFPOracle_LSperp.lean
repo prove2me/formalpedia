@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_08.hex_e6.Def_ProjFPOracle_LSperp
 -- name    : ProjFPOracle_LSperp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:31:37.952227+00:00
 -- url     : https://prove2.me/theorems/08e60a4c-cbff-4ea7-8d11-eb34d5cef7f1
 -- title:

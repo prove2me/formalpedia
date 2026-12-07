@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_64.hex_19.Def_VDCyclePack_roundingDenom
 -- name    : VDCyclePack_roundingDenom
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T13:06:15.831357+00:00
 -- url     : https://prove2.me/theorems/64199bd7-26b7-4983-97a4-0bc9fb6189fe
 -- title:

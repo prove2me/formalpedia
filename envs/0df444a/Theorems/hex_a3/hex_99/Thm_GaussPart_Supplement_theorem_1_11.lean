@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a3.hex_99.Thm_GaussPart_Supplement_theorem_1_11
 -- name    : GaussPart.Supplement.theorem_1_11
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:12:30.442033+00:00
 -- url     : https://prove2.me/theorems/a399847c-1887-41ff-a3e3-f0514787a358
 -- title:

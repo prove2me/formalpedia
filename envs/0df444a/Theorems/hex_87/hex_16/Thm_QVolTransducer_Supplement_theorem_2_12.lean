@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_87.hex_16.Thm_QVolTransducer_Supplement_theorem_2_12
 -- name    : QVolTransducer.Supplement.theorem_2_12
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:35:02.412755+00:00
 -- url     : https://prove2.me/theorems/8716b0bd-0d30-4bcc-8dca-ad9225f413c2
 -- title:

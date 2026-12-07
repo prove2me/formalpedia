@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_78.hex_be.Def_MatMulDS_Kkey
 -- name    : MatMulDS_Kkey
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:04:40.144412+00:00
 -- url     : https://prove2.me/theorems/78bed210-631f-4512-85e5-aa8053c26a4a
 -- title:

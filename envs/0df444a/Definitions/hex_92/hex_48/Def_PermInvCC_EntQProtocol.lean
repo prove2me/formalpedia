@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_92.hex_48.Def_PermInvCC_EntQProtocol
 -- name    : PermInvCC_EntQProtocol
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T20:23:04.354401+00:00
 -- url     : https://prove2.me/theorems/92483ff1-bd62-45bb-afe6-f22e3cdd5648
 -- title:

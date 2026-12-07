@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_11.Thm_Formalism_L2_SG_Pf_BlockCounting_rv_lt_of_bk_lt
 -- name    : Formalism.L2.SG.Pf.BlockCounting.rv_lt_of_bk_lt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:17:47.713948+00:00
 -- url     : https://prove2.me/theorems/241119c5-13b7-5594-8731-1b27440fbdd9

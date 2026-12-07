@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1d.hex_88.Thm_StrategicObfuscation_no_obfuscation_equilibria
 -- name    : StrategicObfuscation.no_obfuscation_equilibria
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:52:07.178016+00:00
 -- url     : https://prove2.me/theorems/1d88d453-1518-43e7-923c-50ae2255c4b8
 -- title:

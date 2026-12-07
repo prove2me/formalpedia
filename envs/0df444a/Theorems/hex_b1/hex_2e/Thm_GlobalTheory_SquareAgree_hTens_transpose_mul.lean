@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_2e.Thm_GlobalTheory_SquareAgree_hTens_transpose_mul
 -- name    : GlobalTheory.SquareAgree.hTens_transpose_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T21:07:57.720332+00:00
 -- url     : https://prove2.me/theorems/b12e5d91-4b34-55d0-8471-309747eedfb2

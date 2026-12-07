@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_22.hex_b4.Def_IntQuotHNP_DualLattice
 -- name    : IntQuotHNP_DualLattice
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:52:14.627715+00:00
 -- url     : https://prove2.me/theorems/22b4c1a1-c24e-4011-8132-a36c8ed96856
 -- title:

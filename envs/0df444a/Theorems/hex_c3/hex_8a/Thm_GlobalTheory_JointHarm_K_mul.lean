@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_8a.Thm_GlobalTheory_JointHarm_K_mul
 -- name    : GlobalTheory.JointHarm.K_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:08:52.027745+00:00
 -- url     : https://prove2.me/theorems/c38ad765-9463-5f8e-9bc5-8d962f8fa5c3

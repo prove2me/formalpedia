@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_14.hex_0d.Thm_DynTradeFinance_eq_36_39
 -- name    : DynTradeFinance.eq_36_39
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:22:04.892754+00:00
 -- url     : https://prove2.me/theorems/140d79d8-aa77-4567-9340-a9570c6b6b7e
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4d.hex_17.Def_WeightedEdgeColor_Supplement_IsBipartite
 -- name    : WeightedEdgeColor_Supplement_IsBipartite
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:36:48.513201+00:00
 -- url     : https://prove2.me/theorems/4d170115-f61d-435c-981e-0896cd246939
 -- title:

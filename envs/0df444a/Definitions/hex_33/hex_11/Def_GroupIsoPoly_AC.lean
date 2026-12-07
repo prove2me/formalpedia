@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_33.hex_11.Def_GroupIsoPoly_AC
 -- name    : GroupIsoPoly_AC
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T02:52:10.670691+00:00
 -- url     : https://prove2.me/theorems/33114991-3e62-48a3-b450-8d81764f6192
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_6a.Thm_GlobalTheory_CompHS_FunDer_exists_lift_of_unique
 -- name    : GlobalTheory.CompHS.FunDer.exists_lift_of_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:24:56.317266+00:00
 -- url     : https://prove2.me/theorems/8e6a2139-3502-59c0-a490-b42cb3a5099b

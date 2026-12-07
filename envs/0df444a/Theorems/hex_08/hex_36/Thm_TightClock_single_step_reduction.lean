@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_08.hex_36.Thm_TightClock_single_step_reduction
 -- name    : TightClock.single_step_reduction
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T05:18:48.526659+00:00
 -- url     : https://prove2.me/theorems/0836b125-9078-4343-addc-88af3743610c
 -- title:

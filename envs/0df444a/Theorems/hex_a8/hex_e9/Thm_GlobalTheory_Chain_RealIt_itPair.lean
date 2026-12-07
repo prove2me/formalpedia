@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_e9.Thm_GlobalTheory_Chain_RealIt_itPair
 -- name    : GlobalTheory.Chain.RealIt.itPair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T23:28:17.736423+00:00
 -- url     : https://prove2.me/theorems/a8e97a3a-bf0e-565e-90a9-30ab8a1831b1

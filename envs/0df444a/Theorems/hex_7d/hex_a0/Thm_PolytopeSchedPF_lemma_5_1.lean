@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7d.hex_a0.Thm_PolytopeSchedPF_lemma_5_1
 -- name    : PolytopeSchedPF.lemma_5_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:20:28.212198+00:00
 -- url     : https://prove2.me/theorems/7da06ded-cff1-47fe-9373-864fd82588d4
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_df.hex_d2.Def_ReplParity_Supplement_IsUniformIATGenerator
 -- name    : ReplParity_Supplement_IsUniformIATGenerator
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T14:57:58.136793+00:00
 -- url     : https://prove2.me/theorems/dfd26f76-baa3-4e9f-9b0f-daefda0d6379
 -- title:

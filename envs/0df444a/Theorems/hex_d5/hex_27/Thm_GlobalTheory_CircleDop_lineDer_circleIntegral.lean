@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_27.Thm_GlobalTheory_CircleDop_lineDer_circleIntegral
 -- name    : GlobalTheory.CircleDop.lineDer_circleIntegral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:23:33.993881+00:00
 -- url     : https://prove2.me/theorems/d527cf8e-b794-51eb-8e8a-b789fccc1740

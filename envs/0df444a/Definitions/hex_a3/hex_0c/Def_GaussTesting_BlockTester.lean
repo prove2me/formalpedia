@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a3.hex_0c.Def_GaussTesting_BlockTester
 -- name    : GaussTesting_BlockTester
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:59:45.276254+00:00
 -- url     : https://prove2.me/theorems/a30cc3cb-220f-4e5d-875d-21178560cba9
 -- title:

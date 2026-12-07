@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_08.Thm_GlobalTheory_T_exists_fockMap_signatures_depend_on_place
 -- name    : GlobalTheory.T.exists_fockMap_signatures_depend_on_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:37:07.492484+00:00
 -- url     : https://prove2.me/theorems/5d0851c0-9bf2-5ef5-8912-1d24a5c4ddfe

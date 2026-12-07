@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_1f.Thm_GlobalTheory_CompanionTheory_LocGoodProof_locGood
 -- name    : GlobalTheory.CompanionTheory.LocGoodProof.locGood
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:59:42.816637+00:00
 -- url     : https://prove2.me/theorems/aa1fde48-5c76-58a1-ab46-d954936380d3

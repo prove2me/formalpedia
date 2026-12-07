@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_43.hex_59.Def_LatentMixDRO_popR
 -- name    : LatentMixDRO_popR
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:24:23.616338+00:00
 -- url     : https://prove2.me/theorems/4359e85a-a212-4e91-8882-52f429294571
 -- title:

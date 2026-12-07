@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_c4.Thm_GlobalTheory_VolBr_encard_finset_le_pow_mul
 -- name    : GlobalTheory.VolBr.encard_finset_le_pow_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T19:13:00.404652+00:00
 -- url     : https://prove2.me/theorems/44c4724c-f1dd-545b-9421-c736b012015d

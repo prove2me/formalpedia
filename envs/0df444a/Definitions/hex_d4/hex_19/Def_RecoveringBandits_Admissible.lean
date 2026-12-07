@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d4.hex_19.Def_RecoveringBandits_Admissible
 -- name    : RecoveringBandits_Admissible
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T07:53:29.920763+00:00
 -- url     : https://prove2.me/theorems/d419669c-2b88-4487-83ef-2b6a203c1351
 -- title:

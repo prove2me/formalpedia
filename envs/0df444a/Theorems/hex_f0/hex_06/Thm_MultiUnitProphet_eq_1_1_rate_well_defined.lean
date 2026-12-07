@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f0.hex_06.Thm_MultiUnitProphet_eq_1_1_rate_well_defined
 -- name    : MultiUnitProphet.eq_1_1_rate_well_defined
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:13:37.920366+00:00
 -- url     : https://prove2.me/theorems/f006e4e2-03ca-4764-b22f-8e67187af952
 -- title:

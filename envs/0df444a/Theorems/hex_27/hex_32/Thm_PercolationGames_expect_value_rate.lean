@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_27.hex_32.Thm_PercolationGames_expect_value_rate
 -- name    : PercolationGames.expect_value_rate
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:24:33.608648+00:00
 -- url     : https://prove2.me/theorems/2732a9fe-7f16-463c-9df0-7a5d424c1d4e
 -- title:

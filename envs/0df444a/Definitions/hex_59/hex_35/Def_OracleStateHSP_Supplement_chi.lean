@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_59.hex_35.Def_OracleStateHSP_Supplement_chi
 -- name    : OracleStateHSP_Supplement_chi
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:06:03.294338+00:00
 -- url     : https://prove2.me/theorems/59354341-e5cd-44a5-a223-8cae0b18824e
 -- title:

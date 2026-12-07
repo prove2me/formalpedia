@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_43.Thm_GlobalTheory_IdeleTate_absInf_eq_one
 -- name    : GlobalTheory.IdeleTate.absInf_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:09:25.286798+00:00
 -- url     : https://prove2.me/theorems/1e4324fe-87bc-5174-8402-ce0983aadad9

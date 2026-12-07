@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e8.hex_48.Thm_RandGraphStates_corollary_4_4
 -- name    : RandGraphStates.corollary_4_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:02:15.433634+00:00
 -- url     : https://prove2.me/theorems/e848fbee-d2e1-40ae-b3e4-39828b7edd44
 -- title:

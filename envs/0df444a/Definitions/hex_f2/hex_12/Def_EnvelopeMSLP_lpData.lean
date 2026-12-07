@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f2.hex_12.Def_EnvelopeMSLP_lpData
 -- name    : EnvelopeMSLP_lpData
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:25:50.19901+00:00
 -- url     : https://prove2.me/theorems/f21240f8-10c2-46bd-90cb-bcbc3118259a
 -- title:

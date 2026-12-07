@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2e.hex_ba.Def_SeededShannon_RecEmb
 -- name    : SeededShannon_RecEmb
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:44:55.549689+00:00
 -- url     : https://prove2.me/theorems/2eba557c-f988-486c-922c-0f59991c9b67
 -- title:

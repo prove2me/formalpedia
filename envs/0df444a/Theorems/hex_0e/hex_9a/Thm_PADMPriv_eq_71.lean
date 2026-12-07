@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_0e.hex_9a.Thm_PADMPriv_eq_71
 -- name    : PADMPriv.eq_71
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:10:20.800422+00:00
 -- url     : https://prove2.me/theorems/0e9add78-5c95-48f3-b7d4-e4f14f7f6ca4
 -- title:

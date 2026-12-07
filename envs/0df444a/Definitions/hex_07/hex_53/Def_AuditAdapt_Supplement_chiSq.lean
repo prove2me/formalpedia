@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_07.hex_53.Def_AuditAdapt_Supplement_chiSq
 -- name    : AuditAdapt_Supplement_chiSq
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T19:33:29.854201+00:00
 -- url     : https://prove2.me/theorems/07530500-2ab9-4e55-82c2-51daa59c5501
 -- title:

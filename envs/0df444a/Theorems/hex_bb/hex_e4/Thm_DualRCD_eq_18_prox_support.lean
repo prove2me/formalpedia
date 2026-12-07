@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_bb.hex_e4.Thm_DualRCD_eq_18_prox_support
 -- name    : DualRCD.eq_18_prox_support
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:46:38.505114+00:00
 -- url     : https://prove2.me/theorems/bbe43bc8-26de-42a2-aa92-ed8864369df1
 -- title:

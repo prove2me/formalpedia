@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e5.hex_12.Def_PolytopeSchedPF_Orders
 -- name    : PolytopeSchedPF_Orders
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:19:31.861947+00:00
 -- url     : https://prove2.me/theorems/e512a1d8-a88d-4888-95c5-0d5d249afac8
 -- title:

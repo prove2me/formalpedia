@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_37.Thm_GlobalTheory_T_raisingWordSpan_stable_of_lowering_kill
 -- name    : GlobalTheory.T.raisingWordSpan_stable_of_lowering_kill
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:09:44.132103+00:00
 -- url     : https://prove2.me/theorems/7637e403-3fbb-5a52-aefa-83a0c87326c9

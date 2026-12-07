@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_69.hex_51.Thm_GaussTesting_theorem_4_1
 -- name    : GaussTesting.theorem_4_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T17:02:28.174057+00:00
 -- url     : https://prove2.me/theorems/6951c39a-5bfb-4fac-9709-dc19eb3d6a9b
 -- title:

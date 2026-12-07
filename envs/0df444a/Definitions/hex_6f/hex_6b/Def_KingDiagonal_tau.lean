@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6f.hex_6b.Def_KingDiagonal_tau
 -- name    : KingDiagonal_tau
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T03:15:11.417459+00:00
 -- url     : https://prove2.me/theorems/6f6b80db-7fcd-4e66-81ee-7140ae949bb5
 -- title:

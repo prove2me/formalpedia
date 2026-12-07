@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_42.hex_7e.Thm_KallMayerSLP_GenConcave_borell_brascamp_lieb
 -- name    : KallMayerSLP.GenConcave.borell_brascamp_lieb
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:10:32.566825+00:00
 -- url     : https://prove2.me/theorems/427e7df9-ba54-4367-84c0-bc08d6eaec79
 -- title:

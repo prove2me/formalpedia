@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_84.hex_1a.Def_NearOptOWF_PPRF_IsSubexpPPRF
 -- name    : NearOptOWF_PPRF_IsSubexpPPRF
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:15:16.319895+00:00
 -- url     : https://prove2.me/theorems/841a1718-dcb8-444b-b629-f7516b6e7c66
 -- title:

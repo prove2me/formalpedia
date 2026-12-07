@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fd.hex_7d.Thm_NKtLB_Supplement_theorem_9
 -- name    : NKtLB.Supplement.theorem_9
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:39:39.379368+00:00
 -- url     : https://prove2.me/theorems/fd7d1639-920f-4683-a589-08fe01e9b520
 -- title:

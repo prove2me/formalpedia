@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d8.hex_76.Thm_QCopyMono_proposition_1
 -- name    : QCopyMono.proposition_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:42:45.117821+00:00
 -- url     : https://prove2.me/theorems/d8765514-f69d-43c9-adb8-ebeca1046a2a
 -- title:

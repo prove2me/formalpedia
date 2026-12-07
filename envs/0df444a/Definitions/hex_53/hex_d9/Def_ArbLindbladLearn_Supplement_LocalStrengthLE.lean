@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_53.hex_d9.Def_ArbLindbladLearn_Supplement_LocalStrengthLE
 -- name    : ArbLindbladLearn_Supplement_LocalStrengthLE
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:17:45.271616+00:00
 -- url     : https://prove2.me/theorems/53d9493f-4279-4081-ac91-7435c067702c
 -- title:

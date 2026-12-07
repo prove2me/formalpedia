@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_12.Thm_GlobalTheory_PairLift_LowCusp_CtGood_smul
 -- name    : GlobalTheory.PairLift.LowCusp.CtGood.smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T20:54:08.011575+00:00
 -- url     : https://prove2.me/theorems/f5120ac1-caf2-559e-9184-ecae98bed101

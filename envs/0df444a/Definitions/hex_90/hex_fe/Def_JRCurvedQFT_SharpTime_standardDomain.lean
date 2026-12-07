@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_90.hex_fe.Def_JRCurvedQFT_SharpTime_standardDomain
 -- name    : JRCurvedQFT_SharpTime_standardDomain
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T18:36:40.794537+00:00
 -- url     : https://prove2.me/theorems/90fea16e-4b62-4fec-badf-657310f8f5e1
 -- title:

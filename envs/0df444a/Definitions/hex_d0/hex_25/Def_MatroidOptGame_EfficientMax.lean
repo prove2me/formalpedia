@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d0.hex_25.Def_MatroidOptGame_EfficientMax
 -- name    : MatroidOptGame_EfficientMax
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:57:38.451305+00:00
 -- url     : https://prove2.me/theorems/d0257302-f04b-49d9-bd95-0a58f7673b81
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_02.Thm_GlobalTheory_T_moderate_eisenstein_holomorphic_derivative
 -- name    : GlobalTheory.T.moderate_eisenstein_holomorphic_derivative
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:38:47.814745+00:00
 -- url     : https://prove2.me/theorems/c502f11d-4c7b-53d7-a045-1ec89f517387

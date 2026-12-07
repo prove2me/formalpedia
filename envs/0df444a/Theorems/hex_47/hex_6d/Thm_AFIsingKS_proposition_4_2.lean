@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_47.hex_6d.Thm_AFIsingKS_proposition_4_2
 -- name    : AFIsingKS.proposition_4_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T10:17:35.206746+00:00
 -- url     : https://prove2.me/theorems/476d7698-f510-4ed7-8762-70152366287b
 -- title:

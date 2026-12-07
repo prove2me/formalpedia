@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_cb.hex_b0.Thm_ElimAgree_lemma_3_2
 -- name    : ElimAgree.lemma_3_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:21:25.193194+00:00
 -- url     : https://prove2.me/theorems/cbb00ca3-fd86-49b1-9d61-d7f41f377880
 -- title:

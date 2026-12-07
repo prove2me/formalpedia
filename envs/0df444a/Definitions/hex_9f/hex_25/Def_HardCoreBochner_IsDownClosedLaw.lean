@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9f.hex_25.Def_HardCoreBochner_IsDownClosedLaw
 -- name    : HardCoreBochner_IsDownClosedLaw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T17:30:06.525892+00:00
 -- url     : https://prove2.me/theorems/9f25f53b-ad19-4f7e-be8b-db3a30afcdc4
 -- title:

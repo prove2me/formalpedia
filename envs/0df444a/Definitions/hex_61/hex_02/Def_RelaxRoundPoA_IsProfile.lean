@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_61.hex_02.Def_RelaxRoundPoA_IsProfile
 -- name    : RelaxRoundPoA_IsProfile
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T07:49:13.564013+00:00
 -- url     : https://prove2.me/theorems/610257a9-ddb7-4a94-8434-66666fbdbcc0
 -- title:

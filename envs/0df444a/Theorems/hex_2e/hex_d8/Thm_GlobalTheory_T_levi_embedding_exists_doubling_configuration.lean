@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_d8.Thm_GlobalTheory_T_levi_embedding_exists_doubling_configuration
 -- name    : GlobalTheory.T.levi_embedding_exists_doubling_configuration
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:20:46.418526+00:00
 -- url     : https://prove2.me/theorems/2ed87bd9-bbae-5cb8-93b2-bab6523980d6

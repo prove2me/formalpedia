@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_75.hex_ea.Def_QMAPlusGap_IsOrthProj
 -- name    : QMAPlusGap_IsOrthProj
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T04:05:23.322933+00:00
 -- url     : https://prove2.me/theorems/75ea1fd1-4afd-44d4-9aa8-abf95168c262
 -- title:

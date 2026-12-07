@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_39.hex_cb.Thm_CoDecompFO_observation_A_8
 -- name    : CoDecompFO.observation_A_8
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:48:36.49497+00:00
 -- url     : https://prove2.me/theorems/39cb4d72-7ff1-4b9e-9b87-5d45842f0713
 -- title:

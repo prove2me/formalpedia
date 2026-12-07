@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_32.hex_9e.Thm_BoundEntGauss_family_span
 -- name    : BoundEntGauss.family_span
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:49:54.038005+00:00
 -- url     : https://prove2.me/theorems/329e21e4-b1c3-4479-b325-566e3bc59b0a
 -- title:

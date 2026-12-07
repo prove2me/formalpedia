@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e0.hex_07.Def_AgnosticTNS_TreeIndexQ
 -- name    : AgnosticTNS_TreeIndexQ
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T16:33:23.592581+00:00
 -- url     : https://prove2.me/theorems/e007bb45-e752-440f-bf76-7bbde3d00c3e
 -- title:

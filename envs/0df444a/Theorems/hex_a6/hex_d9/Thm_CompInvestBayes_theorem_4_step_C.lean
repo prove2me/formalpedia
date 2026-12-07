@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a6.hex_d9.Thm_CompInvestBayes_theorem_4_step_C
 -- name    : CompInvestBayes.theorem_4_step_C
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:08:29.503586+00:00
 -- url     : https://prove2.me/theorems/a6d9ef3b-9ab6-4d27-9521-afc20d0307a7
 -- title:

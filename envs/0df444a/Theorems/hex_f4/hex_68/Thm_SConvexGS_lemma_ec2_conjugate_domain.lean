@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f4.hex_68.Thm_SConvexGS_lemma_ec2_conjugate_domain
 -- name    : SConvexGS.lemma_ec2_conjugate_domain
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:29:06.853578+00:00
 -- url     : https://prove2.me/theorems/f468b176-dd06-47ca-9a01-247cdd6f6122
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_cf.hex_04.Thm_FasterSFM_lemma_22
 -- name    : FasterSFM.lemma_22
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:36:45.309837+00:00
 -- url     : https://prove2.me/theorems/cf0416c6-720a-4e43-9817-3236f654fff5
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6e.hex_35.Def_MarketplaceScalability_Params_usesPlatformS
 -- name    : MarketplaceScalability_Params_usesPlatformS
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:50:07.383635+00:00
 -- url     : https://prove2.me/theorems/6e353196-5863-443d-87fd-b584da554f7c
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_f8.Thm_P2M_GlobalTheory_UnipHaar_incM_neg__48494ebf26e4
 -- name    : P2M_GlobalTheory_UnipHaar_incM_neg__48494ebf26e4
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:27:21.493658+00:00
 -- url     : https://prove2.me/theorems/9ff876b3-1da1-5b7f-ad4e-ad43b6f63a66

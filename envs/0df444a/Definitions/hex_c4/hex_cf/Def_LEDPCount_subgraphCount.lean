@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c4.hex_cf.Def_LEDPCount_subgraphCount
 -- name    : LEDPCount_subgraphCount
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:06:58.843891+00:00
 -- url     : https://prove2.me/theorems/c4cfab6c-9432-4bba-ad97-1b8def1c9dfe
 -- title:

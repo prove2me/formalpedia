@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c8.hex_06.Def_SparseMatchingDesign_expectedMatchingSize
 -- name    : SparseMatchingDesign_expectedMatchingSize
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:16:31.539201+00:00
 -- url     : https://prove2.me/theorems/c8064889-5cd2-41c1-8728-482dcedeab30
 -- title:

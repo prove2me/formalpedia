@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0e.hex_b4.Def_WildeQIT_Hashing_IsStabilizerCode
 -- name    : WildeQIT_Hashing_IsStabilizerCode
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:20:54.296123+00:00
 -- url     : https://prove2.me/theorems/0eb4a140-c804-465f-945a-026ef5d4e8e6
 -- title:

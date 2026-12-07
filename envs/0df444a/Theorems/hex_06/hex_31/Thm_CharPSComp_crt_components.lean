@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_06.hex_31.Thm_CharPSComp_crt_components
 -- name    : CharPSComp.crt_components
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T13:09:01.026069+00:00
 -- url     : https://prove2.me/theorems/06312d8c-da8a-431b-a894-d06b26d5c2a6
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_15.hex_ce.Def_DoublingMST_IsChild
 -- name    : DoublingMST_IsChild
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:31:33.599212+00:00
 -- url     : https://prove2.me/theorems/15ce3d7a-c770-406c-8a43-f90edd582707
 -- title:

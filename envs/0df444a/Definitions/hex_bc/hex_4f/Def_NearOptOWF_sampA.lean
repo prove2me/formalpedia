@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bc.hex_4f.Def_NearOptOWF_sampA
 -- name    : NearOptOWF_sampA
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:52:00.62719+00:00
 -- url     : https://prove2.me/theorems/bc4f3e3c-42a2-4bdb-aae1-f8fb78a60005
 -- title:

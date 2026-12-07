@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_4f.Thm_GlobalTheory_AlgSubrep_exists_irreducible_algWt
 -- name    : GlobalTheory.AlgSubrep.exists_irreducible_algWt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:14:24.203202+00:00
 -- url     : https://prove2.me/theorems/b04f8183-ac13-559e-9a75-7cc42e02d50d

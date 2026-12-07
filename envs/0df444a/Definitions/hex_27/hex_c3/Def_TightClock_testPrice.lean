@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_27.hex_c3.Def_TightClock_testPrice
 -- name    : TightClock_testPrice
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T05:01:22.581181+00:00
 -- url     : https://prove2.me/theorems/27c3b9d0-3b50-4912-affb-0fcbc03d355d
 -- title:

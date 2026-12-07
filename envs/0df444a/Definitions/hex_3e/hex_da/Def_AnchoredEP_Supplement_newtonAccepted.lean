@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3e.hex_da.Def_AnchoredEP_Supplement_newtonAccepted
 -- name    : AnchoredEP_Supplement_newtonAccepted
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:06:55.859461+00:00
 -- url     : https://prove2.me/theorems/3edae0ae-5e8e-4ba3-8d44-79f51c4e179f
 -- title:

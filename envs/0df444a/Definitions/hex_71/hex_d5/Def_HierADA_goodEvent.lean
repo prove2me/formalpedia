@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_71.hex_d5.Def_HierADA_goodEvent
 -- name    : HierADA_goodEvent
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T18:04:47.620561+00:00
 -- url     : https://prove2.me/theorems/71d5f839-6692-478a-91bb-e3e7cee4ccda
 -- title:

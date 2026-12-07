@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_27.hex_6c.Def_IntroDelayAMDP_valueIter
 -- name    : IntroDelayAMDP_valueIter
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:42:58.23042+00:00
 -- url     : https://prove2.me/theorems/276ca518-3143-4649-a140-381dea08b268
 -- title:

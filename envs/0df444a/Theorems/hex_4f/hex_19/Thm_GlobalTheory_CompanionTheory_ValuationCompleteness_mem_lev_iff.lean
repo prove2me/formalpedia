@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_19.Thm_GlobalTheory_CompanionTheory_ValuationCompleteness_mem_lev_iff
 -- name    : GlobalTheory.CompanionTheory.ValuationCompleteness.mem_lev_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:06:44.634186+00:00
 -- url     : https://prove2.me/theorems/4f199073-987d-5c92-9b98-148a6ff85313

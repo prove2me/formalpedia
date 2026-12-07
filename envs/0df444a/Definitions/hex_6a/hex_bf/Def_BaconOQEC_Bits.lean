@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6a.hex_bf.Def_BaconOQEC_Bits
 -- name    : BaconOQEC_Bits
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:22:52.49022+00:00
 -- url     : https://prove2.me/theorems/6abfbdd1-cf97-447f-b667-06b27932e10c
 -- title:

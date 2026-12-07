@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_38.hex_8f.Thm_DiffCtrlRobust_strong_solution_markov
 -- name    : DiffCtrlRobust.strong_solution_markov
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:49:16.521185+00:00
 -- url     : https://prove2.me/theorems/388f76f6-5ee5-4696-af48-cbc3c3dfd9fa
 -- title:

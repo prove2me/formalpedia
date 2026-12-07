@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_42.hex_23.Thm_BBPSSW_Distill_werner_of_bilateral_invariant
 -- name    : BBPSSW.Distill.werner_of_bilateral_invariant
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T03:46:09.912247+00:00
 -- url     : https://prove2.me/theorems/4223730c-b1b2-4200-8c0c-3c5f44c53d19
 -- title:

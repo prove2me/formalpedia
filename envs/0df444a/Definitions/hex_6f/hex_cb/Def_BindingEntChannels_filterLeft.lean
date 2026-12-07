@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6f.hex_cb.Def_BindingEntChannels_filterLeft
 -- name    : BindingEntChannels_filterLeft
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:38:24.958618+00:00
 -- url     : https://prove2.me/theorems/6fcbb724-a32a-4dca-ac67-c509c0183eaa
 -- title:

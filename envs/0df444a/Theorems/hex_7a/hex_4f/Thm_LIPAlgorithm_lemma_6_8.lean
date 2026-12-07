@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7a.hex_4f.Thm_LIPAlgorithm_lemma_6_8
 -- name    : LIPAlgorithm.lemma_6_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T15:56:56.685873+00:00
 -- url     : https://prove2.me/theorems/7a4f6042-301b-45f3-9d48-8278e2d8c458
 -- title:

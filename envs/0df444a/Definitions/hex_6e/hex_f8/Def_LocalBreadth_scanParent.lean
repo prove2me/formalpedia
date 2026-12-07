@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6e.hex_f8.Def_LocalBreadth_scanParent
 -- name    : LocalBreadth_scanParent
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:53:24.545811+00:00
 -- url     : https://prove2.me/theorems/6ef8b627-c124-4d98-b275-e3bbf2b4311f
 -- title:

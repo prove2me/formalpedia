@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5a.hex_d3.Thm_WassChanceCvx_lemma_7_genMean_monotone_continuous
 -- name    : WassChanceCvx.lemma_7_genMean_monotone_continuous
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T08:25:17.260158+00:00
 -- url     : https://prove2.me/theorems/5ad3bc67-3001-4da4-ba4c-6b123c4c443d
 -- title:

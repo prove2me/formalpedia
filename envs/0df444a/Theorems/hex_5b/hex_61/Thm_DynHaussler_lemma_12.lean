@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5b.hex_61.Thm_DynHaussler_lemma_12
 -- name    : DynHaussler.lemma_12
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:37:57.643607+00:00
 -- url     : https://prove2.me/theorems/5b61d3b9-c509-4a35-801e-e798ef970ad1
 -- title:

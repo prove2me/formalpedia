@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_06.Thm_GlobalTheory_T_heisenberg_root_smul_finiteRational_latticeDecomp
 -- name    : GlobalTheory.T.heisenberg_root_smul_finiteRational_latticeDecomp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:07:55.598038+00:00
 -- url     : https://prove2.me/theorems/790605d8-31d8-5140-abcf-9472b99181d4

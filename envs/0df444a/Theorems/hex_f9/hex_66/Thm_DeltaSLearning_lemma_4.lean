@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f9.hex_66.Thm_DeltaSLearning_lemma_4
 -- name    : DeltaSLearning.lemma_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:10:55.977049+00:00
 -- url     : https://prove2.me/theorems/f966601d-7d23-4942-afa6-452b79c686c2
 -- title:

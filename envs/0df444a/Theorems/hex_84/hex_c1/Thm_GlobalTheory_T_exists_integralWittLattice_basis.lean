@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_c1.Thm_GlobalTheory_T_exists_integralWittLattice_basis
 -- name    : GlobalTheory.T.exists_integralWittLattice_basis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:15:54.71842+00:00
 -- url     : https://prove2.me/theorems/84c1bfe1-82ee-5b1b-903e-17c795747827

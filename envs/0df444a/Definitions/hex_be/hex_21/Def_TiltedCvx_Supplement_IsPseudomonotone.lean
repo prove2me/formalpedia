@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_be.hex_21.Def_TiltedCvx_Supplement_IsPseudomonotone
 -- name    : TiltedCvx_Supplement_IsPseudomonotone
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T13:20:41.176519+00:00
 -- url     : https://prove2.me/theorems/be21b9d9-6297-4f17-9ea1-f8a0e2d41cc4
 -- title:

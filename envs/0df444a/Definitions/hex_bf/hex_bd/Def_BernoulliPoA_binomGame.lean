@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bf.hex_bd.Def_BernoulliPoA_binomGame
 -- name    : BernoulliPoA_binomGame
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T12:43:09.89814+00:00
 -- url     : https://prove2.me/theorems/bfbdeccf-ddd6-4850-a176-4ea57d386fad
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e4.hex_3e.Thm_ResAllocGaps_example_2
 -- name    : ResAllocGaps.example_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:31:08.109213+00:00
 -- url     : https://prove2.me/theorems/e43ef68f-07e7-4810-8aff-a2151fcf09c8
 -- title:

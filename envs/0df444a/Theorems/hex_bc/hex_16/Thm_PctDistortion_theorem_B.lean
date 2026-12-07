@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_bc.hex_16.Thm_PctDistortion_theorem_B
 -- name    : PctDistortion.theorem_B
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:43:25.372943+00:00
 -- url     : https://prove2.me/theorems/bc16a7f0-2bc2-4418-8adc-d265812f9ceb
 -- title:

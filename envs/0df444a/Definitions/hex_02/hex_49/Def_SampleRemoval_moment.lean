@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_02.hex_49.Def_SampleRemoval_moment
 -- name    : SampleRemoval_moment
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T05:02:47.770537+00:00
 -- url     : https://prove2.me/theorems/024910d1-4c8e-4eb2-81b5-873a6a070d56
 -- title:

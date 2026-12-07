@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ea.hex_57.Def_WICanon_Law
 -- name    : WICanon_Law
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:00:30.419362+00:00
 -- url     : https://prove2.me/theorems/ea576942-4598-4728-a418-5bb7082fbb56
 -- title:

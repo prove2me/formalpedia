@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_25.hex_06.Thm_FoundationsRL_EluderUCB_sorted_width_count
 -- name    : FoundationsRL.EluderUCB.sorted_width_count
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:21:13.936411+00:00
 -- url     : https://prove2.me/theorems/2506c959-416b-4a2e-a58d-dbc2a8c8c7b2
 -- title:

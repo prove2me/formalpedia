@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6c.hex_73.Thm_SVFAppt_eq_9_lower_bound
 -- name    : SVFAppt.eq_9_lower_bound
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:21:48.284997+00:00
 -- url     : https://prove2.me/theorems/6c737eb0-5d34-4139-bd2d-d8f23c2754da
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1f.hex_88.Def_SupplierLearning_Params_IsOptimal
 -- name    : SupplierLearning_Params_IsOptimal
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:52:15.349999+00:00
 -- url     : https://prove2.me/theorems/1f888985-64c5-4a5d-8c44-00cf62e7c8a4
 -- title:

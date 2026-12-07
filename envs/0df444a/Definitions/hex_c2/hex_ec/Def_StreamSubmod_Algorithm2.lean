@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c2.hex_ec.Def_StreamSubmod_Algorithm2
 -- name    : StreamSubmod_Algorithm2
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:26:04.547352+00:00
 -- url     : https://prove2.me/theorems/c2ec2306-594e-4d49-86b0-8b7c9561497b
 -- title:

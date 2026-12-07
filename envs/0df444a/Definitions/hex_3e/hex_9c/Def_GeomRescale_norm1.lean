@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3e.hex_9c.Def_GeomRescale_norm1
 -- name    : GeomRescale_norm1
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:13:13.197836+00:00
 -- url     : https://prove2.me/theorems/3e9c5bb7-8442-44f8-a0af-b4e32003316f
 -- title:

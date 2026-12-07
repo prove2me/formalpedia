@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2a.hex_e5.Thm_RobustKellyTV_theorem_2_10
 -- name    : RobustKellyTV.theorem_2_10
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:35:32.984413+00:00
 -- url     : https://prove2.me/theorems/2ae5c993-1920-4c8a-a447-6142142e4f88
 -- title:

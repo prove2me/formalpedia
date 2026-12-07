@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_03.hex_41.Def_CorrelatedRounding_alg1Prog
 -- name    : CorrelatedRounding_alg1Prog
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:34:47.630192+00:00
 -- url     : https://prove2.me/theorems/0341a46e-7f2f-4111-827c-1138a864c505
 -- title:

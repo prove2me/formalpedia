@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e4.hex_3f.Thm_CFLOutliers_warm_start_descent
 -- name    : CFLOutliers.warm_start_descent
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:40:51.233202+00:00
 -- url     : https://prove2.me/theorems/e43f8591-1602-43a7-8ac2-abd19b649cc7
 -- title:

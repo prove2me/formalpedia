@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_b4.Thm_PositivityTheory_AdelicQuotientData_SeparatedThetaSum_exists_finite_fInt
 -- name    : PositivityTheory.AdelicQuotientData.SeparatedThetaSum.exists_finite_fInt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:31:29.986064+00:00
 -- url     : https://prove2.me/theorems/81b44da2-a41c-59c4-b57c-296abd66e6d2

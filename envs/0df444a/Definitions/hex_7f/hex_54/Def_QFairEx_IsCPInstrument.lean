@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7f.hex_54.Def_QFairEx_IsCPInstrument
 -- name    : QFairEx_IsCPInstrument
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:21:03.100811+00:00
 -- url     : https://prove2.me/theorems/7f547bff-c5c9-45c6-be86-700f4fe7d96c
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_b2.Thm_GlobalTheory_T_nonsplit_unitary_group_iso_gl
 -- name    : GlobalTheory.T.nonsplit_unitary_group_iso_gl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:09:23.339181+00:00
 -- url     : https://prove2.me/theorems/45b2665f-fbed-5225-90ca-31f89ada517f

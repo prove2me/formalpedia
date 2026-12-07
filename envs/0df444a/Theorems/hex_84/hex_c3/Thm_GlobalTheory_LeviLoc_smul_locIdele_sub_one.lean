@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_c3.Thm_GlobalTheory_LeviLoc_smul_locIdele_sub_one
 -- name    : GlobalTheory.LeviLoc.smul_locIdele_sub_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:43:29.990657+00:00
 -- url     : https://prove2.me/theorems/84c34a0b-133e-58a4-88dc-bd62289ad1a8

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e7.hex_80.Def_RelaxedIndexability_Supplement_Indexable
 -- name    : RelaxedIndexability_Supplement_Indexable
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T03:02:32.601869+00:00
 -- url     : https://prove2.me/theorems/e7801a10-0f8f-5967-9614-de29b1b099bc
 -- title:

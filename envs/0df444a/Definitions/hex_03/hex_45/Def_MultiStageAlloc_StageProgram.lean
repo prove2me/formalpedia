@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_03.hex_45.Def_MultiStageAlloc_StageProgram
 -- name    : MultiStageAlloc_StageProgram
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:30:46.514826+00:00
 -- url     : https://prove2.me/theorems/034586a3-0bd5-400b-aeba-85923e9e00e2
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_ce.Thm_GlobalTheory_FinComm_Surj_mul_adAt_eq_zero
 -- name    : GlobalTheory.FinComm.Surj.mul_adAt_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:34:41.142677+00:00
 -- url     : https://prove2.me/theorems/34ce311e-2866-577d-ac51-2293903182fa

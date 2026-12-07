@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_83.hex_4b.Thm_SilverRateLB_eq_20_log_a
 -- name    : SilverRateLB.eq_20_log_a
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:21:34.1982+00:00
 -- url     : https://prove2.me/theorems/834bd22d-42cf-43fb-8b61-f80094dc8223
 -- title:

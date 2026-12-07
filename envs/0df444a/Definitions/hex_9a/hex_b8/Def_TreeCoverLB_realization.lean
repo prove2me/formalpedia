@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9a.hex_b8.Def_TreeCoverLB_realization
 -- name    : TreeCoverLB_realization
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:22:00.623137+00:00
 -- url     : https://prove2.me/theorems/9ab8ade5-5f08-4f9b-a727-b7e51c154229
 -- title:

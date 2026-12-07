@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_57.hex_6c.Def_FulfillFlex_dlpValue
 -- name    : FulfillFlex_dlpValue
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T04:25:20.016104+00:00
 -- url     : https://prove2.me/theorems/576c009a-0907-4aed-9ee1-a325ccfa38fe
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2b.hex_61.Def_CombOpt_ShortestPath_FordState
 -- name    : CombOpt_ShortestPath_FordState
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:01:08.55873+00:00
 -- url     : https://prove2.me/theorems/2b61623c-5068-4776-a8ca-4be39be777f3
 -- title:

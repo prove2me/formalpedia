@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_59.hex_7c.Def_FracMPGA_proxSet
 -- name    : FracMPGA_proxSet
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:39:10.312653+00:00
 -- url     : https://prove2.me/theorems/597cf05d-b15d-4945-8cfe-b1ed76ea614c
 -- title:

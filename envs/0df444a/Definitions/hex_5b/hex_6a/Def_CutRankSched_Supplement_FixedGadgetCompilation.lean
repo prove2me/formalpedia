@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5b.hex_6a.Def_CutRankSched_Supplement_FixedGadgetCompilation
 -- name    : CutRankSched_Supplement_FixedGadgetCompilation
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:43:22.537194+00:00
 -- url     : https://prove2.me/theorems/5b6ab5e6-c22f-4cef-a3a8-a12dac64d090
 -- title:

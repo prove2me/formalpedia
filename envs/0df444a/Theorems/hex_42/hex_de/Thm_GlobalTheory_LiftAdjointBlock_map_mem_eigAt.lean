@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_de.Thm_GlobalTheory_LiftAdjointBlock_map_mem_eigAt
 -- name    : GlobalTheory.LiftAdjointBlock.map_mem_eigAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:43:27.522031+00:00
 -- url     : https://prove2.me/theorems/42de461c-5eda-580f-87c0-7e48d616b923

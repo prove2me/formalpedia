@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_94.Thm_BypassMonster_Falcon_lemma_A_5
 -- name    : BypassMonster.Falcon.lemma_A_5
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-09T17:27:39.475011+00:00
 -- url     : https://prove2.me/theorems/73948f93-64f6-4fef-ad99-4a635af5d4e2

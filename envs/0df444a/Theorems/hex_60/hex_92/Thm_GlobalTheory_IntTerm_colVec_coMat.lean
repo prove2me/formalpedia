@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_92.Thm_GlobalTheory_IntTerm_colVec_coMat
 -- name    : GlobalTheory.IntTerm.colVec_coMat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:07:56.310168+00:00
 -- url     : https://prove2.me/theorems/60929a32-a160-57a7-a4b5-aec226c15fa6

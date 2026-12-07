@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_43.hex_83.Def_MultimodularDocks_IsOptimalP3
 -- name    : MultimodularDocks_IsOptimalP3
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:36:32.918362+00:00
 -- url     : https://prove2.me/theorems/43830cee-fd8e-4ff1-8b23-7d4b13354b47
 -- title:

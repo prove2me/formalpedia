@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_5e.Thm_GlobalTheory_XTermFinParts_eq_pairA
 -- name    : GlobalTheory.XTermFinParts.eq_pairA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:51:01.902581+00:00
 -- url     : https://prove2.me/theorems/b25e9423-8db6-5e1d-8b03-41732e7e94de

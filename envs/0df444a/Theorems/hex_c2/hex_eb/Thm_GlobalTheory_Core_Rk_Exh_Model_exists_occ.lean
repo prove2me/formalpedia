@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_eb.Thm_GlobalTheory_Core_Rk_Exh_Model_exists_occ
 -- name    : GlobalTheory.Core.Rk.Exh.Model.exists_occ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:28:30.78348+00:00
 -- url     : https://prove2.me/theorems/c2ebb365-eec3-5dd1-b228-35f85fda1f19

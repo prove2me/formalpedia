@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_df.hex_06.Def_WildeQIT_EntManip_IsOneWayLOCCAB
 -- name    : WildeQIT_EntManip_IsOneWayLOCCAB
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T18:36:15.239983+00:00
 -- url     : https://prove2.me/theorems/df064056-16f2-4d71-a192-21f97a40ffef
 -- title:

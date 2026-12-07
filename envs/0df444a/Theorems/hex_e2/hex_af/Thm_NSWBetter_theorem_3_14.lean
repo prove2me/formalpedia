@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e2.hex_af.Thm_NSWBetter_theorem_3_14
 -- name    : NSWBetter.theorem_3_14
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:56:24.133327+00:00
 -- url     : https://prove2.me/theorems/e2aff44b-b750-4e4b-8863-3fdb949e47ec
 -- title:

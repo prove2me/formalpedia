@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_64.hex_9d.Def_FairTeamContracts_IsFeasible
 -- name    : FairTeamContracts_IsFeasible
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:29:48.392724+00:00
 -- url     : https://prove2.me/theorems/649df86a-5cce-4b28-bb96-f1a52e17da52
 -- title:

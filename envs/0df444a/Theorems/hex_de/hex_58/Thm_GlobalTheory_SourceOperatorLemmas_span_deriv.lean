@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_58.Thm_GlobalTheory_SourceOperatorLemmas_span_deriv
 -- name    : GlobalTheory.SourceOperatorLemmas.span_deriv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:00:14.981323+00:00
 -- url     : https://prove2.me/theorems/de58e271-566e-5404-bb00-edea47d10791

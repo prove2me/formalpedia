@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_d4.Thm_GlobalTheory_TotPosSign_valued_eq_exp
 -- name    : GlobalTheory.TotPosSign.valued_eq_exp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:14:31.120534+00:00
 -- url     : https://prove2.me/theorems/88d4f8c7-a6c2-5abe-9ee1-24fbe1ff5de0

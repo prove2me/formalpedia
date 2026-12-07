@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_4c.Thm_GlobalTheory_SiegelSet_PerpBasis_exists_perp_basis
 -- name    : GlobalTheory.SiegelSet.PerpBasis.exists_perp_basis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:00:22.881066+00:00
 -- url     : https://prove2.me/theorems/384c1087-562e-5f98-a3ab-2e157ccb8e23

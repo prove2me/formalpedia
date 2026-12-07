@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_91.hex_20.Thm_DecodablePOMDP_appendix_a9_decoder_lp
 -- name    : DecodablePOMDP.appendix_a9_decoder_lp
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:24:59.756693+00:00
 -- url     : https://prove2.me/theorems/91200d13-9a77-49d8-a98c-607fede2be38
 -- title:

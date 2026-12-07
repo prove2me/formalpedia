@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e0.hex_61.Thm_RvsCert_input_length
 -- name    : RvsCert.input_length
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-12T06:41:36.963195+00:00
 -- url     : https://prove2.me/theorems/e0614c46-b2e4-4b6e-a65e-1bfb145f6717
 -- title:

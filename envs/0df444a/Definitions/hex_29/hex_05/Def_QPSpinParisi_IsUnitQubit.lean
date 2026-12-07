@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_29.hex_05.Def_QPSpinParisi_IsUnitQubit
 -- name    : QPSpinParisi_IsUnitQubit
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:00:28.786818+00:00
 -- url     : https://prove2.me/theorems/29054fe8-eef1-4d18-98e0-085b9dbae78d
 -- title:

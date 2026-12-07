@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_26.hex_98.Thm_ZeroOneSCO_lemma_4
 -- name    : ZeroOneSCO.lemma_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:53:38.699876+00:00
 -- url     : https://prove2.me/theorems/26989ef4-6a00-4e37-a71d-550924f8a93e
 -- title:

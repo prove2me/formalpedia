@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_24.Thm_GlobalTheory_T_integral_om_heisO_along_eq_integral_om
 -- name    : GlobalTheory.T.integral_om_heisO_along_eq_integral_om
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T15:04:25.56718+00:00
 -- url     : https://prove2.me/theorems/6924cdea-8f5f-5fae-b646-5c3e0efefe8a

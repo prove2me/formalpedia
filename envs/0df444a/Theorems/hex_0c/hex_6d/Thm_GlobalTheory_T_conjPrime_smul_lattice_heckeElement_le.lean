@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_6d.Thm_GlobalTheory_T_conjPrime_smul_lattice_heckeElement_le
 -- name    : GlobalTheory.T.conjPrime_smul_lattice_heckeElement_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T19:07:39.775422+00:00
 -- url     : https://prove2.me/theorems/0c6d5295-db41-5710-969d-ecbd871e8a2e

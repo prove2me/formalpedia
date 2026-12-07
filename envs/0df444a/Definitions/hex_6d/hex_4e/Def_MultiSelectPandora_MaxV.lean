@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6d.hex_4e.Def_MultiSelectPandora_MaxV
 -- name    : MultiSelectPandora_MaxV
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:16:09.896199+00:00
 -- url     : https://prove2.me/theorems/6d4e6dda-402f-47eb-ae4c-d2095cd6610d
 -- title:

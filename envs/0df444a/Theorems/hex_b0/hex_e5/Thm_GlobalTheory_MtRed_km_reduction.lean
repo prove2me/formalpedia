@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_e5.Thm_GlobalTheory_MtRed_km_reduction
 -- name    : GlobalTheory.MtRed.km_reduction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T20:47:03.297785+00:00
 -- url     : https://prove2.me/theorems/b0e56885-e78f-520f-93b9-211747d9bc05

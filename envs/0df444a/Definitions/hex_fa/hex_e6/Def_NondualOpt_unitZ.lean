@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fa.hex_e6.Def_NondualOpt_unitZ
 -- name    : NondualOpt_unitZ
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T23:57:49.683505+00:00
 -- url     : https://prove2.me/theorems/fae6cf87-87db-478c-b3fc-be16c4bac2e5
 -- title:

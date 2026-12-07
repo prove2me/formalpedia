@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8c.hex_4e.Thm_ExactPatternStream_lemma_7_4
 -- name    : ExactPatternStream.lemma_7_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:04:22.603937+00:00
 -- url     : https://prove2.me/theorems/8c4e8a42-284b-4cc2-9e25-3fb9db2008cb
 -- title:

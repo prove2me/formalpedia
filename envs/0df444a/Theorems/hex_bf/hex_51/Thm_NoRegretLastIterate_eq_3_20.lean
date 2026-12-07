@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_bf.hex_51.Thm_NoRegretLastIterate_eq_3_20
 -- name    : NoRegretLastIterate.eq_3_20
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:33:48.315901+00:00
 -- url     : https://prove2.me/theorems/bf512378-ed5c-4de1-8a11-09b1e85d4f9b
 -- title:

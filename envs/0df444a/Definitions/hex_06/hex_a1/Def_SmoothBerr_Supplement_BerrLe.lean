@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_06.hex_a1.Def_SmoothBerr_Supplement_BerrLe
 -- name    : SmoothBerr_Supplement_BerrLe
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:51:18.852535+00:00
 -- url     : https://prove2.me/theorems/06a1d427-dde1-49a1-b102-e15728314815
 -- title:

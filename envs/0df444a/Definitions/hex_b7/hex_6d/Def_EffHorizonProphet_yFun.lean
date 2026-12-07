@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b7.hex_6d.Def_EffHorizonProphet_yFun
 -- name    : EffHorizonProphet_yFun
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:42:28.915209+00:00
 -- url     : https://prove2.me/theorems/b76d3b52-72c3-4bb2-9a81-4197dd891c09
 -- title:

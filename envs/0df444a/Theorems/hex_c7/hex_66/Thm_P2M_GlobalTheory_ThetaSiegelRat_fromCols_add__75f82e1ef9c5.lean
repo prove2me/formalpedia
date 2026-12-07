@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_66.Thm_P2M_GlobalTheory_ThetaSiegelRat_fromCols_add__75f82e1ef9c5
 -- name    : P2M_GlobalTheory_ThetaSiegelRat_fromCols_add__75f82e1ef9c5
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:29:03.744438+00:00
 -- url     : https://prove2.me/theorems/c766f7e7-360b-562e-8ad1-b0982ef5d758

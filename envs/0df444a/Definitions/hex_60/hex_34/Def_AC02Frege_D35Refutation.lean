@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_60.hex_34.Def_AC02Frege_D35Refutation
 -- name    : AC02Frege_D35Refutation
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:48:02.97688+00:00
 -- url     : https://prove2.me/theorems/6034889a-ef0f-48ce-b68d-73c52c6a8c24
 -- title:

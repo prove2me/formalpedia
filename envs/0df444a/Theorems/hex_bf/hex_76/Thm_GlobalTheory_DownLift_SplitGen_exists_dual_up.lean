@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_76.Thm_GlobalTheory_DownLift_SplitGen_exists_dual_up
 -- name    : GlobalTheory.DownLift.SplitGen.exists_dual_up
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:06:42.012568+00:00
 -- url     : https://prove2.me/theorems/bf76540a-32eb-5dc6-95c9-54596feb3451

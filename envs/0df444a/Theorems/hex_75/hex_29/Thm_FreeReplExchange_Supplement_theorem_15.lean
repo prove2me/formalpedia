@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_75.hex_29.Thm_FreeReplExchange_Supplement_theorem_15
 -- name    : FreeReplExchange.Supplement.theorem_15
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T02:39:50.743785+00:00
 -- url     : https://prove2.me/theorems/752901e2-57d0-4bf3-b26d-3a28b00ad376
 -- title:

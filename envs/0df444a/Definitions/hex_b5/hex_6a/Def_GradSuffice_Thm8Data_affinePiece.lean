@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b5.hex_6a.Def_GradSuffice_Thm8Data_affinePiece
 -- name    : GradSuffice_Thm8Data_affinePiece
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:22:37.493202+00:00
 -- url     : https://prove2.me/theorems/b56ae2a1-df41-466a-ba1a-b621942e1e80
 -- title:

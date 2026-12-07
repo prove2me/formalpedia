@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5b.hex_43.Def_ProactiveUpgrade_Model
 -- name    : ProactiveUpgrade_Model
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T07:49:07.382033+00:00
 -- url     : https://prove2.me/theorems/5b433347-6ad9-47ab-98f4-af62a5d13763
 -- title:

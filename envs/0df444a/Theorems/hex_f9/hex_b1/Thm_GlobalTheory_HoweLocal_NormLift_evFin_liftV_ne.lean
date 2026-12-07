@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_b1.Thm_GlobalTheory_HoweLocal_NormLift_evFin_liftV_ne
 -- name    : GlobalTheory.HoweLocal.NormLift.evFin_liftV_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:36:42.207545+00:00
 -- url     : https://prove2.me/theorems/f9b17ed0-a5b0-544d-8aeb-67cb7bd8c0b5

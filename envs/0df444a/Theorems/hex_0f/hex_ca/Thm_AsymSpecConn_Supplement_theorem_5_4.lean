@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_0f.hex_ca.Thm_AsymSpecConn_Supplement_theorem_5_4
 -- name    : AsymSpecConn.Supplement.theorem_5_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T01:29:02.813878+00:00
 -- url     : https://prove2.me/theorems/0fca3185-a1df-4ae7-a4d7-c050fc7cf9db
 -- title:

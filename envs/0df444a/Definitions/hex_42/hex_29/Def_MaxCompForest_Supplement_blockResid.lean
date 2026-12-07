@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_42.hex_29.Def_MaxCompForest_Supplement_blockResid
 -- name    : MaxCompForest_Supplement_blockResid
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:09:02.129307+00:00
 -- url     : https://prove2.me/theorems/4229054c-76f2-482a-a3e5-b1e0ec25abf2
 -- title:

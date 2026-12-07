@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8f.hex_85.Thm_QKPSDP_nonregular_rank_le_one
 -- name    : QKPSDP.nonregular_rank_le_one
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:49:48.185783+00:00
 -- url     : https://prove2.me/theorems/8f85e211-2f99-4456-9439-05912b1fcac8
 -- title:

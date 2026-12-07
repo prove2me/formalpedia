@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_0f.hex_c6.Thm_JointNonManip_lemma_A_4
 -- name    : JointNonManip.lemma_A_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:11:08.323796+00:00
 -- url     : https://prove2.me/theorems/0fc69295-06a3-4b49-832b-e9593c07169f
 -- title:

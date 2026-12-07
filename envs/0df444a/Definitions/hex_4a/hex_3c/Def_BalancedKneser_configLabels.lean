@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4a.hex_3c.Def_BalancedKneser_configLabels
 -- name    : BalancedKneser_configLabels
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:45:02.28377+00:00
 -- url     : https://prove2.me/theorems/4a3c9442-0cfd-458f-9d57-d1d6f4763947
 -- title:

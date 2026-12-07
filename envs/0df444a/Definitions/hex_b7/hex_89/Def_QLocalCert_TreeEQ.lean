@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b7.hex_89.Def_QLocalCert_TreeEQ
 -- name    : QLocalCert_TreeEQ
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:41:07.517255+00:00
 -- url     : https://prove2.me/theorems/b789a809-4667-4bc2-8c96-d47c6365ae3a
 -- title:

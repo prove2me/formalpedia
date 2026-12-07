@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c6.hex_6f.Def_ResultantVNP_form
 -- name    : ResultantVNP_form
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T22:28:04.683204+00:00
 -- url     : https://prove2.me/theorems/c66f8c3f-7d41-47d7-a430-cd0d00a5ac21
 -- title:

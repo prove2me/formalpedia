@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_04.hex_27.Def_StretchDepth_testOf
 -- name    : StretchDepth_testOf
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:05:58.058217+00:00
 -- url     : https://prove2.me/theorems/0427d4b6-287b-4a69-bb89-3c8edd47c5e0
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_65.hex_8d.Def_DelayedGLCB_bound16
 -- name    : DelayedGLCB_bound16
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T08:25:08.400652+00:00
 -- url     : https://prove2.me/theorems/658d8d82-9729-4856-8cbd-b374c0028689
 -- title:

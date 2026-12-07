@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_07.Thm_GlobalTheory_InertiaTate_exists_galois_field_of_finite
 -- name    : GlobalTheory.InertiaTate.exists_galois_field_of_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:41:02.68965+00:00
 -- url     : https://prove2.me/theorems/bc07933a-39c4-5efe-a777-06690b703525

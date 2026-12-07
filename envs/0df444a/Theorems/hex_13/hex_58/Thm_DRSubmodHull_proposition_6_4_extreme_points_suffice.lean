@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_13.hex_58.Thm_DRSubmodHull_proposition_6_4_extreme_points_suffice
 -- name    : DRSubmodHull.proposition_6_4_extreme_points_suffice
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:27:22.697243+00:00
 -- url     : https://prove2.me/theorems/135852d8-d7cb-43bb-a794-3e982c6ed52d
 -- title:

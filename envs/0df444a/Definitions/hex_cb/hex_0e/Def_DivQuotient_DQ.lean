@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cb.hex_0e.Def_DivQuotient_DQ
 -- name    : DivQuotient_DQ
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T07:53:06.831129+00:00
 -- url     : https://prove2.me/theorems/cb0ef7ab-1b5c-4bfe-9e57-90df2b2f6172
 -- title:

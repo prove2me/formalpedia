@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_ba.Thm_GlobalTheory_T_exists_centralizer_measures_from_unitaryTorus
 -- name    : GlobalTheory.T.exists_centralizer_measures_from_unitaryTorus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T19:09:08.021492+00:00
 -- url     : https://prove2.me/theorems/87bad6f5-26ac-5c1e-9cba-02572025122b

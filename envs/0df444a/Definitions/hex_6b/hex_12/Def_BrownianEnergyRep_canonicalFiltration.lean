@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6b.hex_12.Def_BrownianEnergyRep_canonicalFiltration
 -- name    : BrownianEnergyRep_canonicalFiltration
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T07:02:27.664213+00:00
 -- url     : https://prove2.me/theorems/6b129d0c-7779-4dae-9fa9-8dd9e6aa37b8
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8c.hex_78.Thm_EulerSparsify_Supplement_theorem_4_1
 -- name    : EulerSparsify.Supplement.theorem_4_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:33:34.48128+00:00
 -- url     : https://prove2.me/theorems/8c7879e8-166b-4051-bd8a-08fa31e88ee2
 -- title:

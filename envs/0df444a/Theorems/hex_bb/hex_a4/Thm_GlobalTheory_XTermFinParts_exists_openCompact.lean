@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_a4.Thm_GlobalTheory_XTermFinParts_exists_openCompact
 -- name    : GlobalTheory.XTermFinParts.exists_openCompact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:48:28.342819+00:00
 -- url     : https://prove2.me/theorems/bba4c300-eab9-5eb3-b753-2a690b743763

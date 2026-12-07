@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0c.hex_d8.Def_EngageInfo_vstar
 -- name    : EngageInfo_vstar
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:18:28.251998+00:00
 -- url     : https://prove2.me/theorems/0cd85c84-9c0d-41b0-9452-737399398612
 -- title:

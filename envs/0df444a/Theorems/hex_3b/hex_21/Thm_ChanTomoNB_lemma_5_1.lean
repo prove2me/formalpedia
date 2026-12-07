@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3b.hex_21.Thm_ChanTomoNB_lemma_5_1
 -- name    : ChanTomoNB.lemma_5_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T11:31:39.645507+00:00
 -- url     : https://prove2.me/theorems/3b21eb37-1f12-4048-b57f-e468b6f10948
 -- title:

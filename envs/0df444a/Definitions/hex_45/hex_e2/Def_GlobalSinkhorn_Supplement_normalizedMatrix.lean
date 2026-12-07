@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_45.hex_e2.Def_GlobalSinkhorn_Supplement_normalizedMatrix
 -- name    : GlobalSinkhorn_Supplement_normalizedMatrix
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:55:47.71473+00:00
 -- url     : https://prove2.me/theorems/45e215e9-952d-428c-9aad-6662ac4dd26b
 -- title:

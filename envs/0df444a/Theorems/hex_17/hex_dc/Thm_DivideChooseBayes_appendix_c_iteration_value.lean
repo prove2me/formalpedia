@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_17.hex_dc.Thm_DivideChooseBayes_appendix_c_iteration_value
 -- name    : DivideChooseBayes.appendix_c_iteration_value
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:31:04.412217+00:00
 -- url     : https://prove2.me/theorems/17dc5835-f1ec-4adf-9dad-1812fee132f6
 -- title:

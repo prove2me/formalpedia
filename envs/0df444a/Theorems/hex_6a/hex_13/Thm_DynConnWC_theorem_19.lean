@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6a.hex_13.Thm_DynConnWC_theorem_19
 -- name    : DynConnWC.theorem_19
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:39:34.455884+00:00
 -- url     : https://prove2.me/theorems/6a13966f-6ce0-4015-8f15-8852aad9d5ab
 -- title:

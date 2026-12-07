@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_70.Thm_GlobalTheory_OneMapRef_IoCmp_pure_rename
 -- name    : GlobalTheory.OneMapRef.IoCmp.pure_rename
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:51:28.47106+00:00
 -- url     : https://prove2.me/theorems/2370f816-2e42-5b8d-9a2e-573dd3157f95

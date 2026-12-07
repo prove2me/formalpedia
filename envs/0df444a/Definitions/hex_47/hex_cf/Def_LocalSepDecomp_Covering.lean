@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_47.hex_cf.Def_LocalSepDecomp_Covering
 -- name    : LocalSepDecomp_Covering
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:39:49.56254+00:00
 -- url     : https://prove2.me/theorems/47cfaa66-a65a-4ca7-8746-4e0b0893df0f
 -- title:

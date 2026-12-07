@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_d6.Thm_GlobalTheory_ThK_EvCompNe_comp_ne_zero
 -- name    : GlobalTheory.ThK.EvCompNe.comp_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T07:15:44.296433+00:00
 -- url     : https://prove2.me/theorems/27d64615-20a2-5d97-a195-d08a531a8587

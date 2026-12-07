@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_db.hex_8f.Def_EuclidSPAgg_SC
 -- name    : EuclidSPAgg_SC
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:39:26.379266+00:00
 -- url     : https://prove2.me/theorems/db8fabdd-9b4f-4787-808e-89f98fc6cf0d
 -- title:

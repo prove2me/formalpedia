@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_ee.Thm_CompanionTheory_Rg_BcB_G3_clsNorm_pf
 -- name    : CompanionTheory.Rg.BcB.G3.clsNorm_pf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T20:56:47.663594+00:00
 -- url     : https://prove2.me/theorems/9bee7cdd-1acf-51d8-8b0b-845a46b843d3

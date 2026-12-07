@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_39.Thm_GlobalTheory_T_admG2_pair_of_admissible
 -- name    : GlobalTheory.T.admG2_pair_of_admissible
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T20:08:25.703112+00:00
 -- url     : https://prove2.me/theorems/6439e3e4-9d17-5ded-b6a5-34386d898a9a

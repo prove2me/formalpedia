@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_10.Thm_MultiplicativeInnerProducts_CompanionTheory_Member_InnerProductScaling_main
 -- name    : MultiplicativeInnerProducts.CompanionTheory.Member.InnerProductScaling.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T07:12:07.226254+00:00
 -- url     : https://prove2.me/theorems/5610dc7b-415b-541d-84dd-1ba7b3fa1abe

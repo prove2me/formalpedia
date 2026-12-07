@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_86.hex_c0.Def_TiltedCvx_Supplement_lscEnv
 -- name    : TiltedCvx_Supplement_lscEnv
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T13:23:13.61524+00:00
 -- url     : https://prove2.me/theorems/86c063ba-4bc6-4fa8-9455-26512dd949a1
 -- title:

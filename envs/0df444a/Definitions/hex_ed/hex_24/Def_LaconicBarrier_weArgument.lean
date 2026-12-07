@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ed.hex_24.Def_LaconicBarrier_weArgument
 -- name    : LaconicBarrier_weArgument
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:43:10.957012+00:00
 -- url     : https://prove2.me/theorems/ed245ee7-203e-4a95-872a-e332b7fcf225
 -- title:

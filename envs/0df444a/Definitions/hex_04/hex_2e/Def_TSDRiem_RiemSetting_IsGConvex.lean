@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_04.hex_2e.Def_TSDRiem_RiemSetting_IsGConvex
 -- name    : TSDRiem_RiemSetting_IsGConvex
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:27:06.545868+00:00
 -- url     : https://prove2.me/theorems/042edeb1-a4e1-4dbc-9bc6-50b3e0a7fcbe
 -- title:

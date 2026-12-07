@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_50.hex_3a.Thm_ArgmaxDeFinetti_eq_3_19
 -- name    : ArgmaxDeFinetti.eq_3_19
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:43:05.023057+00:00
 -- url     : https://prove2.me/theorems/503af6e1-0fa5-4c33-b5f5-bb4801ad691e
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c6.hex_bb.Thm_CombOpt_TJoin_eq_5_32
 -- name    : CombOpt.TJoin.eq_5_32
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:06:58.148989+00:00
 -- url     : https://prove2.me/theorems/c6bb7f09-627e-4c12-9250-142c966879c2
 -- title:

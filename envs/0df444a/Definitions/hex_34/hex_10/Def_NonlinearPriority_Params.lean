@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_34.hex_10.Def_NonlinearPriority_Params
 -- name    : NonlinearPriority_Params
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:22:03.105682+00:00
 -- url     : https://prove2.me/theorems/34100ab0-a7d7-4970-babb-7114db5584b3
 -- title:

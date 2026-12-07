@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a3.hex_54.Def_ParamSDPTraj_SingleValuedAt
 -- name    : ParamSDPTraj_SingleValuedAt
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:11:46.858052+00:00
 -- url     : https://prove2.me/theorems/a354685b-2a7f-474a-b95e-d3bd31efc94d
 -- title:

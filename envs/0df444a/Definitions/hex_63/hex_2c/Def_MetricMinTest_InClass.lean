@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_63.hex_2c.Def_MetricMinTest_InClass
 -- name    : MetricMinTest_InClass
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:06:53.953019+00:00
 -- url     : https://prove2.me/theorems/632cd8eb-8177-4123-b415-5226a0a7cce8
 -- title:

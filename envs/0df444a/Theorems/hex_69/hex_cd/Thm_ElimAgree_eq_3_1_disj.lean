@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_69.hex_cd.Thm_ElimAgree_eq_3_1_disj
 -- name    : ElimAgree.eq_3_1_disj
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:36:39.652412+00:00
 -- url     : https://prove2.me/theorems/69cd97a6-aeaf-464d-981f-fea5db7d3d48
 -- title:

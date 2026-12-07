@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_5b.Thm_GlobalTheory_SkewSplitDual_skewSplitDual
 -- name    : GlobalTheory.SkewSplitDual.skewSplitDual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:00:12.810767+00:00
 -- url     : https://prove2.me/theorems/855b42c6-f7cd-5708-a8ef-efe739cacf85

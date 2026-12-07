@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9f.hex_60.Def_AutobidSPPE_Ctri
 -- name    : AutobidSPPE_Ctri
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T18:00:49.103273+00:00
 -- url     : https://prove2.me/theorems/9f601cb4-b0cb-46f5-8d69-2c63d2b9919f
 -- title:

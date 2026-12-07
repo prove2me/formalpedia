@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b1.hex_af.Thm_StabTestMem_affine_graph_soundness
 -- name    : StabTestMem.affine_graph_soundness
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:14:11.820493+00:00
 -- url     : https://prove2.me/theorems/b1afaf6e-2d2c-46e2-b169-20febfcd55b4
 -- title:

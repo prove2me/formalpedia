@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_56.Thm_GlobalTheory_LeviFubini_deltaHalf_eq_one
 -- name    : GlobalTheory.LeviFubini.deltaHalf_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:39:09.516184+00:00
 -- url     : https://prove2.me/theorems/0556b030-0a54-5954-adbf-16af01220a32

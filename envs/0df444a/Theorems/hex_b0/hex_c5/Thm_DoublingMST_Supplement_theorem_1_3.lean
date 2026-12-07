@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b0.hex_c5.Thm_DoublingMST_Supplement_theorem_1_3
 -- name    : DoublingMST.Supplement.theorem_1_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:19:05.088398+00:00
 -- url     : https://prove2.me/theorems/b0c54a38-6190-4d83-8b0f-a98c3e9eaa3b
 -- title:

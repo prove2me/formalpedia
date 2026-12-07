@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_e4.Thm_PositivityTheory_AdelicQuotientData_PKEq1_one_fC
 -- name    : PositivityTheory.AdelicQuotientData.PKEq1.one_fC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:31:16.460821+00:00
 -- url     : https://prove2.me/theorems/04e4d6b1-80b4-5141-8aa4-8bb09c7d9f78

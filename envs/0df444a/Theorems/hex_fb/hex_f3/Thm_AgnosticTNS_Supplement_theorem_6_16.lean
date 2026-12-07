@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fb.hex_f3.Thm_AgnosticTNS_Supplement_theorem_6_16
 -- name    : AgnosticTNS.Supplement.theorem_6_16
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:49:36.475622+00:00
 -- url     : https://prove2.me/theorems/fbf32d13-7e57-496b-ae2d-5d3f6af5aa40
 -- title:

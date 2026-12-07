@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_51.hex_6d.Thm_ExitSpirals_lemma_8
 -- name    : ExitSpirals.lemma_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:01:23.973735+00:00
 -- url     : https://prove2.me/theorems/516db8bb-682f-47d1-bd59-c57e843fc34b
 -- title:

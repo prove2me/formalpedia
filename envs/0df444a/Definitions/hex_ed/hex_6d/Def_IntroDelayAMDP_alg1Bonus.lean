@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ed.hex_6d.Def_IntroDelayAMDP_alg1Bonus
 -- name    : IntroDelayAMDP_alg1Bonus
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:54:59.384216+00:00
 -- url     : https://prove2.me/theorems/ed6d7649-7075-48bc-a04a-3593961abc19
 -- title:

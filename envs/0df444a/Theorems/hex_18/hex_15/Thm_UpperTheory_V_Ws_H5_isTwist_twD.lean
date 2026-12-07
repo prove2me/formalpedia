@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_15.Thm_UpperTheory_V_Ws_H5_isTwist_twD
 -- name    : UpperTheory.V.Ws.H5.isTwist_twD
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:36:27.15324+00:00
 -- url     : https://prove2.me/theorems/181500a9-436c-5d40-bde1-1cc770d3ec84

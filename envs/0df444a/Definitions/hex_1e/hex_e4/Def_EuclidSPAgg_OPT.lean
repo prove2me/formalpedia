@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1e.hex_e4.Def_EuclidSPAgg_OPT
 -- name    : EuclidSPAgg_OPT
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:40:06.208909+00:00
 -- url     : https://prove2.me/theorems/1ee441d3-1604-4b69-afb5-26841c0b103c
 -- title:

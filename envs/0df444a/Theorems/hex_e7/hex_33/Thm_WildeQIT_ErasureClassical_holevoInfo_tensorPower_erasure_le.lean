@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e7.hex_33.Thm_WildeQIT_ErasureClassical_holevoInfo_tensorPower_erasure_le
 -- name    : WildeQIT.ErasureClassical.holevoInfo_tensorPower_erasure_le
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T18:37:45.471663+00:00
 -- url     : https://prove2.me/theorems/e733b489-94a9-4628-b420-7f18abc482ab
 -- title:

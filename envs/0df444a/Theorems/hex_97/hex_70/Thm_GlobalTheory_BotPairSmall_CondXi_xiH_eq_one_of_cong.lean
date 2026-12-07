@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_70.Thm_GlobalTheory_BotPairSmall_CondXi_xiH_eq_one_of_cong
 -- name    : GlobalTheory.BotPairSmall.CondXi.xiH_eq_one_of_cong
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T22:48:28.353552+00:00
 -- url     : https://prove2.me/theorems/9770f282-f532-5bbb-b10b-7b79ed5f4ad7

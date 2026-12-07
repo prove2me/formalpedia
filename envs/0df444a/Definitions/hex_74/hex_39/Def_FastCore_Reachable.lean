@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_74.hex_39.Def_FastCore_Reachable
 -- name    : FastCore_Reachable
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:33:28.155461+00:00
 -- url     : https://prove2.me/theorems/7439d781-6979-4802-9fe9-a3fdcf3878b6
 -- title:

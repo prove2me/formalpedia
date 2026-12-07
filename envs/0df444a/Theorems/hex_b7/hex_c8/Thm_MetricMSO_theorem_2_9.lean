@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b7.hex_c8.Thm_MetricMSO_theorem_2_9
 -- name    : MetricMSO.theorem_2_9
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:46:23.662196+00:00
 -- url     : https://prove2.me/theorems/b7c895df-bc24-415e-ae0b-ce57fa68b7bd
 -- title:

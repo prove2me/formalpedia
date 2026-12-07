@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_0c.hex_39.Thm_PercCubeCycles_theorem_4
 -- name    : PercCubeCycles.theorem_4
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:32:28.941639+00:00
 -- url     : https://prove2.me/theorems/0c3931e8-f6a6-4c14-8187-eb6e3d45b44e
 -- title:

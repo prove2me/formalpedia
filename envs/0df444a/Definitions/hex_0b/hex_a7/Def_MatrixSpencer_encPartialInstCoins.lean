@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0b.hex_a7.Def_MatrixSpencer_encPartialInstCoins
 -- name    : MatrixSpencer_encPartialInstCoins
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:45:00.535538+00:00
 -- url     : https://prove2.me/theorems/0ba703e6-c85e-478c-9101-4294856b58e3
 -- title:

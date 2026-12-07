@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_96.hex_d4.Thm_LowErrExt_Supplement_theorem_3_20
 -- name    : LowErrExt.Supplement.theorem_3_20
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:35:13.367248+00:00
 -- url     : https://prove2.me/theorems/96d4509a-4334-4673-b8f2-dc4b6fd1e105
 -- title:

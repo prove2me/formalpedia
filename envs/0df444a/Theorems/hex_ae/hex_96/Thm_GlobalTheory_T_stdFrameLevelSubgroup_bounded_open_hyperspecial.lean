@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_96.Thm_GlobalTheory_T_stdFrameLevelSubgroup_bounded_open_hyperspecial
 -- name    : GlobalTheory.T.stdFrameLevelSubgroup_bounded_open_hyperspecial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:56:15.574236+00:00
 -- url     : https://prove2.me/theorems/ae968f6f-6b6f-56ec-9827-9ce36ca070b9

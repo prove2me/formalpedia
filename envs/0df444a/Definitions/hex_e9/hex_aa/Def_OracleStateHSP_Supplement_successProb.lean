@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e9.hex_aa.Def_OracleStateHSP_Supplement_successProb
 -- name    : OracleStateHSP_Supplement_successProb
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:12:22.420712+00:00
 -- url     : https://prove2.me/theorems/e9aa35eb-1a0f-4bf3-80d3-9616f270d013
 -- title:

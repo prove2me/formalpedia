@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_75.Thm_GlobalTheory_T_cm_data_from_unramified_involution
 -- name    : GlobalTheory.T.cm_data_from_unramified_involution
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T05:06:12.168969+00:00
 -- url     : https://prove2.me/theorems/3875e933-364a-515e-a0d3-1cd5d954c717

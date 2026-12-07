@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_02.Thm_PositivityTheory_SiegelWeilFormula_Act_C4_phz_par
 -- name    : PositivityTheory.SiegelWeilFormula.Act.C4.phz_par
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:19:15.36825+00:00
 -- url     : https://prove2.me/theorems/9402b019-3577-5a4d-9da0-1b366fe65611

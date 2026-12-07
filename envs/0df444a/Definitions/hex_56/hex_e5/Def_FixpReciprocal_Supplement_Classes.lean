@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_56.hex_e5.Def_FixpReciprocal_Supplement_Classes
 -- name    : FixpReciprocal_Supplement_Classes
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T14:49:03.937652+00:00
 -- url     : https://prove2.me/theorems/56e52a85-693b-43ac-aa81-e33d81752647
 -- title:

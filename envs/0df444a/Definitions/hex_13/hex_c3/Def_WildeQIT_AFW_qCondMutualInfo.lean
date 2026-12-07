@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_13.hex_c3.Def_WildeQIT_AFW_qCondMutualInfo
 -- name    : WildeQIT_AFW_qCondMutualInfo
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T18:37:10.235597+00:00
 -- url     : https://prove2.me/theorems/13c376f1-8351-4177-bc78-27ff0e717e28
 -- title:

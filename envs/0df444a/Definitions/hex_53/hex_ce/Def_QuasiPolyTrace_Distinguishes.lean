@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_53.hex_ce.Def_QuasiPolyTrace_Distinguishes
 -- name    : QuasiPolyTrace_Distinguishes
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:31:17.255309+00:00
 -- url     : https://prove2.me/theorems/53cea612-4b10-410a-a1dd-4c57dd20c23e
 -- title:

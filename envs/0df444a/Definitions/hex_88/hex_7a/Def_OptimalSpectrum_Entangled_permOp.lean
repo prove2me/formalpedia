@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_88.hex_7a.Def_OptimalSpectrum_Entangled_permOp
 -- name    : OptimalSpectrum_Entangled_permOp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:18:10.882625+00:00
 -- url     : https://prove2.me/theorems/887ade28-9cad-4cab-8825-2a1de0daa12e
 -- title:

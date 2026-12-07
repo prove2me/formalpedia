@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d7.hex_5a.Def_FourierRankQLB_Rs__d75a51
 -- name    : FourierRankQLB_Rs
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:42:52.985469+00:00
 -- url     : https://prove2.me/theorems/d75a5150-b675-41bc-9d9c-60a9c07c332f
 -- title:

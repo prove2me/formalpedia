@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_16.Thm_GlobalTheory_InertiaEigenvalues_LamParam_infOf_lamV_eq_paramV
 -- name    : GlobalTheory.InertiaEigenvalues.LamParam.infOf_lamV_eq_paramV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:42:06.272762+00:00
 -- url     : https://prove2.me/theorems/df16cab8-6850-5f28-a595-caa101cca377

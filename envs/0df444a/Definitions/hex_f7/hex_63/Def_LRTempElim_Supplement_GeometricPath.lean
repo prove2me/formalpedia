@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f7.hex_63.Def_LRTempElim_Supplement_GeometricPath
 -- name    : LRTempElim_Supplement_GeometricPath
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:37:24.589528+00:00
 -- url     : https://prove2.me/theorems/f76348f4-76d2-4595-b415-b35355c3d264
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1d.hex_5a.Thm_StateIndepNRM_scaled_upper_bound
 -- name    : StateIndepNRM.scaled_upper_bound
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:38:45.937167+00:00
 -- url     : https://prove2.me/theorems/1d5a7802-7c90-4782-8cfc-8869f1456687
 -- title:

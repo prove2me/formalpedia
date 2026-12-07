@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_8e.Thm_PositivityTheory_ThKF_A_hTens_act
 -- name    : PositivityTheory.ThKF.A.hTens_act
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:36:53.393749+00:00
 -- url     : https://prove2.me/theorems/4b8e3662-aab3-597a-97b9-3da7521ddb56

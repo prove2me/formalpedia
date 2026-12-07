@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_15.hex_d3.Def_SVFAppt_cost
 -- name    : SVFAppt_cost
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:21:53.65498+00:00
 -- url     : https://prove2.me/theorems/15d3c186-2039-4866-856e-da7b1d2493a1
 -- title:

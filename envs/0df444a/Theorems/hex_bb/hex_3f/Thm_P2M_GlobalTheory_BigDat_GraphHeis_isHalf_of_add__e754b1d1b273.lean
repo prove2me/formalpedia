@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_3f.Thm_P2M_GlobalTheory_BigDat_GraphHeis_isHalf_of_add__e754b1d1b273
 -- name    : P2M_GlobalTheory_BigDat_GraphHeis_isHalf_of_add__e754b1d1b273
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:30:13.411687+00:00
 -- url     : https://prove2.me/theorems/bb3f9ed4-a7d9-5f5c-a982-96c315bde209

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c1.hex_23.Def_SweepingDesing_ContinuityAt
 -- name    : SweepingDesing_ContinuityAt
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:15:51.501413+00:00
 -- url     : https://prove2.me/theorems/c123cc56-86ca-40eb-9987-7cc89a24054a
 -- title:

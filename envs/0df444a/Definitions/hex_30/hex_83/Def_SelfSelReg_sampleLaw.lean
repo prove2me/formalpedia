@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_30.hex_83.Def_SelfSelReg_sampleLaw
 -- name    : SelfSelReg_sampleLaw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:46:49.688698+00:00
 -- url     : https://prove2.me/theorems/30830495-686b-4cae-bf2e-f0a60769d436
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_2d.Thm_GlobalTheory_LatSandwich_exists_nsmul_mem_stdLat
 -- name    : GlobalTheory.LatSandwich.exists_nsmul_mem_stdLat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T23:06:03.133284+00:00
 -- url     : https://prove2.me/theorems/2a2de60c-49c8-55b4-bd6d-48c9370aa677

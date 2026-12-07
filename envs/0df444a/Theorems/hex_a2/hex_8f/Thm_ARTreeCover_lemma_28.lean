@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a2.hex_8f.Thm_ARTreeCover_lemma_28
 -- name    : ARTreeCover.lemma_28
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:56:14.690086+00:00
 -- url     : https://prove2.me/theorems/a28fe0c2-6d1f-439f-8c80-74bc08928616
 -- title:

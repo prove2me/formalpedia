@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_9b.Thm_GlobalTheory_TwInputs_Move_fmMove_actG
 -- name    : GlobalTheory.TwInputs.Move.fmMove_actG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:43:01.31392+00:00
 -- url     : https://prove2.me/theorems/2d9b11a9-a131-5434-a9f2-69022e60e02e

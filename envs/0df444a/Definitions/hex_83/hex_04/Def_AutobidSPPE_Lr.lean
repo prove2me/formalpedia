@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_83.hex_04.Def_AutobidSPPE_Lr
 -- name    : AutobidSPPE_Lr
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:57:47.57405+00:00
 -- url     : https://prove2.me/theorems/83044aa6-04a1-46f6-ac10-2d1ddb832d6e
 -- title:

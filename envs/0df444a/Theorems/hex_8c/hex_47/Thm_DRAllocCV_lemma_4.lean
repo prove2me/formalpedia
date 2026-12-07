@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8c.hex_47.Thm_DRAllocCV_lemma_4
 -- name    : DRAllocCV.lemma_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:15:19.059907+00:00
 -- url     : https://prove2.me/theorems/8c4726e5-e45e-48a3-8c66-e38519c0306a
 -- title:

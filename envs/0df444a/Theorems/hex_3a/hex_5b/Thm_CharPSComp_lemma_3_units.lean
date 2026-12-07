@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3a.hex_5b.Thm_CharPSComp_lemma_3_units
 -- name    : CharPSComp.lemma_3_units
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T13:11:05.810922+00:00
 -- url     : https://prove2.me/theorems/3a5b4726-6839-4544-a0c3-589d6aa0161f
 -- title:

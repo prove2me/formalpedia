@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_04.hex_2e.Thm_LEDPCount_Supplement_theorem_5_3
 -- name    : LEDPCount.Supplement.theorem_5_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:58:34.191741+00:00
 -- url     : https://prove2.me/theorems/042eaae7-f261-4944-bcc7-d850ff81d73e
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d6.hex_a2.Thm_EvasivePatterns_lemma_6_1
 -- name    : EvasivePatterns.lemma_6_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T22:26:21.939198+00:00
 -- url     : https://prove2.me/theorems/d6a29e46-4994-4db6-be53-6c49f00f8b90
 -- title:

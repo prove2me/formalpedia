@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ad.hex_2c.Def_OptimalSpectrum_Entangled_estF
 -- name    : OptimalSpectrum_Entangled_estF
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:18:44.185537+00:00
 -- url     : https://prove2.me/theorems/ad2c3482-25b6-4075-a4b5-ffc5d63f4295
 -- title:

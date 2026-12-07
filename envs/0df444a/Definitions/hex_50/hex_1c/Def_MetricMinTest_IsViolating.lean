@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_50.hex_1c.Def_MetricMinTest_IsViolating
 -- name    : MetricMinTest_IsViolating
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:06:48.255615+00:00
 -- url     : https://prove2.me/theorems/501c4b64-ffd5-49db-9a2f-0fdb69fb361d
 -- title:

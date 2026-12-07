@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_6f.Thm_GlobalTheory_DimFull_finrank_rel
 -- name    : GlobalTheory.DimFull.finrank_rel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:31:45.451071+00:00
 -- url     : https://prove2.me/theorems/bc6f325c-9ec5-5da1-aec0-7940eecd4ba1

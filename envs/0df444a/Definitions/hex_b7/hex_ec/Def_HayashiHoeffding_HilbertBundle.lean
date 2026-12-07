@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b7.hex_ec.Def_HayashiHoeffding_HilbertBundle
 -- name    : HayashiHoeffding_HilbertBundle
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T03:14:16.217483+00:00
 -- url     : https://prove2.me/theorems/b7ec78dd-0c37-4d29-bb48-2ddf54207a2a
 -- title:

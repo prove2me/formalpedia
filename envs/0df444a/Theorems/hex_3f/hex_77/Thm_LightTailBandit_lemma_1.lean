@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3f.hex_77.Thm_LightTailBandit_lemma_1
 -- name    : LightTailBandit.lemma_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:25:54.516729+00:00
 -- url     : https://prove2.me/theorems/3f77e6d6-0b6b-459b-a6b0-8e91b4a6e8d8
 -- title:

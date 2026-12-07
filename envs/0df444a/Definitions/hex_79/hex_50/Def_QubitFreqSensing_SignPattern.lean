@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_79.hex_50.Def_QubitFreqSensing_SignPattern
 -- name    : QubitFreqSensing_SignPattern
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:22:01.158242+00:00
 -- url     : https://prove2.me/theorems/79502a95-dedf-453e-b8e2-f6940e3aa304
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c3.hex_35.Def_PrivLittlestone_constStrategy
 -- name    : PrivLittlestone_constStrategy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:24:34.565189+00:00
 -- url     : https://prove2.me/theorems/c335bff8-cebc-4b37-9023-53bf12f1acda
 -- title:

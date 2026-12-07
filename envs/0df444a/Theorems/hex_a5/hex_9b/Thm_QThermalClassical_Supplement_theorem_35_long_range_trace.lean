@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a5.hex_9b.Thm_QThermalClassical_Supplement_theorem_35_long_range_trace
 -- name    : QThermalClassical.Supplement.theorem_35_long_range_trace
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:41:47.391688+00:00
 -- url     : https://prove2.me/theorems/a59b9749-0472-49a6-bfac-f6645945d637
 -- title:

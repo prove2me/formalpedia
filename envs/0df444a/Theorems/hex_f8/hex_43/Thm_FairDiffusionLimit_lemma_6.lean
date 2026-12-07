@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f8.hex_43.Thm_FairDiffusionLimit_lemma_6
 -- name    : FairDiffusionLimit.lemma_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:29:07.281421+00:00
 -- url     : https://prove2.me/theorems/f843ad25-35ff-49f9-8a77-f9a841a46944
 -- title:

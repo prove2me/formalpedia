@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9d.hex_59.Thm_CubicProductLB_eq_295
 -- name    : CubicProductLB.eq_295
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:21:15.794455+00:00
 -- url     : https://prove2.me/theorems/9d5933bb-9fee-4943-8d32-92a70a611a9b
 -- title:

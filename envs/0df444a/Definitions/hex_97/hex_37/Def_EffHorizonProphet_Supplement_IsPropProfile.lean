@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_97.hex_37.Def_EffHorizonProphet_Supplement_IsPropProfile
 -- name    : EffHorizonProphet_Supplement_IsPropProfile
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T10:04:01.279574+00:00
 -- url     : https://prove2.me/theorems/9737c507-f0d9-402b-984e-f4155167a6a4
 -- title:

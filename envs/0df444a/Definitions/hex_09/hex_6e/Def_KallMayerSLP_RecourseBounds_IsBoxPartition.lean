@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_09.hex_6e.Def_KallMayerSLP_RecourseBounds_IsBoxPartition
 -- name    : KallMayerSLP_RecourseBounds_IsBoxPartition
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:11:47.701218+00:00
 -- url     : https://prove2.me/theorems/096eb2a8-8db2-4003-92bd-a3c57169535b
 -- title:

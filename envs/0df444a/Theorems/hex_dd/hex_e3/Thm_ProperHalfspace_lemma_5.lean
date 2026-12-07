@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_dd.hex_e3.Thm_ProperHalfspace_lemma_5
 -- name    : ProperHalfspace.lemma_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:03:55.948658+00:00
 -- url     : https://prove2.me/theorems/dde3f026-682f-48c6-afe1-74c972d921ce
 -- title:

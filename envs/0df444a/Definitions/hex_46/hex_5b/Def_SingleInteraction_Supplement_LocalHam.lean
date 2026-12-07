@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_46.hex_5b.Def_SingleInteraction_Supplement_LocalHam
 -- name    : SingleInteraction_Supplement_LocalHam
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:04:12.981198+00:00
 -- url     : https://prove2.me/theorems/465b0e0f-e704-4687-8fba-37ff3e48e058
 -- title:

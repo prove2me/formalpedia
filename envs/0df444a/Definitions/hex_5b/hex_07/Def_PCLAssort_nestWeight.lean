@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5b.hex_07.Def_PCLAssort_nestWeight
 -- name    : PCLAssort_nestWeight
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:18:22.511291+00:00
 -- url     : https://prove2.me/theorems/5b071e76-d46f-4fe8-9d6a-8e714ec29dbd
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_50.Thm_GlobalTheory_DoubledPlaneEmb_exists_dbl_emb
 -- name    : GlobalTheory.DoubledPlaneEmb.exists_dbl_emb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:31:26.506176+00:00
 -- url     : https://prove2.me/theorems/da5065f6-c4d5-525a-8e6b-89e0a4752ab1

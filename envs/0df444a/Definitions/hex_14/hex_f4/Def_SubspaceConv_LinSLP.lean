@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_14.hex_f4.Def_SubspaceConv_LinSLP
 -- name    : SubspaceConv_LinSLP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:15:18.16174+00:00
 -- url     : https://prove2.me/theorems/14f4be8e-c720-4ea8-afe8-c1b982646a33
 -- title:

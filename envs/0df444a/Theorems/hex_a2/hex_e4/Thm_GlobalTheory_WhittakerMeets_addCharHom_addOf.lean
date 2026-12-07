@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_e4.Thm_GlobalTheory_WhittakerMeets_addCharHom_addOf
 -- name    : GlobalTheory.WhittakerMeets.addCharHom_addOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:23:58.294944+00:00
 -- url     : https://prove2.me/theorems/a2e483f7-69fc-56f3-a486-fc570a09049f

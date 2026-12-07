@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_db.hex_a1.Def_WildeQIT_Feedback_FeedbackCode_errorProb
 -- name    : WildeQIT_Feedback_FeedbackCode_errorProb
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T18:36:56.330307+00:00
 -- url     : https://prove2.me/theorems/dba1fc14-ff08-43d9-99a4-027dc3411323
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1c.hex_dd.Def_GhostPenalty_IsES
 -- name    : GhostPenalty_IsES
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:35:50.920853+00:00
 -- url     : https://prove2.me/theorems/1cdd4c5f-fed1-413a-9e1d-897a9b3d64fc
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8d.hex_59.Def_ExploreLQMFG_Scheme
 -- name    : ExploreLQMFG_Scheme
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:12:46.179982+00:00
 -- url     : https://prove2.me/theorems/8d5916a4-ea68-48dd-bf78-1fc371d00d4e
 -- title:

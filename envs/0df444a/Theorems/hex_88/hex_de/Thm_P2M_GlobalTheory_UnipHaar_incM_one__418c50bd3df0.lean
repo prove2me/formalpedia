@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_de.Thm_P2M_GlobalTheory_UnipHaar_incM_one__418c50bd3df0
 -- name    : P2M_GlobalTheory_UnipHaar_incM_one__418c50bd3df0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:26:08.167407+00:00
 -- url     : https://prove2.me/theorems/88de28a8-e4d4-534a-a156-66d8d20aafce

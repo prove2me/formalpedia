@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_12.hex_1e.Def_MarketMakerAds_Market
 -- name    : MarketMakerAds_Market
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:34:28.82862+00:00
 -- url     : https://prove2.me/theorems/121eb032-aa00-4db9-85f5-22c9dd881e73
 -- title:

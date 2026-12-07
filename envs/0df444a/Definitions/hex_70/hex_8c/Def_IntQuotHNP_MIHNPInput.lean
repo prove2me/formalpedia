@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_70.hex_8c.Def_IntQuotHNP_MIHNPInput
 -- name    : IntQuotHNP_MIHNPInput
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:52:14.710146+00:00
 -- url     : https://prove2.me/theorems/708c4ba0-7140-4cdc-95e7-72f16c7f4170
 -- title:

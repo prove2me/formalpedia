@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_c9.Thm_PositivityTheory_Rg_BcB_G3_ClsEqP_psi_eq
 -- name    : PositivityTheory.Rg.BcB.G3.ClsEqP.psi_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T23:12:58.484924+00:00
 -- url     : https://prove2.me/theorems/f5c90099-1c11-5d90-b08e-79f4f1a53ecb

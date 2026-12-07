@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d2.hex_ff.Def_LaconicBarrier_Reduction
 -- name    : LaconicBarrier_Reduction
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:39:44.783367+00:00
 -- url     : https://prove2.me/theorems/d2ff95f6-b811-4fd5-89d6-6c5ce38cbf8a
 -- title:

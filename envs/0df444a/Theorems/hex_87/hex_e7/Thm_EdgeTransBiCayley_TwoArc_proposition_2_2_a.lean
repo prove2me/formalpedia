@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_e7.Thm_EdgeTransBiCayley_TwoArc_proposition_2_2_a
 -- name    : EdgeTransBiCayley.TwoArc.proposition_2_2_a
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-08T12:36:25.588597+00:00
 -- url     : https://prove2.me/theorems/87e7321f-99ee-4637-855c-5779ab8f29a2

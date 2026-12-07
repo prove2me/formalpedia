@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_9c.Thm_GlobalTheory_T_one_parameter_skew_hermitian
 -- name    : GlobalTheory.T.one_parameter_skew_hermitian
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:30:38.057369+00:00
 -- url     : https://prove2.me/theorems/d69c90a9-9969-5bca-b162-a4401cfc9a16

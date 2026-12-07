@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1e.hex_dd.Thm_PriceDelegation_lemma_8
 -- name    : PriceDelegation.lemma_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T07:50:43.188276+00:00
 -- url     : https://prove2.me/theorems/1eddbf4b-fc23-4ea8-9add-1a14cec1f306
 -- title:

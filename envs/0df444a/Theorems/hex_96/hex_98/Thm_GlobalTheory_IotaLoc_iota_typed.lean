@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_98.Thm_GlobalTheory_IotaLoc_iota_typed
 -- name    : GlobalTheory.IotaLoc.iota_typed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T06:41:40.099698+00:00
 -- url     : https://prove2.me/theorems/96988d5c-50f6-517c-bd48-d65cf854e3ff

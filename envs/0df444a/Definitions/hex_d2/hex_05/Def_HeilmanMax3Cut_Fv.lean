@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d2.hex_05.Def_HeilmanMax3Cut_Fv
 -- name    : HeilmanMax3Cut_Fv
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:28:12.065131+00:00
 -- url     : https://prove2.me/theorems/d205348d-6cca-4c16-862e-9616567002e6
 -- title:

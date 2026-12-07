@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2c.hex_9e.Def_SubsetConvFPRAS_PairLaws
 -- name    : SubsetConvFPRAS_PairLaws
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:20:35.684288+00:00
 -- url     : https://prove2.me/theorems/2c9e6b9a-63af-4617-9b03-44cfb929aae2
 -- title:

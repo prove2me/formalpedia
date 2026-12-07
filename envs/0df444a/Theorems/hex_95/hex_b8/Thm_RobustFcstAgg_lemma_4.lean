@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_95.hex_b8.Thm_RobustFcstAgg_lemma_4
 -- name    : RobustFcstAgg.lemma_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:00:53.877789+00:00
 -- url     : https://prove2.me/theorems/95b855bb-4cd8-4283-afcf-81b7f118cdbb
 -- title:

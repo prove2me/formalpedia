@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b5.hex_8c.Def_CosDensity_Perturb
 -- name    : CosDensity_Perturb
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:37:46.071197+00:00
 -- url     : https://prove2.me/theorems/b58c7c79-30db-4b25-adfa-a3eaa183b2b3
 -- title:

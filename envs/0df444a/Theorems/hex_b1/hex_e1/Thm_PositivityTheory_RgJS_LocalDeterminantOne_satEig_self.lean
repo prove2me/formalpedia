@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_e1.Thm_PositivityTheory_RgJS_LocalDeterminantOne_satEig_self
 -- name    : PositivityTheory.RgJS.LocalDeterminantOne.satEig_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:34:46.961307+00:00
 -- url     : https://prove2.me/theorems/b1e1796a-aefa-5e9b-b9c6-8e03c5125047

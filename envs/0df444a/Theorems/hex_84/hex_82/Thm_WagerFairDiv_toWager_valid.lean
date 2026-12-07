@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_84.hex_82.Thm_WagerFairDiv_toWager_valid
 -- name    : WagerFairDiv.toWager_valid
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:15:35.622991+00:00
 -- url     : https://prove2.me/theorems/84821d2a-1c37-41e8-b283-460307f6d031
 -- title:

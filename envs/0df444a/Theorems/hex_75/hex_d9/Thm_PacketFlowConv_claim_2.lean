@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_75.hex_d9.Thm_PacketFlowConv_claim_2
 -- name    : PacketFlowConv.claim_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:28:15.147734+00:00
 -- url     : https://prove2.me/theorems/75d9a6d2-067e-4af4-a514-22fb45dedc51
 -- title:

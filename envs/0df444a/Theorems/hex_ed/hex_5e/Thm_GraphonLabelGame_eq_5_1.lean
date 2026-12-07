@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ed.hex_5e.Thm_GraphonLabelGame_eq_5_1
 -- name    : GraphonLabelGame.eq_5_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:24:31.267188+00:00
 -- url     : https://prove2.me/theorems/ed5ec8b6-cb6e-474c-b6fd-9dadc3f68436
 -- title:

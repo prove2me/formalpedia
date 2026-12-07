@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_ec.Thm_GlobalTheory_UnipSpClosed_isClosed_unipSp
 -- name    : GlobalTheory.UnipSpClosed.isClosed_unipSp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:19:55.672657+00:00
 -- url     : https://prove2.me/theorems/eeecc86e-a4e7-5560-8fe7-bfe88a70cc68

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9e.hex_32.Thm_QCopyMono_lemma_7
 -- name    : QCopyMono.lemma_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:45:46.963046+00:00
 -- url     : https://prove2.me/theorems/9e3247ab-6878-4417-882e-a3a9bc73ac16
 -- title:

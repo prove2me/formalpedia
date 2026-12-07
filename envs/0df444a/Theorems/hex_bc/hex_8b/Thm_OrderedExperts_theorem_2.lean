@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_bc.hex_8b.Thm_OrderedExperts_theorem_2
 -- name    : OrderedExperts.theorem_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:39:02.972081+00:00
 -- url     : https://prove2.me/theorems/bc8b78dc-a8ce-48b5-9d5f-f3ac9fc3c1b9
 -- title:

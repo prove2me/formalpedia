@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_35.hex_03.Thm_FoundationsRL_PosteriorSampling_posterior_sampling_bayes_regret
 -- name    : FoundationsRL.PosteriorSampling.posterior_sampling_bayes_regret
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:21:33.201359+00:00
 -- url     : https://prove2.me/theorems/3503bd94-75c6-4357-9860-b83ac85cee5c
 -- title:

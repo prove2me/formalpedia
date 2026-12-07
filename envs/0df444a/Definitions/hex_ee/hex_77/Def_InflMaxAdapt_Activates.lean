@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ee.hex_77.Def_InflMaxAdapt_Activates
 -- name    : InflMaxAdapt_Activates
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T16:35:12.720204+00:00
 -- url     : https://prove2.me/theorems/ee77c1f9-a2a8-4130-9deb-38f5e97e182d
 -- title:

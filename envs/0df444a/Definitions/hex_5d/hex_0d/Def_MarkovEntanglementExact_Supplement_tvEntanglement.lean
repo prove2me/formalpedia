@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5d.hex_0d.Def_MarkovEntanglementExact_Supplement_tvEntanglement
 -- name    : MarkovEntanglementExact_Supplement_tvEntanglement
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T00:45:16.971168+00:00
 -- url     : https://prove2.me/theorems/5d0d8738-7c68-59b2-ab58-11fcff8e2b2e
 -- title:

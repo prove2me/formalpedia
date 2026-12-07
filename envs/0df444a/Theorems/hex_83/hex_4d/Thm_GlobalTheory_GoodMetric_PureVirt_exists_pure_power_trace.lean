@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_4d.Thm_GlobalTheory_GoodMetric_PureVirt_exists_pure_power_trace
 -- name    : GlobalTheory.GoodMetric.PureVirt.exists_pure_power_trace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:37:27.302425+00:00
 -- url     : https://prove2.me/theorems/834dabaf-97c5-59ba-8778-771d87044d12

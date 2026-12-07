@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_14.Thm_GlobalTheory_T_relative_snc_same_divisor
 -- name    : GlobalTheory.T.relative_snc_same_divisor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:09:35.970457+00:00
 -- url     : https://prove2.me/theorems/4d1424b0-1920-5956-8b7f-5f81602d29d6

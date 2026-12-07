@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f9.hex_a6.Thm_ReservationPolicy_eq_51_52
 -- name    : ReservationPolicy.eq_51_52
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T20:26:23.133234+00:00
 -- url     : https://prove2.me/theorems/f9a698af-5032-486b-9433-ec9e263d9cf6
 -- title:

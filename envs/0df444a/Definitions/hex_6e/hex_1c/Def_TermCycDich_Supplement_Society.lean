@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6e.hex_1c.Def_TermCycDich_Supplement_Society
 -- name    : TermCycDich_Supplement_Society
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:46:32.606688+00:00
 -- url     : https://prove2.me/theorems/6e1cccae-1675-442e-b61f-5e40ec884e08
 -- title:

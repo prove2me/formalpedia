@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_82.hex_ae.Def_OptQJunta_IsFar
 -- name    : OptQJunta_IsFar
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T20:20:40.21991+00:00
 -- url     : https://prove2.me/theorems/82ae1233-b6d9-4c8d-94ed-581a2abd48e4
 -- title:

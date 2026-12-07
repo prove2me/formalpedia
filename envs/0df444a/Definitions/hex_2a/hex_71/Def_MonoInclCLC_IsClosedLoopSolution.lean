@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2a.hex_71.Def_MonoInclCLC_IsClosedLoopSolution
 -- name    : MonoInclCLC_IsClosedLoopSolution
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:19:22.128983+00:00
 -- url     : https://prove2.me/theorems/2a719721-f189-4ae0-a98f-50d691c37f25
 -- title:

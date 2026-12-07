@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d6.hex_e3.Def_SecondBestMatch_IsAdmissible
 -- name    : SecondBestMatch_IsAdmissible
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:17:35.806915+00:00
 -- url     : https://prove2.me/theorems/d6e349fd-cccd-412e-ad18-114f6395c45d
 -- title:

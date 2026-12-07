@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_8b.Thm_GlobalTheory_BCT_HopLev_toSub_of_mem
 -- name    : GlobalTheory.BCT.HopLev.toSub_of_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:19:42.692559+00:00
 -- url     : https://prove2.me/theorems/b98b3c1d-ffcb-5928-84bf-14b51d714f09

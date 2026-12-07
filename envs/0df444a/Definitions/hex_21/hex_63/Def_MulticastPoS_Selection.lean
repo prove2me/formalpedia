@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_21.hex_63.Def_MulticastPoS_Selection
 -- name    : MulticastPoS_Selection
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:39:40.89368+00:00
 -- url     : https://prove2.me/theorems/2163082c-bdc1-4a2b-b38d-00c9915d6061
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3f.hex_be.Def_DetParamSVP_Supplement_LocallyDenseCode
 -- name    : DetParamSVP_Supplement_LocallyDenseCode
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:12:26.914314+00:00
 -- url     : https://prove2.me/theorems/3fbe0c08-dd8e-463b-81f7-35711d802ee6
 -- title:

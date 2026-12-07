@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b8.hex_18.Def_UCalibDirichlet_expLoss
 -- name    : UCalibDirichlet_expLoss
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:24:15.026095+00:00
 -- url     : https://prove2.me/theorems/b8185420-c40a-4cec-be05-2f5e44faa2e3
 -- title:

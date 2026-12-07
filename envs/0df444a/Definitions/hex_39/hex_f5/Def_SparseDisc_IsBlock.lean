@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_39.hex_f5.Def_SparseDisc_IsBlock
 -- name    : SparseDisc_IsBlock
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:51:09.059357+00:00
 -- url     : https://prove2.me/theorems/39f57caa-4ce6-46fa-87cd-72b45283b916
 -- title:

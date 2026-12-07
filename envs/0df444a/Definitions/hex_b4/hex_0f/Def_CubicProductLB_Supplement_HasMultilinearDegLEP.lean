@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b4.hex_0f.Def_CubicProductLB_Supplement_HasMultilinearDegLEP
 -- name    : CubicProductLB_Supplement_HasMultilinearDegLEP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:37:53.717568+00:00
 -- url     : https://prove2.me/theorems/b40ff747-e2ee-4e21-b3c6-8982b3921c2b
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2a.hex_42.Thm_BenignDegen_shadow_recursion_F_5_F_7
 -- name    : BenignDegen.shadow_recursion_F_5_F_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:57:23.569743+00:00
 -- url     : https://prove2.me/theorems/2a42856a-2b6e-45af-9f50-f84bc6ad2a69
 -- title:

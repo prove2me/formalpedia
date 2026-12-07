@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1a.hex_73.Thm_SKWeakPoincare_lemma_D_3
 -- name    : SKWeakPoincare.lemma_D_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:41:41.032426+00:00
 -- url     : https://prove2.me/theorems/1a731f94-ce81-4397-a283-ebb5343d1617
 -- title:

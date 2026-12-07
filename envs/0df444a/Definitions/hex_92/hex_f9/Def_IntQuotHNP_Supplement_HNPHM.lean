@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_92.hex_f9.Def_IntQuotHNP_Supplement_HNPHM
 -- name    : IntQuotHNP_Supplement_HNPHM
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:04:08.272054+00:00
 -- url     : https://prove2.me/theorems/92f9c4e9-c3fa-48a4-94da-7d34963548d0
 -- title:

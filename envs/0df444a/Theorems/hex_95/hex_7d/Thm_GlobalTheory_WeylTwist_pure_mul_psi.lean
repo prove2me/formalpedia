@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_7d.Thm_GlobalTheory_WeylTwist_pure_mul_psi
 -- name    : GlobalTheory.WeylTwist.pure_mul_psi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:17:29.304807+00:00
 -- url     : https://prove2.me/theorems/957d31f6-f861-5f12-acb9-456ca31c29cd

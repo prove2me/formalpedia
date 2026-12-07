@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9c.hex_34.Def_UnivAccel_laUpdate
 -- name    : UnivAccel_laUpdate
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:18:05.53012+00:00
 -- url     : https://prove2.me/theorems/9c34bddb-27ee-4778-af24-3f595662cbc7
 -- title:

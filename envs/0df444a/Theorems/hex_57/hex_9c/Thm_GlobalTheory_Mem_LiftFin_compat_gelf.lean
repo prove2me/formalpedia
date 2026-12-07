@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_9c.Thm_GlobalTheory_Mem_LiftFin_compat_gelf
 -- name    : GlobalTheory.Mem.LiftFin.compat_gelf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:46:49.66701+00:00
 -- url     : https://prove2.me/theorems/579ce8b2-92af-5f7a-84de-1824d15ba4eb

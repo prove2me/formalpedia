@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5b.hex_8f.Def_BosonicLearn_IsGaussianState
 -- name    : BosonicLearn_IsGaussianState
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:15:41.300311+00:00
 -- url     : https://prove2.me/theorems/5b8f059e-b763-438d-ad1b-2720059eab12
 -- title:

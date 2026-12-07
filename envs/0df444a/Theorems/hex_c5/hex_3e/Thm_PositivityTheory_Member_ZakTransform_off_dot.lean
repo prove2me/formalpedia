@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_3e.Thm_PositivityTheory_Member_ZakTransform_off_dot
 -- name    : PositivityTheory.Member.ZakTransform.off_dot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:40:26.916273+00:00
 -- url     : https://prove2.me/theorems/c53eb6a9-fcd4-5732-99ea-aa6df84c0316

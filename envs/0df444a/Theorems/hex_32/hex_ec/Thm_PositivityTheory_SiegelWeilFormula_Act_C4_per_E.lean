@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_ec.Thm_PositivityTheory_SiegelWeilFormula_Act_C4_per_E
 -- name    : PositivityTheory.SiegelWeilFormula.Act.C4.per_E
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T05:44:46.451477+00:00
 -- url     : https://prove2.me/theorems/32ec4a26-1111-5674-ab89-b93872674475

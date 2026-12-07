@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_65.Thm_GlobalTheory_T_polynomial_schwartz_dense_of_triple
 -- name    : GlobalTheory.T.polynomial_schwartz_dense_of_triple
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T07:08:41.229222+00:00
 -- url     : https://prove2.me/theorems/b465b844-9ac3-5203-8d39-880ec96cd2ff

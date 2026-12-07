@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_af.Thm_GlobalTheory_BKLim_wseed_frob_inverse
 -- name    : GlobalTheory.BKLim.wseed_frob_inverse
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T06:32:49.622896+00:00
 -- url     : https://prove2.me/theorems/acafeacc-77b9-5458-bcc7-bd2a74b6c88a

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_89.hex_62.Def_CircTrichotomy_L1Form
 -- name    : CircTrichotomy_L1Form
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T22:01:30.011021+00:00
 -- url     : https://prove2.me/theorems/89627f68-7ab9-438d-87b5-e103e6af26bc
 -- title:

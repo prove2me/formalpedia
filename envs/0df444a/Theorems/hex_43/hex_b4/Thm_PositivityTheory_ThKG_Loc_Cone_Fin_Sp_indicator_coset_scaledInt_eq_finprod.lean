@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_b4.Thm_PositivityTheory_ThKG_Loc_Cone_Fin_Sp_indicator_coset_scaledInt_eq_finprod
 -- name    : PositivityTheory.ThKG.Loc.Cone.Fin.Sp.indicator_coset_scaledInt_eq_finprod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:40:21.440897+00:00
 -- url     : https://prove2.me/theorems/43b44761-f5d4-5df0-956d-178be65db70c

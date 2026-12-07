@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_70.hex_e6.Def_SquashedKey_PrivateState
 -- name    : SquashedKey_PrivateState
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:32:04.197374+00:00
 -- url     : https://prove2.me/theorems/70e62814-e3f9-4953-9909-580cabdcf02c
 -- title:

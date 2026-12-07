@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_0d.Thm_GlobalTheory_DoubledPlaneEmb_pairVec_vecMul
 -- name    : GlobalTheory.DoubledPlaneEmb.pairVec_vecMul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:33:47.12978+00:00
 -- url     : https://prove2.me/theorems/d20dd5d6-7cef-5ad0-a081-d67e248525b3

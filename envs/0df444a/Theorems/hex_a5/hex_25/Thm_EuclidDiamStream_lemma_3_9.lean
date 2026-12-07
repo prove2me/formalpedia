@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a5.hex_25.Thm_EuclidDiamStream_lemma_3_9
 -- name    : EuclidDiamStream.lemma_3_9
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:59:34.754264+00:00
 -- url     : https://prove2.me/theorems/a52542de-2340-45f4-8514-b03645c0f69b
 -- title:

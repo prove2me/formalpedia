@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2c.hex_f8.Def_OnlineBudgetAlloc_deltaD
 -- name    : OnlineBudgetAlloc_deltaD
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:32:41.234701+00:00
 -- url     : https://prove2.me/theorems/2cf88a4f-7d36-4552-9d4e-9f72d1f58012
 -- title:

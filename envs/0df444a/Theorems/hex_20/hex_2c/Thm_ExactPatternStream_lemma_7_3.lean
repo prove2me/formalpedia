@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_20.hex_2c.Thm_ExactPatternStream_lemma_7_3
 -- name    : ExactPatternStream.lemma_7_3
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:04:12.536195+00:00
 -- url     : https://prove2.me/theorems/202ca885-9052-4e73-8642-2328f8b7d42c
 -- title:

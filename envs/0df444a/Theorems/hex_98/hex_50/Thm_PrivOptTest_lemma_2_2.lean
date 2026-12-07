@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_98.hex_50.Thm_PrivOptTest_lemma_2_2
 -- name    : PrivOptTest.lemma_2_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:58:10.868026+00:00
 -- url     : https://prove2.me/theorems/98505a4d-a705-445f-b2e5-08d546164c7c
 -- title:

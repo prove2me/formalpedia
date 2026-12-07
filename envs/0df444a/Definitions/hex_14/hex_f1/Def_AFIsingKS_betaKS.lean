@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_14.hex_f1.Def_AFIsingKS_betaKS
 -- name    : AFIsingKS_betaKS
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T10:13:47.525331+00:00
 -- url     : https://prove2.me/theorems/14f194e8-6ec7-4c39-8dfb-0183de2eb482
 -- title:

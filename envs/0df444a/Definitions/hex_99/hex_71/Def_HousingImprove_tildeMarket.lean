@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_99.hex_71.Def_HousingImprove_tildeMarket
 -- name    : HousingImprove_tildeMarket
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:26:56.457759+00:00
 -- url     : https://prove2.me/theorems/99714169-8838-4475-8e48-66f96ffcd8f6
 -- title:

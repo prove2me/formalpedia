@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_57.Thm_P2M_GlobalTheory_MovedField_list_prod_mem__37d740623993
 -- name    : P2M_GlobalTheory_MovedField_list_prod_mem__37d740623993
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:30:57.948463+00:00
 -- url     : https://prove2.me/theorems/3757d079-ed22-5cb5-a83d-d514212c6676

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_87.hex_c4.Def_SpikyCVP_Jtau
 -- name    : SpikyCVP_Jtau
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T04:38:12.02992+00:00
 -- url     : https://prove2.me/theorems/87c47540-401a-443c-b488-03e79f5f2208
 -- title:

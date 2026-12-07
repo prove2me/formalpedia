@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3f.hex_b1.Def_FixedPriceTrade_Supplement_rStar2
 -- name    : FixedPriceTrade_Supplement_rStar2
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:15:27.978792+00:00
 -- url     : https://prove2.me/theorems/3fb1868d-decb-49ae-a228-eed4bff86f60
 -- title:

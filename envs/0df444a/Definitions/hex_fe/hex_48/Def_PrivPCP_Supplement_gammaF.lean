@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fe.hex_48.Def_PrivPCP_Supplement_gammaF
 -- name    : PrivPCP_Supplement_gammaF
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T23:52:03.359302+00:00
 -- url     : https://prove2.me/theorems/fe48f997-a229-4bf4-a09d-f3f774b64474
 -- title:

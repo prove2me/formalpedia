@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_a6.Thm_GlobalTheory_NL_IntegralScalarUnits_ex_smul_O
 -- name    : GlobalTheory.NL.IntegralScalarUnits.ex_smul_O
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:52:34.577966+00:00
 -- url     : https://prove2.me/theorems/bba64f1f-75d9-510c-b5fc-d99c891b8c5b

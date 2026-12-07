@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4a.hex_c4.Def_NKtLB_Supplement_BPEXPPar
 -- name    : NKtLB_Supplement_BPEXPPar
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:31:20.544581+00:00
 -- url     : https://prove2.me/theorems/4ac41661-9aa4-4af7-8a90-23d4edec1f3c
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_af.Thm_GlobalTheory_UnipComm_tv_mul
 -- name    : GlobalTheory.UnipComm.tv_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:33:41.372596+00:00
 -- url     : https://prove2.me/theorems/34afa20a-5672-5edf-add7-08d4c0b0082c

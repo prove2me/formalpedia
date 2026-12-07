@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_11.Thm_GlobalTheory_AlgSubrep_isAlgWeight_subrep
 -- name    : GlobalTheory.AlgSubrep.isAlgWeight_subrep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:12:40.37008+00:00
 -- url     : https://prove2.me/theorems/151116a7-3b11-5817-b689-e381103a89f4

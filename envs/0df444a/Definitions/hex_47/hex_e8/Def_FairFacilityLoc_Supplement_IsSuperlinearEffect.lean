@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_47.hex_e8.Def_FairFacilityLoc_Supplement_IsSuperlinearEffect
 -- name    : FairFacilityLoc_Supplement_IsSuperlinearEffect
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T02:27:09.665413+00:00
 -- url     : https://prove2.me/theorems/47e87324-52d0-4813-b1d7-b4a78fa841e6
 -- title:

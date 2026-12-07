@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c6.hex_cd.Def_RollingProbeQN_Convex_bisectPass
 -- name    : RollingProbeQN_Convex_bisectPass
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:19:04.459088+00:00
 -- url     : https://prove2.me/theorems/c6cd1662-ea66-48ec-8970-5ea310404dfd
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_85.hex_27.Def_AgnosticTNS_OPT
 -- name    : AgnosticTNS_OPT
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T16:36:42.935329+00:00
 -- url     : https://prove2.me/theorems/85276a83-3f0f-4628-ab2f-82b949ad5509
 -- title:

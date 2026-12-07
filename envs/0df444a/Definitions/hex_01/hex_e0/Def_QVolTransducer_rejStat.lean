@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_01.hex_e0.Def_QVolTransducer_rejStat
 -- name    : QVolTransducer_rejStat
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:25:16.026664+00:00
 -- url     : https://prove2.me/theorems/01e00ceb-853d-4846-aee9-a44081be43e2
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_79.hex_2b.Def_PhyloCSP_Supplement_trivialGuarantee
 -- name    : PhyloCSP_Supplement_trivialGuarantee
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T12:25:34.191218+00:00
 -- url     : https://prove2.me/theorems/792b6582-c233-4b65-81a7-22e202a27e47
 -- title:

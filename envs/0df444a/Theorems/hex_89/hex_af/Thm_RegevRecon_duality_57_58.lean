@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_89.hex_af.Thm_RegevRecon_duality_57_58
 -- name    : RegevRecon.duality_57_58
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:04:12.541934+00:00
 -- url     : https://prove2.me/theorems/89af94c1-abb2-4ada-a1fe-637bde7fa249
 -- title:

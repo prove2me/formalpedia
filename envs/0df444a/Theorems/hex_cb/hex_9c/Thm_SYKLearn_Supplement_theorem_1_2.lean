@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_cb.hex_9c.Thm_SYKLearn_Supplement_theorem_1_2
 -- name    : SYKLearn.Supplement.theorem_1_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T21:37:21.24044+00:00
 -- url     : https://prove2.me/theorems/cb9c3172-7c98-4ba5-968b-9e886de03dcf
 -- title:

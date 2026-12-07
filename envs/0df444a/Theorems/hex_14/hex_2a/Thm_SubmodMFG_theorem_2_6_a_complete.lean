@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_14.hex_2a.Thm_SubmodMFG_theorem_2_6_a_complete
 -- name    : SubmodMFG.theorem_2_6_a_complete
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:17:36.611477+00:00
 -- url     : https://prove2.me/theorems/142adc2d-0421-495f-9679-30f01e3fec3e
 -- title:

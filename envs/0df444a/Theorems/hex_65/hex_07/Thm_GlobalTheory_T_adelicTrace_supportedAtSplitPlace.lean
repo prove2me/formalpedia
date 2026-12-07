@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_07.Thm_GlobalTheory_T_adelicTrace_supportedAtSplitPlace
 -- name    : GlobalTheory.T.adelicTrace_supportedAtSplitPlace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T22:34:19.369539+00:00
 -- url     : https://prove2.me/theorems/6507e38f-ba86-54fe-91c2-16a3f5086a9f

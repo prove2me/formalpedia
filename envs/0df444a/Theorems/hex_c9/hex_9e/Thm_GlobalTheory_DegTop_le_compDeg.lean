@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_9e.Thm_GlobalTheory_DegTop_le_compDeg
 -- name    : GlobalTheory.DegTop.le_compDeg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T07:07:25.480521+00:00
 -- url     : https://prove2.me/theorems/c99ec941-4bd4-546a-a6eb-faf14a96b77d

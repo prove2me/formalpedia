@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_56.Thm_PositivityTheory_RgBcC_Bridge_along_sum
 -- name    : PositivityTheory.RgBcC.Bridge.along_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:00:47.423485+00:00
 -- url     : https://prove2.me/theorems/2056d11a-0336-5ba8-b681-f0ebf816348f

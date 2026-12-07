@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_c9.Thm_GlobalTheory_TwoPlanes_span_of_adapted
 -- name    : GlobalTheory.TwoPlanes.span_of_adapted
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:20:03.166596+00:00
 -- url     : https://prove2.me/theorems/d7c95d33-2c2c-5a22-817a-deb7ec9b7230

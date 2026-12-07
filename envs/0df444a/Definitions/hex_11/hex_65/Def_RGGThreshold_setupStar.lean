@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_11.hex_65.Def_RGGThreshold_setupStar
 -- name    : RGGThreshold_setupStar
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:58:51.631238+00:00
 -- url     : https://prove2.me/theorems/11653622-7d1b-4eed-84fd-4ac159e18998
 -- title:

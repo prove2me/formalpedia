@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_bf.hex_8d.Thm_IntQuotHNP_expected_ztarget_pow
 -- name    : IntQuotHNP.expected_ztarget_pow
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:54:21.560002+00:00
 -- url     : https://prove2.me/theorems/bf8d09bb-4a20-4bba-ac5a-a841264afde2
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_50.Thm_GlobalTheory_CompanionTheory_Shuffle2_unipRad_drop
 -- name    : GlobalTheory.CompanionTheory.Shuffle2.unipRad_drop
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:26:48.715408+00:00
 -- url     : https://prove2.me/theorems/7450a277-2dd4-5bf0-ae55-96efa419f3bb

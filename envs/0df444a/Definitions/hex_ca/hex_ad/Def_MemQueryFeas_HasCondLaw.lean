@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ca.hex_ad.Def_MemQueryFeas_HasCondLaw
 -- name    : MemQueryFeas_HasCondLaw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:32:39.049009+00:00
 -- url     : https://prove2.me/theorems/caad7433-3240-4291-8c26-2cf8813f1d42
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ab.hex_05.Thm_FracMPGA_proposition_2_1_ii
 -- name    : FracMPGA.proposition_2_1_ii
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:39:57.697989+00:00
 -- url     : https://prove2.me/theorems/ab0501d9-97fc-491f-9939-a2878085cb18
 -- title:

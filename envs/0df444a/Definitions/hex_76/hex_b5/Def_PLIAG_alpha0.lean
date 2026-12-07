@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_76.hex_b5.Def_PLIAG_alpha0
 -- name    : PLIAG_alpha0
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:26:44.532502+00:00
 -- url     : https://prove2.me/theorems/76b5b151-beb9-4d4b-89c0-a1e17b1815f7
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d8.hex_64.Def_GuoZhaoADRC_lamMin
 -- name    : GuoZhaoADRC_lamMin
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:38:59.792991+00:00
 -- url     : https://prove2.me/theorems/d864eb5c-f6e5-43a7-9388-1d89e54a6f69
 -- title:

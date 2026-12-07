@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7a.hex_50.Def_RLCDiscrepancy_fourier
 -- name    : RLCDiscrepancy_fourier
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:52:30.759707+00:00
 -- url     : https://prove2.me/theorems/7a504624-317e-43ec-a253-50ff0fec9d7e
 -- title:

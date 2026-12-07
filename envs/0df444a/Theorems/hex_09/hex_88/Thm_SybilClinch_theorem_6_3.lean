@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_09.hex_88.Thm_SybilClinch_theorem_6_3
 -- name    : SybilClinch.theorem_6_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:47:54.368737+00:00
 -- url     : https://prove2.me/theorems/0988b99b-eb10-4f8f-b150-4ba717f0c15d
 -- title:

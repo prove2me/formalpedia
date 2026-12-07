@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_33.hex_91.Def_ReviewProvision_profit
 -- name    : ReviewProvision_profit
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:54:53.311048+00:00
 -- url     : https://prove2.me/theorems/33914025-e8e8-433f-b07f-697eeb71e704
 -- title:

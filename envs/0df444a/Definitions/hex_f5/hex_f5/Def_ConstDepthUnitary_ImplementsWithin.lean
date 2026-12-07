@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f5.hex_f5.Def_ConstDepthUnitary_ImplementsWithin
 -- name    : ConstDepthUnitary_ImplementsWithin
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:46:24.455054+00:00
 -- url     : https://prove2.me/theorems/f5f5f1b8-1d79-43a9-a36a-c3c587d6a8b2
 -- title:

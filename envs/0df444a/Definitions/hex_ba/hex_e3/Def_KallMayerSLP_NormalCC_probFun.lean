@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ba.hex_e3.Def_KallMayerSLP_NormalCC_probFun
 -- name    : KallMayerSLP_NormalCC_probFun
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:09:54.386346+00:00
 -- url     : https://prove2.me/theorems/bae31286-7e22-42bc-b09f-2e44e550fd58
 -- title:

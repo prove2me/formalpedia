@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_d1.Thm_GlobalTheory_SiegelSet_PerpBasis_gram_eq_transpose
 -- name    : GlobalTheory.SiegelSet.PerpBasis.gram_eq_transpose
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:58:36.328563+00:00
 -- url     : https://prove2.me/theorems/eed11df4-8922-5ba4-b390-90c4f9ceb930

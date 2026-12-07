@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_92.hex_5c.Thm_BipColorHard_lemma_29
 -- name    : BipColorHard.lemma_29
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:34:27.135066+00:00
 -- url     : https://prove2.me/theorems/925cd3fd-1e00-4325-92fc-a436f2704805
 -- title:

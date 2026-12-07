@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d3.hex_ab.Def_SparseSDP_TwoSided_Supplement_alg5
 -- name    : SparseSDP_TwoSided_Supplement_alg5
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:32:02.561985+00:00
 -- url     : https://prove2.me/theorems/d3ab125b-46ba-4079-8ba9-5642ad63e87e
 -- title:

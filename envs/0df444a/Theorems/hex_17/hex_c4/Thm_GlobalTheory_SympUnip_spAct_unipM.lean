@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_c4.Thm_GlobalTheory_SympUnip_spAct_unipM
 -- name    : GlobalTheory.SympUnip.spAct_unipM
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:03:34.804135+00:00
 -- url     : https://prove2.me/theorems/17c4975f-91a2-5c7b-823e-5dcfc2f62475

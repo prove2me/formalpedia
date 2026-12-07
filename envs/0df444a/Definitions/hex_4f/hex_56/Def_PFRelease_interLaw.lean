@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4f.hex_56.Def_PFRelease_interLaw
 -- name    : PFRelease_interLaw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:46:26.252095+00:00
 -- url     : https://prove2.me/theorems/4f56b907-91cd-4b06-9635-f8b1850715ae
 -- title:

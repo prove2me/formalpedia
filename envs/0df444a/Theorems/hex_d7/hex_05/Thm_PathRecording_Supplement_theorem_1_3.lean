@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d7.hex_05.Thm_PathRecording_Supplement_theorem_1_3
 -- name    : PathRecording.Supplement.theorem_1_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:31:53.781926+00:00
 -- url     : https://prove2.me/theorems/d705934f-a839-4c4c-97e0-f422253ce34a
 -- title:

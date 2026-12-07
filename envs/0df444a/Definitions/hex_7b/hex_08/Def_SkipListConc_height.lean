@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7b.hex_08.Def_SkipListConc_height
 -- name    : SkipListConc_height
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:49:55.841303+00:00
 -- url     : https://prove2.me/theorems/7b08ef61-d542-422f-b055-b4752e16c192
 -- title:

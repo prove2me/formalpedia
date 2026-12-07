@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c3.hex_9e.Thm_GreedNorm_lemma_3_4_aggregation
 -- name    : GreedNorm.lemma_3_4_aggregation
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T21:45:35.057411+00:00
 -- url     : https://prove2.me/theorems/c39e0ae4-649a-4d43-877a-94d12455fedc
 -- title:

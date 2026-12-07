@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_86.hex_10.Thm_RobustQSC_proposition_13
 -- name    : RobustQSC.proposition_13
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:51:24.75196+00:00
 -- url     : https://prove2.me/theorems/861012c3-638d-4679-b679-3d2113fe15b0
 -- title:

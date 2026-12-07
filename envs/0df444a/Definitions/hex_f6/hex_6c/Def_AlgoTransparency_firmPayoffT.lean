@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f6.hex_6c.Def_AlgoTransparency_firmPayoffT
 -- name    : AlgoTransparency_firmPayoffT
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:51:40.548002+00:00
 -- url     : https://prove2.me/theorems/f66c57f6-0075-40b3-a11c-aee02e6b48d9
 -- title:

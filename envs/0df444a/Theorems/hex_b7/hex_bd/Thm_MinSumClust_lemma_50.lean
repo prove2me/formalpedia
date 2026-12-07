@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b7.hex_bd.Thm_MinSumClust_lemma_50
 -- name    : MinSumClust.lemma_50
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:48:04.332274+00:00
 -- url     : https://prove2.me/theorems/b7bd1305-7e9e-460a-aadc-3a73135ac140
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_cf.Thm_GlobalTheory_T_exists_isGen_iso_pullback_lineBundle_zpow
 -- name    : GlobalTheory.T.exists_isGen_iso_pullback_lineBundle_zpow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:04:57.043312+00:00
 -- url     : https://prove2.me/theorems/f0cf0d7b-b737-55eb-8962-8ba2214af420

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_f4.Thm_GlobalTheory_DoubledPlaneEmb_extM_mulVec_of
 -- name    : GlobalTheory.DoubledPlaneEmb.extM_mulVec_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:04:46.219637+00:00
 -- url     : https://prove2.me/theorems/77f48b65-aa26-5359-a680-3930328430c2

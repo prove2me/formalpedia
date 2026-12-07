@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_98.hex_84.Thm_RotationLadder_Protocol_z_rotation_protocol
 -- name    : RotationLadder.Protocol.z_rotation_protocol
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:40:09.624623+00:00
 -- url     : https://prove2.me/theorems/9884741b-5dea-4cd2-8733-ddfb4b9be34b
 -- title:

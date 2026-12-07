@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_52.Thm_GlobalTheory_CompanionTheory_Gunr_TraceDual_trace_one_tmul
 -- name    : GlobalTheory.CompanionTheory.Gunr.TraceDual.trace_one_tmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:26:44.537747+00:00
 -- url     : https://prove2.me/theorems/7152977e-e39b-5900-955a-3cdb9cdeec93

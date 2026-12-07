@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1e.hex_44.Def_SymNormLoad_IsLoadTransform
 -- name    : SymNormLoad_IsLoadTransform
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:31:05.045147+00:00
 -- url     : https://prove2.me/theorems/1e447168-b875-4ec1-9035-a37bc343b662
 -- title:

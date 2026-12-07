@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_91.hex_14.Thm_PNormReg_lemma_11
 -- name    : PNormReg.lemma_11
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:40:30.821091+00:00
 -- url     : https://prove2.me/theorems/9114f6ae-6e71-4631-8c4e-8c04e88402da
 -- title:

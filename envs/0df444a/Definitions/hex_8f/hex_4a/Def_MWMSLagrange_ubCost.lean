@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8f.hex_4a.Def_MWMSLagrange_ubCost
 -- name    : MWMSLagrange_ubCost
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:06:06.65412+00:00
 -- url     : https://prove2.me/theorems/8f4aacbc-3369-4ccb-9b60-a2491bc77293
 -- title:

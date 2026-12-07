@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_42.hex_2d.Thm_QCollLB_lemma_3_1
 -- name    : QCollLB.lemma_3_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:13:25.6902+00:00
 -- url     : https://prove2.me/theorems/422d3945-3359-4555-bf36-abc7055a1f14
 -- title:

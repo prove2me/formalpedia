@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5a.hex_94.Thm_RhoArbitrage_theorem_3_8
 -- name    : RhoArbitrage.theorem_3_8
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T04:26:46.09948+00:00
 -- url     : https://prove2.me/theorems/5a9490ab-a983-4df5-b33c-46c2eae0add9
 -- title:

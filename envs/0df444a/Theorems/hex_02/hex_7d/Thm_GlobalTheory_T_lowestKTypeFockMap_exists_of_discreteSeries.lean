@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_7d.Thm_GlobalTheory_T_lowestKTypeFockMap_exists_of_discreteSeries
 -- name    : GlobalTheory.T.lowestKTypeFockMap_exists_of_discreteSeries
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T05:10:15.092771+00:00
 -- url     : https://prove2.me/theorems/027d622e-55fd-5bba-9450-71591f521be6

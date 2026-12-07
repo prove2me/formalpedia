@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_71.Thm_GlobalTheory_T_exists_adelic_unitary_conj_selfDual_majorant_levels
 -- name    : GlobalTheory.T.exists_adelic_unitary_conj_selfDual_majorant_levels
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:02:47.407149+00:00
 -- url     : https://prove2.me/theorems/50713613-69a8-5507-a143-aeaf9db93351

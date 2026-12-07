@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_91.hex_88.Def_CompNonlocal_ASP_advError
 -- name    : CompNonlocal_ASP_advError
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:45:03.99196+00:00
 -- url     : https://prove2.me/theorems/91888dd2-c9e2-4d5c-be84-84f13390d632
 -- title:

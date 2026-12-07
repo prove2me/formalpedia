@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4a.hex_46.Def_BlockBochner_bochD1
 -- name    : BlockBochner_bochD1
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:36:35.256109+00:00
 -- url     : https://prove2.me/theorems/4a46cfe7-441f-4701-82b4-6d718090e06b
 -- title:

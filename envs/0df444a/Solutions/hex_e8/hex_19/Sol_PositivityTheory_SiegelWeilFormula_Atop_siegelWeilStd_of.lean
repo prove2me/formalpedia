@@ -1,0 +1,95 @@
+-- Prove2me | solution 1 for PositivityTheory.SiegelWeilFormula.Atop.siegelWeilStd_of
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-1
+-- created : 2026-12-07T03:17:36.696302+00:00
+-- url     : https://prove2.me/submissions/41185c09-c43f-47e7-8e6b-8354be35583b
+
+import Definitions.hex_fc.hex_19.Def_Development_WeilBound_CoreStatements_AutomorphicKernels_SiegelWeilFormula_FockVacuumBounds_FieldOf
+import Definitions.hex_b6.hex_b5.Def_Development_WeilBound_CoreStatements_AutomorphicKernels_SiegelWeilFormula_FockVacuumBounds_MainLe
+import Definitions.hex_1e.hex_b9.Def_Development_WeilBound_CoreStatements_AutomorphicKernels_SiegelWeilFormula_FockVacuumBounds_MainEq
+import Definitions.hex_02.hex_ab.Def_Development_WeilBound_CoreStatements_AutomorphicKernels_SiegelWeilFormula_FockVacuumBounds_VacAll
+import Definitions.hex_72.hex_83.Def_Development_WeilBound_CoreStatements_AutomorphicKernels_SiegelWeilFormula_ThetaSchwartzSums_HolValueAtFinsum
+import Definitions.hex_f5.hex_a1.Def_Development_WeilBound_CoreStatements_AutomorphicKernels_SiegelWeilFormula_EisensteinMeromorphy_MeromorphicOnOfWeak
+import Definitions.hex_89.hex_1b.Def_Development_WeilBound_CoreStatements_AutomorphicKernels_SiegelWeilFormula_EisensteinMeromorphy_SecK
+import Definitions.hex_6c.hex_a7.Def_Development_WeilBound_CoreStatements_AutomorphicKernels_SiegelWeilFormula_EisensteinMeromorphy_Strong
+import Definitions.hex_f0.hex_e8.Def_Development_WeilBound_RepresentationTheoryGL_EisensteinSeries_SiegelEisensteinHalfPlane_SchwartzBruhatMajorants_SiegelMultOf
+import Definitions.hex_ba.hex_14.Def_Development_WeilBound_CoreStatements_AutomorphicKernels_SiegelWeilFormula_AdelicEisensteinSeries_MajorantW
+import Definitions.hex_a3.hex_42.Def_Development_WeilBound_CoreStatements_AutomorphicKernels_SiegelWeilFormula_FourierCompactness_WeylElementTransposeMul
+import Definitions.hex_c5.hex_ac.Def_Development_WeilBound_CoreStatements_AutomorphicKernels_SiegelWeilFormula_FourierCompactness_SigmaSigmaOfGood
+import Definitions.hex_fe.hex_df.Def_Development_WeilBound_CoreStatements_AutomorphicKernels_SiegelWeilFormula_FourierCompactness_ContinuousChr
+import Definitions.hex_ff.hex_d5.Def_Development_WeilBound_CoreStatements_AutomorphicKernels_SiegelWeilFormula_FourierCompactness_FourierZero
+import Definitions.hex_d8.hex_9b.Def_Development_WeilBound_CoreStatements_AutomorphicKernels_SiegelWeilFormula_SingularHermitian_LamSingOf
+import Definitions.hex_e4.hex_1f.Def_Development_WeilBound_CoreStatements_AutomorphicKernels_SiegelWeilFormula_CayleyTransform_RdEx
+import Definitions.hex_3f.hex_22.Def_Development_WeilBound_CoreStatements_AutomorphicKernels_SiegelWeilFormula_CayleyTransform_DenseW
+import Definitions.hex_83.hex_70.Def_Development_WeilBound_CoreStatements_AutomorphicKernels_SiegelWeilFormula_FockSpaces_LiftExOf
+import Definitions.hex_d6.hex_d4.Def_Development_WeilBound_CoreStatements_AutomorphicKernels_SiegelWeilFormula_WhittakerCovolume_ParabolicLowerBlockZero
+import Definitions.hex_37.hex_bb.Def_Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_AbsoluteConvergence_VacuumGeneratesPolynomials
+import Definitions.hex_1e.hex_4b.Def_Development_WeilBound_CoreStatements_AutomorphicKernels_SiegelWeilFormula_WhittakerCovolume_WhitAtCOneIff
+import Definitions.hex_df.hex_66.Def_Development_WeilBound_CoreStatements_AutomorphicKernels_SiegelWeilFormula_WhittakerCovolume_IwaRedOfC
+import Definitions.hex_1d.hex_d7.Def_Development_WeilBound_CoreStatements_AutomorphicKernels_SiegelWeilFormula_WhittakerCovolume_PureGenSubFock
+import Definitions.hex_cb.hex_f3.Def_Development_WeilBound_CoreStatements_AutomorphicKernels_SiegelWeilFormula_WhittakerCovolume_LinRedC
+import Definitions.hex_75.hex_08.Def_Development_WeilBound_CoreStatements_AutomorphicKernels_SiegelWeilFormula_WhittakerCovolume_CoreX
+import Definitions.hex_dc.hex_c8.Def_Development_WeilBound_CoreStatements_AutomorphicKernels_SiegelWeilFormula_WhittakerCovolume_DictAsm
+import Definitions.hex_55.hex_93.Def_Development_WeilBound_CoreStatements_AutomorphicKernels_SiegelWeilFormula_WhittakerCovolume_GramZeroLeft
+import Definitions.hex_54.hex_1d.Def_Development_WeilBound_CoreStatements_AutomorphicKernels_SiegelWeilFormula_WhittakerGlobalFactors_WXMain
+import Definitions.hex_99.hex_54.Def_Development_WeilBound_CoreStatements_AutomorphicKernels_SiegelWeilFormula_WhittakerEqualRank_WqMain
+import Definitions.hex_06.hex_e8.Def_Development_WeilBound_CoreStatements_AutomorphicKernels_UnitarySchrodingerModel_UnitarySchrodingerLemmas_LowRankSiegelDensities_SiegelDensitiesLowAOf
+import Definitions.hex_c0.hex_75.Def_Development_WeilBound_CoreStatements_AutomorphicKernels_SiegelWeilFormula_FockVacuumBounds_SiegelWeilStdLeaves
+import Theorems.hex_46.hex_f9.Thm_PositivityTheory_RgEis_Hd_eisBL
+import Theorems.hex_42.hex_a7.Thm_PositivityTheory_SiegelWeilFormula_Aeis_eisWk
+import Theorems.hex_6c.hex_b5.Thm_PositivityTheory_SiegelWeilFormula_Atop_fieldOf
+import Theorems.hex_78.hex_bf.Thm_PositivityTheory_SiegelWeilFormula_Atop_mainEq_of
+import Theorems.hex_b7.hex_f8.Thm_PositivityTheory_SiegelWeilFormula_Atop_mainLeOf
+import Theorems.hex_b3.hex_6d.Thm_PositivityTheory_SiegelWeilFormula_Atop_vacAllOfC
+import Theorems.hex_8e.hex_fd.Thm_PositivityTheory_SiegelWeilFormula_KFock_fockMem
+import Theorems.hex_37.hex_30.Thm_PositivityTheory_SiegelWeilFormula_KFock_liftEx
+import Theorems.hex_19.hex_e6.Thm_PositivityTheory_SiegelWeilFormula_KMain_mainOf
+import Theorems.hex_db.hex_b3.Thm_PositivityTheory_SiegelWeilFormula_KSing_lamSing_of
+import Theorems.hex_ed.hex_ca.Thm_PositivityTheory_SiegelWeilFormula_Khead_eisStrong_of
+import Theorems.hex_7f.hex_d5.Thm_PositivityTheory_SiegelWeilFormula_Khead_headOf
+import Theorems.hex_26.hex_83.Thm_PositivityTheory_SiegelWeilFormula_Khead_secK
+import Theorems.hex_9c.hex_9a.Thm_PositivityTheory_SiegelWeilFormula_Krd_denseW
+import Theorems.hex_99.hex_7f.Thm_PositivityTheory_SiegelWeilFormula_Krd_rdEx
+import Theorems.hex_69.hex_d5.Thm_PositivityTheory_SiegelWeilFormula_kfour_auxEx
+import Theorems.hex_7a.hex_27.Thm_PositivityTheory_SiegelWeilFormula_kfour_coefEx
+import Theorems.hex_ee.hex_9a.Thm_PositivityTheory_SiegelWeilFormula_kfour_fourierZero
+import Theorems.hex_3c.hex_81.Thm_PositivityTheory_SiegelWeilFormula_kfour_lamBd
+import Theorems.hex_63.hex_6c.Thm_ReciprocityTheory_ChartRestriction_G_Out_TLinPf_hA
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open scoped TensorProduct NNReal Matrix SchwartzMap Classical
+open NumberField IsDedekindDomain MeasureTheory Filter Topology Formalism.MainNotions.GlobalTheoryTheory.GenusMassVolumes
+open GlobalTheory.WeilM GlobalTheory.AdelicU GlobalTheory.LFun GlobalTheory.IndefiniteRowSideFullHecke.WeilTensorModels GlobalTheory.ThK.Dbl GlobalTheory.Cont PositivityTheory.Rg.Sw
+open PositivityTheory PositivityTheory.SiegelWeilFormula
+namespace PositivityTheory.SiegelWeilFormula
+namespace Atop
+theorem _root_.solution (hA : AbsThm) (hT : TAll) (hTC : ThetaCoef) (hLo : LocOpEx) (hLI : LocInst)
+    (hGS : GSplit) (hGI : GIinv) (hGD : GIdil) (hKP : KFinPoly) (hPK : PolyKFin) (hU : Unfold)
+    (hW : WhitK) (hWE : WhitEq) (hG : AbsSt.GenCore) (hLD : LDEx) (hVK : VacK) (hSt : Step) :
+    SiegelWeilStd := by
+  have hBL : EisBL := PositivityTheory.RgEis.Hd.eisBL
+  have hSK : SecK := Khead.secK
+  have hAux : AuxiliaryPrimeFunction := kfour.auxEx
+  have hRD : RDEx := Krd.rdEx
+  have hFM : FockMem := KFock.fockMem
+  have hLE : LiftEx := KFock.liftEx hT.1
+  have hLB : LamBd := kfour.lamBd
+  have hLS : LamSing := KSing.lamSing_of kfour.coefEx kfour.fourierZero Krd.denseW hAux
+  have hEW : EisWk := Aeis.eisWk
+  have hMain := KMain.mainOf hA hT hTC hRD hAux hFM hLE hLo hLI hGS hGI hGD hKP hPK hSK hLB hLS hU hW
+  have hLt := Khead.headOf hBL hSK (Khead.eisStrong_of hBL) hMain
+  have hEq := Atop.mainEq_of hA hT hTC hRD hAux hFM hLE hLo hLI hGS hGI hGD hKP hPK hSK hLB hLS hU hEW hWE
+  have hVA := Atop.vacAllOfC hG hT hAux hFM hLE hLo hLI hGS hGI hGD hKP hPK hSK hEW
+  have hLe := Atop.mainLeOf hRD hLD hVK hPK hEq hSt hVA
+  exact Atop.fieldOf hBL hSK hLt hLe
+end Atop
+end PositivityTheory.SiegelWeilFormula

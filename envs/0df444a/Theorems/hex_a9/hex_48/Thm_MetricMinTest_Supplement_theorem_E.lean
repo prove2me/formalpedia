@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a9.hex_48.Thm_MetricMinTest_Supplement_theorem_E
 -- name    : MetricMinTest.Supplement.theorem_E
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:41:56.813209+00:00
 -- url     : https://prove2.me/theorems/a9482b8e-8142-407e-a056-ece932dc492d
 -- title:

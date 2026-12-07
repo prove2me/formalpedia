@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_cc.Thm_PositivityTheory_AdelicQuotientData_height_param_nonneg_isOpen_vecInt
 -- name    : PositivityTheory.AdelicQuotientData.height_param_nonneg.isOpen_vecInt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:28:57.753399+00:00
 -- url     : https://prove2.me/theorems/47cc0cf8-3bc6-5dc5-bdc8-45a44dcf2755

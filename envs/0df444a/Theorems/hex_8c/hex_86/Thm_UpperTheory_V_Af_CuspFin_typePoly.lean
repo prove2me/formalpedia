@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_86.Thm_UpperTheory_V_Af_CuspFin_typePoly
 -- name    : UpperTheory.V.Af.CuspFin.typePoly
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:35:06.31735+00:00
 -- url     : https://prove2.me/theorems/8c86cca3-2ace-5921-ba18-0c9d2633d3d8

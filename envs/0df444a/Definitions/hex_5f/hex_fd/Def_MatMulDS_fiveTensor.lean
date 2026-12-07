@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5f.hex_fd.Def_MatMulDS_fiveTensor
 -- name    : MatMulDS_fiveTensor
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:03:40.623202+00:00
 -- url     : https://prove2.me/theorems/5ffdb58c-a056-4901-8283-a2c3e3648514
 -- title:

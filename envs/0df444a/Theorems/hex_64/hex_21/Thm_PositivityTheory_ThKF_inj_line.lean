@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_21.Thm_PositivityTheory_ThKF_inj_line
 -- name    : PositivityTheory.ThKF.inj_line
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:21:03.224139+00:00
 -- url     : https://prove2.me/theorems/64212796-9076-5e77-90b7-bdcb3d706a54

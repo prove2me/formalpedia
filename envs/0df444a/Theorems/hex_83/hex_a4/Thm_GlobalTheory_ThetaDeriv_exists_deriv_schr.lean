@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_a4.Thm_GlobalTheory_ThetaDeriv_exists_deriv_schr
 -- name    : GlobalTheory.ThetaDeriv.exists_deriv_schr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T23:07:21.143981+00:00
 -- url     : https://prove2.me/theorems/83a4180f-0840-5696-91c8-c106f557e67a

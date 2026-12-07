@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_5c.Thm_P2M_GlobalTheory_TopLevelInv_conjPrime_conjPrime__1a6f28ff0bf2
 -- name    : P2M_GlobalTheory_TopLevelInv_conjPrime_conjPrime__1a6f28ff0bf2
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:29:06.393211+00:00
 -- url     : https://prove2.me/theorems/a15cb9ea-dea8-56c9-81cb-af604c2b0256

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0f.hex_ea.Def_DetCCHard_Is3CNF
 -- name    : DetCCHard_Is3CNF
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:35:21.903432+00:00
 -- url     : https://prove2.me/theorems/0fea9487-32d1-4aac-a388-10a9e47c4fc5
 -- title:

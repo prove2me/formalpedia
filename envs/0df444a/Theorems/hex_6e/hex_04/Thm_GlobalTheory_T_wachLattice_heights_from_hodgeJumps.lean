@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_04.Thm_GlobalTheory_T_wachLattice_heights_from_hodgeJumps
 -- name    : GlobalTheory.T.wachLattice_heights_from_hodgeJumps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T17:52:00.24969+00:00
 -- url     : https://prove2.me/theorems/6e040f1b-1b14-5b26-a19c-8e4c8c8b42ab

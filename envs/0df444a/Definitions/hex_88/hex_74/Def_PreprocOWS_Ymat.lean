@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_88.hex_74.Def_PreprocOWS_Ymat
 -- name    : PreprocOWS_Ymat
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:26:49.617632+00:00
 -- url     : https://prove2.me/theorems/88744219-f547-4bc2-a59b-cf6e3d1ec34b
 -- title:

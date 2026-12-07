@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b1.hex_9c.Thm_NNPartTree_lemma_5_3
 -- name    : NNPartTree.lemma_5_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:09:15.809902+00:00
 -- url     : https://prove2.me/theorems/b19cece1-e598-4525-8315-245e91bd82aa
 -- title:

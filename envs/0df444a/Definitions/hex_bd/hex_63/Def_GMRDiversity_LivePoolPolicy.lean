@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bd.hex_63.Def_GMRDiversity_LivePoolPolicy
 -- name    : GMRDiversity_LivePoolPolicy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-12T06:39:28.919791+00:00
 -- url     : https://prove2.me/theorems/bd6300a7-a983-4e3f-81bf-46493c6a9874
 -- title:

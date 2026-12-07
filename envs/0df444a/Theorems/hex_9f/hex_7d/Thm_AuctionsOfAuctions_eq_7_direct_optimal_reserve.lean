@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9f.hex_7d.Thm_AuctionsOfAuctions_eq_7_direct_optimal_reserve
 -- name    : AuctionsOfAuctions.eq_7_direct_optimal_reserve
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:27:24.720777+00:00
 -- url     : https://prove2.me/theorems/9f7d26af-5ec1-4ab6-82a5-12dabaa42919
 -- title:

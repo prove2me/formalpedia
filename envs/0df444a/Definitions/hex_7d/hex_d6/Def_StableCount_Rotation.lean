@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7d.hex_d6.Def_StableCount_Rotation
 -- name    : StableCount_Rotation
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:48:02.879682+00:00
 -- url     : https://prove2.me/theorems/7dd61e5b-19f8-40a2-8368-24407d72d158
 -- title:

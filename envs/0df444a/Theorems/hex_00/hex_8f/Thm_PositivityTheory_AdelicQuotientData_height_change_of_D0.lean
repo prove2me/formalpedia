@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_8f.Thm_PositivityTheory_AdelicQuotientData_height_change_of_D0
 -- name    : PositivityTheory.AdelicQuotientData.height_change_of_D0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:31:31.265022+00:00
 -- url     : https://prove2.me/theorems/008f6260-a251-5e73-848c-6d769346233b

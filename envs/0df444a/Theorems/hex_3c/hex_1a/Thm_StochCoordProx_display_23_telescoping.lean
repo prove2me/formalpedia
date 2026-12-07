@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3c.hex_1a.Thm_StochCoordProx_display_23_telescoping
 -- name    : StochCoordProx.display_23_telescoping
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:35:00.262104+00:00
 -- url     : https://prove2.me/theorems/3c1af431-a905-41fc-adea-4bdc13aaddd2
 -- title:

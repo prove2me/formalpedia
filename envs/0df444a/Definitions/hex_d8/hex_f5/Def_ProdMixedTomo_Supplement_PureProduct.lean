@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d8.hex_f5.Def_ProdMixedTomo_Supplement_PureProduct
 -- name    : ProdMixedTomo_Supplement_PureProduct
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T22:30:03.301211+00:00
 -- url     : https://prove2.me/theorems/d8f5246c-2a83-4af2-84fd-ec35f8d33be7
 -- title:

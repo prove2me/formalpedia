@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_37.hex_ab.Def_ImpactCopula_mpdd
 -- name    : ImpactCopula_mpdd
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:53:53.22646+00:00
 -- url     : https://prove2.me/theorems/37ab36be-dfd7-4607-9b7c-c6b228c12fbc
 -- title:

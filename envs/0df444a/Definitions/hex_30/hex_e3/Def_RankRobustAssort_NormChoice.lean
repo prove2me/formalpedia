@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_30.hex_e3.Def_RankRobustAssort_NormChoice
 -- name    : RankRobustAssort_NormChoice
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:24:10.920605+00:00
 -- url     : https://prove2.me/theorems/30e3eff0-2f4d-44dd-ae02-6c1e17abbc2d
 -- title:

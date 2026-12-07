@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_63.hex_c5.Def_AGProxGap_Supplement_liftSeq
 -- name    : AGProxGap_Supplement_liftSeq
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:18:35.017213+00:00
 -- url     : https://prove2.me/theorems/63c5ff60-52c6-4ec5-bb9d-4119c9dfe477
 -- title:

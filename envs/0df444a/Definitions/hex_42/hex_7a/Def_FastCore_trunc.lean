@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_42.hex_7a.Def_FastCore_trunc
 -- name    : FastCore_trunc
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:28:58.250758+00:00
 -- url     : https://prove2.me/theorems/427a3d0f-6193-4567-b908-2f1cf9ab70b8
 -- title:

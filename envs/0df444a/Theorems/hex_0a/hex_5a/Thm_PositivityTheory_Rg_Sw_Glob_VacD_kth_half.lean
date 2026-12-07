@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_5a.Thm_PositivityTheory_Rg_Sw_Glob_VacD_kth_half
 -- name    : PositivityTheory.Rg.Sw.Glob.VacD.kth_half
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:41:09.471547+00:00
 -- url     : https://prove2.me/theorems/0a5a4f99-a220-5290-acc1-174271f0e60b

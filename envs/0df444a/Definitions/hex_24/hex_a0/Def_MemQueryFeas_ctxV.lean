@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_24.hex_a0.Def_MemQueryFeas_ctxV
 -- name    : MemQueryFeas_ctxV
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:34:22.022472+00:00
 -- url     : https://prove2.me/theorems/24a06072-5ea1-4d72-be6d-adced862cba5
 -- title:

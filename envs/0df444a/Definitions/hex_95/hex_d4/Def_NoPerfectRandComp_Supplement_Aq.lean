@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_95.hex_d4.Def_NoPerfectRandComp_Supplement_Aq
 -- name    : NoPerfectRandComp_Supplement_Aq
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T10:10:34.013918+00:00
 -- url     : https://prove2.me/theorems/95d464ac-aa14-4580-87f2-afa1e51343b0
 -- title:

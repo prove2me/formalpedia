@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b6.hex_d5.Thm_GreedNorm_coverage_monotone_submodular
 -- name    : GreedNorm.coverage_monotone_submodular
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T21:44:33.848814+00:00
 -- url     : https://prove2.me/theorems/b6d5eb57-fea8-4086-ad0b-28485946289d
 -- title:

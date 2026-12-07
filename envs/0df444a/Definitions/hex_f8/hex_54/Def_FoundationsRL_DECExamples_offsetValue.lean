@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f8.hex_54.Def_FoundationsRL_DECExamples_offsetValue
 -- name    : FoundationsRL_DECExamples_offsetValue
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:20:46.842986+00:00
 -- url     : https://prove2.me/theorems/f8545db9-ab36-42fe-8311-7d7bcea10e56
 -- title:

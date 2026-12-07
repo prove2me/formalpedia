@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e1.hex_1a.Def_FlexRigidity_Supplement_CHSH
 -- name    : FlexRigidity_Supplement_CHSH
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T22:07:26.43182+00:00
 -- url     : https://prove2.me/theorems/e11a12ad-c6a3-44b1-85a6-5ed340fc550b
 -- title:

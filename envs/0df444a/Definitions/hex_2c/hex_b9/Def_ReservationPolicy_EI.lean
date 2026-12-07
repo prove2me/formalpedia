@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2c.hex_b9.Def_ReservationPolicy_EI
 -- name    : ReservationPolicy_EI
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T20:24:50.247022+00:00
 -- url     : https://prove2.me/theorems/2cb9098e-3472-41f9-93b6-e31b2d70aa45
 -- title:

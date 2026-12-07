@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b4.hex_68.Thm_IIDMatchHard_Supplement_theorem_3_10
 -- name    : IIDMatchHard.Supplement.theorem_3_10
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T00:21:35.453169+00:00
 -- url     : https://prove2.me/theorems/b46822b6-85a3-499d-8cab-b1357d8aac76
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_e5.Thm_GlobalTheory_ThK_PlaneForm_planeMat_mul_planeCoef
 -- name    : GlobalTheory.ThK.PlaneForm.planeMat_mul_planeCoef
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:12:45.864238+00:00
 -- url     : https://prove2.me/theorems/f4e5f6b8-d409-5fdc-96e8-f1803942d30e

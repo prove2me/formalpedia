@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ee.hex_61.Def_CEPolytopeHard_IsConvexEFP
 -- name    : CEPolytopeHard_IsConvexEFP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:16:10.192768+00:00
 -- url     : https://prove2.me/theorems/ee61f0ad-9b9b-4a3e-a121-b1803e065b4e
 -- title:

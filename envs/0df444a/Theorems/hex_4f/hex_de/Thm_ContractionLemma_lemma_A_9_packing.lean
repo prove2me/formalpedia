@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4f.hex_de.Thm_ContractionLemma_lemma_A_9_packing
 -- name    : ContractionLemma.lemma_A_9_packing
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:59:45.113915+00:00
 -- url     : https://prove2.me/theorems/4fde6036-50c7-459f-bd49-d2f2aea9f04f
 -- title:

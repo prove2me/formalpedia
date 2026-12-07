@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_35.hex_07.Def_PrettyGoodShadow_laplaceRisk
 -- name    : PrettyGoodShadow_laplaceRisk
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:23:57.690195+00:00
 -- url     : https://prove2.me/theorems/3507aa13-a6e9-48f3-bd38-1d37eb354493
 -- title:

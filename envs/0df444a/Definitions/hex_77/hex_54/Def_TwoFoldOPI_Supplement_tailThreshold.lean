@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_77.hex_54.Def_TwoFoldOPI_Supplement_tailThreshold
 -- name    : TwoFoldOPI_Supplement_tailThreshold
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T13:51:12.435771+00:00
 -- url     : https://prove2.me/theorems/7754ead5-32d0-4fa4-b7cf-d06143c4bfbc
 -- title:

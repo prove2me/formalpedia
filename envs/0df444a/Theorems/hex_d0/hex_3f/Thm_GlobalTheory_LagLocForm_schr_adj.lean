@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_3f.Thm_GlobalTheory_LagLocForm_schr_adj
 -- name    : GlobalTheory.LagLocForm.schr_adj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:43:19.453733+00:00
 -- url     : https://prove2.me/theorems/d03f0eda-d9f0-50c1-9c03-5d14e7a39d47

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_6c.Thm_GlobalTheory_T_splits_completely_over_intermediate_of_splits_over_rat
 -- name    : GlobalTheory.T.splits_completely_over_intermediate_of_splits_over_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:10:07.934743+00:00
 -- url     : https://prove2.me/theorems/166c2bd1-51ce-5fdf-ba88-deb24dd929c2

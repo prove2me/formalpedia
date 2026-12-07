@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_6d.Thm_GlobalTheory_InertFrameLoc_piW_tmul
 -- name    : GlobalTheory.InertFrameLoc.piW_tmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:46:36.236727+00:00
 -- url     : https://prove2.me/theorems/cf6dc440-7db7-58f4-94e8-bb296cb9d2e0

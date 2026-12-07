@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_af.Thm_GlobalTheory_Mem_R3_Res_nzAt_scal
 -- name    : GlobalTheory.Mem.R3.Res.nzAt_scal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:46:23.503461+00:00
 -- url     : https://prove2.me/theorems/98af9b73-8591-57dd-a242-e9a0d351fe2c

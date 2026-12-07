@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_94.hex_7d.Thm_BlockchainNV_blockchain_expected_profit
 -- name    : BlockchainNV.blockchain_expected_profit
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:43:13.147187+00:00
 -- url     : https://prove2.me/theorems/947de980-ed1c-4353-b11e-2af42f5185b9
 -- title:

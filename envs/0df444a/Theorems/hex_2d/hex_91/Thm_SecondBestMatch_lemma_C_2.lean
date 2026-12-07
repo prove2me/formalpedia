@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2d.hex_91.Thm_SecondBestMatch_lemma_C_2
 -- name    : SecondBestMatch.lemma_C_2
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:27:27.984092+00:00
 -- url     : https://prove2.me/theorems/2d9105b4-4a6f-468f-94f8-159d3840584a
 -- title:

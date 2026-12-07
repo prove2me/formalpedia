@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_20.Thm_PositivityTheory_AdelicQuotientData_kept_block_at_of_pair_level_chain_threshold
 -- name    : PositivityTheory.AdelicQuotientData.kept_block_at_of_pair_level_chain_threshold
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:38:00.503576+00:00
 -- url     : https://prove2.me/theorems/ee20ce5b-9f9f-5097-81da-09cf31419a9c

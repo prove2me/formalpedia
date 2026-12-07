@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ba.hex_75.Def_QuasiStrictNE_OracleComputesLocalFormula
 -- name    : QuasiStrictNE_OracleComputesLocalFormula
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T13:07:14.687888+00:00
 -- url     : https://prove2.me/theorems/ba758e35-534b-4de0-a45d-b1e9d732e5d5
 -- title:

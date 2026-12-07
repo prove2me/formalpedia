@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_76.hex_cb.Thm_FewInnerTSP_sec_3_eq_5
 -- name    : FewInnerTSP.sec_3_eq_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:26:48.837951+00:00
 -- url     : https://prove2.me/theorems/76cbca6e-40e5-45b7-821b-93db12f64ee2
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_43.hex_cb.Thm_BasketMVMNL_eq_EC_5
 -- name    : BasketMVMNL.eq_EC_5
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T10:31:43.222544+00:00
 -- url     : https://prove2.me/theorems/43cb7a17-aae0-4a9e-88a7-fd6f8b7ba955
 -- title:

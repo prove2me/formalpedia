@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2d.hex_5b.Def_RelaxedIndexability_Supplement_optimalValue
 -- name    : RelaxedIndexability_Supplement_optimalValue
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T03:00:57.563732+00:00
 -- url     : https://prove2.me/theorems/2d5b358e-9606-4558-808b-bcda475101a1
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d5.hex_6e.Def_SilverRateSC_costV
 -- name    : SilverRateSC_costV
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:45:01.403885+00:00
 -- url     : https://prove2.me/theorems/d56e6cfb-9c4c-49f4-a25a-7dde42244a97
 -- title:

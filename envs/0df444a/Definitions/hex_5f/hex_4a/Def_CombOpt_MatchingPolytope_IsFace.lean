@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5f.hex_4a.Def_CombOpt_MatchingPolytope_IsFace
 -- name    : CombOpt_MatchingPolytope_IsFace
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:06:14.264543+00:00
 -- url     : https://prove2.me/theorems/5f4a6541-3d88-40e7-bafa-c7dab39264b4
 -- title:

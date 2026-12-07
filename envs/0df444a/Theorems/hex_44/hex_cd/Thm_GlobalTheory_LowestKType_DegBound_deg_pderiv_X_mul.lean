@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_cd.Thm_GlobalTheory_LowestKType_DegBound_deg_pderiv_X_mul
 -- name    : GlobalTheory.LowestKType.DegBound.deg_pderiv_X_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:46:37.640619+00:00
 -- url     : https://prove2.me/theorems/44cdbfdf-9d58-56be-8b02-d01dcadc68e0

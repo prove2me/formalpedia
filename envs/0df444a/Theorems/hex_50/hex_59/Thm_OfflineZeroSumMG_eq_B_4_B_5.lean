@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_50.hex_59.Thm_OfflineZeroSumMG_eq_B_4_B_5
 -- name    : OfflineZeroSumMG.eq_B_4_B_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:28:45.387461+00:00
 -- url     : https://prove2.me/theorems/5059e903-934d-4961-8a70-5dcea009e654
 -- title:

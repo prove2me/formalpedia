@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_94.hex_4a.Def_OrderedExperts_genEst
 -- name    : OrderedExperts_genEst
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:33:29.975213+00:00
 -- url     : https://prove2.me/theorems/944aa7c5-7159-4436-9088-5889627a7882
 -- title:

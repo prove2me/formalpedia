@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c5.hex_e9.Def_FairReplay_uniformTape
 -- name    : FairReplay_uniformTape
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-12T06:46:14.561194+00:00
 -- url     : https://prove2.me/theorems/c5e94feb-24bc-40c9-93bd-be94e56204d8
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0a.hex_c4.Def_OracleStateHSP_dotG
 -- name    : OracleStateHSP_dotG
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T11:29:39.503299+00:00
 -- url     : https://prove2.me/theorems/0ac484cc-00c7-4c23-83e9-f0e057fc7e11
 -- title:

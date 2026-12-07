@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_98.hex_69.Thm_CondGeoVerif_theorem_A_1
 -- name    : CondGeoVerif.theorem_A_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:32:58.89345+00:00
 -- url     : https://prove2.me/theorems/98695b61-738f-4de9-a1cd-2aaf6b4a3651
 -- title:

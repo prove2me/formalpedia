@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_87.hex_74.Def_HDXHitting_cMax
 -- name    : HDXHitting_cMax
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:58:20.075822+00:00
 -- url     : https://prove2.me/theorems/8774cec3-127e-48c9-aafb-ee6f2a2f9250
 -- title:

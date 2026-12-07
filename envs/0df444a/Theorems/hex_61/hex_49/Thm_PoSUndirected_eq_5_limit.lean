@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_61.hex_49.Thm_PoSUndirected_eq_5_limit
 -- name    : PoSUndirected.eq_5_limit
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:58:10.381203+00:00
 -- url     : https://prove2.me/theorems/6149a076-6ce6-42b6-b0f5-f8d92ccd5bc5
 -- title:

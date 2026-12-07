@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_0c.hex_81.Thm_ImpuritySim_corollary_5_2
 -- name    : ImpuritySim.corollary_5_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T08:36:20.977296+00:00
 -- url     : https://prove2.me/theorems/0c81deae-37f7-4685-94d6-8d438ee306e5
 -- title:

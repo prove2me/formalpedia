@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_63.hex_cc.Def_DDNNFNeg_Supplement_encodeNNF
 -- name    : DDNNFNeg_Supplement_encodeNNF
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T21:47:56.907418+00:00
 -- url     : https://prove2.me/theorems/63cc29d5-5351-448c-9e57-6c32114f6b7a
 -- title:

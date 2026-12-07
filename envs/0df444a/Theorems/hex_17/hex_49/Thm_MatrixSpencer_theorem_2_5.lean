@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_17.hex_49.Thm_MatrixSpencer_theorem_2_5
 -- name    : MatrixSpencer.theorem_2_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:46:23.965319+00:00
 -- url     : https://prove2.me/theorems/1749f10f-2b5d-47ab-bd4a-9f9a88f86e9c
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_19.hex_10.Def_MaxCompForest_Supplement_encQuantIn
 -- name    : MaxCompForest_Supplement_encQuantIn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:14:49.544497+00:00
 -- url     : https://prove2.me/theorems/191038e0-974f-4ff7-8a0a-874172a8c2cc
 -- title:

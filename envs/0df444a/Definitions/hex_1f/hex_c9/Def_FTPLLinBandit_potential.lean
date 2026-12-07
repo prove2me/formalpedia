@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1f.hex_c9.Def_FTPLLinBandit_potential
 -- name    : FTPLLinBandit_potential
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:01:23.7273+00:00
 -- url     : https://prove2.me/theorems/1fc92089-c61f-4b6d-972d-76df18989883
 -- title:

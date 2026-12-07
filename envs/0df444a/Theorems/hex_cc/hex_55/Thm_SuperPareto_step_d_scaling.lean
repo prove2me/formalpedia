@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_cc.hex_55.Thm_SuperPareto_step_d_scaling
 -- name    : SuperPareto.step_d_scaling
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:16:16.899434+00:00
 -- url     : https://prove2.me/theorems/cc550761-1ac1-4fb8-919a-b20ceb5f40da
 -- title:

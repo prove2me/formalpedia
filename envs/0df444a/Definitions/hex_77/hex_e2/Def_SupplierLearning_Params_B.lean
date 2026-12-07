@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_77.hex_e2.Def_SupplierLearning_Params_B
 -- name    : SupplierLearning_Params_B
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:43:36.005638+00:00
 -- url     : https://prove2.me/theorems/77e2e962-f37d-4afe-bdc0-908678ef1e4d
 -- title:

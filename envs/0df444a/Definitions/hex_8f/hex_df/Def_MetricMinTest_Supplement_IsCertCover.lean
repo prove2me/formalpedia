@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8f.hex_df.Def_MetricMinTest_Supplement_IsCertCover
 -- name    : MetricMinTest_Supplement_IsCertCover
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:36:00.013978+00:00
 -- url     : https://prove2.me/theorems/8fdf6e6d-6428-4040-89d9-ba3602928959
 -- title:

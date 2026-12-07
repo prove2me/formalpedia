@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_51.hex_9a.Thm_BernoulliPoA_case_1
 -- name    : BernoulliPoA.case_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T12:45:59.034334+00:00
 -- url     : https://prove2.me/theorems/519a9a47-1682-4351-9348-3f3d3b799644
 -- title:

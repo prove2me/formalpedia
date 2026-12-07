@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f3.hex_af.Thm_FairDiffusionLimit_theorem_7_a
 -- name    : FairDiffusionLimit.theorem_7_a
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:29:17.721025+00:00
 -- url     : https://prove2.me/theorems/f3af6eeb-0ce9-48f9-b8f9-32f1c5785bfa
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_97.hex_f0.Def_GSRandomOrder_survivalLaw
 -- name    : GSRandomOrder_survivalLaw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T17:00:42.140205+00:00
 -- url     : https://prove2.me/theorems/97f01452-daf3-4422-9466-1da825afd730
 -- title:

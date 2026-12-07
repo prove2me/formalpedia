@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3d.hex_0f.Def_ReserveLB_listMakespan
 -- name    : ReserveLB_listMakespan
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:29:11.992423+00:00
 -- url     : https://prove2.me/theorems/3d0fe866-a177-4414-bdff-0eeb545b4b43
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_cd.hex_cc.Thm_FourColorLinear_main_types_count
 -- name    : FourColorLinear.main_types_count
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:56:27.665962+00:00
 -- url     : https://prove2.me/theorems/cdccdfa2-6567-41ac-bced-c7ae230fa0a9
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_72.Thm_GlobalTheory_ProjLift_mult_datYt_le
 -- name    : GlobalTheory.ProjLift.mult_datYt_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:50:11.668697+00:00
 -- url     : https://prove2.me/theorems/0b724bf4-03d9-525d-924b-cb32c404240a

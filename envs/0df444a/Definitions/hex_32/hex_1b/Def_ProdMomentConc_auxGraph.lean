@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_32.hex_1b.Def_ProdMomentConc_auxGraph
 -- name    : ProdMomentConc_auxGraph
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:12:15.460384+00:00
 -- url     : https://prove2.me/theorems/321bdb81-b1c6-4982-b19e-164a197d0e66
 -- title:

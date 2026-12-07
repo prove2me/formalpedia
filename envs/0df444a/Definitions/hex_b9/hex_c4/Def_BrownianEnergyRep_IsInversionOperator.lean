@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b9.hex_c4.Def_BrownianEnergyRep_IsInversionOperator
 -- name    : BrownianEnergyRep_IsInversionOperator
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T07:02:36.704641+00:00
 -- url     : https://prove2.me/theorems/b9c40864-ca7e-4434-88d7-c7eea310a6db
 -- title:

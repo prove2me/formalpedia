@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0a.hex_69.Def_DIObliviousTransfer_idealOT
 -- name    : DIObliviousTransfer_idealOT
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T09:05:35.864988+00:00
 -- url     : https://prove2.me/theorems/0a698e3a-cda5-4fd6-aa82-652a021d8c61
 -- title:

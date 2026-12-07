@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a8.hex_ca.Def_SupplierLearning_Params_poolingQuantity
 -- name    : SupplierLearning_Params_poolingQuantity
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:44:52.893113+00:00
 -- url     : https://prove2.me/theorems/a8caca15-9ca3-4b69-b26a-b20b45ba854b
 -- title:

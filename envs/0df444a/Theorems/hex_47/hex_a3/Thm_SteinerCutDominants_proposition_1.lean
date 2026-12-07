@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_47.hex_a3.Thm_SteinerCutDominants_proposition_1
 -- name    : SteinerCutDominants.proposition_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:17:59.489789+00:00
 -- url     : https://prove2.me/theorems/47a30fd0-b4b9-4b35-a92c-5a5b885ba16f
 -- title:

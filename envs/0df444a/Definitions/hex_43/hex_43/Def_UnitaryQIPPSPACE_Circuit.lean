@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_43.hex_43.Def_UnitaryQIPPSPACE_Circuit
 -- name    : UnitaryQIPPSPACE_Circuit
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:30:37.178837+00:00
 -- url     : https://prove2.me/theorems/43434341-5416-4112-b005-e0b5e41f15c3
 -- title:

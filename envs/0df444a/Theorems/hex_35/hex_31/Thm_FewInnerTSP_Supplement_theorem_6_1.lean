@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_35.hex_31.Thm_FewInnerTSP_Supplement_theorem_6_1
 -- name    : FewInnerTSP.Supplement.theorem_6_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:13:43.987965+00:00
 -- url     : https://prove2.me/theorems/35312cd3-9cae-420c-bfd6-786f68fd820a
 -- title:

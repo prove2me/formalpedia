@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_18.hex_ac.Thm_PolySampIso_lemma_26
 -- name    : PolySampIso.lemma_26
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:27:10.280676+00:00
 -- url     : https://prove2.me/theorems/18ac6008-e4ad-4066-ad6d-f3abfd91b48d
 -- title:

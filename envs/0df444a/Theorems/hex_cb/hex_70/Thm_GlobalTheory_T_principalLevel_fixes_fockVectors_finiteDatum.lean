@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_70.Thm_GlobalTheory_T_principalLevel_fixes_fockVectors_finiteDatum
 -- name    : GlobalTheory.T.principalLevel_fixes_fockVectors_finiteDatum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:15:58.001788+00:00
 -- url     : https://prove2.me/theorems/cb70c8c4-a11d-571c-8848-46f1334f1ed3

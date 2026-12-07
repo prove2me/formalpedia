@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_78.Thm_GlobalTheory_KerConjRow_kkMap_eq
 -- name    : GlobalTheory.KerConjRow.kkMap_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:42:26.89848+00:00
 -- url     : https://prove2.me/theorems/f0786763-fada-5dae-a4d4-1f8cd26e6633

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_04.hex_b0.Thm_TechBreakthrough_lemma_10
 -- name    : TechBreakthrough.lemma_10
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:37:48.637194+00:00
 -- url     : https://prove2.me/theorems/04b07c91-f6a1-4989-be5e-26fd1c0c3e6d
 -- title:

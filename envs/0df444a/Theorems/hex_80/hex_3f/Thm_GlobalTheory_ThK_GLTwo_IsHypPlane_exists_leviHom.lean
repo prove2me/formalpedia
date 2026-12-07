@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_3f.Thm_GlobalTheory_ThK_GLTwo_IsHypPlane_exists_leviHom
 -- name    : GlobalTheory.ThK.GLTwo.IsHypPlane.exists_leviHom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:15:25.526599+00:00
 -- url     : https://prove2.me/theorems/803f5969-42c2-5cf8-9fe5-7de69a2ebc84

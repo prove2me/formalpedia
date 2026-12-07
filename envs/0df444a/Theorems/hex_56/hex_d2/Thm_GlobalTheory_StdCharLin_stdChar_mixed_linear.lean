@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_d2.Thm_GlobalTheory_StdCharLin_stdChar_mixed_linear
 -- name    : GlobalTheory.StdCharLin.stdChar_mixed_linear
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:02:06.136876+00:00
 -- url     : https://prove2.me/theorems/56d2176b-c088-5246-bb18-f7bd76abd862

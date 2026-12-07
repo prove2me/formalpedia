@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4f.hex_a3.Def_GenExactSched_PoissonRandomMeasure
 -- name    : GenExactSched_PoissonRandomMeasure
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:44:16.012881+00:00
 -- url     : https://prove2.me/theorems/4fa35a77-655c-430f-a94c-62e0e3b08c91
 -- title:

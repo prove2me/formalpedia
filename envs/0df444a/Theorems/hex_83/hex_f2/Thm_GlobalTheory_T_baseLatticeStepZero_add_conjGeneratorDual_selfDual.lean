@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_f2.Thm_GlobalTheory_T_baseLatticeStepZero_add_conjGeneratorDual_selfDual
 -- name    : GlobalTheory.T.baseLatticeStepZero_add_conjGeneratorDual_selfDual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:01:39.767056+00:00
 -- url     : https://prove2.me/theorems/83f23b47-6300-5314-a920-bae45da31923

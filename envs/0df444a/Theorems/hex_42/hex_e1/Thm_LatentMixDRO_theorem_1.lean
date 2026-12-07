@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_42.hex_e1.Thm_LatentMixDRO_theorem_1
 -- name    : LatentMixDRO.theorem_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:26:59.976216+00:00
 -- url     : https://prove2.me/theorems/42e1db6f-b0b0-4130-94fe-2ad8df5d444c
 -- title:

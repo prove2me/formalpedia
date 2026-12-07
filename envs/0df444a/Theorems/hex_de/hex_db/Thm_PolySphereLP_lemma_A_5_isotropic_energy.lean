@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_de.hex_db.Thm_PolySphereLP_lemma_A_5_isotropic_energy
 -- name    : PolySphereLP.lemma_A_5_isotropic_energy
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:58:27.200599+00:00
 -- url     : https://prove2.me/theorems/dedba882-6103-4b52-b872-1e0797a3423f
 -- title:

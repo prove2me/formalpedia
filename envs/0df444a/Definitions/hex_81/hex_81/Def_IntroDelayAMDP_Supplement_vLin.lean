@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_81.hex_81.Def_IntroDelayAMDP_Supplement_vLin
 -- name    : IntroDelayAMDP_Supplement_vLin
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:45:28.234375+00:00
 -- url     : https://prove2.me/theorems/8181b224-3854-4614-bf41-ba347cf8c97e
 -- title:

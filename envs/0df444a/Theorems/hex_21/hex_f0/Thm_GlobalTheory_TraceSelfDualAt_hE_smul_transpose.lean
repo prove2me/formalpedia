@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_f0.Thm_GlobalTheory_TraceSelfDualAt_hE_smul_transpose
 -- name    : GlobalTheory.TraceSelfDualAt.hE_smul_transpose
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T05:06:35.437229+00:00
 -- url     : https://prove2.me/theorems/21f0c67a-0453-524a-9b30-222f9e7eaeea

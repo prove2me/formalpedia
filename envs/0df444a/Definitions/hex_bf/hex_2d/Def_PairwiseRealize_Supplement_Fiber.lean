@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bf.hex_2d.Def_PairwiseRealize_Supplement_Fiber
 -- name    : PairwiseRealize_Supplement_Fiber
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T14:26:23.8702+00:00
 -- url     : https://prove2.me/theorems/bf2d1d82-5d7b-4f86-9a67-f1202f775242
 -- title:

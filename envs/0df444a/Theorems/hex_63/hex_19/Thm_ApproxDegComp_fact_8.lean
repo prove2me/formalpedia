@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_63.hex_19.Thm_ApproxDegComp_fact_8
 -- name    : ApproxDegComp.fact_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:33:55.779964+00:00
 -- url     : https://prove2.me/theorems/6319bab8-9cdb-4b6e-b51e-b419d8c8b1ce
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cf.hex_86.Def_DoublingMST_mstWeight
 -- name    : DoublingMST_mstWeight
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:30:35.988642+00:00
 -- url     : https://prove2.me/theorems/cf86514c-73da-4a32-8dbe-5e2b54280f3a
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f6.hex_89.Def_NoisyOWMPC_Selector
 -- name    : NoisyOWMPC_Selector
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:51:48.779683+00:00
 -- url     : https://prove2.me/theorems/f6899024-8fa5-45f2-ab3c-2b98f47347f7
 -- title:

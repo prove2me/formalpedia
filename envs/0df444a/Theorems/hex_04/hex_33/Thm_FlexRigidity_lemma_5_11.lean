@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_04.hex_33.Thm_FlexRigidity_lemma_5_11
 -- name    : FlexRigidity.lemma_5_11
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:26:18.928009+00:00
 -- url     : https://prove2.me/theorems/04333371-2b60-4320-ad83-8504f5ed9541
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2f.hex_08.Def_LindbladShallow_Supplement_transport
 -- name    : LindbladShallow_Supplement_transport
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T14:22:37.096169+00:00
 -- url     : https://prove2.me/theorems/2f087aa5-eb2f-4ed8-949d-3c42e94f48d7
 -- title:

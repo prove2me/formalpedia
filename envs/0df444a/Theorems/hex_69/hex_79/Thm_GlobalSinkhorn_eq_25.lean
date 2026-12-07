@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_69.hex_79.Thm_GlobalSinkhorn_eq_25
 -- name    : GlobalSinkhorn.eq_25
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T04:22:20.261205+00:00
 -- url     : https://prove2.me/theorems/6979f5c4-ca14-4ef2-9215-8ecd708b8f09
 -- title:

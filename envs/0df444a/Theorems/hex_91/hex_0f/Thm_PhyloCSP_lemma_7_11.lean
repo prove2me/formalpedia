@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_91.hex_0f.Thm_PhyloCSP_lemma_7_11
 -- name    : PhyloCSP.lemma_7_11
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:23:53.793607+00:00
 -- url     : https://prove2.me/theorems/910fab31-7730-461f-a3b8-6206f9e483f3
 -- title:

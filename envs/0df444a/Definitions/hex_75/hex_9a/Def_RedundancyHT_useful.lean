@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_75.hex_9a.Def_RedundancyHT_useful
 -- name    : RedundancyHT_useful
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:23:52.425842+00:00
 -- url     : https://prove2.me/theorems/759ac6c0-b04a-4b01-a8e7-5888a4e7786c
 -- title:

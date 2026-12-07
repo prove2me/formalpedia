@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_77.hex_2a.Thm_QSDMixing_GU_pSucc_eq_fidelity
 -- name    : QSDMixing.GU.pSucc_eq_fidelity
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:00:43.765212+00:00
 -- url     : https://prove2.me/theorems/772ae4e1-3770-489b-a653-2aa7763be07d
 -- title:

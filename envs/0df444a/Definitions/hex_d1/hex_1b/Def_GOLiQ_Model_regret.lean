@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d1.hex_1b.Def_GOLiQ_Model_regret
 -- name    : GOLiQ_Model_regret
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:52:48.797537+00:00
 -- url     : https://prove2.me/theorems/d11bb361-dafb-4450-ba87-e2639b0d74b3
 -- title:

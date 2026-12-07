@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e1.hex_8a.Def_AllPhotonicRepeater_repeaterSuccess
 -- name    : AllPhotonicRepeater_repeaterSuccess
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:22:13.984538+00:00
 -- url     : https://prove2.me/theorems/e18a7d1a-c489-4ac0-adf0-532cd3c9ad19
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_67.Thm_GlobalTheory_BCT_mass_eq_kap
 -- name    : GlobalTheory.BCT.mass_eq_kap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T20:15:12.477325+00:00
 -- url     : https://prove2.me/theorems/ad67cd9c-cb0f-572c-ad7c-0da23ce4b06c

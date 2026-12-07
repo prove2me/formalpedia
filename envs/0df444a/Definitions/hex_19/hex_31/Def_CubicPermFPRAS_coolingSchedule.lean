@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_19.hex_31.Def_CubicPermFPRAS_coolingSchedule
 -- name    : CubicPermFPRAS_coolingSchedule
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:57:01.82792+00:00
 -- url     : https://prove2.me/theorems/19314591-2818-4913-9ef6-3a13592e3b64
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_f4.Thm_GlobalTheory_ChainEquiv_adForms_left
 -- name    : GlobalTheory.ChainEquiv.adForms_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:26:18.997498+00:00
 -- url     : https://prove2.me/theorems/2cf4db8d-2032-59a5-9cba-a57218ea9e29

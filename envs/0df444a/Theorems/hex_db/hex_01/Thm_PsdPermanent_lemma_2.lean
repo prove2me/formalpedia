@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_db.hex_01.Thm_PsdPermanent_lemma_2
 -- name    : PsdPermanent.lemma_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:32:14.371348+00:00
 -- url     : https://prove2.me/theorems/db01af68-7552-4452-9b97-05cb339188c9
 -- title:

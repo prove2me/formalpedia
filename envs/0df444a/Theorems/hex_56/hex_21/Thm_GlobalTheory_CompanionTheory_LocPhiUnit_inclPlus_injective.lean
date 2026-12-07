@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_21.Thm_GlobalTheory_CompanionTheory_LocPhiUnit_inclPlus_injective
 -- name    : GlobalTheory.CompanionTheory.LocPhiUnit.inclPlus_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:27:10.537571+00:00
 -- url     : https://prove2.me/theorems/5621d9d2-6f6f-5a81-9ca7-eddd74ea6508

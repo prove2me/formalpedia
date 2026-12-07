@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4b.hex_df.Def_RGGThreshold_InE
 -- name    : RGGThreshold_InE
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:59:04.772069+00:00
 -- url     : https://prove2.me/theorems/4bdffb9b-d05f-40a4-ba4b-27309284ee12
 -- title:

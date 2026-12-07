@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_91.hex_44.Def_GrothendieckLB_MixedScheme_avgCorr
 -- name    : GrothendieckLB_MixedScheme_avgCorr
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:51:13.993365+00:00
 -- url     : https://prove2.me/theorems/91442fd5-33e6-4089-830c-e734fd9846d3
 -- title:

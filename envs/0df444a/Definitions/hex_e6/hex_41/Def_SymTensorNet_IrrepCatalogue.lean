@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e6.hex_41.Def_SymTensorNet_IrrepCatalogue
 -- name    : SymTensorNet_IrrepCatalogue
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:17:45.271986+00:00
 -- url     : https://prove2.me/theorems/e6419fe7-b66e-4eff-b4dd-aa7a53785b33
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a2.hex_09.Def_CubicProductLB_IsJunta
 -- name    : CubicProductLB_IsJunta
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:14:14.857806+00:00
 -- url     : https://prove2.me/theorems/a209e8ef-9c57-4f37-aa62-85122cf2ad4a
 -- title:

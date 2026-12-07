@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2f.hex_ec.Def_HybridXorLift_delta
 -- name    : HybridXorLift_delta
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:19:13.799836+00:00
 -- url     : https://prove2.me/theorems/2fecd1e1-d4ab-4c4a-ac3b-487eee3ce7fe
 -- title:

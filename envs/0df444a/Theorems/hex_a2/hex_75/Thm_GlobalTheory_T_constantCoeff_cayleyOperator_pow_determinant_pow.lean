@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_75.Thm_GlobalTheory_T_constantCoeff_cayleyOperator_pow_determinant_pow
 -- name    : GlobalTheory.T.constantCoeff_cayleyOperator_pow_determinant_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:03:08.909497+00:00
 -- url     : https://prove2.me/theorems/a275072f-ea8c-5e31-b541-d2aaa63cbfe9

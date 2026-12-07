@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c3.hex_b4.Def_ArgmaxDeFinetti_Supplement_BitMachine
 -- name    : ArgmaxDeFinetti_Supplement_BitMachine
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:41:50.172026+00:00
 -- url     : https://prove2.me/theorems/c3b44d22-b165-40a7-883e-94509dd16472
 -- title:

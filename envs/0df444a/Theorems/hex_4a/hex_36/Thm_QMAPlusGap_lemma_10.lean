@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4a.hex_36.Thm_QMAPlusGap_lemma_10
 -- name    : QMAPlusGap.lemma_10
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T04:07:40.89541+00:00
 -- url     : https://prove2.me/theorems/4a36ceeb-6975-4f58-bfec-194ed1066fbe
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fa.hex_30.Def_CubicPermFPRAS_nuAux
 -- name    : CubicPermFPRAS_nuAux
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:56:56.488111+00:00
 -- url     : https://prove2.me/theorems/fa30c2ad-f187-45bc-b799-ac89583645eb
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_50.hex_7c.Def_CompDesign_Supplement_IsCombPNE
 -- name    : CompDesign_Supplement_IsCombPNE
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T20:51:37.59783+00:00
 -- url     : https://prove2.me/theorems/507ccbaa-b503-4978-81d5-2ee7ff13feb6
 -- title:

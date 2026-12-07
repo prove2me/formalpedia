@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cf.hex_d8.Def_FoundationsRL_OnlineLearning_LogLossWeights
 -- name    : FoundationsRL_OnlineLearning_LogLossWeights
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:18:26.111204+00:00
 -- url     : https://prove2.me/theorems/cfd8f0e6-5b9c-4529-b45f-68676642e79f
 -- title:

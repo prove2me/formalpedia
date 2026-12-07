@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_91.Thm_GlobalTheory_ThK_DescB_IsIsoPlane_of_adapted
 -- name    : GlobalTheory.ThK.DescB.IsIsoPlane.of_adapted
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T22:55:16.69871+00:00
 -- url     : https://prove2.me/theorems/bc91fa5a-a265-5aae-8605-e82b2f0742d8

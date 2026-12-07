@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_53.Thm_PositivityTheory_Lit1_cuspidalMultiplicityOneUnitary_of_lit
 -- name    : PositivityTheory.Lit1.cuspidalMultiplicityOneUnitary_of_lit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:30:13.419786+00:00
 -- url     : https://prove2.me/theorems/e553fa49-d23c-5c65-9cc6-81a472173551

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_e9.Thm_GlobalTheory_T_depthZeroIdentity_finiteType_of_typePrimeComponent
 -- name    : GlobalTheory.T.depthZeroIdentity_finiteType_of_typePrimeComponent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:04:40.343196+00:00
 -- url     : https://prove2.me/theorems/17e958b5-568a-526f-b553-f5e7c3b6870b

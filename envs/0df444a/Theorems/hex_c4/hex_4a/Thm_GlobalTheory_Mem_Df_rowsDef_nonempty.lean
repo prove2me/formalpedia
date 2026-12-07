@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_4a.Thm_GlobalTheory_Mem_Df_rowsDef_nonempty
 -- name    : GlobalTheory.Mem.Df.rowsDef_nonempty
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T19:59:22.746719+00:00
 -- url     : https://prove2.me/theorems/c44aefc5-9365-5b90-867e-1e0847327ec8

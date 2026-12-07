@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_b7.Thm_GlobalTheory_ConjMark_prod_sub_prod_mem
 -- name    : GlobalTheory.ConjMark.prod_sub_prod_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:28:21.427257+00:00
 -- url     : https://prove2.me/theorems/1cb77584-8978-51b1-b341-21d569493aa3

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3e.hex_2b.Def_ExpConMinimax_Problem
 -- name    : ExpConMinimax_Problem
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:50:44.209229+00:00
 -- url     : https://prove2.me/theorems/3e2b7f26-15ca-41c9-96cb-8496ba8d1cf7
 -- title:

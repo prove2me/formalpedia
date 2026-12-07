@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b8.hex_d9.Def_QuadraticRE_Supplement_ClientServer
 -- name    : QuadraticRE_Supplement_ClientServer
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T12:53:53.476075+00:00
 -- url     : https://prove2.me/theorems/b8d933b9-d994-4c2f-982d-e9751c0a8528
 -- title:

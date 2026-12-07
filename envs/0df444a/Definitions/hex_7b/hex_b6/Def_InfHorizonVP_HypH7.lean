@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7b.hex_b6.Def_InfHorizonVP_HypH7
 -- name    : InfHorizonVP_HypH7
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:16:25.970268+00:00
 -- url     : https://prove2.me/theorems/7bb672fb-f47f-4738-9182-a83dfb179d18
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e1.hex_e1.Def_LocalDOvS_SUS_Step
 -- name    : LocalDOvS_SUS_Step
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:24:08.104252+00:00
 -- url     : https://prove2.me/theorems/e1e1e351-7ffb-49ff-97fa-9e33345f0686
 -- title:

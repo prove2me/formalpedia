@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_94.hex_d2.Def_NadlerCLS_Circ
 -- name    : NadlerCLS_Circ
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T21:52:19.375422+00:00
 -- url     : https://prove2.me/theorems/94d26748-8c24-4677-a59d-8b8a8d901c80
 -- title:

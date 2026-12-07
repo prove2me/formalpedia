@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_6e.Thm_GlobalTheory_T_exists_etale_OE_basis_of_isogenous_lattice
 -- name    : GlobalTheory.T.exists_etale_OE_basis_of_isogenous_lattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:21:08.764199+00:00
 -- url     : https://prove2.me/theorems/956e68d4-2f34-5854-81c1-a086c2b0486f

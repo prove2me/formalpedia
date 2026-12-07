@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1a.hex_05.Def_GnpColoring_deltaBar
 -- name    : GnpColoring_deltaBar
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:30:25.976717+00:00
 -- url     : https://prove2.me/theorems/1a05553e-0e86-4174-9ee3-d4a018237b27
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0d.hex_4c.Def_TIESharp_Supplement_inputCode
 -- name    : TIESharp_Supplement_inputCode
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:54:32.751609+00:00
 -- url     : https://prove2.me/theorems/0d4c7bc0-3848-43aa-81ee-55ef55c7659c
 -- title:

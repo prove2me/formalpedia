@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7a.hex_2b.Thm_MatMulTimeLP_lemma_5_7
 -- name    : MatMulTimeLP.lemma_5_7
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:51:34.568371+00:00
 -- url     : https://prove2.me/theorems/7a2ba267-d931-4274-b244-961f775940a9
 -- title:

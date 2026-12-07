@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bc.hex_82.Def_IntroDelayAMDP_sampleTraj
 -- name    : IntroDelayAMDP_sampleTraj
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:45:55.125435+00:00
 -- url     : https://prove2.me/theorems/bc82cd70-8a36-4c12-bece-6280bfceec62
 -- title:

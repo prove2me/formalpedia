@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2e.hex_c1.Def_PlantedSubgraphLD_lowDegNormSq
 -- name    : PlantedSubgraphLD_lowDegNormSq
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:21:20.809194+00:00
 -- url     : https://prove2.me/theorems/2ec1bab8-0a57-40b7-a593-51b5849e2db3
 -- title:

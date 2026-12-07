@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d0.hex_06.Def_ReviewInfoShare_FeeGame
 -- name    : ReviewInfoShare_FeeGame
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:38:45.938485+00:00
 -- url     : https://prove2.me/theorems/d0064056-deb5-4f7f-88b0-26b740ebc114
 -- title:

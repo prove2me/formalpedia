@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b1.hex_85.Def_FirstOrderFG_Lk
 -- name    : FirstOrderFG_Lk
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:44:55.899429+00:00
 -- url     : https://prove2.me/theorems/b1854929-3c52-4206-9dc3-5a1c1d0a1622
 -- title:

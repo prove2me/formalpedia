@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a8.hex_13.Def_StrategicNRM_Instance
 -- name    : StrategicNRM_Instance
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:26:51.111123+00:00
 -- url     : https://prove2.me/theorems/a813dfe3-be45-4a1e-902e-f93b3aa8115b
 -- title:

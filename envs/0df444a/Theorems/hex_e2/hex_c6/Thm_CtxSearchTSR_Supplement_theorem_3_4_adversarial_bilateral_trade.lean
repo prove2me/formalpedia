@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e2.hex_c6.Thm_CtxSearchTSR_Supplement_theorem_3_4_adversarial_bilateral_trade
 -- name    : CtxSearchTSR.Supplement.theorem_3_4_adversarial_bilateral_trade
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:24:27.010514+00:00
 -- url     : https://prove2.me/theorems/e2c60c0e-be2f-4105-8a10-6452de77742a
 -- title:

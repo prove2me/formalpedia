@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d2.hex_2b.Def_FrechetPrefs_InadaUtility
 -- name    : FrechetPrefs_InadaUtility
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:02:17.2984+00:00
 -- url     : https://prove2.me/theorems/d22b7296-9af0-4749-bbd5-77199483e6fe
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2a.hex_53.Def_VertexSampleCSP_Supplement_maxCutInstance
 -- name    : VertexSampleCSP_Supplement_maxCutInstance
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:58:14.132227+00:00
 -- url     : https://prove2.me/theorems/2a533484-3d85-48be-a679-71dc9c258084
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a0.hex_30.Thm_ProofCryptoSynergy_proposition_20
 -- name    : ProofCryptoSynergy.proposition_20
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:06:37.816755+00:00
 -- url     : https://prove2.me/theorems/a030d7a9-be3d-4027-b0d2-e25067da403c
 -- title:

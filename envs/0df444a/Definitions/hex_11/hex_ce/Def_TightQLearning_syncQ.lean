@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_11.hex_ce.Def_TightQLearning_syncQ
 -- name    : TightQLearning_syncQ
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:30:35.341685+00:00
 -- url     : https://prove2.me/theorems/11ce4bb1-edca-4187-8917-d6aa20f7b36e
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_a5.Thm_GlobalTheory_RaiseGen_mem_of_raise
 -- name    : GlobalTheory.RaiseGen.mem_of_raise
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:52:26.186182+00:00
 -- url     : https://prove2.me/theorems/42a55685-ed55-5c15-a20c-2f950b305dee

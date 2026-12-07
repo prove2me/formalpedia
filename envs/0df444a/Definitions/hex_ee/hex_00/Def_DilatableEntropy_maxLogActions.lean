@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ee.hex_00.Def_DilatableEntropy_maxLogActions
 -- name    : DilatableEntropy_maxLogActions
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T07:49:49.155728+00:00
 -- url     : https://prove2.me/theorems/ee00d097-f498-42d1-8644-aca15b1f111a
 -- title:

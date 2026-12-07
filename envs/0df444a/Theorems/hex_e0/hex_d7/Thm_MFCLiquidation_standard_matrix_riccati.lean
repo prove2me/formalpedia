@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e0.hex_d7.Thm_MFCLiquidation_standard_matrix_riccati
 -- name    : MFCLiquidation.standard_matrix_riccati
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:25:46.897645+00:00
 -- url     : https://prove2.me/theorems/e0d73fda-33e0-4839-9604-c6cdfb00cb2e
 -- title:

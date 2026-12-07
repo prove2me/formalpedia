@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c0.hex_4e.Thm_ValiantModel_Supplement_theorem_5_4
 -- name    : ValiantModel.Supplement.theorem_5_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:24:42.341642+00:00
 -- url     : https://prove2.me/theorems/c04e489d-3672-4dec-a86d-e57c604ac8da
 -- title:

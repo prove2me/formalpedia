@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a5.hex_55.Def_GhostPenalty_IsSubproblemSolutionMap
 -- name    : GhostPenalty_IsSubproblemSolutionMap
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:37:28.647213+00:00
 -- url     : https://prove2.me/theorems/a555c043-14e2-4cee-9b12-0b2dd0240778
 -- title:

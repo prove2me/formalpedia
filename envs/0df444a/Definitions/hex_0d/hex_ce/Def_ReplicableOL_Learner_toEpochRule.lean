@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0d.hex_ce.Def_ReplicableOL_Learner_toEpochRule
 -- name    : ReplicableOL_Learner_toEpochRule
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:46:34.770505+00:00
 -- url     : https://prove2.me/theorems/0dce0e0c-7925-4ea3-b23b-10e640c8c75e
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_39.hex_94.Def_LiqPremiaEq_IsBrownianWrt
 -- name    : LiqPremiaEq_IsBrownianWrt
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:01:04.041999+00:00
 -- url     : https://prove2.me/theorems/39942c7c-c7cb-4a85-99e1-11a7a2f4bf92
 -- title:

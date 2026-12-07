@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_db.hex_2e.Def_SpatialSorting_IsCutoff
 -- name    : SpatialSorting_IsCutoff
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:39:55.468857+00:00
 -- url     : https://prove2.me/theorems/db2ead98-e30e-4419-b0aa-59c364c2e694
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_73.hex_11.Def_SeededShannon_SeededCode
 -- name    : SeededShannon_SeededCode
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:45:09.321629+00:00
 -- url     : https://prove2.me/theorems/7311c76e-312e-42aa-b57f-7131b097cf4d
 -- title:

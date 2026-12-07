@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_da.hex_66.Thm_ModLatSVP_lemma_2_3
 -- name    : ModLatSVP.lemma_2_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:14:46.846933+00:00
 -- url     : https://prove2.me/theorems/da669a9d-1483-46fc-9f77-07ced285f6f6
 -- title:

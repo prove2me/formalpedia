@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_62.hex_8b.Def_KawasakiSOS_Threshold_IsWState
 -- name    : KawasakiSOS_Threshold_IsWState
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T21:04:06.720492+00:00
 -- url     : https://prove2.me/theorems/628bf12c-e874-4f32-8b90-8145bc273d83
 -- title:

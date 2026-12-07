@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a8.hex_5c.Def_PRUMicrocrypt_phaseHadamardU
 -- name    : PRUMicrocrypt_phaseHadamardU
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T22:26:54.339179+00:00
 -- url     : https://prove2.me/theorems/a85c5634-a2dd-4b0d-9e3f-f594b7d2c3a3
 -- title:

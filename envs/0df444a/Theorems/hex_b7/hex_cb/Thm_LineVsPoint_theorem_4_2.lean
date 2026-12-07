@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b7.hex_cb.Thm_LineVsPoint_theorem_4_2
 -- name    : LineVsPoint.theorem_4_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T08:05:48.683798+00:00
 -- url     : https://prove2.me/theorems/b7cbb709-5000-4f5f-8a68-5adf71e09437
 -- title:

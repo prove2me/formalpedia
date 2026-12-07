@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_89.hex_6e.Thm_EDPMBandit_delta1_bound
 -- name    : EDPMBandit.delta1_bound
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:02:45.819279+00:00
 -- url     : https://prove2.me/theorems/896eb968-400a-413e-b123-32b021f61508
 -- title:

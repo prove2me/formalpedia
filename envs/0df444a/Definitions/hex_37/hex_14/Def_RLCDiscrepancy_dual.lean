@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_37.hex_14.Def_RLCDiscrepancy_dual
 -- name    : RLCDiscrepancy_dual
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:52:29.842602+00:00
 -- url     : https://prove2.me/theorems/3714dcdd-47ef-41b5-b03a-c4882683a7d3
 -- title:

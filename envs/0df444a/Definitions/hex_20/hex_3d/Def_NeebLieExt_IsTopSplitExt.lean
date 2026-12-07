@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_20.hex_3d.Def_NeebLieExt_IsTopSplitExt
 -- name    : NeebLieExt_IsTopSplitExt
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:17:22.364555+00:00
 -- url     : https://prove2.me/theorems/203dc573-20ae-4821-9e0b-5e1e85869fbe
 -- title:

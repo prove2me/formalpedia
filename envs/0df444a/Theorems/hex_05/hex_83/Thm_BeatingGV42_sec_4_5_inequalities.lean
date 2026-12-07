@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_05.hex_83.Thm_BeatingGV42_sec_4_5_inequalities
 -- name    : BeatingGV42.sec_4_5_inequalities
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:33:40.886746+00:00
 -- url     : https://prove2.me/theorems/05832310-6d2d-44e4-8731-01290654f532
 -- title:

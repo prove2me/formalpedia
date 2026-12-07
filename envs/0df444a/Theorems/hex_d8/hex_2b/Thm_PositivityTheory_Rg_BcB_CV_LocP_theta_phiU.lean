@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_2b.Thm_PositivityTheory_Rg_BcB_CV_LocP_theta_phiU
 -- name    : PositivityTheory.Rg.BcB.CV.LocP.theta_phiU
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:29:58.822486+00:00
 -- url     : https://prove2.me/theorems/d82bc9c2-7437-54c9-94ac-d677e0abbbce

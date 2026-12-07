@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_7a.Thm_GlobalTheory_TwistChart_charts_at_twist
 -- name    : GlobalTheory.TwistChart.charts_at_twist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T21:04:49.347877+00:00
 -- url     : https://prove2.me/theorems/137aed3a-a106-5194-90b9-cd39ba010a3a

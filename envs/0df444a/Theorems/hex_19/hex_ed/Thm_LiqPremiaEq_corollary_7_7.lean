@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_19.hex_ed.Thm_LiqPremiaEq_corollary_7_7
 -- name    : LiqPremiaEq.corollary_7_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:03:00.761306+00:00
 -- url     : https://prove2.me/theorems/19edd937-5e69-451a-b1a2-f9e374158436
 -- title:

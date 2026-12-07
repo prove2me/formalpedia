@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_da.hex_99.Thm_LCAntiConc_theorem_4_10
 -- name    : LCAntiConc.theorem_4_10
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:49:42.077255+00:00
 -- url     : https://prove2.me/theorems/da990478-38e0-4b8d-9730-4faa0c831fd9
 -- title:

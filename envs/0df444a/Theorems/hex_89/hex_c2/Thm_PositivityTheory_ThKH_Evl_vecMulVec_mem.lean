@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_c2.Thm_PositivityTheory_ThKH_Evl_vecMulVec_mem
 -- name    : PositivityTheory.ThKH.Evl.vecMulVec_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:44:52.734814+00:00
 -- url     : https://prove2.me/theorems/89c2fb9f-50d8-5ec6-98c7-bb5a88aee997

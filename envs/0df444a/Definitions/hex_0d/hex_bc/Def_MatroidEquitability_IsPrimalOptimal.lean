@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0d.hex_bc.Def_MatroidEquitability_IsPrimalOptimal
 -- name    : MatroidEquitability_IsPrimalOptimal
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:31:27.945269+00:00
 -- url     : https://prove2.me/theorems/0dbceb86-e03b-4593-8a65-49cf01521ac7
 -- title:

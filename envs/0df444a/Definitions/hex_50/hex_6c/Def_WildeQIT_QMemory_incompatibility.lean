@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_50.hex_6c.Def_WildeQIT_QMemory_incompatibility
 -- name    : WildeQIT_QMemory_incompatibility
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:56:30.536769+00:00
 -- url     : https://prove2.me/theorems/506c66cf-ca40-44a1-a399-3f09b3fab5cc
 -- title:

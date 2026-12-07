@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e8.hex_49.Def_FermiHubbardMix_Supplement_IsQUpdateMatrix
 -- name    : FermiHubbardMix_Supplement_IsQUpdateMatrix
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:03:58.160594+00:00
 -- url     : https://prove2.me/theorems/e849e163-1524-4871-abd4-2f48738c34bc
 -- title:

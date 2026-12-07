@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_03.hex_94.Thm_StationarityTest_remark_1_3
 -- name    : StationarityTest.remark_1_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:25:43.05386+00:00
 -- url     : https://prove2.me/theorems/0394c710-96a4-4372-881b-fcde342cc9dd
 -- title:

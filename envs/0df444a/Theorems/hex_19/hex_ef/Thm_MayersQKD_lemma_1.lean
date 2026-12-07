@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_19.hex_ef.Thm_MayersQKD_lemma_1
 -- name    : MayersQKD.lemma_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:47:10.908447+00:00
 -- url     : https://prove2.me/theorems/19efc815-5ea0-45b3-8f01-c219eaa187d8
 -- title:

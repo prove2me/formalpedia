@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_14.Thm_GlobalTheory_T_theta_lift_standard_character_indefinite
 -- name    : GlobalTheory.T.theta_lift_standard_character_indefinite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:18:24.744158+00:00
 -- url     : https://prove2.me/theorems/9a1421d7-f6d0-5110-abf2-5240992ad250

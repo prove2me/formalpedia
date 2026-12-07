@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e3.hex_f0.Def_BaconThesis_Stability_upsilon
 -- name    : BaconThesis_Stability_upsilon
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:58:12.656231+00:00
 -- url     : https://prove2.me/theorems/e3f08626-a64e-4675-a141-28fb3240191b
 -- title:

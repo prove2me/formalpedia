@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_47.hex_bd.Def_TightClock_Supplement_betaRoot
 -- name    : TightClock_Supplement_betaRoot
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T18:14:15.369917+00:00
 -- url     : https://prove2.me/theorems/47bd0671-c80f-4f3c-a693-5dd313857dec
 -- title:

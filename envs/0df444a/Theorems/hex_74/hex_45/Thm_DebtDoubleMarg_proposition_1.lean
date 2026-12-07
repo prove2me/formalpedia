@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_74.hex_45.Thm_DebtDoubleMarg_proposition_1
 -- name    : DebtDoubleMarg.proposition_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:40:59.154402+00:00
 -- url     : https://prove2.me/theorems/74453001-2891-4392-ad72-4aac35de6387
 -- title:

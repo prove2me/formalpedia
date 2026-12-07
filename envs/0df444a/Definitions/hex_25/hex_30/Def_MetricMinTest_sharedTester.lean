@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_25.hex_30.Def_MetricMinTest_sharedTester
 -- name    : MetricMinTest_sharedTester
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:06:35.92621+00:00
 -- url     : https://prove2.me/theorems/253018cf-61b2-449e-9017-a61cd882ec57
 -- title:

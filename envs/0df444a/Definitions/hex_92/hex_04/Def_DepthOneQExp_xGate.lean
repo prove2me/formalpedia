@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_92.hex_04.Def_DepthOneQExp_xGate
 -- name    : DepthOneQExp_xGate
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T02:45:31.313372+00:00
 -- url     : https://prove2.me/theorems/92046d53-e496-4952-b8a6-81636cbead5a
 -- title:

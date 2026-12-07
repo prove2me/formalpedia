@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_46.hex_1d.Def_BBPSSW_Distill_Axis
 -- name    : BBPSSW_Distill_Axis
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T03:14:32.4788+00:00
 -- url     : https://prove2.me/theorems/461d44cd-e70b-4f6a-8df8-0a40e4029f3a
 -- title:

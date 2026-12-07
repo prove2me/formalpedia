@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4f.hex_fb.Def_CryptoMiningMFG_RewardProcess
 -- name    : CryptoMiningMFG_RewardProcess
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:58:21.786358+00:00
 -- url     : https://prove2.me/theorems/4ffb1ff9-1bb6-4cd0-b9fe-52f574678829
 -- title:

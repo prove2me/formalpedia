@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_99.hex_b6.Def_GaussTesting_quadrature
 -- name    : GaussTesting_quadrature
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:57:32.404529+00:00
 -- url     : https://prove2.me/theorems/99b6a649-7b55-40d7-8ee7-1e25a41d6b28
 -- title:

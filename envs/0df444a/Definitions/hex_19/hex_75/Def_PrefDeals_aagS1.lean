@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_19.hex_75.Def_PrefDeals_aagS1
 -- name    : PrefDeals_aagS1
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:19:14.578153+00:00
 -- url     : https://prove2.me/theorems/1975c266-6395-41eb-9907-aab00b0f8b60
 -- title:

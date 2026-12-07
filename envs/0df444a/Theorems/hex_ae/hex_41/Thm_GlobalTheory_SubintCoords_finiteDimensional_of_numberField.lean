@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_41.Thm_GlobalTheory_SubintCoords_finiteDimensional_of_numberField
 -- name    : GlobalTheory.SubintCoords.finiteDimensional_of_numberField
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:03:42.361987+00:00
 -- url     : https://prove2.me/theorems/ae4192dc-284b-5d16-a744-0dfb5eb9b085

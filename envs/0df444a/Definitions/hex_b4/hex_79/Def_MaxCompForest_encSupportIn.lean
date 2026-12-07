@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b4.hex_79.Def_MaxCompForest_encSupportIn
 -- name    : MaxCompForest_encSupportIn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:36:52.098128+00:00
 -- url     : https://prove2.me/theorems/b47936c9-67b6-42ae-891b-102310077385
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_77.hex_a0.Thm_LosslessCond_section_2_1
 -- name    : LosslessCond.section_2_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:33:48.529276+00:00
 -- url     : https://prove2.me/theorems/77a096f7-3222-4fce-b8c9-a5476a176acc
 -- title:

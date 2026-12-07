@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_84.hex_33.Thm_UnivAccel_ball_answer_continuity
 -- name    : UnivAccel.ball_answer_continuity
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:20:40.194957+00:00
 -- url     : https://prove2.me/theorems/8433d912-4031-4a23-80e9-e69136d3f178
 -- title:

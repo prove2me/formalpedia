@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6f.hex_ab.Def_PrivLittlestone_retainedSeq
 -- name    : PrivLittlestone_retainedSeq
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:23:11.312069+00:00
 -- url     : https://prove2.me/theorems/6faba39f-009c-429a-ae47-74f415b9cd8a
 -- title:

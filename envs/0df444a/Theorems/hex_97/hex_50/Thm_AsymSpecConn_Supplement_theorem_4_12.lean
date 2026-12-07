@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_97.hex_50.Thm_AsymSpecConn_Supplement_theorem_4_12
 -- name    : AsymSpecConn.Supplement.theorem_4_12
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T01:27:56.776174+00:00
 -- url     : https://prove2.me/theorems/9750f481-00e2-4c8f-a151-ed9e78a87ab6
 -- title:

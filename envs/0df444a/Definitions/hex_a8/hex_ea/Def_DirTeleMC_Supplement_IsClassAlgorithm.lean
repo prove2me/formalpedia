@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a8.hex_ea.Def_DirTeleMC_Supplement_IsClassAlgorithm
 -- name    : DirTeleMC_Supplement_IsClassAlgorithm
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:39:54.752187+00:00
 -- url     : https://prove2.me/theorems/a8eab2fa-be19-4136-add9-5bdf0e4986c4
 -- title:

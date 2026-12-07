@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_58.Thm_PositivityTheory_AdelicQuotientData_ColumnBlockEquiv_pm_mul_apply
 -- name    : PositivityTheory.AdelicQuotientData.ColumnBlockEquiv.pm_mul_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:24:16.723087+00:00
 -- url     : https://prove2.me/theorems/e95853f6-5195-5d59-b8db-cd031bea9088

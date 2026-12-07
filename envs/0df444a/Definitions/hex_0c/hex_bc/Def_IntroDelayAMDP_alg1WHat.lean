@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0c.hex_bc.Def_IntroDelayAMDP_alg1WHat
 -- name    : IntroDelayAMDP_alg1WHat
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:51:16.035506+00:00
 -- url     : https://prove2.me/theorems/0cbc5400-7cc4-4928-a647-64c5eecfe94e
 -- title:

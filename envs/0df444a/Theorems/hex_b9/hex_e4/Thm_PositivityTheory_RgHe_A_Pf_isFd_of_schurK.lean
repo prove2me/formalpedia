@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_e4.Thm_PositivityTheory_RgHe_A_Pf_isFd_of_schurK
 -- name    : PositivityTheory.RgHe.A.Pf.isFd_of_schurK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:36:20.653704+00:00
 -- url     : https://prove2.me/theorems/b9e441db-15c1-5043-b89f-2a510ae23851

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3e.hex_f5.Thm_AvgPHETH_cai_inclusion
 -- name    : AvgPHETH.cai_inclusion
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:37:26.075539+00:00
 -- url     : https://prove2.me/theorems/3ef527c8-d24b-48c4-84d5-ffebb8ce49a6
 -- title:

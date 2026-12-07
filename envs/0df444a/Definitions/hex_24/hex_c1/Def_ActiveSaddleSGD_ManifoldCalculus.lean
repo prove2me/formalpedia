@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_24.hex_c1.Def_ActiveSaddleSGD_ManifoldCalculus
 -- name    : ActiveSaddleSGD_ManifoldCalculus
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:09:18.986008+00:00
 -- url     : https://prove2.me/theorems/24c1fbac-9dd1-4413-ada4-4069efaedd10
 -- title:

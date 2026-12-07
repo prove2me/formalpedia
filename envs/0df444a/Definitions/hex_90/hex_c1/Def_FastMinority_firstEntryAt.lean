@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_90.hex_c1.Def_FastMinority_firstEntryAt
 -- name    : FastMinority_firstEntryAt
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:04:24.972496+00:00
 -- url     : https://prove2.me/theorems/90c15032-8d7d-43bb-93a3-a84027b1069c
 -- title:

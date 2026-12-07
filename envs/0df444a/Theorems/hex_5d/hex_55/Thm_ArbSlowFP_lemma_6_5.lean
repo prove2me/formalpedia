@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5d.hex_55.Thm_ArbSlowFP_lemma_6_5
 -- name    : ArbSlowFP.lemma_6_5
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:47:53.922444+00:00
 -- url     : https://prove2.me/theorems/5d559ed3-6c8d-4664-882e-c55b295c859a
 -- title:

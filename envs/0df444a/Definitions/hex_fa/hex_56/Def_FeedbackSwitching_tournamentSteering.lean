@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fa.hex_56.Def_FeedbackSwitching_tournamentSteering
 -- name    : FeedbackSwitching_tournamentSteering
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:42:05.648789+00:00
 -- url     : https://prove2.me/theorems/fa56e9fa-338e-4a11-8a38-3365d36d0416
 -- title:

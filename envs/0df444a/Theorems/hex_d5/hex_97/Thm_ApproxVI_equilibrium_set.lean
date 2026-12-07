@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d5.hex_97.Thm_ApproxVI_equilibrium_set
 -- name    : ApproxVI.equilibrium_set
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:16:04.56401+00:00
 -- url     : https://prove2.me/theorems/d597d4d0-d33f-46fe-8590-b7fd8fd1f202
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_88.hex_e6.Thm_DQIShattered_theorem_3_1
 -- name    : DQIShattered.theorem_3_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T20:30:33.568018+00:00
 -- url     : https://prove2.me/theorems/88e6c46c-d00e-4eee-8c53-d938ee0d5b12
 -- title:

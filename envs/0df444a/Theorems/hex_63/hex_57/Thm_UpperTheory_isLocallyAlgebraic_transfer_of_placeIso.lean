@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_57.Thm_UpperTheory_isLocallyAlgebraic_transfer_of_placeIso
 -- name    : UpperTheory.isLocallyAlgebraic_transfer_of_placeIso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:37:36.116976+00:00
 -- url     : https://prove2.me/theorems/635713ca-3176-5e21-9292-27d2e15d8258

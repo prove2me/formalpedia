@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_95.Thm_UpperTheory_V_Lit_Bor_expGenPi
 -- name    : UpperTheory.V.Lit.Bor.expGenPi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:33:39.423727+00:00
 -- url     : https://prove2.me/theorems/8295430f-c329-5756-bdec-160ba312b978

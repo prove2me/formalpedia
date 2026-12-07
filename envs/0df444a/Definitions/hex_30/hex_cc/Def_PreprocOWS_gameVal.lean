@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_30.hex_cc.Def_PreprocOWS_gameVal
 -- name    : PreprocOWS_gameVal
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:29:39.359196+00:00
 -- url     : https://prove2.me/theorems/30cc6853-83a8-4bb0-803c-9c3f2455373e
 -- title:

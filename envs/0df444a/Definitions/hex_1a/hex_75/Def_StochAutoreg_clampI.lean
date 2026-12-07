@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1a.hex_75.Def_StochAutoreg_clampI
 -- name    : StochAutoreg_clampI
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:12:01.787529+00:00
 -- url     : https://prove2.me/theorems/1a7522bc-6c74-4022-abf1-49b84f1ef4bb
 -- title:

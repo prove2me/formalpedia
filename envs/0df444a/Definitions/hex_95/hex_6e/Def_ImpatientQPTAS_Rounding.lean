@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_95.hex_6e.Def_ImpatientQPTAS_Rounding
 -- name    : ImpatientQPTAS_Rounding
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T21:00:32.237938+00:00
 -- url     : https://prove2.me/theorems/956e555b-2e95-48d8-9c0c-1be83b51af60
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_ea.Thm_PositivityTheory_UnitaryDecomposition_momentHeA_of
 -- name    : PositivityTheory.UnitaryDecomposition.momentHeA_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:39:18.695942+00:00
 -- url     : https://prove2.me/theorems/e6eadb37-9940-57ac-a6cc-3f6954c48643

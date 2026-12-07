@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_ed.Thm_GlobalTheory_HermSelfDualLoc_det_ne_zero_of_isHerm
 -- name    : GlobalTheory.HermSelfDualLoc.det_ne_zero_of_isHerm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:24:15.175154+00:00
 -- url     : https://prove2.me/theorems/aeed1c68-9215-5640-ab29-92f521873044

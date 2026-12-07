@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f8.hex_80.Thm_ResultantVNP_theorem_3_2
 -- name    : ResultantVNP.theorem_3_2
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T22:40:31.195206+00:00
 -- url     : https://prove2.me/theorems/f8804c5a-e399-45e7-8013-314b32c209cb
 -- title:

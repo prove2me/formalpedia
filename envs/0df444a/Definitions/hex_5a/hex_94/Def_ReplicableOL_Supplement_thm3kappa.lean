@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5a.hex_94.Def_ReplicableOL_Supplement_thm3kappa
 -- name    : ReplicableOL_Supplement_thm3kappa
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:20:28.713955+00:00
 -- url     : https://prove2.me/theorems/5a94bd9a-979d-4125-b79e-71ad0a4d2a36
 -- title:

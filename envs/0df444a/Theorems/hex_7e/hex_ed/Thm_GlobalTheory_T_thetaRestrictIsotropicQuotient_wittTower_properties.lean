@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_ed.Thm_GlobalTheory_T_thetaRestrictIsotropicQuotient_wittTower_properties
 -- name    : GlobalTheory.T.thetaRestrictIsotropicQuotient_wittTower_properties
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T20:54:00.672461+00:00
 -- url     : https://prove2.me/theorems/7eed5a1c-b0e7-5a62-8af3-bc3d46d01546

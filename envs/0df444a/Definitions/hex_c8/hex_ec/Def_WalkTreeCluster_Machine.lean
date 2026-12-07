@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c8.hex_ec.Def_WalkTreeCluster_Machine
 -- name    : WalkTreeCluster_Machine
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:41:13.965177+00:00
 -- url     : https://prove2.me/theorems/c8ec7802-977f-45de-b723-825139eb597a
 -- title:

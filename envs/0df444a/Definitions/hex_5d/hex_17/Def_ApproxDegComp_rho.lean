@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5d.hex_17.Def_ApproxDegComp_rho
 -- name    : ApproxDegComp_rho
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:31:00.548209+00:00
 -- url     : https://prove2.me/theorems/5d17c37e-cd59-45df-8932-a3f62bc191aa
 -- title:

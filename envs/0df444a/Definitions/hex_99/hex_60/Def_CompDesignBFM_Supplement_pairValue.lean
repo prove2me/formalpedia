@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_99.hex_60.Def_CompDesignBFM_Supplement_pairValue
 -- name    : CompDesignBFM_Supplement_pairValue
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T21:05:47.513949+00:00
 -- url     : https://prove2.me/theorems/99605525-3888-4fec-9fa6-043ccc1b825d
 -- title:

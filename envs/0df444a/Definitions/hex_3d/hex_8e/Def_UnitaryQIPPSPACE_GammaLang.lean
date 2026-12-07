@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3d.hex_8e.Def_UnitaryQIPPSPACE_GammaLang
 -- name    : UnitaryQIPPSPACE_GammaLang
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:28:18.18148+00:00
 -- url     : https://prove2.me/theorems/3d8e4bc0-1ff1-4813-b35d-168f9c928d4c
 -- title:

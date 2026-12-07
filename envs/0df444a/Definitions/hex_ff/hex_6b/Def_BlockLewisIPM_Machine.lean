@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ff.hex_6b.Def_BlockLewisIPM_Machine
 -- name    : BlockLewisIPM_Machine
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:48:07.367504+00:00
 -- url     : https://prove2.me/theorems/ff6bd8d4-dde7-4ddd-9a00-f51d1187ee8b
 -- title:

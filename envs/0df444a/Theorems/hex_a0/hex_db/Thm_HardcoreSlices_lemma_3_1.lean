@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a0.hex_db.Thm_HardcoreSlices_lemma_3_1
 -- name    : HardcoreSlices.lemma_3_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:37:09.370969+00:00
 -- url     : https://prove2.me/theorems/a0dbb1c1-0ed9-451d-b083-7587e1ab0187
 -- title:

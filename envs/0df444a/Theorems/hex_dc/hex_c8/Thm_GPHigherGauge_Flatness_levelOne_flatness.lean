@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_dc.hex_c8.Thm_GPHigherGauge_Flatness_levelOne_flatness
 -- name    : GPHigherGauge.Flatness.levelOne_flatness
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:57:14.127027+00:00
 -- url     : https://prove2.me/theorems/dcc8cc41-55cf-48b7-aebe-e3c76a79cf4b
 -- title:

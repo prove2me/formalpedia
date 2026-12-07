@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d9.hex_94.Thm_AsymSpecConn_Supplement_theorem_6_6
 -- name    : AsymSpecConn.Supplement.theorem_6_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T01:25:25.425212+00:00
 -- url     : https://prove2.me/theorems/d99464ec-0a81-4963-8c5b-896dc7f5f3af
 -- title:

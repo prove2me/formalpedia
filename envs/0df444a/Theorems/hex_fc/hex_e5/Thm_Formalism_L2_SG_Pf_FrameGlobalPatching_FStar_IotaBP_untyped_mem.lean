@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_e5.Thm_Formalism_L2_SG_Pf_FrameGlobalPatching_FStar_IotaBP_untyped_mem
 -- name    : Formalism.L2.SG.Pf.FrameGlobalPatching.FStar.IotaBP.untyped_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:02:53.615234+00:00
 -- url     : https://prove2.me/theorems/fce558ac-c179-5595-a666-ac165f03ab2b

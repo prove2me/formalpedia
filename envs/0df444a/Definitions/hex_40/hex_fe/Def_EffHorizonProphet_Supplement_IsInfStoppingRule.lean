@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_40.hex_fe.Def_EffHorizonProphet_Supplement_IsInfStoppingRule
 -- name    : EffHorizonProphet_Supplement_IsInfStoppingRule
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:57:53.125297+00:00
 -- url     : https://prove2.me/theorems/40fec356-0228-414c-9df8-0e790c0831d6
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_78.hex_5c.Thm_LipStableCA_observation_5_10
 -- name    : LipStableCA.observation_5_10
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:55:43.451198+00:00
 -- url     : https://prove2.me/theorems/785c2201-01db-43f8-8c4d-38b9916ffec7
 -- title:

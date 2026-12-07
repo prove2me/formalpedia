@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_c2.Thm_GlobalTheory_InertUnitOrb_orbRel_equivalence
 -- name    : GlobalTheory.InertUnitOrb.orbRel_equivalence
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:46:15.677819+00:00
 -- url     : https://prove2.me/theorems/ddc28250-04c5-53bd-aecb-8fb9d6937999

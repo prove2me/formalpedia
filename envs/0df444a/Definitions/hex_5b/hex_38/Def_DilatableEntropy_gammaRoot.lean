@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5b.hex_38.Def_DilatableEntropy_gammaRoot
 -- name    : DilatableEntropy_gammaRoot
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T07:51:39.869289+00:00
 -- url     : https://prove2.me/theorems/5b382ba7-25c0-4f7b-ada8-58eb2e766844
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_22.Thm_GlobalTheory_T_lagrangianColumns_linear_parametrisation_finitePlace
 -- name    : GlobalTheory.T.lagrangianColumns_linear_parametrisation_finitePlace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:07:18.553166+00:00
 -- url     : https://prove2.me/theorems/d222b2e3-50e6-5d92-94db-c25a2aa2ce1f

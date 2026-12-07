@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cd.hex_ab.Def_OLPRegret_algorithm2
 -- name    : OLPRegret_algorithm2
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T14:03:30.136182+00:00
 -- url     : https://prove2.me/theorems/cdab2294-2cb9-412c-907a-ad24bddc8bb6
 -- title:

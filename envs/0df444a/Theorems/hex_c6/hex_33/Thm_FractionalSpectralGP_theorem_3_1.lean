@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c6.hex_33.Thm_FractionalSpectralGP_theorem_3_1
 -- name    : FractionalSpectralGP.theorem_3_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:24:46.322097+00:00
 -- url     : https://prove2.me/theorems/c63365fa-4820-4df0-ab38-75c0065beaca
 -- title:

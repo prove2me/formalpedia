@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ae.hex_4c.Def_TwoFoldOPI_Supplement_readBits
 -- name    : TwoFoldOPI_Supplement_readBits
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T14:04:57.507278+00:00
 -- url     : https://prove2.me/theorems/ae4c4564-fae4-46c1-87df-96d638bdcaac
 -- title:

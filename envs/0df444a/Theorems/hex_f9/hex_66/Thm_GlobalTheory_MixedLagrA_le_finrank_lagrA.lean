@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_66.Thm_GlobalTheory_MixedLagrA_le_finrank_lagrA
 -- name    : GlobalTheory.MixedLagrA.le_finrank_lagrA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:25:22.195001+00:00
 -- url     : https://prove2.me/theorems/f9662bbd-e5fd-511d-9849-fea850f59900

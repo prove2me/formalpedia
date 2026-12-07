@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_67.hex_cf.Def_FairFacilityLoc_Supplement_GeneralGroupStructure
 -- name    : FairFacilityLoc_Supplement_GeneralGroupStructure
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T02:27:33.908609+00:00
 -- url     : https://prove2.me/theorems/67cfa770-d6ba-4513-95f8-04309e08ecbc
 -- title:

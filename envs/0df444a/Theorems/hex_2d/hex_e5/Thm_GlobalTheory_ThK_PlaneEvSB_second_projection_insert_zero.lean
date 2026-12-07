@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_e5.Thm_GlobalTheory_ThK_PlaneEvSB_second_projection_insert_zero
 -- name    : GlobalTheory.ThK.PlaneEvSB.second_projection_insert_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:12:27.37737+00:00
 -- url     : https://prove2.me/theorems/2de58f75-98d5-5220-9ab6-c26585df1ec2

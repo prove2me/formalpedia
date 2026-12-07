@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_4d.Thm_P2M_GlobalTheory_LieVB_isIso_dualIm__a1221778debf
 -- name    : P2M_GlobalTheory_LieVB_isIso_dualIm__a1221778debf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:26:45.103756+00:00
 -- url     : https://prove2.me/theorems/094dd2f2-043f-5302-a5b5-38b39120e017

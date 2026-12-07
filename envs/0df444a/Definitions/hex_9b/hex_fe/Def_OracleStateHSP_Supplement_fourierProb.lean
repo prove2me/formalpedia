@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9b.hex_fe.Def_OracleStateHSP_Supplement_fourierProb
 -- name    : OracleStateHSP_Supplement_fourierProb
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:10:05.472242+00:00
 -- url     : https://prove2.me/theorems/9bfe4af1-b49d-42dc-9e14-9aa31e78b925
 -- title:

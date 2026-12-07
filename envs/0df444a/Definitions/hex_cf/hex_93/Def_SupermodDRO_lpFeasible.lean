@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cf.hex_93.Def_SupermodDRO_lpFeasible
 -- name    : SupermodDRO_lpFeasible
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:32:31.588991+00:00
 -- url     : https://prove2.me/theorems/cf933e80-c3ad-4c45-8537-28ba40d935c8
 -- title:

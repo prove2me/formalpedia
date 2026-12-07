@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5f.hex_a2.Def_ConstrSOSP_Supplement_encInstGen
 -- name    : ConstrSOSP_Supplement_encInstGen
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T10:21:36.682569+00:00
 -- url     : https://prove2.me/theorems/5fa2bcb3-06f1-4cdf-bd44-0cb4afdbdf2a
 -- title:

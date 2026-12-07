@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1b.hex_ed.Thm_LindbladStructLearn_Supplement_theorem_5_13
 -- name    : LindbladStructLearn.Supplement.theorem_5_13
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:45:42.699253+00:00
 -- url     : https://prove2.me/theorems/1bed0461-3cc3-478e-babb-03589d1e8a17
 -- title:

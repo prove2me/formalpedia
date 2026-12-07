@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_60.Thm_GlobalTheory_UpInj_ops_exist
 -- name    : GlobalTheory.UpInj.ops_exist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:28:07.352582+00:00
 -- url     : https://prove2.me/theorems/8b609363-f7a2-5c49-b20b-f23d0aaff500

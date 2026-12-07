@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f8.hex_f9.Def_LiftSAParity_IsAffineSpace
 -- name    : LiftSAParity_IsAffineSpace
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T13:07:51.114498+00:00
 -- url     : https://prove2.me/theorems/f8f90339-4c3e-4cd7-a27f-4805f8abcfb0
 -- title:

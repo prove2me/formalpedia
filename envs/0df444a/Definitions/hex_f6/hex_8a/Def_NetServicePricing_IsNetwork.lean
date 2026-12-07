@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f6.hex_8a.Def_NetServicePricing_IsNetwork
 -- name    : NetServicePricing_IsNetwork
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:36:12.485789+00:00
 -- url     : https://prove2.me/theorems/f68ad30d-4cbc-4f96-a692-f6ee50bfb785
 -- title:

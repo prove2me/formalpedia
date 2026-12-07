@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_62.hex_19.Def_ArgmaxDeFinetti_hartree2
 -- name    : ArgmaxDeFinetti_hartree2
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:40:17.558204+00:00
 -- url     : https://prove2.me/theorems/621933c6-6324-4d41-9a7a-12a7b7120f30
 -- title:

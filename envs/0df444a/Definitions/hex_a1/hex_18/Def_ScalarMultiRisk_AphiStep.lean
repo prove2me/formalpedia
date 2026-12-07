@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a1.hex_18.Def_ScalarMultiRisk_AphiStep
 -- name    : ScalarMultiRisk_AphiStep
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:26:24.200969+00:00
 -- url     : https://prove2.me/theorems/a118002c-67fe-457f-a573-aa63680b18e9
 -- title:

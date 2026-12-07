@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_27.Thm_GlobalTheory_ExInertUnit_exists_integral_unitary_charpoly
 -- name    : GlobalTheory.ExInertUnit.exists_integral_unitary_charpoly
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T07:16:27.378288+00:00
 -- url     : https://prove2.me/theorems/aa27e618-07e5-56fc-9dd2-979ec44ba91f

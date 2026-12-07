@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3e.hex_c0.Def_ParamSDPTraj_Dopt
 -- name    : ParamSDPTraj_Dopt
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:12:36.610503+00:00
 -- url     : https://prove2.me/theorems/3ec0e9af-f3cf-46f3-a773-012f33eaa869
 -- title:

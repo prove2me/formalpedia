@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_51.Thm_GlobalTheory_T_exists_adicTopologicalBasis_of_level_bases
 -- name    : GlobalTheory.T.exists_adicTopologicalBasis_of_level_bases
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:02:45.597508+00:00
 -- url     : https://prove2.me/theorems/8c514e5d-83c7-5214-abe3-4d1beba651c0

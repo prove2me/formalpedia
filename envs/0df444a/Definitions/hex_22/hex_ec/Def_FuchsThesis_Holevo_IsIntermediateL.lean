@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_22.hex_ec.Def_FuchsThesis_Holevo_IsIntermediateL
 -- name    : FuchsThesis_Holevo_IsIntermediateL
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T15:57:44.567301+00:00
 -- url     : https://prove2.me/theorems/22ece0d1-6660-4f71-aa61-17fcdd0ffde5
 -- title:

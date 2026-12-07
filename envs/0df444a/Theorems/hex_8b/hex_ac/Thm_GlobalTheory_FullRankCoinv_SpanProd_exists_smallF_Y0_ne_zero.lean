@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_ac.Thm_GlobalTheory_FullRankCoinv_SpanProd_exists_smallF_Y0_ne_zero
 -- name    : GlobalTheory.FullRankCoinv.SpanProd.exists_smallF_Y0_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:35:23.368771+00:00
 -- url     : https://prove2.me/theorems/8bac3c23-9971-5dcc-9e9f-fcd3b2e4ce6d

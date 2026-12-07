@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f5.hex_6e.Thm_DSICCompComp_lemma_3_4
 -- name    : DSICCompComp.lemma_3_4
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T13:32:19.406764+00:00
 -- url     : https://prove2.me/theorems/f56eb93a-47dc-4623-aae1-72248c739b90
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e1.hex_2d.Def_AdaptiveSparsify_Linear
 -- name    : AdaptiveSparsify_Linear
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:43:04.607757+00:00
 -- url     : https://prove2.me/theorems/e12deafb-2e21-4d51-8b71-eebfc3535631
 -- title:

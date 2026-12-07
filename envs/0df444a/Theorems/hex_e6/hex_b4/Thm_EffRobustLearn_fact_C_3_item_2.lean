@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e6.hex_b4.Thm_EffRobustLearn_fact_C_3_item_2
 -- name    : EffRobustLearn.fact_C_3_item_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:35:04.901924+00:00
 -- url     : https://prove2.me/theorems/e6b4a961-19e6-49d7-a89b-82de4b400d42
 -- title:

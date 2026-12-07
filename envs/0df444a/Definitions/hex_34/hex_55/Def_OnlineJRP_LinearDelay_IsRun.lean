@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_34.hex_55.Def_OnlineJRP_LinearDelay_IsRun
 -- name    : OnlineJRP_LinearDelay_IsRun
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:54:51.417704+00:00
 -- url     : https://prove2.me/theorems/3455f219-84e7-4f00-b3d7-6f9a0e263d20
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_0e.Thm_GlobalTheory_RealFreqSnd_form_swap_herm
 -- name    : GlobalTheory.RealFreqSnd.form_swap_herm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:54:52.542378+00:00
 -- url     : https://prove2.me/theorems/690e9d20-cd72-5020-bf91-ce8ac6427736

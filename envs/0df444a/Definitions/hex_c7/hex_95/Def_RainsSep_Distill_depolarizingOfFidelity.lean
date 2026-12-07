@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c7.hex_95.Def_RainsSep_Distill_depolarizingOfFidelity
 -- name    : RainsSep_Distill_depolarizingOfFidelity
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T15:56:52.715612+00:00
 -- url     : https://prove2.me/theorems/c79514b0-66ef-4ec4-b172-fd6908666459
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b0.hex_35.Def_MaxCompForest_matWords
 -- name    : MaxCompForest_matWords
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:33:47.418767+00:00
 -- url     : https://prove2.me/theorems/b0357a8b-989d-40eb-9df0-f0fe0fa79520
 -- title:

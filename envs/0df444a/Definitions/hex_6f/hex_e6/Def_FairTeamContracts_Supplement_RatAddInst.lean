@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6f.hex_e6.Def_FairTeamContracts_Supplement_RatAddInst
 -- name    : FairTeamContracts_Supplement_RatAddInst
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:08:21.3472+00:00
 -- url     : https://prove2.me/theorems/6fe6f9c8-cec3-432d-82ee-46c31d7e8e7e
 -- title:

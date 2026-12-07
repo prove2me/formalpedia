@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7f.hex_ed.Def_LindbladShallow_Circuit
 -- name    : LindbladShallow_Circuit
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T04:19:39.06185+00:00
 -- url     : https://prove2.me/theorems/7fed4f29-b5b5-4685-9708-cb4c8c6e5c99
 -- title:

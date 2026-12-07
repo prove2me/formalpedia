@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_37.Thm_QPurityAmp_Choi_lemma_S2_4
 -- name    : QPurityAmp.Choi.lemma_S2_4
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-22T02:31:32.631077+00:00
 -- url     : https://prove2.me/theorems/ca37d27e-0097-4131-a080-9127c3e22bc4

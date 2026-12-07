@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_7e.Thm_PositivityTheory_ThKF0_Grow_list_bound
 -- name    : PositivityTheory.ThKF0.Grow.list_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:40:25.708865+00:00
 -- url     : https://prove2.me/theorems/327e7b3d-8b05-5afa-8ac3-834c800769a3

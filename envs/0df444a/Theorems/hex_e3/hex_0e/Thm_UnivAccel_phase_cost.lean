@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e3.hex_0e.Thm_UnivAccel_phase_cost
 -- name    : UnivAccel.phase_cost
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:20:48.619317+00:00
 -- url     : https://prove2.me/theorems/e30e9f8e-246a-4062-9b19-98ff42af67d6
 -- title:

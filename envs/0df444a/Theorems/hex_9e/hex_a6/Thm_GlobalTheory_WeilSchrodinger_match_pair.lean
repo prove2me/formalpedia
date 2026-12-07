@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_a6.Thm_GlobalTheory_WeilSchrodinger_match_pair
 -- name    : GlobalTheory.WeilSchrodinger.match_pair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T20:56:14.909694+00:00
 -- url     : https://prove2.me/theorems/9ea60a58-e1c0-5d12-8c84-47474876ed16

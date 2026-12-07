@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9d.hex_4f.Thm_BBPSSW_Distill_distillable_pos_of_fidelity_gt_half
 -- name    : BBPSSW.Distill.distillable_pos_of_fidelity_gt_half
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T03:48:23.522094+00:00
 -- url     : https://prove2.me/theorems/9d4f6eaa-e629-43c0-9c2e-05022e2ecfcc
 -- title:

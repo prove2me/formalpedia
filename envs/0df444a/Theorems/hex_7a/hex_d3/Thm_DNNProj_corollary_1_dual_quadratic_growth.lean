@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7a.hex_d3.Thm_DNNProj_corollary_1_dual_quadratic_growth
 -- name    : DNNProj.corollary_1_dual_quadratic_growth
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:16:14.037119+00:00
 -- url     : https://prove2.me/theorems/7ad33808-2c7d-408e-a2c2-de8d04618ae7
 -- title:

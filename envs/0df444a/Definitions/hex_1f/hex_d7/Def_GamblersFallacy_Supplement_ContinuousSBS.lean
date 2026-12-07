@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1f.hex_d7.Def_GamblersFallacy_Supplement_ContinuousSBS
 -- name    : GamblersFallacy_Supplement_ContinuousSBS
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T00:15:58.124419+00:00
 -- url     : https://prove2.me/theorems/1fd77dc3-5280-49f8-b5c2-365a5486c08d
 -- title:

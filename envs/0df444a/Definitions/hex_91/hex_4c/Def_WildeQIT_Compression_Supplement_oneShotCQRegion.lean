@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_91.hex_4c.Def_WildeQIT_Compression_Supplement_oneShotCQRegion
 -- name    : WildeQIT_Compression_Supplement_oneShotCQRegion
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T04:10:51.082431+00:00
 -- url     : https://prove2.me/theorems/914c91f1-7c43-526d-93fb-2c4268b1a421
 -- title:

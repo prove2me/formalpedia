@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a2.hex_63.Def_NoSignalPA_keyEveMarg
 -- name    : NoSignalPA_keyEveMarg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T16:03:29.132066+00:00
 -- url     : https://prove2.me/theorems/a2630d6a-532c-4569-90d1-d54fe58a1bbb
 -- title:

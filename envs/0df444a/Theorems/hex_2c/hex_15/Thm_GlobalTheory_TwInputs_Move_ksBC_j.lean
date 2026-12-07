@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_15.Thm_GlobalTheory_TwInputs_Move_ksBC_j
 -- name    : GlobalTheory.TwInputs.Move.ksBC_j
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:43:14.566636+00:00
 -- url     : https://prove2.me/theorems/2c1567df-b33e-5fd1-b00c-9c60755607f8

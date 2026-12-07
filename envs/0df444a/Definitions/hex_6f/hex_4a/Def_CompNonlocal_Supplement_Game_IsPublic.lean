@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6f.hex_4a.Def_CompNonlocal_Supplement_Game_IsPublic
 -- name    : CompNonlocal_Supplement_Game_IsPublic
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:09:14.687201+00:00
 -- url     : https://prove2.me/theorems/6f4aad0c-2aa5-4863-9bce-91de169e1735
 -- title:

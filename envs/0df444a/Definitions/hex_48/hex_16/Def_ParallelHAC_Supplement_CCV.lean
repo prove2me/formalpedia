@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_48.hex_16.Def_ParallelHAC_Supplement_CCV
 -- name    : ParallelHAC_Supplement_CCV
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:31:34.173428+00:00
 -- url     : https://prove2.me/theorems/4816e946-4500-467d-93e9-a022f602ce7a
 -- title:

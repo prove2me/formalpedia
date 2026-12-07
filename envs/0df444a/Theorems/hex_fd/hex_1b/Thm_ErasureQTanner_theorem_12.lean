@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fd.hex_1b.Thm_ErasureQTanner_theorem_12
 -- name    : ErasureQTanner.theorem_12
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:07:13.710359+00:00
 -- url     : https://prove2.me/theorems/fd1b35ac-da26-4d24-8643-e0f583050921
 -- title:

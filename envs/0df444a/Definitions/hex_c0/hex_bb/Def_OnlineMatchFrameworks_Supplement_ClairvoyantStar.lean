@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c0.hex_bb.Def_OnlineMatchFrameworks_Supplement_ClairvoyantStar
 -- name    : OnlineMatchFrameworks_Supplement_ClairvoyantStar
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T00:23:51.319609+00:00
 -- url     : https://prove2.me/theorems/c0bbdd78-5734-5dee-ba2a-ef7c86e235ae
 -- title:

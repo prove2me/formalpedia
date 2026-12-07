@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_e1.Thm_GlobalTheory_StdPar_unip_iff_colSpan
 -- name    : GlobalTheory.StdPar.unip_iff_colSpan
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:46:37.24448+00:00
 -- url     : https://prove2.me/theorems/68e18256-522e-52a1-9ed5-136ecb8854f4

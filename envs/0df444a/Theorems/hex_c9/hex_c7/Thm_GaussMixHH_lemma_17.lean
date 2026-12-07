@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c9.hex_c7.Thm_GaussMixHH_lemma_17
 -- name    : GaussMixHH.lemma_17
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:33:33.972194+00:00
 -- url     : https://prove2.me/theorems/c9c7e9a3-8e29-4a5c-ac12-e2b50903d967
 -- title:

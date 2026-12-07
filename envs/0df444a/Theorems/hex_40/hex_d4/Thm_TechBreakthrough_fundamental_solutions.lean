@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_40.hex_d4.Thm_TechBreakthrough_fundamental_solutions
 -- name    : TechBreakthrough.fundamental_solutions
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:36:49.755381+00:00
 -- url     : https://prove2.me/theorems/40d4a972-fa97-4e1d-8aca-342bc818bd06
 -- title:

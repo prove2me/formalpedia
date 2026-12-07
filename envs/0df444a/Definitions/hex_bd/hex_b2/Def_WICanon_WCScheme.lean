@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bd.hex_b2.Def_WICanon_WCScheme
 -- name    : WICanon_WCScheme
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:01:39.25619+00:00
 -- url     : https://prove2.me/theorems/bdb28de2-3e94-4822-9c83-2b8cc4f911b0
 -- title:

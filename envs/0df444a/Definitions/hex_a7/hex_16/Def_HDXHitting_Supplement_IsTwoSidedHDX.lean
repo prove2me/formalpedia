@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a7.hex_16.Def_HDXHitting_Supplement_IsTwoSidedHDX
 -- name    : HDXHitting_Supplement_IsTwoSidedHDX
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T23:50:22.538487+00:00
 -- url     : https://prove2.me/theorems/a71655b0-7abf-46d8-824d-ff0a443997dc
 -- title:

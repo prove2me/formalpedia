@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_03.hex_0d.Def_BeyondDS_compiler
 -- name    : BeyondDS_compiler
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:11:03.60841+00:00
 -- url     : https://prove2.me/theorems/030df9f7-77d0-4d30-a926-49a6af619f02
 -- title:

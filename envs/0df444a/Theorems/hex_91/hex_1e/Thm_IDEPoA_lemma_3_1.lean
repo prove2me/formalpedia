@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_91.hex_1e.Thm_IDEPoA_lemma_3_1
 -- name    : IDEPoA.lemma_3_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T07:51:21.100443+00:00
 -- url     : https://prove2.me/theorems/911ea59f-e5bc-4d79-a55a-e1cf997bf1af
 -- title:

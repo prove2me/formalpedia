@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d3.hex_0f.Def_MultiSelectPandora_RawSSDP_after
 -- name    : MultiSelectPandora_RawSSDP_after
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:10:32.505195+00:00
 -- url     : https://prove2.me/theorems/d30fa277-d375-4664-bee2-885985ee1a43
 -- title:

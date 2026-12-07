@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_41.hex_3c.Thm_MonDepMW_theorem_1_1
 -- name    : MonDepMW.theorem_1_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:52:25.474194+00:00
 -- url     : https://prove2.me/theorems/413cba00-0622-42f5-969d-b69ef5eb56d4
 -- title:

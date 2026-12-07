@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_0e.hex_67.Thm_DRBaseline_demandReduction_closed_form
 -- name    : DRBaseline.demandReduction_closed_form
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:43:26.467434+00:00
 -- url     : https://prove2.me/theorems/0e6750f5-8d00-4ba4-883a-a4f675ac5df9
 -- title:

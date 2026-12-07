@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e5.hex_24.Def_GaussDiffSVP_shell
 -- name    : GaussDiffSVP_shell
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:59:09.631904+00:00
 -- url     : https://prove2.me/theorems/e5244cd8-7711-438e-a7a2-aaf19cf6f17b
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_57.Thm_GlobalTheory_SympUnip_mulR_schr
 -- name    : GlobalTheory.SympUnip.mulR_schr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T23:09:46.752569+00:00
 -- url     : https://prove2.me/theorems/9e57633c-6b2d-5395-9710-e3f1354a7b71

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_71.hex_51.Def_CoDecompFO_Fib
 -- name    : CoDecompFO_Fib
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:46:55.357281+00:00
 -- url     : https://prove2.me/theorems/7151bfc1-d850-49d3-8bdf-e8e6f618fbe2
 -- title:

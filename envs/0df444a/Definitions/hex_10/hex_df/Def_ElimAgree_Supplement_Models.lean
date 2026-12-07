@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_10.hex_df.Def_ElimAgree_Supplement_Models
 -- name    : ElimAgree_Supplement_Models
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:33:28.288252+00:00
 -- url     : https://prove2.me/theorems/10dfcaf9-a132-4a62-a146-d82c98db5964
 -- title:

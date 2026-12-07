@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_28.Thm_GlobalTheory_ConeSmallMid_exists_split
 -- name    : GlobalTheory.ConeSmallMid.exists_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:26:53.204829+00:00
 -- url     : https://prove2.me/theorems/31284d26-9545-521f-b72c-9e5728d9ce89

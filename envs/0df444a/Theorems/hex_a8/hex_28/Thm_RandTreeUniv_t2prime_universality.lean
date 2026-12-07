@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a8.hex_28.Thm_RandTreeUniv_t2prime_universality
 -- name    : RandTreeUniv.t2prime_universality
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:14:45.628597+00:00
 -- url     : https://prove2.me/theorems/a828e513-0168-4fa2-8162-62a8f40f25c5
 -- title:

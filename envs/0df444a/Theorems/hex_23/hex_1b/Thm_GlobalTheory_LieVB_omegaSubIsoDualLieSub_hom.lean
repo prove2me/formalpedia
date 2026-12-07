@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_1b.Thm_GlobalTheory_LieVB_omegaSubIsoDualLieSub_hom
 -- name    : GlobalTheory.LieVB.omegaSubIsoDualLieSub_hom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:40:49.966481+00:00
 -- url     : https://prove2.me/theorems/231bfcd2-ffd7-5eda-b27c-e60b9333b037

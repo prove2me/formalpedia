@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_76.hex_32.Thm_PhaseEncodedQGE_remark_A_9
 -- name    : PhaseEncodedQGE.remark_A_9
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-12T06:50:58.129105+00:00
 -- url     : https://prove2.me/theorems/7632f6fe-6404-45ce-98b2-d95f33a5e1ab
 -- title:

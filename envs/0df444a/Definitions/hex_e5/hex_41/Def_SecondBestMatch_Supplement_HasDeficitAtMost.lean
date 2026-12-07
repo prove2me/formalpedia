@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e5.hex_41.Def_SecondBestMatch_Supplement_HasDeficitAtMost
 -- name    : SecondBestMatch_Supplement_HasDeficitAtMost
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:40:10.601062+00:00
 -- url     : https://prove2.me/theorems/e5412cbe-70d5-4eec-9097-1bebbd4f7491
 -- title:

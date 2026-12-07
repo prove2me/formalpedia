@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7b.hex_d4.Thm_GaussMixHH_lemma_12
 -- name    : GaussMixHH.lemma_12
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:33:54.130213+00:00
 -- url     : https://prove2.me/theorems/7bd4cc9f-6e74-4ae5-a95c-3500aac8be35
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_fc.Thm_GlobalTheory_Mem_R3_Grp_coeff_conj_of_central
 -- name    : GlobalTheory.Mem.R3.Grp.coeff_conj_of_central
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:47:47.897546+00:00
 -- url     : https://prove2.me/theorems/d3fc37cd-ae49-519e-a72f-899d56702e30

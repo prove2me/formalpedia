@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_a9.Thm_GlobalTheory_TwU_KerMove_split_of_adm
 -- name    : GlobalTheory.TwU.KerMove.split_of_adm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T10:10:03.911081+00:00
 -- url     : https://prove2.me/theorems/e3a98c4b-3be6-59e2-95f9-3b36704545f9

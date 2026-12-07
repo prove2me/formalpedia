@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f6.hex_b4.Def_AGProxGap_evalPolyAt
 -- name    : AGProxGap_evalPolyAt
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:37:06.95929+00:00
 -- url     : https://prove2.me/theorems/f6b45b2b-f4ea-4a97-a1b6-6382c0475d76
 -- title:

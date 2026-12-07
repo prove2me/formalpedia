@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_0c.hex_19.Thm_AvgPHETH_theorem_1_2_i
 -- name    : AvgPHETH.theorem_1_2_i
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:37:23.731759+00:00
 -- url     : https://prove2.me/theorems/0c19018d-ac1c-4d8f-b2fd-e30a3d5ac7fb
 -- title:

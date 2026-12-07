@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c4.hex_f2.Def_CSPSubsample_Instance
 -- name    : CSPSubsample_Instance
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:13:48.67773+00:00
 -- url     : https://prove2.me/theorems/c4f26d73-0531-429a-a088-e60076f840a0
 -- title:

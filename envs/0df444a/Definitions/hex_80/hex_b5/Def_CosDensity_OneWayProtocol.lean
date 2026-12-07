@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_80.hex_b5.Def_CosDensity_OneWayProtocol
 -- name    : CosDensity_OneWayProtocol
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:38:28.386035+00:00
 -- url     : https://prove2.me/theorems/80b55943-ea52-4a8b-8fe3-0b5e2d033253
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_78.hex_06.Thm_LogLogJam_lemma_4_10
 -- name    : LogLogJam.lemma_4_10
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T20:23:33.097057+00:00
 -- url     : https://prove2.me/theorems/7806a6a6-69ab-4060-8216-59cbfbadae4e
 -- title:

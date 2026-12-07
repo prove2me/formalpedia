@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_eb.hex_02.Thm_SNPTreedepth_Supplement_theorem_56
 -- name    : SNPTreedepth.Supplement.theorem_56
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:57:48.345207+00:00
 -- url     : https://prove2.me/theorems/eb02238d-e3c8-4a3c-be5e-781d422010bd
 -- title:

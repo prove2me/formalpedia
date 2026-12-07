@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d5.hex_f1.Def_BinaryQueryLB_GammaConst
 -- name    : BinaryQueryLB_GammaConst
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:42:53.828821+00:00
 -- url     : https://prove2.me/theorems/d5f19f74-8ec5-430d-9231-3dd3d5ab64e5
 -- title:

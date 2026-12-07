@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0c.hex_52.Def_CardinalMatching_ModParams
 -- name    : CardinalMatching_ModParams
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:27:47.360601+00:00
 -- url     : https://prove2.me/theorems/0c52ab86-f283-4a06-aad9-21e009c1e9d8
 -- title:

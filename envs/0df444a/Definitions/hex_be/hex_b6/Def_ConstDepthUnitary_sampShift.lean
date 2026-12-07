@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_be.hex_b6.Def_ConstDepthUnitary_sampShift
 -- name    : ConstDepthUnitary_sampShift
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:45:47.755072+00:00
 -- url     : https://prove2.me/theorems/beb6c126-90b2-4923-9827-4b2a164687f7
 -- title:

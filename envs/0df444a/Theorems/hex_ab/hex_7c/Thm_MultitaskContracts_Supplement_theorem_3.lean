@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ab.hex_7c.Thm_MultitaskContracts_Supplement_theorem_3
 -- name    : MultitaskContracts.Supplement.theorem_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T14:07:31.684484+00:00
 -- url     : https://prove2.me/theorems/ab7c2f2e-d177-4479-9a1f-68757f21ada1
 -- title:

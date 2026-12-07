@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cf.hex_56.Def_HomotopyProxVM_cConst
 -- name    : HomotopyProxVM_cConst
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:35:55.470982+00:00
 -- url     : https://prove2.me/theorems/cf56f619-3d14-45f9-84e3-2b3e4a53fb28
 -- title:

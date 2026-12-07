@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4e.hex_25.Def_MinSharing_Setting
 -- name    : MinSharing_Setting
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T08:25:04.160177+00:00
 -- url     : https://prove2.me/theorems/4e2539ae-aff8-4fad-939f-83325806e8b7
 -- title:

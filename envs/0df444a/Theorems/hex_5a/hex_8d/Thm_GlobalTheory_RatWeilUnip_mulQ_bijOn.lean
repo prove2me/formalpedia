@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_8d.Thm_GlobalTheory_RatWeilUnip_mulQ_bijOn
 -- name    : GlobalTheory.RatWeilUnip.mulQ_bijOn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:56:52.230094+00:00
 -- url     : https://prove2.me/theorems/5a8da153-2f79-5ef5-baee-49ead27c172f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_94.Thm_GlobalTheory_Mem_R3_Res_kapNew_of_thmB
 -- name    : GlobalTheory.Mem.R3.Res.kapNew_of_thmB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:10:50.091453+00:00
 -- url     : https://prove2.me/theorems/4b94ae83-9925-5834-ad05-cfdc88ee7cc1

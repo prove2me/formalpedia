@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_7a.Thm_UpperTheory_V_Ws_Bl_primEx
 -- name    : UpperTheory.V.Ws.Bl.primEx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:37:58.109556+00:00
 -- url     : https://prove2.me/theorems/be7a64d4-3ade-53d1-b8df-380352a03a41

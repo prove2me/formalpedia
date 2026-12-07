@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8f.hex_f5.Def_KarpLiptonOM_toPromise
 -- name    : KarpLiptonOM_toPromise
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:37:59.723029+00:00
 -- url     : https://prove2.me/theorems/8ff5c865-ecbf-4675-9db5-52873cd48e39
 -- title:

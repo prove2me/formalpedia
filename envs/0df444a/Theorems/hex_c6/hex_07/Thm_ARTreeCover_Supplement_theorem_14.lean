@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c6.hex_07.Thm_ARTreeCover_Supplement_theorem_14
 -- name    : ARTreeCover.Supplement.theorem_14
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:04:34.593198+00:00
 -- url     : https://prove2.me/theorems/c607fe3b-7676-4906-bc5c-1a6a646ea790
 -- title:

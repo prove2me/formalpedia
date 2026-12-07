@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d8.hex_eb.Thm_SparseDisc_Supplement_theorem_8_38
 -- name    : SparseDisc.Supplement.theorem_8_38
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T03:15:58.240921+00:00
 -- url     : https://prove2.me/theorems/d8eb6844-e522-4e22-bcd9-9d9513dd7ec2
 -- title:

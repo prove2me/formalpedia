@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a5.hex_8e.Thm_GaussToomCook_eq_91
 -- name    : GaussToomCook.eq_91
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:46:10.404657+00:00
 -- url     : https://prove2.me/theorems/a58ea00d-7c10-4638-9d6a-be61278ad6de
 -- title:

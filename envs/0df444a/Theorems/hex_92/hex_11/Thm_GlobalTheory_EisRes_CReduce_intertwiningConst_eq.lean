@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_11.Thm_GlobalTheory_EisRes_CReduce_intertwiningConst_eq
 -- name    : GlobalTheory.EisRes.CReduce.intertwiningConst_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:34:56.548584+00:00
 -- url     : https://prove2.me/theorems/9211b22c-1453-5b82-bdee-decbb592955c

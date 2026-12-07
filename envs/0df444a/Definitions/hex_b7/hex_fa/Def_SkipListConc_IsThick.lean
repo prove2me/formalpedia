@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b7.hex_fa.Def_SkipListConc_IsThick
 -- name    : SkipListConc_IsThick
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:49:57.660402+00:00
 -- url     : https://prove2.me/theorems/b7fa0748-e423-410b-b3db-ff41f94d5763
 -- title:

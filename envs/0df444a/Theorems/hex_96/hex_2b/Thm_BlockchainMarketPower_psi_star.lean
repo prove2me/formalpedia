@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_96.hex_2b.Thm_BlockchainMarketPower_psi_star
 -- name    : BlockchainMarketPower.psi_star
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:27:01.35798+00:00
 -- url     : https://prove2.me/theorems/962bb051-7b7c-41ad-83e7-789ea857b5c2
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_aa.Thm_GlobalTheory_RowEig_row_type_eig
 -- name    : GlobalTheory.RowEig.row_type_eig
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:17:38.209756+00:00
 -- url     : https://prove2.me/theorems/ceaa98d7-6692-5929-91f8-1c55e1fa8a87

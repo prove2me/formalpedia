@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f0.hex_2b.Def_OgawaNagaoka_holevoCap
 -- name    : OgawaNagaoka_holevoCap
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T15:23:20.425558+00:00
 -- url     : https://prove2.me/theorems/f02b3be9-f2c6-4cef-8d27-d5afe1b85d47
 -- title:

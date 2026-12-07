@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d1.hex_8f.Def_DQILocal_Recon_SpectralRecursion
 -- name    : DQILocal_Recon_SpectralRecursion
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:05:52.531242+00:00
 -- url     : https://prove2.me/theorems/d18f0a60-a096-42e1-817e-da9717344a0d
 -- title:

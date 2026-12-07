@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a7.hex_f9.Def_MVBlossoms_blossomsUpTo
 -- name    : MVBlossoms_blossomsUpTo
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:46:04.202471+00:00
 -- url     : https://prove2.me/theorems/a7f93c2e-663b-42c3-b17d-e530be77bd14
 -- title:

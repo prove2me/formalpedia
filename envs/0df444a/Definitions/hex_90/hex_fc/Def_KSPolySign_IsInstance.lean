@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_90.hex_fc.Def_KSPolySign_IsInstance
 -- name    : KSPolySign_IsInstance
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T22:30:30.843144+00:00
 -- url     : https://prove2.me/theorems/90fc3896-8305-4ec9-9375-92d727f0bcc6
 -- title:

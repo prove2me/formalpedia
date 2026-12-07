@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e0.hex_66.Thm_L22EigEst_Supplement_theorem_10
 -- name    : L22EigEst.Supplement.theorem_10
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T12:38:18.897297+00:00
 -- url     : https://prove2.me/theorems/e066bab0-ac81-41f4-aa57-9d57c738af83
 -- title:

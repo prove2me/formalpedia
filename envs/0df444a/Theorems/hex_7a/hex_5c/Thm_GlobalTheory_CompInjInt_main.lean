@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_5c.Thm_GlobalTheory_CompInjInt_main
 -- name    : GlobalTheory.CompInjInt.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:34:20.539436+00:00
 -- url     : https://prove2.me/theorems/7a5c578e-217c-5abc-b1fe-3343fa403ced

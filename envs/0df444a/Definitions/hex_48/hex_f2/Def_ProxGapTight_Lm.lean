@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_48.hex_f2.Def_ProxGapTight_Lm
 -- name    : ProxGapTight_Lm
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:44:54.625445+00:00
 -- url     : https://prove2.me/theorems/48f2bbf7-6d7f-4a4f-82bb-050ba8e96919
 -- title:

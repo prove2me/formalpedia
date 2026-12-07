@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_31.hex_01.Def_PathCount2k_Graph
 -- name    : PathCount2k_Graph
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:42:45.30793+00:00
 -- url     : https://prove2.me/theorems/310110ab-8acc-40b4-926c-6a84b8353d4c
 -- title:

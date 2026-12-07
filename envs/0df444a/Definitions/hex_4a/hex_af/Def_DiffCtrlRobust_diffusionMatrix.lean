@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4a.hex_af.Def_DiffCtrlRobust_diffusionMatrix
 -- name    : DiffCtrlRobust_diffusionMatrix
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:46:42.552391+00:00
 -- url     : https://prove2.me/theorems/4aaf6534-f90e-4a2f-816b-f6f8fcbfeb5e
 -- title:

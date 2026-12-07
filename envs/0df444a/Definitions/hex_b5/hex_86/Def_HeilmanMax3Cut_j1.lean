@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b5.hex_86.Def_HeilmanMax3Cut_j1
 -- name    : HeilmanMax3Cut_j1
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:26:59.642991+00:00
 -- url     : https://prove2.me/theorems/b58635b6-20f1-4d93-91dd-4ddf42413a23
 -- title:

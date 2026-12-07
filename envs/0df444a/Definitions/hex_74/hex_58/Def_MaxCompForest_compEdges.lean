@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_74.hex_58.Def_MaxCompForest_compEdges
 -- name    : MaxCompForest_compEdges
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:35:46.421829+00:00
 -- url     : https://prove2.me/theorems/74586167-4b5f-4ac9-ac30-200ec9b91f45
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_be.hex_bb.Def_DirTeleMC_Supplement_LevelSepRun
 -- name    : DirTeleMC_Supplement_LevelSepRun
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:41:20.163422+00:00
 -- url     : https://prove2.me/theorems/bebbd164-5787-4a94-a06e-2ec06a3c96bf
 -- title:

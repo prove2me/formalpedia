@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_23.hex_2a.Def_SymNormLoad_IsCompetitive
 -- name    : SymNormLoad_IsCompetitive
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:29:29.750084+00:00
 -- url     : https://prove2.me/theorems/232a7d7e-9302-4abd-985d-2c69f75fb9cd
 -- title:

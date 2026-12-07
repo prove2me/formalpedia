@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_ca.Thm_QAlgorithms_Papers_Independent_Intakenext100_P82_syllable_identities_and_basis
 -- name    : QAlgorithms.Papers.Independent.Intakenext100.P82.syllable_identities_and_basis
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-31T08:10:35.626606+00:00
 -- url     : https://prove2.me/theorems/a9cae0c5-eda7-4059-a1ae-9f197705d39f

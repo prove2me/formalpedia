@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ff.hex_f1.Def_SecondBestMatch_Supplement_relSubdiff
 -- name    : SecondBestMatch_Supplement_relSubdiff
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:41:40.236511+00:00
 -- url     : https://prove2.me/theorems/fff17546-03ae-4369-8b5f-de3a79746f9a
 -- title:

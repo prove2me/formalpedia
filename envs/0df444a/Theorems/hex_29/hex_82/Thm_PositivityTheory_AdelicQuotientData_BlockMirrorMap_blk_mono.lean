@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_82.Thm_PositivityTheory_AdelicQuotientData_BlockMirrorMap_blk_mono
 -- name    : PositivityTheory.AdelicQuotientData.BlockMirrorMap.blk_mono
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:27:03.347923+00:00
 -- url     : https://prove2.me/theorems/29821e6c-598d-5b2c-b34c-c8bf0a373683

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4e.hex_85.Def_GraphNNSphere_Sph
 -- name    : GraphNNSphere_Sph
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:37:12.14634+00:00
 -- url     : https://prove2.me/theorems/4e852447-e37f-46e1-93c5-0cd2d8ea25b9
 -- title:

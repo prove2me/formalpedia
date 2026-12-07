@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4c.hex_9f.Def_ChowFormsCH_Supplement_FFCircuit
 -- name    : ChowFormsCH_Supplement_FFCircuit
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T21:19:26.889212+00:00
 -- url     : https://prove2.me/theorems/4c9fa2f3-457e-4fee-906e-8b111913f5f9
 -- title:

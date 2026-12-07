@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_38.Thm_GlobalTheory_Mem_Col2_KerRat_colAt_last
 -- name    : GlobalTheory.Mem.Col2.KerRat.colAt_last
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:45:00.682037+00:00
 -- url     : https://prove2.me/theorems/60385947-673a-501d-b36d-4a42eb9a53eb

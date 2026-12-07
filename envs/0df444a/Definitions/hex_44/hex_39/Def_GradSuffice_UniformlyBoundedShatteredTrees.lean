@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_44.hex_39.Def_GradSuffice_UniformlyBoundedShatteredTrees
 -- name    : GradSuffice_UniformlyBoundedShatteredTrees
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:20:14.674247+00:00
 -- url     : https://prove2.me/theorems/4439acc4-a506-44cb-bc0d-9e67d8943146
 -- title:

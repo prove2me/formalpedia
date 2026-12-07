@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_84.hex_25.Thm_TorchFire_OSS_construction_4_6
 -- name    : TorchFire.OSS.construction_4_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T08:36:51.856481+00:00
 -- url     : https://prove2.me/theorems/84258716-0340-4faa-82d6-9206ec8cfd52
 -- title:

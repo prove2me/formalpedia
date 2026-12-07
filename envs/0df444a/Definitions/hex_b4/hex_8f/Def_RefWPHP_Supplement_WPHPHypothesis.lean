@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b4.hex_8f.Def_RefWPHP_Supplement_WPHPHypothesis
 -- name    : RefWPHP_Supplement_WPHPHypothesis
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T22:22:17.890431+00:00
 -- url     : https://prove2.me/theorems/b48f3735-fa16-433c-8ad9-707a1afa2f16
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d0.hex_13.Thm_WildeQIT_Compression_Supplement_theorem_25_5_3
 -- name    : WildeQIT.Compression.Supplement.theorem_25_5_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T04:24:45.037992+00:00
 -- url     : https://prove2.me/theorems/d01360e8-a02f-4348-aeca-cc536dffd739
 -- title:

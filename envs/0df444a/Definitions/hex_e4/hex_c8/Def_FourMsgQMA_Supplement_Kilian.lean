@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e4.hex_c8.Def_FourMsgQMA_Supplement_Kilian
 -- name    : FourMsgQMA_Supplement_Kilian
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:19:29.75911+00:00
 -- url     : https://prove2.me/theorems/e4c8ad23-a7b8-42db-8642-accf56b849ac
 -- title:

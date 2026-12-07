@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d9.hex_38.Thm_BayesBAI_lemma_2
 -- name    : BayesBAI.lemma_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T07:57:03.468289+00:00
 -- url     : https://prove2.me/theorems/d9382743-cbaa-4200-a945-de7263df2d22
 -- title:

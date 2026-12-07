@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9d.hex_6c.Def_GnpColoring_RelaxBound
 -- name    : GnpColoring_RelaxBound
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:33:03.710135+00:00
 -- url     : https://prove2.me/theorems/9d6cfb5e-a4ba-4013-94e0-96764e279a5e
 -- title:

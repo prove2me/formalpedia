@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7a.hex_de.Def_MarkovSA_phi2
 -- name    : MarkovSA_phi2
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:50:11.195239+00:00
 -- url     : https://prove2.me/theorems/7ade9136-1604-4a82-b5ef-6936319e3b88
 -- title:

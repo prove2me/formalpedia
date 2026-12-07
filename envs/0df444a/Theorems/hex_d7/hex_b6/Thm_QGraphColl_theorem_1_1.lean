@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d7.hex_b6.Thm_QGraphColl_theorem_1_1
 -- name    : QGraphColl.theorem_1_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:10:48.82185+00:00
 -- url     : https://prove2.me/theorems/d7b66c1f-597a-4bf6-a9fc-5fd5d74ed1b8
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_86.Thm_GlobalTheory_T_exists_archimedean_phaseSpace_coordinates_frames
 -- name    : GlobalTheory.T.exists_archimedean_phaseSpace_coordinates_frames
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:30:08.39205+00:00
 -- url     : https://prove2.me/theorems/738684f1-5d39-5366-abf8-20cc2452c684

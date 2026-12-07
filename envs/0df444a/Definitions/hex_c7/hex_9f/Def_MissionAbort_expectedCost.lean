@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c7.hex_9f.Def_MissionAbort_expectedCost
 -- name    : MissionAbort_expectedCost
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:51:50.675639+00:00
 -- url     : https://prove2.me/theorems/c79f90ab-173c-4781-aea4-a13fc7e70969
 -- title:

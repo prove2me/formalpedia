@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_bf.hex_99.Thm_BlockLewisIPM_lemma_34
 -- name    : BlockLewisIPM.lemma_34
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:53:23.272257+00:00
 -- url     : https://prove2.me/theorems/bf9973d0-d5d6-4e37-99f4-24f2a9d5e8e8
 -- title:

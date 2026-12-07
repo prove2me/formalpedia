@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_23.Thm_GlobalTheory_T_exists_jointHarmonic_of_lowering_stable_submodule
 -- name    : GlobalTheory.T.exists_jointHarmonic_of_lowering_stable_submodule
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:05:07.518954+00:00
 -- url     : https://prove2.me/theorems/57234e61-98ef-5150-86c1-3e8a1345223f

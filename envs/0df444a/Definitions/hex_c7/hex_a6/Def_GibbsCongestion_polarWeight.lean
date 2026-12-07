@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c7.hex_a6.Def_GibbsCongestion_polarWeight
 -- name    : GibbsCongestion_polarWeight
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T12:01:20.085514+00:00
 -- url     : https://prove2.me/theorems/c7a6e29b-132e-4194-aa7b-7efe764b845f
 -- title:

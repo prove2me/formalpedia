@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_19.hex_b0.Def_OnlineBudgetAlloc_Instance
 -- name    : OnlineBudgetAlloc_Instance
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:29:37.380638+00:00
 -- url     : https://prove2.me/theorems/19b02e74-968d-4c85-a8d8-2901d96ea735
 -- title:

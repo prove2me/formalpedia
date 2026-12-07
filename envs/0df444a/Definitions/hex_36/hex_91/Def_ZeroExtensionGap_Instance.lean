@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_36.hex_91.Def_ZeroExtensionGap_Instance
 -- name    : ZeroExtensionGap_Instance
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:00:39.432761+00:00
 -- url     : https://prove2.me/theorems/3691a7a7-0b44-4720-a362-af55f911e01a
 -- title:

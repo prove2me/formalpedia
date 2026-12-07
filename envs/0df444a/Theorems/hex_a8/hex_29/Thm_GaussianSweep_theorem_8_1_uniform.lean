@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a8.hex_29.Thm_GaussianSweep_theorem_8_1_uniform
 -- name    : GaussianSweep.theorem_8_1_uniform
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:54:43.288094+00:00
 -- url     : https://prove2.me/theorems/a8290ef7-0abf-4670-80e1-580011edb596
 -- title:

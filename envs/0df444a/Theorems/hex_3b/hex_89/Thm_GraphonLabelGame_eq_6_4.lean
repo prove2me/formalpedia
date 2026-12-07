@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3b.hex_89.Thm_GraphonLabelGame_eq_6_4
 -- name    : GraphonLabelGame.eq_6_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:22:29.659685+00:00
 -- url     : https://prove2.me/theorems/3b891550-a93c-4442-b698-6b51f58f7d2b
 -- title:

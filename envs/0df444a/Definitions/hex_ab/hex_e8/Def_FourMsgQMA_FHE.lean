@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ab.hex_e8.Def_FourMsgQMA_FHE
 -- name    : FourMsgQMA_FHE
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T08:32:04.384198+00:00
 -- url     : https://prove2.me/theorems/abe85465-26ea-4294-9e54-f033d36e9a3e
 -- title:

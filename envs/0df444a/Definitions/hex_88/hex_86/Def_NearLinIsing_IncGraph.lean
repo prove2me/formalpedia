@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_88.hex_86.Def_NearLinIsing_IncGraph
 -- name    : NearLinIsing_IncGraph
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:40:09.8472+00:00
 -- url     : https://prove2.me/theorems/8886351d-500a-4003-9034-0ccb32d05b5b
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_dc.hex_20.Thm_ProxFlatIP_lemma_6
 -- name    : ProxFlatIP.lemma_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:14:38.312102+00:00
 -- url     : https://prove2.me/theorems/dc20dc40-d294-425f-9618-9cc7b38b7c6d
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_09.hex_58.Def_KawasakiSOS_Threshold_nextReservoir
 -- name    : KawasakiSOS_Threshold_nextReservoir
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T21:03:06.94342+00:00
 -- url     : https://prove2.me/theorems/0958601b-8f98-40ff-bb05-11c0569a2dd1
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_63.hex_e9.Def_AgnGaussTomo_fobj
 -- name    : AgnGaussTomo_fobj
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T20:23:56.684059+00:00
 -- url     : https://prove2.me/theorems/63e9e507-19a1-4c6e-993f-2133ab5d1b3f
 -- title:

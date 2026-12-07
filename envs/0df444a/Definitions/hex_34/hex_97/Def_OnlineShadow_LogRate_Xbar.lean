@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_34.hex_97.Def_OnlineShadow_LogRate_Xbar
 -- name    : OnlineShadow_LogRate_Xbar
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T04:08:42.961635+00:00
 -- url     : https://prove2.me/theorems/3497247d-c359-4d1e-b44e-c540ef875ecd
 -- title:

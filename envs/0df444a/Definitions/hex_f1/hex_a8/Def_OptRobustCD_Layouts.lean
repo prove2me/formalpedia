@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f1.hex_a8.Def_OptRobustCD_Layouts
 -- name    : OptRobustCD_Layouts
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:51:00.646043+00:00
 -- url     : https://prove2.me/theorems/f1a893ed-dca2-4c67-a418-06a433c1c10c
 -- title:

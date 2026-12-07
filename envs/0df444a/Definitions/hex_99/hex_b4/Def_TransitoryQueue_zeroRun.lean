@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_99.hex_b4.Def_TransitoryQueue_zeroRun
 -- name    : TransitoryQueue_zeroRun
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:00:22.000775+00:00
 -- url     : https://prove2.me/theorems/99b42131-79c0-4a44-9e3b-5b61844885a2
 -- title:

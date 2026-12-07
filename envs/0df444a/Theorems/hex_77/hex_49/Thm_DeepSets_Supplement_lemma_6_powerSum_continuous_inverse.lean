@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_77.hex_49.Thm_DeepSets_Supplement_lemma_6_powerSum_continuous_inverse
 -- name    : DeepSets.Supplement.lemma_6_powerSum_continuous_inverse
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T04:26:39.087327+00:00
 -- url     : https://prove2.me/theorems/77492a6d-5bcd-5894-b101-05c3a6cce28b
 -- title:

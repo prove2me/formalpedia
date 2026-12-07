@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_ac.Thm_GlobalTheory_KerConjRow_taylor_fnConj_comb
 -- name    : GlobalTheory.KerConjRow.taylor_fnConj_comb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:44:21.317299+00:00
 -- url     : https://prove2.me/theorems/ffacb300-4e38-591b-acd1-47ff40db6e45

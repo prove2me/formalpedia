@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_2e.Thm_GlobalTheory_T_exists_gaussianVacuum_frames_placeSignatures
 -- name    : GlobalTheory.T.exists_gaussianVacuum_frames_placeSignatures
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:30:13.589091+00:00
 -- url     : https://prove2.me/theorems/392edab4-c7cb-5b10-ae8f-bb69572f9f10

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_dc.Thm_UpperTheory_V_Ws_Bl_divStep
 -- name    : UpperTheory.V.Ws.Bl.divStep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:37:34.813385+00:00
 -- url     : https://prove2.me/theorems/49dc9d1d-e08c-51b7-a9e5-40a38b966d1c

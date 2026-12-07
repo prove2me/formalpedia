@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_35.hex_0d.Def_FDivToolkit_Fstar
 -- name    : FDivToolkit_Fstar
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:22:07.148162+00:00
 -- url     : https://prove2.me/theorems/350dbf42-8919-420d-acc6-8c0932033543
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7e.hex_b8.Thm_RandomLPIPM_eq_2
 -- name    : RandomLPIPM.eq_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:11:36.890965+00:00
 -- url     : https://prove2.me/theorems/7eb8ee3c-303c-4eee-a511-3369c9aa4e0d
 -- title:

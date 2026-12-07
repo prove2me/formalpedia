@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_63.hex_b0.Thm_PrefixVR_Supplement_theorem_4
 -- name    : PrefixVR.Supplement.theorem_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:53:23.878046+00:00
 -- url     : https://prove2.me/theorems/63b0d848-e90a-4bdb-b424-e694e337da5c
 -- title:

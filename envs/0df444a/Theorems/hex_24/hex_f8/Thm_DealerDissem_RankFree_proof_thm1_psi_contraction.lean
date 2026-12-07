@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_f8.Thm_DealerDissem_RankFree_proof_thm1_psi_contraction
 -- name    : DealerDissem.RankFree.proof_thm1_psi_contraction
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-21T05:02:12.617985+00:00
 -- url     : https://prove2.me/theorems/24f84e04-a34e-4070-82ac-bca8bd2c84cf

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ea.hex_a0.Def_MobilePromo_V
 -- name    : MobilePromo_V
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:15:54.714873+00:00
 -- url     : https://prove2.me/theorems/eaa0a0c1-2f86-4c5e-b619-bae365a3a0e9
 -- title:

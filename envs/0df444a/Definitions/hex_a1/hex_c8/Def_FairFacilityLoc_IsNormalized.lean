@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a1.hex_c8.Def_FairFacilityLoc_IsNormalized
 -- name    : FairFacilityLoc_IsNormalized
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:13:23.951443+00:00
 -- url     : https://prove2.me/theorems/a1c8a4ad-d083-41ae-b936-5d906127f6b2
 -- title:

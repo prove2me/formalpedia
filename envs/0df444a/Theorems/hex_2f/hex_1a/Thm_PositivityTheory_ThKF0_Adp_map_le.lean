@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_1a.Thm_PositivityTheory_ThKF0_Adp_map_le
 -- name    : PositivityTheory.ThKF0.Adp.map_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:14:34.786049+00:00
 -- url     : https://prove2.me/theorems/2f1a0c81-5143-587e-9cf2-04be4cb7355d

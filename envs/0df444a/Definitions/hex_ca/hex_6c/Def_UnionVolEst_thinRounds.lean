@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ca.hex_6c.Def_UnionVolEst_thinRounds
 -- name    : UnionVolEst_thinRounds
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T08:02:47.239622+00:00
 -- url     : https://prove2.me/theorems/ca6cdad7-2365-4eb5-adf7-74038f915c40
 -- title:

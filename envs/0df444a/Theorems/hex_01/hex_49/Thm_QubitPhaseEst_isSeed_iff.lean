@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_01.hex_49.Thm_QubitPhaseEst_isSeed_iff
 -- name    : QubitPhaseEst.isSeed_iff
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:19:25.613989+00:00
 -- url     : https://prove2.me/theorems/0149f822-54cb-442f-8a28-03f8e7f76942
 -- title:

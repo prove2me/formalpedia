@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_77.hex_2e.Def_CompDesignBFM_Supplement_singletonPay
 -- name    : CompDesignBFM_Supplement_singletonPay
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T21:03:39.842609+00:00
 -- url     : https://prove2.me/theorems/772ebe59-ff2f-4479-b005-b2476ae731f0
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_27.Thm_GlobalTheory_WeilWordGrowth_entry_bound
 -- name    : GlobalTheory.WeilWordGrowth.entry_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:26:15.875483+00:00
 -- url     : https://prove2.me/theorems/8e27d19b-18b3-5bd9-ae54-6a0043db68fa

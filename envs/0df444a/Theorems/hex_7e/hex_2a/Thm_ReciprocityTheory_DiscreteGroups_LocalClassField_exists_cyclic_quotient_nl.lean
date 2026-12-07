@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_2a.Thm_ReciprocityTheory_DiscreteGroups_LocalClassField_exists_cyclic_quotient_nl
 -- name    : ReciprocityTheory.DiscreteGroups.LocalClassField.exists_cyclic_quotient_nl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:37:27.45393+00:00
 -- url     : https://prove2.me/theorems/7e2a4c65-91a4-578d-8e07-12ee1842ad30

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ca.hex_4d.Thm_SemiStreamMWM_lemma_3_2
 -- name    : SemiStreamMWM.lemma_3_2
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:27:14.849191+00:00
 -- url     : https://prove2.me/theorems/ca4d2fa5-2f0d-40ad-a999-0dfd877a5ec2
 -- title:

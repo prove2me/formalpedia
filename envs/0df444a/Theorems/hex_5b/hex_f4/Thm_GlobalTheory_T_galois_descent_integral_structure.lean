@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_f4.Thm_GlobalTheory_T_galois_descent_integral_structure
 -- name    : GlobalTheory.T.galois_descent_integral_structure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:05:38.857176+00:00
 -- url     : https://prove2.me/theorems/5bf4064b-9214-5018-9241-c6aa7b7cca29

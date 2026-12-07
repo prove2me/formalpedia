@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_58.hex_2e.Def_MetricMSO_IsFormulaIn
 -- name    : MetricMSO_IsFormulaIn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:42:17.83706+00:00
 -- url     : https://prove2.me/theorems/582e7b32-2a37-44cf-aee7-410415f47750
 -- title:

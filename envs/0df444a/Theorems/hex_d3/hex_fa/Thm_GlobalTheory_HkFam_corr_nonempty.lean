@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_fa.Thm_GlobalTheory_HkFam_corr_nonempty
 -- name    : GlobalTheory.HkFam.corr_nonempty
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T20:15:50.113947+00:00
 -- url     : https://prove2.me/theorems/d3fa8223-46ec-5d94-8990-06037fa0ec4a

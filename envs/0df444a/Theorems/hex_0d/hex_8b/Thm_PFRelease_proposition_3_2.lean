@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_0d.hex_8b.Thm_PFRelease_proposition_3_2
 -- name    : PFRelease.proposition_3_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:46:53.864204+00:00
 -- url     : https://prove2.me/theorems/0d8b8687-cb07-4c9a-8644-52af3610b550
 -- title:

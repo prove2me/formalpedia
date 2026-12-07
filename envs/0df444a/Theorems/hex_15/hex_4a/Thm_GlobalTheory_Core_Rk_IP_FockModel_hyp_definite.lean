@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_4a.Thm_GlobalTheory_Core_Rk_IP_FockModel_hyp_definite
 -- name    : GlobalTheory.Core.Rk.IP.FockModel.hyp_definite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:40:18.545997+00:00
 -- url     : https://prove2.me/theorems/154a220c-9ff1-5c4c-8712-25185f23e1f5

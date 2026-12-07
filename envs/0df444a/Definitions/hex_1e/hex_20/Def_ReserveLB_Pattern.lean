@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1e.hex_20.Def_ReserveLB_Pattern
 -- name    : ReserveLB_Pattern
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:29:58.061081+00:00
 -- url     : https://prove2.me/theorems/1e209159-bb4b-489a-8252-a49a843c3375
 -- title:

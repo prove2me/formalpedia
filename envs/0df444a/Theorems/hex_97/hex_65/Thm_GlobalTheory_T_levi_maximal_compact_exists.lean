@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_65.Thm_GlobalTheory_T_levi_maximal_compact_exists
 -- name    : GlobalTheory.T.levi_maximal_compact_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:07:36.523384+00:00
 -- url     : https://prove2.me/theorems/97654dca-229c-5b74-89d8-02cca2cb454b

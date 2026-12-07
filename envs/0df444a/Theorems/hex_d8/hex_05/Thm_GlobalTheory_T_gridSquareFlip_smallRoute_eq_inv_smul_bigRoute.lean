@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_05.Thm_GlobalTheory_T_gridSquareFlip_smallRoute_eq_inv_smul_bigRoute
 -- name    : GlobalTheory.T.gridSquareFlip_smallRoute_eq_inv_smul_bigRoute
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:41:53.827716+00:00
 -- url     : https://prove2.me/theorems/d8054978-820a-53c4-a8d8-498e19265151

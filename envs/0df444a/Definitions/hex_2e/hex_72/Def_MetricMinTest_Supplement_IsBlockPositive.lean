@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2e.hex_72.Def_MetricMinTest_Supplement_IsBlockPositive
 -- name    : MetricMinTest_Supplement_IsBlockPositive
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:34:49.086494+00:00
 -- url     : https://prove2.me/theorems/2e726692-dba3-45d7-85f5-1729c9317e74
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_92.hex_d0.Thm_MonoInclCLC_lemma_2_5
 -- name    : MonoInclCLC.lemma_2_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:20:06.389874+00:00
 -- url     : https://prove2.me/theorems/92d0292f-0f4e-4672-89df-d396bc04b23b
 -- title:

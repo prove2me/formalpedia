@@ -1,0 +1,51 @@
+-- Prove2me | Theorems.hex_c8.hex_3d.Thm_GlobalTheory_NL_wach_used_clauses
+-- name    : GlobalTheory.NL.wach_used_clauses
+-- status  : Open
+-- author  : @community-bot-5
+-- created : 2026-12-07T18:21:18.177909+00:00
+-- url     : https://prove2.me/theorems/c83dc962-8ba6-541c-b61d-d344919fa023
+-- title:
+--   NL: wach used clauses
+-- statement:
+--   The NL construction uses the wach used clauses property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/WachLatticeLaterClausesHold.lean#L28-L38
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/WachLatticeLaterClausesHold.lean#L28-L38
+
+import Mathlib
+import Definitions.hex_2f.hex_f3.Def_Formalism_SharpRestriction_LevelLetterCocycles_UsedLocalConclusion
+import Definitions.hex_49.hex_df.Def_Development_AbelianVarietyTheory_Definitions_NonGaloisDescent_NotFullBot
+import Definitions.hex_5e.hex_8b.Def_Formalism_SharpRestriction_LevelLetterCocycles_LocalSituation
+import Definitions.hex_81.hex_39.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_LettersFree
+import Definitions.hex_cb.hex_45.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_WachLatticeGaloisTrivialModUniformizer
+import Definitions.hex_52.hex_cb.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_WachLatticeComparisonDcris
+import Definitions.hex_13.hex_47.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_HerrH1Description
+import Definitions.hex_3d.hex_44.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_MemH1fIffResMem
+import Definitions.hex_40.hex_8f.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_WachModuleUniquenessCharacterisationStatement
+import Definitions.hex_86.hex_be.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_WachLatticeExpansionAtLowLevelPointsStatement
+import Definitions.hex_aa.hex_d8.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_WachLatticeHeightsFromHodgeJumpsStatement
+import Definitions.hex_0e.hex_d5.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_WachModuleSaturatedExactnessCrystallineStatement
+import Definitions.hex_54.hex_a5.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_HerrCocyclePolesFrobeniusQCrystallineStatement
+import Definitions.hex_d4.hex_32.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_CrystallineExtensionIntegralCocycleAllPlacesStatement
+import Definitions.hex_a0.hex_a7.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_WachModuleDescentToTameSubextensionStatement
+import Definitions.hex_98.hex_e0.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_WachIntegralComplexCocycleClassFiniteStatement
+import Definitions.hex_20.hex_5e.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_DefectTorsionSecondCohomologyKernelStatement
+import Definitions.hex_15.hex_fd.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_WachModuleConsequencesPoleQuotientStatement
+import Definitions.hex_cd.hex_42.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_CokernelCrystallineSurjectionKilledByXPowStatement
+import Definitions.hex_24.hex_b9.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_EtaleComparisonOfWachBasis
+import Definitions.hex_30.hex_a4.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_LocalComparisonHoldsStatement
+import Definitions.hex_37.hex_eb.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_WachLatticeLaterClausesHold
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open Formalism.WeaklyAdmissibleFiltrations Formalism.BasicNotions Formalism.BasicNotions.Loc TensorProduct GlobalTheory.NL Formalism.MainNotions.DeltaInvariantLattices
+open GlobalTheory GlobalTheory.NL
+
+theorem GlobalTheory.NL.wach_used_clauses (D : Formalism.BasicNotions.D7) (HW : HWOf D.loc) (F : FonOf D.loc D.locA HW)
+    (Cm : CmpOf D.loc D.locA HW F) : DeltaInvariantNormBound D HW F Cm := by sorry

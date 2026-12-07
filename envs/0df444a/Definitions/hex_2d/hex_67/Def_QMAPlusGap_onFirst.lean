@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2d.hex_67.Def_QMAPlusGap_onFirst
 -- name    : QMAPlusGap_onFirst
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T04:06:13.017102+00:00
 -- url     : https://prove2.me/theorems/2d67e56b-1bfb-4da7-9ea3-b2830fc55062
 -- title:

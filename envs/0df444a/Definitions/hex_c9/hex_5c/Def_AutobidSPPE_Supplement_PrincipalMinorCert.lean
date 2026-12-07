@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c9.hex_5c.Def_AutobidSPPE_Supplement_PrincipalMinorCert
 -- name    : AutobidSPPE_Supplement_PrincipalMinorCert
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:48:44.64659+00:00
 -- url     : https://prove2.me/theorems/c95c67f7-a593-422c-aecf-b1b3e4524072
 -- title:

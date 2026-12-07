@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_86.Thm_GlobalTheory_T_eisenstein_gluing
 -- name    : GlobalTheory.T.eisenstein_gluing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:06:00.00889+00:00
 -- url     : https://prove2.me/theorems/9b86e311-1211-577f-9bd0-5ab0c8eaf3eb

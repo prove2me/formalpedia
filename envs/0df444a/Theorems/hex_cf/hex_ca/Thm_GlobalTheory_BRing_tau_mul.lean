@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_ca.Thm_GlobalTheory_BRing_tau_mul
 -- name    : GlobalTheory.BRing.tau_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:20:45.832516+00:00
 -- url     : https://prove2.me/theorems/cfca4e6a-5850-586e-8239-d63c324df99d

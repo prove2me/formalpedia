@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d3.hex_08.Thm_MaxEntSampling_observation_1
 -- name    : MaxEntSampling.observation_1
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:58:40.780429+00:00
 -- url     : https://prove2.me/theorems/d308d5ee-fc49-4d8c-9503-b9fed69da188
 -- title:

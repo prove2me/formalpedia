@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_57.hex_48.Def_GraphNNSphere_IsNavGraph
 -- name    : GraphNNSphere_IsNavGraph
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:38:12.294748+00:00
 -- url     : https://prove2.me/theorems/5748c86b-c993-4187-81e9-33a8e775a2aa
 -- title:

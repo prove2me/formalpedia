@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_75.hex_32.Def_FirstChoiceDesign_ExtractsRandomAssignment
 -- name    : FirstChoiceDesign_ExtractsRandomAssignment
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:25:56.189242+00:00
 -- url     : https://prove2.me/theorems/75327678-2236-437e-90b2-5a081897c7a4
 -- title:

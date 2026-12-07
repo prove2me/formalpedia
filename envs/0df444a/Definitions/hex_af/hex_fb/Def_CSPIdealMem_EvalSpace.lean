@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_af.hex_fb.Def_CSPIdealMem_EvalSpace
 -- name    : CSPIdealMem_EvalSpace
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T08:28:41.089571+00:00
 -- url     : https://prove2.me/theorems/affb77ca-9c16-4ef7-b9b7-09f6bb0525a4
 -- title:

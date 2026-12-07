@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5e.hex_ef.Def_WildeQIT_Gentle_postMeasurementState
 -- name    : WildeQIT_Gentle_postMeasurementState
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:56:03.300684+00:00
 -- url     : https://prove2.me/theorems/5eef262e-be0b-4add-bbd6-623a0aba4adb
 -- title:

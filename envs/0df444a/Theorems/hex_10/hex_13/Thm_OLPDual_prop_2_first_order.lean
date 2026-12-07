@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_10.hex_13.Thm_OLPDual_prop_2_first_order
 -- name    : OLPDual.prop_2_first_order
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:21:27.523228+00:00
 -- url     : https://prove2.me/theorems/1013622d-472b-4c03-900d-a29e1161d76c
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9f.hex_bc.Def_RailwayRM_Policies
 -- name    : RailwayRM_Policies
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:35:25.413773+00:00
 -- url     : https://prove2.me/theorems/9fbcea94-7740-434e-9dfb-2441ad0d62c8
 -- title:

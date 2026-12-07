@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_43.hex_c6.Thm_FocusSetRB_lemma_3
 -- name    : FocusSetRB.lemma_3
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:21:50.945991+00:00
 -- url     : https://prove2.me/theorems/43c6b795-001a-495c-a96c-21fe93a2d70e
 -- title:

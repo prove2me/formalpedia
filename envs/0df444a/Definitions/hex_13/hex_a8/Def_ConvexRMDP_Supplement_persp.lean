@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_13.hex_a8.Def_ConvexRMDP_Supplement_persp
 -- name    : ConvexRMDP_Supplement_persp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T01:51:15.648573+00:00
 -- url     : https://prove2.me/theorems/13a89400-1083-4545-978b-302bc7c5743b
 -- title:

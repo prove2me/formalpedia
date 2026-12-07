@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_28.Thm_GlobalTheory_T_fockTargetGlAction_compact_preserves_jointHarmonics
 -- name    : GlobalTheory.T.fockTargetGlAction_compact_preserves_jointHarmonics
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:06:01.838302+00:00
 -- url     : https://prove2.me/theorems/e128f1fe-945a-502c-a866-f5f593ffb91d

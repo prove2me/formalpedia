@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_c4.Thm_GlobalTheory_StepVecLaw_levRes_chrStep
 -- name    : GlobalTheory.StepVecLaw.levRes_chrStep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T22:47:35.430959+00:00
 -- url     : https://prove2.me/theorems/adc49e8a-f0b9-5299-b4c4-b963d0c1d265

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8d.hex_bc.Def_FuchsThesis_Holevo_mixState
 -- name    : FuchsThesis_Holevo_mixState
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T15:55:16.781228+00:00
 -- url     : https://prove2.me/theorems/8dbc2054-3e82-480a-a1d2-dd6250ed1605
 -- title:

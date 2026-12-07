@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3e.hex_e1.Def_PPSLattice_Supplement_FBE
 -- name    : PPSLattice_Supplement_FBE
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T02:25:55.785376+00:00
 -- url     : https://prove2.me/theorems/3ee1bd4f-f12e-4165-9e74-fede57c98721
 -- title:

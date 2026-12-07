@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e7.hex_25.Thm_GnpColoring_corollary_3_6
 -- name    : GnpColoring.corollary_3_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:36:03.983353+00:00
 -- url     : https://prove2.me/theorems/e7254312-0b64-4699-8a9e-08d5c3b83672
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_40.hex_24.Thm_MaxWeightInstab_lemma_4
 -- name    : MaxWeightInstab.lemma_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:19:44.191133+00:00
 -- url     : https://prove2.me/theorems/40245f45-644b-42ec-ab22-f5c58c77e612
 -- title:

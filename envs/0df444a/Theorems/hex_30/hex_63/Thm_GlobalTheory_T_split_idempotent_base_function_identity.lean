@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_63.Thm_GlobalTheory_T_split_idempotent_base_function_identity
 -- name    : GlobalTheory.T.split_idempotent_base_function_identity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T22:43:52.972731+00:00
 -- url     : https://prove2.me/theorems/3063b77f-cb31-5487-8dd7-ad3958479408

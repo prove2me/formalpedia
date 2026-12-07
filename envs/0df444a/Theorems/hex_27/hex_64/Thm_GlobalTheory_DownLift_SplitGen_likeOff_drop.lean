@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_64.Thm_GlobalTheory_DownLift_SplitGen_likeOff_drop
 -- name    : GlobalTheory.DownLift.SplitGen.likeOff_drop
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:31:26.607485+00:00
 -- url     : https://prove2.me/theorems/2764e422-c396-5629-82f0-b131760b7463

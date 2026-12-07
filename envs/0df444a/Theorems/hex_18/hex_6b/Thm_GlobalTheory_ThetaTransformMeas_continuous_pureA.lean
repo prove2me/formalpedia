@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_6b.Thm_GlobalTheory_ThetaTransformMeas_continuous_pureA
 -- name    : GlobalTheory.ThetaTransformMeas.continuous_pureA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:16:38.568706+00:00
 -- url     : https://prove2.me/theorems/186bb497-d6a5-55ec-9560-c22a65a7637e

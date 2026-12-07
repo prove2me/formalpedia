@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b2.hex_0c.Def_EffHorizonProphet_Supplement_crG
 -- name    : EffHorizonProphet_Supplement_crG
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T10:03:45.202209+00:00
 -- url     : https://prove2.me/theorems/b20c5a04-25cf-40a5-a792-908676d56bd1
 -- title:

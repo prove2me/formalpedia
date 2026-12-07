@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_cb.hex_28.Thm_RecursiveStopping_Infinite_gam_mem_A
 -- name    : RecursiveStopping.Infinite.gam_mem_A
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:43:21.779737+00:00
 -- url     : https://prove2.me/theorems/cb285d8a-7d8b-4ed1-8a78-b30002e8745b
 -- title:

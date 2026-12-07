@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ad.hex_1c.Thm_ParetoNCSched_lemma_D_5
 -- name    : ParetoNCSched.lemma_D_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:09:44.759562+00:00
 -- url     : https://prove2.me/theorems/ad1c62bb-917d-46de-860d-ecbec3f49b6c
 -- title:

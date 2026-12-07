@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_b5.Thm_GlobalTheory_Mem_ColAd_infN_apply
 -- name    : GlobalTheory.Mem.ColAd.infN_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:40:17.194138+00:00
 -- url     : https://prove2.me/theorems/52b53e7d-efbe-5b4f-ba23-d7b71c127a77

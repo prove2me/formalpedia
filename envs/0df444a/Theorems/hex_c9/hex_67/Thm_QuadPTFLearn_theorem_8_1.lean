@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c9.hex_67.Thm_QuadPTFLearn_theorem_8_1
 -- name    : QuadPTFLearn.theorem_8_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:26:08.131895+00:00
 -- url     : https://prove2.me/theorems/c9671c98-5d94-4fd4-8e44-ffa64790ada4
 -- title:

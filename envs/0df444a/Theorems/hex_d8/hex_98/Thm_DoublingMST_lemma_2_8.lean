@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d8.hex_98.Thm_DoublingMST_lemma_2_8
 -- name    : DoublingMST.lemma_2_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:37:53.710871+00:00
 -- url     : https://prove2.me/theorems/d898248d-4e5c-4ba4-9ad9-ea55836e1a87
 -- title:

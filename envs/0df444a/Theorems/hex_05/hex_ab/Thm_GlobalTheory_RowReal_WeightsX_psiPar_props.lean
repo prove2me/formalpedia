@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_ab.Thm_GlobalTheory_RowReal_WeightsX_psiPar_props
 -- name    : GlobalTheory.RowReal.WeightsX.psiPar_props
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T07:45:53.608496+00:00
 -- url     : https://prove2.me/theorems/05ab7cbe-faf9-56ba-bd32-cf55f04b6373

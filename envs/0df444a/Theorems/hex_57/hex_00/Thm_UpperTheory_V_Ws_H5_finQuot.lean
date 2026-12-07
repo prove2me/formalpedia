@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_00.Thm_UpperTheory_V_Ws_H5_finQuot
 -- name    : UpperTheory.V.Ws.H5.finQuot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:40:37.5413+00:00
 -- url     : https://prove2.me/theorems/57007a9d-a90b-5270-b8d7-7864a9ecc612

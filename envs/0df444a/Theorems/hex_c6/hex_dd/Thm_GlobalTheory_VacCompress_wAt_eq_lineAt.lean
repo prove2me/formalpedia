@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_dd.Thm_GlobalTheory_VacCompress_wAt_eq_lineAt
 -- name    : GlobalTheory.VacCompress.wAt_eq_lineAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:25:07.028307+00:00
 -- url     : https://prove2.me/theorems/c6dda18e-9619-5eee-b055-cddb83479b61

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_86.hex_f0.Def_RepellingPairs_IsMetric
 -- name    : RepellingPairs_IsMetric
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:00:39.246474+00:00
 -- url     : https://prove2.me/theorems/86f0ce79-def9-4377-83ed-c787714d97e5
 -- title:

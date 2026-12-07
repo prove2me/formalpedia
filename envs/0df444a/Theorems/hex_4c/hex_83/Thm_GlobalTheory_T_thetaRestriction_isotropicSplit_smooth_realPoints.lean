@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_83.Thm_GlobalTheory_T_thetaRestriction_isotropicSplit_smooth_realPoints
 -- name    : GlobalTheory.T.thetaRestriction_isotropicSplit_smooth_realPoints
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T19:11:38.503078+00:00
 -- url     : https://prove2.me/theorems/4c832de2-795f-5064-992b-717bed3b69e9

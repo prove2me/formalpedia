@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_49.hex_40.Def_OptimalSpectrum_Entangled_momentVar
 -- name    : OptimalSpectrum_Entangled_momentVar
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:19:44.510403+00:00
 -- url     : https://prove2.me/theorems/494099f7-98e5-4ff1-b47e-b62394ddd8a2
 -- title:

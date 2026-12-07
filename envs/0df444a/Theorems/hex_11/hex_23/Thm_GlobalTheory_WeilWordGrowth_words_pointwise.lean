@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_23.Thm_GlobalTheory_WeilWordGrowth_words_pointwise
 -- name    : GlobalTheory.WeilWordGrowth.words_pointwise
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:26:50.541491+00:00
 -- url     : https://prove2.me/theorems/1123d9cb-9083-5963-8270-468a1ad56983

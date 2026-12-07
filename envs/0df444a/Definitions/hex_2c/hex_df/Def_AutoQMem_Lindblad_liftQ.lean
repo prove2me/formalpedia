@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2c.hex_df.Def_AutoQMem_Lindblad_liftQ
 -- name    : AutoQMem_Lindblad_liftQ
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:53:28.611718+00:00
 -- url     : https://prove2.me/theorems/2cdf10d3-c2f0-40a5-a9da-6fa2df28c958
 -- title:

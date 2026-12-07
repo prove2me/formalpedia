@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_c9.Thm_GlobalTheory_SplitCorr_eig_part
 -- name    : GlobalTheory.SplitCorr.eig_part
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:02:01.557794+00:00
 -- url     : https://prove2.me/theorems/90c9f648-a719-5741-be6f-7339a9ca8bbc

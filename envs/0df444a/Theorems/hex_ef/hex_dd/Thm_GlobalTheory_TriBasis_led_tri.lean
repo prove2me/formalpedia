@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_dd.Thm_GlobalTheory_TriBasis_led_tri
 -- name    : GlobalTheory.TriBasis.led_tri
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:14:43.736288+00:00
 -- url     : https://prove2.me/theorems/efdd58e0-3ff2-5683-ba56-b678b9510081

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_37.hex_86.Def_QiOPoQ_fig6Challenge
 -- name    : QiOPoQ_fig6Challenge
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:02:20.156441+00:00
 -- url     : https://prove2.me/theorems/378610ac-547d-48c4-9560-a08dcae2f140
 -- title:

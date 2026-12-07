@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3a.hex_43.Def_ReservationPolicy_Benchmark_rhoY
 -- name    : ReservationPolicy_Benchmark_rhoY
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T20:22:28.53872+00:00
 -- url     : https://prove2.me/theorems/3a43056d-3f60-40c7-8435-93f4a1db3258
 -- title:

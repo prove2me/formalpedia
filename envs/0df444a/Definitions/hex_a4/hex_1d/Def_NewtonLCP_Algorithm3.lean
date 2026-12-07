@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a4.hex_1d.Def_NewtonLCP_Algorithm3
 -- name    : NewtonLCP_Algorithm3
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:31:29.821619+00:00
 -- url     : https://prove2.me/theorems/a41dec6f-3842-4e7c-9b0c-742c7c9d8631
 -- title:

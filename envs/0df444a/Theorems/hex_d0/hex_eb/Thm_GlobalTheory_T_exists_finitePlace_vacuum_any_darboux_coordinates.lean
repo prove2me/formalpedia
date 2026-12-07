@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_eb.Thm_GlobalTheory_T_exists_finitePlace_vacuum_any_darboux_coordinates
 -- name    : GlobalTheory.T.exists_finitePlace_vacuum_any_darboux_coordinates
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T19:55:27.922594+00:00
 -- url     : https://prove2.me/theorems/d0ebf362-00b6-56df-b4cc-67882ebd4621

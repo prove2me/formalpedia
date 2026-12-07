@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_06.hex_cc.Def_LCAntiConc_pCov
 -- name    : LCAntiConc_pCov
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:46:58.284394+00:00
 -- url     : https://prove2.me/theorems/06cc044b-1287-4903-8a6a-6ffb80b3e731
 -- title:

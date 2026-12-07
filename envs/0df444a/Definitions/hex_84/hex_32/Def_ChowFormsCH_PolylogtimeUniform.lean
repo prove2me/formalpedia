@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_84.hex_32.Def_ChowFormsCH_PolylogtimeUniform
 -- name    : ChowFormsCH_PolylogtimeUniform
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:57:22.726245+00:00
 -- url     : https://prove2.me/theorems/8432e0c6-2df7-4601-8f21-78b11ce14a94
 -- title:

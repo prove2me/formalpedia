@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0c.hex_41.Def_CertRandQROM_Supplement_leverLam
 -- name    : CertRandQROM_Supplement_leverLam
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-22T04:45:22.979819+00:00
 -- url     : https://prove2.me/theorems/0c4130a8-d512-46d6-b1a4-43be2678e1e9
 -- title:

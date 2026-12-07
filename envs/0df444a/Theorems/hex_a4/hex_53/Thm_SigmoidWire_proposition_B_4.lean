@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a4.hex_53.Thm_SigmoidWire_proposition_B_4
 -- name    : SigmoidWire.proposition_B_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:04:23.244664+00:00
 -- url     : https://prove2.me/theorems/a45378a2-37f1-410c-ad1c-59cbd2b65230
 -- title:

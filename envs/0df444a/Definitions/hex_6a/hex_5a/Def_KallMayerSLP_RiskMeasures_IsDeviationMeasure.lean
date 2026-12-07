@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6a.hex_5a.Def_KallMayerSLP_RiskMeasures_IsDeviationMeasure
 -- name    : KallMayerSLP_RiskMeasures_IsDeviationMeasure
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:41:02.196903+00:00
 -- url     : https://prove2.me/theorems/6a5aa2d9-da93-4f64-be0b-74a41f0f741a
 -- title:

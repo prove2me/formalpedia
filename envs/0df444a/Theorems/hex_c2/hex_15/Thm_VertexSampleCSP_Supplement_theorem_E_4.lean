@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c2.hex_15.Thm_VertexSampleCSP_Supplement_theorem_E_4
 -- name    : VertexSampleCSP.Supplement.theorem_E_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:01:06.068603+00:00
 -- url     : https://prove2.me/theorems/c2152dd8-c3e8-456b-8f5e-416e013a1e2b
 -- title:

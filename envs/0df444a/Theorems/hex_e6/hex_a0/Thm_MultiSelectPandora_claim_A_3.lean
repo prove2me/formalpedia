@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e6.hex_a0.Thm_MultiSelectPandora_claim_A_3
 -- name    : MultiSelectPandora.claim_A_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:30:26.618203+00:00
 -- url     : https://prove2.me/theorems/e6a07b02-35e1-4547-b1c9-edb1ee823e56
 -- title:

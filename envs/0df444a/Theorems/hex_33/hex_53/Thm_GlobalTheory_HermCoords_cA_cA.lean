@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_53.Thm_GlobalTheory_HermCoords_cA_cA
 -- name    : GlobalTheory.HermCoords.cA_cA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:20:33.253423+00:00
 -- url     : https://prove2.me/theorems/33536849-e6ac-5a91-a3dd-e8ddb9f8e084

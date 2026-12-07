@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_a1.Thm_GlobalTheory_T_local_good_reduction
 -- name    : GlobalTheory.T.local_good_reduction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:11:57.103566+00:00
 -- url     : https://prove2.me/theorems/d7a1c7ac-054f-5484-ac99-28d719ef24ef

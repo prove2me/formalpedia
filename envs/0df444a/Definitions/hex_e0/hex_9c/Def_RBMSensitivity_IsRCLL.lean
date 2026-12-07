@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e0.hex_9c.Def_RBMSensitivity_IsRCLL
 -- name    : RBMSensitivity_IsRCLL
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:27:40.11025+00:00
 -- url     : https://prove2.me/theorems/e09c4adb-0eb7-45c0-a83c-8fcf4dbd341d
 -- title:

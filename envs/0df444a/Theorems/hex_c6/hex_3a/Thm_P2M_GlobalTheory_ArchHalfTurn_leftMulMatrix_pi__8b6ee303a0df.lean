@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_3a.Thm_P2M_GlobalTheory_ArchHalfTurn_leftMulMatrix_pi__8b6ee303a0df
 -- name    : P2M_GlobalTheory_ArchHalfTurn_leftMulMatrix_pi__8b6ee303a0df
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:27:57.399318+00:00
 -- url     : https://prove2.me/theorems/c63a9f16-d75d-5d68-aa46-943a9b8948eb

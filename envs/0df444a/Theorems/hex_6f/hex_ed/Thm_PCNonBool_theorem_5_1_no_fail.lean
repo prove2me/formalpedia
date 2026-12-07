@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6f.hex_ed.Thm_PCNonBool_theorem_5_1_no_fail
 -- name    : PCNonBool.theorem_5_1_no_fail
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:38:04.230894+00:00
 -- url     : https://prove2.me/theorems/6fedda15-7363-4cd7-9e9b-408dadc01f70
 -- title:

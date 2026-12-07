@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5c.hex_f1.Def_NKtLB_Supplement_GapMnKtP
 -- name    : NKtLB_Supplement_GapMnKtP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:24:51.257206+00:00
 -- url     : https://prove2.me/theorems/5cf1245c-376e-4382-8f0e-d8c34b0df7b0
 -- title:

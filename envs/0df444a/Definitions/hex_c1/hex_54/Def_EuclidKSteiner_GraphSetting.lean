@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c1.hex_54.Def_EuclidKSteiner_GraphSetting
 -- name    : EuclidKSteiner_GraphSetting
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:15:44.904149+00:00
 -- url     : https://prove2.me/theorems/c1543144-394b-49b0-b45c-5c32bb51fbdd
 -- title:

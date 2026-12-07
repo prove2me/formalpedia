@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_db.Thm_GlobalTheory_VacBridge_evI_realAd
 -- name    : GlobalTheory.VacBridge.evI_realAd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:17:33.038119+00:00
 -- url     : https://prove2.me/theorems/ccdbde88-1926-57db-b3c3-447d550a2769

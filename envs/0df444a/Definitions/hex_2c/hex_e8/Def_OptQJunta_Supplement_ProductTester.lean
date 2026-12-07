@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2c.hex_e8.Def_OptQJunta_Supplement_ProductTester
 -- name    : OptQJunta_Supplement_ProductTester
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:14:22.476206+00:00
 -- url     : https://prove2.me/theorems/2ce8d0a5-e3c1-43b2-a438-b4ed3be2d4b6
 -- title:

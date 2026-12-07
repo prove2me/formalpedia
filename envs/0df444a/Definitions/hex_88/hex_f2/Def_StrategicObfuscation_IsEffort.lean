@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_88.hex_f2.Def_StrategicObfuscation_IsEffort
 -- name    : StrategicObfuscation_IsEffort
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:51:08.427079+00:00
 -- url     : https://prove2.me/theorems/88f2cadd-4788-4a04-abdb-cee9b9763b16
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_dd.hex_9d.Def_DHRUniq_IsOrthonormalFamily
 -- name    : DHRUniq_IsOrthonormalFamily
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:32:40.622305+00:00
 -- url     : https://prove2.me/theorems/dd9dca46-5f4e-42ae-8e34-deed984b496d
 -- title:

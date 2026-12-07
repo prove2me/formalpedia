@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_db.hex_c8.Def_LaconicBarrier_Supplement_StrongLocal
 -- name    : LaconicBarrier_Supplement_StrongLocal
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:32:52.077684+00:00
 -- url     : https://prove2.me/theorems/dbc8e0b9-5c9a-4813-b941-7e5aaaf3869d
 -- title:

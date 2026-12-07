@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6f.hex_28.Def_AggCG_Supplement_templateState
 -- name    : AggCG_Supplement_templateState
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T23:23:06.22759+00:00
 -- url     : https://prove2.me/theorems/6f28ecf4-2678-48e0-b3e1-c265a2a9fde3
 -- title:

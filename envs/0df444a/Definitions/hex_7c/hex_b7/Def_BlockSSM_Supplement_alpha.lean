@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7c.hex_b7.Def_BlockSSM_Supplement_alpha
 -- name    : BlockSSM_Supplement_alpha
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:01:59.220527+00:00
 -- url     : https://prove2.me/theorems/7cb7fcb1-af6c-4a89-81c4-ea3a48fad25c
 -- title:

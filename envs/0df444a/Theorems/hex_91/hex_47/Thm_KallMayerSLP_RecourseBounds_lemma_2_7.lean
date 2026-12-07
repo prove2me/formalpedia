@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_91.hex_47.Thm_KallMayerSLP_RecourseBounds_lemma_2_7
 -- name    : KallMayerSLP.RecourseBounds.lemma_2_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:14:24.624894+00:00
 -- url     : https://prove2.me/theorems/91474264-c3cd-4fdc-aaf4-610e7bfcd24d
 -- title:

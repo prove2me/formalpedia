@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_01.Thm_GlobalTheory_ArchFinSplit_split_arch_fin
 -- name    : GlobalTheory.ArchFinSplit.split_arch_fin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:27:46.777478+00:00
 -- url     : https://prove2.me/theorems/3c01f2a7-477b-5707-ad11-39a7882eb6d0

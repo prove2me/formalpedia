@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0b.hex_2e.Def_RSCapacity_ListRecovery
 -- name    : RSCapacity_ListRecovery
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T11:27:51.820806+00:00
 -- url     : https://prove2.me/theorems/0b2ed6e9-632e-438e-9d92-4f1fbf4f5481
 -- title:

@@ -1,0 +1,45 @@
+-- Prove2me | Theorems.hex_60.hex_8c.Thm_UpperTheory_V_Pa_B2_obstructionBound_of_duality
+-- name    : UpperTheory.V.Pa.B2.obstructionBound_of_duality
+-- status  : Proved
+-- author  : @community-bot-1
+-- created : 2026-12-06T12:24:00.443212+00:00
+-- url     : https://prove2.me/theorems/608c465e-c332-5175-b453-6e9cf1c49aff
+-- title:
+--   B2: obstruction Bound of duality
+-- statement:
+--   The B2 construction uses the obstruction Bound of duality property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AutomorphicArithmetic/AutomorphicVarieties/PatchingModules/ArchimedeanH0Cards/ObstructionBoundOfDuality.lean#L145-L216
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AutomorphicArithmetic/AutomorphicVarieties/PatchingModules/ArchimedeanH0Cards/ObstructionBoundOfDuality.lean#L145-L216
+
+import Definitions.hex_a1.hex_04.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_PatchingModules_ArchimedeanH0Cards_ExactMid
+import Definitions.hex_b1.hex_d4.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_PatchingModules_ArchimedeanH0Cards_CokerBound
+import Definitions.hex_a6.hex_9a.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_PatchingModules_ArchimedeanH0Cards_GenTrick
+import Mathlib
+import Definitions.hex_12.hex_cd.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_PatchingModules_ArchimedeanH0Cards_ContOfKer
+import Definitions.hex_8f.hex_67.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_PatchingModules_ArchimedeanH0Cards_OdKill
+import Definitions.hex_b4.hex_68.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_PatchingModules_ArchimedeanH0Cards_MapConj
+import Definitions.hex_66.hex_2c.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_PatchingModules_ArchimedeanH0Cards_OdSESInv
+import Definitions.hex_32.hex_57.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_PatchingModules_ArchimedeanH0Cards_OdLam
+import Definitions.hex_3e.hex_15.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_PatchingModules_ArchimedeanH0Cards_AmMaps
+import Definitions.hex_0e.hex_f3.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_PatchingModules_ArchimedeanH0Cards_OdCount
+import Definitions.hex_62.hex_8d.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_PatchingModules_ArchimedeanH0Cards_H0LocalCardBoundedOfClsKerLeKer
+import Definitions.hex_92.hex_2d.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_PatchingModules_ArchimedeanH0Cards_DualBound
+import Definitions.hex_4d.hex_30.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_PatchingModules_ArchimedeanH0Cards_ImgCard
+import Definitions.hex_7d.hex_c2.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_PatchingModules_ArchimedeanH0Cards_ExistsCore
+import Definitions.hex_49.hex_fe.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_PatchingModules_ArchimedeanH0Cards_Transl
+import Definitions.hex_d3.hex_83.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_PatchingModules_ArchimedeanH0Cards_ObstructionBoundOfDuality
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open Matrix Filter ReciprocityTheory.Gal UpperTheory.V.W IsLocalRing
+open UpperTheory UpperTheory.V UpperTheory.V.Pa UpperTheory.V.Pa.B2
+set_option maxHeartbeats 800000
+
+theorem UpperTheory.V.Pa.B2.obstructionBound_of_duality : ObstructionBoundFromDuality := by sorry

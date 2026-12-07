@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fa.hex_cd.Def_QMAPlusGap_tensorJoin
 -- name    : QMAPlusGap_tensorJoin
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T04:05:37.627461+00:00
 -- url     : https://prove2.me/theorems/facdcfa2-8452-4884-8ebb-fe0f65129768
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_70.Thm_GlobalTheory_MeetsUnit_single_mul_uElt
 -- name    : GlobalTheory.MeetsUnit.single_mul_uElt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:47:22.142193+00:00
 -- url     : https://prove2.me/theorems/f670bdee-3271-5e61-85d5-46f8f48f8175

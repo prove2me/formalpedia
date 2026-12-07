@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e1.hex_41.Def_HypClass1_codeg
 -- name    : HypClass1_codeg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:15:55.215338+00:00
 -- url     : https://prove2.me/theorems/e1411b27-b8ff-490f-aec1-55fb7e346055
 -- title:

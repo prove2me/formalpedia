@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5b.hex_3f.Thm_HomotopyProxVM_fixed_point_iff
 -- name    : HomotopyProxVM.fixed_point_iff
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:37:34.693632+00:00
 -- url     : https://prove2.me/theorems/5b3f6b77-bc18-4c17-bf65-56601a491b3b
 -- title:

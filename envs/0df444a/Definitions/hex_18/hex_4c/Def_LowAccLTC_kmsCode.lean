@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_18.hex_4c.Def_LowAccLTC_kmsCode
 -- name    : LowAccLTC_kmsCode
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:38:52.907985+00:00
 -- url     : https://prove2.me/theorems/184cc1af-f646-45a3-8073-ee65f8c72d98
 -- title:

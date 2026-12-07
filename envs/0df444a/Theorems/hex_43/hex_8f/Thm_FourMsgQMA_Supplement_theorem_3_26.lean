@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_43.hex_8f.Thm_FourMsgQMA_Supplement_theorem_3_26
 -- name    : FourMsgQMA.Supplement.theorem_3_26
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T16:31:18.658115+00:00
 -- url     : https://prove2.me/theorems/438f2cd0-050d-4bb9-ae1d-4a608980076e
 -- title:

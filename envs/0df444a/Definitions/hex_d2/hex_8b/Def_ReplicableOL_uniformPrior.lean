@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d2.hex_8b.Def_ReplicableOL_uniformPrior
 -- name    : ReplicableOL_uniformPrior
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:43:50.423983+00:00
 -- url     : https://prove2.me/theorems/d28bf178-be1a-4a80-86cc-caa5578db09f
 -- title:

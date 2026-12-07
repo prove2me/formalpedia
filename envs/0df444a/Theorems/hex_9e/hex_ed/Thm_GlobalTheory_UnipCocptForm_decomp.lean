@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_ed.Thm_GlobalTheory_UnipCocptForm_decomp
 -- name    : GlobalTheory.UnipCocptForm.decomp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:40:30.611585+00:00
 -- url     : https://prove2.me/theorems/9eedc257-7d14-577a-8b75-268ec61fdfee

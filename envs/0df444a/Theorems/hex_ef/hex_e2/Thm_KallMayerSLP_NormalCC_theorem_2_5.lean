@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ef.hex_e2.Thm_KallMayerSLP_NormalCC_theorem_2_5
 -- name    : KallMayerSLP.NormalCC.theorem_2_5
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:11:52.383896+00:00
 -- url     : https://prove2.me/theorems/efe254f4-2231-42b0-b7ac-bb920d666d01
 -- title:

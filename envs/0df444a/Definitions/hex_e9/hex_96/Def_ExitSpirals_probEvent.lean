@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e9.hex_96.Def_ExitSpirals_probEvent
 -- name    : ExitSpirals_probEvent
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:02:12.554611+00:00
 -- url     : https://prove2.me/theorems/e996d67c-42b8-46bc-9a4e-d6c667e0e6ee
 -- title:

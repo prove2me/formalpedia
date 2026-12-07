@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_12.hex_35.Def_ConstrainedTrading_polymatroid
 -- name    : ConstrainedTrading_polymatroid
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:18:59.872157+00:00
 -- url     : https://prove2.me/theorems/1235c01f-1ccb-4849-b0e2-5f99eaaadcbe
 -- title:

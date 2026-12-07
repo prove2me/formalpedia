@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b9.hex_db.Thm_FOMCMonDep_theorem_5_1
 -- name    : FOMCMonDep.theorem_5_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:23:50.235919+00:00
 -- url     : https://prove2.me/theorems/b9db0bcf-552f-4df4-b8a3-85089ac36921
 -- title:

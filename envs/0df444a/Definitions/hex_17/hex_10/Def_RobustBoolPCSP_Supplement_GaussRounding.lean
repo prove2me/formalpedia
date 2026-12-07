@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_17.hex_10.Def_RobustBoolPCSP_Supplement_GaussRounding
 -- name    : RobustBoolPCSP_Supplement_GaussRounding
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:23:26.016609+00:00
 -- url     : https://prove2.me/theorems/17101042-1df5-4321-9612-d665deab9c0b
 -- title:

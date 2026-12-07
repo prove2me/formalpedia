@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b0.hex_0a.Def_GreedNorm_OPT
 -- name    : GreedNorm_OPT
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T21:47:11.482278+00:00
 -- url     : https://prove2.me/theorems/b00accd0-8cbb-4f7f-aec7-9e9ffb70498d
 -- title:

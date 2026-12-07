@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_99.hex_2d.Def_PacingComplexity_IsSPPGame
 -- name    : PacingComplexity_IsSPPGame
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:26:23.126474+00:00
 -- url     : https://prove2.me/theorems/992d6373-a724-40ec-beea-5412351686a8
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2b.hex_c7.Def_MemoryRegret_Learner
 -- name    : MemoryRegret_Learner
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:39:23.680762+00:00
 -- url     : https://prove2.me/theorems/2bc7b4dc-8bdc-49d1-a0dd-a99964c54b7b
 -- title:

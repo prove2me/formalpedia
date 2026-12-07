@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_30.hex_12.Def_LaconicBarrier_IsBBReduction
 -- name    : LaconicBarrier_IsBBReduction
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:42:24.064292+00:00
 -- url     : https://prove2.me/theorems/30123c33-57a6-40ee-ba45-7f931ffbefcd
 -- title:

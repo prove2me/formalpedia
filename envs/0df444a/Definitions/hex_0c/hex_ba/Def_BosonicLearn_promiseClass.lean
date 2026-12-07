@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0c.hex_ba.Def_BosonicLearn_promiseClass
 -- name    : BosonicLearn_promiseClass
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:20:46.885207+00:00
 -- url     : https://prove2.me/theorems/0cbadfc4-5dcc-4d4e-904d-2a8882b4cb0e
 -- title:

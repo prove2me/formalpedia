@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_e5.Thm_GlobalTheory_OffVTrig_continuous_offV
 -- name    : GlobalTheory.OffVTrig.continuous_offV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:53:38.520479+00:00
 -- url     : https://prove2.me/theorems/18e5524e-9143-53f8-ad38-0d6e500a3d86

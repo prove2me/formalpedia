@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_97.Thm_GlobalTheory_UnipMass_Unitary_bar_smul
 -- name    : GlobalTheory.UnipMass.Unitary.bar_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:19:28.268474+00:00
 -- url     : https://prove2.me/theorems/e197e82b-0962-5913-9d24-e2d90e77ad90

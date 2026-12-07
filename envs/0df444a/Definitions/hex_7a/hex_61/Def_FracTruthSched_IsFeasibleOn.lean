@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7a.hex_61.Def_FracTruthSched_IsFeasibleOn
 -- name    : FracTruthSched_IsFeasibleOn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:29:20.039262+00:00
 -- url     : https://prove2.me/theorems/7a61dd97-9923-4664-9202-61945683da1f
 -- title:

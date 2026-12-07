@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6e.hex_50.Def_MetricMSO_certEqGC
 -- name    : MetricMSO_certEqGC
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:43:29.1929+00:00
 -- url     : https://prove2.me/theorems/6e508504-4375-4015-9664-05feeb03badf
 -- title:

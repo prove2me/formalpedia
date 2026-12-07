@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_42.hex_61.Def_NearLinIsing_recover
 -- name    : NearLinIsing_recover
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:42:18.705347+00:00
 -- url     : https://prove2.me/theorems/42612ede-0475-4623-aa6b-6a2054d7eb6d
 -- title:

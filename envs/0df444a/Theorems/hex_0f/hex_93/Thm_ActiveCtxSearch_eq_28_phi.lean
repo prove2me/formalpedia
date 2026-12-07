@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_0f.hex_93.Thm_ActiveCtxSearch_eq_28_phi
 -- name    : ActiveCtxSearch.eq_28_phi
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T14:41:29.908085+00:00
 -- url     : https://prove2.me/theorems/0f934e7d-6e0b-4745-b89c-90bac12269c7
 -- title:

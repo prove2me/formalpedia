@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_10.hex_69.Def_ParetoNCSched_Supplement_algRate
 -- name    : ParetoNCSched_Supplement_algRate
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:29:18.661363+00:00
 -- url     : https://prove2.me/theorems/10698028-94c8-40d3-be02-d1533e59b261
 -- title:

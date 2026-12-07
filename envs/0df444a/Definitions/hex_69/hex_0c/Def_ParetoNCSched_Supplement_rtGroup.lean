@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_69.hex_0c.Def_ParetoNCSched_Supplement_rtGroup
 -- name    : ParetoNCSched_Supplement_rtGroup
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:36:10.940537+00:00
 -- url     : https://prove2.me/theorems/690cd8f2-4d9f-49bf-8ad8-34866567ea7b
 -- title:

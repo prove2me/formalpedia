@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d3.hex_c9.Thm_LinMaxLoad_Supplement_theorem_15
 -- name    : LinMaxLoad.Supplement.theorem_15
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:25:43.116358+00:00
 -- url     : https://prove2.me/theorems/d3c9535b-cb5b-403c-a0ef-a2259aa9976b
 -- title:

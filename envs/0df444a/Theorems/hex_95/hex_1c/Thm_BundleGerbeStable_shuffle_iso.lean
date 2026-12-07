@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_95.hex_1c.Thm_BundleGerbeStable_shuffle_iso
 -- name    : BundleGerbeStable.shuffle_iso
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:45:58.71598+00:00
 -- url     : https://prove2.me/theorems/951c6f69-7ab9-4f62-80ba-4e01e2a3000c
 -- title:

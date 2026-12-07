@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f3.hex_c1.Thm_LogLogJam_lemma_5_11
 -- name    : LogLogJam.lemma_5_11
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T20:22:04.302482+00:00
 -- url     : https://prove2.me/theorems/f3c1eb7c-5a0b-4e74-b03e-6a7120a3454f
 -- title:

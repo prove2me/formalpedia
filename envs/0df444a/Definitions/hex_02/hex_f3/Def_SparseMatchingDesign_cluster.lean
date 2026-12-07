@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_02.hex_f3.Def_SparseMatchingDesign_cluster
 -- name    : SparseMatchingDesign_cluster
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:14:37.375189+00:00
 -- url     : https://prove2.me/theorems/02f39319-f7e0-4f5f-b275-af7f045ce100
 -- title:

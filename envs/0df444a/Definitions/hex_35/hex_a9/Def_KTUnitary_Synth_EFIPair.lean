@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_35.hex_a9.Def_KTUnitary_Synth_EFIPair
 -- name    : KTUnitary_Synth_EFIPair
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:36:09.938056+00:00
 -- url     : https://prove2.me/theorems/35a96d0f-b8b6-4077-bc53-d21a615d6638
 -- title:

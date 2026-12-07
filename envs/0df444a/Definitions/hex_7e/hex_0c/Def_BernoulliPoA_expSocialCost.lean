@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7e.hex_0c.Def_BernoulliPoA_expSocialCost
 -- name    : BernoulliPoA_expSocialCost
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T12:43:06.138679+00:00
 -- url     : https://prove2.me/theorems/7e0ccf62-b3bc-4367-99d5-8e26d3339206
 -- title:

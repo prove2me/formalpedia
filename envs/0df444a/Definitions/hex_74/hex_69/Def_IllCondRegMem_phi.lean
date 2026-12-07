@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_74.hex_69.Def_IllCondRegMem_phi
 -- name    : IllCondRegMem_phi
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:54:49.812745+00:00
 -- url     : https://prove2.me/theorems/746956e0-f7d0-4532-bb5d-6fbe4ba1c3a9
 -- title:

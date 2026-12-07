@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b0.hex_7d.Def_SpatialSorting_Supplement_bdryLen
 -- name    : SpatialSorting_Supplement_bdryLen
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T13:35:24.423766+00:00
 -- url     : https://prove2.me/theorems/b07d8843-c32e-4567-83aa-e4b421d30784
 -- title:

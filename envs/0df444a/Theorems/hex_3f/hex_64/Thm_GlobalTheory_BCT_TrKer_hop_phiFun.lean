@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_64.Thm_GlobalTheory_BCT_TrKer_hop_phiFun
 -- name    : GlobalTheory.BCT.TrKer.hop_phiFun
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T07:07:02.177891+00:00
 -- url     : https://prove2.me/theorems/3f644570-2460-50a9-996b-80741e142e2b

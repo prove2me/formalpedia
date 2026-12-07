@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_89.hex_9f.Def_ComplementarySourcing_ModelS_manufacturerProfit
 -- name    : ComplementarySourcing_ModelS_manufacturerProfit
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:07:24.69376+00:00
 -- url     : https://prove2.me/theorems/899f0671-f924-41a6-af3b-6f4fe91b8893
 -- title:

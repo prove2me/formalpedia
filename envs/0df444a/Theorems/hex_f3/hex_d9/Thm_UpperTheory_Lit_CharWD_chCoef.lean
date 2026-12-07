@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_d9.Thm_UpperTheory_Lit_CharWD_chCoef
 -- name    : UpperTheory.Lit.CharWD.chCoef
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:36:00.497218+00:00
 -- url     : https://prove2.me/theorems/f3d9d801-f34c-5892-b21e-cf64c0f8d0aa

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f6.hex_3f.Def_CNFLearnMQ_extendSubclause
 -- name    : CNFLearnMQ_extendSubclause
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:14:32.12274+00:00
 -- url     : https://prove2.me/theorems/f63f29f2-f8b7-4b42-9c2e-f4058b1a6813
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_39.hex_da.Def_FracTruthSched_IsEligible
 -- name    : FracTruthSched_IsEligible
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:31:51.458523+00:00
 -- url     : https://prove2.me/theorems/39da2f5f-aed8-41a9-83c0-731301c2887a
 -- title:

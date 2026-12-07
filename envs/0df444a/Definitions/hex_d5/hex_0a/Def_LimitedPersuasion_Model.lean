@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d5.hex_0a.Def_LimitedPersuasion_Model
 -- name    : LimitedPersuasion_Model
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:24:00.536987+00:00
 -- url     : https://prove2.me/theorems/d50af8fb-bf3c-4973-b902-dfcc8310f6eb
 -- title:

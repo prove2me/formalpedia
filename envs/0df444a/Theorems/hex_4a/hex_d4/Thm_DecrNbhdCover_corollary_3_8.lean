@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4a.hex_d4.Thm_DecrNbhdCover_corollary_3_8
 -- name    : DecrNbhdCover.corollary_3_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:04:07.276031+00:00
 -- url     : https://prove2.me/theorems/4ad42433-243e-41bd-ba37-bf973bfcc78e
 -- title:

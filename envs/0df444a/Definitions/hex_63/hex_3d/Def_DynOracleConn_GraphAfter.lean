@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_63.hex_3d.Def_DynOracleConn_GraphAfter
 -- name    : DynOracleConn_GraphAfter
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:46:18.03197+00:00
 -- url     : https://prove2.me/theorems/633d8d8d-ff32-4756-9e64-8430a3f54baf
 -- title:

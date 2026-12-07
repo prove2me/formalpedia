@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4c.hex_31.Def_AffDisp4n_pointBasisSubspace
 -- name    : AffDisp4n_pointBasisSubspace
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:56:15.895724+00:00
 -- url     : https://prove2.me/theorems/4c31f74e-3757-4497-a221-d278870df5f3
 -- title:

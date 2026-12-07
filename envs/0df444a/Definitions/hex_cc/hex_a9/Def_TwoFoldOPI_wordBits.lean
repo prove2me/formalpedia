@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cc.hex_a9.Def_TwoFoldOPI_wordBits
 -- name    : TwoFoldOPI_wordBits
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:44:44.33924+00:00
 -- url     : https://prove2.me/theorems/cca9132c-5715-4117-8ef9-c05fb1a60df6
 -- title:

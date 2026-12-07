@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a4.hex_2f.Def_PsdPermanent_RatInstance
 -- name    : PsdPermanent_RatInstance
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:30:47.600135+00:00
 -- url     : https://prove2.me/theorems/a42f42c7-5e41-415f-99f1-43c6deb6f762
 -- title:

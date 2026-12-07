@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_cc.hex_e7.Thm_QubitTracking_ineq_p64
 -- name    : QubitTracking.ineq_p64
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T08:26:40.073334+00:00
 -- url     : https://prove2.me/theorems/cce758af-9af5-4010-8939-ec40a90891c6
 -- title:

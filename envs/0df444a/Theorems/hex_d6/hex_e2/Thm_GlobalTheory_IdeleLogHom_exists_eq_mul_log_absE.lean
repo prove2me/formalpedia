@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_e2.Thm_GlobalTheory_IdeleLogHom_exists_eq_mul_log_absE
 -- name    : GlobalTheory.IdeleLogHom.exists_eq_mul_log_absE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:09:14.741097+00:00
 -- url     : https://prove2.me/theorems/d6e2bdcd-57bf-5efb-b9a9-74f4b8d83371

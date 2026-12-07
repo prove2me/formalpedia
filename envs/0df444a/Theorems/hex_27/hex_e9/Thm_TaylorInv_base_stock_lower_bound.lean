@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_27.hex_e9.Thm_TaylorInv_base_stock_lower_bound
 -- name    : TaylorInv.base_stock_lower_bound
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:32:29.588987+00:00
 -- url     : https://prove2.me/theorems/27e9b586-97d9-4607-97e2-25acadc99df5
 -- title:

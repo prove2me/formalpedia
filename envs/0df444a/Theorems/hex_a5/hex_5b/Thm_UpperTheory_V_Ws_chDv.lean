@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_5b.Thm_UpperTheory_V_Ws_chDv
 -- name    : UpperTheory.V.Ws.chDv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:39:20.214062+00:00
 -- url     : https://prove2.me/theorems/a55bfe67-e4c0-5ed2-b2e7-5a46c2fcc7b8

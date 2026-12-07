@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_31.hex_bc.Def_LowAccLTC_IsLALTCVertex
 -- name    : LowAccLTC_IsLALTCVertex
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:38:29.913001+00:00
 -- url     : https://prove2.me/theorems/31bc554c-86a5-4ad5-9a3b-f58321ce1ce9
 -- title:

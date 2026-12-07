@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_29.hex_18.Def_NearOptOWF_invProb
 -- name    : NearOptOWF_invProb
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:14:39.014211+00:00
 -- url     : https://prove2.me/theorems/2918b676-0396-4fb6-ab7d-4c9e516efc17
 -- title:

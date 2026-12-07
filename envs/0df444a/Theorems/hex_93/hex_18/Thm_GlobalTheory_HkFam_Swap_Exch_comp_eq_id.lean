@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_18.Thm_GlobalTheory_HkFam_Swap_Exch_comp_eq_id
 -- name    : GlobalTheory.HkFam.Swap.Exch.comp_eq_id
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:41:22.42964+00:00
 -- url     : https://prove2.me/theorems/93180e55-c473-582f-a46c-31f4989d81fc

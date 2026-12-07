@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c1.hex_d2.Thm_PCNonBool_theorem_5_2
 -- name    : PCNonBool.theorem_5_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:31:31.088536+00:00
 -- url     : https://prove2.me/theorems/c1d2b27d-7ea1-4b35-901c-0daa2f0347da
 -- title:

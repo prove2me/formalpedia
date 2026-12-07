@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_72.hex_fb.Thm_PacingComplexity_lemma_14
 -- name    : PacingComplexity.lemma_14
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:28:09.366833+00:00
 -- url     : https://prove2.me/theorems/72fbc664-02da-4167-942e-ba993425898b
 -- title:

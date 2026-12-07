@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_13.Thm_GlobalTheory_CompanionTheory_GE_statement_open_projective
 -- name    : GlobalTheory.CompanionTheory.GE.statement_open_projective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:24:47.685602+00:00
 -- url     : https://prove2.me/theorems/f713e408-d55b-52a2-817a-f38199cd42b7

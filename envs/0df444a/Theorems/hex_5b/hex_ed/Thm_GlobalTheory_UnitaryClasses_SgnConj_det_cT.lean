@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_ed.Thm_GlobalTheory_UnitaryClasses_SgnConj_det_cT
 -- name    : GlobalTheory.UnitaryClasses.SgnConj.det_cT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:19:27.096275+00:00
 -- url     : https://prove2.me/theorems/5bed3bac-28db-571c-8978-032b226f2dcf

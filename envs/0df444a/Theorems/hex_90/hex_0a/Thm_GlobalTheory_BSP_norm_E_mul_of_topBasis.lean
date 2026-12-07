@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_0a.Thm_GlobalTheory_BSP_norm_E_mul_of_topBasis
 -- name    : GlobalTheory.BSP.norm_E_mul_of_topBasis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T21:05:43.772684+00:00
 -- url     : https://prove2.me/theorems/900a24fd-b65c-5270-8299-487131ce2f81

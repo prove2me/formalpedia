@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fa.hex_66.Def_MonDepMW_AlternationLE
 -- name    : MonDepMW_AlternationLE
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:48:44.753458+00:00
 -- url     : https://prove2.me/theorems/fa6694ed-047c-49ab-9ec7-88a931e29a92
 -- title:

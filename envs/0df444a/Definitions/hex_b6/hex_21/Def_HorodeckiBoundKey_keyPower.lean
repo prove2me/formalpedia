@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b6.hex_21.Def_HorodeckiBoundKey_keyPower
 -- name    : HorodeckiBoundKey_keyPower
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T03:14:47.670823+00:00
 -- url     : https://prove2.me/theorems/b6217842-282a-4d7e-b4b6-08803f013ca4
 -- title:

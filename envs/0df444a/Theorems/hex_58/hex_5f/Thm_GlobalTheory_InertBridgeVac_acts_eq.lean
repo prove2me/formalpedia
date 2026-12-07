@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_5f.Thm_GlobalTheory_InertBridgeVac_acts_eq
 -- name    : GlobalTheory.InertBridgeVac.acts_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:40:19.672245+00:00
 -- url     : https://prove2.me/theorems/585faa87-c438-5100-992a-842bc053cb6b

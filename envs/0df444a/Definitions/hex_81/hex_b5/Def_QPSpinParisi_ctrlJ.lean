@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_81.hex_b5.Def_QPSpinParisi_ctrlJ
 -- name    : QPSpinParisi_ctrlJ
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:06:47.535136+00:00
 -- url     : https://prove2.me/theorems/81b579f4-f640-4c4e-9b11-0964d0fe3c34
 -- title:

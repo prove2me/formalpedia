@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_4d.Thm_GlobalTheory_T_inertPlace_vacuum_isLocalVacuum_chart
 -- name    : GlobalTheory.T.inertPlace_vacuum_isLocalVacuum_chart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:07:09.731082+00:00
 -- url     : https://prove2.me/theorems/c84dfc6e-b399-5284-bac5-aa76c763dbc1

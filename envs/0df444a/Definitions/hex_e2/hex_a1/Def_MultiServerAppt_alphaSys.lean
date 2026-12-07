@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e2.hex_a1.Def_MultiServerAppt_alphaSys
 -- name    : MultiServerAppt_alphaSys
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:00:13.434265+00:00
 -- url     : https://prove2.me/theorems/e2a1817c-5867-42af-8cec-00c10fe82f01
 -- title:

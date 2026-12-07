@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_7d.Thm_GlobalTheory_RowTransport_exists_nodes
 -- name    : GlobalTheory.RowTransport.exists_nodes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:00:12.074318+00:00
 -- url     : https://prove2.me/theorems/ed7d0ac0-9745-5a20-8749-7ac59c838116

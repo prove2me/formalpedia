@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_55.Thm_GlobalTheory_EulerAbs_mem_map_conj_iff_term
 -- name    : GlobalTheory.EulerAbs.mem_map_conj_iff_term
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:30:22.774202+00:00
 -- url     : https://prove2.me/theorems/b255baa2-21b3-586b-81e5-8fb93a6748c4

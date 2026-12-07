@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3a.hex_13.Def_QuarticGap_Ahat
 -- name    : QuarticGap_Ahat
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:45:10.70939+00:00
 -- url     : https://prove2.me/theorems/3a13944b-bf35-40a1-bafb-d8fea09fae01
 -- title:

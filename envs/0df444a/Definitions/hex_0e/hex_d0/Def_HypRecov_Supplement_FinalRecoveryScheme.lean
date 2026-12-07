@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0e.hex_d0.Def_HypRecov_Supplement_FinalRecoveryScheme
 -- name    : HypRecov_Supplement_FinalRecoveryScheme
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T03:26:00.753188+00:00
 -- url     : https://prove2.me/theorems/0ed0fde1-f150-4940-b9b0-c1ba20faaa3c
 -- title:

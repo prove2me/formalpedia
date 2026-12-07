@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c2.hex_65.Thm_ContAssortLogit_lemma_4_eq_24
 -- name    : ContAssortLogit.lemma_4_eq_24
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:35:17.077416+00:00
 -- url     : https://prove2.me/theorems/c26545ff-7d06-4089-8080-638281fe0cbd
 -- title:

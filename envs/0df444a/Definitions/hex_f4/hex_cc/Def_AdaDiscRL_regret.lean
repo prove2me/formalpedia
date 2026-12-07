@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f4.hex_cc.Def_AdaDiscRL_regret
 -- name    : AdaDiscRL_regret
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:27:53.338981+00:00
 -- url     : https://prove2.me/theorems/f4cc6022-8293-45e0-aeb5-cc930d486300
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_fc.Thm_GlobalTheory_T_split_local_compact_cover_by_units
 -- name    : GlobalTheory.T.split_local_compact_cover_by_units
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T07:42:01.796422+00:00
 -- url     : https://prove2.me/theorems/06fcfe6c-dbad-5e6e-b799-7d81cc626acf

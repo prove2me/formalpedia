@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_cd.hex_af.Thm_RelaxedIndexability_denominator_iff
 -- name    : RelaxedIndexability.denominator_iff
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:22:00.772959+00:00
 -- url     : https://prove2.me/theorems/cdafd2b4-1584-4298-981b-e510e49e2f27
 -- title:

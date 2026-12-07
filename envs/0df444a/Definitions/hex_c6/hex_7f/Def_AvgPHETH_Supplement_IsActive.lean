@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c6.hex_7f.Def_AvgPHETH_Supplement_IsActive
 -- name    : AvgPHETH_Supplement_IsActive
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-22T04:33:04.835659+00:00
 -- url     : https://prove2.me/theorems/c67f289b-fe59-43ec-a439-7e13c5a41139
 -- title:

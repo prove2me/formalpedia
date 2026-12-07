@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_61.hex_b2.Thm_EntanglementParadigm_eq_2_converse
 -- name    : EntanglementParadigm.eq_2_converse
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:27:51.431845+00:00
 -- url     : https://prove2.me/theorems/61b295a0-1785-4830-bed3-ed1db2c1d4cb
 -- title:

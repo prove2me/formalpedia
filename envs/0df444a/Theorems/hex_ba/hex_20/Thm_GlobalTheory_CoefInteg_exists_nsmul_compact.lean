@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_20.Thm_GlobalTheory_CoefInteg_exists_nsmul_compact
 -- name    : GlobalTheory.CoefInteg.exists_nsmul_compact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:23:00.194862+00:00
 -- url     : https://prove2.me/theorems/ba20a7cf-c8b1-55bd-bed7-843b81b87375

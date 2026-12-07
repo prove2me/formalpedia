@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6b.hex_93.Def_DoublyOptBandit_LocalNorm
 -- name    : DoublyOptBandit_LocalNorm
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:26:11.697331+00:00
 -- url     : https://prove2.me/theorems/6b933713-700c-4873-aa87-d1870dcdc949
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_39.Thm_PositivityTheory_ThKG_Loc_Cone_Fin_Sp_eventually_cosetBoxV_eq
 -- name    : PositivityTheory.ThKG.Loc.Cone.Fin.Sp.eventually_cosetBoxV_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:41:19.686479+00:00
 -- url     : https://prove2.me/theorems/a0392792-4342-5dce-8841-bb908a574ef2

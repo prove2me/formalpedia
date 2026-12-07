@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_58.hex_6f.Def_AvoidPlast_Supplement_InIoSizeSAT
 -- name    : AvoidPlast_Supplement_InIoSizeSAT
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:54:30.488312+00:00
 -- url     : https://prove2.me/theorems/586f4432-374e-4b1f-9d44-a0313bb42e8a
 -- title:

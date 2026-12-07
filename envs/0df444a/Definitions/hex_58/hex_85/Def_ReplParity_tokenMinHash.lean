@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_58.hex_85.Def_ReplParity_tokenMinHash
 -- name    : ReplParity_tokenMinHash
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:41:02.200272+00:00
 -- url     : https://prove2.me/theorems/58856dad-6c86-4b9b-9fb1-d55bd28299cd
 -- title:

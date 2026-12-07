@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_bc.hex_ed.Thm_MemQueryFeas_nyd83_bound
 -- name    : MemQueryFeas.nyd83_bound
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:36:59.033449+00:00
 -- url     : https://prove2.me/theorems/bced69bc-f796-4eb1-b12a-8ac7c0c8912e
 -- title:

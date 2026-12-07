@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_55.Thm_GlobalTheory_CompanionTheory_ReadLevel_isSpherical_of_join
 -- name    : GlobalTheory.CompanionTheory.ReadLevel.isSpherical_of_join
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T07:28:19.607083+00:00
 -- url     : https://prove2.me/theorems/e455c532-10ae-525f-a2b8-556dc6181674

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_4e.Thm_GlobalTheory_ArchFinSplit_prU_mem
 -- name    : GlobalTheory.ArchFinSplit.prU_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:02:58.119207+00:00
 -- url     : https://prove2.me/theorems/7b4e5a96-d118-509f-b647-b113c131ba78

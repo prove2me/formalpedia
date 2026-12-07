@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_08.hex_95.Def_MaxCompForest_respForm
 -- name    : MaxCompForest_respForm
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:34:20.189892+00:00
 -- url     : https://prove2.me/theorems/0895c4cd-5be4-41c9-8918-20cb8e577af0
 -- title:

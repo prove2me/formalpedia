@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_eb.hex_ca.Def_RandomLPIPM_phi
 -- name    : RandomLPIPM_phi
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:07:29.183527+00:00
 -- url     : https://prove2.me/theorems/ebca68e9-dada-47ac-9d44-b439f754b2f1
 -- title:

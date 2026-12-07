@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2a.hex_94.Def_QPACLarge_IsStrongPRF
 -- name    : QPACLarge_IsStrongPRF
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:08:01.036198+00:00
 -- url     : https://prove2.me/theorems/2a9413a6-34fa-4678-b827-69b818249283
 -- title:

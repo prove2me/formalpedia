@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a4.hex_35.Def_FullPriceTime_IsFullPriceDecisionMaker
 -- name    : FullPriceTime_IsFullPriceDecisionMaker
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:48:19.63655+00:00
 -- url     : https://prove2.me/theorems/a435ecab-7709-4049-bdc6-4b98564a745a
 -- title:

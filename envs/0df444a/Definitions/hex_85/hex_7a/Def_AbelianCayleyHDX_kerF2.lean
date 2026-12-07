@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_85.hex_7a.Def_AbelianCayleyHDX_kerF2
 -- name    : AbelianCayleyHDX_kerF2
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T22:27:55.992294+00:00
 -- url     : https://prove2.me/theorems/857a35ba-a6f2-4e02-93b5-486d121fb97b
 -- title:

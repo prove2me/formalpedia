@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ff.hex_43.Thm_MonoIncExtrap_lemma_9
 -- name    : MonoIncExtrap.lemma_9
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:30:13.407929+00:00
 -- url     : https://prove2.me/theorems/ff439592-fa8d-4545-ae09-745973e1e624
 -- title:

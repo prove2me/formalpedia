@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8a.hex_26.Thm_NonlinearPriority_eq_A8_A9
 -- name    : NonlinearPriority.eq_A8_A9
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:24:18.983387+00:00
 -- url     : https://prove2.me/theorems/8a26f117-4544-469d-986b-c7835b8c8b55
 -- title:

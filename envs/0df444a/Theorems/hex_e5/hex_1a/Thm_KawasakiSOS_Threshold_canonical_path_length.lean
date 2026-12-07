@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e5.hex_1a.Thm_KawasakiSOS_Threshold_canonical_path_length
 -- name    : KawasakiSOS.Threshold.canonical_path_length
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T21:10:45.753968+00:00
 -- url     : https://prove2.me/theorems/e51a9822-ff96-4947-93fe-798470b72c3c
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_51.Thm_GlobalTheory_T_sesquilinearDetOrdSignOnKernel_conj_GL
 -- name    : GlobalTheory.T.sesquilinearDetOrdSignOnKernel_conj_GL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:10:56.415866+00:00
 -- url     : https://prove2.me/theorems/365140eb-024e-5356-968c-f7bd67842735

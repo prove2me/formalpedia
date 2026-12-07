@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_80.hex_61.Thm_GSRandomOrder_theorem_B_5
 -- name    : GSRandomOrder.theorem_B_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T17:02:55.231257+00:00
 -- url     : https://prove2.me/theorems/80610541-a6a0-443f-93d1-50b824d35412
 -- title:

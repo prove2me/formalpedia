@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c9.hex_fb.Def_CardinalMatching_ModParams_theta
 -- name    : CardinalMatching_ModParams_theta
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:28:45.528965+00:00
 -- url     : https://prove2.me/theorems/c9fbb277-0efa-4c2c-b1da-8bc66f50d088
 -- title:

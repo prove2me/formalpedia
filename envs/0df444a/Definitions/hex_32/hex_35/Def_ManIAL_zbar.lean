@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_32.hex_35.Def_ManIAL_zbar
 -- name    : ManIAL_zbar
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:12:01.757405+00:00
 -- url     : https://prove2.me/theorems/3235cf1d-59c2-473d-8a9b-d40aad10edf9
 -- title:

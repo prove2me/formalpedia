@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d3.hex_0c.Def_ManipPotential_IsFullyLabelled
 -- name    : ManipPotential_IsFullyLabelled
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T21:42:43.22358+00:00
 -- url     : https://prove2.me/theorems/d30c65e2-2262-43e7-a496-bf859140fe92
 -- title:

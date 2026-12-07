@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a9.hex_2e.Def_LindbladStructLearn_alg2Weight
 -- name    : LindbladStructLearn_alg2Weight
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T21:52:16.3644+00:00
 -- url     : https://prove2.me/theorems/a92eacbd-9a57-4560-9646-3196361de762
 -- title:

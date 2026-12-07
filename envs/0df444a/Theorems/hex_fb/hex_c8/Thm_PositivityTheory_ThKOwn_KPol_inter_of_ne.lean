@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_c8.Thm_PositivityTheory_ThKOwn_KPol_inter_of_ne
 -- name    : PositivityTheory.ThKOwn.KPol.inter_of_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:44:14.508054+00:00
 -- url     : https://prove2.me/theorems/fbc81517-50a0-55c4-9790-fdb76a426723

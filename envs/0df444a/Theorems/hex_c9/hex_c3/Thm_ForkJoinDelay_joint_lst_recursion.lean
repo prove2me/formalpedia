@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c9.hex_c3.Thm_ForkJoinDelay_joint_lst_recursion
 -- name    : ForkJoinDelay.joint_lst_recursion
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:33:32.319986+00:00
 -- url     : https://prove2.me/theorems/c9c34d2e-a204-4197-bb42-b37a1fdb61ff
 -- title:

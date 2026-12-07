@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_82.hex_ff.Def_ReserveLB_tokInst
 -- name    : ReserveLB_tokInst
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:30:23.792864+00:00
 -- url     : https://prove2.me/theorems/82ff777b-ce6f-46fa-8a24-c4cc8fe12297
 -- title:

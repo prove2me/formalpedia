@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_50.hex_ca.Def_L22EigEst_bernW
 -- name    : L22EigEst_bernW
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T06:12:13.070279+00:00
 -- url     : https://prove2.me/theorems/50cab1c5-b0e5-4d51-a53e-8f846e6ee252
 -- title:

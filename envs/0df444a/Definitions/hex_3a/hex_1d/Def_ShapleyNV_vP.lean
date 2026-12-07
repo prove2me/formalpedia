@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3a.hex_1d.Def_ShapleyNV_vP
 -- name    : ShapleyNV_vP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:54:39.159902+00:00
 -- url     : https://prove2.me/theorems/3a1d34c2-03c4-474e-8b13-f76ae89fa632
 -- title:

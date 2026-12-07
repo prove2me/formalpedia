@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c4.hex_77.Def_PADMPriv_noisyIter
 -- name    : PADMPriv_noisyIter
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:07:36.950999+00:00
 -- url     : https://prove2.me/theorems/c4772fdc-bddc-4f19-8f8e-623b1c0f6184
 -- title:

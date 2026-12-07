@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_16.hex_e4.Def_RiskAverseConsistency_IsRFunction
 -- name    : RiskAverseConsistency_IsRFunction
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:21:40.508808+00:00
 -- url     : https://prove2.me/theorems/16e4abd5-201e-4725-9bcd-19de2e864831
 -- title:

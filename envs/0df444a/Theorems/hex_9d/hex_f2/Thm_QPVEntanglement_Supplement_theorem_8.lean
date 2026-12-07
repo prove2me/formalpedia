@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9d.hex_f2.Thm_QPVEntanglement_Supplement_theorem_8
 -- name    : QPVEntanglement.Supplement.theorem_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:21:55.383206+00:00
 -- url     : https://prove2.me/theorems/9df2efcc-a31f-4bbe-bcc1-aa8281e38ea6
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_49.hex_8c.Thm_FewInnerTSP_lemma_5_6
 -- name    : FewInnerTSP.lemma_5_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:33:52.331076+00:00
 -- url     : https://prove2.me/theorems/498cc997-91d0-486a-9adc-fd23fe6dd13b
 -- title:

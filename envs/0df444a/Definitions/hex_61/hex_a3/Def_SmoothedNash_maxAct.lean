@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_61.hex_a3.Def_SmoothedNash_maxAct
 -- name    : SmoothedNash_maxAct
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:47:57.17708+00:00
 -- url     : https://prove2.me/theorems/61a39005-8a69-4fad-b280-e612b0574040
 -- title:

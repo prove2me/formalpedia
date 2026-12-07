@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_cc.Thm_GlobalTheory_wordWeight
 -- name    : GlobalTheory.wordWeight
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T19:14:38.252305+00:00
 -- url     : https://prove2.me/theorems/b7cc8286-9a6e-5bf3-898c-2babc0e84abe

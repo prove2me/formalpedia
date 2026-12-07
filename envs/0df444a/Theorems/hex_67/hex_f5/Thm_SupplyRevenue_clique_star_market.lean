@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_67.hex_f5.Thm_SupplyRevenue_clique_star_market
 -- name    : SupplyRevenue.clique_star_market
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:47:58.956745+00:00
 -- url     : https://prove2.me/theorems/67f50b32-e97b-4a77-8ab7-26e43c016b28
 -- title:

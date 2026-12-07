@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_76.hex_9a.Thm_WeakSignalBandit_fourth_moment_A18
 -- name    : WeakSignalBandit.fourth_moment_A18
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:31:16.563989+00:00
 -- url     : https://prove2.me/theorems/769a7b04-4916-4624-99a1-ec288e183dca
 -- title:

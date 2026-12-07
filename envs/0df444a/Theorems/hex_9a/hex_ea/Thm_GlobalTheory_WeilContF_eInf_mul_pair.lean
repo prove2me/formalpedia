@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_ea.Thm_GlobalTheory_WeilContF_eInf_mul_pair
 -- name    : GlobalTheory.WeilContF.eInf_mul_pair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:27:15.916511+00:00
 -- url     : https://prove2.me/theorems/9aead7d3-e078-521b-b0eb-3ffe8ad71ab5

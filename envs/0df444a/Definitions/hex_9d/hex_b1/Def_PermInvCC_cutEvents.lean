@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9d.hex_b1.Def_PermInvCC_cutEvents
 -- name    : PermInvCC_cutEvents
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T20:22:58.176246+00:00
 -- url     : https://prove2.me/theorems/9db1263c-7a47-49ff-ae02-65460dfc49f5
 -- title:

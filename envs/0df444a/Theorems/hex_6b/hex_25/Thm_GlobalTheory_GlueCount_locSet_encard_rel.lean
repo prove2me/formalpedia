@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_25.Thm_GlobalTheory_GlueCount_locSet_encard_rel
 -- name    : GlobalTheory.GlueCount.locSet_encard_rel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:35:22.833085+00:00
 -- url     : https://prove2.me/theorems/6b259cb7-a28b-5227-ab9e-6d928cedc3bc

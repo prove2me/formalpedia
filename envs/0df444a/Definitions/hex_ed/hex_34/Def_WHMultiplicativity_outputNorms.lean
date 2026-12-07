@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ed.hex_34.Def_WHMultiplicativity_outputNorms
 -- name    : WHMultiplicativity_outputNorms
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T15:23:45.895977+00:00
 -- url     : https://prove2.me/theorems/ed345966-6e47-4e58-8c3c-bacfb716c469
 -- title:

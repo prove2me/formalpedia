@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c6.hex_7f.Def_EngageInfo_designs
 -- name    : EngageInfo_designs
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:17:03.797319+00:00
 -- url     : https://prove2.me/theorems/c67fc054-efb8-4b60-bc77-822980957b11
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_cb.Thm_GlobalTheory_lintegral_fubiniStudy_density_eq_one
 -- name    : GlobalTheory.lintegral_fubiniStudy_density_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T23:11:08.511713+00:00
 -- url     : https://prove2.me/theorems/4acba41e-6d1f-5d3a-bb75-b7bccc063e76

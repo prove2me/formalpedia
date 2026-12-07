@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_fb.Thm_GlobalTheory_CompanionTheory_UnipExhaust_exists_monotone_compact_exhaustion
 -- name    : GlobalTheory.CompanionTheory.UnipExhaust.exists_monotone_compact_exhaustion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T22:59:11.589163+00:00
 -- url     : https://prove2.me/theorems/c2fb891d-a555-5baf-be13-42813eb32595

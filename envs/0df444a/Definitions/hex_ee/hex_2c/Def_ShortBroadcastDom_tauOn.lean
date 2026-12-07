@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ee.hex_2c.Def_ShortBroadcastDom_tauOn
 -- name    : ShortBroadcastDom_tauOn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:26:16.265363+00:00
 -- url     : https://prove2.me/theorems/ee2c8956-2c0b-426c-b2e8-f4eae9d2fa1b
 -- title:

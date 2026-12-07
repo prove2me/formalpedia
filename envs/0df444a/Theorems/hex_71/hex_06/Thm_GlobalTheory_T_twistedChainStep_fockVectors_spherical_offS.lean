@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_06.Thm_GlobalTheory_T_twistedChainStep_fockVectors_spherical_offS
 -- name    : GlobalTheory.T.twistedChainStep_fockVectors_spherical_offS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:19:14.338518+00:00
 -- url     : https://prove2.me/theorems/710608b8-d157-521f-8c05-c7b05fed6d31

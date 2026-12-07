@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_0f.hex_ea.Thm_GaussTesting_lemma_6_7
 -- name    : GaussTesting.lemma_6_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T17:01:18.119222+00:00
 -- url     : https://prove2.me/theorems/0fea52d5-b8b7-4707-8ee7-43f4ad4ae425
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_33.hex_bc.Def_MomentSearch_moment
 -- name    : MomentSearch_moment
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:07:48.529703+00:00
 -- url     : https://prove2.me/theorems/33bc5370-2d16-4d8f-a0d2-0388b023a7aa
 -- title:

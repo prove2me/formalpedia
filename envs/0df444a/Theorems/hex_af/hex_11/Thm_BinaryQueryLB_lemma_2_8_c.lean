@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_af.hex_11.Thm_BinaryQueryLB_lemma_2_8_c
 -- name    : BinaryQueryLB.lemma_2_8_c
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:46:40.650194+00:00
 -- url     : https://prove2.me/theorems/af1196c4-67e9-45b2-8bcf-b68c43296f55
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6d.hex_e4.Def_FastCore_IsWinnerSet
 -- name    : FastCore_IsWinnerSet
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:29:55.410405+00:00
 -- url     : https://prove2.me/theorems/6de45af0-2cde-459b-92a5-b44007ff91d4
 -- title:

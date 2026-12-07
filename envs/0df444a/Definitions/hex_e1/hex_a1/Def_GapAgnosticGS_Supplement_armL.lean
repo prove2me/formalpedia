@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e1.hex_a1.Def_GapAgnosticGS_Supplement_armL
 -- name    : GapAgnosticGS_Supplement_armL
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:29:12.974827+00:00
 -- url     : https://prove2.me/theorems/e1a1657a-d621-42ef-ba56-25d940ca3644
 -- title:

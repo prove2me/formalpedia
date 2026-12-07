@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c8.hex_04.Def_QuantumLTF_Membership_Supplement_bandKet
 -- name    : QuantumLTF_Membership_Supplement_bandKet
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T10:38:12.717957+00:00
 -- url     : https://prove2.me/theorems/c804449a-ca0e-4ff9-a41e-eb5141922c45
 -- title:

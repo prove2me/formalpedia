@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_af.hex_f5.Def_TRSHolderKL_IsConvexQuadratic
 -- name    : TRSHolderKL_IsConvexQuadratic
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:49:51.322954+00:00
 -- url     : https://prove2.me/theorems/aff52cee-3627-4eff-8827-4bec906f91b5
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3c.hex_7e.Def_KashUpgrade_newCustomerChoice
 -- name    : KashUpgrade_newCustomerChoice
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:20:55.705651+00:00
 -- url     : https://prove2.me/theorems/3c7e60af-d4d3-45bb-b7b7-0bc57122b173
 -- title:

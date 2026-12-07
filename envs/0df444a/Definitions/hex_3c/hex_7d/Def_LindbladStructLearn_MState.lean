@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3c.hex_7d.Def_LindbladStructLearn_MState
 -- name    : LindbladStructLearn_MState
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T21:46:49.350872+00:00
 -- url     : https://prove2.me/theorems/3c7d6f12-d4f9-4ef9-9c32-238a2b664460
 -- title:

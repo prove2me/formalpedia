@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0c.hex_6c.Def_GoodQLTC_Cosheaf
 -- name    : GoodQLTC_Cosheaf
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:41:27.599766+00:00
 -- url     : https://prove2.me/theorems/0c6ce526-5c59-44e9-9872-a80d63bbf2f4
 -- title:

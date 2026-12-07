@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_7f.Thm_GlobalTheory_T_doubled_lattice_local_image_full_at_inert_place
 -- name    : GlobalTheory.T.doubled_lattice_local_image_full_at_inert_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T19:09:59.523419+00:00
 -- url     : https://prove2.me/theorems/ca7f2e2d-8bd6-5ad0-8a2a-137cfdaad6d0

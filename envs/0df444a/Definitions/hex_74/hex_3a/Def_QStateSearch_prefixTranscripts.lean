@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_74.hex_3a.Def_QStateSearch_prefixTranscripts
 -- name    : QStateSearch_prefixTranscripts
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:17:31.739972+00:00
 -- url     : https://prove2.me/theorems/743a8b13-062a-416c-98fb-a2ee41c56934
 -- title:

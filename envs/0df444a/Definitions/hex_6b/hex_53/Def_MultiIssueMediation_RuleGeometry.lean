@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6b.hex_53.Def_MultiIssueMediation_RuleGeometry
 -- name    : MultiIssueMediation_RuleGeometry
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:20:54.718495+00:00
 -- url     : https://prove2.me/theorems/6b535a93-978e-4b4f-a193-7bc15ac74b63
 -- title:

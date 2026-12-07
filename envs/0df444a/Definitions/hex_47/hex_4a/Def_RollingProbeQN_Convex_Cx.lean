@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_47.hex_4a.Def_RollingProbeQN_Convex_Cx
 -- name    : RollingProbeQN_Convex_Cx
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:19:03.899011+00:00
 -- url     : https://prove2.me/theorems/474a184f-b842-4fee-a72a-e1d7adddf904
 -- title:

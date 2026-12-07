@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f7.hex_7d.Def_TightQLB_Supplement_Dirichlet
 -- name    : TightQLB_Supplement_Dirichlet
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:18:13.712687+00:00
 -- url     : https://prove2.me/theorems/f77de0f3-7b5d-4c35-b005-ba0a2fb18f07
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7a.hex_3b.Thm_NoSignalPA_secure_of_entrywise
 -- name    : NoSignalPA.secure_of_entrywise
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T16:06:39.350739+00:00
 -- url     : https://prove2.me/theorems/7a3b5202-e97b-4f36-836b-3135cedf3517
 -- title:

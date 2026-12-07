@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_cc.Thm_GlobalTheory_CoefInteg_exists_coords_all
 -- name    : GlobalTheory.CoefInteg.exists_coords_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:22:58.504647+00:00
 -- url     : https://prove2.me/theorems/8dcca942-3818-5fd3-8f28-975c3d9d270e

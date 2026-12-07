@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e8.hex_d2.Def_TractableComposite_gridPt
 -- name    : TractableComposite_gridPt
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:49:45.375996+00:00
 -- url     : https://prove2.me/theorems/e8d25ac0-4417-4f83-b340-1936c4ac4795
 -- title:

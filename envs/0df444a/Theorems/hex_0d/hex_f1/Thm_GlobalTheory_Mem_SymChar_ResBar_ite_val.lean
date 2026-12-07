@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_f1.Thm_GlobalTheory_Mem_SymChar_ResBar_ite_val
 -- name    : GlobalTheory.Mem.SymChar.ResBar.ite_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:47:24.53708+00:00
 -- url     : https://prove2.me/theorems/0df18298-2cc5-593c-ac18-ba78c5389452

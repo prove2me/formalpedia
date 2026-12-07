@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_80.Thm_GlobalTheory_T_approxRoot_sub_uniformizer_mem_filP
 -- name    : GlobalTheory.T.approxRoot_sub_uniformizer_mem_filP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:02:15.023176+00:00
 -- url     : https://prove2.me/theorems/33802124-fd5e-55c2-a2ca-16619a86be96

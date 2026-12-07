@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_cc.hex_d5.Thm_FairKMeans_lemma_18
 -- name    : FairKMeans.lemma_18
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:32:42.284771+00:00
 -- url     : https://prove2.me/theorems/ccd5107f-e71f-4e50-a7c1-4e54ad81dcc4
 -- title:

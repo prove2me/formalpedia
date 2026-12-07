@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_12.Thm_GlobalTheory_RuleIntegral_exists_common_denom
 -- name    : GlobalTheory.RuleIntegral.exists_common_denom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:57:15.802095+00:00
 -- url     : https://prove2.me/theorems/9a123d41-f00c-5b63-9b9f-eb97e04f7091

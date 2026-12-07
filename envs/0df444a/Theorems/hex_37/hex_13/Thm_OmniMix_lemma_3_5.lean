@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_37.hex_13.Thm_OmniMix_lemma_3_5
 -- name    : OmniMix.lemma_3_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:47:12.72528+00:00
 -- url     : https://prove2.me/theorems/37139506-56fb-463c-ab71-86bcbae1e49f
 -- title:

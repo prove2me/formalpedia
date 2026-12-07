@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_36.hex_b3.Def_ExpConMinimax_pastSigma
 -- name    : ExpConMinimax_pastSigma
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:49:48.233005+00:00
 -- url     : https://prove2.me/theorems/36b323f6-7a49-478c-884a-0df0bf4fdba9
 -- title:

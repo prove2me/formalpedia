@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_19.Thm_GlobalTheory_rowMap_surjective_of_primitiveRows_alt
 -- name    : GlobalTheory.rowMap_surjective_of_primitiveRows_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:24:31.537601+00:00
 -- url     : https://prove2.me/theorems/f7195db3-c2f2-5703-a27f-f1943f52adb8

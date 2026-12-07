@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_8d.Thm_GlobalTheory_GoodPlaces_goodPlaces
 -- name    : GlobalTheory.GoodPlaces.goodPlaces
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:36:01.308301+00:00
 -- url     : https://prove2.me/theorems/be8df299-8fa9-5445-ae9f-9c28e4454356

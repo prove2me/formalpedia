@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b9.hex_bd.Def_TwoWayCVQKD_Improves
 -- name    : TwoWayCVQKD_Improves
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:43:46.532078+00:00
 -- url     : https://prove2.me/theorems/b9bdac97-11a8-4db6-ab75-8e900946ecfe
 -- title:

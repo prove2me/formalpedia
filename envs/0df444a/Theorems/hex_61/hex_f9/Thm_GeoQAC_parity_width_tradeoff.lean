@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_61.hex_f9.Thm_GeoQAC_parity_width_tradeoff
 -- name    : GeoQAC.parity_width_tradeoff
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:32:35.867198+00:00
 -- url     : https://prove2.me/theorems/61f946d3-be51-4a97-a039-9a1a89e48c9c
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_de.hex_86.Def_TriFormQ_constraintSub
 -- name    : TriFormQ_constraintSub
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T21:45:40.492564+00:00
 -- url     : https://prove2.me/theorems/de8615af-1acb-45ce-8b9f-346aa441976b
 -- title:

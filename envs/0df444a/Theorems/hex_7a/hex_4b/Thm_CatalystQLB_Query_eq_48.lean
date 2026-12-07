@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7a.hex_4b.Thm_CatalystQLB_Query_eq_48
 -- name    : CatalystQLB.Query.eq_48
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T20:24:05.909014+00:00
 -- url     : https://prove2.me/theorems/7a4bf8c4-dbc9-4f18-80d7-48ffa6c9f23f
 -- title:

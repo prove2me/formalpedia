@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7f.hex_dc.Def_FullPriceTime_IsFeasiblePair
 -- name    : FullPriceTime_IsFeasiblePair
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:47:15.390989+00:00
 -- url     : https://prove2.me/theorems/7fdc2745-3426-4a6e-beb2-6ac504449d14
 -- title:

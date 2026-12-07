@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fc.hex_9a.Def_WeakStrongMSR_Compress
 -- name    : WeakStrongMSR_Compress
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T08:29:57.283379+00:00
 -- url     : https://prove2.me/theorems/fc9ae48d-324c-47db-abac-89e083fd509e
 -- title:

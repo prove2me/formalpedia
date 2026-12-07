@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_82.Thm_PositivityTheory_AdelicQuotientData_PoissonCutoffAlgebra_exists_pl
 -- name    : PositivityTheory.AdelicQuotientData.PoissonCutoffAlgebra.exists_pl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:30:12.882642+00:00
 -- url     : https://prove2.me/theorems/5482aa3b-63f4-58b2-8373-2de5c553e567

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6e.hex_24.Thm_QuadPTFLearn_lemma_6_3
 -- name    : QuadPTFLearn.lemma_6_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:23:56.737743+00:00
 -- url     : https://prove2.me/theorems/6e2458f1-0c7a-4823-8b16-59db60bbddd5
 -- title:

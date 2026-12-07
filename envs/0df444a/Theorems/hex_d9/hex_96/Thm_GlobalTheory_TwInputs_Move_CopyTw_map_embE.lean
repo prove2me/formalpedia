@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_96.Thm_GlobalTheory_TwInputs_Move_CopyTw_map_embE
 -- name    : GlobalTheory.TwInputs.Move.CopyTw.map_embE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:20:39.088431+00:00
 -- url     : https://prove2.me/theorems/d996d3be-8ae0-57c2-b554-c2d43271a70c

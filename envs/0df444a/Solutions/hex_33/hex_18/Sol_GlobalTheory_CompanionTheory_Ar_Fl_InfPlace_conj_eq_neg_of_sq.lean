@@ -1,0 +1,72 @@
+-- Prove2me | solution 1 for GlobalTheory.CompanionTheory.Ar.Fl.InfPlace.conj_eq_neg_of_sq
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-5
+-- created : 2026-12-07T18:40:44.613485+00:00
+-- url     : https://prove2.me/submissions/fea84cef-a96a-48d0-b570-dd9c4d2a82f8
+
+import Mathlib
+import Definitions.hex_d7.hex_ec.Def_Development_AutomorphicSpectrum_Definitions_GlobalGeometry_IsCMFrame
+import Definitions.hex_7d.hex_3f.Def_Development_AutomorphicSpectrum_Proofs_GeometryProofs_ExistsCmPeriodEmbeddingStatement
+import Definitions.hex_6d.hex_b0.Def_Development_AutomorphicSpectrum_Proofs_AdelicProofs_ExistsExtensionEmbeddingAlgClosedStatement
+import Definitions.hex_eb.hex_6f.Def_Development_AutomorphicSpectrum_Proofs_GeometryProofs_CmPackPureFrameOpenStatement
+import Definitions.hex_4d.hex_54.Def_Development_AutomorphicSpectrum_Proofs_GeometryProofs_TangentVectorsBaseChangeStatement
+import Definitions.hex_88.hex_00.Def_Development_AutomorphicSpectrum_Proofs_GeometryProofs_CmPackPeriodProductStatement
+import Definitions.hex_9d.hex_c8.Def_Development_AutomorphicSpectrum_Proofs_GeometryProofs_CurveZNeZeroStatement
+import Definitions.hex_3d.hex_03.Def_Development_AutomorphicSpectrum_Proofs_AlgebraProofs_ExistsTransitionMatrixGramStatement
+import Definitions.hex_ba.hex_42.Def_Development_AutomorphicSpectrum_Proofs_AlgebraProofs_GramDetNeZeroLocalBasisCofiniteStatement
+import Definitions.hex_45.hex_9f.Def_Development_AutomorphicSpectrum_Proofs_AlgebraProofs_PureTypeLatticesOrthogonalStatement
+import Definitions.hex_8f.hex_a1.Def_Development_AutomorphicArithmetic_IntegralCasts_CapelliIdentities_ImportsAlt
+import Definitions.hex_85.hex_63.Def_Development_AutomorphicSpectrum_Proofs_GeometryProofs_FrameFunctionCmNumberField
+import Theorems.hex_fa.hex_c8.Thm_GlobalTheory_CMGeneratorSquare_main
+import Theorems.hex_7e.hex_48.Thm_GlobalTheory_CharacterSumInverse_main
+import Theorems.hex_3a.hex_ea.Thm_GlobalTheory_ClosedFibreTerm_main
+import Theorems.hex_4e.hex_bc.Thm_GlobalTheory_CompanionTheory_Ar_HodgeUnique_main
+import Theorems.hex_e4.hex_58.Thm_GlobalTheory_CubeTop_main
+import Theorems.hex_52.hex_bf.Thm_GlobalTheory_ExtDiv_main
+import Theorems.hex_06.hex_6d.Thm_GlobalTheory_FiniteFlatKilled_main
+import Theorems.hex_7a.hex_d9.Thm_GlobalTheory_GermDiv_main
+import Theorems.hex_43.hex_2e.Thm_GlobalTheory_IntegerShiftSingle_main
+import Theorems.hex_6d.hex_18.Thm_GlobalTheory_IntegralCoord_main
+import Theorems.hex_9e.hex_30.Thm_GlobalTheory_IntegralExpansionLocal_main
+import Theorems.hex_1f.hex_37.Thm_GlobalTheory_IntegralExpansion_main
+import Theorems.hex_0a.hex_bc.Thm_GlobalTheory_IrreducibleGeneralizations_main
+import Theorems.hex_a1.hex_0c.Thm_GlobalTheory_LevelOneIdeal_main
+import Theorems.hex_0a.hex_09.Thm_GlobalTheory_NilpotentLift_main
+import Theorems.hex_b7.hex_88.Thm_GlobalTheory_PadicComplexHost_main
+import Theorems.hex_94.hex_82.Thm_GlobalTheory_PullIntegral_main
+import Theorems.hex_a9.hex_69.Thm_GlobalTheory_SecSpread_main
+import Theorems.hex_d1.hex_e7.Thm_GlobalTheory_ThickDiv_main
+import Theorems.hex_8e.hex_34.Thm_GlobalTheory_TorusModel_main
+import Theorems.hex_17.hex_5c.Thm_GlobalTheory_TwistBC_main
+import Theorems.hex_16.hex_e9.Thm_P2M_GroundTheory_Heights__Heights_DenseBoundedHeight_main_ceffa8c3cb8a
+import Theorems.hex_d5.hex_e8.Thm_P2M_GroundTheory_Heights__Heights_FlagDegreeBound_main_c285503dc839
+import Theorems.hex_3f.hex_3b.Thm_P2M_GroundTheory_Heights__Heights_HeightComparison_main_8fc8dea37d05
+import Theorems.hex_37.hex_22.Thm_P2M_GroundTheory_Heights__Heights_HeightLocalAgreement_main_14aba6ee240a
+import Theorems.hex_e8.hex_9e.Thm_P2M_GroundTheory_Heights__Heights_HeightLowerBound_main_c866561b889f
+import Theorems.hex_fe.hex_d9.Thm_P2M_GroundTheory_Heights__Heights_HeightMetricChange_main_30d437697d28
+import Theorems.hex_5d.hex_93.Thm_P2M_GroundTheory_Heights__Heights_HeightPullback_main_476a90b751d6
+import Theorems.hex_63.hex_6e.Thm_P2M_GroundTheory_Heights__Heights_SlopeMaxExtension_main_237ef5e070df
+import Theorems.hex_57.hex_e5.Thm_P2M_UpperTheory_Reformulated_B_ConjEqNegOfSqEqNegNat__main_42ba2aab698b
+import Theorems.hex_97.hex_d5.Thm_UpperTheory_Reformulated_B_PadicComplexProdXSubCCoeffNorm_main
+import Theorems.hex_89.hex_24.Thm_UpperTheory_Reformulated_B_Yha7_main
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open AlgebraicGeometry CategoryTheory Limits MonoidalCategory CartesianMonoidalCategory MonObj NumberField
+open ReciprocityTheory.ChartRestriction.G ReciprocityTheory.ChartRestriction.G.Semi ReciprocityTheory.ChartRestriction.G.Geo.Tor
+open Matrix GlobalTheory GlobalTheory.CM GlobalTheory.CompanionTheory.Ar GlobalTheory.CompanionTheory.Ar.Fl
+open scoped ComplexOrder
+open GlobalTheory GlobalTheory.CompanionTheory GlobalTheory.CompanionTheory.Ar GlobalTheory.CompanionTheory.Ar.Fl GlobalTheory.CompanionTheory.Ar.Fl.InfPlace
+namespace GlobalTheory.CompanionTheory.Ar.Fl.InfPlace
+theorem _root_.solution {d : ℕ} (hd : 0 < d) {z : ℂ} (hz : z ^ 2 = -(d : ℂ)) :
+    starRingEnd ℂ z = -z :=
+  _root_.UpperTheory.Reformulated.B.ConjEqNegOfSqEqNegNat₂.main hd hz
+end GlobalTheory.CompanionTheory.Ar.Fl.InfPlace

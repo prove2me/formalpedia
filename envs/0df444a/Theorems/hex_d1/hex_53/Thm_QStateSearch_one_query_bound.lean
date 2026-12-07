@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d1.hex_53.Thm_QStateSearch_one_query_bound
 -- name    : QStateSearch.one_query_bound
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:17:09.125929+00:00
 -- url     : https://prove2.me/theorems/d153fedc-ba27-498a-9fb4-e4956877e0f7
 -- title:

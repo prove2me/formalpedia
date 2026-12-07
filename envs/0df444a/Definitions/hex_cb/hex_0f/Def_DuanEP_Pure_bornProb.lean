@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cb.hex_0f.Def_DuanEP_Pure_bornProb
 -- name    : DuanEP_Pure_bornProb
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:22:23.973887+00:00
 -- url     : https://prove2.me/theorems/cb0f0e9d-7cb3-48b9-b75b-077de4a4227b
 -- title:

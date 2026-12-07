@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4b.hex_3f.Def_NSWBetter_IsLargeSetFrac
 -- name    : NSWBetter_IsLargeSetFrac
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:52:15.795315+00:00
 -- url     : https://prove2.me/theorems/4b3fe5cc-a746-486c-bbd8-493c060af2f2
 -- title:

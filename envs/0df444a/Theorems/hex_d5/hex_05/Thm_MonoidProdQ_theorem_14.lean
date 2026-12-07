@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d5.hex_05.Thm_MonoidProdQ_theorem_14
 -- name    : MonoidProdQ.theorem_14
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T04:59:18.018543+00:00
 -- url     : https://prove2.me/theorems/d505d8b4-36d0-47c3-96df-64fcbea28e39
 -- title:

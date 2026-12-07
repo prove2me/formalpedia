@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a6.hex_c4.Def_NearLinIsing_buildPort
 -- name    : NearLinIsing_buildPort
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:42:09.606499+00:00
 -- url     : https://prove2.me/theorems/a6c4c537-d0f7-49ef-bf40-09df9c395a0e
 -- title:

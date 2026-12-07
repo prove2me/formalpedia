@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_dd.hex_5e.Def_StengelZeroSum_Supplement_dantzigGame
 -- name    : StengelZeroSum_Supplement_dantzigGame
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T03:25:54.997868+00:00
 -- url     : https://prove2.me/theorems/dd5eb72d-2678-4d0a-82bb-382e8dcd8ca3
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_69.hex_44.Def_BauerleRiederMDP_LQ_Supplement_CIRandom_value
 -- name    : BauerleRiederMDP_LQ_Supplement_CIRandom_value
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-26T23:07:50.535542+00:00
 -- url     : https://prove2.me/theorems/6944af31-090f-4206-a522-684ba71df548
 -- title:

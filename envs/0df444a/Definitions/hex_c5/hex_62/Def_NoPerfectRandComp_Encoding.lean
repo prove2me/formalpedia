@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c5.hex_62.Def_NoPerfectRandComp_Encoding
 -- name    : NoPerfectRandComp_Encoding
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:43:56.069658+00:00
 -- url     : https://prove2.me/theorems/c562bbb3-b7ba-48bf-8265-5eb9b0453029
 -- title:

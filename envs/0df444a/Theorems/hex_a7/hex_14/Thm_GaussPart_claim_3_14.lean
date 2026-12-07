@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a7.hex_14.Thm_GaussPart_claim_3_14
 -- name    : GaussPart.claim_3_14
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:31:57.093242+00:00
 -- url     : https://prove2.me/theorems/a714910c-cf78-4671-9dce-44707bb13a2d
 -- title:

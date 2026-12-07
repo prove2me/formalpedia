@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_5e.Thm_GlobalTheory_T_twistedOrbitalIntegral_productGroup
 -- name    : GlobalTheory.T.twistedOrbitalIntegral_productGroup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:13:52.740144+00:00
 -- url     : https://prove2.me/theorems/915e41bd-76fd-59cc-9a56-e19e2fe8bc17

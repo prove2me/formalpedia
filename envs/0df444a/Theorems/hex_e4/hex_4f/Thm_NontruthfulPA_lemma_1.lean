@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e4.hex_4f.Thm_NontruthfulPA_lemma_1
 -- name    : NontruthfulPA.lemma_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:17:33.562654+00:00
 -- url     : https://prove2.me/theorems/e44fac27-77d3-4a94-8ff7-dfd2a7a75eac
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_30.hex_2b.Thm_OnlineWass_display_32
 -- name    : OnlineWass.display_32
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:18:13.790427+00:00
 -- url     : https://prove2.me/theorems/302bfd52-e874-4d4a-8b0c-d0704e3ccd67
 -- title:

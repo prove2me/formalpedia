@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_d1.Thm_GlobalTheory_Published_Amb_mixOn_congr
 -- name    : GlobalTheory.Published.Amb.mixOn_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:58:10.816418+00:00
 -- url     : https://prove2.me/theorems/3dd1fbb4-e1f8-5bbd-9f89-3935d93d0e8b

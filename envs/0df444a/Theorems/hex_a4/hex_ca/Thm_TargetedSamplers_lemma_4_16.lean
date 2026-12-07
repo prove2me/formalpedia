@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a4.hex_ca.Thm_TargetedSamplers_lemma_4_16
 -- name    : TargetedSamplers.lemma_4_16
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T04:10:59.293981+00:00
 -- url     : https://prove2.me/theorems/a4ca6fe0-15fd-4f9b-a813-f662cfa43952
 -- title:

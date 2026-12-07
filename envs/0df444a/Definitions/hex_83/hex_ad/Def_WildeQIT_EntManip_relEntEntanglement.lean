@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_83.hex_ad.Def_WildeQIT_EntManip_relEntEntanglement
 -- name    : WildeQIT_EntManip_relEntEntanglement
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T18:36:11.777187+00:00
 -- url     : https://prove2.me/theorems/83ad6bec-7adb-439e-899f-81187b895da3
 -- title:

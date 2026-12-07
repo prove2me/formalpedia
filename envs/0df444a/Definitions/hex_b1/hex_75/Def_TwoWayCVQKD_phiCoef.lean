@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b1.hex_75.Def_TwoWayCVQKD_phiCoef
 -- name    : TwoWayCVQKD_phiCoef
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:43:58.037441+00:00
 -- url     : https://prove2.me/theorems/b175f115-b4ed-44df-a053-10103b44074b
 -- title:

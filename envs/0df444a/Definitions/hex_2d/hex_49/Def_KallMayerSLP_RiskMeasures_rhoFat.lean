@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2d.hex_49.Def_KallMayerSLP_RiskMeasures_rhoFat
 -- name    : KallMayerSLP_RiskMeasures_rhoFat
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:40:07.778554+00:00
 -- url     : https://prove2.me/theorems/2d494094-7ea8-4566-af27-83c7e096f30e
 -- title:

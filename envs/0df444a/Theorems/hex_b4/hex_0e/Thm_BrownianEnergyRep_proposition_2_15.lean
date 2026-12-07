@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b4.hex_0e.Thm_BrownianEnergyRep_proposition_2_15
 -- name    : BrownianEnergyRep.proposition_2_15
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T07:05:08.62766+00:00
 -- url     : https://prove2.me/theorems/b40e14c5-ad72-4d2f-856a-798f3b13bbc9
 -- title:

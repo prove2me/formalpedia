@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_91.hex_01.Def_ClusterDecomp_IsFairCut
 -- name    : ClusterDecomp_IsFairCut
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:07:26.277068+00:00
 -- url     : https://prove2.me/theorems/91010f75-41c6-4f74-9772-e8796b0893b6
 -- title:

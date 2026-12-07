@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2a.hex_60.Def_LearnCollude_Model
 -- name    : LearnCollude_Model
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T14:02:37.916711+00:00
 -- url     : https://prove2.me/theorems/2a604efe-f136-496f-8fc7-a7e8b97dd831
 -- title:

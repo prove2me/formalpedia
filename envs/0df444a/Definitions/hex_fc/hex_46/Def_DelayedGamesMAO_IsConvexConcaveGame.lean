@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fc.hex_46.Def_DelayedGamesMAO_IsConvexConcaveGame
 -- name    : DelayedGamesMAO_IsConvexConcaveGame
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:23:44.246048+00:00
 -- url     : https://prove2.me/theorems/fc46185f-1b4c-4d4f-a3f6-f7cabc3e0a49
 -- title:

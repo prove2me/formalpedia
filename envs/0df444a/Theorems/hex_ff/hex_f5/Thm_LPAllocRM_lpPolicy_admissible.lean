@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ff.hex_f5.Thm_LPAllocRM_lpPolicy_admissible
 -- name    : LPAllocRM.lpPolicy_admissible
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:09:35.515277+00:00
 -- url     : https://prove2.me/theorems/fff5c5bd-5ba9-438e-b92d-77fed360b2fe
 -- title:

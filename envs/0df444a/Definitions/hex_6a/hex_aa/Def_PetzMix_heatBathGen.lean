@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6a.hex_aa.Def_PetzMix_heatBathGen
 -- name    : PetzMix_heatBathGen
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T04:10:36.6002+00:00
 -- url     : https://prove2.me/theorems/6aaa099d-35aa-463f-8710-c80c4c5bb73c
 -- title:

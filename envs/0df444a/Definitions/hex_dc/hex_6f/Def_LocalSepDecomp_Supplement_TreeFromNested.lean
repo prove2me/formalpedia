@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_dc.hex_6f.Def_LocalSepDecomp_Supplement_TreeFromNested
 -- name    : LocalSepDecomp_Supplement_TreeFromNested
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:45:21.70235+00:00
 -- url     : https://prove2.me/theorems/dc6f9b32-01d5-4ded-a895-2758b46d1f1a
 -- title:

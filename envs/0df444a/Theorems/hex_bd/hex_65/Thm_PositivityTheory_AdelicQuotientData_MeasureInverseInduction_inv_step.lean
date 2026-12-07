@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_65.Thm_PositivityTheory_AdelicQuotientData_MeasureInverseInduction_inv_step
 -- name    : PositivityTheory.AdelicQuotientData.MeasureInverseInduction.inv_step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:29:13.915423+00:00
 -- url     : https://prove2.me/theorems/bd65f547-9db3-59ee-8955-9d2d9c81f748

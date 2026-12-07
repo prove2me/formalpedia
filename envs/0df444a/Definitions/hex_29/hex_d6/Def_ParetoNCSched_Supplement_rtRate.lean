@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_29.hex_d6.Def_ParetoNCSched_Supplement_rtRate
 -- name    : ParetoNCSched_Supplement_rtRate
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:41:04.145305+00:00
 -- url     : https://prove2.me/theorems/29d60107-da14-4157-9c9e-20571f18cb06
 -- title:

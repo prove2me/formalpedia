@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ce.hex_08.Def_CutwidthCircuitLB_langOf
 -- name    : CutwidthCircuitLB_langOf
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:24:28.610884+00:00
 -- url     : https://prove2.me/theorems/ce087afb-d778-4bf5-a050-5c9c6236d2d9
 -- title:

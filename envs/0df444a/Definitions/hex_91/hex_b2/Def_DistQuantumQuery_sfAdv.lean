@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_91.hex_b2.Def_DistQuantumQuery_sfAdv
 -- name    : DistQuantumQuery_sfAdv
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:17:19.931049+00:00
 -- url     : https://prove2.me/theorems/91b2c1f9-2ebb-4c79-97a7-d24f45a8ea5c
 -- title:

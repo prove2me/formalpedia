@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_b7.Thm_GlobalTheory_ArchFactorFin_slice_schwartz
 -- name    : GlobalTheory.ArchFactorFin.slice_schwartz
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:28:55.281663+00:00
 -- url     : https://prove2.me/theorems/71b73046-46ba-5999-a725-5c57f8cad3fa

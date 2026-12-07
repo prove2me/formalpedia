@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_71.Thm_GlobalTheory_VacUniq_sa_bd_uniq
 -- name    : GlobalTheory.VacUniq.sa_bd_uniq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:22:19.640476+00:00
 -- url     : https://prove2.me/theorems/9f710d78-6ec0-54aa-b393-3c8e42d91f8b

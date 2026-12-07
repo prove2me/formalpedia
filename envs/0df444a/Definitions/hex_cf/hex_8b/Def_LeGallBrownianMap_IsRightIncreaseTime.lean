@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cf.hex_8b.Def_LeGallBrownianMap_IsRightIncreaseTime
 -- name    : LeGallBrownianMap_IsRightIncreaseTime
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:36:57.21823+00:00
 -- url     : https://prove2.me/theorems/cf8b6f20-6a88-41b6-9294-b5ca1d0be184
 -- title:

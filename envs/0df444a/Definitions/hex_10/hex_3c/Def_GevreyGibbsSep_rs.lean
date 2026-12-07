@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_10.hex_3c.Def_GevreyGibbsSep_rs
 -- name    : GevreyGibbsSep_rs
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T16:35:50.270619+00:00
 -- url     : https://prove2.me/theorems/103c2811-5434-4097-a579-50d503ba91af
 -- title:

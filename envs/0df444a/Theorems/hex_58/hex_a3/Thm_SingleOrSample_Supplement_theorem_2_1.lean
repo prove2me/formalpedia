@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_58.hex_a3.Thm_SingleOrSample_Supplement_theorem_2_1
 -- name    : SingleOrSample.Supplement.theorem_2_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:33:57.97376+00:00
 -- url     : https://prove2.me/theorems/58a3c815-235e-4a72-ad57-3bfa605d5cd3
 -- title:

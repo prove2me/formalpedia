@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a5.hex_6e.Def_MetricMinTest_IsGapProfile
 -- name    : MetricMinTest_IsGapProfile
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:04:55.865453+00:00
 -- url     : https://prove2.me/theorems/a56e2428-3936-40bd-8048-9315a879218d
 -- title:

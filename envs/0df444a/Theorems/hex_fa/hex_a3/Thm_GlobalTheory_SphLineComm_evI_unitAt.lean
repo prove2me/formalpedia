@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_a3.Thm_GlobalTheory_SphLineComm_evI_unitAt
 -- name    : GlobalTheory.SphLineComm.evI_unitAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:00:10.087227+00:00
 -- url     : https://prove2.me/theorems/faa3e9ea-210a-5e57-8df7-62e330a85d65

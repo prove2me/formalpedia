@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c1.hex_b0.Def_SplayDynOpt_IsNormalSchedule
 -- name    : SplayDynOpt_IsNormalSchedule
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T15:59:22.321817+00:00
 -- url     : https://prove2.me/theorems/c1b0c123-cad1-434f-bce0-941ce73b7d12
 -- title:

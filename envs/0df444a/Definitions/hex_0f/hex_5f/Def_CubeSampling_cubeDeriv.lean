@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0f.hex_5f.Def_CubeSampling_cubeDeriv
 -- name    : CubeSampling_cubeDeriv
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:15:57.290072+00:00
 -- url     : https://prove2.me/theorems/0f5f6df0-e032-470b-b3ec-67805134fd74
 -- title:

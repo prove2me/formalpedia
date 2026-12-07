@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6f.hex_bb.Thm_CompetingAgents_lemma_30
 -- name    : CompetingAgents.lemma_30
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:26:16.138608+00:00
 -- url     : https://prove2.me/theorems/6fbbb70a-568d-4559-b006-b9df45666a40
 -- title:

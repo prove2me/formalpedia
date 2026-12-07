@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8f.hex_df.Def_RobustToDynamics_encLinSys
 -- name    : RobustToDynamics_encLinSys
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:38:33.361297+00:00
 -- url     : https://prove2.me/theorems/8fdf2477-421a-4fdc-b34b-54d713528b41
 -- title:

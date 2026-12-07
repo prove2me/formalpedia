@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d0.hex_94.Def_DecDynMatch_Supplement_UnitUtilities
 -- name    : DecDynMatch_Supplement_UnitUtilities
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:23:30.860921+00:00
 -- url     : https://prove2.me/theorems/d09419d9-f2f3-4dbc-93d0-d4eec004181d
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3f.hex_c8.Def_ParetoIneff_OPT
 -- name    : ParetoIneff_OPT
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:25:00.066567+00:00
 -- url     : https://prove2.me/theorems/3fc8de78-dd7b-4ed2-b941-50e73a660b14
 -- title:

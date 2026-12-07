@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_55.hex_e8.Thm_FuchsThesis_Types_lemma_2_2
 -- name    : FuchsThesis.Types.lemma_2_2
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T15:21:41.199101+00:00
 -- url     : https://prove2.me/theorems/55e8a723-b22a-4421-b5de-7eceaf803a14
 -- title:

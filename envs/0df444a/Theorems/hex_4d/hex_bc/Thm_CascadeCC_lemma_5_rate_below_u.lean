@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4d.hex_bc.Thm_CascadeCC_lemma_5_rate_below_u
 -- name    : CascadeCC.lemma_5_rate_below_u
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:34:49.373823+00:00
 -- url     : https://prove2.me/theorems/4dbc2073-28f0-4928-9150-8de200122cf1
 -- title:

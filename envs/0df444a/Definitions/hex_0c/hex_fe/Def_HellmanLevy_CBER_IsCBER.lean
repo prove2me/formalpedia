@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0c.hex_fe.Def_HellmanLevy_CBER_IsCBER
 -- name    : HellmanLevy_CBER_IsCBER
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:54:21.864567+00:00
 -- url     : https://prove2.me/theorems/0cfe8e14-32e2-4112-9a93-6cebe3cfa051
 -- title:

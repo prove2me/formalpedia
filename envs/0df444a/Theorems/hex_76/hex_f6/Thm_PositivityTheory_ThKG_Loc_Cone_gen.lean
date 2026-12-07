@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_f6.Thm_PositivityTheory_ThKG_Loc_Cone_gen
 -- name    : PositivityTheory.ThKG.Loc.Cone.gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:24:57.061197+00:00
 -- url     : https://prove2.me/theorems/76f69e0d-994a-5138-a8c6-4aaefc7a9d07

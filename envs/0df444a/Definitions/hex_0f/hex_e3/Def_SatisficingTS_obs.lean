@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0f.hex_e3.Def_SatisficingTS_obs
 -- name    : SatisficingTS_obs
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:22:51.293136+00:00
 -- url     : https://prove2.me/theorems/0fe3b804-86f4-4521-9c45-8d7e512f7918
 -- title:

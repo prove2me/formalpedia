@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e1.hex_e6.Def_OnlineCAP_edgeCut
 -- name    : OnlineCAP_edgeCut
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:24:33.10407+00:00
 -- url     : https://prove2.me/theorems/e1e63399-933a-4012-918c-2a1edf4205b9
 -- title:

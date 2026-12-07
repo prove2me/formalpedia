@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f4.hex_bc.Def_GroupIsoPoly_encPair
 -- name    : GroupIsoPoly_encPair
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T02:49:47.93749+00:00
 -- url     : https://prove2.me/theorems/f4bceabb-a5a0-49ea-a4a2-2a4131f8bc38
 -- title:

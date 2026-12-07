@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_bb.hex_c0.Thm_QuantumNoise_cosine_transform_limits
 -- name    : QuantumNoise.cosine_transform_limits
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T04:27:54.198364+00:00
 -- url     : https://prove2.me/theorems/bbc0a930-469b-4b69-a416-41e09d5ec635
 -- title:

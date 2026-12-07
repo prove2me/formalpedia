@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_90.hex_38.Thm_CentralityGame_lemma_1
 -- name    : CentralityGame.lemma_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:16:06.174874+00:00
 -- url     : https://prove2.me/theorems/90381627-66cf-4155-9f31-125f1a976224
 -- title:

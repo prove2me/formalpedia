@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_0a.hex_2c.Thm_ShendeQSD_Synthesis_demux_single_rot
 -- name    : ShendeQSD.Synthesis.demux_single_rot
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:18:37.487871+00:00
 -- url     : https://prove2.me/theorems/0a2cfef2-5555-4787-a70b-2ae9bfe80d07
 -- title:

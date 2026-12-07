@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c7.hex_49.Thm_GeoQAC_Supplement_theorem_4_1_abc
 -- name    : GeoQAC.Supplement.theorem_4_1_abc
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:26:38.427938+00:00
 -- url     : https://prove2.me/theorems/c7495675-a79f-46d5-97c8-e6de8ab57c5e
 -- title:

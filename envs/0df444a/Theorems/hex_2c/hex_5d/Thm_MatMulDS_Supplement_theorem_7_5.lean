@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2c.hex_5d.Thm_MatMulDS_Supplement_theorem_7_5
 -- name    : MatMulDS.Supplement.theorem_7_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T20:17:17.438083+00:00
 -- url     : https://prove2.me/theorems/2c5d5610-a468-4a3d-b26c-90529796e16c
 -- title:

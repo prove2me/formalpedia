@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_dc.hex_ae.Thm_EuclidSPAgg_corollary_7_2
 -- name    : EuclidSPAgg.corollary_7_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:43:43.109568+00:00
 -- url     : https://prove2.me/theorems/dcaea40b-31c7-4d77-9c3d-a6fdca2e7bda
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e0.hex_6e.Def_DynBrooks_Machine
 -- name    : DynBrooks_Machine
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T04:04:53.538696+00:00
 -- url     : https://prove2.me/theorems/e06edc25-f904-4699-a1eb-a431f7e284dc
 -- title:

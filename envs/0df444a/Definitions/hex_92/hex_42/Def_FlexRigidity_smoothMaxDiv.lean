@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_92.hex_42.Def_FlexRigidity_smoothMaxDiv
 -- name    : FlexRigidity_smoothMaxDiv
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:19:53.468798+00:00
 -- url     : https://prove2.me/theorems/9242d580-67a7-443d-b810-174ec886afab
 -- title:

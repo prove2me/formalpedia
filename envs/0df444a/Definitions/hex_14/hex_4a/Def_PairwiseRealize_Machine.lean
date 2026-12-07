@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_14.hex_4a.Def_PairwiseRealize_Machine
 -- name    : PairwiseRealize_Machine
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:55:39.566856+00:00
 -- url     : https://prove2.me/theorems/144a18ff-f02f-40fc-8686-324991d71921
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_70.hex_2e.Def_PolyEulerFlow_IsUniformClock
 -- name    : PolyEulerFlow_IsUniformClock
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:20:21.697098+00:00
 -- url     : https://prove2.me/theorems/702e2f94-3224-4231-badd-a2fc810ede57
 -- title:

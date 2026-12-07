@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_36.hex_a8.Def_GeoSemialgCSP_NoInst
 -- name    : GeoSemialgCSP_NoInst
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:50:37.96171+00:00
 -- url     : https://prove2.me/theorems/36a80f27-550e-434e-b520-8d92e749480d
 -- title:

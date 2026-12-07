@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_fb.Thm_GlobalTheory_T_supportedAtInfinity_adele_eq_zero_of_complexComponents
 -- name    : GlobalTheory.T.supportedAtInfinity_adele_eq_zero_of_complexComponents
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:10:22.787089+00:00
 -- url     : https://prove2.me/theorems/d6fb03b8-396b-576d-a737-4ad0762ba1ce

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_f0.Thm_GlobalTheory_SplitDictHerm_piW_apply
 -- name    : GlobalTheory.SplitDictHerm.piW_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:03:28.244489+00:00
 -- url     : https://prove2.me/theorems/aff03e95-50ac-5719-a69c-8695f1d43e6b

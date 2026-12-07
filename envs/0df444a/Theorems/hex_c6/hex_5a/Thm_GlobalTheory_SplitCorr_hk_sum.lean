@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_5a.Thm_GlobalTheory_SplitCorr_hk_sum
 -- name    : GlobalTheory.SplitCorr.hk_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:01:29.652579+00:00
 -- url     : https://prove2.me/theorems/c65a74cb-2424-5c08-ba9f-89a24605d8c4

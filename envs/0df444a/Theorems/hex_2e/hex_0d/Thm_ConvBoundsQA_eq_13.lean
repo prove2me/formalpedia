@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2e.hex_0d.Thm_ConvBoundsQA_eq_13
 -- name    : ConvBoundsQA.eq_13
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:27:48.759989+00:00
 -- url     : https://prove2.me/theorems/2e0d460b-9c2c-407a-83e5-d02321bd5bbd
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_17.hex_29.Thm_RandomRateMSQ_theorem_5_clt_limits
 -- name    : RandomRateMSQ.theorem_5_clt_limits
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T08:28:00.58879+00:00
 -- url     : https://prove2.me/theorems/1729c79e-facf-47f6-aeea-1775ef8d13cc
 -- title:

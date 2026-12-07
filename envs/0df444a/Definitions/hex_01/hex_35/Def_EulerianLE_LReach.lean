@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_01.hex_35.Def_EulerianLE_LReach
 -- name    : EulerianLE_LReach
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:56:50.628199+00:00
 -- url     : https://prove2.me/theorems/0135b4d4-5df4-43e7-b3ef-a22905bbb41d
 -- title:

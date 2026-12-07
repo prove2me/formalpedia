@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b5.hex_0b.Def_CanadaCTP_PathOpt
 -- name    : CanadaCTP_PathOpt
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:18:41.920795+00:00
 -- url     : https://prove2.me/theorems/b50b2836-4383-46bd-a5be-b164443f4a42
 -- title:

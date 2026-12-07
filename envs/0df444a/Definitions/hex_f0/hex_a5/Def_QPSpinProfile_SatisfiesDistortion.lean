@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f0.hex_a5.Def_QPSpinProfile_SatisfiesDistortion
 -- name    : QPSpinProfile_SatisfiesDistortion
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T03:25:34.240221+00:00
 -- url     : https://prove2.me/theorems/f0a5c1a1-fc66-4dd9-9b4c-6650e0128815
 -- title:

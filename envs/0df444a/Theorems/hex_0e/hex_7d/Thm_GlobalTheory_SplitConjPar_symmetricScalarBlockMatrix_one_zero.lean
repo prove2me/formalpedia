@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_7d.Thm_GlobalTheory_SplitConjPar_symmetricScalarBlockMatrix_one_zero
 -- name    : GlobalTheory.SplitConjPar.symmetricScalarBlockMatrix_one_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:01:58.809899+00:00
 -- url     : https://prove2.me/theorems/0e7d932e-b16c-5e3b-91ef-bf7893efde35

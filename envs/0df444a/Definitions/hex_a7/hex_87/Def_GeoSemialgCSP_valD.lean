@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a7.hex_87.Def_GeoSemialgCSP_valD
 -- name    : GeoSemialgCSP_valD
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:51:17.841659+00:00
 -- url     : https://prove2.me/theorems/a7870641-7bc9-4535-afc9-98b00ba4f44c
 -- title:

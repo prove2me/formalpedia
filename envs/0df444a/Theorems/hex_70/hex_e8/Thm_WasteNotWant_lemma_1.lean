@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_70.hex_e8.Thm_WasteNotWant_lemma_1
 -- name    : WasteNotWant.lemma_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:43:40.290386+00:00
 -- url     : https://prove2.me/theorems/70e8e777-3fb7-4058-88fe-2310d9a253e8
 -- title:

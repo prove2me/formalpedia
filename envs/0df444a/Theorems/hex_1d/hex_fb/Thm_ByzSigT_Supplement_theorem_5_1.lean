@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1d.hex_fb.Thm_ByzSigT_Supplement_theorem_5_1
 -- name    : ByzSigT.Supplement.theorem_5_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:49:51.450302+00:00
 -- url     : https://prove2.me/theorems/1dfbc852-82bd-474c-a1e9-07c16bcf8bcc
 -- title:

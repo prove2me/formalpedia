@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_2e.Thm_PositivityTheory_ThKEnd_Cusp_cuspOfLine_of_keys
 -- name    : PositivityTheory.ThKEnd.Cusp.cuspOfLine_of_keys
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:18:30.282236+00:00
 -- url     : https://prove2.me/theorems/462e2319-65d3-5f02-b9b4-be230ffa96d2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_5e.Thm_GlobalTheory_DeltaGood_twistOf_delta_good
 -- name    : GlobalTheory.DeltaGood.twistOf_delta_good
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T07:41:33.870772+00:00
 -- url     : https://prove2.me/theorems/885e7685-fee1-5abf-ab21-1c5c99959cf0

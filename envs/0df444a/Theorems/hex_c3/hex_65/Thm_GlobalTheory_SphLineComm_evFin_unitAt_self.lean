@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_65.Thm_GlobalTheory_SphLineComm_evFin_unitAt_self
 -- name    : GlobalTheory.SphLineComm.evFin_unitAt_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:13:52.076354+00:00
 -- url     : https://prove2.me/theorems/c365b7d8-ba0d-5821-ac62-493fd1edbedd

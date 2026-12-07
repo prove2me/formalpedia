@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3d.hex_5c.Def_FOMCMonDep_MonDepAny
 -- name    : FOMCMonDep_MonDepAny
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:22:45.692274+00:00
 -- url     : https://prove2.me/theorems/3d5cf4fe-aa12-4f83-b168-9ea1da59eb1e
 -- title:

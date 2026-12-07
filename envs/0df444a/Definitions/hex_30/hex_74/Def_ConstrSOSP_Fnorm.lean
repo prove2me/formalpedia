@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_30.hex_74.Def_ConstrSOSP_Fnorm
 -- name    : ConstrSOSP_Fnorm
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T21:07:13.730794+00:00
 -- url     : https://prove2.me/theorems/3074ceaf-b1b9-4ab9-afa0-f0d71eeb4fb4
 -- title:

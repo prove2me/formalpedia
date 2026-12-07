@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a1.hex_dc.Def_ReverseLogisticsNEBS_fPlus
 -- name    : ReverseLogisticsNEBS_fPlus
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:50:06.355178+00:00
 -- url     : https://prove2.me/theorems/a1dc9935-4e7f-4563-b8b9-0dce7a8b5f05
 -- title:

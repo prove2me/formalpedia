@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d4.hex_60.Def_GevreyGibbsSep_bumpPotential
 -- name    : GevreyGibbsSep_bumpPotential
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T16:40:04.655963+00:00
 -- url     : https://prove2.me/theorems/d460b0e8-fe51-479c-b30e-dbeed579b845
 -- title:

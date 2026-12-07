@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_62.Thm_PositivityTheory_AdelicQuotientData_UpperBlockProducts_uu_blkU
 -- name    : PositivityTheory.AdelicQuotientData.UpperBlockProducts.uu_blkU
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:29:47.792989+00:00
 -- url     : https://prove2.me/theorems/65624210-030c-5eae-871b-139ce87da569

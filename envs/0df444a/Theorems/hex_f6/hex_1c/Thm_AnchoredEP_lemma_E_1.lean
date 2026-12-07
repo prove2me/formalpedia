@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f6.hex_1c.Thm_AnchoredEP_lemma_E_1
 -- name    : AnchoredEP.lemma_E_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:34:59.451803+00:00
 -- url     : https://prove2.me/theorems/f61c6365-fd1c-44ab-b702-fde4bf8ec6c6
 -- title:

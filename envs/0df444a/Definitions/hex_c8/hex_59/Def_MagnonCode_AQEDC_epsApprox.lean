@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c8.hex_59.Def_MagnonCode_AQEDC_epsApprox
 -- name    : MagnonCode_AQEDC_epsApprox
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:37:32.166258+00:00
 -- url     : https://prove2.me/theorems/c859ad76-9e54-4d2b-9985-a7e316bea4ed
 -- title:

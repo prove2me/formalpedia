@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_19.hex_88.Def_TimeSpaceMA_RoundAccepts
 -- name    : TimeSpaceMA_RoundAccepts
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:59:07.857075+00:00
 -- url     : https://prove2.me/theorems/19885fba-75ca-4357-ad06-d23514e0fbf6
 -- title:

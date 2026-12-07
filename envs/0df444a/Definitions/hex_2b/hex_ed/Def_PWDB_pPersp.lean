@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2b.hex_ed.Def_PWDB_pPersp
 -- name    : PWDB_pPersp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:37:13.72543+00:00
 -- url     : https://prove2.me/theorems/2bed6ab2-587a-4717-a732-654042ce3d05
 -- title:

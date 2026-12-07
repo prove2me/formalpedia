@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c8.hex_9e.Def_OWFLocalDesc_ratCode
 -- name    : OWFLocalDesc_ratCode
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:44:11.904204+00:00
 -- url     : https://prove2.me/theorems/c89e3c04-f09e-4ac6-9cb4-4dbab8eeca5a
 -- title:

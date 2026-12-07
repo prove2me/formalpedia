@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_53.hex_48.Def_RobersonCx_IsImmersion
 -- name    : RobersonCx_IsImmersion
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:12:33.433858+00:00
 -- url     : https://prove2.me/theorems/5348b3d8-95ab-42ad-8ce2-9e527601310b
 -- title:

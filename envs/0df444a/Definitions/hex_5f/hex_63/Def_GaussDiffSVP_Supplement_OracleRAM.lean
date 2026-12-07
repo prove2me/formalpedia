@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5f.hex_63.Def_GaussDiffSVP_Supplement_OracleRAM
 -- name    : GaussDiffSVP_Supplement_OracleRAM
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:47:41.842252+00:00
 -- url     : https://prove2.me/theorems/5f63fab5-c8d3-435a-9bba-8031f38b2abe
 -- title:

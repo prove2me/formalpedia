@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_51.hex_ae.Def_TriFormQ_bilOracle
 -- name    : TriFormQ_bilOracle
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T21:45:17.674025+00:00
 -- url     : https://prove2.me/theorems/51aebf7d-30ca-4837-a330-854be0f7d6ec
 -- title:

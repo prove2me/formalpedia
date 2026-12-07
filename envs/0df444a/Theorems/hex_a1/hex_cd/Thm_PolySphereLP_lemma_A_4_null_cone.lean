@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a1.hex_cd.Thm_PolySphereLP_lemma_A_4_null_cone
 -- name    : PolySphereLP.lemma_A_4_null_cone
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:59:28.506701+00:00
 -- url     : https://prove2.me/theorems/a1cd9799-bd4e-401a-8820-aff363b63329
 -- title:

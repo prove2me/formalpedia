@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a4.hex_0f.Thm_RecursiveStopping_theorem_3_1
 -- name    : RecursiveStopping.theorem_3_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:44:40.936097+00:00
 -- url     : https://prove2.me/theorems/a40fbe09-3ed0-41f4-af98-b4c8c2dab7ad
 -- title:

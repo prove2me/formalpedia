@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_3c.Thm_GlobalTheory_T_nablaUnipotent_mem_integralDoubledUnipotent
 -- name    : GlobalTheory.T.nablaUnipotent_mem_integralDoubledUnipotent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T05:16:33.186172+00:00
 -- url     : https://prove2.me/theorems/613cdbd9-55de-5739-a696-d6d8c609a035

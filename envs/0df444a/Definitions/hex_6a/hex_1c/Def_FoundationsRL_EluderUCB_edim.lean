@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6a.hex_1c.Def_FoundationsRL_EluderUCB_edim
 -- name    : FoundationsRL_EluderUCB_edim
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:22:42.273146+00:00
 -- url     : https://prove2.me/theorems/6a1cb9bc-4a02-459a-abe9-85b7fdf37a8f
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6c.hex_c7.Def_SubmodOrder_IsPiNested
 -- name    : SubmodOrder_IsPiNested
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:35:58.001431+00:00
 -- url     : https://prove2.me/theorems/6cc745dd-6ab4-4bbd-ae73-e5ed6125bf94
 -- title:

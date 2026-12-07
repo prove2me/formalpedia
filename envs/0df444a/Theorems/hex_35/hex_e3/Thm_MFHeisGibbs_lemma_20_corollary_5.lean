@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_35.hex_e3.Thm_MFHeisGibbs_lemma_20_corollary_5
 -- name    : MFHeisGibbs.lemma_20_corollary_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:56:55.032211+00:00
 -- url     : https://prove2.me/theorems/35e37b4e-a827-4373-bfb4-c7729c51ccf1
 -- title:

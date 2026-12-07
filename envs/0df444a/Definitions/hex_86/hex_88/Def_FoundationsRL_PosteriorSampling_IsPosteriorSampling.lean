@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_86.hex_88.Def_FoundationsRL_PosteriorSampling_IsPosteriorSampling
 -- name    : FoundationsRL_PosteriorSampling_IsPosteriorSampling
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:20:17.219224+00:00
 -- url     : https://prove2.me/theorems/8688d3bb-9daa-41c0-8613-5226ffded22e
 -- title:

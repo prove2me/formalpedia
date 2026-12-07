@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8e.hex_39.Thm_CircTrichotomy_theorem_A_4
 -- name    : CircTrichotomy.theorem_A_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T22:02:12.126787+00:00
 -- url     : https://prove2.me/theorems/8e3981cb-8b63-4e9d-b0e5-55eb2c5a985c
 -- title:

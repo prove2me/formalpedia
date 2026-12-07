@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_a6.Thm_GlobalTheory_ThK_UnipDom_exists_continuous_mat_eq_plane
 -- name    : GlobalTheory.ThK.UnipDom.exists_continuous_mat_eq_plane
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:13:53.05183+00:00
 -- url     : https://prove2.me/theorems/c0a60856-7d99-576d-9713-8695381f2d27

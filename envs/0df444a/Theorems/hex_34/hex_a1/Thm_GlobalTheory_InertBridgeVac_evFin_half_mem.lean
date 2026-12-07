@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_a1.Thm_GlobalTheory_InertBridgeVac_evFin_half_mem
 -- name    : GlobalTheory.InertBridgeVac.evFin_half_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:39:02.780049+00:00
 -- url     : https://prove2.me/theorems/34a130c9-b727-5bbb-9d5c-fd0e5dd0bf69

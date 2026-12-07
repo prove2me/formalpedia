@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_88.hex_93.Def_CutRankSched_symp
 -- name    : CutRankSched_symp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T13:30:38.534205+00:00
 -- url     : https://prove2.me/theorems/88933ea5-9010-4896-af15-62ec5b5b5ad5
 -- title:

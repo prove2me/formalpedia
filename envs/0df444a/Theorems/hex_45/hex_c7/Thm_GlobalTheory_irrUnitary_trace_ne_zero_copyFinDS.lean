@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_c7.Thm_GlobalTheory_irrUnitary_trace_ne_zero_copyFinDS
 -- name    : GlobalTheory.irrUnitary_trace_ne_zero_copyFinDS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T07:24:22.045753+00:00
 -- url     : https://prove2.me/theorems/45c772ec-1d5d-5229-8a2e-084bda6a5386

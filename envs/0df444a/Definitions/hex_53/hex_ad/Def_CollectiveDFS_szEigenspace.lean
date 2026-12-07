@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_53.hex_ad.Def_CollectiveDFS_szEigenspace
 -- name    : CollectiveDFS_szEigenspace
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T16:02:57.384889+00:00
 -- url     : https://prove2.me/theorems/53ada96a-7bbd-4974-9628-0a485b9e3296
 -- title:

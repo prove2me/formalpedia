@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5e.hex_66.Thm_BauerleRiederMDP_ConvexModels_theorem_2_4_14
 -- name    : BauerleRiederMDP.ConvexModels.theorem_2_4_14
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:23:42.121831+00:00
 -- url     : https://prove2.me/theorems/5e6629d1-ab54-4048-9a02-8c728c6c88f7
 -- title:

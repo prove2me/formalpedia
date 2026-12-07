@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a7.hex_29.Def_IntADSat_Supplement_dualLattice
 -- name    : IntADSat_Supplement_dualLattice
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:47:04.654185+00:00
 -- url     : https://prove2.me/theorems/a7295428-7769-4ee8-8c33-dbb52fa2649d
 -- title:

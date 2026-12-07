@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3b.hex_14.Def_GapAgnosticGS_OracleCircuit_queryGate
 -- name    : GapAgnosticGS_OracleCircuit_queryGate
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:28:27.778322+00:00
 -- url     : https://prove2.me/theorems/3b147123-6ed7-41f4-ab83-1ea1ad9fc987
 -- title:

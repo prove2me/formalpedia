@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5f.hex_d1.Thm_DynStrings_claim_5_9_level_sums
 -- name    : DynStrings.claim_5_9_level_sums
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:55:35.767653+00:00
 -- url     : https://prove2.me/theorems/5fd19109-deb3-433e-9cb2-3dc223566233
 -- title:

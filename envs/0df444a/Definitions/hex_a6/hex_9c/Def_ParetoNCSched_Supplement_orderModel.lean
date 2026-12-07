@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a6.hex_9c.Def_ParetoNCSched_Supplement_orderModel
 -- name    : ParetoNCSched_Supplement_orderModel
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:24:46.270581+00:00
 -- url     : https://prove2.me/theorems/a69ceea1-f6da-4154-acec-bee2a5314eb9
 -- title:

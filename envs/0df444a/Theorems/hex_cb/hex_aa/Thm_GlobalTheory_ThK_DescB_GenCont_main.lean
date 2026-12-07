@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_aa.Thm_GlobalTheory_ThK_DescB_GenCont_main
 -- name    : GlobalTheory.ThK.DescB.GenCont.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:19:24.082282+00:00
 -- url     : https://prove2.me/theorems/cbaa1345-4df0-5048-ba5b-77607cf0d773

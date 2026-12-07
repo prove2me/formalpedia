@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_aa.hex_17.Thm_SingleInteraction_Supplement_theorem_58
 -- name    : SingleInteraction.Supplement.theorem_58
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:08:21.434274+00:00
 -- url     : https://prove2.me/theorems/aa176ada-b123-4ef7-a348-fe1b08952b67
 -- title:

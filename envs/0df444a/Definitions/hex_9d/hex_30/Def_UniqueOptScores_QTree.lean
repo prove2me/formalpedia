@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9d.hex_30.Def_UniqueOptScores_QTree
 -- name    : UniqueOptScores_QTree
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:25:20.589198+00:00
 -- url     : https://prove2.me/theorems/9d30a6ba-9069-45f8-b70f-ef442dd61808
 -- title:

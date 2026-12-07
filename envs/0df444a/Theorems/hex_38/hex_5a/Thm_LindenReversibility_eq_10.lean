@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_38.hex_5a.Thm_LindenReversibility_eq_10
 -- name    : LindenReversibility.eq_10
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T03:17:17.700625+00:00
 -- url     : https://prove2.me/theorems/385ab18a-db9c-4a3c-9555-caa8534e16d3
 -- title:

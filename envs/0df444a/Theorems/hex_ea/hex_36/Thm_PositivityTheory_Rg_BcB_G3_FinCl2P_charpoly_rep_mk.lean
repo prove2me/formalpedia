@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_36.Thm_PositivityTheory_Rg_BcB_G3_FinCl2P_charpoly_rep_mk
 -- name    : PositivityTheory.Rg.BcB.G3.FinCl2P.charpoly_rep_mk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:32:05.640268+00:00
 -- url     : https://prove2.me/theorems/ea364bbe-3014-588b-becf-d97bfe1048b0

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_55.hex_3c.Thm_CEPolytopeHard_lemma_3_7
 -- name    : CEPolytopeHard.lemma_3_7
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:18:06.346979+00:00
 -- url     : https://prove2.me/theorems/553cc212-b9fc-42a8-8a42-7e4d9fd30c6a
 -- title:

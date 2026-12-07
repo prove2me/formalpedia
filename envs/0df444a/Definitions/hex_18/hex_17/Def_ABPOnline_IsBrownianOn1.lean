@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_18.hex_17.Def_ABPOnline_IsBrownianOn1
 -- name    : ABPOnline_IsBrownianOn1
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:53:39.775535+00:00
 -- url     : https://prove2.me/theorems/1817754a-49cf-4700-88ca-421bf73486bc
 -- title:

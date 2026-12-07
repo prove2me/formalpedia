@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_05.hex_4b.Thm_UCalibDirichlet_Supplement_theorem_1_9
 -- name    : UCalibDirichlet.Supplement.theorem_1_9
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:13:01.822011+00:00
 -- url     : https://prove2.me/theorems/054be96a-29de-4b21-8835-dd746ba97f41
 -- title:

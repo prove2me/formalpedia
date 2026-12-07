@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_99.hex_24.Def_TwoFoldOPI_Supplement_RepModel
 -- name    : TwoFoldOPI_Supplement_RepModel
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T14:01:31.420758+00:00
 -- url     : https://prove2.me/theorems/9924a2f3-4d31-46a1-88d4-60c41c7e4c47
 -- title:

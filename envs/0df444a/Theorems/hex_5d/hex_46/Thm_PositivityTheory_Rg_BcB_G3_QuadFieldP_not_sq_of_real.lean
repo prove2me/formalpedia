@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_46.Thm_PositivityTheory_Rg_BcB_G3_QuadFieldP_not_sq_of_real
 -- name    : PositivityTheory.Rg.BcB.G3.QuadFieldP.not_sq_of_real
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:32:36.05485+00:00
 -- url     : https://prove2.me/theorems/5d46c5ed-3eab-5fc2-878e-b8f3a9a443d8

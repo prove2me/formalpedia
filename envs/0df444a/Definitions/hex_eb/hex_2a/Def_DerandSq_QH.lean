@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_eb.hex_2a.Def_DerandSq_QH
 -- name    : DerandSq_QH
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T06:03:52.519226+00:00
 -- url     : https://prove2.me/theorems/eb2ae54c-9435-41e1-ac3d-12b69e8cd9d4
 -- title:

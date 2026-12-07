@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f9.hex_b2.Def_DerandSq_chi
 -- name    : DerandSq_chi
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T05:53:11.84879+00:00
 -- url     : https://prove2.me/theorems/f9b2dd0d-34bc-4d19-bd7f-203c789e6143
 -- title:

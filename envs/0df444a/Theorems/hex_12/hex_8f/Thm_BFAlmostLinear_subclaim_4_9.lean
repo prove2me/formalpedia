@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_12.hex_8f.Thm_BFAlmostLinear_subclaim_4_9
 -- name    : BFAlmostLinear.subclaim_4_9
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:41:46.719263+00:00
 -- url     : https://prove2.me/theorems/128f6bf3-52ec-4603-8091-9510f436475a
 -- title:

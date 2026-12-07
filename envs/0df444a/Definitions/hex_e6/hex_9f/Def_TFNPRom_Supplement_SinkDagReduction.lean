@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e6.hex_9f.Def_TFNPRom_Supplement_SinkDagReduction
 -- name    : TFNPRom_Supplement_SinkDagReduction
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:26:39.319257+00:00
 -- url     : https://prove2.me/theorems/e69f0729-0751-4b36-b59e-54ef388dd2fd
 -- title:

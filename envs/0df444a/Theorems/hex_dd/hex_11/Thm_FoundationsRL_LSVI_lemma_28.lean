@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_dd.hex_11.Thm_FoundationsRL_LSVI_lemma_28
 -- name    : FoundationsRL.LSVI.lemma_28
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:24:08.751933+00:00
 -- url     : https://prove2.me/theorems/dd11b841-4732-4f1d-b78f-f1265f6d1b00
 -- title:

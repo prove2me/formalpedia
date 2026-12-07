@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_93.Thm_GlobalTheory_WeilSchrodinger_DblTarget_ThetaBox_thetaSum_schr_negY
 -- name    : GlobalTheory.WeilSchrodinger.DblTarget.ThetaBox.thetaSum_schr_negY
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:22:56.875734+00:00
 -- url     : https://prove2.me/theorems/3f93af6c-dfd5-5db3-b2c4-10aab5c1eda1

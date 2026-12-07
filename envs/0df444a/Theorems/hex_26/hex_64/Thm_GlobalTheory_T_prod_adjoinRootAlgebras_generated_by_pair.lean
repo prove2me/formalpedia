@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_64.Thm_GlobalTheory_T_prod_adjoinRootAlgebras_generated_by_pair
 -- name    : GlobalTheory.T.prod_adjoinRootAlgebras_generated_by_pair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:09:24.547361+00:00
 -- url     : https://prove2.me/theorems/2664c97d-ebe8-51ce-8183-e22aa1e6d79a

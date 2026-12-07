@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e7.hex_c2.Def_DDNNFNeg_Supplement_IsUFAOfSize
 -- name    : DDNNFNeg_Supplement_IsUFAOfSize
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T21:45:25.435288+00:00
 -- url     : https://prove2.me/theorems/e7c25364-4ede-4911-b2ed-0661904f526f
 -- title:

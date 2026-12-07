@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f9.hex_91.Thm_ShapleyNV_shapley_two_by_two
 -- name    : ShapleyNV.shapley_two_by_two
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:51:06.396158+00:00
 -- url     : https://prove2.me/theorems/f9919850-ed70-48bd-9341-4a44409163a5
 -- title:

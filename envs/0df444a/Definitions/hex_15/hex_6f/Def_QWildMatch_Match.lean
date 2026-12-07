@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_15.hex_6f.Def_QWildMatch_Match
 -- name    : QWildMatch_Match
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T10:17:04.728199+00:00
 -- url     : https://prove2.me/theorems/156f8aae-796e-44a5-9c4e-e90e8d01d3dd
 -- title:

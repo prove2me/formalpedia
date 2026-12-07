@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0f.hex_25.Def_CtxSearchTSR_Protocol
 -- name    : CtxSearchTSR_Protocol
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:33:47.077087+00:00
 -- url     : https://prove2.me/theorems/0f25b3f9-acf6-4f44-861d-acf3447887c2
 -- title:

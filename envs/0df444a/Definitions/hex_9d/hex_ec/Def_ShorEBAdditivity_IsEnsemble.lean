@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9d.hex_ec.Def_ShorEBAdditivity_IsEnsemble
 -- name    : ShorEBAdditivity_IsEnsemble
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T03:17:50.948881+00:00
 -- url     : https://prove2.me/theorems/9dec51c1-d209-4a0e-bad0-993667db0d7f
 -- title:

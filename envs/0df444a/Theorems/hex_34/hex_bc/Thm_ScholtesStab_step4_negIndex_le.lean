@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_34.hex_bc.Thm_ScholtesStab_step4_negIndex_le
 -- name    : ScholtesStab.step4_negIndex_le
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:20:06.68648+00:00
 -- url     : https://prove2.me/theorems/34bc5490-5736-48a8-badc-260e2520bb9f
 -- title:

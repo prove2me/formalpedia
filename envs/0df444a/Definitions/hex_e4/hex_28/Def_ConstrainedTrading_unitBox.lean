@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e4.hex_28.Def_ConstrainedTrading_unitBox
 -- name    : ConstrainedTrading_unitBox
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:18:50.44275+00:00
 -- url     : https://prove2.me/theorems/e4285e16-e753-4158-981c-f08e322d24f9
 -- title:

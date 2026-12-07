@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d9.hex_62.Def_MarkovCLTRate_GeneralChain
 -- name    : MarkovCLTRate_GeneralChain
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:24:47.62269+00:00
 -- url     : https://prove2.me/theorems/d962b96d-ae0e-41da-b15b-58b0c689e9dc
 -- title:

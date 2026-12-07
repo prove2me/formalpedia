@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_e3.Thm_GlobalTheory_CaraianiAboveL_main
 -- name    : GlobalTheory.CaraianiAboveL.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T19:57:15.399702+00:00
 -- url     : https://prove2.me/theorems/ffe36b11-6578-5515-8881-7932f4804aae

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_82.Thm_GlobalTheory_HTW_RecS_fam_joints
 -- name    : GlobalTheory.HTW.RecS.fam_joints
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:36:35.03532+00:00
 -- url     : https://prove2.me/theorems/5e82dd27-c9fb-5fa7-b4e3-ac9216d72107

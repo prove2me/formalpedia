@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_12.Thm_GlobalTheory_HoweLocal_HoweTransport_coatom_comp
 -- name    : GlobalTheory.HoweLocal.HoweTransport.coatom_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:42:42.267486+00:00
 -- url     : https://prove2.me/theorems/a112f162-8f7f-5fab-bcbe-b535ad2e5ba9

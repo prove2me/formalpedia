@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_68.Thm_GlobalTheory_ArchDecay_continuous_infAd
 -- name    : GlobalTheory.ArchDecay.continuous_infAd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:00:45.543332+00:00
 -- url     : https://prove2.me/theorems/27687b01-f3b6-5497-8284-cacdd58d1c4c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_51.Thm_GlobalTheory_ThK_TorusCentre_incV_vecMul
 -- name    : GlobalTheory.ThK.TorusCentre.incV_vecMul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:15:07.65515+00:00
 -- url     : https://prove2.me/theorems/60511d67-8987-511a-b600-98f9e5e79002

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_bb.Thm_GlobalTheory_AdTh_MinorWeight_delta_extremal_weight
 -- name    : GlobalTheory.AdTh.MinorWeight.delta_extremal_weight
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:41:05.858265+00:00
 -- url     : https://prove2.me/theorems/78bb9952-c473-5ad2-b37c-6c25aee04d43

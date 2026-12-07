@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_75.hex_2c.Def_SecondBestBT_IsAlphaWeaklyRegular
 -- name    : SecondBestBT_IsAlphaWeaklyRegular
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:44:34.591192+00:00
 -- url     : https://prove2.me/theorems/752cd083-45ce-420f-9840-ca31a1287445
 -- title:

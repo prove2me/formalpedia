@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9e.hex_18.Def_EuclidSPAgg_Mech
 -- name    : EuclidSPAgg_Mech
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:39:28.182195+00:00
 -- url     : https://prove2.me/theorems/9e1835eb-33c7-414f-9694-864cfd539ecc
 -- title:

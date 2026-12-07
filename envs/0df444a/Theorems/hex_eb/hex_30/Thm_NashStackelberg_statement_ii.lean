@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_eb.hex_30.Thm_NashStackelberg_statement_ii
 -- name    : NashStackelberg.statement_ii
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:19:54.510835+00:00
 -- url     : https://prove2.me/theorems/eb305a15-45f5-40d7-9185-54803e2fb451
 -- title:

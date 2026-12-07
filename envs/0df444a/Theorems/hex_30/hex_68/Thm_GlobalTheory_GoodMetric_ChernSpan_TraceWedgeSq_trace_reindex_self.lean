@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_68.Thm_GlobalTheory_GoodMetric_ChernSpan_TraceWedgeSq_trace_reindex_self
 -- name    : GlobalTheory.GoodMetric.ChernSpan.TraceWedgeSq.trace_reindex_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:37:56.837118+00:00
 -- url     : https://prove2.me/theorems/30688b22-ac4a-58bc-96cf-735a8ac49817

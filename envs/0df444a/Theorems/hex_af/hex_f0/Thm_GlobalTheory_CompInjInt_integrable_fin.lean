@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_f0.Thm_GlobalTheory_CompInjInt_integrable_fin
 -- name    : GlobalTheory.CompInjInt.integrable_fin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:27:39.021388+00:00
 -- url     : https://prove2.me/theorems/aff0e96c-f0a9-5ba2-afa5-e12d92377628

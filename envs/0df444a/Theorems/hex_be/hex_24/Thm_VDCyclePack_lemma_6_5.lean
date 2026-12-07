@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_be.hex_24.Thm_VDCyclePack_lemma_6_5
 -- name    : VDCyclePack.lemma_6_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T13:07:50.528918+00:00
 -- url     : https://prove2.me/theorems/be246dff-d60d-44f1-822d-2eabad6a0050
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_52.hex_c1.Thm_LiftSAParity_Supplement_theorem_5_4
 -- name    : LiftSAParity.Supplement.theorem_5_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T14:16:04.053844+00:00
 -- url     : https://prove2.me/theorems/52c152b0-6f00-43cc-a543-bd37f321f022
 -- title:

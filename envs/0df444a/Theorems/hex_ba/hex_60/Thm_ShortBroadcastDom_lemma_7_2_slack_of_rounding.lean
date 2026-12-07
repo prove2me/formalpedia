@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ba.hex_60.Thm_ShortBroadcastDom_lemma_7_2_slack_of_rounding
 -- name    : ShortBroadcastDom.lemma_7_2_slack_of_rounding
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:28:14.711186+00:00
 -- url     : https://prove2.me/theorems/ba600856-2d41-4f06-adba-8a50fbcda37c
 -- title:

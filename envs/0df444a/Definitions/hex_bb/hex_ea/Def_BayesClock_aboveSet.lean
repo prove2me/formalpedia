@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bb.hex_ea.Def_BayesClock_aboveSet
 -- name    : BayesClock_aboveSet
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:12:22.831529+00:00
 -- url     : https://prove2.me/theorems/bbea4cdf-43f4-401f-a698-22a52649cef3
 -- title:

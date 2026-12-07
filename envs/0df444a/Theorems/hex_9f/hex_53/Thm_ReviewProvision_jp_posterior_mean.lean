@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9f.hex_53.Thm_ReviewProvision_jp_posterior_mean
 -- name    : ReviewProvision.jp_posterior_mean
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:58:04.135197+00:00
 -- url     : https://prove2.me/theorems/9f537e5a-7216-4e86-ae33-568efe3e0a95
 -- title:

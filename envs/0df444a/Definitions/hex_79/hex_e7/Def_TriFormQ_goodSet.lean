@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_79.hex_e7.Def_TriFormQ_goodSet
 -- name    : TriFormQ_goodSet
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T21:52:13.415252+00:00
 -- url     : https://prove2.me/theorems/79e7c48f-35cf-455c-8b60-b65e0f21a113
 -- title:

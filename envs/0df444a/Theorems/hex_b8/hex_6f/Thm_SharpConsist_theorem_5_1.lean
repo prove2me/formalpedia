@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b8.hex_6f.Thm_SharpConsist_theorem_5_1
 -- name    : SharpConsist.theorem_5_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:14:33.646828+00:00
 -- url     : https://prove2.me/theorems/b86f0501-090e-4b07-8ceb-dac2ba36af59
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3c.hex_42.Def_NearOptOWF_Inverter_IsPPT
 -- name    : NearOptOWF_Inverter_IsPPT
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:13:09.794955+00:00
 -- url     : https://prove2.me/theorems/3c42637e-35d4-4edc-99b7-e170eee291cb
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_63.hex_d1.Thm_OmniThreshold_cost_increment_monotone
 -- name    : OmniThreshold.cost_increment_monotone
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:36:51.607968+00:00
 -- url     : https://prove2.me/theorems/63d110fb-6725-429a-9aeb-80905bdddd08
 -- title:

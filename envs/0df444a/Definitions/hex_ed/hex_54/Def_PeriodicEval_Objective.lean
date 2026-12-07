@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ed.hex_54.Def_PeriodicEval_Objective
 -- name    : PeriodicEval_Objective
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:07:44.113011+00:00
 -- url     : https://prove2.me/theorems/ed54b116-e10c-4ab0-8eae-776134730d41
 -- title:

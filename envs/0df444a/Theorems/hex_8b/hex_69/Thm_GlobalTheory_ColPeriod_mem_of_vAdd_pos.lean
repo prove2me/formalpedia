@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_69.Thm_GlobalTheory_ColPeriod_mem_of_vAdd_pos
 -- name    : GlobalTheory.ColPeriod.mem_of_vAdd_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:25:47.697478+00:00
 -- url     : https://prove2.me/theorems/8b698ede-8692-5bed-9f51-c8da88b51c11

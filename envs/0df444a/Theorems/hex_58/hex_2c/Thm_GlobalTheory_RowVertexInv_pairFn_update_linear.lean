@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_2c.Thm_GlobalTheory_RowVertexInv_pairFn_update_linear
 -- name    : GlobalTheory.RowVertexInv.pairFn_update_linear
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:57:18.00112+00:00
 -- url     : https://prove2.me/theorems/582c5e52-f25b-52c1-8ace-eb1304d822d4

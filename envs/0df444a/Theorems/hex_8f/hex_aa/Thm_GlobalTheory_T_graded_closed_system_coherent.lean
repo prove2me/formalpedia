@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_aa.Thm_GlobalTheory_T_graded_closed_system_coherent
 -- name    : GlobalTheory.T.graded_closed_system_coherent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:05:24.83969+00:00
 -- url     : https://prove2.me/theorems/8faaa9b1-e082-5d7c-8cfb-1ca85e119056

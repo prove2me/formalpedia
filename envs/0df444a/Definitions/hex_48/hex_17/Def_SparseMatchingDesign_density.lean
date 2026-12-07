@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_48.hex_17.Def_SparseMatchingDesign_density
 -- name    : SparseMatchingDesign_density
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:14:38.326088+00:00
 -- url     : https://prove2.me/theorems/4817f6db-bd0a-49f1-855a-3b63dc588680
 -- title:

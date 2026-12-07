@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_85.hex_4b.Def_MaxWeightInstab_IsMaxWeight
 -- name    : MaxWeightInstab_IsMaxWeight
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:14:30.586986+00:00
 -- url     : https://prove2.me/theorems/854baa79-d173-4b8e-a19a-f7a380664399
 -- title:

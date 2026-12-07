@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d1.hex_aa.Thm_ApproxGKR_theorem_C_1
 -- name    : ApproxGKR.theorem_C_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:32:13.894986+00:00
 -- url     : https://prove2.me/theorems/d1aae34d-07e3-45af-a2c0-4a858014bb76
 -- title:

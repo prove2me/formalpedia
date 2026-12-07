@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_49.hex_12.Def_EnvelopeMSLP_basicPoly
 -- name    : EnvelopeMSLP_basicPoly
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:26:33.662201+00:00
 -- url     : https://prove2.me/theorems/4912cd60-2373-4a61-8cf1-1e1ecfb0ea09
 -- title:

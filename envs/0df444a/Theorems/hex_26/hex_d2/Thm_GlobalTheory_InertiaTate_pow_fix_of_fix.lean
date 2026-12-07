@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_d2.Thm_GlobalTheory_InertiaTate_pow_fix_of_fix
 -- name    : GlobalTheory.InertiaTate.pow_fix_of_fix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:39:48.128587+00:00
 -- url     : https://prove2.me/theorems/26d2b9f2-612b-5c7c-a7f7-73021a178a3c

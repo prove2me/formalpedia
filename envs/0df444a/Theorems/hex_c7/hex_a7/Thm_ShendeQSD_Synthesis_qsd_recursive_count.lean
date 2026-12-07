@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c7.hex_a7.Thm_ShendeQSD_Synthesis_qsd_recursive_count
 -- name    : ShendeQSD.Synthesis.qsd_recursive_count
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:19:38.474113+00:00
 -- url     : https://prove2.me/theorems/c7a78f88-c3b7-4bf3-b607-3a29ca46924f
 -- title:

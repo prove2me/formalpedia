@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_af.hex_77.Thm_TreeCoverLB_theorem_3_9
 -- name    : TreeCoverLB.theorem_3_9
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:24:30.716245+00:00
 -- url     : https://prove2.me/theorems/af77045a-d4e4-48b5-86b5-dc6a74d0a1b2
 -- title:

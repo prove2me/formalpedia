@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d0.hex_4c.Def_InflMaxAdapt_arcCascade
 -- name    : InflMaxAdapt_arcCascade
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T16:32:45.142211+00:00
 -- url     : https://prove2.me/theorems/d04c67fb-f21f-46c8-be7d-f4c700e38bc0
 -- title:

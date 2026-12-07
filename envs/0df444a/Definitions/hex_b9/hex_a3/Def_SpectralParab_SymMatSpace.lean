@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b9.hex_a3.Def_SpectralParab_SymMatSpace
 -- name    : SpectralParab_SymMatSpace
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:44:25.246184+00:00
 -- url     : https://prove2.me/theorems/b9a312a1-ecbc-4325-86bd-897c171db734
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fd.hex_e9.Thm_SingleOrSample_Supplement_theorem_C_6
 -- name    : SingleOrSample.Supplement.theorem_C_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:37:29.322211+00:00
 -- url     : https://prove2.me/theorems/fde9a8aa-b08f-4c01-8610-024da675ca4b
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5e.hex_2f.Thm_GoldProxGap_Supplement_theorem_6_10
 -- name    : GoldProxGap.Supplement.theorem_6_10
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:48:32.043818+00:00
 -- url     : https://prove2.me/theorems/5e2faeac-70f9-4c47-9d2f-90403f21c398
 -- title:

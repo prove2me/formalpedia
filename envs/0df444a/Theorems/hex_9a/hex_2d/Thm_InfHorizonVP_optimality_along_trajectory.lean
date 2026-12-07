@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9a.hex_2d.Thm_InfHorizonVP_optimality_along_trajectory
 -- name    : InfHorizonVP.optimality_along_trajectory
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:20:20.377431+00:00
 -- url     : https://prove2.me/theorems/9a2df8f7-6c03-4022-ae22-33f55ff96319
 -- title:

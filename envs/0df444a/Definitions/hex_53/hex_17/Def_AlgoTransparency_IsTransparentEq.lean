@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_53.hex_17.Def_AlgoTransparency_IsTransparentEq
 -- name    : AlgoTransparency_IsTransparentEq
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:51:33.664536+00:00
 -- url     : https://prove2.me/theorems/5317480f-dbff-4b87-9fca-7c539f5ea2d3
 -- title:

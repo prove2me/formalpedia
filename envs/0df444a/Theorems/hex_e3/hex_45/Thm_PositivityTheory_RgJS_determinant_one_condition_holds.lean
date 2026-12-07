@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_45.Thm_PositivityTheory_RgJS_determinant_one_condition_holds
 -- name    : PositivityTheory.RgJS.determinant_one_condition_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T21:07:17.101707+00:00
 -- url     : https://prove2.me/theorems/e345f621-c09f-56ec-8966-fcdcedc1bcc7

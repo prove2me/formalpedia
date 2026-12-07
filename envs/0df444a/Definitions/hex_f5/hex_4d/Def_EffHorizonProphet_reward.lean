@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f5.hex_4d.Def_EffHorizonProphet_reward
 -- name    : EffHorizonProphet_reward
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:41:48.076234+00:00
 -- url     : https://prove2.me/theorems/f54d10e5-c924-4a03-9b96-4cf6b80dbab3
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_98.Thm_GlobalTheory_T_exists_hermitian_form_char_poly
 -- name    : GlobalTheory.T.exists_hermitian_form_char_poly
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T07:12:27.87986+00:00
 -- url     : https://prove2.me/theorems/4a98098d-a434-5cc4-89e9-47ec7010d131

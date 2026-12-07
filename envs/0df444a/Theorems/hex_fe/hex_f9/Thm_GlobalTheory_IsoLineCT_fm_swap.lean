@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_f9.Thm_GlobalTheory_IsoLineCT_fm_swap
 -- name    : GlobalTheory.IsoLineCT.fm_swap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:23:28.1018+00:00
 -- url     : https://prove2.me/theorems/fef9c510-e226-57ba-b38d-9a0bb8f02b18

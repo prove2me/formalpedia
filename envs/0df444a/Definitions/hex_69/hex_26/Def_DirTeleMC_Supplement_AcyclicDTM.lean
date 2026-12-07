@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_69.hex_26.Def_DirTeleMC_Supplement_AcyclicDTM
 -- name    : DirTeleMC_Supplement_AcyclicDTM
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:39:07.249379+00:00
 -- url     : https://prove2.me/theorems/6926f2c2-bbb4-47ef-9f94-4c1502c9d2c7
 -- title:

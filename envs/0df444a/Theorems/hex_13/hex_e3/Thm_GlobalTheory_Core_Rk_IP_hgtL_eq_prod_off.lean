@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_e3.Thm_GlobalTheory_Core_Rk_IP_hgtL_eq_prod_off
 -- name    : GlobalTheory.Core.Rk.IP.hgtL_eq_prod_off
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:35:56.208833+00:00
 -- url     : https://prove2.me/theorems/13e35dc0-2564-58ce-b2d7-df5d75ecfb33

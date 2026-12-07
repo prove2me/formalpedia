@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_0b.Thm_GlobalTheory_Mem_Col2_Splice_exists_splice
 -- name    : GlobalTheory.Mem.Col2.Splice.exists_splice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T07:00:23.164731+00:00
 -- url     : https://prove2.me/theorems/a60bea46-8e6f-5769-b29b-db28d4371a67

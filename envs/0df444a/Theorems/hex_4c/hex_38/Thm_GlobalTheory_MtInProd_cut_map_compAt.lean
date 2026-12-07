@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_38.Thm_GlobalTheory_MtInProd_cut_map_compAt
 -- name    : GlobalTheory.MtInProd.cut_map_compAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T22:56:33.989222+00:00
 -- url     : https://prove2.me/theorems/4c381831-75cc-5869-bc05-a6773119fb66

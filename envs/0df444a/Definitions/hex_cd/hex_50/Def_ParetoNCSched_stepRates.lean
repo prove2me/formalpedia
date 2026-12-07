@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cd.hex_50.Def_ParetoNCSched_stepRates
 -- name    : ParetoNCSched_stepRates
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:11:13.264081+00:00
 -- url     : https://prove2.me/theorems/cd50ac2b-aaa1-44ed-97e7-10151d4f8902
 -- title:

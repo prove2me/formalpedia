@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_85.hex_e4.Def_SelfCorrect3D_Memory_superMatrix
 -- name    : SelfCorrect3D_Memory_superMatrix
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:31:37.325903+00:00
 -- url     : https://prove2.me/theorems/85e4fda0-e0ea-4910-8728-0bd6fd5a6cff
 -- title:

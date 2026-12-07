@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_80.Thm_GlobalTheory_T_levi_embedding_hyperbolic_second
 -- name    : GlobalTheory.T.levi_embedding_hyperbolic_second
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:50:26.942569+00:00
 -- url     : https://prove2.me/theorems/6180b6ab-aeef-5030-bf41-1703e45ebf5e

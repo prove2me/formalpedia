@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d7.hex_44.Thm_StaticCalendar_prop_EC_1_limit
 -- name    : StaticCalendar.prop_EC_1_limit
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T04:26:48.988149+00:00
 -- url     : https://prove2.me/theorems/d744eafc-2868-49b3-86c2-977addffa3c4
 -- title:

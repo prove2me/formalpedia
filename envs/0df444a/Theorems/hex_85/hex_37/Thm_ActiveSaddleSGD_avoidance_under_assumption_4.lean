@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_85.hex_37.Thm_ActiveSaddleSGD_avoidance_under_assumption_4
 -- name    : ActiveSaddleSGD.avoidance_under_assumption_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:11:49.381302+00:00
 -- url     : https://prove2.me/theorems/85372651-9301-4024-a2e8-fb0e5e8f64c3
 -- title:

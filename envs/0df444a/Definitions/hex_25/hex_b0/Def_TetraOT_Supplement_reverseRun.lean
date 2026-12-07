@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_25.hex_b0.Def_TetraOT_Supplement_reverseRun
 -- name    : TetraOT_Supplement_reverseRun
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:36:44.594863+00:00
 -- url     : https://prove2.me/theorems/25b07ce4-2501-4ec2-a8ba-5dbb38785db3
 -- title:

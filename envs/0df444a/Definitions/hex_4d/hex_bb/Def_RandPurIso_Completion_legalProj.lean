@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4d.hex_bb.Def_RandPurIso_Completion_legalProj
 -- name    : RandPurIso_Completion_legalProj
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:28:27.602104+00:00
 -- url     : https://prove2.me/theorems/4dbb2f7a-1a62-420d-aeba-37fd159c3a7d
 -- title:

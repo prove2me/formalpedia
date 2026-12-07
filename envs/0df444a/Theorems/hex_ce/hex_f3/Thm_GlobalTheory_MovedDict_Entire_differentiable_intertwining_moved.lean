@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_f3.Thm_GlobalTheory_MovedDict_Entire_differentiable_intertwining_moved
 -- name    : GlobalTheory.MovedDict.Entire.differentiable_intertwining_moved
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T22:44:55.528371+00:00
 -- url     : https://prove2.me/theorems/cef33b54-88cf-5f17-99ff-9713ce51c98d

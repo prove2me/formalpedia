@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d5.hex_23.Def_TSDRiem_TSDRun_seminormP
 -- name    : TSDRiem_TSDRun_seminormP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:29:11.70145+00:00
 -- url     : https://prove2.me/theorems/d52376f6-7caf-42e6-9a10-2298bb70acf8
 -- title:

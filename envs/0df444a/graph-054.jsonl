@@ -7117,7 +7117,7 @@
 {"parent": "GlobalTheory.CompanionTheory.SW.StdEx.exists_std", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_AdelicAnalysis_ExistsStandardLocalMeasures", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.SW.StdEx.exists_std", "child": "CompanionTheory_SpectralGeometry_CountingDefinitions_AdelicEulerProducts_IsEulerProd", "via": ["solution", "statement"]}
 {"parent": "Formalism.MainNotions.G.SymmetricFormBlocks.mem_intPol_iff", "child": "Formalism_SharpRestriction_GrowthBounds_MonomialFactorials_PadicIntegersEmbeddingMapPrime", "via": ["solution", "statement"]}
-{"parent": "Formalism.MainNotions.G.SymmetricFormBlocks.mem_intPol_iff", "child": "Formalism.InvariantFactorPaths.PW.LatticeBasis.mem_intPol_iff", "via": ["statement"]}
+{"parent": "Formalism.MainNotions.G.SymmetricFormBlocks.mem_intPol_iff", "child": "Formalism.InvariantFactorPaths.PW.LatticeBasis.mem_intPol_iff", "via": ["solution", "statement"]}
 {"parent": "Formalism.MainNotions.G.SymmetricFormBlocks.mem_intPol_iff", "child": "Formalism_SharpRestriction_GrowthBounds_MonomialFactorials_StructureSheafH2BaseChange", "via": ["solution", "statement"]}
 {"parent": "Formalism.MainNotions.G.SymmetricFormBlocks.mem_intPol_iff", "child": "Formalism_SharpRestriction_GrowthBounds_MonomialFactorials_MemIntPolIff", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LevelMap.of_baseChange", "child": "Development_AbelianVarietyTheory_Statements_HeckeInFamilies_GenericMemChart", "via": ["solution", "statement"]}
@@ -23355,7 +23355,7 @@
 {"parent": "GlobalTheory.CompanionTheory.LamGap.gap_count", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_DominantCoweightAntitonePairingSum", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.LamGap.gap_count", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__StandardFunctorsFiniteLength_93eb2991d501e04b", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.LamGap.gap_count", "child": "Development_WeilBound_CoreStatements_TemperedRepresentationTheory_SquareIntegrableTempered_CentredSegments_IrreducibleUnif", "via": ["solution", "statement"]}
-{"parent": "GroundTheory.Arith.SchemeCoh.cechH.linearMap_apply", "child": "GroundTheory.Arith.SchemeCoh.H.linearMap_apply", "via": ["statement"]}
+{"parent": "GroundTheory.Arith.SchemeCoh.cechH.linearMap_apply", "child": "GroundTheory.Arith.SchemeCoh.H.linearMap_apply", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.Arith.SchemeCoh.cechH.linearMap_apply", "child": "GroundTheory_ArithmeticGeometry_SchemeCohomology_CechNaturality_Linear", "via": ["solution", "statement"]}
 {"parent": "GroundTheory.Arith.SchemeCoh.cechH.linearMap_apply", "child": "GroundTheory_ArithmeticGeometry_SchemeCohomology_CechNaturality_CechFunctor", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.EisM.chapterM_theta", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_DepletedNewformPrim", "via": ["solution", "statement"]}
@@ -25100,7 +25100,7 @@
 {"parent": "P2M_CompanionTheory_RgGu_NR_ConjProd_semiInv_apply__25861102915d", "child": "CompanionTheory_RealGroups_GeneralUnitaryRepresentations_ArchimedeanJacquetSegments_Complementary", "via": ["solution", "statement"]}
 {"parent": "P2M_CompanionTheory_RgGu_NR_ConjProd_semiInv_apply__25861102915d", "child": "CompanionTheory_RealGroups_GeneralUnitaryRepresentations_ArchimedeanJacquetSegments_ConjProd", "via": ["solution", "statement"]}
 {"parent": "Formalism.MainNotions.N.FrobeniusPowerSeries.NTB.map_smulA", "child": "Formalism_SharpRestriction_LevelLetterCocycles_RepresentationCongruences_CmpDSmulLetter", "via": ["solution", "statement"]}
-{"parent": "Formalism.MainNotions.N.FrobeniusPowerSeries.NTB.map_smulA", "child": "Formalism.MainNotions.N.FrobeniusPowerSeries.TypesA.map_smulA", "via": ["statement"]}
+{"parent": "Formalism.MainNotions.N.FrobeniusPowerSeries.NTB.map_smulA", "child": "Formalism.MainNotions.N.FrobeniusPowerSeries.TypesA.map_smulA", "via": ["solution", "statement"]}
 {"parent": "Formalism.MainNotions.N.FrobeniusPowerSeries.NTB.map_smulA", "child": "Formalism_SharpRestriction_LevelLetterCocycles_RepresentationCongruences_GammaPi0EqPi0MulUnit", "via": ["solution", "statement"]}
 {"parent": "Formalism.MainNotions.N.FrobeniusPowerSeries.NTB.map_smulA", "child": "Formalism_SharpRestriction_LevelLetterCocycles_RepresentationCongruences_ArcGamLiftCoreT", "via": ["solution", "statement"]}
 {"parent": "Formalism.MainNotions.N.FrobeniusPowerSeries.NTB.map_smulA", "child": "Formalism_SharpRestriction_LevelLetterCocycles_RepresentationCongruences_RingDataOfCrystalline", "via": ["solution", "statement"]}
@@ -66739,7 +66739,7 @@
 {"parent": "GlobalTheory.QSA.Unconj.rat_one", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ContinuousLocAdele", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.QSA.Unconj.rat_one", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ClosureNormOneProductsSubgroupPropertiesStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.QSA.Unconj.rat_one", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ContinuousAtInvS", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.QSA.Unconj.rat_one", "child": "GlobalTheory.QSA.Grp.rat_one", "via": ["statement"]}
+{"parent": "GlobalTheory.QSA.Unconj.rat_one", "child": "GlobalTheory.QSA.Grp.rat_one", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.QSA.Unconj.rat_one", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_OneMemH0WeightZero", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Ex.twist_tx_nest", "child": "Development_AbelianVarietyTheory_Definitions_Degenerations_CharZeroOfIsPrimitiveRoot", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Ex.twist_tx_nest", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_DegenerationSeriesTermsNestStatement", "via": ["solution", "statement"]}

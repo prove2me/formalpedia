@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c5.hex_b9.Thm_ReplParity_lemma_3_1
 -- name    : ReplParity.lemma_3_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:40:06.310738+00:00
 -- url     : https://prove2.me/theorems/c5b9805a-20fa-4418-877b-7f88c8541ca2
 -- title:

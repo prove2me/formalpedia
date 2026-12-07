@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_90.Thm_GlobalTheory_T_isotropic_vector_rational_orbit
 -- name    : GlobalTheory.T.isotropic_vector_rational_orbit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:06:53.892924+00:00
 -- url     : https://prove2.me/theorems/fa90ba47-f216-5172-b02d-7f3b8fdaf604

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_06.Thm_GlobalTheory_BKReal_exists_N_sub_smul_E_pow_mul
 -- name    : GlobalTheory.BKReal.exists_N_sub_smul_E_pow_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:19:08.948014+00:00
 -- url     : https://prove2.me/theorems/0e068e55-3bf0-5355-b14a-0ed3327e8bcf

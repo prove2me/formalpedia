@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b9.hex_bc.Thm_SeededShannon_theorem_A_1
 -- name    : SeededShannon.theorem_A_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T05:22:43.614648+00:00
 -- url     : https://prove2.me/theorems/b9bc39bc-8938-4958-9b45-6baea71bd8dd
 -- title:

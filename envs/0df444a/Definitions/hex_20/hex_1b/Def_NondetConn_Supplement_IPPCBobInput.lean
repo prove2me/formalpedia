@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_20.hex_1b.Def_NondetConn_Supplement_IPPCBobInput
 -- name    : NondetConn_Supplement_IPPCBobInput
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T04:06:51.172615+00:00
 -- url     : https://prove2.me/theorems/201b74ee-cd98-45b7-83a7-21dcbade76a7
 -- title:

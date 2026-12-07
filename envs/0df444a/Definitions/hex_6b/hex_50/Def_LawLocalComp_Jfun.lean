@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6b.hex_50.Def_LawLocalComp_Jfun
 -- name    : LawLocalComp_Jfun
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:10:14.14954+00:00
 -- url     : https://prove2.me/theorems/6b502b6e-625f-426a-91c4-e24f0158e2fe
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_23.hex_f9.Def_MarkovEntanglementExact_IsOccupancy
 -- name    : MarkovEntanglementExact_IsOccupancy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T20:20:25.584842+00:00
 -- url     : https://prove2.me/theorems/23f962b9-840b-4438-bd64-1eba873094e6
 -- title:

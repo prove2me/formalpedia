@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a8.hex_f9.Thm_MetricMinTest_Supplement_theorem_K_2
 -- name    : MetricMinTest.Supplement.theorem_K_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:52:41.001208+00:00
 -- url     : https://prove2.me/theorems/a8f9a119-986b-43a3-9b81-55307dcfb121
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9a.hex_38.Def_CutRankSched_splice
 -- name    : CutRankSched_splice
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T13:29:26.367741+00:00
 -- url     : https://prove2.me/theorems/9a380146-f805-413e-ac5e-745ae0be091f
 -- title:

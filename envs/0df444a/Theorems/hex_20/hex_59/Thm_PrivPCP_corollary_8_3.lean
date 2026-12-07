@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_20.hex_59.Thm_PrivPCP_corollary_8_3
 -- name    : PrivPCP.corollary_8_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T21:47:48.381593+00:00
 -- url     : https://prove2.me/theorems/20592c3a-54db-42bb-ad7e-aa1f472cfc43
 -- title:

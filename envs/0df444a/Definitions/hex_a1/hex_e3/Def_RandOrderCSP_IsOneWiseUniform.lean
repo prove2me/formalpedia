@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a1.hex_e3.Def_RandOrderCSP_IsOneWiseUniform
 -- name    : RandOrderCSP_IsOneWiseUniform
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:08:59.919248+00:00
 -- url     : https://prove2.me/theorems/a1e33496-dca4-493d-b020-d624b083a2f4
 -- title:

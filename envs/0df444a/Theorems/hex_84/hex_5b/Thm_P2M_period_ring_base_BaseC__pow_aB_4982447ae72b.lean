@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_5b.Thm_P2M_period_ring_base_BaseC__pow_aB_4982447ae72b
 -- name    : P2M_period_ring_base_BaseC__pow_aB_4982447ae72b
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:11:40.226685+00:00
 -- url     : https://prove2.me/theorems/845be8a1-af3e-5062-abc6-6170a827f4bf

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a8.hex_37.Def_TractableComposite_phiAt
 -- name    : TractableComposite_phiAt
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:50:59.621976+00:00
 -- url     : https://prove2.me/theorems/a8374cc2-8936-44f0-a4d2-a1839f879be3
 -- title:

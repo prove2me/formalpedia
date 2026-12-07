@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_b2.Thm_GlobalTheory_AdjVecLocal_thetaVecLocal
 -- name    : GlobalTheory.AdjVecLocal.thetaVecLocal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:04:26.206319+00:00
 -- url     : https://prove2.me/theorems/7db21166-f4ec-5f10-bf54-1ff3f386e2c1

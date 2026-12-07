@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_be.hex_fa.Thm_ToricMemory_storage_threshold
 -- name    : ToricMemory.storage_threshold
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:23:44.285975+00:00
 -- url     : https://prove2.me/theorems/befad2ef-1285-4e15-86fb-17e97ed0d634
 -- title:

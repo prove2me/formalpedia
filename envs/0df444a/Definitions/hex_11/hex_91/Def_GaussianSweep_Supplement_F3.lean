@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_11.hex_91.Def_GaussianSweep_Supplement_F3
 -- name    : GaussianSweep_Supplement_F3
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:36:37.036571+00:00
 -- url     : https://prove2.me/theorems/11917d5f-baa3-42e4-894c-bb859b4bbc8b
 -- title:

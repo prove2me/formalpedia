@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c3.hex_df.Thm_QThermalClassical_lemma_14
 -- name    : QThermalClassical.lemma_14
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:14:44.407206+00:00
 -- url     : https://prove2.me/theorems/c3dfa765-f77c-4e0f-b684-594dc909c73e
 -- title:

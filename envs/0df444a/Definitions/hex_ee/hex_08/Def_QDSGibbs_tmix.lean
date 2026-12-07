@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ee.hex_08.Def_QDSGibbs_tmix
 -- name    : QDSGibbs_tmix
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:34:52.529238+00:00
 -- url     : https://prove2.me/theorems/ee0801cd-5143-4f9a-920a-428bd515662d
 -- title:

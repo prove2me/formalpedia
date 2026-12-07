@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_74.Thm_GlobalTheory_KapIsot_exists_mem_isotL
 -- name    : GlobalTheory.KapIsot.exists_mem_isotL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:37:21.007172+00:00
 -- url     : https://prove2.me/theorems/4c74122c-6bf7-58e8-a216-b2273c476aa1

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b9.hex_65.Def_ManipPotential_Ranking
 -- name    : ManipPotential_Ranking
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T21:42:37.492752+00:00
 -- url     : https://prove2.me/theorems/b9650976-2d54-40d3-ae38-645da9c796ae
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_31.hex_e9.Thm_LosslessQLTC_corollary_3_4
 -- name    : LosslessQLTC.corollary_3_4
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:22:01.807729+00:00
 -- url     : https://prove2.me/theorems/31e955da-a415-406a-970a-8adf49953186
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_48.Thm_GlobalTheory_SmVec_l2_inner_of_ae
 -- name    : GlobalTheory.SmVec.l2_inner_of_ae
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:02:04.514493+00:00
 -- url     : https://prove2.me/theorems/964834e8-3f57-5c26-958c-ec41a58eb4c9

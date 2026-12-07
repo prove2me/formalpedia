@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_38.hex_59.Thm_KallMayerSLP_Multistage_eq_3_15_cells
 -- name    : KallMayerSLP.Multistage.eq_3_15_cells
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:19:32.205184+00:00
 -- url     : https://prove2.me/theorems/3859ac00-1db1-4412-b9b0-316aede3145c
 -- title:

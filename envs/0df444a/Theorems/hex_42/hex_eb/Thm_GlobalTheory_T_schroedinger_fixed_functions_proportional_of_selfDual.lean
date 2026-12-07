@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_eb.Thm_GlobalTheory_T_schroedinger_fixed_functions_proportional_of_selfDual
 -- name    : GlobalTheory.T.schroedinger_fixed_functions_proportional_of_selfDual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T21:15:32.061319+00:00
 -- url     : https://prove2.me/theorems/42eb910e-acc3-558d-8bf6-6e1441b03699

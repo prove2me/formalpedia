@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_84.hex_aa.Thm_HopRamsey_corollary_1
 -- name    : HopRamsey.corollary_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T21:48:53.710321+00:00
 -- url     : https://prove2.me/theorems/84aa64df-5945-4453-bbfd-b2f9746388c8
 -- title:

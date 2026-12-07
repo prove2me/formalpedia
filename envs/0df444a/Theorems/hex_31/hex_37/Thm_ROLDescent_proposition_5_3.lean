@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_31.hex_37.Thm_ROLDescent_proposition_5_3
 -- name    : ROLDescent.proposition_5_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T21:47:26.2542+00:00
 -- url     : https://prove2.me/theorems/3137035b-cf71-4e01-baa5-8b4eb6aafd2a
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0d.hex_e7.Def_TwoConnSS_SuccB
 -- name    : TwoConnSS_SuccB
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:47:33.660991+00:00
 -- url     : https://prove2.me/theorems/0de7fc1a-750e-4d4a-9ddd-fb475fa4bdde
 -- title:

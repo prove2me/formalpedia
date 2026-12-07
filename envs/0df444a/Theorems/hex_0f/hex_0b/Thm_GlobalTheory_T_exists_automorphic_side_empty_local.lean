@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_0b.Thm_GlobalTheory_T_exists_automorphic_side_empty_local
 -- name    : GlobalTheory.T.exists_automorphic_side_empty_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:04:27.363541+00:00
 -- url     : https://prove2.me/theorems/0f0b2cc8-b764-5012-a13e-0608a8476664

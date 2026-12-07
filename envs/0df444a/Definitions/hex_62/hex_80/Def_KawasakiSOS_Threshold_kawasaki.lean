@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_62.hex_80.Def_KawasakiSOS_Threshold_kawasaki
 -- name    : KawasakiSOS_Threshold_kawasaki
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T21:04:04.720687+00:00
 -- url     : https://prove2.me/theorems/6280457b-1dee-4c38-81c1-cafa41eaf510
 -- title:

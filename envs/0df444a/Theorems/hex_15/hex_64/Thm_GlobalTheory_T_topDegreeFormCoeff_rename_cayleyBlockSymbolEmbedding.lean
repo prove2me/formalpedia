@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_64.Thm_GlobalTheory_T_topDegreeFormCoeff_rename_cayleyBlockSymbolEmbedding
 -- name    : GlobalTheory.T.topDegreeFormCoeff_rename_cayleyBlockSymbolEmbedding
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:09:48.214658+00:00
 -- url     : https://prove2.me/theorems/1564ea50-cfea-585f-bca2-05bd515a68f2

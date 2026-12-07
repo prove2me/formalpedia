@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_13.hex_fb.Thm_HedgePSNV_proposition_ec_3
 -- name    : HedgePSNV.proposition_ec_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T12:02:57.178735+00:00
 -- url     : https://prove2.me/theorems/13fbdd2e-eabc-463f-88dc-ddcba0a336f1
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_53.hex_d4.Def_QNoiseStab_noiseOp
 -- name    : QNoiseStab_noiseOp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T20:23:05.968601+00:00
 -- url     : https://prove2.me/theorems/53d44418-acd3-48f6-a8b0-56807b26c84d
 -- title:

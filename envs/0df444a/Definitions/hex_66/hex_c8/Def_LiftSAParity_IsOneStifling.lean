@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_66.hex_c8.Def_LiftSAParity_IsOneStifling
 -- name    : LiftSAParity_IsOneStifling
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T13:06:33.545445+00:00
 -- url     : https://prove2.me/theorems/66c8fc05-bf2c-4c8e-a80f-fc4eb0531496
 -- title:

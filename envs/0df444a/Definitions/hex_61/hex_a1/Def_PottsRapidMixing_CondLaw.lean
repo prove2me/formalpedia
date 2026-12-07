@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_61.hex_a1.Def_PottsRapidMixing_CondLaw
 -- name    : PottsRapidMixing_CondLaw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:52:38.926123+00:00
 -- url     : https://prove2.me/theorems/61a1c6e0-9037-4755-b682-ca8646f8055c
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_12.hex_54.Def_HellmanLevy_Bayes_typeOf
 -- name    : HellmanLevy_Bayes_typeOf
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:55:55.425847+00:00
 -- url     : https://prove2.me/theorems/12540f9d-bd9b-439c-849d-b432f0429ead
 -- title:

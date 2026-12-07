@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_96.hex_a8.Def_SecondBestBT_Supplement_baseState
 -- name    : SecondBestBT_Supplement_baseState
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:35:58.839047+00:00
 -- url     : https://prove2.me/theorems/96a84cd2-37f4-4757-a493-69c6447db591
 -- title:

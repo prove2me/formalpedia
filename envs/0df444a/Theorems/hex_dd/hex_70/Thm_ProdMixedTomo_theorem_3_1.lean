@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_dd.hex_70.Thm_ProdMixedTomo_theorem_3_1
 -- name    : ProdMixedTomo.theorem_3_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:18:36.142856+00:00
 -- url     : https://prove2.me/theorems/dd70f41a-a9a3-4521-aec9-61965708890e
 -- title:

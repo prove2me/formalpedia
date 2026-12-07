@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7a.hex_34.Def_GapAgnosticGS_HidEnv
 -- name    : GapAgnosticGS_HidEnv
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:28:46.75667+00:00
 -- url     : https://prove2.me/theorems/7a345278-25ba-4846-8ae8-ddaa5ae7f25b
 -- title:

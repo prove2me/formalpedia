@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_03.Thm_GlobalTheory_VacStab_locPart_stab
 -- name    : GlobalTheory.VacStab.locPart_stab
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:26:27.51878+00:00
 -- url     : https://prove2.me/theorems/9703e5f5-b14d-52d1-99ea-78624265a49e

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ee.hex_aa.Thm_HypRecov_theorem_6_2
 -- name    : HypRecov.theorem_6_2
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T16:38:38.324755+00:00
 -- url     : https://prove2.me/theorems/eeaa108c-d2b2-4646-8518-3f3c149fe34d
 -- title:

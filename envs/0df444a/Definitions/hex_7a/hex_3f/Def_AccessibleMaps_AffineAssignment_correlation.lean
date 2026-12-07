@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7a.hex_3f.Def_AccessibleMaps_AffineAssignment_correlation
 -- name    : AccessibleMaps_AffineAssignment_correlation
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T16:05:40.906537+00:00
 -- url     : https://prove2.me/theorems/7a3f83e5-2b3d-47b5-8382-e7c81f2a0284
 -- title:

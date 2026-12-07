@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_77.hex_b8.Thm_CritContracts_lemma_B_1
 -- name    : CritContracts.lemma_B_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T21:44:57.377101+00:00
 -- url     : https://prove2.me/theorems/77b83a09-a87a-4f20-bd18-f3472c1171be
 -- title:

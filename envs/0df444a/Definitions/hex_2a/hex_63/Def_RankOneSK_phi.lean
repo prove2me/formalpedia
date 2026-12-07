@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2a.hex_63.Def_RankOneSK_phi
 -- name    : RankOneSK_phi
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:28:35.910986+00:00
 -- url     : https://prove2.me/theorems/2a63915f-8041-42b5-9ccb-b7bfeb29d5f5
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_2e.Thm_GlobalTheory_T_hasTameBlockCharacter_typePlace_not_over_l
 -- name    : GlobalTheory.T.hasTameBlockCharacter_typePlace_not_over_l
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T20:08:45.435092+00:00
 -- url     : https://prove2.me/theorems/ac2ecc93-586a-5c30-8bee-3cc8377654e7

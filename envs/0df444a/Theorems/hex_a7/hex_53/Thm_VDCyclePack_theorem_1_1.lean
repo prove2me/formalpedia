@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a7.hex_53.Thm_VDCyclePack_theorem_1_1
 -- name    : VDCyclePack.theorem_1_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T13:12:08.059414+00:00
 -- url     : https://prove2.me/theorems/a753985e-649c-40c9-9633-b3940cc73028
 -- title:

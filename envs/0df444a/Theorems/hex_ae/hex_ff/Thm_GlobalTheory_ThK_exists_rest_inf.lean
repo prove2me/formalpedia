@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_ff.Thm_GlobalTheory_ThK_exists_rest_inf
 -- name    : GlobalTheory.ThK.exists_rest_inf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:24:56.361938+00:00
 -- url     : https://prove2.me/theorems/aeff35a7-0ee3-51c5-b6a0-a1be147a0707

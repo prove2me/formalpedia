@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_73.hex_e5.Def_SubspaceConv_zeta
 -- name    : SubspaceConv_zeta
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:16:10.691296+00:00
 -- url     : https://prove2.me/theorems/73e58efe-b6fe-47c9-bb8e-bf1a71af4697
 -- title:

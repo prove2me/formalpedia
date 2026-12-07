@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_c5.Thm_GlobalTheory_CompanionTheory_WeilSiegel_FreeLocal_arch_lb
 -- name    : GlobalTheory.CompanionTheory.WeilSiegel.FreeLocal.arch_lb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:25:59.492391+00:00
 -- url     : https://prove2.me/theorems/ffc52387-a43a-50fb-88a3-42879e66cf14

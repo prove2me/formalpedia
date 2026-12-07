@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_9d.Thm_GlobalTheory_DoubledPlaneEmb_rotC_mul_rotCinv
 -- name    : GlobalTheory.DoubledPlaneEmb.rotC_mul_rotCinv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:32:21.857758+00:00
 -- url     : https://prove2.me/theorems/9f9dce2e-e461-557b-b914-b51a4467a68a

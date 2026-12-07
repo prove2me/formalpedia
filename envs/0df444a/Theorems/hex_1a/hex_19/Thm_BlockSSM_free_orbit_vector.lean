@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1a.hex_19.Thm_BlockSSM_free_orbit_vector
 -- name    : BlockSSM.free_orbit_vector
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:21:01.810796+00:00
 -- url     : https://prove2.me/theorems/1a1909b4-36c9-425c-94bb-867ee81855a7
 -- title:

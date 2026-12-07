@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_39.hex_2d.Def_PartPredAlloc_EventE
 -- name    : PartPredAlloc_EventE
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:18:21.541397+00:00
 -- url     : https://prove2.me/theorems/392d3eb5-ddda-4b99-b1cc-3c2223966e88
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a2.hex_28.Thm_AlgoPFR_lemma_5_1_extraction
 -- name    : AlgoPFR.lemma_5_1_extraction
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:43:06.264658+00:00
 -- url     : https://prove2.me/theorems/a2280d65-e4cd-4d7c-8a1d-7630c65ce530
 -- title:

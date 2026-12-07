@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d9.hex_7c.Def_SmoothedNash_frontier
 -- name    : SmoothedNash_frontier
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:52:37.726737+00:00
 -- url     : https://prove2.me/theorems/d97c2cbc-e0f1-45c5-8e84-387b3f166590
 -- title:

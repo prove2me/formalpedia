@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3b.hex_1e.Def_ResolvingPricing_Model
 -- name    : ResolvingPricing_Model
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:24:56.365977+00:00
 -- url     : https://prove2.me/theorems/3b1ea74c-04ba-49a4-8802-ffc7fb35984c
 -- title:

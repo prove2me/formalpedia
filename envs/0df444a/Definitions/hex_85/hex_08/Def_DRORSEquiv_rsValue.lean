@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_85.hex_08.Def_DRORSEquiv_rsValue
 -- name    : DRORSEquiv_rsValue
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:37:04.217995+00:00
 -- url     : https://prove2.me/theorems/85087654-5da3-4bc0-8e94-faa87ffe7aa3
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_eb.hex_b9.Def_KSPolySign_Msum
 -- name    : KSPolySign_Msum
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T22:30:19.729857+00:00
 -- url     : https://prove2.me/theorems/ebb92a00-6354-4bcb-bb56-c200b0a5ea38
 -- title:

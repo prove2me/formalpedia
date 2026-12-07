@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_38.hex_c2.Def_BorelRobustMDP_NaturePolicy
 -- name    : BorelRobustMDP_NaturePolicy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:14:04.135659+00:00
 -- url     : https://prove2.me/theorems/38c2daee-73d9-4d76-a74c-ba855bbfb9a0
 -- title:

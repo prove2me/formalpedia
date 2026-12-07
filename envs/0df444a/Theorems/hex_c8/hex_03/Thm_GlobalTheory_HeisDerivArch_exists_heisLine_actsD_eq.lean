@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_03.Thm_GlobalTheory_HeisDerivArch_exists_heisLine_actsD_eq
 -- name    : GlobalTheory.HeisDerivArch.exists_heisLine_actsD_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:39:06.768711+00:00
 -- url     : https://prove2.me/theorems/c8037bba-e522-57cd-b68a-202b342f4d46

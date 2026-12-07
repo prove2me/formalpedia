@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_4b.Thm_GlobalTheory_InertDbl_inlD_mem_KAtD
 -- name    : GlobalTheory.InertDbl.inlD_mem_KAtD
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:40:12.016573+00:00
 -- url     : https://prove2.me/theorems/c64b9bf1-42ce-5543-aea5-5721d0f7f3a7

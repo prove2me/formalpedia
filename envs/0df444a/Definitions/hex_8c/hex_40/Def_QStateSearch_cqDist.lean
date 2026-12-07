@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8c.hex_40.Def_QStateSearch_cqDist
 -- name    : QStateSearch_cqDist
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:18:44.958037+00:00
 -- url     : https://prove2.me/theorems/8c40867b-26b1-4047-872e-f66c945f237d
 -- title:

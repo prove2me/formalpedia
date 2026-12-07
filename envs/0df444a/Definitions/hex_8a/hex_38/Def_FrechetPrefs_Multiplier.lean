@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8a.hex_38.Def_FrechetPrefs_Multiplier
 -- name    : FrechetPrefs_Multiplier
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:03:16.629407+00:00
 -- url     : https://prove2.me/theorems/8a3805e3-0d1b-48b0-9c11-e7f616885828
 -- title:

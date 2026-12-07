@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_96.Thm_PositivityTheory_ThKG_Loc_Cone_opI_eq
 -- name    : PositivityTheory.ThKG.Loc.Cone.opI_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:41:46.84625+00:00
 -- url     : https://prove2.me/theorems/0a96da16-5926-5f2f-b3b5-726a1281b427

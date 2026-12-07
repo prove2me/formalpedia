@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_6c.Thm_GlobalTheory_T_ringOfIntegers_finiteExt_isDVR_finite_unit_iff
 -- name    : GlobalTheory.T.ringOfIntegers_finiteExt_isDVR_finite_unit_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:08:53.167764+00:00
 -- url     : https://prove2.me/theorems/e86c3bd4-d65c-5c9b-a9a4-1a207775790d

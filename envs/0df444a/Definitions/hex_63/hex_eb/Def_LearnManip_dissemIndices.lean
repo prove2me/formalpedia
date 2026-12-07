@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_63.hex_eb.Def_LearnManip_dissemIndices
 -- name    : LearnManip_dissemIndices
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:57:43.480981+00:00
 -- url     : https://prove2.me/theorems/63ebceed-ad40-4e45-83ec-d0f85cf77fd9
 -- title:

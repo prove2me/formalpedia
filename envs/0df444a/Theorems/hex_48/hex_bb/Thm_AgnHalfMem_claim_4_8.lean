@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_48.hex_bb.Thm_AgnHalfMem_claim_4_8
 -- name    : AgnHalfMem.claim_4_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:13:54.139123+00:00
 -- url     : https://prove2.me/theorems/48bbbbb3-e58d-48c2-a194-074e6663f8ca
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_32.hex_7b.Def_TentNoise_trueLaw
 -- name    : TentNoise_trueLaw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-12T06:41:42.874195+00:00
 -- url     : https://prove2.me/theorems/327b8baf-6489-431d-8857-47163fae9090
 -- title:

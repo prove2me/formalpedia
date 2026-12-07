@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_23.Thm_GlobalTheory_CompanionTheory_Ar_RT_Inj_vanish
 -- name    : GlobalTheory.CompanionTheory.Ar.RT.Inj.vanish
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:37:05.571829+00:00
 -- url     : https://prove2.me/theorems/ab23cbc3-413d-5b4e-af88-f2d1dc0dc31f

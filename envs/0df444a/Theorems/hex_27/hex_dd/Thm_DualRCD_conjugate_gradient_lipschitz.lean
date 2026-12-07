@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_27.hex_dd.Thm_DualRCD_conjugate_gradient_lipschitz
 -- name    : DualRCD.conjugate_gradient_lipschitz
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:45:39.162506+00:00
 -- url     : https://prove2.me/theorems/27ddfc85-f060-4ab1-823e-e595a4aba4d7
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_42.hex_d8.Def_PolyContract_BitLength
 -- name    : PolyContract_BitLength
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:40:49.493556+00:00
 -- url     : https://prove2.me/theorems/42d87b01-74f5-4c2b-9ff7-1c75a335a9ed
 -- title:

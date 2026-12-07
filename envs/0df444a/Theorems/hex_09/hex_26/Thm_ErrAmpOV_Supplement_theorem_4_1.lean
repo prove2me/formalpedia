@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_09.hex_26.Thm_ErrAmpOV_Supplement_theorem_4_1
 -- name    : ErrAmpOV.Supplement.theorem_4_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:19:04.148002+00:00
 -- url     : https://prove2.me/theorems/092661f8-3d0c-44e4-8f68-90582a90f271
 -- title:

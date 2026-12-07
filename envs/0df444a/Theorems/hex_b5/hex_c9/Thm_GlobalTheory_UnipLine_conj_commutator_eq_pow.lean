@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_c9.Thm_GlobalTheory_UnipLine_conj_commutator_eq_pow
 -- name    : GlobalTheory.UnipLine.conj_commutator_eq_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T22:43:08.303464+00:00
 -- url     : https://prove2.me/theorems/b5c9223a-f313-5355-b75a-1b4e06827249

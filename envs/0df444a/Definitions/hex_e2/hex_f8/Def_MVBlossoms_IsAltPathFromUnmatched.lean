@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e2.hex_f8.Def_MVBlossoms_IsAltPathFromUnmatched
 -- name    : MVBlossoms_IsAltPathFromUnmatched
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:37:14.012168+00:00
 -- url     : https://prove2.me/theorems/e2f8b40c-08ab-4b39-a51b-1107f28af865
 -- title:

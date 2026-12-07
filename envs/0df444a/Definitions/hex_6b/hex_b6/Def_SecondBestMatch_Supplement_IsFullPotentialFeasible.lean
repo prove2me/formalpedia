@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6b.hex_b6.Def_SecondBestMatch_Supplement_IsFullPotentialFeasible
 -- name    : SecondBestMatch_Supplement_IsFullPotentialFeasible
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:43:12.74492+00:00
 -- url     : https://prove2.me/theorems/6bb6068d-6728-4430-a715-b8e8e6f1334a
 -- title:

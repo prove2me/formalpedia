@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c7.hex_a2.Thm_ZeroOneExpansion_lemma_7
 -- name    : ZeroOneExpansion.lemma_7
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:22:24.373658+00:00
 -- url     : https://prove2.me/theorems/c7a2bf36-4039-40aa-90b0-57da7baaa590
 -- title:

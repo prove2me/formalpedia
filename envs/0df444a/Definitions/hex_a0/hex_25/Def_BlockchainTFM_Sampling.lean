@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a0.hex_25.Def_BlockchainTFM_Sampling
 -- name    : BlockchainTFM_Sampling
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T14:02:02.063042+00:00
 -- url     : https://prove2.me/theorems/a0251561-195d-4f25-a5bb-b1b59c4e9dfd
 -- title:

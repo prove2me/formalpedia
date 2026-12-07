@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_84.hex_6f.Def_MetricMatchingDistortion_psAlloc
 -- name    : MetricMatchingDistortion_psAlloc
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:16:35.477804+00:00
 -- url     : https://prove2.me/theorems/846f33c8-40a4-4f9f-aed8-76b4102cd1a8
 -- title:

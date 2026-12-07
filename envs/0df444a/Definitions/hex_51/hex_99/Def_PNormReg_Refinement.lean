@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_51.hex_99.Def_PNormReg_Refinement
 -- name    : PNormReg_Refinement
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:40:10.648508+00:00
 -- url     : https://prove2.me/theorems/5199c0d6-a790-4fd0-a20d-c5262812e97c
 -- title:

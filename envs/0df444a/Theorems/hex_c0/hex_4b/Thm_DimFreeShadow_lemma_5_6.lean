@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c0.hex_4b.Thm_DimFreeShadow_lemma_5_6
 -- name    : DimFreeShadow.lemma_5_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:02:40.652032+00:00
 -- url     : https://prove2.me/theorems/c04b872e-beec-478b-b1a7-a2fb88d2d5ce
 -- title:

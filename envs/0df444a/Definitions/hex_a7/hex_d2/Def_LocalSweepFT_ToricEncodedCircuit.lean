@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a7.hex_d2.Def_LocalSweepFT_ToricEncodedCircuit
 -- name    : LocalSweepFT_ToricEncodedCircuit
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T08:44:04.648529+00:00
 -- url     : https://prove2.me/theorems/a7d297e9-253a-41ff-9c3d-2c332a77a214
 -- title:

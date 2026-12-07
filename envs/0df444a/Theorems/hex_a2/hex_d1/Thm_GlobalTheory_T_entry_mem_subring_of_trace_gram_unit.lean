@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_d1.Thm_GlobalTheory_T_entry_mem_subring_of_trace_gram_unit
 -- name    : GlobalTheory.T.entry_mem_subring_of_trace_gram_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:05:14.589276+00:00
 -- url     : https://prove2.me/theorems/a2d1a039-b8cc-5582-ba62-00649ef033a1

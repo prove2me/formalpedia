@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_42.hex_33.Def_SteinerAPX_RawTerminals
 -- name    : SteinerAPX_RawTerminals
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:33:53.978743+00:00
 -- url     : https://prove2.me/theorems/4233771f-2d91-45a7-8e27-4472872cb74a
 -- title:

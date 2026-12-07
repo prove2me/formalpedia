@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_92.hex_cf.Def_ArgmaxDeFinetti_coeffMat
 -- name    : ArgmaxDeFinetti_coeffMat
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:39:15.192194+00:00
 -- url     : https://prove2.me/theorems/92cfebc3-c09a-4a60-bb9a-92688ae356bb
 -- title:

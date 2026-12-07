@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3f.hex_ec.Def_MonoidProdQ_IsLTrivial
 -- name    : MonoidProdQ_IsLTrivial
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T04:40:16.882804+00:00
 -- url     : https://prove2.me/theorems/3feca330-9972-41ac-88f5-229a233edd29
 -- title:

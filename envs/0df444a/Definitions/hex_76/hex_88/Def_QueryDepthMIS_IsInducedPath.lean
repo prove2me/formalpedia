@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_76.hex_88.Def_QueryDepthMIS_IsInducedPath
 -- name    : QueryDepthMIS_IsInducedPath
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T22:25:36.621477+00:00
 -- url     : https://prove2.me/theorems/76884485-4d0e-4156-99e3-f602125d1974
 -- title:

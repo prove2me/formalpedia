@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_eb.Thm_GlobalTheory_T_split_off_outside_S0
 -- name    : GlobalTheory.T.split_off_outside_S0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:10:57.509768+00:00
 -- url     : https://prove2.me/theorems/8ceb27f5-5fcc-53ff-869e-8868d88c0cfb

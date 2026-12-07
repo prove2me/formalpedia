@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6a.hex_81.Thm_HoneycombCodes_Supplement_theorem_8_1
 -- name    : HoneycombCodes.Supplement.theorem_8_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:38:49.398345+00:00
 -- url     : https://prove2.me/theorems/6a818b23-807e-46e2-99d5-7c4b0870bb9f
 -- title:

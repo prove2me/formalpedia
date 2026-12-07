@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_91.Thm_GlobalTheory_T_isDiscreteValuationRing_of_isAbove_alt
 -- name    : GlobalTheory.T.isDiscreteValuationRing_of_isAbove_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:09:08.88942+00:00
 -- url     : https://prove2.me/theorems/1191103c-9070-51bc-9cd0-e81f928abe64

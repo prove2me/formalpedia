@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_89.hex_bf.Def_LinearZeroSumMG_Vval
 -- name    : LinearZeroSumMG_Vval
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:50:51.831227+00:00
 -- url     : https://prove2.me/theorems/89bf70bb-75c4-415b-ba40-8e4f6dce23e8
 -- title:

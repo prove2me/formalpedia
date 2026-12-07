@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_94.hex_94.Def_DecrNbhdCover_MaintainSubgraphs
 -- name    : DecrNbhdCover_MaintainSubgraphs
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:03:12.424395+00:00
 -- url     : https://prove2.me/theorems/94948697-c036-410b-a6f3-80d6ef435803
 -- title:

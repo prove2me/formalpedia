@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_be.Thm_GlobalTheory_ModelAdm_model_admissible_iff_evaluation
 -- name    : GlobalTheory.ModelAdm.model_admissible_iff_evaluation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T07:28:53.906142+00:00
 -- url     : https://prove2.me/theorems/4ebe77e6-e0ac-5030-aa24-9465631e9531

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c4.hex_97.Def_DworczakDACC_run
 -- name    : DworczakDACC_run
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:53:50.713302+00:00
 -- url     : https://prove2.me/theorems/c497f50d-a788-4791-8d69-a6408dbae9a0
 -- title:

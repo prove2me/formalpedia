@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_89.hex_91.Thm_RISRO_lemma_1_iteration_error
 -- name    : RISRO.lemma_1_iteration_error
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T10:34:41.814598+00:00
 -- url     : https://prove2.me/theorems/89914992-b290-4ee5-9980-dd1e84083959
 -- title:

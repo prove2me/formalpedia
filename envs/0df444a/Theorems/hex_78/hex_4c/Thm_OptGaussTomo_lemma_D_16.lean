@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_78.hex_4c.Thm_OptGaussTomo_lemma_D_16
 -- name    : OptGaussTomo.lemma_D_16
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:07:40.667743+00:00
 -- url     : https://prove2.me/theorems/784c2cde-43cd-4f3f-96e3-a8756ed0d4d2
 -- title:

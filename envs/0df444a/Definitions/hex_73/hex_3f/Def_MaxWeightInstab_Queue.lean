@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_73.hex_3f.Def_MaxWeightInstab_Queue
 -- name    : MaxWeightInstab_Queue
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:11:53.542829+00:00
 -- url     : https://prove2.me/theorems/733f5607-766a-4859-8f7e-251db49c052e
 -- title:

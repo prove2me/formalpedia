@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_19.hex_ac.Thm_IDEPoA_lemma_2_5
 -- name    : IDEPoA.lemma_2_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T07:51:23.140132+00:00
 -- url     : https://prove2.me/theorems/19ac4aa0-1169-448d-acaf-d23fc7511f32
 -- title:

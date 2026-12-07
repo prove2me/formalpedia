@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a9.hex_c0.Def_ShadowBootstrap_stagesExpect
 -- name    : ShadowBootstrap_stagesExpect
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:23:50.096748+00:00
 -- url     : https://prove2.me/theorems/a9c0551d-78c9-4c2c-ae48-c8e226db6a89
 -- title:

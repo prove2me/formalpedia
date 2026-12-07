@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_a5.Thm_GlobalTheory_ThetaSep_snd_dot
 -- name    : GlobalTheory.ThetaSep.snd_dot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:15:49.938576+00:00
 -- url     : https://prove2.me/theorems/12a545d5-a80d-5578-a17f-39cd0219e861

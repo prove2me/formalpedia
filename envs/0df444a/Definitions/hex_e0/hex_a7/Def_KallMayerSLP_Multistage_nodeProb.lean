@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e0.hex_a7.Def_KallMayerSLP_Multistage_nodeProb
 -- name    : KallMayerSLP_Multistage_nodeProb
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:16:57.459847+00:00
 -- url     : https://prove2.me/theorems/e0a78588-8694-4e44-a6f9-172e871164a1
 -- title:

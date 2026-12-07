@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7e.hex_17.Thm_WildeQIT_EADamping_ampDamp_eaCapacity
 -- name    : WildeQIT.EADamping.ampDamp_eaCapacity
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T18:39:58.367599+00:00
 -- url     : https://prove2.me/theorems/7e1785ee-b49d-474c-8fae-a7dccd53b69a
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b3.hex_04.Def_GuoZhaoADRC_ADRCHyp
 -- name    : GuoZhaoADRC_ADRCHyp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:39:11.450195+00:00
 -- url     : https://prove2.me/theorems/b304e755-bf9d-45d2-8f4d-67a4c6bc8a4a
 -- title:

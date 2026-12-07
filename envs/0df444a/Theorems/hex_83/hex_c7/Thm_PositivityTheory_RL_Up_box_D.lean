@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_c7.Thm_PositivityTheory_RL_Up_box_D
 -- name    : PositivityTheory.RL.Up.box_D
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:19:47.630387+00:00
 -- url     : https://prove2.me/theorems/83c7216f-b68e-57fd-a00c-b25b695919bd

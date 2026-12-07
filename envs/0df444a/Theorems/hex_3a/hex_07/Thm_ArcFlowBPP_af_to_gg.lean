@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3a.hex_07.Thm_ArcFlowBPP_af_to_gg
 -- name    : ArcFlowBPP.af_to_gg
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:08:40.193071+00:00
 -- url     : https://prove2.me/theorems/3a078d40-f044-4223-968e-388422622881
 -- title:

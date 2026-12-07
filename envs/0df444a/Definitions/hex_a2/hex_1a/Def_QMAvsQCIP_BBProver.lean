@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a2.hex_1a.Def_QMAvsQCIP_BBProver
 -- name    : QMAvsQCIP_BBProver
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T02:44:22.918529+00:00
 -- url     : https://prove2.me/theorems/a21a3e8a-daeb-4ca7-ad76-8418bad5d50d
 -- title:

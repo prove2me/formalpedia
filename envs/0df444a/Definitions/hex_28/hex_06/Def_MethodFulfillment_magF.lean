@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_28.hex_06.Def_MethodFulfillment_magF
 -- name    : MethodFulfillment_magF
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:10:14.206903+00:00
 -- url     : https://prove2.me/theorems/280620c1-05a4-4228-94ce-e2e37a70eb27
 -- title:

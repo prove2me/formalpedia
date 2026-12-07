@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7f.hex_09.Def_MatroidOptGame_playout
 -- name    : MatroidOptGame_playout
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:53:29.940188+00:00
 -- url     : https://prove2.me/theorems/7f09e733-3259-4e46-85d6-05a0c44aedd4
 -- title:

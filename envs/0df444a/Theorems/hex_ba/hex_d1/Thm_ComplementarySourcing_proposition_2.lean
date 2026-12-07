@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ba.hex_d1.Thm_ComplementarySourcing_proposition_2
 -- name    : ComplementarySourcing.proposition_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:08:59.967469+00:00
 -- url     : https://prove2.me/theorems/bad12493-0b18-4eab-b359-dad9859f9bef
 -- title:

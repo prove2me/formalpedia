@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_24.Thm_GlobalTheory_SiegelDense_dense
 -- name    : GlobalTheory.SiegelDense.dense
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T10:57:17.370107+00:00
 -- url     : https://prove2.me/theorems/16241295-6bf1-528d-9576-14bce928e5e0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_b3.Thm_GlobalTheory_CtLeviCont_cocompact_unip
 -- name    : GlobalTheory.CtLeviCont.cocompact_unip
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:45:50.998484+00:00
 -- url     : https://prove2.me/theorems/77b363f0-8bb7-5f82-ae1f-0320db877154

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_af.hex_7d.Thm_DevContest_one_success_full_effort
 -- name    : DevContest.one_success_full_effort
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:52:57.10035+00:00
 -- url     : https://prove2.me/theorems/af7dc91f-8164-48d2-b75e-b2a851475f8e
 -- title:

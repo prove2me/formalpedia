@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ea.hex_75.Def_FracMPGA_Assumption3
 -- name    : FracMPGA_Assumption3
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:41:44.542979+00:00
 -- url     : https://prove2.me/theorems/ea75404f-5f0d-4abe-9d44-37e0c1faab98
 -- title:

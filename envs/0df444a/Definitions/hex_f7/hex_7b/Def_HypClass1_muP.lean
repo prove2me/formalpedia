@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f7.hex_7b.Def_HypClass1_muP
 -- name    : HypClass1_muP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:27:36.970358+00:00
 -- url     : https://prove2.me/theorems/f77b7202-09a8-4886-9490-fe0d96fb7746
 -- title:

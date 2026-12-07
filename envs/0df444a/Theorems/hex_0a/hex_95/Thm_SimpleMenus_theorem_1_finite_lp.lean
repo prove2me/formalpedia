@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_0a.hex_95.Thm_SimpleMenus_theorem_1_finite_lp
 -- name    : SimpleMenus.theorem_1_finite_lp
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:38:50.7551+00:00
 -- url     : https://prove2.me/theorems/0a9592a4-deb6-49a7-bfc4-c0e91e68f621
 -- title:

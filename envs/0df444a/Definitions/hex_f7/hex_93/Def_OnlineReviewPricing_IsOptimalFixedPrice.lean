@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f7.hex_93.Def_OnlineReviewPricing_IsOptimalFixedPrice
 -- name    : OnlineReviewPricing_IsOptimalFixedPrice
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T04:28:12.781373+00:00
 -- url     : https://prove2.me/theorems/f79371d8-46ab-40b4-89f0-da123b0e2488
 -- title:

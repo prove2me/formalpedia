@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ab.hex_48.Def_SymNormLoad_IsMonotoneSymmetricNorm
 -- name    : SymNormLoad_IsMonotoneSymmetricNorm
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:28:46.465311+00:00
 -- url     : https://prove2.me/theorems/ab48805e-9cf0-4738-adb6-1c952133f305
 -- title:

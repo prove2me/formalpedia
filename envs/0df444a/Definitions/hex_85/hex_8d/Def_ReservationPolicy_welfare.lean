@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_85.hex_8d.Def_ReservationPolicy_welfare
 -- name    : ReservationPolicy_welfare
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T20:23:13.744983+00:00
 -- url     : https://prove2.me/theorems/858d9e39-7d87-47dd-b437-4ea73dfdbe88
 -- title:

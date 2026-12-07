@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_f3.Thm_GlobalTheory_ProjLift_eC_conv
 -- name    : GlobalTheory.ProjLift.eC_conv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:50:17.494836+00:00
 -- url     : https://prove2.me/theorems/cff38459-7c6c-5511-bd86-1e0c1c2505b5

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_dc.hex_02.Def_LearnManip_totalValue
 -- name    : LearnManip_totalValue
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:02:42.157991+00:00
 -- url     : https://prove2.me/theorems/dc02281d-803a-434b-976a-b8eb4177ab6c
 -- title:

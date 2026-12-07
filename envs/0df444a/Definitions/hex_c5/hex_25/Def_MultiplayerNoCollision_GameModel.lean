@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c5.hex_25.Def_MultiplayerNoCollision_GameModel
 -- name    : MultiplayerNoCollision_GameModel
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:22:18.732637+00:00
 -- url     : https://prove2.me/theorems/c525fde8-2b67-40ff-aa24-f51bc1732958
 -- title:

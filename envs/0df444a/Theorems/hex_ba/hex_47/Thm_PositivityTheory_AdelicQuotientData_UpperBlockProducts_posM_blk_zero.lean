@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_47.Thm_PositivityTheory_AdelicQuotientData_UpperBlockProducts_posM_blk_zero
 -- name    : PositivityTheory.AdelicQuotientData.UpperBlockProducts.posM_blk_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:27:50.115644+00:00
 -- url     : https://prove2.me/theorems/ba47fb3c-6e9b-510c-9953-334874129871

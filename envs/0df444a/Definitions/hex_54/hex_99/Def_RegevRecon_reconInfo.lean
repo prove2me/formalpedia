@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_54.hex_99.Def_RegevRecon_reconInfo
 -- name    : RegevRecon_reconInfo
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:03:46.17629+00:00
 -- url     : https://prove2.me/theorems/549999b0-530e-4758-8ffe-8465896b8884
 -- title:

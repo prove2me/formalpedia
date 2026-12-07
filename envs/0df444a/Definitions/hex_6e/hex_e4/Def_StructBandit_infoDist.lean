@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6e.hex_e4.Def_StructBandit_infoDist
 -- name    : StructBandit_infoDist
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:31:57.725926+00:00
 -- url     : https://prove2.me/theorems/6ee48029-37c3-430e-bbb6-a5ef2707414a
 -- title:

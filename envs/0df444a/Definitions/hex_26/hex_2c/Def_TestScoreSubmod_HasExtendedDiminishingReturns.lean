@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_26.hex_2c.Def_TestScoreSubmod_HasExtendedDiminishingReturns
 -- name    : TestScoreSubmod_HasExtendedDiminishingReturns
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:47:09.655983+00:00
 -- url     : https://prove2.me/theorems/262c113f-d948-4c11-9ad6-93ff91833e4e
 -- title:

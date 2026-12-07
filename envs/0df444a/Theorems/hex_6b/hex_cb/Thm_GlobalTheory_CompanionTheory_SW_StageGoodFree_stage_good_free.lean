@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_cb.Thm_GlobalTheory_CompanionTheory_SW_StageGoodFree_stage_good_free
 -- name    : GlobalTheory.CompanionTheory.SW.StageGoodFree.stage_good_free
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T05:17:20.531466+00:00
 -- url     : https://prove2.me/theorems/6bcb0f53-27ec-5995-810c-be6da7b1e3f4

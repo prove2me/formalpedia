@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1e.hex_84.Def_OnlineMatchFrameworks_Supplement_SimpleGreedy
 -- name    : OnlineMatchFrameworks_Supplement_SimpleGreedy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T00:23:33.275209+00:00
 -- url     : https://prove2.me/theorems/1e84f3c2-8cef-48e9-95f7-f2b6918515a9
 -- title:

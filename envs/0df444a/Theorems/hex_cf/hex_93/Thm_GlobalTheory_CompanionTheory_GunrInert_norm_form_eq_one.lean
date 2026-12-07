@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_93.Thm_GlobalTheory_CompanionTheory_GunrInert_norm_form_eq_one
 -- name    : GlobalTheory.CompanionTheory.GunrInert.norm_form_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:24:45.256135+00:00
 -- url     : https://prove2.me/theorems/cf93e100-fd6f-5e4f-bb2a-f87f7907b036

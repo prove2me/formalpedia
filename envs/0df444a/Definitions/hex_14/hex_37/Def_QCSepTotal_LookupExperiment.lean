@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_14.hex_37.Def_QCSepTotal_LookupExperiment
 -- name    : QCSepTotal_LookupExperiment
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T08:38:26.443248+00:00
 -- url     : https://prove2.me/theorems/14374273-17a7-4ae0-9540-30d741ee4f14
 -- title:

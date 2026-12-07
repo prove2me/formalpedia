@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ef.hex_88.Def_OnlineWass_wasserstein
 -- name    : OnlineWass_wasserstein
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:16:16.643539+00:00
 -- url     : https://prove2.me/theorems/ef889e95-301b-4cfb-8c2d-06b827edcc63
 -- title:

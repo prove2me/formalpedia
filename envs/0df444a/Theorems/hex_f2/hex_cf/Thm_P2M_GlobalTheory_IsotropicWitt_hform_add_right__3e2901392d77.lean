@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_cf.Thm_P2M_GlobalTheory_IsotropicWitt_hform_add_right__3e2901392d77
 -- name    : P2M_GlobalTheory_IsotropicWitt_hform_add_right__3e2901392d77
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:27:17.784939+00:00
 -- url     : https://prove2.me/theorems/f2cfb901-b515-5ab1-b9b9-16145ee6552d

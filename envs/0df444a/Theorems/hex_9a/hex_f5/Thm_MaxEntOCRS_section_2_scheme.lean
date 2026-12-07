@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9a.hex_f5.Thm_MaxEntOCRS_section_2_scheme
 -- name    : MaxEntOCRS.section_2_scheme
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:36:30.16253+00:00
 -- url     : https://prove2.me/theorems/9af5a96b-5789-464c-9660-8c9b0f9b3be6
 -- title:

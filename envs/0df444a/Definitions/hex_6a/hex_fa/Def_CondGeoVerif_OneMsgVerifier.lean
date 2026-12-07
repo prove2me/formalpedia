@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6a.hex_fa.Def_CondGeoVerif_OneMsgVerifier
 -- name    : CondGeoVerif_OneMsgVerifier
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:28:22.340854+00:00
 -- url     : https://prove2.me/theorems/6afa3b87-85b9-4db5-941b-fdcab3f2a2fe
 -- title:

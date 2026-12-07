@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_a0.Thm_GlobalTheory_UnipCompact_incM_neg
 -- name    : GlobalTheory.UnipCompact.incM_neg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:26:51.002375+00:00
 -- url     : https://prove2.me/theorems/52a0768c-a076-5bb4-a4e4-c8c96ba82dff

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_dc.hex_b1.Def_OnDemandCoord_tfrbPolicy
 -- name    : OnDemandCoord_tfrbPolicy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:20:24.641441+00:00
 -- url     : https://prove2.me/theorems/dcb17133-bf7b-423e-af62-8a7da21fc851
 -- title:

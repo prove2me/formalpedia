@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_20.hex_6b.Def_RhoArbitrage_IsSmallestPosHomMajorant
 -- name    : RhoArbitrage_IsSmallestPosHomMajorant
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T04:24:50.449369+00:00
 -- url     : https://prove2.me/theorems/206b514e-91e7-40ea-9fe0-d94d4e6ccbad
 -- title:

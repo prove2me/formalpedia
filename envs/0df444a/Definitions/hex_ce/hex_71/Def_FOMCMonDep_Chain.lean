@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ce.hex_71.Def_FOMCMonDep_Chain
 -- name    : FOMCMonDep_Chain
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:23:32.149863+00:00
 -- url     : https://prove2.me/theorems/ce713d12-e533-4801-a562-810b91a8ee36
 -- title:

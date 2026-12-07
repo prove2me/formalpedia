@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_55.hex_77.Thm_ZeroOneIALM_property_1_ii
 -- name    : ZeroOneIALM.property_1_ii
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:29:43.890246+00:00
 -- url     : https://prove2.me/theorems/557709b0-dc1e-4932-acb5-a508ec138c29
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a8.hex_7c.Def_ResultantVNP_IsMultivariateResultant
 -- name    : ResultantVNP_IsMultivariateResultant
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T22:31:00.13524+00:00
 -- url     : https://prove2.me/theorems/a87caaba-63e1-49ce-a4a2-bfd01825a558
 -- title:

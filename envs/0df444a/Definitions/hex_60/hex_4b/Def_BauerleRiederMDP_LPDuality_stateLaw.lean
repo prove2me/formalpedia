@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_60.hex_4b.Def_BauerleRiederMDP_LPDuality_stateLaw
 -- name    : BauerleRiederMDP_LPDuality_stateLaw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:29:13.737706+00:00
 -- url     : https://prove2.me/theorems/604baafa-e19d-4a0d-8a02-f4c8ce985b02
 -- title:

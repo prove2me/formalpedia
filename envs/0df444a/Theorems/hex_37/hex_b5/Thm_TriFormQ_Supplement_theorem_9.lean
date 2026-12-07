@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_37.hex_b5.Thm_TriFormQ_Supplement_theorem_9
 -- name    : TriFormQ.Supplement.theorem_9
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:59:42.606907+00:00
 -- url     : https://prove2.me/theorems/37b52924-364f-4338-99e0-051dc4f04091
 -- title:

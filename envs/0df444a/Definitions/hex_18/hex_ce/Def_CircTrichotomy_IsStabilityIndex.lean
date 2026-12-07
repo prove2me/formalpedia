@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_18.hex_ce.Def_CircTrichotomy_IsStabilityIndex
 -- name    : CircTrichotomy_IsStabilityIndex
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:57:53.213291+00:00
 -- url     : https://prove2.me/theorems/18cec746-c681-4533-90bb-898759913ab0
 -- title:

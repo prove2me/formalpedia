@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d2.hex_c2.Thm_GaussPart_Supplement_theorem_F_2
 -- name    : GaussPart.Supplement.theorem_F_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:15:26.886413+00:00
 -- url     : https://prove2.me/theorems/d2c2d37b-6fe8-46d3-bcb9-3d1be8049b67
 -- title:

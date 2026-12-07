@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b6.hex_f1.Def_CoverModular_lpValue
 -- name    : CoverModular_lpValue
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:13:39.09183+00:00
 -- url     : https://prove2.me/theorems/b6f1f1f3-9ed1-47de-a89c-46f0aca944e5
 -- title:

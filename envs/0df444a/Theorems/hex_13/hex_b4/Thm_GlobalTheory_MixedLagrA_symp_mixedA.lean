@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_b4.Thm_GlobalTheory_MixedLagrA_symp_mixedA
 -- name    : GlobalTheory.MixedLagrA.symp_mixedA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:25:05.733678+00:00
 -- url     : https://prove2.me/theorems/13b40a9a-3eae-5b24-a15f-6d532d6fb7cb

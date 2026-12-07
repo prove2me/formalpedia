@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_8a.Thm_GlobalTheory_FlatRow_isHostField
 -- name    : GlobalTheory.FlatRow.isHostField
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:55:29.343701+00:00
 -- url     : https://prove2.me/theorems/fa8a3d31-19d3-5100-8813-d518a7facd7f

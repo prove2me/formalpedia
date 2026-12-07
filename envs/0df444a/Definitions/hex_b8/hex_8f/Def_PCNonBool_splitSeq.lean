@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b8.hex_8f.Def_PCNonBool_splitSeq
 -- name    : PCNonBool_splitSeq
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:30:27.405814+00:00
 -- url     : https://prove2.me/theorems/b88f0011-10c6-455b-ad14-c4ef7f484922
 -- title:

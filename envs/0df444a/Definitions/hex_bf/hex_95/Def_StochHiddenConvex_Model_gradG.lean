@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bf.hex_95.Def_StochHiddenConvex_Model_gradG
 -- name    : StochHiddenConvex_Model_gradG
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:51:50.509621+00:00
 -- url     : https://prove2.me/theorems/bf955a68-479d-4cb3-8837-ed45e40ca620
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_06.hex_eb.Def_ComplementarySourcing_Supplement_PersistentS_game
 -- name    : ComplementarySourcing_Supplement_PersistentS_game
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T03:45:53.799516+00:00
 -- url     : https://prove2.me/theorems/06eb55c3-3c69-4ba8-8e4a-792481b63b5a
 -- title:

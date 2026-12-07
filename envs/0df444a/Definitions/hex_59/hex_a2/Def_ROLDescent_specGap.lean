@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_59.hex_a2.Def_ROLDescent_specGap
 -- name    : ROLDescent_specGap
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T21:44:07.129396+00:00
 -- url     : https://prove2.me/theorems/59a2c51b-c8d4-4f57-9c45-0f39d564c5cf
 -- title:

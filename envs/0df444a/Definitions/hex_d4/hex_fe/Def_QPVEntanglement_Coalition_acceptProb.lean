@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d4.hex_fe.Def_QPVEntanglement_Coalition_acceptProb
 -- name    : QPVEntanglement_Coalition_acceptProb
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T08:35:46.747462+00:00
 -- url     : https://prove2.me/theorems/d4fe417d-e9a6-45e7-86ee-822a9aa6b542
 -- title:

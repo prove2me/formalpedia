@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_1c.Thm_GlobalTheory_LN_fourth_clause_holds
 -- name    : GlobalTheory.LN.fourth_clause_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T19:01:54.400979+00:00
 -- url     : https://prove2.me/theorems/801c0075-fb31-5c83-b68f-0779efbd9f23

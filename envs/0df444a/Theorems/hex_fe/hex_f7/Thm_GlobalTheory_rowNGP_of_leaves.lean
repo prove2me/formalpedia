@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_f7.Thm_GlobalTheory_rowNGP_of_leaves
 -- name    : GlobalTheory.rowNGP_of_leaves
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:27:41.775377+00:00
 -- url     : https://prove2.me/theorems/fef7c9c5-5e10-528a-bc87-a963effd5e43

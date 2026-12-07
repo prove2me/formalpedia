@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9f.hex_59.Thm_NestedLogitFPTAS_theorem_1_1
 -- name    : NestedLogitFPTAS.theorem_1_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:28:59.605636+00:00
 -- url     : https://prove2.me/theorems/9f591e39-e520-4952-afba-14d3c40aff24
 -- title:

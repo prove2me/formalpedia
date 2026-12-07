@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4a.hex_09.Def_BauerleRiederMDP_LQ_Supplement_TWMarket_IsMaximizer
 -- name    : BauerleRiederMDP_LQ_Supplement_TWMarket_IsMaximizer
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-26T23:34:53.660377+00:00
 -- url     : https://prove2.me/theorems/4a0910bd-6133-5f9f-8c17-2fd07ef40b81
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_54.hex_f9.Def_EulerSparsify_NestedFamily
 -- name    : EulerSparsify_NestedFamily
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:32:38.313976+00:00
 -- url     : https://prove2.me/theorems/54f98195-11a0-4a7b-b655-1eb00fe9d846
 -- title:

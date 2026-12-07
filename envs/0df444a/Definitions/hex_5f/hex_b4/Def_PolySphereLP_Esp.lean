@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5f.hex_b4.Def_PolySphereLP_Esp
 -- name    : PolySphereLP_Esp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:57:25.221204+00:00
 -- url     : https://prove2.me/theorems/5fb429ba-2f23-468b-b761-a5aea5bee0bd
 -- title:

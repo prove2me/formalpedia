@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_67.hex_fc.Def_MethodFulfillment_OPT
 -- name    : MethodFulfillment_OPT
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:10:49.46751+00:00
 -- url     : https://prove2.me/theorems/67fc984e-19d7-4866-9964-5d98fedda6bc
 -- title:

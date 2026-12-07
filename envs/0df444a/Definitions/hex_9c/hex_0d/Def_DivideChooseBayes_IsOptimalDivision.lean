@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9c.hex_0d.Def_DivideChooseBayes_IsOptimalDivision
 -- name    : DivideChooseBayes_IsOptimalDivision
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:31:21.222988+00:00
 -- url     : https://prove2.me/theorems/9c0d2e2d-b7ab-4a36-949b-41bebf2f89d0
 -- title:

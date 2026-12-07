@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_52.Thm_GlobalTheory_StabLineLevi_iota_pi
 -- name    : GlobalTheory.StabLineLevi.iota_pi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:44:16.026686+00:00
 -- url     : https://prove2.me/theorems/2352c724-6f14-5ec7-a1bf-3b60a5d07e61

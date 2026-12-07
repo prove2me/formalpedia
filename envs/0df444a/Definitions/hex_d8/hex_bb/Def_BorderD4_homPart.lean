@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d8.hex_bb.Def_BorderD4_homPart
 -- name    : BorderD4_homPart
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T15:58:17.404556+00:00
 -- url     : https://prove2.me/theorems/d8bb0c19-84c7-4693-bf34-3f71248919c5
 -- title:

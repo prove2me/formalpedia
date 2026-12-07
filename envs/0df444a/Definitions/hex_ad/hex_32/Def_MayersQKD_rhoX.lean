@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ad.hex_32.Def_MayersQKD_rhoX
 -- name    : MayersQKD_rhoX
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:42:33.49947+00:00
 -- url     : https://prove2.me/theorems/ad32bc88-07ca-4ef0-a86e-75c10e0bc364
 -- title:

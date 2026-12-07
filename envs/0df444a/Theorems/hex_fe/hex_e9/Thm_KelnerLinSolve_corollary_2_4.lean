@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fe.hex_e9.Thm_KelnerLinSolve_corollary_2_4
 -- name    : KelnerLinSolve.corollary_2_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:55:53.014365+00:00
 -- url     : https://prove2.me/theorems/fee939fa-ec03-46c6-8c8a-1d0994c30c7a
 -- title:

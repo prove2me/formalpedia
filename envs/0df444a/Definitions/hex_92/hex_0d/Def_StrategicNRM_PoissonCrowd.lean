@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_92.hex_0d.Def_StrategicNRM_PoissonCrowd
 -- name    : StrategicNRM_PoissonCrowd
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:26:15.327983+00:00
 -- url     : https://prove2.me/theorems/920d8808-1d73-4940-bf68-1cb564967d56
 -- title:

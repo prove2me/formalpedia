@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_94.hex_30.Def_PolyEulerFlow_Supplement_RobustPromiseValue
 -- name    : PolyEulerFlow_Supplement_RobustPromiseValue
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:05:36.744202+00:00
 -- url     : https://prove2.me/theorems/9430dbaa-daf2-4748-90f8-fab1a10bbb59
 -- title:

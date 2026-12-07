@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_16.Thm_GlobalTheory_IntTerm_RecTerm_gpt_of_at
 -- name    : GlobalTheory.IntTerm.RecTerm.gpt_of_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:40:14.396747+00:00
 -- url     : https://prove2.me/theorems/6316e2f8-c757-5689-884d-473693481e6e

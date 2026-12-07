@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_ba.Thm_GlobalTheory_ThetaLineSmoothF_contDiff_deriv_heisOF_line
 -- name    : GlobalTheory.ThetaLineSmoothF.contDiff_deriv_heisOF_line
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:19:16.948291+00:00
 -- url     : https://prove2.me/theorems/7fbad85d-3df4-5f29-8ff9-8eefd1bdb9ed

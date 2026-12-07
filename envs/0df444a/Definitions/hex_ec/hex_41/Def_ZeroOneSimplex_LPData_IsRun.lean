@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ec.hex_41.Def_ZeroOneSimplex_LPData_IsRun
 -- name    : ZeroOneSimplex_LPData_IsRun
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:51:37.597089+00:00
 -- url     : https://prove2.me/theorems/ec4120cd-2f35-4202-b241-5b094c41e7c7
 -- title:

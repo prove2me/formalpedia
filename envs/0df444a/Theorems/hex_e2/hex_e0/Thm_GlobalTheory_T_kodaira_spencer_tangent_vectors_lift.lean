@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_e0.Thm_GlobalTheory_T_kodaira_spencer_tangent_vectors_lift
 -- name    : GlobalTheory.T.kodaira_spencer_tangent_vectors_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T07:14:47.974169+00:00
 -- url     : https://prove2.me/theorems/e2e05b62-a648-58d5-8a49-2c6c5b34c1dd

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fb.hex_b9.Thm_NetBilinear_base_arc_cancelled
 -- name    : NetBilinear.base_arc_cancelled
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:43:14.545055+00:00
 -- url     : https://prove2.me/theorems/fbb98b62-b0a1-428d-a815-5e80c1f6f715
 -- title:

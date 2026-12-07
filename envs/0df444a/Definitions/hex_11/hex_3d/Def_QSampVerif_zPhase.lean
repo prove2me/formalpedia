@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_11.hex_3d.Def_QSampVerif_zPhase
 -- name    : QSampVerif_zPhase
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T08:27:06.757285+00:00
 -- url     : https://prove2.me/theorems/113d285f-ed9a-4de5-9624-6d0937a402ba
 -- title:

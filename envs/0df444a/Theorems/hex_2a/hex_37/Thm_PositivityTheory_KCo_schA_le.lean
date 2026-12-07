@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_37.Thm_PositivityTheory_KCo_schA_le
 -- name    : PositivityTheory.KCo.schA_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:27:39.046483+00:00
 -- url     : https://prove2.me/theorems/2a37ca45-9577-5eed-955c-4b4658726628

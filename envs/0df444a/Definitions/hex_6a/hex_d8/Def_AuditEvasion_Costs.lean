@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6a.hex_d8.Def_AuditEvasion_Costs
 -- name    : AuditEvasion_Costs
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:28:34.756628+00:00
 -- url     : https://prove2.me/theorems/6ad82c77-0852-4157-9274-70f87385af8d
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_2f.Thm_PositivityTheory_AdelicQuotientData_coset_integration_of
 -- name    : PositivityTheory.AdelicQuotientData.coset_integration_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:30:58.103489+00:00
 -- url     : https://prove2.me/theorems/b32fa97c-7f46-5f8e-96a7-eede20da3846

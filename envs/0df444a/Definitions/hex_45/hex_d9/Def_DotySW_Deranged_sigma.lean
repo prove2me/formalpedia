@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_45.hex_d9.Def_DotySW_Deranged_sigma
 -- name    : DotySW_Deranged_sigma
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:35:28.457101+00:00
 -- url     : https://prove2.me/theorems/45d99f99-42f6-49c6-a96d-f21f72a56a17
 -- title:

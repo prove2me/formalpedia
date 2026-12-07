@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9d.hex_ef.Def_KempeCloning_relFreqA1
 -- name    : KempeCloning_relFreqA1
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T15:23:30.381405+00:00
 -- url     : https://prove2.me/theorems/9defce93-5390-44f2-a670-1acf3a40d9e0
 -- title:

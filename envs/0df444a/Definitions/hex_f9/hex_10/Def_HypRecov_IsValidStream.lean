@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f9.hex_10.Def_HypRecov_IsValidStream
 -- name    : HypRecov_IsValidStream
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T16:35:50.089199+00:00
 -- url     : https://prove2.me/theorems/f910d812-1c65-4b45-ba3c-c8bc3899d6e0
 -- title:

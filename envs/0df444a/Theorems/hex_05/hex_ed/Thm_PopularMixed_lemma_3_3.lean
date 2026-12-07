@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_05.hex_ed.Thm_PopularMixed_lemma_3_3
 -- name    : PopularMixed.lemma_3_3
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:55:38.721297+00:00
 -- url     : https://prove2.me/theorems/05ed89c3-4f46-4205-9600-7290d12b6cbd
 -- title:

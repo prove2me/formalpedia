@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c9.hex_41.Def_ArgmaxDeFinetti_hsDist
 -- name    : ArgmaxDeFinetti_hsDist
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:39:15.201897+00:00
 -- url     : https://prove2.me/theorems/c94191c8-c4f8-4e11-b17d-d001baa2cb4f
 -- title:

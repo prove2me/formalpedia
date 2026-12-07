@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_32.Thm_ReciprocityTheory_DiscreteGroups_LocalClassField_normGrp_eq_of_soluble
 -- name    : ReciprocityTheory.DiscreteGroups.LocalClassField.normGrp_eq_of_soluble
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:35:34.299487+00:00
 -- url     : https://prove2.me/theorems/33322fca-45e3-573a-8c62-bc083c327591

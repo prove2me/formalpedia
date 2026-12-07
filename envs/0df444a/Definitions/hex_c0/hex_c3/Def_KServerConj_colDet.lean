@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c0.hex_c3.Def_KServerConj_colDet
 -- name    : KServerConj_colDet
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:48:22.591878+00:00
 -- url     : https://prove2.me/theorems/c0c3f39a-556a-4359-9a20-a13d9e62a905
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4f.hex_ae.Def_NestedCRP_posterior
 -- name    : NestedCRP_posterior
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:29:46.731033+00:00
 -- url     : https://prove2.me/theorems/4fae4d9e-4459-4929-a8a1-0723e44bdf8b
 -- title:

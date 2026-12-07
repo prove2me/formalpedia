@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_97.hex_04.Def_DerandSq_permOp
 -- name    : DerandSq_permOp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T05:53:22.137173+00:00
 -- url     : https://prove2.me/theorems/97040dd2-7e74-4375-873d-cdf8b9fcfcbc
 -- title:

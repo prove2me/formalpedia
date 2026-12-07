@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6d.hex_a8.Def_WeightedCongestionBR_costPoly
 -- name    : WeightedCongestionBR_costPoly
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:15:57.969093+00:00
 -- url     : https://prove2.me/theorems/6da845c7-daad-4659-8f68-d98e1bb27500
 -- title:

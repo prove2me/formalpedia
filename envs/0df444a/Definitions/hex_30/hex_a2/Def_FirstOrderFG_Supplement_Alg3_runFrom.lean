@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_30.hex_a2.Def_FirstOrderFG_Supplement_Alg3_runFrom
 -- name    : FirstOrderFG_Supplement_Alg3_runFrom
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T03:54:33.261804+00:00
 -- url     : https://prove2.me/theorems/30a28fad-d1a3-47c6-8c88-b1aa3858420d
 -- title:

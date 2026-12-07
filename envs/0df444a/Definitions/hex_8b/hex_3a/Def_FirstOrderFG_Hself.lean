@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8b.hex_3a.Def_FirstOrderFG_Hself
 -- name    : FirstOrderFG_Hself
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:46:41.045625+00:00
 -- url     : https://prove2.me/theorems/8b3a0c62-83a0-4957-be01-a2e8221d2fe5
 -- title:

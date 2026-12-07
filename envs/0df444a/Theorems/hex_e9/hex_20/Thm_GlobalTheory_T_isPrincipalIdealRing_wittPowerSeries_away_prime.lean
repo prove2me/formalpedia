@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_20.Thm_GlobalTheory_T_isPrincipalIdealRing_wittPowerSeries_away_prime
 -- name    : GlobalTheory.T.isPrincipalIdealRing_wittPowerSeries_away_prime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:05:23.976482+00:00
 -- url     : https://prove2.me/theorems/e92086ad-022a-5356-9581-fc5c0f81e0a3

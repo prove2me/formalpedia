@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7c.hex_e0.Def_TradeAgentNV_wonProfit
 -- name    : TradeAgentNV_wonProfit
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T10:29:36.34527+00:00
 -- url     : https://prove2.me/theorems/7ce08ca2-7fd0-40eb-b072-382db446a371
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7d.hex_67.Thm_BernoulliPoA_subcase_2_1
 -- name    : BernoulliPoA.subcase_2_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T12:46:11.927369+00:00
 -- url     : https://prove2.me/theorems/7d675508-7df5-48d6-bad2-147f9c4139ed
 -- title:

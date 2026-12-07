@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_12.hex_e0.Def_LeGallBrownianMap_PseudoCarrier
 -- name    : LeGallBrownianMap_PseudoCarrier
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:35:58.241993+00:00
 -- url     : https://prove2.me/theorems/12e06761-042f-489d-9c00-0a7ed408b966
 -- title:

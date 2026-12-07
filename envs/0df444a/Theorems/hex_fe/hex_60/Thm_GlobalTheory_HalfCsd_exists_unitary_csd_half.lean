@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_60.Thm_GlobalTheory_HalfCsd_exists_unitary_csd_half
 -- name    : GlobalTheory.HalfCsd.exists_unitary_csd_half
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:38:34.330015+00:00
 -- url     : https://prove2.me/theorems/fe609242-ad14-5837-841d-5db1f61793e8

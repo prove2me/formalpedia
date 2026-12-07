@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f1.hex_2c.Def_FairReplay_fourWayModel
 -- name    : FairReplay_fourWayModel
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-12T06:48:06.487526+00:00
 -- url     : https://prove2.me/theorems/f12c7a89-c8fa-4284-84c1-cf9fa51f3610
 -- title:

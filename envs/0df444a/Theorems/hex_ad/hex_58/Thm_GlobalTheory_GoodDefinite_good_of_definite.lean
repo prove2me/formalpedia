@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_58.Thm_GlobalTheory_GoodDefinite_good_of_definite
 -- name    : GlobalTheory.GoodDefinite.good_of_definite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T18:56:29.29152+00:00
 -- url     : https://prove2.me/theorems/ad58320c-2349-54e2-b091-e76369abc7f7

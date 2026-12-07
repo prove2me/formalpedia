@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_98.Thm_GlobalTheory_TorusTheta_infScale_mul_fst
 -- name    : GlobalTheory.TorusTheta.infScale_mul_fst
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:14:22.963094+00:00
 -- url     : https://prove2.me/theorems/3198d946-ad3b-5be9-9749-02c0c8805370

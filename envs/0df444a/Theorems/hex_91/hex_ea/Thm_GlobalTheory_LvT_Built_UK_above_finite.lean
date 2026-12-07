@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_ea.Thm_GlobalTheory_LvT_Built_UK_above_finite
 -- name    : GlobalTheory.LvT.Built.UK.above_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:45:20.001758+00:00
 -- url     : https://prove2.me/theorems/91ea3f4d-f97f-5a13-9ccb-58790bc9a0fc

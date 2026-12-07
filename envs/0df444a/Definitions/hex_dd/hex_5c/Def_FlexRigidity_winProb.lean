@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_dd.hex_5c.Def_FlexRigidity_winProb
 -- name    : FlexRigidity_winProb
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:19:44.827528+00:00
 -- url     : https://prove2.me/theorems/dd5c518b-9db0-49da-93ce-a4aab2ca928f
 -- title:

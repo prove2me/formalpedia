@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f9.hex_80.Thm_ElimAgree_Supplement_theorem_3_21
 -- name    : ElimAgree.Supplement.theorem_3_21
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:38:26.752118+00:00
 -- url     : https://prove2.me/theorems/f980ea93-3d35-49f5-82e1-739ab1ef57ce
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_50.hex_cb.Def_MinrankTW_gaussCount
 -- name    : MinrankTW_gaussCount
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:32:08.247373+00:00
 -- url     : https://prove2.me/theorems/50cbb0b2-dd6f-49bd-86df-bc0ea6218663
 -- title:

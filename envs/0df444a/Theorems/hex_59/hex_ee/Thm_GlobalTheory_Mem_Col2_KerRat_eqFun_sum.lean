@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_ee.Thm_GlobalTheory_Mem_Col2_KerRat_eqFun_sum
 -- name    : GlobalTheory.Mem.Col2.KerRat.eqFun_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:48:36.279188+00:00
 -- url     : https://prove2.me/theorems/59ee2a5e-e537-5398-b42c-36adef5bb958

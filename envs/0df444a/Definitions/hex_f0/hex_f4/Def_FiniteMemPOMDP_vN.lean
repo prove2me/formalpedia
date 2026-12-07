@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f0.hex_f4.Def_FiniteMemPOMDP_vN
 -- name    : FiniteMemPOMDP_vN
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:30:57.293183+00:00
 -- url     : https://prove2.me/theorems/f0f4d8cd-05f3-42c8-b0bd-fcbafdb14465
 -- title:

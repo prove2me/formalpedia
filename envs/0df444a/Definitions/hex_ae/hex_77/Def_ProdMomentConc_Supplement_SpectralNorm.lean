@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ae.hex_77.Def_ProdMomentConc_Supplement_SpectralNorm
 -- name    : ProdMomentConc_Supplement_SpectralNorm
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T14:32:48.361846+00:00
 -- url     : https://prove2.me/theorems/ae772e97-f62a-4089-95c6-c09962c65fef
 -- title:

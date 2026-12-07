@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_78.hex_ea.Def_SparseDisc_Supplement_BergeAcyclic
 -- name    : SparseDisc_Supplement_BergeAcyclic
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T03:02:26.739847+00:00
 -- url     : https://prove2.me/theorems/78eaca1e-2857-43fb-b42f-053e370295a5
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d8.hex_db.Def_ConstDepthUnitary_xorOracle
 -- name    : ConstDepthUnitary_xorOracle
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:45:00.222416+00:00
 -- url     : https://prove2.me/theorems/d8db1043-080d-4f4c-91c1-95af70fdcda0
 -- title:

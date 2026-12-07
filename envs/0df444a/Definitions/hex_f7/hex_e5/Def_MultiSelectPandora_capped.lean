@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f7.hex_e5.Def_MultiSelectPandora_capped
 -- name    : MultiSelectPandora_capped
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:07:28.009198+00:00
 -- url     : https://prove2.me/theorems/f7e504d7-ba5a-448e-b290-857a6041fe9c
 -- title:

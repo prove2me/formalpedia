@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d1.hex_46.Def_FractionalSpectralGP_Zn
 -- name    : FractionalSpectralGP_Zn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:24:08.697846+00:00
 -- url     : https://prove2.me/theorems/d146453e-9e3d-49e6-9325-a5d87e3519e7
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a0.hex_5d.Def_RelaxRoundPoA_IsObliviousRounding
 -- name    : RelaxRoundPoA_IsObliviousRounding
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T07:49:16.342727+00:00
 -- url     : https://prove2.me/theorems/a05db312-e2c3-41a9-b87d-882708f0b7e1
 -- title:

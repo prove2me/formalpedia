@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_cf.Thm_GlobalTheory_T_good_type_form_reading_right_translate_lift
 -- name    : GlobalTheory.T.good_type_form_reading_right_translate_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:08:43.345773+00:00
 -- url     : https://prove2.me/theorems/3bcf3ec0-3e7b-582c-a349-f09dc9ed1ba8

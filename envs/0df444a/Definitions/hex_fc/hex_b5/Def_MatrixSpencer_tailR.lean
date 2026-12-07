@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fc.hex_b5.Def_MatrixSpencer_tailR
 -- name    : MatrixSpencer_tailR
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:41:01.024713+00:00
 -- url     : https://prove2.me/theorems/fcb574f4-bfe0-4b51-af3e-1c7e1a9cbd63
 -- title:

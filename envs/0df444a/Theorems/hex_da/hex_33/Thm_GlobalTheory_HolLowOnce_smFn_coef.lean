@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_33.Thm_GlobalTheory_HolLowOnce_smFn_coef
 -- name    : GlobalTheory.HolLowOnce.smFn_coef
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:39:51.069567+00:00
 -- url     : https://prove2.me/theorems/da33cc86-f464-5d27-b06f-a6dfe9a80313

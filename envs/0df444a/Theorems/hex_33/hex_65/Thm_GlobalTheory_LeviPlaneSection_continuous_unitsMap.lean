@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_65.Thm_GlobalTheory_LeviPlaneSection_continuous_unitsMap
 -- name    : GlobalTheory.LeviPlaneSection.continuous_unitsMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:42:57.566759+00:00
 -- url     : https://prove2.me/theorems/33652bc8-4b04-55f0-91f3-cfe93285854e

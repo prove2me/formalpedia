@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6b.hex_27.Def_PetzFisher_fisherMatrix
 -- name    : PetzFisher_fisherMatrix
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:27:06.407978+00:00
 -- url     : https://prove2.me/theorems/6b2789f3-f75f-4a1b-80da-fe19e2b9ebad
 -- title:

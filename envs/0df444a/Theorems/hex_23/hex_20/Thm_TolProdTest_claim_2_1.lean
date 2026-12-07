@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_23.hex_20.Thm_TolProdTest_claim_2_1
 -- name    : TolProdTest.claim_2_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T03:27:19.359348+00:00
 -- url     : https://prove2.me/theorems/2320872e-da8a-45e7-b5cb-01223f2214a7
 -- title:

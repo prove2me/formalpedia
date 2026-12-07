@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_99.hex_5e.Def_GreedNorm_Supplement_pwlNorm
 -- name    : GreedNorm_Supplement_pwlNorm
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:50:01.96951+00:00
 -- url     : https://prove2.me/theorems/995ea44a-8eff-44c5-b2bb-045c0eef47fc
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e6.hex_29.Def_CatalystQLB_Query_Supplement_IsExactCatalytic
 -- name    : CatalystQLB_Query_Supplement_IsExactCatalytic
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T21:57:54.96319+00:00
 -- url     : https://prove2.me/theorems/e629125c-4c06-4d94-a396-4ed073992e1a
 -- title:

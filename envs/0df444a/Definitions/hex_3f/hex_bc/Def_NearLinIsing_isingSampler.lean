@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3f.hex_bc.Def_NearLinIsing_isingSampler
 -- name    : NearLinIsing_isingSampler
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:44:29.952206+00:00
 -- url     : https://prove2.me/theorems/3fbc6cbc-377e-4f2e-95f4-ee27b2d342fa
 -- title:

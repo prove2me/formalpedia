@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_09.Thm_GlobalTheory_DownLift_SplitGen_suppIn_of_suppAt
 -- name    : GlobalTheory.DownLift.SplitGen.suppIn_of_suppAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:34:25.219572+00:00
 -- url     : https://prove2.me/theorems/98098038-aeb5-582f-875a-bce06031f78d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_8e.Thm_GlobalTheory_ThK_SoPolSplit_exists_interp
 -- name    : GlobalTheory.ThK.SoPolSplit.exists_interp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:17:24.556622+00:00
 -- url     : https://prove2.me/theorems/7c8ea0c4-73c7-55a5-8c42-66d8cf2051a8

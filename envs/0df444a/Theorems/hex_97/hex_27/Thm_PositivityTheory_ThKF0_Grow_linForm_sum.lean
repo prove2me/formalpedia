@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_27.Thm_PositivityTheory_ThKF0_Grow_linForm_sum
 -- name    : PositivityTheory.ThKF0.Grow.linForm_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:40:24.450317+00:00
 -- url     : https://prove2.me/theorems/9727837d-2099-5f87-b371-e4b44eb7191b

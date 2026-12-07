@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_17.Thm_GlobalTheory_DimFull_hecke_Y
 -- name    : GlobalTheory.DimFull.hecke_Y
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:06:52.264168+00:00
 -- url     : https://prove2.me/theorems/7117e8c4-d9f3-5957-8761-41f93d3fa26b

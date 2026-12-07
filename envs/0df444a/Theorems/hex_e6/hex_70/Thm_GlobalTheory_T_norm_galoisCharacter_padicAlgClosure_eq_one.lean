@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_70.Thm_GlobalTheory_T_norm_galoisCharacter_padicAlgClosure_eq_one
 -- name    : GlobalTheory.T.norm_galoisCharacter_padicAlgClosure_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:08:47.058739+00:00
 -- url     : https://prove2.me/theorems/e670a9be-51d0-5aa1-87ef-7e7e083d215e

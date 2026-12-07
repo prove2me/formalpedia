@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_d3.Thm_GlobalTheory_StepVecLaw_placeIdem_mul_self
 -- name    : GlobalTheory.StepVecLaw.placeIdem_mul_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:04:02.824658+00:00
 -- url     : https://prove2.me/theorems/25d3d64f-20cf-5508-ad65-a53ad0b0dda1

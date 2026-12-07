@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_db.hex_65.Def_GibbsCongestion_potentialMax
 -- name    : GibbsCongestion_potentialMax
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T12:02:06.837+00:00
 -- url     : https://prove2.me/theorems/db65760c-dbd2-476b-97fa-949b08b7b3f2
 -- title:

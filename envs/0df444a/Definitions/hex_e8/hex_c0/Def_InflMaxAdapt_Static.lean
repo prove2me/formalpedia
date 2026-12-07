@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e8.hex_c0.Def_InflMaxAdapt_Static
 -- name    : InflMaxAdapt_Static
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T16:34:39.293735+00:00
 -- url     : https://prove2.me/theorems/e8c0e6ed-13ea-4aa0-9248-b9c448ed8e82
 -- title:

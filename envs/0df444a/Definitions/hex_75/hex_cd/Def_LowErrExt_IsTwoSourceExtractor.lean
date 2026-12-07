@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_75.hex_cd.Def_LowErrExt_IsTwoSourceExtractor
 -- name    : LowErrExt_IsTwoSourceExtractor
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:53:36.464325+00:00
 -- url     : https://prove2.me/theorems/75cd3758-114f-45a7-b5ed-34c5226ef60c
 -- title:

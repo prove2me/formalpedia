@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8e.hex_3e.Def_RecruitSmaller_Supplement_GFT__8e3ec3
 -- name    : RecruitSmaller_Supplement_GFT
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:56:37.525568+00:00
 -- url     : https://prove2.me/theorems/8e3ec35d-d13a-4261-9f2b-c30a66707840
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c1.hex_2c.Def_SupplierLearning_Params_rate
 -- name    : SupplierLearning_Params_rate
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:43:41.573994+00:00
 -- url     : https://prove2.me/theorems/c12ce2d7-8a32-40ed-ab9a-cb8b2727754b
 -- title:

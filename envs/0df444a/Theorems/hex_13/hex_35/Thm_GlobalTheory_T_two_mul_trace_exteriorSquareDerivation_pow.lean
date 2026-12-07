@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_35.Thm_GlobalTheory_T_two_mul_trace_exteriorSquareDerivation_pow
 -- name    : GlobalTheory.T.two_mul_trace_exteriorSquareDerivation_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:10:44.582374+00:00
 -- url     : https://prove2.me/theorems/13358be0-d3e5-5893-be9c-363b3fe607c0

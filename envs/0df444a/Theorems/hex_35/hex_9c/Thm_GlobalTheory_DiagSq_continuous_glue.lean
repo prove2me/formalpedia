@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_9c.Thm_GlobalTheory_DiagSq_continuous_glue
 -- name    : GlobalTheory.DiagSq.continuous_glue
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:31:32.46059+00:00
 -- url     : https://prove2.me/theorems/359c0019-3813-5fe8-8e71-44192e276ed8

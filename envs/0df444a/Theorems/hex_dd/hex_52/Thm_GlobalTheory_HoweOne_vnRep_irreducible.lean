@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_52.Thm_GlobalTheory_HoweOne_vnRep_irreducible
 -- name    : GlobalTheory.HoweOne.vnRep_irreducible
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:36:38.774234+00:00
 -- url     : https://prove2.me/theorems/dd522b5c-4a3c-5ea3-abcc-83e68d024a52

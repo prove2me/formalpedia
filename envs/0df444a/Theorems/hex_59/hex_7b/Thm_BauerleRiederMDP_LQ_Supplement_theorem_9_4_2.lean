@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_59.hex_7b.Thm_BauerleRiederMDP_LQ_Supplement_theorem_9_4_2
 -- name    : BauerleRiederMDP.LQ.Supplement.theorem_9_4_2
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-27T00:07:51.55605+00:00
 -- url     : https://prove2.me/theorems/597b162a-de75-5481-8cd3-c8d4953fb659
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fd.hex_c5.Def_SamplingAC0_Supplement_encodeSampler
 -- name    : SamplingAC0_Supplement_encodeSampler
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T13:40:25.805947+00:00
 -- url     : https://prove2.me/theorems/fdc571e0-f9b1-4a81-987e-82d1ff660bcf
 -- title:

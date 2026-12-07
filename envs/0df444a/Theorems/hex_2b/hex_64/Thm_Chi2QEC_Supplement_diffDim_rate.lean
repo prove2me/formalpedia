@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2b.hex_64.Thm_Chi2QEC_Supplement_diffDim_rate
 -- name    : Chi2QEC.Supplement.diffDim_rate
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-27T03:09:28.763601+00:00
 -- url     : https://prove2.me/theorems/2b64efa5-9fa3-5131-a2fb-692fb18eb4b0
 -- title:

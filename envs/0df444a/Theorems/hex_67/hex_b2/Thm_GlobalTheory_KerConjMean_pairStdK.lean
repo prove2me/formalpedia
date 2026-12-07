@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_b2.Thm_GlobalTheory_KerConjMean_pairStdK
 -- name    : GlobalTheory.KerConjMean.pairStdK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T07:09:33.027485+00:00
 -- url     : https://prove2.me/theorems/67b226b9-f24d-5aeb-8fe9-1bc7476d2ef3

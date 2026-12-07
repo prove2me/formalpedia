@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cb.hex_2f.Def_ConstrSOSP_eps0
 -- name    : ConstrSOSP_eps0
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:58:05.714186+00:00
 -- url     : https://prove2.me/theorems/cb2f5106-d529-4869-ab1e-7531ebbdd87e
 -- title:

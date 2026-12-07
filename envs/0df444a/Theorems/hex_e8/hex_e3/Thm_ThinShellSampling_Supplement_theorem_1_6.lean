@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e8.hex_e3.Thm_ThinShellSampling_Supplement_theorem_1_6
 -- name    : ThinShellSampling.Supplement.theorem_1_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:40:37.871199+00:00
 -- url     : https://prove2.me/theorems/e8e37dd7-e2a7-4ed5-9150-f93d46de40bd
 -- title:

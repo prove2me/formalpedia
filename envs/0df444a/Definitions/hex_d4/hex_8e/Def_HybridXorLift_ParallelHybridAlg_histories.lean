@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d4.hex_8e.Def_HybridXorLift_ParallelHybridAlg_histories
 -- name    : HybridXorLift_ParallelHybridAlg_histories
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:14:59.259307+00:00
 -- url     : https://prove2.me/theorems/d48e7b76-d84e-4e40-a957-0d68a820e8c7
 -- title:

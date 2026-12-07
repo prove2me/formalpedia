@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_66.hex_0c.Def_RedundancyHT_muSet
 -- name    : RedundancyHT_muSet
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:24:48.763992+00:00
 -- url     : https://prove2.me/theorems/660c04e0-703d-4e5f-bc94-1c2188442c9e
 -- title:

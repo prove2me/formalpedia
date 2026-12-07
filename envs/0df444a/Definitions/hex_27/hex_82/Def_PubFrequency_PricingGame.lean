@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_27.hex_82.Def_PubFrequency_PricingGame
 -- name    : PubFrequency_PricingGame
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:30:41.826995+00:00
 -- url     : https://prove2.me/theorems/2782be53-514b-48bc-b71c-ce5031bb057f
 -- title:

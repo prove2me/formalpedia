@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b9.hex_53.Thm_RandPurIso_Completion_lemma_3_7
 -- name    : RandPurIso.Completion.lemma_3_7
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:29:12.693198+00:00
 -- url     : https://prove2.me/theorems/b9533df7-493c-40e3-b2f3-363153fef21d
 -- title:

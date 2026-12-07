@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_42.hex_d4.Thm_LSAPR_identity_14
 -- name    : LSAPR.identity_14
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:33:08.780326+00:00
 -- url     : https://prove2.me/theorems/42d4f079-6305-4392-bd97-295e1b59b454
 -- title:

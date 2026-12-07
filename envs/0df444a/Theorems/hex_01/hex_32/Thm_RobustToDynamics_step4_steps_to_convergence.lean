@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_01.hex_32.Thm_RobustToDynamics_step4_steps_to_convergence
 -- name    : RobustToDynamics.step4_steps_to_convergence
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:37:58.602145+00:00
 -- url     : https://prove2.me/theorems/0132a26a-d8e4-4ea3-84d1-f686d4be4ba8
 -- title:

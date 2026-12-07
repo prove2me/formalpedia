@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_f9.Thm_P2M_GlobalTheory_T_mem_nonZeroDivisors_of_invertible_span_singleton__6333a1f9534a
 -- name    : P2M_GlobalTheory_T_mem_nonZeroDivisors_of_invertible_span_singleton__6333a1f9534a
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:16:15.681227+00:00
 -- url     : https://prove2.me/theorems/dff97584-fff9-5629-83ed-c0e64c585b60

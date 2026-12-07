@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_cb.Thm_PositivityTheory_AdelicQuotientData_height_param_nonneg_height_product_arith
 -- name    : PositivityTheory.AdelicQuotientData.height_param_nonneg.height_product_arith
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:31:19.172296+00:00
 -- url     : https://prove2.me/theorems/66cb8d43-7f7f-53d7-b9f2-4d0d7deb67bb

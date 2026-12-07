@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e0.hex_18.Thm_TIESharp_lemma_5_3
 -- name    : TIESharp.lemma_5_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:37:56.702428+00:00
 -- url     : https://prove2.me/theorems/e01811e6-2a1c-4135-9954-4014d88dffb0
 -- title:

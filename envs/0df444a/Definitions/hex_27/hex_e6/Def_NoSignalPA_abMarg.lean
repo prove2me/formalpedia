@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_27.hex_e6.Def_NoSignalPA_abMarg
 -- name    : NoSignalPA_abMarg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T16:03:31.544698+00:00
 -- url     : https://prove2.me/theorems/27e632c0-2abf-4356-bfd8-983cbe1b63f6
 -- title:

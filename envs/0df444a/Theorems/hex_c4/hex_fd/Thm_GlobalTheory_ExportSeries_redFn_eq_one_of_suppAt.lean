@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_fd.Thm_GlobalTheory_ExportSeries_redFn_eq_one_of_suppAt
 -- name    : GlobalTheory.ExportSeries.redFn_eq_one_of_suppAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:46:45.031911+00:00
 -- url     : https://prove2.me/theorems/c4fd4b5b-834f-5d37-93c0-86f0795e257d

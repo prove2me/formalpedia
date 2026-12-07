@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6a.hex_07.Def_LCPlanarSteiner_rootPathSet
 -- name    : LCPlanarSteiner_rootPathSet
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T17:02:21.249543+00:00
 -- url     : https://prove2.me/theorems/6a072df8-bcbb-487e-b9cd-4b00d8c7616a
 -- title:

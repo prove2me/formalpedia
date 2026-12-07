@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_62.hex_88.Thm_BlindNRMLS_optimal_regret_rate
 -- name    : BlindNRMLS.optimal_regret_rate
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:49:19.728222+00:00
 -- url     : https://prove2.me/theorems/62884cb0-dcc2-41a2-a1fe-9fccf10ce0e1
 -- title:

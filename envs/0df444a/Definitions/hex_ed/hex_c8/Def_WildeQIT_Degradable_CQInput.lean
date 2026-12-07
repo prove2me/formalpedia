@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ed.hex_c8.Def_WildeQIT_Degradable_CQInput
 -- name    : WildeQIT_Degradable_CQInput
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:56:16.775813+00:00
 -- url     : https://prove2.me/theorems/edc82d86-c91a-4700-80e6-f5386731724c
 -- title:

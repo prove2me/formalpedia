@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_45.hex_4b.Def_BauerleRiederMDP_ConvexModels_StructureAssumption
 -- name    : BauerleRiederMDP_ConvexModels_StructureAssumption
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:22:58.513483+00:00
 -- url     : https://prove2.me/theorems/454b5bd3-0a86-4a4e-a402-1891f83336d6
 -- title:

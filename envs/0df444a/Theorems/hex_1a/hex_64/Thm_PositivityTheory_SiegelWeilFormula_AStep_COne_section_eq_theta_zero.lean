@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_64.Thm_PositivityTheory_SiegelWeilFormula_AStep_COne_section_eq_theta_zero
 -- name    : PositivityTheory.SiegelWeilFormula.AStep.COne.section_eq_theta_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:34:15.649398+00:00
 -- url     : https://prove2.me/theorems/1a649e5c-a9b2-5da1-ab29-9ac0f06034f4

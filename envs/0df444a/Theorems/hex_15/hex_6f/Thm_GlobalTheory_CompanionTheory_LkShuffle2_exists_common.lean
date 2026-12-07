@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_6f.Thm_GlobalTheory_CompanionTheory_LkShuffle2_exists_common
 -- name    : GlobalTheory.CompanionTheory.LkShuffle2.exists_common
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:24:21.480489+00:00
 -- url     : https://prove2.me/theorems/156fb7a2-bd8f-57e7-9ef6-b97bab01ba43

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8b.hex_ec.Thm_SKAnnealing_Sampling_lemma_2_4
 -- name    : SKAnnealing.Sampling.lemma_2_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:17:29.339184+00:00
 -- url     : https://prove2.me/theorems/8becf66f-fdb4-4f01-8c65-01e07b68e587
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c5.hex_32.Thm_ShendeQSD_Synthesis_cz_eq_cnot_conj
 -- name    : ShendeQSD.Synthesis.cz_eq_cnot_conj
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:19:55.754832+00:00
 -- url     : https://prove2.me/theorems/c532dd40-7518-446e-bb31-8b5019f61809
 -- title:

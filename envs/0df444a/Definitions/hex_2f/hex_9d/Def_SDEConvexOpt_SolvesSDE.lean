@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2f.hex_9d.Def_SDEConvexOpt_SolvesSDE
 -- name    : SDEConvexOpt_SolvesSDE
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:25:43.224734+00:00
 -- url     : https://prove2.me/theorems/2f9dff67-a815-4757-9c8c-75f037e83a36
 -- title:

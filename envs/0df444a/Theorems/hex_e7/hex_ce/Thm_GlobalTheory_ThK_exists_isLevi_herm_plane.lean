@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_ce.Thm_GlobalTheory_ThK_exists_isLevi_herm_plane
 -- name    : GlobalTheory.ThK.exists_isLevi_herm_plane
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:13:35.336117+00:00
 -- url     : https://prove2.me/theorems/e7ceec20-5ba4-580f-839a-0073b90f8a91

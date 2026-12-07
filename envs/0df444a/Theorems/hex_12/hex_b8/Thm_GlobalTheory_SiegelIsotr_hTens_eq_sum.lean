@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_b8.Thm_GlobalTheory_SiegelIsotr_hTens_eq_sum
 -- name    : GlobalTheory.SiegelIsotr.hTens_eq_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:58:46.583516+00:00
 -- url     : https://prove2.me/theorems/12b858af-f9ef-59e8-bf68-3175f5f4371e

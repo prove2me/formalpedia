@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_25.hex_2d.Thm_OMSRArbitrary_lemma_18
 -- name    : OMSRArbitrary.lemma_18
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:38:12.000629+00:00
 -- url     : https://prove2.me/theorems/252d1113-26d3-476b-96ae-cf93590eaaf0
 -- title:

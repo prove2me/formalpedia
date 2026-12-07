@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_b6.Thm_GlobalTheory_PolDenseTriple_pol_dense_triple
 -- name    : GlobalTheory.PolDenseTriple.pol_dense_triple
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T07:06:11.476036+00:00
 -- url     : https://prove2.me/theorems/9cb670f8-36aa-5f87-b246-ebcc83041598

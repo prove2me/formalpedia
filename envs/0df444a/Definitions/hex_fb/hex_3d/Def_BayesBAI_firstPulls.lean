@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fb.hex_3d.Def_BayesBAI_firstPulls
 -- name    : BayesBAI_firstPulls
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T07:52:50.658733+00:00
 -- url     : https://prove2.me/theorems/fb3d6881-6839-4ab2-81fb-15a39cf52526
 -- title:

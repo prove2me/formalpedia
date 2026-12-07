@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_73.Thm_GlobalTheory_T_isotropic_free_vectors_same_gram
 -- name    : GlobalTheory.T.isotropic_free_vectors_same_gram
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:19:36.591487+00:00
 -- url     : https://prove2.me/theorems/4d73e89d-b742-58e8-9fd7-baa7e77f4a2e

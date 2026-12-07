@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_30.Thm_UpperTheory_V_Z_Sym_Sig_okK
 -- name    : UpperTheory.V.Z.Sym.Sig.okK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T07:39:21.807159+00:00
 -- url     : https://prove2.me/theorems/ed30898c-dea9-5a53-95b8-d2d94f8289c8

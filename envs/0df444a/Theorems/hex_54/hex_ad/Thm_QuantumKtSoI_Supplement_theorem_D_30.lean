@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_54.hex_ad.Thm_QuantumKtSoI_Supplement_theorem_D_30
 -- name    : QuantumKtSoI.Supplement.theorem_D_30
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-22T04:51:06.804909+00:00
 -- url     : https://prove2.me/theorems/54adeeda-3434-47f7-8993-c4125216bc2a
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8b.hex_f3.Thm_OptQJunta_lemma_4_9
 -- name    : OptQJunta.lemma_4_9
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T20:22:45.218585+00:00
 -- url     : https://prove2.me/theorems/8bf340f8-f5b4-4802-bc11-0ab850467f78
 -- title:

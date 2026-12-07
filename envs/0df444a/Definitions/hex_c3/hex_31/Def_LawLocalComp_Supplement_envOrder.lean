@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c3.hex_31.Def_LawLocalComp_Supplement_envOrder
 -- name    : LawLocalComp_Supplement_envOrder
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T14:07:31.405399+00:00
 -- url     : https://prove2.me/theorems/c3311183-ab8f-45f4-9082-90d914f4aa31
 -- title:

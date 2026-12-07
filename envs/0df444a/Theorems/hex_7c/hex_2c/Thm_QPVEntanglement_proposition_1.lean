@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7c.hex_2c.Thm_QPVEntanglement_proposition_1
 -- name    : QPVEntanglement.proposition_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T08:39:25.78869+00:00
 -- url     : https://prove2.me/theorems/7c2c848a-c85f-4726-a069-2267df48ae41
 -- title:

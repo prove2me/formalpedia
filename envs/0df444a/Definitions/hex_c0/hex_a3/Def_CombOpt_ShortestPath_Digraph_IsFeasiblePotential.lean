@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c0.hex_a3.Def_CombOpt_ShortestPath_Digraph_IsFeasiblePotential
 -- name    : CombOpt_ShortestPath_Digraph_IsFeasiblePotential
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:02:01.129287+00:00
 -- url     : https://prove2.me/theorems/c0a3b202-b634-4e18-8f3c-b609b36dd365
 -- title:

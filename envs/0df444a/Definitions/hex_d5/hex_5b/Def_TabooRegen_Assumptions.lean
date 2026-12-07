@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d5.hex_5b.Def_TabooRegen_Assumptions
 -- name    : TabooRegen_Assumptions
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T20:25:36.284118+00:00
 -- url     : https://prove2.me/theorems/d55b306c-9b11-47f9-8c57-1fee82d29dc0
 -- title:

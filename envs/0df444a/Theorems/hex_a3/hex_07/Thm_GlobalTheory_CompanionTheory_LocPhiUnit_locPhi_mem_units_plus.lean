@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_07.Thm_GlobalTheory_CompanionTheory_LocPhiUnit_locPhi_mem_units_plus
 -- name    : GlobalTheory.CompanionTheory.LocPhiUnit.locPhi_mem_units_plus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:27:13.566177+00:00
 -- url     : https://prove2.me/theorems/a307dc02-d93d-5ed0-a979-5fdab9ddf611

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_06.Thm_GlobalTheory_HeisUniqLoc_eigen_unique
 -- name    : GlobalTheory.HeisUniqLoc.eigen_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T21:09:50.829965+00:00
 -- url     : https://prove2.me/theorems/94060ff7-0d6d-5c3d-b1ce-64d3a8bac11c

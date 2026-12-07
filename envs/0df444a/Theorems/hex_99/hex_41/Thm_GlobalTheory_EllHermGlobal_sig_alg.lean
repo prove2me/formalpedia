@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_41.Thm_GlobalTheory_EllHermGlobal_sig_alg
 -- name    : GlobalTheory.EllHermGlobal.sig_alg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:07:10.724927+00:00
 -- url     : https://prove2.me/theorems/9941a6a0-20d4-56fc-9f95-33c16996d369

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_57.hex_8d.Def_AutobidSPPE_highestOther
 -- name    : AutobidSPPE_highestOther
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:56:52.216541+00:00
 -- url     : https://prove2.me/theorems/578d80aa-6c8c-44e6-98b6-14aba3380277
 -- title:

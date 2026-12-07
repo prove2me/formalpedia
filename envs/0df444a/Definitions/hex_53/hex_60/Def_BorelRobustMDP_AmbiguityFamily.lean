@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_53.hex_60.Def_BorelRobustMDP_AmbiguityFamily
 -- name    : BorelRobustMDP_AmbiguityFamily
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:11:51.792447+00:00
 -- url     : https://prove2.me/theorems/5360f3e4-6c46-4380-ac1e-d07d4b13dc26
 -- title:

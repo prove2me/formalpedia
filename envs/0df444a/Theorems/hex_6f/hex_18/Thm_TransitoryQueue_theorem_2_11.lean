@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6f.hex_18.Thm_TransitoryQueue_theorem_2_11
 -- name    : TransitoryQueue.theorem_2_11
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:04:48.032367+00:00
 -- url     : https://prove2.me/theorems/6f182b62-4907-4982-bea4-03e4354fc199
 -- title:

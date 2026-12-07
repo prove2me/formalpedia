@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_ce.Thm_GlobalTheory_FullRankCoinv_JacReduce_diffSp_le_ker
 -- name    : GlobalTheory.FullRankCoinv.JacReduce.diffSp_le_ker
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:40:29.49063+00:00
 -- url     : https://prove2.me/theorems/2ccebc00-5427-5f21-995e-005941d60595

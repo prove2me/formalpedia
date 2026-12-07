@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_ad.Thm_GlobalTheory_GaussDiv_exists_int_of_pow_eq_one
 -- name    : GlobalTheory.GaussDiv.exists_int_of_pow_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:36:25.580679+00:00
 -- url     : https://prove2.me/theorems/88ad608e-77c7-5094-a060-16aed2c658ba

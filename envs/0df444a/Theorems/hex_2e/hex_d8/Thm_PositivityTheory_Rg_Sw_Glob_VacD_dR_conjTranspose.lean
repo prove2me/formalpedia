@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_d8.Thm_PositivityTheory_Rg_Sw_Glob_VacD_dR_conjTranspose
 -- name    : PositivityTheory.Rg.Sw.Glob.VacD.dR_conjTranspose
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:22:03.916742+00:00
 -- url     : https://prove2.me/theorems/2ed8efb6-62a1-58c0-89cd-ee75a214cec0

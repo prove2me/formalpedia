@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_75.hex_2f.Thm_ArgmaxDeFinetti_eq_2_15_2_16
 -- name    : ArgmaxDeFinetti.eq_2_15_2_16
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:42:16.393715+00:00
 -- url     : https://prove2.me/theorems/752fd6ca-ac2a-4d3d-9ff9-b78f80d8bd8b
 -- title:

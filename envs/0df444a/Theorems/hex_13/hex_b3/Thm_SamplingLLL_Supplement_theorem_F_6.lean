@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_13.hex_b3.Thm_SamplingLLL_Supplement_theorem_F_6
 -- name    : SamplingLLL.Supplement.theorem_F_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-22T05:01:14.539652+00:00
 -- url     : https://prove2.me/theorems/13b311b9-a41e-4dcb-9218-4ab58c13880c
 -- title:

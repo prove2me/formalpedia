@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d4.hex_0b.Def_NondualOpt_FinLaw_expect
 -- name    : NondualOpt_FinLaw_expect
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T23:58:41.268307+00:00
 -- url     : https://prove2.me/theorems/d40b736c-d21b-4ec0-b8c2-738007a6cb21
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_eb.hex_70.Thm_PetzMix_lemma_5_1
 -- name    : PetzMix.lemma_5_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T04:16:46.68389+00:00
 -- url     : https://prove2.me/theorems/eb701735-e910-4bc5-9dad-9225937c6839
 -- title:

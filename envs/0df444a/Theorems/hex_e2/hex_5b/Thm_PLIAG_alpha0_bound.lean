@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e2.hex_5b.Thm_PLIAG_alpha0_bound
 -- name    : PLIAG.alpha0_bound
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:27:40.583199+00:00
 -- url     : https://prove2.me/theorems/e25b4cad-608d-45a4-b9a7-1deee989fc76
 -- title:

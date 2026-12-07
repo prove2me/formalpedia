@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ab.hex_14.Thm_SpacePropTest_Supplement_theorem_38
 -- name    : SpacePropTest.Supplement.theorem_38
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:45:26.733405+00:00
 -- url     : https://prove2.me/theorems/ab1454f5-7403-4a91-85fc-1c1def0e4ed2
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_08.hex_6e.Thm_AFIsingKS_cm_contiguity
 -- name    : AFIsingKS.cm_contiguity
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T10:16:43.119064+00:00
 -- url     : https://prove2.me/theorems/086eccb6-d29d-46c8-a4a2-143e598fa6b8
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_db.Thm_GlobalTheory_GoodTop_exists_goodPatch
 -- name    : GlobalTheory.GoodTop.exists_goodPatch
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:37:43.362292+00:00
 -- url     : https://prove2.me/theorems/41db1378-4720-5a87-a3fd-d1eb0a887fd1

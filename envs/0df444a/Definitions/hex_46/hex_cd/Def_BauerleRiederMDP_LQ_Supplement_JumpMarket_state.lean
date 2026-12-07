@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_46.hex_cd.Def_BauerleRiederMDP_LQ_Supplement_JumpMarket_state
 -- name    : BauerleRiederMDP_LQ_Supplement_JumpMarket_state
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-26T23:16:37.449127+00:00
 -- url     : https://prove2.me/theorems/46cdb331-eb2c-593d-baf9-fb2eaf724434
 -- title:

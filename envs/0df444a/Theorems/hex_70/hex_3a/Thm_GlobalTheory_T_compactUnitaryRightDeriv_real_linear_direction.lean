@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_3a.Thm_GlobalTheory_T_compactUnitaryRightDeriv_real_linear_direction
 -- name    : GlobalTheory.T.compactUnitaryRightDeriv_real_linear_direction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:03:30.214653+00:00
 -- url     : https://prove2.me/theorems/703aca1b-28fd-5fee-969a-2fbb824de033

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_99.hex_d7.Def_GreedyReusableNet_Rew
 -- name    : GreedyReusableNet_Rew
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:37:03.729256+00:00
 -- url     : https://prove2.me/theorems/99d7c64a-3e32-446f-ab21-3993f5a475dd
 -- title:

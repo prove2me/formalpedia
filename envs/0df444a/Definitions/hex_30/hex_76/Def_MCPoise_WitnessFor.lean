@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_30.hex_76.Def_MCPoise_WitnessFor
 -- name    : MCPoise_WitnessFor
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:29:06.876091+00:00
 -- url     : https://prove2.me/theorems/30768c7b-5c65-4902-8bb8-31741d193618
 -- title:

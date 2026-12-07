@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_71.hex_bd.Def_CopylessCRA_Supplement_IsUnipotentSeries
 -- name    : CopylessCRA_Supplement_IsUnipotentSeries
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T02:57:03.310203+00:00
 -- url     : https://prove2.me/theorems/71bd4510-a423-4367-95e2-81c4f9fe5cff
 -- title:

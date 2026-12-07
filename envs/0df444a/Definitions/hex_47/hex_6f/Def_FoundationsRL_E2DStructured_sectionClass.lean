@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_47.hex_6f.Def_FoundationsRL_E2DStructured_sectionClass
 -- name    : FoundationsRL_E2DStructured_sectionClass
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:20:01.117984+00:00
 -- url     : https://prove2.me/theorems/476f949e-ea47-4301-941b-427590a56e4e
 -- title:

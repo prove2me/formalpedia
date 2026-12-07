@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a1.hex_1e.Thm_TwoFoldOPI_Supplement_theorem_7_5
 -- name    : TwoFoldOPI.Supplement.theorem_7_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T14:07:29.079409+00:00
 -- url     : https://prove2.me/theorems/a11e870f-aecd-48ef-b751-8f67f076c838
 -- title:

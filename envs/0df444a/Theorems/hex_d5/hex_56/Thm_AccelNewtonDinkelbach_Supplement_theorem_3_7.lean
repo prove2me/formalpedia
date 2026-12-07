@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d5.hex_56.Thm_AccelNewtonDinkelbach_Supplement_theorem_3_7
 -- name    : AccelNewtonDinkelbach.Supplement.theorem_3_7
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-27T01:02:37.457731+00:00
 -- url     : https://prove2.me/theorems/d5567834-d068-4079-9b44-eea74fa23d3a
 -- title:

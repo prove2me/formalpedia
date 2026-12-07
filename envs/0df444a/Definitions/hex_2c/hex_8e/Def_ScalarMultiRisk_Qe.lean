@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2c.hex_8e.Def_ScalarMultiRisk_Qe
 -- name    : ScalarMultiRisk_Qe
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:18:33.611181+00:00
 -- url     : https://prove2.me/theorems/2c8e7709-56e2-45fe-95f3-828597a7908f
 -- title:

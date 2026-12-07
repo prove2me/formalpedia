@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_d7.Thm_QuantumLTF_Membership_Supplement_qht_tag_degree_clean
 -- name    : QuantumLTF.Membership.Supplement.qht_tag_degree_clean
--- status  : Open
+-- status  : Proved
 -- author  : @stockfish-soup
 -- created : 2026-12-04T17:28:04.809291+00:00
 -- url     : https://prove2.me/theorems/bdd7fea9-f0e0-5a13-ae94-83451fe39d78

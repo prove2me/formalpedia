@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2a.hex_64.Thm_ManIAL_lemma_3_4
 -- name    : ManIAL.lemma_3_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:13:14.609612+00:00
 -- url     : https://prove2.me/theorems/2a6419f0-9565-42a9-90bb-6c64880f50ea
 -- title:

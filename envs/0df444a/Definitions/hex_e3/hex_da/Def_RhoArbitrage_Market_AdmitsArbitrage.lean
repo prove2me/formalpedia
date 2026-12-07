@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e3.hex_da.Def_RhoArbitrage_Market_AdmitsArbitrage
 -- name    : RhoArbitrage_Market_AdmitsArbitrage
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T04:25:52.310123+00:00
 -- url     : https://prove2.me/theorems/e3dabcd7-eda5-4346-b5f1-3e2b00f85604
 -- title:

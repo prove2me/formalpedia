@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fe.hex_67.Def_KallMayerSLP_Multistage_ex31Cell
 -- name    : KallMayerSLP_Multistage_ex31Cell
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:17:09.726545+00:00
 -- url     : https://prove2.me/theorems/fe674d13-e79f-454f-b216-0471eee8d27c
 -- title:

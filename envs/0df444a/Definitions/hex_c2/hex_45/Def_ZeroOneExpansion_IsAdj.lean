@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c2.hex_45.Def_ZeroOneExpansion_IsAdj
 -- name    : ZeroOneExpansion_IsAdj
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:20:12.16011+00:00
 -- url     : https://prove2.me/theorems/c245e48d-58e3-4867-8a1b-f64b4e56e5ca
 -- title:

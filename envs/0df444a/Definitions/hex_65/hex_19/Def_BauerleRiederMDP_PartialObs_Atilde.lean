@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_65.hex_19.Def_BauerleRiederMDP_PartialObs_Atilde
 -- name    : BauerleRiederMDP_PartialObs_Atilde
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T07:01:16.134745+00:00
 -- url     : https://prove2.me/theorems/65190103-2154-4960-ad3d-552e1250160c
 -- title:

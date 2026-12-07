@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_86.hex_c5.Thm_F3SubsetSum_claim_4_14
 -- name    : F3SubsetSum.claim_4_14
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:30:39.745933+00:00
 -- url     : https://prove2.me/theorems/86c5bc48-7c00-4547-9ab1-bd044608c958
 -- title:

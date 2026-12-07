@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7a.hex_28.Def_FoundationsRL_OnlineLearning_ExponentialWeights
 -- name    : FoundationsRL_OnlineLearning_ExponentialWeights
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:18:37.218213+00:00
 -- url     : https://prove2.me/theorems/7a2878af-41bc-49b1-bd7f-00969c2c1025
 -- title:

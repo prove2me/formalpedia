@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bb.hex_2e.Def_LCPlanarSteiner_ThreePieces
 -- name    : LCPlanarSteiner_ThreePieces
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T17:03:35.575199+00:00
 -- url     : https://prove2.me/theorems/bb2e9b85-97a9-4d48-aa06-1dcd77dffe64
 -- title:

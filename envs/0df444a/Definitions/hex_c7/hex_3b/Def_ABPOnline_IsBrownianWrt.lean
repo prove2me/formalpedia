@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c7.hex_3b.Def_ABPOnline_IsBrownianWrt
 -- name    : ABPOnline_IsBrownianWrt
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:54:31.975007+00:00
 -- url     : https://prove2.me/theorems/c73b12bd-b4f8-4d93-b7fa-8e55f038c227
 -- title:

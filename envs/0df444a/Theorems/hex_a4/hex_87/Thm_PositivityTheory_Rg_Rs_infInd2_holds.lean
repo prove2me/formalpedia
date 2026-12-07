@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_87.Thm_PositivityTheory_Rg_Rs_infInd2_holds
 -- name    : PositivityTheory.Rg.Rs.infInd2_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:23:05.092913+00:00
 -- url     : https://prove2.me/theorems/a4874308-950f-57ed-995f-08503efad987

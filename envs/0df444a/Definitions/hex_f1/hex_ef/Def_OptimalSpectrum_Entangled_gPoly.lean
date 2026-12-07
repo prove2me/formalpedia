@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f1.hex_ef.Def_OptimalSpectrum_Entangled_gPoly
 -- name    : OptimalSpectrum_Entangled_gPoly
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:18:43.936831+00:00
 -- url     : https://prove2.me/theorems/f1efb620-4635-44c3-bfff-1a63956f5bd7
 -- title:

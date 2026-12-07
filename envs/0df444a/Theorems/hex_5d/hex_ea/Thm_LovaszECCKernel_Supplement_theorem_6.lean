@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5d.hex_ea.Thm_LovaszECCKernel_Supplement_theorem_6
 -- name    : LovaszECCKernel.Supplement.theorem_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:13:11.970377+00:00
 -- url     : https://prove2.me/theorems/5dea28fe-354c-4422-9040-890ceb3e2cea
 -- title:

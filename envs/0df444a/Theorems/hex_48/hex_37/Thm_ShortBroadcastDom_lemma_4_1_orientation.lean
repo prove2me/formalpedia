@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_48.hex_37.Thm_ShortBroadcastDom_lemma_4_1_orientation
 -- name    : ShortBroadcastDom.lemma_4_1_orientation
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:26:36.062566+00:00
 -- url     : https://prove2.me/theorems/48378c1a-8fc4-467e-b37c-e69a501c1b16
 -- title:

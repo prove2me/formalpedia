@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3a.hex_87.Def_UnionVolEst_Supplement_HasFrequencyAtMost
 -- name    : UnionVolEst_Supplement_HasFrequencyAtMost
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:08:55.672217+00:00
 -- url     : https://prove2.me/theorems/3a873c05-de51-4d88-9032-c26f84b5e934
 -- title:

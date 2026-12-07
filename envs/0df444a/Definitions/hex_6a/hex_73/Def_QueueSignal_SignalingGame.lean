@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6a.hex_73.Def_QueueSignal_SignalingGame
 -- name    : QueueSignal_SignalingGame
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:05:01.567989+00:00
 -- url     : https://prove2.me/theorems/6a73eaad-dd87-455a-aa6d-e2442b471187
 -- title:

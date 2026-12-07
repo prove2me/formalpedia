@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_cc.Thm_GlobalTheory_Hk3_HoweDuality_fixed_mem_span
 -- name    : GlobalTheory.Hk3.HoweDuality.fixed_mem_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:38:04.718933+00:00
 -- url     : https://prove2.me/theorems/b6ccd72f-41a5-5f77-ba9c-637637abff0b

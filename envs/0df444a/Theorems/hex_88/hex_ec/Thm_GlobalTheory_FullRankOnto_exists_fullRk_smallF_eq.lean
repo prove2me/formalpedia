@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_ec.Thm_GlobalTheory_FullRankOnto_exists_fullRk_smallF_eq
 -- name    : GlobalTheory.FullRankOnto.exists_fullRk_smallF_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T20:15:41.934484+00:00
 -- url     : https://prove2.me/theorems/88ecb89f-c6a1-5364-8c58-587a788cce97

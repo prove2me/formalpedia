@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_da.Thm_GlobalTheory_T_euler_char_zero_dim_support
 -- name    : GlobalTheory.T.euler_char_zero_dim_support
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:03:23.868408+00:00
 -- url     : https://prove2.me/theorems/9bdaa1ee-97bf-51e2-ab41-c0a81aa86263

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_da.hex_b3.Thm_TemporalAgg_theorem_1_5
 -- name    : TemporalAgg.theorem_1_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:38:08.971387+00:00
 -- url     : https://prove2.me/theorems/dab3d311-67c1-4834-965b-6e2dac042b80
 -- title:

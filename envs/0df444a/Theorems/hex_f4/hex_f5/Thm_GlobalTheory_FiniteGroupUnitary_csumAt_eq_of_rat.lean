@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_f5.Thm_GlobalTheory_FiniteGroupUnitary_csumAt_eq_of_rat
 -- name    : GlobalTheory.FiniteGroupUnitary.csumAt_eq_of_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:09:43.986875+00:00
 -- url     : https://prove2.me/theorems/f4f5ec91-1f9b-567d-848a-ca864f70d742

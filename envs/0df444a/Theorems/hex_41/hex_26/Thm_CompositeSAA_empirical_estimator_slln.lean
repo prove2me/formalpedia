@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_41.hex_26.Thm_CompositeSAA_empirical_estimator_slln
 -- name    : CompositeSAA.empirical_estimator_slln
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:36:17.03542+00:00
 -- url     : https://prove2.me/theorems/4126d6e7-b422-49f0-a638-64b4b3518262
 -- title:

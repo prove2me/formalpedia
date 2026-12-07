@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f4.hex_19.Thm_ExitSpirals_lemma_9
 -- name    : ExitSpirals.lemma_9
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:01:52.889047+00:00
 -- url     : https://prove2.me/theorems/f41978f6-f6c4-4c19-b7e2-296d8901e3f7
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3a.hex_73.Def_DecQueueLearning_ProbSpace
 -- name    : DecQueueLearning_ProbSpace
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T14:40:13.385989+00:00
 -- url     : https://prove2.me/theorems/3a73e032-e5f7-4e94-a32d-08905df40ec3
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_2f.Thm_GlobalTheory_LoopAct_exists_upUni_of_inS
 -- name    : GlobalTheory.LoopAct.exists_upUni_of_inS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:45:58.267474+00:00
 -- url     : https://prove2.me/theorems/712fb770-d900-5e48-ab20-aaa57b48ec07

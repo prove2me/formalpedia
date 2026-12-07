@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_12.Thm_GlobalTheory_T_isSemilinearBaseChange_of_basis_maps_to_basis
 -- name    : GlobalTheory.T.isSemilinearBaseChange_of_basis_maps_to_basis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:05:59.794899+00:00
 -- url     : https://prove2.me/theorems/db12f8da-4802-5622-8aa0-e7bd226baf61

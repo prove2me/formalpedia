@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4d.hex_af.Def_LindbladShallow_localDecomp
 -- name    : LindbladShallow_localDecomp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T04:21:26.124857+00:00
 -- url     : https://prove2.me/theorems/4dafb1d3-2703-40cc-86f4-32d67f4b4a42
 -- title:

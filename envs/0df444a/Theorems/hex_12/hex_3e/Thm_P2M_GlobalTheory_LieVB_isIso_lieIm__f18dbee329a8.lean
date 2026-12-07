@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_3e.Thm_P2M_GlobalTheory_LieVB_isIso_lieIm__f18dbee329a8
 -- name    : P2M_GlobalTheory_LieVB_isIso_lieIm__f18dbee329a8
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:40:22.327505+00:00
 -- url     : https://prove2.me/theorems/123ea172-39f2-55f9-b56a-404f6df28c9c

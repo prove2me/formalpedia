@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0d.hex_b0.Def_MultiSelectPandora_RawInst_Valid
 -- name    : MultiSelectPandora_RawInst_Valid
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:03:45.336564+00:00
 -- url     : https://prove2.me/theorems/0db0eb90-2991-4d1d-b1f3-044cf29a018c
 -- title:

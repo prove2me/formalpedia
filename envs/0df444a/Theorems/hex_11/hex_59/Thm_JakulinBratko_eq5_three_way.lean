@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_11.hex_59.Thm_JakulinBratko_eq5_three_way
 -- name    : JakulinBratko.eq5_three_way
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T16:03:15.555935+00:00
 -- url     : https://prove2.me/theorems/11592622-8f01-4437-9e11-f0bc389d8366
 -- title:

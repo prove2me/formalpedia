@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_26.Thm_GlobalTheory_DefPt_ReadsPt_existsUnique_isRd
 -- name    : GlobalTheory.DefPt.ReadsPt.existsUnique_isRd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:31:51.403762+00:00
 -- url     : https://prove2.me/theorems/da264e38-be74-57e2-84e6-d5d33246eae7

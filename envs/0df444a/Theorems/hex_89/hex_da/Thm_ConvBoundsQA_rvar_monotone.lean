@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_89.hex_da.Thm_ConvBoundsQA_rvar_monotone
 -- name    : ConvBoundsQA.rvar_monotone
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:27:59.268163+00:00
 -- url     : https://prove2.me/theorems/89da7e24-1db1-4a5b-9531-78aa1e2ae74b
 -- title:

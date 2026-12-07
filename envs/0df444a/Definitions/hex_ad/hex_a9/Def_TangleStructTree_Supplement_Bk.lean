@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ad.hex_a9.Def_TangleStructTree_Supplement_Bk
 -- name    : TangleStructTree_Supplement_Bk
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:09:18.261373+00:00
 -- url     : https://prove2.me/theorems/ada921f6-f745-47df-a03b-74e0ee026e24
 -- title:

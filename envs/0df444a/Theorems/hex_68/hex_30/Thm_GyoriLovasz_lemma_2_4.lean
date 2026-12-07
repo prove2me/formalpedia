@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_68.hex_30.Thm_GyoriLovasz_lemma_2_4
 -- name    : GyoriLovasz.lemma_2_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:51:38.62045+00:00
 -- url     : https://prove2.me/theorems/6830b4d6-c455-4612-b848-f460e90ebbcb
 -- title:

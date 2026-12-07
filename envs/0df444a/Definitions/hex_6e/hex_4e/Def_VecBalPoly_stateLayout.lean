@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6e.hex_4e.Def_VecBalPoly_stateLayout
 -- name    : VecBalPoly_stateLayout
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T23:10:47.848116+00:00
 -- url     : https://prove2.me/theorems/6e4e9de3-e0cf-44a8-aa46-2b78c8241c36
 -- title:

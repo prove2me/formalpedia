@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_65.Thm_PositivityTheory_ThKF0_Grow_nsq_sum_le
 -- name    : PositivityTheory.ThKF0.Grow.nsq_sum_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:40:14.633356+00:00
 -- url     : https://prove2.me/theorems/11656837-04fd-5a93-a4a9-783a1df908b7

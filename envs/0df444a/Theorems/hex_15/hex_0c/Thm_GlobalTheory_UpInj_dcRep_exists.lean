@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_0c.Thm_GlobalTheory_UpInj_dcRep_exists
 -- name    : GlobalTheory.UpInj.dcRep_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:27:17.250999+00:00
 -- url     : https://prove2.me/theorems/150c8599-0a3b-56fc-ac20-06a6853e2f22

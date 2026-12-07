@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_51.hex_17.Thm_RollingProbeQN_Convex_eq_66_67
 -- name    : RollingProbeQN.Convex.eq_66_67
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:28:51.369924+00:00
 -- url     : https://prove2.me/theorems/5117391e-5dde-4cf0-ab68-2a6f42246bfe
 -- title:

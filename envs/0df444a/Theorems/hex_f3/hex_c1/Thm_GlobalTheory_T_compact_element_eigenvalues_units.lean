@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_c1.Thm_GlobalTheory_T_compact_element_eigenvalues_units
 -- name    : GlobalTheory.T.compact_element_eigenvalues_units
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:04:32.421602+00:00
 -- url     : https://prove2.me/theorems/f3c1f7a8-e19b-5e9d-a3ca-8066f33f43e3

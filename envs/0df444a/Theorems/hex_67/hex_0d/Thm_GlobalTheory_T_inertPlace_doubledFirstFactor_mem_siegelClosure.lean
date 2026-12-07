@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_0d.Thm_GlobalTheory_T_inertPlace_doubledFirstFactor_mem_siegelClosure
 -- name    : GlobalTheory.T.inertPlace_doubledFirstFactor_mem_siegelClosure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:09:50.038465+00:00
 -- url     : https://prove2.me/theorems/670db527-c541-5981-a5b9-d6b16adfc79d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_26.Thm_GlobalTheory_T_weight_line_class_flag_determinant_expansion
 -- name    : GlobalTheory.T.weight_line_class_flag_determinant_expansion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:22:31.844499+00:00
 -- url     : https://prove2.me/theorems/6026ccb0-e502-53d1-9e9e-7153a1b7db21

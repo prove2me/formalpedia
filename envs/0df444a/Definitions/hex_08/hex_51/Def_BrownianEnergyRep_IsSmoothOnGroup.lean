@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_08.hex_51.Def_BrownianEnergyRep_IsSmoothOnGroup
 -- name    : BrownianEnergyRep_IsSmoothOnGroup
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T07:00:35.076935+00:00
 -- url     : https://prove2.me/theorems/0851f0a0-089d-43ba-9990-a3c2d29d5df0
 -- title:

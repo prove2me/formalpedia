@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_85.hex_27.Def_DissolveCDF_IsStationaryOCP
 -- name    : DissolveCDF_IsStationaryOCP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:30:53.005143+00:00
 -- url     : https://prove2.me/theorems/85277c5c-1837-4c55-a243-66e62e71fc5d
 -- title:

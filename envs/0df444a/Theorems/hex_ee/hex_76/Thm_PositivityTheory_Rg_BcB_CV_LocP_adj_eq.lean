@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_76.Thm_PositivityTheory_Rg_BcB_CV_LocP_adj_eq
 -- name    : PositivityTheory.Rg.BcB.CV.LocP.adj_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:32:34.850992+00:00
 -- url     : https://prove2.me/theorems/ee769ae6-a8b9-55b8-afd4-7d2991150e86

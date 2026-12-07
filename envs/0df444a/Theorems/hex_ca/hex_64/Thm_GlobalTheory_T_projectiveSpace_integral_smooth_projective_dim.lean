@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_64.Thm_GlobalTheory_T_projectiveSpace_integral_smooth_projective_dim
 -- name    : GlobalTheory.T.projectiveSpace_integral_smooth_projective_dim
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:09:04.978479+00:00
 -- url     : https://prove2.me/theorems/ca64a2c2-c2de-583e-833b-48cca71a47d7

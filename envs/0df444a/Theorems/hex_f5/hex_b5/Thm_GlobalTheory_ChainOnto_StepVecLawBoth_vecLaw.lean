@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_b5.Thm_GlobalTheory_ChainOnto_StepVecLawBoth_vecLaw
 -- name    : GlobalTheory.ChainOnto.StepVecLawBoth.vecLaw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:44:54.349128+00:00
 -- url     : https://prove2.me/theorems/f5b55cc5-021f-52e5-968d-ecd318c10079

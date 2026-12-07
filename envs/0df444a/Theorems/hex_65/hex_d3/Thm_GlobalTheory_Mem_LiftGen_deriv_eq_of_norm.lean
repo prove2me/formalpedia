@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_d3.Thm_GlobalTheory_Mem_LiftGen_deriv_eq_of_norm
 -- name    : GlobalTheory.Mem.LiftGen.deriv_eq_of_norm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:23:26.573364+00:00
 -- url     : https://prove2.me/theorems/65d331b6-d47c-545d-b79d-1010d9008a5c

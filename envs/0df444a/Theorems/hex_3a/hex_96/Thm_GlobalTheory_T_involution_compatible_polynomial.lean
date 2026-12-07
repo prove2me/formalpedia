@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_96.Thm_GlobalTheory_T_involution_compatible_polynomial
 -- name    : GlobalTheory.T.involution_compatible_polynomial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:09:20.535547+00:00
 -- url     : https://prove2.me/theorems/3a965b9f-df13-5634-99fd-761e3ec0876e

@@ -1,0 +1,25 @@
+-- Prove2me | solution 2 for Formalism.FourierDecayAlt.P.Fr3.io_one
+-- status  : ACCEPTED   (prove)
+-- author  : @もち
+-- created : 2026-12-07T15:04:16.360487+00:00
+-- url     : https://prove2.me/submissions/75835233-3381-4b53-9d27-2309e3ee2ab1
+
+import Definitions.hex_74.hex_c2.Def_Formalism_HermitianCurvature_StatementFr
+import Definitions.hex_60.hex_b2.Def_Formalism_YangianSpanCharacter_YangianRelationFirst
+import Definitions.hex_6c.hex_9b.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_RuleGD
+import Definitions.hex_66.hex_df.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_RuleSS
+import Definitions.hex_8b.hex_13.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_QuasiDeterminantFromEntries
+import Definitions.hex_82.hex_cd.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_L0ConstantPartCommute
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open Matrix Formalism.YangianSpanCharacter.T Formalism.YangianSpanCharacter.Y Formalism.FourierDecayAlt.R Formalism.FourierDecayAlt.Wd Formalism.FourierDecayAlt.Fr
+open Formalism Formalism.FourierDecayAlt Formalism.FourierDecayAlt.P Formalism.FourierDecayAlt.P.Fr3
+variable {A S : Type} [Ring A] [Algebra ℂ A] [Fintype S] [DecidableEq S]
+theorem solution : (io (1 : A) : SlopeTestRemainingChoices S A) = 1 := by 
+  first | rfl | exact map_zero _ | exact map_one _ | exact map_add _ _ _ | exact map_sub _ _ _ | exact map_neg _ _ | exact map_mul _ _ _ | exact map_smul _ _ _ | exact map_inv₀ _ _ | simp

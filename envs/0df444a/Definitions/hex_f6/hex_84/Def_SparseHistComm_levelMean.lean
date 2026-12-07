@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f6.hex_84.Def_SparseHistComm_levelMean
 -- name    : SparseHistComm_levelMean
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:36:49.972193+00:00
 -- url     : https://prove2.me/theorems/f684c46a-08cd-4c67-86a0-00ac1806441d
 -- title:

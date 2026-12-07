@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_7c.Thm_P2M_GlobalTheory_CompanionTheory_GunrInert_sigR_tmul__bdcb183371d3
 -- name    : P2M_GlobalTheory_CompanionTheory_GunrInert_sigR_tmul__bdcb183371d3
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:18:31.576592+00:00
 -- url     : https://prove2.me/theorems/8d7cb70f-d436-5205-bfc8-4e9b420d70cf

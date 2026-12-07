@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_89.hex_ee.Thm_LSAPR_proposition_4
 -- name    : LSAPR.proposition_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:33:09.939992+00:00
 -- url     : https://prove2.me/theorems/89ee29f1-e2a9-4d9e-9964-d5c3593051a6
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_cb.Thm_Formalism_L2_SG_Pf_ProdEApprox_mem_R_of_sub_one
 -- name    : Formalism.L2.SG.Pf.ProdEApprox.mem_R_of_sub_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T23:28:27.920487+00:00
 -- url     : https://prove2.me/theorems/21cb06dc-2e0c-5c2e-809f-e273174b98cc

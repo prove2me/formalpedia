@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ea.hex_3b.Def_ConstrSOSP_MCode_inSym
 -- name    : ConstrSOSP_MCode_inSym
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:59:06.666309+00:00
 -- url     : https://prove2.me/theorems/ea3b2a65-6939-498d-90d3-aa0f5ab706ec
 -- title:

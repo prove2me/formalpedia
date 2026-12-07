@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b2.hex_b9.Thm_DualTwoStageRO_lagrange_duality_refined_slater
 -- name    : DualTwoStageRO.lagrange_duality_refined_slater
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:47:57.057122+00:00
 -- url     : https://prove2.me/theorems/b2b96e15-f203-44c0-b371-fdea5bf6158d
 -- title:

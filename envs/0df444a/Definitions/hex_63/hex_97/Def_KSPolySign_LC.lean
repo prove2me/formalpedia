@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_63.hex_97.Def_KSPolySign_LC
 -- name    : KSPolySign_LC
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T22:33:10.12135+00:00
 -- url     : https://prove2.me/theorems/6397e9cb-0e51-44a0-858e-4aea5be1db91
 -- title:

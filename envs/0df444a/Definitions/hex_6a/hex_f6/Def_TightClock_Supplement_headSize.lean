@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6a.hex_f6.Def_TightClock_Supplement_headSize
 -- name    : TightClock_Supplement_headSize
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T18:13:57.866146+00:00
 -- url     : https://prove2.me/theorems/6af6f385-0a7b-4197-8f69-cd9a0f040ed2
 -- title:

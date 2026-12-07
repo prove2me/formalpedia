@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_30.hex_48.Thm_EvasivePatterns_lemma_5_3
 -- name    : EvasivePatterns.lemma_5_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T22:28:13.862965+00:00
 -- url     : https://prove2.me/theorems/3048bbe6-3b26-4444-964c-1f32e18105a7
 -- title:

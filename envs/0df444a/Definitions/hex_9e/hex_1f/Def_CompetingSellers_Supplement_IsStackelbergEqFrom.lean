@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9e.hex_1f.Def_CompetingSellers_Supplement_IsStackelbergEqFrom
 -- name    : CompetingSellers_Supplement_IsStackelbergEqFrom
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T17:32:05.91659+00:00
 -- url     : https://prove2.me/theorems/9e1f366d-6e4d-4ce4-9f54-82c32ad1a9b3
 -- title:

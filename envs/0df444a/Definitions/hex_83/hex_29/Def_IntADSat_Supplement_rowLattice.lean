@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_83.hex_29.Def_IntADSat_Supplement_rowLattice
 -- name    : IntADSat_Supplement_rowLattice
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:51:33.609452+00:00
 -- url     : https://prove2.me/theorems/8329e8e8-96ee-4904-8804-a1da287a1ffb
 -- title:

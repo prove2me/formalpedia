@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_8f.Thm_GlobalTheory_LieInt_trace_map_conj
 -- name    : GlobalTheory.LieInt.trace_map_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:44:30.475731+00:00
 -- url     : https://prove2.me/theorems/d38fdaae-b13e-5411-a3c1-f466b6c272ef

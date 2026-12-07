@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_df.Thm_GlobalTheory_ConeSmallSer_disjoint_lm_big
 -- name    : GlobalTheory.ConeSmallSer.disjoint_lm_big
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:26:52.540783+00:00
 -- url     : https://prove2.me/theorems/69dfec3b-adbd-587e-91e3-c9b5703d45a7

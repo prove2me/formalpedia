@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_31.hex_5b.Thm_RelQueryPTime_cell_tableau
 -- name    : RelQueryPTime.cell_tableau
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:40:41.361207+00:00
 -- url     : https://prove2.me/theorems/315b1d40-d8e3-4f50-b890-9e29b8765ab7
 -- title:

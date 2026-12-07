@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ee.hex_ca.Def_SpencerEight_eCircRow
 -- name    : SpencerEight_eCircRow
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:10:38.202557+00:00
 -- url     : https://prove2.me/theorems/eeca10c2-9ee9-42c4-b4de-c28e951e0931
 -- title:

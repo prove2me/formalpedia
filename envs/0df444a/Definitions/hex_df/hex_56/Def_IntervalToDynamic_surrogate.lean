@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_df.hex_56.Def_IntervalToDynamic_surrogate
 -- name    : IntervalToDynamic_surrogate
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:20:41.697756+00:00
 -- url     : https://prove2.me/theorems/df564324-4edf-4339-ae35-ef2596c0b8b5
 -- title:

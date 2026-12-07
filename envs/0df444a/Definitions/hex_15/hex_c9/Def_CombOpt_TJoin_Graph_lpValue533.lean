@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_15.hex_c9.Def_CombOpt_TJoin_Graph_lpValue533
 -- name    : CombOpt_TJoin_Graph_lpValue533
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:06:26.4051+00:00
 -- url     : https://prove2.me/theorems/15c95ff3-0032-4f17-8755-065e36d43a40
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_2b.Thm_GlobalTheory_T_mem_deeperLevel_iff_matrices_mod_place_symmetric
 -- name    : GlobalTheory.T.mem_deeperLevel_iff_matrices_mod_place_symmetric
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:08:55.630054+00:00
 -- url     : https://prove2.me/theorems/c72b1005-3915-5c7b-8761-b0c47f4cb89b

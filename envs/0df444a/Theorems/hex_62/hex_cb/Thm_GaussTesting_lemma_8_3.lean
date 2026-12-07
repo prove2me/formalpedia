@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_62.hex_cb.Thm_GaussTesting_lemma_8_3
 -- name    : GaussTesting.lemma_8_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T17:00:37.949724+00:00
 -- url     : https://prove2.me/theorems/62cb4401-9a05-49b6-866e-d22aa8cef043
 -- title:

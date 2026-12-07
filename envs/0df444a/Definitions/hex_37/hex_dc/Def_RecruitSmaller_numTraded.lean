@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_37.hex_dc.Def_RecruitSmaller_numTraded
 -- name    : RecruitSmaller_numTraded
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:11:25.742926+00:00
 -- url     : https://prove2.me/theorems/37dc9b0c-1526-421a-91e7-77d3925fab8b
 -- title:

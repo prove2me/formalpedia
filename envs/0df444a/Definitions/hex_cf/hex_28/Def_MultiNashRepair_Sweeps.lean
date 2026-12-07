@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cf.hex_28.Def_MultiNashRepair_Sweeps
 -- name    : MultiNashRepair_Sweeps
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T22:29:43.61237+00:00
 -- url     : https://prove2.me/theorems/cf28f65e-3033-4a5c-a59e-32314e298c43
 -- title:

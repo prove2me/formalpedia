@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7e.hex_98.Def_ReadTwiceCount_Formula
 -- name    : ReadTwiceCount_Formula
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:38:47.854331+00:00
 -- url     : https://prove2.me/theorems/7e98b8c7-a6e7-42d6-b98f-28e06d8bceae
 -- title:

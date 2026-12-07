@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_6e.Thm_GlobalTheory_FrameColSmul_map_col_mul
 -- name    : GlobalTheory.FrameColSmul.map_col_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:40:26.462121+00:00
 -- url     : https://prove2.me/theorems/106e4163-da21-56dd-88d0-00a2744792ed

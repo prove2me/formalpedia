@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_79.hex_66.Def_KallMayerSLP_KKT_lagrangian
 -- name    : KallMayerSLP_KKT_lagrangian
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:08:46.609312+00:00
 -- url     : https://prove2.me/theorems/7966c78c-76e4-418f-a25d-dec172c7d719
 -- title:

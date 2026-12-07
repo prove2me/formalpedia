@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_5c.Thm_UpperTheory_ConvolutionTheory_R2_M_cD_nU
 -- name    : UpperTheory.ConvolutionTheory.R2.M.cD_nU
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:35:02.37136+00:00
 -- url     : https://prove2.me/theorems/7e5c1b04-d200-5551-bd56-ebe917b888f0

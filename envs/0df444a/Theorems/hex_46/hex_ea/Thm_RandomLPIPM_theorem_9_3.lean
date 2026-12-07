@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_46.hex_ea.Thm_RandomLPIPM_theorem_9_3
 -- name    : RandomLPIPM.theorem_9_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:10:44.991383+00:00
 -- url     : https://prove2.me/theorems/46ea36d8-61cc-4838-a354-ee3940ae621d
 -- title:

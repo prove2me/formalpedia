@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_99.hex_af.Def_SmoothedNash_Supplement_gaussPerturbLaw
 -- name    : SmoothedNash_Supplement_gaussPerturbLaw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T23:08:40.777302+00:00
 -- url     : https://prove2.me/theorems/99af4be1-872e-46f7-a032-50c24e0e0673
 -- title:

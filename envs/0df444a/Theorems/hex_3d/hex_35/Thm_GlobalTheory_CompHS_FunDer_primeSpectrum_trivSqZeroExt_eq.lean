@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_35.Thm_GlobalTheory_CompHS_FunDer_primeSpectrum_trivSqZeroExt_eq
 -- name    : GlobalTheory.CompHS.FunDer.primeSpectrum_trivSqZeroExt_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:24:07.281479+00:00
 -- url     : https://prove2.me/theorems/3d351de6-d4b6-5fa5-b5c8-eddd9ee8fdc7

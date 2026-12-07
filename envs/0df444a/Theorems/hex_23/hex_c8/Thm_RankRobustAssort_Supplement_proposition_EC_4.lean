@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_23.hex_c8.Thm_RankRobustAssort_Supplement_proposition_EC_4
 -- name    : RankRobustAssort.Supplement.proposition_EC_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T03:39:01.540844+00:00
 -- url     : https://prove2.me/theorems/23c8a4f5-ba44-4894-95f1-f7225d35ebf9
 -- title:

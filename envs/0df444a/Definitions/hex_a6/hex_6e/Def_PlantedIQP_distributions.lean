@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a6.hex_6e.Def_PlantedIQP_distributions
 -- name    : PlantedIQP_distributions
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:21:13.218626+00:00
 -- url     : https://prove2.me/theorems/a66e8db1-6073-49fd-bc35-cce6c7c75c45
 -- title:

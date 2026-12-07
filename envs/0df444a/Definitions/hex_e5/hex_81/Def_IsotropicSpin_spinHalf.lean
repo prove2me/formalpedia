@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e5.hex_81.Def_IsotropicSpin_spinHalf
 -- name    : IsotropicSpin_spinHalf
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T04:24:16.015201+00:00
 -- url     : https://prove2.me/theorems/e5818f2b-5114-41bd-8237-2aece56467e7
 -- title:

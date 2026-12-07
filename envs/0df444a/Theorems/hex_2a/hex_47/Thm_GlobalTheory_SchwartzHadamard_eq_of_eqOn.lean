@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_47.Thm_GlobalTheory_SchwartzHadamard_eq_of_eqOn
 -- name    : GlobalTheory.SchwartzHadamard.eq_of_eqOn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:55:20.615917+00:00
 -- url     : https://prove2.me/theorems/2a473adb-5082-507a-bcd6-7fc9855f9429

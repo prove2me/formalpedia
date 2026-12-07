@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fb.hex_f8.Thm_DualMirrorAlloc_pivot_bound
 -- name    : DualMirrorAlloc.pivot_bound
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T14:03:43.214987+00:00
 -- url     : https://prove2.me/theorems/fbf8b8bf-ff2e-4a7e-bce0-c6f723d260fe
 -- title:

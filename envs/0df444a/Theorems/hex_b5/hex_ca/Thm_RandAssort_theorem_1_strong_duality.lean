@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b5.hex_ca.Thm_RandAssort_theorem_1_strong_duality
 -- name    : RandAssort.theorem_1_strong_duality
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T10:31:59.467952+00:00
 -- url     : https://prove2.me/theorems/b5caf0cd-6cb5-49c5-ac31-3d9fa99df0d3
 -- title:

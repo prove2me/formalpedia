@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_37.hex_1b.Def_RepellingPairs_PerfectMatching
 -- name    : RepellingPairs_PerfectMatching
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:01:52.913939+00:00
 -- url     : https://prove2.me/theorems/371bacec-17eb-4a09-a930-9b6bfdcbbdd0
 -- title:

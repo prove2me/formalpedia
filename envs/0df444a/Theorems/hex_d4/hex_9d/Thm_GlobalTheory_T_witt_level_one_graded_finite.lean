@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_9d.Thm_GlobalTheory_T_witt_level_one_graded_finite
 -- name    : GlobalTheory.T.witt_level_one_graded_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T06:06:19.240888+00:00
 -- url     : https://prove2.me/theorems/d49dcdfc-1160-51a8-a629-a8ab82536554

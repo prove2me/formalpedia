@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_24.Thm_GlobalTheory_CompanionTheory_ResidueInvolution_sigR_sigR
 -- name    : GlobalTheory.CompanionTheory.ResidueInvolution.sigR_sigR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:26:10.242687+00:00
 -- url     : https://prove2.me/theorems/fc246982-d49c-5c94-ae77-d7ed1a8e5f45

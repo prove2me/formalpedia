@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_df.hex_04.Thm_ThreshRankBIS_recovery_covers
 -- name    : ThreshRankBIS.recovery_covers
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T06:09:00.607174+00:00
 -- url     : https://prove2.me/theorems/df046a9e-cd06-4520-ac9c-c1a09ee5e7c7
 -- title:

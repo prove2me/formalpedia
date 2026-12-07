@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_e1.Thm_GlobalTheory_CompanionTheory_UnipotentNormalizer_main
 -- name    : GlobalTheory.CompanionTheory.UnipotentNormalizer.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T19:59:50.917581+00:00
 -- url     : https://prove2.me/theorems/7de109c9-9b63-58c9-8595-e280a0c65561

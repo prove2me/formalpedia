@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e0.hex_5d.Def_KarpLiptonOM_Supplement_prSP2
 -- name    : KarpLiptonOM_Supplement_prSP2
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:40:03.805185+00:00
 -- url     : https://prove2.me/theorems/e05d9264-30c6-41a9-a2ee-380df34cdaf7
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f5.hex_cf.Def_DynHaussler_dynCoverNum
 -- name    : DynHaussler_dynCoverNum
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:36:44.795206+00:00
 -- url     : https://prove2.me/theorems/f5cf5cee-12e1-4437-9804-583dd95d9235
 -- title:

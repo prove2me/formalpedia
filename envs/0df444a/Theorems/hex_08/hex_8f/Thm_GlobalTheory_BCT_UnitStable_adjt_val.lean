@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_8f.Thm_GlobalTheory_BCT_UnitStable_adjt_val
 -- name    : GlobalTheory.BCT.UnitStable.adjt_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:20:35.249109+00:00
 -- url     : https://prove2.me/theorems/088fb932-2c7e-5095-808b-43be0c7cabeb

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3c.hex_69.Def_MultiUnitProphet_MinRevenue
 -- name    : MultiUnitProphet_MinRevenue
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:12:30.32771+00:00
 -- url     : https://prove2.me/theorems/3c696a5a-34f8-411b-bedb-8d885b8312e2
 -- title:

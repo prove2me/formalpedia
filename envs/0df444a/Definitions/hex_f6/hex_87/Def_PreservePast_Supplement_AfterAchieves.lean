@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f6.hex_87.Def_PreservePast_Supplement_AfterAchieves
 -- name    : PreservePast_Supplement_AfterAchieves
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-22T04:25:33.579812+00:00
 -- url     : https://prove2.me/theorems/f687d817-7fb2-4591-91f6-9af113c6a172
 -- title:

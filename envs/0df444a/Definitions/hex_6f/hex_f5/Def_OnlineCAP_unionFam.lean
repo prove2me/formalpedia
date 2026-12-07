@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6f.hex_f5.Def_OnlineCAP_unionFam
 -- name    : OnlineCAP_unionFam
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:23:44.447249+00:00
 -- url     : https://prove2.me/theorems/6ff5f940-d433-4783-935e-8d169506ad43
 -- title:

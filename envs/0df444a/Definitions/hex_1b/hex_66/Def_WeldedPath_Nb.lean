@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1b.hex_66.Def_WeldedPath_Nb
 -- name    : WeldedPath_Nb
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T06:04:05.834282+00:00
 -- url     : https://prove2.me/theorems/1b66d8e2-72d4-472b-8387-0459e2595a8d
 -- title:

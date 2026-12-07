@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_76.Thm_PositivityTheory_ThKF_A_surj_of
 -- name    : PositivityTheory.ThKF.A.surj_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:21:55.37105+00:00
 -- url     : https://prove2.me/theorems/9b76b97a-3221-569b-9485-71e04ba755c7

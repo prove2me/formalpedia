@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_68.hex_d7.Def_CompetingSellers_priceRep
 -- name    : CompetingSellers_priceRep
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:05:53.510077+00:00
 -- url     : https://prove2.me/theorems/68d7e955-14dc-49e6-91f7-34687cb7a2c5
 -- title:

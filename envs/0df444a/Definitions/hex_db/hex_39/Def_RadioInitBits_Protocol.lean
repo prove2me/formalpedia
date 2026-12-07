@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_db.hex_39.Def_RadioInitBits_Protocol
 -- name    : RadioInitBits_Protocol
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:10:49.744596+00:00
 -- url     : https://prove2.me/theorems/db391855-12e7-4c87-8d93-9154b8d42542
 -- title:

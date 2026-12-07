@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a1.hex_4c.Thm_PopRAM_expected_time_B1
 -- name    : PopRAM.expected_time_B1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:23:33.320199+00:00
 -- url     : https://prove2.me/theorems/a14c6e4a-c373-4c74-8ed3-31655459aa66
 -- title:

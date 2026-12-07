@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_80.hex_3f.Def_CompNonlocal_Certificate_recEffect
 -- name    : CompNonlocal_Certificate_recEffect
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:45:36.7807+00:00
 -- url     : https://prove2.me/theorems/803f9cef-67c7-4ea6-b9d5-cc4fe234df73
 -- title:

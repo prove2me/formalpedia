@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8b.hex_32.Def_CNFLearnMQ_OProg
 -- name    : CNFLearnMQ_OProg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:11:29.045106+00:00
 -- url     : https://prove2.me/theorems/8b3282c8-27a3-4fb2-b132-fc2f208bab54
 -- title:

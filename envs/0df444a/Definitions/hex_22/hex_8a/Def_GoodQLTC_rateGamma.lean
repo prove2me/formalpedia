@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_22.hex_8a.Def_GoodQLTC_rateGamma
 -- name    : GoodQLTC_rateGamma
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:45:27.65779+00:00
 -- url     : https://prove2.me/theorems/228abb13-e8b5-405f-b4e2-374e7fc34d9f
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_0d.Thm_PositivityTheory_ThKG_Loc_Cone_Fin_Sp_indicator_cosetBoxV_mem_SB
 -- name    : PositivityTheory.ThKG.Loc.Cone.Fin.Sp.indicator_cosetBoxV_mem_SB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:42:13.579763+00:00
 -- url     : https://prove2.me/theorems/f60da9c8-b37b-58f7-8076-c1dbb48a8c2c

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d1.hex_4b.Thm_FastMinority_lemma_3_5_one_step_growth
 -- name    : FastMinority.lemma_3_5_one_step_growth
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:07:02.512257+00:00
 -- url     : https://prove2.me/theorems/d14b02ff-a3e9-4c90-ab97-77ff458d722a
 -- title:

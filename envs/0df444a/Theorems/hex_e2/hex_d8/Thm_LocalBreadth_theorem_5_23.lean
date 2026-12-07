@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e2.hex_d8.Thm_LocalBreadth_theorem_5_23
 -- name    : LocalBreadth.theorem_5_23
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:55:35.188052+00:00
 -- url     : https://prove2.me/theorems/e2d8ab54-3c7c-40a5-b4ed-671dd71151d4
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_99.hex_da.Def_QVolTransducer_Supplement_perpVec
 -- name    : QVolTransducer_Supplement_perpVec
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:32:31.801795+00:00
 -- url     : https://prove2.me/theorems/99da2fe4-e08c-495f-9a12-cecfac0f9412
 -- title:

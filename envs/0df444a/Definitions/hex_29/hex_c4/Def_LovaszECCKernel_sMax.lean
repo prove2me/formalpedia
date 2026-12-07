@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_29.hex_c4.Def_LovaszECCKernel_sMax
 -- name    : LovaszECCKernel_sMax
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:54:43.451012+00:00
 -- url     : https://prove2.me/theorems/29c482f5-e54b-400b-a326-38cbc160aa3a
 -- title:

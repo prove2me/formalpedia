@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a2.hex_fb.Thm_RotationLadder_Protocol_ladder_reaches
 -- name    : RotationLadder.Protocol.ladder_reaches
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:38:35.948421+00:00
 -- url     : https://prove2.me/theorems/a2fbb3d0-a574-44d8-acbc-640c1373fa01
 -- title:

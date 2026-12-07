@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_09.hex_d3.Thm_HiddenConvexSO_theorem_3
 -- name    : HiddenConvexSO.theorem_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:29:46.02041+00:00
 -- url     : https://prove2.me/theorems/09d321a4-b618-4ff5-8b39-64a784498e93
 -- title:

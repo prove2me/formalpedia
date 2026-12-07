@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_72.hex_1f.Thm_ConstrSOSP_searchReduces_trans
 -- name    : ConstrSOSP.searchReduces_trans
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:58:49.473508+00:00
 -- url     : https://prove2.me/theorems/721f5800-6f99-4ba7-bde9-3faf522cdb17
 -- title:

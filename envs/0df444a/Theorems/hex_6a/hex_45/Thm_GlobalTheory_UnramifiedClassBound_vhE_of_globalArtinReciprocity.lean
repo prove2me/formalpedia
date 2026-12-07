@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_45.Thm_GlobalTheory_UnramifiedClassBound_vhE_of_globalArtinReciprocity
 -- name    : GlobalTheory.UnramifiedClassBound.vhE_of_globalArtinReciprocity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:21:30.963142+00:00
 -- url     : https://prove2.me/theorems/6a45b323-d92c-592e-b725-07e23d47ce21

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_40.hex_ce.Def_BoolCSPDel_degZ
 -- name    : BoolCSPDel_degZ
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T15:53:53.515265+00:00
 -- url     : https://prove2.me/theorems/40cee6ae-c16e-4174-989c-953dc18fc39c
 -- title:

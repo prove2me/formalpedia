@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_de.Thm_GlobalTheory_ThK_TorusCentre_main
 -- name    : GlobalTheory.ThK.TorusCentre.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T22:35:16.157534+00:00
 -- url     : https://prove2.me/theorems/42de4f21-b952-5513-aaf3-cb2eff9d5e2a

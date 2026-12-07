@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_a8.Thm_GlobalTheory_RatCorr_inclR_injective
 -- name    : GlobalTheory.RatCorr.inclR_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:54:23.664363+00:00
 -- url     : https://prove2.me/theorems/26a86f4c-ad29-5e6d-923d-a7f0b9657752

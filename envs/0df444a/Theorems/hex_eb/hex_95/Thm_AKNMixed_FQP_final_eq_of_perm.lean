@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_eb.hex_95.Thm_AKNMixed_FQP_final_eq_of_perm
 -- name    : AKNMixed.FQP.final_eq_of_perm
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-10-30T03:21:41.461491+00:00
 -- url     : https://prove2.me/theorems/eb957dc3-447a-4fa8-8eda-205bc22f1209
 -- title:

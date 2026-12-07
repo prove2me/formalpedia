@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3d.hex_7f.Def_PerturbedWF_transNorm
 -- name    : PerturbedWF_transNorm
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T08:30:49.023191+00:00
 -- url     : https://prove2.me/theorems/3d7fab32-0e2e-46ac-90ae-65cc54844765
 -- title:

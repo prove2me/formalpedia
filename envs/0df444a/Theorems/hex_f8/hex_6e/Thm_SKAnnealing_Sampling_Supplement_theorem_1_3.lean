@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f8.hex_6e.Thm_SKAnnealing_Sampling_Supplement_theorem_1_3
 -- name    : SKAnnealing.Sampling.Supplement.theorem_1_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:49:45.998934+00:00
 -- url     : https://prove2.me/theorems/f86e3640-eb07-4a8d-8b64-bf43fc70e497
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_02.Thm_GlobalTheory_WeilSmallAct_infOne_smul_sub_one
 -- name    : GlobalTheory.WeilSmallAct.infOne_smul_sub_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T22:55:22.71249+00:00
 -- url     : https://prove2.me/theorems/8a026c74-32ee-5762-9570-dabbaf7fd8f7

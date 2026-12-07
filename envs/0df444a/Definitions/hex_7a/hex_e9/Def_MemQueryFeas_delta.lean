@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7a.hex_e9.Def_MemQueryFeas_delta
 -- name    : MemQueryFeas_delta
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:33:27.449889+00:00
 -- url     : https://prove2.me/theorems/7ae9ea6e-d269-4c16-9bc7-ac8a744b4704
 -- title:

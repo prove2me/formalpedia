@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a1.hex_94.Def_CritWinSpin_encInst
 -- name    : CritWinSpin_encInst
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:38:27.790518+00:00
 -- url     : https://prove2.me/theorems/a19412f4-12bf-43ce-8658-7128a0457d3f
 -- title:

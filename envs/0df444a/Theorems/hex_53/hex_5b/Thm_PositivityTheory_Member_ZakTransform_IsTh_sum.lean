@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_5b.Thm_PositivityTheory_Member_ZakTransform_IsTh_sum
 -- name    : PositivityTheory.Member.ZakTransform.IsTh.sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:43:45.259832+00:00
 -- url     : https://prove2.me/theorems/535b950d-30f2-524c-a577-220150886720

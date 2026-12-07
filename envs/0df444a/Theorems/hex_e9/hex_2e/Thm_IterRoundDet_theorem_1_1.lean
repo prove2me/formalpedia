@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e9.hex_2e.Thm_IterRoundDet_theorem_1_1
 -- name    : IterRoundDet.theorem_1_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T15:54:37.419639+00:00
 -- url     : https://prove2.me/theorems/e92e943f-ff8c-4739-b19c-a68160cc3498
 -- title:

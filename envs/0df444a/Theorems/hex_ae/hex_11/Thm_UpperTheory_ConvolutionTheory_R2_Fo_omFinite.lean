@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_11.Thm_UpperTheory_ConvolutionTheory_R2_Fo_omFinite
 -- name    : UpperTheory.ConvolutionTheory.R2.Fo.omFinite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:36:10.596667+00:00
 -- url     : https://prove2.me/theorems/ae11c778-e48a-5ab7-b86c-913e2d11f8e8

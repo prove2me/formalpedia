@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_74.hex_76.Thm_AdaptiveSparsify_lemma_5_3
 -- name    : AdaptiveSparsify.lemma_5_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:48:40.585191+00:00
 -- url     : https://prove2.me/theorems/7476a098-e746-4d14-905e-270ae09d42ae
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_de.Thm_GlobalTheory_TensRep_exists_adelic_rep
 -- name    : GlobalTheory.TensRep.exists_adelic_rep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T22:46:48.983185+00:00
 -- url     : https://prove2.me/theorems/3fde9fe0-1c1a-5f11-b73b-cc34d26cef4e

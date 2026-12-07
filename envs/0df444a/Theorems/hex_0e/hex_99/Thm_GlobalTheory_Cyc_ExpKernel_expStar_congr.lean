@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_99.Thm_GlobalTheory_Cyc_ExpKernel_expStar_congr
 -- name    : GlobalTheory.Cyc.ExpKernel.expStar_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:27:54.791559+00:00
 -- url     : https://prove2.me/theorems/0e99255e-5fb5-5607-89d7-acddf32d77dc

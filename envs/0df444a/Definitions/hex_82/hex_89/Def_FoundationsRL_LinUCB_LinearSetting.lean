@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_82.hex_89.Def_FoundationsRL_LinUCB_LinearSetting
 -- name    : FoundationsRL_LinUCB_LinearSetting
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:20:17.240629+00:00
 -- url     : https://prove2.me/theorems/8289c69f-7efc-4b02-ab09-0a20ac26ac93
 -- title:

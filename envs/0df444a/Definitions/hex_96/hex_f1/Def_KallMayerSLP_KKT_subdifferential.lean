@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_96.hex_f1.Def_KallMayerSLP_KKT_subdifferential
 -- name    : KallMayerSLP_KKT_subdifferential
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:08:45.4007+00:00
 -- url     : https://prove2.me/theorems/96f150f7-30dc-4a96-b74a-358df9110344
 -- title:

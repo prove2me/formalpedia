@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a0.hex_34.Def_UncrowdedColoring_SatisfiesP
 -- name    : UncrowdedColoring_SatisfiesP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:12:49.773022+00:00
 -- url     : https://prove2.me/theorems/a034980a-cb34-4e2a-8800-9e07bf3ee1d1
 -- title:

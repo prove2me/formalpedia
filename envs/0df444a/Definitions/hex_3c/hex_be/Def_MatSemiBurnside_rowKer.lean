@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3c.hex_be.Def_MatSemiBurnside_rowKer
 -- name    : MatSemiBurnside_rowKer
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:37:21.59423+00:00
 -- url     : https://prove2.me/theorems/3cbe3234-1751-47ae-a288-48e0019692ce
 -- title:

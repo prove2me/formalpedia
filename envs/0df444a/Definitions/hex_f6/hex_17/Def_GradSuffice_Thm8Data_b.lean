@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f6.hex_17.Def_GradSuffice_Thm8Data_b
 -- name    : GradSuffice_Thm8Data_b
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:20:52.879204+00:00
 -- url     : https://prove2.me/theorems/f617ed7d-17d7-4e96-9a39-e9b25898fa40
 -- title:

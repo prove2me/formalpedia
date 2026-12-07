@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c8.hex_81.Def_IntroDelayAMDP_qFun
 -- name    : IntroDelayAMDP_qFun
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:45:15.002552+00:00
 -- url     : https://prove2.me/theorems/c881fb18-7a88-43af-90cb-44a49da26560
 -- title:

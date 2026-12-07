@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4a.hex_89.Def_LoPopescuCC_Dilution_pairTensor
 -- name    : LoPopescuCC_Dilution_pairTensor
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:41:01.216785+00:00
 -- url     : https://prove2.me/theorems/4a89d3e9-dde7-4d00-a71b-d671780e83bb
 -- title:

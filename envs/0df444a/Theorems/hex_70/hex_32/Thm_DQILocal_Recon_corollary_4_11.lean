@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_70.hex_32.Thm_DQILocal_Recon_corollary_4_11
 -- name    : DQILocal.Recon.corollary_4_11
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:09:40.369962+00:00
 -- url     : https://prove2.me/theorems/7032cabb-d5cc-481d-9b86-0d25fdb0c6e3
 -- title:

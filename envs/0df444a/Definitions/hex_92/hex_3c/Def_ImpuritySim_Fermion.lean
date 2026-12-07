@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_92.hex_3c.Def_ImpuritySim_Fermion
 -- name    : ImpuritySim_Fermion
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T08:28:14.626713+00:00
 -- url     : https://prove2.me/theorems/923cd62f-8481-445b-b917-559a38fc786e
 -- title:

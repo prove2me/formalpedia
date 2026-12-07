@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_57.hex_32.Thm_RQCMoments_haar_entry_beta
 -- name    : RQCMoments.haar_entry_beta
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T04:10:28.973247+00:00
 -- url     : https://prove2.me/theorems/5732dfd5-8450-4725-ba7a-2116ce25a68e
 -- title:

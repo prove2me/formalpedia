@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_09.hex_4e.Def_SmoothedNash_RunResult
 -- name    : SmoothedNash_RunResult
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:46:44.104531+00:00
 -- url     : https://prove2.me/theorems/094e3ac4-865d-444a-aa11-46f90552a464
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_23.hex_9e.Def_RobersonCx_aInv
 -- name    : RobersonCx_aInv
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:12:49.662479+00:00
 -- url     : https://prove2.me/theorems/239efa97-e93e-4481-b439-362415d64396
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_01.hex_c4.Thm_Underdogs_posterior_FS_gt_SS_iff
 -- name    : Underdogs.posterior_FS_gt_SS_iff
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:53:18.883225+00:00
 -- url     : https://prove2.me/theorems/01c44ee1-8c99-491d-82cb-a556d521703d
 -- title:

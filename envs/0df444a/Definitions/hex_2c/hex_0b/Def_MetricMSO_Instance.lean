@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2c.hex_0b.Def_MetricMSO_Instance
 -- name    : MetricMSO_Instance
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:41:16.956934+00:00
 -- url     : https://prove2.me/theorems/2c0b8565-a3e2-4598-9267-2915f3a7c0b6
 -- title:

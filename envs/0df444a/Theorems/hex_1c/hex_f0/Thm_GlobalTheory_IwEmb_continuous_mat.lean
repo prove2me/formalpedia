@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_f0.Thm_GlobalTheory_IwEmb_continuous_mat
 -- name    : GlobalTheory.IwEmb.continuous_mat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:09:20.875327+00:00
 -- url     : https://prove2.me/theorems/1cf09e1d-1c8b-54d7-8ec4-b5b6496d85c0

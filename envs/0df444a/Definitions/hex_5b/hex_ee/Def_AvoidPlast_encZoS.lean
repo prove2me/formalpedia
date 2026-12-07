@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5b.hex_ee.Def_AvoidPlast_encZoS
 -- name    : AvoidPlast_encZoS
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:37:39.95769+00:00
 -- url     : https://prove2.me/theorems/5beee413-6258-4421-8062-bee110d5ac7e
 -- title:

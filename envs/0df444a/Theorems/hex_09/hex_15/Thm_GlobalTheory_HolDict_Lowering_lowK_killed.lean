@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_15.Thm_GlobalTheory_HolDict_Lowering_lowK_killed
 -- name    : GlobalTheory.HolDict.Lowering.lowK_killed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T20:16:11.345051+00:00
 -- url     : https://prove2.me/theorems/0915154e-2b65-5f70-b3f1-49984cfd99f3

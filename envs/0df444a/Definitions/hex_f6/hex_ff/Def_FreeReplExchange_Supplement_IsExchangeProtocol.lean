@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f6.hex_ff.Def_FreeReplExchange_Supplement_IsExchangeProtocol
 -- name    : FreeReplExchange_Supplement_IsExchangeProtocol
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T02:31:39.07127+00:00
 -- url     : https://prove2.me/theorems/f6ffe74c-566f-426b-9c5c-495826f35e62
 -- title:

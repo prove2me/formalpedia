@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_28.hex_28.Def_KelnerLinSolve_dixonRes
 -- name    : KelnerLinSolve_dixonRes
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:54:28.765085+00:00
 -- url     : https://prove2.me/theorems/2828c6fb-1ae8-4cbf-a6ac-3bc6090c2dee
 -- title:

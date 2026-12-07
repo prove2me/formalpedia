@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_d7.Thm_PositivityTheory_ThKG_Loc_Cone_Fin_key
 -- name    : PositivityTheory.ThKG.Loc.Cone.Fin.key
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:27:01.963616+00:00
 -- url     : https://prove2.me/theorems/78d7830f-7ba4-5e89-9fae-f4a20d4ad32f

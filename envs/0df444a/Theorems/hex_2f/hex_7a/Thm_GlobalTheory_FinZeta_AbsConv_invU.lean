@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_7a.Thm_GlobalTheory_FinZeta_AbsConv_invU
 -- name    : GlobalTheory.FinZeta.AbsConv.invU
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:32:01.944669+00:00
 -- url     : https://prove2.me/theorems/2f7a0bd2-7c77-560e-8c0b-5dc30e54541d

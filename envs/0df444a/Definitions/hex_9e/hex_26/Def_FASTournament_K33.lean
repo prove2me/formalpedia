@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9e.hex_26.Def_FASTournament_K33
 -- name    : FASTournament_K33
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:30:24.469152+00:00
 -- url     : https://prove2.me/theorems/9e26dad6-ab12-4194-a1b6-23e3ff9f0f00
 -- title:

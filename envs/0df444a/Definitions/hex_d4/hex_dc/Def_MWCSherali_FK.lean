@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d4.hex_dc.Def_MWCSherali_FK
 -- name    : MWCSherali_FK
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:14:17.981198+00:00
 -- url     : https://prove2.me/theorems/d4dcf5a4-21fb-4b01-b5e0-3fd628a64801
 -- title:

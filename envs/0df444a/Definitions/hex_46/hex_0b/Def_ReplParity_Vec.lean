@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_46.hex_0b.Def_ReplParity_Vec
 -- name    : ReplParity_Vec
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:36:46.644214+00:00
 -- url     : https://prove2.me/theorems/460b052b-75df-4938-9f68-7938d2faaa9f
 -- title:

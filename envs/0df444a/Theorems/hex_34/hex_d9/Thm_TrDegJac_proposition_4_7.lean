@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_34.hex_d9.Thm_TrDegJac_proposition_4_7
 -- name    : TrDegJac.proposition_4_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:37:18.659808+00:00
 -- url     : https://prove2.me/theorems/34d9c1b7-a16c-4650-9fd9-a7612db9c1c9
 -- title:

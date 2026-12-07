@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b3.hex_5a.Def_QAdvFew_PoQOracle_QParty
 -- name    : QAdvFew_PoQOracle_QParty
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:50:54.134645+00:00
 -- url     : https://prove2.me/theorems/b35af562-3287-4f25-bb16-4163420f2987
 -- title:

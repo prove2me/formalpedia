@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0c.hex_2e.Def_DIObliviousTransfer_Supplement_idealBC
 -- name    : DIObliviousTransfer_Supplement_idealBC
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:14:18.476005+00:00
 -- url     : https://prove2.me/theorems/0c2e6c37-a7f5-489b-865d-b4febbd954af
 -- title:

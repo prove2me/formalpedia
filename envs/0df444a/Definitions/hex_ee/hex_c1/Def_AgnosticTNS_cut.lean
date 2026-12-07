@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ee.hex_c1.Def_AgnosticTNS_cut
 -- name    : AgnosticTNS_cut
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T16:33:09.655944+00:00
 -- url     : https://prove2.me/theorems/eec1faeb-0da7-4900-a648-6fcd45de0a1f
 -- title:

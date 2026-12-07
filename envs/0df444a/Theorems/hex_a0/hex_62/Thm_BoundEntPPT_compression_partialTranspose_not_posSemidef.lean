@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a0.hex_62.Thm_BoundEntPPT_compression_partialTranspose_not_posSemidef
 -- name    : BoundEntPPT.compression_partialTranspose_not_posSemidef
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:24:45.850993+00:00
 -- url     : https://prove2.me/theorems/a0626a85-8432-4eb0-85fb-701e98d0a7d0
 -- title:

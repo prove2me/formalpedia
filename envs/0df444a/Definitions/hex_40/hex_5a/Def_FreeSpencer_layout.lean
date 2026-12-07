@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_40.hex_5a.Def_FreeSpencer_layout
 -- name    : FreeSpencer_layout
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:03:13.515779+00:00
 -- url     : https://prove2.me/theorems/405a1470-28bb-4f7b-bcff-9f7a99e0e162
 -- title:

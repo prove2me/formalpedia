@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_6f.Thm_PositivityTheory_Rg_BcB_F_Eig_IndexUAAux_sum_wexp
 -- name    : PositivityTheory.Rg.BcB.F.Eig.IndexUAAux.sum_wexp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:32:12.688201+00:00
 -- url     : https://prove2.me/theorems/4f6f79eb-c006-547e-9fe5-80b47d4bae4e

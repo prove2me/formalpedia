@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_33.hex_3a.Def_CallCountPOPBR_IsAdmissibleRule
 -- name    : CallCountPOPBR_IsAdmissibleRule
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T08:04:18.059921+00:00
 -- url     : https://prove2.me/theorems/333a32b3-11fc-4c45-a231-e4ca896768a7
 -- title:

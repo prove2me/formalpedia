@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fa.hex_b9.Thm_FracMPGA_proposition_3_2
 -- name    : FracMPGA.proposition_3_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:41:41.022139+00:00
 -- url     : https://prove2.me/theorems/fab9afa4-4d99-4acc-91e6-0c258d8576cc
 -- title:

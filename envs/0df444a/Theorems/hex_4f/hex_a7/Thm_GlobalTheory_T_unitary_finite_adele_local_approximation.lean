@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_a7.Thm_GlobalTheory_T_unitary_finite_adele_local_approximation
 -- name    : GlobalTheory.T.unitary_finite_adele_local_approximation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:12:16.462638+00:00
 -- url     : https://prove2.me/theorems/4fa7265a-ef8e-5e73-9501-96a1790b039e

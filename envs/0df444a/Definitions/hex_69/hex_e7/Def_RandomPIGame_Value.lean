@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_69.hex_e7.Def_RandomPIGame_Value
 -- name    : RandomPIGame_Value
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T20:25:36.945213+00:00
 -- url     : https://prove2.me/theorems/69e7d33e-26b2-42bd-88e2-dafc98edcb80
 -- title:

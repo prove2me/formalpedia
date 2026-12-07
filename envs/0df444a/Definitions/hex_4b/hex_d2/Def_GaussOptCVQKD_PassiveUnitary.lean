@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4b.hex_d2.Def_GaussOptCVQKD_PassiveUnitary
 -- name    : GaussOptCVQKD_PassiveUnitary
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:59:21.193889+00:00
 -- url     : https://prove2.me/theorems/4bd2e989-d431-4377-96b8-77d36b995f39
 -- title:

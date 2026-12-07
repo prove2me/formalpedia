@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d7.hex_99.Thm_DRSubmodHull_algorithm_1_valid_candidates_exact
 -- name    : DRSubmodHull.algorithm_1_valid_candidates_exact
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:27:54.159148+00:00
 -- url     : https://prove2.me/theorems/d7999be2-7492-47a2-8950-0460e245e3e5
 -- title:

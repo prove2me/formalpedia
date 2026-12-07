@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_58.hex_74.Thm_KTCenter_eq_84
 -- name    : KTCenter.eq_84
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:27:44.893251+00:00
 -- url     : https://prove2.me/theorems/5874d2a1-3b0e-49d6-bcb5-c50a327dfbde
 -- title:

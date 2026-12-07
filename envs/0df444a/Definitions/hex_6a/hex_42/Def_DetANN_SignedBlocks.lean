@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6a.hex_42.Def_DetANN_SignedBlocks
 -- name    : DetANN_SignedBlocks
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:25:46.542209+00:00
 -- url     : https://prove2.me/theorems/6a428674-103f-4fb8-9479-45319e6b9422
 -- title:

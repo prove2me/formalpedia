@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_21.hex_43.Def_QPVEntanglement_Coalition_size
 -- name    : QPVEntanglement_Coalition_size
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T08:38:09.351794+00:00
 -- url     : https://prove2.me/theorems/21437801-8f26-4c63-ae16-260179411d53
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_23.hex_5f.Thm_BSCvsBEC_Supplement_theorem_3_8
 -- name    : BSCvsBEC.Supplement.theorem_3_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:39:24.320438+00:00
 -- url     : https://prove2.me/theorems/235fc35c-718a-4b61-831d-a9f5e3d135ff
 -- title:

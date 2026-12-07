@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_47.hex_d2.Thm_MaxCompForest_eq_3_2_transfer_current
 -- name    : MaxCompForest.eq_3_2_transfer_current
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:38:26.46648+00:00
 -- url     : https://prove2.me/theorems/47d211a2-b6d8-492e-b7f4-4c873c5cb345
 -- title:

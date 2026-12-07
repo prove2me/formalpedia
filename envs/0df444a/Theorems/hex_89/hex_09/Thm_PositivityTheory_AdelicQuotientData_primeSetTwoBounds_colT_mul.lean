@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_09.Thm_PositivityTheory_AdelicQuotientData_primeSetTwoBounds_colT_mul
 -- name    : PositivityTheory.AdelicQuotientData.primeSetTwoBounds.colT_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:38:04.966488+00:00
 -- url     : https://prove2.me/theorems/89090e0f-9e26-510a-8c59-f01d6aefa590

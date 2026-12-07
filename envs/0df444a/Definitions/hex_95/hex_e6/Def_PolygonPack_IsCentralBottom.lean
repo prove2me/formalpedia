@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_95.hex_e6.Def_PolygonPack_IsCentralBottom
 -- name    : PolygonPack_IsCentralBottom
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:58:04.951227+00:00
 -- url     : https://prove2.me/theorems/95e690d4-3861-4b27-b263-957278a6f0bd
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_f3.Thm_Formalism_L2_SG_Pf_BlockCounting_cc_eq
 -- name    : Formalism.L2.SG.Pf.BlockCounting.cc_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:02:36.327963+00:00
 -- url     : https://prove2.me/theorems/a5f3cc5b-ed81-5a7b-9fa0-18a5528468fe

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_68.hex_d3.Def_RiskExpPG_Chain
 -- name    : RiskExpPG_Chain
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T20:24:45.416981+00:00
 -- url     : https://prove2.me/theorems/68d349b2-48f3-4e25-af11-0bda5c9d45e1
 -- title:

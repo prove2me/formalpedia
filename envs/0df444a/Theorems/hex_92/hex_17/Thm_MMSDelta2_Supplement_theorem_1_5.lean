@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_92.hex_17.Thm_MMSDelta2_Supplement_theorem_1_5
 -- name    : MMSDelta2.Supplement.theorem_1_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:09:29.171729+00:00
 -- url     : https://prove2.me/theorems/9217991f-e293-4414-8dd6-f4385b942172
 -- title:

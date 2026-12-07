@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_76.hex_78.Def_NonstatNV_Model_opt
 -- name    : NonstatNV_Model_opt
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T14:03:36.63729+00:00
 -- url     : https://prove2.me/theorems/7678779a-25b0-434a-ae21-34098233f028
 -- title:

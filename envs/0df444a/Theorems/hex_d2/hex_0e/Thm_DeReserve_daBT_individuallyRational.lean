@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d2.hex_0e.Thm_DeReserve_daBT_individuallyRational
 -- name    : DeReserve.daBT_individuallyRational
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T20:20:57.398086+00:00
 -- url     : https://prove2.me/theorems/d20e0cc0-b192-4803-8196-5744d4232d88
 -- title:

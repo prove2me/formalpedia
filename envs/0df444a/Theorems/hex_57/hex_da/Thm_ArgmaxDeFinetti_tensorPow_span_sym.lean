@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_57.hex_da.Thm_ArgmaxDeFinetti_tensorPow_span_sym
 -- name    : ArgmaxDeFinetti.tensorPow_span_sym
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:41:37.189381+00:00
 -- url     : https://prove2.me/theorems/57da8a56-e87c-4a5f-bb88-44b05a4cf002
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3c.hex_fa.Thm_MemoryRegret_lemma_4_1_sq_extractor
 -- name    : MemoryRegret.lemma_4_1_sq_extractor
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:41:01.864919+00:00
 -- url     : https://prove2.me/theorems/3cfad0ad-5a6f-4b68-9b29-557b5b7cceb9
 -- title:

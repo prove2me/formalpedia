@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_7b.Thm_GlobalTheory_TowerRestrict_res_heis_mid
 -- name    : GlobalTheory.TowerRestrict.res_heis_mid
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T19:58:22.976884+00:00
 -- url     : https://prove2.me/theorems/587ba17a-7837-544b-9ea0-a56c455d5d06

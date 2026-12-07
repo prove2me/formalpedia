@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_43.hex_ad.Def_SpatialSorting_omegaS
 -- name    : SpatialSorting_omegaS
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:45:48.259427+00:00
 -- url     : https://prove2.me/theorems/43ada7cb-ea03-465e-8d58-ba939f73c51f
 -- title:

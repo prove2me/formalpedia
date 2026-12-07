@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_03.hex_fd.Def_MaxEntOCRS_schemeLaw
 -- name    : MaxEntOCRS_schemeLaw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:34:53.83121+00:00
 -- url     : https://prove2.me/theorems/03fd6019-6034-48a9-87d6-682ade280ccd
 -- title:

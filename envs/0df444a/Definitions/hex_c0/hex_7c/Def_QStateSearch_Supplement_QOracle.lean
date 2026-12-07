@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c0.hex_7c.Def_QStateSearch_Supplement_QOracle
 -- name    : QStateSearch_Supplement_QOracle
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:09:54.829016+00:00
 -- url     : https://prove2.me/theorems/c07c3ae1-2d9b-4a44-8415-28848cd90efd
 -- title:

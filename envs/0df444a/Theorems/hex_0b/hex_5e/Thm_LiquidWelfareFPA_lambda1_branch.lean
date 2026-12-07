@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_0b.hex_5e.Thm_LiquidWelfareFPA_lambda1_branch
 -- name    : LiquidWelfareFPA.lambda1_branch
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:32:35.482889+00:00
 -- url     : https://prove2.me/theorems/0b5ef46e-3b8d-4304-9b25-405e43cbe3cc
 -- title:

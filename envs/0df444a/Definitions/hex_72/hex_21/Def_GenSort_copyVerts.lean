@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_72.hex_21.Def_GenSort_copyVerts
 -- name    : GenSort_copyVerts
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:26:52.967201+00:00
 -- url     : https://prove2.me/theorems/7221e7c0-d1ff-4976-8660-da3d4b5928df
 -- title:

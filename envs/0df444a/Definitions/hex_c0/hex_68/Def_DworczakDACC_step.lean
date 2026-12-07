@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c0.hex_68.Def_DworczakDACC_step
 -- name    : DworczakDACC_step
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:52:40.521367+00:00
 -- url     : https://prove2.me/theorems/c0684558-5f39-46cf-93ad-83b97ad7dff9
 -- title:

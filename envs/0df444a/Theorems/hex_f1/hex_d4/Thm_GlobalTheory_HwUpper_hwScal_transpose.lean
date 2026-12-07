@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_d4.Thm_GlobalTheory_HwUpper_hwScal_transpose
 -- name    : GlobalTheory.HwUpper.hwScal_transpose
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:40:16.835901+00:00
 -- url     : https://prove2.me/theorems/f1d4336b-b5da-5998-a943-a84a66ff6f83

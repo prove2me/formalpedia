@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b7.hex_3e.Thm_DecDepSO_theorem_7_3_constant_step
 -- name    : DecDepSO.theorem_7_3_constant_step
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:17:41.45026+00:00
 -- url     : https://prove2.me/theorems/b73e4dbd-74da-408f-8b65-16bbe6c90723
 -- title:

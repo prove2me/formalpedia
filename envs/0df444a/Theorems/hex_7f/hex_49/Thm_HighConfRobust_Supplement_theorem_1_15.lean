@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7f.hex_49.Thm_HighConfRobust_Supplement_theorem_1_15
 -- name    : HighConfRobust.Supplement.theorem_1_15
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T10:43:43.473727+00:00
 -- url     : https://prove2.me/theorems/7f4916dd-e610-4982-b774-d481e32c3d4a
 -- title:

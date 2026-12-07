@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_7d.Thm_PositivityTheory_AdelicQuotientData_PKLt1_law_superdiag
 -- name    : PositivityTheory.AdelicQuotientData.PKLt1.law_superdiag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:28:10.109365+00:00
 -- url     : https://prove2.me/theorems/dc7d24dd-3469-5806-ae2a-95fb258c1ed1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_fb.Thm_GlobalTheory_RawThetaSup_firstMin_at_halfMax
 -- name    : GlobalTheory.RawThetaSup.firstMin_at_halfMax
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T05:03:31.575613+00:00
 -- url     : https://prove2.me/theorems/34fbda21-a1c3-505f-85ef-24eee6e9a70e

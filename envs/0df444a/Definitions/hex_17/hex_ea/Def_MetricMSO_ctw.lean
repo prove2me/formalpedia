@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_17.hex_ea.Def_MetricMSO_ctw
 -- name    : MetricMSO_ctw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:41:30.174343+00:00
 -- url     : https://prove2.me/theorems/17ea86fe-94cc-47e2-85d2-965e4ce21b4b
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_9c.Thm_GlobalTheory_VolAt_latAt_lattice
 -- name    : GlobalTheory.VolAt.latAt_lattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:21:31.856899+00:00
 -- url     : https://prove2.me/theorems/dd9c24ce-072e-55bd-8f7c-3b4615bd8adc

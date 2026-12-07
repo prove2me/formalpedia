@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_90.hex_48.Thm_NoPerfectRandComp_lemma_5_3
 -- name    : NoPerfectRandComp.lemma_5_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:48:23.759278+00:00
 -- url     : https://prove2.me/theorems/90488237-7f31-45f9-aed4-1b5e0e4cd301
 -- title:

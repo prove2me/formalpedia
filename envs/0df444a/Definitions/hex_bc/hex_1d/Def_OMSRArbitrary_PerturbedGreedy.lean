@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bc.hex_1d.Def_OMSRArbitrary_PerturbedGreedy
 -- name    : OMSRArbitrary_PerturbedGreedy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:35:29.619193+00:00
 -- url     : https://prove2.me/theorems/bc1d5dec-15c0-4435-8ca6-2307533fea03
 -- title:

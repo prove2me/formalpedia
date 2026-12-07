@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ce.hex_0e.Def_RandOrderCSP_typeR
 -- name    : RandOrderCSP_typeR
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:07:59.333106+00:00
 -- url     : https://prove2.me/theorems/ce0eaec7-c314-41ed-97ab-2e108b2d4ae5
 -- title:

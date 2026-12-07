@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_82.hex_0f.Def_ShapleyNV_dualVal
 -- name    : ShapleyNV_dualVal
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:51:45.863723+00:00
 -- url     : https://prove2.me/theorems/820f0ddc-b636-43cb-a6bf-968c6240d8f4
 -- title:

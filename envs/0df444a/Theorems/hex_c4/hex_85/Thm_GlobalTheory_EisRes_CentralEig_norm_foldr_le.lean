@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_85.Thm_GlobalTheory_EisRes_CentralEig_norm_foldr_le
 -- name    : GlobalTheory.EisRes.CentralEig.norm_foldr_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:36:43.062208+00:00
 -- url     : https://prove2.me/theorems/c4855c87-8f49-5ae1-928e-a6eec49c7124

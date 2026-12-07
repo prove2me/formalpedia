@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f0.hex_31.Def_RollingProbeQN_Convex_step
 -- name    : RollingProbeQN_Convex_step
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:23:58.133187+00:00
 -- url     : https://prove2.me/theorems/f0318af6-7a03-4c07-95ed-06f735746e71
 -- title:

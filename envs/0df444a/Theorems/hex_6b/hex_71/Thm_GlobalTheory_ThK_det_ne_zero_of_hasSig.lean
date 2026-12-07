@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_71.Thm_GlobalTheory_ThK_det_ne_zero_of_hasSig
 -- name    : GlobalTheory.ThK.det_ne_zero_of_hasSig
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:12:51.472814+00:00
 -- url     : https://prove2.me/theorems/6b7107f0-d9a6-5de6-a9f7-b59292fa1b15

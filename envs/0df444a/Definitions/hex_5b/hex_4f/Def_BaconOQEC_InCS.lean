@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5b.hex_4f.Def_BaconOQEC_InCS
 -- name    : BaconOQEC_InCS
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:24:51.609889+00:00
 -- url     : https://prove2.me/theorems/5b4ffccf-e722-4b1f-b679-b605f5c37db8
 -- title:

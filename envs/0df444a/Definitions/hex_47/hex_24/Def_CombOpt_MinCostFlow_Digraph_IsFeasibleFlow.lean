@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_47.hex_24.Def_CombOpt_MinCostFlow_Digraph_IsFeasibleFlow
 -- name    : CombOpt_MinCostFlow_Digraph_IsFeasibleFlow
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:01:51.372992+00:00
 -- url     : https://prove2.me/theorems/472473f0-5d33-4a4e-ace3-79156202d66a
 -- title:

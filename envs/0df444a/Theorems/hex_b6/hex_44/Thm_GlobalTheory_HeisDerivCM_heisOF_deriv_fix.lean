@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_44.Thm_GlobalTheory_HeisDerivCM_heisOF_deriv_fix
 -- name    : GlobalTheory.HeisDerivCM.heisOF_deriv_fix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:42:08.987681+00:00
 -- url     : https://prove2.me/theorems/b644ba15-25cd-5d7e-9900-61c167e023fb

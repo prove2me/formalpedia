@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_01.hex_0d.Thm_CrowdLastMile_lemma_1
 -- name    : CrowdLastMile.lemma_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T20:22:59.325101+00:00
 -- url     : https://prove2.me/theorems/010dfaa8-317b-4e75-aa08-ec969b4149b0
 -- title:

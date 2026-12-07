@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_df.hex_fc.Thm_DSICHardRev_Supplement_theorem_1_2
 -- name    : DSICHardRev.Supplement.theorem_1_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T13:10:44.883555+00:00
 -- url     : https://prove2.me/theorems/dffc7b9d-f490-4f6a-846b-93d059b67475
 -- title:

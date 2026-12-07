@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ab.hex_77.Def_StochAutoreg_trajPMF
 -- name    : StochAutoreg_trajPMF
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:16:22.586209+00:00
 -- url     : https://prove2.me/theorems/ab777b11-e20d-4abc-bb37-325b148c7284
 -- title:

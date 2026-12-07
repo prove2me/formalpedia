@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a6.hex_eb.Def_RankRobustAssort_revenue
 -- name    : RankRobustAssort_revenue
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:25:46.926143+00:00
 -- url     : https://prove2.me/theorems/a6ebafb8-6e6f-41a6-ab57-9f28c2fcf62e
 -- title:

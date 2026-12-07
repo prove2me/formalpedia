@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3d.hex_e4.Def_HypercliqueFalse_secondCorr
 -- name    : HypercliqueFalse_secondCorr
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T17:30:58.186519+00:00
 -- url     : https://prove2.me/theorems/3de4f68f-782d-4fb8-8c3d-317cf3ef1e86
 -- title:

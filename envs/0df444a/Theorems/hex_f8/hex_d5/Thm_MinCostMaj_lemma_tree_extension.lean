@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f8.hex_d5.Thm_MinCostMaj_lemma_tree_extension
 -- name    : MinCostMaj.lemma_tree_extension
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T06:17:59.848972+00:00
 -- url     : https://prove2.me/theorems/f8d528b1-7787-4b7f-ad1a-b738d1d06067
 -- title:

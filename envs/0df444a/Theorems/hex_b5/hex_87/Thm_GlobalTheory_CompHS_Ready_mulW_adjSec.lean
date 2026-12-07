@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_87.Thm_GlobalTheory_CompHS_Ready_mulW_adjSec
 -- name    : GlobalTheory.CompHS.Ready.mulW_adjSec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T21:08:17.009113+00:00
 -- url     : https://prove2.me/theorems/b587139b-9b15-59d7-8f7c-9cf2057cc4a3

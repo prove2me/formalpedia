@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cc.hex_50.Def_TechBreakthrough_IsWeakSolution
 -- name    : TechBreakthrough_IsWeakSolution
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:32:31.049287+00:00
 -- url     : https://prove2.me/theorems/cc50d1ad-7ad0-49df-92d7-1c06b1d8bbfa
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a5.hex_57.Thm_OLPRegret_bellman_optimal
 -- name    : OLPRegret.bellman_optimal
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T14:04:48.187624+00:00
 -- url     : https://prove2.me/theorems/a557361b-c589-442f-831a-38052c24312a
 -- title:

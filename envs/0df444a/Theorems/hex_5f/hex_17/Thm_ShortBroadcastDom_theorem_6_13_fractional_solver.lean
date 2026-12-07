@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5f.hex_17.Thm_ShortBroadcastDom_theorem_6_13_fractional_solver
 -- name    : ShortBroadcastDom.theorem_6_13_fractional_solver
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:27:22.561642+00:00
 -- url     : https://prove2.me/theorems/5f17b8fc-3425-43e1-ab5f-d9e35ba7287f
 -- title:

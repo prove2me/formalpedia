@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_f2.Thm_GlobalTheory_T_side_eigen_theta_match
 -- name    : GlobalTheory.T.side_eigen_theta_match
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:10:34.287074+00:00
 -- url     : https://prove2.me/theorems/30f2f11c-0bc5-5278-aa8b-0f5fa7eb930f

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ee.hex_cd.Def_SelfCorrect3D_Memory_SquareComplex
 -- name    : SelfCorrect3D_Memory_SquareComplex
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:30:48.672351+00:00
 -- url     : https://prove2.me/theorems/eecdd581-c7ef-4706-ad51-8b346a1ebc8b
 -- title:

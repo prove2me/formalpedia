@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a2.hex_fe.Def_OptGaussTomo_Supplement_condExpA
 -- name    : OptGaussTomo_Supplement_condExpA
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:44:35.40569+00:00
 -- url     : https://prove2.me/theorems/a2feb235-5dc1-4393-92ea-32dcf7758d0b
 -- title:

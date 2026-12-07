@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e8.hex_f0.Def_ChowFormsCH_ThresholdCircuit
 -- name    : ChowFormsCH_ThresholdCircuit
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:56:32.275191+00:00
 -- url     : https://prove2.me/theorems/e8f0c45d-f3e0-495e-9d07-c9cbd923f35d
 -- title:

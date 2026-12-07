@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c8.hex_20.Thm_GenSwitchHT_proposition_2
 -- name    : GenSwitchHT.proposition_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:20:39.997342+00:00
 -- url     : https://prove2.me/theorems/c820ebe0-a636-4b4a-87d9-58ea535a35d3
 -- title:

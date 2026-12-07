@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c8.hex_fd.Thm_MayersQBC_effectProb_ge_normSq_inner
 -- name    : MayersQBC.effectProb_ge_normSq_inner
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:26:12.211643+00:00
 -- url     : https://prove2.me/theorems/c8fd7646-9294-4538-8620-ed8144aa87f7
 -- title:

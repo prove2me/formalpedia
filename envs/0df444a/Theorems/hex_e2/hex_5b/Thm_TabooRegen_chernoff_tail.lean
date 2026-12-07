@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e2.hex_5b.Thm_TabooRegen_chernoff_tail
 -- name    : TabooRegen.chernoff_tail
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T20:27:26.916244+00:00
 -- url     : https://prove2.me/theorems/e25b6970-f6a8-41f0-a2fe-57b824e4c871
 -- title:

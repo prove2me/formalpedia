@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bd.hex_a8.Def_PancakeHard_Clause
 -- name    : PancakeHard_Clause
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T07:02:45.969212+00:00
 -- url     : https://prove2.me/theorems/bda81bcc-1952-4b7c-843d-aadf82bac937
 -- title:

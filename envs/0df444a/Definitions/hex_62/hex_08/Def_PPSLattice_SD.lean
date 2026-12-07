@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_62.hex_08.Def_PPSLattice_SD
 -- name    : PPSLattice_SD
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T22:32:10.609779+00:00
 -- url     : https://prove2.me/theorems/62089522-464e-48c7-8eb1-f2623e40234a
 -- title:

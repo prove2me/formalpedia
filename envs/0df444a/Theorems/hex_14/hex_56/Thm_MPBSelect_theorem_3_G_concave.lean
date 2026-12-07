@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_14.hex_56.Thm_MPBSelect_theorem_3_G_concave
 -- name    : MPBSelect.theorem_3_G_concave
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:28:28.698759+00:00
 -- url     : https://prove2.me/theorems/1456e78a-b125-40d7-9bd5-f47a3e69d413
 -- title:

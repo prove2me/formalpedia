@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3a.hex_54.Thm_SurrogateOps_Supplement_theorem_30
 -- name    : SurrogateOps.Supplement.theorem_30
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-27T00:42:55.84966+00:00
 -- url     : https://prove2.me/theorems/3a541a11-a6ca-4951-9ffc-d9355e123032
 -- title:

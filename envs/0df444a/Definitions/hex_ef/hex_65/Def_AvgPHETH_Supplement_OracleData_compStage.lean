@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ef.hex_65.Def_AvgPHETH_Supplement_OracleData_compStage
 -- name    : AvgPHETH_Supplement_OracleData_compStage
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-22T04:47:05.727962+00:00
 -- url     : https://prove2.me/theorems/ef652a32-86dc-44d3-9166-3711d171f321
 -- title:

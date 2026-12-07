@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_8f.Thm_RudnevIncidence_PointPlane_lemma_6_b
 -- name    : RudnevIncidence.PointPlane.lemma_6_b
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-09T08:16:47.812387+00:00
 -- url     : https://prove2.me/theorems/1c8f447c-3084-481f-b779-630c97265fde

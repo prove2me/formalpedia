@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b6.hex_69.Def_PureNashHard_HasBoundedNeighborhood
 -- name    : PureNashHard_HasBoundedNeighborhood
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:37:51.149268+00:00
 -- url     : https://prove2.me/theorems/b669a90f-4060-4418-8501-12280065b908
 -- title:

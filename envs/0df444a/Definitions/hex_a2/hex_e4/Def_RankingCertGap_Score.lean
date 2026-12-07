@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a2.hex_e4.Def_RankingCertGap_Score
 -- name    : RankingCertGap_Score
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:50:43.57944+00:00
 -- url     : https://prove2.me/theorems/a2e4a3d2-987b-438f-a1a2-54cf3e8f4930
 -- title:

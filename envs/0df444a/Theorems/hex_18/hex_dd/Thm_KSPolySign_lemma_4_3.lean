@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_18.hex_dd.Thm_KSPolySign_lemma_4_3
 -- name    : KSPolySign.lemma_4_3
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T22:34:03.466198+00:00
 -- url     : https://prove2.me/theorems/18dd1b96-dec5-4a53-a2c7-bf57097eb3fa
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6a.hex_7e.Thm_SingleOrSample_appendix_A_normalization
 -- name    : SingleOrSample.appendix_A_normalization
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:49:25.59896+00:00
 -- url     : https://prove2.me/theorems/6a7eaaf9-4e98-4b28-8965-cc458df1a593
 -- title:

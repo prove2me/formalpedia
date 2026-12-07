@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_c4.Thm_GlobalTheory_GalRef_exists_root_galRul_isSum
 -- name    : GlobalTheory.GalRef.exists_root_galRul_isSum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T05:59:33.99849+00:00
 -- url     : https://prove2.me/theorems/40c49c1f-d34b-528e-8a5a-9190abef03da

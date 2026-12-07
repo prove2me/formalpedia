@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_31.hex_bc.Def_OmniMix_bV
 -- name    : OmniMix_bV
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:38:16.950682+00:00
 -- url     : https://prove2.me/theorems/31bc43c6-780c-4831-972f-f594e6201652
 -- title:

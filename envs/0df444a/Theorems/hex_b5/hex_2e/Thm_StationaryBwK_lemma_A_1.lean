@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b5.hex_2e.Thm_StationaryBwK_lemma_A_1
 -- name    : StationaryBwK.lemma_A_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:51:12.183141+00:00
 -- url     : https://prove2.me/theorems/b52eeae1-967c-49bb-9887-68024c430f20
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_3a.Thm_GlobalTheory_RealMeasOne_one_real_measure
 -- name    : GlobalTheory.RealMeasOne.one_real_measure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:54:15.329164+00:00
 -- url     : https://prove2.me/theorems/153a200b-6d81-5a8e-9eb9-6d66a3d97e1c

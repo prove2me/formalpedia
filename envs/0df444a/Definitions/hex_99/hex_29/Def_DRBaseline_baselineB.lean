@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_99.hex_29.Def_DRBaseline_baselineB
 -- name    : DRBaseline_baselineB
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:39:50.69356+00:00
 -- url     : https://prove2.me/theorems/9929817e-fd2d-4561-8e5b-0c697783bf49
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_0d.Thm_GlobalTheory_ThetaSep_trace_sum
 -- name    : GlobalTheory.ThetaSep.trace_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:15:51.066774+00:00
 -- url     : https://prove2.me/theorems/690d60bd-ef40-5cc1-a81a-a4dbf9fb3630

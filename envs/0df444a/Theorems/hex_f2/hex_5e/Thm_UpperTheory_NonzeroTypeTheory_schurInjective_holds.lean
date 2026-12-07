@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_5e.Thm_UpperTheory_NonzeroTypeTheory_schurInjective_holds
 -- name    : UpperTheory.NonzeroTypeTheory.schurInjective_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:37:25.356274+00:00
 -- url     : https://prove2.me/theorems/f25e3bc0-e9bc-57e9-8aa3-5370ba363a4a

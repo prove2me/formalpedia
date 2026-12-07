@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_53.hex_03.Thm_WeightedCoordGames_lemma_11
 -- name    : WeightedCoordGames.lemma_11
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:26:54.14999+00:00
 -- url     : https://prove2.me/theorems/53039cc4-5038-42e9-aa8f-c044db8377e5
 -- title:

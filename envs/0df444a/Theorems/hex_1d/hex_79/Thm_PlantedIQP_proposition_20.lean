@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1d.hex_79.Thm_PlantedIQP_proposition_20
 -- name    : PlantedIQP.proposition_20
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:22:46.777675+00:00
 -- url     : https://prove2.me/theorems/1d79b83d-a371-42f1-b245-b27e35beebe9
 -- title:

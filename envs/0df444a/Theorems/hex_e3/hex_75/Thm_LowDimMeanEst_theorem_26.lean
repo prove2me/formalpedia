@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e3.hex_75.Thm_LowDimMeanEst_theorem_26
 -- name    : LowDimMeanEst.theorem_26
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T05:00:00.461714+00:00
 -- url     : https://prove2.me/theorems/e375473d-5d1c-40e4-8342-1b3374bc9a32
 -- title:

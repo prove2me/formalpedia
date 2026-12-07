@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_58.Thm_GlobalTheory_T_hodge_metric_frame_inner
 -- name    : GlobalTheory.T.hodge_metric_frame_inner
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:06:43.528861+00:00
 -- url     : https://prove2.me/theorems/bb58b0b9-1e53-5a5f-9251-fee584e07acf

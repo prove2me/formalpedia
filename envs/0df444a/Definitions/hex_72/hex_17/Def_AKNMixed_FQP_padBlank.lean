@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_72.hex_17.Def_AKNMixed_FQP_padBlank
 -- name    : AKNMixed_FQP_padBlank
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T03:14:52.229417+00:00
 -- url     : https://prove2.me/theorems/721709ba-0dc4-4cd7-81c0-75b82aa955bb
 -- title:

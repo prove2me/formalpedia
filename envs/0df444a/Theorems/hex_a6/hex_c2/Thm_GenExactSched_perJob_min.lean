@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a6.hex_c2.Thm_GenExactSched_perJob_min
 -- name    : GenExactSched.perJob_min
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:45:49.382782+00:00
 -- url     : https://prove2.me/theorems/a6c214a1-3583-4c25-b128-8681ed8b648a
 -- title:

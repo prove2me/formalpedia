@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_17.hex_44.Thm_CardinalMatching_lemma_23
 -- name    : CardinalMatching.lemma_23
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:29:54.085398+00:00
 -- url     : https://prove2.me/theorems/17440369-4eca-4284-968a-47128f8ca107
 -- title:

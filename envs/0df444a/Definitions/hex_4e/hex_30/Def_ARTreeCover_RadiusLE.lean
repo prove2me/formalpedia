@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4e.hex_30.Def_ARTreeCover_RadiusLE
 -- name    : ARTreeCover_RadiusLE
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:53:09.175588+00:00
 -- url     : https://prove2.me/theorems/4e30b754-47a8-4b47-a95f-0cb47fde3771
 -- title:

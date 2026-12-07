@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_0f.Thm_GlobalTheory_LeviDecomp_decomp
 -- name    : GlobalTheory.LeviDecomp.decomp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:56:08.829655+00:00
 -- url     : https://prove2.me/theorems/920fcbb2-2243-5ef0-b98e-968eae96b915

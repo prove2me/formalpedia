@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2a.hex_a2.Def_SConvexGS_IsGS
 -- name    : SConvexGS_IsGS
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:27:14.489654+00:00
 -- url     : https://prove2.me/theorems/2aa2608b-eec7-4435-96a4-3e79a52967c8
 -- title:

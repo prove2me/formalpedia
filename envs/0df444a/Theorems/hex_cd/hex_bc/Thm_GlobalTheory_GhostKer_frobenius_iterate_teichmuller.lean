@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_bc.Thm_GlobalTheory_GhostKer_frobenius_iterate_teichmuller
 -- name    : GlobalTheory.GhostKer.frobenius_iterate_teichmuller
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:35:07.554997+00:00
 -- url     : https://prove2.me/theorems/cdbc3aae-af50-56e1-a380-16546ff8de5a

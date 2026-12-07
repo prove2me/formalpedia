@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_0e.Thm_GlobalTheory_CrisCoord_lattice_basis_span_invariants
 -- name    : GlobalTheory.CrisCoord.lattice_basis_span_invariants
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T20:51:21.277742+00:00
 -- url     : https://prove2.me/theorems/5b0e6b21-f74b-5311-ac59-5e701f4aa38d

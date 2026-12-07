@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_03.hex_d7.Thm_DetANN_theorem_1_1
 -- name    : DetANN.theorem_1_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:26:37.300202+00:00
 -- url     : https://prove2.me/theorems/03d722d5-d3da-4dd3-b9fd-0186945afa53
 -- title:

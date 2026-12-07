@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d6.hex_8d.Thm_BinaryQueryLB_corollary_3_3
 -- name    : BinaryQueryLB.corollary_3_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:50:10.306919+00:00
 -- url     : https://prove2.me/theorems/d68dada6-d063-494f-8e18-bd39c145f937
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_34.hex_72.Thm_CorrelatedLocalSearch_Supplement_theorem_3_2
 -- name    : CorrelatedLocalSearch.Supplement.theorem_3_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T02:05:18.994851+00:00
 -- url     : https://prove2.me/theorems/347280b8-9a60-4e46-98fe-6b056e15d5d6
 -- title:

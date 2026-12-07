@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_e2.Thm_GlobalTheory_ChoiceAdm_adm_half_of_good_of_split_disjoint
 -- name    : GlobalTheory.ChoiceAdm.adm_half_of_good_of_split_disjoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T19:53:52.055409+00:00
 -- url     : https://prove2.me/theorems/78e285d6-8c7e-5b29-baaa-1b571dc164ec

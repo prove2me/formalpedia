@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b6.hex_65.Def_GeoSemialgCSP_noiseK
 -- name    : GeoSemialgCSP_noiseK
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:46:57.798357+00:00
 -- url     : https://prove2.me/theorems/b6658bfe-7bd1-4f4c-a69b-8524f75fef32
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fe.hex_e6.Thm_FermiGaussMix_proposition_B_3
 -- name    : FermiGaussMix.proposition_B_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:01:53.097203+00:00
 -- url     : https://prove2.me/theorems/fee65f79-2abc-409d-97ae-ee7b4c1b2d97
 -- title:

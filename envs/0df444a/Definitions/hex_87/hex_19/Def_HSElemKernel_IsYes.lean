@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_87.hex_19.Def_HSElemKernel_IsYes
 -- name    : HSElemKernel_IsYes
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:23:42.322336+00:00
 -- url     : https://prove2.me/theorems/8719f833-9c47-44e2-828a-c57f7fc110da
 -- title:

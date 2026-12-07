@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5c.hex_14.Thm_CoverModular_display_9
 -- name    : CoverModular.display_9
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:15:52.275601+00:00
 -- url     : https://prove2.me/theorems/5c1400d3-19fd-4bf3-a852-18de950af22f
 -- title:

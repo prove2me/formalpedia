@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3b.hex_a6.Thm_FairExplore_theorem_3
 -- name    : FairExplore.theorem_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:19:10.662975+00:00
 -- url     : https://prove2.me/theorems/3ba6e341-3d6c-4609-9559-91e866c3c903
 -- title:

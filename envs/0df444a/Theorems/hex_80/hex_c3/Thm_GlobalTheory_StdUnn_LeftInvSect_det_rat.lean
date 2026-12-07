@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_c3.Thm_GlobalTheory_StdUnn_LeftInvSect_det_rat
 -- name    : GlobalTheory.StdUnn.LeftInvSect.det_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:45:29.341102+00:00
 -- url     : https://prove2.me/theorems/80c3003c-9edd-568a-a854-242d320e2e74

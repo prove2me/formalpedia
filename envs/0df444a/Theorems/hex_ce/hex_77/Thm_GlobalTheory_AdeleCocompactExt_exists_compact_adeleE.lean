@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_77.Thm_GlobalTheory_AdeleCocompactExt_exists_compact_adeleE
 -- name    : GlobalTheory.AdeleCocompactExt.exists_compact_adeleE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:02:48.001038+00:00
 -- url     : https://prove2.me/theorems/ce7774e8-ec41-5349-8756-84a1cc84489a

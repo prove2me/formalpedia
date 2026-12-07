@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_98.hex_ef.Thm_OnlineWass_regret_wellDefined
 -- name    : OnlineWass.regret_wellDefined
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:17:45.448372+00:00
 -- url     : https://prove2.me/theorems/98ef23cd-9f70-4db4-ad99-951c7418f8c2
 -- title:

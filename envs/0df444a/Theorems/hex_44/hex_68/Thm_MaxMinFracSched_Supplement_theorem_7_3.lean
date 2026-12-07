@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_44.hex_68.Thm_MaxMinFracSched_Supplement_theorem_7_3
 -- name    : MaxMinFracSched.Supplement.theorem_7_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T19:27:44.469197+00:00
 -- url     : https://prove2.me/theorems/44685884-df76-493a-958f-7afd49e49630
 -- title:

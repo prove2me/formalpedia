@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_71.hex_bf.Def_MarketMakerAds_Supplement_HetMarket
 -- name    : MarketMakerAds_Supplement_HetMarket
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-26T21:33:04.362361+00:00
 -- url     : https://prove2.me/theorems/71bf1831-d451-42bf-82cd-6f50470e87f4
 -- title:

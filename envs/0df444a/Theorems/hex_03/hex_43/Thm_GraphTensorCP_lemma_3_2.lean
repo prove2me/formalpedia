@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_03.hex_43.Thm_GraphTensorCP_lemma_3_2
 -- name    : GraphTensorCP.lemma_3_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T17:04:56.647063+00:00
 -- url     : https://prove2.me/theorems/034380f7-d6d7-4339-a4b1-3a5eb3b9e94d
 -- title:

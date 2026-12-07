@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5f.hex_48.Thm_SambaPG_lemma_6
 -- name    : SambaPG.lemma_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:39:19.705508+00:00
 -- url     : https://prove2.me/theorems/5f489264-c0b2-4826-be6f-c34be3e97e98
 -- title:

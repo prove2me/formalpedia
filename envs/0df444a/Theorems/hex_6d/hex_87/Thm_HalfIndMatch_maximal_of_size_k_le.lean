@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6d.hex_87.Thm_HalfIndMatch_maximal_of_size_k_le
 -- name    : HalfIndMatch.maximal_of_size_k_le
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:11:40.441207+00:00
 -- url     : https://prove2.me/theorems/6d878f41-b51b-44f5-aadb-10956e8e9609
 -- title:

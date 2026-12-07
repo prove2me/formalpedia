@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_16.hex_12.Def_WeightedCongestionBR_IsRun
 -- name    : WeightedCongestionBR_IsRun
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:19:52.837904+00:00
 -- url     : https://prove2.me/theorems/1612cccf-e1a8-465d-87d2-25402c70aec7
 -- title:

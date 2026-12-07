@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ad.hex_4d.Thm_PredAdvice_lemma_3_2
 -- name    : PredAdvice.lemma_3_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:34:53.714443+00:00
 -- url     : https://prove2.me/theorems/ad4d0a9e-3800-4bcb-b45a-fa1cc6723796
 -- title:

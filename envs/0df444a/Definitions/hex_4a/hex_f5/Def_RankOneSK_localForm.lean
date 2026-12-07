@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4a.hex_f5.Def_RankOneSK_localForm
 -- name    : RankOneSK_localForm
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:32:21.864028+00:00
 -- url     : https://prove2.me/theorems/4af5298c-7b3b-492d-9831-f8f0cea7e51b
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_72.hex_f6.Def_QuantumKtSoI_Supplement_PolyInValue
 -- name    : QuantumKtSoI_Supplement_PolyInValue
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-22T04:28:33.452932+00:00
 -- url     : https://prove2.me/theorems/72f65f9e-90e7-443d-bb80-8de4472a8667
 -- title:

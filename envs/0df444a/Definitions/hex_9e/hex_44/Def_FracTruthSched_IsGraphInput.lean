@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9e.hex_44.Def_FracTruthSched_IsGraphInput
 -- name    : FracTruthSched_IsGraphInput
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:30:54.700666+00:00
 -- url     : https://prove2.me/theorems/9e448769-b262-4fdb-a5b1-8e1b22135012
 -- title:

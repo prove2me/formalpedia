@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_45.hex_60.Def_HybridXorLift_revealedNext
 -- name    : HybridXorLift_revealedNext
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:19:06.615286+00:00
 -- url     : https://prove2.me/theorems/4560e05a-5c95-42bd-bca9-ecb723194421
 -- title:

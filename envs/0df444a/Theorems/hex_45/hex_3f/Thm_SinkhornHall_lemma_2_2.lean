@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_45.hex_3f.Thm_SinkhornHall_lemma_2_2
 -- name    : SinkhornHall.lemma_2_2
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:38:10.124519+00:00
 -- url     : https://prove2.me/theorems/453fcbb9-0f79-49c2-b7f1-3cf973d7665a
 -- title:

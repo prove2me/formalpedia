@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_93.hex_87.Thm_PrideGuilt_proposition_1
 -- name    : PrideGuilt.proposition_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:01:44.89988+00:00
 -- url     : https://prove2.me/theorems/9387e5fa-cf04-4cfe-8cf8-8b6302d32285
 -- title:

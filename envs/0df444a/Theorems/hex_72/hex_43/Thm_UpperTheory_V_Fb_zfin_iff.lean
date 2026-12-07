@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_43.Thm_UpperTheory_V_Fb_zfin_iff
 -- name    : UpperTheory.V.Fb.zfin_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T20:57:18.155383+00:00
 -- url     : https://prove2.me/theorems/72432f98-1534-5f3d-a39b-c0ab34352a11

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ad.hex_22.Def_TorchFire_OSS_OneSample
 -- name    : TorchFire_OSS_OneSample
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T08:33:24.04068+00:00
 -- url     : https://prove2.me/theorems/ad22d2ae-580f-4816-85ec-aaadcd4793e8
 -- title:

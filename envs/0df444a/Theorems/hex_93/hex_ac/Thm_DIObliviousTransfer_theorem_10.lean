@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_93.hex_ac.Thm_DIObliviousTransfer_theorem_10
 -- name    : DIObliviousTransfer.theorem_10
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T09:13:04.942298+00:00
 -- url     : https://prove2.me/theorems/93ace25b-0e7f-4848-b914-6b483ddb0155
 -- title:

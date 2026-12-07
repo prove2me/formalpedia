@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ee.hex_5b.Thm_HypRecov_lemma_7_1
 -- name    : HypRecov.lemma_7_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T16:37:18.78437+00:00
 -- url     : https://prove2.me/theorems/ee5bbab9-dc73-483d-93c5-58067e3e3479
 -- title:

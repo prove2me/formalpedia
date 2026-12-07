@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a1.hex_5c.Def_ArbLindbladLearn_branches
 -- name    : ArbLindbladLearn_branches
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:25:27.001318+00:00
 -- url     : https://prove2.me/theorems/a15c26be-9a9d-4a24-b1d2-16ee75b7e57c
 -- title:

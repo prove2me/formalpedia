@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c9.hex_02.Def_CleveDiVincenzo_Schumacher_finalProg
 -- name    : CleveDiVincenzo_Schumacher_finalProg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:21:23.649641+00:00
 -- url     : https://prove2.me/theorems/c9021b00-fcfc-4f8a-9676-7f4218502ace
 -- title:

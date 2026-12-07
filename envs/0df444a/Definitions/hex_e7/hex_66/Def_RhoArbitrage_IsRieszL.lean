@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e7.hex_66.Def_RhoArbitrage_IsRieszL
 -- name    : RhoArbitrage_IsRieszL
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T04:24:46.103348+00:00
 -- url     : https://prove2.me/theorems/e76699c9-2b46-4c15-bdad-0c3e8fea8b4a
 -- title:

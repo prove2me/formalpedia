@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_75.hex_82.Def_QMCBeyondHK_sigmaSOSq
 -- name    : QMCBeyondHK_sigmaSOSq
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:35:10.046212+00:00
 -- url     : https://prove2.me/theorems/7582c8cf-618e-45e7-89ed-46a6d9562443
 -- title:

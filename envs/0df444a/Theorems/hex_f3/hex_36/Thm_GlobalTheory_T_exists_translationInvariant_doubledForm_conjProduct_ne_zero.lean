@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_36.Thm_GlobalTheory_T_exists_translationInvariant_doubledForm_conjProduct_ne_zero
 -- name    : GlobalTheory.T.exists_translationInvariant_doubledForm_conjProduct_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T07:16:17.801066+00:00
 -- url     : https://prove2.me/theorems/f336969b-0d21-597b-8216-0c44e431aa6c

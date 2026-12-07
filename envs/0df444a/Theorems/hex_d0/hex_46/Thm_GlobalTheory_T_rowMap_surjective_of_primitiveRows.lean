@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_46.Thm_GlobalTheory_T_rowMap_surjective_of_primitiveRows
 -- name    : GlobalTheory.T.rowMap_surjective_of_primitiveRows
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T23:08:31.161772+00:00
 -- url     : https://prove2.me/theorems/d0465482-f5e4-5887-b8e1-56be12b818a0

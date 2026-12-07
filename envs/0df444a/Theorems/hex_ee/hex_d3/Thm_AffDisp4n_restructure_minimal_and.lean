@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ee.hex_d3.Thm_AffDisp4n_restructure_minimal_and
 -- name    : AffDisp4n.restructure_minimal_and
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T08:03:51.75445+00:00
 -- url     : https://prove2.me/theorems/eed32695-6727-43ba-83d9-50c787d855e9
 -- title:

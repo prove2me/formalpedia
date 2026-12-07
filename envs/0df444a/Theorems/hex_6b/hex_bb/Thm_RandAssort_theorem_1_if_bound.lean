@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6b.hex_bb.Thm_RandAssort_theorem_1_if_bound
 -- name    : RandAssort.theorem_1_if_bound
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T10:31:47.809988+00:00
 -- url     : https://prove2.me/theorems/6bbbd2f1-1a93-4a68-a067-ac3657ab84d7
 -- title:

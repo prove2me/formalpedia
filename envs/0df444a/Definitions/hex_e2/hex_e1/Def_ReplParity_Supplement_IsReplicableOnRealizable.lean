@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e2.hex_e1.Def_ReplParity_Supplement_IsReplicableOnRealizable
 -- name    : ReplParity_Supplement_IsReplicableOnRealizable
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T14:54:11.898071+00:00
 -- url     : https://prove2.me/theorems/e2e1dab9-760e-4b75-9904-de8e251c32c2
 -- title:

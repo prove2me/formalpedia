@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c5.hex_fb.Def_QuantumNoise_cosPairing
 -- name    : QuantumNoise_cosPairing
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T04:25:47.122858+00:00
 -- url     : https://prove2.me/theorems/c5fbeaa1-0113-4144-b812-053e7145244c
 -- title:

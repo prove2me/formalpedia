@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_60.hex_5f.Def_ModFormPIR_Scheme
 -- name    : ModFormPIR_Scheme
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:58:27.802902+00:00
 -- url     : https://prove2.me/theorems/605fcfbd-7c02-4f24-bc9d-867a0102a823
 -- title:

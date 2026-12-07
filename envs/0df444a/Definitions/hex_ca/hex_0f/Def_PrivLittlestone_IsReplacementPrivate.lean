@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ca.hex_0f.Def_PrivLittlestone_IsReplacementPrivate
 -- name    : PrivLittlestone_IsReplacementPrivate
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:26:59.928545+00:00
 -- url     : https://prove2.me/theorems/ca0f6947-0528-46a6-b953-c2140241c387
 -- title:

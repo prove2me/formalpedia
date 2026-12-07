@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_08.Thm_GlobalTheory_HL_TermOrbit_gterm_eq_of_rel
 -- name    : GlobalTheory.HL.TermOrbit.gterm_eq_of_rel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:35:26.408016+00:00
 -- url     : https://prove2.me/theorems/5508e773-4c8c-5b86-a901-2e93b95bf2f8

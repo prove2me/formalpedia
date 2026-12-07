@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a0.hex_7b.Def_OWFLocalDesc_datasetMass
 -- name    : OWFLocalDesc_datasetMass
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:44:58.639894+00:00
 -- url     : https://prove2.me/theorems/a07b2162-bbaf-49ca-889d-87b1e11c0932
 -- title:

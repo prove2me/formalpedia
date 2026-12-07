@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c4.hex_1a.Def_NadlerCLS_holderSearch
 -- name    : NadlerCLS_holderSearch
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T22:00:29.102734+00:00
 -- url     : https://prove2.me/theorems/c41a6ec4-90ec-4e2b-98b6-852b3afb4e0e
 -- title:

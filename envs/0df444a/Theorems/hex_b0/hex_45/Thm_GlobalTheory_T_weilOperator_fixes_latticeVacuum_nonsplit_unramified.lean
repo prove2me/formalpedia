@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_45.Thm_GlobalTheory_T_weilOperator_fixes_latticeVacuum_nonsplit_unramified
 -- name    : GlobalTheory.T.weilOperator_fixes_latticeVacuum_nonsplit_unramified
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:25:27.423478+00:00
 -- url     : https://prove2.me/theorems/b045b745-3f8d-5eb2-8e07-7c479f711913

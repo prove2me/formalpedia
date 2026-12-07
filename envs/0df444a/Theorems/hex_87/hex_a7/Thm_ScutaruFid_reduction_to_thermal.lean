@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_87.hex_a7.Thm_ScutaruFid_reduction_to_thermal
 -- name    : ScutaruFid.reduction_to_thermal
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:57:44.42616+00:00
 -- url     : https://prove2.me/theorems/87a70faf-eb5d-47a4-b29f-efed383b7521
 -- title:

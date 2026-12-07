@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f5.hex_28.Thm_MemoryRegret_theorem_12_no_case_mistakes
 -- name    : MemoryRegret.theorem_12_no_case_mistakes
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:41:14.766242+00:00
 -- url     : https://prove2.me/theorems/f528f4fc-2dc4-40a8-8da0-4288e6ecd1fb
 -- title:

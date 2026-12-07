@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1e.hex_ac.Def_LiqPremiaEq_IsRiccatiSolOn
 -- name    : LiqPremiaEq_IsRiccatiSolOn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:01:58.514328+00:00
 -- url     : https://prove2.me/theorems/1eac286d-4bf9-49dd-8d8f-c60edd14b4ce
 -- title:

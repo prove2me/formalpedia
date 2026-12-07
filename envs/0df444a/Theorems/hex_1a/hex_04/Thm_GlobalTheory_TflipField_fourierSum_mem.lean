@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_04.Thm_GlobalTheory_TflipField_fourierSum_mem
 -- name    : GlobalTheory.TflipField.fourierSum_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:18:52.330394+00:00
 -- url     : https://prove2.me/theorems/1a042f90-2310-569a-9f52-894b189cd51f

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e8.hex_f3.Def_GnpColoring_portOf
 -- name    : GnpColoring_portOf
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:30:48.646227+00:00
 -- url     : https://prove2.me/theorems/e8f360f2-900b-4a22-8e11-b006f3cc37bb
 -- title:

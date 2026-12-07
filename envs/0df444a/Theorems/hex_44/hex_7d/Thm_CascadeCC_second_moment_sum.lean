@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_44.hex_7d.Thm_CascadeCC_second_moment_sum
 -- name    : CascadeCC.second_moment_sum
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:34:49.430264+00:00
 -- url     : https://prove2.me/theorems/447deaa2-3025-492f-8a3e-acc190144374
 -- title:

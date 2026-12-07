@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_19.hex_4e.Def_CtrlVolMFG_Setup
 -- name    : CtrlVolMFG_Setup
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:20:34.897984+00:00
 -- url     : https://prove2.me/theorems/194ee5e9-8622-4c87-a6ac-2ed9495f451c
 -- title:

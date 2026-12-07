@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_66.hex_6a.Def_AvgPHETH_IsEfficientUniversal
 -- name    : AvgPHETH_IsEfficientUniversal
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:27:43.344856+00:00
 -- url     : https://prove2.me/theorems/666ac79c-1903-4336-a331-7bf17d97b020
 -- title:

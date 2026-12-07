@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c1.hex_87.Thm_ConeL2G_claim_4_5
 -- name    : ConeL2G.claim_4_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:41:51.020339+00:00
 -- url     : https://prove2.me/theorems/c1872ffc-05e5-4375-9a9a-fddec186c93a
 -- title:

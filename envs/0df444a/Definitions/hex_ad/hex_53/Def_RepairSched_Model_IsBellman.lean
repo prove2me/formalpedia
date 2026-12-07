@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ad.hex_53.Def_RepairSched_Model_IsBellman
 -- name    : RepairSched_Model_IsBellman
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:47:22.987321+00:00
 -- url     : https://prove2.me/theorems/ad53cb79-cd57-48b2-a351-b31b0e39e14e
 -- title:

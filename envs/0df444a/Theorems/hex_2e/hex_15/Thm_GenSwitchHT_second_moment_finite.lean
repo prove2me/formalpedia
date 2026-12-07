@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2e.hex_15.Thm_GenSwitchHT_second_moment_finite
 -- name    : GenSwitchHT.second_moment_finite
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:20:37.525208+00:00
 -- url     : https://prove2.me/theorems/2e157320-3e6d-4c80-94a9-b67a269fc0c2
 -- title:

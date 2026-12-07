@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_51.Thm_GlobalTheory_FullRankPair_row_mul
 -- name    : GlobalTheory.FullRankPair.row_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:37:03.206542+00:00
 -- url     : https://prove2.me/theorems/1851fe4a-4444-5b82-a81b-481ec526faca

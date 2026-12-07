@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_ee.Thm_GlobalTheory_ArchTransportDir_archPair_eInf
 -- name    : GlobalTheory.ArchTransportDir.archPair_eInf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T23:30:12.434056+00:00
 -- url     : https://prove2.me/theorems/23eed91f-036c-5d10-b42e-27453e696ca5

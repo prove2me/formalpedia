@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_63.hex_98.Thm_BetheKS_appF_frobenius_bound
 -- name    : BetheKS.appF_frobenius_bound
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:36:24.565379+00:00
 -- url     : https://prove2.me/theorems/6398e3d0-c960-4cbb-84e5-b5e8bb6dfa04
 -- title:

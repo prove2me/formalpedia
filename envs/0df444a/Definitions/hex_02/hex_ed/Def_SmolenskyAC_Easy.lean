@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_02.hex_ed.Def_SmolenskyAC_Easy
 -- name    : SmolenskyAC_Easy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:48:32.384219+00:00
 -- url     : https://prove2.me/theorems/02ed8662-485f-4823-b0c9-ba5d2c5e97cd
 -- title:

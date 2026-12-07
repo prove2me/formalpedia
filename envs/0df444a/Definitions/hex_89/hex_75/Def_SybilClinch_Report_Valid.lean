@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_89.hex_75.Def_SybilClinch_Report_Valid
 -- name    : SybilClinch_Report_Valid
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:39:02.618421+00:00
 -- url     : https://prove2.me/theorems/89756067-8fd7-4108-b0dd-ad9994d21723
 -- title:

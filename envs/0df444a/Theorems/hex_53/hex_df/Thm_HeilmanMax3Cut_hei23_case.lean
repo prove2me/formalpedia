@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_53.hex_df.Thm_HeilmanMax3Cut_hei23_case
 -- name    : HeilmanMax3Cut.hei23_case
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:29:02.767595+00:00
 -- url     : https://prove2.me/theorems/53df14ae-6f69-4578-bee1-362dc1157a8f
 -- title:

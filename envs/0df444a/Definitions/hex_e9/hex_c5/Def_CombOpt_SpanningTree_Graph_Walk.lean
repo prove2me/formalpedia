@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e9.hex_c5.Def_CombOpt_SpanningTree_Graph_Walk
 -- name    : CombOpt_SpanningTree_Graph_Walk
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:01:01.244974+00:00
 -- url     : https://prove2.me/theorems/e9c53cf0-5658-45e6-8992-97df55518898
 -- title:

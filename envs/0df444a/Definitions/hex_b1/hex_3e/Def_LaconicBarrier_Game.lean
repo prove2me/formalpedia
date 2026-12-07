@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b1.hex_3e.Def_LaconicBarrier_Game
 -- name    : LaconicBarrier_Game
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:39:44.391204+00:00
 -- url     : https://prove2.me/theorems/b13eee79-d85d-40ec-a577-381e09042a75
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_1b.Thm_GlobalTheory_T_schurLemma_equivariant_pair_boundedFunctions_alt
 -- name    : GlobalTheory.T.schurLemma_equivariant_pair_boundedFunctions_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:09:18.113013+00:00
 -- url     : https://prove2.me/theorems/831b3b71-6a7a-50f9-8b45-1f9510588235

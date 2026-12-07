@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0a.hex_e4.Def_CircTrichotomy_Vocab
 -- name    : CircTrichotomy_Vocab
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:58:06.91555+00:00
 -- url     : https://prove2.me/theorems/0ae43cc9-7e81-46c3-ae7a-df609d558ba1
 -- title:

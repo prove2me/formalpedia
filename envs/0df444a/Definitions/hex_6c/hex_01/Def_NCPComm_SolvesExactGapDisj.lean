@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6c.hex_01.Def_NCPComm_SolvesExactGapDisj
 -- name    : NCPComm_SolvesExactGapDisj
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:59:11.196005+00:00
 -- url     : https://prove2.me/theorems/6c01dd9f-30e3-4056-a4bf-49179a87e33b
 -- title:

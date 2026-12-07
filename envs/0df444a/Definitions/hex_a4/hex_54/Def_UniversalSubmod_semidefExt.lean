@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a4.hex_54.Def_UniversalSubmod_semidefExt
 -- name    : UniversalSubmod_semidefExt
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:51:40.689911+00:00
 -- url     : https://prove2.me/theorems/a454f39f-b8a0-4a4a-9597-e2c2f73bf3a5
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_56.hex_cd.Def_ZeroOneSimplex_LPData
 -- name    : ZeroOneSimplex_LPData
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:49:19.549932+00:00
 -- url     : https://prove2.me/theorems/56cdd74b-b0c2-40db-bb84-cb16d8617b3e
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c3.hex_7d.Def_HZTractability_FvQ
 -- name    : HZTractability_FvQ
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T04:10:30.390893+00:00
 -- url     : https://prove2.me/theorems/c37d7406-a624-4385-affe-77df7a5a8665
 -- title:

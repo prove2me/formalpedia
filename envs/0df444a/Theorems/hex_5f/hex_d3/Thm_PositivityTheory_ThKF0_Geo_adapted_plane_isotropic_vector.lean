@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_d3.Thm_PositivityTheory_ThKF0_Geo_adapted_plane_isotropic_vector
 -- name    : PositivityTheory.ThKF0.Geo.adapted_plane_isotropic_vector
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T21:16:15.814346+00:00
 -- url     : https://prove2.me/theorems/5fd3be50-9c6d-5579-b977-e5e31c314f86

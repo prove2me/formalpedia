@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_15.hex_d5.Def_ConstDepthUnitary_Supplement_encode
 -- name    : ConstDepthUnitary_Supplement_encode
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:22:49.000291+00:00
 -- url     : https://prove2.me/theorems/15d5a19b-6f5d-48bf-a87e-0fa0897b7867
 -- title:

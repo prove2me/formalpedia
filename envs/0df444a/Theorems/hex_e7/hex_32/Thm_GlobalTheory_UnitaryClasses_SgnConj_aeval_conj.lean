@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_32.Thm_GlobalTheory_UnitaryClasses_SgnConj_aeval_conj
 -- name    : GlobalTheory.UnitaryClasses.SgnConj.aeval_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:19:55.617818+00:00
 -- url     : https://prove2.me/theorems/e7327b70-88df-5285-8cac-8e616137c3a8

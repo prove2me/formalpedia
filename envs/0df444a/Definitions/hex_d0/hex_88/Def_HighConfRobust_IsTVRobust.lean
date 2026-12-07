@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d0.hex_88.Def_HighConfRobust_IsTVRobust
 -- name    : HighConfRobust_IsTVRobust
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T23:05:35.511881+00:00
 -- url     : https://prove2.me/theorems/d088427e-f830-4fad-8e90-932b078dfd16
 -- title:

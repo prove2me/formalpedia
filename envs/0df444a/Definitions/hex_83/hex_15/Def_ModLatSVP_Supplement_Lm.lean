@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_83.hex_15.Def_ModLatSVP_Supplement_Lm
 -- name    : ModLatSVP_Supplement_Lm
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:18:03.760198+00:00
 -- url     : https://prove2.me/theorems/831562ce-7a22-40ee-84c2-06f8c3486e7d
 -- title:

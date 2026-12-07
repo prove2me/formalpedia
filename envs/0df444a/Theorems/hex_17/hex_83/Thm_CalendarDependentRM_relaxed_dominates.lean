@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_17.hex_83.Thm_CalendarDependentRM_relaxed_dominates
 -- name    : CalendarDependentRM.relaxed_dominates
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:37:15.375213+00:00
 -- url     : https://prove2.me/theorems/1783060c-5bcf-48df-bd40-ff97f0917ef2
 -- title:

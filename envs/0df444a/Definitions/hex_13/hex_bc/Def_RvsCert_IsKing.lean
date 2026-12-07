@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_13.hex_bc.Def_RvsCert_IsKing
 -- name    : RvsCert_IsKing
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-12T06:41:31.47911+00:00
 -- url     : https://prove2.me/theorems/13bc6467-7d57-4b24-a1a5-b941725823f9
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4e.hex_bd.Def_JencovaRenyi_interpNorm
 -- name    : JencovaRenyi_interpNorm
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:39:29.118982+00:00
 -- url     : https://prove2.me/theorems/4ebda211-9e67-4115-a500-9986f319ca4f
 -- title:

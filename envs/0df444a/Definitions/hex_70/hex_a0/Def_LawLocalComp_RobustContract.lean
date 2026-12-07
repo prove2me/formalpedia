@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_70.hex_a0.Def_LawLocalComp_RobustContract
 -- name    : LawLocalComp_RobustContract
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:12:31.562262+00:00
 -- url     : https://prove2.me/theorems/70a00698-f703-452b-8c3b-b108a2aae23d
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_82.hex_9a.Def_HybridXorLift_IsGood
 -- name    : HybridXorLift_IsGood
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:21:28.2552+00:00
 -- url     : https://prove2.me/theorems/829a449f-87a9-488b-a457-94facc3b9a11
 -- title:

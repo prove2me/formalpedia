@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ca.hex_99.Thm_RandOrderSort_Supplement_theorem_1_4
 -- name    : RandOrderSort.Supplement.theorem_1_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:02:00.927094+00:00
 -- url     : https://prove2.me/theorems/ca99b09b-534e-464c-b3bc-7f5cb621564c
 -- title:

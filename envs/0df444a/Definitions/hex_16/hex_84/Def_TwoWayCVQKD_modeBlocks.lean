@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_16.hex_84.Def_TwoWayCVQKD_modeBlocks
 -- name    : TwoWayCVQKD_modeBlocks
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:43:37.810798+00:00
 -- url     : https://prove2.me/theorems/16844dab-91da-4293-b8fb-cba57e56004e
 -- title:

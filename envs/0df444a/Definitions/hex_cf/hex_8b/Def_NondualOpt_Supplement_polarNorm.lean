@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cf.hex_8b.Def_NondualOpt_Supplement_polarNorm
 -- name    : NondualOpt_Supplement_polarNorm
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:12:36.57449+00:00
 -- url     : https://prove2.me/theorems/cf8bdf29-84cc-411f-807e-8cb69dc0df3b
 -- title:

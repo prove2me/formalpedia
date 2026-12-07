@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_86.Thm_GlobalTheory_BSP_seed_span_frobenius_stable
 -- name    : GlobalTheory.BSP.seed_span_frobenius_stable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T06:31:19.776987+00:00
 -- url     : https://prove2.me/theorems/c6860c67-05bd-5c1e-9250-b78d9a930dfa

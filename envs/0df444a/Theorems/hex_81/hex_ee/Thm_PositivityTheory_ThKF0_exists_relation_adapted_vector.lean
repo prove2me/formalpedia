@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_ee.Thm_PositivityTheory_ThKF0_exists_relation_adapted_vector
 -- name    : PositivityTheory.ThKF0.exists_relation_adapted_vector
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:14:12.944167+00:00
 -- url     : https://prove2.me/theorems/81ee8b9d-00b7-5550-920d-4044e7648fcd

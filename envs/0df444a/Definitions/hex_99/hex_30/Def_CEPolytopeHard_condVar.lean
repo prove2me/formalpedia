@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_99.hex_30.Def_CEPolytopeHard_condVar
 -- name    : CEPolytopeHard_condVar
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:16:38.542951+00:00
 -- url     : https://prove2.me/theorems/993016e2-4fe1-41ce-a807-627dc9745099
 -- title:

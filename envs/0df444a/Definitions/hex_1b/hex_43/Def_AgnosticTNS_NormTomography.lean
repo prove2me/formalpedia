@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1b.hex_43.Def_AgnosticTNS_NormTomography
 -- name    : AgnosticTNS_NormTomography
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T16:33:29.678221+00:00
 -- url     : https://prove2.me/theorems/1b439b37-a4f1-4a7f-929d-96349bb4eaae
 -- title:

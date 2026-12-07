@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_dc.Thm_JHolomorphic_deriv_dbarJ_eq_fderiv_chart
 -- name    : JHolomorphic.deriv_dbarJ_eq_fderiv_chart
--- status  : Open
+-- status  : Proved
 -- author  : @Mazecto
 -- created : 2026-12-05T23:50:03.388562+00:00
 -- url     : https://prove2.me/theorems/81dc17bd-0795-59a2-ac5d-fa4d83e201bd

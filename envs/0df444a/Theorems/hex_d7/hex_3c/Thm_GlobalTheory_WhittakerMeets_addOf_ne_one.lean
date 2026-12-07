@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_3c.Thm_GlobalTheory_WhittakerMeets_addOf_ne_one
 -- name    : GlobalTheory.WhittakerMeets.addOf_ne_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:22:01.703232+00:00
 -- url     : https://prove2.me/theorems/d73c9cef-1103-519f-b1c1-43cfc58e526a

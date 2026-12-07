@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_01.hex_dc.Thm_MinimalAccess_lemma_1
 -- name    : MinimalAccess.lemma_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:43:59.981477+00:00
 -- url     : https://prove2.me/theorems/01dc003d-2e74-4eac-954b-a43a6616d7d1
 -- title:

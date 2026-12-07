@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_eb.hex_53.Thm_KallMayerSLP_Multistage_eq_3_16_conditional
 -- name    : KallMayerSLP.Multistage.eq_3_16_conditional
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:19:29.995796+00:00
 -- url     : https://prove2.me/theorems/eb53c4ab-67b2-4c61-b01a-f71c1e6d0e86
 -- title:

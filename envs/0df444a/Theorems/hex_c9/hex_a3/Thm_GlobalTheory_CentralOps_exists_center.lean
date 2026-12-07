@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_a3.Thm_GlobalTheory_CentralOps_exists_center
 -- name    : GlobalTheory.CentralOps.exists_center
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T06:53:21.156086+00:00
 -- url     : https://prove2.me/theorems/c9a37f54-f28b-52ba-ab04-5b5a3eaa9321

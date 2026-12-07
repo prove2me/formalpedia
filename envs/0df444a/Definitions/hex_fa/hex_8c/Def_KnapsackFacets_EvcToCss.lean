@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fa.hex_8c.Def_KnapsackFacets_EvcToCss
 -- name    : KnapsackFacets_EvcToCss
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:12:43.029755+00:00
 -- url     : https://prove2.me/theorems/fa8c77ca-d8f2-4c21-8e97-bcbdee8bc6da
 -- title:

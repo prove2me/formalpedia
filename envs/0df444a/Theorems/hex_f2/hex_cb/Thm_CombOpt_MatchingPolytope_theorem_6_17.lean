@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f2.hex_cb.Thm_CombOpt_MatchingPolytope_theorem_6_17
 -- name    : CombOpt.MatchingPolytope.theorem_6_17
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:09:18.175546+00:00
 -- url     : https://prove2.me/theorems/f2cb5c6e-3b99-4c83-b51d-03ecaca8b82d
 -- title:

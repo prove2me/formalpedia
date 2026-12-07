@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_53.hex_35.Def_FuchsThesis_Types_probEvent
 -- name    : FuchsThesis_Types_probEvent
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T15:21:03.898065+00:00
 -- url     : https://prove2.me/theorems/53356867-eed0-4823-9b67-0366e6be790f
 -- title:

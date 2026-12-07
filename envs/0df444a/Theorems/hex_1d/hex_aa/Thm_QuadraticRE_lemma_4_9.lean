@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1d.hex_aa.Thm_QuadraticRE_lemma_4_9
 -- name    : QuadraticRE.lemma_4_9
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T05:14:06.308609+00:00
 -- url     : https://prove2.me/theorems/1daa66e4-bae1-4475-9de8-9394ebf6e6c1
 -- title:

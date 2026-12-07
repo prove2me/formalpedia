@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6c.hex_50.Def_BauerleRiederMDP_LQ_Supplement_TradeExec_Top
 -- name    : BauerleRiederMDP_LQ_Supplement_TradeExec_Top
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-26T23:38:55.105823+00:00
 -- url     : https://prove2.me/theorems/6c503809-a2bc-4cea-8733-7efb38e1763a
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4a.hex_1f.Thm_CompInvestBayes_theorem_4
 -- name    : CompInvestBayes.theorem_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:08:31.223339+00:00
 -- url     : https://prove2.me/theorems/4a1ff062-1fb8-4e4a-93e3-f2f6b627097e
 -- title:

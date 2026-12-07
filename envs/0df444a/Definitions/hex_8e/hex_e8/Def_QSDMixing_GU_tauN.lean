@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8e.hex_e8.Def_QSDMixing_GU_tauN
 -- name    : QSDMixing_GU_tauN
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:50:25.229363+00:00
 -- url     : https://prove2.me/theorems/8ee8764f-fc1b-40b8-8ddc-698791555420
 -- title:

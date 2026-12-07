@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_78.hex_58.Def_RiskBargaining_Instance_Feasible
 -- name    : RiskBargaining_Instance_Feasible
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T20:27:50.990742+00:00
 -- url     : https://prove2.me/theorems/7858c127-008a-40b5-a892-90805565aceb
 -- title:

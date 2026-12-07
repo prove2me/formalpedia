@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_e3.Thm_GlobalTheory_CompanionTheory_RS_ColN_one_more_column
 -- name    : GlobalTheory.CompanionTheory.RS.ColN.one_more_column
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T20:18:04.526167+00:00
 -- url     : https://prove2.me/theorems/fee3d485-e332-5bde-b0b4-0726f361a94f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_52.Thm_PositivityTheory_Rg_Sw_Glob_FTP_psi_trA_tau
 -- name    : PositivityTheory.Rg.Sw.Glob.FTP.psi_trA_tau
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:33:58.520467+00:00
 -- url     : https://prove2.me/theorems/2c52b5ff-1f8e-531d-a682-3095b12c4ed0

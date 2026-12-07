@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_88.hex_96.Thm_RedundancyHT_equation_15
 -- name    : RedundancyHT.equation_15
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:27:59.228641+00:00
 -- url     : https://prove2.me/theorems/8896c7b5-f3dd-43c7-871d-a4cb5d3ae05b
 -- title:

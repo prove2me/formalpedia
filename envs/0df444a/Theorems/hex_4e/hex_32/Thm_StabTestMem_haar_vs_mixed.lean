@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4e.hex_32.Thm_StabTestMem_haar_vs_mixed
 -- name    : StabTestMem.haar_vs_mixed
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:14:35.146323+00:00
 -- url     : https://prove2.me/theorems/4e32e654-27f6-45a1-8054-f002e88d408d
 -- title:

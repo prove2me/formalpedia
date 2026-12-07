@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7c.hex_6e.Thm_RainsSep_Distill_depolarizing_fidelity_expansion
 -- name    : RainsSep.Distill.depolarizing_fidelity_expansion
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T16:00:16.371206+00:00
 -- url     : https://prove2.me/theorems/7c6e1b73-8cbb-44c9-ab21-cd8946159100
 -- title:

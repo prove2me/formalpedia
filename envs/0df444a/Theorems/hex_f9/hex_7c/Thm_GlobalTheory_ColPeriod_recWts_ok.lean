@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_7c.Thm_GlobalTheory_ColPeriod_recWts_ok
 -- name    : GlobalTheory.ColPeriod.recWts_ok
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:25:29.293508+00:00
 -- url     : https://prove2.me/theorems/f97cbcb0-4098-5d4f-a5e9-b07f7f447e41

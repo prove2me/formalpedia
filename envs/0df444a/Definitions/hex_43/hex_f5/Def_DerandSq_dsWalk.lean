@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_43.hex_f5.Def_DerandSq_dsWalk
 -- name    : DerandSq_dsWalk
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T05:55:55.041182+00:00
 -- url     : https://prove2.me/theorems/43f59c61-3fba-423f-a3b0-4c5fb8aabf98
 -- title:

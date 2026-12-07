@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_61.hex_ac.Thm_MayersQBC_uhlmann_purification
 -- name    : MayersQBC.uhlmann_purification
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:26:20.21691+00:00
 -- url     : https://prove2.me/theorems/61ac1747-b3f0-493c-a17c-dde8a96ad6d3
 -- title:

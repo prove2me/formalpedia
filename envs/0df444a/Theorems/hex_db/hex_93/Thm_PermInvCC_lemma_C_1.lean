@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_db.hex_93.Thm_PermInvCC_lemma_C_1
 -- name    : PermInvCC.lemma_C_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T20:23:07.986985+00:00
 -- url     : https://prove2.me/theorems/db93b75e-f79c-454a-8e51-daab4afe1def
 -- title:

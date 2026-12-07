@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4f.hex_bd.Def_DelayedGamesMAO_gammaMAO
 -- name    : DelayedGamesMAO_gammaMAO
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:23:44.411499+00:00
 -- url     : https://prove2.me/theorems/4fbd6a57-d5c2-4d1d-82df-550e5a813a41
 -- title:

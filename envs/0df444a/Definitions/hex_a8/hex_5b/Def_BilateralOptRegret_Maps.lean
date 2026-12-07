@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a8.hex_5b.Def_BilateralOptRegret_Maps
 -- name    : BilateralOptRegret_Maps
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:40:08.169257+00:00
 -- url     : https://prove2.me/theorems/a85b66a1-776e-4822-aa1b-7e60d5cbff86
 -- title:

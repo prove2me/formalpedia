@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8d.hex_30.Thm_BilateralProfit_eq_17
 -- name    : BilateralProfit.eq_17
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:20:48.411774+00:00
 -- url     : https://prove2.me/theorems/8d306558-66ab-421b-a2d1-b86962104edc
 -- title:

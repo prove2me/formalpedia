@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_0e.Thm_GlobalTheory_FlipRun_pathArgs_append
 -- name    : GlobalTheory.FlipRun.pathArgs_append
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:34:19.230336+00:00
 -- url     : https://prove2.me/theorems/b90ef205-22e3-5257-8c54-b7bc2804d3c9

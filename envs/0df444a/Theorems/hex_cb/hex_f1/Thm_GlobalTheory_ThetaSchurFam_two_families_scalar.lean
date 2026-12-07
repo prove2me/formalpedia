@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_f1.Thm_GlobalTheory_ThetaSchurFam_two_families_scalar
 -- name    : GlobalTheory.ThetaSchurFam.two_families_scalar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:16:46.193714+00:00
 -- url     : https://prove2.me/theorems/cbf1a6d4-7080-527e-8eda-7831ca2e0833

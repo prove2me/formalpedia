@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9c.hex_d3.Thm_CliffordHierTest_theorem_1_gap
 -- name    : CliffordHierTest.theorem_1_gap
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:24:30.968983+00:00
 -- url     : https://prove2.me/theorems/9cd35a06-e895-4c95-8ae1-e90a3c1d6f55
 -- title:

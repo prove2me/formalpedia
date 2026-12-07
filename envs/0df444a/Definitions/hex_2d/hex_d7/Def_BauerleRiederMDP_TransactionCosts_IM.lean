@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2d.hex_d7.Def_BauerleRiederMDP_TransactionCosts_IM
 -- name    : BauerleRiederMDP_TransactionCosts_IM
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:26:16.997492+00:00
 -- url     : https://prove2.me/theorems/2dd7e6ab-6730-46dd-a8ab-b72ad80737a6
 -- title:

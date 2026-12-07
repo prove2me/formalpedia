@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_38.hex_38.Def_PCNonBool_oddHolesOn
 -- name    : PCNonBool_oddHolesOn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:30:01.510903+00:00
 -- url     : https://prove2.me/theorems/38387e17-7f1f-4aa4-9701-1e05134c8b8d
 -- title:

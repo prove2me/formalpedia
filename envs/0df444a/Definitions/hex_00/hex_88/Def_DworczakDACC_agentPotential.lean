@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_00.hex_88.Def_DworczakDACC_agentPotential
 -- name    : DworczakDACC_agentPotential
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:50:55.866864+00:00
 -- url     : https://prove2.me/theorems/0088d3d8-ebc6-4c29-ab40-6b3292427952
 -- title:

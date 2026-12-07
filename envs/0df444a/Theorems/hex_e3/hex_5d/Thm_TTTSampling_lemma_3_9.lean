@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e3.hex_5d.Thm_TTTSampling_lemma_3_9
 -- name    : TTTSampling.lemma_3_9
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:42:35.612969+00:00
 -- url     : https://prove2.me/theorems/e35db26e-33f3-4139-a2b9-21fe33fbc674
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9a.hex_b5.Def_PunctSketch_signedAdj
 -- name    : PunctSketch_signedAdj
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:42:50.632805+00:00
 -- url     : https://prove2.me/theorems/9ab58a5a-a31b-4357-9e19-ef83843545d1
 -- title:

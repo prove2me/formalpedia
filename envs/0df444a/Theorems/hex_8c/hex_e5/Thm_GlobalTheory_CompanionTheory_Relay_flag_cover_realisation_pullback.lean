@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_e5.Thm_GlobalTheory_CompanionTheory_Relay_flag_cover_realisation_pullback
 -- name    : GlobalTheory.CompanionTheory.Relay.flag_cover_realisation_pullback
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T18:47:20.880517+00:00
 -- url     : https://prove2.me/theorems/8ce5a47e-d1f5-5e07-ac49-cf6d41656a34

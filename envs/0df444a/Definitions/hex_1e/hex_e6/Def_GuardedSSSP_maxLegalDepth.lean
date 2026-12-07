@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1e.hex_e6.Def_GuardedSSSP_maxLegalDepth
 -- name    : GuardedSSSP_maxLegalDepth
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:47:03.142659+00:00
 -- url     : https://prove2.me/theorems/1ee6c299-7f5c-40fa-b8e8-2fac5160d276
 -- title:

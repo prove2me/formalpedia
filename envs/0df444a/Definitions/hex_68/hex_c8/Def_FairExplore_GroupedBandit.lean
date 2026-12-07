@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_68.hex_c8.Def_FairExplore_GroupedBandit
 -- name    : FairExplore_GroupedBandit
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:14:04.54274+00:00
 -- url     : https://prove2.me/theorems/68c8a951-5eff-47e2-8507-1407d2b54324
 -- title:

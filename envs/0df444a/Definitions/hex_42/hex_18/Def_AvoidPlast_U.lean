@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_42.hex_18.Def_AvoidPlast_U
 -- name    : AvoidPlast_U
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:47:33.08972+00:00
 -- url     : https://prove2.me/theorems/42187484-daae-4bab-aae8-5c5b2d1f6f89
 -- title:

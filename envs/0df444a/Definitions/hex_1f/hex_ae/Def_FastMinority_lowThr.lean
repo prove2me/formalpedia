@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1f.hex_ae.Def_FastMinority_lowThr
 -- name    : FastMinority_lowThr
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:04:23.47105+00:00
 -- url     : https://prove2.me/theorems/1fae0f20-2e44-48f5-be41-e4f91c71e18c
 -- title:

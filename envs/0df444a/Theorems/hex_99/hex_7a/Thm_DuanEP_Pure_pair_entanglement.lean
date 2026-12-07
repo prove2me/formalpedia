@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_99.hex_7a.Thm_DuanEP_Pure_pair_entanglement
 -- name    : DuanEP.Pure.pair_entanglement
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:22:51.755322+00:00
 -- url     : https://prove2.me/theorems/997a38cf-d3ff-4039-8aac-1bf4031dc3bc
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_da.hex_21.Def_UltrametricFit_IsRun
 -- name    : UltrametricFit_IsRun
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:44:47.775935+00:00
 -- url     : https://prove2.me/theorems/da21f2ba-8df6-42f5-ab7c-ac19383af748
 -- title:

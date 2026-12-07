@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4c.hex_b7.Def_RandOrderCSP_obsKernel
 -- name    : RandOrderCSP_obsKernel
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:07:11.148207+00:00
 -- url     : https://prove2.me/theorems/4cb76312-171d-490c-aee6-4f5630d9c5b2
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_77.hex_d9.Thm_LocalSepDecomp_lemma_8_23
 -- name    : LocalSepDecomp.lemma_8_23
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:45:31.569205+00:00
 -- url     : https://prove2.me/theorems/77d9f68d-49f4-4443-99d8-4074e4cd1b49
 -- title:

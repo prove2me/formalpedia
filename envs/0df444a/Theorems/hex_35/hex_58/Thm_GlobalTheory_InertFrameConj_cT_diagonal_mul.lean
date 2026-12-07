@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_58.Thm_GlobalTheory_InertFrameConj_cT_diagonal_mul
 -- name    : GlobalTheory.InertFrameConj.cT_diagonal_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:39:34.8258+00:00
 -- url     : https://prove2.me/theorems/35581b83-4a7e-501c-9ab9-6ae002084d77

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a4.hex_44.Def_OnlineMatchFrameworks_Supplement_Algorithm3
 -- name    : OnlineMatchFrameworks_Supplement_Algorithm3
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T00:20:14.400856+00:00
 -- url     : https://prove2.me/theorems/a4447c36-a54a-42c4-b4b8-82427a4ac415
 -- title:

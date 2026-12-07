@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_06.hex_c6.Thm_RiskExpPG_corollary_16
 -- name    : RiskExpPG.corollary_16
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T20:26:18.84304+00:00
 -- url     : https://prove2.me/theorems/06c65576-966b-4db4-ac45-8009af2fa67f
 -- title:

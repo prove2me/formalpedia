@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b5.hex_e6.Def_UniqueOptScores_HierarchyPackage
 -- name    : UniqueOptScores_HierarchyPackage
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:29:31.419715+00:00
 -- url     : https://prove2.me/theorems/b5e6ae5a-2e94-4fd1-9fb7-7049a0ffe4eb
 -- title:

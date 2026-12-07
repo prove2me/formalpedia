@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_17.hex_41.Def_ClawFreeChoosable_IsIntervalType
 -- name    : ClawFreeChoosable_IsIntervalType
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:45:12.046192+00:00
 -- url     : https://prove2.me/theorems/174164ea-21af-4485-9d83-2b0520de9a3f
 -- title:

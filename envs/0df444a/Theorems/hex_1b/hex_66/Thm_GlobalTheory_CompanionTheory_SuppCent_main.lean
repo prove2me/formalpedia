@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_66.Thm_GlobalTheory_CompanionTheory_SuppCent_main
 -- name    : GlobalTheory.CompanionTheory.SuppCent.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T05:31:11.918632+00:00
 -- url     : https://prove2.me/theorems/1b668f47-1edd-57ac-99c4-6d4c526aad42

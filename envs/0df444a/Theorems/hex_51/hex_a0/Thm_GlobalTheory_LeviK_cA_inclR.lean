@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_a0.Thm_GlobalTheory_LeviK_cA_inclR
 -- name    : GlobalTheory.LeviK.cA_inclR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:43:06.329453+00:00
 -- url     : https://prove2.me/theorems/51a08a14-b022-54d1-a9e8-4b5d3b1f8f16

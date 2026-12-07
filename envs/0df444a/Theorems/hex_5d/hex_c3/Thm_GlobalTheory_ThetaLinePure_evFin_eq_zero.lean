@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_c3.Thm_GlobalTheory_ThetaLinePure_evFin_eq_zero
 -- name    : GlobalTheory.ThetaLinePure.evFin_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:20:41.436286+00:00
 -- url     : https://prove2.me/theorems/5dc32fac-382e-52b5-a3aa-b3406d9f583a

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_98.hex_c0.Thm_AdaDiscRL_lemma_F_2_display
 -- name    : AdaDiscRL.lemma_F_2_display
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:31:24.160145+00:00
 -- url     : https://prove2.me/theorems/98c0e893-b0fb-4bef-b5c0-78f4193cba58
 -- title:

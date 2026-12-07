@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1c.hex_7c.Thm_DSICCompComp_Supplement_theorem_4_1
 -- name    : DSICCompComp.Supplement.theorem_4_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T14:34:30.492027+00:00
 -- url     : https://prove2.me/theorems/1c7c1ed7-2d36-474d-a813-88057a2641b5
 -- title:

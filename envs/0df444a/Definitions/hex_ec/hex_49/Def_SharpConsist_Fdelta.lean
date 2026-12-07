@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ec.hex_49.Def_SharpConsist_Fdelta
 -- name    : SharpConsist_Fdelta
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:11:34.830204+00:00
 -- url     : https://prove2.me/theorems/ec49c377-3001-4399-ae22-dcfd68a9de27
 -- title:

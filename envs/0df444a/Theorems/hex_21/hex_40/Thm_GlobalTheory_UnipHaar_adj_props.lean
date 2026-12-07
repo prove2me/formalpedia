@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_40.Thm_GlobalTheory_UnipHaar_adj_props
 -- name    : GlobalTheory.UnipHaar.adj_props
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:20:45.993204+00:00
 -- url     : https://prove2.me/theorems/2140b5e3-64e2-54f2-a5f3-18ea943dee54

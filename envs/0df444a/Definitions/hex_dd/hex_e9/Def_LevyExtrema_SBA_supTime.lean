@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_dd.hex_e9.Def_LevyExtrema_SBA_supTime
 -- name    : LevyExtrema_SBA_supTime
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:39:37.769984+00:00
 -- url     : https://prove2.me/theorems/dde98ee1-87ad-4b92-a9c9-1b7688e1f972
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_06.hex_b8.Def_ConstrSOSP_boxA
 -- name    : ConstrSOSP_boxA
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:57:23.852371+00:00
 -- url     : https://prove2.me/theorems/06b8e7db-adfd-4a35-83a4-385f762a2460
 -- title:

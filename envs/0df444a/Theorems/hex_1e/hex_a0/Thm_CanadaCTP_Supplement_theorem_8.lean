@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1e.hex_a0.Thm_CanadaCTP_Supplement_theorem_8
 -- name    : CanadaCTP.Supplement.theorem_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T17:40:43.82922+00:00
 -- url     : https://prove2.me/theorems/1ea0c6d4-7513-4cc1-81df-0439f933bb93
 -- title:

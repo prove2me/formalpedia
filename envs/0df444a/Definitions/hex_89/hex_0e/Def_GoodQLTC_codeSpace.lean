@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_89.hex_0e.Def_GoodQLTC_codeSpace
 -- name    : GoodQLTC_codeSpace
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:40:30.28246+00:00
 -- url     : https://prove2.me/theorems/890ec3d7-b38e-4927-ab48-3c995e8cf882
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8a.hex_25.Def_CompNonlocal_clipUnit
 -- name    : CompNonlocal_clipUnit
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:38:51.252002+00:00
 -- url     : https://prove2.me/theorems/8a25105a-bd9d-4cae-a933-b762f2c48edd
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9a.hex_24.Def_RBMSensitivity_IsMarkovSemigroup
 -- name    : RBMSensitivity_IsMarkovSemigroup
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:27:43.537835+00:00
 -- url     : https://prove2.me/theorems/9a24f1ed-982c-4189-9b23-e2784688530a
 -- title:

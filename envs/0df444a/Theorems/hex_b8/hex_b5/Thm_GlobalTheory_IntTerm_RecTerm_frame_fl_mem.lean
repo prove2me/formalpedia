@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_b5.Thm_GlobalTheory_IntTerm_RecTerm_frame_fl_mem
 -- name    : GlobalTheory.IntTerm.RecTerm.frame_fl_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:44:56.779482+00:00
 -- url     : https://prove2.me/theorems/b8b5bf15-c2bf-5210-b705-bab6eff02189

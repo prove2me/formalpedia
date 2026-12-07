@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a0.hex_b7.Def_TightQLearning_qPi
 -- name    : TightQLearning_qPi
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:31:10.590049+00:00
 -- url     : https://prove2.me/theorems/a0b73424-2393-4fad-895e-b9327ca307b8
 -- title:

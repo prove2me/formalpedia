@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_7d.Thm_GlobalTheory_DownLift_GenFinite_Inert_commAt_one
 -- name    : GlobalTheory.DownLift.GenFinite.Inert.commAt_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:30:02.73682+00:00
 -- url     : https://prove2.me/theorems/8a7d3404-c795-5fa3-a611-67c1191ee2ab

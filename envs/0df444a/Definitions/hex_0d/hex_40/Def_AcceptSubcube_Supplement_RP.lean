@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0d.hex_40.Def_AcceptSubcube_Supplement_RP
 -- name    : AcceptSubcube_Supplement_RP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:48:16.430216+00:00
 -- url     : https://prove2.me/theorems/0d40b86a-8691-4cac-832f-0b2293537bc5
 -- title:

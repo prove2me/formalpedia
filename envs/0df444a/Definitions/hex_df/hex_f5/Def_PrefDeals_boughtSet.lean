@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_df.hex_f5.Def_PrefDeals_boughtSet
 -- name    : PrefDeals_boughtSet
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:18:37.900065+00:00
 -- url     : https://prove2.me/theorems/dff5f6c4-0a6b-4bd7-8333-94270b0eafd6
 -- title:

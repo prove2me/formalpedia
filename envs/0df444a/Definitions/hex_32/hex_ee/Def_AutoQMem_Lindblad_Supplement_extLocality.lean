@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_32.hex_ee.Def_AutoQMem_Lindblad_Supplement_extLocality
 -- name    : AutoQMem_Lindblad_Supplement_extLocality
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:46:40.633207+00:00
 -- url     : https://prove2.me/theorems/32eea7d5-1096-485e-ad91-46a817cf0bc3
 -- title:

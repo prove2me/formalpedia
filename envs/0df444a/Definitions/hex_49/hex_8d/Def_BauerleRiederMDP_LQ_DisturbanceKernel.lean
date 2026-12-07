@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_49.hex_8d.Def_BauerleRiederMDP_LQ_DisturbanceKernel
 -- name    : BauerleRiederMDP_LQ_DisturbanceKernel
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:22:49.875849+00:00
 -- url     : https://prove2.me/theorems/498d1a4d-1946-4293-ad73-a3d72ef644c4
 -- title:

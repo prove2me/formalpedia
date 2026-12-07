@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cb.hex_0b.Def_BilateralProfitMHR_LogProfitOracle
 -- name    : BilateralProfitMHR_LogProfitOracle
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-13T19:18:30.392126+00:00
 -- url     : https://prove2.me/theorems/cb0bbcc0-d42f-46d8-9e65-b22439627d31
 -- title:

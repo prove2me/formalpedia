@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_32.hex_21.Thm_AlickiFannes_entropy_concave_two
 -- name    : AlickiFannes.entropy_concave_two
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T15:21:56.638065+00:00
 -- url     : https://prove2.me/theorems/3221d201-cbd7-4f82-b1ec-4b3581c8e080
 -- title:

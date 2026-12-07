@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_9a.Thm_GlobalTheory_T_hermitian_adapted_plane_constant
 -- name    : GlobalTheory.T.hermitian_adapted_plane_constant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:23:45.37753+00:00
 -- url     : https://prove2.me/theorems/5e9a8fba-2068-5c00-93ab-6720a7aab82b

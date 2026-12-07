@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_41.Thm_GlobalTheory_FrameTransport_Cong_hatL_transport
 -- name    : GlobalTheory.FrameTransport.Cong.hatL_transport
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:03:23.673822+00:00
 -- url     : https://prove2.me/theorems/7b41cbad-2c79-545e-a29f-8b39fda4c8b8

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e4.hex_ee.Def_SampleRemoval_Supplement_points54
 -- name    : SampleRemoval_Supplement_points54
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T02:20:20.236349+00:00
 -- url     : https://prove2.me/theorems/e4ee0528-ee30-459d-8dc2-417736d07bc0
 -- title:

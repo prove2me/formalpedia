@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d3.hex_a4.Def_KingDiagonal_sqrtBlockRow
 -- name    : KingDiagonal_sqrtBlockRow
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T03:14:20.201502+00:00
 -- url     : https://prove2.me/theorems/d3a4bb30-c568-4845-af5b-7965e27b396d
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_a9.Thm_GlobalTheory_CompanionTheory_Rodier_exists_compact_open_support
 -- name    : GlobalTheory.CompanionTheory.Rodier.exists_compact_open_support
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T07:24:32.637955+00:00
 -- url     : https://prove2.me/theorems/c7a95067-3faf-58be-8a9f-4d573ac4f807

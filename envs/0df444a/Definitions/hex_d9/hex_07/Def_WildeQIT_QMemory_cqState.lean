@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d9.hex_07.Def_WildeQIT_QMemory_cqState
 -- name    : WildeQIT_QMemory_cqState
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:56:18.447226+00:00
 -- url     : https://prove2.me/theorems/d907c931-84d0-4a75-a471-f12563861a92
 -- title:

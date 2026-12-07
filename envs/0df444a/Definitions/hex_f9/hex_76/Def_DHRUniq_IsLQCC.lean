@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f9.hex_76.Def_DHRUniq_IsLQCC
 -- name    : DHRUniq_IsLQCC
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:33:37.582498+00:00
 -- url     : https://prove2.me/theorems/f9760af9-f3aa-4b32-86bb-35c7ab03c5f8
 -- title:

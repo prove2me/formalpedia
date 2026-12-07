@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_70.hex_95.Thm_SubexpPrimes_lemma_3_3_arithmetic_relations
 -- name    : SubexpPrimes.lemma_3_3_arithmetic_relations
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:00:38.337272+00:00
 -- url     : https://prove2.me/theorems/70954db0-af6c-4891-be70-54fdabb1b5bb
 -- title:

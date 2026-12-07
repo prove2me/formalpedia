@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_25.Thm_GlobalTheory_RegSch_EmbLevel_mem_levelAll_iff
 -- name    : GlobalTheory.RegSch.EmbLevel.mem_levelAll_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T19:47:31.792214+00:00
 -- url     : https://prove2.me/theorems/4825df91-b459-533b-baab-b071ed9f0266

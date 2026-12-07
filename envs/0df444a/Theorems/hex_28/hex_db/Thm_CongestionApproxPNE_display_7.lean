@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_28.hex_db.Thm_CongestionApproxPNE_display_7
 -- name    : CongestionApproxPNE.display_7
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:18:48.247781+00:00
 -- url     : https://prove2.me/theorems/28db318e-4c75-4273-87a4-db16ddc272c5
 -- title:

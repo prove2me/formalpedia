@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_fa.Thm_GlobalTheory_ThK_PlaneCo_LatDec_coefLin_pure
 -- name    : GlobalTheory.ThK.PlaneCo.LatDec.coefLin_pure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:28:20.863884+00:00
 -- url     : https://prove2.me/theorems/32faf02c-d6e8-5c0c-9b66-77e1873f93a4

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_89.hex_09.Def_CombOpt_TJoin_Graph_lpValue537
 -- name    : CombOpt_TJoin_Graph_lpValue537
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:06:30.214514+00:00
 -- url     : https://prove2.me/theorems/890980af-3c12-4d84-8fc5-c844c1594a24
 -- title:

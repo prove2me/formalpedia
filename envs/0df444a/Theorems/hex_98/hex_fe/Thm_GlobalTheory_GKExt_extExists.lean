@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_fe.Thm_GlobalTheory_GKExt_extExists
 -- name    : GlobalTheory.GKExt.extExists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T06:30:39.950602+00:00
 -- url     : https://prove2.me/theorems/98fe89e8-3cfc-576b-a183-400c85dd56d8

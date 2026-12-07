@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ba.hex_7f.Def_FirstOrderFG_Supplement_Alg1_RegK
 -- name    : FirstOrderFG_Supplement_Alg1_RegK
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T03:44:12.207451+00:00
 -- url     : https://prove2.me/theorems/ba7f73c4-4a92-47cc-ba19-431a912b6f86
 -- title:

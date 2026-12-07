@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_65.hex_e8.Def_FASTournament_InQ
 -- name    : FASTournament_InQ
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:31:49.943686+00:00
 -- url     : https://prove2.me/theorems/65e86832-ae0e-48c9-b460-cf1e6bf4a877
 -- title:

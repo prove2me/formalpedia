@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_e4.Thm_GlobalTheory_InertGram_exists_gram_inv
 -- name    : GlobalTheory.InertGram.exists_gram_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T23:16:56.144802+00:00
 -- url     : https://prove2.me/theorems/5fe40724-69fc-5327-81c7-9c2ba9592921

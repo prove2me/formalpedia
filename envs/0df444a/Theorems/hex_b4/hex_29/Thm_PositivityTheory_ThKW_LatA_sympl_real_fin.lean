@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_29.Thm_PositivityTheory_ThKW_LatA_sympl_real_fin
 -- name    : PositivityTheory.ThKW.LatA.sympl_real_fin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:47:03.407215+00:00
 -- url     : https://prove2.me/theorems/b429007b-ca0b-559c-961c-ea1c9e47bbf4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_2e.Thm_GlobalTheory_DefU_CoefSp_wt_eq
 -- name    : GlobalTheory.DefU.CoefSp.wt_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:28:16.607485+00:00
 -- url     : https://prove2.me/theorems/212e580b-d99a-5614-88a3-7a124613dd3f

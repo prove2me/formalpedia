@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_2a.Thm_GlobalTheory_ThK_UnipDom_PlaneRatC_fA_incV_right
 -- name    : GlobalTheory.ThK.UnipDom.PlaneRatC.fA_incV_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:13:08.871261+00:00
 -- url     : https://prove2.me/theorems/a82af3be-2587-52e0-8ff9-416b45653121

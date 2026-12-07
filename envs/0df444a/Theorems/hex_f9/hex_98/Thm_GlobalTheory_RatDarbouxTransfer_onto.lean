@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_98.Thm_GlobalTheory_RatDarbouxTransfer_onto
 -- name    : GlobalTheory.RatDarbouxTransfer.onto
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T22:34:11.097743+00:00
 -- url     : https://prove2.me/theorems/f998c0fd-4a42-52fd-a34f-4190128f7877

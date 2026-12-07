@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_a8.Thm_GlobalTheory_ThetaProjEquiv_extV_shift
 -- name    : GlobalTheory.ThetaProjEquiv.extV_shift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:39:09.855074+00:00
 -- url     : https://prove2.me/theorems/bca8853b-081b-5e5a-87ab-4d0de451c06e

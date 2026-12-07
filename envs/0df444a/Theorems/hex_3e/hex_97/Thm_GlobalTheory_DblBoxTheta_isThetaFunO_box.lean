@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_97.Thm_GlobalTheory_DblBoxTheta_isThetaFunO_box
 -- name    : GlobalTheory.DblBoxTheta.isThetaFunO_box
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:36:45.337752+00:00
 -- url     : https://prove2.me/theorems/3e97ffec-9a63-5bbd-af32-f45287b09f94

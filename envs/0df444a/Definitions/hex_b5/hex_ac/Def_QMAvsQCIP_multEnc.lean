@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b5.hex_ac.Def_QMAvsQCIP_multEnc
 -- name    : QMAvsQCIP_multEnc
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T02:46:43.075915+00:00
 -- url     : https://prove2.me/theorems/b5ac6f88-9662-4c8f-a1ef-cd88f3972e00
 -- title:

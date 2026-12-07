@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_39.hex_63.Def_KarpLiptonOM_OP2
 -- name    : KarpLiptonOM_OP2
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:40:22.986187+00:00
 -- url     : https://prove2.me/theorems/39630415-3726-44e2-a819-e4c8693640e0
 -- title:

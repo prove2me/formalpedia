@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_56.hex_95.Thm_SConvexGS_proof_thm3_legendre_duality
 -- name    : SConvexGS.proof_thm3_legendre_duality
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:28:09.482989+00:00
 -- url     : https://prove2.me/theorems/56959fc2-a305-4088-a4c0-b3d58ce29cce
 -- title:

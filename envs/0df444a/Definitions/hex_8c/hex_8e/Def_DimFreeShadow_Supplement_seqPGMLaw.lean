@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8c.hex_8e.Def_DimFreeShadow_Supplement_seqPGMLaw
 -- name    : DimFreeShadow_Supplement_seqPGMLaw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:59:47.851395+00:00
 -- url     : https://prove2.me/theorems/8c8e7419-344c-4fc8-bd65-27edf22b63cc
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_87.hex_4e.Def_BetheKS_outlierSpace
 -- name    : BetheKS_outlierSpace
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:35:03.142434+00:00
 -- url     : https://prove2.me/theorems/874e4d11-9e2d-4ffd-8c97-f08a0d02893d
 -- title:

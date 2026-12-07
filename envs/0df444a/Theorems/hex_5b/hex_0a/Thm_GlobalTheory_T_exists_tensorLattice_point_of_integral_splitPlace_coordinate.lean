@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_0a.Thm_GlobalTheory_T_exists_tensorLattice_point_of_integral_splitPlace_coordinate
 -- name    : GlobalTheory.T.exists_tensorLattice_point_of_integral_splitPlace_coordinate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T21:16:48.156003+00:00
 -- url     : https://prove2.me/theorems/5b0ae2d2-aaab-5401-9e67-6e559c976f6c

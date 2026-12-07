@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4f.hex_0b.Def_QMAvsQCIP_witLen
 -- name    : QMAvsQCIP_witLen
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T02:46:13.619766+00:00
 -- url     : https://prove2.me/theorems/4f0bd13a-2b23-45ba-a711-29a074e1a8f5
 -- title:

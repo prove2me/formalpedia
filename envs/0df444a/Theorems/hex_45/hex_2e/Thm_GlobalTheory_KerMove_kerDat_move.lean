@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_2e.Thm_GlobalTheory_KerMove_kerDat_move
 -- name    : GlobalTheory.KerMove.kerDat_move
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:27:32.455352+00:00
 -- url     : https://prove2.me/theorems/452e3bb3-c5db-565f-85c2-6cbd283b34c3

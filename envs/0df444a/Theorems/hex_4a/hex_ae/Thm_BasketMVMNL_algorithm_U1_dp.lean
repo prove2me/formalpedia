@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4a.hex_ae.Thm_BasketMVMNL_algorithm_U1_dp
 -- name    : BasketMVMNL.algorithm_U1_dp
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T10:31:38.341669+00:00
 -- url     : https://prove2.me/theorems/4aae3ca4-73a9-4568-b2da-fb0ef5be12b3
 -- title:

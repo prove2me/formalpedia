@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_04.Thm_GlobalTheory_CompanionTheory_GunrResCard_q3
 -- name    : GlobalTheory.CompanionTheory.GunrResCard.q3
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:24:10.853116+00:00
 -- url     : https://prove2.me/theorems/4204e402-9a3e-568f-8d7e-91d075b08e04

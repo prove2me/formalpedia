@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e6.hex_e1.Def_AvgCaseTI_Supplement_CodeConj
 -- name    : AvgCaseTI_Supplement_CodeConj
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T11:26:40.883203+00:00
 -- url     : https://prove2.me/theorems/e6e10c25-a5a0-4753-b075-b7549ea23029
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_ca.Thm_GlobalTheory_LevelFormsReal_levelZero_im_eq_zero
 -- name    : GlobalTheory.LevelFormsReal.levelZero_im_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T19:02:02.128484+00:00
 -- url     : https://prove2.me/theorems/6aca02db-e8e0-5a5c-b7a9-15ec367f7853

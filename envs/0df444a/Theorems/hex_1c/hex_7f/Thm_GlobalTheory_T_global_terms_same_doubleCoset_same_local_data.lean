@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_7f.Thm_GlobalTheory_T_global_terms_same_doubleCoset_same_local_data
 -- name    : GlobalTheory.T.global_terms_same_doubleCoset_same_local_data
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T06:46:10.208515+00:00
 -- url     : https://prove2.me/theorems/1c7f66f7-2b2c-5e01-8d3e-aaa7a8a395ba

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_bb.hex_0c.Thm_GaussOptCVQKD_property_iii_strong_superadditivity
 -- name    : GaussOptCVQKD.property_iii_strong_superadditivity
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T16:01:16.524138+00:00
 -- url     : https://prove2.me/theorems/bb0c4a86-45de-4701-90c4-c3dde6dfca92
 -- title:

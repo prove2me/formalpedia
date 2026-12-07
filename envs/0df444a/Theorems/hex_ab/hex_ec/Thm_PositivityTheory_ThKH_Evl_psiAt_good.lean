@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_ec.Thm_PositivityTheory_ThKH_Evl_psiAt_good
 -- name    : PositivityTheory.ThKH.Evl.psiAt_good
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:44:51.542617+00:00
 -- url     : https://prove2.me/theorems/abec7215-8a7a-5134-b60f-3cec1178873b

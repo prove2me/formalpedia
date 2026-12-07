@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_82.Thm_GlobalTheory_XTermFinParts_exists_parts
 -- name    : GlobalTheory.XTermFinParts.exists_parts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:49:54.393598+00:00
 -- url     : https://prove2.me/theorems/04827fb2-d4bb-5e69-805d-92bf279d5bd2

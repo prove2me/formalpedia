@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c9.hex_32.Thm_DRORSEquiv_boundary_tauBar
 -- name    : DRORSEquiv.boundary_tauBar
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:38:14.025345+00:00
 -- url     : https://prove2.me/theorems/c9320b8a-0ba4-42f3-b7fa-d055b86336f0
 -- title:

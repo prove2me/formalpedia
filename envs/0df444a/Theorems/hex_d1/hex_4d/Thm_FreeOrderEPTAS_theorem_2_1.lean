@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d1.hex_4d.Thm_FreeOrderEPTAS_theorem_2_1
 -- name    : FreeOrderEPTAS.theorem_2_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:27:35.480519+00:00
 -- url     : https://prove2.me/theorems/d14d0d80-ba85-45c0-a031-b6b629f01212
 -- title:

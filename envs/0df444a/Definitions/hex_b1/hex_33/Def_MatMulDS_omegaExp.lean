@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b1.hex_33.Def_MatMulDS_omegaExp
 -- name    : MatMulDS_omegaExp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:02:22.422137+00:00
 -- url     : https://prove2.me/theorems/b133e7c9-a567-4dce-a4e0-db73e730e5bf
 -- title:

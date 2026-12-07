@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_bd.Thm_GlobalTheory_Cyc_ExpKernel_exists_unramified_hom
 -- name    : GlobalTheory.Cyc.ExpKernel.exists_unramified_hom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:27:57.680003+00:00
 -- url     : https://prove2.me/theorems/20bdeb27-468a-5192-9d36-216e727053cb

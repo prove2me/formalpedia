@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b9.hex_2e.Def_MantriCVQ_sensitiveEvent
 -- name    : MantriCVQ_sensitiveEvent
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:12:31.583915+00:00
 -- url     : https://prove2.me/theorems/b92e08ff-d0bd-48bb-be51-fd5f1872d94c
 -- title:

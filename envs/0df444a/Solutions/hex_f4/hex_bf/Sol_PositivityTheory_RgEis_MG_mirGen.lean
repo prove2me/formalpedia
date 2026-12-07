@@ -1,0 +1,62 @@
+-- Prove2me | solution 1 for PositivityTheory.RgEis.MG.mirGen
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-1
+-- created : 2026-12-06T13:17:28.092481+00:00
+-- url     : https://prove2.me/submissions/ce3004ba-7b8e-4343-8062-a945f4629c3b
+
+import Definitions.hex_f0.hex_c1.Def_Development_WeilBound_RepresentationTheoryGL_EisensteinSeries_SiegelEisensteinHalfPlane_MirabolicGenerators_SideUnfold
+import Definitions.hex_0f.hex_14.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_AverageMembershipStatement
+import Definitions.hex_38.hex_54.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_AverageInvarianceStatement
+import Definitions.hex_42.hex_81.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_UnfoldingOfAverageStatement
+import Definitions.hex_9e.hex_63.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_DiagonalTermGoodStatement
+import Definitions.hex_c8.hex_06.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_HeightTermGoodStatement
+import Definitions.hex_76.hex_b6.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_BoundaryTermGoodStatement
+import Definitions.hex_8a.hex_ea.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_MasterIdentityStatement
+import Definitions.hex_ff.hex_ce.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_SideTermIdentityStatement
+import Definitions.hex_bd.hex_1b.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_RatVSmulStatement
+import Definitions.hex_79.hex_1a.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_VecKapMulStatement
+import Definitions.hex_6c.hex_79.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ZetaIntegralOfEpsteinConvStatement
+import Definitions.hex_91.hex_bf.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_SideTermUnfoldingStatement
+import Definitions.hex_66.hex_47.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_SideTermConvergenceStatement
+import Definitions.hex_a8.hex_eb.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_TestFunctionSphericalKStatement
+import Definitions.hex_b0.hex_5e.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ZetaValueAtOneStatement
+import Definitions.hex_ce.hex_1e.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_PrincipalIdentityAssemblyStatement
+import Definitions.hex_d2.hex_82.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_MirabolicGenerationStatement
+import Definitions.hex_93.hex_91.Def_Development_WeilBound_RepresentationTheoryGL_EisensteinSeries_SiegelEisensteinHalfPlane_MirabolicGenerators_MirGen
+import Theorems.hex_d3.hex_18.Thm_GlobalTheory_T_average_invariance
+import Theorems.hex_87.hex_29.Thm_GlobalTheory_T_average_membership
+import Theorems.hex_23.hex_cb.Thm_GlobalTheory_T_block_term_identity
+import Theorems.hex_58.hex_03.Thm_GlobalTheory_T_boundary_term_good
+import Theorems.hex_6b.hex_7c.Thm_GlobalTheory_T_diagonal_term_good
+import Theorems.hex_c3.hex_35.Thm_GlobalTheory_T_height_term_good
+import Theorems.hex_98.hex_98.Thm_GlobalTheory_T_lines_decomposition
+import Theorems.hex_20.hex_5a.Thm_GlobalTheory_T_master_identity
+import Theorems.hex_a6.hex_f6.Thm_GlobalTheory_T_mirabolic_generation
+import Theorems.hex_fa.hex_e2.Thm_GlobalTheory_T_principal_identity_assembly
+import Theorems.hex_3f.hex_00.Thm_GlobalTheory_T_side_term_convergence
+import Theorems.hex_c6.hex_ea.Thm_GlobalTheory_T_side_term_identity
+import Theorems.hex_0c.hex_be.Thm_GlobalTheory_T_side_term_unfolding
+import Theorems.hex_8d.hex_2f.Thm_GlobalTheory_T_test_function_spherical_K
+import Theorems.hex_90.hex_04.Thm_GlobalTheory_T_unfolding_of_average
+import Theorems.hex_11.hex_28.Thm_GlobalTheory_T_zeta_integral_of_epstein_conv
+import Theorems.hex_4d.hex_61.Thm_GlobalTheory_T_zeta_value_at_one
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open PositivityTheory PositivityTheory.RgEis PositivityTheory.RgEis.MG
+namespace PositivityTheory.RgEis.MG
+theorem _root_.solution : SecLaw → StdGood → BdetLaw → EpConv → EpMain → TestFun → TestSph → MirGen :=
+  fun hS hG hB hC hM hT hSph =>
+    have hO := GlobalTheory.T.side_term_identity hG hB
+    have hZ := GlobalTheory.T.zeta_integral_of_epstein_conv hC
+    GlobalTheory.T.mirabolic_generation hS hSph GlobalTheory.T.average_membership (GlobalTheory.T.average_invariance GlobalTheory.T.average_membership) hO (GlobalTheory.T.test_function_spherical_K hG hB hT)
+      (GlobalTheory.T.principal_identity_assembly hM GlobalTheory.T.diagonal_term_good (GlobalTheory.T.master_identity GlobalTheory.T.average_membership GlobalTheory.T.diagonal_term_good GlobalTheory.T.height_term_good GlobalTheory.T.boundary_term_good) hO GlobalTheory.T.block_term_identity hZ
+        (GlobalTheory.T.side_term_unfolding hC (GlobalTheory.T.unfolding_of_average hS GlobalTheory.T.average_membership) GlobalTheory.T.lines_decomposition GlobalTheory.T.block_term_identity hZ) (GlobalTheory.T.side_term_convergence hC hSph GlobalTheory.T.lines_decomposition GlobalTheory.T.block_term_identity) (GlobalTheory.T.zeta_value_at_one hM))
+end PositivityTheory.RgEis.MG

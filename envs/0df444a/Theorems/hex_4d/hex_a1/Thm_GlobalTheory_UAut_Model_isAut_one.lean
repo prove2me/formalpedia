@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_a1.Thm_GlobalTheory_UAut_Model_isAut_one
 -- name    : GlobalTheory.UAut.Model.isAut_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:42:53.353014+00:00
 -- url     : https://prove2.me/theorems/4da168f4-e9a5-5ded-a8dc-90cd230a8fce

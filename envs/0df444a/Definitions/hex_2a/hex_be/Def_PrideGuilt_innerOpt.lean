@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2a.hex_be.Def_PrideGuilt_innerOpt
 -- name    : PrideGuilt_innerOpt
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:00:07.055058+00:00
 -- url     : https://prove2.me/theorems/2abe392f-d8f1-44c6-bd97-67c1cf7336ae
 -- title:

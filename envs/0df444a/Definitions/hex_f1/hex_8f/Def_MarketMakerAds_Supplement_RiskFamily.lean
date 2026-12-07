@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f1.hex_8f.Def_MarketMakerAds_Supplement_RiskFamily
 -- name    : MarketMakerAds_Supplement_RiskFamily
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-26T21:31:52.600267+00:00
 -- url     : https://prove2.me/theorems/f18f0f0e-5b82-550a-b041-abee130cda45
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_54.hex_45.Def_NoSignalPA_IsNonsignaling
 -- name    : NoSignalPA_IsNonsignaling
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T16:03:29.242853+00:00
 -- url     : https://prove2.me/theorems/5445f330-73a1-477b-bb54-cda4f6c290d5
 -- title:

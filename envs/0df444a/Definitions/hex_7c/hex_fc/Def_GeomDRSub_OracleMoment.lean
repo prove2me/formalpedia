@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7c.hex_fc.Def_GeomDRSub_OracleMoment
 -- name    : GeomDRSub_OracleMoment
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:14:33.320447+00:00
 -- url     : https://prove2.me/theorems/7cfc2951-baeb-4bc8-9c73-31b9b90c6d17
 -- title:

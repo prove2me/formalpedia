@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2b.hex_82.Def_AC02Frege_PC
 -- name    : AC02Frege_PC
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:47:16.277929+00:00
 -- url     : https://prove2.me/theorems/2b82bcf8-8ba0-4111-beae-c49d23d73e46
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8a.hex_e1.Thm_BrownianEnergyRep_theorem_2_10
 -- name    : BrownianEnergyRep.theorem_2_10
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T07:04:56.31412+00:00
 -- url     : https://prove2.me/theorems/8ae15daa-36e8-45bc-8dae-126591782922
 -- title:

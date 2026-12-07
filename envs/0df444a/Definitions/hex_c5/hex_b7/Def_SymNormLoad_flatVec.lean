@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c5.hex_b7.Def_SymNormLoad_flatVec
 -- name    : SymNormLoad_flatVec
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:28:46.785457+00:00
 -- url     : https://prove2.me/theorems/c5b730b9-adcf-4ea8-8e68-916eeadb9a64
 -- title:

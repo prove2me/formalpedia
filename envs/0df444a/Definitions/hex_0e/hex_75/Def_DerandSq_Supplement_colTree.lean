@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0e.hex_75.Def_DerandSq_Supplement_colTree
 -- name    : DerandSq_Supplement_colTree
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T20:03:39.846193+00:00
 -- url     : https://prove2.me/theorems/0e75ca06-a9a4-4e26-b522-e17bd87030d5
 -- title:

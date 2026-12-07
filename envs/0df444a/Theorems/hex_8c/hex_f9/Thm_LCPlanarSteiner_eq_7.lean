@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8c.hex_f9.Thm_LCPlanarSteiner_eq_7
 -- name    : LCPlanarSteiner.eq_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T17:09:18.622352+00:00
 -- url     : https://prove2.me/theorems/8cf96394-fcf7-4184-afe8-1cb1f0513581
 -- title:

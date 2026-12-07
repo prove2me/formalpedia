@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b2.hex_2c.Thm_CubicProductLB_lemma_12
 -- name    : CubicProductLB.lemma_12
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:18:40.385251+00:00
 -- url     : https://prove2.me/theorems/b22c085a-d616-42e3-b39e-288ac30bacab
 -- title:

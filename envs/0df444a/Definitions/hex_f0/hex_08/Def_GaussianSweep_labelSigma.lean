@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f0.hex_08.Def_GaussianSweep_labelSigma
 -- name    : GaussianSweep_labelSigma
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:55:13.72766+00:00
 -- url     : https://prove2.me/theorems/f00805f8-8d3a-4d41-bd9f-8c0bcd8b8ca4
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_17.hex_d5.Def_AutoQMem_Lindblad_decodedValue
 -- name    : AutoQMem_Lindblad_decodedValue
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:53:35.569198+00:00
 -- url     : https://prove2.me/theorems/17d545b0-0551-4cb0-b58c-9eae6b41b212
 -- title:

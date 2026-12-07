@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_81.hex_0d.Def_GreedNorm_Supplement_IsAlphaBudgOracle
 -- name    : GreedNorm_Supplement_IsAlphaBudgOracle
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:51:59.046203+00:00
 -- url     : https://prove2.me/theorems/810d71d4-e7ba-498c-83e6-09106030224d
 -- title:

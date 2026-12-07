@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_36.hex_24.Thm_AltRegret_Supplement_theorem_7
 -- name    : AltRegret.Supplement.theorem_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T00:11:08.541317+00:00
 -- url     : https://prove2.me/theorems/3624baf1-bcc0-4994-b0d6-65027d13418a
 -- title:

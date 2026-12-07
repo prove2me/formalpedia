@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ad.hex_f5.Def_LocalDOvS_SUS_Model
 -- name    : LocalDOvS_SUS_Model
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:24:10.277357+00:00
 -- url     : https://prove2.me/theorems/adf570e6-7af4-466a-88c4-4689ee93152c
 -- title:

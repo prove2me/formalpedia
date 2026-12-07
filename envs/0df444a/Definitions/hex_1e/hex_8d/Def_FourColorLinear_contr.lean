@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1e.hex_8d.Def_FourColorLinear_contr
 -- name    : FourColorLinear_contr
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:54:53.469426+00:00
 -- url     : https://prove2.me/theorems/1e8deaf0-3430-4cb1-9068-25d9648a30e1
 -- title:

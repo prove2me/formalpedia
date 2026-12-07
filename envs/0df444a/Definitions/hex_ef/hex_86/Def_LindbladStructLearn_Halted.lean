@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ef.hex_86.Def_LindbladStructLearn_Halted
 -- name    : LindbladStructLearn_Halted
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T21:48:29.6082+00:00
 -- url     : https://prove2.me/theorems/ef867921-26e6-4b3b-bc72-e0ce321a2f1e
 -- title:

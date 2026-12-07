@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_00.Thm_GlobalTheory_ThK_Dbl_Herm_rank_polData
 -- name    : GlobalTheory.ThK.Dbl.Herm.rank_polData
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:19:46.188362+00:00
 -- url     : https://prove2.me/theorems/04001d36-b8a4-569d-93b4-f7b0e499ddd5

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_86.hex_64.Def_BosonicLearn_sequentialLaw
 -- name    : BosonicLearn_sequentialLaw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:15:06.889278+00:00
 -- url     : https://prove2.me/theorems/8664cfef-732e-4934-81a5-fe3a6d0af756
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8b.hex_d7.Def_HeilmanMax3Cut_Supplement_Fstar
 -- name    : HeilmanMax3Cut_Supplement_Fstar
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:01:13.322624+00:00
 -- url     : https://prove2.me/theorems/8bd7bbe8-ff44-4663-a19e-1a765944f1ab
 -- title:

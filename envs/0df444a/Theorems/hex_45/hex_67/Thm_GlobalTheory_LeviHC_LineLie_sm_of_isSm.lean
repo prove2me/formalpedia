@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_67.Thm_GlobalTheory_LeviHC_LineLie_sm_of_isSm
 -- name    : GlobalTheory.LeviHC.LineLie.sm_of_isSm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:37:11.816271+00:00
 -- url     : https://prove2.me/theorems/45677459-88ac-54d2-81b4-d5d932677619

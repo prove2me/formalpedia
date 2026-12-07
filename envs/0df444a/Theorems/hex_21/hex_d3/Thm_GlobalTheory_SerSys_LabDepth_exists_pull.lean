@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_d3.Thm_GlobalTheory_SerSys_LabDepth_exists_pull
 -- name    : GlobalTheory.SerSys.LabDepth.exists_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T19:05:05.636752+00:00
 -- url     : https://prove2.me/theorems/21d30f27-b797-559e-958c-dbd23cad4789

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_02.hex_03.Thm_TightClock_theorem_6_12
 -- name    : TightClock.theorem_6_12
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T05:23:36.426202+00:00
 -- url     : https://prove2.me/theorems/0203f38b-8394-4638-94f8-38a92a5e23f0
 -- title:

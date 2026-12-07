@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_23.hex_81.Def_RelQueryPTime_EncodingBin
 -- name    : RelQueryPTime_EncodingBin
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:41:35.239568+00:00
 -- url     : https://prove2.me/theorems/2381b3c8-5b94-44b8-991e-385c7f13a49c
 -- title:

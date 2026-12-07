@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_38.hex_60.Def_QPACLarge_encBoolCircuitBin
 -- name    : QPACLarge_encBoolCircuitBin
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:05:33.546206+00:00
 -- url     : https://prove2.me/theorems/386012fe-dc0c-47a3-a41b-1b103d99d9fb
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_54.hex_37.Def_IntQuotHNP_RationalValues
 -- name    : IntQuotHNP_RationalValues
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:52:26.3282+00:00
 -- url     : https://prove2.me/theorems/543796b2-2cee-4d92-99d8-061f8c0d07fb
 -- title:

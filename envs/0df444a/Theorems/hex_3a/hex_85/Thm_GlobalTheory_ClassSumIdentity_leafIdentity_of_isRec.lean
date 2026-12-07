@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_85.Thm_GlobalTheory_ClassSumIdentity_leafIdentity_of_isRec
 -- name    : GlobalTheory.ClassSumIdentity.leafIdentity_of_isRec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:20:25.861083+00:00
 -- url     : https://prove2.me/theorems/3a85e9c7-e9d6-5fc5-a06a-c5a800d46761

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6d.hex_1f.Def_ErasureQTanner_failCount
 -- name    : ErasureQTanner_failCount
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:06:55.269481+00:00
 -- url     : https://prove2.me/theorems/6d1f3683-29ed-45d2-8325-7a1210692137
 -- title:

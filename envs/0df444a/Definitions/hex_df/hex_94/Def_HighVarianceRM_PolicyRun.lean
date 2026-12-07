@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_df.hex_94.Def_HighVarianceRM_PolicyRun
 -- name    : HighVarianceRM_PolicyRun
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:12:49.005947+00:00
 -- url     : https://prove2.me/theorems/df94384a-26ce-4454-b701-99add9357250
 -- title:

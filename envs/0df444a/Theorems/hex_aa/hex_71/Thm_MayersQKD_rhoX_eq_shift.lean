@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_aa.hex_71.Thm_MayersQKD_rhoX_eq_shift
 -- name    : MayersQKD.rhoX_eq_shift
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:43:24.203756+00:00
 -- url     : https://prove2.me/theorems/aa7105db-244e-4c55-a5b9-b9c8dcc4f051
 -- title:

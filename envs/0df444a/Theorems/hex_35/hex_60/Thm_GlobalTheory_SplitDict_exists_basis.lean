@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_60.Thm_GlobalTheory_SplitDict_exists_basis
 -- name    : GlobalTheory.SplitDict.exists_basis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:03:29.979382+00:00
 -- url     : https://prove2.me/theorems/356082d1-dd6c-5828-ad58-71c6b8db8ff0

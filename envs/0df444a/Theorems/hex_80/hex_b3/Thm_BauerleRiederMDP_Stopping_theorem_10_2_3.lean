@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_80.hex_b3.Thm_BauerleRiederMDP_Stopping_theorem_10_2_3
 -- name    : BauerleRiederMDP.Stopping.theorem_10_2_3
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:30:21.205204+00:00
 -- url     : https://prove2.me/theorems/80b30db2-ac57-4d38-98d4-efaff27f711a
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_8f.Thm_GlobalTheory_DownLift_SplitGen_actO_off
 -- name    : GlobalTheory.DownLift.SplitGen.actO_off
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:07:25.638277+00:00
 -- url     : https://prove2.me/theorems/118f4919-5baa-54d0-87ff-64d6186b8073

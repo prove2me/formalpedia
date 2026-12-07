@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3a.hex_30.Def_PRUPermLayer_piSym
 -- name    : PRUPermLayer_piSym
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:26:06.289512+00:00
 -- url     : https://prove2.me/theorems/3a30d43e-7368-4282-8a87-42c07db2784c
 -- title:

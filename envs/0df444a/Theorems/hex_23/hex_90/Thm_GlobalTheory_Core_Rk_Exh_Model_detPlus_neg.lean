@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_90.Thm_GlobalTheory_Core_Rk_Exh_Model_detPlus_neg
 -- name    : GlobalTheory.Core.Rk.Exh.Model.detPlus_neg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:28:38.234669+00:00
 -- url     : https://prove2.me/theorems/23908dbb-ec6c-5653-be73-ae4b30702de7

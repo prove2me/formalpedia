@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_82.hex_49.Thm_WassChanceCvx_lemma_1_cvar_negative_part
 -- name    : WassChanceCvx.lemma_1_cvar_negative_part
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T08:25:56.960966+00:00
 -- url     : https://prove2.me/theorems/82493455-8d2d-4d8a-a4b6-6ecb8d6506b6
 -- title:

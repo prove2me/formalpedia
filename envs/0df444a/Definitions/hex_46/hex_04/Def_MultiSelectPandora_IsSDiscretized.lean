@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_46.hex_04.Def_MultiSelectPandora_IsSDiscretized
 -- name    : MultiSelectPandora_IsSDiscretized
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:23:23.218709+00:00
 -- url     : https://prove2.me/theorems/4604594b-0dc4-4e1f-9e0c-702df9655ab2
 -- title:

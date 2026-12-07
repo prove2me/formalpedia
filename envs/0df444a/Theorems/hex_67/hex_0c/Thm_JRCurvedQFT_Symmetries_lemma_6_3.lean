@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_67.hex_0c.Thm_JRCurvedQFT_Symmetries_lemma_6_3
 -- name    : JRCurvedQFT.Symmetries.lemma_6_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T07:01:16.151256+00:00
 -- url     : https://prove2.me/theorems/670cd42d-2564-4d63-acec-5b1262b66a7d
 -- title:

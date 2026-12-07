@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d6.hex_f4.Thm_HSElemKernel_Supplement_theorem_1_2
 -- name    : HSElemKernel.Supplement.theorem_1_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T15:01:26.413931+00:00
 -- url     : https://prove2.me/theorems/d6f4b6e1-3a4d-4dee-97a9-016d59a23ed2
 -- title:

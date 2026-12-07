@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_76.Thm_GlobalTheory_LinFormBound_nnnorm_sum_le
 -- name    : GlobalTheory.LinFormBound.nnnorm_sum_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:43:56.556157+00:00
 -- url     : https://prove2.me/theorems/7b764f8d-198b-51cc-8b9b-6c088d103a46

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_55.hex_2d.Thm_FasterSFM_lemma_19
 -- name    : FasterSFM.lemma_19
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:36:51.548254+00:00
 -- url     : https://prove2.me/theorems/552df101-9fbc-454a-992d-f1c449092218
 -- title:

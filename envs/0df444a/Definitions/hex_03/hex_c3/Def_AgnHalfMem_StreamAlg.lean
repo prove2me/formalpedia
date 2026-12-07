@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_03.hex_c3.Def_AgnHalfMem_StreamAlg
 -- name    : AgnHalfMem_StreamAlg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:11:57.631578+00:00
 -- url     : https://prove2.me/theorems/03c352df-2f11-4a12-b10e-87a44ea4c1cc
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bd.hex_ad.Def_GeomRescale_fR
 -- name    : GeomRescale_fR
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:13:12.069873+00:00
 -- url     : https://prove2.me/theorems/bdad9589-b7cd-4324-86b8-668008995b8d
 -- title:

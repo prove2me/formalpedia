@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c6.hex_e0.Def_SepCostShare_MatroidGame
 -- name    : SepCostShare_MatroidGame
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:24:08.740425+00:00
 -- url     : https://prove2.me/theorems/c6e061d8-330d-4c4b-9082-8ce4700ce154
 -- title:

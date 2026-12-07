@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f0.hex_4e.Thm_HeilmanMax3Cut_dimension_reduction
 -- name    : HeilmanMax3Cut.dimension_reduction
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:30:12.32608+00:00
 -- url     : https://prove2.me/theorems/f04e9a0b-0e9e-48d5-976e-23f391f6d273
 -- title:

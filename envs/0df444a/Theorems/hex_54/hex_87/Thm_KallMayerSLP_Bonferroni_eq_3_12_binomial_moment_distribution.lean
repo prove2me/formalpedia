@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_54.hex_87.Thm_KallMayerSLP_Bonferroni_eq_3_12_binomial_moment_distribution
 -- name    : KallMayerSLP.Bonferroni.eq_3_12_binomial_moment_distribution
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:14:04.674889+00:00
 -- url     : https://prove2.me/theorems/5487b685-f9b5-46a1-afd3-3e8cdb6c792e
 -- title:

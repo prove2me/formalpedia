@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_34.hex_d1.Thm_DoublingMST_Supplement_theorem_6_7
 -- name    : DoublingMST.Supplement.theorem_6_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:20:36.011217+00:00
 -- url     : https://prove2.me/theorems/34d16138-2219-46bf-bcc6-87da333fe3d6
 -- title:

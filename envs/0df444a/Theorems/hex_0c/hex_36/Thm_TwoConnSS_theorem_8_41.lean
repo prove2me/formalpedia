@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_0c.hex_36.Thm_TwoConnSS_theorem_8_41
 -- name    : TwoConnSS.theorem_8_41
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:49:02.985405+00:00
 -- url     : https://prove2.me/theorems/0c36910b-87d6-4f3a-9e15-95c2922281dd
 -- title:

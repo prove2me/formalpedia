@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_90.hex_44.Def_RankRobustAssort_edge
 -- name    : RankRobustAssort_edge
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:26:35.587956+00:00
 -- url     : https://prove2.me/theorems/9044c533-3684-46c6-9457-e6049a252b3e
 -- title:

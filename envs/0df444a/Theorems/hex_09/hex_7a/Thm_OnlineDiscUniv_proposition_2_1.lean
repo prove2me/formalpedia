@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_09.hex_7a.Thm_OnlineDiscUniv_proposition_2_1
 -- name    : OnlineDiscUniv.proposition_2_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:14:57.435264+00:00
 -- url     : https://prove2.me/theorems/097afecd-0107-4325-a573-002b37e84f48
 -- title:

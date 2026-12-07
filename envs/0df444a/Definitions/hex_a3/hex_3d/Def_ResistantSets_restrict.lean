@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a3.hex_3d.Def_ResistantSets_restrict
 -- name    : ResistantSets_restrict
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:25:21.819072+00:00
 -- url     : https://prove2.me/theorems/a33dc718-1316-4763-962d-96c4be324f41
 -- title:

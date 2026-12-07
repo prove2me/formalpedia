@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d9.hex_de.Thm_TimeSpaceMA_theorem_A_2
 -- name    : TimeSpaceMA.theorem_A_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:58:14.133575+00:00
 -- url     : https://prove2.me/theorems/d9de7f1b-d9c1-4f49-aa28-57d21bd19253
 -- title:

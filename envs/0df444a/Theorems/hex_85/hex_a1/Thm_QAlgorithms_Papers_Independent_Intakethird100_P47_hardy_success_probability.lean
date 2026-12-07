@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_a1.Thm_QAlgorithms_Papers_Independent_Intakethird100_P47_hardy_success_probability
 -- name    : QAlgorithms.Papers.Independent.Intakethird100.P47.hardy_success_probability
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-11-01T05:31:58.184851+00:00
 -- url     : https://prove2.me/theorems/85a138a7-a304-473b-a1ed-1df0fb40ca07

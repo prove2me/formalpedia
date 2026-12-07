@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b6.hex_04.Def_FreeOrderEPTAS_Supplement_PandoraInstance
 -- name    : FreeOrderEPTAS_Supplement_PandoraInstance
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-26T22:36:14.645969+00:00
 -- url     : https://prove2.me/theorems/b60434ae-1a80-5e3d-a7ba-64fcfd8c32e5
 -- title:

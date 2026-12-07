@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_43.hex_b5.Thm_QuantumHMMR_design_error
 -- name    : QuantumHMMR.design_error
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:41:59.804258+00:00
 -- url     : https://prove2.me/theorems/43b5210e-c5a0-4791-8ce2-82b6013c1504
 -- title:

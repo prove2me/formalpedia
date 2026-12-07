@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_98.Thm_GlobalTheory_T_compactTorusProductRealPlaces_spec
 -- name    : GlobalTheory.T.compactTorusProductRealPlaces_spec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:04:14.976492+00:00
 -- url     : https://prove2.me/theorems/b49834d7-d932-5d89-8a25-9756c5c3fc01

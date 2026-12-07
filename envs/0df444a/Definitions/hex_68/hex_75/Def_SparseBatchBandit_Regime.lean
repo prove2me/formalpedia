@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_68.hex_75.Def_SparseBatchBandit_Regime
 -- name    : SparseBatchBandit_Regime
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:23:21.128379+00:00
 -- url     : https://prove2.me/theorems/68752975-8420-44a3-a6b4-cb4559c0b47f
 -- title:

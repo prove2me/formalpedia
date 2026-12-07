@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_33.hex_da.Thm_TransvectionMixing_lemma_5_4_four_shears
 -- name    : TransvectionMixing.lemma_5_4_four_shears
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:21:16.999087+00:00
 -- url     : https://prove2.me/theorems/33da3b0f-7612-4cd0-aeeb-41c452ad795d
 -- title:

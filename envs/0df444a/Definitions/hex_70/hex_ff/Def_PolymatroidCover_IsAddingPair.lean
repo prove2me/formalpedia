@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_70.hex_ff.Def_PolymatroidCover_IsAddingPair
 -- name    : PolymatroidCover_IsAddingPair
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:19:24.041543+00:00
 -- url     : https://prove2.me/theorems/70ff3107-7297-4133-9565-044cf3934076
 -- title:

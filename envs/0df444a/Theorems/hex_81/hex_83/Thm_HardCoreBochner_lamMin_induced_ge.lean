@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_81.hex_83.Thm_HardCoreBochner_lamMin_induced_ge
 -- name    : HardCoreBochner.lamMin_induced_ge
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T17:31:47.648561+00:00
 -- url     : https://prove2.me/theorems/8183cbdb-9378-4f72-9f0a-8d5a1084ee81
 -- title:

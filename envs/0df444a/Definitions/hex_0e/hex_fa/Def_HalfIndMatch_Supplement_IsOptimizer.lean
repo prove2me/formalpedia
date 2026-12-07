@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0e.hex_fa.Def_HalfIndMatch_Supplement_IsOptimizer
 -- name    : HalfIndMatch_Supplement_IsOptimizer
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:03:15.111367+00:00
 -- url     : https://prove2.me/theorems/0efa7b9d-232f-4e58-a874-fe049d0bb958
 -- title:

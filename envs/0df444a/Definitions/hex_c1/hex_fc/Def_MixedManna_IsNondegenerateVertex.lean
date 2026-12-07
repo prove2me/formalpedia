@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c1.hex_fc.Def_MixedManna_IsNondegenerateVertex
 -- name    : MixedManna_IsNondegenerateVertex
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:15:05.213155+00:00
 -- url     : https://prove2.me/theorems/c1fc510e-0096-400b-b17a-4d793307b8ea
 -- title:

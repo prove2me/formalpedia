@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_7a.Thm_GlobalTheory_DownLift_SplitGen_exists_vac
 -- name    : GlobalTheory.DownLift.SplitGen.exists_vac
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:32:24.223307+00:00
 -- url     : https://prove2.me/theorems/1d7ab95f-56b1-5f89-bd29-8a240cb94e2d

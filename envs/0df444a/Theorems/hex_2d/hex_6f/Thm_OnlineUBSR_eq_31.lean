@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2d.hex_6f.Thm_OnlineUBSR_eq_31
 -- name    : OnlineUBSR.eq_31
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:18:21.550965+00:00
 -- url     : https://prove2.me/theorems/2d6f4d6f-a6cd-43c5-92f0-3aee8a8c559e
 -- title:

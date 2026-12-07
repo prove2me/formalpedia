@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9a.hex_f4.Def_PADMPriv_padmOp
 -- name    : PADMPriv_padmOp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:07:57.694458+00:00
 -- url     : https://prove2.me/theorems/9af459cb-0642-4475-92ce-98f8ef2f2bcd
 -- title:

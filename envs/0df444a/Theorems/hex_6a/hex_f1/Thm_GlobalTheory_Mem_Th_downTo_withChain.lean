@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_f1.Thm_GlobalTheory_Mem_Th_downTo_withChain
 -- name    : GlobalTheory.Mem.Th.downTo_withChain
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:46:30.605612+00:00
 -- url     : https://prove2.me/theorems/6af130dc-e0cc-5c55-b57f-d91a9e6f4451

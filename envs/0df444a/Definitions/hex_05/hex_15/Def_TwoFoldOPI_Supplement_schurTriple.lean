@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_05.hex_15.Def_TwoFoldOPI_Supplement_schurTriple
 -- name    : TwoFoldOPI_Supplement_schurTriple
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T13:55:57.555144+00:00
 -- url     : https://prove2.me/theorems/0515d79f-3879-413f-9ed0-1c8c4baceafd
 -- title:

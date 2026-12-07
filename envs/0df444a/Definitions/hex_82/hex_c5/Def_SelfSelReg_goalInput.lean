@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_82.hex_c5.Def_SelfSelReg_goalInput
 -- name    : SelfSelReg_goalInput
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:46:14.586206+00:00
 -- url     : https://prove2.me/theorems/82c5cf6d-ec52-4aee-a06c-03ebf892baa1
 -- title:

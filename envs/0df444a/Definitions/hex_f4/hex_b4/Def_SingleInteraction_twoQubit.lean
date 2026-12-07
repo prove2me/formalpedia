@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f4.hex_b4.Def_SingleInteraction_twoQubit
 -- name    : SingleInteraction_twoQubit
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:53:31.506619+00:00
 -- url     : https://prove2.me/theorems/f4b48081-84aa-44f5-bf1e-cc22f3763b15
 -- title:

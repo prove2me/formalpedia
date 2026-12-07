@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8a.hex_7b.Def_BauerleRiederMDP_RegimeSwitching_DisturbanceMDM
 -- name    : BauerleRiederMDP_RegimeSwitching_DisturbanceMDM
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:22:58.733534+00:00
 -- url     : https://prove2.me/theorems/8a7b672e-fd15-48a2-82eb-14d1d52fd067
 -- title:

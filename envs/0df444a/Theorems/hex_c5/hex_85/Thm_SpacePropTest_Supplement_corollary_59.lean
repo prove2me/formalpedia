@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c5.hex_85.Thm_SpacePropTest_Supplement_corollary_59
 -- name    : SpacePropTest.Supplement.corollary_59
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:46:52.818712+00:00
 -- url     : https://prove2.me/theorems/c5850a57-d634-4524-9db4-e3987310821f
 -- title:

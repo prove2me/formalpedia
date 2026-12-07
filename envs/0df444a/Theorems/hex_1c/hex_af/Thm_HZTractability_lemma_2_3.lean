@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1c.hex_af.Thm_HZTractability_lemma_2_3
 -- name    : HZTractability.lemma_2_3
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T04:08:41.74118+00:00
 -- url     : https://prove2.me/theorems/1caf29e5-d8e8-4049-b684-312ffaba9fec
 -- title:

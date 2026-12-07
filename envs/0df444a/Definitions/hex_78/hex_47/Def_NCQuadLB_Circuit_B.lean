@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_78.hex_47.Def_NCQuadLB_Circuit_B
 -- name    : NCQuadLB_Circuit_B
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T20:28:59.190073+00:00
 -- url     : https://prove2.me/theorems/7847db71-3c93-40b1-8ec3-cc94bb4a711a
 -- title:

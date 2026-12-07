@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7d.hex_5a.Thm_PhyloCSP_equation_2
 -- name    : PhyloCSP.equation_2
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:26:32.542843+00:00
 -- url     : https://prove2.me/theorems/7d5a2e07-6fc3-486e-a7f1-32ef909bc51c
 -- title:

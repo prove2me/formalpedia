@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a6.hex_74.Thm_SilverRateSC_proposition_5_3
 -- name    : SilverRateSC.proposition_5_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:46:17.594649+00:00
 -- url     : https://prove2.me/theorems/a674750f-063a-4bf2-8dee-db5b6aef6826
 -- title:

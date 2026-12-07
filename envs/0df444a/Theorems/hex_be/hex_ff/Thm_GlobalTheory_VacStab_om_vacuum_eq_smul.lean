@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_ff.Thm_GlobalTheory_VacStab_om_vacuum_eq_smul
 -- name    : GlobalTheory.VacStab.om_vacuum_eq_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:24:19.743478+00:00
 -- url     : https://prove2.me/theorems/beff08ca-2fef-5bbe-89ae-c5b0151edd4e

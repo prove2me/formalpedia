@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_0a.Thm_GlobalTheory_Core_Rk_Exh_Model_not_form_one
 -- name    : GlobalTheory.Core.Rk.Exh.Model.not_form_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:37:08.660614+00:00
 -- url     : https://prove2.me/theorems/6e0a2eda-0934-5a91-be7b-c23ac3b556dd

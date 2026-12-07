@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e5.hex_ac.Def_AvoidPlast_Supplement_AvoidDemiSucc
 -- name    : AvoidPlast_Supplement_AvoidDemiSucc
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:06:12.205765+00:00
 -- url     : https://prove2.me/theorems/e5acc050-7882-4837-92d4-76306570eb4f
 -- title:

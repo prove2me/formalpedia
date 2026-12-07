@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b4.hex_1b.Def_MSetBandit_secondMoment
 -- name    : MSetBandit_secondMoment
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:39:47.851024+00:00
 -- url     : https://prove2.me/theorems/b41b7ad3-3d2b-48f7-94b1-c786e7c2844c
 -- title:

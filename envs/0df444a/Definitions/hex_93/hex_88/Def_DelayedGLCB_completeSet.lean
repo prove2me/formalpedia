@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_93.hex_88.Def_DelayedGLCB_completeSet
 -- name    : DelayedGLCB_completeSet
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T08:24:29.099974+00:00
 -- url     : https://prove2.me/theorems/9388d01e-5a1a-4dc6-a7d9-fcfcd71791d7
 -- title:

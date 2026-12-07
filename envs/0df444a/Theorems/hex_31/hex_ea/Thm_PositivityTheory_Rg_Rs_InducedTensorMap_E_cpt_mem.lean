@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_ea.Thm_PositivityTheory_Rg_Rs_InducedTensorMap_E_cpt_mem
 -- name    : PositivityTheory.Rg.Rs.InducedTensorMap.E.cpt_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:32:50.8877+00:00
 -- url     : https://prove2.me/theorems/31ea56fc-4a56-5e84-bb39-4c3cd7672c55

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_29.hex_19.Thm_ScalableMARL_lemma_12_weighted_sum
 -- name    : ScalableMARL.lemma_12_weighted_sum
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:47:33.846289+00:00
 -- url     : https://prove2.me/theorems/2919d345-7d13-44ad-948c-3f9f7a284ef6
 -- title:

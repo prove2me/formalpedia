@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4d.hex_c0.Thm_BauerleRiederMDP_PDMDP_theorem_8_2_6
 -- name    : BauerleRiederMDP.PDMDP.theorem_8_2_6
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:33:16.770278+00:00
 -- url     : https://prove2.me/theorems/4dc0c2a9-fde2-4d38-9be4-3285b192387a
 -- title:

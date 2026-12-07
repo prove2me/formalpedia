@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_8f.Thm_GlobalTheory_RatCorr_ratU_iff_ratPts
 -- name    : GlobalTheory.RatCorr.ratU_iff_ratPts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:55:00.818349+00:00
 -- url     : https://prove2.me/theorems/5b8f8e05-635a-55b9-8b46-156b2179c636

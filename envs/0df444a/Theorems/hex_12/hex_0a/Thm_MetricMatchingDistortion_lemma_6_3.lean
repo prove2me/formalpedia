@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_12.hex_0a.Thm_MetricMatchingDistortion_lemma_6_3
 -- name    : MetricMatchingDistortion.lemma_6_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:21:06.801732+00:00
 -- url     : https://prove2.me/theorems/120a558d-519d-4169-be2f-a5d933166fa3
 -- title:

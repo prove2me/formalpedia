@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_78.hex_00.Thm_ReplicableDecisions_proposition_3_4
 -- name    : ReplicableDecisions.proposition_3_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:07:33.053133+00:00
 -- url     : https://prove2.me/theorems/78005a96-6a4b-4406-a187-8062e0c05550
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_59.hex_e6.Def_PLIAG_Delta
 -- name    : PLIAG_Delta
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:27:27.07968+00:00
 -- url     : https://prove2.me/theorems/59e6ea4f-c541-4c91-9a0c-ad0b08c124f8
 -- title:

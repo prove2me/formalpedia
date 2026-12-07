@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_38.hex_44.Thm_BipDijoin_theorem_6_4
 -- name    : BipDijoin.theorem_6_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T21:50:12.895969+00:00
 -- url     : https://prove2.me/theorems/38443efb-9aac-4e67-ae11-3ad9d58226c2
 -- title:

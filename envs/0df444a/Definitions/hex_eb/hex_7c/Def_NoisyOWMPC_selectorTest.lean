@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_eb.hex_7c.Def_NoisyOWMPC_selectorTest
 -- name    : NoisyOWMPC_selectorTest
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:56:00.168118+00:00
 -- url     : https://prove2.me/theorems/eb7c75b3-46b7-4fd9-8297-9374ee69eae3
 -- title:

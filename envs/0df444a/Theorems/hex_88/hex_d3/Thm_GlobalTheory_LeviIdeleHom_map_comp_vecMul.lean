@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_d3.Thm_GlobalTheory_LeviIdeleHom_map_comp_vecMul
 -- name    : GlobalTheory.LeviIdeleHom.map_comp_vecMul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:12:08.690573+00:00
 -- url     : https://prove2.me/theorems/88d31d6a-e1f6-5169-934a-79869f50def7

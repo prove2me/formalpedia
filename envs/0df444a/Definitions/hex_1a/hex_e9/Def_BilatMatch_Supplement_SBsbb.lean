@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1a.hex_e9.Def_BilatMatch_Supplement_SBsbb
 -- name    : BilatMatch_Supplement_SBsbb
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:27:40.040833+00:00
 -- url     : https://prove2.me/theorems/1ae94ffe-36df-443d-ae01-561ec73e69ef
 -- title:

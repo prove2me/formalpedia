@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_54.hex_04.Def_RouzeFranca_LearnGibbs_gibbs
 -- name    : RouzeFranca_LearnGibbs_gibbs
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:46:02.017495+00:00
 -- url     : https://prove2.me/theorems/54040986-ba46-43a3-b905-9e9063260400
 -- title:

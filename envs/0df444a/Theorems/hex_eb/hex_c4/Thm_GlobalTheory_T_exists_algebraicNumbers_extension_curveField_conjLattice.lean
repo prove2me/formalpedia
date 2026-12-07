@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_c4.Thm_GlobalTheory_T_exists_algebraicNumbers_extension_curveField_conjLattice
 -- name    : GlobalTheory.T.exists_algebraicNumbers_extension_curveField_conjLattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T23:10:15.664489+00:00
 -- url     : https://prove2.me/theorems/ebc405a2-3f2b-59ec-9a4a-b6fae083f93f

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_77.hex_cf.Thm_ForgetAlt_lemma_3_3
 -- name    : ForgetAlt.lemma_3_3
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:25:50.856656+00:00
 -- url     : https://prove2.me/theorems/77cfdbdd-7b3a-42d5-8654-0c79c48f5b3e
 -- title:

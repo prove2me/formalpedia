@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e5.hex_b1.Thm_TucciCIT_eq_4_6
 -- name    : TucciCIT.eq_4_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:30:26.733809+00:00
 -- url     : https://prove2.me/theorems/e5b1248f-835d-433d-aa2a-8f37c64b79d2
 -- title:

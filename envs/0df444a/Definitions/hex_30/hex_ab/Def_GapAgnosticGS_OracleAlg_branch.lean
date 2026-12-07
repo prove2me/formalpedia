@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_30.hex_ab.Def_GapAgnosticGS_OracleAlg_branch
 -- name    : GapAgnosticGS_OracleAlg_branch
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:32:07.409535+00:00
 -- url     : https://prove2.me/theorems/30aba3c8-d7e1-48d3-8d4e-5eadec3114e1
 -- title:

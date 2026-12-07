@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_27.hex_b3.Def_SeqHolevo_seqError
 -- name    : SeqHolevo_seqError
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:59:33.195905+00:00
 -- url     : https://prove2.me/theorems/27b390ce-57d3-4562-9ead-63b011a1881e
 -- title:

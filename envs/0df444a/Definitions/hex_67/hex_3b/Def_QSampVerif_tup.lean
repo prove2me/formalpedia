@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_67.hex_3b.Def_QSampVerif_tup
 -- name    : QSampVerif_tup
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T08:27:24.600213+00:00
 -- url     : https://prove2.me/theorems/673b2fd4-955a-4478-bcea-e71cefe4074b
 -- title:

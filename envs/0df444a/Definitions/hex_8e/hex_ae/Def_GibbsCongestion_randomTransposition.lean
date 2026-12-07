@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8e.hex_ae.Def_GibbsCongestion_randomTransposition
 -- name    : GibbsCongestion_randomTransposition
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T12:00:23.120475+00:00
 -- url     : https://prove2.me/theorems/8eae3de8-991d-48e9-85c7-30b0efa8a772
 -- title:

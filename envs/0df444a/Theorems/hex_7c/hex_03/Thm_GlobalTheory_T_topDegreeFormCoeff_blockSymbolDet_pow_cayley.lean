@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_03.Thm_GlobalTheory_T_topDegreeFormCoeff_blockSymbolDet_pow_cayley
 -- name    : GlobalTheory.T.topDegreeFormCoeff_blockSymbolDet_pow_cayley
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:09:35.257795+00:00
 -- url     : https://prove2.me/theorems/7c038c6d-df9c-5e9c-84b5-c6b7772df2fb

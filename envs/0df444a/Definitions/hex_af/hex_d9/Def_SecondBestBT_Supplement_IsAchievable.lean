@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_af.hex_d9.Def_SecondBestBT_Supplement_IsAchievable
 -- name    : SecondBestBT_Supplement_IsAchievable
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:33:45.421201+00:00
 -- url     : https://prove2.me/theorems/afd9480a-2ec0-4e90-bf8f-ee9af1dd372a
 -- title:

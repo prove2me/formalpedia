@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2c.hex_16.Def_GoodQLTC_pauliX
 -- name    : GoodQLTC_pauliX
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:36:32.769044+00:00
 -- url     : https://prove2.me/theorems/2c165d01-0217-4594-b69d-aa79f5442e8c
 -- title:

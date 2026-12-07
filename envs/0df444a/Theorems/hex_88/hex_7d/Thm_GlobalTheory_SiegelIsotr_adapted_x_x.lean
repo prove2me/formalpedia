@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_7d.Thm_GlobalTheory_SiegelIsotr_adapted_x_x
 -- name    : GlobalTheory.SiegelIsotr.adapted_x_x
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:58:08.244508+00:00
 -- url     : https://prove2.me/theorems/887d26ee-79d0-5749-a418-71b5b8077291

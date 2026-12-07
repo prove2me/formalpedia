@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_95.hex_18.Def_CallCountPOPBR_Supplement_DecSpec
 -- name    : CallCountPOPBR_Supplement_DecSpec
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T00:01:53.987531+00:00
 -- url     : https://prove2.me/theorems/95184889-4973-412c-924d-2a65b0dcb398
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_24.hex_8c.Def_RandPurIso_Completion_gammaT
 -- name    : RandPurIso_Completion_gammaT
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:29:54.944204+00:00
 -- url     : https://prove2.me/theorems/248cb064-2222-4991-b414-8025dcd3d03e
 -- title:

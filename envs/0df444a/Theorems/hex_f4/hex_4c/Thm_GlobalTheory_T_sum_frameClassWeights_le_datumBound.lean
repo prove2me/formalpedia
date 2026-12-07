@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_4c.Thm_GlobalTheory_T_sum_frameClassWeights_le_datumBound
 -- name    : GlobalTheory.T.sum_frameClassWeights_le_datumBound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:35:42.770373+00:00
 -- url     : https://prove2.me/theorems/f44c67ef-f894-550c-8083-32d25c127cc9

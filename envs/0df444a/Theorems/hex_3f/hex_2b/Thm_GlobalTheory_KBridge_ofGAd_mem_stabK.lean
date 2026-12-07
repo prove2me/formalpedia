@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_2b.Thm_GlobalTheory_KBridge_ofGAd_mem_stabK
 -- name    : GlobalTheory.KBridge.ofGAd_mem_stabK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:44:37.884127+00:00
 -- url     : https://prove2.me/theorems/3f2b1472-bf05-5b66-86c6-74cb6498800f

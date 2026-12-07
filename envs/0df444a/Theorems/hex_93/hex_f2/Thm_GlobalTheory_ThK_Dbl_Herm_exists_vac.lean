@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_f2.Thm_GlobalTheory_ThK_Dbl_Herm_exists_vac
 -- name    : GlobalTheory.ThK.Dbl.Herm.exists_vac
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:39:54.006858+00:00
 -- url     : https://prove2.me/theorems/93f21764-3f18-54df-bfd8-16b0c52729bf

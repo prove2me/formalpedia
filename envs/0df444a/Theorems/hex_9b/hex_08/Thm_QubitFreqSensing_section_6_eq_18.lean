@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9b.hex_08.Thm_QubitFreqSensing_section_6_eq_18
 -- name    : QubitFreqSensing.section_6_eq_18
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:24:29.489839+00:00
 -- url     : https://prove2.me/theorems/9b08acde-cbb5-4513-82bc-e152b4b39c9f
 -- title:

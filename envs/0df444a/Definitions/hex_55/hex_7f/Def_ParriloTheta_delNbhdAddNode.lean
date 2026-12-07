@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_55.hex_7f.Def_ParriloTheta_delNbhdAddNode
 -- name    : ParriloTheta_delNbhdAddNode
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:27:22.127104+00:00
 -- url     : https://prove2.me/theorems/557f525d-7128-4794-8e00-2bcabe7d69b1
 -- title:

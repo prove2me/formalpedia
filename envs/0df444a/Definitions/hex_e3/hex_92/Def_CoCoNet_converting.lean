@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e3.hex_92.Def_CoCoNet_converting
 -- name    : CoCoNet_converting
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:25:19.887252+00:00
 -- url     : https://prove2.me/theorems/e392ac89-4af9-4d0b-8f7c-7a9a82727925
 -- title:

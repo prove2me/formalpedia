@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_36.hex_6c.Thm_UncrowdedColoring_proposition_4_6
 -- name    : UncrowdedColoring.proposition_4_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:14:50.095764+00:00
 -- url     : https://prove2.me/theorems/366c85e9-0414-4d5b-821b-11a32133474a
 -- title:

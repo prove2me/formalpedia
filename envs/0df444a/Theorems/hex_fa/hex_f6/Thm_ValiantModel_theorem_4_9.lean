@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fa.hex_f6.Thm_ValiantModel_theorem_4_9
 -- name    : ValiantModel.theorem_4_9
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:39:32.588203+00:00
 -- url     : https://prove2.me/theorems/faf69948-4d23-4bbd-abde-44a9747a5fc0
 -- title:

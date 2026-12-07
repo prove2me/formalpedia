@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5b.hex_16.Def_QiOPoQ_Supplement_IsPubVerCVQC
 -- name    : QiOPoQ_Supplement_IsPubVerCVQC
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:49:45.527293+00:00
 -- url     : https://prove2.me/theorems/5b16fb22-005c-426d-b79c-82a6ce93dd91
 -- title:

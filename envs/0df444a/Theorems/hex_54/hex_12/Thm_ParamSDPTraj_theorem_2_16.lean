@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_54.hex_12.Thm_ParamSDPTraj_theorem_2_16
 -- name    : ParamSDPTraj.theorem_2_16
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:16:04.366089+00:00
 -- url     : https://prove2.me/theorems/54125882-caa2-478a-8595-b7a881d212de
 -- title:

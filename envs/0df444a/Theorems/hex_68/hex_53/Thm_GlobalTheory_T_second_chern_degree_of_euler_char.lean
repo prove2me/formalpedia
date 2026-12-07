@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_53.Thm_GlobalTheory_T_second_chern_degree_of_euler_char
 -- name    : GlobalTheory.T.second_chern_degree_of_euler_char
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:09:15.672795+00:00
 -- url     : https://prove2.me/theorems/6853306c-06d8-5a12-be14-6800a3927cbb

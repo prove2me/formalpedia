@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b2.hex_b3.Def_QuantumLTF_Membership_Supplement_IsStateOnSpan
 -- name    : QuantumLTF_Membership_Supplement_IsStateOnSpan
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T10:40:18.589073+00:00
 -- url     : https://prove2.me/theorems/b2b3ffb2-c069-46e5-abf5-825b3e677eb8
 -- title:

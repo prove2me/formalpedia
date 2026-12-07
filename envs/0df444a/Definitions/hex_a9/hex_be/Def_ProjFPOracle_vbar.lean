@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a9.hex_be.Def_ProjFPOracle_vbar
 -- name    : ProjFPOracle_vbar
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:32:24.473276+00:00
 -- url     : https://prove2.me/theorems/a9be0986-3e5b-4765-b386-7e4835c42958
 -- title:

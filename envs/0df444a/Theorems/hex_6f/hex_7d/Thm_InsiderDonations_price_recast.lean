@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6f.hex_7d.Thm_InsiderDonations_price_recast
 -- name    : InsiderDonations.price_recast
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T20:20:57.733989+00:00
 -- url     : https://prove2.me/theorems/6f7dce87-64fd-41e3-89fe-10985097e615
 -- title:

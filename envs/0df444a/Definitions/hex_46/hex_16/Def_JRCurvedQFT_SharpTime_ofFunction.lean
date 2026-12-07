@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_46.hex_16.Def_JRCurvedQFT_SharpTime_ofFunction
 -- name    : JRCurvedQFT_SharpTime_ofFunction
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T18:35:45.024863+00:00
 -- url     : https://prove2.me/theorems/4616caf5-28fb-4f7b-85c5-753081fb6d36
 -- title:

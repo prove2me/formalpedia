@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c4.hex_18.Def_SamplingLLL_Supplement_expoData
 -- name    : SamplingLLL_Supplement_expoData
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-22T04:49:03.716832+00:00
 -- url     : https://prove2.me/theorems/c418ec4f-2564-4cd5-a845-bfb0340ed563
 -- title:

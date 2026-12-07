@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c8.hex_76.Def_ImpatientMatching_Source
 -- name    : ImpatientMatching_Source
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:47:22.942492+00:00
 -- url     : https://prove2.me/theorems/c876255d-3a8c-4c7c-80ec-244b1777c789
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_54.Thm_Formalism_L2_SG_Pf_ProdEApprox_mode_data
 -- name    : Formalism.L2.SG.Pf.ProdEApprox.mode_data
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:21:22.653403+00:00
 -- url     : https://prove2.me/theorems/c654f34e-4b9e-5376-a73b-0d4e1ef713a8

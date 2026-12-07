@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_0d.Thm_GlobalTheory_MtId_idFrame_castFr
 -- name    : GlobalTheory.MtId.idFrame_castFr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:50:06.503108+00:00
 -- url     : https://prove2.me/theorems/2d0de2ae-3bb3-5c8c-953f-7c1fcbcaf31f

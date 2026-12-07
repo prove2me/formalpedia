@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5f.hex_5d.Def_NondualOpt_vmaxStage
 -- name    : NondualOpt_vmaxStage
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T23:59:44.298431+00:00
 -- url     : https://prove2.me/theorems/5f5d9fd8-c7d3-47c0-9c29-5fd1765a4dab
 -- title:

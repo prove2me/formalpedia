@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1d.hex_27.Def_ConstrSOSP_ValidBox
 -- name    : ConstrSOSP_ValidBox
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T21:03:02.36048+00:00
 -- url     : https://prove2.me/theorems/1d27184b-21e9-42a5-840e-36ac4af4be2e
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f7.hex_58.Def_CommitFrontRun_StratA
 -- name    : CommitFrontRun_StratA
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:38:30.870983+00:00
 -- url     : https://prove2.me/theorems/f758511e-c163-4a45-bf50-7111612bfa58
 -- title:

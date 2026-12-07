@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_24.hex_89.Thm_KallMayerSLP_CondExp_proposition_4_6
 -- name    : KallMayerSLP.CondExp.proposition_4_6
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:12:11.290858+00:00
 -- url     : https://prove2.me/theorems/2489c1a9-fe6d-44db-8e34-46b0ccd3bf28
 -- title:

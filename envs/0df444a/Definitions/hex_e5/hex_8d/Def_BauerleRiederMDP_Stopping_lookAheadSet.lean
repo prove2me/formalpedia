@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e5.hex_8d.Def_BauerleRiederMDP_Stopping_lookAheadSet
 -- name    : BauerleRiederMDP_Stopping_lookAheadSet
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:29:37.16744+00:00
 -- url     : https://prove2.me/theorems/e58d1879-531d-4706-8234-b07db7b5d9b6
 -- title:

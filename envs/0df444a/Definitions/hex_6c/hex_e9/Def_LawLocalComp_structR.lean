@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6c.hex_e9.Def_LawLocalComp_structR
 -- name    : LawLocalComp_structR
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:10:56.150175+00:00
 -- url     : https://prove2.me/theorems/6ce91f04-4521-4fbb-9ba1-3029ad5a989f
 -- title:

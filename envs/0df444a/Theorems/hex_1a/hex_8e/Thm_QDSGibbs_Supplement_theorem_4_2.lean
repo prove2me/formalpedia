@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1a.hex_8e.Thm_QDSGibbs_Supplement_theorem_4_2
 -- name    : QDSGibbs.Supplement.theorem_4_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T14:28:30.731317+00:00
 -- url     : https://prove2.me/theorems/1a8ef8f9-1594-41b0-9c2f-04ec329cd43f
 -- title:

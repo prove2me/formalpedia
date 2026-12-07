@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_96.hex_00.Thm_LindbladStructLearn_lemma_4_1
 -- name    : LindbladStructLearn.lemma_4_1
 -- status  : Disproved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T22:00:50.451522+00:00
 -- url     : https://prove2.me/theorems/96001dbc-fd69-445e-99bc-0bf610eb1fc6
 -- title:

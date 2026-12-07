@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_06.hex_6f.Thm_AdaDiscRL_lemma_E_3
 -- name    : AdaDiscRL.lemma_E_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:30:58.310041+00:00
 -- url     : https://prove2.me/theorems/066f2c7b-90fb-4d6c-a02a-affbf296a8e7
 -- title:

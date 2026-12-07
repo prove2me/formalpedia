@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_47.hex_28.Def_DotySW_Deranged_Op
 -- name    : DotySW_Deranged_Op
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:33:22.69521+00:00
 -- url     : https://prove2.me/theorems/47289eb9-1457-4d80-9e08-e10104c1af31
 -- title:

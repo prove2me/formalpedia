@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b4.hex_6e.Thm_RouzeFranca_LearnGibbs_abs_trace_le_lip_mul_W1
 -- name    : RouzeFranca.LearnGibbs.abs_trace_le_lip_mul_W1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:47:59.123955+00:00
 -- url     : https://prove2.me/theorems/b46ef98b-350f-47b9-9bfc-80df2cda5dca
 -- title:

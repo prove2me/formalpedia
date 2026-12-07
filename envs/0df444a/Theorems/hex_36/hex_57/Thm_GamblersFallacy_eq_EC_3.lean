@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_36.hex_57.Thm_GamblersFallacy_eq_EC_3
 -- name    : GamblersFallacy.eq_EC_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:25:52.419668+00:00
 -- url     : https://prove2.me/theorems/3657ce1f-fd87-4375-b538-d4bad237f855
 -- title:

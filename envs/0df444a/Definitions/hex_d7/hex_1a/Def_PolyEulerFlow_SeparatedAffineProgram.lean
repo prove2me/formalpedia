@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d7.hex_1a.Def_PolyEulerFlow_SeparatedAffineProgram
 -- name    : PolyEulerFlow_SeparatedAffineProgram
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:18:23.073906+00:00
 -- url     : https://prove2.me/theorems/d71afb1f-591f-4cd7-8b14-0853499c6228
 -- title:

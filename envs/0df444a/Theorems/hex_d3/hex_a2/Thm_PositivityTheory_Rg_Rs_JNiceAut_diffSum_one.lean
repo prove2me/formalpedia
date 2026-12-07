@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_a2.Thm_PositivityTheory_Rg_Rs_JNiceAut_diffSum_one
 -- name    : PositivityTheory.Rg.Rs.JNiceAut.diffSum_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:32:18.640533+00:00
 -- url     : https://prove2.me/theorems/d3a23773-c1c0-5d4a-a9c2-a137528057c7

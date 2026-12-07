@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_f7.Thm_Formalism_L2_SG_Pf_Coef_rowsInputP_of_leaves
 -- name    : Formalism.L2.SG.Pf.Coef.rowsInputP_of_leaves
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T19:20:27.281646+00:00
 -- url     : https://prove2.me/theorems/38f7dffb-e9bc-5939-a728-06addcb543d5

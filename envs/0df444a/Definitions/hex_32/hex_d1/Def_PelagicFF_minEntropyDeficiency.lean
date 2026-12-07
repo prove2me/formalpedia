@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_32.hex_d1.Def_PelagicFF_minEntropyDeficiency
 -- name    : PelagicFF_minEntropyDeficiency
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:54:43.761042+00:00
 -- url     : https://prove2.me/theorems/32d17612-b351-49ed-b1d3-ed4832e17e11
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ac.hex_40.Thm_GoldProxGap_gaussBinom_size
 -- name    : GoldProxGap.gaussBinom_size
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:22:03.298734+00:00
 -- url     : https://prove2.me/theorems/ac40b964-d0f0-462a-b992-e28d8cae750d
 -- title:

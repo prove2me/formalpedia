@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_bb.hex_24.Thm_MinSumClust_claim_59
 -- name    : MinSumClust.claim_59
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:54:16.41984+00:00
 -- url     : https://prove2.me/theorems/bb24e418-9aca-4ffb-beff-e3ea0f09e225
 -- title:

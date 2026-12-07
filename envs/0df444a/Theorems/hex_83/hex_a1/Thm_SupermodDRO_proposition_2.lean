@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_83.hex_a1.Thm_SupermodDRO_proposition_2
 -- name    : SupermodDRO.proposition_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:31:28.756267+00:00
 -- url     : https://prove2.me/theorems/83a1062c-cd70-4811-8654-c9ff194751aa
 -- title:

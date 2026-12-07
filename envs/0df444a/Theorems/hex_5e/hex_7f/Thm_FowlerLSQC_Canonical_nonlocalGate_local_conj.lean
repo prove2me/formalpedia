@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5e.hex_7f.Thm_FowlerLSQC_Canonical_nonlocalGate_local_conj
 -- name    : FowlerLSQC.Canonical.nonlocalGate_local_conj
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:36:06.101879+00:00
 -- url     : https://prove2.me/theorems/5e7fd8ab-249f-4954-adf9-07d6e94fa5c3
 -- title:

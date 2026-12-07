@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d3.hex_a8.Def_FlexRigidity_sandQ
 -- name    : FlexRigidity_sandQ
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:15:21.402721+00:00
 -- url     : https://prove2.me/theorems/d3a81c0b-e105-4c39-86c2-d0a92f061ef8
 -- title:

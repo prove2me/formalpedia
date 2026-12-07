@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_eb.hex_a9.Def_FlexRigidity_genFidelity
 -- name    : FlexRigidity_genFidelity
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:16:26.271473+00:00
 -- url     : https://prove2.me/theorems/eba95fe1-90af-4587-b069-d824285a0c6d
 -- title:

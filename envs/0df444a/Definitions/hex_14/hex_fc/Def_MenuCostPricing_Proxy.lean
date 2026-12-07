@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_14.hex_fc.Def_MenuCostPricing_Proxy
 -- name    : MenuCostPricing_Proxy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:35:22.832108+00:00
 -- url     : https://prove2.me/theorems/14fc33e6-b5f9-4ed1-95b1-dda084dbee2a
 -- title:

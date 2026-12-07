@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_44.hex_13.Thm_PConeEB_lemma_4_2
 -- name    : PConeEB.lemma_4_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:33:53.415988+00:00
 -- url     : https://prove2.me/theorems/4413e961-2035-4bce-a1ac-f713c6cb55b3
 -- title:

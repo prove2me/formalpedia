@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e5.hex_26.Thm_QuerySampleRev_lemma_23
 -- name    : QuerySampleRev.lemma_23
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:36:50.485285+00:00
 -- url     : https://prove2.me/theorems/e526ae9a-e2f9-4feb-8cc1-8e8f6bfd3314
 -- title:

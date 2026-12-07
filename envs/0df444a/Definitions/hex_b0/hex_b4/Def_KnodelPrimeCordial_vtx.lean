@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b0.hex_b4.Def_KnodelPrimeCordial_vtx
 -- name    : KnodelPrimeCordial_vtx
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-12T05:59:12.961206+00:00
 -- url     : https://prove2.me/theorems/b0b48f43-bf21-44ed-b686-f663f4c299a6
 -- title:

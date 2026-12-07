@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_aa.hex_4e.Def_RealAPSP_Potential
 -- name    : RealAPSP_Potential
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:57:53.848287+00:00
 -- url     : https://prove2.me/theorems/aa4e7b57-a377-4d07-a200-020f56bbb6db
 -- title:

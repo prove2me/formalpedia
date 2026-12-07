@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_91.hex_b6.Thm_QDSGibbs_Supplement_theorem_6_1
 -- name    : QDSGibbs.Supplement.theorem_6_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T14:29:07.665991+00:00
 -- url     : https://prove2.me/theorems/91b63aed-bca5-44ea-a200-5722aed7e936
 -- title:

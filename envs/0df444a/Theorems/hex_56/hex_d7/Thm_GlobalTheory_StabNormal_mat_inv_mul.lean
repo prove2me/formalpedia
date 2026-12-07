@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_d7.Thm_GlobalTheory_StabNormal_mat_inv_mul
 -- name    : GlobalTheory.StabNormal.mat_inv_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:15:35.208117+00:00
 -- url     : https://prove2.me/theorems/56d78dd3-42a3-5481-bf52-4d8db1971270

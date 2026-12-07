@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_d7.Thm_GlobalTheory_LieVB_lieMap_mul
 -- name    : GlobalTheory.LieVB.lieMap_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:40:34.671119+00:00
 -- url     : https://prove2.me/theorems/b7d72bb7-71da-5087-9d2d-ea86c882015d

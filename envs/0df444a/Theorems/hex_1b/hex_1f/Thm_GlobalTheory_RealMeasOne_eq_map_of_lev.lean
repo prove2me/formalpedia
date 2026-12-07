@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_1f.Thm_GlobalTheory_RealMeasOne_eq_map_of_lev
 -- name    : GlobalTheory.RealMeasOne.eq_map_of_lev
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:53:36.429844+00:00
 -- url     : https://prove2.me/theorems/1b1f2d97-ec86-5101-91bf-74f23328cd05

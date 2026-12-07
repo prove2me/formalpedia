@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_63.hex_a0.Def_PlantedSubgraphLD_noisedPlanted
 -- name    : PlantedSubgraphLD_noisedPlanted
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:21:22.158581+00:00
 -- url     : https://prove2.me/theorems/63a0fdc7-7509-4860-951f-d5355ec5932b
 -- title:

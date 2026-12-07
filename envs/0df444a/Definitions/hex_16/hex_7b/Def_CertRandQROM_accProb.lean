@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_16.hex_7b.Def_CertRandQROM_accProb
 -- name    : CertRandQROM_accProb
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:33:04.390005+00:00
 -- url     : https://prove2.me/theorems/167b3e9d-78bf-42ae-ae9b-6cca4ffa1c36
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_16.hex_ff.Def_ConstrSOSP_encGate
 -- name    : ConstrSOSP_encGate
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:58:30.168914+00:00
 -- url     : https://prove2.me/theorems/16fffd60-6b7b-48ed-9993-f75ff1675c4d
 -- title:

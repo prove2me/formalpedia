@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c0.hex_ed.Def_MenuCostPricing_Algorithm
 -- name    : MenuCostPricing_Algorithm
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:37:14.444508+00:00
 -- url     : https://prove2.me/theorems/c0ed2aef-f94f-459d-8054-831183ae3832
 -- title:

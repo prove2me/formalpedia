@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b6.hex_e3.Thm_ContractionLemma_lemma_A_18_one_call
 -- name    : ContractionLemma.lemma_A_18_one_call
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:03:29.305122+00:00
 -- url     : https://prove2.me/theorems/b6e39268-8813-47ba-bd1e-d2a30abcaa24
 -- title:

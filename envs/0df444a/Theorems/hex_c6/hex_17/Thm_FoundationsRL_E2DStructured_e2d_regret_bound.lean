@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c6.hex_17.Thm_FoundationsRL_E2DStructured_e2d_regret_bound
 -- name    : FoundationsRL.E2DStructured.e2d_regret_bound
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:26:35.066829+00:00
 -- url     : https://prove2.me/theorems/c617c432-5cd5-4280-b1c8-aa8a76554934
 -- title:

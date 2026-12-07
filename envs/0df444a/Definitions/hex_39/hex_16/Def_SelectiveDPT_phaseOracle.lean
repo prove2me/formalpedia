@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_39.hex_16.Def_SelectiveDPT_phaseOracle
 -- name    : SelectiveDPT_phaseOracle
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:48:51.219544+00:00
 -- url     : https://prove2.me/theorems/391607b2-bba1-45e6-9779-31cd4af45794
 -- title:

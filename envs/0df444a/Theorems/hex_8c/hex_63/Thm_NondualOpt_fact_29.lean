@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8c.hex_63.Thm_NondualOpt_fact_29
 -- name    : NondualOpt.fact_29
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T23:59:36.321939+00:00
 -- url     : https://prove2.me/theorems/8c63f286-f119-4a66-994e-64cb02b76428
 -- title:

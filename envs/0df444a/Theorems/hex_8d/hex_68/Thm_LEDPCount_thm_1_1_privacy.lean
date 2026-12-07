@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8d.hex_68.Thm_LEDPCount_thm_1_1_privacy
 -- name    : LEDPCount.thm_1_1_privacy
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:07:56.153196+00:00
 -- url     : https://prove2.me/theorems/8d68b5fd-8661-4f18-91b3-b3e51988be9a
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4e.hex_08.Thm_LowAccLTC_claim_5_12_corank_two_links
 -- name    : LowAccLTC.claim_5_12_corank_two_links
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:40:54.300175+00:00
 -- url     : https://prove2.me/theorems/4e08d045-5aca-4fea-940f-118092b00b84
 -- title:

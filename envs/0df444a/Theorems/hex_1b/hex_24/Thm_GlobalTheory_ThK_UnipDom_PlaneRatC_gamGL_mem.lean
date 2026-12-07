@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_24.Thm_GlobalTheory_ThK_UnipDom_PlaneRatC_gamGL_mem
 -- name    : GlobalTheory.ThK.UnipDom.PlaneRatC.gamGL_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:13:29.394264+00:00
 -- url     : https://prove2.me/theorems/1b248696-6047-5cf1-adfe-5a33eb2663ec

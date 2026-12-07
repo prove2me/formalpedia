@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_cc.hex_f4.Thm_MaskingHardness_Supplement_theorem_1_12
 -- name    : MaskingHardness.Supplement.theorem_1_12
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:34:06.483858+00:00
 -- url     : https://prove2.me/theorems/ccf41d9b-60b1-46b1-8910-d10c595f32d0
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c9.hex_ad.Def_SybilClinch_chordTarget
 -- name    : SybilClinch_chordTarget
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:37:04.323692+00:00
 -- url     : https://prove2.me/theorems/c9ade1e0-c4c8-43ef-943a-f5b3d5a250ca
 -- title:

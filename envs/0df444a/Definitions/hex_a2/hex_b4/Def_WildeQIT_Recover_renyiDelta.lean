@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a2.hex_b4.Def_WildeQIT_Recover_renyiDelta
 -- name    : WildeQIT_Recover_renyiDelta
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:21:12.318979+00:00
 -- url     : https://prove2.me/theorems/a2b482e6-66af-472d-abe8-b5b2fd6e8943
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d1.hex_70.Thm_PercolationGames_value_sub_le_of_eqOn_hyperplane
 -- name    : PercolationGames.value_sub_le_of_eqOn_hyperplane
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:24:23.029545+00:00
 -- url     : https://prove2.me/theorems/d17095a4-0484-48ec-8186-6e445c48a141
 -- title:

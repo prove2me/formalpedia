@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f8.hex_df.Def_AccessibleMaps_AffineAssignment_marginal
 -- name    : AccessibleMaps_AffineAssignment_marginal
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T16:04:27.202036+00:00
 -- url     : https://prove2.me/theorems/f8df1ed0-6d05-4ee5-a3c5-51f925d43f72
 -- title:

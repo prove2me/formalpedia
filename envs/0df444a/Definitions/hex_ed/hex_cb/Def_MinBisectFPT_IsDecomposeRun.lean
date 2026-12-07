@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ed.hex_cb.Def_MinBisectFPT_IsDecomposeRun
 -- name    : MinBisectFPT_IsDecomposeRun
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T15:54:22.758193+00:00
 -- url     : https://prove2.me/theorems/edcbed70-ff93-4595-b1c9-e0d393127d83
 -- title:

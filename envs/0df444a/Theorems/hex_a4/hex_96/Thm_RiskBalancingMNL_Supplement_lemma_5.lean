@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a4.hex_96.Thm_RiskBalancingMNL_Supplement_lemma_5
 -- name    : RiskBalancingMNL.Supplement.lemma_5
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-27T02:57:31.821203+00:00
 -- url     : https://prove2.me/theorems/a4967ced-babc-59ab-a6b9-c80c57606009
 -- title:

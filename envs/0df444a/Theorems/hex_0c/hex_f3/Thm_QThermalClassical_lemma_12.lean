@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_0c.hex_f3.Thm_QThermalClassical_lemma_12
 -- name    : QThermalClassical.lemma_12
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:16:26.549527+00:00
 -- url     : https://prove2.me/theorems/0cf36179-d778-4ba9-8253-a0eb2f5a6bae
 -- title:

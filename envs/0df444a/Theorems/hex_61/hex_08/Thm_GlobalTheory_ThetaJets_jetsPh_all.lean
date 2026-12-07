@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_08.Thm_GlobalTheory_ThetaJets_jetsPh_all
 -- name    : GlobalTheory.ThetaJets.jetsPh_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T16:56:44.223036+00:00
 -- url     : https://prove2.me/theorems/6108af03-3ca2-57d9-8b8b-89ac04f65545

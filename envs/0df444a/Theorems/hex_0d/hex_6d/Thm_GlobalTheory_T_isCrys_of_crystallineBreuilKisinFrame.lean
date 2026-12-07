@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_6d.Thm_GlobalTheory_T_isCrys_of_crystallineBreuilKisinFrame
 -- name    : GlobalTheory.T.isCrys_of_crystallineBreuilKisinFrame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T07:46:26.136771+00:00
 -- url     : https://prove2.me/theorems/0d6db1f5-262c-59ad-a7cf-73b2384f3b5f

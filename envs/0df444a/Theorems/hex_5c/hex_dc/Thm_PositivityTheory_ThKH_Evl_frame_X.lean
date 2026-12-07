@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_dc.Thm_PositivityTheory_ThKH_Evl_frame_X
 -- name    : PositivityTheory.ThKH.Evl.frame_X
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:43:00.553492+00:00
 -- url     : https://prove2.me/theorems/5cdcaea8-dca8-5b17-9ee8-bbe2a9ca208f

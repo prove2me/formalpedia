@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8f.hex_f4.Def_LinearZeroSumMG_IsLinearMG
 -- name    : LinearZeroSumMG_IsLinearMG
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:51:18.290684+00:00
 -- url     : https://prove2.me/theorems/8ff43c62-fa1e-4b7f-a134-ce33db2c566b
 -- title:

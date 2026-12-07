@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6f.hex_6c.Def_OneStepProx_IsProperConvex
 -- name    : OneStepProx_IsProperConvex
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:08:50.788979+00:00
 -- url     : https://prove2.me/theorems/6f6c2f6f-115d-4078-89d6-3a0ce01e4ce1
 -- title:

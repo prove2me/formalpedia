@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_84.hex_76.Def_QSampVerif_Prover
 -- name    : QSampVerif_Prover
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T08:32:41.833195+00:00
 -- url     : https://prove2.me/theorems/8476d33b-e8c2-4511-81bf-c0ae71d735d3
 -- title:

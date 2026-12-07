@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3a.hex_a9.Thm_BasketMVMNL_eq_EC_6
 -- name    : BasketMVMNL.eq_EC_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T10:31:55.394099+00:00
 -- url     : https://prove2.me/theorems/3aa9a8ea-37a6-4ffd-b5ca-f56cab38244d
 -- title:

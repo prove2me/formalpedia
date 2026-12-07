@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_1a.Thm_PositivityTheory_ThKF_I_span
 -- name    : PositivityTheory.ThKF.I_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:37:12.472571+00:00
 -- url     : https://prove2.me/theorems/181abdf2-95d1-5d0c-bcdd-022566a49bd8

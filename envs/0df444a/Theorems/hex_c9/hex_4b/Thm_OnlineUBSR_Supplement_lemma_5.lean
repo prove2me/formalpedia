@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c9.hex_4b.Thm_OnlineUBSR_Supplement_lemma_5
 -- name    : OnlineUBSR.Supplement.lemma_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-26T21:37:54.249699+00:00
 -- url     : https://prove2.me/theorems/c94bb901-45d3-488d-afa2-3f3e54f3570c
 -- title:

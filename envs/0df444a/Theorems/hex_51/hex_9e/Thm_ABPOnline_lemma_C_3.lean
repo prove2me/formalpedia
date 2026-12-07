@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_51.hex_9e.Thm_ABPOnline_lemma_C_3
 -- name    : ABPOnline.lemma_C_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:54:36.328054+00:00
 -- url     : https://prove2.me/theorems/519e39e1-a78f-442d-a237-29ffa606d82d
 -- title:

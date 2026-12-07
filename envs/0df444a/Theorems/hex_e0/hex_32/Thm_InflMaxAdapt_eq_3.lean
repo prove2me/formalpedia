@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e0.hex_32.Thm_InflMaxAdapt_eq_3
 -- name    : InflMaxAdapt.eq_3
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T16:39:07.16912+00:00
 -- url     : https://prove2.me/theorems/e032ad79-cf61-4505-9881-51a5e32c55b8
 -- title:

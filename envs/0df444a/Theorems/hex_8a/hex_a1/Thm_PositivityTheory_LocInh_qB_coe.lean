@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_a1.Thm_PositivityTheory_LocInh_qB_coe
 -- name    : PositivityTheory.LocInh.qB_coe
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:59:02.928949+00:00
 -- url     : https://prove2.me/theorems/8aa126af-d127-523d-92f1-8c7ed41cb326

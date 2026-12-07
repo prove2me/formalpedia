@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_67.hex_cb.Def_SATotalCoeffLB_Supplement_LocalFamily
 -- name    : SATotalCoeffLB_Supplement_LocalFamily
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:26:45.250952+00:00
 -- url     : https://prove2.me/theorems/67cb671e-88b8-4d2c-b01d-490cc04af962
 -- title:

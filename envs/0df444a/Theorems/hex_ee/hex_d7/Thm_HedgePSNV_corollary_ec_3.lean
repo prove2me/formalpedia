@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ee.hex_d7.Thm_HedgePSNV_corollary_ec_3
 -- name    : HedgePSNV.corollary_ec_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T12:03:01.446041+00:00
 -- url     : https://prove2.me/theorems/eed72306-adfb-4a71-82b0-42f9c48097d5
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a6.hex_e6.Def_RainsSep_Distill_IsSeparableSuperop
 -- name    : RainsSep_Distill_IsSeparableSuperop
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T15:56:33.993973+00:00
 -- url     : https://prove2.me/theorems/a6e62377-124f-4902-bedf-d3ada1d56fb3
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c2.hex_b3.Def_GhostPenalty_M1
 -- name    : GhostPenalty_M1
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:34:47.694235+00:00
 -- url     : https://prove2.me/theorems/c2b3e8a9-4c6b-4cef-b274-e72c79bf1d9b
 -- title:

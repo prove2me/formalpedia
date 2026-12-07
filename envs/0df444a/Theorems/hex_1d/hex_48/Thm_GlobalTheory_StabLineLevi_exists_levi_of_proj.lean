@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_48.Thm_GlobalTheory_StabLineLevi_exists_levi_of_proj
 -- name    : GlobalTheory.StabLineLevi.exists_levi_of_proj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:46:00.625238+00:00
 -- url     : https://prove2.me/theorems/1d4871d3-f5bd-5fe3-ba3f-0187c1bcc3ff

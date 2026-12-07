@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_09.Thm_GlobalTheory_SquareAgree_hTens_eq_trace
 -- name    : GlobalTheory.SquareAgree.hTens_eq_trace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:02:36.705969+00:00
 -- url     : https://prove2.me/theorems/0209df99-b9d1-5334-b3ea-9bd99486f8fb

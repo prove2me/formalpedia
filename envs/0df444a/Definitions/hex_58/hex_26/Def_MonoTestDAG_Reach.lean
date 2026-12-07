@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_58.hex_26.Def_MonoTestDAG_Reach
 -- name    : MonoTestDAG_Reach
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:07:26.938306+00:00
 -- url     : https://prove2.me/theorems/58261981-4d8d-4f94-9491-b125befcad1a
 -- title:

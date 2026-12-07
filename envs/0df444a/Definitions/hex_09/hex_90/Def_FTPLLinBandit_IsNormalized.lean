@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_09.hex_90.Def_FTPLLinBandit_IsNormalized
 -- name    : FTPLLinBandit_IsNormalized
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:00:07.145584+00:00
 -- url     : https://prove2.me/theorems/09905f9e-35f5-4374-b554-c9b5a9325fe1
 -- title:

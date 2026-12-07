@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_14.hex_b6.Def_TentNoise_errQsq
 -- name    : TentNoise_errQsq
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-12T06:44:45.737888+00:00
 -- url     : https://prove2.me/theorems/14b6080f-d6cc-48d1-b37f-9254b97f0e03
 -- title:

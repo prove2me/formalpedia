@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3a.hex_1d.Def_PRUMicrocrypt_QueryAlg
 -- name    : PRUMicrocrypt_QueryAlg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T22:27:37.288985+00:00
 -- url     : https://prove2.me/theorems/3a1d74eb-e74f-4b1f-8340-82e1707ac9d1
 -- title:

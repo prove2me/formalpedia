@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9e.hex_b2.Thm_MetricMSO_inequality_1
 -- name    : MetricMSO.inequality_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:43:24.214292+00:00
 -- url     : https://prove2.me/theorems/9eb2cb97-7dba-4051-bd88-fb996e83b217
 -- title:

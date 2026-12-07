@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_19.Thm_GlobalTheory_DimFull_good_of_hecke
 -- name    : GlobalTheory.DimFull.good_of_hecke
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:05:41.470878+00:00
 -- url     : https://prove2.me/theorems/8b197faa-16ad-5376-b6b5-55439087c947

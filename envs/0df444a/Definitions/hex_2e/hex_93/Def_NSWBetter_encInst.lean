@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2e.hex_93.Def_NSWBetter_encInst
 -- name    : NSWBetter_encInst
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:50:39.338374+00:00
 -- url     : https://prove2.me/theorems/2e930d53-4176-45ae-a1ac-19708e4a1df4
 -- title:

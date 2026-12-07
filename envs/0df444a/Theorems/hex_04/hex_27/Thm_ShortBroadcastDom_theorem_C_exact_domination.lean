@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_04.hex_27.Thm_ShortBroadcastDom_theorem_C_exact_domination
 -- name    : ShortBroadcastDom.theorem_C_exact_domination
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:27:34.649332+00:00
 -- url     : https://prove2.me/theorems/04276ca9-388c-41fe-8d80-47349cd52cd6
 -- title:

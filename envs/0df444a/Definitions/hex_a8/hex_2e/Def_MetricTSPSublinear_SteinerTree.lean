@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a8.hex_2e.Def_MetricTSPSublinear_SteinerTree
 -- name    : MetricTSPSublinear_SteinerTree
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T22:24:02.259764+00:00
 -- url     : https://prove2.me/theorems/a82e4ef5-4828-4530-89e3-a1508968f762
 -- title:

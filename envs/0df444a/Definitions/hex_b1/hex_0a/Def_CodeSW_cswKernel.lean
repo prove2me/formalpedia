@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b1.hex_0a.Def_CodeSW_cswKernel
 -- name    : CodeSW_cswKernel
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:26:32.442193+00:00
 -- url     : https://prove2.me/theorems/b10a6a9d-76de-4c67-a668-c50798ccd1a8
 -- title:

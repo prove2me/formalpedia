@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_18.Thm_GlobalTheory_RaiseGen_eq_zero_of_fis_re
 -- name    : GlobalTheory.RaiseGen.eq_zero_of_fis_re
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:15:27.873486+00:00
 -- url     : https://prove2.me/theorems/bc1856ff-f13d-5672-9534-cdffa9455260

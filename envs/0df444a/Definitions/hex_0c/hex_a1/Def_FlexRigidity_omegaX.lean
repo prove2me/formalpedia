@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0c.hex_a1.Def_FlexRigidity_omegaX
 -- name    : FlexRigidity_omegaX
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:24:32.160027+00:00
 -- url     : https://prove2.me/theorems/0ca12fd6-5c49-458f-bb95-ffbf7fb43371
 -- title:

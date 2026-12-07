@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8a.hex_45.Def_NondualOpt_linClass
 -- name    : NondualOpt_linClass
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T23:57:41.739694+00:00
 -- url     : https://prove2.me/theorems/8a450d25-6731-45e4-8932-f1fa51b265a6
 -- title:

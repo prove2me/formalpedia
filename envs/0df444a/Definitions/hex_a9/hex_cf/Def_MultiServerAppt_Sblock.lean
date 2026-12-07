@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a9.hex_cf.Def_MultiServerAppt_Sblock
 -- name    : MultiServerAppt_Sblock
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:55:58.165039+00:00
 -- url     : https://prove2.me/theorems/a9cfd4e3-4f70-43f1-aa38-f4ad31b50b6b
 -- title:

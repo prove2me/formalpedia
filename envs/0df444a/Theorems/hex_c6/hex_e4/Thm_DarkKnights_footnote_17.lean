@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c6.hex_e4.Thm_DarkKnights_footnote_17
 -- name    : DarkKnights.footnote_17
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:42:48.15727+00:00
 -- url     : https://prove2.me/theorems/c6e4809f-3118-462f-b629-425a5b71e9ea
 -- title:

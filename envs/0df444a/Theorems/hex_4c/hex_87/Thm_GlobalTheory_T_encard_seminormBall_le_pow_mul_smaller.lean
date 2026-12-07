@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_87.Thm_GlobalTheory_T_encard_seminormBall_le_pow_mul_smaller
 -- name    : GlobalTheory.T.encard_seminormBall_le_pow_mul_smaller
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:03:21.247253+00:00
 -- url     : https://prove2.me/theorems/4c877948-6668-574e-9cc4-e839f11bbd3e

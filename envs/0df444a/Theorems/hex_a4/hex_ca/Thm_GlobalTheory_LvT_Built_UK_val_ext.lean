@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_ca.Thm_GlobalTheory_LvT_Built_UK_val_ext
 -- name    : GlobalTheory.LvT.Built.UK.val_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:44:51.123706+00:00
 -- url     : https://prove2.me/theorems/a4caed04-b9fd-5efd-9363-d772069fe95f

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_82.hex_f1.Thm_ForestBackdoorFPT_lemma_2_2
 -- name    : ForestBackdoorFPT.lemma_2_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:31:42.763431+00:00
 -- url     : https://prove2.me/theorems/82f17465-7b2c-4a11-9524-bb569f0f5490
 -- title:

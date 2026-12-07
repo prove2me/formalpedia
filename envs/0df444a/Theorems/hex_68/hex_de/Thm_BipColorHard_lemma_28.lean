@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_68.hex_de.Thm_BipColorHard_lemma_28
 -- name    : BipColorHard.lemma_28
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:36:07.2782+00:00
 -- url     : https://prove2.me/theorems/68de8b2e-b40e-4ef9-93b3-37c2fd1a5c31
 -- title:

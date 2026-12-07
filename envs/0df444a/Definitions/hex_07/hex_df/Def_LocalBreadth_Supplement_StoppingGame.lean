@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_07.hex_df.Def_LocalBreadth_Supplement_StoppingGame
 -- name    : LocalBreadth_Supplement_StoppingGame
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:20:52.435176+00:00
 -- url     : https://prove2.me/theorems/07dff331-04cb-4407-ba39-b493a49731c9
 -- title:

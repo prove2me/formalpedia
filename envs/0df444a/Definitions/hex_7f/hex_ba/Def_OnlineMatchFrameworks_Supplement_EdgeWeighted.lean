@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7f.hex_ba.Def_OnlineMatchFrameworks_Supplement_EdgeWeighted
 -- name    : OnlineMatchFrameworks_Supplement_EdgeWeighted
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T00:17:39.746707+00:00
 -- url     : https://prove2.me/theorems/7fbac2c1-58c5-4dff-9381-0ad886fd2992
 -- title:

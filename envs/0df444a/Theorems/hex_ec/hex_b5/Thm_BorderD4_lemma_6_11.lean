@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ec.hex_b5.Thm_BorderD4_lemma_6_11
 -- name    : BorderD4.lemma_6_11
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:00:16.284564+00:00
 -- url     : https://prove2.me/theorems/ecb5a6d9-db2c-424d-b4ce-14414ce87ed6
 -- title:

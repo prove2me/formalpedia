@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5d.hex_bb.Def_NSWBetter_Gwb
 -- name    : NSWBetter_Gwb
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:59:38.433187+00:00
 -- url     : https://prove2.me/theorems/5dbb2d92-95d6-44d0-b844-9cf846a9e0d0
 -- title:

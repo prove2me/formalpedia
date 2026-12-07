@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_b6.Thm_GlobalTheory_LowTopCore_lowTop_ofCore
 -- name    : GlobalTheory.LowTopCore.lowTop_ofCore
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:47:29.362051+00:00
 -- url     : https://prove2.me/theorems/25b6bb9f-aad9-5367-8c88-1fc745cef99b

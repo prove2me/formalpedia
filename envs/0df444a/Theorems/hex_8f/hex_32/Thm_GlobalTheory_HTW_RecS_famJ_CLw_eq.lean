@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_32.Thm_GlobalTheory_HTW_RecS_famJ_CLw_eq
 -- name    : GlobalTheory.HTW.RecS.famJ_CLw_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:37:18.515302+00:00
 -- url     : https://prove2.me/theorems/8f324f62-4b5a-59a5-aa60-a65a1529d1c9

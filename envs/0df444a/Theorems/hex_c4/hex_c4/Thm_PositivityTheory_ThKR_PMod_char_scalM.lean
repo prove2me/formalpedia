@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_c4.Thm_PositivityTheory_ThKR_PMod_char_scalM
 -- name    : PositivityTheory.ThKR.PMod.char_scalM
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:40:41.098261+00:00
 -- url     : https://prove2.me/theorems/c4c4b0b9-4779-5c85-b39c-d9b527bcf611

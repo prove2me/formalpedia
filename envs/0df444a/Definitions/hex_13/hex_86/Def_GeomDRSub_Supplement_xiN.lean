@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_13.hex_86.Def_GeomDRSub_Supplement_xiN
 -- name    : GeomDRSub_Supplement_xiN
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T18:46:51.578083+00:00
 -- url     : https://prove2.me/theorems/1386a96c-a1bc-4c7e-8516-823114506853
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c4.hex_7a.Thm_AccelNewtonDinkelbach_lookahead_success_slope_bound
 -- name    : AccelNewtonDinkelbach.lookahead_success_slope_bound
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:17:00.655627+00:00
 -- url     : https://prove2.me/theorems/c47a91d4-a881-41fc-aa2f-070d1ee84873
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4e.hex_e1.Thm_ResAllocGaps_hindsight_ge_online
 -- name    : ResAllocGaps.hindsight_ge_online
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:30:14.895894+00:00
 -- url     : https://prove2.me/theorems/4ee18954-1f8d-4f83-a3ac-0d362728bd90
 -- title:

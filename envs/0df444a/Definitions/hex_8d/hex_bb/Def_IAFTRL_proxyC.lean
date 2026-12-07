@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8d.hex_bb.Def_IAFTRL_proxyC
 -- name    : IAFTRL_proxyC
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:45:35.620334+00:00
 -- url     : https://prove2.me/theorems/8dbbec84-603f-42f6-a3a0-90971f769a2c
 -- title:

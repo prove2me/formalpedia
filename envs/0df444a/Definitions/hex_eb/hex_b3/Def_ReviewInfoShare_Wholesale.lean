@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_eb.hex_b3.Def_ReviewInfoShare_Wholesale
 -- name    : ReviewInfoShare_Wholesale
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:39:39.65633+00:00
 -- url     : https://prove2.me/theorems/ebb3a73e-a3a9-4fc4-b069-5477427c92e9
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ea.hex_aa.Thm_FuchsVdGraaf_proposition_3
 -- name    : FuchsVdGraaf.proposition_3
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T03:16:01.83638+00:00
 -- url     : https://prove2.me/theorems/eaaac3e6-596f-4f00-8195-1133018237aa
 -- title:

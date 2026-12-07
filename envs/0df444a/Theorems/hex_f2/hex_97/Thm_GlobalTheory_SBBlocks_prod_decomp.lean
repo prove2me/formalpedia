@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_97.Thm_GlobalTheory_SBBlocks_prod_decomp
 -- name    : GlobalTheory.SBBlocks.prod_decomp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:14:40.636575+00:00
 -- url     : https://prove2.me/theorems/f2970515-319f-57d0-81f7-d0600bb5e0a9

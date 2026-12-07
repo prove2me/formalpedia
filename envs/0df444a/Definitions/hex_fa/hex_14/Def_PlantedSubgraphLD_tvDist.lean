@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fa.hex_14.Def_PlantedSubgraphLD_tvDist
 -- name    : PlantedSubgraphLD_tvDist
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:18:34.780041+00:00
 -- url     : https://prove2.me/theorems/fa145555-168e-4958-8837-312312ceea43
 -- title:

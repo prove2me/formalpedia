@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e3.hex_a9.Def_LawLocalComp_call
 -- name    : LawLocalComp_call
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:11:17.152449+00:00
 -- url     : https://prove2.me/theorems/e3a9da7e-2849-4bd1-a607-e43c064909e6
 -- title:

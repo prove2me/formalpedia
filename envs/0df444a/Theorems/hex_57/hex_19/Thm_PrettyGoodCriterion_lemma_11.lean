@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_57.hex_19.Thm_PrettyGoodCriterion_lemma_11
 -- name    : PrettyGoodCriterion.lemma_11
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T08:35:56.134544+00:00
 -- url     : https://prove2.me/theorems/57199b14-b58f-4dce-b437-8a241621ec1f
 -- title:

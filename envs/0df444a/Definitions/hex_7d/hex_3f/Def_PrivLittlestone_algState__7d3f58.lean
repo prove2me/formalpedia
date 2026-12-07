@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7d.hex_3f.Def_PrivLittlestone_algState__7d3f58
 -- name    : PrivLittlestone_algState
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:40:45.001784+00:00
 -- url     : https://prove2.me/theorems/7d3f580d-923f-46d7-a43c-f9b8e2152b97
 -- title:

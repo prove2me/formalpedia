@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_95.hex_3a.Def_SparseHistComm_empHist
 -- name    : SparseHistComm_empHist
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:37:25.932202+00:00
 -- url     : https://prove2.me/theorems/953ae60d-a869-4c27-b7b4-02fd8f5341aa
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a1.hex_75.Def_NoPerfectRandComp_maj
 -- name    : NoPerfectRandComp_maj
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:42:05.807176+00:00
 -- url     : https://prove2.me/theorems/a175b13a-aead-4b64-b9d2-c70747c65831
 -- title:

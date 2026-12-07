@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5a.hex_d4.Def_AvoidPlast_Supplement_IsSearchNPGen
 -- name    : AvoidPlast_Supplement_IsSearchNPGen
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:13:19.137049+00:00
 -- url     : https://prove2.me/theorems/5ad4f3ca-f010-4b2e-a896-7ffba1660e18
 -- title:

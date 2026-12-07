@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_11.Thm_GlobalTheory_T_gramClass_vacuumCombination_orbitSum_mod_lower
 -- name    : GlobalTheory.T.gramClass_vacuumCombination_orbitSum_mod_lower
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:05:49.926746+00:00
 -- url     : https://prove2.me/theorems/a911b5bf-d16a-5f13-b6ae-791c059c58b5

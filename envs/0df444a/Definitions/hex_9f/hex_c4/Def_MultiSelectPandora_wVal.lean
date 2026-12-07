@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9f.hex_c4.Def_MultiSelectPandora_wVal
 -- name    : MultiSelectPandora_wVal
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:20:57.574585+00:00
 -- url     : https://prove2.me/theorems/9fc41562-3ed3-4196-8953-e4b3cffa3d80
 -- title:

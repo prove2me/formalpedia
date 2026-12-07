@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_76.hex_c9.Def_RandomQueryXOR_infoCost
 -- name    : RandomQueryXOR_infoCost
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T06:04:30.639294+00:00
 -- url     : https://prove2.me/theorems/76c99f6a-99d2-4724-9081-7eb55ed4b6d0
 -- title:

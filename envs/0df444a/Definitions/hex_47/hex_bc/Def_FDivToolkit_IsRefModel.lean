@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_47.hex_bc.Def_FDivToolkit_IsRefModel
 -- name    : FDivToolkit_IsRefModel
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:21:49.103372+00:00
 -- url     : https://prove2.me/theorems/47bc2a5c-bf6a-4f3e-a971-b60d0fc0da18
 -- title:

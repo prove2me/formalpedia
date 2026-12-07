@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5c.hex_fe.Thm_LinSSWorst_theorem_3_2_privacy
 -- name    : LinSSWorst.theorem_3_2_privacy
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-07T04:06:46.554229+00:00
 -- url     : https://prove2.me/theorems/5cfea60b-239c-4c85-a469-dbe21be5e189
 -- title:

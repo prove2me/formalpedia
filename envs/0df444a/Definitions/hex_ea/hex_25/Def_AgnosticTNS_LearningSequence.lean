@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ea.hex_25.Def_AgnosticTNS_LearningSequence
 -- name    : AgnosticTNS_LearningSequence
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T16:33:13.263446+00:00
 -- url     : https://prove2.me/theorems/ea25cdc5-e43d-4116-8208-3741f539f2a5
 -- title:

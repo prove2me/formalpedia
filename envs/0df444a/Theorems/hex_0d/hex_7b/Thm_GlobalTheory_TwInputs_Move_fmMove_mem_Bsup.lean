@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_7b.Thm_GlobalTheory_TwInputs_Move_fmMove_mem_Bsup
 -- name    : GlobalTheory.TwInputs.Move.fmMove_mem_Bsup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:43:02.791692+00:00
 -- url     : https://prove2.me/theorems/0d7bed3f-45d0-56ab-87fa-99f026ea325e

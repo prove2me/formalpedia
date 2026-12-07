@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_04.hex_f5.Def_SpencerEight_Supplement_word
 -- name    : SpencerEight_Supplement_word
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T23:49:44.398421+00:00
 -- url     : https://prove2.me/theorems/04f51c9b-2662-42fd-a414-4a2e5e12e2bd
 -- title:

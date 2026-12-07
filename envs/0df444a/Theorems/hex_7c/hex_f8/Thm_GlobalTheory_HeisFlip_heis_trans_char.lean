@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_f8.Thm_GlobalTheory_HeisFlip_heis_trans_char
 -- name    : GlobalTheory.HeisFlip.heis_trans_char
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:06:18.093561+00:00
 -- url     : https://prove2.me/theorems/7cf88101-128c-5d9c-b0c7-ec78a8347687

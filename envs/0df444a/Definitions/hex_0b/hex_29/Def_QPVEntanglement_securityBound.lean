@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0b.hex_29.Def_QPVEntanglement_securityBound
 -- name    : QPVEntanglement_securityBound
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T08:26:43.521174+00:00
 -- url     : https://prove2.me/theorems/0b29c1b3-54b4-41af-9090-019dedd2165e
 -- title:

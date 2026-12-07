@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_74.hex_e8.Thm_BorelRobustMDP_lemma_2_4
 -- name    : BorelRobustMDP.lemma_2_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:14:27.95781+00:00
 -- url     : https://prove2.me/theorems/74e80812-06bb-443a-8cf6-1167d611ba71
 -- title:

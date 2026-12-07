@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_f3.Thm_GlobalTheory_T_frameGram_mul_eq_conjTranspose_mul_frameMatrices
 -- name    : GlobalTheory.T.frameGram_mul_eq_conjTranspose_mul_frameMatrices
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:08:37.217973+00:00
 -- url     : https://prove2.me/theorems/d4f3454a-4d39-5c15-9663-11896824cbc7

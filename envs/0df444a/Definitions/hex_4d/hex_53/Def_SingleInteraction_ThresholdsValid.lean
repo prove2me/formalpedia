@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4d.hex_53.Def_SingleInteraction_ThresholdsValid
 -- name    : SingleInteraction_ThresholdsValid
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:53:42.029577+00:00
 -- url     : https://prove2.me/theorems/4d53066b-baf3-4323-bd87-4861c2b1f6e2
 -- title:

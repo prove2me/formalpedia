@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ab.hex_1e.Def_TightClock_Supplement_nextGrid
 -- name    : TightClock_Supplement_nextGrid
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T18:00:04.483375+00:00
 -- url     : https://prove2.me/theorems/ab1e214b-4b33-463c-9cc6-7e7a4cd18ebb
 -- title:

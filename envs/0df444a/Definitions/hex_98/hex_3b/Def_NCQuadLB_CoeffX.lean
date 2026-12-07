@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_98.hex_3b.Def_NCQuadLB_CoeffX
 -- name    : NCQuadLB_CoeffX
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T20:27:38.625206+00:00
 -- url     : https://prove2.me/theorems/983b5320-5769-4009-9f36-14d956de7a61
 -- title:

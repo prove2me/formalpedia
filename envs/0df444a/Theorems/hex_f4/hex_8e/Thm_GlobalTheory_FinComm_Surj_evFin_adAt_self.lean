@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_8e.Thm_GlobalTheory_FinComm_Surj_evFin_adAt_self
 -- name    : GlobalTheory.FinComm.Surj.evFin_adAt_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:34:52.148043+00:00
 -- url     : https://prove2.me/theorems/f48e30e1-bd40-5e1c-ae14-da074fc581ad

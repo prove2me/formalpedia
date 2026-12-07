@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_81.Thm_PositivityTheory_AdelicQuotientData_tableDegreeOneUnipotent_pre_of_good
 -- name    : PositivityTheory.AdelicQuotientData.tableDegreeOneUnipotent.pre_of_good
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:30:21.31398+00:00
 -- url     : https://prove2.me/theorems/72814506-d2e4-5c20-8ef3-5851f658c438

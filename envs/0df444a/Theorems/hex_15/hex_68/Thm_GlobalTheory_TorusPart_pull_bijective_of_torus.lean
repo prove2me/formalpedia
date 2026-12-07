@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_68.Thm_GlobalTheory_TorusPart_pull_bijective_of_torus
 -- name    : GlobalTheory.TorusPart.pull_bijective_of_torus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:42:49.777478+00:00
 -- url     : https://prove2.me/theorems/15686e08-fd5f-5f53-a1b0-54811079c577

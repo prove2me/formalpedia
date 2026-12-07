@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_38.Thm_GlobalTheory_DblVacSiegel_val_det_le
 -- name    : GlobalTheory.DblVacSiegel.val_det_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:30:12.024318+00:00
 -- url     : https://prove2.me/theorems/3b38bd2b-e4fb-572c-a0a5-1f7a20f8ff0f

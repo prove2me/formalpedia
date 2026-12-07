@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4a.hex_1d.Def_UnitaryQIPPSPACE_Bits
 -- name    : UnitaryQIPPSPACE_Bits
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:27:17.080767+00:00
 -- url     : https://prove2.me/theorems/4a1d1b88-4135-4d67-8098-3ec15c0654d7
 -- title:

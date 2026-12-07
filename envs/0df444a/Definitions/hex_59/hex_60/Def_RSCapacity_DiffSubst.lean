@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_59.hex_60.Def_RSCapacity_DiffSubst
 -- name    : RSCapacity_DiffSubst
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T11:27:47.150218+00:00
 -- url     : https://prove2.me/theorems/59604afc-0f5d-4fe6-9d85-848dc1dbdeea
 -- title:

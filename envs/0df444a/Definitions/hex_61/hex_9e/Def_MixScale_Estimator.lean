@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_61.hex_9e.Def_MixScale_Estimator
 -- name    : MixScale_Estimator
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:10:38.738053+00:00
 -- url     : https://prove2.me/theorems/619e9c31-4691-47e3-a587-6ac04cd8e66a
 -- title:

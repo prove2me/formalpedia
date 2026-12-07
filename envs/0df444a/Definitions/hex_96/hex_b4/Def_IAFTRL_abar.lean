@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_96.hex_b4.Def_IAFTRL_abar
 -- name    : IAFTRL_abar
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:44:55.026256+00:00
 -- url     : https://prove2.me/theorems/96b4cb68-053a-4bdb-be5f-d230f87861dc
 -- title:

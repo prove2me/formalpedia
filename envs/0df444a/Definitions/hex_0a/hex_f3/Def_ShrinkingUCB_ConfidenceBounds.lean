@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0a.hex_f3.Def_ShrinkingUCB_ConfidenceBounds
 -- name    : ShrinkingUCB_ConfidenceBounds
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:19:11.978384+00:00
 -- url     : https://prove2.me/theorems/0af3e58c-1279-461e-acff-13238ae5672f
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_0a.Thm_GlobalTheory_LiftUnfold_integral_theta
 -- name    : GlobalTheory.LiftUnfold.integral_theta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:18:30.833404+00:00
 -- url     : https://prove2.me/theorems/ec0a13ac-075f-5dfb-bb69-7c8012abe32f

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_36.hex_31.Def_AgnosticTNS_LearningSequence_root
 -- name    : AgnosticTNS_LearningSequence_root
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T16:34:10.03981+00:00
 -- url     : https://prove2.me/theorems/3631866c-2285-4e1e-bf6b-20ddb10bcaa5
 -- title:

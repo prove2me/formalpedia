@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4c.hex_ae.Thm_SparseBatchBandit_coord_bound
 -- name    : SparseBatchBandit.coord_bound
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:35:48.935835+00:00
 -- url     : https://prove2.me/theorems/4cae0d01-f8bb-41b6-bdc5-2319a3edcdb2
 -- title:

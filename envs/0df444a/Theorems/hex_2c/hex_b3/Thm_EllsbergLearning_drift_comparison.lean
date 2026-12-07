@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2c.hex_b3.Thm_EllsbergLearning_drift_comparison
 -- name    : EllsbergLearning.drift_comparison
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T20:22:52.735605+00:00
 -- url     : https://prove2.me/theorems/2cb3c1a6-1d76-4e13-a1af-a4347acc3bb8
 -- title:

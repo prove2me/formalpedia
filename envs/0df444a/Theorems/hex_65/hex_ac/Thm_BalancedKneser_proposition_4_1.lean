@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_65.hex_ac.Thm_BalancedKneser_proposition_4_1
 -- name    : BalancedKneser.proposition_4_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:47:46.796015+00:00
 -- url     : https://prove2.me/theorems/65acd375-fdd0-4271-a842-43afbe17e8fc
 -- title:

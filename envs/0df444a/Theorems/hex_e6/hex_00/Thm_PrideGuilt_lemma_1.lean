@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e6.hex_00.Thm_PrideGuilt_lemma_1
 -- name    : PrideGuilt.lemma_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:58:08.552007+00:00
 -- url     : https://prove2.me/theorems/e600fdbf-54cb-4e85-9748-7a06511cad87
 -- title:

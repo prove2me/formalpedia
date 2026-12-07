@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_46.Thm_GlobalTheory_GalPin_heckeLAdicTwist
 -- name    : GlobalTheory.GalPin.heckeLAdicTwist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T20:15:10.285594+00:00
 -- url     : https://prove2.me/theorems/734631d5-e362-5cf7-b3c0-e4b808d1397a

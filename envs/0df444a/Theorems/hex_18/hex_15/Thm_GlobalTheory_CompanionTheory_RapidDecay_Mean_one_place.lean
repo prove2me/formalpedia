@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_15.Thm_GlobalTheory_CompanionTheory_RapidDecay_Mean_one_place
 -- name    : GlobalTheory.CompanionTheory.RapidDecay.Mean.one_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:49:39.74846+00:00
 -- url     : https://prove2.me/theorems/18150cda-1f5a-51fd-adbe-539c964adc5a

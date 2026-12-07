@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d8.hex_0e.Thm_QPACLarge_eq_4_5
 -- name    : QPACLarge.eq_4_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:10:57.889354+00:00
 -- url     : https://prove2.me/theorems/d80e4d96-fc79-4cc8-be91-9e75a9d6499c
 -- title:

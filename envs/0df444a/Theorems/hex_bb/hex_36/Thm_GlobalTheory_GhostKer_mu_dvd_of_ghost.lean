@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_36.Thm_GlobalTheory_GhostKer_mu_dvd_of_ghost
 -- name    : GlobalTheory.GhostKer.mu_dvd_of_ghost
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:34:58.21178+00:00
 -- url     : https://prove2.me/theorems/bb3685f2-ae02-5256-87a0-a263ada2f95d

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cb.hex_e0.Def_BauerleRiederMDP_TransactionCosts_eexp
 -- name    : BauerleRiederMDP_TransactionCosts_eexp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:24:20.316877+00:00
 -- url     : https://prove2.me/theorems/cbe05362-60ec-4530-b9de-bf1a77e2034d
 -- title:

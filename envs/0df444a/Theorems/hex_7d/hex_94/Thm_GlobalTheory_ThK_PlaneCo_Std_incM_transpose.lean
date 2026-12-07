@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_94.Thm_GlobalTheory_ThK_PlaneCo_Std_incM_transpose
 -- name    : GlobalTheory.ThK.PlaneCo.Std.incM_transpose
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:19:10.694483+00:00
 -- url     : https://prove2.me/theorems/7d945582-6bab-5482-813e-462a93df18a5

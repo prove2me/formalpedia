@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_75.Thm_GlobalTheory_Core_Rk_Top_exists_isJ
 -- name    : GlobalTheory.Core.Rk.Top.exists_isJ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:02:19.263042+00:00
 -- url     : https://prove2.me/theorems/22759657-1a28-52f9-9df1-0e5522ecb911

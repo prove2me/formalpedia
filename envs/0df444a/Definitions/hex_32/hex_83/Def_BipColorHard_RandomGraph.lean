@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_32.hex_83.Def_BipColorHard_RandomGraph
 -- name    : BipColorHard_RandomGraph
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:34:57.955692+00:00
 -- url     : https://prove2.me/theorems/32830b4e-746e-4ebb-a85d-36fee3cc038c
 -- title:

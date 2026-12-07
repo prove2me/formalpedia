@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_46.Thm_GlobalTheory_SphOpsModel_heckeOn_rep_of_not
 -- name    : GlobalTheory.SphOpsModel.heckeOn_rep_of_not
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:59:30.841694+00:00
 -- url     : https://prove2.me/theorems/f3462b07-f260-5474-af2f-d04f7b9efc99

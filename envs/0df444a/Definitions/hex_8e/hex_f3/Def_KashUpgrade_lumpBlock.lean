@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8e.hex_f3.Def_KashUpgrade_lumpBlock
 -- name    : KashUpgrade_lumpBlock
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:19:41.796412+00:00
 -- url     : https://prove2.me/theorems/8ef352a0-5ea5-4e3f-9564-e731c4677e18
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_87.hex_9a.Def_SampleRemoval_Supplement_FixedEffectsModel
 -- name    : SampleRemoval_Supplement_FixedEffectsModel
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T02:12:08.07382+00:00
 -- url     : https://prove2.me/theorems/879af26d-3db1-491a-a0d3-9a341ba6226e
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_3e.Thm_GlobalTheory_T_weil_eigen_bijective_good_model
 -- name    : GlobalTheory.T.weil_eigen_bijective_good_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T07:30:14.519666+00:00
 -- url     : https://prove2.me/theorems/2a3ec85a-12ad-5874-8ab0-f537373b98f4

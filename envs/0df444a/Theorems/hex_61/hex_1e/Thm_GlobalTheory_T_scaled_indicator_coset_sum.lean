@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_1e.Thm_GlobalTheory_T_scaled_indicator_coset_sum
 -- name    : GlobalTheory.T.scaled_indicator_coset_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:00:27.726879+00:00
 -- url     : https://prove2.me/theorems/611e4033-d0c2-5fa2-8752-8fe8c317aa2a

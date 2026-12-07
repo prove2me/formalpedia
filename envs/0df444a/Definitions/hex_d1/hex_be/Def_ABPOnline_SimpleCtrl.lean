@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d1.hex_be.Def_ABPOnline_SimpleCtrl
 -- name    : ABPOnline_SimpleCtrl
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:53:42.511204+00:00
 -- url     : https://prove2.me/theorems/d1bebe70-a9b3-4a00-a50e-8372628dc6e7
 -- title:

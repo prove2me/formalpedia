@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_19.hex_36.Def_GeoSemialgCSP_regMass
 -- name    : GeoSemialgCSP_regMass
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:47:00.662204+00:00
 -- url     : https://prove2.me/theorems/19361244-21aa-41d1-bc52-69b562996e63
 -- title:

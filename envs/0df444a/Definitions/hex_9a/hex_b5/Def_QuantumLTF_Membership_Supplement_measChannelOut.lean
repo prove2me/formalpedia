@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9a.hex_b5.Def_QuantumLTF_Membership_Supplement_measChannelOut
 -- name    : QuantumLTF_Membership_Supplement_measChannelOut
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T10:41:57.578874+00:00
 -- url     : https://prove2.me/theorems/9ab50504-8c38-433f-a4ab-12f21e9f288a
 -- title:

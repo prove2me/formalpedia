@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_55.Thm_GlobalTheory_T_formal_existence_product_ideal
 -- name    : GlobalTheory.T.formal_existence_product_ideal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:04:54.650776+00:00
 -- url     : https://prove2.me/theorems/5455b524-4726-5d94-84d0-37868b0a9412

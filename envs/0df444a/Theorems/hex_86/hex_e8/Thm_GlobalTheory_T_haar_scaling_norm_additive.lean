@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_e8.Thm_GlobalTheory_T_haar_scaling_norm_additive
 -- name    : GlobalTheory.T.haar_scaling_norm_additive
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:06:57.709752+00:00
 -- url     : https://prove2.me/theorems/86e8f599-83eb-55a0-93c1-459cca42216f

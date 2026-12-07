@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_77.Thm_GlobalTheory_T_archimedeanMaximalCompact_intertwines_fockDerivativeOps
 -- name    : GlobalTheory.T.archimedeanMaximalCompact_intertwines_fockDerivativeOps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T06:29:28.29825+00:00
 -- url     : https://prove2.me/theorems/3a774c67-3c1f-5e93-81b6-5fe1ee9e74a9

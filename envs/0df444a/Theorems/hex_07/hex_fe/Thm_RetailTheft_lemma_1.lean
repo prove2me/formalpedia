@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_07.hex_fe.Thm_RetailTheft_lemma_1
 -- name    : RetailTheft.lemma_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:13:15.964997+00:00
 -- url     : https://prove2.me/theorems/07fe1645-10f2-4850-8984-667258bc9afd
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_30.hex_d8.Def_IntroDelayAMDP_Supplement_alg4Step
 -- name    : IntroDelayAMDP_Supplement_alg4Step
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:42:28.183699+00:00
 -- url     : https://prove2.me/theorems/30d8b6fa-5e17-4e74-8457-4ecd1be2e954
 -- title:

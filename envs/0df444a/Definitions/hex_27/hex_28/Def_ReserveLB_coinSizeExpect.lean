@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_27.hex_28.Def_ReserveLB_coinSizeExpect
 -- name    : ReserveLB_coinSizeExpect
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:32:41.20754+00:00
 -- url     : https://prove2.me/theorems/27288cb6-3bc0-4c80-a698-4bbb35e27148
 -- title:

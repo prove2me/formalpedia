@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e1.hex_ec.Def_HWMaskLeak_insecBin
 -- name    : HWMaskLeak_insecBin
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:32:01.468941+00:00
 -- url     : https://prove2.me/theorems/e1ec4b42-cdfa-421b-b97b-70cd8a85674d
 -- title:

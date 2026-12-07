@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_80.hex_78.Thm_IndefPOMFG_lemma_4_2
 -- name    : IndefPOMFG.lemma_4_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:14:08.651716+00:00
 -- url     : https://prove2.me/theorems/807888c8-b607-4aff-ad85-e827c0bfda87
 -- title:

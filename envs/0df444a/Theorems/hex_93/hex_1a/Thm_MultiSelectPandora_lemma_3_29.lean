@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_93.hex_1a.Thm_MultiSelectPandora_lemma_3_29
 -- name    : MultiSelectPandora.lemma_3_29
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:29:32.063477+00:00
 -- url     : https://prove2.me/theorems/931ac391-92da-4689-8c87-083e026c294e
 -- title:

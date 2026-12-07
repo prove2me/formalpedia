@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a3.hex_ea.Def_JakulinBratko_marg
 -- name    : JakulinBratko_marg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T16:00:43.77837+00:00
 -- url     : https://prove2.me/theorems/a3ea6eef-e98e-47c7-8ece-7adf637f14ad
 -- title:

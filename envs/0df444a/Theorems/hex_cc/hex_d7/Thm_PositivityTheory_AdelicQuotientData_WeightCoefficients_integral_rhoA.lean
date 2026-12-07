@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_d7.Thm_PositivityTheory_AdelicQuotientData_WeightCoefficients_integral_rhoA
 -- name    : PositivityTheory.AdelicQuotientData.WeightCoefficients.integral_rhoA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:32:29.909499+00:00
 -- url     : https://prove2.me/theorems/ccd718ae-c4bd-56ca-84e7-0a6c52be2f5d

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_83.hex_20.Def_DoublingMST_ListsPoints
 -- name    : DoublingMST_ListsPoints
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:28:24.897563+00:00
 -- url     : https://prove2.me/theorems/83204388-faf2-449f-b956-c4a9cfc31fac
 -- title:

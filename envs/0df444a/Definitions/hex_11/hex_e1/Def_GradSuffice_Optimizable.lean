@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_11.hex_e1.Def_GradSuffice_Optimizable
 -- name    : GradSuffice_Optimizable
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:23:06.187115+00:00
 -- url     : https://prove2.me/theorems/11e103b1-4d8b-449d-b8ab-1ea3b26d285b
 -- title:

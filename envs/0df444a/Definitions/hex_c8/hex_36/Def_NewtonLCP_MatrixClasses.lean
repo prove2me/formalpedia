@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c8.hex_36.Def_NewtonLCP_MatrixClasses
 -- name    : NewtonLCP_MatrixClasses
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:27:56.839726+00:00
 -- url     : https://prove2.me/theorems/c8363d34-08fd-4921-8646-34449a7a62bf
 -- title:

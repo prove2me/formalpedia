@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_02.hex_78.Def_SpectralParab_Basic
 -- name    : SpectralParab_Basic
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:43:55.515611+00:00
 -- url     : https://prove2.me/theorems/02782200-f50b-4f6e-9dbf-825abb069c2a
 -- title:

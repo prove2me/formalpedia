@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4f.hex_fb.Def_IntroDelayAMDP_bonusTerm
 -- name    : IntroDelayAMDP_bonusTerm
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:57:00.576195+00:00
 -- url     : https://prove2.me/theorems/4ffb3cb6-4867-493e-8427-bccf6d82ef02
 -- title:

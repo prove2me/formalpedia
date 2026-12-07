@@ -1,0 +1,27 @@
+-- Prove2me | solution 2 for Formalism.L2.SG.Pf.Coef.sgLo_eq
+-- status  : ACCEPTED   (prove)
+-- author  : @もち
+-- created : 2026-12-07T11:33:35.741711+00:00
+-- url     : https://prove2.me/submissions/54f76d60-9dec-4b6e-b11c-b261c723447b
+
+import Definitions.hex_28.hex_a4.Def_Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_CoefPhase
+import Definitions.hex_58.hex_97.Def_Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_CoefPh
+import Definitions.hex_03.hex_c3.Def_Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_PartnerCountOrb
+import Definitions.hex_cc.hex_9c.Def_Formalism_LocalToGlobal_SiegelLatticeTheory_CokernelGLCounts_RankPointCounts_CoefPhaseL
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open Formalism Formalism.L2 Formalism.L2.SG Formalism.L2.SG.Pf Formalism.L2.SG.Pf.Coef
+open NumberField Formalism.BasicNotions Formalism.MainNotions.S Formalism.MainNotions.S.Lat Formalism.MainNotions.S.LocalSplitGroups Formalism.L2.SG.TermDef Formalism.L2.SG.DataCut
+  Formalism.L2.SG.LsDatumB Formalism.L2.SG.Pf.LocOrbSumPf Formalism.L2.SG.Pf.AtPt Formalism.L2.SG.TermLoc
+open Classical ValuativeRel
+attribute [local instance] Formalism.BasicNotions.Host.cmStar
+variable {K : Type} [CommRing K] {n : ℕ}
+theorem solution {K' : Type} [Field K'] (A : Matrix (Fin n) (Fin n) K') : PairVal.sgLo A = Formalism.DoubleCosetMeasures.sLow A := by 
+  first | rfl | exact Iff.rfl | (ext; rfl) | simp

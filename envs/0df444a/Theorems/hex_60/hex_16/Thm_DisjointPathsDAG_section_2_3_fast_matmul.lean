@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_60.hex_16.Thm_DisjointPathsDAG_section_2_3_fast_matmul
 -- name    : DisjointPathsDAG.section_2_3_fast_matmul
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:31:43.739169+00:00
 -- url     : https://prove2.me/theorems/60161170-9c1b-481a-ad0b-7719a0b406ea
 -- title:

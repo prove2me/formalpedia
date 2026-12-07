@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bb.hex_62.Def_GnpColoring_rBreakpoints
 -- name    : GnpColoring_rBreakpoints
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:33:52.438375+00:00
 -- url     : https://prove2.me/theorems/bb6216bf-089d-4df0-8812-2c5b15a62f92
 -- title:

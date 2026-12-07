@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6a.hex_97.Def_KallMayerSLP_Multistage_toHist
 -- name    : KallMayerSLP_Multistage_toHist
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:13:42.287555+00:00
 -- url     : https://prove2.me/theorems/6a97b6a7-5f28-49b0-a2fe-28ef61ec2ede
 -- title:

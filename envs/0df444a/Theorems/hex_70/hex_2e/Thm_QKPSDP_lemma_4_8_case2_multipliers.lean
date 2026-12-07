@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_70.hex_2e.Thm_QKPSDP_lemma_4_8_case2_multipliers
 -- name    : QKPSDP.lemma_4_8_case2_multipliers
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:50:32.523152+00:00
 -- url     : https://prove2.me/theorems/702ecd31-880c-4b50-874a-9b56a2aa6b8e
 -- title:

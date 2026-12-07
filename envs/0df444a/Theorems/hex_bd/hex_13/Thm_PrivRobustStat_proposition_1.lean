@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_bd.hex_13.Thm_PrivRobustStat_proposition_1
 -- name    : PrivRobustStat.proposition_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:50:07.915178+00:00
 -- url     : https://prove2.me/theorems/bd139ee7-80fe-4051-854a-4513924c3f55
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a0.hex_de.Thm_RegimeDRCVaR_EC3_reformulated_EC7
 -- name    : RegimeDRCVaR.EC3_reformulated_EC7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:27:11.137286+00:00
 -- url     : https://prove2.me/theorems/a0de1713-ccd4-432f-8ec9-0c879815602b
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9c.hex_81.Thm_GOLiQ_theorem_2
 -- name    : GOLiQ.theorem_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:53:45.597426+00:00
 -- url     : https://prove2.me/theorems/9c8144db-58a6-40cd-af67-99f7982c8612
 -- title:

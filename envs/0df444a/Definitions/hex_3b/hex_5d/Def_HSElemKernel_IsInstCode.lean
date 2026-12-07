@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3b.hex_5d.Def_HSElemKernel_IsInstCode
 -- name    : HSElemKernel_IsInstCode
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:23:39.584665+00:00
 -- url     : https://prove2.me/theorems/3b5da22c-df15-4ff8-8656-45468e2463fa
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_43.hex_c0.Def_BoolCSPDel_IsCore
 -- name    : BoolCSPDel_IsCore
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T15:53:42.374338+00:00
 -- url     : https://prove2.me/theorems/43c02e56-bec6-471f-91cd-b2f12c44bda9
 -- title:

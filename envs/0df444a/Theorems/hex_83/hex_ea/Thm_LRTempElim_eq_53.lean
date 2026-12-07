@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_83.hex_ea.Thm_LRTempElim_eq_53
 -- name    : LRTempElim.eq_53
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T03:27:15.714029+00:00
 -- url     : https://prove2.me/theorems/83ea3876-945e-4b3a-961e-b1becaf46a63
 -- title:

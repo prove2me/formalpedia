@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_98.hex_fe.Def_FracTruthSched_relabel
 -- name    : FracTruthSched_relabel
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:28:13.854005+00:00
 -- url     : https://prove2.me/theorems/98fed906-3b94-4260-8702-66cb99ae09d6
 -- title:

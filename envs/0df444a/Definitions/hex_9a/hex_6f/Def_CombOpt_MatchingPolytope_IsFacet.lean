@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9a.hex_6f.Def_CombOpt_MatchingPolytope_IsFacet
 -- name    : CombOpt_MatchingPolytope_IsFacet
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:08:10.371547+00:00
 -- url     : https://prove2.me/theorems/9a6f0409-ceb0-4042-a955-58922e208f2c
 -- title:

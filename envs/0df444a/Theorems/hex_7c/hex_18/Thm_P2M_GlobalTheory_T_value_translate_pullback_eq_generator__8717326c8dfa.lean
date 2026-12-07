@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_18.Thm_P2M_GlobalTheory_T_value_translate_pullback_eq_generator__8717326c8dfa
 -- name    : P2M_GlobalTheory_T_value_translate_pullback_eq_generator__8717326c8dfa
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T02:28:49.632691+00:00
 -- url     : https://prove2.me/theorems/7c189dd6-ca11-53e4-9d7c-c38aa8d50d0b

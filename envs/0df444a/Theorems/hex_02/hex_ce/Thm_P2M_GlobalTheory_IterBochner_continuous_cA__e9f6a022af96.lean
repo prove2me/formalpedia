@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_ce.Thm_P2M_GlobalTheory_IterBochner_continuous_cA__e9f6a022af96
 -- name    : P2M_GlobalTheory_IterBochner_continuous_cA__e9f6a022af96
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:27:30.648752+00:00
 -- url     : https://prove2.me/theorems/02ce8c07-7294-58fd-973e-32a27cfbe0d9

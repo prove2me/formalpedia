@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fe.hex_cc.Thm_FreeOrderEPTAS_claim_3_4
 -- name    : FreeOrderEPTAS.claim_3_4
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:29:23.045817+00:00
 -- url     : https://prove2.me/theorems/fecc57ef-5639-4ac3-9f04-64b7a4ebe728
 -- title:

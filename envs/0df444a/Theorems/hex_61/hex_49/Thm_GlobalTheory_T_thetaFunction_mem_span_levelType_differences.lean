@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_49.Thm_GlobalTheory_T_thetaFunction_mem_span_levelType_differences
 -- name    : GlobalTheory.T.thetaFunction_mem_span_levelType_differences
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:10:50.221771+00:00
 -- url     : https://prove2.me/theorems/6149e159-9830-5289-809a-a15672b10d54

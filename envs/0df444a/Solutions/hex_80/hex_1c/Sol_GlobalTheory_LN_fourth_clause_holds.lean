@@ -1,0 +1,45 @@
+-- Prove2me | solution 1 for GlobalTheory.LN.fourth_clause_holds
+-- status  : ACCEPTED   (prove)
+-- author  : @Louis
+-- created : 2026-12-07T02:42:02.767491+00:00
+-- url     : https://prove2.me/submissions/e77b7525-6e97-41bd-9b63-58aaa3c5cd14
+
+import Mathlib
+import Definitions.hex_11.hex_5f.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_UniformisationConclusion
+import Definitions.hex_58.hex_d6.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_HeckeKer
+import Definitions.hex_e0.hex_1e.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_IsHolPeriods
+import Definitions.hex_b4.hex_ee.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_ThetaUnifAV
+import Definitions.hex_ba.hex_ca.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ExtensionDescent_UnifUniqSt
+import Definitions.hex_d6.hex_b9.Def_Development_AbelianVarietyTheory_Definitions_Degenerations_AdmissiblePadicIntMaximalIdeal
+import Definitions.hex_b0.hex_60.Def_Development_AbelianVarietyTheory_Proofs_ModuliProofs_ExistsArcFamilyPointWithFramesProofStatement
+import Definitions.hex_83.hex_9d.Def_Development_AbelianVarietyTheory_Proofs_ModuliProofs_EgaHolds
+import Definitions.hex_26.hex_05.Def_Development_AbelianVarietyTheory_Proofs_ModuliProofs_LinearUniformisationTriplesTorsionStatement
+import Definitions.hex_44.hex_b6.Def_Development_AbelianVarietyTheory_Proofs_ModuliProofs_UniformisationCompleteDVRStatement
+import Definitions.hex_64.hex_ca.Def_Development_AbelianVarietyTheory_Proofs_ModuliProofs_HomExtensionSemiAbelianDiscreteValuationRingStatement
+import Definitions.hex_30.hex_65.Def_Development_AbelianVarietyTheory_Proofs_DegenerationProofs_ArcFamilyFourthConditionInvertiblePushforwardStatement
+import Definitions.hex_e2.hex_c0.Def_Development_AbelianVarietyTheory_Proofs_UniformizationProofs_AllSixAbelianSchemeLawsHoldStatement
+import Definitions.hex_6a.hex_5b.Def_Development_AbelianVarietyTheory_Proofs_UniformizationProofs_TwistedPrincipalPolarisationSectionsBaseChangeStatement
+import Definitions.hex_dd.hex_fe.Def_Development_AbelianVarietyTheory_Proofs_ModuliProofs_FourthClauseHolds
+import Theorems.hex_65.hex_ce.Thm_GlobalTheory_LN_ega_holds
+import Theorems.hex_84.hex_86.Thm_GlobalTheory_T_all_six_abelian_scheme_laws_hold
+import Theorems.hex_9b.hex_f2.Thm_GlobalTheory_T_arcFamily_fourthCondition_invertible_pushforward
+import Theorems.hex_a5.hex_e6.Thm_GlobalTheory_T_existsArcFamilyPointWithFrames_proof
+import Theorems.hex_e9.hex_1d.Thm_GlobalTheory_T_homExtension_semiAbelian_discreteValuationRing
+import Theorems.hex_ca.hex_02.Thm_GlobalTheory_T_linearUniformisation_triples_torsion
+import Theorems.hex_53.hex_2a.Thm_GlobalTheory_T_twistedPrincipalPolarisation_sections_baseChange
+import Theorems.hex_90.hex_83.Thm_GlobalTheory_T_uniformisation_completeDVR
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open CategoryTheory CategoryTheory.Limits MonoidalCategory CartesianMonoidalCategory MonObj AlgebraicGeometry NumberField
+open ReciprocityTheory.ChartRestriction.G ReciprocityTheory.ChartRestriction.G.Semi ReciprocityTheory.ChartRestriction.G.Out ReciprocityTheory.ChartRestriction.G.Geo.Tor
+open scoped CategoryTheory.Obj
+open GlobalTheory GlobalTheory.LN
+theorem solution : ∀ (E : Type) [Field E] [NumberField E] [IsCMField E] (H : Host E) (D : Datum H) (l : Level H) (Xo : Moduli D l) (c : Coeff l) (W₀ : ValuationSubring ℂ) (Y : Model Xo c (c.V W₀).subtype) (p : ℕ), Y.LevelStructureConditions p → GlobalTheory.LN.Amp Y → Y.N4 := by
+  obtain ⟨L, L2, L3, L4, L5, L6⟩ := GlobalTheory.T.all_six_abelian_scheme_laws_hold
+  exact GlobalTheory.T.arcFamily_fourthCondition_invertible_pushforward GlobalTheory.T.twistedPrincipalPolarisation_sections_baseChange L L2 L3 L4 L5 L6 GlobalTheory.LN.ega_holds GlobalTheory.T.uniformisation_completeDVR GlobalTheory.T.linearUniformisation_triples_torsion GlobalTheory.T.homExtension_semiAbelian_discreteValuationRing GlobalTheory.T.existsArcFamilyPointWithFrames_proof

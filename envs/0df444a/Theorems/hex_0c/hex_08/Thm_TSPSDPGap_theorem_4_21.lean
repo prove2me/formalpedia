@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_0c.hex_08.Thm_TSPSDPGap_theorem_4_21
 -- name    : TSPSDPGap.theorem_4_21
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:42:02.492897+00:00
 -- url     : https://prove2.me/theorems/0c089aab-fef9-4f9b-aece-01dafe286a73
 -- title:

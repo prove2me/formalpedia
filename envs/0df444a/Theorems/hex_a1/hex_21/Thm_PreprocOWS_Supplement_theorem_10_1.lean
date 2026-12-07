@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a1.hex_21.Thm_PreprocOWS_Supplement_theorem_10_1
 -- name    : PreprocOWS.Supplement.theorem_10_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:14:48.721962+00:00
 -- url     : https://prove2.me/theorems/a12108cd-7915-4340-96ab-ebe9b2ce45c0
 -- title:

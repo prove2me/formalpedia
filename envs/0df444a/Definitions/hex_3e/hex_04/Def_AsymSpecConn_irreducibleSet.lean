@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3e.hex_04.Def_AsymSpecConn_irreducibleSet
 -- name    : AsymSpecConn_irreducibleSet
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:40:24.049204+00:00
 -- url     : https://prove2.me/theorems/3e04ac60-fe23-47d0-92e5-16ae4d023a35
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_00.hex_ac.Def_BorelRobustMDP_RobustModel
 -- name    : BorelRobustMDP_RobustModel
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:12:54.819343+00:00
 -- url     : https://prove2.me/theorems/00ac6fb2-69d1-4edf-9340-7467e6958012
 -- title:

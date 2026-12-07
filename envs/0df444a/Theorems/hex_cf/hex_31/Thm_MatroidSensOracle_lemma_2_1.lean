@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_cf.hex_31.Thm_MatroidSensOracle_lemma_2_1
 -- name    : MatroidSensOracle.lemma_2_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:50:03.908503+00:00
 -- url     : https://prove2.me/theorems/cf31ee31-752c-4350-bf5d-0257b3153a19
 -- title:

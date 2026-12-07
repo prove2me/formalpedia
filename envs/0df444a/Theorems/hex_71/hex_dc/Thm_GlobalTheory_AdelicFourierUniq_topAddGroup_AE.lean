@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_dc.Thm_GlobalTheory_AdelicFourierUniq_topAddGroup_AE
 -- name    : GlobalTheory.AdelicFourierUniq.topAddGroup_AE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:20:51.134791+00:00
 -- url     : https://prove2.me/theorems/71dcc594-4b22-5a36-83ab-58864186d7fb

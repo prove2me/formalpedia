@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2c.hex_df.Def_AutobidSPPE_Supplement_CtriT
 -- name    : AutobidSPPE_Supplement_CtriT
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:51:19.633196+00:00
 -- url     : https://prove2.me/theorems/2cdf2f3b-22f0-4c24-84f3-914fa8c87e43
 -- title:

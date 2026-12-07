@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_67.hex_4c.Def_RobustToDynamics_gamma
 -- name    : RobustToDynamics_gamma
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:36:36.633395+00:00
 -- url     : https://prove2.me/theorems/674cc562-b679-41f0-b5ca-0da1e86aeb02
 -- title:

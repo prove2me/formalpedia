@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_32.hex_eb.Thm_QPSpinProfile_corollary_2_7
 -- name    : QPSpinProfile.corollary_2_7
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T03:27:50.181644+00:00
 -- url     : https://prove2.me/theorems/32eb5706-ff4b-4150-9109-a877b3c8d788
 -- title:

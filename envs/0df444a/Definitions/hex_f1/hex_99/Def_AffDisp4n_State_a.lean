@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f1.hex_99.Def_AffDisp4n_State_a
 -- name    : AffDisp4n_State_a
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:59:52.788748+00:00
 -- url     : https://prove2.me/theorems/f1994368-28dd-4ed9-9b7f-48eb91173417
 -- title:

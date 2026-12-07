@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_de.hex_34.Def_UniqueOptScores_pair
 -- name    : UniqueOptScores_pair
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:24:47.401207+00:00
 -- url     : https://prove2.me/theorems/de341c84-e149-45d2-9819-eb8a4b3b5150
 -- title:

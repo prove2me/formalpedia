@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ac.hex_11.Thm_SecondBestMatch_lemma_4_3
 -- name    : SecondBestMatch.lemma_4_3
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:18:57.245316+00:00
 -- url     : https://prove2.me/theorems/ac11a7ec-6f4f-49bd-b9b6-12128f846c9e
 -- title:

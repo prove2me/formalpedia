@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cb.hex_fc.Def_BorderD4_Supplement_unitsModConstants
 -- name    : BorderD4_Supplement_unitsModConstants
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:01:16.779458+00:00
 -- url     : https://prove2.me/theorems/cbfc5892-b1db-4d66-a336-fe61377e51fa
 -- title:

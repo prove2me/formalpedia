@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_20.Thm_GlobalTheory_MaxCptConj_exists_conj_mem_stabArch
 -- name    : GlobalTheory.MaxCptConj.exists_conj_mem_stabArch
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:21:52.771875+00:00
 -- url     : https://prove2.me/theorems/04202ec2-4a9a-5d84-9abd-c92423b3665a

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7b.hex_8e.Def_AutoQMem_Lindblad_Supplement_translation
 -- name    : AutoQMem_Lindblad_Supplement_translation
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:43:25.091276+00:00
 -- url     : https://prove2.me/theorems/7b8e482a-2dba-419b-bc5c-0a7198396b7f
 -- title:

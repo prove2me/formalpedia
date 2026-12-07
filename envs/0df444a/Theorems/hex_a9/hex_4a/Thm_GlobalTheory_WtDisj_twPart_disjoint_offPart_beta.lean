@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_4a.Thm_GlobalTheory_WtDisj_twPart_disjoint_offPart_beta
 -- name    : GlobalTheory.WtDisj.twPart_disjoint_offPart_beta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T07:02:14.154326+00:00
 -- url     : https://prove2.me/theorems/a94a6b6d-540f-5c3d-8dc7-c49264238766

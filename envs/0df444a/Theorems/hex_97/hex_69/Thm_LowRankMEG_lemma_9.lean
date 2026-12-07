@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_97.hex_69.Thm_LowRankMEG_lemma_9
 -- name    : LowRankMEG.lemma_9
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:50:34.253354+00:00
 -- url     : https://prove2.me/theorems/97693168-0db9-4570-8880-c878cd881af8
 -- title:

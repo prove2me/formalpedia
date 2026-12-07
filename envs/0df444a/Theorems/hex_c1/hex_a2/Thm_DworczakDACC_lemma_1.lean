@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c1.hex_a2.Thm_DworczakDACC_lemma_1
 -- name    : DworczakDACC.lemma_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:57:00.657199+00:00
 -- url     : https://prove2.me/theorems/c1a2542d-529d-4e11-b255-e3df546829e8
 -- title:

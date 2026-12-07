@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_91.Thm_GlobalTheory_PlaneFrame_det_ne_zero_of_hasSig
 -- name    : GlobalTheory.PlaneFrame.det_ne_zero_of_hasSig
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:50:56.354401+00:00
 -- url     : https://prove2.me/theorems/cd91e565-8762-58ba-a16b-d0729846895c

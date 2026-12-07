@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1f.hex_24.Def_ShapleyNV_fullCost
 -- name    : ShapleyNV_fullCost
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:51:04.56208+00:00
 -- url     : https://prove2.me/theorems/1f24e687-71f9-4070-ae4a-d46632a0760c
 -- title:

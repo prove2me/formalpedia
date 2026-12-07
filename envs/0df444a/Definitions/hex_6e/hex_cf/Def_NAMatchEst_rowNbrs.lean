@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6e.hex_cf.Def_NAMatchEst_rowNbrs
 -- name    : NAMatchEst_rowNbrs
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T02:51:38.135764+00:00
 -- url     : https://prove2.me/theorems/6ecf5084-52ef-4642-826f-5d26080d00ae
 -- title:

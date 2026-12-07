@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1f.hex_02.Thm_KMPMixing_lemma_3_2
 -- name    : KMPMixing.lemma_3_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:11:28.611817+00:00
 -- url     : https://prove2.me/theorems/1f0238bb-c0db-40ea-b2a9-e14acd155e5e
 -- title:

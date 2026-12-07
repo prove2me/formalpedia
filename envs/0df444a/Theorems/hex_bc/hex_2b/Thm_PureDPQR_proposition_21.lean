@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_bc.hex_2b.Thm_PureDPQR_proposition_21
 -- name    : PureDPQR.proposition_21
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:59:33.666175+00:00
 -- url     : https://prove2.me/theorems/bc2b40ff-7db0-496f-b483-c9c03a5d0bd0
 -- title:

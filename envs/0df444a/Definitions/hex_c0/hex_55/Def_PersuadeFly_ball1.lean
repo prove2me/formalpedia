@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c0.hex_55.Def_PersuadeFly_ball1
 -- name    : PersuadeFly_ball1
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:28:57.613597+00:00
 -- url     : https://prove2.me/theorems/c05507df-cfbe-4287-9a45-34d227a0c099
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5b.hex_fd.Def_RandPurIso_Completion_isoQueryFin
 -- name    : RandPurIso_Completion_isoQueryFin
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:31:11.199828+00:00
 -- url     : https://prove2.me/theorems/5bfdf9e8-dd3e-4be7-9778-f69338ea48af
 -- title:

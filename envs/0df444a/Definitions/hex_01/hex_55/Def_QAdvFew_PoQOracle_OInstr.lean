@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_01.hex_55.Def_QAdvFew_PoQOracle_OInstr
 -- name    : QAdvFew_PoQOracle_OInstr
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:48:57.706189+00:00
 -- url     : https://prove2.me/theorems/0155e8a6-c590-4837-93c4-c93dd919ef81
 -- title:

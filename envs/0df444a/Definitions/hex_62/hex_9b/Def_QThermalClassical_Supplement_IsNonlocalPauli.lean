@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_62.hex_9b.Def_QThermalClassical_Supplement_IsNonlocalPauli
 -- name    : QThermalClassical_Supplement_IsNonlocalPauli
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:35:30.310557+00:00
 -- url     : https://prove2.me/theorems/629b12aa-86f4-4504-b0a8-ad4ad2182f62
 -- title:

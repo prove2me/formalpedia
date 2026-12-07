@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_9c.Thm_GlobalTheory_T_twistedTorsionClassTheorem_goodCase
 -- name    : GlobalTheory.T.twistedTorsionClassTheorem_goodCase
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T05:19:26.173714+00:00
 -- url     : https://prove2.me/theorems/fd9c9a79-14c5-5c79-b34d-4884ecf4968c

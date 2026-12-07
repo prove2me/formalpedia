@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_ae.Thm_GlobalTheory_DoublingRat_exists_isometry_keepsDiag
 -- name    : GlobalTheory.DoublingRat.exists_isometry_keepsDiag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:29:14.825636+00:00
 -- url     : https://prove2.me/theorems/3eaec25e-b738-5fc7-b29b-f5fadaf2e809

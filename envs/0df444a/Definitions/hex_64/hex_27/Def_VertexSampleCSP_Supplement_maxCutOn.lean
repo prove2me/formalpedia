@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_64.hex_27.Def_VertexSampleCSP_Supplement_maxCutOn
 -- name    : VertexSampleCSP_Supplement_maxCutOn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:59:10.932202+00:00
 -- url     : https://prove2.me/theorems/64279c97-b7d6-4c90-b2eb-c41eefbfe9a9
 -- title:
