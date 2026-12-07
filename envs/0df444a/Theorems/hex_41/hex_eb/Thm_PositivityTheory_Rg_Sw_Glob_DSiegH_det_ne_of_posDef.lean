@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_eb.Thm_PositivityTheory_Rg_Sw_Glob_DSiegH_det_ne_of_posDef
 -- name    : PositivityTheory.Rg.Sw.Glob.DSiegH.det_ne_of_posDef
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:31:17.113709+00:00
 -- url     : https://prove2.me/theorems/41eb985e-f874-5096-8380-6114b40bba2b

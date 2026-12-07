@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_51.Thm_GlobalTheory_RayInFrac_exists_rayField_le
 -- name    : GlobalTheory.RayInFrac.exists_rayField_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:55:04.142939+00:00
 -- url     : https://prove2.me/theorems/73513f38-074f-59ee-9e94-be305c24444e

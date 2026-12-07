@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6c.hex_93.Thm_MantriCVQ_theorem_6_9
 -- name    : MantriCVQ.theorem_6_9
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:09:35.435407+00:00
 -- url     : https://prove2.me/theorems/6c93ee0b-3c57-4cf2-a3cf-079806b4c9df
 -- title:

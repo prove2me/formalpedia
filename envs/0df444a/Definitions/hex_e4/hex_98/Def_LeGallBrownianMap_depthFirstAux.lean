@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e4.hex_98.Def_LeGallBrownianMap_depthFirstAux
 -- name    : LeGallBrownianMap_depthFirstAux
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:36:55.926381+00:00
 -- url     : https://prove2.me/theorems/e498adc2-f176-4b90-96c7-fce4b10e985b
 -- title:

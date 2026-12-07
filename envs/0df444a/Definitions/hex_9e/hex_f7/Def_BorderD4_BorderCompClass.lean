@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9e.hex_f7.Def_BorderD4_BorderCompClass
 -- name    : BorderD4_BorderCompClass
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T15:59:03.052182+00:00
 -- url     : https://prove2.me/theorems/9ef76808-e5e1-4084-b561-1181f69bc33d
 -- title:

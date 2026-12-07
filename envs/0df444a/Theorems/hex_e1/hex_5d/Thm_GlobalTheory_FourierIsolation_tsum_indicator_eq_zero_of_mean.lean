@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_5d.Thm_GlobalTheory_FourierIsolation_tsum_indicator_eq_zero_of_mean
 -- name    : GlobalTheory.FourierIsolation.tsum_indicator_eq_zero_of_mean
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:35:51.798566+00:00
 -- url     : https://prove2.me/theorems/e15da395-5f90-5cdb-af4a-51739a26a5d8

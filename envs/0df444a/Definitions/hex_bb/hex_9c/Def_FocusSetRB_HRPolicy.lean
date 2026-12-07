@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bb.hex_9c.Def_FocusSetRB_HRPolicy
 -- name    : FocusSetRB_HRPolicy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:18:35.744967+00:00
 -- url     : https://prove2.me/theorems/bb9c2169-0699-4169-a4de-7ebb0850597c
 -- title:

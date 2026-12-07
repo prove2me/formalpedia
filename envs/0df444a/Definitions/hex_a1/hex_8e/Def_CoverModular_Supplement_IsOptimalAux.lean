@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a1.hex_8e.Def_CoverModular_Supplement_IsOptimalAux
 -- name    : CoverModular_Supplement_IsOptimalAux
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T01:16:58.254802+00:00
 -- url     : https://prove2.me/theorems/a18e93e1-3754-4037-9616-b91a0a4e622d
 -- title:

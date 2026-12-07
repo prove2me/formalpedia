@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_42.hex_36.Thm_RadioInitBits_lemma_33_type1_collisions
 -- name    : RadioInitBits.lemma_33_type1_collisions
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:10:50.175025+00:00
 -- url     : https://prove2.me/theorems/42361fdc-5db7-4cf6-9083-2ab40d84e453
 -- title:

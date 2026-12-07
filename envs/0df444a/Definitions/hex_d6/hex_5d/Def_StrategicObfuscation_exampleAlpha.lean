@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d6.hex_5d.Def_StrategicObfuscation_exampleAlpha
 -- name    : StrategicObfuscation_exampleAlpha
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:50:26.873981+00:00
 -- url     : https://prove2.me/theorems/d65de7fe-9670-4090-8053-1de9b45dd99e
 -- title:

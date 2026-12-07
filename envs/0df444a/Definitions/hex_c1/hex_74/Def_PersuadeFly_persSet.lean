@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c1.hex_74.Def_PersuadeFly_persSet
 -- name    : PersuadeFly_persSet
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:29:51.638043+00:00
 -- url     : https://prove2.me/theorems/c1748678-8b1f-4a53-a8ae-3d0f8040fdba
 -- title:

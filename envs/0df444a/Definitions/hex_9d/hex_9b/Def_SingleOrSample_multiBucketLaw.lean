@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9d.hex_9b.Def_SingleOrSample_multiBucketLaw
 -- name    : SingleOrSample_multiBucketLaw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:47:33.799858+00:00
 -- url     : https://prove2.me/theorems/9d9b72c1-74bf-442b-9e0f-29ec9ecc66ee
 -- title:

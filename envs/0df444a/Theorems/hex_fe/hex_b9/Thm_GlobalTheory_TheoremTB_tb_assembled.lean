@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_b9.Thm_GlobalTheory_TheoremTB_tb_assembled
 -- name    : GlobalTheory.TheoremTB.tb_assembled
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T05:13:55.26631+00:00
 -- url     : https://prove2.me/theorems/feb9ebc2-940d-5d5e-b25f-d40840a182fc

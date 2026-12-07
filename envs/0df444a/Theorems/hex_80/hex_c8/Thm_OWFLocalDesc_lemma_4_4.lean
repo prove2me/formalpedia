@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_80.hex_c8.Thm_OWFLocalDesc_lemma_4_4
 -- name    : OWFLocalDesc.lemma_4_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:44:27.499462+00:00
 -- url     : https://prove2.me/theorems/80c8692c-b907-4305-8de1-ef75cbc97a14
 -- title:

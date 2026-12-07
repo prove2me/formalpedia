@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_22.Thm_GlobalTheory_BigTop_Fun_Model_ofGrid_lattice
 -- name    : GlobalTheory.BigTop.Fun.Model.ofGrid_lattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:41:22.068244+00:00
 -- url     : https://prove2.me/theorems/75220d66-6420-54e7-b7b2-3a95205cb997

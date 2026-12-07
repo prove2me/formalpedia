@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_37.Thm_GlobalTheory_KerConjRow_row_jets
 -- name    : GlobalTheory.KerConjRow.row_jets
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T23:08:57.049751+00:00
 -- url     : https://prove2.me/theorems/1d372864-9ec9-5318-8b6c-ea88c3efbd56

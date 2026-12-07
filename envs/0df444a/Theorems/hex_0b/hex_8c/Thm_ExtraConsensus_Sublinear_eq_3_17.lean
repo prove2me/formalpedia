@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_8c.Thm_ExtraConsensus_Sublinear_eq_3_17
 -- name    : ExtraConsensus.Sublinear.eq_3_17
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-09T08:18:00.476843+00:00
 -- url     : https://prove2.me/theorems/0b8cb0c6-ad79-428e-9b06-ef43166b92b5

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d5.hex_65.Def_GenSort_passesPMF
 -- name    : GenSort_passesPMF
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:33:17.661477+00:00
 -- url     : https://prove2.me/theorems/d565f8c0-ae31-44ca-ae86-53bdf5d0e934
 -- title:

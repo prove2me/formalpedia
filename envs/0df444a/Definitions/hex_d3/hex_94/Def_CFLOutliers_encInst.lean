@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d3.hex_94.Def_CFLOutliers_encInst
 -- name    : CFLOutliers_encInst
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:37:27.684741+00:00
 -- url     : https://prove2.me/theorems/d3948ca4-ff8f-458b-a37f-e12e00058c64
 -- title:

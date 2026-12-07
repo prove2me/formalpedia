@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_54.hex_2b.Def_MinSumFPT_Hyp1
 -- name    : MinSumFPT_Hyp1
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:17:54.727806+00:00
 -- url     : https://prove2.me/theorems/542b09d9-23b6-4280-8e46-bcc7d6413d84
 -- title:

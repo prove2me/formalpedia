@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_77.hex_4c.Def_SparseHistComm_anExp
 -- name    : SparseHistComm_anExp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:38:33.548401+00:00
 -- url     : https://prove2.me/theorems/774cdc81-1d28-4fcc-a2cb-9882c0288ca3
 -- title:

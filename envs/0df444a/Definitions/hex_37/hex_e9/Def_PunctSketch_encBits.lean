@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_37.hex_e9.Def_PunctSketch_encBits
 -- name    : PunctSketch_encBits
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:41:30.613105+00:00
 -- url     : https://prove2.me/theorems/37e91333-7d83-4a5f-8d05-f52380730110
 -- title:

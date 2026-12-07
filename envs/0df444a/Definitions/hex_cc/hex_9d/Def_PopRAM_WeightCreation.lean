@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cc.hex_9d.Def_PopRAM_WeightCreation
 -- name    : PopRAM_WeightCreation
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:22:14.750975+00:00
 -- url     : https://prove2.me/theorems/cc9decb5-df9e-43fd-a941-b546ad36d3c6
 -- title:

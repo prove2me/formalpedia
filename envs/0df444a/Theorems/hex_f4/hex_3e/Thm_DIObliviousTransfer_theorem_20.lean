@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f4.hex_3e.Thm_DIObliviousTransfer_theorem_20
 -- name    : DIObliviousTransfer.theorem_20
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T09:08:22.27357+00:00
 -- url     : https://prove2.me/theorems/f43e1908-4bb7-45f5-b0be-f77f6900833e
 -- title:

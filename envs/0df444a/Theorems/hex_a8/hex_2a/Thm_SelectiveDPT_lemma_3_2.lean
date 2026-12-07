@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a8.hex_2a.Thm_SelectiveDPT_lemma_3_2
 -- name    : SelectiveDPT.lemma_3_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:51:02.637742+00:00
 -- url     : https://prove2.me/theorems/a82a3a70-bc8d-45d5-9123-c2ec27fe9a0d
 -- title:

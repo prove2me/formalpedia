@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_55.Thm_GlobalTheory_ThK_Dbl_nonZeroBottom_of_doubling_integral
 -- name    : GlobalTheory.ThK.Dbl.nonZeroBottom_of_doubling_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T20:10:23.235593+00:00
 -- url     : https://prove2.me/theorems/6555a2d2-b8c8-5553-af0a-e91011a1bb2b

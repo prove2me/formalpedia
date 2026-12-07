@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b2.hex_92.Def_DecodablePOMDP_Params
 -- name    : DecodablePOMDP_Params
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:22:52.069727+00:00
 -- url     : https://prove2.me/theorems/b29257cd-a176-48a0-90d5-5d557b9231d5
 -- title:

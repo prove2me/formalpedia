@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_75.hex_94.Thm_QRetrieval_Adaptive_theorem_1
 -- name    : QRetrieval.Adaptive.theorem_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:53:52.685318+00:00
 -- url     : https://prove2.me/theorems/759440f1-3dbe-4b86-b197-76aa3c4f6df1
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cd.hex_82.Def_AvoidPlast_IsPCPSystem
 -- name    : AvoidPlast_IsPCPSystem
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:50:02.284735+00:00
 -- url     : https://prove2.me/theorems/cd825d03-d580-464c-a805-3fe4343e5372
 -- title:

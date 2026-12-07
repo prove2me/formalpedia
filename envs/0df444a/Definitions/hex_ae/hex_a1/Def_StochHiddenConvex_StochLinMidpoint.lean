@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ae.hex_a1.Def_StochHiddenConvex_StochLinMidpoint
 -- name    : StochHiddenConvex_StochLinMidpoint
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:50:55.160883+00:00
 -- url     : https://prove2.me/theorems/aea1cdda-c69a-44f9-9c92-4a4c938938a9
 -- title:

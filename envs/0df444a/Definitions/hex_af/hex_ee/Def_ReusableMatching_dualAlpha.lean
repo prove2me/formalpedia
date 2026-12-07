@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_af.hex_ee.Def_ReusableMatching_dualAlpha
 -- name    : ReusableMatching_dualAlpha
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:32:31.14955+00:00
 -- url     : https://prove2.me/theorems/afeea38b-15eb-445f-8a73-cdc431c8a8ba
 -- title:

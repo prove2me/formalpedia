@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ec.hex_84.Def_EngageInfo_designValue
 -- name    : EngageInfo_designValue
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:19:28.689667+00:00
 -- url     : https://prove2.me/theorems/ec84e873-0a03-40d5-baf0-108fa1241a05
 -- title:

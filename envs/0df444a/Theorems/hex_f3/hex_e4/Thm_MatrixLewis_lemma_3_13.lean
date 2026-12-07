@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f3.hex_e4.Thm_MatrixLewis_lemma_3_13
 -- name    : MatrixLewis.lemma_3_13
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:13:34.415068+00:00
 -- url     : https://prove2.me/theorems/f3e42f7e-9905-4e9d-b1fc-45af51a29595
 -- title:

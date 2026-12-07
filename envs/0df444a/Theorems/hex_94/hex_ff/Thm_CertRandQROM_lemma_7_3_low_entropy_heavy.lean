@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_94.hex_ff.Thm_CertRandQROM_lemma_7_3_low_entropy_heavy
 -- name    : CertRandQROM.lemma_7_3_low_entropy_heavy
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:34:48.245436+00:00
 -- url     : https://prove2.me/theorems/94ff27df-66b1-41a2-84d8-a82561259433
 -- title:

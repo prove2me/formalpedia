@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_72.hex_19.Def_EffHorizonProphet_IsEqualProfile
 -- name    : EffHorizonProphet_IsEqualProfile
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:41:49.102522+00:00
 -- url     : https://prove2.me/theorems/72196d15-68cc-49fc-b83b-dade66945d3e
 -- title:

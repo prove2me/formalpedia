@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f9.hex_da.Def_NonlinearPriority_IsLongRunAvgCost
 -- name    : NonlinearPriority_IsLongRunAvgCost
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:24:21.947255+00:00
 -- url     : https://prove2.me/theorems/f9daf997-449f-45f3-8f67-7e9e4086c644
 -- title:

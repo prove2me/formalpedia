@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_74.Thm_GlobalTheory_CuspDbl_isRegFam_doubled
 -- name    : GlobalTheory.CuspDbl.isRegFam_doubled
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:27:34.100572+00:00
 -- url     : https://prove2.me/theorems/b874dcfd-cb8c-5582-a2b5-e39b46952502

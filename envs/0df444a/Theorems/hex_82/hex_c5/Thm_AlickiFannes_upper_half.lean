@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_82.hex_c5.Thm_AlickiFannes_upper_half
 -- name    : AlickiFannes.upper_half
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T15:22:22.502603+00:00
 -- url     : https://prove2.me/theorems/82c5de1e-46fb-47f4-bffa-991e6518a398
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_db.Thm_GlobalTheory_WeilM_integrable_pureA
 -- name    : GlobalTheory.WeilM.integrable_pureA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:15:19.303895+00:00
 -- url     : https://prove2.me/theorems/b2dbd0ca-33a5-546f-9f83-11939d9ba401

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_83.hex_eb.Def_LindbladStructLearn_ApproxDegLe
 -- name    : LindbladStructLearn_ApproxDegLe
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T21:49:52.387943+00:00
 -- url     : https://prove2.me/theorems/83ebb789-f460-403a-9619-0e75fc5e1d23
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9e.hex_c6.Def_TeleportGates_Ck_cliffordLevel
 -- name    : TeleportGates_Ck_cliffordLevel
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T03:14:29.938957+00:00
 -- url     : https://prove2.me/theorems/9ec65b23-321c-4acf-be52-0ed3d26b9ec0
 -- title:

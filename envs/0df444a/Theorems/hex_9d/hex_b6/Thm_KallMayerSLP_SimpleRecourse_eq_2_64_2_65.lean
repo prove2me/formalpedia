@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9d.hex_b6.Thm_KallMayerSLP_SimpleRecourse_eq_2_64_2_65
 -- name    : KallMayerSLP.SimpleRecourse.eq_2_64_2_65
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:13:56.024614+00:00
 -- url     : https://prove2.me/theorems/9db60daa-e932-468d-a18e-7f66e8ed6662
 -- title:

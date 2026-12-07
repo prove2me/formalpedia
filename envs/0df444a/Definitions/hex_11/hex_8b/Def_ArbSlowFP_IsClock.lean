@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_11.hex_8b.Def_ArbSlowFP_IsClock
 -- name    : ArbSlowFP_IsClock
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:48:34.737594+00:00
 -- url     : https://prove2.me/theorems/118bc0ef-be5e-48e0-bbf6-17c8ed1730fc
 -- title:

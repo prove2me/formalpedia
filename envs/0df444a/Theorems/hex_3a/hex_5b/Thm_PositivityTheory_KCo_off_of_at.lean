@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_5b.Thm_PositivityTheory_KCo_off_of_at
 -- name    : PositivityTheory.KCo.off_of_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:48:22.257424+00:00
 -- url     : https://prove2.me/theorems/3a5b9521-be15-54c0-8a3f-00d847ffa65f

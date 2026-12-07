@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c9.hex_6a.Def_RadioInitBits_Supplement_MProtocol
 -- name    : RadioInitBits_Supplement_MProtocol
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:05:01.54182+00:00
 -- url     : https://prove2.me/theorems/c96abeb3-fcba-45b2-9da9-6f42495fa681
 -- title:

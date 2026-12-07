@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6f.hex_f1.Def_BaconThesis_ExchangeUniv_totalS2
 -- name    : BaconThesis_ExchangeUniv_totalS2
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:51:47.786015+00:00
 -- url     : https://prove2.me/theorems/6ff1e053-0949-4198-9514-09084fa07284
 -- title:

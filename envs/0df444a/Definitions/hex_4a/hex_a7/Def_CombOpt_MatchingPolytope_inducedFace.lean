@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4a.hex_a7.Def_CombOpt_MatchingPolytope_inducedFace
 -- name    : CombOpt_MatchingPolytope_inducedFace
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:04:22.892853+00:00
 -- url     : https://prove2.me/theorems/4aa7e465-6418-423e-9b69-9bd74ffdc200
 -- title:

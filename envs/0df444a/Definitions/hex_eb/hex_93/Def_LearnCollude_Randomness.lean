@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_eb.hex_93.Def_LearnCollude_Randomness
 -- name    : LearnCollude_Randomness
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T14:02:39.290066+00:00
 -- url     : https://prove2.me/theorems/eb931c69-0ec9-43e0-9ee6-ced90b06437f
 -- title:

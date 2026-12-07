@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_99.Thm_GlobalTheory_ChainOnto_levelLaw
 -- name    : GlobalTheory.ChainOnto.levelLaw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:05:09.422457+00:00
 -- url     : https://prove2.me/theorems/829903c0-c8f1-5dba-a3ee-90c663a216e3

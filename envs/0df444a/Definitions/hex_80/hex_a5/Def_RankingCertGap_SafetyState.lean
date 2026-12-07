@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_80.hex_a5.Def_RankingCertGap_SafetyState
 -- name    : RankingCertGap_SafetyState
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:47:20.568718+00:00
 -- url     : https://prove2.me/theorems/80a536ef-40b8-4bbd-ad40-ea5471c274c5
 -- title:

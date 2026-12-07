@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_4e.Thm_GlobalTheory_BCT_MassU_PhiU_sq
 -- name    : GlobalTheory.BCT.MassU.PhiU_sq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T22:59:52.769905+00:00
 -- url     : https://prove2.me/theorems/1f4e1f1f-d7f7-5195-b032-336d04c1945b

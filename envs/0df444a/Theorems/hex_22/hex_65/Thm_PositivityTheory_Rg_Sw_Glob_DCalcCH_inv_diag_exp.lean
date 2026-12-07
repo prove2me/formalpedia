@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_65.Thm_PositivityTheory_Rg_Sw_Glob_DCalcCH_inv_diag_exp
 -- name    : PositivityTheory.Rg.Sw.Glob.DCalcCH.inv_diag_exp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:33:39.067611+00:00
 -- url     : https://prove2.me/theorems/226595ef-ebe3-59ec-8f83-36683a20616a

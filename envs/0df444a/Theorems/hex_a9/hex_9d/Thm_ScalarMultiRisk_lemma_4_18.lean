@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a9.hex_9d.Thm_ScalarMultiRisk_lemma_4_18
 -- name    : ScalarMultiRisk.lemma_4_18
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:27:46.545598+00:00
 -- url     : https://prove2.me/theorems/a99d34f3-240e-4e00-a813-7a97844dadea
 -- title:

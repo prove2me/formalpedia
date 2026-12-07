@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_c0.Thm_GlobalTheory_T_discPeriods_map_frobenius_eq_mul
 -- name    : GlobalTheory.T.discPeriods_map_frobenius_eq_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T06:29:32.549543+00:00
 -- url     : https://prove2.me/theorems/53c0604c-874c-501d-9195-5b2a18401ce9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_ce.Thm_GlobalTheory_T_exists_goodCharacterSet_idempotent_coeff_coefficientField
 -- name    : GlobalTheory.T.exists_goodCharacterSet_idempotent_coeff_coefficientField
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:04:32.401756+00:00
 -- url     : https://prove2.me/theorems/e1ce2afb-1956-554b-9cdb-417501a20402

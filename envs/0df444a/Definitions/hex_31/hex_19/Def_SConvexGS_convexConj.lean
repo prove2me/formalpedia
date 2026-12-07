@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_31.hex_19.Def_SConvexGS_convexConj
 -- name    : SConvexGS_convexConj
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:27:12.055486+00:00
 -- url     : https://prove2.me/theorems/3119dc53-7782-415e-8592-be876666e057
 -- title:

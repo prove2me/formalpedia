@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ff.hex_1e.Def_UnitaryQIPPSPACE_boolPhaseGate
 -- name    : UnitaryQIPPSPACE_boolPhaseGate
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:28:59.541207+00:00
 -- url     : https://prove2.me/theorems/ff1e6017-54ec-45f9-8925-f36688b9fc53
 -- title:

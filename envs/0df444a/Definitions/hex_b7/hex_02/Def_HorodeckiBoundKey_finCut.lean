@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b7.hex_02.Def_HorodeckiBoundKey_finCut
 -- name    : HorodeckiBoundKey_finCut
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T03:14:33.2245+00:00
 -- url     : https://prove2.me/theorems/b70232f6-c4c3-44ae-ae4d-c7697e68142b
 -- title:

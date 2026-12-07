@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_54.hex_7a.Thm_CalendarDependentRM_section_I
 -- name    : CalendarDependentRM.section_I
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:37:21.632197+00:00
 -- url     : https://prove2.me/theorems/547a71d9-30e7-4eeb-84dd-f92082829c7e
 -- title:

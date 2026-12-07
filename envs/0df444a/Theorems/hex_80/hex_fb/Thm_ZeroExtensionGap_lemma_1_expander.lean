@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_80.hex_fb.Thm_ZeroExtensionGap_lemma_1_expander
 -- name    : ZeroExtensionGap.lemma_1_expander
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:05:02.87027+00:00
 -- url     : https://prove2.me/theorems/80fbe6ff-9990-4e36-a330-e80faf63f16e
 -- title:

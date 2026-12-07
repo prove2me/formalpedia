@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_51.Thm_PositivityTheory_SiegelWeilFormula_Act_C5_unfqE
 -- name    : PositivityTheory.SiegelWeilFormula.Act.C5.unfqE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T06:58:33.663279+00:00
 -- url     : https://prove2.me/theorems/99513ac0-00b2-592e-ada0-89b3b1fd28d5

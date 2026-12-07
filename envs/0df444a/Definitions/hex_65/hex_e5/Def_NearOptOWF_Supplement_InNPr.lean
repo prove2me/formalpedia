@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_65.hex_e5.Def_NearOptOWF_Supplement_InNPr
 -- name    : NearOptOWF_Supplement_InNPr
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:09:28.888445+00:00
 -- url     : https://prove2.me/theorems/65e51cb4-1b69-4fd5-8c39-04ac3a7c689b
 -- title:

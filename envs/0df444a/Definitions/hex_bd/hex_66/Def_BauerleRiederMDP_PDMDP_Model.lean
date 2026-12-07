@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bd.hex_66.Def_BauerleRiederMDP_PDMDP_Model
 -- name    : BauerleRiederMDP_PDMDP_Model
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:31:23.989018+00:00
 -- url     : https://prove2.me/theorems/bd6633bb-4e1c-427e-a84c-9c2edb883a31
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2e.hex_82.Def_BewleyGE_maxSet
 -- name    : BewleyGE_maxSet
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:32:50.109979+00:00
 -- url     : https://prove2.me/theorems/2e829e76-c319-44d2-a82b-722c8347ecc6
 -- title:

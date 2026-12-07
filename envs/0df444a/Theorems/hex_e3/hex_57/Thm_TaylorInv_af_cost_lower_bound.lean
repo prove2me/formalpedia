@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e3.hex_57.Thm_TaylorInv_af_cost_lower_bound
 -- name    : TaylorInv.af_cost_lower_bound
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:32:25.862562+00:00
 -- url     : https://prove2.me/theorems/e35776b9-5287-47ef-9f50-7771ae4a4ef8
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_50.Thm_GlobalTheory_CoefUniq_scalar_of_basis
 -- name    : GlobalTheory.CoefUniq.scalar_of_basis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:23:55.258271+00:00
 -- url     : https://prove2.me/theorems/6e5048e5-22a5-5503-a167-2156df17b72a

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b0.hex_43.Def_NoRegretLastIterate_MeanBased
 -- name    : NoRegretLastIterate_MeanBased
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:33:03.168312+00:00
 -- url     : https://prove2.me/theorems/b0431c0c-6cf5-4b2c-8889-404b963bf833
 -- title:

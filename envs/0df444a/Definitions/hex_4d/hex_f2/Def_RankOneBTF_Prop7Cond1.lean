@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4d.hex_f2.Def_RankOneBTF_Prop7Cond1
 -- name    : RankOneBTF_Prop7Cond1
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:24:04.746246+00:00
 -- url     : https://prove2.me/theorems/4df23aa6-a5e9-4ead-a79a-3c9451de5903
 -- title:

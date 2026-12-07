@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d2.hex_73.Def_SharedControl_S
 -- name    : SharedControl_S
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:08:38.036508+00:00
 -- url     : https://prove2.me/theorems/d2735a78-037a-4af4-a650-841e417c20cb
 -- title:

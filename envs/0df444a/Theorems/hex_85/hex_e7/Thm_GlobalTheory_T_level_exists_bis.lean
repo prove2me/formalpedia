@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_e7.Thm_GlobalTheory_T_level_exists_bis
 -- name    : GlobalTheory.T.level_exists_bis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:42:07.458889+00:00
 -- url     : https://prove2.me/theorems/85e7b635-4924-506e-8e24-848e034e9cc6

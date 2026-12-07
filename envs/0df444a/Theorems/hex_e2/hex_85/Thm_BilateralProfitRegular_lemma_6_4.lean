@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e2.hex_85.Thm_BilateralProfitRegular_lemma_6_4
 -- name    : BilateralProfitRegular.lemma_6_4
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-13T19:20:36.693763+00:00
 -- url     : https://prove2.me/theorems/e285466f-7085-4cfd-b8d9-34cbe7914dad
 -- title:

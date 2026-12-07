@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_59.Thm_GlobalTheory_T_schrodinger_sum_composition
 -- name    : GlobalTheory.T.schrodinger_sum_composition
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:09:35.638529+00:00
 -- url     : https://prove2.me/theorems/2159d8e2-9052-53aa-848d-a51eb22f9883

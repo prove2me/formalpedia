@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c4.hex_32.Def_HZTractability_IsNormAddEq
 -- name    : HZTractability_IsNormAddEq
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T04:07:10.349033+00:00
 -- url     : https://prove2.me/theorems/c432259a-ba88-4b32-9172-f06f17f4a4d2
 -- title:

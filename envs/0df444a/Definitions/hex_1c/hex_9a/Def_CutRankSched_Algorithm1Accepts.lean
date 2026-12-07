@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1c.hex_9a.Def_CutRankSched_Algorithm1Accepts
 -- name    : CutRankSched_Algorithm1Accepts
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T13:37:05.285158+00:00
 -- url     : https://prove2.me/theorems/1c9ab434-de45-41d0-b93d-6b42f296a6f4
 -- title:

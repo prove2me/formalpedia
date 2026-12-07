@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_70.hex_3e.Thm_GaussDiffSVP_theorem_1_3
 -- name    : GaussDiffSVP.theorem_1_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:59:45.664378+00:00
 -- url     : https://prove2.me/theorems/703e0943-5498-4a66-95bc-6c0dd3e6635d
 -- title:

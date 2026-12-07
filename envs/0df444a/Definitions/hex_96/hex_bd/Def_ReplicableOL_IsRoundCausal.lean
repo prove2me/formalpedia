@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_96.hex_bd.Def_ReplicableOL_IsRoundCausal
 -- name    : ReplicableOL_IsRoundCausal
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:46:17.06172+00:00
 -- url     : https://prove2.me/theorems/96bd70ad-f39a-4af5-99d4-6243123fca6b
 -- title:

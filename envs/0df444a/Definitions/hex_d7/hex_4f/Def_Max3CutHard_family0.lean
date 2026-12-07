@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d7.hex_4f.Def_Max3CutHard_family0
 -- name    : Max3CutHard_family0
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:47:37.080021+00:00
 -- url     : https://prove2.me/theorems/d74f9c38-0893-4bc1-a715-30747e9ec61f
 -- title:

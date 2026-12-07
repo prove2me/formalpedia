@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_31.hex_6d.Thm_DissolveCDF_theorem_3_10
 -- name    : DissolveCDF.theorem_3_10
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:35:26.378259+00:00
 -- url     : https://prove2.me/theorems/316db3a1-14c1-4724-b1cc-de67c173bc23
 -- title:

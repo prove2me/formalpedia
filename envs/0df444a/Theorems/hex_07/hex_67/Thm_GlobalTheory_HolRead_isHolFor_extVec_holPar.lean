@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_67.Thm_GlobalTheory_HolRead_isHolFor_extVec_holPar
 -- name    : GlobalTheory.HolRead.isHolFor_extVec_holPar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T20:17:10.444351+00:00
 -- url     : https://prove2.me/theorems/076754c1-5695-5611-b106-c33fd31cf74d

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_20.hex_1d.Def_SelfGuidedALP_FELPFeasible
 -- name    : SelfGuidedALP_FELPFeasible
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:26:09.98827+00:00
 -- url     : https://prove2.me/theorems/201d5649-6396-4006-ab82-5bd90a3ac4ef
 -- title:

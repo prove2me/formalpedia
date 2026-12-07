@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ad.hex_8e.Def_AbelianCayleyHDX_Omega
 -- name    : AbelianCayleyHDX_Omega
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T22:32:14.487441+00:00
 -- url     : https://prove2.me/theorems/ad8e45c9-ee95-4dbb-aa55-479825938e93
 -- title:

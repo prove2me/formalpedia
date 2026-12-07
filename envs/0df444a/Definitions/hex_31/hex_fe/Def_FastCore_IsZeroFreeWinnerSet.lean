@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_31.hex_fe.Def_FastCore_IsZeroFreeWinnerSet
 -- name    : FastCore_IsZeroFreeWinnerSet
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:29:57.440708+00:00
 -- url     : https://prove2.me/theorems/31fed0fb-ce06-4725-8780-754fbbba7bf6
 -- title:

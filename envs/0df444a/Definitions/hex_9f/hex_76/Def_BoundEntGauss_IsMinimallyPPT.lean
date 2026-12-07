@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9f.hex_76.Def_BoundEntGauss_IsMinimallyPPT
 -- name    : BoundEntGauss_IsMinimallyPPT
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:50:42.54965+00:00
 -- url     : https://prove2.me/theorems/9f7633c4-910f-4974-9e48-69fc91b6c5e4
 -- title:

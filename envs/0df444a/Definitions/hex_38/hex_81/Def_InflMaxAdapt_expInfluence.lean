@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_38.hex_81.Def_InflMaxAdapt_expInfluence
 -- name    : InflMaxAdapt_expInfluence
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T16:33:39.785112+00:00
 -- url     : https://prove2.me/theorems/38810bab-264d-480e-ac9c-6b7711e0a373
 -- title:

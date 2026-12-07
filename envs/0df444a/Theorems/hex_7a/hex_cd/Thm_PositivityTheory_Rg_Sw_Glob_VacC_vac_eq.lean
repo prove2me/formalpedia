@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_cd.Thm_PositivityTheory_Rg_Sw_Glob_VacC_vac_eq
 -- name    : PositivityTheory.Rg.Sw.Glob.VacC.vac_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T23:13:00.913695+00:00
 -- url     : https://prove2.me/theorems/7acd6df0-584d-5900-85cf-06face8fe8df

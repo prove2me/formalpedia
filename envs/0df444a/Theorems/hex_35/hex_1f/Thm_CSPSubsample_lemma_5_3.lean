@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_35.hex_1f.Thm_CSPSubsample_lemma_5_3
 -- name    : CSPSubsample.lemma_5_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:33:18.577641+00:00
 -- url     : https://prove2.me/theorems/351f482e-1b80-432d-869f-33b6ae8008c1
 -- title:

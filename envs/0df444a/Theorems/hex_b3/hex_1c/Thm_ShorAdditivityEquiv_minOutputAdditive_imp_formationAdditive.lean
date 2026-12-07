@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b3.hex_1c.Thm_ShorAdditivityEquiv_minOutputAdditive_imp_formationAdditive
 -- name    : ShorAdditivityEquiv.minOutputAdditive_imp_formationAdditive
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:31:43.34324+00:00
 -- url     : https://prove2.me/theorems/b31cb438-8e3e-4a97-96c4-64a406128f25
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_17.hex_cc.Def_MatroidSensOracle_Supplement_AlphaAux
 -- name    : MatroidSensOracle_Supplement_AlphaAux
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:06:35.242202+00:00
 -- url     : https://prove2.me/theorems/17ccfe8a-8965-44b5-a934-a5d5d9e3be67
 -- title:

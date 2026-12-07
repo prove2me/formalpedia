@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_58.hex_5e.Def_ContPatrol_MetricGraph_pausedTour
 -- name    : ContPatrol_MetricGraph_pausedTour
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:11:44.053988+00:00
 -- url     : https://prove2.me/theorems/585eab6e-79e2-437f-95fa-1a0b36e8a652
 -- title:

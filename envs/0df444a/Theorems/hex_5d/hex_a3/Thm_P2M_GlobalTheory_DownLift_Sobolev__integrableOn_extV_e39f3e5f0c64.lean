@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_a3.Thm_P2M_GlobalTheory_DownLift_Sobolev__integrableOn_extV_e39f3e5f0c64
 -- name    : P2M_GlobalTheory_DownLift_Sobolev__integrableOn_extV_e39f3e5f0c64
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:24:31.773431+00:00
 -- url     : https://prove2.me/theorems/5da34dfb-d72e-5d7c-b432-830e5e371364

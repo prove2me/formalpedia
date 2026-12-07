@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_44.hex_6d.Thm_PhyloCSP_Supplement_theorem_6_1
 -- name    : PhyloCSP.Supplement.theorem_6_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T12:27:25.116908+00:00
 -- url     : https://prove2.me/theorems/446d7d99-2648-47a7-8d98-21b066836c6a
 -- title:

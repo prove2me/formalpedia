@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a8.hex_cc.Thm_MarketMakerAds_corollary_2
 -- name    : MarketMakerAds.corollary_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:34:30.601096+00:00
 -- url     : https://prove2.me/theorems/a8ccd876-0046-4589-afe6-f56a51e2cf91
 -- title:

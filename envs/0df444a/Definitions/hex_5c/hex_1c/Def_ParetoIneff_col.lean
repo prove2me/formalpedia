@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5c.hex_1c.Def_ParetoIneff_col
 -- name    : ParetoIneff_col
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:23:54.282413+00:00
 -- url     : https://prove2.me/theorems/5c1c1042-a7be-4738-a378-0501fea39956
 -- title:

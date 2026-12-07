@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a7.hex_4d.Thm_RotationLadder_Protocol_euler_xzx
 -- name    : RotationLadder.Protocol.euler_xzx
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:35:40.970115+00:00
 -- url     : https://prove2.me/theorems/a74d54a0-9527-44b1-b907-c10a77410b71
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c4.hex_71.Def_GevreyGibbsSep_gradOracle
 -- name    : GevreyGibbsSep_gradOracle
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T16:42:43.010026+00:00
 -- url     : https://prove2.me/theorems/c4718156-7064-471a-a697-696959be6579
 -- title:

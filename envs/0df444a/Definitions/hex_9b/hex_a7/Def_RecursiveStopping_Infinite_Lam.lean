@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9b.hex_a7.Def_RecursiveStopping_Infinite_Lam
 -- name    : RecursiveStopping_Infinite_Lam
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:40:16.091004+00:00
 -- url     : https://prove2.me/theorems/9ba7be45-e42a-478c-88eb-ce74553c619d
 -- title:

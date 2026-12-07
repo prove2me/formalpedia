@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_62.Thm_GlobalTheory_T_adelic_schwartz_support_compact_invariance
 -- name    : GlobalTheory.T.adelic_schwartz_support_compact_invariance
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:04:01.465772+00:00
 -- url     : https://prove2.me/theorems/2862f454-8631-53ef-8448-1d4a94f81d60

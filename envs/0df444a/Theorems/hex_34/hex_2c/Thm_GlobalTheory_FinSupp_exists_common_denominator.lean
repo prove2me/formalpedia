@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_2c.Thm_GlobalTheory_FinSupp_exists_common_denominator
 -- name    : GlobalTheory.FinSupp.exists_common_denominator
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T07:18:54.620701+00:00
 -- url     : https://prove2.me/theorems/342ce7f8-e213-5151-bb3b-8eb324aacedc

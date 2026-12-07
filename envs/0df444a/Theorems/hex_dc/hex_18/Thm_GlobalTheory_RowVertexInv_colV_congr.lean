@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_18.Thm_GlobalTheory_RowVertexInv_colV_congr
 -- name    : GlobalTheory.RowVertexInv.colV_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:58:40.746481+00:00
 -- url     : https://prove2.me/theorems/dc18786b-af3d-58b8-b691-078a92f49b66

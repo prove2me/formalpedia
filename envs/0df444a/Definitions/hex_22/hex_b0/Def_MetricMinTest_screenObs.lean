@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_22.hex_b0.Def_MetricMinTest_screenObs
 -- name    : MetricMinTest_screenObs
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:06:14.338937+00:00
 -- url     : https://prove2.me/theorems/22b05c68-2041-4db5-b7b6-cef52baa116f
 -- title:

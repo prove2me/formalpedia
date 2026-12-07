@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_71.hex_f8.Thm_RecoveringBandits_rs_grouping
 -- name    : RecoveringBandits.rs_grouping
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T07:56:06.129856+00:00
 -- url     : https://prove2.me/theorems/71f86db5-e144-403d-83ec-a3f4b76d32b4
 -- title:

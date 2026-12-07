@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e9.hex_12.Thm_ErrAmpOV_binomial_tail
 -- name    : ErrAmpOV.binomial_tail
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:37:53.907031+00:00
 -- url     : https://prove2.me/theorems/e9121ecb-1994-43c2-a84b-e842d80e8fde
 -- title:

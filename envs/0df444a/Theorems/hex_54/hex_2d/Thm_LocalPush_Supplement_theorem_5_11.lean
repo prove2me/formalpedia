@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_54.hex_2d.Thm_LocalPush_Supplement_theorem_5_11
 -- name    : LocalPush.Supplement.theorem_5_11
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:19:35.256241+00:00
 -- url     : https://prove2.me/theorems/542d2222-af85-4b7b-a350-1c31aba100a6
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_81.hex_6c.Thm_ShortBroadcastDom_Supplement_theorem_G_17
 -- name    : ShortBroadcastDom.Supplement.theorem_G_17
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T23:47:09.106649+00:00
 -- url     : https://prove2.me/theorems/816cf55d-eb0a-4e4c-9c14-6a2913180b2d
 -- title:

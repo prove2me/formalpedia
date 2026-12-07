@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_25.hex_57.Def_FourierRankQLB_Abar
 -- name    : FourierRankQLB_Abar
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:42:47.926193+00:00
 -- url     : https://prove2.me/theorems/255723d3-def1-49a7-ae6b-a074f2e2ad15
 -- title:

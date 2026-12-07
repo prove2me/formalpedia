@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_af.hex_fa.Def_SeededShannon_Supplement_symCode
 -- name    : SeededShannon_Supplement_symCode
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:43:05.133395+00:00
 -- url     : https://prove2.me/theorems/afface03-e4e1-4fb7-8824-61b67ecf96ae
 -- title:

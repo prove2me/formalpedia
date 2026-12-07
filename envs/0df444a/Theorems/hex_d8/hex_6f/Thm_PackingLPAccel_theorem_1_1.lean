@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d8.hex_6f.Thm_PackingLPAccel_theorem_1_1
 -- name    : PackingLPAccel.theorem_1_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:43:32.511373+00:00
 -- url     : https://prove2.me/theorems/d86f8ea0-422c-408a-8c02-f8c349992b07
 -- title:

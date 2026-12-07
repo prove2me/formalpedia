@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_cd.hex_1a.Thm_TRSHolderKL_theorem_3_13
 -- name    : TRSHolderKL.theorem_3_13
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:53:32.004477+00:00
 -- url     : https://prove2.me/theorems/cd1a5024-3866-4df6-b8b5-efb45bd91630
 -- title:

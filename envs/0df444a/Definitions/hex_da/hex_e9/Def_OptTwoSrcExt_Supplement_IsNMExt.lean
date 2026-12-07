@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_da.hex_e9.Def_OptTwoSrcExt_Supplement_IsNMExt
 -- name    : OptTwoSrcExt_Supplement_IsNMExt
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:36:13.325792+00:00
 -- url     : https://prove2.me/theorems/dae9ec69-36fd-4deb-b35f-aa96aeae4759
 -- title:

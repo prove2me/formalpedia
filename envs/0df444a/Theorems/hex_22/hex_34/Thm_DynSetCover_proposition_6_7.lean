@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_22.hex_34.Thm_DynSetCover_proposition_6_7
 -- name    : DynSetCover.proposition_6_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:47:27.808352+00:00
 -- url     : https://prove2.me/theorems/22345fa3-1232-45b4-aff0-8dd702d00ca0
 -- title:

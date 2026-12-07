@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4a.hex_49.Def_BetheKS_transferOp
 -- name    : BetheKS_transferOp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:35:05.397831+00:00
 -- url     : https://prove2.me/theorems/4a49cd75-13a4-4e7b-a30c-f8eb09068919
 -- title:

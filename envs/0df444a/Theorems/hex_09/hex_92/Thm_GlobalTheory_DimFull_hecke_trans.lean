@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_92.Thm_GlobalTheory_DimFull_hecke_trans
 -- name    : GlobalTheory.DimFull.hecke_trans
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:31:32.167856+00:00
 -- url     : https://prove2.me/theorems/099286c3-7c4e-5a03-bc7f-976d9cab07f4

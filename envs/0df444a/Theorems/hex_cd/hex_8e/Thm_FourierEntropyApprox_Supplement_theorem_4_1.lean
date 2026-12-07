@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_cd.hex_8e.Thm_FourierEntropyApprox_Supplement_theorem_4_1
 -- name    : FourierEntropyApprox.Supplement.theorem_4_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T10:06:25.989916+00:00
 -- url     : https://prove2.me/theorems/cd8e2336-4716-4a57-9732-61678f7542bb
 -- title:

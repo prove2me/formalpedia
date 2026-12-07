@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5e.hex_65.Thm_ClusterDecomp_eq_2
 -- name    : ClusterDecomp.eq_2
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:09:19.389207+00:00
 -- url     : https://prove2.me/theorems/5e6570b4-1688-4dc5-9905-d5483bf1b192
 -- title:

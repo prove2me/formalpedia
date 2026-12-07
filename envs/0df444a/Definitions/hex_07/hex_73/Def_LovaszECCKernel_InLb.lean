@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_07.hex_73.Def_LovaszECCKernel_InLb
 -- name    : LovaszECCKernel_InLb
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:56:50.921606+00:00
 -- url     : https://prove2.me/theorems/07734945-53cd-4bf9-b66c-2822fc454544
 -- title:

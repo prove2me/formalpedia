@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_73.hex_8e.Thm_LowRankMEG_lemma_6
 -- name    : LowRankMEG.lemma_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:52:47.82105+00:00
 -- url     : https://prove2.me/theorems/738e8c2c-7c98-44c3-ab56-cc55c26eb0cc
 -- title:

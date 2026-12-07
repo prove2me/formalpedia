@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e9.hex_92.Def_SecondBestMatch_Supplement_FullPotentialTuple
 -- name    : SecondBestMatch_Supplement_FullPotentialTuple
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:40:35.962197+00:00
 -- url     : https://prove2.me/theorems/e9928d0b-4414-4741-ba09-a92cc20646c6
 -- title:

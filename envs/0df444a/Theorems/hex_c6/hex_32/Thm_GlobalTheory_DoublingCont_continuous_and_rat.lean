@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_32.Thm_GlobalTheory_DoublingCont_continuous_and_rat
 -- name    : GlobalTheory.DoublingCont.continuous_and_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:30:32.288514+00:00
 -- url     : https://prove2.me/theorems/c632267c-6ce3-568e-9e60-3f43f2eba0f3

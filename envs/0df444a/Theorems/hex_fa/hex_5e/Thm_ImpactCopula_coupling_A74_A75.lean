@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fa.hex_5e.Thm_ImpactCopula_coupling_A74_A75
 -- name    : ImpactCopula.coupling_A74_A75
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:57:32.433607+00:00
 -- url     : https://prove2.me/theorems/fa5e3ca5-5aae-4681-b1b7-53f3be6e49a9
 -- title:

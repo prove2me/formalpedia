@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_24.hex_75.Def_MinCostMaj_BinInst
 -- name    : MinCostMaj_BinInst
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T06:05:00.592335+00:00
 -- url     : https://prove2.me/theorems/24752cbb-c5ec-451c-8435-1b5de1f58814
 -- title:

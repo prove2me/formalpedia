@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_99.hex_1d.Def_TorchFire_TF_telegraphWinProb
 -- name    : TorchFire_TF_telegraphWinProb
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T08:47:23.472198+00:00
 -- url     : https://prove2.me/theorems/991da1e5-75c7-46dc-a2a0-4e2a0aaf12f6
 -- title:

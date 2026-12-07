@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_37.hex_8a.Thm_CharPSComp_leaf_values_prime
 -- name    : CharPSComp.leaf_values_prime
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-06T13:08:55.223822+00:00
 -- url     : https://prove2.me/theorems/378ac054-2ae4-47be-89e8-394a473aa7ca
 -- title:

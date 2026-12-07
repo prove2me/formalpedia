@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6d.hex_94.Def_AvoidPlast_IsPairNTimeVerifier
 -- name    : AvoidPlast_IsPairNTimeVerifier
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:47:57.321633+00:00
 -- url     : https://prove2.me/theorems/6d94b1f0-12a2-48a0-8686-f676a37e99b6
 -- title:

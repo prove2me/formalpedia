@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9d.hex_37.Thm_WiretapFeedback_logN_le_negLog_beta_codeLaws
 -- name    : WiretapFeedback.logN_le_negLog_beta_codeLaws
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T16:02:33.723994+00:00
 -- url     : https://prove2.me/theorems/9d37c73b-0110-4369-af7b-05286ef2a56a
 -- title:

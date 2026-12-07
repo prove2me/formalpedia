@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_36.hex_51.Thm_BauerleRiederMDP_Indifference_remark_4_9_3_price
 -- name    : BauerleRiederMDP.Indifference.remark_4_9_3_price
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:29:09.453179+00:00
 -- url     : https://prove2.me/theorems/36515337-cfa7-4f15-8d69-e517c53bbab4
 -- title:

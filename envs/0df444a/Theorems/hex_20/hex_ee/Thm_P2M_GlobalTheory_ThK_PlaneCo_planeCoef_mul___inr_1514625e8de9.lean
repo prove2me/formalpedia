@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_ee.Thm_P2M_GlobalTheory_ThK_PlaneCo_planeCoef_mul___inr_1514625e8de9
 -- name    : P2M_GlobalTheory_ThK_PlaneCo_planeCoef_mul___inr_1514625e8de9
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:16:39.415754+00:00
 -- url     : https://prove2.me/theorems/20ee5643-27c2-5b47-9a32-e94709dccd50

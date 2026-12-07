@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5e.hex_dc.Def_RandLatEnum_areaA
 -- name    : RandLatEnum_areaA
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:14:11.730916+00:00
 -- url     : https://prove2.me/theorems/5edc6490-5ee3-4def-ac67-8f71a45ebb65
 -- title:

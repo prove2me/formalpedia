@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_63.hex_20.Thm_DepthOneQExp_Supplement_theorem_2_17
 -- name    : DepthOneQExp.Supplement.theorem_2_17
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T21:36:00.113728+00:00
 -- url     : https://prove2.me/theorems/63204059-f94f-478b-a20f-b80e7118ff75
 -- title:

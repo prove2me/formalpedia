@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d6.hex_cc.Def_AgnHalfMem_Supplement_IsMarginSeparable
 -- name    : AgnHalfMem_Supplement_IsMarginSeparable
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:56:20.888737+00:00
 -- url     : https://prove2.me/theorems/d6cc0549-a24a-43d0-85a9-98f4cc48d42c
 -- title:

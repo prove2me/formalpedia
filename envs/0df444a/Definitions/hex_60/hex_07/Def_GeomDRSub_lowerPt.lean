@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_60.hex_07.Def_GeomDRSub_lowerPt
 -- name    : GeomDRSub_lowerPt
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:12:57.255481+00:00
 -- url     : https://prove2.me/theorems/60073fb1-afce-4271-8a68-d37961341f2a
 -- title:

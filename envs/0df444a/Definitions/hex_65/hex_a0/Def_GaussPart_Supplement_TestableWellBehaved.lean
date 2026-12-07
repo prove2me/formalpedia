@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_65.hex_a0.Def_GaussPart_Supplement_TestableWellBehaved
 -- name    : GaussPart_Supplement_TestableWellBehaved
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:05:20.279591+00:00
 -- url     : https://prove2.me/theorems/65a05c01-2ffc-49ef-bee0-12fa2993d4c1
 -- title:

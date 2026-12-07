@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_14.Thm_GlobalTheory_UnipCompact_form_swap
 -- name    : GlobalTheory.UnipCompact.form_swap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:23:59.626785+00:00
 -- url     : https://prove2.me/theorems/b014080a-afb5-522a-8b67-a46957317765

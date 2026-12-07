@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_c0.Thm_PositivityTheory_Rg_Rsw_L_LGenK_cA_invol
 -- name    : PositivityTheory.Rg.Rsw.L.LGenK.cA_invol
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:32:17.622498+00:00
 -- url     : https://prove2.me/theorems/47c07287-5a42-535d-a9dc-391011f7c087

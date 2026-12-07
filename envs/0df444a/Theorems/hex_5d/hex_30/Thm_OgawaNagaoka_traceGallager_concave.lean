@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5d.hex_30.Thm_OgawaNagaoka_traceGallager_concave
 -- name    : OgawaNagaoka.traceGallager_concave
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T15:24:21.541894+00:00
 -- url     : https://prove2.me/theorems/5d30e944-42dd-4613-a931-bb67b75ad7d1
 -- title:

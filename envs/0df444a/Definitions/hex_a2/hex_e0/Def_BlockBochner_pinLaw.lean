@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a2.hex_e0.Def_BlockBochner_pinLaw
 -- name    : BlockBochner_pinLaw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:35:26.761635+00:00
 -- url     : https://prove2.me/theorems/a2e012af-23d4-4369-aeeb-5e6ef5da93ae
 -- title:

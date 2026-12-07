@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8b.hex_9f.Def_LindbladShallow_smoothCoeff
 -- name    : LindbladShallow_smoothCoeff
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T04:10:27.751208+00:00
 -- url     : https://prove2.me/theorems/8b9fe957-644a-459d-bf34-de662f8e5168
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f1.hex_67.Def_OmniThreshold_minCostFlowValue
 -- name    : OmniThreshold_minCostFlowValue
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:34:43.454218+00:00
 -- url     : https://prove2.me/theorems/f167cf5e-4b70-4da1-8875-54d8a99f185b
 -- title:

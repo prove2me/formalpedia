@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_a9.Thm_GlobalTheory_LatSelfDualAll_exists_codiff_sub
 -- name    : GlobalTheory.LatSelfDualAll.exists_codiff_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:44:21.736216+00:00
 -- url     : https://prove2.me/theorems/d5a904f2-a4c9-5e30-93ae-4314a23165ea

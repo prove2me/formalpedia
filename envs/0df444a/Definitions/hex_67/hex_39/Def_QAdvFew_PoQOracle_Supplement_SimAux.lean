@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_67.hex_39.Def_QAdvFew_PoQOracle_Supplement_SimAux
 -- name    : QAdvFew_PoQOracle_Supplement_SimAux
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:19:21.198885+00:00
 -- url     : https://prove2.me/theorems/6739a9ec-a40a-45b8-9a77-8582e8c12998
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_de.hex_a1.Def_RotationLadder_Protocol_coinLaw
 -- name    : RotationLadder_Protocol_coinLaw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:34:37.702233+00:00
 -- url     : https://prove2.me/theorems/dea1d244-df91-45e6-a2e2-90a2db40067e
 -- title:

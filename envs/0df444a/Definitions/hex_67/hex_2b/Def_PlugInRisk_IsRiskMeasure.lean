@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_67.hex_2b.Def_PlugInRisk_IsRiskMeasure
 -- name    : PlugInRisk_IsRiskMeasure
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:25:22.886479+00:00
 -- url     : https://prove2.me/theorems/672b3e87-8b55-4758-9f4f-526cab2d14c2
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4b.hex_e7.Def_KarpLiptonOM_OMIN
 -- name    : KarpLiptonOM_OMIN
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:40:24.213206+00:00
 -- url     : https://prove2.me/theorems/4be7a6fe-31fb-417e-aebf-550601e1c7d5
 -- title:

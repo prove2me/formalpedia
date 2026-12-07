@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c0.hex_f5.Thm_SeededShannon_Supplement_theorem_7_18
 -- name    : SeededShannon.Supplement.theorem_7_18
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:47:49.542563+00:00
 -- url     : https://prove2.me/theorems/c0f5d250-8cce-464c-92d1-ca3dafb6acb1
 -- title:

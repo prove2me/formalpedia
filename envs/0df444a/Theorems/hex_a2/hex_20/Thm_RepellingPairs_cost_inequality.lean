@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a2.hex_20.Thm_RepellingPairs_cost_inequality
 -- name    : RepellingPairs.cost_inequality
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:07:10.997571+00:00
 -- url     : https://prove2.me/theorems/a220258e-f316-4ace-866e-ef3da7e0deb3
 -- title:

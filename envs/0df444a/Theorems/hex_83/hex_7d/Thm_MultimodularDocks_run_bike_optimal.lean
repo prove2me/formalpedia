@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_83.hex_7d.Thm_MultimodularDocks_run_bike_optimal
 -- name    : MultimodularDocks.run_bike_optimal
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:40:40.129527+00:00
 -- url     : https://prove2.me/theorems/837d03a0-ef58-491b-b990-3c296ea922ca
 -- title:

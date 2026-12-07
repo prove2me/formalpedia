@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_92.hex_f1.Def_PottsRapidMixing_ChainM
 -- name    : PottsRapidMixing_ChainM
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:53:40.039552+00:00
 -- url     : https://prove2.me/theorems/92f14320-6501-448c-a1d2-2a0c0851e1da
 -- title:

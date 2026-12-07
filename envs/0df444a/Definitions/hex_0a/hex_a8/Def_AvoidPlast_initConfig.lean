@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0a.hex_a8.Def_AvoidPlast_initConfig
 -- name    : AvoidPlast_initConfig
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:40:48.098564+00:00
 -- url     : https://prove2.me/theorems/0aa89fe6-d7c4-432a-a784-532a397c601f
 -- title:

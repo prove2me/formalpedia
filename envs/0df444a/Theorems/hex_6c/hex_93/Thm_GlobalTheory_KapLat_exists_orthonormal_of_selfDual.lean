@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_93.Thm_GlobalTheory_KapLat_exists_orthonormal_of_selfDual
 -- name    : GlobalTheory.KapLat.exists_orthonormal_of_selfDual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:41:33.137312+00:00
 -- url     : https://prove2.me/theorems/6c93c07f-6618-593d-9953-857d42a55a08

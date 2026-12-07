@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bf.hex_b2.Def_CircTrichotomy_BoolComb
 -- name    : CircTrichotomy_BoolComb
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:58:02.204429+00:00
 -- url     : https://prove2.me/theorems/bfb2fd7d-43ee-4f3c-a1de-e9df446947c9
 -- title:

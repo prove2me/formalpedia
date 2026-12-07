@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7a.hex_fa.Thm_FamilyGenTest_eq_1_6_7_transition
 -- name    : FamilyGenTest.eq_1_6_7_transition
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:12:11.681069+00:00
 -- url     : https://prove2.me/theorems/7afadc9d-8ce7-405a-a442-c93079426e70
 -- title:

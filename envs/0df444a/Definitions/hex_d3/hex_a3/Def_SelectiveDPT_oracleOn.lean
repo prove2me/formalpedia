@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d3.hex_a3.Def_SelectiveDPT_oracleOn
 -- name    : SelectiveDPT_oracleOn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:49:37.570893+00:00
 -- url     : https://prove2.me/theorems/d3a37a77-f5da-48d1-8817-2f4c685e3cc8
 -- title:

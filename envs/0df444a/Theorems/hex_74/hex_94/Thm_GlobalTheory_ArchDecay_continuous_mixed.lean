@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_94.Thm_GlobalTheory_ArchDecay_continuous_mixed
 -- name    : GlobalTheory.ArchDecay.continuous_mixed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:00:49.608578+00:00
 -- url     : https://prove2.me/theorems/74942468-70a3-5b1f-a6b4-3c7a3d223570

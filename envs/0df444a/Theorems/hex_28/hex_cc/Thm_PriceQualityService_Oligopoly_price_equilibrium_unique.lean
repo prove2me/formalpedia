@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_cc.Thm_PriceQualityService_Oligopoly_price_equilibrium_unique
 -- name    : PriceQualityService.Oligopoly.price_equilibrium_unique
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-09T19:18:19.81615+00:00
 -- url     : https://prove2.me/theorems/28cc2fb3-53f4-4796-91ec-cd6653bbc1e1

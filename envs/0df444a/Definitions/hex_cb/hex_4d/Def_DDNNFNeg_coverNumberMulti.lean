@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cb.hex_4d.Def_DDNNFNeg_coverNumberMulti
 -- name    : DDNNFNeg_coverNumberMulti
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:18:48.108066+00:00
 -- url     : https://prove2.me/theorems/cb4d0f20-6277-4fd3-9360-a60ec95a8a14
 -- title:

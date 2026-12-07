@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1d.hex_c1.Def_QuasiStrictNE_TprimeFlat
 -- name    : QuasiStrictNE_TprimeFlat
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T13:12:18.305853+00:00
 -- url     : https://prove2.me/theorems/1dc17cfb-7911-475f-8e4c-8797a48104f9
 -- title:

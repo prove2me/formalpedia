@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_88.hex_9a.Def_HOTrap_taylorPoly
 -- name    : HOTrap_taylorPoly
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:45:57.146212+00:00
 -- url     : https://prove2.me/theorems/889ac2e3-7144-4d0a-b79a-8400d382d961
 -- title:

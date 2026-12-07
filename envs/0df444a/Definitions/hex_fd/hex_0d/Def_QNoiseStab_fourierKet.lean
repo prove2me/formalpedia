@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fd.hex_0d.Def_QNoiseStab_fourierKet
 -- name    : QNoiseStab_fourierKet
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T20:20:44.03063+00:00
 -- url     : https://prove2.me/theorems/fd0d3059-b51c-4e63-a837-991216786a10
 -- title:

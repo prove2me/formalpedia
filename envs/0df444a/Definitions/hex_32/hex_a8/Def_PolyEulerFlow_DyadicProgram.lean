@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_32.hex_a8.Def_PolyEulerFlow_DyadicProgram
 -- name    : PolyEulerFlow_DyadicProgram
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:18:59.855912+00:00
 -- url     : https://prove2.me/theorems/32a89377-9ad1-4d97-9b67-cf0de2f445fc
 -- title:

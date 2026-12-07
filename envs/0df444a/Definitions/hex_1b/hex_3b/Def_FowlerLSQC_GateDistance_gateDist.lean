@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1b.hex_3b.Def_FowlerLSQC_GateDistance_gateDist
 -- name    : FowlerLSQC_GateDistance_gateDist
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:36:26.62097+00:00
 -- url     : https://prove2.me/theorems/1b3b2bb0-f8f8-43b7-9b29-cb4827ada775
 -- title:

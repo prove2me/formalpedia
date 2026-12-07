@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_25.hex_de.Thm_FixedPriceTrade_eq_48_49_root
 -- name    : FixedPriceTrade.eq_48_49_root
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:41:33.436203+00:00
 -- url     : https://prove2.me/theorems/25de7456-6037-4640-a5fd-88f601355162
 -- title:

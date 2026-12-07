@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b5.hex_08.Def_LaconicBarrier_THardAt
 -- name    : LaconicBarrier_THardAt
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:45:26.734202+00:00
 -- url     : https://prove2.me/theorems/b508bfd9-3eb2-432c-b395-daf7ba1b07bd
 -- title:

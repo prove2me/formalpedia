@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_f0.Thm_GlobalTheory_T_isLocalizedFraction_semilinear_transition
 -- name    : GlobalTheory.T.isLocalizedFraction_semilinear_transition
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:06:01.699583+00:00
 -- url     : https://prove2.me/theorems/ebf0eba0-9c6f-53c1-a929-302424c87345

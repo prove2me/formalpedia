@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a1.hex_24.Def_QubitTracking_rigidityIso
 -- name    : QubitTracking_rigidityIso
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T08:27:43.759569+00:00
 -- url     : https://prove2.me/theorems/a1241086-730e-4605-a778-b3601a3f37b0
 -- title:

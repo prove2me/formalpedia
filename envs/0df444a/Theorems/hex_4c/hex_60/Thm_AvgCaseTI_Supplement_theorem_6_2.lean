@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4c.hex_60.Thm_AvgCaseTI_Supplement_theorem_6_2
 -- name    : AvgCaseTI.Supplement.theorem_6_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T11:37:03.539347+00:00
 -- url     : https://prove2.me/theorems/4c60f07f-9f00-45fd-acad-0d1a6c391cee
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_53.hex_c1.Def_AbelianCayleyHDX_cayleyGraph
 -- name    : AbelianCayleyHDX_cayleyGraph
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T22:25:28.891035+00:00
 -- url     : https://prove2.me/theorems/53c19764-b6f0-47d9-913b-49446e290eb0
 -- title:

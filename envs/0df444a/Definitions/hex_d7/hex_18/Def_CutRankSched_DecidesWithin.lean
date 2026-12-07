@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d7.hex_18.Def_CutRankSched_DecidesWithin
 -- name    : CutRankSched_DecidesWithin
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T13:29:38.947426+00:00
 -- url     : https://prove2.me/theorems/d718a235-8fe6-4996-aa36-6c2f626f20c8
 -- title:

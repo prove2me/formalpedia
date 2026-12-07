@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_38.hex_de.Thm_ReusableMatching_lemma_4
 -- name    : ReusableMatching.lemma_4
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:34:33.010722+00:00
 -- url     : https://prove2.me/theorems/38de756d-55f6-4a07-8dfa-8af396300dcf
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2e.hex_64.Def_FiniteMemPOMDP_IsFiniteMemory
 -- name    : FiniteMemPOMDP_IsFiniteMemory
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:29:14.658971+00:00
 -- url     : https://prove2.me/theorems/2e64e9ad-fb84-4d02-9202-e09217683a90
 -- title:

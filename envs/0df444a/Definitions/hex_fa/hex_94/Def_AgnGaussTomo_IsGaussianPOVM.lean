@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fa.hex_94.Def_AgnGaussTomo_IsGaussianPOVM
 -- name    : AgnGaussTomo_IsGaussianPOVM
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T20:22:54.994437+00:00
 -- url     : https://prove2.me/theorems/fa946c1c-f3ab-4bd4-841b-5eb77617b532
 -- title:

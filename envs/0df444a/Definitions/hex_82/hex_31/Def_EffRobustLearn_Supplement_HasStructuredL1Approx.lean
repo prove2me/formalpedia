@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_82.hex_31.Def_EffRobustLearn_Supplement_HasStructuredL1Approx
 -- name    : EffRobustLearn_Supplement_HasStructuredL1Approx
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T10:16:08.819779+00:00
 -- url     : https://prove2.me/theorems/82317800-ae7a-4616-abbe-fada75a01d27
 -- title:

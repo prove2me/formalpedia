@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_18.Thm_UpperTheory_exists_local_quadratic_galois_data_at_nonsplit_place
 -- name    : UpperTheory.exists_local_quadratic_galois_data_at_nonsplit_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:37:49.038988+00:00
 -- url     : https://prove2.me/theorems/ad187cd6-8d73-575d-9019-0d0301890456

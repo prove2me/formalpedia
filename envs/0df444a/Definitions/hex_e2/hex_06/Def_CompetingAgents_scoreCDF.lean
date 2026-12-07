@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e2.hex_06.Def_CompetingAgents_scoreCDF
 -- name    : CompetingAgents_scoreCDF
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:24:55.117515+00:00
 -- url     : https://prove2.me/theorems/e206ba27-f94c-465e-b29c-906ce0c18ba2
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a4.hex_e8.Def_LindbladStructLearn_eigenProj
 -- name    : LindbladStructLearn_eigenProj
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T21:51:38.37628+00:00
 -- url     : https://prove2.me/theorems/a4e8047c-df12-4df7-9126-4d6a421293d8
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c3.hex_75.Thm_RankRobustAssort_proposition_EC_1
 -- name    : RankRobustAssort.proposition_EC_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:29:52.639346+00:00
 -- url     : https://prove2.me/theorems/c375898b-61d0-4029-bda4-9e235c90f215
 -- title:

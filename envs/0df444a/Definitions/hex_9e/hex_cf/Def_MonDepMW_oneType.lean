@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9e.hex_cf.Def_MonDepMW_oneType
 -- name    : MonDepMW_oneType
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:47:41.776528+00:00
 -- url     : https://prove2.me/theorems/9ecf2a38-e622-4e87-a438-bdaae776fa9e
 -- title:

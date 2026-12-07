@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8a.hex_ce.Thm_PlanningProphet_opt_le_sum_focal
 -- name    : PlanningProphet.opt_le_sum_focal
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:12:47.517228+00:00
 -- url     : https://prove2.me/theorems/8acefb16-0bb0-4388-9462-ab0de746677f
 -- title:

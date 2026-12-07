@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8f.hex_b7.Def_HolographicSSA_holographicEntropy
 -- name    : HolographicSSA_holographicEntropy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:32:55.340507+00:00
 -- url     : https://prove2.me/theorems/8fb7f487-c26b-4f67-aa25-bb724f96f9a0
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f8.hex_d1.Thm_SecondBestMatch_theorem_1_1
 -- name    : SecondBestMatch.theorem_1_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:23:20.044674+00:00
 -- url     : https://prove2.me/theorems/f8d19fd2-1b88-466a-82b3-3cd1ebb1930f
 -- title:

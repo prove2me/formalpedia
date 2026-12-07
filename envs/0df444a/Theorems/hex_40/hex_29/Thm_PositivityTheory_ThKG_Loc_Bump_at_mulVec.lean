@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_29.Thm_PositivityTheory_ThKG_Loc_Bump_at_mulVec
 -- name    : PositivityTheory.ThKG.Loc.Bump.at_mulVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:20:11.554687+00:00
 -- url     : https://prove2.me/theorems/40291c33-3eeb-5d58-ba0b-af1cd77bfea7

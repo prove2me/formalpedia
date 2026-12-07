@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f2.hex_87.Thm_PrefDeals_aag_deal_revenue
 -- name    : PrefDeals.aag_deal_revenue
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:23:12.187638+00:00
 -- url     : https://prove2.me/theorems/f287dfe2-57b3-42ae-bfe7-d555d3acac3e
 -- title:

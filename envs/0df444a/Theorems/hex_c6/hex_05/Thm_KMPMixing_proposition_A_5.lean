@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c6.hex_05.Thm_KMPMixing_proposition_A_5
 -- name    : KMPMixing.proposition_A_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:12:27.777194+00:00
 -- url     : https://prove2.me/theorems/c60512ed-5d99-4089-ae17-6a8193acfe22
 -- title:

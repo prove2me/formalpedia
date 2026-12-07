@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_de.hex_c5.Def_RepairSched_Model_expBackorder
 -- name    : RepairSched_Model_expBackorder
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:46:47.027829+00:00
 -- url     : https://prove2.me/theorems/dec5e365-7d38-484a-9d4b-7280ea0abe74
 -- title:

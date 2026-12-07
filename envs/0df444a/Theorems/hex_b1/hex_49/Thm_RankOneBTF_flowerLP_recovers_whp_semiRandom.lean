@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b1.hex_49.Thm_RankOneBTF_flowerLP_recovers_whp_semiRandom
 -- name    : RankOneBTF.flowerLP_recovers_whp_semiRandom
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:24:43.68283+00:00
 -- url     : https://prove2.me/theorems/b1497bfb-9d8c-47db-81a4-c947d6b688c4
 -- title:

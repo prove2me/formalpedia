@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a0.hex_bd.Def_ParetoNCSched_Supplement_sizeModel
 -- name    : ParetoNCSched_Supplement_sizeModel
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:25:26.82532+00:00
 -- url     : https://prove2.me/theorems/a0bd218f-a179-4d17-b65b-bc8811a368aa
 -- title:

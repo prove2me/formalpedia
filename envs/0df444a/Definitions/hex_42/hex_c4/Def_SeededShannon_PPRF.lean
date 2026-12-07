@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_42.hex_c4.Def_SeededShannon_PPRF
 -- name    : SeededShannon_PPRF
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:45:05.254208+00:00
 -- url     : https://prove2.me/theorems/42c4983d-11f4-4425-8146-74f113763fb1
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5c.hex_43.Thm_SilverRateLB_eq_14_cost_bound
 -- name    : SilverRateLB.eq_14_cost_bound
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:23:06.826277+00:00
 -- url     : https://prove2.me/theorems/5c4398b1-7d5a-4cf9-95d1-621b66f335a1
 -- title:

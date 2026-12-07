@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ed.hex_4e.Def_TightClock_parent
 -- name    : TightClock_parent
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T05:05:28.616204+00:00
 -- url     : https://prove2.me/theorems/ed4e7deb-3b8c-4a02-ba7b-b8f5fe616217
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f7.hex_02.Def_SteinerAPX_orthogonalRouting
 -- name    : SteinerAPX_orthogonalRouting
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:36:06.719931+00:00
 -- url     : https://prove2.me/theorems/f7022253-d761-4a6c-a12b-9c31b372662c
 -- title:

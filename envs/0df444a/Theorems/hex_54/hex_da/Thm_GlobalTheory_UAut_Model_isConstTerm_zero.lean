@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_da.Thm_GlobalTheory_UAut_Model_isConstTerm_zero
 -- name    : GlobalTheory.UAut.Model.isConstTerm_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:39:23.794769+00:00
 -- url     : https://prove2.me/theorems/54dab683-54d6-5cf6-ba31-ac386c3c9d4b

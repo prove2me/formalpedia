@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9c.hex_01.Thm_FRouting_theorem_5_6
 -- name    : FRouting.theorem_5_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:13:25.793971+00:00
 -- url     : https://prove2.me/theorems/9c01b325-d785-410b-885d-67c305f9081a
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_cd.Thm_GlobalTheory_ThK_PlaneCo_Std_vacS_eventually_std
 -- name    : GlobalTheory.ThK.PlaneCo.Std.vacS_eventually_std
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:14:10.935713+00:00
 -- url     : https://prove2.me/theorems/9fcde791-633f-58bc-bd85-959414606c2f

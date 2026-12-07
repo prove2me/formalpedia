@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d7.hex_f1.Def_AvgWorstGap_Supplement_GapMINKT
 -- name    : AvgWorstGap_Supplement_GapMINKT
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:05:47.84702+00:00
 -- url     : https://prove2.me/theorems/d7f170a2-8edc-44a1-bfe5-495eef866f09
 -- title:

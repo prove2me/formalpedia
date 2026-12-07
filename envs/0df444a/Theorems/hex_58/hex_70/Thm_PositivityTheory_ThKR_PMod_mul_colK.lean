@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_70.Thm_PositivityTheory_ThKR_PMod_mul_colK
 -- name    : PositivityTheory.ThKR.PMod.mul_colK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:02:23.753814+00:00
 -- url     : https://prove2.me/theorems/587088fa-44f4-5a83-8d36-15473a3c2ea6

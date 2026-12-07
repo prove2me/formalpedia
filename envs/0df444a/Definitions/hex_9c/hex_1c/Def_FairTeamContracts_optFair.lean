@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9c.hex_1c.Def_FairTeamContracts_optFair
 -- name    : FairTeamContracts_optFair
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:32:08.021819+00:00
 -- url     : https://prove2.me/theorems/9c1c1d86-5d6c-4a7a-81fd-c05f5b1c7f74
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7a.hex_ce.Thm_BorderD4_theorem_6_6
 -- name    : BorderD4.theorem_6_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:00:56.5504+00:00
 -- url     : https://prove2.me/theorems/7ace8b53-fb65-4db0-a4f8-c945c05bc711
 -- title:

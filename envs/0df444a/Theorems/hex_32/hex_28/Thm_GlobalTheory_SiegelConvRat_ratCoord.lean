@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_28.Thm_GlobalTheory_SiegelConvRat_ratCoord
 -- name    : GlobalTheory.SiegelConvRat.ratCoord
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:59:02.999489+00:00
 -- url     : https://prove2.me/theorems/3228ac43-0fef-521e-879f-504795c2c34b

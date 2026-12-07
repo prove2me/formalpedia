@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1b.hex_b2.Def_GeoSemialgCSP_fS
 -- name    : GeoSemialgCSP_fS
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:48:39.44595+00:00
 -- url     : https://prove2.me/theorems/1bb2b770-d9f3-47a7-afb5-7696db9a7516
 -- title:

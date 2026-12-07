@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b2.hex_3c.Thm_MeanBudgetXC_section_4_3_maximum_face
 -- name    : MeanBudgetXC.section_4_3_maximum_face
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:43:24.190769+00:00
 -- url     : https://prove2.me/theorems/b23c8f18-23c5-45b9-9388-8e243ba8ccd8
 -- title:

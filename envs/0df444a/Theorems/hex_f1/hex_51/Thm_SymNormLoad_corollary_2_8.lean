@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f1.hex_51.Thm_SymNormLoad_corollary_2_8
 -- name    : SymNormLoad.corollary_2_8
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:32:53.29224+00:00
 -- url     : https://prove2.me/theorems/f1510655-e40a-409e-a7c0-9f5b9fb87128
 -- title:

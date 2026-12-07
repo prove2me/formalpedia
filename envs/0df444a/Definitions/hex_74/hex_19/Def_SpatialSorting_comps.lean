@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_74.hex_19.Def_SpatialSorting_comps
 -- name    : SpatialSorting_comps
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:43:09.272048+00:00
 -- url     : https://prove2.me/theorems/74191b6b-6948-40db-a602-4bb57eda3720
 -- title:

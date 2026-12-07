@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d8.hex_4d.Def_FoundationsRL_E2DStructured_dec
 -- name    : FoundationsRL_E2DStructured_dec
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:24:20.040965+00:00
 -- url     : https://prove2.me/theorems/d84d9822-be87-4b9b-b14b-0068a7a2c82d
 -- title:

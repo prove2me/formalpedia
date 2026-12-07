@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_24.hex_97.Def_TrDegJac_Supplement_IsNonRigid
 -- name    : TrDegJac_Supplement_IsNonRigid
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:32:40.290003+00:00
 -- url     : https://prove2.me/theorems/2497b68a-1b35-4cae-b452-adad64b7f067
 -- title:

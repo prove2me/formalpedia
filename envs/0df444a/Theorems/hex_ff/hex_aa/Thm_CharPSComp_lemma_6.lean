@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ff.hex_aa.Thm_CharPSComp_lemma_6
 -- name    : CharPSComp.lemma_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T13:10:48.176475+00:00
 -- url     : https://prove2.me/theorems/ffaaea71-98af-483f-8996-1b6d86f0a8b2
 -- title:

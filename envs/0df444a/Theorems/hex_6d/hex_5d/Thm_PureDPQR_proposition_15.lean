@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6d.hex_5d.Thm_PureDPQR_proposition_15
 -- name    : PureDPQR.proposition_15
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:58:53.490387+00:00
 -- url     : https://prove2.me/theorems/6d5df5c2-2702-4bf0-8e17-d3ee0a4ae03f
 -- title:

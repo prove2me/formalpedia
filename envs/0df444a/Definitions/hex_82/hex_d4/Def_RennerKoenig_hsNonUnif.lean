@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_82.hex_d4.Def_RennerKoenig_hsNonUnif
 -- name    : RennerKoenig_hsNonUnif
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:47:34.210258+00:00
 -- url     : https://prove2.me/theorems/82d40055-5d33-4232-b0bd-6747f8decfff
 -- title:

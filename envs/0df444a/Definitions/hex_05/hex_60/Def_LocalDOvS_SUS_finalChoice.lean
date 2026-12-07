@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_05.hex_60.Def_LocalDOvS_SUS_finalChoice
 -- name    : LocalDOvS_SUS_finalChoice
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:26:29.632878+00:00
 -- url     : https://prove2.me/theorems/05602bd8-306a-451d-aeef-8e82ed4486ce
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7d.hex_95.Def_CombOpt_MinCostFlow_Digraph_reducedCost
 -- name    : CombOpt_MinCostFlow_Digraph_reducedCost
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:01:02.956887+00:00
 -- url     : https://prove2.me/theorems/7d9546b6-9858-4b11-bc90-3534eebaa25f
 -- title:

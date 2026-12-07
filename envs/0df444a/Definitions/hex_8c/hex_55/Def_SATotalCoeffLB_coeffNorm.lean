@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8c.hex_55.Def_SATotalCoeffLB_coeffNorm
 -- name    : SATotalCoeffLB_coeffNorm
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:20:23.332914+00:00
 -- url     : https://prove2.me/theorems/8c5524c7-0970-4f55-bdc0-89e5e3baee93
 -- title:

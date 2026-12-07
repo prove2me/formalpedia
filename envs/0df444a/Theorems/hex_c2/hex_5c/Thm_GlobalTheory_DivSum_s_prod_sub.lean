@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_5c.Thm_GlobalTheory_DivSum_s_prod_sub
 -- name    : GlobalTheory.DivSum.s_prod_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:30:16.434309+00:00
 -- url     : https://prove2.me/theorems/c25cde27-2bcd-5d2a-8f7e-c986fcef1327

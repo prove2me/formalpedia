@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_dc.hex_a9.Def_MLManagesComplexity_Supplement_CondProbFP
 -- name    : MLManagesComplexity_Supplement_CondProbFP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:06:03.812206+00:00
 -- url     : https://prove2.me/theorems/dca9931f-2ce0-4fe3-aeb7-2d53d22d6e25
 -- title:

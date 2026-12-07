@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1e.hex_ee.Thm_CutRankSched_theorem_5_2
 -- name    : CutRankSched.theorem_5_2
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T13:38:12.493197+00:00
 -- url     : https://prove2.me/theorems/1eee4830-07bd-4e19-ba24-68bacad62087
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9e.hex_49.Thm_HopRamsey_lemma_1_truncation
 -- name    : HopRamsey.lemma_1_truncation
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T21:45:34.469702+00:00
 -- url     : https://prove2.me/theorems/9e499ea1-651e-4e04-8097-fb87fba3fcfb
 -- title:

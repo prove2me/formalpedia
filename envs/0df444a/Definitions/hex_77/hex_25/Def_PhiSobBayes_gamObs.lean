@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_77.hex_25.Def_PhiSobBayes_gamObs
 -- name    : PhiSobBayes_gamObs
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T23:05:19.403071+00:00
 -- url     : https://prove2.me/theorems/77252f60-58da-4966-96e9-2c2c23349d1b
 -- title:

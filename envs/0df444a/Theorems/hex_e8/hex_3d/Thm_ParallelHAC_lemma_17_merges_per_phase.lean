@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e8.hex_3d.Thm_ParallelHAC_lemma_17_merges_per_phase
 -- name    : ParallelHAC.lemma_17_merges_per_phase
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:29:17.91939+00:00
 -- url     : https://prove2.me/theorems/e83d361c-4de8-4f58-be1d-9abcb334cf2e
 -- title:

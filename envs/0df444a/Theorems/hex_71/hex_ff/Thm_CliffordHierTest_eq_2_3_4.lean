@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_71.hex_ff.Thm_CliffordHierTest_eq_2_3_4
 -- name    : CliffordHierTest.eq_2_3_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:24:01.886212+00:00
 -- url     : https://prove2.me/theorems/71ffaff4-52d2-49be-ac1f-c878ad89a1b6
 -- title:

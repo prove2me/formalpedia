@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_eb.hex_be.Def_HighConfRobust_IsHighConfidence
 -- name    : HighConfRobust_IsHighConfidence
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T23:05:29.944569+00:00
 -- url     : https://prove2.me/theorems/ebbe666b-b61e-411b-8671-642272ba6279
 -- title:

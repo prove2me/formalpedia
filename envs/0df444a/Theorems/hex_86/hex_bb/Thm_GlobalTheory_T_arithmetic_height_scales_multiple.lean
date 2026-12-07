@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_bb.Thm_GlobalTheory_T_arithmetic_height_scales_multiple
 -- name    : GlobalTheory.T.arithmetic_height_scales_multiple
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:01:44.000927+00:00
 -- url     : https://prove2.me/theorems/86bb5cd5-de68-5e6f-8ffc-0ac67e8575ed

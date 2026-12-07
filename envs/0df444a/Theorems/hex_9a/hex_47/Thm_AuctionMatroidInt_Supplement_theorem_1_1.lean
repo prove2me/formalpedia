@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9a.hex_47.Thm_AuctionMatroidInt_Supplement_theorem_1_1
 -- name    : AuctionMatroidInt.Supplement.theorem_1_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:22:47.539505+00:00
 -- url     : https://prove2.me/theorems/9a47a05d-c9d4-4ba3-a929-7efad1ce438b
 -- title:

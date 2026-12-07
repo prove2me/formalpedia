@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_3a.Thm_GlobalTheory_SobClass_isArchUnit_mul
 -- name    : GlobalTheory.SobClass.isArchUnit_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:04:41.65164+00:00
 -- url     : https://prove2.me/theorems/443a077c-888f-5d9f-be1a-ed10e694ab18

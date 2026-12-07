@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c3.hex_19.Thm_FiniteMemPOMDP_choice_of_n0
 -- name    : FiniteMemPOMDP.choice_of_n0
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:35:11.472089+00:00
 -- url     : https://prove2.me/theorems/c319dfa1-b21c-4286-bc71-f4610c6a421b
 -- title:

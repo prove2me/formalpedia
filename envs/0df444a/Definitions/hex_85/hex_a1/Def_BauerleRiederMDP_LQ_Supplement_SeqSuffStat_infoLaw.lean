@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_85.hex_a1.Def_BauerleRiederMDP_LQ_Supplement_SeqSuffStat_infoLaw
 -- name    : BauerleRiederMDP_LQ_Supplement_SeqSuffStat_infoLaw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-26T23:28:51.382868+00:00
 -- url     : https://prove2.me/theorems/85a1c7e7-36f6-564c-b84f-1168cf745059
 -- title:

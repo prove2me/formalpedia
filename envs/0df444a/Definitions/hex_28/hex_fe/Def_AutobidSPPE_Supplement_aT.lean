@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_28.hex_fe.Def_AutobidSPPE_Supplement_aT
 -- name    : AutobidSPPE_Supplement_aT
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:49:59.359205+00:00
 -- url     : https://prove2.me/theorems/28fe1d44-b3d0-4339-be10-96a0dd56fb01
 -- title:

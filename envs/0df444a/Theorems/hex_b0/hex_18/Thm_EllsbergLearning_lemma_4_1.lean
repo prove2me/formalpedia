@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b0.hex_18.Thm_EllsbergLearning_lemma_4_1
 -- name    : EllsbergLearning.lemma_4_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T20:22:11.625883+00:00
 -- url     : https://prove2.me/theorems/b01873f9-93a1-485d-b8c2-4d68d2fd141d
 -- title:

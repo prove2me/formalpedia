@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6d.hex_25.Thm_CubicProductLB_lemma_16
 -- name    : CubicProductLB.lemma_16
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:18:46.768116+00:00
 -- url     : https://prove2.me/theorems/6d25beb3-5d85-4eaa-9ea8-df3e3e57c4ea
 -- title:

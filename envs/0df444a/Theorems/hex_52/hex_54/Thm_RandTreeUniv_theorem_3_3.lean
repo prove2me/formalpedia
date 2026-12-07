@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_52.hex_54.Thm_RandTreeUniv_theorem_3_3
 -- name    : RandTreeUniv.theorem_3_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:11:31.571098+00:00
 -- url     : https://prove2.me/theorems/52546a9e-ae8d-4eea-86eb-4f20e778b144
 -- title:

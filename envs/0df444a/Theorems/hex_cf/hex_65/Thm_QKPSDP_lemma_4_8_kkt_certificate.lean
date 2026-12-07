@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_cf.hex_65.Thm_QKPSDP_lemma_4_8_kkt_certificate
 -- name    : QKPSDP.lemma_4_8_kkt_certificate
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:50:17.715091+00:00
 -- url     : https://prove2.me/theorems/cf657827-fd6b-4db7-bfde-a59fcebeff1b
 -- title:

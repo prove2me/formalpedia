@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c8.hex_9d.Def_ProxGapTight_Um
 -- name    : ProxGapTight_Um
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:52:45.063881+00:00
 -- url     : https://prove2.me/theorems/c89d6d4c-53a4-4543-b0ce-68d7ebf05d7b
 -- title:

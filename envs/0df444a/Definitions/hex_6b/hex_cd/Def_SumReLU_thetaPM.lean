@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6b.hex_cd.Def_SumReLU_thetaPM
 -- name    : SumReLU_thetaPM
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T08:25:23.499095+00:00
 -- url     : https://prove2.me/theorems/6bcd60bd-1625-47b4-8d1d-25df21c29b3f
 -- title:

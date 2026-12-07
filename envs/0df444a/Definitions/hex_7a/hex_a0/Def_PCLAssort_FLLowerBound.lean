@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7a.hex_a0.Def_PCLAssort_FLLowerBound
 -- name    : PCLAssort_FLLowerBound
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:17:20.739991+00:00
 -- url     : https://prove2.me/theorems/7aa00421-ec01-4751-aa71-a8b3997a734c
 -- title:

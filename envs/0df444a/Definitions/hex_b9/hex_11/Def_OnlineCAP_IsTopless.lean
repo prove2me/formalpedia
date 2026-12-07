@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b9.hex_11.Def_OnlineCAP_IsTopless
 -- name    : OnlineCAP_IsTopless
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:23:32.816836+00:00
 -- url     : https://prove2.me/theorems/b9118cfd-e398-4c5f-bd80-04e5db6d70ac
 -- title:

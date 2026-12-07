@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_a5.Thm_GlobalTheory_LowKTypeStab_lowPartInf_stable
 -- name    : GlobalTheory.LowKTypeStab.lowPartInf_stable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:07:05.843668+00:00
 -- url     : https://prove2.me/theorems/f0a56d50-b453-5051-9e80-f3c440222538

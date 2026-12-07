@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1f.hex_00.Thm_TimeScaleAvg_eq_39
 -- name    : TimeScaleAvg.eq_39
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:10:53.812611+00:00
 -- url     : https://prove2.me/theorems/1f00b765-c0d6-4826-9162-70bd6b11e499
 -- title:

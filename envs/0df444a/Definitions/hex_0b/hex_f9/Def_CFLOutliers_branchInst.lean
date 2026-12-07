@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0b.hex_f9.Def_CFLOutliers_branchInst
 -- name    : CFLOutliers_branchInst
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:37:23.760046+00:00
 -- url     : https://prove2.me/theorems/0bf9075f-c12c-43d1-ab21-eb4c04c20bcf
 -- title:

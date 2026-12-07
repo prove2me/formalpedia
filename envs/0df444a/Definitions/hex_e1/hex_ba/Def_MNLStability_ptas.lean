@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e1.hex_ba.Def_MNLStability_ptas
 -- name    : MNLStability_ptas
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:29:05.875059+00:00
 -- url     : https://prove2.me/theorems/e1bad4c0-3660-4645-8aa8-0153e6dd2ae9
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0b.hex_69.Def_TolProdTest_idealAccept
 -- name    : TolProdTest_idealAccept
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T03:26:31.439011+00:00
 -- url     : https://prove2.me/theorems/0b69006b-18dc-4ad8-b969-ed59168cf522
 -- title:

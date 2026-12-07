@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6c.hex_ad.Thm_TaylorInv_eq_A25
 -- name    : TaylorInv.eq_A25
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:32:27.918695+00:00
 -- url     : https://prove2.me/theorems/6cad5597-9a6c-4746-8d8b-9dffc4ca7e30
 -- title:

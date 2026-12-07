@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_6c.Thm_GlobalTheory_T_compactPart_centralizer_iff_integralUnits_of_model
 -- name    : GlobalTheory.T.compactPart_centralizer_iff_integralUnits_of_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:04:21.124774+00:00
 -- url     : https://prove2.me/theorems/cc6c56d6-86aa-562d-befc-8ef971781bbc

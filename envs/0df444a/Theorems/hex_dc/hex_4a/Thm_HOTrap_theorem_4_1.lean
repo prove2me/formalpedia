@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_dc.hex_4a.Thm_HOTrap_theorem_4_1
 -- name    : HOTrap.theorem_4_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:49:13.503336+00:00
 -- url     : https://prove2.me/theorems/dc4a75e9-4480-458d-a8ca-4d8daec706a0
 -- title:

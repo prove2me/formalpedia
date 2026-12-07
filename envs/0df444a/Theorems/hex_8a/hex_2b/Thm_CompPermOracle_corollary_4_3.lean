@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8a.hex_2b.Thm_CompPermOracle_corollary_4_3
 -- name    : CompPermOracle.corollary_4_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:55:08.247124+00:00
 -- url     : https://prove2.me/theorems/8a2b6014-203b-4e8f-9aba-7179f6105648
 -- title:

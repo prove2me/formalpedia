@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_90.Thm_GlobalTheory_T_stratifiedPhiModule_of_coproduct_cocycle
 -- name    : GlobalTheory.T.stratifiedPhiModule_of_coproduct_cocycle
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:09:25.137991+00:00
 -- url     : https://prove2.me/theorems/bc909ae5-1f46-5f02-b808-021bfdfaef96

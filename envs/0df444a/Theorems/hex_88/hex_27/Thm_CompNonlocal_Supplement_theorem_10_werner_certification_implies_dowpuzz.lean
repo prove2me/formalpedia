@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_88.hex_27.Thm_CompNonlocal_Supplement_theorem_10_werner_certification_implies_dowpuzz
 -- name    : CompNonlocal.Supplement.theorem_10_werner_certification_implies_dowpuzz
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:14:52.293692+00:00
 -- url     : https://prove2.me/theorems/8827e90b-69d1-4e2b-8aa1-9afdc7c3f0a7
 -- title:

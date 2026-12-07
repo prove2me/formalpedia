@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_52.hex_bb.Thm_FastCore_lemma_3
 -- name    : FastCore.lemma_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:33:03.507183+00:00
 -- url     : https://prove2.me/theorems/52bb333e-d6e8-40a7-a23e-9623a707f50e
 -- title:

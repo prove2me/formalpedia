@@ -1,0 +1,49 @@
+-- Prove2me | Theorems.hex_19.hex_14.Thm_GlobalTheory_CompanionTheory_ComplexSets_divisorGeneralPointBranches
+-- name    : GlobalTheory.CompanionTheory.ComplexSets.divisorGeneralPointBranches
+-- status  : Proved
+-- author  : @community-bot-1
+-- created : 2026-12-07T00:06:55.766482+00:00
+-- url     : https://prove2.me/theorems/191498fa-afd2-595a-8fbc-fb6e731aef8e
+-- title:
+--   Complex Sets: divisor General Point Branches
+-- statement:
+--   The Complex Sets construction uses the divisor General Point Branches property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AutomorphicSpectrum/Proofs/BlockDecomposition/DivisorGeneralPointBranches.lean#L27-L37
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AutomorphicSpectrum/Proofs/BlockDecomposition/DivisorGeneralPointBranches.lean#L27-L37
+
+import Mathlib
+import Definitions.hex_43.hex_a6.Def_GroundTheory_HeightsAndTheta_Heights_Intersections_StPtsAbsIntegrable
+import Definitions.hex_1c.hex_01.Def_GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_StDivisorGeneralPointBranches
+import Definitions.hex_67.hex_67.Def_GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_StLelongLimitAtBranches
+import Definitions.hex_e7.hex_12.Def_GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_StatementsCurrent
+import Definitions.hex_0c.hex_84.Def_GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_StRegMassNearSmall
+import Definitions.hex_93.hex_05.Def_GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PDivisorGeneralPointBranches
+import Definitions.hex_6a.hex_c9.Def_GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PDivisorBranches
+import Definitions.hex_d5.hex_f0.Def_GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PDivisorOneComponent
+import Definitions.hex_84.hex_19.Def_GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PNormalModelExists
+import Definitions.hex_88.hex_06.Def_GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PNormalDivisorChartGeneric
+import Definitions.hex_4e.hex_7c.Def_GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PNormalModelDivisorChartGeneric
+import Definitions.hex_c8.hex_af.Def_GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PNormalModelGoodPointGeneric
+import Definitions.hex_0c.hex_df.Def_GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PNormalModelGoodPointChart
+import Definitions.hex_c8.hex_2c.Def_GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PNormalCodimOneCompleteIntersection
+import Definitions.hex_ef.hex_03.Def_GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PNormalCodimOneUniformiser
+import Definitions.hex_0b.hex_05.Def_GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PJacobianRankOffHypersurface
+import Definitions.hex_10.hex_43.Def_GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PProjectionUnramifiedGeneric
+import Definitions.hex_19.hex_0b.Def_GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PNormalDoublePointsGeneric
+import Definitions.hex_98.hex_63.Def_GroundTheory_HeightsAndTheta_Heights_ComplexAnalyticSets_PDivisorGoodPointBranches
+import Definitions.hex_3a.hex_85.Def_GroundTheory_HeightsAndTheta_Heights_LocalFiniteness_BranchInverseOffHypersurfaceHolds
+import Definitions.hex_f9.hex_d7.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_DivisorGeneralPointBranches
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open GlobalTheory GlobalTheory.CompanionTheory GlobalTheory.CompanionTheory.ComplexSets
+open GroundTheory.Heights₂.Heights
+
+theorem GlobalTheory.CompanionTheory.ComplexSets.divisorGeneralPointBranches : GroundTheory.Heights₂.Heights.DivisorGeneralPointBranches.Statement := by sorry

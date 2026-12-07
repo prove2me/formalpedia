@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_27.Thm_GlobalTheory_VacBridge_mkD_coord
 -- name    : GlobalTheory.VacBridge.mkD_coord
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:18:02.677189+00:00
 -- url     : https://prove2.me/theorems/9027a535-3dc5-5548-9dff-a64a82c5c2d4

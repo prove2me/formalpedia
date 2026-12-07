@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f1.hex_20.Thm_ReserveLB_certificate_6_1
 -- name    : ReserveLB.certificate_6_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:35:13.285319+00:00
 -- url     : https://prove2.me/theorems/f1207089-330d-486e-a9b5-84d4c8a5abac
 -- title:

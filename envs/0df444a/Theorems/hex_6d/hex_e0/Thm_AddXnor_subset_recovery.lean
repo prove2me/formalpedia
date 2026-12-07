@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6d.hex_e0.Thm_AddXnor_subset_recovery
 -- name    : AddXnor.subset_recovery
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:58:11.567927+00:00
 -- url     : https://prove2.me/theorems/6de0c55f-231e-47c0-bc9d-4aa265c88d2c
 -- title:

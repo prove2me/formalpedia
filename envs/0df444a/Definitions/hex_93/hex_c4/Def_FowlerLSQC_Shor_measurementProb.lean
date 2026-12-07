@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_93.hex_c4.Def_FowlerLSQC_Shor_measurementProb
 -- name    : FowlerLSQC_Shor_measurementProb
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:35:29.776078+00:00
 -- url     : https://prove2.me/theorems/93c4e358-847c-402d-8bed-a95cdd340b16
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b6.hex_25.Def_FairExplore_Program
 -- name    : FairExplore_Program
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:15:24.88427+00:00
 -- url     : https://prove2.me/theorems/b6259e2b-d83e-434c-89f3-83c6e9d8210a
 -- title:

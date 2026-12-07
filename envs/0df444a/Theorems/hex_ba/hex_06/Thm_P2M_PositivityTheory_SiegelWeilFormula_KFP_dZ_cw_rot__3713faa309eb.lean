@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_06.Thm_P2M_PositivityTheory_SiegelWeilFormula_KFP_dZ_cw_rot__3713faa309eb
 -- name    : P2M_PositivityTheory_SiegelWeilFormula_KFP_dZ_cw_rot__3713faa309eb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:00:47.45756+00:00
 -- url     : https://prove2.me/theorems/ba063357-d1cc-51cb-a234-77300d468049

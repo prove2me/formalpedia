@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_91.Thm_GlobalTheory_RestPure_evFin_eq_zero
 -- name    : GlobalTheory.RestPure.evFin_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:01:07.0285+00:00
 -- url     : https://prove2.me/theorems/7f9150ea-4e5b-5c2e-a9c8-3bc65bf01e9e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_ea.Thm_GlobalTheory_RatSplitLat_colLat_span
 -- name    : GlobalTheory.RatSplitLat.colLat_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:53:58.223027+00:00
 -- url     : https://prove2.me/theorems/c4eae3e3-10c3-5572-94a4-6ec224dd1830

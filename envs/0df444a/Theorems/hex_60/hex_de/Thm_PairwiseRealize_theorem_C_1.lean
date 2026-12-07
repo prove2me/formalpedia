@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_60.hex_de.Thm_PairwiseRealize_theorem_C_1
 -- name    : PairwiseRealize.theorem_C_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:56:37.644924+00:00
 -- url     : https://prove2.me/theorems/60de0b4d-714e-4ae6-a4d5-9e0209dce124
 -- title:

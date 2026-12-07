@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4b.hex_18.Thm_PairwiseRealize_sec_A_2_spectral_bound
 -- name    : PairwiseRealize.sec_A_2_spectral_bound
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:55:40.795197+00:00
 -- url     : https://prove2.me/theorems/4b186825-f156-48b1-a1f3-98c72613a61b
 -- title:

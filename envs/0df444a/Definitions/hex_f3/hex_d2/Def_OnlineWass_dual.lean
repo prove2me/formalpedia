@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f3.hex_d2.Def_OnlineWass_dual
 -- name    : OnlineWass_dual
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:16:53.930087+00:00
 -- url     : https://prove2.me/theorems/f3d2252d-594a-4887-a03e-e0f2ba1c70db
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_40.Thm_GlobalTheory_T_totalTensorThetaLift_eq_of_schwartz_eq
 -- name    : GlobalTheory.T.totalTensorThetaLift_eq_of_schwartz_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:29:19.03443+00:00
 -- url     : https://prove2.me/theorems/1040b69c-5bb8-5674-9489-a23747aabc51

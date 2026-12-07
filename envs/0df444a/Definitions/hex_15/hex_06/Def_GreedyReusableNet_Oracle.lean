@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_15.hex_06.Def_GreedyReusableNet_Oracle
 -- name    : GreedyReusableNet_Oracle
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:34:04.423456+00:00
 -- url     : https://prove2.me/theorems/1506d667-6924-4ce4-b9d8-eff2c8a1dcb2
 -- title:

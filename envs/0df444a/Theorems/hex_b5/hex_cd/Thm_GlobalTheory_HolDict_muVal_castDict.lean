@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_cd.Thm_GlobalTheory_HolDict_muVal_castDict
 -- name    : GlobalTheory.HolDict.muVal_castDict
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:40:06.446938+00:00
 -- url     : https://prove2.me/theorems/b5cdf164-712e-5a47-bd57-93f42327c09a

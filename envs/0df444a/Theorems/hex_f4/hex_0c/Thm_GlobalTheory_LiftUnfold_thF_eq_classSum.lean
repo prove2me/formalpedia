@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_0c.Thm_GlobalTheory_LiftUnfold_thF_eq_classSum
 -- name    : GlobalTheory.LiftUnfold.thF_eq_classSum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:17:30.68442+00:00
 -- url     : https://prove2.me/theorems/f40cfca7-8488-5bd6-ab29-aad4d2bd5dfb

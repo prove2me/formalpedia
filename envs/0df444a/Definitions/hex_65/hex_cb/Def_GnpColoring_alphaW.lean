@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_65.hex_cb.Def_GnpColoring_alphaW
 -- name    : GnpColoring_alphaW
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:30:24.277613+00:00
 -- url     : https://prove2.me/theorems/65cbc668-9211-4adb-80bb-39789de157e5
 -- title:

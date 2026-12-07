@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ed.hex_03.Def_AccessibleMaps_dilationMap
 -- name    : AccessibleMaps_dilationMap
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T16:05:39.00479+00:00
 -- url     : https://prove2.me/theorems/ed03100e-ac20-4e91-bd9b-12809321a8e6
 -- title:

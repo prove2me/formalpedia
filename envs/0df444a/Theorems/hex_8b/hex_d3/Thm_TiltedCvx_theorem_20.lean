@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8b.hex_d3.Thm_TiltedCvx_theorem_20
 -- name    : TiltedCvx.theorem_20
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:41:26.030083+00:00
 -- url     : https://prove2.me/theorems/8bd35e7c-a14f-4df7-b2c4-7fbc00bd6a4c
 -- title:

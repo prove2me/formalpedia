@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_af.hex_9e.Def_PreservePast_sourceExp
 -- name    : PreservePast_sourceExp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T10:39:32.439704+00:00
 -- url     : https://prove2.me/theorems/af9e4474-291d-4937-83fc-58daf87a463f
 -- title:

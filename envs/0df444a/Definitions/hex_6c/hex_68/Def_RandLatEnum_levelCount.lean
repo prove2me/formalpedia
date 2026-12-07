@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6c.hex_68.Def_RandLatEnum_levelCount
 -- name    : RandLatEnum_levelCount
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:13:00.81441+00:00
 -- url     : https://prove2.me/theorems/6c68ce4e-9d26-4f6f-97b5-931c0eaf382c
 -- title:

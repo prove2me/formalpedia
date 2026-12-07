@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_48.hex_26.Def_CompPermOracle_spechtBlock
 -- name    : CompPermOracle_spechtBlock
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:47:17.042082+00:00
 -- url     : https://prove2.me/theorems/4826dbe9-745e-4336-a254-ff131cf52d5b
 -- title:

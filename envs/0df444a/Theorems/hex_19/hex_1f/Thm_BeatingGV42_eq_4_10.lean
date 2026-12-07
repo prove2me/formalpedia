@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_19.hex_1f.Thm_BeatingGV42_eq_4_10
 -- name    : BeatingGV42.eq_4_10
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:33:15.290363+00:00
 -- url     : https://prove2.me/theorems/191f806c-b395-457c-b7e5-de310df96b1a
 -- title:

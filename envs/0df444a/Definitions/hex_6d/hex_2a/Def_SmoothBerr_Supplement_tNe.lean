@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6d.hex_2a.Def_SmoothBerr_Supplement_tNe
 -- name    : SmoothBerr_Supplement_tNe
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:55:23.948569+00:00
 -- url     : https://prove2.me/theorems/6d2ae002-9272-403d-9fe8-4b571a9ec7a2
 -- title:

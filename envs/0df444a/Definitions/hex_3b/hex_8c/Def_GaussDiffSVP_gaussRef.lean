@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3b.hex_8c.Def_GaussDiffSVP_gaussRef
 -- name    : GaussDiffSVP_gaussRef
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T22:00:49.805356+00:00
 -- url     : https://prove2.me/theorems/3b8c4e11-6eda-4130-87aa-d58deb5711de
 -- title:

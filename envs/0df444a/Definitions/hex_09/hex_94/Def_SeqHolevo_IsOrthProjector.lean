@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_09.hex_94.Def_SeqHolevo_IsOrthProjector
 -- name    : SeqHolevo_IsOrthProjector
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:58:28.205845+00:00
 -- url     : https://prove2.me/theorems/09947772-de2d-4ae1-b9d9-fedef16c73ba
 -- title:

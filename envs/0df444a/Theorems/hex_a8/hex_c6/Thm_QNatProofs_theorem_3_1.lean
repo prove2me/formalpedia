@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a8.hex_c6.Thm_QNatProofs_theorem_3_1
 -- name    : QNatProofs.theorem_3_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T22:02:45.250855+00:00
 -- url     : https://prove2.me/theorems/a8c6b44a-cba0-4753-9a24-58c5297e67ef
 -- title:

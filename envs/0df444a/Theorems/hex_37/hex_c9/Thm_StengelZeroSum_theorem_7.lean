@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_37.hex_c9.Thm_StengelZeroSum_theorem_7
 -- name    : StengelZeroSum.theorem_7
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:04:43.196001+00:00
 -- url     : https://prove2.me/theorems/37c910ba-ed29-4c80-b915-c9f093a5e46d
 -- title:

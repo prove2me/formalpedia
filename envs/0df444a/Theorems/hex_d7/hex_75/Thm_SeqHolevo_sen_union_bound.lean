@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d7.hex_75.Thm_SeqHolevo_sen_union_bound
 -- name    : SeqHolevo.sen_union_bound
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:59:31.524886+00:00
 -- url     : https://prove2.me/theorems/d7750e3d-adf6-45ed-ad71-27162697a4e5
 -- title:

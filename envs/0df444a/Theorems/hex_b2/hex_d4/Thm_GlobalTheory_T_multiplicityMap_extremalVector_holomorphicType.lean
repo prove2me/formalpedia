@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_d4.Thm_GlobalTheory_T_multiplicityMap_extremalVector_holomorphicType
 -- name    : GlobalTheory.T.multiplicityMap_extremalVector_holomorphicType
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T19:10:46.77166+00:00
 -- url     : https://prove2.me/theorems/b2d4b694-1443-5714-a98a-0b34e27d509f

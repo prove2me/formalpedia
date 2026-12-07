@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_23.hex_cc.Def_SNPTreedepth_ptype
 -- name    : SNPTreedepth_ptype
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:27:03.091604+00:00
 -- url     : https://prove2.me/theorems/23cca0c9-a7f8-4852-b753-20fdcd63a23d
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fc.hex_60.Def_SpedalieriQHT_pureState
 -- name    : SpedalieriQHT_pureState
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:47:01.618919+00:00
 -- url     : https://prove2.me/theorems/fc6057c5-8287-44e9-a3f6-1d3c8448f134
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_cb.Thm_GlobalTheory_TempSat_deg_eq_one_of_isCusp
 -- name    : GlobalTheory.TempSat.deg_eq_one_of_isCusp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:25:22.210567+00:00
 -- url     : https://prove2.me/theorems/9dcba0c2-cc0b-523d-ac9e-4a3a1bc0435a

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_dd.hex_cc.Def_LearnManip_dissemObjective
 -- name    : LearnManip_dissemObjective
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:57:23.877071+00:00
 -- url     : https://prove2.me/theorems/ddcca830-fbbd-445b-800d-8b3ab9e4d753
 -- title:

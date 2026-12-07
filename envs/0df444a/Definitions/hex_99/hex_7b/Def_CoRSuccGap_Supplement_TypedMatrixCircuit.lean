@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_99.hex_7b.Def_CoRSuccGap_Supplement_TypedMatrixCircuit
 -- name    : CoRSuccGap_Supplement_TypedMatrixCircuit
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T00:39:14.241105+00:00
 -- url     : https://prove2.me/theorems/997b51c5-0177-428f-9ab8-76e9c2a9a855
 -- title:

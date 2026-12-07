@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_cd.Thm_PositivityTheory_ThKG_Loc_kerI
 -- name    : PositivityTheory.ThKG.Loc.kerI
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:25:32.072531+00:00
 -- url     : https://prove2.me/theorems/6dcdc0e6-a8bf-5ccf-bf77-ca739328d6a8

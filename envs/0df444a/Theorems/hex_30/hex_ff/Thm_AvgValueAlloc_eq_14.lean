@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_30.hex_ff.Thm_AvgValueAlloc_eq_14
 -- name    : AvgValueAlloc.eq_14
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:37:26.232974+00:00
 -- url     : https://prove2.me/theorems/30ff1d22-89e1-42c6-bb79-41658e6944f7
 -- title:

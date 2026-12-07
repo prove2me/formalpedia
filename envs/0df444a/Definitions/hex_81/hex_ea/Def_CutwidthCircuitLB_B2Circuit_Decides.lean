@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_81.hex_ea.Def_CutwidthCircuitLB_B2Circuit_Decides
 -- name    : CutwidthCircuitLB_B2Circuit_Decides
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:27:36.792609+00:00
 -- url     : https://prove2.me/theorems/81ea27db-40d1-484e-aeb3-276af028162d
 -- title:

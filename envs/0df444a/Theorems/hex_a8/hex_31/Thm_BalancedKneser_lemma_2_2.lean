@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a8.hex_31.Thm_BalancedKneser_lemma_2_2
 -- name    : BalancedKneser.lemma_2_2
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:46:21.362684+00:00
 -- url     : https://prove2.me/theorems/a8314454-8caf-4702-a250-5aaa4e801c80
 -- title:

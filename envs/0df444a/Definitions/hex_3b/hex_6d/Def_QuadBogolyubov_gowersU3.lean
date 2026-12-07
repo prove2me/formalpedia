@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3b.hex_6d.Def_QuadBogolyubov_gowersU3
 -- name    : QuadBogolyubov_gowersU3
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:02:38.350856+00:00
 -- url     : https://prove2.me/theorems/3b6d2fc3-b93e-43e4-8063-2e2beac505b4
 -- title:

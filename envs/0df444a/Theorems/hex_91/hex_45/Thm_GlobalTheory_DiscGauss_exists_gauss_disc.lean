@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_45.Thm_GlobalTheory_DiscGauss_exists_gauss_disc
 -- name    : GlobalTheory.DiscGauss.exists_gauss_disc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T20:16:28.300896+00:00
 -- url     : https://prove2.me/theorems/9145927c-c4ba-5bb3-acf1-9969158e1e3e

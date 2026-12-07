@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_43.hex_22.Thm_OceanPlastic_proposition_2a
 -- name    : OceanPlastic.proposition_2a
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:52:27.111226+00:00
 -- url     : https://prove2.me/theorems/43222808-ed32-4a45-aa89-c81f7f0c3bde
 -- title:

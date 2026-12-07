@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cd.hex_bc.Def_AccessibleMaps_trB
 -- name    : AccessibleMaps_trB
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T16:00:51.034172+00:00
 -- url     : https://prove2.me/theorems/cdbc89f3-8153-4341-a040-4c38d25c16f4
 -- title:

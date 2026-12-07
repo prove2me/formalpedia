@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cc.hex_1d.Def_RGGThreshold_PhiS
 -- name    : RGGThreshold_PhiS
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:59:40.457466+00:00
 -- url     : https://prove2.me/theorems/cc1dc9b2-f0e7-45c9-8a1f-99557219e8b5
 -- title:

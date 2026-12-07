@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_99.hex_be.Def_NNPartTree_Cuts
 -- name    : NNPartTree_Cuts
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:07:42.537065+00:00
 -- url     : https://prove2.me/theorems/99be0f42-339c-46d0-8ec8-931aa1752796
 -- title:

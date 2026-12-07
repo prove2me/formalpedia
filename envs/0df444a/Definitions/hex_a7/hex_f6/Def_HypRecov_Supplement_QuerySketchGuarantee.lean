@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a7.hex_f6.Def_HypRecov_Supplement_QuerySketchGuarantee
 -- name    : HypRecov_Supplement_QuerySketchGuarantee
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T03:23:34.058132+00:00
 -- url     : https://prove2.me/theorems/a7f6b33f-18fc-4e8b-ad43-de07fdefb990
 -- title:

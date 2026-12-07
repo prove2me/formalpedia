@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_ed.Thm_GlobalTheory_BCT_UnitStable_eventually_separable
 -- name    : GlobalTheory.BCT.UnitStable.eventually_separable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:53:25.957211+00:00
 -- url     : https://prove2.me/theorems/9aed7ae7-7323-5269-9d54-08ee28d6f934

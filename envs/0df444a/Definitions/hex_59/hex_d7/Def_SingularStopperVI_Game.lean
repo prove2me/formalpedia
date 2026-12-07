@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_59.hex_d7.Def_SingularStopperVI_Game
 -- name    : SingularStopperVI_Game
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:36:54.04985+00:00
 -- url     : https://prove2.me/theorems/59d71013-bf65-48fb-9612-c5bfa49a8965
 -- title:

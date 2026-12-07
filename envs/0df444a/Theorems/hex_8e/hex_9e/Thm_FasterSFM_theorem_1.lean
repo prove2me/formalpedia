@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8e.hex_9e.Thm_FasterSFM_theorem_1
 -- name    : FasterSFM.theorem_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:34:33.390193+00:00
 -- url     : https://prove2.me/theorems/8e9e5c61-d758-40d4-a945-f0379ffd283f
 -- title:

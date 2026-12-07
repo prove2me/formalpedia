@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_ed.Thm_GlobalTheory_Cyc_ExpKernel_expStar_unramified
 -- name    : GlobalTheory.Cyc.ExpKernel.expStar_unramified
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:36:03.493533+00:00
 -- url     : https://prove2.me/theorems/73edb35a-5257-58ed-90d0-2c4ec201e7ab

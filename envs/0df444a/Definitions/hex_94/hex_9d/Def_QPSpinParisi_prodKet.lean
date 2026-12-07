@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_94.hex_9d.Def_QPSpinParisi_prodKet
 -- name    : QPSpinParisi_prodKet
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:00:45.764639+00:00
 -- url     : https://prove2.me/theorems/949d65a3-1846-469d-aa28-e355e24d383a
 -- title:

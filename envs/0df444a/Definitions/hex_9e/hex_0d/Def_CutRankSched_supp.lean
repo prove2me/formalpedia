@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9e.hex_0d.Def_CutRankSched_supp
 -- name    : CutRankSched_supp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T13:30:31.266938+00:00
 -- url     : https://prove2.me/theorems/9e0d514d-4b58-44d8-9ab4-4aa1fdc39480
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d4.hex_27.Def_ComplementarySourcing_candidateProfit2
 -- name    : ComplementarySourcing_candidateProfit2
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:06:38.740999+00:00
 -- url     : https://prove2.me/theorems/d427f654-a8a0-45fe-9791-31ab0f450e8a
 -- title:

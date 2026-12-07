@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_54.hex_e9.Def_FiniteMemPOMDP_blockStrategy
 -- name    : FiniteMemPOMDP_blockStrategy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:33:51.093671+00:00
 -- url     : https://prove2.me/theorems/54e9144d-dd5b-4462-ba51-3e68e4a6b2ac
 -- title:

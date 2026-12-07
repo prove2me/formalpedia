@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_70.Thm_PositivityTheory_Rg_BcB_F_Eig_IndexUAAux_conj_val
 -- name    : PositivityTheory.Rg.BcB.F.Eig.IndexUAAux.conj_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:35:40.432616+00:00
 -- url     : https://prove2.me/theorems/8270a371-1110-5e2d-9893-efff84da1cc2

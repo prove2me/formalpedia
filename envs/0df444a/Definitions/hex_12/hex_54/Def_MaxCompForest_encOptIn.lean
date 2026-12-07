@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_12.hex_54.Def_MaxCompForest_encOptIn
 -- name    : MaxCompForest_encOptIn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:37:30.7652+00:00
 -- url     : https://prove2.me/theorems/1254bf05-08bd-46b0-9fcd-e20409e5680d
 -- title:

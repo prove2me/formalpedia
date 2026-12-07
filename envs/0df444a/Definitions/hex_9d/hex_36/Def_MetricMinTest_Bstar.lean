@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9d.hex_36.Def_MetricMinTest_Bstar
 -- name    : MetricMinTest_Bstar
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:10:37.368201+00:00
 -- url     : https://prove2.me/theorems/9d3622ac-8171-4616-8995-553703711f51
 -- title:

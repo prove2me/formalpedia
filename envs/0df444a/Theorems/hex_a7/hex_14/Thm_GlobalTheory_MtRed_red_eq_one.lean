@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_14.Thm_GlobalTheory_MtRed_red_eq_one
 -- name    : GlobalTheory.MtRed.red_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T20:48:10.924746+00:00
 -- url     : https://prove2.me/theorems/a7148e4a-38da-593d-8696-45a5108e3620

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_11.hex_47.Def_RandOrderSort_mkTree
 -- name    : RandOrderSort_mkTree
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:03:08.829935+00:00
 -- url     : https://prove2.me/theorems/1147eb95-5e3e-4db3-b2c7-39e72752766c
 -- title:

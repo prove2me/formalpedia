@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_9d.Thm_GlobalTheory_TwClassForms_gram_delta
 -- name    : GlobalTheory.TwClassForms.gram_delta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:14:33.842038+00:00
 -- url     : https://prove2.me/theorems/4b9d63dc-0b8d-50db-8563-953076f632ec

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_57.hex_5c.Def_QSDMixing_GU_hecke
 -- name    : QSDMixing_GU_hecke
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:51:51.447746+00:00
 -- url     : https://prove2.me/theorems/575c00a5-87db-40d2-8261-857c36edc40f
 -- title:

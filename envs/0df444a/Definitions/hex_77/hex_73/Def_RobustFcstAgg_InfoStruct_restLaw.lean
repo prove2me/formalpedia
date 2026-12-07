@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_77.hex_73.Def_RobustFcstAgg_InfoStruct_restLaw
 -- name    : RobustFcstAgg_InfoStruct_restLaw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:45:18.987194+00:00
 -- url     : https://prove2.me/theorems/77734e64-36dd-498a-b00d-ab84c860d35e
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_b0.Thm_GlobalTheory_SchrCyclic_eq_one_of_pow_near
 -- name    : GlobalTheory.SchrCyclic.eq_one_of_pow_near
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:55:37.264654+00:00
 -- url     : https://prove2.me/theorems/3ab0d871-6373-5718-abe8-e4313dacd296

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_44.hex_d9.Def_RedundancyHT_load
 -- name    : RedundancyHT_load
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:24:47.098584+00:00
 -- url     : https://prove2.me/theorems/44d97dd1-e685-4586-8779-cce87b55daa8
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_4e.Thm_PositivityTheory_Rg_BcB_G3_Count2P_rel_equiv
 -- name    : PositivityTheory.Rg.BcB.G3.Count2P.rel_equiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:34:18.155516+00:00
 -- url     : https://prove2.me/theorems/c44e354c-d0f4-59df-948e-40f4be74fe45

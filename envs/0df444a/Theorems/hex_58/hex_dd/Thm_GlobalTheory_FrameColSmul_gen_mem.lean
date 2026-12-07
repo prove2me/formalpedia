@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_dd.Thm_GlobalTheory_FrameColSmul_gen_mem
 -- name    : GlobalTheory.FrameColSmul.gen_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:40:21.837677+00:00
 -- url     : https://prove2.me/theorems/58dd0344-542e-51be-b190-735a09cba17c

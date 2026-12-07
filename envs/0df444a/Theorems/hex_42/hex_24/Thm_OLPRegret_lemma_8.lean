@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_42.hex_24.Thm_OLPRegret_lemma_8
 -- name    : OLPRegret.lemma_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T14:05:53.92947+00:00
 -- url     : https://prove2.me/theorems/4224d26a-45c6-4985-9a56-1e2ab928cc81
 -- title:

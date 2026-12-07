@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9c.hex_93.Def_EllipsoidFitting_pointLaw
 -- name    : EllipsoidFitting_pointLaw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:41:16.702167+00:00
 -- url     : https://prove2.me/theorems/9c93967f-938f-4f4c-8478-010658df888f
 -- title:

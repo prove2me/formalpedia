@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_3e.Thm_GlobalTheory_WtClass_exists_joint_beig
 -- name    : GlobalTheory.WtClass.exists_joint_beig
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:16:48.790474+00:00
 -- url     : https://prove2.me/theorems/f93e77fd-225c-56d5-974c-3d8487de8730

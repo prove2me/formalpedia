@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6a.hex_59.Def_TIESharp_Supplement_ratioBound
 -- name    : TIESharp_Supplement_ratioBound
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:54:04.653182+00:00
 -- url     : https://prove2.me/theorems/6a597867-d928-4798-95e9-14bfaf9072fb
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8e.hex_a7.Thm_WildeQIT_Wiretap_regularized_eq
 -- name    : WildeQIT.Wiretap.regularized_eq
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T04:28:15.356104+00:00
 -- url     : https://prove2.me/theorems/8ea7a56d-7026-4000-9c3a-3e34712fd023
 -- title:

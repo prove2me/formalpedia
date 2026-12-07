@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_28.hex_d2.Def_BilatMatch_Supplement_betaAlpha
 -- name    : BilatMatch_Supplement_betaAlpha
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:27:12.072344+00:00
 -- url     : https://prove2.me/theorems/28d282b5-cced-4a6c-991d-1c4ec9af4177
 -- title:

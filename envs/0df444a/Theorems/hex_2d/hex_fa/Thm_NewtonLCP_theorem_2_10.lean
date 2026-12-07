@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2d.hex_fa.Thm_NewtonLCP_theorem_2_10
 -- name    : NewtonLCP.theorem_2_10
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:28:45.295503+00:00
 -- url     : https://prove2.me/theorems/2dfa07b2-a9c1-401c-af28-ebb93ba8e8ee
 -- title:

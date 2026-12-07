@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_22.hex_19.Def_SpencerEight_LH
 -- name    : SpencerEight_LH
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:10:18.426804+00:00
 -- url     : https://prove2.me/theorems/2219ec85-5a37-4cf7-89d8-05270f0ad396
 -- title:

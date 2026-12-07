@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_0b.Thm_GlobalTheory_LiftUnfold_thF_eq_classSum_ofPre
 -- name    : GlobalTheory.LiftUnfold.thF_eq_classSum_ofPre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:31:25.133583+00:00
 -- url     : https://prove2.me/theorems/080b128a-96d3-5b01-830b-94900eedb50e

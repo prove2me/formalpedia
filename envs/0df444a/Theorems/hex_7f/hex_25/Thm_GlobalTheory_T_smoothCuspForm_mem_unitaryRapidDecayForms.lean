@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_25.Thm_GlobalTheory_T_smoothCuspForm_mem_unitaryRapidDecayForms
 -- name    : GlobalTheory.T.smoothCuspForm_mem_unitaryRapidDecayForms
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:10:46.05449+00:00
 -- url     : https://prove2.me/theorems/7f25dcfd-7365-5ffa-bc01-ab199316e254

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_30.hex_90.Thm_QaryCVP_lemma_3_2
 -- name    : QaryCVP.lemma_3_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:59:53.030449+00:00
 -- url     : https://prove2.me/theorems/3090f8e2-9b46-4cf0-ac25-21e8d0d118c6
 -- title:

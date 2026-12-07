@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0e.hex_79.Def_GeomRescale_Reachable
 -- name    : GeomRescale_Reachable
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:19:40.40014+00:00
 -- url     : https://prove2.me/theorems/0e7990e5-34d7-4991-8266-6ea6d944e6e2
 -- title:

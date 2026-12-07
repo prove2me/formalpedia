@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_21.hex_4b.Def_AvgPHETH_PO
 -- name    : AvgPHETH_PO
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:28:53.470028+00:00
 -- url     : https://prove2.me/theorems/214b6568-caa9-42ae-813c-6e2c7c051cc8
 -- title:

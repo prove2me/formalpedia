@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_09.hex_48.Thm_GuoZhaoADRC_v2_derivative_3_27
 -- name    : GuoZhaoADRC.v2_derivative_3_27
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:42:26.229023+00:00
 -- url     : https://prove2.me/theorems/09480276-8af4-4910-b450-1b094bc24cdc
 -- title:

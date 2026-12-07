@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5c.hex_01.Def_GyoriLovasz_IsWitness
 -- name    : GyoriLovasz_IsWitness
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:51:57.536693+00:00
 -- url     : https://prove2.me/theorems/5c0168d0-001b-4a13-902a-bc78ea0919c3
 -- title:

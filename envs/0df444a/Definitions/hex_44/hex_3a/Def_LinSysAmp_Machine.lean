@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_44.hex_3a.Def_LinSysAmp_Machine
 -- name    : LinSysAmp_Machine
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T15:57:11.085526+00:00
 -- url     : https://prove2.me/theorems/443a0283-94a0-44c1-af4e-5caaa1a9d855
 -- title:

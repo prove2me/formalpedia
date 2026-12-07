@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_01.hex_91.Def_HDXHitting_colourMean
 -- name    : HDXHitting_colourMean
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:56:33.665408+00:00
 -- url     : https://prove2.me/theorems/0191a480-039e-4850-91fd-04da8f09a534
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_78.hex_36.Def_InflMaxAdapt_activProb
 -- name    : InflMaxAdapt_activProb
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T16:37:09.648215+00:00
 -- url     : https://prove2.me/theorems/7836fa6c-5a24-4a49-bef8-4a1367a696a0
 -- title:

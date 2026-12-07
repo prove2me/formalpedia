@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_23.hex_f8.Def_MetricMSO_Supplement_XSat
 -- name    : MetricMSO_Supplement_XSat
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:54:05.093771+00:00
 -- url     : https://prove2.me/theorems/23f84b46-580a-41b6-9982-52118c72937b
 -- title:

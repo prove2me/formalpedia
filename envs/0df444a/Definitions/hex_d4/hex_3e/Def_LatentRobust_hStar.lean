@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d4.hex_3e.Def_LatentRobust_hStar
 -- name    : LatentRobust_hStar
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:20:28.86474+00:00
 -- url     : https://prove2.me/theorems/d43e6057-7f12-40b7-975a-8d18d05b9a89
 -- title:

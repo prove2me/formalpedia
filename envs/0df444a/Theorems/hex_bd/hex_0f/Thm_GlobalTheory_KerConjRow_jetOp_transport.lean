@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_0f.Thm_GlobalTheory_KerConjRow_jetOp_transport
 -- name    : GlobalTheory.KerConjRow.jetOp_transport
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:42:41.086607+00:00
 -- url     : https://prove2.me/theorems/bd0fb66f-7694-5315-9e9f-5b4e9dc099be

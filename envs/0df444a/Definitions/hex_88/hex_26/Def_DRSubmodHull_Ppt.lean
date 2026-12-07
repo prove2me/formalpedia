@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_88.hex_26.Def_DRSubmodHull_Ppt
 -- name    : DRSubmodHull_Ppt
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:25:03.784885+00:00
 -- url     : https://prove2.me/theorems/88269117-fff2-491a-8549-e5a0d5b91120
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1c.hex_f9.Def_SelfCorrect3D_Memory_IsCPTP
 -- name    : SelfCorrect3D_Memory_IsCPTP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:30:48.819356+00:00
 -- url     : https://prove2.me/theorems/1cf9f6de-fdae-4707-9230-3c3d57e00150
 -- title:

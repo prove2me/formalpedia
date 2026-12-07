@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_47.Thm_PositivityTheory_AdelicQuotientData_PKEq1_law_fC
 -- name    : PositivityTheory.AdelicQuotientData.PKEq1.law_fC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:29:21.521033+00:00
 -- url     : https://prove2.me/theorems/4047e64c-0754-5ade-be82-86cdc4c1a687

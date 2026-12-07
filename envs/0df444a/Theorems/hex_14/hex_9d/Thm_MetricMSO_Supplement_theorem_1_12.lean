@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_14.hex_9d.Thm_MetricMSO_Supplement_theorem_1_12
 -- name    : MetricMSO.Supplement.theorem_1_12
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:03:42.640748+00:00
 -- url     : https://prove2.me/theorems/149d723e-8c15-4d9b-85ca-c21eff81b5d4
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_80.Thm_GlobalTheory_ThK_FrameGram_col_eq
 -- name    : GlobalTheory.ThK.FrameGram.col_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:11:44.941613+00:00
 -- url     : https://prove2.me/theorems/ea8034c7-d78c-574e-a070-e994ae6b4e1d

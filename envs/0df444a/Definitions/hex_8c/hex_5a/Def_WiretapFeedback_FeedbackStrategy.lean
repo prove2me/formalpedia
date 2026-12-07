@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8c.hex_5a.Def_WiretapFeedback_FeedbackStrategy
 -- name    : WiretapFeedback_FeedbackStrategy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:23:50.510865+00:00
 -- url     : https://prove2.me/theorems/8c5a7243-6865-43a6-bd49-aad7d52ae521
 -- title:

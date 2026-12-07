@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_13.Thm_GlobalTheory_LowForm_lower_of_parts
 -- name    : GlobalTheory.LowForm.lower_of_parts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:26:52.500693+00:00
 -- url     : https://prove2.me/theorems/b013765a-a94a-5232-85e9-1e92eb3ec6fb

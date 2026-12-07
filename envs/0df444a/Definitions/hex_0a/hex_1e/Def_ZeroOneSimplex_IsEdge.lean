@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0a.hex_1e.Def_ZeroOneSimplex_IsEdge
 -- name    : ZeroOneSimplex_IsEdge
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:49:16.79985+00:00
 -- url     : https://prove2.me/theorems/0a1efd31-35cf-4b5a-9c85-de610390d2f9
 -- title:

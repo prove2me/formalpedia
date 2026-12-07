@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_28.hex_2d.Def_RobustFcstAgg_Supplement_HasInterQueries
 -- name    : RobustFcstAgg_Supplement_HasInterQueries
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T10:36:35.529066+00:00
 -- url     : https://prove2.me/theorems/282dd26f-548f-4438-9bfc-8779d41733ad
 -- title:

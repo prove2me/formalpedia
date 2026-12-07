@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_58.hex_2a.Def_TreeMultiflow_IsInternal
 -- name    : TreeMultiflow_IsInternal
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T23:58:09.338966+00:00
 -- url     : https://prove2.me/theorems/582a8a69-0fcb-43ed-bfbe-cdd7765e5832
 -- title:

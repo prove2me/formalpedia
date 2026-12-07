@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_d2.Thm_PositivityTheory_AdelicQuotientData_kir_of
 -- name    : PositivityTheory.AdelicQuotientData.kir_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:33:08.52658+00:00
 -- url     : https://prove2.me/theorems/3cd2687e-d32d-5df1-b8ae-98b15a450d09

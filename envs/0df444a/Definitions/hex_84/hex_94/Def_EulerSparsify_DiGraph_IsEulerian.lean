@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_84.hex_94.Def_EulerSparsify_DiGraph_IsEulerian
 -- name    : EulerSparsify_DiGraph_IsEulerian
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:33:14.758195+00:00
 -- url     : https://prove2.me/theorems/8494f4a9-8959-4d2f-aa16-ac45dbe63e0f
 -- title:

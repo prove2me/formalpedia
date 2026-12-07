@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3c.hex_40.Def_FoundationsRL_StatLearning_IsWellSpecified
 -- name    : FoundationsRL_StatLearning_IsWellSpecified
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:18:25.003679+00:00
 -- url     : https://prove2.me/theorems/3c40f267-4119-455c-9d7d-7e69782857d9
 -- title:

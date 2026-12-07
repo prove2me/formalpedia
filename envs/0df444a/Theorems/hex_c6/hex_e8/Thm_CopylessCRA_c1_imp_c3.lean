@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c6.hex_e8.Thm_CopylessCRA_c1_imp_c3
 -- name    : CopylessCRA.c1_imp_c3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:46:26.805966+00:00
 -- url     : https://prove2.me/theorems/c6e8ebe3-9e49-4390-bb48-8214a395d858
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9a.hex_6e.Thm_MultimodularDocks_lemma_C_1
 -- name    : MultimodularDocks.lemma_C_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:39:24.148505+00:00
 -- url     : https://prove2.me/theorems/9a6ec815-beb0-44cf-9e3a-a92ed75ad050
 -- title:

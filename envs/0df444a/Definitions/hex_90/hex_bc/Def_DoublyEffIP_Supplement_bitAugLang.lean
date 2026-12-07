@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_90.hex_bc.Def_DoublyEffIP_Supplement_bitAugLang
 -- name    : DoublyEffIP_Supplement_bitAugLang
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:42:20.594856+00:00
 -- url     : https://prove2.me/theorems/90bc252b-d631-472e-a441-4d481ba478b8
 -- title:

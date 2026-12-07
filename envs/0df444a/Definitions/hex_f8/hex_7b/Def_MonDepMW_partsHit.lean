@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f8.hex_7b.Def_MonDepMW_partsHit
 -- name    : MonDepMW_partsHit
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:47:04.417166+00:00
 -- url     : https://prove2.me/theorems/f87be43a-0d76-4155-b08c-cfa6d7e8eb41
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_79.hex_b7.Def_TIEMaximin_Reservation
 -- name    : TIEMaximin_Reservation
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:43:52.604863+00:00
 -- url     : https://prove2.me/theorems/79b7f68d-c585-4176-ba63-7e69a1b692c5
 -- title:

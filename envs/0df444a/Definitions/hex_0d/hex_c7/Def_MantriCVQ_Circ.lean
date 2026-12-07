@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0d.hex_c7.Def_MantriCVQ_Circ
 -- name    : MantriCVQ_Circ
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:09:30.89763+00:00
 -- url     : https://prove2.me/theorems/0dc7f42a-9016-4f9f-8dad-41323308fa56
 -- title:

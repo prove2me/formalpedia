@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_12.hex_52.Def_CompNonlocal_IsCertificateFor
 -- name    : CompNonlocal_IsCertificateFor
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:46:37.594502+00:00
 -- url     : https://prove2.me/theorems/1252f545-afd7-4847-b07e-a47652b53ad4
 -- title:

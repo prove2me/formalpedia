@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_15.hex_91.Def_OptimalSignalEnsembles_chiStar
 -- name    : OptimalSignalEnsembles_chiStar
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T03:18:38.751343+00:00
 -- url     : https://prove2.me/theorems/1591dece-bfb1-46e9-a5ac-0554f2e086c3
 -- title:

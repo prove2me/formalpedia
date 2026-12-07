@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_79.hex_75.Thm_StationaryBwK_martingale_Z
 -- name    : StationaryBwK.martingale_Z
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:52:14.280363+00:00
 -- url     : https://prove2.me/theorems/7975e6a3-de61-46ed-99f3-9b381bf069a7
 -- title:

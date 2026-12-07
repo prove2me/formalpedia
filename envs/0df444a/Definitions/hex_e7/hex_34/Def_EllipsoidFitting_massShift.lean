@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e7.hex_34.Def_EllipsoidFitting_massShift
 -- name    : EllipsoidFitting_massShift
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:43:56.485342+00:00
 -- url     : https://prove2.me/theorems/e7342ebb-a1a3-48be-a848-56322dc1979a
 -- title:

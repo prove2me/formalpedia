@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_51.hex_d1.Def_RepellingPairs_RealFlow
 -- name    : RepellingPairs_RealFlow
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:05:14.719427+00:00
 -- url     : https://prove2.me/theorems/51d163a3-e819-43e3-a6ff-7eb6d14cf14f
 -- title:

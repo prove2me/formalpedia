@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_0c.hex_93.Thm_ObsArrivalPricing_proposition_3
 -- name    : ObsArrivalPricing.proposition_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T12:43:47.41459+00:00
 -- url     : https://prove2.me/theorems/0c939336-f7b6-4e14-af90-11670ef0cebe
 -- title:

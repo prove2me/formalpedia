@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_62.hex_4e.Def_KMeansTaper_phiLoc
 -- name    : KMeansTaper_phiLoc
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T17:06:03.519385+00:00
 -- url     : https://prove2.me/theorems/624e829d-4bd2-4f04-b801-70f6235cf9f5
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_11.Thm_GlobalTheory_HalfSupport_supp_locConst
 -- name    : GlobalTheory.HalfSupport.supp_locConst
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:36:11.34665+00:00
 -- url     : https://prove2.me/theorems/5d11fed8-ca2b-5f57-b2f7-8c75232ba8f7

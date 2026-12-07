@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_1f.Thm_GlobalTheory_TwFour_continuous_symplO_left
 -- name    : GlobalTheory.TwFour.continuous_symplO_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:18:23.37005+00:00
 -- url     : https://prove2.me/theorems/2f1faae0-3bc3-5700-886f-e17030a03bf7

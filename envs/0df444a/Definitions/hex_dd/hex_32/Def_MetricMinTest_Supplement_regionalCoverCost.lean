@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_dd.hex_32.Def_MetricMinTest_Supplement_regionalCoverCost
 -- name    : MetricMinTest_Supplement_regionalCoverCost
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:31:38.54425+00:00
 -- url     : https://prove2.me/theorems/dd32fbb6-5e45-4ad8-8217-c1337a41b58c
 -- title:

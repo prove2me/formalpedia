@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_ff.Thm_GlobalTheory_KHwExist_kop_neg
 -- name    : GlobalTheory.KHwExist.kop_neg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:10:28.709673+00:00
 -- url     : https://prove2.me/theorems/ddffa415-3826-521c-9831-46975c6aa9f8

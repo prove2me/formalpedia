@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1d.hex_c2.Def_OnlineSaddlePoint_Supplement_restrictedSimplex
 -- name    : OnlineSaddlePoint_Supplement_restrictedSimplex
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-26T21:50:42.168193+00:00
 -- url     : https://prove2.me/theorems/1dc2031c-0db5-4873-99c3-ed0a6de696ca
 -- title:

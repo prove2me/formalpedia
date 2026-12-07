@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_14.hex_5c.Def_FractionalSpectralGP_SpectralSetting
 -- name    : FractionalSpectralGP_SpectralSetting
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:23:48.580917+00:00
 -- url     : https://prove2.me/theorems/145c95e8-7ce2-4832-9013-1f21af6118fc
 -- title:

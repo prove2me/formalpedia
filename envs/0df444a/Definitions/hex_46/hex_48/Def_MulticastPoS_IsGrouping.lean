@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_46.hex_48.Def_MulticastPoS_IsGrouping
 -- name    : MulticastPoS_IsGrouping
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:39:35.058203+00:00
 -- url     : https://prove2.me/theorems/4648a3b0-efaf-49d0-b028-79eec856934c
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_09.hex_71.Def_MantriCVQ_Supplement_HeightFunction
 -- name    : MantriCVQ_Supplement_HeightFunction
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:01:13.809895+00:00
 -- url     : https://prove2.me/theorems/09710c16-c091-486c-a778-0e101d597e89
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_78.hex_83.Def_BauerleRiederMDP_TransactionCosts_Market_aPlus
 -- name    : BauerleRiederMDP_TransactionCosts_Market_aPlus
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:28:16.207663+00:00
 -- url     : https://prove2.me/theorems/7883fa0f-53eb-4b66-b299-7801d5f9f690
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3b.hex_43.Def_BernoulliPoA_PPoA
 -- name    : BernoulliPoA_PPoA
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T12:45:07.687308+00:00
 -- url     : https://prove2.me/theorems/3b4304b7-1d80-4818-89df-51010f4b1f8b
 -- title:

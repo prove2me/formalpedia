@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3b.hex_0c.Def_RandomLPIPM_IsCentralPoint
 -- name    : RandomLPIPM_IsCentralPoint
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:06:11.995053+00:00
 -- url     : https://prove2.me/theorems/3b0c1420-fc95-4ea9-a349-eb20469a82f1
 -- title:

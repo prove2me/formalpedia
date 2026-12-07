@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8a.hex_98.Thm_OgawaNagaoka_lemma2_multiplicativity
 -- name    : OgawaNagaoka.lemma2_multiplicativity
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T15:24:17.655982+00:00
 -- url     : https://prove2.me/theorems/8a9887d7-4877-42c1-8d35-52443cd47c25
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_cc.Thm_GlobalTheory_Hk3_HoweDuality_step
 -- name    : GlobalTheory.Hk3.HoweDuality.step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:40:13.574483+00:00
 -- url     : https://prove2.me/theorems/7ccc95c8-f598-5499-9a4b-a83f9fbde182

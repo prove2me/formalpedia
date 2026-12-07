@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b2.hex_b8.Def_NAMatchEst_resTest
 -- name    : NAMatchEst_resTest
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T02:53:14.457204+00:00
 -- url     : https://prove2.me/theorems/b2b87fe6-7bb9-4d93-85df-52aa54c2f309
 -- title:

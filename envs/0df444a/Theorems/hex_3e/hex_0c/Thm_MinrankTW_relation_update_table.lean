@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3e.hex_0c.Thm_MinrankTW_relation_update_table
 -- name    : MinrankTW.relation_update_table
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:33:13.715249+00:00
 -- url     : https://prove2.me/theorems/3e0c35f3-7e7a-4cd9-bf41-2a03c7f23eb2
 -- title:

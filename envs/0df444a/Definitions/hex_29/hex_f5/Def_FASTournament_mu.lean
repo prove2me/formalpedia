@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_29.hex_f5.Def_FASTournament_mu
 -- name    : FASTournament_mu
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:32:28.149232+00:00
 -- url     : https://prove2.me/theorems/29f5d64a-80c3-4872-8bc6-8f994e204e55
 -- title:

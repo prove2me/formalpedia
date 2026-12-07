@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d2.hex_59.Thm_MarkdownReadjust_first_term_bound
 -- name    : MarkdownReadjust.first_term_bound
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:17:22.937582+00:00
 -- url     : https://prove2.me/theorems/d2596030-022e-49e4-82ed-28ece1ff355c
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_d6.Thm_Formalism_L2_SG_Pf_Coef_cutAt_of_leaves
 -- name    : Formalism.L2.SG.Pf.Coef.cutAt_of_leaves
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T19:20:18.734169+00:00
 -- url     : https://prove2.me/theorems/e4d61835-7955-5240-a50e-37c5aebcc1bf

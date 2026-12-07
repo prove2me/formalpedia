@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_77.hex_73.Def_AvoidPlast_Supplement_SATLowerBound
 -- name    : AvoidPlast_Supplement_SATLowerBound
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:55:31.243685+00:00
 -- url     : https://prove2.me/theorems/777398da-eae3-4f61-b252-36c3249ab008
 -- title:

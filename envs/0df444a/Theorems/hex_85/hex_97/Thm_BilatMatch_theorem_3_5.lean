@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_85.hex_97.Thm_BilatMatch_theorem_3_5
 -- name    : BilatMatch.theorem_3_5
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:11:33.951376+00:00
 -- url     : https://prove2.me/theorems/85978178-6321-4ec2-a432-be1141f1e8be
 -- title:

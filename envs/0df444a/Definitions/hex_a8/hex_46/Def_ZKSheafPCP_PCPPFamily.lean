@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a8.hex_46.Def_ZKSheafPCP_PCPPFamily
 -- name    : ZKSheafPCP_PCPPFamily
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:13:24.439203+00:00
 -- url     : https://prove2.me/theorems/a846f356-01ad-4969-a06a-9dd7953840e4
 -- title:

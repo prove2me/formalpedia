@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_76.hex_f0.Def_FixedMachinePrec_Separator
 -- name    : FixedMachinePrec_Separator
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:05:57.253747+00:00
 -- url     : https://prove2.me/theorems/76f0ae8a-9a7b-4b6e-a122-d7a3b609fb99
 -- title:

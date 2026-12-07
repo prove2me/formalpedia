@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ca.hex_b6.Thm_MetricMatchingDistortion_Supplement_theorem_7
 -- name    : MetricMatchingDistortion.Supplement.theorem_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:08:24.954331+00:00
 -- url     : https://prove2.me/theorems/cab6b70d-7d8a-4ae9-9666-a68d228bb629
 -- title:

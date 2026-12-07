@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_76.hex_c3.Def_DualTwoStageRO_IsAffineFun
 -- name    : DualTwoStageRO_IsAffineFun
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:47:10.390257+00:00
 -- url     : https://prove2.me/theorems/76c31502-6f61-40ff-8507-efb7ec3146f2
 -- title:

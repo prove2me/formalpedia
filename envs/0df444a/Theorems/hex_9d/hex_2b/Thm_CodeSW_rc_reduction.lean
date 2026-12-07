@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9d.hex_2b.Thm_CodeSW_rc_reduction
 -- name    : CodeSW.rc_reduction
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:28:31.775208+00:00
 -- url     : https://prove2.me/theorems/9d2bc9cb-074f-4229-a6ab-4ee40a0b2dbd
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_97.hex_d0.Thm_ShamirLLR_proposition_9_2
 -- name    : ShamirLLR.proposition_9_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T08:28:35.800284+00:00
 -- url     : https://prove2.me/theorems/97d0ae3d-8128-4d39-8943-ed5cb3affa53
 -- title:

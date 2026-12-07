@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_50.hex_59.Def_RefWPHP_Supplement_IsNaturallyTight
 -- name    : RefWPHP_Supplement_IsNaturallyTight
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T22:21:21.565294+00:00
 -- url     : https://prove2.me/theorems/505963bd-fb68-4b13-b2df-eadf7d676c37
 -- title:

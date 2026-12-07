@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_25.hex_f9.Def_HOTrap_LineRule
 -- name    : HOTrap_LineRule
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:46:06.24024+00:00
 -- url     : https://prove2.me/theorems/25f9e347-939d-469a-aec1-052449c62b6e
 -- title:

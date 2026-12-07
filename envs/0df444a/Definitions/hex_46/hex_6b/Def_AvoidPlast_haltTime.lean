@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_46.hex_6b.Def_AvoidPlast_haltTime
 -- name    : AvoidPlast_haltTime
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:44:11.186783+00:00
 -- url     : https://prove2.me/theorems/466b6734-4858-4e2f-a090-8f0536bec1a2
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_70.hex_9a.Thm_GraphNNSphere_Supplement_theorem_4_3
 -- name    : GraphNNSphere.Supplement.theorem_4_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:52:19.067898+00:00
 -- url     : https://prove2.me/theorems/709ad1ab-2ed8-4e64-8bdb-ab960f612636
 -- title:

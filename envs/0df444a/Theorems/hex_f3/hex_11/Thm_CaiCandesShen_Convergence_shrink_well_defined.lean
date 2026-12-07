@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_11.Thm_CaiCandesShen_Convergence_shrink_well_defined
 -- name    : CaiCandesShen.Convergence.shrink_well_defined
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-09-27T12:13:50.983343+00:00
 -- url     : https://prove2.me/theorems/f3118dee-dca5-468b-b69e-655f7be83e1b

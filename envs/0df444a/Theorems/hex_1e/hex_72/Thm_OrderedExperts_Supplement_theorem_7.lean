@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1e.hex_72.Thm_OrderedExperts_Supplement_theorem_7
 -- name    : OrderedExperts.Supplement.theorem_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-18T07:11:42.941202+00:00
 -- url     : https://prove2.me/theorems/1e72e28b-d37c-42a2-9320-7f855f621ffa
 -- title:

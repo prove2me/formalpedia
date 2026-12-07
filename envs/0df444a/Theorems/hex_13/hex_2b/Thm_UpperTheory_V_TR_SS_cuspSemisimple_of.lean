@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_2b.Thm_UpperTheory_V_TR_SS_cuspSemisimple_of
 -- name    : UpperTheory.V.TR.SS.cuspSemisimple_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T19:47:00.243652+00:00
 -- url     : https://prove2.me/theorems/132b963f-18f7-5ba4-9834-e7f63d16d18a

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_84.hex_f6.Thm_PrivGaussMS_lemma_B_10
 -- name    : PrivGaussMS.lemma_B_10
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:11:55.120449+00:00
 -- url     : https://prove2.me/theorems/84f62f8f-0a3c-4fb9-97da-39514ef999cd
 -- title:

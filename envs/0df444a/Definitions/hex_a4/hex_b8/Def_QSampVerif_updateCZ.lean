@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a4.hex_b8.Def_QSampVerif_updateCZ
 -- name    : QSampVerif_updateCZ
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T08:27:17.721106+00:00
 -- url     : https://prove2.me/theorems/a4b800a9-1b71-4479-969b-8566cc703592
 -- title:

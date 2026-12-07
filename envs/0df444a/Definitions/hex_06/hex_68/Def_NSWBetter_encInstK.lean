@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_06.hex_68.Def_NSWBetter_encInstK
 -- name    : NSWBetter_encInstK
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:52:21.733749+00:00
 -- url     : https://prove2.me/theorems/0668f1a3-4922-4c75-a38c-adea2f44bd7c
 -- title:

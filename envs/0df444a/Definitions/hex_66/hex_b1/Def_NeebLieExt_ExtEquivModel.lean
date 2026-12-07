@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_66.hex_b1.Def_NeebLieExt_ExtEquivModel
 -- name    : NeebLieExt_ExtEquivModel
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:18:11.91974+00:00
 -- url     : https://prove2.me/theorems/66b16c5e-ffc2-4891-a154-380e3e52fde6
 -- title:

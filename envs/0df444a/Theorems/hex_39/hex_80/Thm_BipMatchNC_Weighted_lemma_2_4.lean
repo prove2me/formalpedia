@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_80.Thm_BipMatchNC_Weighted_lemma_2_4
 -- name    : BipMatchNC.Weighted.lemma_2_4
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T20:12:03.898929+00:00
 -- url     : https://prove2.me/theorems/3980793d-80b6-4dd0-8e98-aeef0c682e4f

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_95.hex_94.Thm_ContractionLemma_Supplement_theorem_2_3_meta_theorem
 -- name    : ContractionLemma.Supplement.theorem_2_3_meta_theorem
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:21:07.205869+00:00
 -- url     : https://prove2.me/theorems/959498b4-1587-4b6b-a232-0db4cf623c4e
 -- title:

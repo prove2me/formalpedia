@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_5f.Thm_GlobalTheory_DownLift_SplitGen_mem_latUp
 -- name    : GlobalTheory.DownLift.SplitGen.mem_latUp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:08:11.8806+00:00
 -- url     : https://prove2.me/theorems/e95f9da6-8511-5d2d-8278-da0167fc4881

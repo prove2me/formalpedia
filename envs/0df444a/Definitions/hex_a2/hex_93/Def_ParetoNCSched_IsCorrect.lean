@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a2.hex_93.Def_ParetoNCSched_IsCorrect
 -- name    : ParetoNCSched_IsCorrect
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:04:28.395314+00:00
 -- url     : https://prove2.me/theorems/a2937feb-9081-4f70-bedf-4a1c634958ca
 -- title:

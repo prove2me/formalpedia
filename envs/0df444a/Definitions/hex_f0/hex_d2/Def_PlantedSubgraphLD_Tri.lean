@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f0.hex_d2.Def_PlantedSubgraphLD_Tri
 -- name    : PlantedSubgraphLD_Tri
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:19:39.256407+00:00
 -- url     : https://prove2.me/theorems/f0d2b69a-fc44-4950-b189-9e09ba462ca2
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_4a.Thm_GlobalTheory_ThK_SqIntMaxCpt_exists_unitary_sign
 -- name    : GlobalTheory.ThK.SqIntMaxCpt.exists_unitary_sign
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:14:17.590728+00:00
 -- url     : https://prove2.me/theorems/6b4a1c42-ba84-5b28-a243-b4de1fab23ad

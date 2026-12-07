@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_53.hex_d8.Def_ManipPotential_Supplement_bottomAvg
 -- name    : ManipPotential_Supplement_bottomAvg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:00:13.514747+00:00
 -- url     : https://prove2.me/theorems/53d810a4-0949-4afc-a7d7-e062950a3525
 -- title:

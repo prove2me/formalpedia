@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_09.hex_22.Def_InfHorizonVP_polarDual
 -- name    : InfHorizonVP_polarDual
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:17:10.420926+00:00
 -- url     : https://prove2.me/theorems/0922ed6c-2fee-401d-bfcd-8f1cbcf1e93b
 -- title:

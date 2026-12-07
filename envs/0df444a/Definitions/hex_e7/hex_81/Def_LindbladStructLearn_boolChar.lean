@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e7.hex_81.Def_LindbladStructLearn_boolChar
 -- name    : LindbladStructLearn_boolChar
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T21:47:55.088552+00:00
 -- url     : https://prove2.me/theorems/e78199d9-94db-481f-bfba-74cfc090d3c2
 -- title:

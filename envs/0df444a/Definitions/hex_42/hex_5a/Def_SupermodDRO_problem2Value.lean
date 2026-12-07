@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_42.hex_5a.Def_SupermodDRO_problem2Value
 -- name    : SupermodDRO_problem2Value
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:34:12.850993+00:00
 -- url     : https://prove2.me/theorems/425a848f-2ed0-45fb-8015-f63ab9f272d2
 -- title:

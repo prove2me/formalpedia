@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2c.hex_88.Thm_FermiHubbardMix_proposition_13_7
 -- name    : FermiHubbardMix.proposition_13_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:35:52.122914+00:00
 -- url     : https://prove2.me/theorems/2c88a55e-3e00-42f2-9e00-11f8942ef8a3
 -- title:

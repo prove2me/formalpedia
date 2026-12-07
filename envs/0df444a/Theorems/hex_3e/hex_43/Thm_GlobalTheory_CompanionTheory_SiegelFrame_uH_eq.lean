@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_43.Thm_GlobalTheory_CompanionTheory_SiegelFrame_uH_eq
 -- name    : GlobalTheory.CompanionTheory.SiegelFrame.uH_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T20:57:31.092851+00:00
 -- url     : https://prove2.me/theorems/3e435739-63e2-5334-92b4-5acc45be796c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_26.Thm_MindUpload_Pilot_minimaxVarianceWithSharedBaseline
 -- name    : MindUpload.Pilot.minimaxVarianceWithSharedBaseline
--- status  : Open
+-- status  : Proved
 -- author  : @Yasufumi Nakata
 -- created : 2026-12-05T16:35:25.978363+00:00
 -- url     : https://prove2.me/theorems/f6268934-443b-5059-86ec-fff80d6fe472

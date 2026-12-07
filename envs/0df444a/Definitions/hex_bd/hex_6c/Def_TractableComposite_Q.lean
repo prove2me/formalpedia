@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bd.hex_6c.Def_TractableComposite_Q
 -- name    : TractableComposite_Q
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:50:40.003021+00:00
 -- url     : https://prove2.me/theorems/bd6c0783-0581-4f48-97e0-4c2fc4f07845
 -- title:

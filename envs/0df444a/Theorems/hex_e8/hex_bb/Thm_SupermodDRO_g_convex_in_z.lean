@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e8.hex_bb.Thm_SupermodDRO_g_convex_in_z
 -- name    : SupermodDRO.g_convex_in_z
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:31:45.577391+00:00
 -- url     : https://prove2.me/theorems/e8bb2eec-5ee8-4303-9fac-ebd597c63988
 -- title:

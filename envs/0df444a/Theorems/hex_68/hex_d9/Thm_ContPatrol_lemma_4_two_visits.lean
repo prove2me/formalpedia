@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_68.hex_d9.Thm_ContPatrol_lemma_4_two_visits
 -- name    : ContPatrol.lemma_4_two_visits
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:13:57.124395+00:00
 -- url     : https://prove2.me/theorems/68d93c8d-110c-499f-960d-a00f3d934bf0
 -- title:

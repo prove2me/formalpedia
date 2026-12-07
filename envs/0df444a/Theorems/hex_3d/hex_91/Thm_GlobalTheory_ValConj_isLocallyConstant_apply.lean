@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_91.Thm_GlobalTheory_ValConj_isLocallyConstant_apply
 -- name    : GlobalTheory.ValConj.isLocallyConstant_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:21:36.888897+00:00
 -- url     : https://prove2.me/theorems/3d9139c4-6003-58e9-bd22-c495e77e7673

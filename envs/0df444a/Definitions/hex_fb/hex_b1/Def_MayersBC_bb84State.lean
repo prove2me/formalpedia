@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fb.hex_b1.Def_MayersBC_bb84State
 -- name    : MayersBC_bb84State
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T15:56:45.082346+00:00
 -- url     : https://prove2.me/theorems/fbb1652b-2c68-4eba-a27d-f90015d06712
 -- title:

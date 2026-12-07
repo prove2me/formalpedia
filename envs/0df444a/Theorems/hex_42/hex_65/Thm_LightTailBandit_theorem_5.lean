@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_42.hex_65.Thm_LightTailBandit_theorem_5
 -- name    : LightTailBandit.theorem_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:26:06.3309+00:00
 -- url     : https://prove2.me/theorems/42652d50-a784-4b15-8667-4cc14a5b9d7a
 -- title:

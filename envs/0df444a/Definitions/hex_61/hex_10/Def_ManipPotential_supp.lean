@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_61.hex_10.Def_ManipPotential_supp
 -- name    : ManipPotential_supp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T21:42:38.038954+00:00
 -- url     : https://prove2.me/theorems/61103191-32da-4817-a486-3cf4bf9c397d
 -- title:

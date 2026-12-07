@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ed.hex_ca.Def_DynTradeFinance_DynamicFinancing
 -- name    : DynTradeFinance_DynamicFinancing
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:21:12.313991+00:00
 -- url     : https://prove2.me/theorems/edcac70d-5489-4982-9270-c2a223b4fb0e
 -- title:

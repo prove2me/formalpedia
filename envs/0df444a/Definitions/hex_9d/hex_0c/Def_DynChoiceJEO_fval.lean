@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9d.hex_0c.Def_DynChoiceJEO_fval
 -- name    : DynChoiceJEO_fval
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:38:43.747368+00:00
 -- url     : https://prove2.me/theorems/9d0cd8fd-adbb-4975-b9f9-0b6ec238bc69
 -- title:

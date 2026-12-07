@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c1.hex_27.Thm_DegenNRM_lemma_7
 -- name    : DegenNRM.lemma_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:37:34.681867+00:00
 -- url     : https://prove2.me/theorems/c127e7b0-7876-4417-9bf6-18602ab8ac6f
 -- title:

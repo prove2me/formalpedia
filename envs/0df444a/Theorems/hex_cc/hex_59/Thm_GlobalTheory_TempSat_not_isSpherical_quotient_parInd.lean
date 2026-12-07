@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_59.Thm_GlobalTheory_TempSat_not_isSpherical_quotient_parInd
 -- name    : GlobalTheory.TempSat.not_isSpherical_quotient_parInd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:24:01.398865+00:00
 -- url     : https://prove2.me/theorems/cc591a7e-68d7-5833-a36f-3f68ab7693ca

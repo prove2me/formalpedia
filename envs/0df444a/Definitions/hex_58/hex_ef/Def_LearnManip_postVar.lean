@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_58.hex_ef.Def_LearnManip_postVar
 -- name    : LearnManip_postVar
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:54:42.535887+00:00
 -- url     : https://prove2.me/theorems/58efab99-3ab5-400e-bcc6-240c6b9c5272
 -- title:

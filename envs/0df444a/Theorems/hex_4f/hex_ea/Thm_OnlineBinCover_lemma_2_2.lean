@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4f.hex_ea.Thm_OnlineBinCover_lemma_2_2
 -- name    : OnlineBinCover.lemma_2_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:53:21.782006+00:00
 -- url     : https://prove2.me/theorems/4feab7f3-7e2f-491f-8aa4-9dd8765363dd
 -- title:

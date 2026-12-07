@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c5.hex_12.Thm_FriedgutCoalition_theorem_3_1
 -- name    : FriedgutCoalition.theorem_3_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:35:22.608881+00:00
 -- url     : https://prove2.me/theorems/c5128e6b-c406-4aef-8d0a-6d38a6e2fd5d
 -- title:

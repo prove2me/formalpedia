@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_29.Thm_GlobalTheory_HostBC_baseChange_speh
 -- name    : GlobalTheory.HostBC.baseChange_speh
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T06:13:23.631106+00:00
 -- url     : https://prove2.me/theorems/52298fdd-536d-5976-84c1-421273508dca

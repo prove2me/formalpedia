@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_83.hex_61.Def_SampleRemoval_Supplement_simpleDesign
 -- name    : SampleRemoval_Supplement_simpleDesign
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T02:18:11.697497+00:00
 -- url     : https://prove2.me/theorems/83610786-a9d9-4bf0-b780-025f01bfbaf1
 -- title:

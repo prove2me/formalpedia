@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_5b.Thm_GlobalTheory_DefPt_ReadsPt_eq_of_reads
 -- name    : GlobalTheory.DefPt.ReadsPt.eq_of_reads
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:32:26.09755+00:00
 -- url     : https://prove2.me/theorems/c05bf01c-adfc-56cb-9c9d-e00bc08b684e

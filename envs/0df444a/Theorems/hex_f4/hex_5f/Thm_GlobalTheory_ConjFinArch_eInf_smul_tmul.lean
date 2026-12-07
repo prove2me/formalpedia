@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_5f.Thm_GlobalTheory_ConjFinArch_eInf_smul_tmul
 -- name    : GlobalTheory.ConjFinArch.eInf_smul_tmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:26:43.757721+00:00
 -- url     : https://prove2.me/theorems/f45f7a22-2ad1-5276-8e90-fe2e6f53473d

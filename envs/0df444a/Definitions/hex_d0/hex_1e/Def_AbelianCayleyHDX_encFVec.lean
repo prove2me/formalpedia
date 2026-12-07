@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d0.hex_1e.Def_AbelianCayleyHDX_encFVec
 -- name    : AbelianCayleyHDX_encFVec
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T22:32:41.333946+00:00
 -- url     : https://prove2.me/theorems/d01edbfa-a0c8-4c3f-95fe-dc64d0896907
 -- title:

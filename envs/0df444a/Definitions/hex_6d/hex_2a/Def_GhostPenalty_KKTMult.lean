@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6d.hex_2a.Def_GhostPenalty_KKTMult
 -- name    : GhostPenalty_KKTMult
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:36:16.496555+00:00
 -- url     : https://prove2.me/theorems/6d2a6115-069e-43f9-ada6-8a6829ac3ca5
 -- title:

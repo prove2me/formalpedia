@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_69.hex_5f.Def_TwoFoldOPI_regEmbed
 -- name    : TwoFoldOPI_regEmbed
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:45:41.163127+00:00
 -- url     : https://prove2.me/theorems/695ff37a-8841-4701-940b-395c54503de3
 -- title:

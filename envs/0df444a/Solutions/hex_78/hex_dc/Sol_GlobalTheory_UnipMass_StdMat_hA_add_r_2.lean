@@ -1,0 +1,32 @@
+-- Prove2me | solution 2 for GlobalTheory.UnipMass.StdMat.hA_add_r
+-- status  : ACCEPTED   (prove)
+-- author  : @もち
+-- created : 2026-12-07T08:43:39.380826+00:00
+-- url     : https://prove2.me/submissions/c87330ca-e347-45b2-baba-4f1573de450b
+
+import Mathlib
+import Definitions.hex_52.hex_3c.Def_Development_AbelianVarietyTheory_Definitions_Divisors_SiegelWeilAnisotropicHermitian
+import Definitions.hex_03.hex_e3.Def_Development_AbelianVarietyTheory_Definitions_Divisors_CTSmallCone
+import Definitions.hex_13.hex_69.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_NmatMulVec
+import Definitions.hex_b8.hex_08.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_HyperbolicPairDecomposition
+import Theorems.hex_a9.hex_a8.Thm_GlobalTheory_LeviModulus_HCoord_hA_add_r
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open scoped TensorProduct NNReal Matrix
+open NumberField IsDedekindDomain MeasureTheory Filter Topology Formalism.MainNotions.GlobalTheoryTheory.GenusMassVolumes
+open GlobalTheory.WeilM GlobalTheory.AdelicU GlobalTheory.LFun GlobalTheory.IndefiniteRowSideFullHecke.WeilTensorModels GlobalTheory.ThK GlobalTheory.UnipMass
+noncomputable section
+open GlobalTheory GlobalTheory.UnipMass GlobalTheory.UnipMass.StdMat
+variable {F E : Type} [Field F] [NumberField F] [Field E] [NumberField E] [Algebra F E]
+variable (σ : E →ₐ[F] E) {n : ℕ} (J : Matrix (Fin n) (Fin n) E)
+theorem _root_.solution (v w w' : Fin n → AE F E) : hA σ J v (w + w') = hA σ J v w + hA σ J v w' := by
+  first
+  | exact (GlobalTheory.LeviModulus.HCoord.hA_add_r v w w')
+  | (intros; exact (GlobalTheory.LeviModulus.HCoord.hA_add_r v w w'))
+  | (apply GlobalTheory.LeviModulus.HCoord.hA_add_r <;> first | assumption | infer_instance)

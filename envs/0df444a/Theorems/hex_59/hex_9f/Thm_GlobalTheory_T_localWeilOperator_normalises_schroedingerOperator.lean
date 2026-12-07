@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_9f.Thm_GlobalTheory_T_localWeilOperator_normalises_schroedingerOperator
 -- name    : GlobalTheory.T.localWeilOperator_normalises_schroedingerOperator
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:09:19.949599+00:00
 -- url     : https://prove2.me/theorems/599fcd39-4664-5681-8056-59b5b2a5a9a1

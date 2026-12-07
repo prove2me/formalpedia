@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_9e.Thm_GlobalTheory_MovedSplitEq_pow_mul_mem_intAf
 -- name    : GlobalTheory.MovedSplitEq.pow_mul_mem_intAf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:54:22.214543+00:00
 -- url     : https://prove2.me/theorems/c69e491d-7bca-5f91-aa3a-c0b01b3422ea

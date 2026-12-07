@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_b8.Thm_GlobalTheory_AdmConj_conj_mem_adm
 -- name    : GlobalTheory.AdmConj.conj_mem_adm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T23:28:33.714496+00:00
 -- url     : https://prove2.me/theorems/39b8cfde-a65f-5653-9741-303fae0603e3

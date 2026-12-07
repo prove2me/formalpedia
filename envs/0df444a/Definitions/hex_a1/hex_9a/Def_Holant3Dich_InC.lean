@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a1.hex_9a.Def_Holant3Dich_InC
 -- name    : Holant3Dich_InC
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T04:43:42.384481+00:00
 -- url     : https://prove2.me/theorems/a19acf1d-6714-4a35-ba49-ce13b7c73b19
 -- title:

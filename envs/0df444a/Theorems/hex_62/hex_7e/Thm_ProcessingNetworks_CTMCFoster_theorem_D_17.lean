@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_62.hex_7e.Thm_ProcessingNetworks_CTMCFoster_theorem_D_17
 -- name    : ProcessingNetworks.CTMCFoster.theorem_D_17
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:27:40.893352+00:00
 -- url     : https://prove2.me/theorems/627e8e06-f3ce-4139-ab79-dc8b52d23a41
 -- title:

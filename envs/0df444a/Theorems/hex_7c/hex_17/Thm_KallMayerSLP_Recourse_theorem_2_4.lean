@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7c.hex_17.Thm_KallMayerSLP_Recourse_theorem_2_4
 -- name    : KallMayerSLP.Recourse.theorem_2_4
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:12:26.725194+00:00
 -- url     : https://prove2.me/theorems/7c17b7ff-956b-4e06-9381-e9064cff2dc7
 -- title:

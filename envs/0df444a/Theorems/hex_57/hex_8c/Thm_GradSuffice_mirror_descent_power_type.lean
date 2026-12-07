@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_57.hex_8c.Thm_GradSuffice_mirror_descent_power_type
 -- name    : GradSuffice.mirror_descent_power_type
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:23:16.890043+00:00
 -- url     : https://prove2.me/theorems/578c1341-022b-47ca-9e3e-23a751d55d22
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2d.hex_40.Def_AdvMultiplayer_drawSlow
 -- name    : AdvMultiplayer_drawSlow
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:57:47.332763+00:00
 -- url     : https://prove2.me/theorems/2d4005ea-0488-424a-94e9-2e905f202f18
 -- title:

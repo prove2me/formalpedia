@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1e.hex_0e.Thm_ManipPotential_proposition_6_11
 -- name    : ManipPotential.proposition_6_11
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T21:55:29.161201+00:00
 -- url     : https://prove2.me/theorems/1e0eaf79-0a6d-4d40-9696-2a0ff5dafc4f
 -- title:

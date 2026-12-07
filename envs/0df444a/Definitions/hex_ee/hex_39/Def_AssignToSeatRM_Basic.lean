@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ee.hex_39.Def_AssignToSeatRM_Basic
 -- name    : AssignToSeatRM_Basic
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:25:25.4005+00:00
 -- url     : https://prove2.me/theorems/ee39daf2-6b79-494d-8a42-24c1b5963fad
 -- title:

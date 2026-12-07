@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_12.hex_f8.Def_BaconOQEC_site
 -- name    : BaconOQEC_site
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:22:54.879611+00:00
 -- url     : https://prove2.me/theorems/12f810e2-076c-47c2-95b6-e99ecd60dbf6
 -- title:

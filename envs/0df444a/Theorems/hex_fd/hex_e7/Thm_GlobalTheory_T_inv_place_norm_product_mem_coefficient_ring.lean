@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_e7.Thm_GlobalTheory_T_inv_place_norm_product_mem_coefficient_ring
 -- name    : GlobalTheory.T.inv_place_norm_product_mem_coefficient_ring
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:09:27.969572+00:00
 -- url     : https://prove2.me/theorems/fde759b9-a78a-5052-a35c-b61135a0a50d

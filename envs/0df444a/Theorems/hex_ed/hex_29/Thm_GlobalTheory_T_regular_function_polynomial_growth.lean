@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_29.Thm_GlobalTheory_T_regular_function_polynomial_growth
 -- name    : GlobalTheory.T.regular_function_polynomial_growth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:09:33.903725+00:00
 -- url     : https://prove2.me/theorems/ed2944ac-c566-5de0-be74-7c3a3bdf62b0

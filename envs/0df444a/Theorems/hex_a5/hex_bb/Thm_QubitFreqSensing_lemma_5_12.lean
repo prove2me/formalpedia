@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a5.hex_bb.Thm_QubitFreqSensing_lemma_5_12
 -- name    : QubitFreqSensing.lemma_5_12
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:24:10.599315+00:00
 -- url     : https://prove2.me/theorems/a5bbce3a-96b1-4a7c-9f79-36b0646df2f0
 -- title:

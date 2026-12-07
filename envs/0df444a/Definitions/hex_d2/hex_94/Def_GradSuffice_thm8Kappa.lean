@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d2.hex_94.Def_GradSuffice_thm8Kappa
 -- name    : GradSuffice_thm8Kappa
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:20:32.481533+00:00
 -- url     : https://prove2.me/theorems/d2948533-abbf-4157-bc80-f10783f5990d
 -- title:

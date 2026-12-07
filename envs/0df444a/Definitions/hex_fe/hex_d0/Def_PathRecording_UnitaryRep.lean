@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fe.hex_d0.Def_PathRecording_UnitaryRep
 -- name    : PathRecording_UnitaryRep
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T08:03:16.070097+00:00
 -- url     : https://prove2.me/theorems/fed039b0-b523-4b5c-8c1d-82054625f26c
 -- title:

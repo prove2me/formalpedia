@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_a9.Thm_QAlgorithms_Papers_Independent_Intakethird100_P67_resource_operations
 -- name    : QAlgorithms.Papers.Independent.Intakethird100.P67.resource_operations
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-11-01T09:03:35.806216+00:00
 -- url     : https://prove2.me/theorems/d1a9727b-e54b-4efb-870a-3ef22432cf4a

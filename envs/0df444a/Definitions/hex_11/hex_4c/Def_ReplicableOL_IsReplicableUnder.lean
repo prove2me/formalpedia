@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_11.hex_4c.Def_ReplicableOL_IsReplicableUnder
 -- name    : ReplicableOL_IsReplicableUnder
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:46:37.745202+00:00
 -- url     : https://prove2.me/theorems/114cab0c-66f6-45a4-8685-857f99184402
 -- title:

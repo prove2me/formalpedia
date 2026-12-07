@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_92.hex_11.Def_EulerSparsify_DiGraph_IsReweightedSubgraph
 -- name    : EulerSparsify_DiGraph_IsReweightedSubgraph
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:32:26.182197+00:00
 -- url     : https://prove2.me/theorems/9211fc03-cdff-402c-a409-60b11709a85d
 -- title:

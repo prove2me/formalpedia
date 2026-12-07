@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_14.hex_79.Thm_NoPerfectRandComp_Supplement_theorem_8_3
 -- name    : NoPerfectRandComp.Supplement.theorem_8_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T10:25:07.587194+00:00
 -- url     : https://prove2.me/theorems/147926c4-2112-4925-bdab-a10271413fac
 -- title:

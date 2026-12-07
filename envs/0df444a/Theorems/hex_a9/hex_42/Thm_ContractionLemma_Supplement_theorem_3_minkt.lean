@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a9.hex_42.Thm_ContractionLemma_Supplement_theorem_3_minkt
 -- name    : ContractionLemma.Supplement.theorem_3_minkt
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:22:33.87222+00:00
 -- url     : https://prove2.me/theorems/a94233e4-6965-4bf8-ab90-3bb32e61585c
 -- title:

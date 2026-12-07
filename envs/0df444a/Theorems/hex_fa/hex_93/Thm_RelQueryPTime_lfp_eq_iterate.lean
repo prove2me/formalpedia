@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fa.hex_93.Thm_RelQueryPTime_lfp_eq_iterate
 -- name    : RelQueryPTime.lfp_eq_iterate
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:40:06.37681+00:00
 -- url     : https://prove2.me/theorems/fa93d285-87cf-4dfa-a21e-d1ea350af22b
 -- title:

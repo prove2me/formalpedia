@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_64.hex_b6.Def_AutoQMem_Lindblad_diss
 -- name    : AutoQMem_Lindblad_diss
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:53:35.461195+00:00
 -- url     : https://prove2.me/theorems/64b623a0-4d95-424c-97ec-ae6f2a001afd
 -- title:

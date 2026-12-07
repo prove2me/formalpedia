@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e9.hex_7e.Thm_TightQLB_Supplement_theorem_5_13
 -- name    : TightQLB.Supplement.theorem_5_13
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:25:57.224332+00:00
 -- url     : https://prove2.me/theorems/e97e5454-3255-4ad9-8e75-529a2ca90a5a
 -- title:

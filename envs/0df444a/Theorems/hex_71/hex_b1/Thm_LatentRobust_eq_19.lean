@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_71.hex_b1.Thm_LatentRobust_eq_19
 -- name    : LatentRobust.eq_19
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:21:38.000025+00:00
 -- url     : https://prove2.me/theorems/71b19619-3797-4cfe-83e5-d004d37bf0cc
 -- title:

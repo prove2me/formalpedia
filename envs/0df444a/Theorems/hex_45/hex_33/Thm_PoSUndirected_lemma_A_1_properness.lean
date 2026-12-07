@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_45.hex_33.Thm_PoSUndirected_lemma_A_1_properness
 -- name    : PoSUndirected.lemma_A_1_properness
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:58:39.663209+00:00
 -- url     : https://prove2.me/theorems/4533d17f-0f30-439a-ba4a-1c9d77e39cec
 -- title:

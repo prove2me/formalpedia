@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a2.hex_cb.Def_CubeSampling_ksRoot
 -- name    : CubeSampling_ksRoot
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:14:17.378527+00:00
 -- url     : https://prove2.me/theorems/a2cbbcbb-f46b-452e-b950-314fca905444
 -- title:

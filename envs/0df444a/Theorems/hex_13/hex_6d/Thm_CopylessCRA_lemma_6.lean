@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_13.hex_6d.Thm_CopylessCRA_lemma_6
 -- name    : CopylessCRA.lemma_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:46:34.932202+00:00
 -- url     : https://prove2.me/theorems/136db374-a3e3-4a04-8833-9600220130b0
 -- title:

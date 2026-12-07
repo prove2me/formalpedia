@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e8.hex_21.Def_PelagicFF_PFF
 -- name    : PelagicFF_PFF
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:54:43.486269+00:00
 -- url     : https://prove2.me/theorems/e821fc7d-585f-4441-aa1d-c758a86967de
 -- title:

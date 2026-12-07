@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_22.hex_41.Thm_DRORSEquiv_subgradient_minimizes_g
 -- name    : DRORSEquiv.subgradient_minimizes_g
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:37:57.292152+00:00
 -- url     : https://prove2.me/theorems/22418317-0eaa-4193-af73-af8d357513ba
 -- title:

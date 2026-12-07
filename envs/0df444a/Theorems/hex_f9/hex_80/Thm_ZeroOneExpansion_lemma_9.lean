@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f9.hex_80.Thm_ZeroOneExpansion_lemma_9
 -- name    : ZeroOneExpansion.lemma_9
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:22:59.963598+00:00
 -- url     : https://prove2.me/theorems/f9802ae1-4590-40bf-b02a-5f9b61cf0cfc
 -- title:

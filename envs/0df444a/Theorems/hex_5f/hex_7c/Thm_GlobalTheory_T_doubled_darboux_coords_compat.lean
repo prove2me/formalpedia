@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_7c.Thm_GlobalTheory_T_doubled_darboux_coords_compat
 -- name    : GlobalTheory.T.doubled_darboux_coords_compat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T07:47:06.669464+00:00
 -- url     : https://prove2.me/theorems/5f7caf71-f40e-5d72-a0b7-8c33b401b8c5

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_68.hex_76.Thm_ProofCryptoSynergy_Supplement_theorem_59
 -- name    : ProofCryptoSynergy.Supplement.theorem_59
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:54:19.655502+00:00
 -- url     : https://prove2.me/theorems/6876c260-e454-44d0-81f2-12e00ee815e5
 -- title:

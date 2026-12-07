@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_37.Thm_GlobalTheory_IntUnitaryPoly_lemLocal
 -- name    : GlobalTheory.IntUnitaryPoly.lemLocal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:46:20.147852+00:00
 -- url     : https://prove2.me/theorems/99376cf3-77e7-56fe-8114-8876e0be0e33

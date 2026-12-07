@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_54.hex_1d.Def_ClusterDecomp_Supplement_Gn
 -- name    : ClusterDecomp_Supplement_Gn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T23:58:02.368839+00:00
 -- url     : https://prove2.me/theorems/541d6db4-6615-4973-b4b0-d1819745ce0a
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_89.Thm_GlobalTheory_ConjGrowth_conj_growth
 -- name    : GlobalTheory.ConjGrowth.conj_growth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T21:09:30.71856+00:00
 -- url     : https://prove2.me/theorems/5e898a60-65b7-5317-b201-ebd3e673e045

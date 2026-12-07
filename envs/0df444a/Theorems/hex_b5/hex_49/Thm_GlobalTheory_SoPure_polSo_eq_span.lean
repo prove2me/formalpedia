@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_49.Thm_GlobalTheory_SoPure_polSo_eq_span
 -- name    : GlobalTheory.SoPure.polSo_eq_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:04:10.149541+00:00
 -- url     : https://prove2.me/theorems/b54956a1-abc2-5169-9eb2-7d7cac164d3b

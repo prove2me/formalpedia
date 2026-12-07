@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_87.hex_97.Thm_GraphTensorCP_lemma_4_2
 -- name    : GraphTensorCP.lemma_4_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T17:06:57.765165+00:00
 -- url     : https://prove2.me/theorems/8797056b-e4c5-454b-a38a-497490b5eb55
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_e2.Thm_GlobalTheory_CompanionTheory_SiegelND_CoefSum_isSchwartzBruhat_flat
 -- name    : GlobalTheory.CompanionTheory.SiegelND.CoefSum.isSchwartzBruhat_flat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:25:54.029342+00:00
 -- url     : https://prove2.me/theorems/c7e29c5f-0664-5959-b42c-5b8dc350a9ef

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_03.hex_7b.Def_BauerleRiederMDP_LQ_Supplement_LsSet
 -- name    : BauerleRiederMDP_LQ_Supplement_LsSet
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-26T23:21:26.433809+00:00
 -- url     : https://prove2.me/theorems/037b84d7-f92e-5763-8945-d23d8b145816
 -- title:

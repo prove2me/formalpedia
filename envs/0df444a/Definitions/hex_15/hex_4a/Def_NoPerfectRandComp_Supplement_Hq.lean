@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_15.hex_4a.Def_NoPerfectRandComp_Supplement_Hq
 -- name    : NoPerfectRandComp_Supplement_Hq
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T10:11:14.919431+00:00
 -- url     : https://prove2.me/theorems/154a94ea-3f4d-4a60-b90f-01e9777f2503
 -- title:

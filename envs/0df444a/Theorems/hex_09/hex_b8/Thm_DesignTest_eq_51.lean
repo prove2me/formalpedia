@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_09.hex_b8.Thm_DesignTest_eq_51
 -- name    : DesignTest.eq_51
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T04:08:24.33335+00:00
 -- url     : https://prove2.me/theorems/09b82680-fe10-49bb-a0fe-64871c001ec7
 -- title:

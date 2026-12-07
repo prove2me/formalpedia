@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_57.hex_d1.Thm_RISRO_lemma_2_spectrum_bounds
 -- name    : RISRO.lemma_2_spectrum_bounds
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T10:33:40.591847+00:00
 -- url     : https://prove2.me/theorems/57d1f48a-f09d-4db9-af7f-fb86f1f84d8b
 -- title:

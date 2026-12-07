@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_27.Thm_RandDelMatroid_Indep_lemma_2
 -- name    : RandDelMatroid.Indep.lemma_2
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-10T18:29:08.184437+00:00
 -- url     : https://prove2.me/theorems/8527a9f8-e322-4730-b4a8-0b64c29cd37f

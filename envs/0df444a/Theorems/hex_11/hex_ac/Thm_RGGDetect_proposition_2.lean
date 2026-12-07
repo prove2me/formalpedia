@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_11.hex_ac.Thm_RGGDetect_proposition_2
 -- name    : RGGDetect.proposition_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:42:07.088025+00:00
 -- url     : https://prove2.me/theorems/11ac7c82-00f3-4106-b9f1-d0f268b066a9
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5f.hex_6e.Thm_ResultantVNP_Supplement_theorem_1_7
 -- name    : ResultantVNP.Supplement.theorem_1_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:57:44.062861+00:00
 -- url     : https://prove2.me/theorems/5f6e5db5-daee-4005-aded-a22c77d6a598
 -- title:

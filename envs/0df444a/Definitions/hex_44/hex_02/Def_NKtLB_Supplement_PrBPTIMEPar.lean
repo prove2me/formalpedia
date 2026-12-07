@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_44.hex_02.Def_NKtLB_Supplement_PrBPTIMEPar
 -- name    : NKtLB_Supplement_PrBPTIMEPar
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:30:10.804548+00:00
 -- url     : https://prove2.me/theorems/44025644-ad95-4d5f-8d81-ccfac816df0b
 -- title:

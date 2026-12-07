@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_12.hex_c8.Def_FTPLLinBandit_perturbDens
 -- name    : FTPLLinBandit_perturbDens
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:03:15.32421+00:00
 -- url     : https://prove2.me/theorems/12c83148-d81c-4a58-b58e-dec1fceaa693
 -- title:

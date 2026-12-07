@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_99.hex_67.Def_SecondBestBT_IsSBB
 -- name    : SecondBestBT_IsSBB
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:43:40.915091+00:00
 -- url     : https://prove2.me/theorems/996760b9-ba44-4104-80b5-3280051677db
 -- title:

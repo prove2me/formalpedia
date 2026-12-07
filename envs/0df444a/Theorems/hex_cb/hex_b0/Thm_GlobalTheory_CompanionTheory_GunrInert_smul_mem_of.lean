@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_b0.Thm_GlobalTheory_CompanionTheory_GunrInert_smul_mem_of
 -- name    : GlobalTheory.CompanionTheory.GunrInert.smul_mem_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:25:07.434091+00:00
 -- url     : https://prove2.me/theorems/cbb0db5a-7b88-5262-b55b-9ae25d918d00

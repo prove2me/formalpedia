@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_91.hex_8e.Def_RankingCertGap_CycleInst
 -- name    : RankingCertGap_CycleInst
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:49:17.105186+00:00
 -- url     : https://prove2.me/theorems/918e8f71-afac-4596-844b-63d3946fd7f3
 -- title:

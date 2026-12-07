@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b6.hex_f5.Def_QWildMatch_textOracle
 -- name    : QWildMatch_textOracle
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T10:15:31.977222+00:00
 -- url     : https://prove2.me/theorems/b6f58fb6-00a2-4d93-b56b-965bf12d39a1
 -- title:

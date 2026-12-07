@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f8.hex_05.Def_AutobidSPPE_supU
 -- name    : AutobidSPPE_supU
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:56:57.501429+00:00
 -- url     : https://prove2.me/theorems/f805c8b1-f47f-45a7-8b11-bda16329b326
 -- title:

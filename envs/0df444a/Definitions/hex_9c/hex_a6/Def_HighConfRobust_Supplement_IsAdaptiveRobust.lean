@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9c.hex_a6.Def_HighConfRobust_Supplement_IsAdaptiveRobust
 -- name    : HighConfRobust_Supplement_IsAdaptiveRobust
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T10:42:59.175434+00:00
 -- url     : https://prove2.me/theorems/9ca61cb8-2cc1-4fac-9773-1879115342c9
 -- title:

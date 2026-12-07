@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c2.hex_f2.Def_MultimodularDocks_IsAlgorithm3Run
 -- name    : MultimodularDocks_IsAlgorithm3Run
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:39:21.188428+00:00
 -- url     : https://prove2.me/theorems/c2f2be62-fff3-4975-9b0a-2f377a742adb
 -- title:

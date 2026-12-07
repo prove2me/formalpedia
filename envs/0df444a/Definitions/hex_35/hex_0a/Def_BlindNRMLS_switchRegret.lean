@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_35.hex_0a.Def_BlindNRMLS_switchRegret
 -- name    : BlindNRMLS_switchRegret
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:48:20.71945+00:00
 -- url     : https://prove2.me/theorems/350a7d96-a2e6-404c-860e-5a5112ccb519
 -- title:

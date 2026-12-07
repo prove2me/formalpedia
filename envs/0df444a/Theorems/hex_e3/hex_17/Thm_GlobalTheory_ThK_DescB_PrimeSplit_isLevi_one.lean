@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_17.Thm_GlobalTheory_ThK_DescB_PrimeSplit_isLevi_one
 -- name    : GlobalTheory.ThK.DescB.PrimeSplit.isLevi_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:27:21.386343+00:00
 -- url     : https://prove2.me/theorems/e3170a42-f246-563b-a203-acd0887bf53d

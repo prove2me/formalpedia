@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a1.hex_8e.Thm_ShallowSym_shift_count
 -- name    : ShallowSym.shift_count
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T17:01:25.555202+00:00
 -- url     : https://prove2.me/theorems/a18ebebf-31b4-464f-9587-511c7a3b4809
 -- title:

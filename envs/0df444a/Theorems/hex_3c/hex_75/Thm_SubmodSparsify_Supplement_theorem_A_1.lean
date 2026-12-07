@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3c.hex_75.Thm_SubmodSparsify_Supplement_theorem_A_1
 -- name    : SubmodSparsify.Supplement.theorem_A_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:11:59.053663+00:00
 -- url     : https://prove2.me/theorems/3c756b17-99c1-4b27-8c22-50d88e0e0d3f
 -- title:

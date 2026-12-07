@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_cd.hex_f2.Thm_EllsbergLearning_eq_26
 -- name    : EllsbergLearning.eq_26
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T20:23:16.720404+00:00
 -- url     : https://prove2.me/theorems/cdf2eefc-4be4-4273-a84c-f1d4abdd3ac2
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d1.hex_cb.Def_GevreyGibbsSep_periodCube
 -- name    : GevreyGibbsSep_periodCube
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T16:34:48.377774+00:00
 -- url     : https://prove2.me/theorems/d1cb1ee5-caea-44ce-bb43-c410860e7b79
 -- title:

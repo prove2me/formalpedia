@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e2.hex_50.Thm_UnivAccel_next_query_returns_minimizer
 -- name    : UnivAccel.next_query_returns_minimizer
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:20:02.420212+00:00
 -- url     : https://prove2.me/theorems/e2501c88-3942-4cbc-be79-874e42a02bfe
 -- title:

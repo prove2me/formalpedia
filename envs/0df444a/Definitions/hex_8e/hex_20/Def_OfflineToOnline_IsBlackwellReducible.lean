@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8e.hex_20.Def_OfflineToOnline_IsBlackwellReducible
 -- name    : OfflineToOnline_IsBlackwellReducible
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:34:19.455993+00:00
 -- url     : https://prove2.me/theorems/8e209516-bfab-425f-8b89-980c021ff66a
 -- title:

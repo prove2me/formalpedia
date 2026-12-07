@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_35.hex_5e.Def_PPSLattice_Supplement_Construction53
 -- name    : PPSLattice_Supplement_Construction53
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-18T07:51:57.705816+00:00
 -- url     : https://prove2.me/theorems/355e7567-b3ca-4240-8b70-a9cf18458055
 -- title:

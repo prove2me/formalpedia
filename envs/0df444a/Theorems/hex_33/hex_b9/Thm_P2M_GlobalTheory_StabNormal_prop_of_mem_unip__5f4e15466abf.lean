@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_b9.Thm_P2M_GlobalTheory_StabNormal_prop_of_mem_unip__5f4e15466abf
 -- name    : P2M_GlobalTheory_StabNormal_prop_of_mem_unip__5f4e15466abf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:58:27.296902+00:00
 -- url     : https://prove2.me/theorems/33b9fc55-5292-50d6-b0f3-ba1878c9f382

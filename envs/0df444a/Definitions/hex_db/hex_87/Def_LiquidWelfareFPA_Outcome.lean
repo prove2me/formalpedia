@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_db.hex_87.Def_LiquidWelfareFPA_Outcome
 -- name    : LiquidWelfareFPA_Outcome
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:30:53.947988+00:00
 -- url     : https://prove2.me/theorems/db878c49-5450-4ea0-9bdc-e149f9d88060
 -- title:

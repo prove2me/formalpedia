@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_09.hex_ef.Def_CoRSuccGap_predict
 -- name    : CoRSuccGap_predict
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T21:48:21.99723+00:00
 -- url     : https://prove2.me/theorems/09ef4d35-5c0e-4230-896f-f209b3f4677e
 -- title:

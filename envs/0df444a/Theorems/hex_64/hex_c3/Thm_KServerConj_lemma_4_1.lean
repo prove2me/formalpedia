@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_64.hex_c3.Thm_KServerConj_lemma_4_1
 -- name    : KServerConj.lemma_4_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:51:32.773394+00:00
 -- url     : https://prove2.me/theorems/64c3f1ba-12f2-4638-b58c-57baff648f28
 -- title:

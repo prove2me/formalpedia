@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7a.hex_4c.Thm_JencovaRenyi_eq_5
 -- name    : JencovaRenyi.eq_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:44:02.932304+00:00
 -- url     : https://prove2.me/theorems/7a4c9f1d-a11e-43b8-88df-0662404be942
 -- title:

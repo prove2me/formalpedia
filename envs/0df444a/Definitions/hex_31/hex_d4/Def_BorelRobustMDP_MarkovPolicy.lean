@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_31.hex_d4.Def_BorelRobustMDP_MarkovPolicy
 -- name    : BorelRobustMDP_MarkovPolicy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:13:07.533354+00:00
 -- url     : https://prove2.me/theorems/31d46434-27ee-4eeb-b5bc-4c5bb445f165
 -- title:

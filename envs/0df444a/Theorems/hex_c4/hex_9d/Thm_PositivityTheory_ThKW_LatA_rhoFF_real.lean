@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_9d.Thm_PositivityTheory_ThKW_LatA_rhoFF_real
 -- name    : PositivityTheory.ThKW.LatA.rhoFF_real
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:44:58.762948+00:00
 -- url     : https://prove2.me/theorems/c49d39b1-0932-5fc4-ad74-573951f2dfae

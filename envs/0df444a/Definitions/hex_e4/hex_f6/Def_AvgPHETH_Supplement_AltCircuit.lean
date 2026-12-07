@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e4.hex_f6.Def_AvgPHETH_Supplement_AltCircuit
 -- name    : AvgPHETH_Supplement_AltCircuit
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-22T04:30:47.065922+00:00
 -- url     : https://prove2.me/theorems/e4f6c5f0-97b0-42be-ad7e-9b11a4dcf76f
 -- title:

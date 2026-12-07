@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4e.hex_25.Def_SKWeakPoincare_postMean
 -- name    : SKWeakPoincare_postMean
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:39:41.206474+00:00
 -- url     : https://prove2.me/theorems/4e25d0cb-4c26-4f58-9443-2b9598acc9bc
 -- title:

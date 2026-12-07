@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a1.hex_5d.Thm_AssignToSeatRM_lemma_ec4_increment
 -- name    : AssignToSeatRM.lemma_ec4_increment
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:27:44.966586+00:00
 -- url     : https://prove2.me/theorems/a15deb12-500d-456c-9957-075f6a6808db
 -- title:

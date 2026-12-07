@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_28.Thm_KellyLossNetworks_RevisedDual_revisedDual_strictConvex
 -- name    : KellyLossNetworks.RevisedDual.revisedDual_strictConvex
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-06T11:09:04.168184+00:00
 -- url     : https://prove2.me/theorems/5328b193-d5ce-43e6-b128-335e1af0627b

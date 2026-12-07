@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b8.hex_1a.Def_AgnosticTNS_schmidtRank
 -- name    : AgnosticTNS_schmidtRank
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T16:33:11.100858+00:00
 -- url     : https://prove2.me/theorems/b81aa3af-bc68-45dc-8c7f-b0df78715556
 -- title:

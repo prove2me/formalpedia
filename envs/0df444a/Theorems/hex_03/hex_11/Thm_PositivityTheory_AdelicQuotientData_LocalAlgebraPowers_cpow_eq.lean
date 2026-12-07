@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_11.Thm_PositivityTheory_AdelicQuotientData_LocalAlgebraPowers_cpow_eq
 -- name    : PositivityTheory.AdelicQuotientData.LocalAlgebraPowers.cpow_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:35:59.72166+00:00
 -- url     : https://prove2.me/theorems/03114c3c-3850-561e-8703-80c37ce01345

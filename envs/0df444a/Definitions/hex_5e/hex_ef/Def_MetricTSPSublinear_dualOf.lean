@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5e.hex_ef.Def_MetricTSPSublinear_dualOf
 -- name    : MetricTSPSublinear_dualOf
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T22:26:25.350943+00:00
 -- url     : https://prove2.me/theorems/5eef9ee9-def5-4416-8d3e-6c1c29fb9882
 -- title:

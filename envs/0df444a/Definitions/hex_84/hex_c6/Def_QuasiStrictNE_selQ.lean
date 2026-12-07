@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_84.hex_c6.Def_QuasiStrictNE_selQ
 -- name    : QuasiStrictNE_selQ
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T13:09:35.959731+00:00
 -- url     : https://prove2.me/theorems/84c6d003-dc22-4622-859a-6ec2981e461a
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_87.hex_93.Thm_GlobalSinkhorn_Supplement_theorem_1_8
 -- name    : GlobalSinkhorn.Supplement.theorem_1_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:58:23.816254+00:00
 -- url     : https://prove2.me/theorems/8793792a-0aff-4dfd-a2a8-c9a387ee0bce
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1c.hex_9a.Def_DarkKnights_ActiveSellerModel
 -- name    : DarkKnights_ActiveSellerModel
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:41:34.891792+00:00
 -- url     : https://prove2.me/theorems/1c9a8d9b-66c8-4d60-afae-f91e29a8f978
 -- title:

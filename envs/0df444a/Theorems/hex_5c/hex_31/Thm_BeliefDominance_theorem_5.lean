@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5c.hex_31.Thm_BeliefDominance_theorem_5
 -- name    : BeliefDominance.theorem_5
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T04:26:01.55908+00:00
 -- url     : https://prove2.me/theorems/5c31d1a2-471d-457c-bfbd-5e28425ff744
 -- title:

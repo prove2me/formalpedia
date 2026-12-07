@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_86.Thm_GlobalTheory_WeilWordGrowth_heisDer_om
 -- name    : GlobalTheory.WeilWordGrowth.heisDer_om
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:26:39.561464+00:00
 -- url     : https://prove2.me/theorems/0486e2b4-efd7-5386-9e6f-9ad97ecbceb5

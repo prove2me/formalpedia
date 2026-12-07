@@ -1,0 +1,31 @@
+-- Prove2me | solution 2 for Formalism.L2.Col.T2.card_SzIdx
+-- status  : ACCEPTED   (prove)
+-- author  : @もち
+-- created : 2026-12-07T10:46:37.334378+00:00
+-- url     : https://prove2.me/submissions/adc52c3c-284f-47ab-8c48-706e09e3e036
+
+import Mathlib
+import Definitions.hex_bf.hex_77.Def_Formalism_LocalToGlobal_Columns_ToHLatLemmas
+import Definitions.hex_6c.hex_39.Def_Formalism_LocalToGlobal_Columns_AtTRank
+import Definitions.hex_36.hex_3b.Def_Formalism_LocalToGlobal_Columns_DiamondPreservesRamified
+import Definitions.hex_e4.hex_54.Def_Formalism_LocalToGlobal_GlobalTheory_HLatOpsP
+import Definitions.hex_03.hex_7b.Def_Formalism_GL3MeanSquares_HookFormulaTorsion_LengthQuotientBoundGeneral
+import Definitions.hex_12.hex_d6.Def_Formalism_LocalToGlobal_Columns_SliceIntegralDeltaNeBot
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open Module NumberField ComplexOrder IsDedekindDomain
+open scoped Matrix Kronecker
+noncomputable section
+open Formalism Formalism.L2 Formalism.L2.Col
+open Formalism.BasicNotions Formalism.HN Formalism.HermitianLatticesTheory Formalism.L2.GlobalTheoryTheory.HLatOps Formalism.L2.DIV Formalism.LFunctionChainParameters.LLcv
+open Formalism.L2.Col.T2
+variable {ι : Type} [Fintype ι] [DecidableEq ι] (G : ι → Type) [∀ i, CommGroup (G i)] [∀ i, Fintype (G i)]
+  [∀ i, DecidableEq (G i)]
+theorem solution : Fintype.card (SzIdx G) = ∏ i, (Fintype.card (G i) - 1) := by 
+  first | rfl | exact Iff.rfl | (ext; rfl) | simp

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_42.hex_8a.Def_MCPoise_Supplement_Delivers
 -- name    : MCPoise_Supplement_Delivers
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:13:48.862889+00:00
 -- url     : https://prove2.me/theorems/428a0bc5-b588-4417-84a5-1e0ed4a44aea
 -- title:

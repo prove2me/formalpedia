@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4c.hex_2f.Def_LinMaxLoad_Supplement_fourierCoeff
 -- name    : LinMaxLoad_Supplement_fourierCoeff
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:22:19.671234+00:00
 -- url     : https://prove2.me/theorems/4c2fce03-e939-4fb4-b230-5d8514db915a
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ab.hex_42.Thm_MatMulTimeLP_theorem_1_1
 -- name    : MatMulTimeLP.theorem_1_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:48:59.173195+00:00
 -- url     : https://prove2.me/theorems/ab428dde-1b26-46d4-9de5-0f99310ca9eb
 -- title:

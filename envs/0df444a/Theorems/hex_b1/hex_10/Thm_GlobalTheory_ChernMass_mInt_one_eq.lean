@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_10.Thm_GlobalTheory_ChernMass_mInt_one_eq
 -- name    : GlobalTheory.ChernMass.mInt_one_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T21:19:01.176008+00:00
 -- url     : https://prove2.me/theorems/b110802b-9dfc-5c01-bbc0-4298fa0dc073

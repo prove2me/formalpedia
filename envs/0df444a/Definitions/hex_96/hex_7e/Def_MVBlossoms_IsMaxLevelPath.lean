@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_96.hex_7e.Def_MVBlossoms_IsMaxLevelPath
 -- name    : MVBlossoms_IsMaxLevelPath
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:40:44.365632+00:00
 -- url     : https://prove2.me/theorems/967e114c-8853-47aa-af2a-ce1727425622
 -- title:

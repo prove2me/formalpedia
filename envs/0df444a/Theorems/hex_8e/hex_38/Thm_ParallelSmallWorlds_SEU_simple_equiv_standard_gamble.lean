@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8e.hex_38.Thm_ParallelSmallWorlds_SEU_simple_equiv_standard_gamble
 -- name    : ParallelSmallWorlds.SEU.simple_equiv_standard_gamble
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:53:07.844504+00:00
 -- url     : https://prove2.me/theorems/8e38b1a9-83b0-4e2b-8ab9-4dccbe90670c
 -- title:

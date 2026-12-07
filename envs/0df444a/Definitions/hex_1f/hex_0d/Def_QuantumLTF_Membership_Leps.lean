@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1f.hex_0d.Def_QuantumLTF_Membership_Leps
 -- name    : QuantumLTF_Membership_Leps
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:37:51.892086+00:00
 -- url     : https://prove2.me/theorems/1f0d13d4-db2a-4150-b2c5-3135d3da73eb
 -- title:

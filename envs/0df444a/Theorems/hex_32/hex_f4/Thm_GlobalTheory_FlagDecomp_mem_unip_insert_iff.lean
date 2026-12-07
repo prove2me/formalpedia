@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_f4.Thm_GlobalTheory_FlagDecomp_mem_unip_insert_iff
 -- name    : GlobalTheory.FlagDecomp.mem_unip_insert_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:44:57.528918+00:00
 -- url     : https://prove2.me/theorems/32f48a52-0089-5b57-9c9a-df25fefa9207

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d2.hex_4a.Def_IntADSat_KP__d24af9
 -- name    : IntADSat_KP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:50:20.230722+00:00
 -- url     : https://prove2.me/theorems/d24af9c0-c7d1-4b52-9da9-b7795afed183
 -- title:

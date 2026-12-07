@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_02.hex_e0.Def_LeastMajorized_IsLeastWeakSuperABMajorized
 -- name    : LeastMajorized_IsLeastWeakSuperABMajorized
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:48:35.421538+00:00
 -- url     : https://prove2.me/theorems/02e0fef6-00b6-419b-9c7e-253d4a8d2b54
 -- title:

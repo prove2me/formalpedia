@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_88.hex_bf.Def_GaussTesting_amplSub
 -- name    : GaussTesting_amplSub
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:58:23.75101+00:00
 -- url     : https://prove2.me/theorems/88bf54bd-6bd8-4a49-bcdd-c71d6eb06baa
 -- title:

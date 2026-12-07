@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_55.hex_74.Def_BeatingGV42_MinDistAtLeast
 -- name    : BeatingGV42_MinDistAtLeast
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:31:18.946799+00:00
 -- url     : https://prove2.me/theorems/55746b7a-de19-4dd1-8498-727dcc9f2b38
 -- title:

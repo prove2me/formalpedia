@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3b.hex_ec.Thm_ZeroExtensionGap_lemma_13_forest_partition
 -- name    : ZeroExtensionGap.lemma_13_forest_partition
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:03:10.263876+00:00
 -- url     : https://prove2.me/theorems/3becc631-cc7c-4a65-8d93-c8bf42235ed2
 -- title:

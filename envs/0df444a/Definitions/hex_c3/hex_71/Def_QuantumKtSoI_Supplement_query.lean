@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c3.hex_71.Def_QuantumKtSoI_Supplement_query
 -- name    : QuantumKtSoI_Supplement_query
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-22T04:28:58.275664+00:00
 -- url     : https://prove2.me/theorems/c37100d8-def4-4616-8405-687d3425bd98
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_0f.Thm_GlobalTheory_CharDepth_nuLocC_le_over_two
 -- name    : GlobalTheory.CharDepth.nuLocC_le_over_two
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T21:19:10.562494+00:00
 -- url     : https://prove2.me/theorems/b50fa3d5-b3fb-502c-81ca-313e47a82322

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c0.hex_f4.Def_WeightedEdgeColor_IsAvgOfFeasibleSets
 -- name    : WeightedEdgeColor_IsAvgOfFeasibleSets
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T02:47:20.924557+00:00
 -- url     : https://prove2.me/theorems/c0f43a63-7bfb-4139-862c-f6594a1db1bb
 -- title:

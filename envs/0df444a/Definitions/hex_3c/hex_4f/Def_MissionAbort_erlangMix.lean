@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3c.hex_4f.Def_MissionAbort_erlangMix
 -- name    : MissionAbort_erlangMix
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:47:55.799369+00:00
 -- url     : https://prove2.me/theorems/3c4ffabb-9fdb-4470-ac89-eebf03e93661
 -- title:

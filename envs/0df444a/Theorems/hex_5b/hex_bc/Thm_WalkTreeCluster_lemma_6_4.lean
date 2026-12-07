@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5b.hex_bc.Thm_WalkTreeCluster_lemma_6_4
 -- name    : WalkTreeCluster.lemma_6_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:53:18.20152+00:00
 -- url     : https://prove2.me/theorems/5bbc2519-9096-4986-bf8a-1ee25c80e550
 -- title:

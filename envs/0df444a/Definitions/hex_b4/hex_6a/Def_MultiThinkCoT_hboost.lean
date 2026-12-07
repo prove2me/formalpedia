@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b4.hex_6a.Def_MultiThinkCoT_hboost
 -- name    : MultiThinkCoT_hboost
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-12T06:42:13.215306+00:00
 -- url     : https://prove2.me/theorems/b46acb26-5d4a-45d9-8eb3-83ca844ebd89
 -- title:

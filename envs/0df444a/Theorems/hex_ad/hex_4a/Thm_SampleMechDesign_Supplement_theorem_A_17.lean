@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ad.hex_4a.Thm_SampleMechDesign_Supplement_theorem_A_17
 -- name    : SampleMechDesign.Supplement.theorem_A_17
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-26T22:53:52.915523+00:00
 -- url     : https://prove2.me/theorems/ad4a6486-1985-5609-aaea-c625ad9b71d9
 -- title:

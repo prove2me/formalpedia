@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_39.hex_ce.Thm_AKNMixed_FQP_embedOn_comm
 -- name    : AKNMixed.FQP.embedOn_comm
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-10-30T03:16:00.627888+00:00
 -- url     : https://prove2.me/theorems/39ce2b39-7c05-42f4-8184-357708116d47
 -- title:

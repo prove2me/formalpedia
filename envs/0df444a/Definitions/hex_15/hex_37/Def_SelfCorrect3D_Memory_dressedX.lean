@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_15.hex_37.Def_SelfCorrect3D_Memory_dressedX
 -- name    : SelfCorrect3D_Memory_dressedX
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:36:16.373319+00:00
 -- url     : https://prove2.me/theorems/153788c6-d832-4a4f-a050-d15690d59a37
 -- title:

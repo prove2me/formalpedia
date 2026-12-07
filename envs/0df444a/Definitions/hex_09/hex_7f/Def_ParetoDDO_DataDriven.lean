@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_09.hex_7f.Def_ParetoDDO_DataDriven
 -- name    : ParetoDDO_DataDriven
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:34:14.748642+00:00
 -- url     : https://prove2.me/theorems/097ff0f9-a0ac-49f5-8c78-ded11de9811b
 -- title:

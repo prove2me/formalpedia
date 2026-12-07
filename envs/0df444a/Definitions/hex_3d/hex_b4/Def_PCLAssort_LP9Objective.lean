@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3d.hex_b4.Def_PCLAssort_LP9Objective
 -- name    : PCLAssort_LP9Objective
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:17:07.222128+00:00
 -- url     : https://prove2.me/theorems/3db4bb5a-57ca-421e-926a-0b816fd37a5e
 -- title:

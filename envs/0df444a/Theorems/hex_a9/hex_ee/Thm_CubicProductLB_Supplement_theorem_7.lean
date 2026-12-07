@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a9.hex_ee.Thm_CubicProductLB_Supplement_theorem_7
 -- name    : CubicProductLB.Supplement.theorem_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:40:56.73391+00:00
 -- url     : https://prove2.me/theorems/a9eea2b4-0db5-4d87-96e4-b8b9d3ea3587
 -- title:

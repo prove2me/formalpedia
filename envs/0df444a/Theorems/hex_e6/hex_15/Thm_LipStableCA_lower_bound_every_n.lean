@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e6.hex_15.Thm_LipStableCA_lower_bound_every_n
 -- name    : LipStableCA.lower_bound_every_n
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:54:31.012876+00:00
 -- url     : https://prove2.me/theorems/e615a5ec-f443-4e59-b6e0-b30fdc197b0c
 -- title:

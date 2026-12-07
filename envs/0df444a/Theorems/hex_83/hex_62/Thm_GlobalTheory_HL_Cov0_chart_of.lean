@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_62.Thm_GlobalTheory_HL_Cov0_chart_of
 -- name    : GlobalTheory.HL.Cov0.chart_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:36:01.357501+00:00
 -- url     : https://prove2.me/theorems/83625d25-5da1-59f3-ab8b-23df89ce7376

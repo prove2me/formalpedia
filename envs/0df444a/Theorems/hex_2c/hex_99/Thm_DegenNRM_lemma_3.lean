@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2c.hex_99.Thm_DegenNRM_lemma_3
 -- name    : DegenNRM.lemma_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:35:35.490217+00:00
 -- url     : https://prove2.me/theorems/2c994226-1171-4a4b-a832-d5daf1199ed1
 -- title:

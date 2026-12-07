@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1a.hex_5a.Thm_ForecastAggLearn_eq_1_2_conditional_probability
 -- name    : ForecastAggLearn.eq_1_2_conditional_probability
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:26:11.761719+00:00
 -- url     : https://prove2.me/theorems/1a5ab1df-019c-422d-8a55-5fc35e2792f9
 -- title:

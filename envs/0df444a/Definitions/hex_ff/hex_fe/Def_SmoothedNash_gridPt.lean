@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ff.hex_fe.Def_SmoothedNash_gridPt
 -- name    : SmoothedNash_gridPt
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:50:24.996944+00:00
 -- url     : https://prove2.me/theorems/fffe0321-e15a-4763-a795-b1170ee6e2af
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c4.hex_7f.Thm_ValiantModel_Supplement_theorem_A_8
 -- name    : ValiantModel.Supplement.theorem_A_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:25:53.53408+00:00
 -- url     : https://prove2.me/theorems/c47fdf99-252a-4d00-801a-0909e0b71bb7
 -- title:

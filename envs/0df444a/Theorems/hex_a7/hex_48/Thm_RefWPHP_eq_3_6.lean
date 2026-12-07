@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a7.hex_48.Thm_RefWPHP_eq_3_6
 -- name    : RefWPHP.eq_3_6
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:05:55.465199+00:00
 -- url     : https://prove2.me/theorems/a748b568-8353-492e-88c6-c8d65a1b5763
 -- title:

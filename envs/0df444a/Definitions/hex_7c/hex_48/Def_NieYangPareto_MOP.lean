@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7c.hex_48.Def_NieYangPareto_MOP
 -- name    : NieYangPareto_MOP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:01:18.37538+00:00
 -- url     : https://prove2.me/theorems/7c48b985-11c4-487c-8643-ae3d56152178
 -- title:

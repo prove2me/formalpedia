@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_3e.Thm_GlobalTheory_T_rationalLink_conjugate_mem_integralRealPoints
 -- name    : GlobalTheory.T.rationalLink_conjugate_mem_integralRealPoints
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:10:31.937183+00:00
 -- url     : https://prove2.me/theorems/633e7ee0-b195-5813-8b55-c6665265f9ca

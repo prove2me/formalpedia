@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_31.hex_01.Def_TTTSampling_OracleProg
 -- name    : TTTSampling_OracleProg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:36:14.932474+00:00
 -- url     : https://prove2.me/theorems/3101ecf8-9dd4-4052-8a60-434b9fd8a729
 -- title:

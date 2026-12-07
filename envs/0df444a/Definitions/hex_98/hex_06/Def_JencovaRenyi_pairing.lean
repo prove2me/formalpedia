@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_98.hex_06.Def_JencovaRenyi_pairing
 -- name    : JencovaRenyi_pairing
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:43:26.558731+00:00
 -- url     : https://prove2.me/theorems/98067b22-c79e-4d0d-9db5-c3fa443ee050
 -- title:

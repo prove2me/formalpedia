@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_47.hex_68.Def_HierADA_RunState
 -- name    : HierADA_RunState
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:58:26.891216+00:00
 -- url     : https://prove2.me/theorems/4768ae55-2ded-4100-8208-e21c09038074
 -- title:

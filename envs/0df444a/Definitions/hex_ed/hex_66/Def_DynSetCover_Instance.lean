@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ed.hex_66.Def_DynSetCover_Instance
 -- name    : DynSetCover_Instance
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:42:51.727935+00:00
 -- url     : https://prove2.me/theorems/ed66ef55-3a82-415a-92c2-70d6decf6b27
 -- title:

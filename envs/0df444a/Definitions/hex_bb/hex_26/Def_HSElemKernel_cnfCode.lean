@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bb.hex_26.Def_HSElemKernel_cnfCode
 -- name    : HSElemKernel_cnfCode
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:23:02.129956+00:00
 -- url     : https://prove2.me/theorems/bb2623ce-55f0-4b72-9dab-9394aa1440f9
 -- title:

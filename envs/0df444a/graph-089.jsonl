@@ -4802,7 +4802,7 @@
 {"parent": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_ExceptionalGroupG2_FormalDegreeG2_FdLower", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_ExceptionalGroupG2_ExistenceG2_DataGenSubIrred", "via": ["statement"]}
 {"parent": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_ExceptionalGroupG2_FormalDegreeG2_FdLower", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_FormalDegree_PolarBasic", "via": ["statement"]}
 {"parent": "GlobalTheory.CompanionTheory.GenCOUP.lift_mul", "child": "CompanionTheory_HarishChandraModules_LowKTypeMultiplicity_EigenspaceCyclicDensity_LowKTypeMultiplicityOneUnconditional", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.CompanionTheory.GenCOUP.lift_mul", "child": "GlobalTheory.CompanionTheory.DSICKoszul.lift_mul", "via": ["statement"]}
+{"parent": "GlobalTheory.CompanionTheory.GenCOUP.lift_mul", "child": "GlobalTheory.CompanionTheory.DSICKoszul.lift_mul", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.GenCOUP.lift_mul", "child": "CompanionTheory_RealGroups_DiscreteSeries_DiscreteSeriesClassification_DiscreteSeriesExhaustion_FarRegularity_LKTExists", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.GenCOUP.lift_mul", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_StableLattices_EvaluationLiftDegreeZero", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.GenCOUP.lift_mul", "child": "CompanionTheory_HarishChandraModules_LowKTypeMultiplicity_EigenspaceCyclicDensity_CreationOperators_DifferentialCommutesWeightOperator", "via": ["solution", "statement"]}
@@ -7780,9 +7780,9 @@
 {"parent": "NRR.NiceMV.continuous_childEval", "child": "NRR_Multivalued_Operations", "via": ["solution", "statement"]}
 {"parent": "NRR.NiceMV.continuous_childEval", "child": "NRR_Multivalued_PhaseInterfaces", "via": ["solution", "statement"]}
 {"parent": "NRR.NiceMV.continuous_childEval", "child": "NRR_Multivalued_ChildEvaluation", "via": ["solution", "statement"]}
-{"parent": "ClassNumberFormula.BinaryQuadForm.formIdeal_ofIdealBasis_class", "child": "ClassNumberFormula_FormIdeal", "via": ["statement"]}
-{"parent": "ClassNumberFormula.BinaryQuadForm.formIdeal_ofIdealBasis_class", "child": "ClassNumberFormula_FormClassNumber", "via": ["statement"]}
-{"parent": "ClassNumberFormula.BinaryQuadForm.formIdeal_ofIdealBasis_class", "child": "ClassNumberFormula_Kronecker", "via": ["statement"]}
+{"parent": "ClassNumberFormula.BinaryQuadForm.formIdeal_ofIdealBasis_class", "child": "ClassNumberFormula_FormIdeal", "via": ["solution", "statement"]}
+{"parent": "ClassNumberFormula.BinaryQuadForm.formIdeal_ofIdealBasis_class", "child": "ClassNumberFormula_FormClassNumber", "via": ["solution", "statement"]}
+{"parent": "ClassNumberFormula.BinaryQuadForm.formIdeal_ofIdealBasis_class", "child": "ClassNumberFormula_Kronecker", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.RgFd.cK_continuous", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_FormalDegree_KinstSecondCountable", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.RgFd.cK_continuous", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_CasimirCoefficients_ExpInPPosDef", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.RgFd.cK_continuous", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_FormalDegree_KSchur", "via": ["solution", "statement"]}
@@ -33244,9 +33244,9 @@
 {"parent": "GlobalTheory.SepReal.FormalDegreeRatio.degRatio_holds", "child": "ReciprocityTheory_ReductiveGroups_DiscreteSeries_HighestWeights_Exists", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SepReal.FormalDegreeRatio.degRatio_holds", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_FormalDegreeLoweringWeightRatioLe", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SepReal.FormalDegreeRatio.degRatio_holds", "child": "Development_AbelianVarietyTheory_Definitions_TwistedInnerProducts_OneMemNbh", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.CompanionTheory.RgKMaj.continuous_uMat", "child": "GlobalTheory.GaugeConst.continuous_uMat", "via": ["statement"]}
+{"parent": "GlobalTheory.CompanionTheory.RgKMaj.continuous_uMat", "child": "GlobalTheory.GaugeConst.continuous_uMat", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.RgKMaj.continuous_uMat", "child": "CompanionTheory_RealGroups_DiscreteSeries_DiscreteSeriesClassification_DiscreteSeriesExhaustion_MatrixCoefficientDecay_LineFormulas_LineFacts", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.CompanionTheory.RgKMaj.continuous_uMat", "child": "GlobalTheory.FlagLeviGroup.continuous_uMat", "via": ["statement"]}
+{"parent": "GlobalTheory.CompanionTheory.RgKMaj.continuous_uMat", "child": "GlobalTheory.FlagLeviGroup.continuous_uMat", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.RgKMaj.continuous_uMat", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_StableLattices_MaximalCompactStatement", "via": ["solution", "statement"]}
 {"parent": "SphereOddDegree.circF_comp_snd", "child": "NRR_OddSphereDegree_AlgebraicTopology_SphereHomologyMVStep", "via": ["solution", "statement"]}
 {"parent": "SphereOddDegree.circF_comp_snd", "child": "NRR_OddSphereDegree_AlgebraicTopology_MayerVietoris", "via": ["solution", "statement"]}

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_04.Thm_GlobalTheory_T_normAt_sq_integralForm_eq_classSumMetric
 -- name    : GlobalTheory.T.normAt_sq_integralForm_eq_classSumMetric
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:08:37.362323+00:00
 -- url     : https://prove2.me/theorems/9d043b45-1358-5610-894c-0677fa38fe69

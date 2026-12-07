@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_58.hex_c7.Thm_RankRobustAssort_Supplement_claim_EC_15
 -- name    : RankRobustAssort.Supplement.claim_EC_15
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T03:39:33.898794+00:00
 -- url     : https://prove2.me/theorems/58c70e14-192a-4cd6-b747-62824e33b53f
 -- title:

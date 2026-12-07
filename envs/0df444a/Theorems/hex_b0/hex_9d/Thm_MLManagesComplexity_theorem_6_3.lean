@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b0.hex_9d.Thm_MLManagesComplexity_theorem_6_3
 -- name    : MLManagesComplexity.theorem_6_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-12T06:44:03.319594+00:00
 -- url     : https://prove2.me/theorems/b09dc925-29ce-4930-8ab4-79d496b63585
 -- title:

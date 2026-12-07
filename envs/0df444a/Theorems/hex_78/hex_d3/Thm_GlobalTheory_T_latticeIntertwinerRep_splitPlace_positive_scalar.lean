@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_d3.Thm_GlobalTheory_T_latticeIntertwinerRep_splitPlace_positive_scalar
 -- name    : GlobalTheory.T.latticeIntertwinerRep_splitPlace_positive_scalar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T05:01:38.494748+00:00
 -- url     : https://prove2.me/theorems/78d30b8a-5839-5688-86fd-6d4c04961d3b

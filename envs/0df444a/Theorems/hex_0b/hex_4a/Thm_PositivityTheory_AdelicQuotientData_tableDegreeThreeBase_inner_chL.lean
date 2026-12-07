@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_4a.Thm_PositivityTheory_AdelicQuotientData_tableDegreeThreeBase_inner_chL
 -- name    : PositivityTheory.AdelicQuotientData.tableDegreeThreeBase.inner_chL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:29:30.27706+00:00
 -- url     : https://prove2.me/theorems/0b4a945c-2da2-5cf5-924b-0d9562406081

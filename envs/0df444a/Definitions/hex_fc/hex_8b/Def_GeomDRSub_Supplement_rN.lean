@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fc.hex_8b.Def_GeomDRSub_Supplement_rN
 -- name    : GeomDRSub_Supplement_rN
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T18:46:22.101947+00:00
 -- url     : https://prove2.me/theorems/fc8b8538-4e72-42f8-ad8f-dc3bbea6c474
 -- title:

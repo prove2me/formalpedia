@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d3.hex_81.Def_MVBlossoms_IsLaminar
 -- name    : MVBlossoms_IsLaminar
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:37:07.010148+00:00
 -- url     : https://prove2.me/theorems/d3818b7e-eeda-4cc4-80a2-860c28b96d8b
 -- title:

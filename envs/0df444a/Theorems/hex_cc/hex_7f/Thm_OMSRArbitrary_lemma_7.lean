@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_cc.hex_7f.Thm_OMSRArbitrary_lemma_7
 -- name    : OMSRArbitrary.lemma_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:36:54.283721+00:00
 -- url     : https://prove2.me/theorems/cc7f7bcc-868b-45c3-8c58-4a85e4e8646c
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5a.hex_7a.Def_SpatialSorting_IsMinimal
 -- name    : SpatialSorting_IsMinimal
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:42:54.216422+00:00
 -- url     : https://prove2.me/theorems/5a7a76f2-daa4-4fe5-baa3-646c82ecd45b
 -- title:

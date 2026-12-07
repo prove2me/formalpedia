@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_57.hex_70.Thm_TransvectionMixing_corollary_6_4_entry_marginal_mixing_times
 -- name    : TransvectionMixing.corollary_6_4_entry_marginal_mixing_times
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:21:47.346196+00:00
 -- url     : https://prove2.me/theorems/577014f7-4359-4c00-8757-6576ff02cb1a
 -- title:

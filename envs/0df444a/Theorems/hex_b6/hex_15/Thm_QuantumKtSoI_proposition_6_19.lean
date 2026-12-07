@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b6.hex_15.Thm_QuantumKtSoI_proposition_6_19
 -- name    : QuantumKtSoI.proposition_6_19
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T08:41:50.403472+00:00
 -- url     : https://prove2.me/theorems/b6152fbf-9ec4-4847-b2cd-1d625107419b
 -- title:

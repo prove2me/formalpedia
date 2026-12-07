@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_14.hex_91.Thm_DecDynMatch_Supplement_theorem_2
 -- name    : DecDynMatch.Supplement.theorem_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:32:59.882435+00:00
 -- url     : https://prove2.me/theorems/14916d58-50ff-4d6f-a5e6-8be99e28eab6
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b5.hex_85.Def_RobustFracMP_xBeta
 -- name    : RobustFracMP_xBeta
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:57:43.946653+00:00
 -- url     : https://prove2.me/theorems/b585ae58-1738-4c6b-b2f1-2093fcf929c7
 -- title:

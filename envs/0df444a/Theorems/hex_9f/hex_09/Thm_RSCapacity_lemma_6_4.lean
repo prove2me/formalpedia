@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9f.hex_09.Thm_RSCapacity_lemma_6_4
 -- name    : RSCapacity.lemma_6_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T11:29:02.249037+00:00
 -- url     : https://prove2.me/theorems/9f0953cd-9692-4c82-b664-add9d9500160
 -- title:

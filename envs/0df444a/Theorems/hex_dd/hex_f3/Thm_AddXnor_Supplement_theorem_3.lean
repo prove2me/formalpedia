@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_dd.hex_f3.Thm_AddXnor_Supplement_theorem_3
 -- name    : AddXnor.Supplement.theorem_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T01:32:02.46213+00:00
 -- url     : https://prove2.me/theorems/ddf3883e-c15b-483e-a57d-cc6e1c3ae021
 -- title:

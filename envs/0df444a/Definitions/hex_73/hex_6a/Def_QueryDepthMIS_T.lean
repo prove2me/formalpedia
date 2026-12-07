@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_73.hex_6a.Def_QueryDepthMIS_T
 -- name    : QueryDepthMIS_T
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T22:32:11.870648+00:00
 -- url     : https://prove2.me/theorems/736a8d16-ea59-433a-afbb-6cdb9d308e64
 -- title:

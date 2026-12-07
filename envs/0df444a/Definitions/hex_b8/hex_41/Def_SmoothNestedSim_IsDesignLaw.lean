@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b8.hex_41.Def_SmoothNestedSim_IsDesignLaw
 -- name    : SmoothNestedSim_IsDesignLaw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:37:18.562029+00:00
 -- url     : https://prove2.me/theorems/b8419fed-e00c-41a9-8cd5-c9ff09223177
 -- title:

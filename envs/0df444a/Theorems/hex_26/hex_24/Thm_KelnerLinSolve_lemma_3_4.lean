@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_26.hex_24.Thm_KelnerLinSolve_lemma_3_4
 -- name    : KelnerLinSolve.lemma_3_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:56:33.722674+00:00
 -- url     : https://prove2.me/theorems/262437c5-d517-48b7-b274-900391b7bb12
 -- title:

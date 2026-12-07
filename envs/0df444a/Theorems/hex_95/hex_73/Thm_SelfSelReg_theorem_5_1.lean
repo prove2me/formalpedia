@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_95.hex_73.Thm_SelfSelReg_theorem_5_1
 -- name    : SelfSelReg.theorem_5_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:48:46.110755+00:00
 -- url     : https://prove2.me/theorems/9573af3b-5e9f-479d-9906-cf8869ac6e34
 -- title:

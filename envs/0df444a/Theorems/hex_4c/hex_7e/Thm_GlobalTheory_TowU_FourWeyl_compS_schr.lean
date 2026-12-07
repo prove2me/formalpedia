@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_7e.Thm_GlobalTheory_TowU_FourWeyl_compS_schr
 -- name    : GlobalTheory.TowU.FourWeyl.compS_schr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:21:53.879764+00:00
 -- url     : https://prove2.me/theorems/4c7eb8c0-8367-5db3-9877-8cd6c2fdebff

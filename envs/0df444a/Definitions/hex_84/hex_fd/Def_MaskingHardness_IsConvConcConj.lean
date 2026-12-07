@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_84.hex_fd.Def_MaskingHardness_IsConvConcConj
 -- name    : MaskingHardness_IsConvConcConj
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T02:47:19.191301+00:00
 -- url     : https://prove2.me/theorems/84fdb0c5-1b44-43ba-8ade-d772c59471b6
 -- title:

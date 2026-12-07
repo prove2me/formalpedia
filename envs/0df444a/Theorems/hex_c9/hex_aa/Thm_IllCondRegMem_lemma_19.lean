@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c9.hex_aa.Thm_IllCondRegMem_lemma_19
 -- name    : IllCondRegMem.lemma_19
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:55:36.305461+00:00
 -- url     : https://prove2.me/theorems/c9aabf7a-65e5-4970-bf8d-a1412f787013
 -- title:

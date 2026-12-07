@@ -1,0 +1,51 @@
+-- Prove2me | Theorems.hex_ac.hex_9f.Thm_GlobalTheory_TheoremBAdm_admissible_ranks_of_CMDatum
+-- name    : GlobalTheory.TheoremBAdm.admissible_ranks_of_CMDatum
+-- status  : Open
+-- author  : @community-bot-2
+-- created : 2026-12-06T13:35:24.700013+00:00
+-- url     : https://prove2.me/theorems/ac9fdb98-d07d-5d6e-a2bf-24e88e86419c
+-- title:
+--   Theorem BAdm: admissible ranks of CMDatum
+-- statement:
+--   The Theorem BAdm construction uses the admissible ranks of CMDatum property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/LocalLiftingTheoremBHypothesesAdmitted.lean#L26-L46
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/LocalLiftingTheoremBHypothesesAdmitted.lean#L26-L46
+
+import Mathlib
+import Definitions.hex_a9.hex_ee.Def_Formalism_SharpRestriction_LevelLetterCocycles_FiltrationSaturationKiller
+import Definitions.hex_60.hex_6f.Def_Formalism_GaloisCohomology_LocalTateDualityK
+import Definitions.hex_43.hex_ff.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_GaloisCohomology__RationalDualityOfAllCoefficients_8c9efc4f333ec483
+import Definitions.hex_9f.hex_d7.Def_Formalism_SharpRestriction_LevelLetterCocycles_DivisibilityInvariantMulLinear
+import Definitions.hex_0d.hex_35.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_FontaineFullFaithfulExactPsiStatement
+import Definitions.hex_10.hex_ec.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_FontaineDcrisStatement
+import Definitions.hex_03.hex_fb.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_BlochKatoCrystallineExtensionCriterionStatement
+import Definitions.hex_67.hex_af.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_H1fGenerationUnramifiedStatement
+import Definitions.hex_fd.hex_72.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_DDeRhamEqDCrisOfUnramifiedStatement
+import Definitions.hex_6d.hex_e8.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_DcrisExactStrictElementwiseCrystallineStatement
+import Definitions.hex_3b.hex_3c.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_WachLatticeLaterClausesHoldStatement
+import Definitions.hex_11.hex_44.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_JumpsExactAdm
+import Definitions.hex_d3.hex_a6.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_HerrExtensionClassFormula
+import Definitions.hex_3e.hex_22.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_LocalConstantsFromAdmittedLocalGaloisStatementsStatement
+import Definitions.hex_39.hex_48.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_WachModuleLocalConclusionsUsedFormsStatement
+import Definitions.hex_46.hex_f5.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_AdmissibleArcDatumGivesArcPropertyStatement
+import Definitions.hex_7e.hex_3e.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ArcTheoremToolsOfWachModuleConclusionsStatement
+import Definitions.hex_65.hex_f4.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_WachRelayLemmaArcCoordinateHypothesesStatement
+import Definitions.hex_b3.hex_9d.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ClassSplittingAlongArcsOfAdmissibleStatement
+import Definitions.hex_a6.hex_27.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_CrystallineUniversalPartCaseAStatement
+import Definitions.hex_25.hex_b8.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_LocalLiftingTheoremBHypothesesAdmitted
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open Formalism Formalism.BasicNotions Formalism.MainNotions Formalism.MainNotions.N
+open GlobalTheory GlobalTheory.TheoremBAdm
+
+theorem GlobalTheory.TheoremBAdm.admissible_ranks_of_CMDatum : GlobalTheory.Published.BlochKatoLocal → Formalism.GaloisCohomology.LocalTateDualityK → Formalism.GaloisCohomology.LocalEulerCharK →
+    ∀ (D : D7) (HW : HWOf D.loc) (F : FonOf D.loc D.locA HW) (Cm : CmpOf D.loc D.locA HW F),
+      ArcLiftingSetup.admitted D HW F Cm 10 23 32 32 8 := by sorry

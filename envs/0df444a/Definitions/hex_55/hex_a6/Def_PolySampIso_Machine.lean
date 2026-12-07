@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_55.hex_a6.Def_PolySampIso_Machine
 -- name    : PolySampIso_Machine
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:26:35.696824+00:00
 -- url     : https://prove2.me/theorems/55a6b073-3fce-4e18-9b45-6ce0d2acb1af
 -- title:

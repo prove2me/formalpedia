@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e0.hex_ec.Def_FDivToolkit_ball
 -- name    : FDivToolkit_ball
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:22:51.779838+00:00
 -- url     : https://prove2.me/theorems/e0ec7b39-1f39-4dd8-ac56-55997a132769
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_dd.hex_73.Thm_QIndInf_cumulative_squared_error_le
 -- name    : QIndInf.cumulative_squared_error_le
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T08:30:44.058865+00:00
 -- url     : https://prove2.me/theorems/dd738781-0e48-457c-8d69-dd583557dbcb
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_db.hex_2a.Thm_OmniThreshold_lp2_eq_min_cost_flow
 -- name    : OmniThreshold.lp2_eq_min_cost_flow
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:36:07.174196+00:00
 -- url     : https://prove2.me/theorems/db2ab757-9745-4570-a228-586ab7c72dab
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cd.hex_62.Def_OnlineBeckFiala_W
 -- name    : OnlineBeckFiala_W
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:33:58.293429+00:00
 -- url     : https://prove2.me/theorems/cd62e6db-e3a1-497a-8e87-91761fe14c3c
 -- title:

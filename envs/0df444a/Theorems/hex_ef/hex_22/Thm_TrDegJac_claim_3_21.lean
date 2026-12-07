@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ef.hex_22.Thm_TrDegJac_claim_3_21
 -- name    : TrDegJac.claim_3_21
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:37:10.588501+00:00
 -- url     : https://prove2.me/theorems/ef2281e8-1a0f-4467-bb19-8f29b4faaf94
 -- title:

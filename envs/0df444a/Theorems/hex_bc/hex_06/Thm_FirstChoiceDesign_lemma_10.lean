@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_bc.hex_06.Thm_FirstChoiceDesign_lemma_10
 -- name    : FirstChoiceDesign.lemma_10
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:28:23.185241+00:00
 -- url     : https://prove2.me/theorems/bc0615bc-c6a5-4b10-93ae-c72f11159a3c
 -- title:

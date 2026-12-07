@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6d.hex_e2.Thm_SubmodPerfect_lemma_7_11_even_set_representation
 -- name    : SubmodPerfect.lemma_7_11_even_set_representation
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T07:52:14.78046+00:00
 -- url     : https://prove2.me/theorems/6de20abf-85dd-4099-9f96-66bcfb214979
 -- title:

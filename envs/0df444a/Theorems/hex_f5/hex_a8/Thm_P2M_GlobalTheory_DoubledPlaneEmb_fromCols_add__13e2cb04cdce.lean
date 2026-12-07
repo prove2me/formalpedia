@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_a8.Thm_P2M_GlobalTheory_DoubledPlaneEmb_fromCols_add__13e2cb04cdce
 -- name    : P2M_GlobalTheory_DoubledPlaneEmb_fromCols_add__13e2cb04cdce
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:26:49.912247+00:00
 -- url     : https://prove2.me/theorems/f5a86105-3721-52cd-8e1c-a0e9cc49dab0

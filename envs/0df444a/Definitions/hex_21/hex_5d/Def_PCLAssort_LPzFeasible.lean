@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_21.hex_5d.Def_PCLAssort_LPzFeasible
 -- name    : PCLAssort_LPzFeasible
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:18:17.875731+00:00
 -- url     : https://prove2.me/theorems/215ddec0-202d-41f0-a37b-9956c20b8255
 -- title:

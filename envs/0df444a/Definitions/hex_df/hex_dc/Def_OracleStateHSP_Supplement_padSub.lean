@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_df.hex_dc.Def_OracleStateHSP_Supplement_padSub
 -- name    : OracleStateHSP_Supplement_padSub
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:11:43.030625+00:00
 -- url     : https://prove2.me/theorems/dfdc7bc3-0acb-46ae-b3e4-20aad723930c
 -- title:

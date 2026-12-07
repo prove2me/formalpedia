@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c8.hex_6a.Def_CongruencyTU_Instance
 -- name    : CongruencyTU_Instance
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:43:59.593957+00:00
 -- url     : https://prove2.me/theorems/c86a0d4b-36c3-4033-94e2-853ab4d4cd4a
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ba.hex_ed.Thm_TolProdTest_eq_66
 -- name    : TolProdTest.eq_66
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T03:26:50.810475+00:00
 -- url     : https://prove2.me/theorems/baedd146-d6db-4e16-9711-ea5226846ce4
 -- title:

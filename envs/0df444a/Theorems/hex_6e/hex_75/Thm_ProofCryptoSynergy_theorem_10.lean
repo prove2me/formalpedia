@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6e.hex_75.Thm_ProofCryptoSynergy_theorem_10
 -- name    : ProofCryptoSynergy.theorem_10
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:07:17.913617+00:00
 -- url     : https://prove2.me/theorems/6e759923-52e8-4a91-9193-558eb85020e5
 -- title:

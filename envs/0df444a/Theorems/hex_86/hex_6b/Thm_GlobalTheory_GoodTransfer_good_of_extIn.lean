@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_6b.Thm_GlobalTheory_GoodTransfer_good_of_extIn
 -- name    : GlobalTheory.GoodTransfer.good_of_extIn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T21:11:12.679425+00:00
 -- url     : https://prove2.me/theorems/866b0661-9010-5450-baaf-996546f9ca99

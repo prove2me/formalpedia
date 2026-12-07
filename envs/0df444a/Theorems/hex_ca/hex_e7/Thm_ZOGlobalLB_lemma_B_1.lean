@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ca.hex_e7.Thm_ZOGlobalLB_lemma_B_1
 -- name    : ZOGlobalLB.lemma_B_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:47:29.477441+00:00
 -- url     : https://prove2.me/theorems/cae76dfe-83d9-4cea-b149-83d3b94fb4ab
 -- title:

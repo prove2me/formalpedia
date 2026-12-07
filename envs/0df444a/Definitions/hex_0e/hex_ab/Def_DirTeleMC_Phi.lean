@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0e.hex_ab.Def_DirTeleMC_Phi
 -- name    : DirTeleMC_Phi
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T11:31:27.632018+00:00
 -- url     : https://prove2.me/theorems/0eab64d4-2109-4861-b0c4-6f4e800da164
 -- title:

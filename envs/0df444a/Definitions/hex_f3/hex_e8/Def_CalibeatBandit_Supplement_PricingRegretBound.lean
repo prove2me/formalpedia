@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f3.hex_e8.Def_CalibeatBandit_Supplement_PricingRegretBound
 -- name    : CalibeatBandit_Supplement_PricingRegretBound
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:29:53.992678+00:00
 -- url     : https://prove2.me/theorems/f3e8ff55-8346-437a-8fdc-3b0dd6ac0c6a
 -- title:

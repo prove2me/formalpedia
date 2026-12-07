@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_70.Thm_GlobalTheory_FockKFin_polLe_mono
 -- name    : GlobalTheory.FockKFin.polLe_mono
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:39:18.510769+00:00
 -- url     : https://prove2.me/theorems/ff70b195-2034-5fb3-a24d-fbfbca01e116

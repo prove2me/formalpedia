@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_06.hex_1f.Def_MinSumClust_Inst
 -- name    : MinSumClust_Inst
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:47:20.800377+00:00
 -- url     : https://prove2.me/theorems/061f2af9-e323-4d70-b1dc-03acde003ca0
 -- title:

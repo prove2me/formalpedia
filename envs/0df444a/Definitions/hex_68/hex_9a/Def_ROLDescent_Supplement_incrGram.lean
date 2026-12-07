@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_68.hex_9a.Def_ROLDescent_Supplement_incrGram
 -- name    : ROLDescent_Supplement_incrGram
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:55:46.150511+00:00
 -- url     : https://prove2.me/theorems/689ac7e4-9bdb-46ec-b9b4-73ce00780e6a
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6e.hex_18.Def_MultiSelectPandora_DL
 -- name    : MultiSelectPandora_DL
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:21:17.183512+00:00
 -- url     : https://prove2.me/theorems/6e18bd10-6332-437c-a7ac-2a51b25cf1e4
 -- title:

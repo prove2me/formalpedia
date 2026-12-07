@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_91.hex_8e.Def_LogLogJam_IsCov
 -- name    : LogLogJam_IsCov
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T20:21:54.535195+00:00
 -- url     : https://prove2.me/theorems/918e4814-fd67-4598-94ff-af86cb764485
 -- title:

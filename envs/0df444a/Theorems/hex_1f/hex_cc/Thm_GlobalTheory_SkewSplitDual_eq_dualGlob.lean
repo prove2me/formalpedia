@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_cc.Thm_GlobalTheory_SkewSplitDual_eq_dualGlob
 -- name    : GlobalTheory.SkewSplitDual.eq_dualGlob
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:00:11.568938+00:00
 -- url     : https://prove2.me/theorems/1fcc8bee-c70c-5aae-b85d-835e14fa1167

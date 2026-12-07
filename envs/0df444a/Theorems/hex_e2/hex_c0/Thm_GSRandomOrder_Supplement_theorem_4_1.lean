@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e2.hex_c0.Thm_GSRandomOrder_Supplement_theorem_4_1
 -- name    : GSRandomOrder.Supplement.theorem_4_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:11:17.48719+00:00
 -- url     : https://prove2.me/theorems/e2c0f9e9-d171-419e-829b-e588a56580e1
 -- title:

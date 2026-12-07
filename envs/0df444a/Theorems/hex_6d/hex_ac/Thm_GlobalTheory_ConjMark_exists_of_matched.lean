@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_ac.Thm_GlobalTheory_ConjMark_exists_of_matched
 -- name    : GlobalTheory.ConjMark.exists_of_matched
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:04:07.753806+00:00
 -- url     : https://prove2.me/theorems/6dac05b7-1359-53d6-afdc-f79bb52af2d4

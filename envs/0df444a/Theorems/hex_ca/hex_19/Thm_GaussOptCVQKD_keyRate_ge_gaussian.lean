@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ca.hex_19.Thm_GaussOptCVQKD_keyRate_ge_gaussian
 -- name    : GaussOptCVQKD.keyRate_ge_gaussian
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T16:01:33.195687+00:00
 -- url     : https://prove2.me/theorems/ca19a664-ac7a-4627-bf77-fcf658b52eea
 -- title:

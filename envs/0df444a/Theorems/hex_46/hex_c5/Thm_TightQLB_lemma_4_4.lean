@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_46.hex_c5.Thm_TightQLB_lemma_4_4
 -- name    : TightQLB.lemma_4_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:06:38.76104+00:00
 -- url     : https://prove2.me/theorems/46c57d07-1b8c-4901-8c09-2c2e1aa64fa0
 -- title:

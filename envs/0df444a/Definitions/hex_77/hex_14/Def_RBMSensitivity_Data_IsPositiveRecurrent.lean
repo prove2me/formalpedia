@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_77.hex_14.Def_RBMSensitivity_Data_IsPositiveRecurrent
 -- name    : RBMSensitivity_Data_IsPositiveRecurrent
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:31:08.745589+00:00
 -- url     : https://prove2.me/theorems/7714e65d-68f0-4c40-9311-440f1a579824
 -- title:

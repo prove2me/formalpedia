@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c6.hex_47.Thm_MonDepMW_corollary_5_14
 -- name    : MonDepMW.corollary_5_14
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:52:03.023783+00:00
 -- url     : https://prove2.me/theorems/c647c6fb-0450-4a3b-ad48-d1649c34e62b
 -- title:

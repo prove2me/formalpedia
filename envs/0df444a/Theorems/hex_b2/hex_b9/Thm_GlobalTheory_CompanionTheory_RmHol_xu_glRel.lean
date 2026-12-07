@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_b9.Thm_GlobalTheory_CompanionTheory_RmHol_xu_glRel
 -- name    : GlobalTheory.CompanionTheory.RmHol.xu_glRel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:22:26.368608+00:00
 -- url     : https://prove2.me/theorems/b2b9419b-7fbc-5637-90d5-88219cdc3fce

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_d9.Thm_GlobalTheory_RankDescent_AO_Th_le
 -- name    : GlobalTheory.RankDescent.AO_Th_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:52:55.941221+00:00
 -- url     : https://prove2.me/theorems/97d9d7e6-92d7-5ab2-b549-3c53ca55ba74

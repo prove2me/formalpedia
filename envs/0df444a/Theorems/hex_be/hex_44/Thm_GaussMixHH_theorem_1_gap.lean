@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_be.hex_44.Thm_GaussMixHH_theorem_1_gap
 -- name    : GaussMixHH.theorem_1_gap
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:33:57.946802+00:00
 -- url     : https://prove2.me/theorems/be44b9d0-987b-43f9-9243-e4f2e3567946
 -- title:

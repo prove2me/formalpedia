@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d8.hex_7d.Def_FirstOrderFG_Alg4_play
 -- name    : FirstOrderFG_Alg4_play
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:57:30.24041+00:00
 -- url     : https://prove2.me/theorems/d87d2951-b2f0-4b91-8efc-fac7d6caf221
 -- title:

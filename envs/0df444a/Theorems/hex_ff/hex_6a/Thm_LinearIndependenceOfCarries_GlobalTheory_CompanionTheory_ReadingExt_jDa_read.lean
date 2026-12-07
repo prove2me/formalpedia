@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_6a.Thm_LinearIndependenceOfCarries_GlobalTheory_CompanionTheory_ReadingExt_jDa_read
 -- name    : LinearIndependenceOfCarries.GlobalTheory.CompanionTheory.ReadingExt.jDa_read
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:28:23.181059+00:00
 -- url     : https://prove2.me/theorems/ff6acd62-1303-5308-810e-88b3f0723ff2

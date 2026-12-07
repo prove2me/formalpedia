@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e0.hex_d4.Def_FourierRankQLB_muPlus
 -- name    : FourierRankQLB_muPlus
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:40:47.373738+00:00
 -- url     : https://prove2.me/theorems/e0d41ef8-c579-4904-8c8f-ee1b28405024
 -- title:

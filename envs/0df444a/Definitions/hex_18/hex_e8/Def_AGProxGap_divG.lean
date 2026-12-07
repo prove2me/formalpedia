@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_18.hex_e8.Def_AGProxGap_divG
 -- name    : AGProxGap_divG
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:33:20.476866+00:00
 -- url     : https://prove2.me/theorems/18e82551-57c7-40a7-80f9-3d477df778b1
 -- title:

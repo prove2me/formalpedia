@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_0c.hex_74.Thm_TimeScaleAvg_eq_26
 -- name    : TimeScaleAvg.eq_26
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:11:28.576007+00:00
 -- url     : https://prove2.me/theorems/0c7407d5-07d2-42e0-b08c-dac656384dd9
 -- title:

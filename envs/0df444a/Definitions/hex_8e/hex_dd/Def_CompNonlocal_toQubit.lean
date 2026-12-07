@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8e.hex_dd.Def_CompNonlocal_toQubit
 -- name    : CompNonlocal_toQubit
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:38:58.155983+00:00
 -- url     : https://prove2.me/theorems/8eddf13f-b3cc-45d6-aaed-7b7ac2a2e470
 -- title:

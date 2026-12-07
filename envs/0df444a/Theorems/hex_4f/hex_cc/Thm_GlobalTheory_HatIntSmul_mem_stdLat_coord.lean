@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_cc.Thm_GlobalTheory_HatIntSmul_mem_stdLat_coord
 -- name    : GlobalTheory.HatIntSmul.mem_stdLat_coord
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:37:59.938234+00:00
 -- url     : https://prove2.me/theorems/4fcc058b-6fea-5b7e-b54f-3740d763f96a

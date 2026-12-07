@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0e.hex_8b.Def_CapacityGames_Model
 -- name    : CapacityGames_Model
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:36:49.476276+00:00
 -- url     : https://prove2.me/theorems/0e8b2373-7141-49eb-83fa-b586df5563a9
 -- title:

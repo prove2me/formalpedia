@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7b.hex_25.Def_ROLDescent_gramNorm
 -- name    : ROLDescent_gramNorm
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T21:46:23.659595+00:00
 -- url     : https://prove2.me/theorems/7b258396-3e52-4011-a274-e2319ac6f6eb
 -- title:

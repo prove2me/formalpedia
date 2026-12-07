@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_2a.Thm_PositivityTheory_SiegelWeilFormula_Act_C1_eis_leftInv
 -- name    : PositivityTheory.SiegelWeilFormula.Act.C1.eis_leftInv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:34:31.576849+00:00
 -- url     : https://prove2.me/theorems/b72a1b14-9ded-5212-b032-e1c6f4c708c2

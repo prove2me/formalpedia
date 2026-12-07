@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8c.hex_49.Thm_MultiServerAppt_dphs_exact_evaluation
 -- name    : MultiServerAppt.dphs_exact_evaluation
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:05:38.119049+00:00
 -- url     : https://prove2.me/theorems/8c49af62-6dbd-44c2-9f69-07e4c1d87c1f
 -- title:

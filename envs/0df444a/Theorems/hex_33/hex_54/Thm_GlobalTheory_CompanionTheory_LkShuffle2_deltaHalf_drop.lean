@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_54.Thm_GlobalTheory_CompanionTheory_LkShuffle2_deltaHalf_drop
 -- name    : GlobalTheory.CompanionTheory.LkShuffle2.deltaHalf_drop
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:23:19.902333+00:00
 -- url     : https://prove2.me/theorems/33541def-a2ee-5170-9fd4-0adab897a459

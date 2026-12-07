@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_dd.hex_94.Def_DoubleCorrRME_Params
 -- name    : DoubleCorrRME_Params
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:54:29.995916+00:00
 -- url     : https://prove2.me/theorems/dd942ff1-5f30-4006-999d-7f6a3abf5277
 -- title:

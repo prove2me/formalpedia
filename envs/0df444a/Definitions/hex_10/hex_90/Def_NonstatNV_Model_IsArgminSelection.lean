@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_10.hex_90.Def_NonstatNV_Model_IsArgminSelection
 -- name    : NonstatNV_Model_IsArgminSelection
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T14:03:40.234096+00:00
 -- url     : https://prove2.me/theorems/1090a2ba-6359-475c-ad45-f9296249702a
 -- title:

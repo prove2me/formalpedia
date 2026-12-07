@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e4.hex_29.Thm_ProcessingNetworks_DTMCFoster_lemma_C_25
 -- name    : ProcessingNetworks.DTMCFoster.lemma_C_25
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:27:23.139825+00:00
 -- url     : https://prove2.me/theorems/e42911d8-eb69-4209-a8c4-22ffc28c4d66
 -- title:

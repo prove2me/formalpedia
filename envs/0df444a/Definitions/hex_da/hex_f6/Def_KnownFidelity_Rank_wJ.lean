@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_da.hex_f6.Def_KnownFidelity_Rank_wJ
 -- name    : KnownFidelity_Rank_wJ
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T21:46:48.170483+00:00
 -- url     : https://prove2.me/theorems/daf65934-7d07-4ac2-a438-c885fcc416ba
 -- title:

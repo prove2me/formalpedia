@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_97.hex_38.Def_PrivOptTest_Protocol
 -- name    : PrivOptTest_Protocol
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:57:07.249076+00:00
 -- url     : https://prove2.me/theorems/97382c10-0d94-44f4-a1bd-d82e28b02334
 -- title:

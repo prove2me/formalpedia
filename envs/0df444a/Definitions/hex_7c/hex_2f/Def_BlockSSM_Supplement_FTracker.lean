@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7c.hex_2f.Def_BlockSSM_Supplement_FTracker
 -- name    : BlockSSM_Supplement_FTracker
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:04:15.138766+00:00
 -- url     : https://prove2.me/theorems/7c2f7466-3324-4ac2-8438-6d4c7398de7e
 -- title:

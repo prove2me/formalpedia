@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_78.hex_9a.Thm_DebtDoubleMarg_lender_value_le_immediate
 -- name    : DebtDoubleMarg.lender_value_le_immediate
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:40:56.702253+00:00
 -- url     : https://prove2.me/theorems/789a5e86-8423-4abe-8f2e-4d1b7bbb56bc
 -- title:

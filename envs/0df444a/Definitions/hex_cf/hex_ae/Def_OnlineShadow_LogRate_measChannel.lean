@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cf.hex_ae.Def_OnlineShadow_LogRate_measChannel
 -- name    : OnlineShadow_LogRate_measChannel
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T04:03:52.895828+00:00
 -- url     : https://prove2.me/theorems/cfae8444-5557-4e0a-a8e1-0c94bf5c5548
 -- title:

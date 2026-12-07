@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_aa.hex_31.Def_BosonicLearn_heterodyneLaw
 -- name    : BosonicLearn_heterodyneLaw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:24:42.914287+00:00
 -- url     : https://prove2.me/theorems/aa314320-e8a6-4747-bfbf-ee12f6b4ebb2
 -- title:

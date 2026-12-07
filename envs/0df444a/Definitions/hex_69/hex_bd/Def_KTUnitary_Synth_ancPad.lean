@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_69.hex_bd.Def_KTUnitary_Synth_ancPad
 -- name    : KTUnitary_Synth_ancPad
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:28:22.079401+00:00
 -- url     : https://prove2.me/theorems/69bd73d0-84b3-43c3-869d-ce7892d4c481
 -- title:

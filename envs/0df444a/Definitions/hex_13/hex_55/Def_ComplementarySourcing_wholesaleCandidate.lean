@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_13.hex_55.Def_ComplementarySourcing_wholesaleCandidate
 -- name    : ComplementarySourcing_wholesaleCandidate
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:05:31.85911+00:00
 -- url     : https://prove2.me/theorems/1355bd8a-8308-478a-97c0-af9d22eb5221
 -- title:

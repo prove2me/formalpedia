@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_ea.Thm_GlobalTheory_FockJetBound_pairK_re
 -- name    : GlobalTheory.FockJetBound.pairK_re
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:39:03.170457+00:00
 -- url     : https://prove2.me/theorems/ebeae5dd-caca-5a40-b542-bbb32898dab1

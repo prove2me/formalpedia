@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_63.hex_86.Def_MatrixLeeSidford_Supplement_fixedGrad
 -- name    : MatrixLeeSidford_Supplement_fixedGrad
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T15:13:43.23395+00:00
 -- url     : https://prove2.me/theorems/6386e7cb-611a-4229-9bde-780e1a16d4c3
 -- title:

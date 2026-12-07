@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e5.hex_0a.Thm_JRCurvedQFT_SharpTime_theorem_4_2
 -- name    : JRCurvedQFT.SharpTime.theorem_4_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T18:37:36.658008+00:00
 -- url     : https://prove2.me/theorems/e50ae416-d040-42c8-b96f-4447d500e5c5
 -- title:

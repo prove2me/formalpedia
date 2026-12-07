@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9a.hex_ec.Def_ContAssortLogit_Process
 -- name    : ContAssortLogit_Process
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:36:00.897326+00:00
 -- url     : https://prove2.me/theorems/9aece865-f7a7-47e6-82f6-39edc66f835b
 -- title:

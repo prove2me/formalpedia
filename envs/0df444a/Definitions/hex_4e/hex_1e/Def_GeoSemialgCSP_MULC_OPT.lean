@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4e.hex_1e.Def_GeoSemialgCSP_MULC_OPT
 -- name    : GeoSemialgCSP_MULC_OPT
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:51:22.710215+00:00
 -- url     : https://prove2.me/theorems/4e1e7bdf-7b1d-4a92-8aaa-737fe09d986b
 -- title:

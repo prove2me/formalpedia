@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f9.hex_0f.Def_PCNonBool_Supplement_ProofSystemP
 -- name    : PCNonBool_Supplement_ProofSystemP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:27:05.254621+00:00
 -- url     : https://prove2.me/theorems/f90f2f9b-5b30-4ee2-980a-268c73bbf330
 -- title:

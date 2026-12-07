@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0d.hex_dd.Def_RestrictedDec_UniformSets
 -- name    : RestrictedDec_UniformSets
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:51:40.151206+00:00
 -- url     : https://prove2.me/theorems/0ddda38e-fc1a-4da8-b69a-ecf82fc4e899
 -- title:

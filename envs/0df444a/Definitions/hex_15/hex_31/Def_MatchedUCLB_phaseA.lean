@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_15.hex_31.Def_MatchedUCLB_phaseA
 -- name    : MatchedUCLB_phaseA
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:35:05.233288+00:00
 -- url     : https://prove2.me/theorems/1531fb2e-2e73-4ded-99cf-df06c04341a3
 -- title:

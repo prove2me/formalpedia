@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7b.hex_07.Def_QNatProofs_PromiseProperty
 -- name    : QNatProofs_PromiseProperty
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T22:01:43.19522+00:00
 -- url     : https://prove2.me/theorems/7b0765da-08e1-4d9a-ba78-272942ab7e07
 -- title:

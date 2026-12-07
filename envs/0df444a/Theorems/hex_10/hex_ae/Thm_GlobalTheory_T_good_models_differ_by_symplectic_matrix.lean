@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_ae.Thm_GlobalTheory_T_good_models_differ_by_symplectic_matrix
 -- name    : GlobalTheory.T.good_models_differ_by_symplectic_matrix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:09:29.473856+00:00
 -- url     : https://prove2.me/theorems/10ae0620-b2c9-578e-977e-f32363d75faa

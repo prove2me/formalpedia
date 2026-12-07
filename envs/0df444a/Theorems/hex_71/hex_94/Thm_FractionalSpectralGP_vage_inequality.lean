@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_71.hex_94.Thm_FractionalSpectralGP_vage_inequality
 -- name    : FractionalSpectralGP.vage_inequality
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:26:25.713367+00:00
 -- url     : https://prove2.me/theorems/71942f35-9fbf-4686-8b7f-c721efa8140c
 -- title:

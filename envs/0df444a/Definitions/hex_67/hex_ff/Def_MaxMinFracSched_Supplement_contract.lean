@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_67.hex_ff.Def_MaxMinFracSched_Supplement_contract
 -- name    : MaxMinFracSched_Supplement_contract
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T19:17:03.489195+00:00
 -- url     : https://prove2.me/theorems/67ffb40b-9aca-4848-b019-4afbf2b9d45e
 -- title:

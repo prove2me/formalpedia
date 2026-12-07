@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5a.hex_17.Def_ProofCryptoSynergy_NoIoSubexpOptimalPPS
 -- name    : ProofCryptoSynergy_NoIoSubexpOptimalPPS
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:06:07.517631+00:00
 -- url     : https://prove2.me/theorems/5a173ca4-e0ca-4d3c-b86f-37f428cc368f
 -- title:

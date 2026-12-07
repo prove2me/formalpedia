@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_2a.Thm_GlobalTheory_IndLine_LeviK_blk_latHat
 -- name    : GlobalTheory.IndLine.LeviK.blk_latHat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:40:07.858307+00:00
 -- url     : https://prove2.me/theorems/a12a9a9f-ade4-5f5d-aa0e-55b6b32977ed

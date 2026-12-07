@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9b.hex_66.Def_SweepingDesing_calT
 -- name    : SweepingDesing_calT
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:17:51.892115+00:00
 -- url     : https://prove2.me/theorems/9b663e6d-ea4d-470d-bef8-8460e53c57b3
 -- title:

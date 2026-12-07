@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_93.Thm_GlobalTheory_SoPure_span_soLoc_le
 -- name    : GlobalTheory.SoPure.span_soLoc_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:16:47.957561+00:00
 -- url     : https://prove2.me/theorems/61936783-e677-5015-a8eb-1bc703b7e634

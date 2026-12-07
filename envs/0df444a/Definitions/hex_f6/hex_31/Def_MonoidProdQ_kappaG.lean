@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f6.hex_31.Def_MonoidProdQ_kappaG
 -- name    : MonoidProdQ_kappaG
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T04:54:14.6522+00:00
 -- url     : https://prove2.me/theorems/f6310043-9cd3-4851-b321-f86a83c8227e
 -- title:

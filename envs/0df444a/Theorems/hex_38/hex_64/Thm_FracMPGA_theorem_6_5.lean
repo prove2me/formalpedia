@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_38.hex_64.Thm_FracMPGA_theorem_6_5
 -- name    : FracMPGA.theorem_6_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:43:13.523845+00:00
 -- url     : https://prove2.me/theorems/386493e4-c33a-4c31-8a8b-8197623387f8
 -- title:

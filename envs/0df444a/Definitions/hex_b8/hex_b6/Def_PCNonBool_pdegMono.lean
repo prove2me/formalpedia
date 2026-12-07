@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b8.hex_b6.Def_PCNonBool_pdegMono
 -- name    : PCNonBool_pdegMono
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:29:00.379362+00:00
 -- url     : https://prove2.me/theorems/b8b61aea-d605-418a-8d9f-3583ffa45340
 -- title:

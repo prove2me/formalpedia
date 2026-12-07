@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_86.hex_18.Def_DHRUniq_E4
 -- name    : DHRUniq_E4
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:33:42.166581+00:00
 -- url     : https://prove2.me/theorems/86188681-ac19-4abb-aa78-5b7e831603b4
 -- title:

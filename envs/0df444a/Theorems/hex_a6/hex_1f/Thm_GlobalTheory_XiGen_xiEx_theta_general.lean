@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_1f.Thm_GlobalTheory_XiGen_xiEx_theta_general
 -- name    : GlobalTheory.XiGen.xiEx_theta_general
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T05:53:47.849401+00:00
 -- url     : https://prove2.me/theorems/a61f429c-fb2f-5fc0-bd2a-72a996423a6a

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9f.hex_a5.Def_TIESharp_bsPay
 -- name    : TIESharp_bsPay
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:37:55.374591+00:00
 -- url     : https://prove2.me/theorems/9fa572a9-7c33-4e05-819b-9463f82549d1
 -- title:

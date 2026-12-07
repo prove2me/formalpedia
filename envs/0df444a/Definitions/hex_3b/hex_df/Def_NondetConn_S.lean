@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3b.hex_df.Def_NondetConn_S
 -- name    : NondetConn_S
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T06:28:56.269393+00:00
 -- url     : https://prove2.me/theorems/3bdf776d-6cb4-4d18-92c4-64e10df534b6
 -- title:

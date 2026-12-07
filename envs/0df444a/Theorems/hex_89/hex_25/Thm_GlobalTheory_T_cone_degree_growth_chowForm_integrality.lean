@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_25.Thm_GlobalTheory_T_cone_degree_growth_chowForm_integrality
 -- name    : GlobalTheory.T.cone_degree_growth_chowForm_integrality
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T22:46:23.382587+00:00
 -- url     : https://prove2.me/theorems/892542a6-22cd-5b7b-bf12-7cf791ed6b0f

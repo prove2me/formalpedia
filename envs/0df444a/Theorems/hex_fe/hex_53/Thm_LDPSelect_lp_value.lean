@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fe.hex_53.Thm_LDPSelect_lp_value
 -- name    : LDPSelect.lp_value
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T15:56:41.291209+00:00
 -- url     : https://prove2.me/theorems/fe53d21a-8bc4-4e04-90fb-eed032bc399f
 -- title:

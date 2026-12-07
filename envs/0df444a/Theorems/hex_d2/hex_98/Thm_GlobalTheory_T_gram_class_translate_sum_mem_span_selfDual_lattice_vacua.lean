@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_98.Thm_GlobalTheory_T_gram_class_translate_sum_mem_span_selfDual_lattice_vacua
 -- name    : GlobalTheory.T.gram_class_translate_sum_mem_span_selfDual_lattice_vacua
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T19:11:51.909486+00:00
 -- url     : https://prove2.me/theorems/d2986856-d932-5745-88ce-3e0457f4b1d8

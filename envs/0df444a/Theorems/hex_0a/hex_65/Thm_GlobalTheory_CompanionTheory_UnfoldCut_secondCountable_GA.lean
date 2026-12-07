@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_65.Thm_GlobalTheory_CompanionTheory_UnfoldCut_secondCountable_GA
 -- name    : GlobalTheory.CompanionTheory.UnfoldCut.secondCountable_GA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:34:09.360461+00:00
 -- url     : https://prove2.me/theorems/0a65cf23-4dd3-5ba1-926f-c05c43ff7a96

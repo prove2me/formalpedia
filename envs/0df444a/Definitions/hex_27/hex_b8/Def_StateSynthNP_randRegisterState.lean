@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_27.hex_b8.Def_StateSynthNP_randRegisterState
 -- name    : StateSynthNP_randRegisterState
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-12T06:47:42.688631+00:00
 -- url     : https://prove2.me/theorems/27b86fff-36f2-4e5e-91a6-4484853faca6
 -- title:

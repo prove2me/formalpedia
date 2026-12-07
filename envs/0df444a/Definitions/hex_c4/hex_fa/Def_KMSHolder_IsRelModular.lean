@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c4.hex_fa.Def_KMSHolder_IsRelModular
 -- name    : KMSHolder_IsRelModular
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:40:49.164847+00:00
 -- url     : https://prove2.me/theorems/c4fafb3e-9c85-476b-868b-8dbd95c3808e
 -- title:

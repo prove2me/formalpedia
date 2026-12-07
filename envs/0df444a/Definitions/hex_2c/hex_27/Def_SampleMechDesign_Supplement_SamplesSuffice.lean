@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2c.hex_27.Def_SampleMechDesign_Supplement_SamplesSuffice
 -- name    : SampleMechDesign_Supplement_SamplesSuffice
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-26T22:47:18.436625+00:00
 -- url     : https://prove2.me/theorems/2c2769a9-13ad-502f-b96f-4c935b225ec2
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c5.hex_b1.Thm_OptimalSignalEnsembles_maximal_distance
 -- name    : OptimalSignalEnsembles.maximal_distance
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T03:20:49.665078+00:00
 -- url     : https://prove2.me/theorems/c5b1840e-d32f-4256-b59a-735fbb709263
 -- title:

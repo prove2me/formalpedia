@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_c8.Thm_PositivityTheory_RL_Up_iff_K
 -- name    : PositivityTheory.RL.Up.iff_K
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:20:43.696198+00:00
 -- url     : https://prove2.me/theorems/bcc85634-b319-5f6a-80a2-793f5230b243

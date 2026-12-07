@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_62.Thm_GlobalTheory_FlipRun_halfAll_append
 -- name    : GlobalTheory.FlipRun.halfAll_append
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:37:53.265196+00:00
 -- url     : https://prove2.me/theorems/61622ada-f4ef-5d44-bfc4-6dc5a67b2187

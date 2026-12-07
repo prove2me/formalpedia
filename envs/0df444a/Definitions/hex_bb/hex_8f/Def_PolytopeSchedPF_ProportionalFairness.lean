@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bb.hex_8f.Def_PolytopeSchedPF_ProportionalFairness
 -- name    : PolytopeSchedPF_ProportionalFairness
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:19:30.278927+00:00
 -- url     : https://prove2.me/theorems/bb8fc3e6-95a5-4c27-a44a-f6f9489f9d46
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_51.hex_05.Thm_UniversalSubmod_lattice_count
 -- name    : UniversalSubmod.lattice_count
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:51:34.859209+00:00
 -- url     : https://prove2.me/theorems/5105583a-3300-4b70-9923-44a0280e3075
 -- title:

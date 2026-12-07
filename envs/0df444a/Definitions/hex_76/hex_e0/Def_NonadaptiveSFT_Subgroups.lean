@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_76.hex_e0.Def_NonadaptiveSFT_Subgroups
 -- name    : NonadaptiveSFT_Subgroups
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:22:40.363903+00:00
 -- url     : https://prove2.me/theorems/76e0adab-a0e8-4e53-9de4-57c005e4f0a8
 -- title:

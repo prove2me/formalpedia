@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_52.hex_37.Def_SelfGuidedALP_RBClass
 -- name    : SelfGuidedALP_RBClass
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:22:43.207988+00:00
 -- url     : https://prove2.me/theorems/5237bf1a-3139-43b0-bc02-85257abd39ce
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_dd.Thm_GlobalTheory_CTLawRat_law_trivial_rat
 -- name    : GlobalTheory.CTLawRat.law_trivial_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:34:53.653179+00:00
 -- url     : https://prove2.me/theorems/baddaa6e-6340-5d14-a9d5-acd700bba9de

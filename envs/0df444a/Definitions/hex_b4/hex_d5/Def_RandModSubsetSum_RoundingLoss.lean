@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b4.hex_d5.Def_RandModSubsetSum_RoundingLoss
 -- name    : RandModSubsetSum_RoundingLoss
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:58:25.108782+00:00
 -- url     : https://prove2.me/theorems/b4d537c1-a562-4498-b2d3-7e93f168224c
 -- title:

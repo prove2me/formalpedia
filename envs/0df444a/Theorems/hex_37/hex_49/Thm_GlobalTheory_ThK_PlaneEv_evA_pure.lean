@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_49.Thm_GlobalTheory_ThK_PlaneEv_evA_pure
 -- name    : GlobalTheory.ThK.PlaneEv.evA_pure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T22:55:45.124969+00:00
 -- url     : https://prove2.me/theorems/37494468-85ed-5f0d-a898-c8fba6dfef20

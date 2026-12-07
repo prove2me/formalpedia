@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1e.hex_c3.Thm_TIEMaximin_eq_26
 -- name    : TIEMaximin.eq_26
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:44:12.038508+00:00
 -- url     : https://prove2.me/theorems/1ec30f09-b404-478f-8ee4-8c6b5c725b47
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_78.Thm_GlobalTheory_T_generic_sections_cotangent_indep
 -- name    : GlobalTheory.T.generic_sections_cotangent_indep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:09:06.593564+00:00
 -- url     : https://prove2.me/theorems/9f785f4a-ef38-5e7b-a8f7-2d6ba950fa3c

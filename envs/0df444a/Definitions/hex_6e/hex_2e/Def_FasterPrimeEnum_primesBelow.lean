@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6e.hex_2e.Def_FasterPrimeEnum_primesBelow
 -- name    : FasterPrimeEnum_primesBelow
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T10:37:46.724465+00:00
 -- url     : https://prove2.me/theorems/6e2e0f72-e533-4a39-936a-9b61a921edc6
 -- title:

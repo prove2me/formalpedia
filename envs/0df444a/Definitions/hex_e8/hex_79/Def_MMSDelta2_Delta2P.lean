@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e8.hex_79.Def_MMSDelta2_Delta2P
 -- name    : MMSDelta2_Delta2P
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:57:32.77387+00:00
 -- url     : https://prove2.me/theorems/e8793042-437a-4324-9103-c10f76b7f515
 -- title:

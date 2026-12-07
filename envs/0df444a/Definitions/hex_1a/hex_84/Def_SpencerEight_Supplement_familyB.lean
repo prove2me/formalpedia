@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1a.hex_84.Def_SpencerEight_Supplement_familyB
 -- name    : SpencerEight_Supplement_familyB
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T23:51:20.990081+00:00
 -- url     : https://prove2.me/theorems/1a8491c2-36a1-47ae-acc5-3277017a34e3
 -- title:

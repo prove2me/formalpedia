@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_98.hex_8b.Def_GroupIsoPoly_Supplement_QuotCohVanishes
 -- name    : GroupIsoPoly_Supplement_QuotCohVanishes
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T13:28:01.141385+00:00
 -- url     : https://prove2.me/theorems/988b592c-f5fb-4879-ad3e-a0147a74227b
 -- title:

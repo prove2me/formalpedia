@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_77.hex_b9.Def_CoverModular_Supplement_intPoints
 -- name    : CoverModular_Supplement_intPoints
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T01:17:11.675183+00:00
 -- url     : https://prove2.me/theorems/77b966a5-d016-5f22-adc5-7a79693c8708
 -- title:

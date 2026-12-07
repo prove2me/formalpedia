@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_34.Thm_GlobalTheory_LeviElem_form_flip
 -- name    : GlobalTheory.LeviElem.form_flip
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:42:54.136701+00:00
 -- url     : https://prove2.me/theorems/d0346eb1-96c5-5ab9-9854-a29c167f4f01

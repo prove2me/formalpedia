@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_60.Thm_GlobalTheory_QuantumMinorCharts_commute_gen_qdet
 -- name    : GlobalTheory.QuantumMinorCharts.commute_gen_qdet
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T20:46:35.577776+00:00
 -- url     : https://prove2.me/theorems/e76084f2-385b-58d5-9712-e8cbc78f3722

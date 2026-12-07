@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f7.hex_73.Def_UnionVolEst_AlponaState
 -- name    : UnionVolEst_AlponaState
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T08:02:49.656019+00:00
 -- url     : https://prove2.me/theorems/f7734139-7269-4f2c-bfe7-d194acf4adf3
 -- title:

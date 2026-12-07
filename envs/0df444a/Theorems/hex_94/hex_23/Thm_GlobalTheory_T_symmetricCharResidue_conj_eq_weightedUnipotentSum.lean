@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_23.Thm_GlobalTheory_T_symmetricCharResidue_conj_eq_weightedUnipotentSum
 -- name    : GlobalTheory.T.symmetricCharResidue_conj_eq_weightedUnipotentSum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:12:17.459076+00:00
 -- url     : https://prove2.me/theorems/94234864-8625-5b4c-9d92-48d4584acffe

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_93.hex_6d.Def_GroupIsoPoly_encField
 -- name    : GroupIsoPoly_encField
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T02:51:46.930401+00:00
 -- url     : https://prove2.me/theorems/936d938c-1445-45cc-885e-dbc011986797
 -- title:

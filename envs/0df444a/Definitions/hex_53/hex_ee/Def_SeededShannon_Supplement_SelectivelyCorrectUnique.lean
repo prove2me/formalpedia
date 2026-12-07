@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_53.hex_ee.Def_SeededShannon_Supplement_SelectivelyCorrectUnique
 -- name    : SeededShannon_Supplement_SelectivelyCorrectUnique
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:35:53.65329+00:00
 -- url     : https://prove2.me/theorems/53eefe60-9e8d-4a3e-952a-9ce468e1fe23
 -- title:

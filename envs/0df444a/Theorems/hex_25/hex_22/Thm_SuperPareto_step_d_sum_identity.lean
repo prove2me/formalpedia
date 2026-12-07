@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_25.hex_22.Thm_SuperPareto_step_d_sum_identity
 -- name    : SuperPareto.step_d_sum_identity
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:15:47.246899+00:00
 -- url     : https://prove2.me/theorems/25225415-2879-4055-95ba-7e82d686775a
 -- title:

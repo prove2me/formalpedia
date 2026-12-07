@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7c.hex_60.Def_ConstDepthUnitary_Lg
 -- name    : ConstDepthUnitary_Lg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:43:42.01769+00:00
 -- url     : https://prove2.me/theorems/7c60b941-f15f-4f7c-b97e-a70630d99975
 -- title:

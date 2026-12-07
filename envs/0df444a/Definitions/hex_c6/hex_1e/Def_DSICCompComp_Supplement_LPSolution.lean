@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c6.hex_1e.Def_DSICCompComp_Supplement_LPSolution
 -- name    : DSICCompComp_Supplement_LPSolution
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T14:24:08.046586+00:00
 -- url     : https://prove2.me/theorems/c61e75f4-0b38-479e-8d6a-0f689d62e7df
 -- title:

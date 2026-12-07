@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_25.hex_e4.Thm_HypRecov_lemma_6_1
 -- name    : HypRecov.lemma_6_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T16:38:55.663322+00:00
 -- url     : https://prove2.me/theorems/25e40875-a8d4-4b9e-addd-708190fb37f1
 -- title:

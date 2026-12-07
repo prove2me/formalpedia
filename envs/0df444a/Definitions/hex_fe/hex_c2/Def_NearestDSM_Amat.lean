@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fe.hex_c2.Def_NearestDSM_Amat
 -- name    : NearestDSM_Amat
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:16:37.037894+00:00
 -- url     : https://prove2.me/theorems/fec2a757-5860-4a0e-ab18-9485da39a651
 -- title:

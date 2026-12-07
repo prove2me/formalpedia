@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c8.hex_3e.Def_PhyloCSP_tangle
 -- name    : PhyloCSP_tangle
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:23:44.04227+00:00
 -- url     : https://prove2.me/theorems/c83e4ede-9431-4f5e-9f0a-9f3f085fc381
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_b0.Thm_GlobalTheory_CoefUniq_exists_root_of_unity
 -- name    : GlobalTheory.CoefUniq.exists_root_of_unity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:03:51.871878+00:00
 -- url     : https://prove2.me/theorems/52b0cb43-71db-5a9d-8ebf-bdb4fa3fd03f

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e0.hex_3c.Thm_StretchDepth_Supplement_theorem_3
 -- name    : StretchDepth.Supplement.theorem_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:12:24.512087+00:00
 -- url     : https://prove2.me/theorems/e03c51f5-f3b3-48bd-a53d-f6c50ba06e2a
 -- title:

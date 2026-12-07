@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_db.Thm_GlobalTheory_Mem_RayRoots_rootOne_mem_of_isRayFieldIn
 -- name    : GlobalTheory.Mem.RayRoots.rootOne_mem_of_isRayFieldIn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T23:06:55.307483+00:00
 -- url     : https://prove2.me/theorems/b1db6488-4186-5d9e-b3a3-74c09a3f3ead

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_38.hex_2f.Thm_HypClass1_proposition_8_10
 -- name    : HypClass1.proposition_8_10
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:39:27.80811+00:00
 -- url     : https://prove2.me/theorems/382f287f-22c0-4348-afd0-77054ecaa22f
 -- title:

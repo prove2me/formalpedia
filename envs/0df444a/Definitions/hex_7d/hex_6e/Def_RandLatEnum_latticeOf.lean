@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7d.hex_6e.Def_RandLatEnum_latticeOf
 -- name    : RandLatEnum_latticeOf
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:13:44.392757+00:00
 -- url     : https://prove2.me/theorems/7d6e5ddc-ed24-4bb8-ac07-7588ab71083c
 -- title:

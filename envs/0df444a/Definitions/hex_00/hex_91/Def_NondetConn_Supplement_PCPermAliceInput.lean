@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_00.hex_91.Def_NondetConn_Supplement_PCPermAliceInput
 -- name    : NondetConn_Supplement_PCPermAliceInput
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T04:07:47.957542+00:00
 -- url     : https://prove2.me/theorems/0091f690-3982-40c2-8de2-e8fa695f192d
 -- title:

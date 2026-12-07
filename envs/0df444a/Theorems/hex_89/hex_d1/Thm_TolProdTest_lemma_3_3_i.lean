@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_89.hex_d1.Thm_TolProdTest_lemma_3_3_i
 -- name    : TolProdTest.lemma_3_3_i
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T03:27:16.244145+00:00
 -- url     : https://prove2.me/theorems/89d1a385-7725-46bd-89aa-10045fa3ae3e
 -- title:

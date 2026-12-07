@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e2.hex_84.Def_HypercliqueFalse_matMul
 -- name    : HypercliqueFalse_matMul
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T17:29:57.174927+00:00
 -- url     : https://prove2.me/theorems/e284ae11-edae-4c88-b7a2-2385e34603da
 -- title:

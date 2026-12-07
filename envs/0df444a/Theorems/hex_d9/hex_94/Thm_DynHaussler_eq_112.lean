@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d9.hex_94.Thm_DynHaussler_eq_112
 -- name    : DynHaussler.eq_112
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:36:07.76218+00:00
 -- url     : https://prove2.me/theorems/d9946304-6b56-4777-a9d1-c17b01c9ffbf
 -- title:

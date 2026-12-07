@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_44.hex_13.Def_GradedReserve_gDeriv2
 -- name    : GradedReserve_gDeriv2
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:31:37.304288+00:00
 -- url     : https://prove2.me/theorems/44131a62-9b79-4a60-8892-73824e30bf52
 -- title:

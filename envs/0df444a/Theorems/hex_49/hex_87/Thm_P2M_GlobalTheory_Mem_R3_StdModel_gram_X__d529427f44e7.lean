@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_87.Thm_P2M_GlobalTheory_Mem_R3_StdModel_gram_X__d529427f44e7
 -- name    : P2M_GlobalTheory_Mem_R3_StdModel_gram_X__d529427f44e7
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:28:23.798552+00:00
 -- url     : https://prove2.me/theorems/49874719-b903-5301-b6c1-a3429f8db43e

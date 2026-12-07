@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a3.hex_24.Def_OnlineBinCover_Online
 -- name    : OnlineBinCover_Online
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:48:39.263321+00:00
 -- url     : https://prove2.me/theorems/a3244202-19a6-4870-9e5d-a3391a5b70ee
 -- title:

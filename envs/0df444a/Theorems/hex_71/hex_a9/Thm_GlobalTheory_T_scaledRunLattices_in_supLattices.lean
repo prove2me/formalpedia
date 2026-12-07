@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_a9.Thm_GlobalTheory_T_scaledRunLattices_in_supLattices
 -- name    : GlobalTheory.T.scaledRunLattices_in_supLattices
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:58:11.404173+00:00
 -- url     : https://prove2.me/theorems/71a9bf27-08db-5417-aa58-efa1159e37f4

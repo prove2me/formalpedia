@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_15.hex_ed.Def_GOLiQ_Assumption2
 -- name    : GOLiQ_Assumption2
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:51:05.641243+00:00
 -- url     : https://prove2.me/theorems/15edda8c-bffd-44dc-a9be-9963028eb57c
 -- title:

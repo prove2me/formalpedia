@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_87.hex_d1.Thm_CloudCostOpt_eq_12_14_gap_bound
 -- name    : CloudCostOpt.eq_12_14_gap_bound
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T12:12:35.862285+00:00
 -- url     : https://prove2.me/theorems/87d1e33a-cc62-44c6-a718-097d01c77a09
 -- title:

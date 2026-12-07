@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_a2.Thm_P2M_GlobalTheory_IwEmb_frame___4b16922ca49a
 -- name    : P2M_GlobalTheory_IwEmb_frame___4b16922ca49a
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:17:44.84347+00:00
 -- url     : https://prove2.me/theorems/9ba29a17-454f-55b4-9a1d-a0727fc517e5

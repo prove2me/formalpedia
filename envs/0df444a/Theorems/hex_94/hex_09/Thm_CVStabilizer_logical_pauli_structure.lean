@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_94.hex_09.Thm_CVStabilizer_logical_pauli_structure
 -- name    : CVStabilizer.logical_pauli_structure
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:21:11.233824+00:00
 -- url     : https://prove2.me/theorems/940963f4-cf8c-4145-8efa-e53b9bb3ae5b
 -- title:

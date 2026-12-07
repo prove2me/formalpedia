@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_db.Thm_GlobalTheory_T_isProper_smoothConnGroup_of_many_torsion_charP
 -- name    : GlobalTheory.T.isProper_smoothConnGroup_of_many_torsion_charP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T23:10:34.377498+00:00
 -- url     : https://prove2.me/theorems/d4dbd8e3-8daa-571f-9503-538a812e5650

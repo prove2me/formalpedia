@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2c.hex_c0.Thm_DistQuantumQuery_Supplement_theorem_9_6
 -- name    : DistQuantumQuery.Supplement.theorem_9_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:49:00.560201+00:00
 -- url     : https://prove2.me/theorems/2cc08c1a-8dd2-4335-baf7-cc872673b917
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bb.hex_ec.Def_SmoothBerr_stdGaussianVec
 -- name    : SmoothBerr_stdGaussianVec
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:27:06.553202+00:00
 -- url     : https://prove2.me/theorems/bbec1600-c834-4b76-ac09-5d695bb95360
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5c.hex_b2.Thm_AddXnor_gadgets_forced
 -- name    : AddXnor.gadgets_forced
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:58:00.02321+00:00
 -- url     : https://prove2.me/theorems/5cb2837f-df80-4630-baa8-7d15d5431abf
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_35.Thm_GlobalTheory_DefTransfer_exists_isTransfer
 -- name    : GlobalTheory.DefTransfer.exists_isTransfer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T21:08:57.754479+00:00
 -- url     : https://prove2.me/theorems/4135001e-9bc0-57e3-b28e-acdfb9ee7d54

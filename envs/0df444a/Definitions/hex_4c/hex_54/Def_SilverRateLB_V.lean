@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4c.hex_54.Def_SilverRateLB_V
 -- name    : SilverRateLB_V
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:21:15.438261+00:00
 -- url     : https://prove2.me/theorems/4c54aa28-a6c6-422d-b64d-cba3f5f11ef0
 -- title:

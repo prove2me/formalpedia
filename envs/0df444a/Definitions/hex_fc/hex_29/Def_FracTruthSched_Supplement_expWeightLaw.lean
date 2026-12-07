@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fc.hex_29.Def_FracTruthSched_Supplement_expWeightLaw
 -- name    : FracTruthSched_Supplement_expWeightLaw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T21:16:00.330324+00:00
 -- url     : https://prove2.me/theorems/fc299ef7-1048-401e-8280-2c0c9751c093
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_52.hex_df.Def_UltrametricFit_IsInstance
 -- name    : UltrametricFit_IsInstance
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:43:32.912625+00:00
 -- url     : https://prove2.me/theorems/52df0af7-d1a2-4800-b3e0-6bf890a3ca99
 -- title:

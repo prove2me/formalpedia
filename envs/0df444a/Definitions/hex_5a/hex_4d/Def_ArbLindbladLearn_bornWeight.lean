@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5a.hex_4d.Def_ArbLindbladLearn_bornWeight
 -- name    : ArbLindbladLearn_bornWeight
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:23:28.072428+00:00
 -- url     : https://prove2.me/theorems/5a4daf5b-aa6b-4dfd-b551-e2dda1d33d1c
 -- title:

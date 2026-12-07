@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ed.hex_f1.Def_ChanTomoNB_QChan
 -- name    : ChanTomoNB_QChan
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T11:27:11.219494+00:00
 -- url     : https://prove2.me/theorems/edf1f634-6167-4f74-86d2-54740bd75517
 -- title:

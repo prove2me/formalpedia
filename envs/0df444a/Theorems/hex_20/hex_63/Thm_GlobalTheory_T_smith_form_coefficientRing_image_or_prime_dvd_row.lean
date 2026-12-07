@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_63.Thm_GlobalTheory_T_smith_form_coefficientRing_image_or_prime_dvd_row
 -- name    : GlobalTheory.T.smith_form_coefficientRing_image_or_prime_dvd_row
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:12:59.927659+00:00
 -- url     : https://prove2.me/theorems/206349de-e8e5-57df-97b5-535718b6bf5b

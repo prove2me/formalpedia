@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_48.Thm_GlobalTheory_Mem_Top_ColOwe_dGamChoice_of_lcm
 -- name    : GlobalTheory.Mem.Top.ColOwe.dGamChoice_of_lcm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:46:46.814015+00:00
 -- url     : https://prove2.me/theorems/d848f551-7100-57e9-8900-e0a3e3397829

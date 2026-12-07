@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c3.hex_c7.Def_PrivBayesTest_errExp
 -- name    : PrivBayesTest_errExp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:25:58.257223+00:00
 -- url     : https://prove2.me/theorems/c3c76944-0fa3-4b5f-95b6-a2df83250179
 -- title:

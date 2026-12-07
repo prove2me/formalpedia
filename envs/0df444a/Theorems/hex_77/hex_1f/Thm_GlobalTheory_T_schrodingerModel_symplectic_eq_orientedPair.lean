@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_1f.Thm_GlobalTheory_T_schrodingerModel_symplectic_eq_orientedPair
 -- name    : GlobalTheory.T.schrodingerModel_symplectic_eq_orientedPair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:10:21.094895+00:00
 -- url     : https://prove2.me/theorems/771f53b9-3c9f-5e06-b881-f34fa29f8cba

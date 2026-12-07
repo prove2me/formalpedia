@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_d9.Thm_UpperTheory_exists_dpst_frobenius_eigenvector_of_character
 -- name    : UpperTheory.exists_dpst_frobenius_eigenvector_of_character
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:35:57.365975+00:00
 -- url     : https://prove2.me/theorems/92d95622-c3b8-57e1-afeb-b21a5c5efb6b

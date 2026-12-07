@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_dc.hex_c8.Thm_ParallelLotteries_two_item_case_structure
 -- name    : ParallelLotteries.two_item_case_structure
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:36:59.211535+00:00
 -- url     : https://prove2.me/theorems/dcc88c91-b73b-45b6-a152-4c728b0509ed
 -- title:

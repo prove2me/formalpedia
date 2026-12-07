@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_0b.hex_f5.Thm_RegimeDRCVaR_theorem_1_reformulation
 -- name    : RegimeDRCVaR.theorem_1_reformulation
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:27:20.398161+00:00
 -- url     : https://prove2.me/theorems/0bf5b3e4-d1c2-4834-8c7e-6a5f635f307a
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5b.hex_c3.Def_DRBaseline_omegaB
 -- name    : DRBaseline_omegaB
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:39:49.561233+00:00
 -- url     : https://prove2.me/theorems/5bc30cdd-ab5c-44dc-9139-1834320377de
 -- title:

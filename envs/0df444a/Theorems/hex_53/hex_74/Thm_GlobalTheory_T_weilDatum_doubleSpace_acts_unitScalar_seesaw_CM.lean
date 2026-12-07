@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_74.Thm_GlobalTheory_T_weilDatum_doubleSpace_acts_unitScalar_seesaw_CM
 -- name    : GlobalTheory.T.weilDatum_doubleSpace_acts_unitScalar_seesaw_CM
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:05:24.05291+00:00
 -- url     : https://prove2.me/theorems/5374ac8a-f4ce-52ae-9796-5c300e6c487f

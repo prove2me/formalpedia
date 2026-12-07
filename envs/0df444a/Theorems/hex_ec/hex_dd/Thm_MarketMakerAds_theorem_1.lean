@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ec.hex_dd.Thm_MarketMakerAds_theorem_1
 -- name    : MarketMakerAds.theorem_1
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:32:39.505999+00:00
 -- url     : https://prove2.me/theorems/ecdd5387-8d9e-4868-9451-a53b025c6ced
 -- title:

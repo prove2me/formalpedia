@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_eb.hex_29.Def_LockingAccInfo_withRegister
 -- name    : LockingAccInfo_withRegister
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:41:23.316731+00:00
 -- url     : https://prove2.me/theorems/eb292b74-95de-4e53-8101-f0aaf26a7e29
 -- title:

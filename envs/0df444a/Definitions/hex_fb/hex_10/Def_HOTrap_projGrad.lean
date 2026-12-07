@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fb.hex_10.Def_HOTrap_projGrad
 -- name    : HOTrap_projGrad
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:46:53.538071+00:00
 -- url     : https://prove2.me/theorems/fb10a051-8525-40e5-b8fe-1d07143021d8
 -- title:

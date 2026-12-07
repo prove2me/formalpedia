@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_cf.Thm_GlobalTheory_T_mem_range_spMap_mapRingHom_of_fibre_closedPoint
 -- name    : GlobalTheory.T.mem_range_spMap_mapRingHom_of_fibre_closedPoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:09:02.84902+00:00
 -- url     : https://prove2.me/theorems/4acf0d6b-49cb-563c-9075-6569f27bf22f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_c5.Thm_GlobalTheory_SplitDblNab_nMat_mem_NabD
 -- name    : GlobalTheory.SplitDblNab.nMat_mem_NabD
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:04:15.418488+00:00
 -- url     : https://prove2.me/theorems/35c53bc4-9d7f-52dc-99f7-5596b736b5eb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_18.Thm_GlobalTheory_ThK_UnipRat_exists_rat_unip_coA
 -- name    : GlobalTheory.ThK.UnipRat.exists_rat_unip_coA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:14:34.226673+00:00
 -- url     : https://prove2.me/theorems/74188e5d-5d3a-5cac-9be8-3942fdfa1c32

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c7.hex_21.Thm_ExpConMinimax_lemma_5
 -- name    : ExpConMinimax.lemma_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:53:19.31713+00:00
 -- url     : https://prove2.me/theorems/c721726b-ccf6-44ad-a1f6-77eaa1337711
 -- title:

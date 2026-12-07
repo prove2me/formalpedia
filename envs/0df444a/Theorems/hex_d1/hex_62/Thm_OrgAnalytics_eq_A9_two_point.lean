@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d1.hex_62.Thm_OrgAnalytics_eq_A9_two_point
 -- name    : OrgAnalytics.eq_A9_two_point
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:09:33.200986+00:00
 -- url     : https://prove2.me/theorems/d162c80a-61b1-4438-b23d-259e8da0221c
 -- title:

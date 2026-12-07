@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e7.hex_5d.Def_CongruencyTU_Pattern
 -- name    : CongruencyTU_Pattern
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:45:48.626978+00:00
 -- url     : https://prove2.me/theorems/e75d8269-9e15-47da-b90b-321ad3d2987b
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4d.hex_c2.Def_SemiBanditSOO_Algorithm
 -- name    : SemiBanditSOO_Algorithm
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T23:59:58.714554+00:00
 -- url     : https://prove2.me/theorems/4dc2140a-ff6e-467a-8333-2dce3fbce3e5
 -- title:

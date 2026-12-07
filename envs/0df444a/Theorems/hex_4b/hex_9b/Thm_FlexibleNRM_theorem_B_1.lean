@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4b.hex_9b.Thm_FlexibleNRM_theorem_B_1
 -- name    : FlexibleNRM.theorem_B_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:27:40.954759+00:00
 -- url     : https://prove2.me/theorems/4b9b8d2a-92ab-44ea-b866-5babac2b221b
 -- title:

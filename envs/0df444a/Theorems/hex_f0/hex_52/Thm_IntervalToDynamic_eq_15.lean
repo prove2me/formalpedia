@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f0.hex_52.Thm_IntervalToDynamic_eq_15
 -- name    : IntervalToDynamic.eq_15
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:23:01.317906+00:00
 -- url     : https://prove2.me/theorems/f0525e09-9dc9-4fe4-a1d5-84c7b748ef20
 -- title:

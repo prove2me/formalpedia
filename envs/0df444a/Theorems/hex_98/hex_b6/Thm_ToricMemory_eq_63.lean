@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_98.hex_b6.Thm_ToricMemory_eq_63
 -- name    : ToricMemory.eq_63
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:21:35.925047+00:00
 -- url     : https://prove2.me/theorems/98b6229f-8966-4f16-9800-93e5b911dd1a
 -- title:

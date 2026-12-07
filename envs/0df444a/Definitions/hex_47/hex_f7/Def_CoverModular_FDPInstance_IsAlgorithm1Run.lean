@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_47.hex_f7.Def_CoverModular_FDPInstance_IsAlgorithm1Run
 -- name    : CoverModular_FDPInstance_IsAlgorithm1Run
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:16:51.006295+00:00
 -- url     : https://prove2.me/theorems/47f78161-32f9-4ebf-9fd6-ed27f0f254e2
 -- title:

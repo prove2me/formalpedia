@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_86.hex_3e.Def_FuchsThesis_Broadcast_operatorM
 -- name    : FuchsThesis_Broadcast_operatorM
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T15:55:19.754285+00:00
 -- url     : https://prove2.me/theorems/863e5011-dbf8-4a4e-97f8-7de68ad99058
 -- title:

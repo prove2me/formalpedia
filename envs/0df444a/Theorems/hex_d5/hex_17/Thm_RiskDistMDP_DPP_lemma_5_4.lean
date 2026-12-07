@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d5.hex_17.Thm_RiskDistMDP_DPP_lemma_5_4
 -- name    : RiskDistMDP.DPP.lemma_5_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T21:00:52.78105+00:00
 -- url     : https://prove2.me/theorems/d517731c-aa39-4d8e-a913-03f8304f09af
 -- title:

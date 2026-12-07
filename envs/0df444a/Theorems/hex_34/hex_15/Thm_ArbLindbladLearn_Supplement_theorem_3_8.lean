@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_34.hex_15.Thm_ArbLindbladLearn_Supplement_theorem_3_8
 -- name    : ArbLindbladLearn.Supplement.theorem_3_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:22:45.663423+00:00
 -- url     : https://prove2.me/theorems/34152d03-0323-4f49-8d36-0b0a6bd846c9
 -- title:

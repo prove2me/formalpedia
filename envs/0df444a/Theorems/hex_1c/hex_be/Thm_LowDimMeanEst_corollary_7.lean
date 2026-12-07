@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1c.hex_be.Thm_LowDimMeanEst_corollary_7
 -- name    : LowDimMeanEst.corollary_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T04:56:54.143202+00:00
 -- url     : https://prove2.me/theorems/1cbed5e6-626a-4aac-99a4-f5e163d49a09
 -- title:

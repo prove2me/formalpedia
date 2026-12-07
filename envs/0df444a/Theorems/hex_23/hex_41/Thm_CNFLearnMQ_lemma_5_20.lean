@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_23.hex_41.Thm_CNFLearnMQ_lemma_5_20
 -- name    : CNFLearnMQ.lemma_5_20
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:17:50.727893+00:00
 -- url     : https://prove2.me/theorems/2341456c-e5d4-4bec-a0c0-fd15bf6075ad
 -- title:

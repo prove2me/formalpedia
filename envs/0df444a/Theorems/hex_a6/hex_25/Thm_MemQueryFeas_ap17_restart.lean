@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a6.hex_25.Thm_MemQueryFeas_ap17_restart
 -- name    : MemQueryFeas.ap17_restart
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:36:57.393206+00:00
 -- url     : https://prove2.me/theorems/a625465c-fee3-44ae-87d1-ca1bb67b1da2
 -- title:

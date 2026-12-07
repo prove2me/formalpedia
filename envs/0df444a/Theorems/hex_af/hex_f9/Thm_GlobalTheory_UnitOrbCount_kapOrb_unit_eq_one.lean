@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_f9.Thm_GlobalTheory_UnitOrbCount_kapOrb_unit_eq_one
 -- name    : GlobalTheory.UnitOrbCount.kapOrb_unit_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T07:21:28.979146+00:00
 -- url     : https://prove2.me/theorems/aff950e9-a198-51b3-8b4b-2fb92f47325e

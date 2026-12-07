@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d5.hex_b4.Thm_FairDiffusionLimit_lemma_9
 -- name    : FairDiffusionLimit.lemma_9
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:29:30.330416+00:00
 -- url     : https://prove2.me/theorems/d5b4476d-1e7c-4721-91e1-dd26bdac841a
 -- title:

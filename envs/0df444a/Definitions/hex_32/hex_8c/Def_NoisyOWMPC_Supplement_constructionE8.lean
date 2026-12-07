@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_32.hex_8c.Def_NoisyOWMPC_Supplement_constructionE8
 -- name    : NoisyOWMPC_Supplement_constructionE8
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:03:01.931215+00:00
 -- url     : https://prove2.me/theorems/328ce242-02ed-4a51-88b8-6e35e62a7651
 -- title:

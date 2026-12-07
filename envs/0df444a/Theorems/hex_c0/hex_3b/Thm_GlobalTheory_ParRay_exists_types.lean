@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_3b.Thm_GlobalTheory_ParRay_exists_types
 -- name    : GlobalTheory.ParRay.exists_types
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:00:39.283591+00:00
 -- url     : https://prove2.me/theorems/c03b4040-ad58-5ff3-b955-49d12110f365

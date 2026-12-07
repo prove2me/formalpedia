@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1c.hex_e5.Def_RepellingPairs_OSInstance
 -- name    : RepellingPairs_OSInstance
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:02:06.492438+00:00
 -- url     : https://prove2.me/theorems/1ce54f4f-a305-47e9-b1ff-b914cfa32432
 -- title:

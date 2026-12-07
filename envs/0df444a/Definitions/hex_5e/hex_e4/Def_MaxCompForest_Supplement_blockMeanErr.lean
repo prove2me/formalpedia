@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5e.hex_e4.Def_MaxCompForest_Supplement_blockMeanErr
 -- name    : MaxCompForest_Supplement_blockMeanErr
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:10:01.330278+00:00
 -- url     : https://prove2.me/theorems/5ee456d0-0f41-498b-9323-61d6f63d680c
 -- title:

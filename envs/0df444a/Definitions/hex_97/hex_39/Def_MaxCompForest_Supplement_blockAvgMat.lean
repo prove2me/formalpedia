@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_97.hex_39.Def_MaxCompForest_Supplement_blockAvgMat
 -- name    : MaxCompForest_Supplement_blockAvgMat
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:08:31.506517+00:00
 -- url     : https://prove2.me/theorems/9739802c-5e22-40e5-ba4d-87d407037fd0
 -- title:

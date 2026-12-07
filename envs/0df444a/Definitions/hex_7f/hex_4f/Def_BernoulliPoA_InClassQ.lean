@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7f.hex_4f.Def_BernoulliPoA_InClassQ
 -- name    : BernoulliPoA_InClassQ
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T12:42:28.209754+00:00
 -- url     : https://prove2.me/theorems/7f4ff196-1f54-496d-b903-c64187d3080d
 -- title:

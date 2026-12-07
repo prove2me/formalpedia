@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_09.Thm_GlobalTheory_SerVec_isNorm_scale
 -- name    : GlobalTheory.SerVec.isNorm_scale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:56:36.42984+00:00
 -- url     : https://prove2.me/theorems/2209a5e4-1b1c-5ada-ac0d-caf3d219b0f9

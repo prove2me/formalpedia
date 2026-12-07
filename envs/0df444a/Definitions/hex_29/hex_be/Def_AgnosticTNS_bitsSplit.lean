@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_29.hex_be.Def_AgnosticTNS_bitsSplit
 -- name    : AgnosticTNS_bitsSplit
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T16:33:39.087971+00:00
 -- url     : https://prove2.me/theorems/29bedde4-9660-475d-a579-3a9ebd37b151
 -- title:

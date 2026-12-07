@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_46.hex_75.Def_PolyContract_Supplement_HypC15
 -- name    : PolyContract_Supplement_HypC15
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:01:04.789369+00:00
 -- url     : https://prove2.me/theorems/4675ceac-7c18-4287-9a6e-8b1412a22541
 -- title:

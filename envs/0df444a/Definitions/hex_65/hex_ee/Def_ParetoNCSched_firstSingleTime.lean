@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_65.hex_ee.Def_ParetoNCSched_firstSingleTime
 -- name    : ParetoNCSched_firstSingleTime
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:23:22.419606+00:00
 -- url     : https://prove2.me/theorems/65ee5251-b09b-4aad-b91c-0f0be8c5709a
 -- title:

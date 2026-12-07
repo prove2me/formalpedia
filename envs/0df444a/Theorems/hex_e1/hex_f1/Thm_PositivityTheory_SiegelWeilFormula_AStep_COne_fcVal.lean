@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_f1.Thm_PositivityTheory_SiegelWeilFormula_AStep_COne_fcVal
 -- name    : PositivityTheory.SiegelWeilFormula.AStep.COne.fcVal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:33:08.515062+00:00
 -- url     : https://prove2.me/theorems/e1f1ba18-209c-5b3c-86f2-18d224a53d33

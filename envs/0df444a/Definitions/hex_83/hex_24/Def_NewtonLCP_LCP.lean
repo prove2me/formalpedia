@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_83.hex_24.Def_NewtonLCP_LCP
 -- name    : NewtonLCP_LCP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:27:56.426514+00:00
 -- url     : https://prove2.me/theorems/832488e5-b29b-4b23-9494-c0824fca951f
 -- title:

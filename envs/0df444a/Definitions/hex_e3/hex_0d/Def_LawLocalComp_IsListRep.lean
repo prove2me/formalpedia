@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e3.hex_0d.Def_LawLocalComp_IsListRep
 -- name    : LawLocalComp_IsListRep
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:11:20.150743+00:00
 -- url     : https://prove2.me/theorems/e30dcdc1-51f3-4a77-9061-bcfbe5ac12da
 -- title:

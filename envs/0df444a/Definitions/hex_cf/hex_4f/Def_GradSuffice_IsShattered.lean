@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cf.hex_4f.Def_GradSuffice_IsShattered
 -- name    : GradSuffice_IsShattered
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:19:08.352106+00:00
 -- url     : https://prove2.me/theorems/cf4f591f-be19-4760-85fb-553d05b4f0ea
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_59.hex_78.Def_PercCubeCycles_Trees
 -- name    : PercCubeCycles_Trees
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:33:24.202182+00:00
 -- url     : https://prove2.me/theorems/59784891-7616-42fa-a904-7b424d05d680
 -- title:

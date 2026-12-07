@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_41.hex_bf.Def_OracleStateHSP_phiF
 -- name    : OracleStateHSP_phiF
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T11:31:29.539601+00:00
 -- url     : https://prove2.me/theorems/41bfe468-cc09-49ef-b08a-132398ce3362
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fb.hex_5d.Def_CoupledLearning_EQ
 -- name    : CoupledLearning_EQ
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:38:48.232996+00:00
 -- url     : https://prove2.me/theorems/fb5dc996-4033-4b26-8ae5-42d818e485f0
 -- title:

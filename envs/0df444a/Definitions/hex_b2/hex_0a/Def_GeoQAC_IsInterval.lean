@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b2.hex_0a.Def_GeoQAC_IsInterval
 -- name    : GeoQAC_IsInterval
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:29:48.22672+00:00
 -- url     : https://prove2.me/theorems/b20a6c8d-a00f-4677-b378-fa3fcb113e6b
 -- title:

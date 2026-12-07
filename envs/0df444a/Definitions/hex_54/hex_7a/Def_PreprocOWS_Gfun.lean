@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_54.hex_7a.Def_PreprocOWS_Gfun
 -- name    : PreprocOWS_Gfun
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:29:55.320407+00:00
 -- url     : https://prove2.me/theorems/547af773-8080-4808-bc1b-bd1c50881f46
 -- title:

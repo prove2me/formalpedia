@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_05.hex_e4.Def_LawLocalComp_IsLCSeq
 -- name    : LawLocalComp_IsLCSeq
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:09:59.614596+00:00
 -- url     : https://prove2.me/theorems/05e48e6e-6b9c-421a-9bf7-5dcb235b3ad4
 -- title:

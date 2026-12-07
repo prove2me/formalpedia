@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_f2.Thm_GlobalTheory_T_hermitianModels_conj_unitary_differ_by_norm
 -- name    : GlobalTheory.T.hermitianModels_conj_unitary_differ_by_norm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:05:47.619254+00:00
 -- url     : https://prove2.me/theorems/fff2f382-e4a8-538f-90b0-e012655afac9

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_49.hex_e8.Thm_IDEPoA_claim_6
 -- name    : IDEPoA.claim_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T07:51:33.068985+00:00
 -- url     : https://prove2.me/theorems/49e8ece8-f8d6-48d7-bd53-f73e7a955cd7
 -- title:

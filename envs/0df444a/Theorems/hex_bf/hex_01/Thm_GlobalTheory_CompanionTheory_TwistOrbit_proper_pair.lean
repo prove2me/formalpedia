@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_01.Thm_GlobalTheory_CompanionTheory_TwistOrbit_proper_pair
 -- name    : GlobalTheory.CompanionTheory.TwistOrbit.proper_pair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T22:59:01.885784+00:00
 -- url     : https://prove2.me/theorems/bf01a636-792a-5b5f-bbee-8dcfeef86c40

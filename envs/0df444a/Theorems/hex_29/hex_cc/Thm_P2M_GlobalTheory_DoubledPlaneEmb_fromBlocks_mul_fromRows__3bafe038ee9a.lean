@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_cc.Thm_P2M_GlobalTheory_DoubledPlaneEmb_fromBlocks_mul_fromRows__3bafe038ee9a
 -- name    : P2M_GlobalTheory_DoubledPlaneEmb_fromBlocks_mul_fromRows__3bafe038ee9a
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:17:39.874375+00:00
 -- url     : https://prove2.me/theorems/29cc4e4b-53e0-5997-b5ab-af4831804fa8

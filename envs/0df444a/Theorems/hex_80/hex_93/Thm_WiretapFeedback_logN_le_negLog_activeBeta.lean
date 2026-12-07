@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_80.hex_93.Thm_WiretapFeedback_logN_le_negLog_activeBeta
 -- name    : WiretapFeedback.logN_le_negLog_activeBeta
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T16:02:58.171498+00:00
 -- url     : https://prove2.me/theorems/80933ff8-6001-4edf-b274-8103d0c2eb0e
 -- title:

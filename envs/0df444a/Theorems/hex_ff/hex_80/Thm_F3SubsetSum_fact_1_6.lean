@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ff.hex_80.Thm_F3SubsetSum_fact_1_6
 -- name    : F3SubsetSum.fact_1_6
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:28:54.578205+00:00
 -- url     : https://prove2.me/theorems/ff805c90-4a91-4b79-9403-ff6b6293406c
 -- title:

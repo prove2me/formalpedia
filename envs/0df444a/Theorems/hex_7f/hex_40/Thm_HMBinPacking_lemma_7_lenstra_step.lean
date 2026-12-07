@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7f.hex_40.Thm_HMBinPacking_lemma_7_lenstra_step
 -- name    : HMBinPacking.lemma_7_lenstra_step
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:00:27.040447+00:00
 -- url     : https://prove2.me/theorems/7f40d001-74a3-431c-b123-9a395802798a
 -- title:

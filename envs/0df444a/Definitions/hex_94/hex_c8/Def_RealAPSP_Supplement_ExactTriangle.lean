@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_94.hex_c8.Def_RealAPSP_Supplement_ExactTriangle
 -- name    : RealAPSP_Supplement_ExactTriangle
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:02:47.273274+00:00
 -- url     : https://prove2.me/theorems/94c811f5-2b8e-490e-9f79-f2789bada0f3
 -- title:

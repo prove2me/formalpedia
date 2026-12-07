@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_18.hex_b0.Def_JRCurvedQFT_Symmetries_localSpace
 -- name    : JRCurvedQFT_Symmetries_localSpace
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T07:04:56.051196+00:00
 -- url     : https://prove2.me/theorems/18b0e881-03d3-45aa-851e-5ea2d006fa05
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_ed.Thm_PositivityTheory_Rg_Sw_Glob_RhoH_compFin_eq_finPart
 -- name    : PositivityTheory.Rg.Sw.Glob.RhoH.compFin_eq_finPart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:32:11.415296+00:00
 -- url     : https://prove2.me/theorems/37ed5c3a-68c8-573f-b64a-c99fea6fb166

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4c.hex_be.Thm_InflMaxAdapt_Supplement_theorem_3
 -- name    : InflMaxAdapt.Supplement.theorem_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T23:44:34.370076+00:00
 -- url     : https://prove2.me/theorems/4cbefb1b-ad67-4ed7-992f-829cceabf609
 -- title:

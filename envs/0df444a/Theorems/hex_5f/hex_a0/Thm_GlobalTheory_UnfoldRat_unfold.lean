@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_a0.Thm_GlobalTheory_UnfoldRat_unfold
 -- name    : GlobalTheory.UnfoldRat.unfold
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T18:46:43.411404+00:00
 -- url     : https://prove2.me/theorems/5fa01653-e8e4-513b-9bae-9cf62dd26477

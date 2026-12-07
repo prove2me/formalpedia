@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ab.hex_87.Def_GoodQLTC_cssHX
 -- name    : GoodQLTC_cssHX
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:50:38.232229+00:00
 -- url     : https://prove2.me/theorems/ab87721b-84e8-4b4d-8470-9d025dc1de4d
 -- title:

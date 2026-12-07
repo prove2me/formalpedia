@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_6b.Thm_GlobalTheory_LatCmpQ_step
 -- name    : GlobalTheory.LatCmpQ.step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:56:35.822797+00:00
 -- url     : https://prove2.me/theorems/336b1b19-e404-55ae-81e8-0c988095b752

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ab.hex_09.Thm_PConeEB_corollary_3_1
 -- name    : PConeEB.corollary_3_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:33:18.6114+00:00
 -- url     : https://prove2.me/theorems/ab09e03b-9c83-464f-914f-ae8b8eb612f6
 -- title:

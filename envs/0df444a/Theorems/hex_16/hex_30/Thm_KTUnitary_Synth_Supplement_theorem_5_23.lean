@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_16.hex_30.Thm_KTUnitary_Synth_Supplement_theorem_5_23
 -- name    : KTUnitary.Synth.Supplement.theorem_5_23
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:19:27.620483+00:00
 -- url     : https://prove2.me/theorems/1630029e-907a-4ab0-8b13-c08030ad9de4
 -- title:

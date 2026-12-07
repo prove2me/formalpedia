@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_95.Thm_GlobalTheory_T_stdMaximalCompact_reduction_properties
 -- name    : GlobalTheory.T.stdMaximalCompact_reduction_properties
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T20:55:13.126113+00:00
 -- url     : https://prove2.me/theorems/649516ab-aa7c-51c4-a13d-805ec2df7a7d

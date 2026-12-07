@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_01.hex_ab.Def_DynTargetMV_Market_admissibleSpikes
 -- name    : DynTargetMV_Market_admissibleSpikes
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:41:33.418323+00:00
 -- url     : https://prove2.me/theorems/01abb8a2-87b0-469a-8164-cfd3f62d8255
 -- title:

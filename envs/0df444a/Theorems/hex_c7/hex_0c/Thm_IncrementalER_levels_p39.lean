@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c7.hex_0c.Thm_IncrementalER_levels_p39
 -- name    : IncrementalER.levels_p39
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T17:08:01.305509+00:00
 -- url     : https://prove2.me/theorems/c70cedc2-e047-4f63-b9b9-c3c4a1a6f352
 -- title:

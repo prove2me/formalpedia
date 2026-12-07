@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_03.Thm_GlobalTheory_ArchUniq_SchrLip_seminorm_schrF_sub_le
 -- name    : GlobalTheory.ArchUniq.SchrLip.seminorm_schrF_sub_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:21:19.393617+00:00
 -- url     : https://prove2.me/theorems/5f036473-8c72-5530-858f-60beae84e36f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_f5.Thm_GlobalTheory_IdxAll_index_bound_all
 -- name    : GlobalTheory.IdxAll.index_bound_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:41:26.929662+00:00
 -- url     : https://prove2.me/theorems/45f5a314-bbce-5c77-b898-c72a0544fa96

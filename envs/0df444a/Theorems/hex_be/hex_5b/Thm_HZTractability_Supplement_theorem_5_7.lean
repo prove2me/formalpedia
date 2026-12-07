@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_be.hex_5b.Thm_HZTractability_Supplement_theorem_5_7
 -- name    : HZTractability.Supplement.theorem_5_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:31:48.423194+00:00
 -- url     : https://prove2.me/theorems/be5b81fb-7a90-4229-8490-260797d13bff
 -- title:

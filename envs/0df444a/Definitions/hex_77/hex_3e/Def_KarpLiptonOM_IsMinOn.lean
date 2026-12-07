@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_77.hex_3e.Def_KarpLiptonOM_IsMinOn
 -- name    : KarpLiptonOM_IsMinOn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:38:29.53937+00:00
 -- url     : https://prove2.me/theorems/773e8919-10a3-4fab-9c07-23056a984bda
 -- title:

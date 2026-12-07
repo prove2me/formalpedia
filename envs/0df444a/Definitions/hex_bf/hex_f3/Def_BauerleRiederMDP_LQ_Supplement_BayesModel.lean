@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bf.hex_f3.Def_BauerleRiederMDP_LQ_Supplement_BayesModel
 -- name    : BauerleRiederMDP_LQ_Supplement_BayesModel
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-26T22:55:48.938813+00:00
 -- url     : https://prove2.me/theorems/bff3139f-bc47-473f-899b-0461460b0433
 -- title:

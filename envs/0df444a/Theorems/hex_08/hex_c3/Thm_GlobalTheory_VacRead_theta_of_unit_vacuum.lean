@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_c3.Thm_GlobalTheory_VacRead_theta_of_unit_vacuum
 -- name    : GlobalTheory.VacRead.theta_of_unit_vacuum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:59:45.692474+00:00
 -- url     : https://prove2.me/theorems/08c317e1-9a95-5b1d-8c3a-99ff31664a99

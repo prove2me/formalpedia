@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f1.hex_4f.Def_QStateSearch_AccW
 -- name    : QStateSearch_AccW
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:20:17.715969+00:00
 -- url     : https://prove2.me/theorems/f14f5b41-23da-4c55-a10a-1406950932ba
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_48.hex_dd.Thm_TractableComposite_proposition_1
 -- name    : TractableComposite.proposition_1
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:52:12.342438+00:00
 -- url     : https://prove2.me/theorems/48dd48b6-f3a5-4139-9f29-461c30dfafe0
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_78.hex_6d.Def_LEDPCount_Supplement_InteractiveLocal
 -- name    : LEDPCount_Supplement_InteractiveLocal
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:58:01.709181+00:00
 -- url     : https://prove2.me/theorems/786d1472-7067-4680-b6e5-e774a236945d
 -- title:

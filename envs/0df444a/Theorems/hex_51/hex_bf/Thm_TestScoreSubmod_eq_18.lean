@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_51.hex_bf.Thm_TestScoreSubmod_eq_18
 -- name    : TestScoreSubmod.eq_18
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:48:42.08831+00:00
 -- url     : https://prove2.me/theorems/51bfa7b0-234f-4798-bde5-5f79f3f86109
 -- title:

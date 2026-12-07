@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b1.hex_f6.Def_DirTeleMC_IsJump
 -- name    : DirTeleMC_IsJump
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T11:28:05.42643+00:00
 -- url     : https://prove2.me/theorems/b1f61741-787b-4181-86b0-5b2a557cf34f
 -- title:

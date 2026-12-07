@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_65.hex_cd.Def_NearestDSM_Xmat
 -- name    : NearestDSM_Xmat
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:18:11.112418+00:00
 -- url     : https://prove2.me/theorems/65cd3245-7c5e-43af-965f-206df9910efe
 -- title:

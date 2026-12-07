@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ac.hex_b3.Thm_PsdPermanent_lemma_8
 -- name    : PsdPermanent.lemma_8
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:31:31.931306+00:00
 -- url     : https://prove2.me/theorems/acb362ec-3080-4efd-898b-d6b2bdffbdf2
 -- title:

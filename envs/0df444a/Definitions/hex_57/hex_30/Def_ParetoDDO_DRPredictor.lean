@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_57.hex_30.Def_ParetoDDO_DRPredictor
 -- name    : ParetoDDO_DRPredictor
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:34:04.564773+00:00
 -- url     : https://prove2.me/theorems/5730d75a-afe3-4560-b57f-f5e225e575c5
 -- title:

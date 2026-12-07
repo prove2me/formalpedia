@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9e.hex_e0.Def_BlockSSM_Tracker_transMonoid
 -- name    : BlockSSM_Tracker_transMonoid
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:25:06.223205+00:00
 -- url     : https://prove2.me/theorems/9ee00f07-f06a-4994-ba9c-6a24d2c85b8d
 -- title:

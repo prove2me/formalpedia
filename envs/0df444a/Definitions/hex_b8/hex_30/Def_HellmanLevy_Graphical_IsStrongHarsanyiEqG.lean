@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b8.hex_30.Def_HellmanLevy_Graphical_IsStrongHarsanyiEqG
 -- name    : HellmanLevy_Graphical_IsStrongHarsanyiEqG
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:55:35.578567+00:00
 -- url     : https://prove2.me/theorems/b830a086-9055-424d-9239-bd1f4ec72cad
 -- title:

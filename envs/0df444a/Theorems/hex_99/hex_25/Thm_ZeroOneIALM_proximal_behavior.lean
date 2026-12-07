@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_99.hex_25.Thm_ZeroOneIALM_proximal_behavior
 -- name    : ZeroOneIALM.proximal_behavior
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:29:40.615049+00:00
 -- url     : https://prove2.me/theorems/9925477d-d532-4c82-87f0-4a3deb815581
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a9.hex_51.Def_RandomLPIPM_matH
 -- name    : RandomLPIPM_matH
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:07:15.474783+00:00
 -- url     : https://prove2.me/theorems/a95160f2-43ad-4d29-ab66-3ae6013e5018
 -- title:

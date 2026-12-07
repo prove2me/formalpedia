@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c3.hex_e7.Thm_StaticProphetSec_demand_depends_on_parameters
 -- name    : StaticProphetSec.demand_depends_on_parameters
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:11:22.749018+00:00
 -- url     : https://prove2.me/theorems/c3e79764-6c27-4011-84c3-8635edec86c6
 -- title:

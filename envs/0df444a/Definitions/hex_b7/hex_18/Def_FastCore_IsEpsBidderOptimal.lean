@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b7.hex_18.Def_FastCore_IsEpsBidderOptimal
 -- name    : FastCore_IsEpsBidderOptimal
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:30:53.137212+00:00
 -- url     : https://prove2.me/theorems/b718d082-7513-44f0-a126-2460caddd291
 -- title:

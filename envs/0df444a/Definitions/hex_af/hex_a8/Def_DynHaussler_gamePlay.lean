@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_af.hex_a8.Def_DynHaussler_gamePlay
 -- name    : DynHaussler_gamePlay
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:34:39.760966+00:00
 -- url     : https://prove2.me/theorems/afa81706-9151-4822-a7bc-d65ba03fe597
 -- title:

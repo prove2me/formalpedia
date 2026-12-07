@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e1.hex_49.Def_MetricMinTest_Supplement_blockWorkload
 -- name    : MetricMinTest_Supplement_blockWorkload
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:34:03.02966+00:00
 -- url     : https://prove2.me/theorems/e149b119-cf15-498d-a518-4baf356dc412
 -- title:

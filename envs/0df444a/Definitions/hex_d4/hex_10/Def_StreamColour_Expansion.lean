@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d4.hex_10.Def_StreamColour_Expansion
 -- name    : StreamColour_Expansion
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:52:52.954406+00:00
 -- url     : https://prove2.me/theorems/d410db97-e223-4c68-8fef-f2692f2f977e
 -- title:

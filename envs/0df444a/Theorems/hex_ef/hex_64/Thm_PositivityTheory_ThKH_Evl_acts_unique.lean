@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_64.Thm_PositivityTheory_ThKH_Evl_acts_unique
 -- name    : PositivityTheory.ThKH.Evl.acts_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:40:55.962556+00:00
 -- url     : https://prove2.me/theorems/ef64c155-d3a1-55a1-bd47-8114ce2582e3

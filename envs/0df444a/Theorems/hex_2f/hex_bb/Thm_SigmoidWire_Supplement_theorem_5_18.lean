@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2f.hex_bb.Thm_SigmoidWire_Supplement_theorem_5_18
 -- name    : SigmoidWire.Supplement.theorem_5_18
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T11:43:24.794494+00:00
 -- url     : https://prove2.me/theorems/2fbb788d-03fe-4a0e-9bc7-1fcd2939eb11
 -- title:

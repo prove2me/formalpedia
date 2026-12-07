@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d9.hex_da.Thm_LIPAlgorithm_Supplement_theorem_8_15
 -- name    : LIPAlgorithm.Supplement.theorem_8_15
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T18:56:07.762199+00:00
 -- url     : https://prove2.me/theorems/d9da78ac-50f6-40f0-adbc-3dfe3f97f2a3
 -- title:

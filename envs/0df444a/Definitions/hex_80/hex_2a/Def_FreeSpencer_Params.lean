@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_80.hex_2a.Def_FreeSpencer_Params
 -- name    : FreeSpencer_Params
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:04:04.975604+00:00
 -- url     : https://prove2.me/theorems/802aed3a-3d7a-4690-a078-a628edcf573a
 -- title:

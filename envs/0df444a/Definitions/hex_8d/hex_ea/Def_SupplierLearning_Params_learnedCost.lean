@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8d.hex_ea.Def_SupplierLearning_Params_learnedCost
 -- name    : SupplierLearning_Params_learnedCost
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:45:12.993996+00:00
 -- url     : https://prove2.me/theorems/8deaf640-55e7-4996-af8a-b36aa74cb1cb
 -- title:

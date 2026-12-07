@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c7.hex_3b.Thm_RevisitXor_theorem_1
 -- name    : RevisitXor.theorem_1
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-06T17:04:14.361201+00:00
 -- url     : https://prove2.me/theorems/c73b0941-7581-464c-be50-f42dfaa0fbd5
 -- title:

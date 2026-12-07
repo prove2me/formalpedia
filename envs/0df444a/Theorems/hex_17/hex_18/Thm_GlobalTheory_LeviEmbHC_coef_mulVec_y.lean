@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_18.Thm_GlobalTheory_LeviEmbHC_coef_mulVec_y
 -- name    : GlobalTheory.LeviEmbHC.coef_mulVec_y
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:36:18.477881+00:00
 -- url     : https://prove2.me/theorems/1718318b-0944-581b-9842-1e497322bf50

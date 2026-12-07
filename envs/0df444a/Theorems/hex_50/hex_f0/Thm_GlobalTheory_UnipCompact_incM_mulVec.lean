@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_f0.Thm_GlobalTheory_UnipCompact_incM_mulVec
 -- name    : GlobalTheory.UnipCompact.incM_mulVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:22:44.346399+00:00
 -- url     : https://prove2.me/theorems/50f0a61f-44cc-5a55-a6c2-083ae7b832e7

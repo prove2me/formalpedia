@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_42.hex_d6.Def_MVBlossoms_IsEvenLevelPath
 -- name    : MVBlossoms_IsEvenLevelPath
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:39:04.609215+00:00
 -- url     : https://prove2.me/theorems/42d65af4-c5cd-402c-b5f8-5d78b7147a85
 -- title:

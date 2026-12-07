@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3c.hex_ad.Def_QMAvsQCMAH_PolyBounded
 -- name    : QMAvsQCMAH_PolyBounded
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:15:26.870218+00:00
 -- url     : https://prove2.me/theorems/3cade519-92fb-4ef5-8c8d-b5a03533ab55
 -- title:

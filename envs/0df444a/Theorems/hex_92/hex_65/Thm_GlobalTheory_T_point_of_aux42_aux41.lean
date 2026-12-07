@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_65.Thm_GlobalTheory_T_point_of_aux42_aux41
 -- name    : GlobalTheory.T.point_of_aux42_aux41
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:45:14.208372+00:00
 -- url     : https://prove2.me/theorems/92652f53-586e-5f2c-8519-7fdffea5fd7e

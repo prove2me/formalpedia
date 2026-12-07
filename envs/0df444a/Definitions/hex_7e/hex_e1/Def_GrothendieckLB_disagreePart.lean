@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7e.hex_e1.Def_GrothendieckLB_disagreePart
 -- name    : GrothendieckLB_disagreePart
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:46:30.757333+00:00
 -- url     : https://prove2.me/theorems/7ee1bda8-2bb1-4b95-9d9a-2472e7145b52
 -- title:

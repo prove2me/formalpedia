@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_3b.Thm_MongeApprox_Sparsify_eq_14
 -- name    : MongeApprox.Sparsify.eq_14
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T15:02:19.758535+00:00
 -- url     : https://prove2.me/theorems/953b3855-9667-4d94-b10d-3b6546d534c9

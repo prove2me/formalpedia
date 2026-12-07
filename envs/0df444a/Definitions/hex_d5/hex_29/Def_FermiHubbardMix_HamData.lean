@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d5.hex_29.Def_FermiHubbardMix_HamData
 -- name    : FermiHubbardMix_HamData
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:32:03.250278+00:00
 -- url     : https://prove2.me/theorems/d5296ca2-8463-4379-b85e-f188f3e1f27e
 -- title:

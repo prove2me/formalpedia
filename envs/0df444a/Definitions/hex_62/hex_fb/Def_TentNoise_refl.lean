@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_62.hex_fb.Def_TentNoise_refl
 -- name    : TentNoise_refl
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-12T06:39:55.187592+00:00
 -- url     : https://prove2.me/theorems/62fbaab4-48c8-44b0-8757-92263c6147b5
 -- title:

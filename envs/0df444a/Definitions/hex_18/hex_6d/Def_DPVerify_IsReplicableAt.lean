@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_18.hex_6d.Def_DPVerify_IsReplicableAt
 -- name    : DPVerify_IsReplicableAt
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:53:11.89568+00:00
 -- url     : https://prove2.me/theorems/186d664d-e2e8-4868-b9e6-fd214d0b89a2
 -- title:

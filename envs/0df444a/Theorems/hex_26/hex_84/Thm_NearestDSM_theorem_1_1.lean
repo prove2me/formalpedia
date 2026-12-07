@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_26.hex_84.Thm_NearestDSM_theorem_1_1
 -- name    : NearestDSM.theorem_1_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:20:03.20024+00:00
 -- url     : https://prove2.me/theorems/268474c6-f18a-4e3e-8b75-0a25df096a4b
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_85.hex_b4.Def_ParetoNCSched_betR
 -- name    : ParetoNCSched_betR
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:04:29.311443+00:00
 -- url     : https://prove2.me/theorems/85b4c406-0387-490d-ad86-017154f2fec8
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b0.hex_83.Def_Max3CutHard_Supplement_Gamma
 -- name    : Max3CutHard_Supplement_Gamma
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T10:47:31.138344+00:00
 -- url     : https://prove2.me/theorems/b083566d-98f7-4c9e-9d90-8bbcbac8c6a8
 -- title:

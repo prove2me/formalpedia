@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d5.hex_cf.Def_SampleMechDesign_IsDelineable
 -- name    : SampleMechDesign_IsDelineable
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:11:32.718602+00:00
 -- url     : https://prove2.me/theorems/d5cfa073-657a-41e6-8fb3-95f228a69a50
 -- title:

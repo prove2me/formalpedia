@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1e.hex_ae.Def_NoisyOWMPC_IOScheme
 -- name    : NoisyOWMPC_IOScheme
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:50:24.995203+00:00
 -- url     : https://prove2.me/theorems/1eae0dd2-51e7-4e87-9b5a-29b1bc4942b8
 -- title:

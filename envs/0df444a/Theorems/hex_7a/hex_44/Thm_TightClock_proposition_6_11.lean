@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7a.hex_44.Thm_TightClock_proposition_6_11
 -- name    : TightClock.proposition_6_11
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T05:29:03.182564+00:00
 -- url     : https://prove2.me/theorems/7a44e8f8-21d4-4470-8a57-f9e8eaea3e3f
 -- title:

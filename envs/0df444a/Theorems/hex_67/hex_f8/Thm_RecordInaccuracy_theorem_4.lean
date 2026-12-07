@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_67.hex_f8.Thm_RecordInaccuracy_theorem_4
 -- name    : RecordInaccuracy.theorem_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:15:49.518225+00:00
 -- url     : https://prove2.me/theorems/67f82c45-8069-4a47-8dfc-96958b9d5a8d
 -- title:

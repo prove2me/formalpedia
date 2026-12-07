@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_55.hex_a1.Def_QuadraticRE_Supplement_CircuitEnc
 -- name    : QuadraticRE_Supplement_CircuitEnc
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T12:52:30.937884+00:00
 -- url     : https://prove2.me/theorems/55a1afca-cfbd-4af3-972c-e5de803f7e5c
 -- title:

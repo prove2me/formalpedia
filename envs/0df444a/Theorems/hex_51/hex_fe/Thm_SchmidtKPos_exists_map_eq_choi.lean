@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_51.hex_fe.Thm_SchmidtKPos_exists_map_eq_choi
 -- name    : SchmidtKPos.exists_map_eq_choi
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:47:43.031233+00:00
 -- url     : https://prove2.me/theorems/51fe062b-d425-4dbe-8b86-c7052144c2be
 -- title:

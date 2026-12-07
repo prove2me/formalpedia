@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_04.hex_43.Def_RadioInitBits_collidingNodes
 -- name    : RadioInitBits_collidingNodes
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:10:11.663627+00:00
 -- url     : https://prove2.me/theorems/044332a1-41db-4843-8749-20de51f313a6
 -- title:

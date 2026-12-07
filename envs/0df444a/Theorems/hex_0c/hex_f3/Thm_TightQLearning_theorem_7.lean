@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_0c.hex_f3.Thm_TightQLearning_theorem_7
 -- name    : TightQLearning.theorem_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:33:13.975265+00:00
 -- url     : https://prove2.me/theorems/0cf3fce9-ceb8-48b8-9376-3313e1b93cf9
 -- title:

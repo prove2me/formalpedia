@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b3.hex_8e.Thm_IllCondRegMem_lemma_10
 -- name    : IllCondRegMem.lemma_10
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:57:46.459838+00:00
 -- url     : https://prove2.me/theorems/b38e28e1-fa9f-4bdb-bb64-5d775de9a108
 -- title:

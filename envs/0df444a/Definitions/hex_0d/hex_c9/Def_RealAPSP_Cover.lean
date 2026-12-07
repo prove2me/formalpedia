@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0d.hex_c9.Def_RealAPSP_Cover
 -- name    : RealAPSP_Cover
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:57:07.400478+00:00
 -- url     : https://prove2.me/theorems/0dc9939b-ae13-43ec-9701-57bcf2d66d69
 -- title:

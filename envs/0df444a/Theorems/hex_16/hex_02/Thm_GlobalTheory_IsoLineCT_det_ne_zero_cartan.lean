@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_02.Thm_GlobalTheory_IsoLineCT_det_ne_zero_cartan
 -- name    : GlobalTheory.IsoLineCT.det_ne_zero_cartan
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:23:25.400713+00:00
 -- url     : https://prove2.me/theorems/1602348d-379f-5927-9495-e65bb1519e0b

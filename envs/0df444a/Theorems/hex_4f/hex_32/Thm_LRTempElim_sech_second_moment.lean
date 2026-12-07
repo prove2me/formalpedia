@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4f.hex_32.Thm_LRTempElim_sech_second_moment
 -- name    : LRTempElim.sech_second_moment
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T03:25:50.076234+00:00
 -- url     : https://prove2.me/theorems/4f32ee0c-7e41-4fc3-b39a-63ddbc94d0df
 -- title:

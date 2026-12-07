@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_b3.Thm_GlobalTheory_T_highest_weight_integral_of_unitary
 -- name    : GlobalTheory.T.highest_weight_integral_of_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T05:24:46.633157+00:00
 -- url     : https://prove2.me/theorems/f8b33f48-0dac-5727-af17-b6c40f9252a5

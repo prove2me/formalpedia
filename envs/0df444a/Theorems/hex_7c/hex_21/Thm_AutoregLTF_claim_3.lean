@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7c.hex_21.Thm_AutoregLTF_claim_3
 -- name    : AutoregLTF.claim_3
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:56:32.161343+00:00
 -- url     : https://prove2.me/theorems/7c211f0b-66c1-4252-893e-d3269e408736
 -- title:

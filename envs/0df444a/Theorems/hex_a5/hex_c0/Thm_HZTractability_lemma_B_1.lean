@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a5.hex_c0.Thm_HZTractability_lemma_B_1
 -- name    : HZTractability.lemma_B_1
 -- status  : Disproved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T04:08:57.539813+00:00
 -- url     : https://prove2.me/theorems/a5c00f28-9000-4914-b69a-b5569a988b6b
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a0.hex_87.Def_PCLAssort_PCLInstance
 -- name    : PCLAssort_PCLInstance
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:17:20.780245+00:00
 -- url     : https://prove2.me/theorems/a08715cc-4c29-4984-941b-7f1cec012b25
 -- title:

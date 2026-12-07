@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_02.hex_a4.Thm_ExitGamePrivate_lemma_4_5
 -- name    : ExitGamePrivate.lemma_4_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:24:56.526991+00:00
 -- url     : https://prove2.me/theorems/02a4bcc7-99c9-4871-9d0c-3154bec86c3c
 -- title:

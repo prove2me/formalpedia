@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_db.hex_94.Thm_MinorityDynamics_lemma_3_1
 -- name    : MinorityDynamics.lemma_3_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:16:39.252257+00:00
 -- url     : https://prove2.me/theorems/db9442e0-1312-4f17-8186-a9a75ec4b3c6
 -- title:

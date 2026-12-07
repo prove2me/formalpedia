@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f7.hex_e3.Thm_LocalSepDecomp_Supplement_theorem_2
 -- name    : LocalSepDecomp.Supplement.theorem_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:46:58.159648+00:00
 -- url     : https://prove2.me/theorems/f7e3f5eb-1e23-4946-ac26-c2a0503d1a3d
 -- title:

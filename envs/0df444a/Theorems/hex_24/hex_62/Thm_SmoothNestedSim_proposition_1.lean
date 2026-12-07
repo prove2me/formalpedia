@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_24.hex_62.Thm_SmoothNestedSim_proposition_1
 -- name    : SmoothNestedSim.proposition_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:40:02.536168+00:00
 -- url     : https://prove2.me/theorems/2462f422-c444-4fd3-97c1-e09de409f9aa
 -- title:

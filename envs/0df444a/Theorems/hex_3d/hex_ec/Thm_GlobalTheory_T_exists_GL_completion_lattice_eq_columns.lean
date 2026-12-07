@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_ec.Thm_GlobalTheory_T_exists_GL_completion_lattice_eq_columns
 -- name    : GlobalTheory.T.exists_GL_completion_lattice_eq_columns
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:02:54.082406+00:00
 -- url     : https://prove2.me/theorems/3dec8be0-30c8-5d12-a6ea-601f6504157c

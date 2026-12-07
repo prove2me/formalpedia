@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_35.Thm_GlobalTheory_T_unitVacuumEntireFactor_isTheta_movedLattices
 -- name    : GlobalTheory.T.unitVacuumEntireFactor_isTheta_movedLattices
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:49:41.163356+00:00
 -- url     : https://prove2.me/theorems/a3359b26-f69c-55f3-83dc-8b081880738e

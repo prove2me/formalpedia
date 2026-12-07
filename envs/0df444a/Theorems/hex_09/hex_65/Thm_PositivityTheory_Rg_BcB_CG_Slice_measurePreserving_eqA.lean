@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_65.Thm_PositivityTheory_Rg_BcB_CG_Slice_measurePreserving_eqA
 -- name    : PositivityTheory.Rg.BcB.CG.Slice.measurePreserving_eqA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:30:22.196837+00:00
 -- url     : https://prove2.me/theorems/09655ec5-2540-5ed7-a774-5931dd44f154

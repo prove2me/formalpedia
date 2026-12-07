@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c9.hex_02.Thm_PelagicFF_theorem_4_2
 -- name    : PelagicFF.theorem_4_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:56:53.899203+00:00
 -- url     : https://prove2.me/theorems/c902c31f-d97d-4893-a9a6-7116ddc97f88
 -- title:

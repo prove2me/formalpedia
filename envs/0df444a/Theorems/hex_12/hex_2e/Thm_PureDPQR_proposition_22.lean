@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_12.hex_2e.Thm_PureDPQR_proposition_22
 -- name    : PureDPQR.proposition_22
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T08:00:37.828793+00:00
 -- url     : https://prove2.me/theorems/122ea2ae-aabd-477e-8162-09ad58ad149b
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_38.hex_76.Thm_WICanon_lemma_3_11
 -- name    : WICanon.lemma_3_11
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:06:38.420521+00:00
 -- url     : https://prove2.me/theorems/3876f0d5-3304-4f8a-bdd4-d15fe1852c74
 -- title:

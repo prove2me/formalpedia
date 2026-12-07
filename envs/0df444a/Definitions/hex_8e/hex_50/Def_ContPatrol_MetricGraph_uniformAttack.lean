@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8e.hex_50.Def_ContPatrol_MetricGraph_uniformAttack
 -- name    : ContPatrol_MetricGraph_uniformAttack
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:12:28.930551+00:00
 -- url     : https://prove2.me/theorems/8e50bf88-4713-4060-acc1-d1cc9882159c
 -- title:

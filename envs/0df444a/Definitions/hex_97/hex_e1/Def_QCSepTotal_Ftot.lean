@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_97.hex_e1.Def_QCSepTotal_Ftot
 -- name    : QCSepTotal_Ftot
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T08:33:13.481601+00:00
 -- url     : https://prove2.me/theorems/97e1e2f0-644d-47d0-8057-3104b1a81677
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_46.hex_64.Thm_DotySW_Deranged_corner_basis
 -- name    : DotySW.Deranged.corner_basis
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:35:47.071446+00:00
 -- url     : https://prove2.me/theorems/4664bb83-c5ec-41d9-9767-222fbf5113f0
 -- title:

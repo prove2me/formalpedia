@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_91.hex_4b.Def_StengelZeroSum_Supplement_Tucker39
 -- name    : StengelZeroSum_Supplement_Tucker39
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T03:26:29.745808+00:00
 -- url     : https://prove2.me/theorems/914bbe37-2e3b-566b-b464-d3d744466234
 -- title:

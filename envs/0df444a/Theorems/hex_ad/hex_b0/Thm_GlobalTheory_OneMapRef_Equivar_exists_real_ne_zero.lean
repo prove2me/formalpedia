@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_b0.Thm_GlobalTheory_OneMapRef_Equivar_exists_real_ne_zero
 -- name    : GlobalTheory.OneMapRef.Equivar.exists_real_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:55:31.686561+00:00
 -- url     : https://prove2.me/theorems/adb09db3-4c2c-5419-ad35-2cb9d227b765

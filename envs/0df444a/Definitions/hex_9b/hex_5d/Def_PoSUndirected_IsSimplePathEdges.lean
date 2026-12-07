@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9b.hex_5d.Def_PoSUndirected_IsSimplePathEdges
 -- name    : PoSUndirected_IsSimplePathEdges
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:56:44.72165+00:00
 -- url     : https://prove2.me/theorems/9b5db71f-f713-491e-879a-5ead3ee66d22
 -- title:

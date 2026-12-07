@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_26.hex_6f.Thm_AKNMixed_FQP_marginal_embedOn_of_disjoint
 -- name    : AKNMixed.FQP.marginal_embedOn_of_disjoint
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-10-30T03:16:08.666298+00:00
 -- url     : https://prove2.me/theorems/266feec4-58dc-43e7-801f-faf8378bd9f0
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_69.hex_6f.Def_MemQueryFeas_IsValidAdaptive
 -- name    : MemQueryFeas_IsValidAdaptive
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:34:34.935147+00:00
 -- url     : https://prove2.me/theorems/696f9735-ce73-4629-ae64-08bda7609dce
 -- title:

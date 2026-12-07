@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c0.hex_33.Def_FairReplay_Supplement_fourWayEnv
 -- name    : FairReplay_Supplement_fourWayEnv
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T13:45:21.104206+00:00
 -- url     : https://prove2.me/theorems/c0332d44-dc7a-4d0b-a8e3-c91b250e54c8
 -- title:

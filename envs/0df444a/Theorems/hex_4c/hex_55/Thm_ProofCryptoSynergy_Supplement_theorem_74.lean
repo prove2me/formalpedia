@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4c.hex_55.Thm_ProofCryptoSynergy_Supplement_theorem_74
 -- name    : ProofCryptoSynergy.Supplement.theorem_74
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:58:15.435432+00:00
 -- url     : https://prove2.me/theorems/4c551009-4573-4b2b-a179-6eb021b609e9
 -- title:

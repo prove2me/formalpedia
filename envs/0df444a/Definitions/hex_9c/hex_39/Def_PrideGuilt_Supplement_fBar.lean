@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9c.hex_39.Def_PrideGuilt_Supplement_fBar
 -- name    : PrideGuilt_Supplement_fBar
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T02:23:11.742821+00:00
 -- url     : https://prove2.me/theorems/9c399bf0-a6a9-4568-bed1-d7d8cee3865d
 -- title:

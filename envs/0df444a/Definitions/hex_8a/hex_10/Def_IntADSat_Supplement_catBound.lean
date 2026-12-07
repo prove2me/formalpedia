@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8a.hex_10.Def_IntADSat_Supplement_catBound
 -- name    : IntADSat_Supplement_catBound
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:52:31.40671+00:00
 -- url     : https://prove2.me/theorems/8a10b331-97ea-452b-a052-9f4c91ad9ff4
 -- title:

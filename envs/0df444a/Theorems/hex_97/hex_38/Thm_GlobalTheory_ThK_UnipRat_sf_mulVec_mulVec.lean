@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_38.Thm_GlobalTheory_ThK_UnipRat_sf_mulVec_mulVec
 -- name    : GlobalTheory.ThK.UnipRat.sf_mulVec_mulVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:12:37.565715+00:00
 -- url     : https://prove2.me/theorems/97381155-758c-5877-b143-ba893575fdfd

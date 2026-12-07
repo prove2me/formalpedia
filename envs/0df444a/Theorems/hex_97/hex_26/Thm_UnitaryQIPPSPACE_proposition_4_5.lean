@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_97.hex_26.Thm_UnitaryQIPPSPACE_proposition_4_5
 -- name    : UnitaryQIPPSPACE.proposition_4_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:36:27.678869+00:00
 -- url     : https://prove2.me/theorems/9726c82c-10a8-40f6-ad8c-1d3422fd7f58
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ac.hex_49.Def_MemoryRegret_truncAlive
 -- name    : MemoryRegret_truncAlive
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:40:45.409863+00:00
 -- url     : https://prove2.me/theorems/ac4967f2-ce23-4888-8dac-78f6e4a8a181
 -- title:

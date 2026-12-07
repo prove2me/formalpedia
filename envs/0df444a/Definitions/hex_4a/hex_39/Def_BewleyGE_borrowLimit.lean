@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4a.hex_39.Def_BewleyGE_borrowLimit
 -- name    : BewleyGE_borrowLimit
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:29:21.843182+00:00
 -- url     : https://prove2.me/theorems/4a39066e-eda3-46cd-aa8f-3cc8c4d78a06
 -- title:

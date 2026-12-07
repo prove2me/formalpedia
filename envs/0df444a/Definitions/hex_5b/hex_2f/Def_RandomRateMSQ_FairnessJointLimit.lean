@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5b.hex_2f.Def_RandomRateMSQ_FairnessJointLimit
 -- name    : RandomRateMSQ_FairnessJointLimit
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T08:28:11.003975+00:00
 -- url     : https://prove2.me/theorems/5b2f8a7c-112a-4644-8036-e9ea6f1f7fb0
 -- title:

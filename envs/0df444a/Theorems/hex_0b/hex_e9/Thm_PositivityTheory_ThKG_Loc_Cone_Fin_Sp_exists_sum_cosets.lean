@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_e9.Thm_PositivityTheory_ThKG_Loc_Cone_Fin_Sp_exists_sum_cosets
 -- name    : PositivityTheory.ThKG.Loc.Cone.Fin.Sp.exists_sum_cosets
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:40:21.443031+00:00
 -- url     : https://prove2.me/theorems/0be97f29-1085-5e32-88e4-487fc0ad878e

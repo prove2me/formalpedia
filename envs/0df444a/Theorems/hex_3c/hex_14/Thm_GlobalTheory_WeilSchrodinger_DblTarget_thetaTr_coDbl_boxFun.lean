@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_14.Thm_GlobalTheory_WeilSchrodinger_DblTarget_thetaTr_coDbl_boxFun
 -- name    : GlobalTheory.WeilSchrodinger.DblTarget.thetaTr_coDbl_boxFun
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:29:46.963834+00:00
 -- url     : https://prove2.me/theorems/3c14dde7-514e-58b0-9f3b-bacb6421fe51

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4f.hex_38.Thm_HuberSNSDP_proposition_2
 -- name    : HuberSNSDP.proposition_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:24:14.430444+00:00
 -- url     : https://prove2.me/theorems/4f38fd8c-c426-47c3-a548-391c9ca458ed
 -- title:

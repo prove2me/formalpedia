@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9e.hex_74.Thm_BoundEntGauss_gaussian_moments
 -- name    : BoundEntGauss.gaussian_moments
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:49:27.307348+00:00
 -- url     : https://prove2.me/theorems/9e746f04-cfd5-4cac-a92d-b7cb59100a4e
 -- title:

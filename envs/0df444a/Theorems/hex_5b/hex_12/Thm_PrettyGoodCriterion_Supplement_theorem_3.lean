@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5b.hex_12.Thm_PrettyGoodCriterion_Supplement_theorem_3
 -- name    : PrettyGoodCriterion.Supplement.theorem_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T20:33:10.583546+00:00
 -- url     : https://prove2.me/theorems/5b12c490-7e98-4e17-8882-55dd7fcd7601
 -- title:

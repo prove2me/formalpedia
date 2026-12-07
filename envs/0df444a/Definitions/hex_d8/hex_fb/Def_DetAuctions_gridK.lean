@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d8.hex_fb.Def_DetAuctions_gridK
 -- name    : DetAuctions_gridK
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:16:08.1622+00:00
 -- url     : https://prove2.me/theorems/d8fb36db-471a-4d21-a919-d281ec1d919d
 -- title:

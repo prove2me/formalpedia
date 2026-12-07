@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_59.hex_10.Thm_QueueSignal_separating_RC
 -- name    : QueueSignal.separating_RC
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:06:52.766856+00:00
 -- url     : https://prove2.me/theorems/5910b665-c77f-4731-b12f-301fc3aebb2b
 -- title:

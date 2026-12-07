@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_13.hex_86.Thm_DIObliviousTransfer_theorem_18
 -- name    : DIObliviousTransfer.theorem_18
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T09:17:02.504254+00:00
 -- url     : https://prove2.me/theorems/1386ea0d-b851-46bc-9833-264c9dd6c855
 -- title:

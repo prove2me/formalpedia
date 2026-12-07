@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_57.hex_18.Def_DraftPoA_Auction
 -- name    : DraftPoA_Auction
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:37:35.61621+00:00
 -- url     : https://prove2.me/theorems/57184244-dce1-4e9c-8559-8613dddf59b1
 -- title:

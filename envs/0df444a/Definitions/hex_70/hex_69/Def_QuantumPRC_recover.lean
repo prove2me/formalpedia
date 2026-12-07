@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_70.hex_69.Def_QuantumPRC_recover
 -- name    : QuantumPRC_recover
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:35:01.213231+00:00
 -- url     : https://prove2.me/theorems/7069e599-a374-45b1-8a0a-341a2aeb065b
 -- title:

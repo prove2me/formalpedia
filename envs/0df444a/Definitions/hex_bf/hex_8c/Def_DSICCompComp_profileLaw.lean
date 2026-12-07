@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bf.hex_8c.Def_DSICCompComp_profileLaw
 -- name    : DSICCompComp_profileLaw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T13:29:05.240198+00:00
 -- url     : https://prove2.me/theorems/bf8cd463-7d0a-4e9f-bb98-951d3f67d83c
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_02.hex_a6.Def_SimpleMechMRF_Mechanism
 -- name    : SimpleMechMRF_Mechanism
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:12:31.629087+00:00
 -- url     : https://prove2.me/theorems/02a68041-85a7-4a47-a38f-abc59236bb45
 -- title:

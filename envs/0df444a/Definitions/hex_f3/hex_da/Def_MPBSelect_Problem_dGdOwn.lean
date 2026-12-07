@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f3.hex_da.Def_MPBSelect_Problem_dGdOwn
 -- name    : MPBSelect_Problem_dGdOwn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:27:44.092175+00:00
 -- url     : https://prove2.me/theorems/f3da9a70-ed49-424c-ac71-0ff1eed04172
 -- title:

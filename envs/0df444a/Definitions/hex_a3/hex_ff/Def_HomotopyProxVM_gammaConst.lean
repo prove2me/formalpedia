@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a3.hex_ff.Def_HomotopyProxVM_gammaConst
 -- name    : HomotopyProxVM_gammaConst
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:35:53.122609+00:00
 -- url     : https://prove2.me/theorems/a3ff2dbb-5f44-4935-a528-4e08e5fe58b7
 -- title:

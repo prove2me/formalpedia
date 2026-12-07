@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d2.hex_aa.Def_LovaszECCKernel_universalVertices
 -- name    : LovaszECCKernel_universalVertices
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:55:29.606257+00:00
 -- url     : https://prove2.me/theorems/d2aad88b-a15d-4030-ab7f-2fa2cbd16cb1
 -- title:

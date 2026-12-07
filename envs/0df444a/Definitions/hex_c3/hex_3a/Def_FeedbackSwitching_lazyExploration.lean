@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c3.hex_3a.Def_FeedbackSwitching_lazyExploration
 -- name    : FeedbackSwitching_lazyExploration
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:43:35.157416+00:00
 -- url     : https://prove2.me/theorems/c33a1cbc-0929-44eb-b600-bf863f119ceb
 -- title:

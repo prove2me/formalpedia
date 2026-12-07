@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c8.hex_a0.Thm_RSCapacity_theorem_7_3
 -- name    : RSCapacity.theorem_7_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T11:29:11.430464+00:00
 -- url     : https://prove2.me/theorems/c8a0ebc1-a54b-4d54-9d37-050abcb692c5
 -- title:

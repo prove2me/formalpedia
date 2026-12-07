@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0c.hex_8d.Def_PrideGuilt_tauM
 -- name    : PrideGuilt_tauM
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:55:38.936985+00:00
 -- url     : https://prove2.me/theorems/0c8d2d89-312c-40ec-9890-bc73b52833fc
 -- title:

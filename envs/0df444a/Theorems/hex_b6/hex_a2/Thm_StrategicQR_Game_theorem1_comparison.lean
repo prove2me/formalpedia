@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_a2.Thm_StrategicQR_Game_theorem1_comparison
 -- name    : StrategicQR.Game.theorem1_comparison
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-05T20:25:26.008149+00:00
 -- url     : https://prove2.me/theorems/b6a22738-7798-4449-bc67-67dd79231014

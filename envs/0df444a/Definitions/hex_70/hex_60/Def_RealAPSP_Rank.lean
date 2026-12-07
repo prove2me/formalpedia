@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_70.hex_60.Def_RealAPSP_Rank
 -- name    : RealAPSP_Rank
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:57:42.212288+00:00
 -- url     : https://prove2.me/theorems/7060008b-60dc-4269-a6ea-a642df40e1e1
 -- title:

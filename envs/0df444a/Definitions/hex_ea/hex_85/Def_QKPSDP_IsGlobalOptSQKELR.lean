@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ea.hex_85.Def_QKPSDP_IsGlobalOptSQKELR
 -- name    : QKPSDP_IsGlobalOptSQKELR
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:49:52.692437+00:00
 -- url     : https://prove2.me/theorems/ea8502d6-08aa-4dd8-b196-5f936d1ceca2
 -- title:

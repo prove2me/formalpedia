@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_68.Thm_GlobalTheory_T_hyperbolic_plane_decomposition_of_pair
 -- name    : GlobalTheory.T.hyperbolic_plane_decomposition_of_pair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:26:07.41457+00:00
 -- url     : https://prove2.me/theorems/d968842b-d55e-5702-8f06-0995e51c5ad4

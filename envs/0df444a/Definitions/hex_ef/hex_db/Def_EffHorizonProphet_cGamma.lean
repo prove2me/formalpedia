@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ef.hex_db.Def_EffHorizonProphet_cGamma
 -- name    : EffHorizonProphet_cGamma
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:41:12.77009+00:00
 -- url     : https://prove2.me/theorems/efdbfbd1-b9de-4ac5-86c8-028b5de9fa45
 -- title:

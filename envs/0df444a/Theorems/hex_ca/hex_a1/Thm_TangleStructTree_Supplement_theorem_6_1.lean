@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ca.hex_a1.Thm_TangleStructTree_Supplement_theorem_6_1
 -- name    : TangleStructTree.Supplement.theorem_6_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:11:55.64554+00:00
 -- url     : https://prove2.me/theorems/caa14704-a6aa-4c21-a329-9b8ae2a73196
 -- title:

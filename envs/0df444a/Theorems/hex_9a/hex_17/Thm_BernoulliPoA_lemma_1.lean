@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9a.hex_17.Thm_BernoulliPoA_lemma_1
 -- name    : BernoulliPoA.lemma_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T12:42:48.575497+00:00
 -- url     : https://prove2.me/theorems/9a171281-8a72-4745-856e-92833c3a5c1f
 -- title:

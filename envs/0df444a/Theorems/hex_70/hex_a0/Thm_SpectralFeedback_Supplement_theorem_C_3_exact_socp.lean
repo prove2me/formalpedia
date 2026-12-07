@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_70.hex_a0.Thm_SpectralFeedback_Supplement_theorem_C_3_exact_socp
 -- name    : SpectralFeedback.Supplement.theorem_C_3_exact_socp
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T13:56:31.205469+00:00
 -- url     : https://prove2.me/theorems/70a0420c-4b43-4eb1-ba0c-932d5c8616af
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_68.hex_74.Thm_DelaunayStretch_lemma_A_2_segment_decomposition
 -- name    : DelaunayStretch.lemma_A_2_segment_decomposition
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T02:52:45.860082+00:00
 -- url     : https://prove2.me/theorems/68740d0a-4276-4b44-9106-b48c455df647
 -- title:

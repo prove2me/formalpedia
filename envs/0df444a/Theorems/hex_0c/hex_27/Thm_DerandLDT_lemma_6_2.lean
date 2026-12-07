@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_0c.hex_27.Thm_DerandLDT_lemma_6_2
 -- name    : DerandLDT.lemma_6_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T23:06:31.419067+00:00
 -- url     : https://prove2.me/theorems/0c276429-77c3-462a-93fa-d244b95755df
 -- title:

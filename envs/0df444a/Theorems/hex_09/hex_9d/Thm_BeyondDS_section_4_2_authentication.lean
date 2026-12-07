@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_09.hex_9d.Thm_BeyondDS_section_4_2_authentication
 -- name    : BeyondDS.section_4_2_authentication
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:14:56.802726+00:00
 -- url     : https://prove2.me/theorems/099d1bfd-04df-4d3c-af22-92c1c16bfc43
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_06.hex_63.Def_NontruthfulPA_PessimalProfile
 -- name    : NontruthfulPA_PessimalProfile
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:17:19.84213+00:00
 -- url     : https://prove2.me/theorems/0663a0cb-91b3-4859-b474-f5f4b207bb39
 -- title:

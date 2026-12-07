@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_26.hex_70.Thm_PhysReaudit_Supplement_theorem_6
 -- name    : PhysReaudit.Supplement.theorem_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:25:42.772652+00:00
 -- url     : https://prove2.me/theorems/267085d6-597c-4389-9e63-9de6f83e6a38
 -- title:

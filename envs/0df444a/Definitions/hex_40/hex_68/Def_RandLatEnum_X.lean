@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_40.hex_68.Def_RandLatEnum_X
 -- name    : RandLatEnum_X
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:12:40.905871+00:00
 -- url     : https://prove2.me/theorems/406853fd-9dad-4a8c-91c9-b3d36f455254
 -- title:

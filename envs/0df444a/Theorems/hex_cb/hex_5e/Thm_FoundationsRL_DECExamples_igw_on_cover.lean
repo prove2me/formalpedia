@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_cb.hex_5e.Thm_FoundationsRL_DECExamples_igw_on_cover
 -- name    : FoundationsRL.DECExamples.igw_on_cover
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:20:48.794423+00:00
 -- url     : https://prove2.me/theorems/cb5ecb0d-d253-4493-a705-89dcc71a3222
 -- title:

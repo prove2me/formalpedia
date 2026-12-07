@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_41.hex_74.Thm_RiskBalancingMNL_efficient_frontier
 -- name    : RiskBalancingMNL.efficient_frontier
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T12:44:33.790363+00:00
 -- url     : https://prove2.me/theorems/4174102b-095c-4f34-b8ca-a26df68b8027
 -- title:

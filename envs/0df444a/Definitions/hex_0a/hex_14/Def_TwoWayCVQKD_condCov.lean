@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0a.hex_14.Def_TwoWayCVQKD_condCov
 -- name    : TwoWayCVQKD_condCov
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:44:35.204858+00:00
 -- url     : https://prove2.me/theorems/0a14b630-2bdf-447c-91e7-a6a6783e3c6b
 -- title:

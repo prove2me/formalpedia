@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_85.hex_cb.Def_DetCCHard_encodeGraph
 -- name    : DetCCHard_encodeGraph
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:36:26.479181+00:00
 -- url     : https://prove2.me/theorems/85cb2ed6-5490-408f-b6bc-6ed7446c4017
 -- title:

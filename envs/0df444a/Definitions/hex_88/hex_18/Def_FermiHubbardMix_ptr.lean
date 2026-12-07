@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_88.hex_18.Def_FermiHubbardMix_ptr
 -- name    : FermiHubbardMix_ptr
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:31:51.045162+00:00
 -- url     : https://prove2.me/theorems/88188007-5350-45b5-9841-b2a70971f42f
 -- title:

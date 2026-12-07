@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_48.Thm_GlobalTheory_DiagNonvan_continuous_glue
 -- name    : GlobalTheory.DiagNonvan.continuous_glue
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:05:02.546286+00:00
 -- url     : https://prove2.me/theorems/58484578-6bb0-5fdb-9af3-75a8b4b5d452

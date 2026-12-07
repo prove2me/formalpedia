@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_a7.Thm_GlobalTheory_T_existsUnique_heckeQuotient_reducedBase
 -- name    : GlobalTheory.T.existsUnique_heckeQuotient_reducedBase
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:04:30.851126+00:00
 -- url     : https://prove2.me/theorems/1aa719d5-dd4f-5d36-a3b7-654758f1a7a1

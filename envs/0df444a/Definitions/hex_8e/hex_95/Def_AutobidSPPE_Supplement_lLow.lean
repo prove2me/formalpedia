@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8e.hex_95.Def_AutobidSPPE_Supplement_lLow
 -- name    : AutobidSPPE_Supplement_lLow
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:46:09.092327+00:00
 -- url     : https://prove2.me/theorems/8e954496-3c9a-4a18-8135-99841502da06
 -- title:

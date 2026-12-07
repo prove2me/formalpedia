@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_ab.Thm_GlobalTheory_LeviK_skew_det
 -- name    : GlobalTheory.LeviK.skew_det
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:42:49.761177+00:00
 -- url     : https://prove2.me/theorems/36ab8e6f-e747-5262-b65f-d49f52f2dba4

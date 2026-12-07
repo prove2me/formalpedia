@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_83.hex_ca.Def_PopRAM_RegInit
 -- name    : PopRAM_RegInit
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:22:16.42701+00:00
 -- url     : https://prove2.me/theorems/83caae9c-2a76-4ddd-a115-fc39e8c4c6a0
 -- title:

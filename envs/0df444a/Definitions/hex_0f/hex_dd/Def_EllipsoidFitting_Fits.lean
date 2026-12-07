@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0f.hex_dd.Def_EllipsoidFitting_Fits
 -- name    : EllipsoidFitting_Fits
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:41:14.945203+00:00
 -- url     : https://prove2.me/theorems/0fdddf5f-e43e-4dc8-9fe7-b7686106610f
 -- title:

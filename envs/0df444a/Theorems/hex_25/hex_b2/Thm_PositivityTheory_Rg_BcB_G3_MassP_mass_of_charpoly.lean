@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_b2.Thm_PositivityTheory_Rg_BcB_G3_MassP_mass_of_charpoly
 -- name    : PositivityTheory.Rg.BcB.G3.MassP.mass_of_charpoly
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:32:03.216235+00:00
 -- url     : https://prove2.me/theorems/25b264dc-78fe-56a5-8287-55238d68e9d7

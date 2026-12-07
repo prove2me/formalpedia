@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a9.hex_07.Thm_DeepSets_invariant_factors_through_set
 -- name    : DeepSets.invariant_factors_through_set
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:50:15.698253+00:00
 -- url     : https://prove2.me/theorems/a907f191-0c22-4077-90a2-99c4d5a32ffb
 -- title:

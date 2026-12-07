@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_e5.Thm_GlobalTheory_TwoPlanes_hTens_gramM
 -- name    : GlobalTheory.TwoPlanes.hTens_gramM
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:20:56.593042+00:00
 -- url     : https://prove2.me/theorems/e8e57714-70e3-5e97-a588-e2e6e44e4ddd

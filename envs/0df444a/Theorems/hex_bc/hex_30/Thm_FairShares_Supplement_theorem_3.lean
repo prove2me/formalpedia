@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_bc.hex_30.Thm_FairShares_Supplement_theorem_3
 -- name    : FairShares.Supplement.theorem_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-26T21:29:30.296516+00:00
 -- url     : https://prove2.me/theorems/bc307e2f-f882-5278-bc3c-f04641750565
 -- title:

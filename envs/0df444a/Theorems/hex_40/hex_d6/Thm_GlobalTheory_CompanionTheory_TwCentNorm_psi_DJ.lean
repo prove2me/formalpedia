@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_d6.Thm_GlobalTheory_CompanionTheory_TwCentNorm_psi_DJ
 -- name    : GlobalTheory.CompanionTheory.TwCentNorm.psi_DJ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:34:45.308253+00:00
 -- url     : https://prove2.me/theorems/40d680fe-a287-532a-a328-3f3e5ce85d01

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_33.hex_8e.Def_GreedyReusableNet_DecayingProbability
 -- name    : GreedyReusableNet_DecayingProbability
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:35:22.532625+00:00
 -- url     : https://prove2.me/theorems/338e2790-d581-4e4b-96cb-a5979f3f6f9d
 -- title:

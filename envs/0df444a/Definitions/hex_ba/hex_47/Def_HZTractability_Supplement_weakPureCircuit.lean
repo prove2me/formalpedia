@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ba.hex_47.Def_HZTractability_Supplement_weakPureCircuit
 -- name    : HZTractability_Supplement_weakPureCircuit
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:27:17.194361+00:00
 -- url     : https://prove2.me/theorems/ba47b12d-1aa5-4f1d-9b2f-88fd29d6e7b2
 -- title:

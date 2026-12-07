@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4c.hex_8f.Def_SetMultCost_IsBalanced
 -- name    : SetMultCost_IsBalanced
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T15:52:59.8052+00:00
 -- url     : https://prove2.me/theorems/4c8f9abd-c122-43e4-86f0-99c7d3d2c4c6
 -- title:

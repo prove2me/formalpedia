@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_60.Thm_GlobalTheory_ArchRec_IoPhase_ioUniq
 -- name    : GlobalTheory.ArchRec.IoPhase.ioUniq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T23:29:09.749515+00:00
 -- url     : https://prove2.me/theorems/0a6098f4-f4a3-5ccc-a6b5-638775b62c1c

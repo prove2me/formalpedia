@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4f.hex_39.Def_HypercliqueFalse_tInput
 -- name    : HypercliqueFalse_tInput
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T17:30:52.366603+00:00
 -- url     : https://prove2.me/theorems/4f3902e9-eb8c-4ddd-b686-d0bb0d906a9f
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c8.hex_51.Thm_AuctionMatroidInt_lemma_2_2
 -- name    : AuctionMatroidInt.lemma_2_2
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:26:21.529965+00:00
 -- url     : https://prove2.me/theorems/c85156c4-c439-40ae-869f-75d557e8dd4a
 -- title:

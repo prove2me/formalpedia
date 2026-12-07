@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1a.hex_82.Def_AccelSGDGrowth_phiStar
 -- name    : AccelSGDGrowth_phiStar
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:30:28.573156+00:00
 -- url     : https://prove2.me/theorems/1a8296e4-98b4-42ac-91f5-0b00537c3f91
 -- title:

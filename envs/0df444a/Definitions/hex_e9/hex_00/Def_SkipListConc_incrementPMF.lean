@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e9.hex_00.Def_SkipListConc_incrementPMF
 -- name    : SkipListConc_incrementPMF
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:51:27.581053+00:00
 -- url     : https://prove2.me/theorems/e9002433-badb-4945-bd85-90ae95a5771d
 -- title:

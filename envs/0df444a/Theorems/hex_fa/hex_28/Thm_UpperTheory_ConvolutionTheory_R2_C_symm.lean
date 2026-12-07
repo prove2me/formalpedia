@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_28.Thm_UpperTheory_ConvolutionTheory_R2_C_symm
 -- name    : UpperTheory.ConvolutionTheory.R2.C.symm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:36:00.855115+00:00
 -- url     : https://prove2.me/theorems/fa2824d8-f27c-51e2-b442-7c38a56cb63b

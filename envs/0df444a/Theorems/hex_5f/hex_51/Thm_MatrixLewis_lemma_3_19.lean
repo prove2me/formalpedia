@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5f.hex_51.Thm_MatrixLewis_lemma_3_19
 -- name    : MatrixLewis.lemma_3_19
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:06:13.168202+00:00
 -- url     : https://prove2.me/theorems/5f515051-84ed-491b-8ca6-2d9c2bb874b2
 -- title:

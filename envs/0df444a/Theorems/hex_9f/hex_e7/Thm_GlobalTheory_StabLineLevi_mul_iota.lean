@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_e7.Thm_GlobalTheory_StabLineLevi_mul_iota
 -- name    : GlobalTheory.StabLineLevi.mul_iota
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:46:04.316638+00:00
 -- url     : https://prove2.me/theorems/9fe70c8c-7a03-5ebb-95f8-3f98a9060eaa

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ed.hex_07.Thm_FamilyGenTest_eq_5_mendelian_prior
 -- name    : FamilyGenTest.eq_5_mendelian_prior
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:12:46.566586+00:00
 -- url     : https://prove2.me/theorems/ed0764a2-3aad-4a77-a5b7-b890ffc0b5ec
 -- title:

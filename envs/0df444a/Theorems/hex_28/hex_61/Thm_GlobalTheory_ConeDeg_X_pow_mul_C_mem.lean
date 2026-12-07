@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_61.Thm_GlobalTheory_ConeDeg_X_pow_mul_C_mem
 -- name    : GlobalTheory.ConeDeg.X_pow_mul_C_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T22:24:34.425486+00:00
 -- url     : https://prove2.me/theorems/2861d973-4212-5259-8655-bdcb3e357ab3

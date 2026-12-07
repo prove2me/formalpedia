@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_87.hex_40.Def_SpectralFeedback_pairAtom
 -- name    : SpectralFeedback_pairAtom
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T20:27:19.387342+00:00
 -- url     : https://prove2.me/theorems/8740c1d0-1e49-40bc-92c7-50edfa5b6f51
 -- title:

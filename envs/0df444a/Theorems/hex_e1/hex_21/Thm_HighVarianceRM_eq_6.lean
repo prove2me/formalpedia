@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e1.hex_21.Thm_HighVarianceRM_eq_6
 -- name    : HighVarianceRM.eq_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:13:48.074542+00:00
 -- url     : https://prove2.me/theorems/e1213d21-0214-4787-a8d1-28746729bde4
 -- title:

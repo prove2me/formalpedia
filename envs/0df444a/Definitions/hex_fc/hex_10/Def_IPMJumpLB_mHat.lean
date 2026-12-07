@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fc.hex_10.Def_IPMJumpLB_mHat
 -- name    : IPMJumpLB_mHat
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:28:10.855084+00:00
 -- url     : https://prove2.me/theorems/fc10552c-99df-401e-b4f7-80c4ef61ef74
 -- title:

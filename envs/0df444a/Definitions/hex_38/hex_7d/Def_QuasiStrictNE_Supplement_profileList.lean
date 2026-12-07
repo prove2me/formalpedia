@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_38.hex_7d.Def_QuasiStrictNE_Supplement_profileList
 -- name    : QuasiStrictNE_Supplement_profileList
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:41:20.732366+00:00
 -- url     : https://prove2.me/theorems/387dd51e-5e16-4b28-9a2b-fab7c50be522
 -- title:

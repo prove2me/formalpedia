@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_33.hex_97.Def_GuardedSSSP_KCA
 -- name    : GuardedSSSP_KCA
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:48:12.370981+00:00
 -- url     : https://prove2.me/theorems/33971c02-67a3-4c4c-a87d-cc5c2ab692cb
 -- title:

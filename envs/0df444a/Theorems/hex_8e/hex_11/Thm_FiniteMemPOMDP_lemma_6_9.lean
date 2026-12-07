@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8e.hex_11.Thm_FiniteMemPOMDP_lemma_6_9
 -- name    : FiniteMemPOMDP.lemma_6_9
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:35:20.80359+00:00
 -- url     : https://prove2.me/theorems/8e114e65-8e93-4420-9b1d-ae39b913876a
 -- title:

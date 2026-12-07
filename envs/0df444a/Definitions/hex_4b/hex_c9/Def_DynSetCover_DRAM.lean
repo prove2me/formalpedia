@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4b.hex_c9.Def_DynSetCover_DRAM
 -- name    : DynSetCover_DRAM
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:42:52.438108+00:00
 -- url     : https://prove2.me/theorems/4bc97633-4e42-4167-84c3-39ee66a31c57
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_30.hex_3d.Thm_LocalSepDecomp_lemma_8_20
 -- name    : LocalSepDecomp.lemma_8_20
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:44:48.572129+00:00
 -- url     : https://prove2.me/theorems/303d986a-a91d-42f2-9d06-62a0349b19c0
 -- title:

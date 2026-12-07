@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_69.hex_33.Def_MomentSearch_Supplement_quantileDist
 -- name    : MomentSearch_Supplement_quantileDist
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:30:36.034422+00:00
 -- url     : https://prove2.me/theorems/6933ebd9-78a4-481b-80f5-9fc89405bf49
 -- title:

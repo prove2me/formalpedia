@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a5.hex_bd.Def_StaticProphetSec_performance
 -- name    : StaticProphetSec_performance
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:09:58.90614+00:00
 -- url     : https://prove2.me/theorems/a5bdeb8f-242b-412f-8cc0-30418de560b0
 -- title:

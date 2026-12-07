@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_e2.Thm_PositivityTheory_Rg_BcB_F_Eig_IndexUAAux_mul_exp_le_one_iff
 -- name    : PositivityTheory.Rg.BcB.F.Eig.IndexUAAux.mul_exp_le_one_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:33:35.231485+00:00
 -- url     : https://prove2.me/theorems/40e24812-1395-50c5-b2a4-f0b4c610eed9

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e5.hex_89.Thm_MinSumFPT_lemma_10
 -- name    : MinSumFPT.lemma_10
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:18:05.714587+00:00
 -- url     : https://prove2.me/theorems/e589a089-c8c4-4d65-8325-457228faf0d2
 -- title:

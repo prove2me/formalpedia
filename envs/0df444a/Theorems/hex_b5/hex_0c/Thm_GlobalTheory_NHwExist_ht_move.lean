@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_0c.Thm_GlobalTheory_NHwExist_ht_move
 -- name    : GlobalTheory.NHwExist.ht_move
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:50:01.947685+00:00
 -- url     : https://prove2.me/theorems/b50cc629-dbdb-5779-9b2c-659184c0e408

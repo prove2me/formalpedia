@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_41.hex_6d.Def_SkipListConc_servedHeight
 -- name    : SkipListConc_servedHeight
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:52:26.977025+00:00
 -- url     : https://prove2.me/theorems/416dd5cb-2f0d-40c5-a8a4-49a8e83cc77a
 -- title:

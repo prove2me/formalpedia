@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ad.hex_7e.Def_ManipPotential_cycTotal
 -- name    : ManipPotential_cycTotal
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T21:44:56.098115+00:00
 -- url     : https://prove2.me/theorems/ad7efb6c-18cb-405c-9c73-e3b972404d5a
 -- title:

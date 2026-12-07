@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c4.hex_a3.Def_MantriCVQ_firstSatTerm
 -- name    : MantriCVQ_firstSatTerm
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:08:21.941076+00:00
 -- url     : https://prove2.me/theorems/c4a3f711-fe36-465b-a7b8-66580eddf40d
 -- title:

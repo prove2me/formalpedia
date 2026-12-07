@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_34.Thm_GlobalTheory_CompHS_genNorm_pos
 -- name    : GlobalTheory.CompHS.genNorm_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:38:23.72567+00:00
 -- url     : https://prove2.me/theorems/103401ea-6a8c-5ca8-bcc0-467585856e27

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_57.Thm_GlobalTheory_T_limit_breuilKisin_basis_invariant_etale
 -- name    : GlobalTheory.T.limit_breuilKisin_basis_invariant_etale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:12:15.621612+00:00
 -- url     : https://prove2.me/theorems/d357df53-42f5-51e4-b2cb-04d061c87a62

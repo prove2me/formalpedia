@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c3.hex_58.Def_QCollLB_Queries
 -- name    : QCollLB_Queries
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:12:45.644182+00:00
 -- url     : https://prove2.me/theorems/c35896c8-7ce3-4f52-808a-b7c5e19f7bf0
 -- title:

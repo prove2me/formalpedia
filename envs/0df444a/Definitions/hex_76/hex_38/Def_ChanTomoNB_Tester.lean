@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_76.hex_38.Def_ChanTomoNB_Tester
 -- name    : ChanTomoNB_Tester
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T11:31:31.871196+00:00
 -- url     : https://prove2.me/theorems/763843fe-9d9d-4d8e-8f3a-042ca7af318c
 -- title:

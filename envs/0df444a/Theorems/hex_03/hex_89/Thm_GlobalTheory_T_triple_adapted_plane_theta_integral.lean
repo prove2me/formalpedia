@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_89.Thm_GlobalTheory_T_triple_adapted_plane_theta_integral
 -- name    : GlobalTheory.T.triple_adapted_plane_theta_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:48:10.382664+00:00
 -- url     : https://prove2.me/theorems/038917cf-ceac-5163-81fc-f1f9f4836ffc

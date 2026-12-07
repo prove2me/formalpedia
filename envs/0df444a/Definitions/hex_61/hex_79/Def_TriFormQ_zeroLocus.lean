@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_61.hex_79.Def_TriFormQ_zeroLocus
 -- name    : TriFormQ_zeroLocus
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T21:46:31.250453+00:00
 -- url     : https://prove2.me/theorems/61797aec-4c34-41b6-a975-4ea9e75d513e
 -- title:

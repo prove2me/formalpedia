@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f1.hex_19.Thm_MinCostMaj_theorem_4_1
 -- name    : MinCostMaj.theorem_4_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T06:17:38.900206+00:00
 -- url     : https://prove2.me/theorems/f1199ade-66fd-4599-b6a3-af3dcaa68787
 -- title:

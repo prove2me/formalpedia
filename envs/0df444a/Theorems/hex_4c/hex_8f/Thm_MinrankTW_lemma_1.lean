@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4c.hex_8f.Thm_MinrankTW_lemma_1
 -- name    : MinrankTW.lemma_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:33:13.540147+00:00
 -- url     : https://prove2.me/theorems/4c8fda18-2f63-411e-b53f-97b286bb24c9
 -- title:

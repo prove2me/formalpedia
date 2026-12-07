@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fb.hex_79.Def_DualMirrorAlloc_Model
 -- name    : DualMirrorAlloc_Model
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T14:02:31.603963+00:00
 -- url     : https://prove2.me/theorems/fb79d21b-5815-4a46-b610-43e3e4aa8bef
 -- title:

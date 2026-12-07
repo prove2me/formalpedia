@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_cd.hex_d7.Thm_ElimAgree_Supplement_theorem_6_3
 -- name    : ElimAgree.Supplement.theorem_6_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:39:28.733447+00:00
 -- url     : https://prove2.me/theorems/cdd7b4d7-cc58-438b-b3cb-414410495dbe
 -- title:

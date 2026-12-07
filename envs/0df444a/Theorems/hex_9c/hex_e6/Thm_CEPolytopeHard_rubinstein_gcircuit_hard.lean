@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9c.hex_e6.Thm_CEPolytopeHard_rubinstein_gcircuit_hard
 -- name    : CEPolytopeHard.rubinstein_gcircuit_hard
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:18:07.633514+00:00
 -- url     : https://prove2.me/theorems/9ce6d5aa-1d22-411f-a09d-440495a65c1b
 -- title:

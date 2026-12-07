@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cd.hex_d4.Def_DynHaussler_Xd
 -- name    : DynHaussler_Xd
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:34:53.92773+00:00
 -- url     : https://prove2.me/theorems/cdd4691b-1d4c-4900-9ac2-72a3e6954fb3
 -- title:

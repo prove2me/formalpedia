@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_62.hex_44.Thm_CharPSComp_eq_5
 -- name    : CharPSComp.eq_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T13:09:45.794771+00:00
 -- url     : https://prove2.me/theorems/6244de92-c01a-40be-8468-8fd945463d2b
 -- title:

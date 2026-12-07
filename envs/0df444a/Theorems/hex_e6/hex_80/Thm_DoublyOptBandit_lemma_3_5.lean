@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e6.hex_80.Thm_DoublyOptBandit_lemma_3_5
 -- name    : DoublyOptBandit.lemma_3_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:28:38.492472+00:00
 -- url     : https://prove2.me/theorems/e6801f00-c1c1-4430-b9f1-151ef2e18a32
 -- title:

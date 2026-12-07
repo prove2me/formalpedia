@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_51.hex_4b.Def_GaussianSweep_labelBall
 -- name    : GaussianSweep_labelBall
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:54:12.662093+00:00
 -- url     : https://prove2.me/theorems/514b65ee-4874-403a-b3ce-7afbe8a07b24
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_59.hex_8d.Def_ZeroOneIALM_Lyapunov
 -- name    : ZeroOneIALM_Lyapunov
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:28:39.482224+00:00
 -- url     : https://prove2.me/theorems/598d6286-1206-4c96-97b6-1b7c6f4bf165
 -- title:

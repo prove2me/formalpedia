@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e5.hex_65.Thm_MarketMakerAds_Supplement_proposition_2
 -- name    : MarketMakerAds.Supplement.proposition_2
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-26T21:33:37.7987+00:00
 -- url     : https://prove2.me/theorems/e565b4f8-a8a3-4a8f-9145-920cf85a9b90
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_f1.Thm_GlobalTheory_ThK_InducedCoeff_exists_coeff
 -- name    : GlobalTheory.ThK.InducedCoeff.exists_coeff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T05:06:04.784884+00:00
 -- url     : https://prove2.me/theorems/a7f1893d-6cc6-5a89-a8fc-94f4aa5a5598

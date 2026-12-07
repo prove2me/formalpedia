@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2b.hex_fd.Thm_SubexpPrimes_lemma_A_23_polynomial_tables
 -- name    : SubexpPrimes.lemma_A_23_polynomial_tables
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:03:19.463063+00:00
 -- url     : https://prove2.me/theorems/2bfd213b-1b81-46a9-9441-00674c1156f7
 -- title:

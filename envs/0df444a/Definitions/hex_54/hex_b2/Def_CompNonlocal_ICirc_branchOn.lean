@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_54.hex_b2.Def_CompNonlocal_ICirc_branchOn
 -- name    : CompNonlocal_ICirc_branchOn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:42:02.42929+00:00
 -- url     : https://prove2.me/theorems/54b21829-e8d0-4f64-be36-f1f4f5ee9b8a
 -- title:

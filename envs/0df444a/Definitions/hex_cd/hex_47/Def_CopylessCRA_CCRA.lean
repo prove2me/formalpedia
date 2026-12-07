@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cd.hex_47.Def_CopylessCRA_CCRA
 -- name    : CopylessCRA_CCRA
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:45:38.086107+00:00
 -- url     : https://prove2.me/theorems/cd471903-bb99-44e4-a52d-c20eb35c2de6
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5c.hex_d1.Def_HOTrap_Supplement_effectiveCurvature
 -- name    : HOTrap_Supplement_effectiveCurvature
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T04:29:07.675535+00:00
 -- url     : https://prove2.me/theorems/5cd1543e-0c28-4056-9016-b261191be67a
 -- title:

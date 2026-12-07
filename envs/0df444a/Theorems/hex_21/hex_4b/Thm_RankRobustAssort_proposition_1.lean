@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_21.hex_4b.Thm_RankRobustAssort_proposition_1
 -- name    : RankRobustAssort.proposition_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:28:10.764487+00:00
 -- url     : https://prove2.me/theorems/214b96a0-54a4-429a-b579-b61c91948267
 -- title:

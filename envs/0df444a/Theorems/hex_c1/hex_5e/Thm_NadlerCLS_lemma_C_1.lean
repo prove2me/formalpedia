@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c1.hex_5e.Thm_NadlerCLS_lemma_C_1
 -- name    : NadlerCLS.lemma_C_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T21:55:46.420849+00:00
 -- url     : https://prove2.me/theorems/c15e3acf-9e2c-4627-a697-77536a20bd4c
 -- title:

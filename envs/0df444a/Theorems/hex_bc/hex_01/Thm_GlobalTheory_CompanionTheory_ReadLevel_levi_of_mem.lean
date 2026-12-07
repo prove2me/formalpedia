@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_01.Thm_GlobalTheory_CompanionTheory_ReadLevel_levi_of_mem
 -- name    : GlobalTheory.CompanionTheory.ReadLevel.levi_of_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T07:28:53.449575+00:00
 -- url     : https://prove2.me/theorems/bc0182c7-b387-5185-af42-6f1da58d8799

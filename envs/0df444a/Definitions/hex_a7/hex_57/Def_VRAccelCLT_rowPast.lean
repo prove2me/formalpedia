@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a7.hex_57.Def_VRAccelCLT_rowPast
 -- name    : VRAccelCLT_rowPast
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:20:36.153172+00:00
 -- url     : https://prove2.me/theorems/a7579664-60d4-4532-96ed-2c6cc087c053
 -- title:

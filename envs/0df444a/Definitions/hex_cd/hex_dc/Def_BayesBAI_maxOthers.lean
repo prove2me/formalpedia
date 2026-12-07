@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cd.hex_dc.Def_BayesBAI_maxOthers
 -- name    : BayesBAI_maxOthers
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T07:52:58.095268+00:00
 -- url     : https://prove2.me/theorems/cddcbd19-a2fc-4823-8b39-8305b19fbc8d
 -- title:

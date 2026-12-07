@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_87.hex_2e.Def_StabTestMem_Supplement_unsignedStab
 -- name    : StabTestMem_Supplement_unsignedStab
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T22:39:59.8476+00:00
 -- url     : https://prove2.me/theorems/872ef01a-c4c7-49e6-af78-a0e5db145b4a
 -- title:

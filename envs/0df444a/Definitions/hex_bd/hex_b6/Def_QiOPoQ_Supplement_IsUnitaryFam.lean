@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bd.hex_b6.Def_QiOPoQ_Supplement_IsUnitaryFam
 -- name    : QiOPoQ_Supplement_IsUnitaryFam
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:02:42.838747+00:00
 -- url     : https://prove2.me/theorems/bdb69439-6bf5-47e2-9b93-4dde49b5669f
 -- title:

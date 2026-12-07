@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0c.hex_16.Def_DQIShattered_DQI
 -- name    : DQIShattered_DQI
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T20:29:10.577022+00:00
 -- url     : https://prove2.me/theorems/0c16988c-7f10-4c1b-a2cb-250d07474c18
 -- title:

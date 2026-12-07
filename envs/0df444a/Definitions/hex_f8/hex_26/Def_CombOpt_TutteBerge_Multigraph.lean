@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f8.hex_26.Def_CombOpt_TutteBerge_Multigraph
 -- name    : CombOpt_TutteBerge_Multigraph
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:03:26.432627+00:00
 -- url     : https://prove2.me/theorems/f826d730-7f01-422a-86be-2bbb467004c0
 -- title:

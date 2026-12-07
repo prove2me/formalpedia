@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_24.hex_8d.Def_MaxMinFracSched_IsScaledEDF
 -- name    : MaxMinFracSched_IsScaledEDF
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:22:52.90361+00:00
 -- url     : https://prove2.me/theorems/248dfea7-108c-4998-aae0-b2e0444cb85d
 -- title:

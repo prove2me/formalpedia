@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_94.hex_92.Def_DiffCtrlRobust_IsAdmissibleSolution
 -- name    : DiffCtrlRobust_IsAdmissibleSolution
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:48:10.800208+00:00
 -- url     : https://prove2.me/theorems/949212ab-6506-4b09-b861-e343f26a9d45
 -- title:

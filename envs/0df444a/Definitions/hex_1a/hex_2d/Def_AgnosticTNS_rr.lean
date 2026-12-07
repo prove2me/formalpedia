@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1a.hex_2d.Def_AgnosticTNS_rr
 -- name    : AgnosticTNS_rr
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T16:34:08.787127+00:00
 -- url     : https://prove2.me/theorems/1a2d23f2-da1a-4851-b55c-1017069bb1c5
 -- title:

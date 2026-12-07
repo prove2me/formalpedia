@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9f.hex_e3.Def_LocalBreadth_genOf
 -- name    : LocalBreadth_genOf
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:54:17.433141+00:00
 -- url     : https://prove2.me/theorems/9fe38d86-211b-48fe-8fe1-8f0531d2a7e3
 -- title:

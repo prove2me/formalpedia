@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f7.hex_37.Thm_ProactiveUpgrade_theorem_3_second_differences
 -- name    : ProactiveUpgrade.theorem_3_second_differences
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T07:51:42.815824+00:00
 -- url     : https://prove2.me/theorems/f73782d8-c5df-4909-9b1d-23bf2a8f03c1
 -- title:

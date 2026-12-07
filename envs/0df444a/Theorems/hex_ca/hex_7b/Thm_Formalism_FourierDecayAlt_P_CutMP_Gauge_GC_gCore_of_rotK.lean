@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_7b.Thm_Formalism_FourierDecayAlt_P_CutMP_Gauge_GC_gCore_of_rotK
 -- name    : Formalism.FourierDecayAlt.P.CutMP.Gauge.GC.gCore_of_rotK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T23:28:40.423754+00:00
 -- url     : https://prove2.me/theorems/ca7bdfc4-9767-5124-be90-d9fc35512fad

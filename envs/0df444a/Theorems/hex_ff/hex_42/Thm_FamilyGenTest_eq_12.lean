@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ff.hex_42.Thm_FamilyGenTest_eq_12
 -- name    : FamilyGenTest.eq_12
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:12:58.56935+00:00
 -- url     : https://prove2.me/theorems/ff425eaf-0bef-4c09-b2e4-02d6ff62e1c5
 -- title:

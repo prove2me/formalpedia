@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_25.hex_37.Def_QNoiseStab_phaseQuery
 -- name    : QNoiseStab_phaseQuery
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T20:20:36.319707+00:00
 -- url     : https://prove2.me/theorems/253754dd-e8f2-42a8-935b-b62d8c451ffb
 -- title:

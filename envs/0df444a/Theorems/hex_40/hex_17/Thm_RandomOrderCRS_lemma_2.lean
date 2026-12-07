@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_40.hex_17.Thm_RandomOrderCRS_lemma_2
 -- name    : RandomOrderCRS.lemma_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:22:46.030363+00:00
 -- url     : https://prove2.me/theorems/40178d03-39dd-4f84-9f01-b6f9cf8e4865
 -- title:

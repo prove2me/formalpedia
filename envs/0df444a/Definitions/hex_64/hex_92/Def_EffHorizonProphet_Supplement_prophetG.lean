@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_64.hex_92.Def_EffHorizonProphet_Supplement_prophetG
 -- name    : EffHorizonProphet_Supplement_prophetG
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T10:02:55.280372+00:00
 -- url     : https://prove2.me/theorems/649231b4-2c14-42f0-830c-9bdd74b474be
 -- title:

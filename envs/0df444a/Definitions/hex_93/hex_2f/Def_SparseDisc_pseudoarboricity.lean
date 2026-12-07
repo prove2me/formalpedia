@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_93.hex_2f.Def_SparseDisc_pseudoarboricity
 -- name    : SparseDisc_pseudoarboricity
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:50:01.971935+00:00
 -- url     : https://prove2.me/theorems/932f83fa-3b61-4ed3-aa8d-fcfc37b7b76e
 -- title:

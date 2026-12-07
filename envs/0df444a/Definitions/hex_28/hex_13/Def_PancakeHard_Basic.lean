@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_28.hex_13.Def_PancakeHard_Basic
 -- name    : PancakeHard_Basic
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T07:00:36.042075+00:00
 -- url     : https://prove2.me/theorems/28136f96-821f-4a48-8160-02c67a59c8ef
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_95.hex_79.Def_QIndInf_Supplement_SolvesAvgPOVM
 -- name    : QIndInf_Supplement_SolvesAvgPOVM
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:26:27.004269+00:00
 -- url     : https://prove2.me/theorems/9579e5aa-cee9-44a0-8ec2-58d171194430
 -- title:

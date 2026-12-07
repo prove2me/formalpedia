@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f9.hex_18.Def_QPSpinParisi_MixHyp
 -- name    : QPSpinParisi_MixHyp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:00:17.985956+00:00
 -- url     : https://prove2.me/theorems/f9184dec-c026-4eb1-8f39-6e84f005c4d9
 -- title:

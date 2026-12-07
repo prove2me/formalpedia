@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7d.hex_b1.Thm_RepairSched_equation_A_62
 -- name    : RepairSched.equation_A_62
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:48:39.520622+00:00
 -- url     : https://prove2.me/theorems/7db14f0b-4b5a-45d3-9682-5f5b91e2d00c
 -- title:

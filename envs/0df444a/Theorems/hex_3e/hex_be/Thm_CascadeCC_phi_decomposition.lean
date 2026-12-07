@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3e.hex_be.Thm_CascadeCC_phi_decomposition
 -- name    : CascadeCC.phi_decomposition
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:34:44.672651+00:00
 -- url     : https://prove2.me/theorems/3ebe95c2-4d28-4bef-bb5d-117d615fba70
 -- title:

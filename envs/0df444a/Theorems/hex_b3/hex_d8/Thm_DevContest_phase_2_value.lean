@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b3.hex_d8.Thm_DevContest_phase_2_value
 -- name    : DevContest.phase_2_value
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:54:55.809217+00:00
 -- url     : https://prove2.me/theorems/b3d8929d-f18a-4ae0-a8f0-9ededb922321
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_65.hex_11.Thm_LDPSelect_bellman_recursion
 -- name    : LDPSelect.bellman_recursion
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T15:57:58.862232+00:00
 -- url     : https://prove2.me/theorems/65114e9c-c2e2-4ef2-a744-56ba547dca4e
 -- title:

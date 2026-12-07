@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_5f.Thm_GlobalTheory_SeriesTie_ActProof_hasType_of_mem_wall
 -- name    : GlobalTheory.SeriesTie.ActProof.hasType_of_mem_wall
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:56:59.895687+00:00
 -- url     : https://prove2.me/theorems/a05f76a8-9067-5149-b2a4-98b9b87edecb

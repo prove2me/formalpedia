@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_01.hex_35.Thm_SumReLU_claim_3_9_variance
 -- name    : SumReLU.claim_3_9_variance
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T08:26:37.955345+00:00
 -- url     : https://prove2.me/theorems/0135b4fc-0080-4ff6-8ccb-26e414494676
 -- title:

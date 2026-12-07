@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b6.hex_3f.Def_BauerleRiederMDP_PartialObs_Cmat
 -- name    : BauerleRiederMDP_PartialObs_Cmat
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T07:02:07.205279+00:00
 -- url     : https://prove2.me/theorems/b63fa518-e645-4fd2-bf3f-5cf14fddc9e6
 -- title:

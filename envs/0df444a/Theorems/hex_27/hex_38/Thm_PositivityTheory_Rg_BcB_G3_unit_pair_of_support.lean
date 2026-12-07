@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_38.Thm_PositivityTheory_Rg_BcB_G3_unit_pair_of_support
 -- name    : PositivityTheory.Rg.BcB.G3.unit_pair_of_support
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:33:03.983184+00:00
 -- url     : https://prove2.me/theorems/27389dd3-092c-5639-b3ba-11669e82a8e3

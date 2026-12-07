@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_13.Thm_GlobalTheory_T_eq_one_of_kills_idealPowerTorsion_semiAbelian
 -- name    : GlobalTheory.T.eq_one_of_kills_idealPowerTorsion_semiAbelian
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:04:19.417042+00:00
 -- url     : https://prove2.me/theorems/d413e62a-d60d-5a11-bdb6-1f13ec26b7f6

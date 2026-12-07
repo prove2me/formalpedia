@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9a.hex_cc.Def_LawLocalComp_clauseU2
 -- name    : LawLocalComp_clauseU2
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:14:23.115901+00:00
 -- url     : https://prove2.me/theorems/9acc1432-c543-4750-bfea-001027ef594e
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_01.hex_b2.Thm_SATotalCoeffLB_Supplement_theorem_9
 -- name    : SATotalCoeffLB.Supplement.theorem_9
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:32:27.623902+00:00
 -- url     : https://prove2.me/theorems/01b2b8d5-5a7a-47a6-8985-e5206c9e0919
 -- title:

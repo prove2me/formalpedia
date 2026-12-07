@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_38.hex_6d.Thm_ManIAL_theorem_3_5
 -- name    : ManIAL.theorem_3_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:13:59.67799+00:00
 -- url     : https://prove2.me/theorems/386d9e9d-61b4-4f8e-b4c0-4357f199ff56
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7d.hex_35.Def_ProxFlatIP_Polyhedra
 -- name    : ProxFlatIP_Polyhedra
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:12:26.547609+00:00
 -- url     : https://prove2.me/theorems/7d35f033-5a17-45e4-b27e-027b7aab0727
 -- title:

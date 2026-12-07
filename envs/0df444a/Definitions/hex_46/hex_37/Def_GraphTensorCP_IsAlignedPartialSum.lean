@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_46.hex_37.Def_GraphTensorCP_IsAlignedPartialSum
 -- name    : GraphTensorCP_IsAlignedPartialSum
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T17:04:11.909918+00:00
 -- url     : https://prove2.me/theorems/46372688-c9f4-4dc9-9378-4ee2adff2eae
 -- title:

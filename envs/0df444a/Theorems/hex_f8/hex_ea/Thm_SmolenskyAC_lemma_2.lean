@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f8.hex_ea.Thm_SmolenskyAC_lemma_2
 -- name    : SmolenskyAC.lemma_2
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:50:32.496405+00:00
 -- url     : https://prove2.me/theorems/f8eaf502-ddda-4f35-936e-8526375a77e4
 -- title:

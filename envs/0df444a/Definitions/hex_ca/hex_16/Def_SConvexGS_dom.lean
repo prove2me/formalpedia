@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ca.hex_16.Def_SConvexGS_dom
 -- name    : SConvexGS_dom
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:26:20.402773+00:00
 -- url     : https://prove2.me/theorems/ca16fd10-c914-4a1b-b081-2582c8769d7c
 -- title:

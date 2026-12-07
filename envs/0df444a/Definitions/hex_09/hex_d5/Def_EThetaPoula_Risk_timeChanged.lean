@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_09.hex_d5.Def_EThetaPoula_Risk_timeChanged
 -- name    : EThetaPoula_Risk_timeChanged
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:22:30.405776+00:00
 -- url     : https://prove2.me/theorems/09d53c66-a1c3-42d5-a7cb-7f1f30a6b338
 -- title:

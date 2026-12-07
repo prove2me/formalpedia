@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ec.hex_f7.Def_DelayedGamesMAO_qmax
 -- name    : DelayedGamesMAO_qmax
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:26:42.553933+00:00
 -- url     : https://prove2.me/theorems/ecf723fa-a31f-4813-b0f2-8a272cf2f45c
 -- title:

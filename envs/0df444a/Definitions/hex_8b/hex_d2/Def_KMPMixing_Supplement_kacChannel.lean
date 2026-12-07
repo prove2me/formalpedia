@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8b.hex_d2.Def_KMPMixing_Supplement_kacChannel
 -- name    : KMPMixing_Supplement_kacChannel
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:55:06.7022+00:00
 -- url     : https://prove2.me/theorems/8bd2777f-772c-4919-bb27-f8594a127969
 -- title:

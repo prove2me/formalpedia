@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_df.hex_22.Thm_IIDMatchHard_lemma_B_1
 -- name    : IIDMatchHard.lemma_B_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T08:05:15.611098+00:00
 -- url     : https://prove2.me/theorems/df226edb-dcd0-404c-9851-ae430d5707db
 -- title:

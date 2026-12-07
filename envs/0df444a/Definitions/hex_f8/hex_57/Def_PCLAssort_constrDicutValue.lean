@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f8.hex_57.Def_PCLAssort_constrDicutValue
 -- name    : PCLAssort_constrDicutValue
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:17:55.331738+00:00
 -- url     : https://prove2.me/theorems/f85743dc-9351-4aba-bd92-e24f41492c58
 -- title:

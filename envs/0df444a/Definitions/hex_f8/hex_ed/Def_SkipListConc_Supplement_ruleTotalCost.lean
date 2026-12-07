@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f8.hex_ed.Def_SkipListConc_Supplement_ruleTotalCost
 -- name    : SkipListConc_Supplement_ruleTotalCost
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:49:48.721376+00:00
 -- url     : https://prove2.me/theorems/f8edbe88-aa01-4798-821c-50807b323d80
 -- title:

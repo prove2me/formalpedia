@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_99.Thm_PositivityTheory_AdelicQuotientData_LocalAlgebraPowers_conj_sqrtQ_zpow
 -- name    : PositivityTheory.AdelicQuotientData.LocalAlgebraPowers.conj_sqrtQ_zpow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:34:03.570829+00:00
 -- url     : https://prove2.me/theorems/e79927ab-58e2-5425-8308-cc50376dcc3e

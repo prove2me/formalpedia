@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2f.hex_de.Def_RockafellianRelax_Supplement_subdiffGraph
 -- name    : RockafellianRelax_Supplement_subdiffGraph
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T03:16:21.103101+00:00
 -- url     : https://prove2.me/theorems/2fde0787-5bd9-4810-96db-d97ea68dc66f
 -- title:

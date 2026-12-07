@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5e.hex_59.Def_PottsCIZeroFree_CouplingIndependent
 -- name    : PottsCIZeroFree_CouplingIndependent
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T20:27:51.061126+00:00
 -- url     : https://prove2.me/theorems/5e598896-41b4-4e0a-9bc1-bad6e389a2fe
 -- title:

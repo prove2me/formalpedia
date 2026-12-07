@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_4b.Thm_GlobalTheory_EnvShape_delta_Iio
 -- name    : GlobalTheory.EnvShape.delta_Iio
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T06:24:21.713385+00:00
 -- url     : https://prove2.me/theorems/3c4bbba2-12fd-5c8b-8992-ce62a63cb5fd

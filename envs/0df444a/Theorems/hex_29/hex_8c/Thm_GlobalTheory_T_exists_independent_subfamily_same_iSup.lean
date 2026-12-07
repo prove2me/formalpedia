@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_8c.Thm_GlobalTheory_T_exists_independent_subfamily_same_iSup
 -- name    : GlobalTheory.T.exists_independent_subfamily_same_iSup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T19:51:09.901489+00:00
 -- url     : https://prove2.me/theorems/298c479c-dc27-5bf8-9891-88643f2844f1

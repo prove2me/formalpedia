@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a3.hex_98.Thm_ChurnServiceMode_lemma_2
 -- name    : ChurnServiceMode.lemma_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:53:33.674815+00:00
 -- url     : https://prove2.me/theorems/a398eef5-4bfb-424c-990e-e165f5a1c22e
 -- title:

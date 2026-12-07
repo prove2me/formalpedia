@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_d7.Thm_P2M_GlobalTheory_ThK_RealK_cPair_eq_c__8e26caf49522
 -- name    : P2M_GlobalTheory_ThK_RealK_cPair_eq_c__8e26caf49522
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:40:42.329179+00:00
 -- url     : https://prove2.me/theorems/c5d7b429-e8a5-59d3-a448-cebc10b30395

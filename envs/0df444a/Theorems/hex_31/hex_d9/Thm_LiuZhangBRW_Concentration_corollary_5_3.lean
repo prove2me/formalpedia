@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_31.hex_d9.Thm_LiuZhangBRW_Concentration_corollary_5_3
 -- name    : LiuZhangBRW.Concentration.corollary_5_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:20:09.19717+00:00
 -- url     : https://prove2.me/theorems/31d9be44-3c2b-4d38-b0da-f7071c4c7d88
 -- title:

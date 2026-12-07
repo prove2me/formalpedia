@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ef.hex_27.Thm_WildeQIT_Wiretap_privInfo_nonneg
 -- name    : WildeQIT.Wiretap.privInfo_nonneg
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T04:28:38.645195+00:00
 -- url     : https://prove2.me/theorems/ef27793d-3f04-4cd2-90e2-f3d6447c0fc0
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_50.hex_7e.Thm_BddExp3SUM_lemma_5
 -- name    : BddExp3SUM.lemma_5
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:01:20.367917+00:00
 -- url     : https://prove2.me/theorems/507e9df0-24af-43d2-a1bd-d6beb878af80
 -- title:

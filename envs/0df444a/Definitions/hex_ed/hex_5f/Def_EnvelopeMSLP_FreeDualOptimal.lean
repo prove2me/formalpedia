@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ed.hex_5f.Def_EnvelopeMSLP_FreeDualOptimal
 -- name    : EnvelopeMSLP_FreeDualOptimal
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:25:36.730736+00:00
 -- url     : https://prove2.me/theorems/ed5f047e-e5ba-4761-9cfb-d042a2dfe919
 -- title:

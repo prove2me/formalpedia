@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_32.hex_eb.Thm_SamplingLLL_eq_A6
 -- name    : SamplingLLL.eq_A6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:00:19.575189+00:00
 -- url     : https://prove2.me/theorems/32eb9bd3-5dd1-4ae3-b9de-caf2096f4fac
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_09.hex_ca.Def_QVolKLS_Supplement_UnrestrictedMemAlgorithm
 -- name    : QVolKLS_Supplement_UnrestrictedMemAlgorithm
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T03:34:05.743299+00:00
 -- url     : https://prove2.me/theorems/09ca3b40-f3f4-44a1-a343-9989ae18371b
 -- title:

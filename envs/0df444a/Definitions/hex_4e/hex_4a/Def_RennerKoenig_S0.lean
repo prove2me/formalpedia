@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4e.hex_4a.Def_RennerKoenig_S0
 -- name    : RennerKoenig_S0
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:44:48.757938+00:00
 -- url     : https://prove2.me/theorems/4e4ad8c8-1346-43b6-8cd5-5f4ebac791ff
 -- title:

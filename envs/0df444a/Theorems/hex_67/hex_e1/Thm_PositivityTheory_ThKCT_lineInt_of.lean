@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_e1.Thm_PositivityTheory_ThKCT_lineInt_of
 -- name    : PositivityTheory.ThKCT.lineInt_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T05:15:32.294486+00:00
 -- url     : https://prove2.me/theorems/67e1cbeb-3fd9-5e63-b590-81c7809c4ef0

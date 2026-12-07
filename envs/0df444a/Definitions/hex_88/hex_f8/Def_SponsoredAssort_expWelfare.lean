@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_88.hex_f8.Def_SponsoredAssort_expWelfare
 -- name    : SponsoredAssort_expWelfare
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:52:01.750307+00:00
 -- url     : https://prove2.me/theorems/88f8c752-b2e2-4914-b9e1-e7b629b780ee
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_01.Thm_GlobalTheory_CartanLinTransfer_alg_step
 -- name    : GlobalTheory.CartanLinTransfer.alg_step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T23:30:24.775382+00:00
 -- url     : https://prove2.me/theorems/2b017370-d151-5577-a46f-4cece57064a6

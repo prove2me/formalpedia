@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_15.hex_18.Def_KawasakiSOS_Threshold_partitionFn
 -- name    : KawasakiSOS_Threshold_partitionFn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:59:57.509203+00:00
 -- url     : https://prove2.me/theorems/1518556d-67c2-4615-bcce-619b5e58f33d
 -- title:

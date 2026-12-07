@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_31.hex_54.Def_MeanFieldContest_Model
 -- name    : MeanFieldContest_Model
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T07:53:13.189537+00:00
 -- url     : https://prove2.me/theorems/3154283f-0ac3-4eef-b4c1-6cb34d067b7d
 -- title:

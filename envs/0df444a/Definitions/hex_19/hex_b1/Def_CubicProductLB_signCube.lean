@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_19.hex_b1.Def_CubicProductLB_signCube
 -- name    : CubicProductLB_signCube
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:12:16.672209+00:00
 -- url     : https://prove2.me/theorems/19b12cb0-1364-4d3d-8788-91944434fe79
 -- title:

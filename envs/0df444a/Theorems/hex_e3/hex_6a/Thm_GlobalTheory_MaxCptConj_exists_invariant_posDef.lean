@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_6a.Thm_GlobalTheory_MaxCptConj_exists_invariant_posDef
 -- name    : GlobalTheory.MaxCptConj.exists_invariant_posDef
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:22:12.510951+00:00
 -- url     : https://prove2.me/theorems/e36a0791-cbde-5acb-87c9-fe2636ae60e7

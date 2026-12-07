@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5f.hex_8f.Def_MatSemiBurnside_HasRSTree
 -- name    : MatSemiBurnside_HasRSTree
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:38:53.825232+00:00
 -- url     : https://prove2.me/theorems/5f8ff8ff-625d-4a13-9d25-3d4baf422d70
 -- title:

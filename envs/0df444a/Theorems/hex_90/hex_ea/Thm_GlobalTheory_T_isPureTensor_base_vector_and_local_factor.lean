@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_ea.Thm_GlobalTheory_T_isPureTensor_base_vector_and_local_factor
 -- name    : GlobalTheory.T.isPureTensor_base_vector_and_local_factor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:26:54.652027+00:00
 -- url     : https://prove2.me/theorems/90eaeffc-a5b0-52e6-b779-8f984577faa8

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fc.hex_ca.Def_DDNNFNeg_BDD_HasUniqueSinks
 -- name    : DDNNFNeg_BDD_HasUniqueSinks
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:22:17.246341+00:00
 -- url     : https://prove2.me/theorems/fcca8f5d-59fc-47ee-a6b9-1731644c0b59
 -- title:

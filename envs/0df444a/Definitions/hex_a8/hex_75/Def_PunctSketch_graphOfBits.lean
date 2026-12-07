@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a8.hex_75.Def_PunctSketch_graphOfBits
 -- name    : PunctSketch_graphOfBits
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:41:42.38504+00:00
 -- url     : https://prove2.me/theorems/a8755573-37e9-4f39-b1e5-726a5605652c
 -- title:

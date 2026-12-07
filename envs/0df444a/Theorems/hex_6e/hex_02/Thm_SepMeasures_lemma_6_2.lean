@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6e.hex_02.Thm_SepMeasures_lemma_6_2
 -- name    : SepMeasures.lemma_6_2
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:11:51.095235+00:00
 -- url     : https://prove2.me/theorems/6e025833-8afb-448b-b32e-e713abda814a
 -- title:

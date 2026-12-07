@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_36.hex_43.Def_HybridXorLift_weightedPotential
 -- name    : HybridXorLift_weightedPotential
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:20:36.091281+00:00
 -- url     : https://prove2.me/theorems/36436ca6-1ed9-4c0a-b6d7-f2c102d430d2
 -- title:

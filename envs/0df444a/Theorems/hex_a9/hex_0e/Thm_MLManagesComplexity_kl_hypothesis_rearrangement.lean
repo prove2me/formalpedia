@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a9.hex_0e.Thm_MLManagesComplexity_kl_hypothesis_rearrangement
 -- name    : MLManagesComplexity.kl_hypothesis_rearrangement
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-12T06:40:35.097443+00:00
 -- url     : https://prove2.me/theorems/a90ef9e6-94a1-4b81-a0b3-eb486caa7449
 -- title:

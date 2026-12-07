@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_13.hex_b8.Def_LaconicBarrier_WEScheme
 -- name    : LaconicBarrier_WEScheme
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:41:37.801789+00:00
 -- url     : https://prove2.me/theorems/13b8e641-051c-4ea4-adb8-07147fda19b5
 -- title:

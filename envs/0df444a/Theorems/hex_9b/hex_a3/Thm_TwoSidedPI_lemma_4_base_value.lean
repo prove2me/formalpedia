@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9b.hex_a3.Thm_TwoSidedPI_lemma_4_base_value
 -- name    : TwoSidedPI.lemma_4_base_value
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:14:10.182855+00:00
 -- url     : https://prove2.me/theorems/9ba389db-0054-4b17-8eea-159213db18ee
 -- title:

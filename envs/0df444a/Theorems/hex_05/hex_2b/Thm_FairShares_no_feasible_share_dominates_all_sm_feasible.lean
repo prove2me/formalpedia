@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_05.hex_2b.Thm_FairShares_no_feasible_share_dominates_all_sm_feasible
 -- name    : FairShares.no_feasible_share_dominates_all_sm_feasible
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:16:45.197861+00:00
 -- url     : https://prove2.me/theorems/052bb6e8-5102-42ca-9f1b-5fd7807157a1
 -- title:

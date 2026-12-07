@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a9.hex_1f.Def_NearOptOWF_Supplement_preimSuccProb
 -- name    : NearOptOWF_Supplement_preimSuccProb
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:05:57.742202+00:00
 -- url     : https://prove2.me/theorems/a91fa548-f2e5-4140-bfa4-4b9ca80e2a19
 -- title:

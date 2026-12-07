@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_89.hex_5f.Thm_PreservePast_upper_bound
 -- name    : PreservePast.upper_bound
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T10:42:28.452626+00:00
 -- url     : https://prove2.me/theorems/895f9b98-857d-4080-9b97-346ce4aa3ee5
 -- title:

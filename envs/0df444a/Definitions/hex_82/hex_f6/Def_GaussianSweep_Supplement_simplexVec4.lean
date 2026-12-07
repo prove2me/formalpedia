@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_82.hex_f6.Def_GaussianSweep_Supplement_simplexVec4
 -- name    : GaussianSweep_Supplement_simplexVec4
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:35:23.740213+00:00
 -- url     : https://prove2.me/theorems/82f6bdf6-ea28-4659-9cc9-9af67a1adb27
 -- title:

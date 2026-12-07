@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b2.hex_0c.Def_LCPlanarSteiner_Dlog
 -- name    : LCPlanarSteiner_Dlog
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T17:02:19.929196+00:00
 -- url     : https://prove2.me/theorems/b20cd50e-87b5-48be-8746-f8f491c3cf11
 -- title:

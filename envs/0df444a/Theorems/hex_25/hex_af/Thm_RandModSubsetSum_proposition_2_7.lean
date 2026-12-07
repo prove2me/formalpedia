@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_25.hex_af.Thm_RandModSubsetSum_proposition_2_7
 -- name    : RandModSubsetSum.proposition_2_7
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:59:21.133459+00:00
 -- url     : https://prove2.me/theorems/25afe9be-2e84-4210-80da-306e54459186
 -- title:

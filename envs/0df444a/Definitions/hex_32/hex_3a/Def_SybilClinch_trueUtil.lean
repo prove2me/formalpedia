@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_32.hex_3a.Def_SybilClinch_trueUtil
 -- name    : SybilClinch_trueUtil
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:39:52.448396+00:00
 -- url     : https://prove2.me/theorems/323a1966-42f8-4741-bb6d-43b941b62fd1
 -- title:

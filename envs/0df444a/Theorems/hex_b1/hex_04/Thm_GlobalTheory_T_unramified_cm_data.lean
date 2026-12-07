@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_04.Thm_GlobalTheory_T_unramified_cm_data
 -- name    : GlobalTheory.T.unramified_cm_data
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:27:57.956801+00:00
 -- url     : https://prove2.me/theorems/b104ad36-f22e-591b-abe3-5230a3e4e6bc

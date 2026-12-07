@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1c.hex_94.Thm_QAdvFew_PoQOracle_Supplement_theorem_1_8
 -- name    : QAdvFew.PoQOracle.Supplement.theorem_1_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:22:50.917201+00:00
 -- url     : https://prove2.me/theorems/1c94ab7b-854b-4c76-b914-ba9caaaedb7a
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5d.hex_59.Def_ArbLindbladLearn_signal
 -- name    : ArbLindbladLearn_signal
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:25:35.584864+00:00
 -- url     : https://prove2.me/theorems/5d59acbf-f1ae-44d6-9cdc-d6df9d56b145
 -- title:

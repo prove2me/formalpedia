@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b3.hex_ea.Thm_GMRDiversity_lemma_1_arith
 -- name    : GMRDiversity.lemma_1_arith
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-12T06:38:13.198144+00:00
 -- url     : https://prove2.me/theorems/b3eadaed-a919-427a-a05a-1f885c5d0d49
 -- title:

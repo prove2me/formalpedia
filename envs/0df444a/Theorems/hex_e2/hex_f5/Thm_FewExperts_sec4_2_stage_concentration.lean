@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e2.hex_f5.Thm_FewExperts_sec4_2_stage_concentration
 -- name    : FewExperts.sec4_2_stage_concentration
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:55:31.391177+00:00
 -- url     : https://prove2.me/theorems/e2f51052-0241-482d-a2a1-4040c8d026ba
 -- title:

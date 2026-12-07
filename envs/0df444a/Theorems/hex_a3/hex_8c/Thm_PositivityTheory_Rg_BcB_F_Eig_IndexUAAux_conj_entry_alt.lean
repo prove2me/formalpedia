@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_8c.Thm_PositivityTheory_Rg_BcB_F_Eig_IndexUAAux_conj_entry_alt
 -- name    : PositivityTheory.Rg.BcB.F.Eig.IndexUAAux.conj_entry_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:35:30.024482+00:00
 -- url     : https://prove2.me/theorems/a38c87f2-28da-5b5e-813d-3a2d3268fac7

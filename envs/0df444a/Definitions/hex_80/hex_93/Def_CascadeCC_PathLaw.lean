@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_80.hex_93.Def_CascadeCC_PathLaw
 -- name    : CascadeCC_PathLaw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:31:21.741074+00:00
 -- url     : https://prove2.me/theorems/80934213-a7c1-409f-b44d-0a1c767b416f
 -- title:

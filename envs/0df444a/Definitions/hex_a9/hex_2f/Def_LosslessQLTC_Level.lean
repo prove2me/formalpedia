@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a9.hex_2f.Def_LosslessQLTC_Level
 -- name    : LosslessQLTC_Level
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:09:35.375244+00:00
 -- url     : https://prove2.me/theorems/a92f08ac-bc89-4e15-a2c5-a761494ca2af
 -- title:

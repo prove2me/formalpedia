@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c7.hex_c8.Def_TSPSDPGap_simplicialCost
 -- name    : TSPSDPGap_simplicialCost
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:37:15.239982+00:00
 -- url     : https://prove2.me/theorems/c7c8e34b-9ce6-48e3-bedc-6e4c0c20af09
 -- title:

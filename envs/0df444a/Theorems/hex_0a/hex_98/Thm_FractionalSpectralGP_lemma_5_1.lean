@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_0a.hex_98.Thm_FractionalSpectralGP_lemma_5_1
 -- name    : FractionalSpectralGP.lemma_5_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:28:03.574038+00:00
 -- url     : https://prove2.me/theorems/0a98b107-1a54-4d9a-83a3-cd6488598f79
 -- title:

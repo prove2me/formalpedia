@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_93.Thm_PositivityTheory_Member_ZakTransform_cont_mixS
 -- name    : PositivityTheory.Member.ZakTransform.cont_mixS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:29:53.152056+00:00
 -- url     : https://prove2.me/theorems/80936928-d4e1-5330-b9f3-3c184a5ad331

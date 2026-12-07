@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_52.hex_e6.Def_BetheKS_cavityIter
 -- name    : BetheKS_cavityIter
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:34:11.166715+00:00
 -- url     : https://prove2.me/theorems/52e6a99e-b5c0-4ad0-8b55-05908a392af2
 -- title:

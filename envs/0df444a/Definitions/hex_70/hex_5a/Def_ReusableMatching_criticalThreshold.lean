@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_70.hex_5a.Def_ReusableMatching_criticalThreshold
 -- name    : ReusableMatching_criticalThreshold
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:33:37.568202+00:00
 -- url     : https://prove2.me/theorems/705af677-69ac-4634-9f37-ac105e881ee3
 -- title:

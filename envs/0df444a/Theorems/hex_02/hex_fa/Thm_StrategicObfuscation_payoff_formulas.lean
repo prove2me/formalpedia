@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_02.hex_fa.Thm_StrategicObfuscation_payoff_formulas
 -- name    : StrategicObfuscation.payoff_formulas
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:52:27.893491+00:00
 -- url     : https://prove2.me/theorems/02fa1e20-304d-4f39-b118-528707cddb96
 -- title:

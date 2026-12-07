@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fd.hex_33.Def_KawasakiSOS_Threshold_removeUnit
 -- name    : KawasakiSOS_Threshold_removeUnit
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:59:26.247333+00:00
 -- url     : https://prove2.me/theorems/fd339ea6-2514-4f40-a9dc-7a212fb08e34
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_89.hex_bd.Thm_SubmodMFG_lemma_2_4_c
 -- name    : SubmodMFG.lemma_2_4_c
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:16:54.173578+00:00
 -- url     : https://prove2.me/theorems/89bd50fa-3274-4e5c-809f-7790c3db7256
 -- title:

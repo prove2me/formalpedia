@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_16.Thm_GlobalTheory_ProjIdem_adjAdd
 -- name    : GlobalTheory.ProjIdem.adjAdd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:51:12.106886+00:00
 -- url     : https://prove2.me/theorems/ca167e6e-3aa1-57dc-ada9-7f107c21d956

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_49.hex_22.Def_DoubleCorrRME_Machine
 -- name    : DoubleCorrRME_Machine
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:55:09.098447+00:00
 -- url     : https://prove2.me/theorems/49228109-74cd-40f5-b944-d672a21d6f64
 -- title:

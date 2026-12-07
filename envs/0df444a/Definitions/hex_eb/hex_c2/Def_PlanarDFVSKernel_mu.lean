@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_eb.hex_c2.Def_PlanarDFVSKernel_mu
 -- name    : PlanarDFVSKernel_mu
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:34:17.676747+00:00
 -- url     : https://prove2.me/theorems/ebc2072f-b21e-44cc-936b-89c76edef139
 -- title:

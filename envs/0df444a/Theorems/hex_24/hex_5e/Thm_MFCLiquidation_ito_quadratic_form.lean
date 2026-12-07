@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_24.hex_5e.Thm_MFCLiquidation_ito_quadratic_form
 -- name    : MFCLiquidation.ito_quadratic_form
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:24:34.378532+00:00
 -- url     : https://prove2.me/theorems/245e0577-1e07-409b-b7f3-b8172a154393
 -- title:

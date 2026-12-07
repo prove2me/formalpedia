@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1a.hex_05.Def_SeqExpDiffusion_SolvesQVI
 -- name    : SeqExpDiffusion_SolvesQVI
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:09:43.38357+00:00
 -- url     : https://prove2.me/theorems/1a058578-d123-4200-bab2-efea263c0c6c
 -- title:

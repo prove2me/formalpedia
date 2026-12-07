@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_46.hex_e8.Def_MinCostMaj_BlowUp
 -- name    : MinCostMaj_BlowUp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T06:13:51.86105+00:00
 -- url     : https://prove2.me/theorems/46e84298-4ebb-41b1-a996-c2a31f32968e
 -- title:

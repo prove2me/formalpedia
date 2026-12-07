@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_0b.Thm_PositivityTheory_SiegelWeilFormula_Act_indepDom
 -- name    : PositivityTheory.SiegelWeilFormula.Act.indepDom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T05:44:22.758505+00:00
 -- url     : https://prove2.me/theorems/f50bf88f-d2d3-557e-8829-c1b19dbc00a6

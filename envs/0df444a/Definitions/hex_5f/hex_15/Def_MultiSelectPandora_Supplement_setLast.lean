@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5f.hex_15.Def_MultiSelectPandora_Supplement_setLast
 -- name    : MultiSelectPandora_Supplement_setLast
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:32:27.265099+00:00
 -- url     : https://prove2.me/theorems/5f15f35d-64ef-4f8c-9126-015e3d4f5ee0
 -- title:

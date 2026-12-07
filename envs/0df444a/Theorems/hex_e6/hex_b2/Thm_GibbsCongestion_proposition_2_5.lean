@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e6.hex_b2.Thm_GibbsCongestion_proposition_2_5
 -- name    : GibbsCongestion.proposition_2_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T12:02:14.164839+00:00
 -- url     : https://prove2.me/theorems/e6b25110-f886-4ab3-a9ef-95f212ab1c5f
 -- title:

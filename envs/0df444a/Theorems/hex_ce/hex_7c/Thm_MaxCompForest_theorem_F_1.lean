@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ce.hex_7c.Thm_MaxCompForest_theorem_F_1
 -- name    : MaxCompForest.theorem_F_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:39:04.057062+00:00
 -- url     : https://prove2.me/theorems/ce7c89cb-6d25-4f0a-88f9-fbf90f3b4a1a
 -- title:

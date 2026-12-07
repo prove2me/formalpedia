@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_29.hex_7a.Thm_CoCoNet_theorem_2
 -- name    : CoCoNet.theorem_2
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:25:19.481987+00:00
 -- url     : https://prove2.me/theorems/297afc87-3156-4be6-8c28-11c2d99d72c6
 -- title:

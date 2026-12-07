@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_86.hex_c4.Def_AuctionMatroidInt_fundCircuitErase
 -- name    : AuctionMatroidInt_fundCircuitErase
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:25:20.643104+00:00
 -- url     : https://prove2.me/theorems/86c42679-fb63-4f5c-95f3-1e827d6dd27f
 -- title:

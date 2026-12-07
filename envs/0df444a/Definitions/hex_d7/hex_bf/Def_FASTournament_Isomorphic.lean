@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d7.hex_bf.Def_FASTournament_Isomorphic
 -- name    : FASTournament_Isomorphic
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:30:36.100657+00:00
 -- url     : https://prove2.me/theorems/d7bf2e0d-421a-452c-85a8-03cd124bbe53
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fb.hex_59.Def_ImpactCopula_cdfX
 -- name    : ImpactCopula_cdfX
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:53:08.567106+00:00
 -- url     : https://prove2.me/theorems/fb590851-84ce-490c-9359-25cb6d6da573
 -- title:

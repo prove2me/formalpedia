@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d1.hex_05.Def_KhintchineTwoRegime_IsProper
 -- name    : KhintchineTwoRegime_IsProper
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:33:39.586898+00:00
 -- url     : https://prove2.me/theorems/d1052c24-6511-4508-a76b-4fff0cf61088
 -- title:

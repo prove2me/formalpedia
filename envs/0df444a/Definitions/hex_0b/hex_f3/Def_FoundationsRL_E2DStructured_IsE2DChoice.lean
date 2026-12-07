@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0b.hex_f3.Def_FoundationsRL_E2DStructured_IsE2DChoice
 -- name    : FoundationsRL_E2DStructured_IsE2DChoice
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:25:23.693633+00:00
 -- url     : https://prove2.me/theorems/0bf3da65-7021-45e6-b4f9-14599a24e35e
 -- title:

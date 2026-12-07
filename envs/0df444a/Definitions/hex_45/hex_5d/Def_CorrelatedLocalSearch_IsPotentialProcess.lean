@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_45.hex_5d.Def_CorrelatedLocalSearch_IsPotentialProcess
 -- name    : CorrelatedLocalSearch_IsPotentialProcess
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:38:30.965433+00:00
 -- url     : https://prove2.me/theorems/455dd0c8-f160-4f05-b54c-28bb7782074b
 -- title:

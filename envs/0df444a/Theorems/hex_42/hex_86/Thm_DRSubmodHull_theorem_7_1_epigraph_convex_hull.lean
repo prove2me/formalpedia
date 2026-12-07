@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_42.hex_86.Thm_DRSubmodHull_theorem_7_1_epigraph_convex_hull
 -- name    : DRSubmodHull.theorem_7_1_epigraph_convex_hull
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:27:02.688761+00:00
 -- url     : https://prove2.me/theorems/4286d474-560b-4223-9c3c-e35a9c6b3681
 -- title:

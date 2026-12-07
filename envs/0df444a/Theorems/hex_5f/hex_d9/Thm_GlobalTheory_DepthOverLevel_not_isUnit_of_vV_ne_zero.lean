@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_d9.Thm_GlobalTheory_DepthOverLevel_not_isUnit_of_vV_ne_zero
 -- name    : GlobalTheory.DepthOverLevel.not_isUnit_of_vV_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:34:00.665824+00:00
 -- url     : https://prove2.me/theorems/5fd9e742-4321-5acd-96e6-40d56e40b8a1

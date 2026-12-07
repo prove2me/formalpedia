@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_e1.Thm_GlobalTheory_T_positive_induced_module_shift
 -- name    : GlobalTheory.T.positive_induced_module_shift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:38:25.755351+00:00
 -- url     : https://prove2.me/theorems/f9e16568-9815-5148-80a6-944f77689709

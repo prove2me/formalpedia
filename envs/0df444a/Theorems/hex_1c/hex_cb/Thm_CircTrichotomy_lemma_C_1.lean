@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1c.hex_cb.Thm_CircTrichotomy_lemma_C_1
 -- name    : CircTrichotomy.lemma_C_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T22:02:00.232286+00:00
 -- url     : https://prove2.me/theorems/1ccb142f-659c-4071-9cf2-37f2b8f2e3e5
 -- title:

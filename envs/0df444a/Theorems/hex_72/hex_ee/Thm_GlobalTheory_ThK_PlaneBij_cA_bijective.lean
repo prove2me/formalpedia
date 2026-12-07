@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_ee.Thm_GlobalTheory_ThK_PlaneBij_cA_bijective
 -- name    : GlobalTheory.ThK.PlaneBij.cA_bijective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:15:52.076926+00:00
 -- url     : https://prove2.me/theorems/72ee4a9b-a57b-5afc-b380-5979d55cc870

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ee.hex_95.Thm_IPMJumpLB_rank_endpoints
 -- name    : IPMJumpLB.rank_endpoints
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:33:00.141192+00:00
 -- url     : https://prove2.me/theorems/ee950aa0-1d35-4491-834e-c656a2ad7a59
 -- title:

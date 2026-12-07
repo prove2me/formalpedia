@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_98.hex_8f.Thm_KSATWindow_eq_2_6
 -- name    : KSATWindow.eq_2_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:32:28.481334+00:00
 -- url     : https://prove2.me/theorems/988f3352-9e62-43ce-b564-075bd6422718
 -- title:

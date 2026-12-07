@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_56.hex_63.Def_AutobidSPPE_delta
 -- name    : AutobidSPPE_delta
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T18:04:36.404185+00:00
 -- url     : https://prove2.me/theorems/56630675-02d1-4dc5-93f1-8e9493bd60fe
 -- title:

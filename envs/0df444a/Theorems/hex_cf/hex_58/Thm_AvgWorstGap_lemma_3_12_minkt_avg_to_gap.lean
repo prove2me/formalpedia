@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_cf.hex_58.Thm_AvgWorstGap_lemma_3_12_minkt_avg_to_gap
 -- name    : AvgWorstGap.lemma_3_12_minkt_avg_to_gap
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:51:40.274073+00:00
 -- url     : https://prove2.me/theorems/cf58268b-d5ce-4462-90c1-f1c7a6cea74e
 -- title:

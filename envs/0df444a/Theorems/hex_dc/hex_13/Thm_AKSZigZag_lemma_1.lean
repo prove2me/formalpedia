@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_dc.hex_13.Thm_AKSZigZag_lemma_1
 -- name    : AKSZigZag.lemma_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:20:45.224979+00:00
 -- url     : https://prove2.me/theorems/dc13290c-9850-49b0-9dd4-85011e05e5b7
 -- title:

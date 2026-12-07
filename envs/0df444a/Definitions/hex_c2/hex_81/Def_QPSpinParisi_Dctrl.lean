@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c2.hex_81.Def_QPSpinParisi_Dctrl
 -- name    : QPSpinParisi_Dctrl
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:06:27.707848+00:00
 -- url     : https://prove2.me/theorems/c2813da5-fd42-4d97-910b-0023a7223bad
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_05.hex_89.Def_SymNormLoad_pen
 -- name    : SymNormLoad_pen
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:28:46.805129+00:00
 -- url     : https://prove2.me/theorems/05899b79-4e3c-4650-8e20-6f8cac7550e4
 -- title:

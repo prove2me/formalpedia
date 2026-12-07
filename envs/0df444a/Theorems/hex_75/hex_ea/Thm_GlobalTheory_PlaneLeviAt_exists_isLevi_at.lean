@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_ea.Thm_GlobalTheory_PlaneLeviAt_exists_isLevi_at
 -- name    : GlobalTheory.PlaneLeviAt.exists_isLevi_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:50:31.975395+00:00
 -- url     : https://prove2.me/theorems/75ea3133-ec3f-5433-a611-a784c73db578

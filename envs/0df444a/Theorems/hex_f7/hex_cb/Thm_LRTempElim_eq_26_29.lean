@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f7.hex_cb.Thm_LRTempElim_eq_26_29
 -- name    : LRTempElim.eq_26_29
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T03:27:09.221668+00:00
 -- url     : https://prove2.me/theorems/f7cb7162-d93b-40b6-9bf3-1d5ca008b53a
 -- title:

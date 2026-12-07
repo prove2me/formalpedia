@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_04.hex_22.Def_LinMaxLoad_avgLin
 -- name    : LinMaxLoad_avgLin
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T16:34:05.33365+00:00
 -- url     : https://prove2.me/theorems/0422ff01-b7d9-4a81-b2e6-4c2567e17148
 -- title:

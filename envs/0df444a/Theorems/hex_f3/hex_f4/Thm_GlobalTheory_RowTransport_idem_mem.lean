@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_f4.Thm_GlobalTheory_RowTransport_idem_mem
 -- name    : GlobalTheory.RowTransport.idem_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T23:06:22.682511+00:00
 -- url     : https://prove2.me/theorems/f3f4c92d-4652-5c93-87ef-f6ee59b71aae

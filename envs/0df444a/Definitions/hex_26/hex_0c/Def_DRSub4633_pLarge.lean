@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_26.hex_0c.Def_DRSub4633_pLarge
 -- name    : DRSub4633_pLarge
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T23:58:20.01708+00:00
 -- url     : https://prove2.me/theorems/260c43fc-3566-4117-a9cc-5396000be341
 -- title:

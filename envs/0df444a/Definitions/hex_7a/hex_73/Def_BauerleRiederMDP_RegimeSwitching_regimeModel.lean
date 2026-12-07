@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7a.hex_73.Def_BauerleRiederMDP_RegimeSwitching_regimeModel
 -- name    : BauerleRiederMDP_RegimeSwitching_regimeModel
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:25:11.161415+00:00
 -- url     : https://prove2.me/theorems/7a737bf3-0f75-47bf-b67f-cb2ec9a8df71
 -- title:

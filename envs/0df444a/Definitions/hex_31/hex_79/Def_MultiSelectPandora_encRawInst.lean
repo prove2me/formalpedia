@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_31.hex_79.Def_MultiSelectPandora_encRawInst
 -- name    : MultiSelectPandora_encRawInst
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:03:12.106375+00:00
 -- url     : https://prove2.me/theorems/3179104d-19e0-4763-a921-8c6764f8a495
 -- title:

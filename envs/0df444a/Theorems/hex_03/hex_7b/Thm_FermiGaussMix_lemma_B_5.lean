@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_03.hex_7b.Thm_FermiGaussMix_lemma_B_5
 -- name    : FermiGaussMix.lemma_B_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:00:56.623639+00:00
 -- url     : https://prove2.me/theorems/037b76dd-3782-440f-911a-a8514f3d4576
 -- title:

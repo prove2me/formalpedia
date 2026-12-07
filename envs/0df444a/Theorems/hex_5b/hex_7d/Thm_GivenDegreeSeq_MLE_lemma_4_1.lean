@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_7d.Thm_GivenDegreeSeq_MLE_lemma_4_1
 -- name    : GivenDegreeSeq.MLE.lemma_4_1
--- status  : Open
+-- status  : Disproved
 -- author  : @mikedeng1
 -- created : 2026-10-07T05:44:33.407005+00:00
 -- url     : https://prove2.me/theorems/5b7d481d-1512-4ed1-832a-81939540280a

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_32.hex_38.Def_MultiStageAlloc_Supplement_StageProgramMCA
 -- name    : MultiStageAlloc_Supplement_StageProgramMCA
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-26T22:17:33.428799+00:00
 -- url     : https://prove2.me/theorems/3238af18-74ec-54b1-9068-5d816df53de9
 -- title:

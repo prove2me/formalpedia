@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_dd.hex_d1.Def_MinBisectFPT_RootedTD
 -- name    : MinBisectFPT_RootedTD
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T15:53:22.816196+00:00
 -- url     : https://prove2.me/theorems/ddd188df-a87a-423f-a408-45422b1599de
 -- title:

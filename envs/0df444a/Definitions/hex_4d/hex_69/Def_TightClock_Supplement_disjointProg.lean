@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4d.hex_69.Def_TightClock_Supplement_disjointProg
 -- name    : TightClock_Supplement_disjointProg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T18:13:13.914606+00:00
 -- url     : https://prove2.me/theorems/4d69abe0-e464-472e-b19a-2b03141ab7a0
 -- title:

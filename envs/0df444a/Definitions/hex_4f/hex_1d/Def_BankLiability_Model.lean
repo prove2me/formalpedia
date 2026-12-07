@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4f.hex_1d.Def_BankLiability_Model
 -- name    : BankLiability_Model
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:49:14.423998+00:00
 -- url     : https://prove2.me/theorems/4f1dd64d-6e1d-44f3-9da1-0bbe1fb871f9
 -- title:

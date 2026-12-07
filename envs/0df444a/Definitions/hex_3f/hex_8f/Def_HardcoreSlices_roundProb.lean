@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3f.hex_8f.Def_HardcoreSlices_roundProb
 -- name    : HardcoreSlices_roundProb
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:39:54.35446+00:00
 -- url     : https://prove2.me/theorems/3f8f8efc-42f9-4bf8-b59c-d6d558d5ca0b
 -- title:

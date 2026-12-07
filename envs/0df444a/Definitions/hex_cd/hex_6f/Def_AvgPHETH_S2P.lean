@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cd.hex_6f.Def_AvgPHETH_S2P
 -- name    : AvgPHETH_S2P
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:31:04.531139+00:00
 -- url     : https://prove2.me/theorems/cd6f7ca3-6b5b-4501-af67-2432eb3a09cf
 -- title:

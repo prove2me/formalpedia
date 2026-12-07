@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_c7.Thm_GlobalTheory_ThK_CTAdd_isCT_add
 -- name    : GlobalTheory.ThK.CTAdd.isCT_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:48:08.415726+00:00
 -- url     : https://prove2.me/theorems/b7c74e70-10e9-5740-af54-cddea89b1335

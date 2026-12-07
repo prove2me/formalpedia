@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3c.hex_c0.Def_QubitPhaseEst_optValue
 -- name    : QubitPhaseEst_optValue
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:18:37.547994+00:00
 -- url     : https://prove2.me/theorems/3cc0bf56-b22c-4b60-b33b-fa990bc0e0c3
 -- title:

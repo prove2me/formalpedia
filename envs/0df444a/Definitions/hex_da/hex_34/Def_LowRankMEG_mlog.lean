@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_da.hex_34.Def_LowRankMEG_mlog
 -- name    : LowRankMEG_mlog
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:49:22.517965+00:00
 -- url     : https://prove2.me/theorems/da34227a-1a18-4425-a49c-3bbb6bda92c6
 -- title:

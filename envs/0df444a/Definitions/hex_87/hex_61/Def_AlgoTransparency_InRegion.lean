@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_87.hex_61.Def_AlgoTransparency_InRegion
 -- name    : AlgoTransparency_InRegion
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:49:45.295458+00:00
 -- url     : https://prove2.me/theorems/8761bab4-729e-41d2-a32c-d545e1f4bbd1
 -- title:

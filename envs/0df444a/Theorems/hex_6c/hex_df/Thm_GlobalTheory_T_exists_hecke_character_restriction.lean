@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_df.Thm_GlobalTheory_T_exists_hecke_character_restriction
 -- name    : GlobalTheory.T.exists_hecke_character_restriction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:07:35.876628+00:00
 -- url     : https://prove2.me/theorems/6cdf0ff3-73eb-576d-bf52-6ffb69996b5c

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_20.hex_7c.Thm_ArbLindbladLearn_proof_theorem_4_6_error_propagation
 -- name    : ArbLindbladLearn.proof_theorem_4_6_error_propagation
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:28:20.740901+00:00
 -- url     : https://prove2.me/theorems/207c53f3-49b6-4216-ae0a-f04c17c4ee89
 -- title:

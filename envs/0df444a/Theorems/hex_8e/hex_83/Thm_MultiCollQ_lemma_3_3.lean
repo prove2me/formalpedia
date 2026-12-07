@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8e.hex_83.Thm_MultiCollQ_lemma_3_3
 -- name    : MultiCollQ.lemma_3_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:16:22.935764+00:00
 -- url     : https://prove2.me/theorems/8e8367c2-6a62-46a3-a862-16ffc488770b
 -- title:

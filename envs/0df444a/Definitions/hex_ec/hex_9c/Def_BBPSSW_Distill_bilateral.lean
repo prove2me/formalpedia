@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ec.hex_9c.Def_BBPSSW_Distill_bilateral
 -- name    : BBPSSW_Distill_bilateral
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T03:15:07.392998+00:00
 -- url     : https://prove2.me/theorems/ec9cd5f0-5c99-4666-bfb8-dfb9cce38ea8
 -- title:

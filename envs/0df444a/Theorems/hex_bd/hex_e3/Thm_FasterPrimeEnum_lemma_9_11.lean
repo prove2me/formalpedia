@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_bd.hex_e3.Thm_FasterPrimeEnum_lemma_9_11
 -- name    : FasterPrimeEnum.lemma_9_11
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T10:38:40.262735+00:00
 -- url     : https://prove2.me/theorems/bde33a41-2274-474f-9002-d908e23acccf
 -- title:

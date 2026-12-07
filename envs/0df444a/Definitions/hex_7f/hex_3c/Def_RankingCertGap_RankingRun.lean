@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7f.hex_3c.Def_RankingCertGap_RankingRun
 -- name    : RankingCertGap_RankingRun
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:48:59.372311+00:00
 -- url     : https://prove2.me/theorems/7f3cfbc9-0eff-4831-a97f-4cd589da1a27
 -- title:

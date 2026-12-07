@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0a.hex_5e.Def_NashOrTriangle_inputH
 -- name    : NashOrTriangle_inputH
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T21:43:37.972205+00:00
 -- url     : https://prove2.me/theorems/0a5e38af-b9e3-4637-9187-fa61e8f74578
 -- title:

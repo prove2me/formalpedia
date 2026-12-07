@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_02.hex_c6.Thm_DRAllocCV_lemma_1
 -- name    : DRAllocCV.lemma_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:14:18.985228+00:00
 -- url     : https://prove2.me/theorems/02c68fb9-226a-4034-a338-17c23da29d56
 -- title:

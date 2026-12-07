@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_77.hex_0b.Thm_AndOrSched_section_2_lp5_relaxation
 -- name    : AndOrSched.section_2_lp5_relaxation
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:33:05.238555+00:00
 -- url     : https://prove2.me/theorems/770bd701-f3bd-4cab-9722-7514a89a32ba
 -- title:

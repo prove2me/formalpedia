@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_bb.hex_af.Thm_StengelZeroSum_Supplement_lemma_1
 -- name    : StengelZeroSum.Supplement.lemma_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T03:28:09.506603+00:00
 -- url     : https://prove2.me/theorems/bbaf7d44-5154-4638-8a33-37c5461d9754
 -- title:

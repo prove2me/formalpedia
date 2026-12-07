@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_d3.Thm_GlobalTheory_FixAllGood_fixAll_of_good
 -- name    : GlobalTheory.FixAllGood.fixAll_of_good
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T20:49:08.651451+00:00
 -- url     : https://prove2.me/theorems/dcd3c6fc-ba42-52d6-aff4-02572c68ff6d

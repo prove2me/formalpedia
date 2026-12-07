@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_60.hex_96.Def_RotationLadder_Protocol_stopTime
 -- name    : RotationLadder_Protocol_stopTime
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:36:38.29082+00:00
 -- url     : https://prove2.me/theorems/60965f35-014d-4239-bfdd-35479e4ba54a
 -- title:

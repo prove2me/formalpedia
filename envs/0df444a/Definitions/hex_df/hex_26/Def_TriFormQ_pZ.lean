@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_df.hex_26.Def_TriFormQ_pZ
 -- name    : TriFormQ_pZ
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T21:48:23.562001+00:00
 -- url     : https://prove2.me/theorems/df266e2f-8308-42e9-a723-342455dabe08
 -- title:

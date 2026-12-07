@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_69.hex_21.Def_BorderDiffEq_epsVal
 -- name    : BorderDiffEq_epsVal
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T22:25:18.957977+00:00
 -- url     : https://prove2.me/theorems/69211230-0632-4140-9ece-e4960b230014
 -- title:

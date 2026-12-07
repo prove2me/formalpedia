@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_60.hex_4c.Thm_FASTournament_fasMengerian_iff_minimax
 -- name    : FASTournament.fasMengerian_iff_minimax
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:34:37.927245+00:00
 -- url     : https://prove2.me/theorems/604c3a89-d755-4ca5-b9e7-d96bfdafc5e5
 -- title:

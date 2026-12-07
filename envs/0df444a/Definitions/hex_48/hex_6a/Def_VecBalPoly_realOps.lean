@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_48.hex_6a.Def_VecBalPoly_realOps
 -- name    : VecBalPoly_realOps
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T23:09:44.901196+00:00
 -- url     : https://prove2.me/theorems/486abb3a-add8-410f-b8b4-cb9d1e009db1
 -- title:

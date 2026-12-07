@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_27.Thm_GlobalTheory_WittSect_exists_hypDec_mem_NI
 -- name    : GlobalTheory.WittSect.exists_hypDec_mem_NI
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T19:59:42.459256+00:00
 -- url     : https://prove2.me/theorems/06271c27-08d7-56ac-91ae-e3a171d9cbec

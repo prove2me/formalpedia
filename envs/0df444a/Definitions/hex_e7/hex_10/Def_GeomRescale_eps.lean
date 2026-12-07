@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e7.hex_10.Def_GeomRescale_eps
 -- name    : GeomRescale_eps
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:14:06.200444+00:00
 -- url     : https://prove2.me/theorems/e710cd9c-4909-4638-87ea-aa25f752a40a
 -- title:

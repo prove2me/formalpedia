@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_13.hex_f5.Def_RandomQueryXOR_xorLift
 -- name    : RandomQueryXOR_xorLift
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T05:54:09.973201+00:00
 -- url     : https://prove2.me/theorems/13f5c624-01b6-40b0-83bb-79ed54739003
 -- title:

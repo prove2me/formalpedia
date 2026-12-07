@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c2.hex_cd.Def_CombOpt_SpanningTree_Graph_Walk_support
 -- name    : CombOpt_SpanningTree_Graph_Walk_support
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:01:58.026806+00:00
 -- url     : https://prove2.me/theorems/c2cd5283-92a4-4df1-a078-1a36e6e7f6c9
 -- title:

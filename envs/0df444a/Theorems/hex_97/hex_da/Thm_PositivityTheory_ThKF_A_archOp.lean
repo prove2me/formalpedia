@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_da.Thm_PositivityTheory_ThKF_A_archOp
 -- name    : PositivityTheory.ThKF.A.archOp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:38:18.883957+00:00
 -- url     : https://prove2.me/theorems/97dae209-30ff-5f9b-af87-e204e4bcf7a0

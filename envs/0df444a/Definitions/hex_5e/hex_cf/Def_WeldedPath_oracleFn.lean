@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5e.hex_cf.Def_WeldedPath_oracleFn
 -- name    : WeldedPath_oracleFn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T06:10:09.922514+00:00
 -- url     : https://prove2.me/theorems/5ecfddcd-c893-4cd2-ad8e-5c1ddf4ca115
 -- title:

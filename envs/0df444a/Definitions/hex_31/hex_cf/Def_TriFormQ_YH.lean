@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_31.hex_cf.Def_TriFormQ_YH
 -- name    : TriFormQ_YH
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T21:56:07.528522+00:00
 -- url     : https://prove2.me/theorems/31cf291a-8472-4c2e-96fc-c37382647991
 -- title:

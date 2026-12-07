@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ca.hex_b3.Def_PrefDeals_ValuationModel
 -- name    : PrefDeals_ValuationModel
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:18:03.225945+00:00
 -- url     : https://prove2.me/theorems/cab3f1bd-b19e-4dfd-b672-6cd922c29479
 -- title:

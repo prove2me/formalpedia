@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d8.hex_eb.Thm_MinFracProphet_lemma_8
 -- name    : MinFracProphet.lemma_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:36:22.92342+00:00
 -- url     : https://prove2.me/theorems/d8eb3114-5fef-4a50-af12-0dfe03e71caa
 -- title:

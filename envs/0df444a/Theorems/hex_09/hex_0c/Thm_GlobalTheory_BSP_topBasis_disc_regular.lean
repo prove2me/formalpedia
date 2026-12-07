@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_0c.Thm_GlobalTheory_BSP_topBasis_disc_regular
 -- name    : GlobalTheory.BSP.topBasis_disc_regular
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:24:07.481158+00:00
 -- url     : https://prove2.me/theorems/090c420c-f805-52c7-8828-87bdfac89d93

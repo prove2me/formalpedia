@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2a.hex_1b.Thm_DecrNbhdCover_Supplement_theorem_10_7
 -- name    : DecrNbhdCover.Supplement.theorem_10_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-22T04:39:26.263645+00:00
 -- url     : https://prove2.me/theorems/2a1b090f-c3ba-4fca-b5a8-62a5cfb2bd19
 -- title:

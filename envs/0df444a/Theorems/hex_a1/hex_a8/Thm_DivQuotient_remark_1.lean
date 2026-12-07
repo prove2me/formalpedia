@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a1.hex_a8.Thm_DivQuotient_remark_1
 -- name    : DivQuotient.remark_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T07:53:05.722181+00:00
 -- url     : https://prove2.me/theorems/a1a85e2a-0091-48ea-8d98-ac5a9d696a33
 -- title:

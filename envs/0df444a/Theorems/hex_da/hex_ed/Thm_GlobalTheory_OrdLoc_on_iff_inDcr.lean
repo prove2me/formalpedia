@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_ed.Thm_GlobalTheory_OrdLoc_on_iff_inDcr
 -- name    : GlobalTheory.OrdLoc.on_iff_inDcr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T05:11:52.736296+00:00
 -- url     : https://prove2.me/theorems/daed8c93-13db-5822-9b84-be9a2711d058

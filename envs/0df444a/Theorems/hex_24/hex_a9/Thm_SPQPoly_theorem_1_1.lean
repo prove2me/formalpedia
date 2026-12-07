@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_24.hex_a9.Thm_SPQPoly_theorem_1_1
 -- name    : SPQPoly.theorem_1_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:37:06.750984+00:00
 -- url     : https://prove2.me/theorems/24a95943-422a-4909-ad2b-88ca17992a27
 -- title:

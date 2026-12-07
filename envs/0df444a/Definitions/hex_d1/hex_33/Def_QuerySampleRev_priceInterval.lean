@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d1.hex_33.Def_QuerySampleRev_priceInterval
 -- name    : QuerySampleRev_priceInterval
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:34:54.565789+00:00
 -- url     : https://prove2.me/theorems/d133c3e5-a647-40b4-b537-995478bf18ee
 -- title:

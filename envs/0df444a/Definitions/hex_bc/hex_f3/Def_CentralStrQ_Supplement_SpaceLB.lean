@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bc.hex_f3.Def_CentralStrQ_Supplement_SpaceLB
 -- name    : CentralStrQ_Supplement_SpaceLB
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:22:17.075804+00:00
 -- url     : https://prove2.me/theorems/bcf379bc-f64a-4868-8324-7250124a9741
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_ff.Thm_GlobalTheory_TieStd_unip_le_unipFlag
 -- name    : GlobalTheory.TieStd.unip_le_unipFlag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T19:14:45.691787+00:00
 -- url     : https://prove2.me/theorems/1dff6764-1e48-51c6-be72-9503574ae905

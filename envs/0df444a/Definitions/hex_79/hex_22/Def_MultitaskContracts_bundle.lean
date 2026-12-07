@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_79.hex_22.Def_MultitaskContracts_bundle
 -- name    : MultitaskContracts_bundle
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T22:30:42.906624+00:00
 -- url     : https://prove2.me/theorems/79220004-8bf4-433b-ba03-922c5fa03406
 -- title:

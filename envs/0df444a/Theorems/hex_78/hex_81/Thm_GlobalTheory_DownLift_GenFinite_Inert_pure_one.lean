@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_81.Thm_GlobalTheory_DownLift_GenFinite_Inert_pure_one
 -- name    : GlobalTheory.DownLift.GenFinite.Inert.pure_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:30:04.398047+00:00
 -- url     : https://prove2.me/theorems/788135ef-46af-5a0b-8cf7-e517e18bb715

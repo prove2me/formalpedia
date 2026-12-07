@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_16.hex_39.Def_DynTargetMV_Market_RightContSqInt
 -- name    : DynTargetMV_Market_RightContSqInt
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:39:53.079144+00:00
 -- url     : https://prove2.me/theorems/16399863-d182-426a-a66d-8a8984789b3f
 -- title:

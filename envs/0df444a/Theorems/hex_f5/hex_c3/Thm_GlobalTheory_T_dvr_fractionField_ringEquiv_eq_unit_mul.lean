@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_c3.Thm_GlobalTheory_T_dvr_fractionField_ringEquiv_eq_unit_mul
 -- name    : GlobalTheory.T.dvr_fractionField_ringEquiv_eq_unit_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:03:54.687187+00:00
 -- url     : https://prove2.me/theorems/f5c35f0f-cdbd-5777-9180-4648f4479be5

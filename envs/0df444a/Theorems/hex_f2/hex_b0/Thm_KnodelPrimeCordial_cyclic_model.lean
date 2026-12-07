@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f2.hex_b0.Thm_KnodelPrimeCordial_cyclic_model
 -- name    : KnodelPrimeCordial.cyclic_model
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-12T06:01:40.932266+00:00
 -- url     : https://prove2.me/theorems/f2b0db6e-363e-437e-b2c1-0ae83a7d8462
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1b.hex_24.Def_HayashiHoeffding_nonnegProj
 -- name    : HayashiHoeffding_nonnegProj
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T03:14:30.69936+00:00
 -- url     : https://prove2.me/theorems/1b248050-86f4-479b-aaa6-98c88687c770
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ce.hex_b7.Def_DynEdgeOrient_Orientation
 -- name    : DynEdgeOrient_Orientation
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:35:58.292658+00:00
 -- url     : https://prove2.me/theorems/ceb7e1e5-655b-4345-9fa7-16eca16fe661
 -- title:

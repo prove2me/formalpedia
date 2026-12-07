@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_db.hex_64.Thm_GraphonCheeger_Supplement_theorem_4_16
 -- name    : GraphonCheeger.Supplement.theorem_4_16
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:32:46.046967+00:00
 -- url     : https://prove2.me/theorems/db645faf-cafe-46a7-b103-1c98a62794f7
 -- title:

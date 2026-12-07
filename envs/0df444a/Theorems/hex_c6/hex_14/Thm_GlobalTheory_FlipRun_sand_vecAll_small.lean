@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_14.Thm_GlobalTheory_FlipRun_sand_vecAll_small
 -- name    : GlobalTheory.FlipRun.sand_vecAll_small
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:32:23.487615+00:00
 -- url     : https://prove2.me/theorems/c614d172-fd40-512c-9725-439fc0c62c22

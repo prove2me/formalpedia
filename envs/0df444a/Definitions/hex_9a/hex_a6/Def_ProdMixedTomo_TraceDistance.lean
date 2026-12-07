@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9a.hex_a6.Def_ProdMixedTomo_TraceDistance
 -- name    : ProdMixedTomo_TraceDistance
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:15:04.265713+00:00
 -- url     : https://prove2.me/theorems/9aa6e0a8-9ba4-46d0-ab36-aa9bc3497fde
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_40.hex_aa.Def_GreedyReusableNet_IndepSystemAssumption
 -- name    : GreedyReusableNet_IndepSystemAssumption
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:34:46.332216+00:00
 -- url     : https://prove2.me/theorems/40aaac8e-7b19-42e8-b76b-bc14e83184d3
 -- title:

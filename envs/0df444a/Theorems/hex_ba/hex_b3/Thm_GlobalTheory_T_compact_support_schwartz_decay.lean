@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_b3.Thm_GlobalTheory_T_compact_support_schwartz_decay
 -- name    : GlobalTheory.T.compact_support_schwartz_decay
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:05:10.072584+00:00
 -- url     : https://prove2.me/theorems/bab308cf-ed6d-5d33-913d-485de901db09

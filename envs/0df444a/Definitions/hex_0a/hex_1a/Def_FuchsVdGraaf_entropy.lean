@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0a.hex_1a.Def_FuchsVdGraaf_entropy
 -- name    : FuchsVdGraaf_entropy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T03:14:18.405363+00:00
 -- url     : https://prove2.me/theorems/0a1ac233-a4d1-49c2-9ac0-75a176704741
 -- title:

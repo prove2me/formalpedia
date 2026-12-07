@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2f.hex_ab.Def_SponsoredAssort_utility
 -- name    : SponsoredAssort_utility
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:51:01.942758+00:00
 -- url     : https://prove2.me/theorems/2fab9a4b-09f3-4c2e-bf51-f5ba523a8827
 -- title:

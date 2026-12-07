@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ae.hex_64.Thm_DynHaussler_lemma_34
 -- name    : DynHaussler.lemma_34
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:37:01.893224+00:00
 -- url     : https://prove2.me/theorems/ae6464a1-da7e-481b-ae6c-9f4a9f024032
 -- title:

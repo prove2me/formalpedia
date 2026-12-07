@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9b.hex_10.Def_FDivToolkit_Fh
 -- name    : FDivToolkit_Fh
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:21:09.640123+00:00
 -- url     : https://prove2.me/theorems/9b10c9c9-1240-449c-a3de-77f0cd4fccfc
 -- title:

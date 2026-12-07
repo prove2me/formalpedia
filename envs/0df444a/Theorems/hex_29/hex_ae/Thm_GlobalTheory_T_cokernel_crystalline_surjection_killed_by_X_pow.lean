@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_ae.Thm_GlobalTheory_T_cokernel_crystalline_surjection_killed_by_X_pow
 -- name    : GlobalTheory.T.cokernel_crystalline_surjection_killed_by_X_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T19:02:18.386826+00:00
 -- url     : https://prove2.me/theorems/29ae5814-cfbe-58c4-b228-1d9c46260157

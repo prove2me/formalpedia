@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a2.hex_19.Def_MinSumClust_alg7
 -- name    : MinSumClust_alg7
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:52:19.573877+00:00
 -- url     : https://prove2.me/theorems/a219af9f-b679-46f5-b10f-7de0767a7fdb
 -- title:

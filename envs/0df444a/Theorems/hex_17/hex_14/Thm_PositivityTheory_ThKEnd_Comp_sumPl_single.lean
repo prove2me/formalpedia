@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_14.Thm_PositivityTheory_ThKEnd_Comp_sumPl_single
 -- name    : PositivityTheory.ThKEnd.Comp.sumPl_single
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:34:03.198854+00:00
 -- url     : https://prove2.me/theorems/1714c70f-bca9-515b-a2ee-df120a9a828b

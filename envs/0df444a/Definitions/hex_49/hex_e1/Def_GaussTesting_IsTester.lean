@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_49.hex_e1.Def_GaussTesting_IsTester
 -- name    : GaussTesting_IsTester
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T17:00:50.932209+00:00
 -- url     : https://prove2.me/theorems/49e1d15b-4761-4c73-835d-9ab5bd187d16
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_31.hex_ff.Thm_DelaunayStretch_theorem_1_stretch_factor
 -- name    : DelaunayStretch.theorem_1_stretch_factor
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T02:50:37.259902+00:00
 -- url     : https://prove2.me/theorems/31ff71d7-3e4c-4667-b5b6-b440e25797ab
 -- title:

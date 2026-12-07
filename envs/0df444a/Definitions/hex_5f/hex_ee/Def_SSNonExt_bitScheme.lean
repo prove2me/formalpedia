@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5f.hex_ee.Def_SSNonExt_bitScheme
 -- name    : SSNonExt_bitScheme
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T05:58:25.928056+00:00
 -- url     : https://prove2.me/theorems/5fee16da-012e-4cea-aff0-a28d13bfeaea
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_32.Thm_GlobalTheory_SplitDictHerm_compFin_smul_inclR
 -- name    : GlobalTheory.SplitDictHerm.compFin_smul_inclR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:03:40.783801+00:00
 -- url     : https://prove2.me/theorems/2132d664-36f0-5af2-88d7-5f0c5793e1d8

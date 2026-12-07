@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_aa.Thm_GlobalTheory_LiftScalarL_isLiftDataC_base
 -- name    : GlobalTheory.LiftScalarL.isLiftDataC_base
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:44:08.655681+00:00
 -- url     : https://prove2.me/theorems/7daae3aa-f09f-5c14-9310-bc74343c9663

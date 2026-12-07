@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_02.hex_1d.Thm_GyoriLovasz_theorem_1
 -- name    : GyoriLovasz.theorem_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:52:39.509009+00:00
 -- url     : https://prove2.me/theorems/021d7aca-f109-488f-9258-3b945094b4e1
 -- title:

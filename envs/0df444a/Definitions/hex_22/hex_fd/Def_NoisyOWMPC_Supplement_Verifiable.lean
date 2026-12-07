@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_22.hex_fd.Def_NoisyOWMPC_Supplement_Verifiable
 -- name    : NoisyOWMPC_Supplement_Verifiable
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:00:15.765195+00:00
 -- url     : https://prove2.me/theorems/22fdda20-1486-40d3-bc3c-9f8e5b5e03fa
 -- title:

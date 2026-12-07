@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_3d.Thm_GlobalTheory_EX_exists_isCoord
 -- name    : GlobalTheory.EX.exists_isCoord
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:34:53.927626+00:00
 -- url     : https://prove2.me/theorems/aa3daa16-7837-5c38-95c5-37b2e5afba8e

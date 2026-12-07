@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_bd.hex_0f.Thm_MonoTestDAG_yellow_region
 -- name    : MonoTestDAG.yellow_region
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:10:55.300962+00:00
 -- url     : https://prove2.me/theorems/bd0fd70d-fc36-4103-9393-7fd6d2e83b29
 -- title:

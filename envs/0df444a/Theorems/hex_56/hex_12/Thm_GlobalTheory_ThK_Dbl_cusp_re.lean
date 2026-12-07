@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_12.Thm_GlobalTheory_ThK_Dbl_cusp_re
 -- name    : GlobalTheory.ThK.Dbl.cusp_re
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:16:59.54009+00:00
 -- url     : https://prove2.me/theorems/561228fa-a3c1-5d99-9ee8-97c465b7b88a

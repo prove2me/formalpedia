@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_19.Thm_GlobalTheory_T_realBesselSubgroup_acts_frame_upperUnitriangular
 -- name    : GlobalTheory.T.realBesselSubgroup_acts_frame_upperUnitriangular
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:10:05.282126+00:00
 -- url     : https://prove2.me/theorems/a2195ef6-14a3-5fdf-a3bf-380720494517

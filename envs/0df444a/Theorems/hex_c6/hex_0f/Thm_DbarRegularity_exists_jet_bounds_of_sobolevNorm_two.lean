@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_0f.Thm_DbarRegularity_exists_jet_bounds_of_sobolevNorm_two
 -- name    : DbarRegularity.exists_jet_bounds_of_sobolevNorm_two
--- status  : Open
+-- status  : Proved
 -- author  : @Mazecto
 -- created : 2026-12-05T23:49:59.876126+00:00
 -- url     : https://prove2.me/theorems/c60f1968-14d2-5d81-9b86-d230555779d8

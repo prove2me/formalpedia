@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e4.hex_8b.Def_ConvexRMDP_Supplement_Assumption61
 -- name    : ConvexRMDP_Supplement_Assumption61
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T01:54:18.95699+00:00
 -- url     : https://prove2.me/theorems/e48bdffd-0931-5821-a610-353a77877e22
 -- title:

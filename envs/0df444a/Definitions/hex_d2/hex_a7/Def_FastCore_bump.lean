@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d2.hex_a7.Def_FastCore_bump
 -- name    : FastCore_bump
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:28:43.513314+00:00
 -- url     : https://prove2.me/theorems/d2a7b326-9e89-479d-a31d-8eed2517840e
 -- title:

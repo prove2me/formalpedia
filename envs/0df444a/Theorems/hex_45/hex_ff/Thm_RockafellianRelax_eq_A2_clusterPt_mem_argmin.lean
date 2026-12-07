@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_45.hex_ff.Thm_RockafellianRelax_eq_A2_clusterPt_mem_argmin
 -- name    : RockafellianRelax.eq_A2_clusterPt_mem_argmin
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:37:20.076869+00:00
 -- url     : https://prove2.me/theorems/45ff8bfc-8bb1-4d2f-87d5-86310004a409
 -- title:

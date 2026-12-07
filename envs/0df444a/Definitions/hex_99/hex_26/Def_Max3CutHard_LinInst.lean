@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_99.hex_26.Def_Max3CutHard_LinInst
 -- name    : Max3CutHard_LinInst
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:43:45.199034+00:00
 -- url     : https://prove2.me/theorems/99269ee8-9267-4701-bda7-8e2254115ace
 -- title:

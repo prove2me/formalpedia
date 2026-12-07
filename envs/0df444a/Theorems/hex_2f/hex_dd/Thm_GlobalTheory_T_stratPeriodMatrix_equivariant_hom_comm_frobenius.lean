@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_dd.Thm_GlobalTheory_T_stratPeriodMatrix_equivariant_hom_comm_frobenius
 -- name    : GlobalTheory.T.stratPeriodMatrix_equivariant_hom_comm_frobenius
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:09:32.771049+00:00
 -- url     : https://prove2.me/theorems/2fdd214c-422d-524c-ae9a-81007e6a6340

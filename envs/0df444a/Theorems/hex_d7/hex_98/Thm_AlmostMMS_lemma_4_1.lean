@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d7.hex_98.Thm_AlmostMMS_lemma_4_1
 -- name    : AlmostMMS.lemma_4_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:49:48.577259+00:00
 -- url     : https://prove2.me/theorems/d7989afb-96c0-473d-abff-eb71f224a2ca
 -- title:

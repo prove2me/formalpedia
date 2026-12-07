@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_78.hex_d3.Def_SATotalCoeffLB_monoXY
 -- name    : SATotalCoeffLB_monoXY
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:19:06.992416+00:00
 -- url     : https://prove2.me/theorems/78d32704-a575-4f89-8fd3-0afef64beaa3
 -- title:

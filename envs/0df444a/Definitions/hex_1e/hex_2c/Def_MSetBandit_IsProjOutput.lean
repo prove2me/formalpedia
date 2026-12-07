@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1e.hex_2c.Def_MSetBandit_IsProjOutput
 -- name    : MSetBandit_IsProjOutput
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:42:22.101056+00:00
 -- url     : https://prove2.me/theorems/1e2c0a75-9ef4-41dd-a11f-4bcf84e69e8f
 -- title:

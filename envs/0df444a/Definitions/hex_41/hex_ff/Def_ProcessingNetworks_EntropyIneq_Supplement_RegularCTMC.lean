@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_41.hex_ff.Def_ProcessingNetworks_EntropyIneq_Supplement_RegularCTMC
 -- name    : ProcessingNetworks_EntropyIneq_Supplement_RegularCTMC
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T01:07:28.45896+00:00
 -- url     : https://prove2.me/theorems/41ff0c81-5ce9-4dcf-b353-5776d17c2ebf
 -- title:

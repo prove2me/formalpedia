@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4f.hex_97.Def_MantriCVQ_Supplement_nodeValNoisy
 -- name    : MantriCVQ_Supplement_nodeValNoisy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:03:29.394364+00:00
 -- url     : https://prove2.me/theorems/4f97d746-ffc3-4a7f-a83a-1c0ed1009c28
 -- title:

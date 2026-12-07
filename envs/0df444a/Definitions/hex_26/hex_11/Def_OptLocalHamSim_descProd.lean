@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_26.hex_11.Def_OptLocalHamSim_descProd
 -- name    : OptLocalHamSim_descProd
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:32:43.819803+00:00
 -- url     : https://prove2.me/theorems/26119300-798b-4043-899a-e3b977e897b9
 -- title:

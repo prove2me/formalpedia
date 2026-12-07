@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fe.hex_e5.Def_RBMSensitivity_SimpleCone_visitTime
 -- name    : RBMSensitivity_SimpleCone_visitTime
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:31:26.328114+00:00
 -- url     : https://prove2.me/theorems/fee57f53-445a-494b-ac4b-17133abda242
 -- title:

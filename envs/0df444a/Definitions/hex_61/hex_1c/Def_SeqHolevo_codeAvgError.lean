@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_61.hex_1c.Def_SeqHolevo_codeAvgError
 -- name    : SeqHolevo_codeAvgError
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T18:01:09.286891+00:00
 -- url     : https://prove2.me/theorems/611cc2ea-765b-4b9d-9cef-a2107f440118
 -- title:

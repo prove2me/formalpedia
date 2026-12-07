@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_fa.Thm_GlobalTheory_StringRepresentationDecomposition_local_global_compat_of_adm
 -- name    : GlobalTheory.StringRepresentationDecomposition.local_global_compat_of_adm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T19:05:24.56518+00:00
 -- url     : https://prove2.me/theorems/ddfaaa17-8eff-528c-a9e8-af29f39873f7

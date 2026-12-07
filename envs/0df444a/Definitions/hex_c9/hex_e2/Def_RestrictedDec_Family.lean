@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c9.hex_e2.Def_RestrictedDec_Family
 -- name    : RestrictedDec_Family
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:52:08.089194+00:00
 -- url     : https://prove2.me/theorems/c9e25d38-41fc-4379-a21c-04d41864987b
 -- title:

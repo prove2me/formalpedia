@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_02.hex_d9.Def_MemQueryFeas_advance
 -- name    : MemQueryFeas_advance
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:33:45.776507+00:00
 -- url     : https://prove2.me/theorems/02d91074-21f1-4c1a-913f-1a7c5b60b4c0
 -- title:

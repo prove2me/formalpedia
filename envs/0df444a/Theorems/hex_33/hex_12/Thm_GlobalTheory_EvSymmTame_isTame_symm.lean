@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_12.Thm_GlobalTheory_EvSymmTame_isTame_symm
 -- name    : GlobalTheory.EvSymmTame.isTame_symm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:13:36.003222+00:00
 -- url     : https://prove2.me/theorems/33128029-9835-5e02-b595-1c74d521f816

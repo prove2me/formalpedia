@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6d.hex_de.Def_DoublyEffIP_Supplement_winStep
 -- name    : DoublyEffIP_Supplement_winStep
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:38:31.352967+00:00
 -- url     : https://prove2.me/theorems/6dded5e2-49cd-4b53-a0a8-32cfe422089f
 -- title:

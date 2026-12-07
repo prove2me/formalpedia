@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_bc.Thm_UpperTheory_ConvolutionTheory_R2_datNeg
 -- name    : UpperTheory.ConvolutionTheory.R2.datNeg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:35:25.327181+00:00
 -- url     : https://prove2.me/theorems/c3bccec1-e0d2-5f26-8abc-42a1fc019a90

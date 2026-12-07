@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_17.hex_c0.Def_SampleMechDesign_Supplement_amaProfit
 -- name    : SampleMechDesign_Supplement_amaProfit
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-26T22:45:23.696483+00:00
 -- url     : https://prove2.me/theorems/17c09888-7dee-50da-8b31-aef458b184f4
 -- title:

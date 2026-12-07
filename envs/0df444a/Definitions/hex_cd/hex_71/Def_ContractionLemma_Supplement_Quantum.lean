@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cd.hex_71.Def_ContractionLemma_Supplement_Quantum
 -- name    : ContractionLemma_Supplement_Quantum
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:19:03.383336+00:00
 -- url     : https://prove2.me/theorems/cd71e4b6-9b12-495f-8609-a26cab898645
 -- title:

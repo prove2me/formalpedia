@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4b.hex_1a.Def_RobustQSC_infMu
 -- name    : RobustQSC_infMu
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:48:24.346963+00:00
 -- url     : https://prove2.me/theorems/4b1a0f21-22cb-4e54-ad9e-0a2272b70674
 -- title:

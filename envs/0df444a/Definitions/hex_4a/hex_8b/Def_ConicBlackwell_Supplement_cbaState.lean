@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4a.hex_8b.Def_ConicBlackwell_Supplement_cbaState
 -- name    : ConicBlackwell_Supplement_cbaState
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T01:45:18.004849+00:00
 -- url     : https://prove2.me/theorems/4a8b00cc-970b-4c30-b5c4-fda58d2b430a
 -- title:

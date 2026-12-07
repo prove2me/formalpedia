@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_2c.Thm_GlobalTheory_FockSubstComm_low_comm
 -- name    : GlobalTheory.FockSubstComm.low_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:39:49.784725+00:00
 -- url     : https://prove2.me/theorems/5f2c500b-73a7-5644-80b8-5fa93f3af57a

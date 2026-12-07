@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_94.hex_06.Thm_CloudCostOpt_dp_recursion
 -- name    : CloudCostOpt.dp_recursion
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T12:05:22.080631+00:00
 -- url     : https://prove2.me/theorems/9406aaaa-59c8-40fa-b114-3ecd30f2a6cb
 -- title:

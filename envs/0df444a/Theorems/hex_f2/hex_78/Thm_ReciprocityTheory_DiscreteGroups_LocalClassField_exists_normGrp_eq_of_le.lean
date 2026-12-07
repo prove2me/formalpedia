@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_78.Thm_ReciprocityTheory_DiscreteGroups_LocalClassField_exists_normGrp_eq_of_le
 -- name    : ReciprocityTheory.DiscreteGroups.LocalClassField.exists_normGrp_eq_of_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:37:11.423951+00:00
 -- url     : https://prove2.me/theorems/f2788435-3c0d-5b7f-bbd8-3505256f63f9

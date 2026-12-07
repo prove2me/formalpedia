@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ad.hex_1b.Def_AC02Frege_Supplement_ResPC
 -- name    : AC02Frege_Supplement_ResPC
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T19:55:57.690208+00:00
 -- url     : https://prove2.me/theorems/ad1bc0a3-f985-4d17-b4c9-ada1e63714ea
 -- title:

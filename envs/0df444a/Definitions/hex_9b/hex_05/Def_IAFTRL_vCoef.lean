@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9b.hex_05.Def_IAFTRL_vCoef
 -- name    : IAFTRL_vCoef
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:44:41.650696+00:00
 -- url     : https://prove2.me/theorems/9b0598e3-66ff-4215-ac83-055a4be6ae4d
 -- title:

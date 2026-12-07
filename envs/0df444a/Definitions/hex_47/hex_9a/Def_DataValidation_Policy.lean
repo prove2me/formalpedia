@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_47.hex_9a.Def_DataValidation_Policy
 -- name    : DataValidation_Policy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:47:47.266083+00:00
 -- url     : https://prove2.me/theorems/479acbf7-bd5a-4db8-ae09-ccf62494f557
 -- title:

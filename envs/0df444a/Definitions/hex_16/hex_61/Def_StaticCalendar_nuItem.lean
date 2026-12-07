@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_16.hex_61.Def_StaticCalendar_nuItem
 -- name    : StaticCalendar_nuItem
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T04:26:52.351407+00:00
 -- url     : https://prove2.me/theorems/16610c30-610c-48d7-9b0b-6dbf29ff8e0a
 -- title:

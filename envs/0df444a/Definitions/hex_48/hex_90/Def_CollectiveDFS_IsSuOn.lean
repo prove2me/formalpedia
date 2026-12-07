@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_48.hex_90.Def_CollectiveDFS_IsSuOn
 -- name    : CollectiveDFS_IsSuOn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T16:01:13.109266+00:00
 -- url     : https://prove2.me/theorems/4890cfee-7066-4e23-ba54-997a1d87f393
 -- title:

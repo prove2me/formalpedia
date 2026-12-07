@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a1.hex_79.Def_AvoidPlast_relHamming
 -- name    : AvoidPlast_relHamming
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:37:27.72954+00:00
 -- url     : https://prove2.me/theorems/a1797ac1-032a-43ef-a314-cede595f838d
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_50.hex_fb.Thm_DotySW_Deranged_finrank_walledBrauerAlgebra
 -- name    : DotySW.Deranged.finrank_walledBrauerAlgebra
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:32:47.038746+00:00
 -- url     : https://prove2.me/theorems/50fb65bd-36eb-4a53-aac4-32c3e945c889
 -- title:

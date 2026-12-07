@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_2b.Thm_GlobalTheory_SiegelTorusMat_eq_of_scales
 -- name    : GlobalTheory.SiegelTorusMat.eq_of_scales
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:58:33.678373+00:00
 -- url     : https://prove2.me/theorems/952b3515-08ed-5c69-8a52-4d5cc1a16ac1

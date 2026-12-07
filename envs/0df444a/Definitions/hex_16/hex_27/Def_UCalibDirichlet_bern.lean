@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_16.hex_27.Def_UCalibDirichlet_bern
 -- name    : UCalibDirichlet_bern
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:24:10.275789+00:00
 -- url     : https://prove2.me/theorems/16277285-7d29-4347-b9cb-38b84fac6ced
 -- title:

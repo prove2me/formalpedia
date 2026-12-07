@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_06.hex_ef.Thm_RobustQSC_completeness_accOp
 -- name    : RobustQSC.completeness_accOp
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:51:01.914204+00:00
 -- url     : https://prove2.me/theorems/06efd2fa-135f-4e73-8302-46d62518309c
 -- title:

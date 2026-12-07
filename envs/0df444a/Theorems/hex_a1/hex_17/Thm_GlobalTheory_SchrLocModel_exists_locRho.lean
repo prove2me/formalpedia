@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_17.Thm_GlobalTheory_SchrLocModel_exists_locRho
 -- name    : GlobalTheory.SchrLocModel.exists_locRho
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:56:39.060651+00:00
 -- url     : https://prove2.me/theorems/a117a61c-595b-57c4-9e2c-49ec81ab4a2b

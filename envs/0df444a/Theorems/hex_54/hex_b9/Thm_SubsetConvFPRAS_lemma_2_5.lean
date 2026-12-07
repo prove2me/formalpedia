@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_54.hex_b9.Thm_SubsetConvFPRAS_lemma_2_5
 -- name    : SubsetConvFPRAS.lemma_2_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:21:50.804103+00:00
 -- url     : https://prove2.me/theorems/54b9db53-17fd-4b07-8683-aa0945e85207
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f0.hex_d4.Def_PrettyGoodShadow_obs
 -- name    : PrettyGoodShadow_obs
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:21:23.373266+00:00
 -- url     : https://prove2.me/theorems/f0d4a4ae-fc27-4a98-adcc-205dc05c0d58
 -- title:

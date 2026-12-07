@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1d.hex_46.Thm_TermCycDich_Supplement_theorem_5_2
 -- name    : TermCycDich.Supplement.theorem_5_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:53:25.731208+00:00
 -- url     : https://prove2.me/theorems/1d4680de-984c-42fb-83cc-42762342fa07
 -- title:

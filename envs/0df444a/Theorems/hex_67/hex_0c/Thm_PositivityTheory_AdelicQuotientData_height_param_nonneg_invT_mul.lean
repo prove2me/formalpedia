@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_0c.Thm_PositivityTheory_AdelicQuotientData_height_param_nonneg_invT_mul
 -- name    : PositivityTheory.AdelicQuotientData.height_param_nonneg.invT_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:30:55.996099+00:00
 -- url     : https://prove2.me/theorems/670c3ac6-a609-55fd-803e-db1eac0275bb

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cc.hex_14.Def_DoublingMST_ddim
 -- name    : DoublingMST_ddim
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:26:09.718928+00:00
 -- url     : https://prove2.me/theorems/cc146b58-382b-4351-b8b3-d9da80a772d5
 -- title:

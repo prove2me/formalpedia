@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9f.hex_b9.Thm_IncrementalER_lemma_3_8
 -- name    : IncrementalER.lemma_3_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T17:08:03.067111+00:00
 -- url     : https://prove2.me/theorems/9fb966d5-3fc3-4f66-9c65-c911df73063f
 -- title:

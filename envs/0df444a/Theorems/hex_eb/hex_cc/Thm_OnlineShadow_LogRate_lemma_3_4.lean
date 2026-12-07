@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_eb.hex_cc.Thm_OnlineShadow_LogRate_lemma_3_4
 -- name    : OnlineShadow.LogRate.lemma_3_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T04:11:52.458464+00:00
 -- url     : https://prove2.me/theorems/ebccc9e6-6156-4812-a283-03c937ea9609
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_ab.Thm_GlobalTheory_T_linearModel_heisenbergOperators_translation_char
 -- name    : GlobalTheory.T.linearModel_heisenbergOperators_translation_char
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T07:22:29.216049+00:00
 -- url     : https://prove2.me/theorems/faabc478-9945-5e14-aed5-762d617330da

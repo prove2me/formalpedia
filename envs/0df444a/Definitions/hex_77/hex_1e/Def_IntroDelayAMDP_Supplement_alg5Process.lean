@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_77.hex_1e.Def_IntroDelayAMDP_Supplement_alg5Process
 -- name    : IntroDelayAMDP_Supplement_alg5Process
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:50:48.122194+00:00
 -- url     : https://prove2.me/theorems/771e027f-11a1-4b9f-a6af-e1ac1b31dba8
 -- title:

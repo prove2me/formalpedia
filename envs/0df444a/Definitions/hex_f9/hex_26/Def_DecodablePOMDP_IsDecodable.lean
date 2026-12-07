@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f9.hex_26.Def_DecodablePOMDP_IsDecodable
 -- name    : DecodablePOMDP_IsDecodable
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:24:03.754146+00:00
 -- url     : https://prove2.me/theorems/f926dab3-ec44-41ca-a381-59e4955431fc
 -- title:

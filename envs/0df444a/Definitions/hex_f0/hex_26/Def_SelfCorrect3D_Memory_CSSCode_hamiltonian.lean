@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f0.hex_26.Def_SelfCorrect3D_Memory_CSSCode_hamiltonian
 -- name    : SelfCorrect3D_Memory_CSSCode_hamiltonian
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:34:12.614717+00:00
 -- url     : https://prove2.me/theorems/f026c26a-d4d6-42ef-936b-026850b4fcc2
 -- title:

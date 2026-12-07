@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e8.hex_3f.Thm_QDSGibbs_theorem_4_4
 -- name    : QDSGibbs.theorem_4_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:36:19.597829+00:00
 -- url     : https://prove2.me/theorems/e83fb3c1-b346-4625-ae02-eb26eb3cced3
 -- title:

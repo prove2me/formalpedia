@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_60.hex_22.Thm_DimFreeShadow_lemma_b_2
 -- name    : DimFreeShadow.lemma_b_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:04:34.119899+00:00
 -- url     : https://prove2.me/theorems/60228083-863c-4cc2-abf0-470e69b789b6
 -- title:

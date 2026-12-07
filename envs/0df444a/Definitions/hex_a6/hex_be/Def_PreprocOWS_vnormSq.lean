@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a6.hex_be.Def_PreprocOWS_vnormSq
 -- name    : PreprocOWS_vnormSq
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:17:28.997291+00:00
 -- url     : https://prove2.me/theorems/a6be6065-41b1-4a4b-9376-c1e78e79a40c
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7d.hex_44.Thm_MatroidOptGame_Supplement_theorem_15
 -- name    : MatroidOptGame.Supplement.theorem_15
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:57:29.294703+00:00
 -- url     : https://prove2.me/theorems/7d447221-31fa-4ae8-89b2-88170b3849d1
 -- title:

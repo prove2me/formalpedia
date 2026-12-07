@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a2.hex_a4.Thm_CalibeatBandit_Supplement_theorem_4_1
 -- name    : CalibeatBandit.Supplement.theorem_4_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:32:19.882177+00:00
 -- url     : https://prove2.me/theorems/a2a46cbd-0e89-471e-a037-e0e0df2abc7d
 -- title:

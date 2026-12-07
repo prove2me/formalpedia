@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d3.hex_af.Thm_EulerianLE_theorem_8
 -- name    : EulerianLE.theorem_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:58:32.270431+00:00
 -- url     : https://prove2.me/theorems/d3afdab9-3a95-4642-8fd1-3f1dc298c153
 -- title:

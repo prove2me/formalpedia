@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d3.hex_75.Thm_PreservePast_lemma_5
 -- name    : PreservePast.lemma_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T10:40:21.371288+00:00
 -- url     : https://prove2.me/theorems/d3757e42-0ce3-40f5-b626-a003d7a6ef22
 -- title:

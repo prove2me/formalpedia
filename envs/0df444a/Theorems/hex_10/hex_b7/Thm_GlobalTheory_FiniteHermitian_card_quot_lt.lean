@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_b7.Thm_GlobalTheory_FiniteHermitian_card_quot_lt
 -- name    : GlobalTheory.FiniteHermitian.card_quot_lt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:33:58.36023+00:00
 -- url     : https://prove2.me/theorems/10b751c8-6681-5d31-a9fa-59c9889def96

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1c.hex_e1.Def_L22EigEst_QueryPlan
 -- name    : L22EigEst_QueryPlan
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T06:12:01.72072+00:00
 -- url     : https://prove2.me/theorems/1ce17af0-48b8-41a3-8f8d-285c511b95c9
 -- title:

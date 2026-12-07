@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_12.hex_ef.Def_ARTreeCover_HST
 -- name    : ARTreeCover_HST
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:51:59.749544+00:00
 -- url     : https://prove2.me/theorems/12efbff1-ea31-47c5-8bd0-e5e89fa3d7f7
 -- title:

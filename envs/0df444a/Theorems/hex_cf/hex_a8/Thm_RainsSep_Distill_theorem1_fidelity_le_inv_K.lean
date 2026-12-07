@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_cf.hex_a8.Thm_RainsSep_Distill_theorem1_fidelity_le_inv_K
 -- name    : RainsSep.Distill.theorem1_fidelity_le_inv_K
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T15:58:39.89517+00:00
 -- url     : https://prove2.me/theorems/cfa8273c-7bf8-4483-b350-65820166157e
 -- title:

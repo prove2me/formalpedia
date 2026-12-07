@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1b.hex_3f.Def_MatroidOptGame_Strategy
 -- name    : MatroidOptGame_Strategy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:49:49.922771+00:00
 -- url     : https://prove2.me/theorems/1b3f99a2-f9f5-4df4-a846-6745a9e15bf1
 -- title:

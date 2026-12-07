@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_26.Thm_PositivityTheory_AdelicQuotientData_PKLt1_unipotent_zero_mul
 -- name    : PositivityTheory.AdelicQuotientData.PKLt1.unipotent_zero_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:29:54.436145+00:00
 -- url     : https://prove2.me/theorems/9526c2e5-afe1-5e16-94d3-64bbbbc2a014

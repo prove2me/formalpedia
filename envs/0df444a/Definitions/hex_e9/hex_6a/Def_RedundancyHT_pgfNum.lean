@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e9.hex_6a.Def_RedundancyHT_pgfNum
 -- name    : RedundancyHT_pgfNum
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:26:26.043982+00:00
 -- url     : https://prove2.me/theorems/e96ae298-9d5d-433f-a99c-c065ea6cb4e9
 -- title:

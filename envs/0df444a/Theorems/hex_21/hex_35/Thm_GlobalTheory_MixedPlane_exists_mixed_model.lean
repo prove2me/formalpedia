@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_35.Thm_GlobalTheory_MixedPlane_exists_mixed_model
 -- name    : GlobalTheory.MixedPlane.exists_mixed_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:50:35.497611+00:00
 -- url     : https://prove2.me/theorems/2135ee3d-1d1e-5c19-ba5f-334baad72216

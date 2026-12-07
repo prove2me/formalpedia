@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7c.hex_d7.Def_SubexpPrimes_Supplement_IsLeastOrNone
 -- name    : SubexpPrimes_Supplement_IsLeastOrNone
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:45:50.982859+00:00
 -- url     : https://prove2.me/theorems/7cd78fbf-2565-4699-9db2-62d15c50bdeb
 -- title:

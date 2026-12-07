@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_66.hex_31.Def_ParamSDPTraj_outerLimit
 -- name    : ParamSDPTraj_outerLimit
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:11:44.545277+00:00
 -- url     : https://prove2.me/theorems/66319860-3028-4706-a4d7-87253ab9e5b5
 -- title:

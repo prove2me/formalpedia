@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3b.hex_66.Def_LocalDOvS_SUS_stopTime
 -- name    : LocalDOvS_SUS_stopTime
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:26:45.091986+00:00
 -- url     : https://prove2.me/theorems/3b66a0f7-8f50-4ae1-96c5-fe53f362486f
 -- title:

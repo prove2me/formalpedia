@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_62.Thm_UpperTheory_V_Af_CuspFin_sliceOp
 -- name    : UpperTheory.V.Af.CuspFin.sliceOp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:35:43.319984+00:00
 -- url     : https://prove2.me/theorems/dc6249e0-9450-52aa-8061-6267b10e451b

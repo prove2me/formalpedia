@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_17.hex_ad.Thm_ModFormPIR_Supplement_theorem_6_1
 -- name    : ModFormPIR.Supplement.theorem_6_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:48:49.583598+00:00
 -- url     : https://prove2.me/theorems/17adec23-3d39-4c4d-82c1-62ca59ea32ce
 -- title:

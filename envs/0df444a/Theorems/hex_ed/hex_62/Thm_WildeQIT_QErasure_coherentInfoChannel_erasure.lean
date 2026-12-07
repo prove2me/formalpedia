@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ed.hex_62.Thm_WildeQIT_QErasure_coherentInfoChannel_erasure
 -- name    : WildeQIT.QErasure.coherentInfoChannel_erasure
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T18:38:19.054618+00:00
 -- url     : https://prove2.me/theorems/ed62aa5d-9875-4dc7-b008-9dace5804347
 -- title:

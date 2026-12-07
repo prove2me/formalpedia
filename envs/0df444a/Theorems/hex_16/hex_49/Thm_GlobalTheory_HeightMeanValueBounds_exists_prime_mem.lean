@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_49.Thm_GlobalTheory_HeightMeanValueBounds_exists_prime_mem
 -- name    : GlobalTheory.HeightMeanValueBounds.exists_prime_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:41:31.710489+00:00
 -- url     : https://prove2.me/theorems/16497af7-bf26-55b7-9309-d2fcc4010c14

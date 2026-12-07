@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_77.hex_fd.Def_TransitoryQueue_IsStrongCoupling
 -- name    : TransitoryQueue_IsStrongCoupling
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:02:38.762982+00:00
 -- url     : https://prove2.me/theorems/77fd274f-4ff1-46d0-849e-a61eefbf5628
 -- title:

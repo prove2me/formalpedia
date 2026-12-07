@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_20.hex_f0.Def_SubmodSparsify_Machine
 -- name    : SubmodSparsify_Machine
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:21:45.322764+00:00
 -- url     : https://prove2.me/theorems/20f026ac-37c4-4c65-bcad-9bfa801d16aa
 -- title:

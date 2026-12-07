@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_07.hex_39.Def_ResAllocGaps_OnlinePolicy
 -- name    : ResAllocGaps_OnlinePolicy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:29:35.594105+00:00
 -- url     : https://prove2.me/theorems/0739caf0-4530-4725-83c0-f6157f62e4eb
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_00.hex_25.Def_MetricMinTest_geomProfile
 -- name    : MetricMinTest_geomProfile
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:04:57.162237+00:00
 -- url     : https://prove2.me/theorems/0025210a-360b-4658-bf8d-0b1a9b49017f
 -- title:

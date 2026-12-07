@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_15.hex_58.Thm_DQIShattered_theorem_2_4
 -- name    : DQIShattered.theorem_2_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T20:30:26.528566+00:00
 -- url     : https://prove2.me/theorems/15588daf-3e35-4172-a5f9-df85a346c2b3
 -- title:

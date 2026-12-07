@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_17.Thm_GlobalTheory_HL_TermOrbit_lat_inj
 -- name    : GlobalTheory.HL.TermOrbit.lat_inj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:35:32.544111+00:00
 -- url     : https://prove2.me/theorems/03170314-f699-5b09-b18e-b2c794b13052

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_70.hex_c6.Def_GaussPart_TraceEvents
 -- name    : GaussPart_TraceEvents
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:31:00.016724+00:00
 -- url     : https://prove2.me/theorems/70c6064c-a29f-40c4-8c49-2f8eb9a8cd38
 -- title:

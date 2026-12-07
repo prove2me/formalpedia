@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_21.Thm_GlobalTheory_SeriesTie_rd_good_model
 -- name    : GlobalTheory.SeriesTie.rd_good_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:57:48.018472+00:00
 -- url     : https://prove2.me/theorems/cb21da7b-c7d2-524b-863a-783a62f727cf

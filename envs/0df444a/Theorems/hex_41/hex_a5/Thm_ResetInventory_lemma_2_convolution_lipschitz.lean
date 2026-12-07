@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_41.hex_a5.Thm_ResetInventory_lemma_2_convolution_lipschitz
 -- name    : ResetInventory.lemma_2_convolution_lipschitz
 -- status  : Disproved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:19:42.711687+00:00
 -- url     : https://prove2.me/theorems/41a5c344-8d31-40c6-8284-cd9f0d66fe51
 -- title:

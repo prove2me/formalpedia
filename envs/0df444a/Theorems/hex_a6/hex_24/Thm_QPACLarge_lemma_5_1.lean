@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a6.hex_24.Thm_QPACLarge_lemma_5_1
 -- name    : QPACLarge.lemma_5_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:06:47.572185+00:00
 -- url     : https://prove2.me/theorems/a6244965-4355-4661-a5aa-e6692eb8c11f
 -- title:

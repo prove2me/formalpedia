@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ff.hex_a6.Def_RainsSep_Distill_pairPower
 -- name    : RainsSep_Distill_pairPower
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T15:56:16.211116+00:00
 -- url     : https://prove2.me/theorems/ffa67037-0d5a-4960-9997-49dc318e190f
 -- title:

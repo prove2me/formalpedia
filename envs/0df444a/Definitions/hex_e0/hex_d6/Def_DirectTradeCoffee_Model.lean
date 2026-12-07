@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e0.hex_d6.Def_DirectTradeCoffee_Model
 -- name    : DirectTradeCoffee_Model
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:50:40.830565+00:00
 -- url     : https://prove2.me/theorems/e0d6ca72-b9e5-4b73-b1b1-f4715882b25a
 -- title:

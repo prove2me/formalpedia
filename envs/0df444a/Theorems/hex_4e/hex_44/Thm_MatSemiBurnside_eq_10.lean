@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4e.hex_44.Thm_MatSemiBurnside_eq_10
 -- name    : MatSemiBurnside.eq_10
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:40:16.577268+00:00
 -- url     : https://prove2.me/theorems/4e44f65a-272e-4b56-853b-6c0a48e9ae10
 -- title:

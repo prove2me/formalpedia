@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_47.hex_c1.Def_RvsCert_Idx
 -- name    : RvsCert_Idx
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-12T06:39:42.028148+00:00
 -- url     : https://prove2.me/theorems/47c1321a-5de3-47d0-842a-7e8beda594d3
 -- title:

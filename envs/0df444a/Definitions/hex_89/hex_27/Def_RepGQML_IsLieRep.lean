@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_89.hex_27.Def_RepGQML_IsLieRep
 -- name    : RepGQML_IsLieRep
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:43:28.137204+00:00
 -- url     : https://prove2.me/theorems/89278310-1769-4fd8-85fd-ee3cc002252b
 -- title:

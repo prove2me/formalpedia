@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9b.hex_b6.Def_RestrictedDec_Supplement_Obs
 -- name    : RestrictedDec_Supplement_Obs
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T13:26:22.856821+00:00
 -- url     : https://prove2.me/theorems/9bb658a7-48bd-4f06-b728-e43b741acf98
 -- title:

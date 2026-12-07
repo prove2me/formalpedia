@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b8.hex_10.Def_LindbladShallow_encInst
 -- name    : LindbladShallow_encInst
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T04:21:03.585024+00:00
 -- url     : https://prove2.me/theorems/b810bf6b-d21c-4496-b081-8be7b09eb78d
 -- title:

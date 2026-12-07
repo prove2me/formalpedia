@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f3.hex_0d.Thm_BenignDegen_proposition_F_2
 -- name    : BenignDegen.proposition_F_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:57:19.788701+00:00
 -- url     : https://prove2.me/theorems/f30df868-7e90-4702-8d4a-f1c8768b89ce
 -- title:

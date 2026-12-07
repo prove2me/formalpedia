@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3d.hex_75.Def_RotationLadder_Protocol_ladderMeanCost
 -- name    : RotationLadder_Protocol_ladderMeanCost
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:37:38.504079+00:00
 -- url     : https://prove2.me/theorems/3d75e65d-6cf0-4553-aa59-a77f4ad87832
 -- title:

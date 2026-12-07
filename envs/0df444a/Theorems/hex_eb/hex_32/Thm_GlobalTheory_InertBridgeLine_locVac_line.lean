@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_32.Thm_GlobalTheory_InertBridgeLine_locVac_line
 -- name    : GlobalTheory.InertBridgeLine.locVac_line
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:28:03.49838+00:00
 -- url     : https://prove2.me/theorems/eb326dbb-a83f-5e74-b8e1-96336c5c32ed

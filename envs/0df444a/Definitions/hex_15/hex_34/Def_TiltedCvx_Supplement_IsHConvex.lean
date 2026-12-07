@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_15.hex_34.Def_TiltedCvx_Supplement_IsHConvex
 -- name    : TiltedCvx_Supplement_IsHConvex
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T13:23:45.440799+00:00
 -- url     : https://prove2.me/theorems/1534d3d0-ecf3-43a6-9d79-fa5c3e25af06
 -- title:

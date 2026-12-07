@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_63.Thm_GlobalTheory_T_isSchrodingerThetaDatum_add_adelicSchwartz
 -- name    : GlobalTheory.T.isSchrodingerThetaDatum_add_adelicSchwartz
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:08:15.74415+00:00
 -- url     : https://prove2.me/theorems/6e63b724-567e-54f5-8b66-5b784411445a

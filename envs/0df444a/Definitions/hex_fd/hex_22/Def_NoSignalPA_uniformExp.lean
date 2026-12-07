@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fd.hex_22.Def_NoSignalPA_uniformExp
 -- name    : NoSignalPA_uniformExp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T16:01:46.40355+00:00
 -- url     : https://prove2.me/theorems/fd22fb2c-e348-465c-bafe-57a6b16d410b
 -- title:

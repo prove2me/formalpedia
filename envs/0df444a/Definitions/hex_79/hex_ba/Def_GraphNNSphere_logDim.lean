@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_79.hex_ba.Def_GraphNNSphere_logDim
 -- name    : GraphNNSphere_logDim
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:37:11.634241+00:00
 -- url     : https://prove2.me/theorems/79badf8e-6873-4242-8cfa-efe82f8973fd
 -- title:

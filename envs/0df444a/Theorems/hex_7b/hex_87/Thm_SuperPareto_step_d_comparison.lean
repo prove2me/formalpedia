@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7b.hex_87.Thm_SuperPareto_step_d_comparison
 -- name    : SuperPareto.step_d_comparison
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:16:30.252756+00:00
 -- url     : https://prove2.me/theorems/7b87b6c7-1cf2-4e41-8d88-931b473c45af
 -- title:

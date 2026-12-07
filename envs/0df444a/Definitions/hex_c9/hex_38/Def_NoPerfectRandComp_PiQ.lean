@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c9.hex_38.Def_NoPerfectRandComp_PiQ
 -- name    : NoPerfectRandComp_PiQ
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:43:36.856012+00:00
 -- url     : https://prove2.me/theorems/c938f0dd-5e21-40c3-bb14-87085e77a84b
 -- title:

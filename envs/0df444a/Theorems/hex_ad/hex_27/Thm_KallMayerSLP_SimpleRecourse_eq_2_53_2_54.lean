@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ad.hex_27.Thm_KallMayerSLP_SimpleRecourse_eq_2_53_2_54
 -- name    : KallMayerSLP.SimpleRecourse.eq_2_53_2_54
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:13:18.733+00:00
 -- url     : https://prove2.me/theorems/ad279220-672f-413e-9ef2-0776698f1d00
 -- title:

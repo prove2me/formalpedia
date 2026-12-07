@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f2.hex_2c.Def_OnlineMatchFrameworks_Supplement_PatienceRounding
 -- name    : OnlineMatchFrameworks_Supplement_PatienceRounding
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T00:21:07.801418+00:00
 -- url     : https://prove2.me/theorems/f22cfa71-8032-4ec3-b71d-2ecf47abf532
 -- title:

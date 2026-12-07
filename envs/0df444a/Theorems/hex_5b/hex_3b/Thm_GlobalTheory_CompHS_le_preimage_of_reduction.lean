@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_3b.Thm_GlobalTheory_CompHS_le_preimage_of_reduction
 -- name    : GlobalTheory.CompHS.le_preimage_of_reduction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:24:34.552053+00:00
 -- url     : https://prove2.me/theorems/5b3b3fe7-0bf8-5b58-a202-8f84440b4c4e

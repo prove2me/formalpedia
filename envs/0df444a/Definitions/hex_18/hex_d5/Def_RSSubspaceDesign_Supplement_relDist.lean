@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_18.hex_d5.Def_RSSubspaceDesign_Supplement_relDist
 -- name    : RSSubspaceDesign_Supplement_relDist
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T20:34:08.754993+00:00
 -- url     : https://prove2.me/theorems/18d5b3e1-9780-488a-8581-e3511579f7ff
 -- title:

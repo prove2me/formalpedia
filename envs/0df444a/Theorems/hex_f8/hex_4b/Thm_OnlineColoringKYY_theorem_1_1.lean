@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f8.hex_4b.Thm_OnlineColoringKYY_theorem_1_1
 -- name    : OnlineColoringKYY.theorem_1_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:30:38.071311+00:00
 -- url     : https://prove2.me/theorems/f84b6c8e-df94-4e45-9752-83da5d91ea05
 -- title:

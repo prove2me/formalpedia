@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b0.hex_d3.Def_PRUPermLayer_layerUnitary
 -- name    : PRUPermLayer_layerUnitary
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:26:53.228056+00:00
 -- url     : https://prove2.me/theorems/b0d3b0ce-c488-4f88-977b-1db04556fe6e
 -- title:

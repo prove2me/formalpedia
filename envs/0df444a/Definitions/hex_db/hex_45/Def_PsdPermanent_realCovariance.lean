@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_db.hex_45.Def_PsdPermanent_realCovariance
 -- name    : PsdPermanent_realCovariance
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:30:51.281352+00:00
 -- url     : https://prove2.me/theorems/db454c1c-6685-45e5-a5af-c90a7c03c031
 -- title:

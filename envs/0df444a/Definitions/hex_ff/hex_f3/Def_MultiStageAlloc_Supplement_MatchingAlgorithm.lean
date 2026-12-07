@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ff.hex_f3.Def_MultiStageAlloc_Supplement_MatchingAlgorithm
 -- name    : MultiStageAlloc_Supplement_MatchingAlgorithm
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-26T22:19:18.490364+00:00
 -- url     : https://prove2.me/theorems/fff3f1ae-b2e8-59e8-b814-e9e1a4a0d87c
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_91.hex_06.Thm_GenSort_lemma_3_9
 -- name    : GenSort.lemma_3_9
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:34:52.3482+00:00
 -- url     : https://prove2.me/theorems/91065ae0-740c-47ff-b6a3-13291ae9c1c3
 -- title:

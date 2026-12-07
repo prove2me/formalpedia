@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a8.hex_7f.Thm_RiskExpPG_lemma_14
 -- name    : RiskExpPG.lemma_14
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T20:26:29.621279+00:00
 -- url     : https://prove2.me/theorems/a87f04f2-8c9e-4064-94e7-821ab999881d
 -- title:

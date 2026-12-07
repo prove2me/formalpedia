@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_8a.Thm_GlobalTheory_SplitDblNab_evFin_invTwo_mem
 -- name    : GlobalTheory.SplitDblNab.evFin_invTwo_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:03:55.471632+00:00
 -- url     : https://prove2.me/theorems/1e8afa4e-026f-5336-a11f-cc224c618504

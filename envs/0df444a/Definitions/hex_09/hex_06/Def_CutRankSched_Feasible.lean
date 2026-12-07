@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_09.hex_06.Def_CutRankSched_Feasible
 -- name    : CutRankSched_Feasible
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T13:35:02.648552+00:00
 -- url     : https://prove2.me/theorems/090609e3-6ec4-4b82-bd55-c2b71c62642b
 -- title:

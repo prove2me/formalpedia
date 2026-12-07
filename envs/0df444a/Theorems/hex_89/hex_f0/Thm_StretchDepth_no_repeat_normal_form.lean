@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_89.hex_f0.Thm_StretchDepth_no_repeat_normal_form
 -- name    : StretchDepth.no_repeat_normal_form
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:04:54.264753+00:00
 -- url     : https://prove2.me/theorems/89f02147-0b06-4909-a6a7-4a84ad76208a
 -- title:

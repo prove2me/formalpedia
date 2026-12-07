@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b0.hex_ee.Def_HighConfRobust_extFamily
 -- name    : HighConfRobust_extFamily
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T23:05:39.269333+00:00
 -- url     : https://prove2.me/theorems/b0eee57b-a522-4de9-af2a-660e4be9c315
 -- title:

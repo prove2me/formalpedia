@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_75.hex_e6.Def_LinfContractionFP_Machine
 -- name    : LinfContractionFP_Machine
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:12:10.482283+00:00
 -- url     : https://prove2.me/theorems/75e68f39-5d67-49c2-8a32-219f0c536820
 -- title:

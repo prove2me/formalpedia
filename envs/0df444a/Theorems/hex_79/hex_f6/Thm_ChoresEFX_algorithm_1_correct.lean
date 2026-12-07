@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_79.hex_f6.Thm_ChoresEFX_algorithm_1_correct
 -- name    : ChoresEFX.algorithm_1_correct
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:13:02.895115+00:00
 -- url     : https://prove2.me/theorems/79f663f2-2043-4b48-9925-297844d3ef20
 -- title:

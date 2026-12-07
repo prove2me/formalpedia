@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_39.hex_a2.Def_RandomPIGame_Measure
 -- name    : RandomPIGame_Measure
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T20:25:41.75906+00:00
 -- url     : https://prove2.me/theorems/39a29d7a-a989-4670-8cc3-d859c5794708
 -- title:

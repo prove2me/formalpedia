@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e0.hex_a6.Def_DistQuantumQuery_Qdist
 -- name    : DistQuantumQuery_Qdist
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:14:41.738608+00:00
 -- url     : https://prove2.me/theorems/e0a6c2c1-6dac-4122-9021-20bc5a068395
 -- title:

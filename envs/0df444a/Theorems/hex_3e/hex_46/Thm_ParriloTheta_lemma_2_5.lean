@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3e.hex_46.Thm_ParriloTheta_lemma_2_5
 -- name    : ParriloTheta.lemma_2_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:29:10.115215+00:00
 -- url     : https://prove2.me/theorems/3e465c8b-09fd-4841-ae8b-dcd416bd5dfa
 -- title:

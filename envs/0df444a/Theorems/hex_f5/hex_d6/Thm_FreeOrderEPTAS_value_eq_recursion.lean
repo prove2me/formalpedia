@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f5.hex_d6.Thm_FreeOrderEPTAS_value_eq_recursion
 -- name    : FreeOrderEPTAS.value_eq_recursion
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:28:37.12141+00:00
 -- url     : https://prove2.me/theorems/f5d69a58-565e-47cc-a0a4-f1ee5d41cdf2
 -- title:

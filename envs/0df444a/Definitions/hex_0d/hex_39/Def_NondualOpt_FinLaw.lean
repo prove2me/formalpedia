@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0d.hex_39.Def_NondualOpt_FinLaw
 -- name    : NondualOpt_FinLaw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T23:57:40.876252+00:00
 -- url     : https://prove2.me/theorems/0d3961d0-8c09-4919-a2fa-ceb75d24393f
 -- title:

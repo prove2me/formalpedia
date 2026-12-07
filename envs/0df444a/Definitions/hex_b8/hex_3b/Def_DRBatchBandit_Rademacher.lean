@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b8.hex_3b.Def_DRBatchBandit_Rademacher
 -- name    : DRBatchBandit_Rademacher
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:23:01.395998+00:00
 -- url     : https://prove2.me/theorems/b83b6531-c0bb-4072-a965-c536696c13d7
 -- title:

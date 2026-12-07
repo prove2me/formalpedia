@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_b4.Thm_GlobalTheory_T_derivations_commute_distinct_places
 -- name    : GlobalTheory.T.derivations_commute_distinct_places
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:58:37.784974+00:00
 -- url     : https://prove2.me/theorems/eab41ce2-07f1-5a8e-9471-d0e8a33fc51a

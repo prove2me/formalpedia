@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_86.hex_54.Def_OptimalSignalEnsembles_ensembleAverages
 -- name    : OptimalSignalEnsembles_ensembleAverages
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T03:17:57.129074+00:00
 -- url     : https://prove2.me/theorems/8654ed56-25a4-4b48-a8e4-23cb0a28935c
 -- title:

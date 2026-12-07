@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_64.hex_6c.Thm_LocalSepDecomp_correspondence_7_17
 -- name    : LocalSepDecomp.correspondence_7_17
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:44:15.302878+00:00
 -- url     : https://prove2.me/theorems/646c41c7-6333-4c7a-af14-e39c05502fe7
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_28.hex_89.Thm_TightClock_lemma_6_10
 -- name    : TightClock.lemma_6_10
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T05:38:24.207799+00:00
 -- url     : https://prove2.me/theorems/28894968-8ca7-4da8-a4c8-021b78a8ba70
 -- title:

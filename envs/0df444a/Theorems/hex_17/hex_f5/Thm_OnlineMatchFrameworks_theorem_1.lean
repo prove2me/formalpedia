@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_17.hex_f5.Thm_OnlineMatchFrameworks_theorem_1
 -- name    : OnlineMatchFrameworks.theorem_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:32:10.362262+00:00
 -- url     : https://prove2.me/theorems/17f55952-de4f-4ea1-ae74-4023ee080372
 -- title:

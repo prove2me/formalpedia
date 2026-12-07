@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_96.hex_79.Def_KelnerLinSolve_solvePerturbedRes
 -- name    : KelnerLinSolve_solvePerturbedRes
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:55:15.956684+00:00
 -- url     : https://prove2.me/theorems/9679909b-54db-4439-90cd-696cb6539062
 -- title:

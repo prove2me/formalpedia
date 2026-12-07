@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3c.hex_4c.Def_MCPoise_Supplement_TempReach
 -- name    : MCPoise_Supplement_TempReach
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:12:44.939928+00:00
 -- url     : https://prove2.me/theorems/3c4c0a05-29ba-4c97-b83d-1716228bde90
 -- title:

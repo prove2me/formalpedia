@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_7d.Thm_GlobalTheory_CompanionTheory_CtS_ctSat
 -- name    : GlobalTheory.CompanionTheory.CtS.ctSat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T07:32:12.80734+00:00
 -- url     : https://prove2.me/theorems/fc7de0a4-1b4c-5c2a-bc7c-541c5f7bd504

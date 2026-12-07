@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_06.hex_14.Thm_PlanarDFVSKernel_lemma_3_8
 -- name    : PlanarDFVSKernel.lemma_3_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:35:44.733324+00:00
 -- url     : https://prove2.me/theorems/0614e1ae-a002-4232-bcb3-faff3c07fd8f
 -- title:

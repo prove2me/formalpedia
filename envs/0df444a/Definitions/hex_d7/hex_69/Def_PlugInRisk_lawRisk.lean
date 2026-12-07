@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d7.hex_69.Def_PlugInRisk_lawRisk
 -- name    : PlugInRisk_lawRisk
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:25:16.249921+00:00
 -- url     : https://prove2.me/theorems/d769cbc3-e0b2-436c-bb8f-dec6beaf11af
 -- title:

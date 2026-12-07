@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cb.hex_39.Def_LaconicBarrier_Supplement_MIPVerifier
 -- name    : LaconicBarrier_Supplement_MIPVerifier
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:31:44.524274+00:00
 -- url     : https://prove2.me/theorems/cb39bb45-8d98-402b-b2e3-5853b166e2ac
 -- title:

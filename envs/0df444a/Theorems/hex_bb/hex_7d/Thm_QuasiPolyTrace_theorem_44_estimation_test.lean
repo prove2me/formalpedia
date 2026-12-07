@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_bb.hex_7d.Thm_QuasiPolyTrace_theorem_44_estimation_test
 -- name    : QuasiPolyTrace.theorem_44_estimation_test
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:33:02.089213+00:00
 -- url     : https://prove2.me/theorems/bb7d7d8c-df57-469f-8a3c-1c6b8ad1a9d6
 -- title:

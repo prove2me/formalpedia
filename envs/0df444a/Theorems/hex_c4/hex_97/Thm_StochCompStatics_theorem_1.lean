@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c4.hex_97.Thm_StochCompStatics_theorem_1
 -- name    : StochCompStatics.theorem_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:31:48.589542+00:00
 -- url     : https://prove2.me/theorems/c497c873-0709-4986-a2ee-56a5ceecb218
 -- title:

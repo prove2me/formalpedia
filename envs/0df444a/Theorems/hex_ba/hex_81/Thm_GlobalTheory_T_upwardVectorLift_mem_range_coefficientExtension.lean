@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_81.Thm_GlobalTheory_T_upwardVectorLift_mem_range_coefficientExtension
 -- name    : GlobalTheory.T.upwardVectorLift_mem_range_coefficientExtension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T05:07:40.993106+00:00
 -- url     : https://prove2.me/theorems/ba812d3d-faa9-53ec-8076-d9215e34a508

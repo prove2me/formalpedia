@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_3d.Thm_GlobalTheory_Core_Rk_TopLift_isAutFunSm_pair
 -- name    : GlobalTheory.Core.Rk.TopLift.isAutFunSm_pair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T22:25:02.288315+00:00
 -- url     : https://prove2.me/theorems/a43d0300-6604-5995-8941-bd1aeebef3a3

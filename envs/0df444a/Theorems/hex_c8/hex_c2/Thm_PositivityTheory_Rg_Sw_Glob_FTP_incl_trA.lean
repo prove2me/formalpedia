@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_c2.Thm_PositivityTheory_Rg_Sw_Glob_FTP_incl_trA
 -- name    : PositivityTheory.Rg.Sw.Glob.FTP.incl_trA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:32:55.572228+00:00
 -- url     : https://prove2.me/theorems/c8c2cfe4-4905-5e0d-8a87-a9e65791d4cd

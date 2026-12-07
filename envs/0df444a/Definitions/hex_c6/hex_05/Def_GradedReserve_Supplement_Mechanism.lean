@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c6.hex_05.Def_GradedReserve_Supplement_Mechanism
 -- name    : GradedReserve_Supplement_Mechanism
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:32:49.187064+00:00
 -- url     : https://prove2.me/theorems/c6056048-7aa0-474e-9f72-dd3ecd46e106
 -- title:

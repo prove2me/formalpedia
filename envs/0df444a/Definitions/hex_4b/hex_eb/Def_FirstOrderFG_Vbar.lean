@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4b.hex_eb.Def_FirstOrderFG_Vbar
 -- name    : FirstOrderFG_Vbar
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:45:29.146297+00:00
 -- url     : https://prove2.me/theorems/4bebc1f2-31df-45af-b2cc-260a6594d870
 -- title:

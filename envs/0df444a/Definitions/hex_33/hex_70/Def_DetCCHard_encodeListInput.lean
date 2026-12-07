@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_33.hex_70.Def_DetCCHard_encodeListInput
 -- name    : DetCCHard_encodeListInput
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:36:35.990622+00:00
 -- url     : https://prove2.me/theorems/337026e5-343c-44d8-9a83-213a1c8caf93
 -- title:

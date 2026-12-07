@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6d.hex_71.Def_QuantumLTF_Membership_addrOf
 -- name    : QuantumLTF_Membership_addrOf
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:35:25.858446+00:00
 -- url     : https://prove2.me/theorems/6d71ecb7-81d7-4211-804c-4f23373fa680
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a5.hex_e8.Def_RvsCert_randQC
 -- name    : RvsCert_randQC
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-12T06:38:21.186502+00:00
 -- url     : https://prove2.me/theorems/a5e84d66-750c-4591-8cf6-d8a51350893c
 -- title:

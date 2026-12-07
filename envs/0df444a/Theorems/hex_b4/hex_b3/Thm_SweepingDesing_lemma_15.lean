@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b4.hex_b3.Thm_SweepingDesing_lemma_15
 -- name    : SweepingDesing.lemma_15
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:16:23.210826+00:00
 -- url     : https://prove2.me/theorems/b4b3ad56-b9dc-479d-a629-e04d7c0ba00c
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_82.hex_9f.Thm_CubicProductLB_eq_355
 -- name    : CubicProductLB.eq_355
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:22:41.060538+00:00
 -- url     : https://prove2.me/theorems/829f4535-38c0-436e-a24a-b7057a9043c4
 -- title:

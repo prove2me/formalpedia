@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_59.hex_e2.Def_SigRoute_SignalSystem
 -- name    : SigRoute_SignalSystem
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-12T06:40:07.091735+00:00
 -- url     : https://prove2.me/theorems/59e2b08f-0fa9-471d-9d68-e44a668ee7fd
 -- title:

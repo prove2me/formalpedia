@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3e.hex_79.Thm_SparseDisc_Supplement_theorem_1_8
 -- name    : SparseDisc.Supplement.theorem_1_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T03:09:40.183094+00:00
 -- url     : https://prove2.me/theorems/3e79a27f-e692-47a6-80f8-46d99406a688
 -- title:

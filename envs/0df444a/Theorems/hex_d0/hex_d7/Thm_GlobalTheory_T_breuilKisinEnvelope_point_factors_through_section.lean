@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_d7.Thm_GlobalTheory_T_breuilKisinEnvelope_point_factors_through_section
 -- name    : GlobalTheory.T.breuilKisinEnvelope_point_factors_through_section
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T05:58:04.514269+00:00
 -- url     : https://prove2.me/theorems/d0d79e44-668e-5f44-9ccf-fa64b9d5b922

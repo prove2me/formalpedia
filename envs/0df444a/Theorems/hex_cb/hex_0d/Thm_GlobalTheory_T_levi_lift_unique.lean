@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_0d.Thm_GlobalTheory_T_levi_lift_unique
 -- name    : GlobalTheory.T.levi_lift_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:21:54.264723+00:00
 -- url     : https://prove2.me/theorems/cb0d39b2-8d8c-5a2e-87b7-c2419900102d

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8b.hex_d7.Def_QThermalClassical_Supplement_betaSepLI
 -- name    : QThermalClassical_Supplement_betaSepLI
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:34:27.889963+00:00
 -- url     : https://prove2.me/theorems/8bd783cc-df68-428f-a401-772b548c5730
 -- title:

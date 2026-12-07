@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e2.hex_04.Def_NearOptOWF_MIOScheme_IsSubexpIO
 -- name    : NearOptOWF_MIOScheme_IsSubexpIO
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:13:54.144928+00:00
 -- url     : https://prove2.me/theorems/e2043c18-b024-46ed-a455-5082a799e95d
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f4.hex_40.Def_ResultantVNP_PolyBounded
 -- name    : ResultantVNP_PolyBounded
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T22:24:51.64985+00:00
 -- url     : https://prove2.me/theorems/f440c793-fcd4-4453-b884-306af9ee8fde
 -- title:

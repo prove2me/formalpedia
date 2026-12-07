@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_0d.hex_33.Thm_PathCount2k_lemma_2_4
 -- name    : PathCount2k.lemma_2_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:45:24.938213+00:00
 -- url     : https://prove2.me/theorems/0d33c8ab-a183-4ac9-8b3a-17ca634c1d24
 -- title:

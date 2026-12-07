@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1e.hex_3e.Def_UniversalSubmod_threshSet
 -- name    : UniversalSubmod_threshSet
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:51:30.018138+00:00
 -- url     : https://prove2.me/theorems/1e3ee337-aa81-4872-a685-aeeda25f6c06
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_b5.Thm_PositivityTheory_Rg_BcB_CG_ReproL_exists_bump
 -- name    : PositivityTheory.Rg.BcB.CG.ReproL.exists_bump
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:32:00.234016+00:00
 -- url     : https://prove2.me/theorems/6ab5cc6e-db53-5c35-9323-14fea0768ed1

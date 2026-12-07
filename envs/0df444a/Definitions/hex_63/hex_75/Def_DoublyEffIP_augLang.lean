@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_63.hex_75.Def_DoublyEffIP_augLang
 -- name    : DoublyEffIP_augLang
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:18:38.858671+00:00
 -- url     : https://prove2.me/theorems/63755de6-a49f-4736-b671-644fd7675a43
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e3.hex_20.Thm_ProofCryptoSynergy_lemma_35
 -- name    : ProofCryptoSynergy.lemma_35
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:07:49.160362+00:00
 -- url     : https://prove2.me/theorems/e320ba2b-66b6-4ae1-85da-06ee5b5867c9
 -- title:

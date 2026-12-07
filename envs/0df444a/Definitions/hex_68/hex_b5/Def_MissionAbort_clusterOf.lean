@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_68.hex_b5.Def_MissionAbort_clusterOf
 -- name    : MissionAbort_clusterOf
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:49:02.349636+00:00
 -- url     : https://prove2.me/theorems/68b5bb33-dc7f-47ee-8604-375eb8812f21
 -- title:

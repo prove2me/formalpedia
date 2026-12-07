@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6c.hex_f2.Def_AubinLipschitz_effDom
 -- name    : AubinLipschitz_effDom
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:50:20.550364+00:00
 -- url     : https://prove2.me/theorems/6cf23f03-e8ee-425f-9e46-421cae16a013
 -- title:

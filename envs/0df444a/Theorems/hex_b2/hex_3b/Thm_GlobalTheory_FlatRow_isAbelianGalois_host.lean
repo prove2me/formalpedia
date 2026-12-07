@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_3b.Thm_GlobalTheory_FlatRow_isAbelianGalois_host
 -- name    : GlobalTheory.FlatRow.isAbelianGalois_host
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:56:09.315249+00:00
 -- url     : https://prove2.me/theorems/b23b1b1c-522b-5116-b679-5761860f7c87

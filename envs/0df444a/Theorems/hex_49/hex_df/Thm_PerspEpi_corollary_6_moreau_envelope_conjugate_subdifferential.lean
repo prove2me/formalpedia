@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_49.hex_df.Thm_PerspEpi_corollary_6_moreau_envelope_conjugate_subdifferential
 -- name    : PerspEpi.corollary_6_moreau_envelope_conjugate_subdifferential
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:51:13.784992+00:00
 -- url     : https://prove2.me/theorems/49df11a7-281f-458d-a97d-eefcdc3f91bf
 -- title:

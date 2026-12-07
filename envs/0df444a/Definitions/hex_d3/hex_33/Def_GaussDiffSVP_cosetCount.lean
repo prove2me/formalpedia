@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d3.hex_33.Def_GaussDiffSVP_cosetCount
 -- name    : GaussDiffSVP_cosetCount
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T22:01:21.673217+00:00
 -- url     : https://prove2.me/theorems/d3333730-3dd1-431a-a044-7e357b43f41f
 -- title:

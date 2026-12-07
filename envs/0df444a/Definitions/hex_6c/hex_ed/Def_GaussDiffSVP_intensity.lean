@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6c.hex_ed.Def_GaussDiffSVP_intensity
 -- name    : GaussDiffSVP_intensity
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:57:46.075305+00:00
 -- url     : https://prove2.me/theorems/6ced9984-ad11-41ad-8a7d-b085503e2fef
 -- title:

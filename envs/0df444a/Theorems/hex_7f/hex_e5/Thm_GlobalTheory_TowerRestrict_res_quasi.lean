@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_e5.Thm_GlobalTheory_TowerRestrict_res_quasi
 -- name    : GlobalTheory.TowerRestrict.res_quasi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:20:12.14678+00:00
 -- url     : https://prove2.me/theorems/7fe546e1-01c0-5780-b587-a2e83a81a887

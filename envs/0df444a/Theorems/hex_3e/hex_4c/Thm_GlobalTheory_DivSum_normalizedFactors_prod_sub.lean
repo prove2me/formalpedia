@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_4c.Thm_GlobalTheory_DivSum_normalizedFactors_prod_sub
 -- name    : GlobalTheory.DivSum.normalizedFactors_prod_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:07:13.552436+00:00
 -- url     : https://prove2.me/theorems/3e4c9f1f-4e53-581a-81d0-9364227bbc15

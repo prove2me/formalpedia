@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a6.hex_dc.Def_LawLocalComp_cellReplace
 -- name    : LawLocalComp_cellReplace
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:13:19.139885+00:00
 -- url     : https://prove2.me/theorems/a6dccefe-51a0-4618-96de-bfe7a366df8a
 -- title:

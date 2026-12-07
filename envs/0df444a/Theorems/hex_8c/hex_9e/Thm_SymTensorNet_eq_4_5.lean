@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8c.hex_9e.Thm_SymTensorNet_eq_4_5
 -- name    : SymTensorNet.eq_4_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:18:32.4386+00:00
 -- url     : https://prove2.me/theorems/8c9e14df-7125-4e55-be95-2460a44a50d7
 -- title:

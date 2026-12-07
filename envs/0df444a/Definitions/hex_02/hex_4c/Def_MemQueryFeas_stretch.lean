@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_02.hex_4c.Def_MemQueryFeas_stretch
 -- name    : MemQueryFeas_stretch
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:34:22.981113+00:00
 -- url     : https://prove2.me/theorems/024c746d-8af9-4b96-aae7-41c12e348cb0
 -- title:

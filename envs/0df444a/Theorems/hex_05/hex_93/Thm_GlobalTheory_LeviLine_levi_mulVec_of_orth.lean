@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_93.Thm_GlobalTheory_LeviLine_levi_mulVec_of_orth
 -- name    : GlobalTheory.LeviLine.levi_mulVec_of_orth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T22:43:19.120488+00:00
 -- url     : https://prove2.me/theorems/05933438-f9ca-54dc-9452-ec6779474bee

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5b.hex_24.Def_DoublyEffIP_Supplement_bitsIn
 -- name    : DoublyEffIP_Supplement_bitsIn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:31:10.847202+00:00
 -- url     : https://prove2.me/theorems/5b247ea1-a2fc-433d-a883-c701822d668f
 -- title:

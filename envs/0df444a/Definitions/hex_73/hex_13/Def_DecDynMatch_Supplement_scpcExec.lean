@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_73.hex_13.Def_DecDynMatch_Supplement_scpcExec
 -- name    : DecDynMatch_Supplement_scpcExec
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:30:52.595855+00:00
 -- url     : https://prove2.me/theorems/73131b27-e94b-4461-baa7-48ad4d53ac79
 -- title:

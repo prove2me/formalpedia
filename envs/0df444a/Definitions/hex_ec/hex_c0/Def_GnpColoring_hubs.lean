@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ec.hex_c0.Def_GnpColoring_hubs
 -- name    : GnpColoring_hubs
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:31:18.038575+00:00
 -- url     : https://prove2.me/theorems/ecc013c2-79f4-4034-8579-956e7b71c9b5
 -- title:

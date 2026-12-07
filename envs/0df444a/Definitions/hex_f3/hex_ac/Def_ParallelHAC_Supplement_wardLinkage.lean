@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f3.hex_ac.Def_ParallelHAC_Supplement_wardLinkage
 -- name    : ParallelHAC_Supplement_wardLinkage
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:31:06.338145+00:00
 -- url     : https://prove2.me/theorems/f3ac6662-e6e2-43ae-9fd3-6ba86ad8aefc
 -- title:

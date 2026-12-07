@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bb.hex_cb.Def_SparseHistComm_count
 -- name    : SparseHistComm_count
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:40:46.347202+00:00
 -- url     : https://prove2.me/theorems/bbcba3a9-c73d-4e42-88fd-09ce17e9d26a
 -- title:

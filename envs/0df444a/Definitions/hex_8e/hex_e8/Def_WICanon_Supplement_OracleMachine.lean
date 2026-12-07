@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8e.hex_e8.Def_WICanon_Supplement_OracleMachine
 -- name    : WICanon_Supplement_OracleMachine
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T21:52:58.081098+00:00
 -- url     : https://prove2.me/theorems/8ee8f204-ed90-4962-9e4c-f8b58f74f8c5
 -- title:

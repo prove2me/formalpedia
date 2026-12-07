@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_66.Thm_GlobalTheory_FlipRun_locArg_add
 -- name    : GlobalTheory.FlipRun.locArg_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:32:20.558765+00:00
 -- url     : https://prove2.me/theorems/8c667f96-2b5e-53fd-bc1f-220419b2c9e8

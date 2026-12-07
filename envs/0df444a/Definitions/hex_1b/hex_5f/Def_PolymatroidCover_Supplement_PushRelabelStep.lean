@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1b.hex_5f.Def_PolymatroidCover_Supplement_PushRelabelStep
 -- name    : PolymatroidCover_Supplement_PushRelabelStep
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:51:11.970445+00:00
 -- url     : https://prove2.me/theorems/1b5f534f-8ed7-4f32-b833-eef681d2239f
 -- title:

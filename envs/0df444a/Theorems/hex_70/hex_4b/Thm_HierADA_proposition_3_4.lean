@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_70.hex_4b.Thm_HierADA_proposition_3_4
 -- name    : HierADA.proposition_3_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T18:07:48.266126+00:00
 -- url     : https://prove2.me/theorems/704bba96-d745-4228-ada5-490a10cc7484
 -- title:

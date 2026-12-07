@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_2a.Thm_GlobalTheory_CompanionTheory_LocalSignInert_hform_mul_right
 -- name    : GlobalTheory.CompanionTheory.LocalSignInert.hform_mul_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:23:59.422275+00:00
 -- url     : https://prove2.me/theorems/d92ab560-5f3a-5c91-9fbf-ac34f73e758c

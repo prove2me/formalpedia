@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_57.hex_18.Def_MultiSelectPandora_encIn
 -- name    : MultiSelectPandora_encIn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:06:41.295975+00:00
 -- url     : https://prove2.me/theorems/5718a50f-1f12-4f9d-b3ed-f34fc93a6d5a
 -- title:

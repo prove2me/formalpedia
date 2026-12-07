@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_87.Thm_PositivityTheory_AdelicQuotientData_torus_exponential_of_open
 -- name    : PositivityTheory.AdelicQuotientData.torus_exponential_of_open
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:30:14.841208+00:00
 -- url     : https://prove2.me/theorems/7987e4a3-3180-5e61-a4c8-8350db751ddd

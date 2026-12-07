@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8a.hex_ba.Thm_RiskAverseConsistency_corollary_22
 -- name    : RiskAverseConsistency.corollary_22
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:23:34.014927+00:00
 -- url     : https://prove2.me/theorems/8aba00a7-ce70-4b9f-84aa-1ca2e1ebcbcf
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_70.hex_9c.Def_MetricMSO_IsShortestPathSet
 -- name    : MetricMSO_IsShortestPathSet
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:41:21.219455+00:00
 -- url     : https://prove2.me/theorems/709c752f-79e2-4bce-a15c-65f4e69ba6b5
 -- title:

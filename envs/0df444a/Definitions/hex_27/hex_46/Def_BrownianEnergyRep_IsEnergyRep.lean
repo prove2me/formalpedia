@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_27.hex_46.Def_BrownianEnergyRep_IsEnergyRep
 -- name    : BrownianEnergyRep_IsEnergyRep
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T07:04:55.17357+00:00
 -- url     : https://prove2.me/theorems/2746aa0f-bf29-4458-9032-979f0330de9d
 -- title:

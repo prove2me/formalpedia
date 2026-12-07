@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ee.hex_63.Def_KServerConj_rowReplace
 -- name    : KServerConj_rowReplace
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:48:34.949216+00:00
 -- url     : https://prove2.me/theorems/ee63e818-1d7e-42f6-adfd-6b3d24fb44df
 -- title:

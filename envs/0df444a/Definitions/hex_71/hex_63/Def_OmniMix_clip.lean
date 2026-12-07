@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_71.hex_63.Def_OmniMix_clip
 -- name    : OmniMix_clip
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:38:22.05111+00:00
 -- url     : https://prove2.me/theorems/7163223d-e2a6-4810-83f9-9ffbbc1535b8
 -- title:

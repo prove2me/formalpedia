@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1c.hex_86.Thm_GamblersFallacy_Supplement_theorem_3_refuted
 -- name    : GamblersFallacy.Supplement.theorem_3_refuted
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-27T00:14:09.717673+00:00
 -- url     : https://prove2.me/theorems/1c86d6b0-819b-47c2-b214-639ff4d9721e
 -- title:

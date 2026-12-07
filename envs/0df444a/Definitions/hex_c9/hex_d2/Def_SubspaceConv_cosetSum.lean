@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c9.hex_d2.Def_SubspaceConv_cosetSum
 -- name    : SubspaceConv_cosetSum
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:16:13.053694+00:00
 -- url     : https://prove2.me/theorems/c9d206f4-20cc-428d-92d8-75aa1aaefc55
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_7a.Thm_GlobalTheory_WeilAdm_RealModel_invOf_two_mul_pt
 -- name    : GlobalTheory.WeilAdm.RealModel.invOf_two_mul_pt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:21:31.537289+00:00
 -- url     : https://prove2.me/theorems/877abe98-a004-59f9-9184-be43c6b6c850

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3f.hex_e1.Thm_DIObliviousTransfer_lemma_16
 -- name    : DIObliviousTransfer.lemma_16
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T09:10:33.198866+00:00
 -- url     : https://prove2.me/theorems/3fe1d53f-d07a-4265-91b5-a426642e2a9e
 -- title:

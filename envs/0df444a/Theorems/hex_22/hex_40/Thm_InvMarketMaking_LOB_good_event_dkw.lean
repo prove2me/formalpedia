@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_22.hex_40.Thm_InvMarketMaking_LOB_good_event_dkw
 -- name    : InvMarketMaking.LOB.good_event_dkw
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:22:30.144539+00:00
 -- url     : https://prove2.me/theorems/2240b510-8213-482e-95f5-37c4f92b8d1c
 -- title:

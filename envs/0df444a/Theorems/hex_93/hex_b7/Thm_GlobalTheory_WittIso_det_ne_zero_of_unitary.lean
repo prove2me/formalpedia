@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_b7.Thm_GlobalTheory_WittIso_det_ne_zero_of_unitary
 -- name    : GlobalTheory.WittIso.det_ne_zero_of_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:22:03.077913+00:00
 -- url     : https://prove2.me/theorems/93b7b48c-87f5-55b0-9560-fafcf345c882

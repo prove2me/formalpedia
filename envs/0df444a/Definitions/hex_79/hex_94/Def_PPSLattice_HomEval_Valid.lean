@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_79.hex_94.Def_PPSLattice_HomEval_Valid
 -- name    : PPSLattice_HomEval_Valid
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T22:35:01.041844+00:00
 -- url     : https://prove2.me/theorems/79948a69-2c97-4c1b-80f5-0f9383a9cf6f
 -- title:

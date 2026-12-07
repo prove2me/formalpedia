@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ea.hex_90.Thm_FairKMeans_theorem_3
 -- name    : FairKMeans.theorem_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:34:27.019347+00:00
 -- url     : https://prove2.me/theorems/ea90ec0f-e7d2-463b-b537-474112e48f41
 -- title:

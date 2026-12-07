@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f4.hex_09.Thm_DeepQOperator_Supplement_theorem_15
 -- name    : DeepQOperator.Supplement.theorem_15
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T13:47:35.860775+00:00
 -- url     : https://prove2.me/theorems/f4091753-822e-42de-a471-bafa64fd16a4
 -- title:

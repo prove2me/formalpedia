@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b4.hex_eb.Def_FractionalSpectralGP_IsWhiteNoise
 -- name    : FractionalSpectralGP_IsWhiteNoise
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:23:59.243817+00:00
 -- url     : https://prove2.me/theorems/b4eb84d3-7adf-41a1-851f-7e8c99f33345
 -- title:

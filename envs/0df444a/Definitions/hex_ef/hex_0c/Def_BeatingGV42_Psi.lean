@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ef.hex_0c.Def_BeatingGV42_Psi
 -- name    : BeatingGV42_Psi
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:32:00.357519+00:00
 -- url     : https://prove2.me/theorems/ef0ca0bf-7e66-4139-8676-f9862a6574b9
 -- title:

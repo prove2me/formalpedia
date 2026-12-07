@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_a6.Thm_GlobalTheory_PMon_exI_of_ser_core
 -- name    : GlobalTheory.PMon.exI_of_ser_core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:56:52.268584+00:00
 -- url     : https://prove2.me/theorems/09a637bc-8a58-5971-bb8b-6f3519d11f3e

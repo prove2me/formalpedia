@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_97.hex_c1.Def_RecruitSmaller_unifCube
 -- name    : RecruitSmaller_unifCube
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:08:58.355169+00:00
 -- url     : https://prove2.me/theorems/97c1f9e9-23bd-4402-bfe4-635ab1dfd8e8
 -- title:

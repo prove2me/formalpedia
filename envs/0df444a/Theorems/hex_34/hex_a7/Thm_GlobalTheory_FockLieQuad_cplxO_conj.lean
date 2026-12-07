@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_a7.Thm_GlobalTheory_FockLieQuad_cplxO_conj
 -- name    : GlobalTheory.FockLieQuad.cplxO_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:39:19.267126+00:00
 -- url     : https://prove2.me/theorems/34a7ac02-77e1-5755-a57d-61bd7bfab7a9

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5e.hex_93.Def_UniqueOptScores_DP
 -- name    : UniqueOptScores_DP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:29:08.937214+00:00
 -- url     : https://prove2.me/theorems/5e930abf-8fc7-4f66-8d70-a3cec9fb03a9
 -- title:

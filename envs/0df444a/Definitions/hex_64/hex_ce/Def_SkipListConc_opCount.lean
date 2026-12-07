@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_64.hex_ce.Def_SkipListConc_opCount
 -- name    : SkipListConc_opCount
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:50:00.756248+00:00
 -- url     : https://prove2.me/theorems/64cee4b5-c89a-4afa-b65d-30aa84b2d8a9
 -- title:

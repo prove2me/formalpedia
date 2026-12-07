@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ec.hex_56.Def_LocalBreadth_Supplement_historyTopologyP
 -- name    : LocalBreadth_Supplement_historyTopologyP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:20:33.361262+00:00
 -- url     : https://prove2.me/theorems/ec56058d-0f48-448c-aa49-27fcb5474d45
 -- title:

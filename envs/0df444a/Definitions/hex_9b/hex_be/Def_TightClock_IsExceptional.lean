@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9b.hex_be.Def_TightClock_IsExceptional
 -- name    : TightClock_IsExceptional
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T05:19:36.210213+00:00
 -- url     : https://prove2.me/theorems/9bbead34-6acf-45e4-8557-01b3309f07e9
 -- title:

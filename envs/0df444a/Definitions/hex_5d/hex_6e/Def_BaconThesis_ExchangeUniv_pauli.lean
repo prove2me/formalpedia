@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5d.hex_6e.Def_BaconThesis_ExchangeUniv_pauli
 -- name    : BaconThesis_ExchangeUniv_pauli
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:50:08.951436+00:00
 -- url     : https://prove2.me/theorems/5d6e48e9-dfbb-4658-bc71-e1bc1eb96fe5
 -- title:

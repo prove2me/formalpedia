@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_50.hex_61.Def_SubspaceConv_Supplement_chromPoly
 -- name    : SubspaceConv_Supplement_chromPoly
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T13:47:41.19793+00:00
 -- url     : https://prove2.me/theorems/50618cbd-82d8-421c-99a8-b597d9457026
 -- title:

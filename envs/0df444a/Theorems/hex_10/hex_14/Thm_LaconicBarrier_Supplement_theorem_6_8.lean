@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_10.hex_14.Thm_LaconicBarrier_Supplement_theorem_6_8
 -- name    : LaconicBarrier.Supplement.theorem_6_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:35:54.553412+00:00
 -- url     : https://prove2.me/theorems/1014f82b-c556-45f4-a847-9bf1df9df69e
 -- title:

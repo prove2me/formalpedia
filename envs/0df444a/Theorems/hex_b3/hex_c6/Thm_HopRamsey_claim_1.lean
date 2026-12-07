@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b3.hex_c6.Thm_HopRamsey_claim_1
 -- name    : HopRamsey.claim_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T21:48:17.490184+00:00
 -- url     : https://prove2.me/theorems/b3c69167-6115-4b78-abb7-314160d43a9e
 -- title:

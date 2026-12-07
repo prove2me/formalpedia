@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0e.hex_91.Def_NCPComm_setupProcedure
 -- name    : NCPComm_setupProcedure
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:02:55.852328+00:00
 -- url     : https://prove2.me/theorems/0e915ca5-6e55-43f9-ab48-2695da11af11
 -- title:

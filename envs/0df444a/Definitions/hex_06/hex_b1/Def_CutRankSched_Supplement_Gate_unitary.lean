@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_06.hex_b1.Def_CutRankSched_Supplement_Gate_unitary
 -- name    : CutRankSched_Supplement_Gate_unitary
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:38:50.908809+00:00
 -- url     : https://prove2.me/theorems/06b13f54-429e-4408-b7da-cbd6eb10c728
 -- title:

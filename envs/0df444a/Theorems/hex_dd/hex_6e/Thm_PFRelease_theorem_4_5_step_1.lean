@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_dd.hex_6e.Thm_PFRelease_theorem_4_5_step_1
 -- name    : PFRelease.theorem_4_5_step_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:47:56.403573+00:00
 -- url     : https://prove2.me/theorems/dd6e020f-f98e-4095-bd25-3e7fbcb24c5c
 -- title:

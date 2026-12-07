@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_83.hex_fd.Def_ReservationPolicy_IsInvestBenchmark
 -- name    : ReservationPolicy_IsInvestBenchmark
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T20:26:32.734241+00:00
 -- url     : https://prove2.me/theorems/83fd9366-8684-440a-8b51-2fd002f782eb
 -- title:

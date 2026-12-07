@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_85.hex_ef.Def_AssignToSeatRM_DynamicPrimal
 -- name    : AssignToSeatRM_DynamicPrimal
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:26:05.562899+00:00
 -- url     : https://prove2.me/theorems/85ef2fbc-27cf-427e-a433-b5cc347acbb3
 -- title:

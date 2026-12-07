@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fa.hex_0a.Def_MemQueryFeas_DetMemAlg_IsMeasurable
 -- name    : MemQueryFeas_DetMemAlg_IsMeasurable
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:34:49.997456+00:00
 -- url     : https://prove2.me/theorems/fa0a6763-8d4d-4c0d-874b-caab3a9399a4
 -- title:

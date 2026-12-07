@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9d.hex_2b.Def_PolyEulerFlow_Supplement_branchField
 -- name    : PolyEulerFlow_Supplement_branchField
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:06:45.754465+00:00
 -- url     : https://prove2.me/theorems/9d2b7c0e-57b5-48cb-869a-daf39873a74c
 -- title:

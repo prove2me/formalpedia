@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_cc.Thm_P2M_GlobalTheory_DoubledPlaneEmb_incM_fromRows__e24d60857e15
 -- name    : P2M_GlobalTheory_DoubledPlaneEmb_incM_fromRows__e24d60857e15
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:26:20.649885+00:00
 -- url     : https://prove2.me/theorems/96cc7548-f77e-5150-8d3b-4943c6f6c2c4

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f2.hex_d1.Def_CubeSampling_cubeMean
 -- name    : CubeSampling_cubeMean
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:14:58.401196+00:00
 -- url     : https://prove2.me/theorems/f2d1a183-da70-40bb-ab1b-049839a3519d
 -- title:

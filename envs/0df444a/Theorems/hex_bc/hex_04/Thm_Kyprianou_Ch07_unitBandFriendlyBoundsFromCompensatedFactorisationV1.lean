@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_04.Thm_Kyprianou_Ch07_unitBandFriendlyBoundsFromCompensatedFactorisationV1
 -- name    : Kyprianou.Ch07.unitBandFriendlyBoundsFromCompensatedFactorisationV1
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-04T18:12:12.34567+00:00
 -- url     : https://prove2.me/theorems/bc04e8f1-2798-5e66-b2a8-312f34fbd3cf

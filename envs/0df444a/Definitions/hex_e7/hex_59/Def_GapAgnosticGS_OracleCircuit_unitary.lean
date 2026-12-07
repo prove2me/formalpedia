@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e7.hex_59.Def_GapAgnosticGS_OracleCircuit_unitary
 -- name    : GapAgnosticGS_OracleCircuit_unitary
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:29:35.011038+00:00
 -- url     : https://prove2.me/theorems/e759eaa4-2749-404f-8426-afd237ecfac3
 -- title:

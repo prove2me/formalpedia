@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_4e.Thm_GlobalTheory_SchrodingerUniq_chi_nsmul
 -- name    : GlobalTheory.SchrodingerUniq.chi_nsmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:56:48.327334+00:00
 -- url     : https://prove2.me/theorems/414e1fdc-d618-523c-a0be-b6217094a6dd

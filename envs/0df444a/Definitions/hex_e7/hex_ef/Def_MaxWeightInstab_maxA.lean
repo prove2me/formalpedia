@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e7.hex_ef.Def_MaxWeightInstab_maxA
 -- name    : MaxWeightInstab_maxA
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:13:22.068811+00:00
 -- url     : https://prove2.me/theorems/e7effb90-e00d-41a2-a890-e7a30c18dedf
 -- title:

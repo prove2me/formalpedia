@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_85.Thm_GlobalTheory_InertSkewRescale_latLoc_le_of_smul
 -- name    : GlobalTheory.InertSkewRescale.latLoc_le_of_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:42:29.550478+00:00
 -- url     : https://prove2.me/theorems/db858f8a-ee49-57a0-80c0-ff35fcb98861

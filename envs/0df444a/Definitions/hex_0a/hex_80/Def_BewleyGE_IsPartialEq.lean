@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0a.hex_80.Def_BewleyGE_IsPartialEq
 -- name    : BewleyGE_IsPartialEq
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:32:37.756983+00:00
 -- url     : https://prove2.me/theorems/0a800256-fcc3-46dc-b39a-97670d4d3c8a
 -- title:

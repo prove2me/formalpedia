@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bb.hex_87.Def_BlockBochner_Btilde
 -- name    : BlockBochner_Btilde
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:38:43.010709+00:00
 -- url     : https://prove2.me/theorems/bb873956-c839-43af-84d2-242520f6ab47
 -- title:

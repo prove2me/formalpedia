@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c6.hex_e6.Thm_CondGeoVerif_Supplement_theorem_F_5
 -- name    : CondGeoVerif.Supplement.theorem_F_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:18:55.370246+00:00
 -- url     : https://prove2.me/theorems/c6e668cf-86c1-41f5-ae6b-d35f7386715b
 -- title:

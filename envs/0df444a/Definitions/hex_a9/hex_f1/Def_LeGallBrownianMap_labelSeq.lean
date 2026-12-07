@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a9.hex_f1.Def_LeGallBrownianMap_labelSeq
 -- name    : LeGallBrownianMap_labelSeq
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:39:08.016775+00:00
 -- url     : https://prove2.me/theorems/a9f1a23b-9604-4f36-ac55-c545b5cf5081
 -- title:

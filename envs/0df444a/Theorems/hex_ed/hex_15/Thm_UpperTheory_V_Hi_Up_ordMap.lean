@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_15.Thm_UpperTheory_V_Hi_Up_ordMap
 -- name    : UpperTheory.V.Hi.Up.ordMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:36:09.121259+00:00
 -- url     : https://prove2.me/theorems/ed15b6ab-e65e-5539-9cb3-4b81ad92d240

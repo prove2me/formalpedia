@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_54.hex_eb.Thm_AgnGaussTomo_theorem_3_4
 -- name    : AgnGaussTomo.theorem_3_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T20:24:57.822959+00:00
 -- url     : https://prove2.me/theorems/54eb41c0-f61a-4c96-95bf-ee210628bd0d
 -- title:

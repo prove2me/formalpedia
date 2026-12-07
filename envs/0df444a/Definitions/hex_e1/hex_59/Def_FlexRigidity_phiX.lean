@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e1.hex_59.Def_FlexRigidity_phiX
 -- name    : FlexRigidity_phiX
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:24:54.721932+00:00
 -- url     : https://prove2.me/theorems/e159386d-9940-4015-b1ab-fac7ae4357e5
 -- title:

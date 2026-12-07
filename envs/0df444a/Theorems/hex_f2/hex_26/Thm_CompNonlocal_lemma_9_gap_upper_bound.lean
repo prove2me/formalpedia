@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f2.hex_26.Thm_CompNonlocal_lemma_9_gap_upper_bound
 -- name    : CompNonlocal.lemma_9_gap_upper_bound
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:49:50.155038+00:00
 -- url     : https://prove2.me/theorems/f2263fb0-309e-4ea5-895b-f756273d0459
 -- title:

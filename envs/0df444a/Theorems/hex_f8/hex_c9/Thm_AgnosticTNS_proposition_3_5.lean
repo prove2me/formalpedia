@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f8.hex_c9.Thm_AgnosticTNS_proposition_3_5
 -- name    : AgnosticTNS.proposition_3_5
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T16:39:59.270427+00:00
 -- url     : https://prove2.me/theorems/f8c9b90f-17cd-4766-9fbc-de291876311d
 -- title:

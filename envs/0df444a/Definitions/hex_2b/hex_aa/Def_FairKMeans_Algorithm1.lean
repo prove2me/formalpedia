@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2b.hex_aa.Def_FairKMeans_Algorithm1
 -- name    : FairKMeans_Algorithm1
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:32:29.810309+00:00
 -- url     : https://prove2.me/theorems/2baa17ef-2931-433e-b305-56636329f332
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c7.hex_a9.Def_HousingImprove_Market
 -- name    : HousingImprove_Market
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:26:18.361087+00:00
 -- url     : https://prove2.me/theorems/c7a9a788-d0b3-4b8c-b87c-3b48fefce2d6
 -- title:

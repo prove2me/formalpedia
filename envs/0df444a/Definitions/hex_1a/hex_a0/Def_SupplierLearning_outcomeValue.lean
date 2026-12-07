@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1a.hex_a0.Def_SupplierLearning_outcomeValue
 -- name    : SupplierLearning_outcomeValue
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:42:42.680889+00:00
 -- url     : https://prove2.me/theorems/1aa0fe16-d3b6-4b1a-8216-58f4c269a61f
 -- title:

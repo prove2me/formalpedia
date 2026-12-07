@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_b3.Thm_GlobalTheory_FrameTransport_Onto_cT_map_adSwap
 -- name    : GlobalTheory.FrameTransport.Onto.cT_map_adSwap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:38:25.100695+00:00
 -- url     : https://prove2.me/theorems/02b3309c-1375-5c0f-9ca5-bf3e983241bf

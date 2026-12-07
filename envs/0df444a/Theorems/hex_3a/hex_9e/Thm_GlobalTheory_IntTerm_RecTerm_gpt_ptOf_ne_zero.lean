@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_9e.Thm_GlobalTheory_IntTerm_RecTerm_gpt_ptOf_ne_zero
 -- name    : GlobalTheory.IntTerm.RecTerm.gpt_ptOf_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:42:10.787978+00:00
 -- url     : https://prove2.me/theorems/3a9e6dea-f25d-5d3d-81d6-10507c030a5b

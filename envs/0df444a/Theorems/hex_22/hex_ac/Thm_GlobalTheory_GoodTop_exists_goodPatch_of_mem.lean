@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_ac.Thm_GlobalTheory_GoodTop_exists_goodPatch_of_mem
 -- name    : GlobalTheory.GoodTop.exists_goodPatch_of_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:38:20.907847+00:00
 -- url     : https://prove2.me/theorems/22acaed9-ef2a-552a-bd17-e6f1e1e3ad3f

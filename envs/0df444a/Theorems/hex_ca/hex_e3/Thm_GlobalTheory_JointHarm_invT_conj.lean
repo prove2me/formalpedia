@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_e3.Thm_GlobalTheory_JointHarm_invT_conj
 -- name    : GlobalTheory.JointHarm.invT_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:10:54.400671+00:00
 -- url     : https://prove2.me/theorems/cae359e2-b02a-531e-aa60-5b58349e93e5

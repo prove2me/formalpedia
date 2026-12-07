@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_42.hex_b1.Def_SambaPG_regret
 -- name    : SambaPG_regret
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:39:22.641366+00:00
 -- url     : https://prove2.me/theorems/42b10d77-c6ed-4c3c-9622-124d096725ff
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_57.hex_9f.Def_DuanCV_Gauss_eprV
 -- name    : DuanCV_Gauss_eprV
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T15:55:26.676107+00:00
 -- url     : https://prove2.me/theorems/579faf73-7432-40a6-8bea-f8cf241948ca
 -- title:

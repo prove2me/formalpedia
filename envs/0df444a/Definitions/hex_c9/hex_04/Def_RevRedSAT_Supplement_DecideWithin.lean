@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c9.hex_04.Def_RevRedSAT_Supplement_DecideWithin
 -- name    : RevRedSAT_Supplement_DecideWithin
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T10:54:10.044204+00:00
 -- url     : https://prove2.me/theorems/c90464ac-d330-4fb9-9a3e-0dafd720d290
 -- title:

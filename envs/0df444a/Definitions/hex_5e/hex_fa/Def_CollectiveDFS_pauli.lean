@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5e.hex_fa.Def_CollectiveDFS_pauli
 -- name    : CollectiveDFS_pauli
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T16:01:29.500072+00:00
 -- url     : https://prove2.me/theorems/5efab13d-67ad-4b22-994d-a76ccb4a7521
 -- title:

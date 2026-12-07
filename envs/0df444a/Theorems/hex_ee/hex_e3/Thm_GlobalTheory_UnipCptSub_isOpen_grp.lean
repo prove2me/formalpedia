@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_e3.Thm_GlobalTheory_UnipCptSub_isOpen_grp
 -- name    : GlobalTheory.UnipCptSub.isOpen_grp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:20:43.03176+00:00
 -- url     : https://prove2.me/theorems/eee3ef85-1e2b-566a-8fda-dc3806b27513

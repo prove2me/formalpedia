@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8a.hex_c8.Def_MagnonCode_AQEDC_IsDetecting
 -- name    : MagnonCode_AQEDC_IsDetecting
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:37:31.375617+00:00
 -- url     : https://prove2.me/theorems/8ac8c988-8cca-4afe-a209-f578c54e5582
 -- title:

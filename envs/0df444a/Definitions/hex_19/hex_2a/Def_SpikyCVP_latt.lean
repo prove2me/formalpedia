@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_19.hex_2a.Def_SpikyCVP_latt
 -- name    : SpikyCVP_latt
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T04:38:09.644728+00:00
 -- url     : https://prove2.me/theorems/192acaee-3f37-4397-8099-f31e294fcd6a
 -- title:

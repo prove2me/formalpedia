@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_02.hex_c5.Def_FreeOrderEPTAS_StoppingRule
 -- name    : FreeOrderEPTAS_StoppingRule
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:23:34.744475+00:00
 -- url     : https://prove2.me/theorems/02c53c91-d4e9-430b-a3c0-f73bdfb464a2
 -- title:

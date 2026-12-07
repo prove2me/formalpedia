@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ae.hex_04.Def_PRUPermLayer_collisionOp
 -- name    : PRUPermLayer_collisionOp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:27:10.640846+00:00
 -- url     : https://prove2.me/theorems/ae048799-c2cf-4e29-8ffa-355d953c833f
 -- title:

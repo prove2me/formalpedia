@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_68.hex_3d.Def_JencovaRenyi_IsPositiveTP
 -- name    : JencovaRenyi_IsPositiveTP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:40:38.690369+00:00
 -- url     : https://prove2.me/theorems/683d51f6-024d-4ed0-ab67-5b0621c86f62
 -- title:

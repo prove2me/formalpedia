@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_97.Thm_GlobalTheory_CompanionTheory_SuppCent_isCompact_closure_zpowers_conj
 -- name    : GlobalTheory.CompanionTheory.SuppCent.isCompact_closure_zpowers_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:26:52.169486+00:00
 -- url     : https://prove2.me/theorems/af979a12-7172-53fc-a87b-e2ec8ee532c7

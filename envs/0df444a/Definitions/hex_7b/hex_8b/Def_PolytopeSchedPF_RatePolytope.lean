@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7b.hex_8b.Def_PolytopeSchedPF_RatePolytope
 -- name    : PolytopeSchedPF_RatePolytope
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:17:56.111202+00:00
 -- url     : https://prove2.me/theorems/7b8bc379-51fc-4fe3-be84-4b94b7cf7912
 -- title:

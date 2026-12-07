@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f4.hex_0f.Thm_MatrixLeeSidford_lemma_5_7
 -- name    : MatrixLeeSidford.lemma_5_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:36:47.267442+00:00
 -- url     : https://prove2.me/theorems/f40f3512-7830-476d-8773-2e12172a2a2b
 -- title:

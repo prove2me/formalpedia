@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d8.hex_93.Def_SelfSelReg_Tensor
 -- name    : SelfSelReg_Tensor
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:46:28.61364+00:00
 -- url     : https://prove2.me/theorems/d893d1aa-8818-46d4-910b-75b42c647e35
 -- title:

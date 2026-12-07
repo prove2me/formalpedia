@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_91.Thm_AlgSemNondet_Main_corollary_4_3
 -- name    : AlgSemNondet.Main.corollary_4_3
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-09T22:47:50.720089+00:00
 -- url     : https://prove2.me/theorems/8391fff7-b99f-4093-a9a6-42939999432c

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7f.hex_f7.Def_SpencerEight_gaussG
 -- name    : SpencerEight_gaussG
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:09:54.262649+00:00
 -- url     : https://prove2.me/theorems/7ff70583-544c-4fd4-96d0-3a9360981a9c
 -- title:

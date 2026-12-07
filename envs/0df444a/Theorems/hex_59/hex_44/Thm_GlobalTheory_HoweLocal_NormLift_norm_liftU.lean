@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_44.Thm_GlobalTheory_HoweLocal_NormLift_norm_liftU
 -- name    : GlobalTheory.HoweLocal.NormLift.norm_liftU
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:39:59.686504+00:00
 -- url     : https://prove2.me/theorems/59445856-fc01-5988-9c43-8bfc8f403b79

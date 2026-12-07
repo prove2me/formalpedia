@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_c7.Thm_GlobalTheory_GalOne_PhaseAt_toG_injective
 -- name    : GlobalTheory.GalOne.PhaseAt.toG_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:35:26.233553+00:00
 -- url     : https://prove2.me/theorems/5dc7759c-b634-5fa2-8a7e-a9d78457c303

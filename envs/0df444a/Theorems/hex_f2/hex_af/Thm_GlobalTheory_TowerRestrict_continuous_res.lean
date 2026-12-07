@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_af.Thm_GlobalTheory_TowerRestrict_continuous_res
 -- name    : GlobalTheory.TowerRestrict.continuous_res
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:26:43.55193+00:00
 -- url     : https://prove2.me/theorems/f2af126c-bd3d-5777-829f-0235b86a5b9d

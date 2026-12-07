@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_00.hex_0a.Thm_BosonicLearn_proposition_5
 -- name    : BosonicLearn.proposition_5
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:37:47.8292+00:00
 -- url     : https://prove2.me/theorems/000a67b7-28b4-4629-a21e-079fe65ac272
 -- title:

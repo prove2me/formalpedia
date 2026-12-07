@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6f.hex_0e.Thm_CoupledLearning_eq_7_belief_eq_auxBelief
 -- name    : CoupledLearning.eq_7_belief_eq_auxBelief
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:40:19.379974+00:00
 -- url     : https://prove2.me/theorems/6f0ed750-f539-4aae-9d87-0e7786687570
 -- title:

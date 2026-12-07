@@ -1,0 +1,42 @@
+-- Prove2me | solution 1 for Formalism.L2.group_compatibility_of_second_layer_family
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-1
+-- created : 2026-12-06T21:02:56.717036+00:00
+-- url     : https://prove2.me/submissions/d508ba73-ea37-4ee9-adae-e249c2b4d563
+
+import Definitions.hex_b9.hex_ef.Def_Formalism_LocalToGlobal_ClassRec
+import Definitions.hex_68.hex_78.Def_Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_ThirdPlaceSeries_CohomologicalCsdTempered
+import Definitions.hex_f5.hex_88.Def_Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_ThirdPlaceSeries_LinkedFamiliesKernelFrame
+import Definitions.hex_1c.hex_e8.Def_Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_ThirdPlaceSeries_RowsRowPinMin
+import Definitions.hex_13.hex_0b.Def_Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_ThirdPlaceSeries_JointsTiedS
+import Definitions.hex_6f.hex_40.Def_Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_ThirdPlaceSeries_HostDatumS
+import Definitions.hex_28.hex_31.Def_Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_ThirdPlaceSeries_LinkedFamiliesFixedValues
+import Definitions.hex_56.hex_0f.Def_Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_ThirdPlaceSeries_GTiedFOfC2S
+import Definitions.hex_87.hex_49.Def_Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_ThirdPlaceSeries_LayerTwoFamilyClass
+import Theorems.hex_28.hex_ed.Thm_Formalism_L2_SecondLayerFamilyClass_c2s
+import Theorems.hex_bf.hex_85.Thm_Formalism_L2_CMDatumFamilyClass_c2s
+import Theorems.hex_33.hex_48.Thm_Formalism_L2_EventuallyCompatibleFamilyClass_c2s
+import Theorems.hex_73.hex_65.Thm_Formalism_L2_LayerTwoFamilyClass_c2s
+import Theorems.hex_77.hex_2a.Thm_Formalism_L2_LinkedFamiliesAligned_c2s
+import Theorems.hex_63.hex_6d.Thm_Formalism_L2_LinkedFamiliesFixedSide_c2s
+import Theorems.hex_83.hex_ef.Thm_Formalism_L2_LinkedFamiliesKernelFrame_c2s
+import Theorems.hex_42.hex_54.Thm_Formalism_L2_LinkedFamiliesOneLevel_c2s
+import Theorems.hex_58.hex_e8.Thm_Formalism_L2_gTiedF_of_C2S_alt
+import Theorems.hex_11.hex_9d.Thm_P2M_Formalism_L2_LinkedFamiliesKernelFrame__c2s_9df31ea3a5b0
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+set_option synthInstance.maxHeartbeats 200000
+noncomputable section
+open Formalism.BasicNotions Formalism.MainNotions
+open Formalism Formalism.L2
+namespace Formalism.L2
+theorem _root_.solution {eps : ℝ} (Fm : FamP eps) (h : _root_.Formalism.L2.SecondLayerFamilyClass Fm) : G.GroupCompatibilityFamily Fm := _root_.Formalism.L2.gTiedF_of_C2S_alt Fm h.c2s
+end Formalism.L2

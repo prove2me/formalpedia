@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_26.hex_0a.Def_OmniMix_Supplement_alg1Reward
 -- name    : OmniMix_Supplement_alg1Reward
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:33:57.109562+00:00
 -- url     : https://prove2.me/theorems/260a2922-2156-4478-a1fb-daae557260fd
 -- title:

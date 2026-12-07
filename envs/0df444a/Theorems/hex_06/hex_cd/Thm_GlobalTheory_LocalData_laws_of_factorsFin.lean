@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_cd.Thm_GlobalTheory_LocalData_laws_of_factorsFin
 -- name    : GlobalTheory.LocalData.laws_of_factorsFin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T20:47:33.719561+00:00
 -- url     : https://prove2.me/theorems/06cd02e6-2880-5782-9a52-4945cbe1b62b

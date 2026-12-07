@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_d8.Thm_RoughSurfaceScattering_upper_lp_uprc_rep
 -- name    : RoughSurfaceScattering.upper_lp_uprc_rep
--- status  : Open
+-- status  : Proved
 -- author  : @もち
 -- created : 2026-12-03T16:35:14.386062+00:00
 -- url     : https://prove2.me/theorems/a3d81e25-d056-5699-9f9b-f5481097df22

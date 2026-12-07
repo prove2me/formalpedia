@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_db.hex_99.Thm_BasketMVMNL_taylor_step
 -- name    : BasketMVMNL.taylor_step
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T10:31:46.625522+00:00
 -- url     : https://prove2.me/theorems/db9921d3-6184-41c4-9cc6-12ca078bf8cf
 -- title:

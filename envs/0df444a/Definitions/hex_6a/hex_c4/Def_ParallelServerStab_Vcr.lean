@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6a.hex_c4.Def_ParallelServerStab_Vcr
 -- name    : ParallelServerStab_Vcr
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:23:16.902259+00:00
 -- url     : https://prove2.me/theorems/6ac4e2fa-d3a7-4cac-8cd8-5839c9cf0064
 -- title:

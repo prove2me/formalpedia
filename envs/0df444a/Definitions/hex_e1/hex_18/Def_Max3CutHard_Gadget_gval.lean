@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e1.hex_18.Def_Max3CutHard_Gadget_gval
 -- name    : Max3CutHard_Gadget_gval
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:45:29.538332+00:00
 -- url     : https://prove2.me/theorems/e11875eb-476b-4f91-8abf-5605928e755f
 -- title:

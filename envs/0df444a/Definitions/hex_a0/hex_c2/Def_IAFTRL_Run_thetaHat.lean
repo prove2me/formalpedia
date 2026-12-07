@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a0.hex_c2.Def_IAFTRL_Run_thetaHat
 -- name    : IAFTRL_Run_thetaHat
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:45:33.709583+00:00
 -- url     : https://prove2.me/theorems/a0c20501-7724-46ce-93ef-a9c05d8fa6d3
 -- title:

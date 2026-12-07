@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4a.hex_ac.Def_ScalarMultiRisk_acceptanceSet
 -- name    : ScalarMultiRisk_acceptanceSet
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:18:05.76809+00:00
 -- url     : https://prove2.me/theorems/4aac00f6-55eb-4927-9ead-dfe650865921
 -- title:

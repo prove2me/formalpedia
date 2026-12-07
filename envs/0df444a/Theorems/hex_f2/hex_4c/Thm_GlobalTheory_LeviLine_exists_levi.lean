@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_4c.Thm_GlobalTheory_LeviLine_exists_levi
 -- name    : GlobalTheory.LeviLine.exists_levi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:43:21.278238+00:00
 -- url     : https://prove2.me/theorems/f24cea50-6e41-5ce8-861f-425d94756219

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_0a.Thm_GlobalTheory_MixedPlane_gram_matrix_transpose
 -- name    : GlobalTheory.MixedPlane.gram_matrix_transpose
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:10:53.703715+00:00
 -- url     : https://prove2.me/theorems/680a1171-6909-509d-8036-7bb249acfa7c

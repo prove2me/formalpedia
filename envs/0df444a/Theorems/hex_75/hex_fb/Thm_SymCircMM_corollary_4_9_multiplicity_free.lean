@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_75.hex_fb.Thm_SymCircMM_corollary_4_9_multiplicity_free
 -- name    : SymCircMM.corollary_4_9_multiplicity_free
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T17:32:24.423203+00:00
 -- url     : https://prove2.me/theorems/75fb2e27-922e-47ff-b6ed-45d8485d68a3
 -- title:

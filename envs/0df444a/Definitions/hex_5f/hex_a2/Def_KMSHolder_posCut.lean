@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5f.hex_a2.Def_KMSHolder_posCut
 -- name    : KMSHolder_posCut
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:39:05.879105+00:00
 -- url     : https://prove2.me/theorems/5fa2ed7e-b44d-47af-aefc-86816b2ab8c6
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_57.Thm_GlobalTheory_SerVec_serAt_vec
 -- name    : GlobalTheory.SerVec.serAt_vec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:56:24.646598+00:00
 -- url     : https://prove2.me/theorems/48573d47-8a56-5324-8dbe-b598cf8a7d9d

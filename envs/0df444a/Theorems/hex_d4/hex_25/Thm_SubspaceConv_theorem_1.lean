@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d4.hex_25.Thm_SubspaceConv_theorem_1
 -- name    : SubspaceConv.theorem_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:17:17.795764+00:00
 -- url     : https://prove2.me/theorems/d425b5e9-f215-4f36-a76c-6460008f8542
 -- title:

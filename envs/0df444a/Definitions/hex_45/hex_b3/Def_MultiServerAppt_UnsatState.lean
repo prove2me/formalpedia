@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_45.hex_b3.Def_MultiServerAppt_UnsatState
 -- name    : MultiServerAppt_UnsatState
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:56:11.918365+00:00
 -- url     : https://prove2.me/theorems/45b3f679-8914-4b9a-9c57-67617add949d
 -- title:

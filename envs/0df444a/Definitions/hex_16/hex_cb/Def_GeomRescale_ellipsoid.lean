@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_16.hex_cb.Def_GeomRescale_ellipsoid
 -- name    : GeomRescale_ellipsoid
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:14:10.142441+00:00
 -- url     : https://prove2.me/theorems/16cb76e5-2ff4-4a13-99d6-6ff0baba1f63
 -- title:

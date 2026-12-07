@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_cc.hex_75.Thm_TargetedSamplers_Supplement_theorem_8_6
 -- name    : TargetedSamplers.Supplement.theorem_8_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:17:34.269132+00:00
 -- url     : https://prove2.me/theorems/cc75891d-682c-41a1-9081-cd599fe19485
 -- title:

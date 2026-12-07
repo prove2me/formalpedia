@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a6.hex_f2.Def_MemQueryFeas_grBall
 -- name    : MemQueryFeas_grBall
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:35:39.574222+00:00
 -- url     : https://prove2.me/theorems/a6f21415-78a4-44a5-b68f-8dfb3c850085
 -- title:

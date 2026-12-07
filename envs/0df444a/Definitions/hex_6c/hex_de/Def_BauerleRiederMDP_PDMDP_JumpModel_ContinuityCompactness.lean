@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6c.hex_de.Def_BauerleRiederMDP_PDMDP_JumpModel_ContinuityCompactness
 -- name    : BauerleRiederMDP_PDMDP_JumpModel_ContinuityCompactness
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:31:57.005366+00:00
 -- url     : https://prove2.me/theorems/6cde6649-ba92-4a71-8914-b6a690778778
 -- title:

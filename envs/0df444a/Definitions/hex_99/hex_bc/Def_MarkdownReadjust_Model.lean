@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_99.hex_bc.Def_MarkdownReadjust_Model
 -- name    : MarkdownReadjust_Model
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:11:50.726264+00:00
 -- url     : https://prove2.me/theorems/99bce816-c715-4019-b18e-423883d9a783
 -- title:

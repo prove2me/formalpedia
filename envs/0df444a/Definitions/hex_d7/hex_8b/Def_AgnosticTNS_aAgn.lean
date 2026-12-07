@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d7.hex_8b.Def_AgnosticTNS_aAgn
 -- name    : AgnosticTNS_aAgn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T16:37:41.599418+00:00
 -- url     : https://prove2.me/theorems/d78b9f61-3b08-4a97-bb3a-0da31d349972
 -- title:

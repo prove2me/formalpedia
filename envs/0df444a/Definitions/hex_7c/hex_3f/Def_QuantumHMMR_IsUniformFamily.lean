@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7c.hex_3f.Def_QuantumHMMR_IsUniformFamily
 -- name    : QuantumHMMR_IsUniformFamily
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:37:32.992335+00:00
 -- url     : https://prove2.me/theorems/7c3fb316-218a-4f93-992e-9d8e713f0347
 -- title:

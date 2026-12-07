@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5c.hex_39.Def_MonoTestDAG_IsPMRSWitness
 -- name    : MonoTestDAG_IsPMRSWitness
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:08:37.521835+00:00
 -- url     : https://prove2.me/theorems/5c39c2b7-7d0d-41c8-9322-8a82ac1c7fce
 -- title:

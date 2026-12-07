@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4f.hex_97.Def_ManipPotential_Onto
 -- name    : ManipPotential_Onto
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T21:43:39.215488+00:00
 -- url     : https://prove2.me/theorems/4f97f4cb-afae-4c4b-b113-32d0f6aadd6e
 -- title:

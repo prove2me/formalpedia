@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b7.hex_c1.Def_FermiHubbardMix_localAlg
 -- name    : FermiHubbardMix_localAlg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:30:23.270318+00:00
 -- url     : https://prove2.me/theorems/b7c10a67-ff7b-4b0c-a13d-48af446d71d8
 -- title:

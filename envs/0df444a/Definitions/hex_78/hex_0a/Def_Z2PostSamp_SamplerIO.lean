@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_78.hex_0a.Def_Z2PostSamp_SamplerIO
 -- name    : Z2PostSamp_SamplerIO
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T13:07:08.87943+00:00
 -- url     : https://prove2.me/theorems/780a41f2-5983-4535-87e8-2ab739bf1baa
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_83.hex_f3.Def_UniqueOptScores_oracleOf
 -- name    : UniqueOptScores_oracleOf
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:25:06.076134+00:00
 -- url     : https://prove2.me/theorems/83f35f81-b756-4c00-ba0b-63505a1d0eb1
 -- title:

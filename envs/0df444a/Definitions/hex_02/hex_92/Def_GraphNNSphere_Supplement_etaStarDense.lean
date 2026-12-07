@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_02.hex_92.Def_GraphNNSphere_Supplement_etaStarDense
 -- name    : GraphNNSphere_Supplement_etaStarDense
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:45:48.026491+00:00
 -- url     : https://prove2.me/theorems/0292c867-e17f-4475-b4f0-378e21565e47
 -- title:

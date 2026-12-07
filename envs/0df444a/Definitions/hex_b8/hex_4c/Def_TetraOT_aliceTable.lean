@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b8.hex_4c.Def_TetraOT_aliceTable
 -- name    : TetraOT_aliceTable
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T22:25:44.19931+00:00
 -- url     : https://prove2.me/theorems/b84c7792-e9c9-447b-b6d8-ef12d237c7e2
 -- title:

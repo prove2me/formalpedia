@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_00.hex_a5.Def_TwoFoldOPI_Supplement_sumLaw
 -- name    : TwoFoldOPI_Supplement_sumLaw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T13:50:55.056946+00:00
 -- url     : https://prove2.me/theorems/00a5975c-3a5a-4fea-b6df-c5d97590226f
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b0.hex_84.Thm_ChoresEFX_Supplement_theorem_C_1
 -- name    : ChoresEFX.Supplement.theorem_C_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T11:03:24.492323+00:00
 -- url     : https://prove2.me/theorems/b08421da-a539-4e66-8b74-a7b3c4c889aa
 -- title:

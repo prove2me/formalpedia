@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_13.Thm_GlobalTheory_T_local_factor_schwartz_bruhat
 -- name    : GlobalTheory.T.local_factor_schwartz_bruhat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:23:44.826555+00:00
 -- url     : https://prove2.me/theorems/da13233d-7c56-53b1-8fae-badb09a96b85

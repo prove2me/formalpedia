@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_54.hex_6e.Def_UniqueOptScores_IsYes
 -- name    : UniqueOptScores_IsYes
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:26:20.742122+00:00
 -- url     : https://prove2.me/theorems/546e3721-bdfc-4e35-88a4-555742cc9d0f
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a6.hex_3f.Def_CNFEncComplexity_encRobsonIn
 -- name    : CNFEncComplexity_encRobsonIn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:32:24.361206+00:00
 -- url     : https://prove2.me/theorems/a63fdb1e-424a-4b09-ab50-bd75ef4e0631
 -- title:

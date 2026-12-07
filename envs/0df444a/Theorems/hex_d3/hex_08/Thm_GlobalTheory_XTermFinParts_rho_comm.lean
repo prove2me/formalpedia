@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_08.Thm_GlobalTheory_XTermFinParts_rho_comm
 -- name    : GlobalTheory.XTermFinParts.rho_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:48:13.189723+00:00
 -- url     : https://prove2.me/theorems/d308ebaa-75d2-58b0-b95d-e3ada7521944

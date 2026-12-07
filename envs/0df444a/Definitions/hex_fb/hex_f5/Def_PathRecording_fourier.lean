@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fb.hex_f5.Def_PathRecording_fourier
 -- name    : PathRecording_fourier
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T08:08:13.874817+00:00
 -- url     : https://prove2.me/theorems/fbf58090-95a2-40d2-a920-d5d1dd0a70e3
 -- title:

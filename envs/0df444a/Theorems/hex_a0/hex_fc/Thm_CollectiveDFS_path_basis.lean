@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a0.hex_fc.Thm_CollectiveDFS_path_basis
 -- name    : CollectiveDFS.path_basis
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T16:07:40.803834+00:00
 -- url     : https://prove2.me/theorems/a0fc9c1b-cb13-4ffc-994d-3cd91cce9cdf
 -- title:

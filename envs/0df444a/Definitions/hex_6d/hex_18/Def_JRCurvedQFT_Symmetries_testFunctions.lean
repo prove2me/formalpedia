@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6d.hex_18.Def_JRCurvedQFT_Symmetries_testFunctions
 -- name    : JRCurvedQFT_Symmetries_testFunctions
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T07:01:02.567599+00:00
 -- url     : https://prove2.me/theorems/6d181a1f-916a-4552-a4f1-e51b5c925662
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_9a.Thm_UpperTheory_V_Hi_typeLoc
 -- name    : UpperTheory.V.Hi.typeLoc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:36:17.989203+00:00
 -- url     : https://prove2.me/theorems/619a8fa7-b302-59ec-9214-8a9048ffd984

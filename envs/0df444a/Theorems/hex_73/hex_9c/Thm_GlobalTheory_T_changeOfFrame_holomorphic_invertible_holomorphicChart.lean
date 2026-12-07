@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_9c.Thm_GlobalTheory_T_changeOfFrame_holomorphic_invertible_holomorphicChart
 -- name    : GlobalTheory.T.changeOfFrame_holomorphic_invertible_holomorphicChart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:02:53.243132+00:00
 -- url     : https://prove2.me/theorems/739c76dd-d815-522d-a57e-1e6f211f47c7

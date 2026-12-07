@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_70.hex_69.Def_DepthOptQC_Synth_gqacfGateSet
 -- name    : DepthOptQC_Synth_gqacfGateSet
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T04:16:23.2031+00:00
 -- url     : https://prove2.me/theorems/7069fd45-7cb1-40bc-932a-71a3c417c555
 -- title:

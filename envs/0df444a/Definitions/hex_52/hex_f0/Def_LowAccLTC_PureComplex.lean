@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_52.hex_f0.Def_LowAccLTC_PureComplex
 -- name    : LowAccLTC_PureComplex
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:37:23.075473+00:00
 -- url     : https://prove2.me/theorems/52f06b7d-af7b-413b-a3d7-7978966c96e3
 -- title:

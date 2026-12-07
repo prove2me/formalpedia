@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_3b.Thm_GlobalTheory_Adopt_hasDerivAt_schrodingerLine_pureTensor_zero
 -- name    : GlobalTheory.Adopt.hasDerivAt_schrodingerLine_pureTensor_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T19:56:25.953964+00:00
 -- url     : https://prove2.me/theorems/573b0fc4-8a7f-5c27-b4bc-6ccd3c76269a

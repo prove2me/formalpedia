@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f8.hex_da.Def_ReservationPolicy_Feasible
 -- name    : ReservationPolicy_Feasible
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T20:23:46.227628+00:00
 -- url     : https://prove2.me/theorems/f8dabcf7-7654-4775-bfa3-8dad4c22f120
 -- title:

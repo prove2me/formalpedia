@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8e.hex_f7.Def_PrivLittlestone_playRecords
 -- name    : PrivLittlestone_playRecords
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:27:23.08069+00:00
 -- url     : https://prove2.me/theorems/8ef7bc50-0069-43f3-8fa4-7afb6f5fcc76
 -- title:

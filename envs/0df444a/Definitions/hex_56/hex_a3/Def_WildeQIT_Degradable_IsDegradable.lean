@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_56.hex_a3.Def_WildeQIT_Degradable_IsDegradable
 -- name    : WildeQIT_Degradable_IsDegradable
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:57:34.935836+00:00
 -- url     : https://prove2.me/theorems/56a3357c-6e2a-44fa-9e5b-0adfe6d247bd
 -- title:

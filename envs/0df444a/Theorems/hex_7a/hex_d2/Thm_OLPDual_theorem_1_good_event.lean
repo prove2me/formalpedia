@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7a.hex_d2.Thm_OLPDual_theorem_1_good_event
 -- name    : OLPDual.theorem_1_good_event
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:22:19.485981+00:00
 -- url     : https://prove2.me/theorems/7ad263e1-4a42-4fde-96cb-711d73547753
 -- title:

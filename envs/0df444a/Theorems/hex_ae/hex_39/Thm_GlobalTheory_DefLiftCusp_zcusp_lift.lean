@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_39.Thm_GlobalTheory_DefLiftCusp_zcusp_lift
 -- name    : GlobalTheory.DefLiftCusp.zcusp_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T15:12:30.796055+00:00
 -- url     : https://prove2.me/theorems/ae39c901-d977-53be-bf6e-4c7eee328149

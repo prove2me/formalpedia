@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_36.hex_62.Def_EffRobustLearn_numRounds
 -- name    : EffRobustLearn_numRounds
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:33:49.84378+00:00
 -- url     : https://prove2.me/theorems/3662551b-2855-4a9d-b6f5-5399c06925c2
 -- title:

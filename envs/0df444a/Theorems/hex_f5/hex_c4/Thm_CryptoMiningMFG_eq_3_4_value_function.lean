@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f5.hex_c4.Thm_CryptoMiningMFG_eq_3_4_value_function
 -- name    : CryptoMiningMFG.eq_3_4_value_function
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:59:50.77952+00:00
 -- url     : https://prove2.me/theorems/f5c4fbd0-4730-4c5f-b91a-da9bf16ec6f1
 -- title:

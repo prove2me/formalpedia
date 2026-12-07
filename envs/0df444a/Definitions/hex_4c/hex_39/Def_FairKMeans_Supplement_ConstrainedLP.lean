@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4c.hex_39.Def_FairKMeans_Supplement_ConstrainedLP
 -- name    : FairKMeans_Supplement_ConstrainedLP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:59:37.418491+00:00
 -- url     : https://prove2.me/theorems/4c396507-a0f7-424f-bf8e-eac4811dff1e
 -- title:

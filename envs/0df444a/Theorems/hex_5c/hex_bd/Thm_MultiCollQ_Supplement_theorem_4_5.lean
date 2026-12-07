@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5c.hex_bd.Thm_MultiCollQ_Supplement_theorem_4_5
 -- name    : MultiCollQ.Supplement.theorem_4_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T11:01:06.63769+00:00
 -- url     : https://prove2.me/theorems/5cbd9ed0-6a89-4cf4-81f9-1bb50c5177cf
 -- title:

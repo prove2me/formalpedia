@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_22.hex_a1.Def_SupplierLearning_Params_PrintedRentCondition
 -- name    : SupplierLearning_Params_PrintedRentCondition
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:47:12.179976+00:00
 -- url     : https://prove2.me/theorems/22a1bb32-5908-42dc-86c3-16314453fa67
 -- title:

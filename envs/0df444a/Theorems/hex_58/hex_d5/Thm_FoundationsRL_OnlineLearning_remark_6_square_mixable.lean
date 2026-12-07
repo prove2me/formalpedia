@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_58.hex_d5.Thm_FoundationsRL_OnlineLearning_remark_6_square_mixable
 -- name    : FoundationsRL.OnlineLearning.remark_6_square_mixable
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:18:38.404813+00:00
 -- url     : https://prove2.me/theorems/58d517dc-3123-4827-a2f4-8a2b4cb561ea
 -- title:

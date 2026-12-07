@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_b1.Thm_GlobalTheory_ThetaLinePure_heisLine_zero
 -- name    : GlobalTheory.ThetaLinePure.heisLine_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:17:09.579635+00:00
 -- url     : https://prove2.me/theorems/bcb14d6f-e5b3-53d0-9e72-c33a803df0f1

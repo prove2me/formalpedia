@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ef.hex_fd.Thm_SmoothedNash_Supplement_theorem_4_17
 -- name    : SmoothedNash.Supplement.theorem_4_17
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T23:11:14.864579+00:00
 -- url     : https://prove2.me/theorems/effd04b8-e924-4f05-a3ed-f84030e582a3
 -- title:

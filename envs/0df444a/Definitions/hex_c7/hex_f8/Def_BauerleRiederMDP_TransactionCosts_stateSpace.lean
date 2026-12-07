@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c7.hex_f8.Def_BauerleRiederMDP_TransactionCosts_stateSpace
 -- name    : BauerleRiederMDP_TransactionCosts_stateSpace
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:24:20.787432+00:00
 -- url     : https://prove2.me/theorems/c7f82db9-c3be-4a10-8e6d-015c3d13d2f4
 -- title:

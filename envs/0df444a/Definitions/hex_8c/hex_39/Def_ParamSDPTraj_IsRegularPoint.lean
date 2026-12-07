@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8c.hex_39.Def_ParamSDPTraj_IsRegularPoint
 -- name    : ParamSDPTraj_IsRegularPoint
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:14:50.674173+00:00
 -- url     : https://prove2.me/theorems/8c39e37d-8852-48b0-96d7-b7e8a19a3864
 -- title:

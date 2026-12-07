@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_19.hex_a0.Thm_OnlineBeckFiala_proposition_2_7
 -- name    : OnlineBeckFiala.proposition_2_7
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:34:48.424091+00:00
 -- url     : https://prove2.me/theorems/19a0ecf8-ae4b-4dad-8fab-bf4ba3fda874
 -- title:

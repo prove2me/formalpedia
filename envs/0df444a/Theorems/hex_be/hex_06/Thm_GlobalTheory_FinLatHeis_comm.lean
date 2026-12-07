@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_06.Thm_GlobalTheory_FinLatHeis_comm
 -- name    : GlobalTheory.FinLatHeis.comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:25:01.092494+00:00
 -- url     : https://prove2.me/theorems/be06e322-84c1-5ee0-b5ce-a65fbabb2909

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a4.hex_67.Def_WildeQIT_Activation_privateInfoChannel
 -- name    : WildeQIT_Activation_privateInfoChannel
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T19:13:18.33733+00:00
 -- url     : https://prove2.me/theorems/a467eefc-c4df-41d2-a5fb-ca1cb9685a15
 -- title:

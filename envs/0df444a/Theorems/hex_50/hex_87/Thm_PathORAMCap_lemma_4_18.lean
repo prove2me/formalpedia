@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_50.hex_87.Thm_PathORAMCap_lemma_4_18
 -- name    : PathORAMCap.lemma_4_18
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:47:26.996026+00:00
 -- url     : https://prove2.me/theorems/50872ade-71ca-4c6d-8b6d-9d193a85674c
 -- title:

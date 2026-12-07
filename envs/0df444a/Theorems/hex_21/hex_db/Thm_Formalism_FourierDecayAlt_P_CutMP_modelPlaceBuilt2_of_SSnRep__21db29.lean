@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_db.Thm_Formalism_FourierDecayAlt_P_CutMP_modelPlaceBuilt2_of_SSnRep__21db29
 -- name    : Formalism.FourierDecayAlt.P.CutMP.modelPlaceBuilt2_of_SSnRep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:20:40.780121+00:00
 -- url     : https://prove2.me/theorems/21db2920-9509-5406-9d5b-0b65400d15bc

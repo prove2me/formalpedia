@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7a.hex_af.Def_GradedReserve_pMin
 -- name    : GradedReserve_pMin
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:31:16.27219+00:00
 -- url     : https://prove2.me/theorems/7aaf0a5b-3135-4b26-a057-a7e3911928c2
 -- title:

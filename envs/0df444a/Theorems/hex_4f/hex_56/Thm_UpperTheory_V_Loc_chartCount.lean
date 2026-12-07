@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_56.Thm_UpperTheory_V_Loc_chartCount
 -- name    : UpperTheory.V.Loc.chartCount
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T05:26:38.46886+00:00
 -- url     : https://prove2.me/theorems/4f564498-00c0-537a-a80e-2c2f8e538ce5

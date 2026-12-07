@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_b4.Thm_GlobalTheory_ThK_PlaneBij_planeT_bijective
 -- name    : GlobalTheory.ThK.PlaneBij.planeT_bijective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:13:05.450914+00:00
 -- url     : https://prove2.me/theorems/a2b4104b-ad1f-591d-a844-f86550cfea3c

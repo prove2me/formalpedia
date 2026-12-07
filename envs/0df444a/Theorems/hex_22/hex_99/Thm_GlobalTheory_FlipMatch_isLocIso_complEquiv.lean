@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_99.Thm_GlobalTheory_FlipMatch_isLocIso_complEquiv
 -- name    : GlobalTheory.FlipMatch.isLocIso_complEquiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:08:22.884126+00:00
 -- url     : https://prove2.me/theorems/22993843-15b4-52d4-a607-9071a9f014bf

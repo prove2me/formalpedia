@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_e0.Thm_Gp91_GlobalTheory_SuppliedPieri_supplied_pieri
 -- name    : Gp91.GlobalTheory.SuppliedPieri.supplied_pieri
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T21:16:01.987483+00:00
 -- url     : https://prove2.me/theorems/e0e05613-83e4-59ff-94d8-42087728d8d0

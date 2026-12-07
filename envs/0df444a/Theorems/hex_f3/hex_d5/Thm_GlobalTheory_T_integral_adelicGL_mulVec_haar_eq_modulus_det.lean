@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_d5.Thm_GlobalTheory_T_integral_adelicGL_mulVec_haar_eq_modulus_det
 -- name    : GlobalTheory.T.integral_adelicGL_mulVec_haar_eq_modulus_det
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T05:01:36.116895+00:00
 -- url     : https://prove2.me/theorems/f3d54d5d-63cb-55f5-ae77-8e7493ce860e

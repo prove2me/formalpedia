@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b8.hex_61.Def_QSampVerif_refMass
 -- name    : QSampVerif_refMass
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T08:27:06.245778+00:00
 -- url     : https://prove2.me/theorems/b861d666-9aee-4af3-9ff1-3a139d8f5621
 -- title:

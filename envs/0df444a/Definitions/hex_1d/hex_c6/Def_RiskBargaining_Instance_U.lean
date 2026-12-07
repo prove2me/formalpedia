@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1d.hex_c6.Def_RiskBargaining_Instance_U
 -- name    : RiskBargaining_Instance_U
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T20:26:36.944625+00:00
 -- url     : https://prove2.me/theorems/1dc6e80b-8fa1-4b9e-8637-918eedee7f9f
 -- title:

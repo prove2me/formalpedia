@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9b.hex_42.Def_StateIndepNRM_Instance
 -- name    : StateIndepNRM_Instance
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:36:16.353326+00:00
 -- url     : https://prove2.me/theorems/9b42ebe3-6ecc-4e1d-8e5e-587f9287530d
 -- title:

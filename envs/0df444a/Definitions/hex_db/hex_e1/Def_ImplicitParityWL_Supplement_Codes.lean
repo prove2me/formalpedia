@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_db.hex_e1.Def_ImplicitParityWL_Supplement_Codes
 -- name    : ImplicitParityWL_Supplement_Codes
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:24:52.258975+00:00
 -- url     : https://prove2.me/theorems/dbe1889e-c4b3-425d-9b96-67e9a302de12
 -- title:

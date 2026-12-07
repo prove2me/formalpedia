@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_40.hex_f9.Def_RGMISFast_Gamma
 -- name    : RGMISFast_Gamma
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:28:32.911368+00:00
 -- url     : https://prove2.me/theorems/40f9a086-81f6-46c4-b3d1-27a64cb075ca
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_d7.Thm_PositivityTheory_AdelicQuotientData_UnipotentMeasureProperties_row_of_one
 -- name    : PositivityTheory.AdelicQuotientData.UnipotentMeasureProperties.row_of_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:29:13.819834+00:00
 -- url     : https://prove2.me/theorems/edd7bad9-4799-500e-a693-96d2c40a8827

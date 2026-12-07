@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_d4.Thm_PositivityTheory_RgBcC_Bridge_isUnit_atW
 -- name    : PositivityTheory.RgBcC.Bridge.isUnit_atW
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:39:39.531431+00:00
 -- url     : https://prove2.me/theorems/d5d45e85-b57a-5109-bf5a-a592e75c3ddf

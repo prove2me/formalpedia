@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_19.Thm_GlobalTheory_FockPureTensor_IsMultiLin_upd_smul
 -- name    : GlobalTheory.FockPureTensor.IsMultiLin.upd_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:10:10.000746+00:00
 -- url     : https://prove2.me/theorems/0e19baed-c41b-51c4-bf5b-900afdadfd4a

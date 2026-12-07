@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_71.hex_d0.Def_MinSumFPT_ApproxDelta
 -- name    : MinSumFPT_ApproxDelta
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:15:38.458877+00:00
 -- url     : https://prove2.me/theorems/71d04082-f43e-4a96-8f4f-1692731f5739
 -- title:

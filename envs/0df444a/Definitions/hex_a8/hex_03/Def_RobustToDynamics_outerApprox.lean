@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a8.hex_03.Def_RobustToDynamics_outerApprox
 -- name    : RobustToDynamics_outerApprox
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:36:21.802558+00:00
 -- url     : https://prove2.me/theorems/a8033384-c96f-4317-96c5-23630fc00784
 -- title:

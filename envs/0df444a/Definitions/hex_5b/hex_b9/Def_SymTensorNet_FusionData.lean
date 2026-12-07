@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5b.hex_b9.Def_SymTensorNet_FusionData
 -- name    : SymTensorNet_FusionData
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:18:26.50138+00:00
 -- url     : https://prove2.me/theorems/5bb97ed9-239a-4483-a743-4909ae8711dd
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7a.hex_5c.Thm_ProofCryptoSynergy_theorem_44
 -- name    : ProofCryptoSynergy.theorem_44
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:07:25.731317+00:00
 -- url     : https://prove2.me/theorems/7a5cb71f-4bd9-441c-ace7-862a0a1ef9f6
 -- title:

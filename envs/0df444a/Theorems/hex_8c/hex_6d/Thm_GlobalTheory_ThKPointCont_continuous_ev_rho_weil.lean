@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_6d.Thm_GlobalTheory_ThKPointCont_continuous_ev_rho_weil
 -- name    : GlobalTheory.ThKPointCont.continuous_ev_rho_weil
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T07:30:33.096584+00:00
 -- url     : https://prove2.me/theorems/8c6d63b6-4671-5166-adbc-7b2780d96bf2

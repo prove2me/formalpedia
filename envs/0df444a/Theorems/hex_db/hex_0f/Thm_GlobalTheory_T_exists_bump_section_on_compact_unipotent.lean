@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_0f.Thm_GlobalTheory_T_exists_bump_section_on_compact_unipotent
 -- name    : GlobalTheory.T.exists_bump_section_on_compact_unipotent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T07:20:50.350659+00:00
 -- url     : https://prove2.me/theorems/db0fb131-5574-5fe6-a029-314cab04e86a

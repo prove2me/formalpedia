@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_04.hex_fd.Def_UCalibDirichlet_Lam
 -- name    : UCalibDirichlet_Lam
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:25:28.437277+00:00
 -- url     : https://prove2.me/theorems/04fdf677-6974-49f1-ad27-f0544ce135c8
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_c5.Thm_GlobalTheory_RealFreq_symp_freq
 -- name    : GlobalTheory.RealFreq.symp_freq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:55:32.429244+00:00
 -- url     : https://prove2.me/theorems/c9c5e77b-e429-573e-bb68-3e463442268d

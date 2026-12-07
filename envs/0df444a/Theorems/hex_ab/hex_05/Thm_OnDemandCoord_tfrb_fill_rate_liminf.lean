@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ab.hex_05.Thm_OnDemandCoord_tfrb_fill_rate_liminf
 -- name    : OnDemandCoord.tfrb_fill_rate_liminf
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:22:26.738706+00:00
 -- url     : https://prove2.me/theorems/ab051910-f736-4a1e-b8d7-7c7923988832
 -- title:

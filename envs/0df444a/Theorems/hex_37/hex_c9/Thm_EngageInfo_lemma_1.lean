@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_37.hex_c9.Thm_EngageInfo_lemma_1
 -- name    : EngageInfo.lemma_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:19:42.253682+00:00
 -- url     : https://prove2.me/theorems/37c9458f-10cb-48b2-844d-bbd04cd33e82
 -- title:

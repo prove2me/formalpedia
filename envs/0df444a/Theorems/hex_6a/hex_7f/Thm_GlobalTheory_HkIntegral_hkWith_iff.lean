@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_7f.Thm_GlobalTheory_HkIntegral_hkWith_iff
 -- name    : GlobalTheory.HkIntegral.hkWith_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T22:51:48.822681+00:00
 -- url     : https://prove2.me/theorems/6a7f809e-d9fb-532a-ba54-2a0f7f770647

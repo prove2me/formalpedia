@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4a.hex_ad.Thm_CentralityGame_eq_4
 -- name    : CentralityGame.eq_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:15:00.754617+00:00
 -- url     : https://prove2.me/theorems/4aadbeb0-c06e-4eed-a800-af0bf1ce4a38
 -- title:

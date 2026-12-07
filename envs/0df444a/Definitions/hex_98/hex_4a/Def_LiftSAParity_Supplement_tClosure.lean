@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_98.hex_4a.Def_LiftSAParity_Supplement_tClosure
 -- name    : LiftSAParity_Supplement_tClosure
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T14:13:30.782832+00:00
 -- url     : https://prove2.me/theorems/984a3190-8f61-4b0d-8d0d-ac085dbcbf00
 -- title:

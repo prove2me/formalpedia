@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f5.hex_a8.Thm_CollectiveDFS_base_four
 -- name    : CollectiveDFS.base_four
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T16:09:37.89329+00:00
 -- url     : https://prove2.me/theorems/f5a89d3a-386d-4102-aa48-0d49f94fbb29
 -- title:

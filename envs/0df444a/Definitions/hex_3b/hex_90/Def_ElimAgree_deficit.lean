@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3b.hex_90.Def_ElimAgree_deficit
 -- name    : ElimAgree_deficit
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:15:29.812688+00:00
 -- url     : https://prove2.me/theorems/3b908017-af84-469d-913c-6cc9e102da9e
 -- title:

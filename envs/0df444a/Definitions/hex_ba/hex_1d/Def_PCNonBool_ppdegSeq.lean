@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ba.hex_1d.Def_PCNonBool_ppdegSeq
 -- name    : PCNonBool_ppdegSeq
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:32:28.199959+00:00
 -- url     : https://prove2.me/theorems/ba1d3d58-e053-4977-8d6b-3e1f65d11b58
 -- title:

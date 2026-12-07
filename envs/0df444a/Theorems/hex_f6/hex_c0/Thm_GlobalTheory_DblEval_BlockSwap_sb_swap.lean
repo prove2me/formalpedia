@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_c0.Thm_GlobalTheory_DblEval_BlockSwap_sb_swap
 -- name    : GlobalTheory.DblEval.BlockSwap.sb_swap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:29:21.941163+00:00
 -- url     : https://prove2.me/theorems/f6c0ccc2-2e24-5482-b365-8cb6f5142022

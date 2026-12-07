@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_05.hex_e7.Def_NoisyOWMPC_fig6
 -- name    : NoisyOWMPC_fig6
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:50:13.636488+00:00
 -- url     : https://prove2.me/theorems/05e7751b-76b5-474c-b993-63683319ac64
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_14.hex_93.Thm_LearnManip_lemma_EC_3
 -- name    : LearnManip.lemma_EC_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:59:04.726977+00:00
 -- url     : https://prove2.me/theorems/1493dabb-2373-461c-9964-2545c128f6d8
 -- title:

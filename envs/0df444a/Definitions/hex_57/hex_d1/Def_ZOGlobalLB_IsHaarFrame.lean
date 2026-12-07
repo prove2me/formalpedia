@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_57.hex_d1.Def_ZOGlobalLB_IsHaarFrame
 -- name    : ZOGlobalLB_IsHaarFrame
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:46:38.929047+00:00
 -- url     : https://prove2.me/theorems/57d13afe-7f1f-40d9-b38b-709fe9a7a2ce
 -- title:

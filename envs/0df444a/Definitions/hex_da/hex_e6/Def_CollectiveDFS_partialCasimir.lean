@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_da.hex_e6.Def_CollectiveDFS_partialCasimir
 -- name    : CollectiveDFS_partialCasimir
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T16:03:05.942115+00:00
 -- url     : https://prove2.me/theorems/dae6a466-d2d7-49e5-b4fe-32ea7bf6825d
 -- title:

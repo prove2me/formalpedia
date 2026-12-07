@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_c3.Thm_GlobalTheory_RealLift_exists_atInf_piInf_eq
 -- name    : GlobalTheory.RealLift.exists_atInf_piInf_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:53:27.418697+00:00
 -- url     : https://prove2.me/theorems/63c35743-1904-53b5-a02a-2a99602fa8af

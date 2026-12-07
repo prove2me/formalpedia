@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c9.hex_ac.Def_GibbsCongestion_projChain
 -- name    : GibbsCongestion_projChain
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T12:01:23.254186+00:00
 -- url     : https://prove2.me/theorems/c9ac6bcc-98d7-430c-adc4-cc0e8fe3bb7a
 -- title:

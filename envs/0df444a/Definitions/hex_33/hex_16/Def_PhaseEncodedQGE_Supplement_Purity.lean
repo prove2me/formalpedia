@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_33.hex_16.Def_PhaseEncodedQGE_Supplement_Purity
 -- name    : PhaseEncodedQGE_Supplement_Purity
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T10:30:50.73052+00:00
 -- url     : https://prove2.me/theorems/3316c9f9-6187-4e56-a39a-2bf6ea87cad1
 -- title:

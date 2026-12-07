@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_62.hex_8a.Thm_MarkovEntanglementExact_separable_iff_decomposition_of_transition
 -- name    : MarkovEntanglementExact.separable_iff_decomposition_of_transition
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T20:22:30.708931+00:00
 -- url     : https://prove2.me/theorems/628a8272-d83a-4c1b-982d-9f23f24ed571
 -- title:

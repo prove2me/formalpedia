@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5f.hex_ca.Def_AvgPHETH_unary
 -- name    : AvgPHETH_unary
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:24:35.520195+00:00
 -- url     : https://prove2.me/theorems/5fca753b-fd8a-4d0b-8ebb-ae20f14992db
 -- title:

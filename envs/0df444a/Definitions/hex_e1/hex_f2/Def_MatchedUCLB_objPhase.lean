@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e1.hex_f2.Def_MatchedUCLB_objPhase
 -- name    : MatchedUCLB_objPhase
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:39:32.136765+00:00
 -- url     : https://prove2.me/theorems/e1f2ccca-c2e5-4100-97a9-07656354fc81
 -- title:

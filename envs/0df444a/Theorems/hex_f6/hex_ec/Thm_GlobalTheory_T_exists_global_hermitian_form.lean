@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_ec.Thm_GlobalTheory_T_exists_global_hermitian_form
 -- name    : GlobalTheory.T.exists_global_hermitian_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:05:13.639255+00:00
 -- url     : https://prove2.me/theorems/f6ecd454-1301-5798-8048-2da7d97dd476

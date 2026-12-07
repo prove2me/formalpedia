@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e7.hex_d3.Thm_TimeSpaceMA_message_entry_count
 -- name    : TimeSpaceMA.message_entry_count
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:59:06.098259+00:00
 -- url     : https://prove2.me/theorems/e7d36c0a-334c-413b-b653-2ab5b47df7f1
 -- title:

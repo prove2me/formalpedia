@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7e.hex_3c.Def_FourierRankQLB_hardBody
 -- name    : FourierRankQLB_hardBody
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:44:15.035291+00:00
 -- url     : https://prove2.me/theorems/7e3c9290-3cdd-4fd7-a9d3-5a0d7f9fe4cc
 -- title:

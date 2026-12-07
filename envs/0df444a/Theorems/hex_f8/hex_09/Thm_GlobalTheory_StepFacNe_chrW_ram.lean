@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_09.Thm_GlobalTheory_StepFacNe_chrW_ram
 -- name    : GlobalTheory.StepFacNe.chrW_ram
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:02:01.529298+00:00
 -- url     : https://prove2.me/theorems/f8099860-f6a2-5abc-ba7d-8ec613bd1dc6

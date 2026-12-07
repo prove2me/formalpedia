@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_19.hex_32.Def_BlockBochner_Supplement_haarSphere
 -- name    : BlockBochner_Supplement_haarSphere
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:27:40.204492+00:00
 -- url     : https://prove2.me/theorems/1932da7b-6d25-4d0f-9312-d5a3922cab44
 -- title:

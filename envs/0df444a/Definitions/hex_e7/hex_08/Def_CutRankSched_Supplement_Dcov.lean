@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e7.hex_08.Def_CutRankSched_Supplement_Dcov
 -- name    : CutRankSched_Supplement_Dcov
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:48:49.474643+00:00
 -- url     : https://prove2.me/theorems/e7080769-025c-4750-85e4-da3b8088737d
 -- title:

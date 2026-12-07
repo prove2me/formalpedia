@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_22.hex_91.Def_PreservePast_Supplement_IdProtocol
 -- name    : PreservePast_Supplement_IdProtocol
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-22T04:27:54.339105+00:00
 -- url     : https://prove2.me/theorems/2291b9d1-b07d-44b6-8653-18ccb680e8c3
 -- title:

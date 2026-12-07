@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c1.hex_a7.Thm_StreamSubmod_lemma_12
 -- name    : StreamSubmod.lemma_12
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:27:16.15328+00:00
 -- url     : https://prove2.me/theorems/c1a71ad3-b9d2-4a6b-839d-ba866b929b1a
 -- title:

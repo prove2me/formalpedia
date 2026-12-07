@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7a.hex_ad.Def_NCQuadLB_mindeg
 -- name    : NCQuadLB_mindeg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T20:27:41.636142+00:00
 -- url     : https://prove2.me/theorems/7aad3a8e-e82a-47a4-bae8-76a4a0523a13
 -- title:

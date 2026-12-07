@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_34.hex_73.Thm_AggStatePG_eq_1_q_bellman
 -- name    : AggStatePG.eq_1_q_bellman
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T12:43:42.529371+00:00
 -- url     : https://prove2.me/theorems/34735649-8598-4ead-9441-477423b59fbf
 -- title:

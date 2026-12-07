@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_eb.hex_5c.Def_TightClock_Supplement_reveal
 -- name    : TightClock_Supplement_reveal
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T18:05:58.438204+00:00
 -- url     : https://prove2.me/theorems/eb5c5391-aa05-4ca2-8417-97a80cbc8ee6
 -- title:

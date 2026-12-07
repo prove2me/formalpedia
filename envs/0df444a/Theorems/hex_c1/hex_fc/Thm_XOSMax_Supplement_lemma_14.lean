@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c1.hex_fc.Thm_XOSMax_Supplement_lemma_14
 -- name    : XOSMax.Supplement.lemma_14
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-27T01:37:16.801784+00:00
 -- url     : https://prove2.me/theorems/c1fc6c79-8a6e-55bf-bc56-e517f4f60450
 -- title:

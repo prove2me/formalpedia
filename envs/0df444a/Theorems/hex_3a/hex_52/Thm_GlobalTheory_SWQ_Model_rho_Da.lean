@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_52.Thm_GlobalTheory_SWQ_Model_rho_Da
 -- name    : GlobalTheory.SWQ.Model.rho_Da
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:39:28.475819+00:00
 -- url     : https://prove2.me/theorems/3a52ac38-4d09-5b43-9fc2-f8a1595afda9

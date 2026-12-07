@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9f.hex_41.Thm_XOSMax_lemma_10
 -- name    : XOSMax.lemma_10
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:26:45.28236+00:00
 -- url     : https://prove2.me/theorems/9f414b29-9756-4fdb-8683-81bfcef6d60c
 -- title:

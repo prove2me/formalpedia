@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4a.hex_79.Def_TZLevelsADO_sampledA
 -- name    : TZLevelsADO_sampledA
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:50:25.609226+00:00
 -- url     : https://prove2.me/theorems/4a79b492-db18-4d66-8f49-6752cdfc1771
 -- title:

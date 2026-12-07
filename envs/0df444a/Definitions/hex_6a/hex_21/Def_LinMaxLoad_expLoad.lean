@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6a.hex_21.Def_LinMaxLoad_expLoad
 -- name    : LinMaxLoad_expLoad
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T16:34:52.009623+00:00
 -- url     : https://prove2.me/theorems/6a217ef3-78b2-489b-a4ff-512a7669a017
 -- title:

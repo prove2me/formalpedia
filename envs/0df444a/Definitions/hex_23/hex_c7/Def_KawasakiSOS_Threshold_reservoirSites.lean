@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_23.hex_c7.Def_KawasakiSOS_Threshold_reservoirSites
 -- name    : KawasakiSOS_Threshold_reservoirSites
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T21:02:00.750197+00:00
 -- url     : https://prove2.me/theorems/23c77650-6c03-4ea3-88d9-8915788d0ac6
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_71.hex_5d.Def_LogLogJam_Supplement_IsGaussQP
 -- name    : LogLogJam_Supplement_IsGaussQP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:50:58.647036+00:00
 -- url     : https://prove2.me/theorems/715da2a3-489f-429a-b0c7-0a1c82beadbc
 -- title:

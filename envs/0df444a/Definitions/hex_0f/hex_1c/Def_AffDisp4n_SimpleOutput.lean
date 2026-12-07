@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0f.hex_1c.Def_AffDisp4n_SimpleOutput
 -- name    : AffDisp4n_SimpleOutput
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:55:32.673434+00:00
 -- url     : https://prove2.me/theorems/0f1cad45-340a-48e2-aa63-1e712c3b1d46
 -- title:

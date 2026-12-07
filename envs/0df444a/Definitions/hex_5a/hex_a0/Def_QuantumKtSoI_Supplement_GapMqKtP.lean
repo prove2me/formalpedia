@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5a.hex_a0.Def_QuantumKtSoI_Supplement_GapMqKtP
 -- name    : QuantumKtSoI_Supplement_GapMqKtP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-22T04:26:35.349483+00:00
 -- url     : https://prove2.me/theorems/5aa04076-69f6-4ce7-b4e9-5d315d6256c9
 -- title:

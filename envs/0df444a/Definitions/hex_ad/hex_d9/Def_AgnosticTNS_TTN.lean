@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ad.hex_d9.Def_AgnosticTNS_TTN
 -- name    : AgnosticTNS_TTN
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T16:33:14.491327+00:00
 -- url     : https://prove2.me/theorems/add90a0e-3dc2-4613-a2c8-59fe35b0ef81
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bd.hex_71.Def_KMeansTaper_c085
 -- name    : KMeansTaper_c085
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T17:04:09.650024+00:00
 -- url     : https://prove2.me/theorems/bd714e61-304b-4bd7-9059-c62ae4845668
 -- title:

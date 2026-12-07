@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_61.hex_d6.Thm_GaussianGLOCC_unilateral_transformation
 -- name    : GaussianGLOCC.unilateral_transformation
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:25:19.986556+00:00
 -- url     : https://prove2.me/theorems/61d6d50b-171b-4b8d-8e84-c9fa220a7bfd
 -- title:

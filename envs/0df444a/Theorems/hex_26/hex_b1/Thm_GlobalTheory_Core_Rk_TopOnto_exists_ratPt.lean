@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_b1.Thm_GlobalTheory_Core_Rk_TopOnto_exists_ratPt
 -- name    : GlobalTheory.Core.Rk.TopOnto.exists_ratPt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:34:23.612343+00:00
 -- url     : https://prove2.me/theorems/26b1cfd5-01c9-5f6f-84b4-e319b24ac060

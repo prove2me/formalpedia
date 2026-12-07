@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_7b.Thm_PositivityTheory_Rg_BcB_G3_TensorComplP_map_extZ_self
 -- name    : PositivityTheory.Rg.BcB.G3.TensorComplP.map_extZ_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:32:53.566038+00:00
 -- url     : https://prove2.me/theorems/c67b0069-c19b-53e8-9f7b-db54cbe6aef2

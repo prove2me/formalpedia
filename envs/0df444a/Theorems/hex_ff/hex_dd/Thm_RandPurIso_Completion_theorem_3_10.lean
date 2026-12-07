@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ff.hex_dd.Thm_RandPurIso_Completion_theorem_3_10
 -- name    : RandPurIso.Completion.theorem_3_10
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:32:19.845075+00:00
 -- url     : https://prove2.me/theorems/ffdd2780-faf5-4d36-ac99-7c7c71ac4a0e
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_84.hex_20.Def_GaussPart_Supplement_PUIExponent
 -- name    : GaussPart_Supplement_PUIExponent
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:02:48.576964+00:00
 -- url     : https://prove2.me/theorems/8420976f-4ade-41f0-9b17-923a7992a007
 -- title:

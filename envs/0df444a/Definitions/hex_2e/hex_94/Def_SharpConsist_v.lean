@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2e.hex_94.Def_SharpConsist_v
 -- name    : SharpConsist_v
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:09:36.735551+00:00
 -- url     : https://prove2.me/theorems/2e945685-0f67-4aeb-bfae-5f37f58dc086
 -- title:

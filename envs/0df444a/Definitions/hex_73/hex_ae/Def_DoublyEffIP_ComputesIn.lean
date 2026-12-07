@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_73.hex_ae.Def_DoublyEffIP_ComputesIn
 -- name    : DoublyEffIP_ComputesIn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:17:11.604999+00:00
 -- url     : https://prove2.me/theorems/73ae5d89-8cbd-4e05-bda3-b3265f647a7f
 -- title:

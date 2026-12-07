@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_52.hex_0c.Thm_CombOpt_MatroidPolytope_isMaxWeightIndep_iff
 -- name    : CombOpt.MatroidPolytope.isMaxWeightIndep_iff
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:08:43.838121+00:00
 -- url     : https://prove2.me/theorems/520c7c39-bdc9-47fb-ae01-7c175e8553c9
 -- title:

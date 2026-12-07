@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b5.hex_26.Def_RobustQSC_mHat
 -- name    : RobustQSC_mHat
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:48:43.234041+00:00
 -- url     : https://prove2.me/theorems/b5263131-bb5f-41bb-b2ba-2cbbce1f9e6d
 -- title:

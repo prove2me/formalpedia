@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_99.hex_ab.Def_DynEdgeOrient_DynamicGraph
 -- name    : DynEdgeOrient_DynamicGraph
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:36:27.290251+00:00
 -- url     : https://prove2.me/theorems/99abb4b5-17e7-48c7-98a9-f92c45c95e4c
 -- title:

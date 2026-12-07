@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_e3.Thm_GlobalTheory_HatIntSmul_nsmul_tmul
 -- name    : GlobalTheory.HatIntSmul.nsmul_tmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:36:59.644058+00:00
 -- url     : https://prove2.me/theorems/8ee39e34-7e86-59c1-8fe5-2fb898c57292

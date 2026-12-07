@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_60.hex_0b.Thm_QSampVerif_theorem_14_5
 -- name    : QSampVerif.theorem_14_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T08:40:08.046198+00:00
 -- url     : https://prove2.me/theorems/600b8d10-02f3-4bae-b2f0-9d08da821601
 -- title:

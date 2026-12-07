@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_46.hex_d7.Def_SelfCorrect3D_Memory_pauliX
 -- name    : SelfCorrect3D_Memory_pauliX
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:31:29.821316+00:00
 -- url     : https://prove2.me/theorems/46d778b6-7450-48ef-b4be-db8e061f68fa
 -- title:

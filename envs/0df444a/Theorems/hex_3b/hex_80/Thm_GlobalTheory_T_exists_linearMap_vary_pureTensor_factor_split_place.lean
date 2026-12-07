@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_80.Thm_GlobalTheory_T_exists_linearMap_vary_pureTensor_factor_split_place
 -- name    : GlobalTheory.T.exists_linearMap_vary_pureTensor_factor_split_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:32:54.716341+00:00
 -- url     : https://prove2.me/theorems/3b808d41-1011-509b-a272-059e8555021b

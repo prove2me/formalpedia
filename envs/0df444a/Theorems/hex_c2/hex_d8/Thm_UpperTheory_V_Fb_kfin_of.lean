@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_d8.Thm_UpperTheory_V_Fb_kfin_of
 -- name    : UpperTheory.V.Fb.kfin_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:36:37.698532+00:00
 -- url     : https://prove2.me/theorems/c2d8cab7-845b-5aed-bd0d-58aa723d7326

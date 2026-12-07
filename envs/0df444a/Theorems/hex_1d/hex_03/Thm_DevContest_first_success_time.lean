@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1d.hex_03.Thm_DevContest_first_success_time
 -- name    : DevContest.first_success_time
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:53:10.631539+00:00
 -- url     : https://prove2.me/theorems/1d03b6c6-ec08-46e9-8231-ecf7f8849d38
 -- title:

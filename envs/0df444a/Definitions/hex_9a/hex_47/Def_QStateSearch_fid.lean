@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9a.hex_47.Def_QStateSearch_fid
 -- name    : QStateSearch_fid
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:18:50.658194+00:00
 -- url     : https://prove2.me/theorems/9a47191f-3cb9-4996-a76a-5bb797c3eaa9
 -- title:

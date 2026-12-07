@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_0e.hex_df.Thm_GaussMixHH_lemma_15
 -- name    : GaussMixHH.lemma_15
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:33:39.878816+00:00
 -- url     : https://prove2.me/theorems/0edf7471-96a1-423a-9035-33e44619a025
 -- title:

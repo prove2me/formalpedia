@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4f.hex_fd.Def_FTPLLinBandit_fisherOp
 -- name    : FTPLLinBandit_fisherOp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:01:58.827563+00:00
 -- url     : https://prove2.me/theorems/4ffd32c2-8b92-4a85-be07-6d5da162de09
 -- title:

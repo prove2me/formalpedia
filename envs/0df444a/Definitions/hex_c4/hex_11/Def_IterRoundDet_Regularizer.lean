@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c4.hex_11.Def_IterRoundDet_Regularizer
 -- name    : IterRoundDet_Regularizer
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T15:54:24.419109+00:00
 -- url     : https://prove2.me/theorems/c4119b64-cd68-41c9-8cf4-4cc9fe9b55a4
 -- title:

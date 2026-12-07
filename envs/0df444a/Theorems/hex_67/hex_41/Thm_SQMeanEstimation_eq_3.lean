@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_67.hex_41.Thm_SQMeanEstimation_eq_3
 -- name    : SQMeanEstimation.eq_3
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:16:46.567955+00:00
 -- url     : https://prove2.me/theorems/6741eef3-4a82-4b7e-b4b9-829fc2f95736
 -- title:

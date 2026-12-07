@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_72.hex_14.Def_CompDesignBFM_IsUniversallyGood
 -- name    : CompDesignBFM_IsUniversallyGood
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:36:07.794614+00:00
 -- url     : https://prove2.me/theorems/72141e0b-5347-4fa5-a2c6-1f33e4638d71
 -- title:

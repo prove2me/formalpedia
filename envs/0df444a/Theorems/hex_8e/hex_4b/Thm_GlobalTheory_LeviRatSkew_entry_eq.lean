@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_4b.Thm_GlobalTheory_LeviRatSkew_entry_eq
 -- name    : GlobalTheory.LeviRatSkew.entry_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:42:12.284815+00:00
 -- url     : https://prove2.me/theorems/8e4b8608-8c2b-5c39-b3d8-06816fad2b4c

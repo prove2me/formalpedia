@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_13.hex_de.Def_MinVolEllipsoid_Supplement_logVolSdp
 -- name    : MinVolEllipsoid_Supplement_logVolSdp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-26T22:31:23.17834+00:00
 -- url     : https://prove2.me/theorems/13de4c6c-e5fd-5347-b218-c789f9772059
 -- title:

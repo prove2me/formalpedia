@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_75.hex_71.Def_AvgPHETH_IsHeuristicScheme
 -- name    : AvgPHETH_IsHeuristicScheme
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:27:21.056928+00:00
 -- url     : https://prove2.me/theorems/75711013-dc82-448e-984f-ee7453c91ccb
 -- title:

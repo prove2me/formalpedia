@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9e.hex_82.Thm_KarpLiptonOM_facts_F1_F2
 -- name    : KarpLiptonOM.facts_F1_F2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:42:45.170677+00:00
 -- url     : https://prove2.me/theorems/9e8252db-c2a5-4e61-9a7b-94600650e264
 -- title:

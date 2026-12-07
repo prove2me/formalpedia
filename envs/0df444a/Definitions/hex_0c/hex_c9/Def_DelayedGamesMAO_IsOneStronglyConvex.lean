@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0c.hex_c9.Def_DelayedGamesMAO_IsOneStronglyConvex
 -- name    : DelayedGamesMAO_IsOneStronglyConvex
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:23:53.282044+00:00
 -- url     : https://prove2.me/theorems/0cc9a40b-a0d0-401d-887f-2b145eb56da1
 -- title:

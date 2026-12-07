@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_72.hex_84.Def_CritContracts_IsGreatestBR
 -- name    : CritContracts_IsGreatestBR
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T21:44:20.095438+00:00
 -- url     : https://prove2.me/theorems/7284c5df-6424-48d2-804c-c9d2ff649f36
 -- title:

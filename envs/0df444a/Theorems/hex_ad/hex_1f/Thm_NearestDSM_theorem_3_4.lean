@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ad.hex_1f.Thm_NearestDSM_theorem_3_4
 -- name    : NearestDSM.theorem_3_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:20:32.841265+00:00
 -- url     : https://prove2.me/theorems/ad1f20e4-6c41-47c4-bfa7-c41b30cc1467
 -- title:

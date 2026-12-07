@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_ed.Thm_GlobalTheory_CompanionTheory_JoinInfProof_infOf_twPart
 -- name    : GlobalTheory.CompanionTheory.JoinInfProof.infOf_twPart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T07:23:24.560678+00:00
 -- url     : https://prove2.me/theorems/03eda00a-fa37-5263-b416-4ce73178ab73

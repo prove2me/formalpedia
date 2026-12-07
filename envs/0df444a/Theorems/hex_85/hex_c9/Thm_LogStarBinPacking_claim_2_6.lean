@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_85.hex_c9.Thm_LogStarBinPacking_claim_2_6
 -- name    : LogStarBinPacking.claim_2_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:32:38.446061+00:00
 -- url     : https://prove2.me/theorems/85c9131c-ecba-42ce-8199-fc19ae9b7812
 -- title:

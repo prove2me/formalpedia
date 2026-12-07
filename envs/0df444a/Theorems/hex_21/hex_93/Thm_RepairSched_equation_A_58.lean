@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_21.hex_93.Thm_RepairSched_equation_A_58
 -- name    : RepairSched.equation_A_58
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:54:28.407053+00:00
 -- url     : https://prove2.me/theorems/219385eb-a63b-45d1-b649-4c0dd8480bc7
 -- title:

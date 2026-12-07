@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ba.hex_81.Def_FWIterates_admissibleCone
 -- name    : FWIterates_admissibleCone
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:23:37.856693+00:00
 -- url     : https://prove2.me/theorems/ba81eb59-ac16-4c1f-b02a-e8b22ecded6b
 -- title:

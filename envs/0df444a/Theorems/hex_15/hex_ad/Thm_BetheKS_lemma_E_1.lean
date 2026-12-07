@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_15.hex_ad.Thm_BetheKS_lemma_E_1
 -- name    : BetheKS.lemma_E_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:37:32.270551+00:00
 -- url     : https://prove2.me/theorems/15ad9faa-4959-4d62-8adf-05a133e17a9f
 -- title:

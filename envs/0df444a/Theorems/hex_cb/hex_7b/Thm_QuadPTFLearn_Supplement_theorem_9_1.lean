@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_cb.hex_7b.Thm_QuadPTFLearn_Supplement_theorem_9_1
 -- name    : QuadPTFLearn.Supplement.theorem_9_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:43:00.914177+00:00
 -- url     : https://prove2.me/theorems/cb7ba866-c8f7-4e92-af9c-926f1f053311
 -- title:

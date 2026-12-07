@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5a.hex_2c.Thm_RegExperiment_proposition_6
 -- name    : RegExperiment.proposition_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:46:22.915732+00:00
 -- url     : https://prove2.me/theorems/5a2c47b3-4db4-4ca8-943b-6bb9167cc29a
 -- title:

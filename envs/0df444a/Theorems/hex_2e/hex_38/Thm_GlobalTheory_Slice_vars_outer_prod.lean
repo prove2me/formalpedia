@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_38.Thm_GlobalTheory_Slice_vars_outer_prod
 -- name    : GlobalTheory.Slice.vars_outer_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:58:51.195948+00:00
 -- url     : https://prove2.me/theorems/2e38189b-5fd4-5906-aa5f-61507bac26cd

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9e.hex_24.Def_MaskedLinx_linx
 -- name    : MaskedLinx_linx
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:40:53.431128+00:00
 -- url     : https://prove2.me/theorems/9e244ff7-54dc-499c-985a-7920b8936bdf
 -- title:

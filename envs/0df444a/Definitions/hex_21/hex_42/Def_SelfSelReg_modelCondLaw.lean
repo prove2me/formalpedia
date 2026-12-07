@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_21.hex_42.Def_SelfSelReg_modelCondLaw
 -- name    : SelfSelReg_modelCondLaw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:46:56.750621+00:00
 -- url     : https://prove2.me/theorems/2142a2a4-cc75-408c-804e-18722284fb8d
 -- title:

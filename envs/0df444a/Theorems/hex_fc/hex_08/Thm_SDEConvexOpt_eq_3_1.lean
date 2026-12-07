@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fc.hex_08.Thm_SDEConvexOpt_eq_3_1
 -- name    : SDEConvexOpt.eq_3_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:26:45.651508+00:00
 -- url     : https://prove2.me/theorems/fc08f54c-0f91-4518-8d4b-604f541bd24c
 -- title:

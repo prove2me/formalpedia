@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_14.hex_c5.Thm_TightQLB_Supplement_theorem_6_12
 -- name    : TightQLB.Supplement.theorem_6_12
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T16:25:49.471471+00:00
 -- url     : https://prove2.me/theorems/14c5ade3-a48d-44b2-a76d-6206bacd0756
 -- title:

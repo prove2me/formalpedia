@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_7a.Thm_PositivityTheory_Rg_Sw_Glob_DCalcH_eval_hasDeriv
 -- name    : PositivityTheory.Rg.Sw.Glob.DCalcH.eval_hasDeriv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:33:02.679483+00:00
 -- url     : https://prove2.me/theorems/187a2118-bbb8-57e4-92ce-df643fc9a0ea

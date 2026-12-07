@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_48.hex_0a.Def_BlockBochner_blockUnion
 -- name    : BlockBochner_blockUnion
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:35:27.464002+00:00
 -- url     : https://prove2.me/theorems/480a826d-bb11-4117-8ade-2cac9e6ee0b5
 -- title:

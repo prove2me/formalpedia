@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a7.hex_27.Def_NewtonLCP_BitBound
 -- name    : NewtonLCP_BitBound
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:28:38.155871+00:00
 -- url     : https://prove2.me/theorems/a7275ef4-117c-4386-93da-e83ce618fb15
 -- title:

@@ -71472,7 +71472,7 @@
 {"parent": "WeightedCache3SUMRefinement_e1ae71d.ThreeSum.WeightedGlobalParameters.log_two_bounds", "child": "WeightedCache3SUMRefinement_e1ae71d_Submission_Weighted_GlobalParameters", "via": ["solution", "statement"]}
 {"parent": "WeightedCache3SUMRefinement_e1ae71d.ThreeSum.WeightedGlobalParameters.log_two_pos", "child": "Submission_ThreeSum_BinomialEntropy", "via": ["solution", "statement"]}
 {"parent": "WeightedCache3SUMRefinement_e1ae71d.ThreeSum.WeightedGlobalParameters.log_two_pos", "child": "Submission_Weighted_Parameters_w3sum_e1ae71d", "via": ["solution", "statement"]}
-{"parent": "WeightedCache3SUMRefinement_e1ae71d.ThreeSum.WeightedGlobalParameters.log_two_pos", "child": "ThreeSum.Parameters.log_two_pos", "via": ["statement"]}
+{"parent": "WeightedCache3SUMRefinement_e1ae71d.ThreeSum.WeightedGlobalParameters.log_two_pos", "child": "ThreeSum.Parameters.log_two_pos", "via": ["solution", "statement"]}
 {"parent": "WeightedCache3SUMRefinement_e1ae71d.ThreeSum.WeightedGlobalParameters.log_two_pos", "child": "WeightedCache3SUMRefinement_e1ae71d_Submission_Weighted_GlobalParameters", "via": ["solution", "statement"]}
 {"parent": "WeightedCache3SUMRefinement_e1ae71d.ThreeSum.WeightedGlobalParameters.numerator_bounds", "child": "Submission_ThreeSum_BinomialEntropy", "via": ["solution", "statement"]}
 {"parent": "WeightedCache3SUMRefinement_e1ae71d.ThreeSum.WeightedGlobalParameters.numerator_bounds", "child": "Submission_Weighted_Parameters_w3sum_e1ae71d", "via": ["solution", "statement"]}
@@ -94183,9 +94183,9 @@
 {"parent": "WildeQIT.Compression.Supplement.theorem_11_2_1", "child": "QAlgorithms_Defs_Ensemble", "via": ["solution", "statement"]}
 {"parent": "WildeQIT.Compression.Supplement.theorem_11_2_1", "child": "WildeQIT_QMemory_vonNeumann", "via": ["solution", "statement"]}
 {"parent": "WildeQIT.Compression.Supplement.theorem_11_2_1", "child": "WildeQIT_partialTrace", "via": ["solution", "statement"]}
-{"parent": "WildeQIT.Compression.Supplement.theorem_11_8_1", "child": "WildeQIT_IsDensityOperator", "via": ["statement"]}
-{"parent": "WildeQIT.Compression.Supplement.theorem_11_8_1", "child": "WildeQIT_QChannel", "via": ["statement"]}
-{"parent": "WildeQIT.Compression.Supplement.theorem_11_8_1", "child": "WildeQIT_QMemory_qRelEntropy", "via": ["statement"]}
+{"parent": "WildeQIT.Compression.Supplement.theorem_11_8_1", "child": "WildeQIT_IsDensityOperator", "via": ["solution", "statement"]}
+{"parent": "WildeQIT.Compression.Supplement.theorem_11_8_1", "child": "WildeQIT_QChannel", "via": ["solution", "statement"]}
+{"parent": "WildeQIT.Compression.Supplement.theorem_11_8_1", "child": "WildeQIT_QMemory_qRelEntropy", "via": ["solution", "statement"]}
 {"parent": "WildeQIT.Compression.Supplement.theorem_11_9_2", "child": "WildeQIT_AFW_qCondMutualInfo", "via": ["statement"]}
 {"parent": "WildeQIT.Compression.Supplement.theorem_11_9_2", "child": "WildeQIT_FinDist", "via": ["statement"]}
 {"parent": "WildeQIT.Compression.Supplement.theorem_11_9_2", "child": "WildeQIT_IsDensityOperator", "via": ["statement"]}
@@ -94193,15 +94193,15 @@
 {"parent": "WildeQIT.Compression.Supplement.theorem_11_9_2", "child": "WildeQIT_QMemory_qCondEntropy", "via": ["statement"]}
 {"parent": "WildeQIT.Compression.Supplement.theorem_11_9_2", "child": "WildeQIT_QMemory_qRelEntropy", "via": ["statement"]}
 {"parent": "WildeQIT.Compression.Supplement.theorem_11_9_2", "child": "WildeQIT_partialTrace", "via": ["statement"]}
-{"parent": "WildeQIT.Compression.Supplement.theorem_11_9_4", "child": "WildeQIT_AFW_qMutualInfo", "via": ["statement"]}
-{"parent": "WildeQIT.Compression.Supplement.theorem_11_9_4", "child": "WildeQIT_Degradable_tensorChannel", "via": ["statement"]}
-{"parent": "WildeQIT.Compression.Supplement.theorem_11_9_4", "child": "WildeQIT_IsDensityOperator", "via": ["statement"]}
-{"parent": "WildeQIT.Compression.Supplement.theorem_13_5_2", "child": "QAlgorithms_Defs_Ensemble", "via": ["statement"]}
-{"parent": "WildeQIT.Compression.Supplement.theorem_13_5_2", "child": "WildeQIT_Degradable_IsDegradable", "via": ["statement"]}
-{"parent": "WildeQIT.Compression.Supplement.theorem_13_5_2", "child": "WildeQIT_Degradable_complementaryApply", "via": ["statement"]}
-{"parent": "WildeQIT.Compression.Supplement.theorem_13_5_2", "child": "WildeQIT_FinDist", "via": ["statement"]}
-{"parent": "WildeQIT.Compression.Supplement.theorem_13_6_1", "child": "WildeQIT_Degradable_coherentInfoChannel", "via": ["statement"]}
-{"parent": "WildeQIT.Compression.Supplement.theorem_13_6_1", "child": "WildeQIT_Degradable_privateInfoChannel", "via": ["statement"]}
+{"parent": "WildeQIT.Compression.Supplement.theorem_11_9_4", "child": "WildeQIT_AFW_qMutualInfo", "via": ["solution", "statement"]}
+{"parent": "WildeQIT.Compression.Supplement.theorem_11_9_4", "child": "WildeQIT_Degradable_tensorChannel", "via": ["solution", "statement"]}
+{"parent": "WildeQIT.Compression.Supplement.theorem_11_9_4", "child": "WildeQIT_IsDensityOperator", "via": ["solution", "statement"]}
+{"parent": "WildeQIT.Compression.Supplement.theorem_13_5_2", "child": "QAlgorithms_Defs_Ensemble", "via": ["solution", "statement"]}
+{"parent": "WildeQIT.Compression.Supplement.theorem_13_5_2", "child": "WildeQIT_Degradable_IsDegradable", "via": ["solution", "statement"]}
+{"parent": "WildeQIT.Compression.Supplement.theorem_13_5_2", "child": "WildeQIT_Degradable_complementaryApply", "via": ["solution", "statement"]}
+{"parent": "WildeQIT.Compression.Supplement.theorem_13_5_2", "child": "WildeQIT_FinDist", "via": ["solution", "statement"]}
+{"parent": "WildeQIT.Compression.Supplement.theorem_13_6_1", "child": "WildeQIT_Degradable_coherentInfoChannel", "via": ["solution", "statement"]}
+{"parent": "WildeQIT.Compression.Supplement.theorem_13_6_1", "child": "WildeQIT_Degradable_privateInfoChannel", "via": ["solution", "statement"]}
 {"parent": "WildeQIT.Compression.Supplement.theorem_20_4_1", "child": "WildeQIT_Compression_Supplement_IsHadamard", "via": ["statement"]}
 {"parent": "WildeQIT.Compression.Supplement.theorem_20_4_1", "child": "WildeQIT_Degradable_holevoInfoChannel", "via": ["statement"]}
 {"parent": "WildeQIT.Compression.Supplement.theorem_20_4_1", "child": "WildeQIT_Degradable_tensorChannel", "via": ["statement"]}
@@ -94230,11 +94230,11 @@
 {"parent": "WildeQIT.Compression.Supplement.theorem_25_2_6", "child": "WildeQIT_Compression_Supplement_oneShotCERegion", "via": ["statement"]}
 {"parent": "WildeQIT.Compression.Supplement.theorem_25_5_3", "child": "QAlgorithms_Papers_Independent_Claimed50_P20", "via": ["statement"]}
 {"parent": "WildeQIT.Compression.Supplement.theorem_25_5_3", "child": "WildeQIT_ErasureClassical_erasureChannel", "via": ["statement"]}
-{"parent": "WildeQIT.Compression.Supplement.theorem_9_2_2", "child": "WildeQIT_IsDensityOperator", "via": ["statement"]}
-{"parent": "WildeQIT.Compression.Supplement.theorem_9_2_2", "child": "WildeQIT_QMemory_IsPOVM", "via": ["statement"]}
-{"parent": "WildeQIT.Compression.Supplement.theorem_9_2_2", "child": "WildeQIT_fidelity", "via": ["statement"]}
-{"parent": "WildeQIT.Compression.Supplement.theorem_9_3_1", "child": "WildeQIT_IsDensityOperator", "via": ["statement"]}
-{"parent": "WildeQIT.Compression.Supplement.theorem_9_3_1", "child": "WildeQIT_fidelity", "via": ["statement"]}
+{"parent": "WildeQIT.Compression.Supplement.theorem_9_2_2", "child": "WildeQIT_IsDensityOperator", "via": ["solution", "statement"]}
+{"parent": "WildeQIT.Compression.Supplement.theorem_9_2_2", "child": "WildeQIT_QMemory_IsPOVM", "via": ["solution", "statement"]}
+{"parent": "WildeQIT.Compression.Supplement.theorem_9_2_2", "child": "WildeQIT_fidelity", "via": ["solution", "statement"]}
+{"parent": "WildeQIT.Compression.Supplement.theorem_9_3_1", "child": "WildeQIT_IsDensityOperator", "via": ["solution", "statement"]}
+{"parent": "WildeQIT.Compression.Supplement.theorem_9_3_1", "child": "WildeQIT_fidelity", "via": ["solution", "statement"]}
 {"parent": "WildeQIT.Compression.property_14_3_1", "child": "WildeQIT_typicalSet", "via": ["solution", "statement"]}
 {"parent": "WildeQIT.Compression.property_14_3_2", "child": "WildeQIT_typicalSet", "via": ["solution", "statement"]}
 {"parent": "WildeQIT.Compression.property_14_3_3", "child": "WildeQIT_typicalSet", "via": ["solution", "statement"]}

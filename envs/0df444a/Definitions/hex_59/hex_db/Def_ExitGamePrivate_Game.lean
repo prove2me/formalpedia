@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_59.hex_db.Def_ExitGamePrivate_Game
 -- name    : ExitGamePrivate_Game
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:23:10.576277+00:00
 -- url     : https://prove2.me/theorems/59dbd721-2827-4aab-9624-0c69f8db858c
 -- title:

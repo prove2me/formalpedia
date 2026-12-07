@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_71.Thm_GlobalTheory_T_full_rank_zeta_surjective
 -- name    : GlobalTheory.T.full_rank_zeta_surjective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:05:04.554163+00:00
 -- url     : https://prove2.me/theorems/5371fd5c-f6ca-5566-a8c8-10ff5a7c01bf

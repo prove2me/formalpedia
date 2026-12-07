@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_6e.Thm_GlobalTheory_T_exists_second_coordinate_of_orthogonal_selfDual
 -- name    : GlobalTheory.T.exists_second_coordinate_of_orthogonal_selfDual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T22:38:41.839179+00:00
 -- url     : https://prove2.me/theorems/9a6e0480-d921-5032-a691-0537b210ab39

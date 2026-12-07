@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_5a.Thm_GlobalTheory_GalOne_mu_detAt_eq_levChi
 -- name    : GlobalTheory.GalOne.mu_detAt_eq_levChi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:25:38.519949+00:00
 -- url     : https://prove2.me/theorems/ca5a01e9-79e2-547f-b4c9-14970b2c165e

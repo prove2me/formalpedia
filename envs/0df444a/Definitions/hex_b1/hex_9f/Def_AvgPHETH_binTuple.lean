@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b1.hex_9f.Def_AvgPHETH_binTuple
 -- name    : AvgPHETH_binTuple
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:25:50.5152+00:00
 -- url     : https://prove2.me/theorems/b19f96fa-40c7-4d75-9791-ac7dba613e79
 -- title:

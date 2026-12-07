@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_20.hex_ea.Thm_DynSort_claim_22
 -- name    : DynSort.claim_22
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:40:28.787196+00:00
 -- url     : https://prove2.me/theorems/20ea1c52-d6c0-4c59-9beb-2887f8e3cefe
 -- title:

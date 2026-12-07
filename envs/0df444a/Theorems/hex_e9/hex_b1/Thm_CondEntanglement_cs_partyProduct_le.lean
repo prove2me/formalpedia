@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e9.hex_b1.Thm_CondEntanglement_cs_partyProduct_le
 -- name    : CondEntanglement.cs_partyProduct_le
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T16:06:27.669753+00:00
 -- url     : https://prove2.me/theorems/e9b10326-2606-480e-8377-9f6b5376b1e6
 -- title:

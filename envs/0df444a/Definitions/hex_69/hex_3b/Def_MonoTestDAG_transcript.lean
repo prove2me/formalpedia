@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_69.hex_3b.Def_MonoTestDAG_transcript
 -- name    : MonoTestDAG_transcript
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:07:31.593747+00:00
 -- url     : https://prove2.me/theorems/693ba594-b2ae-4a22-83c9-995fc334d007
 -- title:

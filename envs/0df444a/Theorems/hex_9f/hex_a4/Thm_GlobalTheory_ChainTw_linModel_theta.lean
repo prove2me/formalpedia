@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_a4.Thm_GlobalTheory_ChainTw_linModel_theta
 -- name    : GlobalTheory.ChainTw.linModel_theta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:50:11.142573+00:00
 -- url     : https://prove2.me/theorems/9fa4ba13-fe6b-5313-bf9c-7defca1858c4

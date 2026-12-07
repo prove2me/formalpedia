@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_71.Thm_GlobalTheory_AdTh_PhaseMapFree_thetaVector_ne_zero_of_clauses
 -- name    : GlobalTheory.AdTh.PhaseMapFree.thetaVector_ne_zero_of_clauses
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:05:02.677213+00:00
 -- url     : https://prove2.me/theorems/04715a80-2432-501d-b6cb-4f19496fc179

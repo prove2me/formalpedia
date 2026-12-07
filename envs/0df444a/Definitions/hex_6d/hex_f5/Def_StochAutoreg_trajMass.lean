@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6d.hex_f5.Def_StochAutoreg_trajMass
 -- name    : StochAutoreg_trajMass
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:13:04.783845+00:00
 -- url     : https://prove2.me/theorems/6df57039-ec1a-45da-9476-326fc78553e2
 -- title:

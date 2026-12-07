@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3d.hex_c2.Thm_MCPoise_Supplement_theorem_4_1
 -- name    : MCPoise.Supplement.theorem_4_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:17:05.108602+00:00
 -- url     : https://prove2.me/theorems/3dc22787-7ef8-481b-85b2-dc654fe67027
 -- title:

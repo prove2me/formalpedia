@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a5.hex_40.Thm_IntConeFPT_lemma_13
 -- name    : IntConeFPT.lemma_13
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:44:20.322761+00:00
 -- url     : https://prove2.me/theorems/a540645a-ecb3-4426-8161-4b5855f3a13d
 -- title:

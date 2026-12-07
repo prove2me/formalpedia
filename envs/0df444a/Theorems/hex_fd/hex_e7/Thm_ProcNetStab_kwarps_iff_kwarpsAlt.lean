@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fd.hex_e7.Thm_ProcNetStab_kwarps_iff_kwarpsAlt
 -- name    : ProcNetStab.kwarps_iff_kwarpsAlt
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T12:44:45.485202+00:00
 -- url     : https://prove2.me/theorems/fde7462d-9ee4-4083-b508-89b2f36ac3e1
 -- title:

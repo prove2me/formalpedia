@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_f6.Thm_GlobalTheory_LogPair_relSnc_pull_of_isOpenImmersion
 -- name    : GlobalTheory.LogPair.relSnc_pull_of_isOpenImmersion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:45:52.62084+00:00
 -- url     : https://prove2.me/theorems/05f63485-9a1f-59d0-8b39-971e7b71cc17

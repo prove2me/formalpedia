@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_c4.Thm_GlobalTheory_FinAdeleHaarNorm_isOpen_integral
 -- name    : GlobalTheory.FinAdeleHaarNorm.isOpen_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:36:11.571964+00:00
 -- url     : https://prove2.me/theorems/cac48d03-594e-56db-a7b9-1417b37a80b3

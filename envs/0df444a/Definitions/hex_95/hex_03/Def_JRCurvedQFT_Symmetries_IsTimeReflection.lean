@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_95.hex_03.Def_JRCurvedQFT_Symmetries_IsTimeReflection
 -- name    : JRCurvedQFT_Symmetries_IsTimeReflection
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T07:05:55.541346+00:00
 -- url     : https://prove2.me/theorems/9503a93e-8f89-466e-968d-07a43b8e9569
 -- title:

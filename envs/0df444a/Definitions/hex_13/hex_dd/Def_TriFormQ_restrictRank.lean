@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_13.hex_dd.Def_TriFormQ_restrictRank
 -- name    : TriFormQ_restrictRank
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T21:44:13.932229+00:00
 -- url     : https://prove2.me/theorems/13dd2d53-bc83-4e2b-afe8-89fd2d40ad04
 -- title:

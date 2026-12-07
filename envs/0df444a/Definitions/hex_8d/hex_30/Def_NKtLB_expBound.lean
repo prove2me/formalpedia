@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8d.hex_30.Def_NKtLB_expBound
 -- name    : NKtLB_expBound
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T05:56:09.232219+00:00
 -- url     : https://prove2.me/theorems/8d30f458-b2c2-4770-af2c-fb70882e00b0
 -- title:

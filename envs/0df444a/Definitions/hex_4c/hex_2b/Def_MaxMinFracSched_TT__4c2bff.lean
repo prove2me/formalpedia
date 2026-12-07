@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4c.hex_2b.Def_MaxMinFracSched_TT__4c2bff
 -- name    : MaxMinFracSched_TT
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:18:52.603744+00:00
 -- url     : https://prove2.me/theorems/4c2bffd3-275b-49fd-8b5e-bff2cb416373
 -- title:

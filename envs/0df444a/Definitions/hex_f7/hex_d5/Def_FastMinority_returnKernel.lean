@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f7.hex_d5.Def_FastMinority_returnKernel
 -- name    : FastMinority_returnKernel
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:05:18.115536+00:00
 -- url     : https://prove2.me/theorems/f7d5bcc6-a5e2-42f6-98eb-58630bbc64ad
 -- title:

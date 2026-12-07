@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_7e.Thm_GlobalTheory_LvT_Built_UK_above_iff
 -- name    : GlobalTheory.LvT.Built.UK.above_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:45:34.2835+00:00
 -- url     : https://prove2.me/theorems/917e67a1-8b77-50a9-8f4e-4abdb09c01c6

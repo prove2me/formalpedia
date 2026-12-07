@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_50.hex_59.Thm_LinearZeroSumMG_theorem_1
 -- name    : LinearZeroSumMG.theorem_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:55:01.119038+00:00
 -- url     : https://prove2.me/theorems/5059950e-1012-4e53-b286-880de1f783ec
 -- title:

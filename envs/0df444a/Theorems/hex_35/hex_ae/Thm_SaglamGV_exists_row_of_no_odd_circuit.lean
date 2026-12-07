@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_35.hex_ae.Thm_SaglamGV_exists_row_of_no_odd_circuit
 -- name    : SaglamGV.exists_row_of_no_odd_circuit
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-12T06:49:07.626346+00:00
 -- url     : https://prove2.me/theorems/35ae4e4c-04e5-4508-b3af-d6b84b14735e
 -- title:

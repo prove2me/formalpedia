@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_bf.hex_d5.Thm_ARTreeCover_Supplement_theorem_23
 -- name    : ARTreeCover.Supplement.theorem_23
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:08:39.472913+00:00
 -- url     : https://prove2.me/theorems/bfd57222-4ffc-4262-bffc-29794f6851b0
 -- title:

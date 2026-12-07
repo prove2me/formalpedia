@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_48.hex_3b.Def_NestedCRP_levelWeight
 -- name    : NestedCRP_levelWeight
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:28:47.352494+00:00
 -- url     : https://prove2.me/theorems/483b6c17-8b3f-4ec5-9860-d1f2223388ca
 -- title:

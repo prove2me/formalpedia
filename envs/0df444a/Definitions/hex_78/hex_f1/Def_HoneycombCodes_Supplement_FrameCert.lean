@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_78.hex_f1.Def_HoneycombCodes_Supplement_FrameCert
 -- name    : HoneycombCodes_Supplement_FrameCert
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:34:41.632963+00:00
 -- url     : https://prove2.me/theorems/78f1fa1a-9262-4b88-8496-70d693ac9372
 -- title:

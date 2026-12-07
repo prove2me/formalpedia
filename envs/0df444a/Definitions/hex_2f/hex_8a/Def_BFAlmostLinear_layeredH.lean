@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2f.hex_8a.Def_BFAlmostLinear_layeredH
 -- name    : BFAlmostLinear_layeredH
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:40:39.410279+00:00
 -- url     : https://prove2.me/theorems/2f8a0ac5-5c3a-4b16-8f69-bffcfb9569aa
 -- title:

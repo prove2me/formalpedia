@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_dd.hex_19.Def_QPVEntanglement_IsLOCCAcross
 -- name    : QPVEntanglement_IsLOCCAcross
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T08:27:19.785451+00:00
 -- url     : https://prove2.me/theorems/dd192f43-3e4c-4c21-9655-4ef1beccfe98
 -- title:

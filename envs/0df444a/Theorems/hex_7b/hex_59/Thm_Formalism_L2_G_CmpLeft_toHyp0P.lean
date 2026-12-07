@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_59.Thm_Formalism_L2_G_CmpLeft_toHyp0P
 -- name    : Formalism.L2.G.CmpLeft.toHyp0P
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T21:19:39.829918+00:00
 -- url     : https://prove2.me/theorems/7b59d7d9-0f04-5b84-aaa7-7ef73156d28b

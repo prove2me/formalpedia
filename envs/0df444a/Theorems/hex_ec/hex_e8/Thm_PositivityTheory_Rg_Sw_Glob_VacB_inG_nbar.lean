@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_e8.Thm_PositivityTheory_Rg_Sw_Glob_VacB_inG_nbar
 -- name    : PositivityTheory.Rg.Sw.Glob.VacB.inG_nbar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:43:20.288041+00:00
 -- url     : https://prove2.me/theorems/ece804aa-b23a-584e-84a2-dcd2453f2711

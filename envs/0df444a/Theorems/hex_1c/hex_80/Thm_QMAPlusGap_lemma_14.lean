@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1c.hex_80.Thm_QMAPlusGap_lemma_14
 -- name    : QMAPlusGap.lemma_14
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T04:09:56.132777+00:00
 -- url     : https://prove2.me/theorems/1c80d658-a425-4d1f-90c3-897c53db0ca0
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_34.hex_01.Def_SmoothBerr_singVal
 -- name    : SmoothBerr_singVal
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:27:12.176299+00:00
 -- url     : https://prove2.me/theorems/3401e852-c48e-4939-ab6b-d2bd60c8ca4c
 -- title:

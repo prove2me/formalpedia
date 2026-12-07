@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d3.hex_b8.Def_MarkovSA_T33
 -- name    : MarkovSA_T33
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:50:58.185781+00:00
 -- url     : https://prove2.me/theorems/d3b85458-af7d-4249-80c4-b6baf569ae6f
 -- title:

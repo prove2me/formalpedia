@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_96.hex_cd.Def_HypClass1_IsAlmostRegularBip
 -- name    : HypClass1_IsAlmostRegularBip
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:25:33.694268+00:00
 -- url     : https://prove2.me/theorems/96cd23cf-2078-4b66-920c-cd5b4ce6b80a
 -- title:

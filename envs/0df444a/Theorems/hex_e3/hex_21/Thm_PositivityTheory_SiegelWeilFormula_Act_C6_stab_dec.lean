@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_21.Thm_PositivityTheory_SiegelWeilFormula_Act_C6_stab_dec
 -- name    : PositivityTheory.SiegelWeilFormula.Act.C6.stab_dec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:32:35.423529+00:00
 -- url     : https://prove2.me/theorems/e3218bbb-288c-5aae-b5f3-839e014bd4ae

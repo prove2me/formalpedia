@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_e7.Thm_GlobalTheory_CompanionTheory_Rodier_OpenBump_exists_openFns_bump
 -- name    : GlobalTheory.CompanionTheory.Rodier.OpenBump.exists_openFns_bump
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T07:19:49.029+00:00
 -- url     : https://prove2.me/theorems/c1e7f484-3e9b-5365-a711-45906f33a9a8

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e6.hex_57.Def_TradeAgentNV_optimalBids
 -- name    : TradeAgentNV_optimalBids
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T10:29:37.04325+00:00
 -- url     : https://prove2.me/theorems/e657a097-28de-4b30-903c-d9a6caa02e1f
 -- title:

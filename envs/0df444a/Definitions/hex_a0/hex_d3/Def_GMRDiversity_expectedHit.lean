@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a0.hex_d3.Def_GMRDiversity_expectedHit
 -- name    : GMRDiversity_expectedHit
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-12T06:42:33.700342+00:00
 -- url     : https://prove2.me/theorems/a0d3990f-d592-41c1-b109-f2117d213d0c
 -- title:

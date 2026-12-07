@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a7.hex_98.Def_TangleStructTree_SepTree_ThoroughlyOrdered
 -- name    : TangleStructTree_SepTree_ThoroughlyOrdered
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:54:30.813792+00:00
 -- url     : https://prove2.me/theorems/a798a2a9-c074-4c32-9cb2-2186ed3947a5
 -- title:

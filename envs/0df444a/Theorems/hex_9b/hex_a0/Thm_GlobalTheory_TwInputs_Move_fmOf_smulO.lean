@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_a0.Thm_GlobalTheory_TwInputs_Move_fmOf_smulO
 -- name    : GlobalTheory.TwInputs.Move.fmOf_smulO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:20:55.025832+00:00
 -- url     : https://prove2.me/theorems/9ba037ae-e8be-50fd-bd58-b6e9a783af24

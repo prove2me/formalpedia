@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_f8.Thm_GlobalTheory_LeviFubini_int_points
 -- name    : GlobalTheory.LeviFubini.int_points
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:39:15.538199+00:00
 -- url     : https://prove2.me/theorems/a6f87739-3e20-5ee3-93f1-602d4f9e1183

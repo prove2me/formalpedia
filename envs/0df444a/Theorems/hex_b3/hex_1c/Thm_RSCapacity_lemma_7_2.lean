@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b3.hex_1c.Thm_RSCapacity_lemma_7_2
 -- name    : RSCapacity.lemma_7_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T11:29:13.292571+00:00
 -- url     : https://prove2.me/theorems/b31ce62f-f7a6-4621-b9be-55730293d2bb
 -- title:

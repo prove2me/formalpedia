@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_65.hex_ef.Def_BilateralProfitRegular_InitRegular
 -- name    : BilateralProfitRegular_InitRegular
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-13T19:19:51.435694+00:00
 -- url     : https://prove2.me/theorems/65ef81a8-3c33-4427-a0e6-99152e263a3c
 -- title:

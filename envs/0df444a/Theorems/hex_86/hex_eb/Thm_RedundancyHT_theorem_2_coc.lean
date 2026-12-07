@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_86.hex_eb.Thm_RedundancyHT_theorem_2_coc
 -- name    : RedundancyHT.theorem_2_coc
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:29:36.828986+00:00
 -- url     : https://prove2.me/theorems/86eb8bda-8bc6-49e0-9998-1bdd4f152a62
 -- title:

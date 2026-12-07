@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f5.hex_a7.Def_PrefDeals_Deal
 -- name    : PrefDeals_Deal
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:18:03.212433+00:00
 -- url     : https://prove2.me/theorems/f5a70bab-293c-4015-b9a1-d3795426ba04
 -- title:

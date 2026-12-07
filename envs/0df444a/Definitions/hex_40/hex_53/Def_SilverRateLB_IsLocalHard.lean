@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_40.hex_53.Def_SilverRateLB_IsLocalHard
 -- name    : SilverRateLB_IsLocalHard
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:21:14.030578+00:00
 -- url     : https://prove2.me/theorems/4053f478-01eb-43b2-a328-7a1e0c2d5e66
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_03.hex_cd.Def_SponsoredAssort_firstBest
 -- name    : SponsoredAssort_firstBest
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:51:50.011988+00:00
 -- url     : https://prove2.me/theorems/03cd9500-54c6-4dfa-9ea0-ea039d9e01fd
 -- title:

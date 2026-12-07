@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_c1.Thm_PositivityTheory_AdelicQuotientData_UpperBlockProducts_blk_fl
 -- name    : PositivityTheory.AdelicQuotientData.UpperBlockProducts.blk_fl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:29:09.276738+00:00
 -- url     : https://prove2.me/theorems/86c1f181-dbfb-50d9-b91f-e67123991e91

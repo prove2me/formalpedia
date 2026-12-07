@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_89.hex_3f.Def_CausalFailureRank_Supplement_safetyTable
 -- name    : CausalFailureRank_Supplement_safetyTable
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T02:51:15.0392+00:00
 -- url     : https://prove2.me/theorems/893fd2f1-615c-475e-8d3d-b2d691a59faf
 -- title:

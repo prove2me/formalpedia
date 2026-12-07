@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_10.hex_a0.Def_SelfGuidedALP_IsStateRelevance
 -- name    : SelfGuidedALP_IsStateRelevance
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:23:22.806637+00:00
 -- url     : https://prove2.me/theorems/10a0053d-39ed-424a-b273-1595a0981692
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5f.hex_8f.Def_UCalibDirichlet_Supplement_FE8
 -- name    : UCalibDirichlet_Supplement_FE8
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:12:12.014892+00:00
 -- url     : https://prove2.me/theorems/5f8f76f1-64ae-4d2a-8dbf-47b9b543bde1
 -- title:

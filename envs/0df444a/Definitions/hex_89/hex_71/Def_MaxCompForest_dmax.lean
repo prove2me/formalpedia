@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_89.hex_71.Def_MaxCompForest_dmax
 -- name    : MaxCompForest_dmax
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:35:55.029344+00:00
 -- url     : https://prove2.me/theorems/8971ddd6-6ab0-4209-8cd5-b56ae6b56d57
 -- title:

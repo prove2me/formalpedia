@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_73.hex_b3.Def_HSElemKernel_CardEncoder
 -- name    : HSElemKernel_CardEncoder
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:25:32.032725+00:00
 -- url     : https://prove2.me/theorems/73b38e95-8a3f-4765-9a7f-33aa353c6d0e
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_43.Thm_PositivityTheory_SiegelWeilFormula_Act_C5_unf
 -- name    : PositivityTheory.SiegelWeilFormula.Act.C5.unf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T07:02:02.242229+00:00
 -- url     : https://prove2.me/theorems/7e437c37-d15e-56f2-bc17-b457d144bced

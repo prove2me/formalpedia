@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_0e.hex_20.Thm_SumReLU_proposition_3_5
 -- name    : SumReLU.proposition_3_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T08:27:35.100209+00:00
 -- url     : https://prove2.me/theorems/0e20b10e-3b4a-4d34-8129-47f28d474cc4
 -- title:

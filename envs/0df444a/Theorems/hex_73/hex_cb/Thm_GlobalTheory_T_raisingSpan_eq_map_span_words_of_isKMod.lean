@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_cb.Thm_GlobalTheory_T_raisingSpan_eq_map_span_words_of_isKMod
 -- name    : GlobalTheory.T.raisingSpan_eq_map_span_words_of_isKMod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:08:46.022997+00:00
 -- url     : https://prove2.me/theorems/73cbbcbf-55cb-5080-80ae-3a76885e8f36

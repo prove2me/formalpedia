@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d5.hex_16.Def_DoublingMST_IsRefinedClosestPair
 -- name    : DoublingMST_IsRefinedClosestPair
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:37:04.381717+00:00
 -- url     : https://prove2.me/theorems/d516054d-b687-48de-8ed6-39eb5a552832
 -- title:

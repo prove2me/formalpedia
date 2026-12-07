@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_31.hex_7b.Def_YuStrategic_Optimality_StrategicSets
 -- name    : YuStrategic_Optimality_StrategicSets
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:24:48.716864+00:00
 -- url     : https://prove2.me/theorems/317b0f9e-3cfb-4638-b663-e3feae82b7a5
 -- title:

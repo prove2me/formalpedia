@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b8.hex_e7.Thm_CutRankSched_Supplement_theorem_5_1
 -- name    : CutRankSched.Supplement.theorem_5_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:52:59.336952+00:00
 -- url     : https://prove2.me/theorems/b8e7bbf8-c949-4642-b0e7-2419bcc9c947
 -- title:

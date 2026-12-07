@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_de.hex_2d.Def_MaskingHardness_Supplement_IsDualityGapCalibrated
 -- name    : MaskingHardness_Supplement_IsDualityGapCalibrated
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:31:58.229694+00:00
 -- url     : https://prove2.me/theorems/de2d371e-06ea-4bea-8340-b8895d494fbd
 -- title:

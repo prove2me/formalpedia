@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_40.hex_b9.Def_DirTeleMC_GreedyLoop
 -- name    : DirTeleMC_GreedyLoop
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T11:32:15.484883+00:00
 -- url     : https://prove2.me/theorems/40b9d291-9563-4f27-8ed2-781c486f300c
 -- title:

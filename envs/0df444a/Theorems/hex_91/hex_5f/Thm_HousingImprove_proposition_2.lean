@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_91.hex_5f.Thm_HousingImprove_proposition_2
 -- name    : HousingImprove.proposition_2
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:28:46.644578+00:00
 -- url     : https://prove2.me/theorems/915f7de6-648e-4ae5-aef4-7ba7946e558b
 -- title:

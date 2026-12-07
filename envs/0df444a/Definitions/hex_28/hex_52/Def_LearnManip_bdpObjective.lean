@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_28.hex_52.Def_LearnManip_bdpObjective
 -- name    : LearnManip_bdpObjective
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:56:46.690722+00:00
 -- url     : https://prove2.me/theorems/285200df-6d6a-4d56-a605-13e97669cd3f
 -- title:

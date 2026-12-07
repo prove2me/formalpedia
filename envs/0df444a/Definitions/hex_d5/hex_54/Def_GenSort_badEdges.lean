@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d5.hex_54.Def_GenSort_badEdges
 -- name    : GenSort_badEdges
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:26:54.544879+00:00
 -- url     : https://prove2.me/theorems/d554bdb0-4440-46f1-aaa8-8255ffddad07
 -- title:

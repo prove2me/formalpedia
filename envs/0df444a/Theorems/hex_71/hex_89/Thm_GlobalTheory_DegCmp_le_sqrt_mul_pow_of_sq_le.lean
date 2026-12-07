@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_89.Thm_GlobalTheory_DegCmp_le_sqrt_mul_pow_of_sq_le
 -- name    : GlobalTheory.DegCmp.le_sqrt_mul_pow_of_sq_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:33:33.773459+00:00
 -- url     : https://prove2.me/theorems/71896c3e-ed8b-55b8-a9c7-c434e35b8037

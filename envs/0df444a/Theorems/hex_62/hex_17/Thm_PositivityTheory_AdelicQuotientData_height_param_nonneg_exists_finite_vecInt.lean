@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_17.Thm_PositivityTheory_AdelicQuotientData_height_param_nonneg_exists_finite_vecInt
 -- name    : PositivityTheory.AdelicQuotientData.height_param_nonneg.exists_finite_vecInt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:31:57.824607+00:00
 -- url     : https://prove2.me/theorems/6217d778-16ae-5951-95ae-f8d7363239b5

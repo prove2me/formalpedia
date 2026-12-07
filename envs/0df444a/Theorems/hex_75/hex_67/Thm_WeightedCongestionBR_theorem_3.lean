@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_75.hex_67.Thm_WeightedCongestionBR_theorem_3
 -- name    : WeightedCongestionBR.theorem_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:22:35.466479+00:00
 -- url     : https://prove2.me/theorems/75674f3a-b87a-404e-b41c-1e7acdc8843f
 -- title:

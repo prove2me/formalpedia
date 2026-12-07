@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_31.Thm_GlobalTheory_PlaneLeviAt_dg_one
 -- name    : GlobalTheory.PlaneLeviAt.dg_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:51:32.573486+00:00
 -- url     : https://prove2.me/theorems/f631b028-ee14-57c5-95dc-232cf6acbda4

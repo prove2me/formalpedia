@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_1f.Thm_GlobalTheory_LowestKType_fadj_sum
 -- name    : GlobalTheory.LowestKType.fadj_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:46:59.983502+00:00
 -- url     : https://prove2.me/theorems/d01feaec-955b-59fd-9d62-7af46e50cd14

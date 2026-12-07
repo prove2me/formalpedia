@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_39.hex_06.Def_QuasiPolyTrace_shift
 -- name    : QuasiPolyTrace_shift
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:31:01.036209+00:00
 -- url     : https://prove2.me/theorems/3906fe5a-06ac-4fa5-a78c-8ca019944eed
 -- title:

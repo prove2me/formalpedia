@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9c.hex_0c.Def_RandOrderSort_ImplementsFast
 -- name    : RandOrderSort_ImplementsFast
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:04:02.05453+00:00
 -- url     : https://prove2.me/theorems/9c0c75bf-e7fe-4c52-969c-6dc531374d58
 -- title:

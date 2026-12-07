@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_78.Thm_GlobalTheory_CircleSmooth_exists_lines_partial
 -- name    : GlobalTheory.CircleSmooth.exists_lines_partial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:50:17.82558+00:00
 -- url     : https://prove2.me/theorems/d2787e29-0317-5d73-8d46-83a18028957c

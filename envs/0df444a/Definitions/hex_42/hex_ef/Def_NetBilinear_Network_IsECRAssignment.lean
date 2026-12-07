@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_42.hex_ef.Def_NetBilinear_Network_IsECRAssignment
 -- name    : NetBilinear_Network_IsECRAssignment
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:42:23.571648+00:00
 -- url     : https://prove2.me/theorems/42ef3011-c7f2-46a7-b5ce-2d882a7a5957
 -- title:

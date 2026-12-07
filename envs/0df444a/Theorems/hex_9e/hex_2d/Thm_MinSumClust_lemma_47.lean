@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9e.hex_2d.Thm_MinSumClust_lemma_47
 -- name    : MinSumClust.lemma_47
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:51:05.357199+00:00
 -- url     : https://prove2.me/theorems/9e2d5f05-321f-4ff6-9cf3-76099ddabe5e
 -- title:

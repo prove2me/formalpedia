@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cd.hex_3d.Def_ScarceIdeas_IsStaticReward
 -- name    : ScarceIdeas_IsStaticReward
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:14:47.645926+00:00
 -- url     : https://prove2.me/theorems/cd3d0e47-8ead-4b99-9fd9-aa7d98fe211d
 -- title:

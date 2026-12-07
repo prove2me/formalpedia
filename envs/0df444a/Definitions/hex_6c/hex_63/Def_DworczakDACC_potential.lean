@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6c.hex_63.Def_DworczakDACC_potential
 -- name    : DworczakDACC_potential
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:51:43.456263+00:00
 -- url     : https://prove2.me/theorems/6c630ecc-7de0-4733-b824-1a3c886ff632
 -- title:

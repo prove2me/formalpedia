@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2e.hex_05.Def_ProphetBipartite_IsMatching
 -- name    : ProphetBipartite_IsMatching
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:49:15.333453+00:00
 -- url     : https://prove2.me/theorems/2e0579c6-7924-4ec2-a997-20bbd4c7103b
 -- title:

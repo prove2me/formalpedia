@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cc.hex_f1.Def_ReplicableDecisions_Experiment
 -- name    : ReplicableDecisions_Experiment
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:01:23.563706+00:00
 -- url     : https://prove2.me/theorems/ccf1eb97-1f95-4b07-a6ff-64307e047cd5
 -- title:

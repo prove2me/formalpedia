@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f8.hex_e7.Thm_PerspEpi_proposition_5_prox_convergence
 -- name    : PerspEpi.proposition_5_prox_convergence
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:50:36.514991+00:00
 -- url     : https://prove2.me/theorems/f8e7e0cd-1c47-4a10-8c46-5c68e757e3f1
 -- title:

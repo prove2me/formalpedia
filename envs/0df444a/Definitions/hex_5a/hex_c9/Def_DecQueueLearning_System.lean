@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5a.hex_c9.Def_DecQueueLearning_System
 -- name    : DecQueueLearning_System
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T14:39:27.14406+00:00
 -- url     : https://prove2.me/theorems/5ac99285-fe75-4635-aeef-0e30600cc886
 -- title:

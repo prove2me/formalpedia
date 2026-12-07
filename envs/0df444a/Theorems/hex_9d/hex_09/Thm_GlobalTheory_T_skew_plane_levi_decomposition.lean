@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_09.Thm_GlobalTheory_T_skew_plane_levi_decomposition
 -- name    : GlobalTheory.T.skew_plane_levi_decomposition
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:57:38.66548+00:00
 -- url     : https://prove2.me/theorems/9d091ec8-d760-5beb-b93b-6d80fb520518

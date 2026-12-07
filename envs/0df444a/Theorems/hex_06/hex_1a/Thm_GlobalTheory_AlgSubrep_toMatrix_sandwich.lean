@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_1a.Thm_GlobalTheory_AlgSubrep_toMatrix_sandwich
 -- name    : GlobalTheory.AlgSubrep.toMatrix_sandwich
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:14:52.703077+00:00
 -- url     : https://prove2.me/theorems/061ab489-7f77-51c1-bd3b-f7561788d30a

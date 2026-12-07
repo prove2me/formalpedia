@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_78.hex_c0.Thm_CodeSW_lemma_9
 -- name    : CodeSW.lemma_9
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:28:50.669112+00:00
 -- url     : https://prove2.me/theorems/78c03d55-c565-4712-838c-67a99c746db8
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_28.Thm_GlobalTheory_BSP_exists_OC_eq_of_pow_eq
 -- name    : GlobalTheory.BSP.exists_OC_eq_of_pow_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:21:13.749779+00:00
 -- url     : https://prove2.me/theorems/b7284cf1-a267-5d8c-8b55-60b294b66bb5

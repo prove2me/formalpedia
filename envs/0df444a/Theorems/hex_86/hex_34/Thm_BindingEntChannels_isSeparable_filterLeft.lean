@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_86.hex_34.Thm_BindingEntChannels_isSeparable_filterLeft
 -- name    : BindingEntChannels.isSeparable_filterLeft
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:39:32.667431+00:00
 -- url     : https://prove2.me/theorems/8634d63d-802a-4895-8c97-5ac65e5fcd5f
 -- title:

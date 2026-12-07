@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_0f.Thm_GlobalTheory_T_adele_quotient_compact_fundamental_set
 -- name    : GlobalTheory.T.adele_quotient_compact_fundamental_set
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:32:15.031467+00:00
 -- url     : https://prove2.me/theorems/a50f0d98-57e0-5f97-886d-6da1493c9586

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2a.hex_31.Def_ARTreeCover_IsForestCover
 -- name    : ARTreeCover_IsForestCover
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:55:05.10187+00:00
 -- url     : https://prove2.me/theorems/2a315742-eb7d-4978-9d0c-d5e528d4e62b
 -- title:

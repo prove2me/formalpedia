@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_16.hex_7e.Thm_ResistantSets_lemma_4_6
 -- name    : ResistantSets.lemma_4_6
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:27:58.982021+00:00
 -- url     : https://prove2.me/theorems/167efda3-dda1-450c-90e5-c5381cc31734
 -- title:

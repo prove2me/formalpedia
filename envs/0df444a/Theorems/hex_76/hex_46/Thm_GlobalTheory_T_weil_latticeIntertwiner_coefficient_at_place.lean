@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_46.Thm_GlobalTheory_T_weil_latticeIntertwiner_coefficient_at_place
 -- name    : GlobalTheory.T.weil_latticeIntertwiner_coefficient_at_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:12:57.704587+00:00
 -- url     : https://prove2.me/theorems/76465d44-9e31-5d1e-954c-dae5d2c5aebf

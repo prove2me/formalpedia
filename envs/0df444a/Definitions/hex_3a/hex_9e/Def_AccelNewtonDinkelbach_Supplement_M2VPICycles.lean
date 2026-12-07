@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3a.hex_9e.Def_AccelNewtonDinkelbach_Supplement_M2VPICycles
 -- name    : AccelNewtonDinkelbach_Supplement_M2VPICycles
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T00:59:36.24262+00:00
 -- url     : https://prove2.me/theorems/3a9eb4d6-e8c1-45ad-a6fa-a915e8b4674f
 -- title:

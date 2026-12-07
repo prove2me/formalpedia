@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_e0.Thm_FiniteEnergyPlane_exists_linearization_rightInverse_sobolevNorm_le
 -- name    : FiniteEnergyPlane.exists_linearization_rightInverse_sobolevNorm_le
--- status  : Open
+-- status  : Proved
 -- author  : @Mazecto
 -- created : 2026-12-05T10:55:33.083786+00:00
 -- url     : https://prove2.me/theorems/74e06779-719e-5a2d-92e9-7bd0229fef73

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d4.hex_fd.Def_WildeQIT_Schumacher_purifiedSourceState
 -- name    : WildeQIT_Schumacher_purifiedSourceState
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T18:35:55.470145+00:00
 -- url     : https://prove2.me/theorems/d4fdd0ee-1598-49f6-8909-5744db672464
 -- title:

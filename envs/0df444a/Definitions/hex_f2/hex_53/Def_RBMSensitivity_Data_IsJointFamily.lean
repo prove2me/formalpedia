@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f2.hex_53.Def_RBMSensitivity_Data_IsJointFamily
 -- name    : RBMSensitivity_Data_IsJointFamily
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:35:56.998395+00:00
 -- url     : https://prove2.me/theorems/f253629c-1422-4b4e-8f55-09b47bdbc2ba
 -- title:

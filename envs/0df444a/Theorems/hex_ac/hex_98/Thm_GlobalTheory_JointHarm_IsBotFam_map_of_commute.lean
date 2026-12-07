@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_98.Thm_GlobalTheory_JointHarm_IsBotFam_map_of_commute
 -- name    : GlobalTheory.JointHarm.IsBotFam.map_of_commute
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:12:19.270007+00:00
 -- url     : https://prove2.me/theorems/ac98eb4e-a01f-570f-8254-54cc1aa62f2f

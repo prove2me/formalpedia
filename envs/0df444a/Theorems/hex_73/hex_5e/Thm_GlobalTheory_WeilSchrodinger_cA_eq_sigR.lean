@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_5e.Thm_GlobalTheory_WeilSchrodinger_cA_eq_sigR
 -- name    : GlobalTheory.WeilSchrodinger.cA_eq_sigR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:29:36.328311+00:00
 -- url     : https://prove2.me/theorems/735e58eb-b95e-5d32-b5e6-405f1eefc1c5

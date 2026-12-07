@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_95.hex_01.Def_SponsoredAssort_IsBestSelector
 -- name    : SponsoredAssort_IsBestSelector
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:51:39.556774+00:00
 -- url     : https://prove2.me/theorems/95016929-1f69-4264-aafa-429695f09f7a
 -- title:

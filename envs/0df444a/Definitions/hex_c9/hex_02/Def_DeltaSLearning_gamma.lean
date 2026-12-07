@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c9.hex_02.Def_DeltaSLearning_gamma
 -- name    : DeltaSLearning_gamma
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:06:26.668641+00:00
 -- url     : https://prove2.me/theorems/c902084c-5400-4273-bf2f-8a836b928da0
 -- title:

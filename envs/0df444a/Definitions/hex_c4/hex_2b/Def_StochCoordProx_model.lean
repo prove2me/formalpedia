@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c4.hex_2b.Def_StochCoordProx_model
 -- name    : StochCoordProx_model
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:32:26.345975+00:00
 -- url     : https://prove2.me/theorems/c42b5bf1-58a5-4e52-ab89-9300f58d81f9
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bb.hex_36.Def_QiOPoQ_Supplement_BQPO
 -- name    : QiOPoQ_Supplement_BQPO
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:57:27.813209+00:00
 -- url     : https://prove2.me/theorems/bb367a8c-f589-4fa1-9ff4-4f00c94fd0a3
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_55.Thm_UpperTheory_V_Ws_Bl_noCompl
 -- name    : UpperTheory.V.Ws.Bl.noCompl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:35:56.720962+00:00
 -- url     : https://prove2.me/theorems/2e557e30-b138-5844-8cf3-13fb4763808b

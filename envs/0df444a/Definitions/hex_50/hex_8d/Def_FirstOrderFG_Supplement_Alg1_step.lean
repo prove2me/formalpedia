@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_50.hex_8d.Def_FirstOrderFG_Supplement_Alg1_step
 -- name    : FirstOrderFG_Supplement_Alg1_step
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T03:39:48.617135+00:00
 -- url     : https://prove2.me/theorems/508d9e87-147e-4bc0-bdee-971395f331cc
 -- title:

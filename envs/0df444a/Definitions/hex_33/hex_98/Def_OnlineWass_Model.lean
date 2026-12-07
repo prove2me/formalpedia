@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_33.hex_98.Def_OnlineWass_Model
 -- name    : OnlineWass_Model
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:16:01.230258+00:00
 -- url     : https://prove2.me/theorems/33989cd3-fd87-45e3-a635-a04f0df53436
 -- title:

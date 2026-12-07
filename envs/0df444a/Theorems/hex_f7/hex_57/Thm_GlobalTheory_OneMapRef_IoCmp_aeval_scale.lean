@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_57.Thm_GlobalTheory_OneMapRef_IoCmp_aeval_scale
 -- name    : GlobalTheory.OneMapRef.IoCmp.aeval_scale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:59:50.203896+00:00
 -- url     : https://prove2.me/theorems/f7570b39-1592-595c-8e9b-badd6c903136

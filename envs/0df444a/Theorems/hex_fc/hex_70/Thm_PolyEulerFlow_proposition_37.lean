@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fc.hex_70.Thm_PolyEulerFlow_proposition_37
 -- name    : PolyEulerFlow.proposition_37
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:22:32.600502+00:00
 -- url     : https://prove2.me/theorems/fc703163-230f-4294-b0a3-f35aacf89eec
 -- title:

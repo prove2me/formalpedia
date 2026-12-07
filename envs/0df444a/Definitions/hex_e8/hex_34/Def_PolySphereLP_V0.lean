@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e8.hex_34.Def_PolySphereLP_V0
 -- name    : PolySphereLP_V0
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:56:26.014221+00:00
 -- url     : https://prove2.me/theorems/e834df4d-c125-4fe8-9a48-3c703411fc59
 -- title:

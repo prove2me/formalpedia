@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_84.hex_02.Def_FairShares_SelfMaxAt
 -- name    : FairShares_SelfMaxAt
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:13:13.223231+00:00
 -- url     : https://prove2.me/theorems/8402a1e1-b113-41cd-9358-c1f9633bc950
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_21.hex_b5.Def_SpatialSorting_nbhd
 -- name    : SpatialSorting_nbhd
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:39:43.337358+00:00
 -- url     : https://prove2.me/theorems/21b539c8-97cb-465f-9c63-5adcac435a11
 -- title:

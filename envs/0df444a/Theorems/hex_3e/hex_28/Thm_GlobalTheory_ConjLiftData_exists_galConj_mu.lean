@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_28.Thm_GlobalTheory_ConjLiftData_exists_galConj_mu
 -- name    : GlobalTheory.ConjLiftData.exists_galConj_mu
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:29:29.354728+00:00
 -- url     : https://prove2.me/theorems/3e2838d7-758b-54e9-ad32-fcdc23267b42

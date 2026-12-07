@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_88.Thm_GlobalTheory_ArchHalfTurn_trace_sgl_cst
 -- name    : GlobalTheory.ArchHalfTurn.trace_sgl_cst
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T21:20:26.147166+00:00
 -- url     : https://prove2.me/theorems/89880adc-9c2a-5737-ac5c-51fe0d3263a2

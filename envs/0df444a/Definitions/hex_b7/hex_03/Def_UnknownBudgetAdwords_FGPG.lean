@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b7.hex_03.Def_UnknownBudgetAdwords_FGPG
 -- name    : UnknownBudgetAdwords_FGPG
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:21:06.101702+00:00
 -- url     : https://prove2.me/theorems/b703fc76-c3a8-41bf-a04a-e525cd7e50f9
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_47.hex_70.Thm_SelfSelReg_lemma_8_4
 -- name    : SelfSelReg.lemma_8_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:49:02.836074+00:00
 -- url     : https://prove2.me/theorems/477010b1-6daa-4ecf-9484-4c538a771ea9
 -- title:

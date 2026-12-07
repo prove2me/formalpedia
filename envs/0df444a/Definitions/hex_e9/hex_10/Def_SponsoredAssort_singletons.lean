@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e9.hex_10.Def_SponsoredAssort_singletons
 -- name    : SponsoredAssort_singletons
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:49:38.949614+00:00
 -- url     : https://prove2.me/theorems/e91082aa-3298-4876-b61e-b37a05fe959f
 -- title:

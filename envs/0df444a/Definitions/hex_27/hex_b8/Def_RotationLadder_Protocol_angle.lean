@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_27.hex_b8.Def_RotationLadder_Protocol_angle
 -- name    : RotationLadder_Protocol_angle
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:34:33.750334+00:00
 -- url     : https://prove2.me/theorems/27b815a7-be3d-4c35-90ce-5cd5973603e9
 -- title:

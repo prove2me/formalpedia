@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_93.Thm_PositivityTheory_AdelicQuotientData_cubicPeriodConstant_blkU_low
 -- name    : PositivityTheory.AdelicQuotientData.cubicPeriodConstant.blkU_low
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:28:09.78347+00:00
 -- url     : https://prove2.me/theorems/e793db34-35db-5944-ad82-f95ea6d6b5c9

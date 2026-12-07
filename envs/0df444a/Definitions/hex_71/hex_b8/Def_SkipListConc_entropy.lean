@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_71.hex_b8.Def_SkipListConc_entropy
 -- name    : SkipListConc_entropy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:49:55.901287+00:00
 -- url     : https://prove2.me/theorems/71b81d96-f821-4f59-b543-13e6e6d6ccad
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_30.Thm_GlobalTheory_LiftScalarL_scalar_base
 -- name    : GlobalTheory.LiftScalarL.scalar_base
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:44:19.366838+00:00
 -- url     : https://prove2.me/theorems/5130f7fb-2a11-5d88-89b8-deb794bcbcc7

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_19.hex_c3.Thm_WildeQIT_Compression_Supplement_theorem_11_9_2
 -- name    : WildeQIT.Compression.Supplement.theorem_11_9_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T04:14:17.31534+00:00
 -- url     : https://prove2.me/theorems/19c348f3-1db9-5665-aa78-a8559fc2389c
 -- title:

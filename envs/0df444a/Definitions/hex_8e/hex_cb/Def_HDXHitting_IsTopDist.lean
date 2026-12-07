@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8e.hex_cb.Def_HDXHitting_IsTopDist
 -- name    : HDXHitting_IsTopDist
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:56:27.183028+00:00
 -- url     : https://prove2.me/theorems/8ecbc981-5af1-4d47-8653-c27e4326e4dd
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_59.hex_bf.Thm_InflMaxAdapt_sum_activProb_eq
 -- name    : InflMaxAdapt.sum_activProb_eq
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T16:39:19.773815+00:00
 -- url     : https://prove2.me/theorems/59bfacd6-2967-4e37-835a-02d0ffd74442
 -- title:

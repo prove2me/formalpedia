@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_94.hex_db.Def_MMSDelta2_HasMMSAllocation
 -- name    : MMSDelta2_HasMMSAllocation
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:57:09.671055+00:00
 -- url     : https://prove2.me/theorems/94dbefd0-2273-4e22-bf90-89b9dce2bce1
 -- title:

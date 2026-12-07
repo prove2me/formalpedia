@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_00.Thm_GlobalTheory_T_word_reaching_irreducible_k_module_reaches_highest_weight
 -- name    : GlobalTheory.T.word_reaching_irreducible_k_module_reaches_highest_weight
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T23:09:07.336023+00:00
 -- url     : https://prove2.me/theorems/f0007e39-2272-505d-89f4-386ad5f0b39e

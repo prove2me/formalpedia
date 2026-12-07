@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_8e.Thm_PositivityTheory_Member_ZakTransform_trace_cm
 -- name    : PositivityTheory.Member.ZakTransform.trace_cm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:39:30.559586+00:00
 -- url     : https://prove2.me/theorems/6c8e0faf-c09c-5937-bb0a-b5e96df89252

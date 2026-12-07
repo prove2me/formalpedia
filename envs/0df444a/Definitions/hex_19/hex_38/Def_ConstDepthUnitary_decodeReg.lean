@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_19.hex_38.Def_ConstDepthUnitary_decodeReg
 -- name    : ConstDepthUnitary_decodeReg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:43:50.278346+00:00
 -- url     : https://prove2.me/theorems/1938eb74-35cb-41ba-b07f-fafbc848b3a8
 -- title:

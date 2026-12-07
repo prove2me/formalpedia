@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f9.hex_e8.Thm_FractionalSpectralGP_lemma_3_2
 -- name    : FractionalSpectralGP.lemma_3_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:23:49.422166+00:00
 -- url     : https://prove2.me/theorems/f9e85a22-e356-48e3-90bd-533a2b4fe374
 -- title:

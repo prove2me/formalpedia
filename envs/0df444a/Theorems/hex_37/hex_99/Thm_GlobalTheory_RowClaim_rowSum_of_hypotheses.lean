@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_99.Thm_GlobalTheory_RowClaim_rowSum_of_hypotheses
 -- name    : GlobalTheory.RowClaim.rowSum_of_hypotheses
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T20:02:58.074491+00:00
 -- url     : https://prove2.me/theorems/379945be-8440-5b54-91e7-58ad401ad950

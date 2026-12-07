@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7b.hex_26.Thm_DetParamSVP_eq_3_from_eq_12
 -- name    : DetParamSVP.eq_3_from_eq_12
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:51:45.434448+00:00
 -- url     : https://prove2.me/theorems/7b26a96a-c5fd-4dd4-b011-fb988d2aef66
 -- title:

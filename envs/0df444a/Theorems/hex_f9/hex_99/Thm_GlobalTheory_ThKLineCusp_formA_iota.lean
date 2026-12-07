@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_99.Thm_GlobalTheory_ThKLineCusp_formA_iota
 -- name    : GlobalTheory.ThKLineCusp.formA_iota
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:24:11.707495+00:00
 -- url     : https://prove2.me/theorems/f9997825-027f-55e3-96e6-d0d3f1edd9b2

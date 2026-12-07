@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_79.hex_72.Thm_OLPDual_proposition_1
 -- name    : OLPDual.proposition_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:22:14.11176+00:00
 -- url     : https://prove2.me/theorems/79725727-8fb8-4e00-af06-6975576d6fba
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_19.hex_2d.Def_SubexpPrimes_Admissible
 -- name    : SubexpPrimes_Admissible
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:00:05.067592+00:00
 -- url     : https://prove2.me/theorems/192d84d8-56c0-4104-9428-484f0745569f
 -- title:

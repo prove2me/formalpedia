@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_74.hex_cc.Thm_NSWBetter_theorem_3_9
 -- name    : NSWBetter.theorem_3_9
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:55:56.467092+00:00
 -- url     : https://prove2.me/theorems/74cca607-d9d6-4e5e-9ca8-a3ef94dd98c4
 -- title:

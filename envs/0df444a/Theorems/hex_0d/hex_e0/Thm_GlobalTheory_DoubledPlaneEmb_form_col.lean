@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_e0.Thm_GlobalTheory_DoubledPlaneEmb_form_col
 -- name    : GlobalTheory.DoubledPlaneEmb.form_col
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:31:19.161429+00:00
 -- url     : https://prove2.me/theorems/0de084a6-f1b6-54d1-9fac-1880dfa7cb5e

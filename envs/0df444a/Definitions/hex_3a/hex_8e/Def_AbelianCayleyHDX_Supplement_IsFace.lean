@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3a.hex_8e.Def_AbelianCayleyHDX_Supplement_IsFace
 -- name    : AbelianCayleyHDX_Supplement_IsFace
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T10:02:47.01764+00:00
 -- url     : https://prove2.me/theorems/3a8ea347-711b-4022-ab41-0b1948225483
 -- title:

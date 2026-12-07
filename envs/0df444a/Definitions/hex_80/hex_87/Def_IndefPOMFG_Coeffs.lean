@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_80.hex_87.Def_IndefPOMFG_Coeffs
 -- name    : IndefPOMFG_Coeffs
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:11:50.159481+00:00
 -- url     : https://prove2.me/theorems/8087e938-a914-484d-a3b4-905379ceff0d
 -- title:

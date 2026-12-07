@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_cd.Thm_GlobalTheory_CompanionTheory_NormCongr_mem_norms_locPhi
 -- name    : GlobalTheory.CompanionTheory.NormCongr.mem_norms_locPhi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:26:36.005969+00:00
 -- url     : https://prove2.me/theorems/bfcd4ec0-8f29-52e5-9fc1-df4026658256

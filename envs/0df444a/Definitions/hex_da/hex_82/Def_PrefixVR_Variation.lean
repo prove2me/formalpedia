@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_da.hex_82.Def_PrefixVR_Variation
 -- name    : PrefixVR_Variation
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:34:48.093352+00:00
 -- url     : https://prove2.me/theorems/da82289d-6af7-4831-b805-50644e248b44
 -- title:

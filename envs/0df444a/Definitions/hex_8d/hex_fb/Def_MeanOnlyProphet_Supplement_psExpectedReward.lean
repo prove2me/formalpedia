@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8d.hex_fb.Def_MeanOnlyProphet_Supplement_psExpectedReward
 -- name    : MeanOnlyProphet_Supplement_psExpectedReward
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:27:13.228492+00:00
 -- url     : https://prove2.me/theorems/8dfb855e-7451-48fe-a907-23c91b7c5120
 -- title:

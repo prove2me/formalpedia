@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_f7.Thm_GlobalTheory_AdjRange_integrable_kern
 -- name    : GlobalTheory.AdjRange.integrable_kern
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T05:03:34.209401+00:00
 -- url     : https://prove2.me/theorems/4ef72c2b-397c-533c-a264-7368f902549f

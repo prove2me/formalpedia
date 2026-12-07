@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_29.hex_c5.Thm_GeoRobustLearn_lemma_4_1
 -- name    : GeoRobustLearn.lemma_4_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:08:26.717132+00:00
 -- url     : https://prove2.me/theorems/29c53ffa-3a2f-4e8f-94f6-4f05c3dbd3b2
 -- title:

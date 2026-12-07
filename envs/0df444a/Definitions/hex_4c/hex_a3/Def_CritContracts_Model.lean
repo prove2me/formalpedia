@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4c.hex_a3.Def_CritContracts_Model
 -- name    : CritContracts_Model
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T21:43:33.493404+00:00
 -- url     : https://prove2.me/theorems/4ca3442e-5631-4917-a251-ed3af9dd356d
 -- title:

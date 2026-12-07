@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d6.hex_b3.Def_SysBathGibbs_Contraction
 -- name    : SysBathGibbs_Contraction
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:36:26.366058+00:00
 -- url     : https://prove2.me/theorems/d6b39686-0666-4bb1-bbc3-fa2296168128
 -- title:

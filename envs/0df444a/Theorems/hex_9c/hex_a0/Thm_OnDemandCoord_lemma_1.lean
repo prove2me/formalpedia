@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9c.hex_a0.Thm_OnDemandCoord_lemma_1
 -- name    : OnDemandCoord.lemma_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:22:16.960282+00:00
 -- url     : https://prove2.me/theorems/9ca037ac-deb2-4c42-b888-37cee49d167b
 -- title:

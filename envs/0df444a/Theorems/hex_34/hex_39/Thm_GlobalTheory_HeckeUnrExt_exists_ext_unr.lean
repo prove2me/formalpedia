@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_39.Thm_GlobalTheory_HeckeUnrExt_exists_ext_unr
 -- name    : GlobalTheory.HeckeUnrExt.exists_ext_unr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:41:07.817387+00:00
 -- url     : https://prove2.me/theorems/34398e5b-e326-56f7-8864-5115ab83f06d

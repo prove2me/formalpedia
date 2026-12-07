@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_42.Thm_GlobalTheory_DefiniteFrame_Jpq_zero
 -- name    : GlobalTheory.DefiniteFrame.Jpq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:30:52.113084+00:00
 -- url     : https://prove2.me/theorems/e5422de2-6af3-5f1a-8f64-0215cb9a2215

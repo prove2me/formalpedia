@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_42.hex_53.Def_SelfGuidedALP_IsOptimalValue
 -- name    : SelfGuidedALP_IsOptimalValue
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:23:20.03951+00:00
 -- url     : https://prove2.me/theorems/4253edea-c999-4faf-96a5-12ec755849ba
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b3.hex_3a.Def_LiqPremiaEq_phiCoeff
 -- name    : LiqPremiaEq_phiCoeff
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:01:03.080015+00:00
 -- url     : https://prove2.me/theorems/b33a97a8-2818-43b8-a65f-00555dbc8c5b
 -- title:

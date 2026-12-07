@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0d.hex_e8.Def_QuantumHMMR_IsAcceptanceMatrix
 -- name    : QuantumHMMR_IsAcceptanceMatrix
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:38:25.171491+00:00
 -- url     : https://prove2.me/theorems/0de8c5e4-5a8e-4aa5-ae25-2a274be0a539
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_78.hex_8b.Thm_LinMaxLoad_Supplement_theorem_13
 -- name    : LinMaxLoad.Supplement.theorem_13
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:24:31.533544+00:00
 -- url     : https://prove2.me/theorems/788b3a89-b73b-41e5-a8db-372d43254350
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_f1.Thm_GlobalTheory_KFourier_spectral_gap_rder
 -- name    : GlobalTheory.KFourier.spectral_gap_rder
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:41:25.675247+00:00
 -- url     : https://prove2.me/theorems/f2f12a1d-7332-5b37-a85b-88e3026b9186

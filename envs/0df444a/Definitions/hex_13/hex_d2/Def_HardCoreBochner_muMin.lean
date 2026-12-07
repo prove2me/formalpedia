@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_13.hex_d2.Def_HardCoreBochner_muMin
 -- name    : HardCoreBochner_muMin
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T17:30:11.233266+00:00
 -- url     : https://prove2.me/theorems/13d2d82a-6105-43b1-aa7f-ee80adbe1b3b
 -- title:

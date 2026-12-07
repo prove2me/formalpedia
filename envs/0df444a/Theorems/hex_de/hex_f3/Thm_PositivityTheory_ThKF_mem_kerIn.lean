@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_f3.Thm_PositivityTheory_ThKF_mem_kerIn
 -- name    : PositivityTheory.ThKF.mem_kerIn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:34:49.357853+00:00
 -- url     : https://prove2.me/theorems/def3ffa6-c4ba-572d-beb5-3aad22e5aa8e

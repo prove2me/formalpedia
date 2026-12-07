@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_92.hex_9c.Def_BddExp3SUM_Profiles
 -- name    : BddExp3SUM_Profiles
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:57:54.777994+00:00
 -- url     : https://prove2.me/theorems/929c1f7d-086e-4624-bf78-5f5c30c7b886
 -- title:

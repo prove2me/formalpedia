@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_12.hex_e1.Def_GevreyGibbsSep_runAnswers
 -- name    : GevreyGibbsSep_runAnswers
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T16:38:01.303022+00:00
 -- url     : https://prove2.me/theorems/12e13d33-e699-45de-a195-c204436e2825
 -- title:

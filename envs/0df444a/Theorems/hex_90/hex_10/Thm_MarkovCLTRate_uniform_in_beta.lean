@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_90.hex_10.Thm_MarkovCLTRate_uniform_in_beta
 -- name    : MarkovCLTRate.uniform_in_beta
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:28:16.337656+00:00
 -- url     : https://prove2.me/theorems/9010e61e-2751-4ed1-b375-ca0de584de69
 -- title:

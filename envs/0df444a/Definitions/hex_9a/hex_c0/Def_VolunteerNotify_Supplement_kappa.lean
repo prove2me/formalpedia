@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9a.hex_c0.Def_VolunteerNotify_Supplement_kappa
 -- name    : VolunteerNotify_Supplement_kappa
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-26T22:24:03.76748+00:00
 -- url     : https://prove2.me/theorems/9ac0dc8d-e1ef-4008-a885-52b93032592d
 -- title:

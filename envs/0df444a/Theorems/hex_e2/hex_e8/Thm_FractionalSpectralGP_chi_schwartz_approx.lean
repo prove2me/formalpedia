@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e2.hex_e8.Thm_FractionalSpectralGP_chi_schwartz_approx
 -- name    : FractionalSpectralGP.chi_schwartz_approx
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:23:47.791029+00:00
 -- url     : https://prove2.me/theorems/e2e8b8c5-f7e6-4271-a8e6-c34c0def50b7
 -- title:

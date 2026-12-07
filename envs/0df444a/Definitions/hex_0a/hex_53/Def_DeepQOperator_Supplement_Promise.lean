@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0a.hex_53.Def_DeepQOperator_Supplement_Promise
 -- name    : DeepQOperator_Supplement_Promise
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T13:40:02.079604+00:00
 -- url     : https://prove2.me/theorems/0a530f36-a565-4e60-9cb7-518d19f72f91
 -- title:

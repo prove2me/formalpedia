@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ec.hex_99.Thm_HousingImprove_init_subAllocation
 -- name    : HousingImprove.init_subAllocation
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:28:26.040103+00:00
 -- url     : https://prove2.me/theorems/ec99e822-d3b4-4df6-baaf-5c55078218b5
 -- title:

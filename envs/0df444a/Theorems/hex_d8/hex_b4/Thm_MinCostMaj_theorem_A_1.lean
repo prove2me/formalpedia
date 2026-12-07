@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d8.hex_b4.Thm_MinCostMaj_theorem_A_1
 -- name    : MinCostMaj.theorem_A_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T06:20:30.585455+00:00
 -- url     : https://prove2.me/theorems/d8b4a676-44ae-491e-90d6-8bf88d7a312d
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_08.hex_ab.Def_ReservationPolicy_Params_kappaHat
 -- name    : ReservationPolicy_Params_kappaHat
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T20:23:28.436379+00:00
 -- url     : https://prove2.me/theorems/08abd4fa-ff90-4853-a910-85a84b932ad6
 -- title:

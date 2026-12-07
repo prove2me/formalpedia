@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_de.Thm_GlobalTheory_TwistPdeltaPlaces_exists_nat_sub_mem
 -- name    : GlobalTheory.TwistPdeltaPlaces.exists_nat_sub_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:21:43.645347+00:00
 -- url     : https://prove2.me/theorems/63de5963-fcdc-50c7-b35d-c2d8379f5c8e

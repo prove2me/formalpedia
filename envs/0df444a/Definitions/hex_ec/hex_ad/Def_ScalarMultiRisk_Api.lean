@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ec.hex_ad.Def_ScalarMultiRisk_Api
 -- name    : ScalarMultiRisk_Api
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:23:42.588342+00:00
 -- url     : https://prove2.me/theorems/ecadfe50-cc5b-4ded-abac-8b16641ec277
 -- title:

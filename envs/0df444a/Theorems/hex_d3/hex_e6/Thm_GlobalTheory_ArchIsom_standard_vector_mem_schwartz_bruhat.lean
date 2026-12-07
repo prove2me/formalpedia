@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_e6.Thm_GlobalTheory_ArchIsom_standard_vector_mem_schwartz_bruhat
 -- name    : GlobalTheory.ArchIsom.standard_vector_mem_schwartz_bruhat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:46:03.371987+00:00
 -- url     : https://prove2.me/theorems/d3e684ef-6529-5dc9-861a-c7ffc4a62edf

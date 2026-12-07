@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_b5.Thm_GlobalTheory_ThetaKInv_UG_eq_HR
 -- name    : GlobalTheory.ThetaKInv.UG_eq_HR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T23:09:25.896381+00:00
 -- url     : https://prove2.me/theorems/b0b5c194-644a-515c-93eb-4e9b167d96cf

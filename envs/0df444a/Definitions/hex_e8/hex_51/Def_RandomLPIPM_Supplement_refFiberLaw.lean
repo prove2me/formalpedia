@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e8.hex_51.Def_RandomLPIPM_Supplement_refFiberLaw
 -- name    : RandomLPIPM_Supplement_refFiberLaw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:51:04.171652+00:00
 -- url     : https://prove2.me/theorems/e8518d14-a095-4a8d-a4d8-ba4794391b13
 -- title:

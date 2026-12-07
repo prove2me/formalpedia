@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d0.hex_17.Def_PacingComplexity_ApproxPacing
 -- name    : PacingComplexity_ApproxPacing
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:28:05.942994+00:00
 -- url     : https://prove2.me/theorems/d017c091-ad75-467f-b1cf-6b789dd447ea
 -- title:

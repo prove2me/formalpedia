@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c7.hex_a9.Def_PredAdvice_logStar
 -- name    : PredAdvice_logStar
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:33:18.353247+00:00
 -- url     : https://prove2.me/theorems/c7a9508c-41ca-4480-ad78-3b9d55781619
 -- title:

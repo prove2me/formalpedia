@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0a.hex_ec.Def_WildeQIT_Compression_Supplement_QFeedbackCode
 -- name    : WildeQIT_Compression_Supplement_QFeedbackCode
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T04:01:59.719114+00:00
 -- url     : https://prove2.me/theorems/0aec1ac4-d205-5528-81b4-a2cbef0027b4
 -- title:

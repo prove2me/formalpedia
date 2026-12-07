@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1f.hex_96.Def_CausalFailureRank_Qualifies
 -- name    : CausalFailureRank_Qualifies
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:13:33.895193+00:00
 -- url     : https://prove2.me/theorems/1f9666ae-648f-4172-b15a-e24f00aeb810
 -- title:

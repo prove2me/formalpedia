@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_5f.Thm_GlobalTheory_T_hermitian_skew_adapted_pairing_second
 -- name    : GlobalTheory.T.hermitian_skew_adapted_pairing_second
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:52:27.457349+00:00
 -- url     : https://prove2.me/theorems/f35fc9c6-62d0-5b5f-925d-3ce9d553303b

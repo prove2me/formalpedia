@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_fd.Thm_GlobalTheory_FockSubstComm_rai_comm
 -- name    : GlobalTheory.FockSubstComm.rai_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:40:09.629334+00:00
 -- url     : https://prove2.me/theorems/17fda2f9-7d5f-5d77-9bb0-ccb6d2ab39ac

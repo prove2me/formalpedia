@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_fd.Thm_GlobalTheory_ThKTorus_majW_nonneg
 -- name    : GlobalTheory.ThKTorus.majW_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:16:27.582484+00:00
 -- url     : https://prove2.me/theorems/d1fdfe5c-a82e-54e9-a341-d8bebf872714

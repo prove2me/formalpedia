@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_09.hex_c8.Thm_GibbsCongestion_projection_adjacent_transition
 -- name    : GibbsCongestion.projection_adjacent_transition
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T12:04:15.793528+00:00
 -- url     : https://prove2.me/theorems/09c8a401-7ff2-41b7-bc80-a6e649992346
 -- title:

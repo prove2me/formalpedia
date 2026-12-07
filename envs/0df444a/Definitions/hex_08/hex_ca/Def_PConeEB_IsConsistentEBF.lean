@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_08.hex_ca.Def_PConeEB_IsConsistentEBF
 -- name    : PConeEB_IsConsistentEBF
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:31:52.810056+00:00
 -- url     : https://prove2.me/theorems/08ca5adc-0ef3-4a41-b446-799c39d36feb
 -- title:

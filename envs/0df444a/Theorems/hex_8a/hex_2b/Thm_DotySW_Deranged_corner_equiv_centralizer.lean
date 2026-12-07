@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8a.hex_2b.Thm_DotySW_Deranged_corner_equiv_centralizer
 -- name    : DotySW.Deranged.corner_equiv_centralizer
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:38:12.941777+00:00
 -- url     : https://prove2.me/theorems/8a2b891c-770d-46f2-aa33-9b6699c37e5a
 -- title:

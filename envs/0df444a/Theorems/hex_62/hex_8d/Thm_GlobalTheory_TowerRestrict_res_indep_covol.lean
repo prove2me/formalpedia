@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_8d.Thm_GlobalTheory_TowerRestrict_res_indep_covol
 -- name    : GlobalTheory.TowerRestrict.res_indep_covol
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:27:33.613865+00:00
 -- url     : https://prove2.me/theorems/628d6a00-8048-5197-b401-5d7267e85323

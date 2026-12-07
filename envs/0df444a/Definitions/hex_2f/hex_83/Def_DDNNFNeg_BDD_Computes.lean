@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2f.hex_83.Def_DDNNFNeg_BDD_Computes
 -- name    : DDNNFNeg_BDD_Computes
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:23:17.994458+00:00
 -- url     : https://prove2.me/theorems/2f83d5f2-b31e-480f-8e64-674d0781ea52
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_27.hex_a0.Def_SparseMatchingDesign_IsChainOfSubClusters
 -- name    : SparseMatchingDesign_IsChainOfSubClusters
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:16:30.607197+00:00
 -- url     : https://prove2.me/theorems/27a05f54-6da0-4ecb-8cfc-4b4bc65e80d9
 -- title:

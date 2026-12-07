@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_34.hex_ba.Thm_PWDB_proposition_5
 -- name    : PWDB.proposition_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:39:38.104457+00:00
 -- url     : https://prove2.me/theorems/34baaeed-3545-4bd2-82d0-680e65ae2764
 -- title:

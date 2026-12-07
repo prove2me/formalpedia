@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_d6.Thm_GlobalTheory_FockMapEx_fockEx_of_derEx
 -- name    : GlobalTheory.FockMapEx.fockEx_of_derEx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:29:26.278828+00:00
 -- url     : https://prove2.me/theorems/f6d60710-36f9-5f57-b45b-d2066dc9e182

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cd.hex_92.Def_DoubleCorrRME_InputLayout
 -- name    : DoubleCorrRME_InputLayout
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:56:03.366876+00:00
 -- url     : https://prove2.me/theorems/cd92174d-8e9c-4c6c-9f90-5b1b5e2d9319
 -- title:

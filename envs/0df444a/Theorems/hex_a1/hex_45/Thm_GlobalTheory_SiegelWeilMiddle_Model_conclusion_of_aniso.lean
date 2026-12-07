@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_45.Thm_GlobalTheory_SiegelWeilMiddle_Model_conclusion_of_aniso
 -- name    : GlobalTheory.SiegelWeilMiddle.Model.conclusion_of_aniso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:43:35.873579+00:00
 -- url     : https://prove2.me/theorems/a1452ca3-47ea-5ef7-b47d-23f639160479

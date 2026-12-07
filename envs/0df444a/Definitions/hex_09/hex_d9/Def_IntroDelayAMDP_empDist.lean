@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_09.hex_d9.Def_IntroDelayAMDP_empDist
 -- name    : IntroDelayAMDP_empDist
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:42:57.638308+00:00
 -- url     : https://prove2.me/theorems/09d9670b-63ef-4e43-9cac-0a4aeeb7aa18
 -- title:

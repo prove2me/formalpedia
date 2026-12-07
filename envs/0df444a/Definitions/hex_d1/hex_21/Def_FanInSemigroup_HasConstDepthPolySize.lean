@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d1.hex_21.Def_FanInSemigroup_HasConstDepthPolySize
 -- name    : FanInSemigroup_HasConstDepthPolySize
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:31:47.115652+00:00
 -- url     : https://prove2.me/theorems/d1212992-0665-45ef-aa77-527a35a3f453
 -- title:

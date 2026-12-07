@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4d.hex_35.Thm_DynSort_claim_20
 -- name    : DynSort.claim_20
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:40:04.769246+00:00
 -- url     : https://prove2.me/theorems/4d351101-c9e9-4e3a-a999-3be518b8301a
 -- title:

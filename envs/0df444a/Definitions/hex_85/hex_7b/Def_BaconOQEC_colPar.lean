@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_85.hex_7b.Def_BaconOQEC_colPar
 -- name    : BaconOQEC_colPar
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:23:38.102973+00:00
 -- url     : https://prove2.me/theorems/857b0fd1-f9ce-485b-acfb-c01f6a75a607
 -- title:

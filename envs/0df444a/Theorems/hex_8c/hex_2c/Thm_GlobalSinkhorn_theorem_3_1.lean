@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8c.hex_2c.Thm_GlobalSinkhorn_theorem_3_1
 -- name    : GlobalSinkhorn.theorem_3_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T04:23:36.14272+00:00
 -- url     : https://prove2.me/theorems/8c2c12e0-a6a2-46ea-abd9-bde123e2936a
 -- title:

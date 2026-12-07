@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_89.hex_51.Def_CompDesign_Supplement_budgetSharePay
 -- name    : CompDesign_Supplement_budgetSharePay
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T20:49:44.953817+00:00
 -- url     : https://prove2.me/theorems/89513830-b839-43ad-9e0a-1b18400cf2cb
 -- title:

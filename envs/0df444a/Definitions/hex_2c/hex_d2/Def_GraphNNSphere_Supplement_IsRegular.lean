@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2c.hex_d2.Def_GraphNNSphere_Supplement_IsRegular
 -- name    : GraphNNSphere_Supplement_IsRegular
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:44:05.451433+00:00
 -- url     : https://prove2.me/theorems/2cd2fb67-db37-4e98-8a79-dac821afdcc6
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c4.hex_9d.Thm_NetServicePricing_eq_EC_19
 -- name    : NetServicePricing.eq_EC_19
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:37:59.341247+00:00
 -- url     : https://prove2.me/theorems/c49dfbff-c331-4cac-841f-e6ab0eeb0316
 -- title:

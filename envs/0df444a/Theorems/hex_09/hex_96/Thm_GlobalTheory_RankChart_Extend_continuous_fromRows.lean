@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_96.Thm_GlobalTheory_RankChart_Extend_continuous_fromRows
 -- name    : GlobalTheory.RankChart.Extend.continuous_fromRows
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:59:55.515309+00:00
 -- url     : https://prove2.me/theorems/0996a314-bdaf-59f3-bdab-3ca06edfbf1e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_e7.Thm_PositivityTheory_AdelicQuotientData_WeightCoefficients_wtA
 -- name    : PositivityTheory.AdelicQuotientData.WeightCoefficients.wtA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:37:59.696614+00:00
 -- url     : https://prove2.me/theorems/bde78382-48ae-5d7c-8aca-54306762e4cd

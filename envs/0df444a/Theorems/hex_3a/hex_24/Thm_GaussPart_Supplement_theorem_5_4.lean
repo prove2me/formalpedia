@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3a.hex_24.Thm_GaussPart_Supplement_theorem_5_4
 -- name    : GaussPart.Supplement.theorem_5_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:09:11.736274+00:00
 -- url     : https://prove2.me/theorems/3a240820-129c-4dc6-ba04-1f65e9d3ccda
 -- title:

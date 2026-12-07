@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6e.hex_b6.Thm_QPSpinParisi_maximizers
 -- name    : QPSpinParisi.maximizers
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:19:15.23728+00:00
 -- url     : https://prove2.me/theorems/6eb6a3d7-e118-4092-9f79-c63b2681fe34
 -- title:

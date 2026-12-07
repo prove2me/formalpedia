@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_49.hex_99.Def_KallMayerSLP_ValueOfInfo_eExp
 -- name    : KallMayerSLP_ValueOfInfo_eExp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:12:37.433458+00:00
 -- url     : https://prove2.me/theorems/4999d9c2-8b42-437d-a3ea-eeb7c20c6dcd
 -- title:

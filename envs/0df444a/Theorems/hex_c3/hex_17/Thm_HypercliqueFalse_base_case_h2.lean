@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c3.hex_17.Thm_HypercliqueFalse_base_case_h2
 -- name    : HypercliqueFalse.base_case_h2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T17:31:44.482495+00:00
 -- url     : https://prove2.me/theorems/c317a3fa-e4d4-4ba0-a40e-accea644a86e
 -- title:

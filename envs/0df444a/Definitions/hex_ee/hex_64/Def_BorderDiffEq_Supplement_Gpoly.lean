@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ee.hex_64.Def_BorderDiffEq_Supplement_Gpoly
 -- name    : BorderDiffEq_Supplement_Gpoly
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:52:37.648883+00:00
 -- url     : https://prove2.me/theorems/ee644f2f-c370-4079-a3e3-c79841031a40
 -- title:

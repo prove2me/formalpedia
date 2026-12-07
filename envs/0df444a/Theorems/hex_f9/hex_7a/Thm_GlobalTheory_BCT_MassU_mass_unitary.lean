@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_7a.Thm_GlobalTheory_BCT_MassU_mass_unitary
 -- name    : GlobalTheory.BCT.MassU.mass_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T23:29:06.501753+00:00
 -- url     : https://prove2.me/theorems/f97ac0ee-b7e0-5cda-9f13-11a8d474eca8

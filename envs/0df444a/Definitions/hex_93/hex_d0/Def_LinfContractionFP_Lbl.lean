@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_93.hex_d0.Def_LinfContractionFP_Lbl
 -- name    : LinfContractionFP_Lbl
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:12:08.403822+00:00
 -- url     : https://prove2.me/theorems/93d07b32-b257-4dfe-9b71-bfc96b4b2781
 -- title:

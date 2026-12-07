@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_aa.hex_4f.Def_DelayedGamesMAO_optLoss
 -- name    : DelayedGamesMAO_optLoss
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:24:38.975195+00:00
 -- url     : https://prove2.me/theorems/aa4fb316-d2fc-4527-bd06-4fc0774163a4
 -- title:

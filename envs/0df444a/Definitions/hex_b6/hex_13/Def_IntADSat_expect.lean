@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b6.hex_13.Def_IntADSat_expect
 -- name    : IntADSat_expect
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:50:30.323197+00:00
 -- url     : https://prove2.me/theorems/b613f259-e050-467a-9fbe-fd6f37649622
 -- title:

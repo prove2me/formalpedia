@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_aa.Thm_GlobalTheory_SplitCorr_eig_eq
 -- name    : GlobalTheory.SplitCorr.eig_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:00:46.939747+00:00
 -- url     : https://prove2.me/theorems/c0aa2dcd-3a77-5b34-bb7d-7faaf1861375

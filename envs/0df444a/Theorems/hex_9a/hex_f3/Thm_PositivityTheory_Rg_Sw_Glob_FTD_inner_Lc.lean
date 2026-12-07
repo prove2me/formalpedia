@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_f3.Thm_PositivityTheory_Rg_Sw_Glob_FTD_inner_Lc
 -- name    : PositivityTheory.Rg.Sw.Glob.FTD.inner_Lc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:32:06.242491+00:00
 -- url     : https://prove2.me/theorems/9af311f6-b069-50d9-b23b-4a93732d3acb

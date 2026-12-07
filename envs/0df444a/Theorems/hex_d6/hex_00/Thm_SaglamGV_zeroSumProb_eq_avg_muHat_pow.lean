@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d6.hex_00.Thm_SaglamGV_zeroSumProb_eq_avg_muHat_pow
 -- name    : SaglamGV.zeroSumProb_eq_avg_muHat_pow
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-12T06:50:40.288541+00:00
 -- url     : https://prove2.me/theorems/d6001256-cb0c-4a66-a73f-03b3ceef0bf2
 -- title:

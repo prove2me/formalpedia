@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_4e.Thm_P2M_GlobalTheory_FourierIsolation_evI_realAd_mul__53070fde03f2
 -- name    : P2M_GlobalTheory_FourierIsolation_evI_realAd_mul__53070fde03f2
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:31:00.522485+00:00
 -- url     : https://prove2.me/theorems/734e51a6-8cd5-50d1-800a-d4a7f02075d9

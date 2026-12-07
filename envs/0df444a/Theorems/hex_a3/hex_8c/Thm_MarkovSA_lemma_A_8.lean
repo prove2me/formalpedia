@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a3.hex_8c.Thm_MarkovSA_lemma_A_8
 -- name    : MarkovSA.lemma_A_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:52:15.608245+00:00
 -- url     : https://prove2.me/theorems/a38c8f39-1fd7-4db8-91b0-062a2145f93a
 -- title:

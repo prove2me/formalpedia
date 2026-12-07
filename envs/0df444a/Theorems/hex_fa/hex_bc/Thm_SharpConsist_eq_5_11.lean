@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fa.hex_bc.Thm_SharpConsist_eq_5_11
 -- name    : SharpConsist.eq_5_11
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:12:33.851203+00:00
 -- url     : https://prove2.me/theorems/fabc1547-f625-464d-b953-11fa124f90d2
 -- title:

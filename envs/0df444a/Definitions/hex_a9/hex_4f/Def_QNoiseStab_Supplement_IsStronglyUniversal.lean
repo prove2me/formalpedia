@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a9.hex_4f.Def_QNoiseStab_Supplement_IsStronglyUniversal
 -- name    : QNoiseStab_Supplement_IsStronglyUniversal
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:20:15.699073+00:00
 -- url     : https://prove2.me/theorems/a94fd1d6-cb3a-4951-879c-ba4ccf9552f9
 -- title:

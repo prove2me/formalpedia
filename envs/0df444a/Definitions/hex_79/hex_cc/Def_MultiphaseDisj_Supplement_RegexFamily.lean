@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_79.hex_cc.Def_MultiphaseDisj_Supplement_RegexFamily
 -- name    : MultiphaseDisj_Supplement_RegexFamily
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:34:34.976204+00:00
 -- url     : https://prove2.me/theorems/79ccbe59-c6c1-4a75-a34f-f24b8930ecb0
 -- title:

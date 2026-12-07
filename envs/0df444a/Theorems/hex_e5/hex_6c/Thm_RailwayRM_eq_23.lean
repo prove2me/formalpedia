@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e5.hex_6c.Thm_RailwayRM_eq_23
 -- name    : RailwayRM.eq_23
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:36:24.900646+00:00
 -- url     : https://prove2.me/theorems/e56cfcb5-2c42-4b94-9b8e-be6a7504a0c1
 -- title:

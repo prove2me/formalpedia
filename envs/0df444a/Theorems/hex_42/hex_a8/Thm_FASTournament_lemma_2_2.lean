@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_42.hex_a8.Thm_FASTournament_lemma_2_2
 -- name    : FASTournament.lemma_2_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:32:36.584602+00:00
 -- url     : https://prove2.me/theorems/42a844e0-e8c9-45a6-bf7b-34ce1846014b
 -- title:

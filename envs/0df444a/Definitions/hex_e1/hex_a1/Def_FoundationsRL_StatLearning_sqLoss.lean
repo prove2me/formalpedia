@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e1.hex_a1.Def_FoundationsRL_StatLearning_sqLoss
 -- name    : FoundationsRL_StatLearning_sqLoss
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:17:14.215747+00:00
 -- url     : https://prove2.me/theorems/e1a11fa5-030d-4242-931c-fd4e01632c4a
 -- title:

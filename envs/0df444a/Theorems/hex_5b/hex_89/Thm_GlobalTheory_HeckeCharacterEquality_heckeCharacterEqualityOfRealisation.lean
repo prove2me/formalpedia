@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_89.Thm_GlobalTheory_HeckeCharacterEquality_heckeCharacterEqualityOfRealisation
 -- name    : GlobalTheory.HeckeCharacterEquality.heckeCharacterEqualityOfRealisation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:37:38.719663+00:00
 -- url     : https://prove2.me/theorems/5b89685a-de91-553a-bb35-fdbcd24f1320

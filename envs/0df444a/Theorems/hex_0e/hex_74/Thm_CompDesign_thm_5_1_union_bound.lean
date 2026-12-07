@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_0e.hex_74.Thm_CompDesign_thm_5_1_union_bound
 -- name    : CompDesign.thm_5_1_union_bound
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T05:52:50.786077+00:00
 -- url     : https://prove2.me/theorems/0e74526c-cc23-4dd6-b6d0-f4cff803c0b1
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_6d.Thm_GlobalTheory_UAut_Model_entry_le_opNorm
 -- name    : GlobalTheory.UAut.Model.entry_le_opNorm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:18:14.883589+00:00
 -- url     : https://prove2.me/theorems/e66d71ad-ff23-5fb9-9088-d6782f482bc3

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e5.hex_a7.Def_LegalAssign_GaleShapley
 -- name    : LegalAssign_GaleShapley
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T20:21:05.604716+00:00
 -- url     : https://prove2.me/theorems/e5a71b2f-06da-45ad-a349-63f644a134ac
 -- title:

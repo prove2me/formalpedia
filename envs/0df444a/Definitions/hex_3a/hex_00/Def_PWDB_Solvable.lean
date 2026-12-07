@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3a.hex_00.Def_PWDB_Solvable
 -- name    : PWDB_Solvable
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:36:14.532594+00:00
 -- url     : https://prove2.me/theorems/3a00d4fc-ef92-4730-b2e0-c86baf3dfded
 -- title:

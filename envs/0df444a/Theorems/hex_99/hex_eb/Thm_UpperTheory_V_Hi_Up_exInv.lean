@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_eb.Thm_UpperTheory_V_Hi_Up_exInv
 -- name    : UpperTheory.V.Hi.Up.exInv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:35:38.578469+00:00
 -- url     : https://prove2.me/theorems/99ebc2f1-3665-5cb6-bc63-200026b62d8b

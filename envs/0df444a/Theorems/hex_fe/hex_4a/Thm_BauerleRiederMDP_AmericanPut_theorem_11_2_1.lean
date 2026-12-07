@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fe.hex_4a.Thm_BauerleRiederMDP_AmericanPut_theorem_11_2_1
 -- name    : BauerleRiederMDP.AmericanPut.theorem_11_2_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:31:40.649601+00:00
 -- url     : https://prove2.me/theorems/fe4a84bc-1bb3-40f6-8fa4-99cc1f3ce629
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_40.hex_eb.Thm_HWMaskLeak_lemma_4_11
 -- name    : HWMaskLeak.lemma_4_11
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:32:38.032515+00:00
 -- url     : https://prove2.me/theorems/40ebf807-8644-4483-b573-a923b607024a
 -- title:

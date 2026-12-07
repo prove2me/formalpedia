@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d9.hex_b2.Def_OnlineShadow_LogRate_liftObs
 -- name    : OnlineShadow_LogRate_liftObs
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T04:07:12.734671+00:00
 -- url     : https://prove2.me/theorems/d9b26dd7-f48e-4b61-8c28-29dd292e6501
 -- title:

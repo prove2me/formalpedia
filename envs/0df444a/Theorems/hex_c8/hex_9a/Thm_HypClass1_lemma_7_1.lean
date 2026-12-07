@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c8.hex_9a.Thm_HypClass1_lemma_7_1
 -- name    : HypClass1.lemma_7_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:35:04.167204+00:00
 -- url     : https://prove2.me/theorems/c89a9563-07c4-4b32-bc7d-e0e4ac715fdb
 -- title:

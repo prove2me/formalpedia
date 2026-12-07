@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_58.hex_fc.Thm_LowDimMeanEst_lemma_3
 -- name    : LowDimMeanEst.lemma_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T04:51:57.239204+00:00
 -- url     : https://prove2.me/theorems/58fc9586-8c0c-4dad-8bf2-a9509afa5e96
 -- title:

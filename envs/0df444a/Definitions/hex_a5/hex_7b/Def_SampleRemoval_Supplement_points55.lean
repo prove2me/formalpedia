@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a5.hex_7b.Def_SampleRemoval_Supplement_points55
 -- name    : SampleRemoval_Supplement_points55
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T02:20:39.174219+00:00
 -- url     : https://prove2.me/theorems/a57bcb83-7ae1-4599-b77b-7395d8699a76
 -- title:

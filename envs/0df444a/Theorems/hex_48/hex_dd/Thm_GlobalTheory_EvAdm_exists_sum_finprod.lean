@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_dd.Thm_GlobalTheory_EvAdm_exists_sum_finprod
 -- name    : GlobalTheory.EvAdm.exists_sum_finprod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T07:18:37.634713+00:00
 -- url     : https://prove2.me/theorems/48dd6656-950b-5dfd-ad15-c8b721b8bb00

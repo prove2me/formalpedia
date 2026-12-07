@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_f8.Thm_GlobalTheory_AdelicFourierUniq_eq_zero
 -- name    : GlobalTheory.AdelicFourierUniq.eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:58:58.420115+00:00
 -- url     : https://prove2.me/theorems/b1f886b4-b30d-5a4b-b49e-ed8f41b4db9c

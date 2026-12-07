@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fe.hex_19.Thm_CopylessCRA_c3_iff_c4
 -- name    : CopylessCRA.c3_iff_c4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:48:02.112099+00:00
 -- url     : https://prove2.me/theorems/fe19149a-bfea-4381-a72e-3f3eb086ee65
 -- title:

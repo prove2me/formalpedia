@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_49.hex_11.Def_MultiParamQEC_Estimation
 -- name    : MultiParamQEC_Estimation
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:37:16.500389+00:00
 -- url     : https://prove2.me/theorems/4911fcaf-de92-4c0c-81fc-8aabceb8525a
 -- title:

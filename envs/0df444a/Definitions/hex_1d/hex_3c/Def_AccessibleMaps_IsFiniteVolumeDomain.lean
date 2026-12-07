@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1d.hex_3c.Def_AccessibleMaps_IsFiniteVolumeDomain
 -- name    : AccessibleMaps_IsFiniteVolumeDomain
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:58:28.301442+00:00
 -- url     : https://prove2.me/theorems/1d3c1f7b-c22d-4226-86a1-b1bbe7050a49
 -- title:

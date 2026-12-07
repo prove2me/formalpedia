@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bb.hex_47.Def_ComplementarySourcing_Supplement_DiscreteM_game
 -- name    : ComplementarySourcing_Supplement_DiscreteM_game
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T03:42:15.785351+00:00
 -- url     : https://prove2.me/theorems/bb47bf95-5985-5f31-bf69-7dc7c36976ee
 -- title:

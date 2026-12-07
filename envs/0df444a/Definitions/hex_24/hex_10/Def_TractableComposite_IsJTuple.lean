@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_24.hex_10.Def_TractableComposite_IsJTuple
 -- name    : TractableComposite_IsJTuple
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:49:48.249431+00:00
 -- url     : https://prove2.me/theorems/2410d84f-863d-4768-9398-c110869281a4
 -- title:

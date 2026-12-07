@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a1.hex_6d.Def_GeomDRSub_Supplement_OResp
 -- name    : GeomDRSub_Supplement_OResp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T18:37:39.740246+00:00
 -- url     : https://prove2.me/theorems/a16de089-bfcc-46c1-8904-859297beb046
 -- title:

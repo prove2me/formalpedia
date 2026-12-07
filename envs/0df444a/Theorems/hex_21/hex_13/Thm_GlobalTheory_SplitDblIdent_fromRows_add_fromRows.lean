@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_13.Thm_GlobalTheory_SplitDblIdent_fromRows_add_fromRows
 -- name    : GlobalTheory.SplitDblIdent.fromRows_add_fromRows
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:02:38.462641+00:00
 -- url     : https://prove2.me/theorems/2113e1a0-6569-5476-85f7-59dfb865cb8c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_5a.Thm_GlobalTheory_WeilContF_continuous_crd_symm
 -- name    : GlobalTheory.WeilContF.continuous_crd_symm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:24:49.115793+00:00
 -- url     : https://prove2.me/theorems/b75ac98d-65df-5281-85e8-d2733fecbd3a

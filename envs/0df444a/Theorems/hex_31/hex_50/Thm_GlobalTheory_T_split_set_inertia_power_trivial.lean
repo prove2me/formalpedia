@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_50.Thm_GlobalTheory_T_split_set_inertia_power_trivial
 -- name    : GlobalTheory.T.split_set_inertia_power_trivial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T07:40:23.807972+00:00
 -- url     : https://prove2.me/theorems/31505744-07e8-505d-a417-3a1379e7ce8f

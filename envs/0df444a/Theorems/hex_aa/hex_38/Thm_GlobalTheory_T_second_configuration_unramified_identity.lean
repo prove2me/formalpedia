@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_38.Thm_GlobalTheory_T_second_configuration_unramified_identity
 -- name    : GlobalTheory.T.second_configuration_unramified_identity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:09:50.917892+00:00
 -- url     : https://prove2.me/theorems/aa38af43-2839-5270-b58b-afcdd5ff940d

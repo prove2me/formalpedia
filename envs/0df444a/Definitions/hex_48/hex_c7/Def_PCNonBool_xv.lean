@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_48.hex_c7.Def_PCNonBool_xv
 -- name    : PCNonBool_xv
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:28:38.826599+00:00
 -- url     : https://prove2.me/theorems/48c794dc-1b89-4b0d-9f17-7e04cd577551
 -- title:

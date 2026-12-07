@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e7.hex_e7.Thm_DDNNFNeg_theorem_3_1
 -- name    : DDNNFNeg.theorem_3_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:23:08.013106+00:00
 -- url     : https://prove2.me/theorems/e7e7ed2b-7795-4325-b359-b723e46df465
 -- title:

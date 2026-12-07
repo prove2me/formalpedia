@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_1d.Thm_GlobalTheory_FrameTransport_exists_finG_eq
 -- name    : GlobalTheory.FrameTransport.exists_finG_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:36:09.421697+00:00
 -- url     : https://prove2.me/theorems/5e1dc366-1397-5682-ab7e-06df95dd8f1f

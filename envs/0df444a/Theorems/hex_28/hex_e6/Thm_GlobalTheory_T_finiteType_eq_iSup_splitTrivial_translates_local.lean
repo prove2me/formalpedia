@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_e6.Thm_GlobalTheory_T_finiteType_eq_iSup_splitTrivial_translates_local
 -- name    : GlobalTheory.T.finiteType_eq_iSup_splitTrivial_translates_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:05:00.906155+00:00
 -- url     : https://prove2.me/theorems/28e639ef-1e85-53da-b8c4-acb21c64b21b

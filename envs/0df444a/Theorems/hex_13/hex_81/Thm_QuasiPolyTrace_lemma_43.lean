@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_13.hex_81.Thm_QuasiPolyTrace_lemma_43
 -- name    : QuasiPolyTrace.lemma_43
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:32:37.171501+00:00
 -- url     : https://prove2.me/theorems/13817470-d353-40ac-b49b-eed3c5a81f02
 -- title:

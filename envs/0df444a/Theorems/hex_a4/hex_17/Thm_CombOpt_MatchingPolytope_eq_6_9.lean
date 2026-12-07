@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a4.hex_17.Thm_CombOpt_MatchingPolytope_eq_6_9
 -- name    : CombOpt.MatchingPolytope.eq_6_9
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:09:17.556004+00:00
 -- url     : https://prove2.me/theorems/a4174bc6-6ff1-49b5-a49b-6cf23643ab24
 -- title:

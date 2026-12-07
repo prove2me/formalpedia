@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_19.Thm_GlobalTheory_TwistPull_eq_one_of_forall_char
 -- name    : GlobalTheory.TwistPull.eq_one_of_forall_char
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:20:38.81014+00:00
 -- url     : https://prove2.me/theorems/6f19fb64-bd58-52fd-9671-ef3d7c6ac023

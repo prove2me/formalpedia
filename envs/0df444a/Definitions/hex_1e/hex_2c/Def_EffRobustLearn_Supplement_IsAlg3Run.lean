@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1e.hex_2c.Def_EffRobustLearn_Supplement_IsAlg3Run
 -- name    : EffRobustLearn_Supplement_IsAlg3Run
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T10:18:00.167707+00:00
 -- url     : https://prove2.me/theorems/1e2cde90-7288-4cb5-89b5-8aca20b958ea
 -- title:

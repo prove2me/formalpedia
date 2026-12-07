@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_31.hex_bb.Def_GnpColoring_accelSingle
 -- name    : GnpColoring_accelSingle
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:32:12.002703+00:00
 -- url     : https://prove2.me/theorems/31bbe644-b37b-4a30-ae93-7f53b02c3521
 -- title:

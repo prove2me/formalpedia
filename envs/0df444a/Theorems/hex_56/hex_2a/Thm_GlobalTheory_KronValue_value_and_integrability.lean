@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_2a.Thm_GlobalTheory_KronValue_value_and_integrability
 -- name    : GlobalTheory.KronValue.value_and_integrability
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-11-28T16:09:31.912088+00:00
 -- url     : https://prove2.me/theorems/562a0cee-49e8-5b0f-bf20-d047eb98c10a

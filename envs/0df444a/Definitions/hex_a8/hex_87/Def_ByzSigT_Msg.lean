@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a8.hex_87.Def_ByzSigT_Msg
 -- name    : ByzSigT_Msg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:52:49.600441+00:00
 -- url     : https://prove2.me/theorems/a88792c1-bf81-4767-8472-9fced5d29443
 -- title:

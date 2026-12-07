@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f2.hex_27.Def_RedundancyHT_IsCriticalSubset
 -- name    : RedundancyHT_IsCriticalSubset
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:27:33.554182+00:00
 -- url     : https://prove2.me/theorems/f2270ea1-d395-4084-b4cf-c19ec015f9a9
 -- title:

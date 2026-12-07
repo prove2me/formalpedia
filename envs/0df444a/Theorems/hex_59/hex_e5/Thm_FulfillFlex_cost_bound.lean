@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_59.hex_e5.Thm_FulfillFlex_cost_bound
 -- name    : FulfillFlex.cost_bound
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T04:27:44.656563+00:00
 -- url     : https://prove2.me/theorems/59e52ab6-c5f4-4255-96c1-1259455b0633
 -- title:

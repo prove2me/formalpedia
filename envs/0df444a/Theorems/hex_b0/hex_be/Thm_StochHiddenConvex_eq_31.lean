@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b0.hex_be.Thm_StochHiddenConvex_eq_31
 -- name    : StochHiddenConvex.eq_31
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:54:39.450783+00:00
 -- url     : https://prove2.me/theorems/b0bec203-5dee-49a6-b8ca-484cbba148a8
 -- title:

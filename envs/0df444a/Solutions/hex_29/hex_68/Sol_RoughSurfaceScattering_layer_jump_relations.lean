@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for RoughSurfaceScattering.layer_jump_relations
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @もち
 -- created : 2026-12-03T23:42:30.347831+00:00
 -- url     : https://prove2.me/submissions/28bf1ab9-3861-4c52-ac2c-b66ddf598614
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Definitions.hex_93.hex_e2.Def_RoughSurfaceScattering_Basic

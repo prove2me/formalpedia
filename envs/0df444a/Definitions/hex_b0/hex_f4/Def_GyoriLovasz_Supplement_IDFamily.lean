@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b0.hex_f4.Def_GyoriLovasz_Supplement_IDFamily
 -- name    : GyoriLovasz_Supplement_IDFamily
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:12:18.624535+00:00
 -- url     : https://prove2.me/theorems/b0f4d690-2caf-4432-8661-2d937905a5d3
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_1b.Thm_PositivityTheory_Rg_Sw_Glob_DBoundH_trace_diff
 -- name    : PositivityTheory.Rg.Sw.Glob.DBoundH.trace_diff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:31:11.175494+00:00
 -- url     : https://prove2.me/theorems/131b3007-c2c6-5800-ab8d-b2772355d8a1

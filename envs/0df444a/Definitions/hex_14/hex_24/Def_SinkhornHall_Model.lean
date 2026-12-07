@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_14.hex_24.Def_SinkhornHall_Model
 -- name    : SinkhornHall_Model
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:37:27.76629+00:00
 -- url     : https://prove2.me/theorems/1424e523-9497-4f83-b52e-679f59d6f8e5
 -- title:

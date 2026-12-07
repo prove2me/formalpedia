@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2a.hex_4d.Def_AndOrSched_zeroSet
 -- name    : AndOrSched_zeroSet
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:28:16.193479+00:00
 -- url     : https://prove2.me/theorems/2a4da969-c060-48e8-8dc3-95ac7fc76833
 -- title:

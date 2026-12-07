@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_85.Thm_GlobalTheory_UnipMass_StdMat_incV_smul_eq
 -- name    : GlobalTheory.UnipMass.StdMat.incV_smul_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:19:40.723482+00:00
 -- url     : https://prove2.me/theorems/f385561d-ca6b-5bcf-b0dd-ee3fe21b15e7

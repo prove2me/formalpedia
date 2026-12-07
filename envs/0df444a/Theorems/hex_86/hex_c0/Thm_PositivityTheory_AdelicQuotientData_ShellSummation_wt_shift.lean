@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_c0.Thm_PositivityTheory_AdelicQuotientData_ShellSummation_wt_shift
 -- name    : PositivityTheory.AdelicQuotientData.ShellSummation.wt_shift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:33:37.718026+00:00
 -- url     : https://prove2.me/theorems/86c06f9b-0d19-547d-b018-cdd8e1dd59ac

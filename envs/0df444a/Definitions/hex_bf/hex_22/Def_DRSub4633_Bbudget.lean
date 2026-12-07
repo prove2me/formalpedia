@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bf.hex_22.Def_DRSub4633_Bbudget
 -- name    : DRSub4633_Bbudget
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:08:02.418472+00:00
 -- url     : https://prove2.me/theorems/bf22a16b-7f03-460c-a665-7733e5c1cffd
 -- title:

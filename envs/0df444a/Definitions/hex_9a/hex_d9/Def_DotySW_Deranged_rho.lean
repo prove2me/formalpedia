@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9a.hex_d9.Def_DotySW_Deranged_rho
 -- name    : DotySW_Deranged_rho
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:34:10.202203+00:00
 -- url     : https://prove2.me/theorems/9ad94a52-158f-449b-a6ce-64c764ae87ee
 -- title:

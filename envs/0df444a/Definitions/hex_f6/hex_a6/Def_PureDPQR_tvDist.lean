@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f6.hex_a6.Def_PureDPQR_tvDist
 -- name    : PureDPQR_tvDist
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:58:52.071918+00:00
 -- url     : https://prove2.me/theorems/f6a6ba23-6dbc-4606-9075-5cb1c846155f
 -- title:

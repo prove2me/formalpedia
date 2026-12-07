@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_dc.hex_2a.Def_FairFacilityLoc_IsWeightSet
 -- name    : FairFacilityLoc_IsWeightSet
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:10:15.675923+00:00
 -- url     : https://prove2.me/theorems/dc2ad692-112c-4fa3-adfb-922669f67f78
 -- title:

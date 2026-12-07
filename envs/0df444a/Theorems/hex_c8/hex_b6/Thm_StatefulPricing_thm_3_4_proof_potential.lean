@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c8.hex_b6.Thm_StatefulPricing_thm_3_4_proof_potential
 -- name    : StatefulPricing.thm_3_4_proof_potential
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T08:26:28.366451+00:00
 -- url     : https://prove2.me/theorems/c8b62d9e-4aeb-4243-adb2-63b9ccf1d5f2
 -- title:

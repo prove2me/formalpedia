@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_46.hex_e5.Thm_EvasivePatterns_proposition_2_1
 -- name    : EvasivePatterns.proposition_2_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T22:27:20.259768+00:00
 -- url     : https://prove2.me/theorems/46e50fc9-6e53-4c0f-ae38-88dd275b3d3c
 -- title:

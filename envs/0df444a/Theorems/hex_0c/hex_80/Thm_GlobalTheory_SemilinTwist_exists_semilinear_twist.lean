@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_80.Thm_GlobalTheory_SemilinTwist_exists_semilinear_twist
 -- name    : GlobalTheory.SemilinTwist.exists_semilinear_twist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:57:15.113587+00:00
 -- url     : https://prove2.me/theorems/0c80b25b-0fed-56ce-af50-fbdccd8cd4e0

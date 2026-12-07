@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d6.hex_20.Def_CalibeatBandit_Supplement_PricingRun
 -- name    : CalibeatBandit_Supplement_PricingRun
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:29:23.666257+00:00
 -- url     : https://prove2.me/theorems/d6209bdb-16aa-45a4-9811-7a2765f04c62
 -- title:

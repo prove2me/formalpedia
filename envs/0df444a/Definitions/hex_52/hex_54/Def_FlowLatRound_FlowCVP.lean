@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_52.hex_54.Def_FlowLatRound_FlowCVP
 -- name    : FlowLatRound_FlowCVP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:57:13.731614+00:00
 -- url     : https://prove2.me/theorems/52541e75-233b-4600-b6d1-af428d0ee7af
 -- title:

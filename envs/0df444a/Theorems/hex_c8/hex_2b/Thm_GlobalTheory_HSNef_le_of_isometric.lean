@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_2b.Thm_GlobalTheory_HSNef_le_of_isometric
 -- name    : GlobalTheory.HSNef.le_of_isometric
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:36:32.703064+00:00
 -- url     : https://prove2.me/theorems/c82bfa47-404b-5f7f-b6d5-e4c51e4737ff

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2b.hex_62.Def_DPVerify_Supplement_MultiAMProtocol
 -- name    : DPVerify_Supplement_MultiAMProtocol
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:56:42.027513+00:00
 -- url     : https://prove2.me/theorems/2b621e58-f121-4752-82d1-acc7b3959186
 -- title:

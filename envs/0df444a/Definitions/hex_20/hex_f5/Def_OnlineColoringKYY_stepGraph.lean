@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_20.hex_f5.Def_OnlineColoringKYY_stepGraph
 -- name    : OnlineColoringKYY_stepGraph
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:29:05.435925+00:00
 -- url     : https://prove2.me/theorems/20f5fc9d-04b5-42eb-9621-d77aafabf0f7
 -- title:

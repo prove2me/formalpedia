@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1e.hex_dc.Def_SampleRemoval_Supplement_IsNondegenerate
 -- name    : SampleRemoval_Supplement_IsNondegenerate
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T02:17:30.091093+00:00
 -- url     : https://prove2.me/theorems/1edcd2e1-6a00-4fec-896c-6b95a247b1c9
 -- title:

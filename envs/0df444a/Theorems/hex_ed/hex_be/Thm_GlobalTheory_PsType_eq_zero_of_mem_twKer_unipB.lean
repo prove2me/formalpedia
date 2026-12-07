@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_be.Thm_GlobalTheory_PsType_eq_zero_of_mem_twKer_unipB
 -- name    : GlobalTheory.PsType.eq_zero_of_mem_twKer_unipB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:56:26.663138+00:00
 -- url     : https://prove2.me/theorems/edbe483e-6ee6-58a2-bddf-f164ab084afb

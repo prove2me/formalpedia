@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3a.hex_07.Thm_FairFlows_lemma_4_1
 -- name    : FairFlows.lemma_4_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:17:16.329854+00:00
 -- url     : https://prove2.me/theorems/3a07d6e3-ba2c-4cdc-a795-870c0cb2fce8
 -- title:

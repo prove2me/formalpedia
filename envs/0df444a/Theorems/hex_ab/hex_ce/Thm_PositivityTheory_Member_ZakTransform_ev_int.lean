@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_ce.Thm_PositivityTheory_Member_ZakTransform_ev_int
 -- name    : PositivityTheory.Member.ZakTransform.ev_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:19:33.336409+00:00
 -- url     : https://prove2.me/theorems/abcef9b1-f393-531f-a33f-eeb652879bc8

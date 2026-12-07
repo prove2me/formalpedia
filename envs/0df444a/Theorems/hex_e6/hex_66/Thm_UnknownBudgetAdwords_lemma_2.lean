@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e6.hex_66.Thm_UnknownBudgetAdwords_lemma_2
 -- name    : UnknownBudgetAdwords.lemma_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:22:21.421509+00:00
 -- url     : https://prove2.me/theorems/e666aa41-934a-4226-aff6-bc78d540a3da
 -- title:

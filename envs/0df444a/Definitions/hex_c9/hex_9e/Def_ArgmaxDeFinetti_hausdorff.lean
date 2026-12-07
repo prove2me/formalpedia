@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c9.hex_9e.Def_ArgmaxDeFinetti_hausdorff
 -- name    : ArgmaxDeFinetti_hausdorff
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:39:15.643443+00:00
 -- url     : https://prove2.me/theorems/c99e7b90-a49b-4059-bc0a-3a595ae438ff
 -- title:

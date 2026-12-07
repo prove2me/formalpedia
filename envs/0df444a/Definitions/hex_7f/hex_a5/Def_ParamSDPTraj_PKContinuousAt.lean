@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7f.hex_a5.Def_ParamSDPTraj_PKContinuousAt
 -- name    : ParamSDPTraj_PKContinuousAt
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:13:33.584952+00:00
 -- url     : https://prove2.me/theorems/7fa5ae7e-a98b-4d9a-b11a-3179cdf09997
 -- title:

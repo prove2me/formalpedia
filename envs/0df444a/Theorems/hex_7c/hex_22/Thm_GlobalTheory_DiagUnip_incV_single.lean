@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_22.Thm_GlobalTheory_DiagUnip_incV_single
 -- name    : GlobalTheory.DiagUnip.incV_single
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:29:15.544021+00:00
 -- url     : https://prove2.me/theorems/7c225090-6846-5f8b-8c84-f3b9a3264ab3

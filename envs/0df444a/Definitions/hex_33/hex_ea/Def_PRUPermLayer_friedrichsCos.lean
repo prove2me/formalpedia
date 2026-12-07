@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_33.hex_ea.Def_PRUPermLayer_friedrichsCos
 -- name    : PRUPermLayer_friedrichsCos
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:26:52.51725+00:00
 -- url     : https://prove2.me/theorems/33eaa747-31f2-40cf-a909-8728df71f79a
 -- title:

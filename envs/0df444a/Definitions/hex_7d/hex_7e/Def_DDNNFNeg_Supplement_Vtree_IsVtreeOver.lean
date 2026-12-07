@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7d.hex_7e.Def_DDNNFNeg_Supplement_Vtree_IsVtreeOver
 -- name    : DDNNFNeg_Supplement_Vtree_IsVtreeOver
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T21:41:23.902706+00:00
 -- url     : https://prove2.me/theorems/7d7eb12b-6131-4595-8150-a69c60ec9d85
 -- title:

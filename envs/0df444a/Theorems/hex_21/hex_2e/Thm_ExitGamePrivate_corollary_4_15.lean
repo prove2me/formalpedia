@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_21.hex_2e.Thm_ExitGamePrivate_corollary_4_15
 -- name    : ExitGamePrivate.corollary_4_15
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:26:44.774405+00:00
 -- url     : https://prove2.me/theorems/212ee3eb-4572-4750-b427-fd4e341f7ffa
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e6.hex_df.Thm_MaxCompForest_theorem_3_1
 -- name    : MaxCompForest.theorem_3_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:39:16.801496+00:00
 -- url     : https://prove2.me/theorems/e6df2c3c-af04-4616-90c0-308f090bf581
 -- title:

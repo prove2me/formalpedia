@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_3f.Thm_GlobalTheory_LocFin_finite_of_subset_mul
 -- name    : GlobalTheory.LocFin.finite_of_subset_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:48:47.332793+00:00
 -- url     : https://prove2.me/theorems/453fa381-3c05-5f94-abc8-789b5480cd0a

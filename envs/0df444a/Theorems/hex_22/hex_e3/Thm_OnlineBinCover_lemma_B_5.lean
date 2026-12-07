@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_22.hex_e3.Thm_OnlineBinCover_lemma_B_5
 -- name    : OnlineBinCover.lemma_B_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:49:11.142195+00:00
 -- url     : https://prove2.me/theorems/22e31622-ffef-4e32-a054-b41f06c55ad2
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5c.hex_0f.Def_ArbLindbladLearn_basisVec
 -- name    : ArbLindbladLearn_basisVec
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:21:53.061788+00:00
 -- url     : https://prove2.me/theorems/5c0f0fc1-81f0-4d9f-b7d3-6d772f090efd
 -- title:

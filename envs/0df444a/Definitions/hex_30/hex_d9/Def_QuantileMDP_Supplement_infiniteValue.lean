@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_30.hex_d9.Def_QuantileMDP_Supplement_infiniteValue
 -- name    : QuantileMDP_Supplement_infiniteValue
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T02:53:07.10679+00:00
 -- url     : https://prove2.me/theorems/30d9e0dd-bd27-5d8c-813f-7d162fa93f96
 -- title:

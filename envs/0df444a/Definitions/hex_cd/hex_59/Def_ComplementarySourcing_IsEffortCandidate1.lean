@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cd.hex_59.Def_ComplementarySourcing_IsEffortCandidate1
 -- name    : ComplementarySourcing_IsEffortCandidate1
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:05:31.179102+00:00
 -- url     : https://prove2.me/theorems/cd597fae-1245-4137-8dcb-193e906ba554
 -- title:

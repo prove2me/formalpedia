@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_37.hex_05.Def_OfflineZeroSumMG_VILCBGame
 -- name    : OfflineZeroSumMG_VILCBGame
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:27:52.693539+00:00
 -- url     : https://prove2.me/theorems/37051406-a842-466b-8748-0e4e347630ab
 -- title:

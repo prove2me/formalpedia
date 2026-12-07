@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b1.hex_b3.Thm_OneStepProx_scaledProx_firmlyNonexpansive
 -- name    : OneStepProx.scaledProx_firmlyNonexpansive
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:10:32.504221+00:00
 -- url     : https://prove2.me/theorems/b1b30f95-e4c8-430d-8e2e-1795146becb3
 -- title:

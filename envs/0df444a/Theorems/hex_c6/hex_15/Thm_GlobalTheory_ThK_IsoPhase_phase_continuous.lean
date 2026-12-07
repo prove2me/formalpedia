@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_15.Thm_GlobalTheory_ThK_IsoPhase_phase_continuous
 -- name    : GlobalTheory.ThK.IsoPhase.phase_continuous
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:17:41.120457+00:00
 -- url     : https://prove2.me/theorems/c6154bae-80f5-5931-b7e0-c817296c4d2a

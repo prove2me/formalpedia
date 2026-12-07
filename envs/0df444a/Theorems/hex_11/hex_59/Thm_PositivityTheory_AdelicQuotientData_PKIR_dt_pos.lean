@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_59.Thm_PositivityTheory_AdelicQuotientData_PKIR_dt_pos
 -- name    : PositivityTheory.AdelicQuotientData.PKIR.dt_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:30:10.029206+00:00
 -- url     : https://prove2.me/theorems/11591cd5-bbd6-5af5-96ee-15bd0893a99c

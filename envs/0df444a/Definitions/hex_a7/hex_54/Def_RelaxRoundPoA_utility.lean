@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a7.hex_54.Def_RelaxRoundPoA_utility
 -- name    : RelaxRoundPoA_utility
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T07:49:56.638821+00:00
 -- url     : https://prove2.me/theorems/a754cad9-3811-46ba-a2b1-b1ba17d3b2be
 -- title:

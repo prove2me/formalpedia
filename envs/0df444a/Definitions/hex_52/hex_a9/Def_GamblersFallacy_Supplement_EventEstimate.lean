@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_52.hex_a9.Def_GamblersFallacy_Supplement_EventEstimate
 -- name    : GamblersFallacy_Supplement_EventEstimate
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T00:12:20.605733+00:00
 -- url     : https://prove2.me/theorems/52a996e8-8a56-428d-940e-a30646436d6d
 -- title:

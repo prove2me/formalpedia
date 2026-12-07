@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d9.hex_5b.Def_AuctionMatroidInt_Alg3Round
 -- name    : AuctionMatroidInt_Alg3Round
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:28:11.242919+00:00
 -- url     : https://prove2.me/theorems/d95beef6-6f47-4d22-9c54-adc08bcc609f
 -- title:

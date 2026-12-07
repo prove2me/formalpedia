@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_d4.Thm_UpperTheory_V_U3_propGK
 -- name    : UpperTheory.V.U3.propGK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:37:37.986182+00:00
 -- url     : https://prove2.me/theorems/7dd4badf-04b8-5683-8653-cc2413fc5e58

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7c.hex_d2.Def_PoSUndirected_Supplement_OwnerRankClassSupremum
 -- name    : PoSUndirected_Supplement_OwnerRankClassSupremum
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T00:31:07.933292+00:00
 -- url     : https://prove2.me/theorems/7cd2eb2a-f1da-4625-992c-89e0423f57fe
 -- title:

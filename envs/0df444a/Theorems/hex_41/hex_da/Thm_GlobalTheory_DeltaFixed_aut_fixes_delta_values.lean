@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_da.Thm_GlobalTheory_DeltaFixed_aut_fixes_delta_values
 -- name    : GlobalTheory.DeltaFixed.aut_fixes_delta_values
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:04:43.706549+00:00
 -- url     : https://prove2.me/theorems/41dadb85-9325-5fc1-bb61-12be01fad3e0

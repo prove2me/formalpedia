@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a2.hex_7d.Def_EulerSparsify_DiGraph_volReg
 -- name    : EulerSparsify_DiGraph_volReg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:32:25.515295+00:00
 -- url     : https://prove2.me/theorems/a27d5e36-d8e2-4d52-b396-28673c86c358
 -- title:

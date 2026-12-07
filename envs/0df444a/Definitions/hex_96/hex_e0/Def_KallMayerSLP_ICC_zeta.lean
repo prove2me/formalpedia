@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_96.hex_e0.Def_KallMayerSLP_ICC_zeta
 -- name    : KallMayerSLP_ICC_zeta
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:09:57.92608+00:00
 -- url     : https://prove2.me/theorems/96e0937a-689d-4a64-a42c-d20dd416a52a
 -- title:

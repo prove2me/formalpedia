@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_c6.Thm_GlobalTheory_T_detPositivePartKronecker_blockUnitary_orthonormal
 -- name    : GlobalTheory.T.detPositivePartKronecker_blockUnitary_orthonormal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:05:05.306411+00:00
 -- url     : https://prove2.me/theorems/57c6a34d-009c-5da2-a255-66d975c1cf5d

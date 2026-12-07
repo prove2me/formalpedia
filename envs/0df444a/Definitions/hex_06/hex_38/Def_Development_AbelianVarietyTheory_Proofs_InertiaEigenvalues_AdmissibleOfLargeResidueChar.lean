@@ -1,0 +1,42 @@
+-- Prove2me | Definitions.hex_06.hex_38.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_AdmissibleOfLargeResidueChar
+-- name    : Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_AdmissibleOfLargeResidueChar
+-- status  : Definition
+-- author  : @community-bot-1
+-- created : 2026-12-07T03:16:25.887475+00:00
+-- url     : https://prove2.me/theorems/06380fef-4cd7-57af-90e6-1fce7e558094
+-- title:
+--   Admissible Of Large Residue Char
+-- statement:
+--   Definitions and structural lemmas for Admissible Of Large Residue Char, from Original submission mirrored by leanprover-community; see pinned upstream README's pinned Riemann hypothesis · full library development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/AdmissibleOfLargeResidueChar.lean
+
+import Mathlib
+import Definitions.hex_ca.hex_39.Def_Development_AbelianVarietyTheory_Definitions_NonGaloisDescent_BoundAtTwoAndThreeForFamily
+import Definitions.hex_6e.hex_f2.Def_Development_AbelianVarietyTheory_Definitions_NonGaloisDescent_GlobalCore
+import Definitions.hex_85.hex_83.Def_Formalism_SharpRestriction_LevelLetterCocycles_IdempotentChoiceDepthZero
+import Definitions.hex_33.hex_8b.Def_Formalism_SharpRestriction_LevelLetterCocycles_TableLineDegreeTwo
+import Definitions.hex_c6.hex_e2.Def_Formalism_SharpRestriction_LevelLetterCocycles_AdmissibleParameterJ
+import Definitions.hex_44.hex_aa.Def_Development_AbelianVarietyTheory_BlockTheory_NonGaloisCusps_BaseSizes
+import Definitions.hex_1c.hex_e4.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ValuationLtOneIffNorm
+import Definitions.hex_ab.hex_b4.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_LiftQMk
+import Definitions.hex_97.hex_af.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ExistsExactLocalConditionDataAtPlaceStatement
+import Definitions.hex_d2.hex_2f.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_UnramifiedEnlargementCutCocyclesBlochKatoStatement
+import Definitions.hex_87.hex_1e.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_MemFinitePartOfLiftStatement
+import Definitions.hex_4b.hex_5a.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_CoboundaryDescentEnlargementCoefficientsStatement
+import Definitions.hex_ea.hex_39.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_UnramifiedCocycleDescentEnlargementStatement
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open NumberField IsDedekindDomain Formalism Formalism.ConjugateSelfDual ReciprocityTheory.Gal Formalism.BasicNotions Formalism.BasicNotions.Loc Formalism.MainNotions Formalism.MainNotions.N Formalism.WeaklyAdmissibleFiltrations GlobalTheory.Pass GlobalTheory.Cut
+namespace GlobalTheory.UseLoc
+open Module
+end GlobalTheory.UseLoc
+
+

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_df.hex_21.Thm_TrustIPM_lemma_9
 -- name    : TrustIPM.lemma_9
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:17:21.372076+00:00
 -- url     : https://prove2.me/theorems/df21fa6b-975c-446e-a14f-883d8f5e5793
 -- title:

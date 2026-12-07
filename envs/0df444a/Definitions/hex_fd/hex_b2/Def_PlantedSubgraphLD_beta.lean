@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fd.hex_b2.Def_PlantedSubgraphLD_beta
 -- name    : PlantedSubgraphLD_beta
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:19:31.404904+00:00
 -- url     : https://prove2.me/theorems/fdb2c07c-13b9-4db5-986c-3837f2507b10
 -- title:

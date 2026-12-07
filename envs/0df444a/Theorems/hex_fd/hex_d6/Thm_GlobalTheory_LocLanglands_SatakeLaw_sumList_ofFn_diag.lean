@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_d6.Thm_GlobalTheory_LocLanglands_SatakeLaw_sumList_ofFn_diag
 -- name    : GlobalTheory.LocLanglands.SatakeLaw.sumList_ofFn_diag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:45:03.861201+00:00
 -- url     : https://prove2.me/theorems/fdd662a3-4e8e-5108-9409-58620d14107b

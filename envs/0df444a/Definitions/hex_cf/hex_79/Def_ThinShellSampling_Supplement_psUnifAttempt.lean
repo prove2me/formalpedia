@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cf.hex_79.Def_ThinShellSampling_Supplement_psUnifAttempt
 -- name    : ThinShellSampling_Supplement_psUnifAttempt
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:37:54.572196+00:00
 -- url     : https://prove2.me/theorems/cf795f3c-291c-4547-a182-c08d797ec42e
 -- title:

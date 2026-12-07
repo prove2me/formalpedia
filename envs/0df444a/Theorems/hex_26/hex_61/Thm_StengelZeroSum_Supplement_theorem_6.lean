@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_26.hex_61.Thm_StengelZeroSum_Supplement_theorem_6
 -- name    : StengelZeroSum.Supplement.theorem_6
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-27T03:29:56.026916+00:00
 -- url     : https://prove2.me/theorems/2661315b-9971-5551-92a7-e511fb4324f9
 -- title:

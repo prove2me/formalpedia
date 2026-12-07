@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2a.hex_59.Def_MinBisectFPT_encodeCuts
 -- name    : MinBisectFPT_encodeCuts
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T15:55:15.482196+00:00
 -- url     : https://prove2.me/theorems/2a596df4-e170-4768-851b-d54e11f40ceb
 -- title:

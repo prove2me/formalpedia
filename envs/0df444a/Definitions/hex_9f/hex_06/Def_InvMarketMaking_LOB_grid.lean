@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9f.hex_06.Def_InvMarketMaking_LOB_grid
 -- name    : InvMarketMaking_LOB_grid
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:18:44.555026+00:00
 -- url     : https://prove2.me/theorems/9f06933f-a55e-4837-b526-0b05a9231f4e
 -- title:

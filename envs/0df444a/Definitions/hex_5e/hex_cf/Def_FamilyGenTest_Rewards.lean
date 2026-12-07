@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5e.hex_cf.Def_FamilyGenTest_Rewards
 -- name    : FamilyGenTest_Rewards
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:12:13.3542+00:00
 -- url     : https://prove2.me/theorems/5ecfce42-bcba-45a1-9f0a-92ea150418d7
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c9.hex_e2.Def_QStateSearch_Supplement_noState
 -- name    : QStateSearch_Supplement_noState
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:23:17.534002+00:00
 -- url     : https://prove2.me/theorems/c9e213bd-5a50-490a-bd1e-6c0378223ff9
 -- title:

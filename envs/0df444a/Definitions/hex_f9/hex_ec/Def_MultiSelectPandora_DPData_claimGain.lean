@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f9.hex_ec.Def_MultiSelectPandora_DPData_claimGain
 -- name    : MultiSelectPandora_DPData_claimGain
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:09:53.443096+00:00
 -- url     : https://prove2.me/theorems/f9ec9995-8084-4f39-aeb7-af8c416625e9
 -- title:

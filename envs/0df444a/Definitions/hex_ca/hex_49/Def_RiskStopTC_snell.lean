@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ca.hex_49.Def_RiskStopTC_snell
 -- name    : RiskStopTC_snell
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:34:14.631966+00:00
 -- url     : https://prove2.me/theorems/ca49a733-75e5-451b-9937-0a8486bb37e4
 -- title:

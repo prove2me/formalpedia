@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5e.hex_8f.Thm_WildeQIT_Packing_lemma_16_3_1
 -- name    : WildeQIT.Packing.lemma_16_3_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:56:24.477173+00:00
 -- url     : https://prove2.me/theorems/5e8fcdd9-68b6-4199-858b-ddcc2102176a
 -- title:

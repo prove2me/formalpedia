@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b5.hex_d7.Def_RandomRateMSQ_System
 -- name    : RandomRateMSQ_System
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T08:25:36.267854+00:00
 -- url     : https://prove2.me/theorems/b5d70d76-3f43-4833-9bd9-358b183b55c0
 -- title:

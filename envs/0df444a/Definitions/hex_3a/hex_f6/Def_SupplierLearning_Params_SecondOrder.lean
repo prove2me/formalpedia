@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3a.hex_f6.Def_SupplierLearning_Params_SecondOrder
 -- name    : SupplierLearning_Params_SecondOrder
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:45:01.464457+00:00
 -- url     : https://prove2.me/theorems/3af6b152-7140-4af7-b092-6379b00d2511
 -- title:

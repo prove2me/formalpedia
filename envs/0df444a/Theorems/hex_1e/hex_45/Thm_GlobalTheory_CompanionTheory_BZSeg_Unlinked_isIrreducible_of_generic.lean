@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_45.Thm_GlobalTheory_CompanionTheory_BZSeg_Unlinked_isIrreducible_of_generic
 -- name    : GlobalTheory.CompanionTheory.BZSeg.Unlinked.isIrreducible_of_generic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:43:08.321874+00:00
 -- url     : https://prove2.me/theorems/1e454660-e8cd-5b02-a17a-b8eabecace76

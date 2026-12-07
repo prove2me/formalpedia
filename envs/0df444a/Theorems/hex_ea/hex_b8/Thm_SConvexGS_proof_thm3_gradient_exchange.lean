@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ea.hex_b8.Thm_SConvexGS_proof_thm3_gradient_exchange
 -- name    : SConvexGS.proof_thm3_gradient_exchange
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:28:08.957055+00:00
 -- url     : https://prove2.me/theorems/eab881d1-c001-4e5a-9b56-99efce575013
 -- title:

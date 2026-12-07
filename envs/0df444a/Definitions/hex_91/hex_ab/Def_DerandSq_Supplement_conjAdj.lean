@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_91.hex_ab.Def_DerandSq_Supplement_conjAdj
 -- name    : DerandSq_Supplement_conjAdj
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T20:04:09.970822+00:00
 -- url     : https://prove2.me/theorems/91ab22ea-04ab-4079-8957-5cdc91d37d2a
 -- title:

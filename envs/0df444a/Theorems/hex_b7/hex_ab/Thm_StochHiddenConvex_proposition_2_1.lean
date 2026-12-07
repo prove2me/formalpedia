@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b7.hex_ab.Thm_StochHiddenConvex_proposition_2_1
 -- name    : StochHiddenConvex.proposition_2_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:53:37.774479+00:00
 -- url     : https://prove2.me/theorems/b7ab9a86-d93e-4603-869f-204cbeaeabd3
 -- title:

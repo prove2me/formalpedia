@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_87.hex_3f.Def_AllPhotonicRepeater_indirectZSuccess
 -- name    : AllPhotonicRepeater_indirectZSuccess
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:20:34.341992+00:00
 -- url     : https://prove2.me/theorems/873f46ab-74dd-4003-97b1-db5d79dc2553
 -- title:

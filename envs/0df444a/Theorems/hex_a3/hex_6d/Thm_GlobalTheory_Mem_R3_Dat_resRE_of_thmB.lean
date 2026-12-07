@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_6d.Thm_GlobalTheory_Mem_R3_Dat_resRE_of_thmB
 -- name    : GlobalTheory.Mem.R3.Dat.resRE_of_thmB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:11:56.886821+00:00
 -- url     : https://prove2.me/theorems/a36da06b-c170-5345-9bc7-ef322101a1b1

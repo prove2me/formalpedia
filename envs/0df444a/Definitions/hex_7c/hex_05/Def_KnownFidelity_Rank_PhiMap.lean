@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7c.hex_05.Def_KnownFidelity_Rank_PhiMap
 -- name    : KnownFidelity_Rank_PhiMap
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T21:46:57.456551+00:00
 -- url     : https://prove2.me/theorems/7c053889-8640-4969-b876-a86907cb9155
 -- title:

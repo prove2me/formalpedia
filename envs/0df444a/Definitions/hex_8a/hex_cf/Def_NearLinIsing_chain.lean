@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8a.hex_cf.Def_NearLinIsing_chain
 -- name    : NearLinIsing_chain
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:43:15.859204+00:00
 -- url     : https://prove2.me/theorems/8acf02c5-c4d7-4e83-97ec-d34fe0344b9c
 -- title:

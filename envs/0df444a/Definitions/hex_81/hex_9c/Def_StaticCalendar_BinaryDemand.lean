@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_81.hex_9c.Def_StaticCalendar_BinaryDemand
 -- name    : StaticCalendar_BinaryDemand
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T04:25:52.131603+00:00
 -- url     : https://prove2.me/theorems/819c4768-ffb8-4932-972b-949f2f764e3a
 -- title:

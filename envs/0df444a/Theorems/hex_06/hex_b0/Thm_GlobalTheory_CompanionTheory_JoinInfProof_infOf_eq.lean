@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_b0.Thm_GlobalTheory_CompanionTheory_JoinInfProof_infOf_eq
 -- name    : GlobalTheory.CompanionTheory.JoinInfProof.infOf_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T07:23:12.411998+00:00
 -- url     : https://prove2.me/theorems/06b042d6-b5c9-5cff-9772-83d609844477

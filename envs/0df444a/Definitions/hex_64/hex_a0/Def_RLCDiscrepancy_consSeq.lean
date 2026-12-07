@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_64.hex_a0.Def_RLCDiscrepancy_consSeq
 -- name    : RLCDiscrepancy_consSeq
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:52:15.196794+00:00
 -- url     : https://prove2.me/theorems/64a0c949-998a-427a-954f-1350324f0407
 -- title:

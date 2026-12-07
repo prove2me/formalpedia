@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_0e.Thm_P2M_GlobalTheory_Mem_Col2_TC_StepZero_upPt_deco__6e63d8b80c08
 -- name    : P2M_GlobalTheory_Mem_Col2_TC_StepZero_upPt_deco__6e63d8b80c08
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:28:33.291692+00:00
 -- url     : https://prove2.me/theorems/b10e5f46-b62c-5558-a562-ae38db133a1e

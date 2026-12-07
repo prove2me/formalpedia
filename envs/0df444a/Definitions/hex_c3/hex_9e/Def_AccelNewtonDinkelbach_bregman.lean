@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c3.hex_9e.Def_AccelNewtonDinkelbach_bregman
 -- name    : AccelNewtonDinkelbach_bregman
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:15:34.448+00:00
 -- url     : https://prove2.me/theorems/c39ed2c6-db83-43c2-96cc-59c8575cb271
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_66.hex_34.Thm_LRTempElim_theorem_2
 -- name    : LRTempElim.theorem_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T03:27:15.076663+00:00
 -- url     : https://prove2.me/theorems/66345400-a0d5-46d0-ae06-e28c6db85b04
 -- title:

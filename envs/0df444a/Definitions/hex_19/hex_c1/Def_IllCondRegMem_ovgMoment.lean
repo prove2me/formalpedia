@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_19.hex_c1.Def_IllCondRegMem_ovgMoment
 -- name    : IllCondRegMem_ovgMoment
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:56:38.176937+00:00
 -- url     : https://prove2.me/theorems/19c1c392-16ee-46d6-9239-72e79301600f
 -- title:

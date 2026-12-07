@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_3c.Thm_PositivityTheory_Rg_BcB_CG_mul_mem_GLs
 -- name    : PositivityTheory.Rg.BcB.CG.mul_mem_GLs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:34:13.52997+00:00
 -- url     : https://prove2.me/theorems/083cd959-36ee-5c7c-9a25-6a1f8668b5d2

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9d.hex_5d.Def_EnvelopeMSLP_MSLP_IsOptimalMultiplier
 -- name    : EnvelopeMSLP_MSLP_IsOptimalMultiplier
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:29:23.97625+00:00
 -- url     : https://prove2.me/theorems/9d5d075a-eeb5-4fd8-80dc-b8d69afbfd78
 -- title:

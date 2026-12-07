@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_94.hex_fc.Thm_BinaryQueryLB_lemma_2_9_c
 -- name    : BinaryQueryLB.lemma_2_9_c
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:48:34.161577+00:00
 -- url     : https://prove2.me/theorems/94fc5b7e-bbed-40a1-853c-08b2d8882fc3
 -- title:

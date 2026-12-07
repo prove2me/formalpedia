@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c5.hex_61.Def_BauerleRiederMDP_PartialObs_twAdmissible
 -- name    : BauerleRiederMDP_PartialObs_twAdmissible
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T07:03:14.820932+00:00
 -- url     : https://prove2.me/theorems/c5617beb-906b-4d8d-aa21-2eaed6ce38af
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_09.Thm_GlobalTheory_CompanionTheory_Ar_OntoDef_evalPt_mem_maximalIdeal_iff
 -- name    : GlobalTheory.CompanionTheory.Ar.OntoDef.evalPt_mem_maximalIdeal_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:36:19.868886+00:00
 -- url     : https://prove2.me/theorems/fa096884-f824-5204-9134-7b5905a54810

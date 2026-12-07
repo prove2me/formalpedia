@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_31.Thm_GlobalTheory_MtInHecke_hLat_lev
 -- name    : GlobalTheory.MtInHecke.hLat_lev
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:41:48.987881+00:00
 -- url     : https://prove2.me/theorems/9b311f85-c078-527d-8a11-a59f06850218

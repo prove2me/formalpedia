@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_be.hex_64.Def_IncentiveFinNet_Supplement_GloballyAsymptoticallyStable
 -- name    : IncentiveFinNet_Supplement_GloballyAsymptoticallyStable
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T02:29:10.628907+00:00
 -- url     : https://prove2.me/theorems/be64b54a-71a5-5055-b90b-f033b9d9e3ea
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d9.hex_e5.Def_SubexpPrimes_Supplement_rootCount
 -- name    : SubexpPrimes_Supplement_rootCount
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:44:49.649306+00:00
 -- url     : https://prove2.me/theorems/d9e558a4-7259-41c4-af3b-60a868122b08
 -- title:

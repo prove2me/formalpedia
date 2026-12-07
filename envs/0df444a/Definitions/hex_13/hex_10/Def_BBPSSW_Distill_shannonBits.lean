@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_13.hex_10.Def_BBPSSW_Distill_shannonBits
 -- name    : BBPSSW_Distill_shannonBits
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T03:15:57.02756+00:00
 -- url     : https://prove2.me/theorems/13105f59-7507-4497-b920-283334d0a07c
 -- title:

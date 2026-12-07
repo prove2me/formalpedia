@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2d.hex_43.Thm_FuchsThesis_Chernoff_eq_2_11
 -- name    : FuchsThesis.Chernoff.eq_2_11
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T15:56:17.462106+00:00
 -- url     : https://prove2.me/theorems/2d4334ae-1dc2-4b27-b948-0d71c7042369
 -- title:

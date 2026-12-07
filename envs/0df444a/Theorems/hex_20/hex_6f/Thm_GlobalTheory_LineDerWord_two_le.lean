@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_6f.Thm_GlobalTheory_LineDerWord_two_le
 -- name    : GlobalTheory.LineDerWord.two_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:56:36.101478+00:00
 -- url     : https://prove2.me/theorems/206f6b43-c85a-45d6-8843-6903a6fb65fb

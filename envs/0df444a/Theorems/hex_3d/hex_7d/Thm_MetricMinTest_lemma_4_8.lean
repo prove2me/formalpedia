@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3d.hex_7d.Thm_MetricMinTest_lemma_4_8
 -- name    : MetricMinTest.lemma_4_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:08:49.697357+00:00
 -- url     : https://prove2.me/theorems/3d7dfe1b-8f15-4c12-acf4-ade31198ba68
 -- title:

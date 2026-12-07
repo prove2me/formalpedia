@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_ee.Thm_GlobalTheory_DblEvalLaw_swapMat_mul_diagCols
 -- name    : GlobalTheory.DblEvalLaw.swapMat_mul_diagCols
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:30:31.182698+00:00
 -- url     : https://prove2.me/theorems/a4ee8f15-ba85-5a77-ba14-3d6a3b7bca33

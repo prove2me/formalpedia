@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_55.hex_5e.Def_MethodFulfillment_drawProb
 -- name    : MethodFulfillment_drawProb
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:11:48.046488+00:00
 -- url     : https://prove2.me/theorems/555e83ec-92be-4431-8ac4-afed42b2c2f3
 -- title:

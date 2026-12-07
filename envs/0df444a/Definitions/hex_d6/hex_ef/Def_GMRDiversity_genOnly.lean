@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d6.hex_ef.Def_GMRDiversity_genOnly
 -- name    : GMRDiversity_genOnly
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-12T06:40:59.311551+00:00
 -- url     : https://prove2.me/theorems/d6ef8bd7-b261-4b80-8b10-65b51d57b0d2
 -- title:

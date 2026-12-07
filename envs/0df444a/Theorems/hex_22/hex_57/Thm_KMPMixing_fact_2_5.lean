@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_22.hex_57.Thm_KMPMixing_fact_2_5
 -- name    : KMPMixing.fact_2_5
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:10:30.714463+00:00
 -- url     : https://prove2.me/theorems/22578889-0241-4c24-a8ac-29d004c6cae4
 -- title:

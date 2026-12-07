@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_60.Thm_GlobalTheory_ThK_IsoSymp_cA_inclR
 -- name    : GlobalTheory.ThK.IsoSymp.cA_inclR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:17:33.670314+00:00
 -- url     : https://prove2.me/theorems/71607385-5ad1-58dc-a783-92c2da556f8b

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5d.hex_be.Def_WildeQIT_Compression_Supplement_oneShotCERegion
 -- name    : WildeQIT_Compression_Supplement_oneShotCERegion
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T04:11:29.675502+00:00
 -- url     : https://prove2.me/theorems/5dbe9656-0f07-574b-a89b-a7ad050afe07
 -- title:

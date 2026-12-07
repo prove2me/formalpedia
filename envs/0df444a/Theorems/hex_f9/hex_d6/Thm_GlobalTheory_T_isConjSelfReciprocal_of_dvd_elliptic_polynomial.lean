@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_d6.Thm_GlobalTheory_T_isConjSelfReciprocal_of_dvd_elliptic_polynomial
 -- name    : GlobalTheory.T.isConjSelfReciprocal_of_dvd_elliptic_polynomial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:10:15.953815+00:00
 -- url     : https://prove2.me/theorems/f9d6c6b9-34ed-56a8-b2de-1c0e7c03abd5

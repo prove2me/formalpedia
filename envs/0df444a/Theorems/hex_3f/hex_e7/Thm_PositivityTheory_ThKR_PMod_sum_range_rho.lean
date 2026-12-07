@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_e7.Thm_PositivityTheory_ThKR_PMod_sum_range_rho
 -- name    : PositivityTheory.ThKR.PMod.sum_range_rho
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:37:59.234839+00:00
 -- url     : https://prove2.me/theorems/3fe7b3f4-04fc-562e-9a67-b9bdc2fc1fe9

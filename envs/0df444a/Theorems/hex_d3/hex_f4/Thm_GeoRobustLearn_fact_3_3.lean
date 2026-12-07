@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d3.hex_f4.Thm_GeoRobustLearn_fact_3_3
 -- name    : GeoRobustLearn.fact_3_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:08:24.251988+00:00
 -- url     : https://prove2.me/theorems/d3f44812-7ef8-4420-add8-eacb7d4d8948
 -- title:

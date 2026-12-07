@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_8e.Thm_P2M_GlobalTheory_MtInHecke_localization_nabAtr_eq__262e95caf6b2
 -- name    : P2M_GlobalTheory_MtInHecke_localization_nabAtr_eq__262e95caf6b2
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:42:10.320265+00:00
 -- url     : https://prove2.me/theorems/8e8e7a47-4261-52a2-a281-766af032b7a6

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fa.hex_28.Def_CondBasedProd_IsOptRate
 -- name    : CondBasedProd_IsOptRate
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:31:40.543094+00:00
 -- url     : https://prove2.me/theorems/fa285d4b-0edf-40fc-bbf4-bd574eb9ac0d
 -- title:

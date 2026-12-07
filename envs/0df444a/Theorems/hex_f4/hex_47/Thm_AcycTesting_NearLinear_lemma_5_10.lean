@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_47.Thm_AcycTesting_NearLinear_lemma_5_10
 -- name    : AcycTesting.NearLinear.lemma_5_10
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T00:35:00.642805+00:00
 -- url     : https://prove2.me/theorems/f4474893-99e3-4eea-98ec-320861758f65

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_87.hex_bd.Thm_BlockSSM_Supplement_theorem_14
 -- name    : BlockSSM.Supplement.theorem_14
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:07:03.154106+00:00
 -- url     : https://prove2.me/theorems/87bdcd36-e32f-4d0d-a05d-f29d8a51a73c
 -- title:

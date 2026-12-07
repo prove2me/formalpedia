@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_65.hex_3b.Def_IPMJumpLB_Supplement_ArcS
 -- name    : IPMJumpLB_Supplement_ArcS
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T17:48:43.235867+00:00
 -- url     : https://prove2.me/theorems/653bc55a-ae25-4bb7-b635-551f2555bc4c
 -- title:

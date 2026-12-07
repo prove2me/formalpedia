@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_74.Thm_GlobalTheory_NormSum_DenomBound_intSt_of_forall_inp
 -- name    : GlobalTheory.NormSum.DenomBound.intSt_of_forall_inp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T20:49:03.001376+00:00
 -- url     : https://prove2.me/theorems/1874801b-8c44-5140-8748-39a7b025836b

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_73.hex_96.Thm_PrefDeals_lemma_4_price_dominates_benchmark
 -- name    : PrefDeals.lemma_4_price_dominates_benchmark
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:22:13.797492+00:00
 -- url     : https://prove2.me/theorems/739683ee-49fa-478f-b02e-1b8c52b8f857
 -- title:

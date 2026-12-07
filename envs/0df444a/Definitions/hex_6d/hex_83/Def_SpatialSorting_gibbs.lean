@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6d.hex_83.Def_SpatialSorting_gibbs
 -- name    : SpatialSorting_gibbs
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:44:24.775667+00:00
 -- url     : https://prove2.me/theorems/6d838b7b-965c-4200-a63d-a2fd79e2e628
 -- title:

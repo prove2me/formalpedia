@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f0.hex_e7.Thm_NondetConn_S_upper_bound
 -- name    : NondetConn.S_upper_bound
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T06:31:54.980813+00:00
 -- url     : https://prove2.me/theorems/f0e7a91b-70d5-49c5-815c-64d279004fd6
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6c.hex_f8.Thm_HardyCausaloid_eq22_product_expansion
 -- name    : HardyCausaloid.eq22_product_expansion
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:18:37.205009+00:00
 -- url     : https://prove2.me/theorems/6cf8e55d-1d5b-44bd-a549-a2d86dd70ca0
 -- title:

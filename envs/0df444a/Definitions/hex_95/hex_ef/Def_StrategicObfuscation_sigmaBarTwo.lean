@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_95.hex_ef.Def_StrategicObfuscation_sigmaBarTwo
 -- name    : StrategicObfuscation_sigmaBarTwo
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:51:03.362185+00:00
 -- url     : https://prove2.me/theorems/95ef6010-7c63-4719-864d-5d6154c442da
 -- title:

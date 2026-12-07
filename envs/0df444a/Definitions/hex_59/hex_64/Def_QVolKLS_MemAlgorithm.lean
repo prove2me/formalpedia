@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_59.hex_64.Def_QVolKLS_MemAlgorithm
 -- name    : QVolKLS_MemAlgorithm
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:38:47.346734+00:00
 -- url     : https://prove2.me/theorems/5964b2d8-2297-4473-a2bf-9f6fcaf82232
 -- title:

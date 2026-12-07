@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_aa.hex_e9.Def_WildeQIT_Compression_Supplement_eaQuantumRegion
 -- name    : WildeQIT_Compression_Supplement_eaQuantumRegion
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T04:06:35.990794+00:00
 -- url     : https://prove2.me/theorems/aae91299-217f-5f71-8bf9-5fb3c697044a
 -- title:

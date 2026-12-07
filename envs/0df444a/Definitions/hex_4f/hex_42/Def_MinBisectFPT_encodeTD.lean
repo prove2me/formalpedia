@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4f.hex_42.Def_MinBisectFPT_encodeTD
 -- name    : MinBisectFPT_encodeTD
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T15:55:34.665207+00:00
 -- url     : https://prove2.me/theorems/4f422f47-ce4f-4933-8f41-697a48191139
 -- title:

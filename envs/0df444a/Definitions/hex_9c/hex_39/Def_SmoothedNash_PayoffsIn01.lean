@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9c.hex_39.Def_SmoothedNash_PayoffsIn01
 -- name    : SmoothedNash_PayoffsIn01
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:47:28.645698+00:00
 -- url     : https://prove2.me/theorems/9c39c1d8-2882-4123-9c9e-42f52ebae417
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_43.Thm_GlobalTheory_UnitLemma_UQ_unit_fixed_is_norm
 -- name    : GlobalTheory.UnitLemma.UQ.unit_fixed_is_norm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T19:11:51.582522+00:00
 -- url     : https://prove2.me/theorems/c7438381-b6e9-5ec1-9c3b-cc7a829d7701

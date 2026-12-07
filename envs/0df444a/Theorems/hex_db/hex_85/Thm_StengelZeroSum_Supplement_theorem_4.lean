@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_db.hex_85.Thm_StengelZeroSum_Supplement_theorem_4
 -- name    : StengelZeroSum.Supplement.theorem_4
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T03:28:40.30956+00:00
 -- url     : https://prove2.me/theorems/db8551ba-c631-575b-853d-84dd6d37f04d
 -- title:

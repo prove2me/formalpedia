@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ad.hex_b6.Thm_LoPopescuCC_Dilution_tensorPow_eq_singlets_residual_add_small
 -- name    : LoPopescuCC.Dilution.tensorPow_eq_singlets_residual_add_small
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:42:47.375368+00:00
 -- url     : https://prove2.me/theorems/adb6cb27-9f0d-4b69-936c-e64ff1c897a2
 -- title:

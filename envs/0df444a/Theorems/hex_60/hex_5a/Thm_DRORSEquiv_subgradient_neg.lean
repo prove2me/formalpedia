@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_60.hex_5a.Thm_DRORSEquiv_subgradient_neg
 -- name    : DRORSEquiv.subgradient_neg
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:38:15.197552+00:00
 -- url     : https://prove2.me/theorems/605aa14e-84f4-40b5-a637-e364ff38df1c
 -- title:

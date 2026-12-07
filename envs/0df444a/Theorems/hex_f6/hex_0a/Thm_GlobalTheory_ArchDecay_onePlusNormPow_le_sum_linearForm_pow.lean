@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_0a.Thm_GlobalTheory_ArchDecay_onePlusNormPow_le_sum_linearForm_pow
 -- name    : GlobalTheory.ArchDecay.onePlusNormPow_le_sum_linearForm_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:19:56.009354+00:00
 -- url     : https://prove2.me/theorems/f60a3ce2-d888-5ff6-ab23-7feb5ee9dc60

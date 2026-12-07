@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f4.hex_3e.Thm_SoftmaxAttnFD_proposition_5_6
 -- name    : SoftmaxAttnFD.proposition_5_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:05:07.135651+00:00
 -- url     : https://prove2.me/theorems/f43e33ff-f861-455a-a88b-4be976d3d7c4
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9b.hex_d4.Def_GyoriLovasz_Supplement_WInstance
 -- name    : GyoriLovasz_Supplement_WInstance
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:10:07.650866+00:00
 -- url     : https://prove2.me/theorems/9bd43c7a-477a-44cf-a4ca-6b69c8dcfeb8
 -- title:

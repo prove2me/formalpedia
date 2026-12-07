@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ba.hex_1e.Def_MultitaskContracts_Supplement_optMaxUtil
 -- name    : MultitaskContracts_Supplement_optMaxUtil
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T14:05:47.260503+00:00
 -- url     : https://prove2.me/theorems/ba1e6ba5-cd40-433a-b86e-499c1218fa3f
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8a.hex_66.Thm_SoftmaxAttnFD_Supplement_theorem_3_1
 -- name    : SoftmaxAttnFD.Supplement.theorem_3_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:42:33.595677+00:00
 -- url     : https://prove2.me/theorems/8a66e5e3-8782-4ec0-95db-cf28ec2ffd59
 -- title:

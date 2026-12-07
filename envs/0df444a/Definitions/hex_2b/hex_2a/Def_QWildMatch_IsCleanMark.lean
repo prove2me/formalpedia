@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2b.hex_2a.Def_QWildMatch_IsCleanMark
 -- name    : QWildMatch_IsCleanMark
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T10:15:33.604202+00:00
 -- url     : https://prove2.me/theorems/2b2a5325-323f-4809-b5d4-97c37433d56d
 -- title:

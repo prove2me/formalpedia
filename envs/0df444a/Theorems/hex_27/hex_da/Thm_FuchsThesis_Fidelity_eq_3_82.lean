@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_27.hex_da.Thm_FuchsThesis_Fidelity_eq_3_82
 -- name    : FuchsThesis.Fidelity.eq_3_82
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T15:55:59.763062+00:00
 -- url     : https://prove2.me/theorems/27da34d9-886f-4bea-9f6a-fc504fb3b0be
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_8a.Thm_GlobalTheory_MixedPlane_Cm_unitary
 -- name    : GlobalTheory.MixedPlane.Cm_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:55:31.856488+00:00
 -- url     : https://prove2.me/theorems/628af4df-8e6d-5693-ad06-7284fe0f49ef

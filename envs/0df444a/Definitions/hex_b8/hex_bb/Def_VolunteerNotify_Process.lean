@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b8.hex_bb.Def_VolunteerNotify_Process
 -- name    : VolunteerNotify_Process
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:37:38.289216+00:00
 -- url     : https://prove2.me/theorems/b8bb19e3-c8e7-4b7f-a5b8-80abd11d28f7
 -- title:

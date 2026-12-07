@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b7.hex_1f.Thm_TZLevelsADO_Supplement_theorem_18
 -- name    : TZLevelsADO.Supplement.theorem_18
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:22:50.397463+00:00
 -- url     : https://prove2.me/theorems/b71f7ed6-cb17-4416-8944-14eb23bdc0ac
 -- title:

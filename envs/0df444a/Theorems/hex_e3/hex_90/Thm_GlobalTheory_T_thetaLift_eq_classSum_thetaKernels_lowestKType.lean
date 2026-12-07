@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_90.Thm_GlobalTheory_T_thetaLift_eq_classSum_thetaKernels_lowestKType
 -- name    : GlobalTheory.T.thetaLift_eq_classSum_thetaKernels_lowestKType
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T06:16:20.519439+00:00
 -- url     : https://prove2.me/theorems/e3906df1-e6b6-5556-bc6b-3374f9605bbc

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d8.hex_65.Def_TightClock_fee
 -- name    : TightClock_fee
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T04:44:49.905199+00:00
 -- url     : https://prove2.me/theorems/d8656dcc-6faa-4b12-95a5-0db06ab7c9b0
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fa.hex_1b.Def_FoundationsRL_LinUCB_ellipNormSq
 -- name    : FoundationsRL_LinUCB_ellipNormSq
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:19:14.446111+00:00
 -- url     : https://prove2.me/theorems/fa1b59aa-0cf6-4577-9dca-2a2935824661
 -- title:

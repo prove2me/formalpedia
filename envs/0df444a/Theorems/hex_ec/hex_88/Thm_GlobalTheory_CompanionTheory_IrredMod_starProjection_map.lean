@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_88.Thm_GlobalTheory_CompanionTheory_IrredMod_starProjection_map
 -- name    : GlobalTheory.CompanionTheory.IrredMod.starProjection_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:25:28.878223+00:00
 -- url     : https://prove2.me/theorems/ec88b243-f03e-5d35-889e-889c54d4d8e5

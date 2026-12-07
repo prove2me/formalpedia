@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_88.hex_d1.Def_LSAPR_Model
 -- name    : LSAPR_Model
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:32:13.149991+00:00
 -- url     : https://prove2.me/theorems/88d10980-6218-4698-97c8-0a5232063028
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_a7.Thm_GlobalTheory_CuspFrechet_continuousOn_act
 -- name    : GlobalTheory.CuspFrechet.continuousOn_act
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T06:19:31.699928+00:00
 -- url     : https://prove2.me/theorems/dea73090-9f31-5515-a8b6-4e1a8b88ff1b

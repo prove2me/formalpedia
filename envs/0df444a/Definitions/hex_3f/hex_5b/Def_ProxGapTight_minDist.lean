@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3f.hex_5b.Def_ProxGapTight_minDist
 -- name    : ProxGapTight_minDist
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:44:17.800659+00:00
 -- url     : https://prove2.me/theorems/3f5b2be5-e2f7-463e-991f-71ace7290779
 -- title:

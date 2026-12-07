@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4e.hex_61.Thm_KTSPBounds_lemma_1
 -- name    : KTSPBounds.lemma_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:38:46.400721+00:00
 -- url     : https://prove2.me/theorems/4e61f33a-ad35-4f3a-9bd7-c5ec5ab84c22
 -- title:

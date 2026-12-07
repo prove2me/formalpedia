@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e8.hex_5a.Def_TetraOT_bobTable
 -- name    : TetraOT_bobTable
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T22:25:42.848522+00:00
 -- url     : https://prove2.me/theorems/e85a407a-2d18-4851-88c7-c10aa08442c2
 -- title:

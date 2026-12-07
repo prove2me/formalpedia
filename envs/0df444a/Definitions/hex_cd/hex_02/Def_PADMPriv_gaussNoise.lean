@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cd.hex_02.Def_PADMPriv_gaussNoise
 -- name    : PADMPriv_gaussNoise
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:07:23.415177+00:00
 -- url     : https://prove2.me/theorems/cd0280b6-dc6e-4858-89d8-54f191a65156
 -- title:

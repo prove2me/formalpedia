@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_28.hex_bd.Thm_SparseDisc_theorem_1_11
 -- name    : SparseDisc.theorem_1_11
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:55:05.470194+00:00
 -- url     : https://prove2.me/theorems/28bdb906-f9eb-4a59-a734-0ae15f3fb2f1
 -- title:

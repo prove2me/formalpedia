@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_5b.Thm_GlobalTheory_SerSys_inertiaCharpoly_isLabel_of_action
 -- name    : GlobalTheory.SerSys.inertiaCharpoly_isLabel_of_action
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T19:04:23.573478+00:00
 -- url     : https://prove2.me/theorems/385b97c3-dcbd-5dc7-ba30-9a42d4bb364c

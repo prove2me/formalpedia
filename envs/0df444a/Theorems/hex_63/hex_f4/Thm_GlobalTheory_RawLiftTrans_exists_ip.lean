@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_f4.Thm_GlobalTheory_RawLiftTrans_exists_ip
 -- name    : GlobalTheory.RawLiftTrans.exists_ip
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:52:34.151535+00:00
 -- url     : https://prove2.me/theorems/63f40283-46c6-5e1c-aa18-e70ee1e5772c

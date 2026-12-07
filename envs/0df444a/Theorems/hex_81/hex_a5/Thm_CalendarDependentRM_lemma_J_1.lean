@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_81.hex_a5.Thm_CalendarDependentRM_lemma_J_1
 -- name    : CalendarDependentRM.lemma_J_1
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:35:57.551774+00:00
 -- url     : https://prove2.me/theorems/81a5138d-9844-4fb8-84cf-a78167025e09
 -- title:

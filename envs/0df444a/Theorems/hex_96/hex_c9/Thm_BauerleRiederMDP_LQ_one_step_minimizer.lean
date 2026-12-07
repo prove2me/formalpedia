@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_96.hex_c9.Thm_BauerleRiederMDP_LQ_one_step_minimizer
 -- name    : BauerleRiederMDP.LQ.one_step_minimizer
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:25:21.865299+00:00
 -- url     : https://prove2.me/theorems/96c9fb5c-b0d8-446d-8928-0eb36cceca32
 -- title:

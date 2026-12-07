@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7a.hex_b7.Def_AbelianCayleyHDX_IsCayleyComplex
 -- name    : AbelianCayleyHDX_IsCayleyComplex
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T22:28:52.776422+00:00
 -- url     : https://prove2.me/theorems/7ab7e256-c2f1-4c64-bb6d-e6b2defa5c88
 -- title:

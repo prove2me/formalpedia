@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c6.hex_3a.Def_GeoRobustLearn_Supplement_LogConcaveMarginal
 -- name    : GeoRobustLearn_Supplement_LogConcaveMarginal
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:38:02.48121+00:00
 -- url     : https://prove2.me/theorems/c63ac3e5-e641-4f2b-b5df-9cc82decadeb
 -- title:

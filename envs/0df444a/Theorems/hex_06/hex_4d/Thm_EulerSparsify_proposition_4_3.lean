@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_06.hex_4d.Thm_EulerSparsify_proposition_4_3
 -- name    : EulerSparsify.proposition_4_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:40:27.702197+00:00
 -- url     : https://prove2.me/theorems/064d50be-5ff5-471e-bdb6-428db6854530
 -- title:

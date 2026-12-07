@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1a.hex_25.Def_IntQuotHNP_Supplement_LasVegas
 -- name    : IntQuotHNP_Supplement_LasVegas
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:02:35.61657+00:00
 -- url     : https://prove2.me/theorems/1a253f26-39fd-49c0-b0cc-b74c72415e61
 -- title:

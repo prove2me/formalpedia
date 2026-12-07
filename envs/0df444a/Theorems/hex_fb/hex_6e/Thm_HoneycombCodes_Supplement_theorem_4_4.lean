@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fb.hex_6e.Thm_HoneycombCodes_Supplement_theorem_4_4
 -- name    : HoneycombCodes.Supplement.theorem_4_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:37:20.514829+00:00
 -- url     : https://prove2.me/theorems/fb6ef104-6efa-4966-9616-70ec1407a563
 -- title:

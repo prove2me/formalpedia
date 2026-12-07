@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_36.hex_29.Thm_LinSSWorst_theorem_3_2_correctness
 -- name    : LinSSWorst.theorem_3_2_correctness
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-07T04:06:40.35861+00:00
 -- url     : https://prove2.me/theorems/36290314-5119-400c-be84-8e06a5947af8
 -- title:

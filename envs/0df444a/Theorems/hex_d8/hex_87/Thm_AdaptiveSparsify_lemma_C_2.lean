@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d8.hex_87.Thm_AdaptiveSparsify_lemma_C_2
 -- name    : AdaptiveSparsify.lemma_C_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:43:57.22628+00:00
 -- url     : https://prove2.me/theorems/d8877fda-df70-467b-b005-6939d14a5685
 -- title:

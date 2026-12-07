@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_57.hex_56.Def_KelnerLinSolve_kappa2
 -- name    : KelnerLinSolve_kappa2
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:54:41.365878+00:00
 -- url     : https://prove2.me/theorems/57567f2f-4bd2-4a34-a544-26a7b7ad725d
 -- title:

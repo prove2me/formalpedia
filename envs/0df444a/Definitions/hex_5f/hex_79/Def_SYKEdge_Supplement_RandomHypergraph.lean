@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5f.hex_79.Def_SYKEdge_Supplement_RandomHypergraph
 -- name    : SYKEdge_Supplement_RandomHypergraph
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:21:26.139398+00:00
 -- url     : https://prove2.me/theorems/5f797918-7676-4854-9ee6-8418621deca4
 -- title:

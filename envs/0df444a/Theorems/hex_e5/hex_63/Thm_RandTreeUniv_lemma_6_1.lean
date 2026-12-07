@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e5.hex_63.Thm_RandTreeUniv_lemma_6_1
 -- name    : RandTreeUniv.lemma_6_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:10:25.076067+00:00
 -- url     : https://prove2.me/theorems/e563f3c6-dafc-44ee-86cd-f23e899ecd11
 -- title:

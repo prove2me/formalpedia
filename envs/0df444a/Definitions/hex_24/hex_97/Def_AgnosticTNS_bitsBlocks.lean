@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_24.hex_97.Def_AgnosticTNS_bitsBlocks
 -- name    : AgnosticTNS_bitsBlocks
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T16:33:34.40999+00:00
 -- url     : https://prove2.me/theorems/2497a7e6-cafd-4234-bf25-9158e72e557b
 -- title:

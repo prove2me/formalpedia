@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_15.Thm_GlobalTheory_Mem_Lift_GenZero_exists_hasDerivAt_char
 -- name    : GlobalTheory.Mem.Lift.GenZero.exists_hasDerivAt_char
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:47:29.310753+00:00
 -- url     : https://prove2.me/theorems/b415eb81-d4de-580e-9982-596a5c4286c2

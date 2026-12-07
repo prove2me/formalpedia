@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_32.hex_08.Thm_BeyondDS_Supplement_theorem_6
 -- name    : BeyondDS.Supplement.theorem_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-22T05:12:22.326374+00:00
 -- url     : https://prove2.me/theorems/32086cb9-7924-4cac-bfd8-d557bf201ad0
 -- title:

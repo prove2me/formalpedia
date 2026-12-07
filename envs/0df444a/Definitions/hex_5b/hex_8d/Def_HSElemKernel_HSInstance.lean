@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5b.hex_8d.Def_HSElemKernel_HSInstance
 -- name    : HSElemKernel_HSInstance
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:22:55.94019+00:00
 -- url     : https://prove2.me/theorems/5b8dae38-c1fa-43c7-ba22-c5b270895e18
 -- title:

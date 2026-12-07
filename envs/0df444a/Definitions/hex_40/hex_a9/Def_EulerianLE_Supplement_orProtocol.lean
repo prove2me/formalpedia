@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_40.hex_a9.Def_EulerianLE_Supplement_orProtocol
 -- name    : EulerianLE_Supplement_orProtocol
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:17:45.050781+00:00
 -- url     : https://prove2.me/theorems/40a98b73-2891-4146-8d6c-e88a5861fda3
 -- title:

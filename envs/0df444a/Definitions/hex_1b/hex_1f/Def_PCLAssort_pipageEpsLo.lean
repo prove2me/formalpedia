@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1b.hex_1f.Def_PCLAssort_pipageEpsLo
 -- name    : PCLAssort_pipageEpsLo
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:17:16.978669+00:00
 -- url     : https://prove2.me/theorems/1b1f24fc-9d2f-497a-a308-f5e0a034668c
 -- title:

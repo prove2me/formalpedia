@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_e3.Thm_GlobalTheory_SquareAgree_CoinvPass_tens_mem_relD
 -- name    : GlobalTheory.SquareAgree.CoinvPass.tens_mem_relD
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T21:08:02.172577+00:00
 -- url     : https://prove2.me/theorems/7be3bad6-cdf0-5962-a9bf-5a3c059323c8

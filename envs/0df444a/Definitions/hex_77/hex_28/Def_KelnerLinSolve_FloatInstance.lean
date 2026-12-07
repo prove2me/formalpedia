@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_77.hex_28.Def_KelnerLinSolve_FloatInstance
 -- name    : KelnerLinSolve_FloatInstance
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:55:43.864375+00:00
 -- url     : https://prove2.me/theorems/7728a854-1c4b-415e-af64-4d8765535e26
 -- title:

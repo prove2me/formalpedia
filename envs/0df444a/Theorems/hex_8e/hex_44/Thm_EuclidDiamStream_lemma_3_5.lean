@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8e.hex_44.Thm_EuclidDiamStream_lemma_3_5
 -- name    : EuclidDiamStream.lemma_3_5
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:58:14.913858+00:00
 -- url     : https://prove2.me/theorems/8e44e1ee-eb7e-4bba-8971-1da899078731
 -- title:

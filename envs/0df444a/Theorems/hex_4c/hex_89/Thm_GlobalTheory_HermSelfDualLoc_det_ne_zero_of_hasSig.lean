@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_89.Thm_GlobalTheory_HermSelfDualLoc_det_ne_zero_of_hasSig
 -- name    : GlobalTheory.HermSelfDualLoc.det_ne_zero_of_hasSig
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:25:08.129549+00:00
 -- url     : https://prove2.me/theorems/4c893062-0253-59c4-a3c4-d1b0a0b83ec8

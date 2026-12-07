@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_eb.hex_4d.Def_StateIndepNRM_IsDetOptimal
 -- name    : StateIndepNRM_IsDetOptimal
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:36:49.68675+00:00
 -- url     : https://prove2.me/theorems/eb4df87d-2276-4440-9139-ca7df92b9203
 -- title:

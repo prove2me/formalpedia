@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b8.hex_c2.Def_FlexRigidity_StoredImpl
 -- name    : FlexRigidity_StoredImpl
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:19:04.781159+00:00
 -- url     : https://prove2.me/theorems/b8c20768-1d4d-4126-91fa-36a53e63dbf9
 -- title:

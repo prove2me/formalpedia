@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e7.hex_3b.Def_FourMsgQMA_BaseProtocol
 -- name    : FourMsgQMA_BaseProtocol
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T08:31:53.811449+00:00
 -- url     : https://prove2.me/theorems/e73b35bc-a1b5-4764-85bc-a45d91c87f1e
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ae.hex_55.Thm_ChenMaxEnt_observation_3
 -- name    : ChenMaxEnt.observation_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:23:27.319228+00:00
 -- url     : https://prove2.me/theorems/ae555be9-7d53-4b36-bf9e-e067df9e66e1
 -- title:

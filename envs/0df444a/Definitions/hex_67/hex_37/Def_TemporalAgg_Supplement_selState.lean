@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_67.hex_37.Def_TemporalAgg_Supplement_selState
 -- name    : TemporalAgg_Supplement_selState
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:17:26.844142+00:00
 -- url     : https://prove2.me/theorems/67377dc5-bbb6-45cf-98e9-e2df78376b33
 -- title:

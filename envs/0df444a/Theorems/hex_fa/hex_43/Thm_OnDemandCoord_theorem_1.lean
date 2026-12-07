@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fa.hex_43.Thm_OnDemandCoord_theorem_1
 -- name    : OnDemandCoord.theorem_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:22:10.997397+00:00
 -- url     : https://prove2.me/theorems/fa4396f4-ff44-429a-a040-004a4f928511
 -- title:

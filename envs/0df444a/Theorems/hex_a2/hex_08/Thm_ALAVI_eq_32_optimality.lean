@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a2.hex_08.Thm_ALAVI_eq_32_optimality
 -- name    : ALAVI.eq_32_optimality
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:40:21.689468+00:00
 -- url     : https://prove2.me/theorems/a2089ca5-59cf-409a-8957-2975a5665648
 -- title:

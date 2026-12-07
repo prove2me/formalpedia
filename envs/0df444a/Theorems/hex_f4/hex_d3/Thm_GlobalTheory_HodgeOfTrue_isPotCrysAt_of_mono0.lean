@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_d3.Thm_GlobalTheory_HodgeOfTrue_isPotCrysAt_of_mono0
 -- name    : GlobalTheory.HodgeOfTrue.isPotCrysAt_of_mono0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:39:26.619051+00:00
 -- url     : https://prove2.me/theorems/f4d3e131-63a0-59f7-996f-9ba17508d56f

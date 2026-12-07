@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ef.hex_95.Def_BewleyGE_Assumption1
 -- name    : BewleyGE_Assumption1
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:28:29.959431+00:00
 -- url     : https://prove2.me/theorems/ef95cf9b-749f-4c0c-8987-a2aba5b40a88
 -- title:

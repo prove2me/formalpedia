@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_bd.Thm_GlobalTheory_TorusPart_extend_torus_hom_dvr
 -- name    : GlobalTheory.TorusPart.extend_torus_hom_dvr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:19:51.350107+00:00
 -- url     : https://prove2.me/theorems/5dbd745b-5c6c-5a81-bd55-914db76d68a1

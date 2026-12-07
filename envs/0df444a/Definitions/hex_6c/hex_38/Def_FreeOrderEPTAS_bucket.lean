@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6c.hex_38.Def_FreeOrderEPTAS_bucket
 -- name    : FreeOrderEPTAS_bucket
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:25:52.975423+00:00
 -- url     : https://prove2.me/theorems/6c388451-7b16-4b75-b6c8-e01bd5412aae
 -- title:

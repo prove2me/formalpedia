@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4c.hex_e1.Def_GSRandomOrder_Supplement_linMatroidVal
 -- name    : GSRandomOrder_Supplement_linMatroidVal
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:09:41.348536+00:00
 -- url     : https://prove2.me/theorems/4ce176d3-b9c4-4aad-a3eb-7cd2124f927a
 -- title:

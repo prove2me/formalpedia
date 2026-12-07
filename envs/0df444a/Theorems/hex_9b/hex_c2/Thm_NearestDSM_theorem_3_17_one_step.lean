@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9b.hex_c2.Thm_NearestDSM_theorem_3_17_one_step
 -- name    : NearestDSM.theorem_3_17_one_step
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:21:57.346267+00:00
 -- url     : https://prove2.me/theorems/9bc21ea1-b712-4ffc-a99b-877ada7c4603
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5c.hex_f9.Def_CompInvestBayes_gImmediate
 -- name    : CompInvestBayes_gImmediate
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:07:22.331237+00:00
 -- url     : https://prove2.me/theorems/5cf9fbc8-f299-4ba1-8046-e94e5057182e
 -- title:

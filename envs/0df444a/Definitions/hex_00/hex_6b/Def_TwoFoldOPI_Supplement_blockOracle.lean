@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_00.hex_6b.Def_TwoFoldOPI_Supplement_blockOracle
 -- name    : TwoFoldOPI_Supplement_blockOracle
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T13:59:43.704647+00:00
 -- url     : https://prove2.me/theorems/006b5d86-3d9e-4a5d-9e2d-1b8a9011f78e
 -- title:

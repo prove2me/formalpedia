@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f8.hex_c6.Def_LevyExtrema_SBA_bgIndex
 -- name    : LevyExtrema_SBA_bgIndex
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:40:10.843901+00:00
 -- url     : https://prove2.me/theorems/f8c6ba8f-1290-455d-99b4-530753440853
 -- title:

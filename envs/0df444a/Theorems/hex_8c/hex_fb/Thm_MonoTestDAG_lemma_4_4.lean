@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8c.hex_fb.Thm_MonoTestDAG_lemma_4_4
 -- name    : MonoTestDAG.lemma_4_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:09:34.821536+00:00
 -- url     : https://prove2.me/theorems/8cfb65f1-59c2-4595-bd79-1ab1e75d26c3
 -- title:

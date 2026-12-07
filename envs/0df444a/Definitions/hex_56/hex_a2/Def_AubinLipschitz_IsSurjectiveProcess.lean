@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_56.hex_a2.Def_AubinLipschitz_IsSurjectiveProcess
 -- name    : AubinLipschitz_IsSurjectiveProcess
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:50:04.9544+00:00
 -- url     : https://prove2.me/theorems/56a2d1b8-9ed1-4a07-b75a-cd20ffc95e5e
 -- title:

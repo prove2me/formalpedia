@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fb.hex_74.Def_AvgPHETH_Supplement_Completions
 -- name    : AvgPHETH_Supplement_Completions
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-22T04:42:38.185917+00:00
 -- url     : https://prove2.me/theorems/fb745d44-df4b-450b-b84b-1634b884aeab
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a8.hex_e8.Thm_ArgmaxDeFinetti_lemma_2_1
 -- name    : ArgmaxDeFinetti.lemma_2_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:40:38.376204+00:00
 -- url     : https://prove2.me/theorems/a8e8607f-8306-4722-bdb2-972255d4305c
 -- title:

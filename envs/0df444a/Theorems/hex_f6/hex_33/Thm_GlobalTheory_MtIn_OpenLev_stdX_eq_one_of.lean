@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_33.Thm_GlobalTheory_MtIn_OpenLev_stdX_eq_one_of
 -- name    : GlobalTheory.MtIn.OpenLev.stdX_eq_one_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:49:28.734494+00:00
 -- url     : https://prove2.me/theorems/f633822a-8154-5167-9637-8db629fdbe68

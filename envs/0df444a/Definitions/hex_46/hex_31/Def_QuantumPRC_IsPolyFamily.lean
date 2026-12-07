@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_46.hex_31.Def_QuantumPRC_IsPolyFamily
 -- name    : QuantumPRC_IsPolyFamily
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:33:11.177197+00:00
 -- url     : https://prove2.me/theorems/46317965-8ec6-4542-8f99-6ce225e0bd72
 -- title:

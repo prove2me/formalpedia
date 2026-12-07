@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ff.hex_6a.Def_CodeSW_rc
 -- name    : CodeSW_rc
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:24:45.456199+00:00
 -- url     : https://prove2.me/theorems/ff6ae50b-d1f2-4d59-8804-73d8bfa36fc7
 -- title:

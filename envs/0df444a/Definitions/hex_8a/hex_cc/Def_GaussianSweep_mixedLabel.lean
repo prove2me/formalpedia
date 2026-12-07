@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8a.hex_cc.Def_GaussianSweep_mixedLabel
 -- name    : GaussianSweep_mixedLabel
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:57:12.483819+00:00
 -- url     : https://prove2.me/theorems/8acc9410-d5d9-493f-80dd-f2a144eaf227
 -- title:

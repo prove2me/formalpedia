@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f8.hex_82.Def_SamplingLLL_Supplement_cnfData
 -- name    : SamplingLLL_Supplement_cnfData
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-22T04:50:29.315483+00:00
 -- url     : https://prove2.me/theorems/f88247a1-d339-49d8-979a-d9291c27e6d1
 -- title:

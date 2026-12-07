@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1d.hex_c4.Def_SecondBestBT_Mechanism
 -- name    : SecondBestBT_Mechanism
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:42:36.170223+00:00
 -- url     : https://prove2.me/theorems/1dc47f88-e72b-412d-be0b-61c62d779ecf
 -- title:

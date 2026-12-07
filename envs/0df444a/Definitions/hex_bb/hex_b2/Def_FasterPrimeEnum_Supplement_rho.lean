@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bb.hex_b2.Def_FasterPrimeEnum_Supplement_rho
 -- name    : FasterPrimeEnum_Supplement_rho
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:48:59.077202+00:00
 -- url     : https://prove2.me/theorems/bbb2326a-6750-4e33-9216-5d2f5d7e1c3f
 -- title:

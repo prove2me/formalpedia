@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_39.Thm_GlobalTheory_T_termPairCountBound_of_siegelMassRatios
 -- name    : GlobalTheory.T.termPairCountBound_of_siegelMassRatios
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:11:21.689691+00:00
 -- url     : https://prove2.me/theorems/8d39de9e-4894-5535-96a8-ba121a6a8ff6

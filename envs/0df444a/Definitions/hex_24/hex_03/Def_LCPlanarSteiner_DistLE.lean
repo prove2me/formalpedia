@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_24.hex_03.Def_LCPlanarSteiner_DistLE
 -- name    : LCPlanarSteiner_DistLE
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T17:04:36.35138+00:00
 -- url     : https://prove2.me/theorems/24033ebe-d9d6-4fde-af3f-db86e6e55942
 -- title:

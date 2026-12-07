@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_a0.Thm_GlobalTheory_DownLift_GenFinite_typeSpan
 -- name    : GlobalTheory.DownLift.GenFinite.typeSpan
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T18:55:08.824888+00:00
 -- url     : https://prove2.me/theorems/f0a0332d-92a4-5ed5-9428-91e445a560f8

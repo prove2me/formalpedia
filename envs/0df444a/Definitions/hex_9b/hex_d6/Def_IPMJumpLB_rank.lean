@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9b.hex_d6.Def_IPMJumpLB_rank
 -- name    : IPMJumpLB_rank
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:29:59.444183+00:00
 -- url     : https://prove2.me/theorems/9bd6932e-7591-4774-98b8-54e40929b5c9
 -- title:

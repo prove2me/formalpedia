@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_95.hex_0f.Def_RSCapacity_LocalConstraints
 -- name    : RSCapacity_LocalConstraints
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T11:28:41.883588+00:00
 -- url     : https://prove2.me/theorems/950f8395-8554-474e-9f74-31c20c75e219
 -- title:

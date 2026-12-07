@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_13.hex_56.Def_EffRobustLearn_alg1
 -- name    : EffRobustLearn_alg1
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:39:43.701068+00:00
 -- url     : https://prove2.me/theorems/13562ae8-a897-4589-9ba8-eb92ec57362a
 -- title:

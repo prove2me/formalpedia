@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_31.hex_43.Thm_GreedyReusableNet_eq_12
 -- name    : GreedyReusableNet.eq_12
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:37:58.939303+00:00
 -- url     : https://prove2.me/theorems/3143b25c-27d1-4ed5-a5d2-0b8f3f9d5a83
 -- title:

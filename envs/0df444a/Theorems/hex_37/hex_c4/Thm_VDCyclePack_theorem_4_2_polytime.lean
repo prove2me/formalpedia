@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_37.hex_c4.Thm_VDCyclePack_theorem_4_2_polytime
 -- name    : VDCyclePack.theorem_4_2_polytime
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T13:12:04.395222+00:00
 -- url     : https://prove2.me/theorems/37c4e632-a83e-4959-be18-57ad19863802
 -- title:

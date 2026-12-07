@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_78.hex_3d.Def_BinaryQueryLB_IsCanonicalChart
 -- name    : BinaryQueryLB_IsCanonicalChart
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:48:46.315794+00:00
 -- url     : https://prove2.me/theorems/783d3fcf-9fc8-465e-a010-9b9e2da639ac
 -- title:

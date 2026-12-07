@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a8.hex_e8.Def_ReplicableDecisions_Supplement_tournament
 -- name    : ReplicableDecisions_Supplement_tournament
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:03:13.56521+00:00
 -- url     : https://prove2.me/theorems/a8e828e1-38ba-49cb-8896-2469a96abe27
 -- title:

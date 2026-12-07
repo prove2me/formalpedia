@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_53.hex_70.Def_RandomRateMSQ_SolvesLimitEq
 -- name    : RandomRateMSQ_SolvesLimitEq
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T08:25:25.704985+00:00
 -- url     : https://prove2.me/theorems/53706026-5ee7-44c0-ba5f-5fbe32d1b37d
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_38.Thm_GlobalTheory_LiftAdjointBlock_cutOp_intertwine
 -- name    : GlobalTheory.LiftAdjointBlock.cutOp_intertwine
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:43:39.401398+00:00
 -- url     : https://prove2.me/theorems/813803ee-af0c-53d8-a541-1944780af25b

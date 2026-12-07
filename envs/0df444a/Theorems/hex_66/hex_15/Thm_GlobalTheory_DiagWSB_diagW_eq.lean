@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_15.Thm_GlobalTheory_DiagWSB_diagW_eq
 -- name    : GlobalTheory.DiagWSB.diagW_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:31:39.964259+00:00
 -- url     : https://prove2.me/theorems/6615a863-9acf-593a-8df4-d78890a0a3b2

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d5.hex_b6.Def_ImpuritySim_Krylov
 -- name    : ImpuritySim_Krylov
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T08:28:00.499047+00:00
 -- url     : https://prove2.me/theorems/d5b67821-5c0a-4acb-99bb-f453af1f8af3
 -- title:

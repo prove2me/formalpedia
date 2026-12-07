@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_bd.Thm_PositivityTheory_AdelicQuotientData_LastRowIntegral_lastRow_UU
 -- name    : PositivityTheory.AdelicQuotientData.LastRowIntegral.lastRow_UU
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:30:05.195579+00:00
 -- url     : https://prove2.me/theorems/edbd17e8-e7a2-5494-8fc6-78057e523460

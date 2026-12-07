@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_4b.Thm_P2M_GlobalTheory_MixedPlane_form_zero__b4a69dbfc5d8
 -- name    : P2M_GlobalTheory_MixedPlane_form_zero__b4a69dbfc5d8
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:17:45.041999+00:00
 -- url     : https://prove2.me/theorems/574bb00e-78bb-5587-baad-8f9c2d00c1aa

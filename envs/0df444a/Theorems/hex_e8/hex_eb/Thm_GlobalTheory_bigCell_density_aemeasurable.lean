@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_eb.Thm_GlobalTheory_bigCell_density_aemeasurable
 -- name    : GlobalTheory.bigCell_density_aemeasurable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T19:12:40.225036+00:00
 -- url     : https://prove2.me/theorems/e8ebca2d-0908-56bc-b972-87b73709b493

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1e.hex_3d.Thm_RobustFcstAgg_proposition_2
 -- name    : RobustFcstAgg.proposition_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:56:13.798436+00:00
 -- url     : https://prove2.me/theorems/1e3d5e78-0bf3-446b-a1f0-d808bbe82e44
 -- title:

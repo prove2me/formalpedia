@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c1.hex_de.Def_BilatMatch_submarket
 -- name    : BilatMatch_submarket
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:08:09.941938+00:00
 -- url     : https://prove2.me/theorems/c1deb1fe-2603-4c68-b03f-d3453431b7bb
 -- title:

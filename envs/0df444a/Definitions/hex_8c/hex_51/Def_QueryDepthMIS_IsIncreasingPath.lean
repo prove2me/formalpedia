@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8c.hex_51.Def_QueryDepthMIS_IsIncreasingPath
 -- name    : QueryDepthMIS_IsIncreasingPath
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T22:25:25.655219+00:00
 -- url     : https://prove2.me/theorems/8c51831d-0f47-4185-8ab5-4caa006e7d25
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_31.hex_c7.Def_MosonyiPetz_blockDim
 -- name    : MosonyiPetz_blockDim
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:44:12.452417+00:00
 -- url     : https://prove2.me/theorems/31c73ec6-ff7e-45db-a1cc-9533d7c0a109
 -- title:

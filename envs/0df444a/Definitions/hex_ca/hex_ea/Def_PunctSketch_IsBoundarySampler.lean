@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ca.hex_ea.Def_PunctSketch_IsBoundarySampler
 -- name    : PunctSketch_IsBoundarySampler
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:44:00.197939+00:00
 -- url     : https://prove2.me/theorems/caea4bd0-788f-42ee-99ce-31b55783ce98
 -- title:

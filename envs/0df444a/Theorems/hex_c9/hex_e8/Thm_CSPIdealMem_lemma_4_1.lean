@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c9.hex_e8.Thm_CSPIdealMem_lemma_4_1
 -- name    : CSPIdealMem.lemma_4_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T08:31:05.964436+00:00
 -- url     : https://prove2.me/theorems/c9e8b2c1-d734-4d6f-bccc-a005f5a99500
 -- title:

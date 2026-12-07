@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8a.hex_3a.Thm_MaskingHardness_Supplement_theorem_1_11
 -- name    : MaskingHardness.Supplement.theorem_1_11
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:33:31.358193+00:00
 -- url     : https://prove2.me/theorems/8a3a8b5e-f3f2-409f-b5be-0e09159e5ee7
 -- title:

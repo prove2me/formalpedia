@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_77.hex_9f.Thm_SupplyRevenue_theorem_1_1
 -- name    : SupplyRevenue.theorem_1_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:48:30.863197+00:00
 -- url     : https://prove2.me/theorems/779f77a6-755f-4837-8f8e-a9c1b0ee5450
 -- title:

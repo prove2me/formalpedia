@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9a.hex_1f.Thm_TetraOT_thm_4_1_correctness
 -- name    : TetraOT.thm_4_1_correctness
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T22:27:21.194624+00:00
 -- url     : https://prove2.me/theorems/9a1f7817-f93f-4886-8e77-6b83d141bf35
 -- title:

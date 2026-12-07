@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_38.hex_7d.Def_CircTrichotomy_Separates
 -- name    : CircTrichotomy_Separates
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:58:39.356704+00:00
 -- url     : https://prove2.me/theorems/387dc32b-22e4-4610-b0b1-b9b8026612b5
 -- title:

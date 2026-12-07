@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_98.hex_90.Def_IntADSat_Supplement_IsStableIsotropicOfOrderI
 -- name    : IntADSat_Supplement_IsStableIsotropicOfOrderI
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:51:20.363948+00:00
 -- url     : https://prove2.me/theorems/9890beb7-6ff2-44f9-b0f0-74cef2d603d6
 -- title:

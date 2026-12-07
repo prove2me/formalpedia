@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0d.hex_50.Def_QueryDepthMIS_ell
 -- name    : QueryDepthMIS_ell
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T22:32:19.581982+00:00
 -- url     : https://prove2.me/theorems/0d503412-6c3b-46c3-b490-512cb136b82b
 -- title:

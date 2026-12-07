@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_20.hex_0d.Thm_TransvectionMixing_lemma_3_1_degree_of_coefficient_map
 -- name    : TransvectionMixing.lemma_3_1_degree_of_coefficient_map
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:19:15.119806+00:00
 -- url     : https://prove2.me/theorems/200dade7-e9a1-4627-abd1-d4bc17f26495
 -- title:

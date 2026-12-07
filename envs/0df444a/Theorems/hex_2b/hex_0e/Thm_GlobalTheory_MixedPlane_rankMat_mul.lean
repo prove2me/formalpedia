@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_0e.Thm_GlobalTheory_MixedPlane_rankMat_mul
 -- name    : GlobalTheory.MixedPlane.rankMat_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:49:23.700367+00:00
 -- url     : https://prove2.me/theorems/2b0ebf6c-4364-5784-a8c6-8a57bf58c3db

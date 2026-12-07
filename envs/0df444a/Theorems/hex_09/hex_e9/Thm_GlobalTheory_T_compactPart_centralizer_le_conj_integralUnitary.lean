@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_e9.Thm_GlobalTheory_T_compactPart_centralizer_le_conj_integralUnitary
 -- name    : GlobalTheory.T.compactPart_centralizer_le_conj_integralUnitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:04:03.559087+00:00
 -- url     : https://prove2.me/theorems/09e9287c-d882-5d2c-8903-32a7c01f5e5b

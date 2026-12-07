@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5e.hex_70.Def_PFRelease_Supplement_gaussMech
 -- name    : PFRelease_Supplement_gaussMech
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T14:42:27.568469+00:00
 -- url     : https://prove2.me/theorems/5e70680a-26a2-4523-b341-5dded639ca1a
 -- title:

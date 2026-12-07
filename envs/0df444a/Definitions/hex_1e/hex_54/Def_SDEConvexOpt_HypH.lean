@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1e.hex_54.Def_SDEConvexOpt_HypH
 -- name    : SDEConvexOpt_HypH
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:25:41.400649+00:00
 -- url     : https://prove2.me/theorems/1e54d93d-ecc1-4bd5-9b80-b3ad53293de7
 -- title:

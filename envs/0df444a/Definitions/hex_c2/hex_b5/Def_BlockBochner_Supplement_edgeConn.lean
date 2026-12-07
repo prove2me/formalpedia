@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c2.hex_b5.Def_BlockBochner_Supplement_edgeConn
 -- name    : BlockBochner_Supplement_edgeConn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:31:47.721195+00:00
 -- url     : https://prove2.me/theorems/c2b53ed8-845a-4a69-956f-0dc7b1589890
 -- title:

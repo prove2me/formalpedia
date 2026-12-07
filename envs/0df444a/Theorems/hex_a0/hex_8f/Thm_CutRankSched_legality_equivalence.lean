@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a0.hex_8f.Thm_CutRankSched_legality_equivalence
 -- name    : CutRankSched.legality_equivalence
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T13:35:32.559516+00:00
 -- url     : https://prove2.me/theorems/a08ffda0-34ad-4f1d-ab29-3490b9a19f83
 -- title:

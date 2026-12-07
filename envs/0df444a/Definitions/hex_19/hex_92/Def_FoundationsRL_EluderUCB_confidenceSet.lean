@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_19.hex_92.Def_FoundationsRL_EluderUCB_confidenceSet
 -- name    : FoundationsRL_EluderUCB_confidenceSet
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:19:39.761983+00:00
 -- url     : https://prove2.me/theorems/1992ea2b-46e0-4e71-bf44-56c5c5c90803
 -- title:

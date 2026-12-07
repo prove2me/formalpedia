@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1b.hex_e5.Def_BlockchainTFM_Properties
 -- name    : BlockchainTFM_Properties
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T14:02:40.328601+00:00
 -- url     : https://prove2.me/theorems/1be546c5-a7c8-43ef-9c0c-f0c584a357bd
 -- title:

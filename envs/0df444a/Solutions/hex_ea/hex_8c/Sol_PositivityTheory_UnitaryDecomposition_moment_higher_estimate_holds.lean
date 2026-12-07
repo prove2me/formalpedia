@@ -1,0 +1,34 @@
+-- Prove2me | solution 1 for PositivityTheory.UnitaryDecomposition.moment_higher_estimate_holds
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-2
+-- created : 2026-12-06T14:54:46.68472+00:00
+-- url     : https://prove2.me/submissions/b3c0edd4-6620-4527-bb35-0e12c40566cc
+
+import Definitions.hex_59.hex_5c.Def_Development_WeilBound_CoreStatements_BranchingTraces_FormTSingle
+import Definitions.hex_08.hex_38.Def_Development_WeilBound_CoreStatements_BranchingTraces_BranchingComatrices_ComatrixWordBound
+import Definitions.hex_71.hex_7b.Def_Development_WeilBound_CoreStatements_BranchingTraces_CasimirDecomposition_UnitaryDecompositionExists
+import Definitions.hex_e1.hex_b8.Def_Development_WeilBound_CoreStatements_OrbitDecayEstimates_CurveDerivativeDecay_KFiniteWordBoundIndefUnitary
+import Definitions.hex_35.hex_9b.Def_Development_WeilBound_RepresentationTheoryGL_HolomorphicDiscreteSeries_SchurEigenProjections_BigProjP
+import Definitions.hex_3d.hex_73.Def_Development_WeilBound_RepresentationTheoryGL_HolomorphicDiscreteSeries_SchurEigenProjections_HolomorphicMoments_MomentHigherEstimateHolds
+import Theorems.hex_e6.hex_ea.Thm_PositivityTheory_UnitaryDecomposition_momentHeA_of
+import Theorems.hex_10.hex_f6.Thm_CompanionTheory_Lime_T3_kFiniteWordBound_indefUnitary
+import Theorems.hex_df.hex_a8.Thm_PositivityTheory_UnitaryDecomposition_Com_comatrix_word_bound
+import Theorems.hex_51.hex_ce.Thm_PositivityTheory_UnitaryDecomposition_DecB_unitary_decomposition_exists
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open MeasureTheory Matrix Finset
+open scoped InnerProductSpace ENNReal ComplexConjugate
+open PositivityTheory PositivityTheory.UnitaryDecomposition
+open Formalism.REAL Formalism.MainNotions.S Formalism.MainNotions.BridgeCSchur CompanionTheory.D.Upq.Sm
+namespace PositivityTheory.UnitaryDecomposition
+theorem _root_.solution : MomentHeA := momentHeA_of DecB.unitary_decomposition_exists Com.comatrix_word_bound CompanionTheory.Lime.T3.kFiniteWordBound_indefUnitary
+end PositivityTheory.UnitaryDecomposition

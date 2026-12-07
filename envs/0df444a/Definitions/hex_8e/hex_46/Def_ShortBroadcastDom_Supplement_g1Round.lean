@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8e.hex_46.Def_ShortBroadcastDom_Supplement_g1Round
 -- name    : ShortBroadcastDom_Supplement_g1Round
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T23:40:50.198684+00:00
 -- url     : https://prove2.me/theorems/8e46b536-6f05-41ac-90c6-60c68663401b
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c6.hex_f4.Thm_RandOrderCSP_lemma_10_5
 -- name    : RandOrderCSP.lemma_10_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:09:59.906847+00:00
 -- url     : https://prove2.me/theorems/c6f4c575-45aa-4221-808f-a709b24b91a0
 -- title:

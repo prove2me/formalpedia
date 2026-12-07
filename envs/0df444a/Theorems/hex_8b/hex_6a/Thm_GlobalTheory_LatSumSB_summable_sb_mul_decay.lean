@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_6a.Thm_GlobalTheory_LatSumSB_summable_sb_mul_decay
 -- name    : GlobalTheory.LatSumSB.summable_sb_mul_decay
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:44:31.424498+00:00
 -- url     : https://prove2.me/theorems/8b6a7774-c921-51e2-be1f-396681dc72b4

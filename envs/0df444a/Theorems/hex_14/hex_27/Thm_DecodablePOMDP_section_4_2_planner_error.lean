@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_14.hex_27.Thm_DecodablePOMDP_section_4_2_planner_error
 -- name    : DecodablePOMDP.section_4_2_planner_error
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:29:12.43632+00:00
 -- url     : https://prove2.me/theorems/14274b11-d83a-4bd4-a5cc-1372da7868e4
 -- title:

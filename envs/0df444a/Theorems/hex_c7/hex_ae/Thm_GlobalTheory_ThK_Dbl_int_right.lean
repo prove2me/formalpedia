@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_ae.Thm_GlobalTheory_ThK_Dbl_int_right
 -- name    : GlobalTheory.ThK.Dbl.int_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:18:30.2922+00:00
 -- url     : https://prove2.me/theorems/c7ae9acb-7eae-586a-831c-c0d3028d083d

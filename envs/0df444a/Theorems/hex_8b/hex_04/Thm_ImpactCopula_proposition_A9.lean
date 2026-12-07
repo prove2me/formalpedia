@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8b.hex_04.Thm_ImpactCopula_proposition_A9
 -- name    : ImpactCopula.proposition_A9
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:55:45.532596+00:00
 -- url     : https://prove2.me/theorems/8b04c585-54a2-457f-8648-4a167498aa8a
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_e4.Thm_GlobalTheory_SeriesInstall_latI_span
 -- name    : GlobalTheory.SeriesInstall.latI_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:57:43.181117+00:00
 -- url     : https://prove2.me/theorems/7be4137c-62ac-56f7-aa93-bcdbe7529cd3

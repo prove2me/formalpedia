@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b6.hex_28.Def_LCPlanarSteiner_Window_IsTree
 -- name    : LCPlanarSteiner_Window_IsTree
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T17:04:24.797548+00:00
 -- url     : https://prove2.me/theorems/b6280c4b-5945-4983-b9bf-b3a5dd211ec2
 -- title:

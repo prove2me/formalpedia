@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c3.hex_a8.Def_SigRoute_Supplement_ArmComplete
 -- name    : SigRoute_Supplement_ArmComplete
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:58:51.354193+00:00
 -- url     : https://prove2.me/theorems/c3a89646-a616-4a6d-ad1a-4238cac370f7
 -- title:

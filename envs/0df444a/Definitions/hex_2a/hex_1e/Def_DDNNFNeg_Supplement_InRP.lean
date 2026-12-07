@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2a.hex_1e.Def_DDNNFNeg_Supplement_InRP
 -- name    : DDNNFNeg_Supplement_InRP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T21:47:19.867776+00:00
 -- url     : https://prove2.me/theorems/2a1e0efa-c7c3-4d20-82e0-4e866ba107fd
 -- title:

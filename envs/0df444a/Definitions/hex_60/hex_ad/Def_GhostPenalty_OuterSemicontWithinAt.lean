@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_60.hex_ad.Def_GhostPenalty_OuterSemicontWithinAt
 -- name    : GhostPenalty_OuterSemicontWithinAt
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:34:02.903416+00:00
 -- url     : https://prove2.me/theorems/60ad5aa0-e9ec-4e12-a0f6-a32918a16a8c
 -- title:

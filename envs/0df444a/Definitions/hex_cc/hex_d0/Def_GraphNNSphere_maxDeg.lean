@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cc.hex_d0.Def_GraphNNSphere_maxDeg
 -- name    : GraphNNSphere_maxDeg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:38:10.491991+00:00
 -- url     : https://prove2.me/theorems/ccd0b764-0896-438b-a7a3-71328e536533
 -- title:

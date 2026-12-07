@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_5d.Thm_GlobalTheory_NoRatCurve_maps_from_open_line_const
 -- name    : GlobalTheory.NoRatCurve.maps_from_open_line_const
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:48:31.379988+00:00
 -- url     : https://prove2.me/theorems/595d554c-4175-5989-8641-fd552ca904b0

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_77.hex_f5.Thm_UnionVolEst_lemma_12
 -- name    : UnionVolEst.lemma_12
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T08:05:57.852196+00:00
 -- url     : https://prove2.me/theorems/77f52cc1-5635-47b8-ad4a-5a2471342dc5
 -- title:

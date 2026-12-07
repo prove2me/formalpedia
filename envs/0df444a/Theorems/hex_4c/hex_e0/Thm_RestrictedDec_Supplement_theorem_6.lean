@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4c.hex_e0.Thm_RestrictedDec_Supplement_theorem_6
 -- name    : RestrictedDec.Supplement.theorem_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T13:39:36.694473+00:00
 -- url     : https://prove2.me/theorems/4ce05ed7-a7f2-4c42-af9a-697e10277c64
 -- title:

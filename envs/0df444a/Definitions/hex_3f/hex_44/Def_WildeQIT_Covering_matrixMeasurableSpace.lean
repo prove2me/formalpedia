@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3f.hex_44.Def_WildeQIT_Covering_matrixMeasurableSpace
 -- name    : WildeQIT_Covering_matrixMeasurableSpace
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T18:35:49.222821+00:00
 -- url     : https://prove2.me/theorems/3f44358c-9b3a-4d76-b409-0e830f874afc
 -- title:

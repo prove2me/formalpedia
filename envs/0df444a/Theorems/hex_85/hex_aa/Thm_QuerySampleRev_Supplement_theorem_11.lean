@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_85.hex_aa.Thm_QuerySampleRev_Supplement_theorem_11
 -- name    : QuerySampleRev.Supplement.theorem_11
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:20:04.473961+00:00
 -- url     : https://prove2.me/theorems/85aa39c2-340f-4162-985f-8c74555d1ea2
 -- title:

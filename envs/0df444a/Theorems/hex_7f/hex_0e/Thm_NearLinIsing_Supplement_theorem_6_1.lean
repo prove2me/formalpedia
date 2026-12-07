@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7f.hex_0e.Thm_NearLinIsing_Supplement_theorem_6_1
 -- name    : NearLinIsing.Supplement.theorem_6_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:40:31.757124+00:00
 -- url     : https://prove2.me/theorems/7f0e2f59-009f-4815-934a-66e877b37a9c
 -- title:

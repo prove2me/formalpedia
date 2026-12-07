@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_60.hex_1a.Thm_GradSuffice_theorem_4
 -- name    : GradSuffice.theorem_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:23:20.705925+00:00
 -- url     : https://prove2.me/theorems/601a4331-08bb-4a66-bc37-eae6d484fbcc
 -- title:

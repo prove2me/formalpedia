@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_95.Thm_PositivityTheory_AdelicQuotientData_PKEq1_law_nonneg
 -- name    : PositivityTheory.AdelicQuotientData.PKEq1.law_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:29:28.939377+00:00
 -- url     : https://prove2.me/theorems/f095bdb2-8e3e-56e4-af3a-44e1d48e809e

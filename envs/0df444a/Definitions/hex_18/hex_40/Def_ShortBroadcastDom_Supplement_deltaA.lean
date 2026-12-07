@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_18.hex_40.Def_ShortBroadcastDom_Supplement_deltaA
 -- name    : ShortBroadcastDom_Supplement_deltaA
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T23:38:51.463846+00:00
 -- url     : https://prove2.me/theorems/18409b2f-e0a1-4d33-912d-cf781ee6b033
 -- title:

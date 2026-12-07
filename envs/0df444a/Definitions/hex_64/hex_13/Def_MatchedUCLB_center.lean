@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_64.hex_13.Def_MatchedUCLB_center
 -- name    : MatchedUCLB_center
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:28:26.476197+00:00
 -- url     : https://prove2.me/theorems/6413afa9-dd8d-4ee3-8133-25701a30f377
 -- title:

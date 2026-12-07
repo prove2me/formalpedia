@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_30.Thm_GlobalTheory_CompanionTheory_GE_TwGen_exists_alg_of_twSecs
 -- name    : GlobalTheory.CompanionTheory.GE.TwGen.exists_alg_of_twSecs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T20:17:10.113325+00:00
 -- url     : https://prove2.me/theorems/3e309746-cad7-5450-88fa-c9471316519f

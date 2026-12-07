@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_7e.Thm_GlobalTheory_ThetaLinePure_evI_mul
 -- name    : GlobalTheory.ThetaLinePure.evI_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:17:10.001218+00:00
 -- url     : https://prove2.me/theorems/db7e0c5e-8218-5138-9134-4bb9ba47ff95

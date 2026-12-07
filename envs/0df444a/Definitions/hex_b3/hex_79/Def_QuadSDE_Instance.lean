@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b3.hex_79.Def_QuadSDE_Instance
 -- name    : QuadSDE_Instance
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:15:22.597543+00:00
 -- url     : https://prove2.me/theorems/b37978f1-9329-41c3-9d88-ad0b26f22631
 -- title:

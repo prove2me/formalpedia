@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f6.hex_97.Def_FewInnerTSP_RetainedGaps
 -- name    : FewInnerTSP_RetainedGaps
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:25:12.245544+00:00
 -- url     : https://prove2.me/theorems/f697c99d-bfa5-4adb-9cc2-42c1071af4eb
 -- title:

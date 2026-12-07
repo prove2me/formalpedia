@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_32.hex_2e.Def_LCPlanarSteiner_RootData
 -- name    : LCPlanarSteiner_RootData
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T17:05:32.458613+00:00
 -- url     : https://prove2.me/theorems/322ed40e-7088-4ef0-8115-d7076585ac7c
 -- title:

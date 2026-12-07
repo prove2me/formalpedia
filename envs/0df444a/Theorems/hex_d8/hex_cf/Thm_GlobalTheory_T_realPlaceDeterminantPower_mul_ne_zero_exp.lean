@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_cf.Thm_GlobalTheory_T_realPlaceDeterminantPower_mul_ne_zero_exp
 -- name    : GlobalTheory.T.realPlaceDeterminantPower_mul_ne_zero_exp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:09:23.34585+00:00
 -- url     : https://prove2.me/theorems/d8cfb521-45f3-5053-b66f-e515c39d2c4f

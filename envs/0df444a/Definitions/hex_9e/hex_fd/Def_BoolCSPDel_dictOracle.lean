@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9e.hex_fd.Def_BoolCSPDel_dictOracle
 -- name    : BoolCSPDel_dictOracle
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T15:57:20.507381+00:00
 -- url     : https://prove2.me/theorems/9efd3bfd-3f17-41c9-bda2-0387df042f54
 -- title:

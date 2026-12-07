@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_46.hex_bc.Def_IntConeFPT_Instance
 -- name    : IntConeFPT_Instance
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:39:30.443231+00:00
 -- url     : https://prove2.me/theorems/46bc6212-3964-4fcc-af59-181af8835d43
 -- title:

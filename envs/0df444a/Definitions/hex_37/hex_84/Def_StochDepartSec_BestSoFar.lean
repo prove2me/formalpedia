@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_37.hex_84.Def_StochDepartSec_BestSoFar
 -- name    : StochDepartSec_BestSoFar
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:56:12.753821+00:00
 -- url     : https://prove2.me/theorems/37845ea9-8f2a-4da3-862e-12c241b9aa7a
 -- title:

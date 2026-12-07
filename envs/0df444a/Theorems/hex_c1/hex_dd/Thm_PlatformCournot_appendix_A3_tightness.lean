@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c1.hex_dd.Thm_PlatformCournot_appendix_A3_tightness
 -- name    : PlatformCournot.appendix_A3_tightness
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:27:54.526668+00:00
 -- url     : https://prove2.me/theorems/c1dda54d-bfa7-4d75-85ce-c146596a583c
 -- title:

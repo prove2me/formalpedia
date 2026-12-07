@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2f.hex_77.Def_MetricMinTest_IsUltrametric
 -- name    : MetricMinTest_IsUltrametric
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:05:52.549383+00:00
 -- url     : https://prove2.me/theorems/2f77a2ea-c17f-4252-bf02-71da4a743a53
 -- title:

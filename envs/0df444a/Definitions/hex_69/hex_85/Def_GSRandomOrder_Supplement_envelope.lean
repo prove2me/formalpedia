@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_69.hex_85.Def_GSRandomOrder_Supplement_envelope
 -- name    : GSRandomOrder_Supplement_envelope
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:06:58.730756+00:00
 -- url     : https://prove2.me/theorems/69858ac2-bfd3-497c-8c57-3a6bbd33a388
 -- title:

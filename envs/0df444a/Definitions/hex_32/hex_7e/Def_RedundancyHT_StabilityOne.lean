@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_32.hex_7e.Def_RedundancyHT_StabilityOne
 -- name    : RedundancyHT_StabilityOne
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:26:08.458059+00:00
 -- url     : https://prove2.me/theorems/327efc44-d3b2-4b19-97b5-75e6bf67a30b
 -- title:

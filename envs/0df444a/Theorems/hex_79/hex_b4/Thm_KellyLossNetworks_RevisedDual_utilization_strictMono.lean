@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_b4.Thm_KellyLossNetworks_RevisedDual_utilization_strictMono
 -- name    : KellyLossNetworks.RevisedDual.utilization_strictMono
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-06T11:08:58.051023+00:00
 -- url     : https://prove2.me/theorems/79b42c85-596d-4b67-9c8e-809a434b53a1

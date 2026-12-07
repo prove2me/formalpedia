@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5b.hex_2b.Def_HoneycombCodes_lamProfile
 -- name    : HoneycombCodes_lamProfile
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T22:26:40.591628+00:00
 -- url     : https://prove2.me/theorems/5b2bc5b1-9994-4171-abd2-639783bffe2f
 -- title:

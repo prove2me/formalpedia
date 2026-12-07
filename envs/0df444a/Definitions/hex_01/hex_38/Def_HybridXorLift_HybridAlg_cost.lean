@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_01.hex_38.Def_HybridXorLift_HybridAlg_cost
 -- name    : HybridXorLift_HybridAlg_cost
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:13:27.060714+00:00
 -- url     : https://prove2.me/theorems/01382d4a-532b-4d01-bcfe-21d37bb1e400
 -- title:

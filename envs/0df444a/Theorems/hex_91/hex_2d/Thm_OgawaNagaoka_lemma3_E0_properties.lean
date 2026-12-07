@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_91.hex_2d.Thm_OgawaNagaoka_lemma3_E0_properties
 -- name    : OgawaNagaoka.lemma3_E0_properties
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T15:26:16.043212+00:00
 -- url     : https://prove2.me/theorems/912dac77-a822-411f-b60d-89700af38d71
 -- title:

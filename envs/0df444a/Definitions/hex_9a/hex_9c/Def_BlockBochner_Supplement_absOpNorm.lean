@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9a.hex_9c.Def_BlockBochner_Supplement_absOpNorm
 -- name    : BlockBochner_Supplement_absOpNorm
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:28:25.472456+00:00
 -- url     : https://prove2.me/theorems/9a9c7005-2135-443f-bb66-10c622ff21be
 -- title:

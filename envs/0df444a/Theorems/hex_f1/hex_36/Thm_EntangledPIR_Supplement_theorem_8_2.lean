@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f1.hex_36.Thm_EntangledPIR_Supplement_theorem_8_2
 -- name    : EntangledPIR.Supplement.theorem_8_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:29:16.950464+00:00
 -- url     : https://prove2.me/theorems/f13673cc-1068-4ddd-9b7f-74be8596a2e8
 -- title:

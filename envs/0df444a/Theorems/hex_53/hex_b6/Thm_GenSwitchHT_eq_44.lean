@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_53.hex_b6.Thm_GenSwitchHT_eq_44
 -- name    : GenSwitchHT.eq_44
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:20:56.362751+00:00
 -- url     : https://prove2.me/theorems/53b68e64-a03c-4572-b637-f3f25ea10278
 -- title:

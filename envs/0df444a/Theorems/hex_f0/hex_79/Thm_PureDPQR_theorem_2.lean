@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f0.hex_79.Thm_PureDPQR_theorem_2
 -- name    : PureDPQR.theorem_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T08:00:43.063436+00:00
 -- url     : https://prove2.me/theorems/f079603c-d825-4a5b-a150-13b4ab163df7
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9f.hex_47.Def_IrrevAccess_Supplement_divD
 -- name    : IrrevAccess_Supplement_divD
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:56:54.477718+00:00
 -- url     : https://prove2.me/theorems/9f47da2d-cb33-4318-8fde-43f82f54260d
 -- title:

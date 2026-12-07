@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_24.hex_c5.Def_MatrixLeeSidford_Bdir
 -- name    : MatrixLeeSidford_Bdir
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:32:00.871953+00:00
 -- url     : https://prove2.me/theorems/24c5422e-00ac-49f9-ae2e-62f905410490
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_05.hex_ed.Def_BinaryQueryLB_slope
 -- name    : BinaryQueryLB_slope
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:44:31.665544+00:00
 -- url     : https://prove2.me/theorems/05eddddc-42c4-4bbf-829d-566093e8c2f0
 -- title:

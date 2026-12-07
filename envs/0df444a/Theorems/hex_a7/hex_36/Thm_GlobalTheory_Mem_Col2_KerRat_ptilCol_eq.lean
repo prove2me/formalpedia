@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_36.Thm_GlobalTheory_Mem_Col2_KerRat_ptilCol_eq
 -- name    : GlobalTheory.Mem.Col2.KerRat.ptilCol_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:48:19.371767+00:00
 -- url     : https://prove2.me/theorems/a736238e-4a55-580e-8fa9-168c43cfd94e

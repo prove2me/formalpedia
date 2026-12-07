@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0b.hex_a6.Def_MinrankTW_joinConv
 -- name    : MinrankTW_joinConv
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:32:51.630305+00:00
 -- url     : https://prove2.me/theorems/0ba62890-8fb2-47f0-87ca-7bf087dc3ad8
 -- title:

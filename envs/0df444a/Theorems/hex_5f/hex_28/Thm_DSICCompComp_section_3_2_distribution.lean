@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5f.hex_28.Thm_DSICCompComp_section_3_2_distribution
 -- name    : DSICCompComp.section_3_2_distribution
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T13:30:47.808314+00:00
 -- url     : https://prove2.me/theorems/5f2814e0-6fb7-4d4d-8e8e-9a2558d36c47
 -- title:

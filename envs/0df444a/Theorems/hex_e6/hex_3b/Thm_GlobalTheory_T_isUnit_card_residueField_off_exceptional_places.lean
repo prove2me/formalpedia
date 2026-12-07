@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_3b.Thm_GlobalTheory_T_isUnit_card_residueField_off_exceptional_places
 -- name    : GlobalTheory.T.isUnit_card_residueField_off_exceptional_places
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:07:32.457744+00:00
 -- url     : https://prove2.me/theorems/e63bfccd-a7a8-524d-bb37-2d8a0ef85e85

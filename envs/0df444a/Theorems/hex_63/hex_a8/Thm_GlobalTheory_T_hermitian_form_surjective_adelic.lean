@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_a8.Thm_GlobalTheory_T_hermitian_form_surjective_adelic
 -- name    : GlobalTheory.T.hermitian_form_surjective_adelic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:07:07.347243+00:00
 -- url     : https://prove2.me/theorems/63a8351d-70d3-512c-a7ff-b6ed8d43db8f

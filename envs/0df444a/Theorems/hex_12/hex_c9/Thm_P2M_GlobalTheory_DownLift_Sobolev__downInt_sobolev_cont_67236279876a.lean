@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_c9.Thm_P2M_GlobalTheory_DownLift_Sobolev__downInt_sobolev_cont_67236279876a
 -- name    : P2M_GlobalTheory_DownLift_Sobolev__downInt_sobolev_cont_67236279876a
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:24:39.221792+00:00
 -- url     : https://prove2.me/theorems/12c98027-f587-5208-b936-1bb0b7f7583d

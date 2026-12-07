@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_da.hex_ec.Thm_InflMaxAdapt_eq_4
 -- name    : InflMaxAdapt.eq_4
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T16:34:27.563311+00:00
 -- url     : https://prove2.me/theorems/daec8e61-e821-4cf5-8c1b-504896184b44
 -- title:

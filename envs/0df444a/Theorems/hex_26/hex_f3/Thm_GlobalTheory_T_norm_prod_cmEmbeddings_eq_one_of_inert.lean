@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_f3.Thm_GlobalTheory_T_norm_prod_cmEmbeddings_eq_one_of_inert
 -- name    : GlobalTheory.T.norm_prod_cmEmbeddings_eq_one_of_inert
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T19:11:58.357025+00:00
 -- url     : https://prove2.me/theorems/26f3c9cd-832b-5031-a17a-9219fc0cf6bd

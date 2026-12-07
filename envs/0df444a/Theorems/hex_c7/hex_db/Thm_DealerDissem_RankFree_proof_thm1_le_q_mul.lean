@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_db.Thm_DealerDissem_RankFree_proof_thm1_le_q_mul
 -- name    : DealerDissem.RankFree.proof_thm1_le_q_mul
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-21T05:02:20.321495+00:00
 -- url     : https://prove2.me/theorems/c7dbfd94-22aa-46f4-9d56-dca3c49e136a

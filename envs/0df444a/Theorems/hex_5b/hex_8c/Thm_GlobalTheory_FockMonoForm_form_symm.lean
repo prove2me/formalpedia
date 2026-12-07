@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_8c.Thm_GlobalTheory_FockMonoForm_form_symm
 -- name    : GlobalTheory.FockMonoForm.form_symm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:35:51.806462+00:00
 -- url     : https://prove2.me/theorems/5b8cd157-9e32-5922-8ded-02e14578ec9b

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d1.hex_02.Def_MPBSelect_Problem_Xi
 -- name    : MPBSelect_Problem_Xi
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:26:18.004779+00:00
 -- url     : https://prove2.me/theorems/d102401a-49ae-449c-bdd7-b94b528c739a
 -- title:

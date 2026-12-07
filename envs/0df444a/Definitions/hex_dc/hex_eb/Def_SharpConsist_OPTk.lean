@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_dc.hex_eb.Def_SharpConsist_OPTk
 -- name    : SharpConsist_OPTk
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:09:33.557724+00:00
 -- url     : https://prove2.me/theorems/dcebe606-6e6a-4ca9-aca5-34b853debcab
 -- title:

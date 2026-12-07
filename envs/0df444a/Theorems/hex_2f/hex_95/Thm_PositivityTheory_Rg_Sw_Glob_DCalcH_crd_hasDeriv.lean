@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_95.Thm_PositivityTheory_Rg_Sw_Glob_DCalcH_crd_hasDeriv
 -- name    : PositivityTheory.Rg.Sw.Glob.DCalcH.crd_hasDeriv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:31:48.84602+00:00
 -- url     : https://prove2.me/theorems/2f958ec3-b842-5577-8588-e30abc319046

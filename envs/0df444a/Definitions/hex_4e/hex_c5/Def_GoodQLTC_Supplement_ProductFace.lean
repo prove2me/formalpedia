@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4e.hex_c5.Def_GoodQLTC_Supplement_ProductFace
 -- name    : GoodQLTC_Supplement_ProductFace
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:59:31.363642+00:00
 -- url     : https://prove2.me/theorems/4ec552c2-55dc-46ef-916a-632d7d1c741b
 -- title:

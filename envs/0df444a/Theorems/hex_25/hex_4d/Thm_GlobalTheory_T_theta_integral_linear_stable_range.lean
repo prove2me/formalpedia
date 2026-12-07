@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_4d.Thm_GlobalTheory_T_theta_integral_linear_stable_range
 -- name    : GlobalTheory.T.theta_integral_linear_stable_range
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:10:18.95389+00:00
 -- url     : https://prove2.me/theorems/254d33b2-f41a-59d3-94e4-7eac7fefa7ec

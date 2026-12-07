@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f9.hex_10.Def_OgawaNagaoka_traceGallager
 -- name    : OgawaNagaoka_traceGallager
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T15:23:15.861455+00:00
 -- url     : https://prove2.me/theorems/f910bcee-0676-4741-a1be-a83f3d5224cc
 -- title:

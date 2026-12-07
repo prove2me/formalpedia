@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_e1.Thm_GlobalTheory_LeviTorusExists_levi_torus_exists
 -- name    : GlobalTheory.LeviTorusExists.levi_torus_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:46:05.249176+00:00
 -- url     : https://prove2.me/theorems/26e15b35-aeb6-5771-affa-01ba71708d1f

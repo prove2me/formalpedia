@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_51.Thm_QPurityAmp_Choi_feasible_rows_ordered
 -- name    : QPurityAmp.Choi.feasible_rows_ordered
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-22T02:31:32.012979+00:00
 -- url     : https://prove2.me/theorems/f351dc63-9268-441e-a4f5-6d1ff2be49e2

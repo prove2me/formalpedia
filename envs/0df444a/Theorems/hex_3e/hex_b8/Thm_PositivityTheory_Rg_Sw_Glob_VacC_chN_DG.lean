@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_b8.Thm_PositivityTheory_Rg_Sw_Glob_VacC_chN_DG
 -- name    : PositivityTheory.Rg.Sw.Glob.VacC.chN_DG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:43:52.776375+00:00
 -- url     : https://prove2.me/theorems/3eb8b365-28f1-5905-8ffb-787f90915f48

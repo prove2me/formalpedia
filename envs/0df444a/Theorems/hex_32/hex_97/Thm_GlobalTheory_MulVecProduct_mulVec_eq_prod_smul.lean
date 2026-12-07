@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_97.Thm_GlobalTheory_MulVecProduct_mulVec_eq_prod_smul
 -- name    : GlobalTheory.MulVecProduct.mulVec_eq_prod_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:49:09.511564+00:00
 -- url     : https://prove2.me/theorems/3297267b-a25b-59ac-ac4f-00b746f1157b

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7b.hex_10.Def_QMAvsQCIP_qqAccept
 -- name    : QMAvsQCIP_qqAccept
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T02:46:45.927248+00:00
 -- url     : https://prove2.me/theorems/7b109147-6cc4-41ef-bb70-12f95025d955
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_04.Thm_GlobalTheory_SpecFac_vecAt_specLoc
 -- name    : GlobalTheory.SpecFac.vecAt_specLoc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:59:32.421587+00:00
 -- url     : https://prove2.me/theorems/2d04ffaf-40f6-5f19-8f01-a30f5e553443

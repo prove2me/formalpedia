@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_d2.Thm_GlobalTheory_TowU_UnipOp_quad_dbl
 -- name    : GlobalTheory.TowU.UnipOp.quad_dbl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:17:46.295954+00:00
 -- url     : https://prove2.me/theorems/29d2455c-6e08-5461-be58-a4c20b130b6f

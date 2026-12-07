@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ca.hex_1b.Def_TimeScaleAvg_IsPerturbedSDSolution
 -- name    : TimeScaleAvg_IsPerturbedSDSolution
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:08:51.549504+00:00
 -- url     : https://prove2.me/theorems/ca1b8705-9ca9-4b7d-b821-bceea4d59fe1
 -- title:

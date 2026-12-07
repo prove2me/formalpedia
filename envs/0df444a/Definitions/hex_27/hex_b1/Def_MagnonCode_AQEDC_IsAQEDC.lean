@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_27.hex_b1.Def_MagnonCode_AQEDC_IsAQEDC
 -- name    : MagnonCode_AQEDC_IsAQEDC
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:40:11.169315+00:00
 -- url     : https://prove2.me/theorems/27b1c81e-468f-42d6-ab0b-8a62a1a49847
 -- title:

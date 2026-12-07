@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_03.hex_45.Def_UnbiasedTimeAvg_drivenChain
 -- name    : UnbiasedTimeAvg_drivenChain
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:18:37.523078+00:00
 -- url     : https://prove2.me/theorems/0345becd-916f-449a-a9b4-a3bd002c2fa5
 -- title:

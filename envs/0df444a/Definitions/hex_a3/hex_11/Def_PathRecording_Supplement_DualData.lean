@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a3.hex_11.Def_PathRecording_Supplement_DualData
 -- name    : PathRecording_Supplement_DualData
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:29:29.800897+00:00
 -- url     : https://prove2.me/theorems/a3114c6a-aba6-4904-9e9b-19fddabbc578
 -- title:

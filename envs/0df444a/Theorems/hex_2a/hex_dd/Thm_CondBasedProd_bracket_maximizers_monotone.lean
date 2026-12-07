@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2a.hex_dd.Thm_CondBasedProd_bracket_maximizers_monotone
 -- name    : CondBasedProd.bracket_maximizers_monotone
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:32:43.909947+00:00
 -- url     : https://prove2.me/theorems/2adde2fa-aee6-485e-b9e2-b5902b2f990f
 -- title:

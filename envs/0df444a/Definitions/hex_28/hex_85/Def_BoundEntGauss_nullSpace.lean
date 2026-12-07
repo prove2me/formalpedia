@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_28.hex_85.Def_BoundEntGauss_nullSpace
 -- name    : BoundEntGauss_nullSpace
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:47:59.760846+00:00
 -- url     : https://prove2.me/theorems/28853a62-ff8b-4e2e-8c2c-d2e4dc857c1c
 -- title:

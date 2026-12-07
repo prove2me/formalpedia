@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ac.hex_1b.Thm_DynChoiceJEO_Supplement_theorem_4
 -- name    : DynChoiceJEO.Supplement.theorem_4
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-27T02:14:15.512053+00:00
 -- url     : https://prove2.me/theorems/ac1bbe62-ac98-49f5-9484-f08bc81f5bfe
 -- title:

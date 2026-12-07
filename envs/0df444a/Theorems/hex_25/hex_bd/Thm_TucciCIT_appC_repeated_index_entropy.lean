@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_25.hex_bd.Thm_TucciCIT_appC_repeated_index_entropy
 -- name    : TucciCIT.appC_repeated_index_entropy
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:28:36.825983+00:00
 -- url     : https://prove2.me/theorems/25bd172f-e939-44cf-8ffb-658ee52f98bf
 -- title:

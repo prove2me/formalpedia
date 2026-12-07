@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_89.hex_d0.Thm_FoundationsRL_EluderUCB_proposition_12
 -- name    : FoundationsRL.EluderUCB.proposition_12
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:23:35.231026+00:00
 -- url     : https://prove2.me/theorems/89d09370-fa68-4465-b3c9-a0802caa1eae
 -- title:

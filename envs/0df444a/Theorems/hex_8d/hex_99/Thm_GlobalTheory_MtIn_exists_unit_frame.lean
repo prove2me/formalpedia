@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_99.Thm_GlobalTheory_MtIn_exists_unit_frame
 -- name    : GlobalTheory.MtIn.exists_unit_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T20:46:53.808577+00:00
 -- url     : https://prove2.me/theorems/8d99a525-2326-5293-8587-c5d6250b21e5

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_56.hex_98.Thm_BundleGerbeStable_proposition_3_2
 -- name    : BundleGerbeStable.proposition_3_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:49:54.16705+00:00
 -- url     : https://prove2.me/theorems/5698baa3-e5aa-4fd1-9044-fd0846c63694
 -- title:

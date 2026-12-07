@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_30.hex_ef.Def_CompositeSAA_StandingAssumptions
 -- name    : CompositeSAA_StandingAssumptions
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:35:07.593614+00:00
 -- url     : https://prove2.me/theorems/30efae38-fcae-4f65-85d4-c16aa019f492
 -- title:

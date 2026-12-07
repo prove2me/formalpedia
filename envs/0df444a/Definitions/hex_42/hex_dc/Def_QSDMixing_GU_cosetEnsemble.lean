@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_42.hex_dc.Def_QSDMixing_GU_cosetEnsemble
 -- name    : QSDMixing_GU_cosetEnsemble
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:53:01.204382+00:00
 -- url     : https://prove2.me/theorems/42dcfc6b-e240-459f-a711-ba9a60854709
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ec.hex_77.Def_GnpColoring_cavityProb
 -- name    : GnpColoring_cavityProb
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:31:49.039028+00:00
 -- url     : https://prove2.me/theorems/ec779ba5-1859-4e0d-ade9-9336058862fc
 -- title:

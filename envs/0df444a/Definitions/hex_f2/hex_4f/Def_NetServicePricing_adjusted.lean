@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f2.hex_4f.Def_NetServicePricing_adjusted
 -- name    : NetServicePricing_adjusted
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:36:12.164453+00:00
 -- url     : https://prove2.me/theorems/f24fe8d8-265f-4d68-b90f-4cb8ec951cdb
 -- title:

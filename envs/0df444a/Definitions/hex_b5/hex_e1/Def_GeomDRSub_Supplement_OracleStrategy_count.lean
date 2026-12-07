@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b5.hex_e1.Def_GeomDRSub_Supplement_OracleStrategy_count
 -- name    : GeomDRSub_Supplement_OracleStrategy_count
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T18:40:03.794036+00:00
 -- url     : https://prove2.me/theorems/b5e110bd-ddd7-4705-9e7c-f41dcc530064
 -- title:

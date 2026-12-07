@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ca.hex_36.Def_BauerleRiederMDP_LPDuality_GridScheme
 -- name    : BauerleRiederMDP_LPDuality_GridScheme
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:29:03.4683+00:00
 -- url     : https://prove2.me/theorems/ca36ea1c-3e29-4e2b-9f8d-86cd35bd9cad
 -- title:

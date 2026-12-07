@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_49.hex_b2.Def_MetricMinTest_RoundTester_cost
 -- name    : MetricMinTest_RoundTester_cost
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:06:25.88178+00:00
 -- url     : https://prove2.me/theorems/49b2b73e-e0c8-4709-b812-03e5816c5130
 -- title:

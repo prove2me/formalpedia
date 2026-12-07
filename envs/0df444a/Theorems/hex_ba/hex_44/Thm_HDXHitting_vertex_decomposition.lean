@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ba.hex_44.Thm_HDXHitting_vertex_decomposition
 -- name    : HDXHitting.vertex_decomposition
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:57:41.320889+00:00
 -- url     : https://prove2.me/theorems/ba446174-784d-4ebc-8ed9-732dfcfea7e7
 -- title:

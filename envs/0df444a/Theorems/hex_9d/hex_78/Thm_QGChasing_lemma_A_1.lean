@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9d.hex_78.Thm_QGChasing_lemma_A_1
 -- name    : QGChasing.lemma_A_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:25:24.678842+00:00
 -- url     : https://prove2.me/theorems/9d78c57c-5773-4053-a2d9-ff74299e006e
 -- title:

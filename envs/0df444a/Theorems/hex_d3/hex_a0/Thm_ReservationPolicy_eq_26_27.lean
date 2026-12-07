@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d3.hex_a0.Thm_ReservationPolicy_eq_26_27
 -- name    : ReservationPolicy.eq_26_27
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T20:25:54.70788+00:00
 -- url     : https://prove2.me/theorems/d3a09867-bf0b-4e97-97c7-418aaa9a3ebb
 -- title:

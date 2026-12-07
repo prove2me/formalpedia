@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0b.hex_e3.Def_DRSub4633_zCross
 -- name    : DRSub4633_zCross
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:05:00.620704+00:00
 -- url     : https://prove2.me/theorems/0be3f0af-bba2-47ec-b9ee-09be9b779214
 -- title:

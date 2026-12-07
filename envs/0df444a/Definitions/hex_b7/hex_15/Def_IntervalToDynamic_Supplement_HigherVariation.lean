@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b7.hex_15.Def_IntervalToDynamic_Supplement_HigherVariation
 -- name    : IntervalToDynamic_Supplement_HigherVariation
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T01:36:15.354414+00:00
 -- url     : https://prove2.me/theorems/b715df07-7800-4d84-bdf7-9cf65f0f3ffb
 -- title:

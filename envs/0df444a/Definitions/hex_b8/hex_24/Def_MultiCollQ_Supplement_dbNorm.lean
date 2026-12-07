@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b8.hex_24.Def_MultiCollQ_Supplement_dbNorm
 -- name    : MultiCollQ_Supplement_dbNorm
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T10:57:44.213704+00:00
 -- url     : https://prove2.me/theorems/b8246f3e-1f6a-4d20-9bc4-2770496d58b8
 -- title:

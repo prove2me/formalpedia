@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_41.hex_45.Thm_RobersonCx_lemma_10
 -- name    : RobersonCx.lemma_10
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:12:52.243782+00:00
 -- url     : https://prove2.me/theorems/41457989-5ca0-4d87-a56b-6333c3c7330e
 -- title:

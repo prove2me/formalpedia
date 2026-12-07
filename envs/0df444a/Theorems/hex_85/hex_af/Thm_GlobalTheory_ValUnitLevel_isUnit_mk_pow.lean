@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_af.Thm_GlobalTheory_ValUnitLevel_isUnit_mk_pow
 -- name    : GlobalTheory.ValUnitLevel.isUnit_mk_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:21:00.686029+00:00
 -- url     : https://prove2.me/theorems/85af9aea-c5e7-5cbf-aa3c-1ed6bff587fe

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_60.hex_27.Def_ShortBroadcastDom_closedNbhd
 -- name    : ShortBroadcastDom_closedNbhd
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:25:23.238079+00:00
 -- url     : https://prove2.me/theorems/6027d36f-fb50-4105-a969-b89bb35a2062
 -- title:

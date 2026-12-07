@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_08.hex_ef.Thm_KTUnitary_Synth_lemma_5_3
 -- name    : KTUnitary.Synth.lemma_5_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:33:14.962885+00:00
 -- url     : https://prove2.me/theorems/08eff3a0-77ec-4ff2-ab60-c65c416ba7a4
 -- title:

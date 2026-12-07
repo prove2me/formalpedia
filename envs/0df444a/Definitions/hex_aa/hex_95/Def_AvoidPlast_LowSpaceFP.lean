@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_aa.hex_95.Def_AvoidPlast_LowSpaceFP
 -- name    : AvoidPlast_LowSpaceFP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:49:39.844608+00:00
 -- url     : https://prove2.me/theorems/aa959aa7-ed6d-40e4-83fc-9aea759785ee
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7d.hex_99.Thm_PrivRobustStat_Supplement_theorem_7
 -- name    : PrivRobustStat.Supplement.theorem_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:04:22.707321+00:00
 -- url     : https://prove2.me/theorems/7d9951c1-fd7c-4af7-a5dc-5e3da43ee40b
 -- title:

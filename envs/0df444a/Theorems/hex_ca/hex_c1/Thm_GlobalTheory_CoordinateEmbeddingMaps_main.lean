@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_c1.Thm_GlobalTheory_CoordinateEmbeddingMaps_main
 -- name    : GlobalTheory.CoordinateEmbeddingMaps.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:37:57.99608+00:00
 -- url     : https://prove2.me/theorems/cac1dcf1-aede-5dfb-a501-3db784a73987

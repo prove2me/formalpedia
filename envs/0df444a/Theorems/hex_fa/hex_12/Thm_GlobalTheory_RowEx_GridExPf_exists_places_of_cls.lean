@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_12.Thm_GlobalTheory_RowEx_GridExPf_exists_places_of_cls
 -- name    : GlobalTheory.RowEx.GridExPf.exists_places_of_cls
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:18:02.783834+00:00
 -- url     : https://prove2.me/theorems/fa12321f-85cb-5f15-b923-4c093c95009b

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7f.hex_a6.Def_BernoulliPoA_IsCostClass
 -- name    : BernoulliPoA_IsCostClass
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T12:42:10.880451+00:00
 -- url     : https://prove2.me/theorems/7fa63603-a21b-486e-ace7-f8dbff354cbb
 -- title:

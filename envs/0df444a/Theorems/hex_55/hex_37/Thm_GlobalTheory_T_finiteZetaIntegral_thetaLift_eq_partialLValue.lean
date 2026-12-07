@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_37.Thm_GlobalTheory_T_finiteZetaIntegral_thetaLift_eq_partialLValue
 -- name    : GlobalTheory.T.finiteZetaIntegral_thetaLift_eq_partialLValue
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T06:37:29.015618+00:00
 -- url     : https://prove2.me/theorems/55378f80-3216-5c23-a298-c84c0def37d9

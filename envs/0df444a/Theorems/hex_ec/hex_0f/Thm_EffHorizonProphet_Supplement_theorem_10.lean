@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ec.hex_0f.Thm_EffHorizonProphet_Supplement_theorem_10
 -- name    : EffHorizonProphet.Supplement.theorem_10
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T10:06:35.830932+00:00
 -- url     : https://prove2.me/theorems/ec0f02d0-b619-46a5-bef4-23e64328127d
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_dd.hex_3e.Def_FoundationsRL_EluderUCB_preRewardSigma
 -- name    : FoundationsRL_EluderUCB_preRewardSigma
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:19:39.763128+00:00
 -- url     : https://prove2.me/theorems/dd3e306e-4cf5-4323-a984-5de690453080
 -- title:

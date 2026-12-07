@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_42.hex_d7.Thm_DivideChooseBayes_lemma_3_5
 -- name    : DivideChooseBayes.lemma_3_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:31:04.75974+00:00
 -- url     : https://prove2.me/theorems/42d7fd7e-b1ae-444b-862c-bcdca190224a
 -- title:

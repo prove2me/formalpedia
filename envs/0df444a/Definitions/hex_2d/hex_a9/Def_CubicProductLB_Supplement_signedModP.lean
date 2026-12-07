@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2d.hex_a9.Def_CubicProductLB_Supplement_signedModP
 -- name    : CubicProductLB_Supplement_signedModP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:35:57.238201+00:00
 -- url     : https://prove2.me/theorems/2da997e5-a6db-46e9-81c8-d61b7a13164d
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5d.hex_5d.Def_ArgmaxDeFinetti_InSym2Perp
 -- name    : ArgmaxDeFinetti_InSym2Perp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:41:37.168192+00:00
 -- url     : https://prove2.me/theorems/5d5d7854-a9f2-4e23-a94c-27647cde9bc7
 -- title:

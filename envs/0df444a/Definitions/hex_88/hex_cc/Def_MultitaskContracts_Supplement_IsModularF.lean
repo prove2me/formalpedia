@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_88.hex_cc.Def_MultitaskContracts_Supplement_IsModularF
 -- name    : MultitaskContracts_Supplement_IsModularF
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T14:04:49.996191+00:00
 -- url     : https://prove2.me/theorems/88cc767b-abfb-4e50-a644-7ccd5731ebdb
 -- title:

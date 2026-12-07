@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7a.hex_a3.Thm_WildeQIT_Degradable_corollary_13_6_1
 -- name    : WildeQIT.Degradable.corollary_13_6_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:59:08.638526+00:00
 -- url     : https://prove2.me/theorems/7aa3dd65-476a-4ea3-b46a-5459ba2c007c
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_38.hex_70.Def_MenuPricing_Supplement_OnlineLearner
 -- name    : MenuPricing_Supplement_OnlineLearner
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:24:42.200515+00:00
 -- url     : https://prove2.me/theorems/3870a095-1875-4087-8636-e2d7991f8ea6
 -- title:

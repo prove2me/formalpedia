@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8a.hex_c0.Def_AvgWorstGap_IsSigmaPComplete
 -- name    : AvgWorstGap_IsSigmaPComplete
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:47:07.955897+00:00
 -- url     : https://prove2.me/theorems/8ac0cc45-8055-4f32-ad72-bdc0cd1dc906
 -- title:

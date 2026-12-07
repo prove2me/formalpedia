@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_00.Thm_GlobalTheory_GoodMetric_PureVirt_exists_vandermonde_solution
 -- name    : GlobalTheory.GoodMetric.PureVirt.exists_vandermonde_solution
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:38:02.968919+00:00
 -- url     : https://prove2.me/theorems/f600eb72-dba9-56b0-a344-7ea36af67aa2

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_34.hex_63.Def_FreeSpencer_Procs
 -- name    : FreeSpencer_Procs
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:06:56.401239+00:00
 -- url     : https://prove2.me/theorems/34630643-c5d6-42dc-8e13-1295df419a34
 -- title:

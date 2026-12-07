@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ed.hex_bf.Def_RestrictedDec_unitVec
 -- name    : RestrictedDec_unitVec
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:50:59.548342+00:00
 -- url     : https://prove2.me/theorems/edbfa19c-0491-45c4-ae76-a4567b892691
 -- title:

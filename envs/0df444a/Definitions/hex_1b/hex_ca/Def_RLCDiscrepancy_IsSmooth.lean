@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1b.hex_ca.Def_RLCDiscrepancy_IsSmooth
 -- name    : RLCDiscrepancy_IsSmooth
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:53:23.397209+00:00
 -- url     : https://prove2.me/theorems/1bca7ef2-f5bf-4dfe-a1f9-f7b21220895d
 -- title:

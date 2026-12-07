@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_cc.hex_82.Thm_SuperlatSVP_lemma_4_17
 -- name    : SuperlatSVP.lemma_4_17
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T21:46:22.179531+00:00
 -- url     : https://prove2.me/theorems/cc82ecfe-559a-4793-9cbc-1e6734cc8991
 -- title:

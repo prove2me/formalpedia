@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_55.hex_dc.Thm_BetheKS_lemma_D_7
 -- name    : BetheKS.lemma_D_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:37:42.4732+00:00
 -- url     : https://prove2.me/theorems/55dcce7a-4386-4d6f-832c-f0046031ebfb
 -- title:

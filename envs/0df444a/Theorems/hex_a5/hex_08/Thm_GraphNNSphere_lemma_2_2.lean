@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a5.hex_08.Thm_GraphNNSphere_lemma_2_2
 -- name    : GraphNNSphere.lemma_2_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:41:36.209796+00:00
 -- url     : https://prove2.me/theorems/a50899d7-a794-47df-adfe-97cf6c8c48a9
 -- title:

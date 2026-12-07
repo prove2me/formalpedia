@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_47.Thm_P2M_GlobalTheory_OrbitIsoBasis_pairVec_inj__a08c135f4c36
 -- name    : P2M_GlobalTheory_OrbitIsoBasis_pairVec_inj__a08c135f4c36
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:30:36.264336+00:00
 -- url     : https://prove2.me/theorems/d0476e5d-ce65-57d1-b220-f965a4116d2a

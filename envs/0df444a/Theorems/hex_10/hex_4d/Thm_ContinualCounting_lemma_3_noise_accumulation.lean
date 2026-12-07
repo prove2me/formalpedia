@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_10.hex_4d.Thm_ContinualCounting_lemma_3_noise_accumulation
 -- name    : ContinualCounting.lemma_3_noise_accumulation
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:43:11.620705+00:00
 -- url     : https://prove2.me/theorems/104d1efc-584b-45ef-9c23-5d5612bd0258
 -- title:

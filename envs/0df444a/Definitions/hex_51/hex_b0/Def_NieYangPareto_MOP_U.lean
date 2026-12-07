@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_51.hex_b0.Def_NieYangPareto_MOP_U
 -- name    : NieYangPareto_MOP_U
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:02:26.459643+00:00
 -- url     : https://prove2.me/theorems/51b08ca3-ab9a-41d3-ade9-a6c01b003e80
 -- title:

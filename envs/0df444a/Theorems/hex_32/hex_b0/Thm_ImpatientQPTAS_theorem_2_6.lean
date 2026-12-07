@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_32.hex_b0.Thm_ImpatientQPTAS_theorem_2_6
 -- name    : ImpatientQPTAS.theorem_2_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T21:02:00.385502+00:00
 -- url     : https://prove2.me/theorems/32b0c378-0130-4953-87ed-6ebe4cdd5549
 -- title:

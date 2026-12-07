@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_27.hex_8d.Thm_ContAssortLogit_interval_optimum
 -- name    : ContAssortLogit.interval_optimum
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:35:10.470529+00:00
 -- url     : https://prove2.me/theorems/278d80c5-537c-49b0-8a1b-8644b835ad2c
 -- title:

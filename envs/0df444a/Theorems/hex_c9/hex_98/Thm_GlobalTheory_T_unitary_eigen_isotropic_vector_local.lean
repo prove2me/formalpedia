@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_98.Thm_GlobalTheory_T_unitary_eigen_isotropic_vector_local
 -- name    : GlobalTheory.T.unitary_eigen_isotropic_vector_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:15:24.480629+00:00
 -- url     : https://prove2.me/theorems/c9987d54-cd0b-58f7-b9df-c743a193a769

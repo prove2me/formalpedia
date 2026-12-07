@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f8.hex_0b.Def_SparseDisc_IsSPath
 -- name    : SparseDisc_IsSPath
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:52:26.689663+00:00
 -- url     : https://prove2.me/theorems/f80b87bc-91de-4ad9-8fc0-ce746ebedf9c
 -- title:

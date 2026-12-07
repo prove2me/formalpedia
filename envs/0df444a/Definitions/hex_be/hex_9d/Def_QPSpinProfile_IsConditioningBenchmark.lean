@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_be.hex_9d.Def_QPSpinProfile_IsConditioningBenchmark
 -- name    : QPSpinProfile_IsConditioningBenchmark
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T03:26:51.662447+00:00
 -- url     : https://prove2.me/theorems/be9d1b85-180f-4fcc-92a4-e71d53659e8f
 -- title:

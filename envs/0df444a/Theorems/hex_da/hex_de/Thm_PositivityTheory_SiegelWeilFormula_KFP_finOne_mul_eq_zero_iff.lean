@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_de.Thm_PositivityTheory_SiegelWeilFormula_KFP_finOne_mul_eq_zero_iff
 -- name    : PositivityTheory.SiegelWeilFormula.KFP.finOne_mul_eq_zero_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:46:58.094964+00:00
 -- url     : https://prove2.me/theorems/dade6352-e38c-569b-b536-394df12fb7cf

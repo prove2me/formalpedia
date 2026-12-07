@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3b.hex_0d.Thm_SongZhangKLS_eq_2
 -- name    : SongZhangKLS.eq_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T23:07:31.175195+00:00
 -- url     : https://prove2.me/theorems/3b0d269b-a31f-4221-8f77-ca4cbaedf35a
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7c.hex_95.Def_AvgCaseTI_Supplement_GoodFirstConj
 -- name    : AvgCaseTI_Supplement_GoodFirstConj
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T11:27:36.826617+00:00
 -- url     : https://prove2.me/theorems/7c955de3-5271-4ca5-a20c-d90b9121f11c
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4c.hex_e3.Def_LowRankMEG_IsOptimal
 -- name    : LowRankMEG_IsOptimal
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:49:39.498311+00:00
 -- url     : https://prove2.me/theorems/4ce3c9d0-5ed6-4d86-a0ed-8ed9cc3ffe4e
 -- title:

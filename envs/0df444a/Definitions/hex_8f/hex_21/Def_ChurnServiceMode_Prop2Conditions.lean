@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8f.hex_21.Def_ChurnServiceMode_Prop2Conditions
 -- name    : ChurnServiceMode_Prop2Conditions
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:53:30.358404+00:00
 -- url     : https://prove2.me/theorems/8f21c976-ba31-43f6-a888-5cd7862f6a40
 -- title:

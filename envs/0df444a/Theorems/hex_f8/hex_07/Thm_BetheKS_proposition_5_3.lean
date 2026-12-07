@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f8.hex_07.Thm_BetheKS_proposition_5_3
 -- name    : BetheKS.proposition_5_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:37:43.597206+00:00
 -- url     : https://prove2.me/theorems/f8074a9d-5772-4a16-a9d6-d74b7bc794f0
 -- title:

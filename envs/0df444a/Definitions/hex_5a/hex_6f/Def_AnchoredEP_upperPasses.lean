@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5a.hex_6f.Def_AnchoredEP_upperPasses
 -- name    : AnchoredEP_upperPasses
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:40:10.143903+00:00
 -- url     : https://prove2.me/theorems/5a6f6b51-253a-4d4f-835b-5df42f5b3c44
 -- title:

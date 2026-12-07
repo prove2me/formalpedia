@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ae.hex_a3.Def_OptTwoSrcExt_Supplement_DetProtocol
 -- name    : OptTwoSrcExt_Supplement_DetProtocol
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:36:59.370061+00:00
 -- url     : https://prove2.me/theorems/aea3ba40-9e5e-4428-bbf8-bd5f9bcd64d6
 -- title:

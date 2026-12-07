@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4c.hex_2d.Thm_VolunteerNotify_claim_1
 -- name    : VolunteerNotify.claim_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:36:56.738937+00:00
 -- url     : https://prove2.me/theorems/4c2d850a-9285-4bae-b9d4-7e6fde1d2e1b
 -- title:

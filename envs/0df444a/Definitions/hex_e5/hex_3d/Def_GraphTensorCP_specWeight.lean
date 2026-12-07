@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e5.hex_3d.Def_GraphTensorCP_specWeight
 -- name    : GraphTensorCP_specWeight
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T17:04:54.8432+00:00
 -- url     : https://prove2.me/theorems/e53df8e1-375e-49d3-b293-63f5bf1d0172
 -- title:

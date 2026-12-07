@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_79.Thm_GlobalTheory_LeviK_proj_mulVec
 -- name    : GlobalTheory.LeviK.proj_mulVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:43:06.357107+00:00
 -- url     : https://prove2.me/theorems/0e79c6be-368c-5b9f-8577-0c9cadf74b1f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_c1.Thm_GlobalTheory_FullRankCoinv_SpanProd_mem_gen_of_const
 -- name    : GlobalTheory.FullRankCoinv.SpanProd.mem_gen_of_const
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:34:04.878113+00:00
 -- url     : https://prove2.me/theorems/b4c1c358-a815-547c-b039-59f3b1795dc4

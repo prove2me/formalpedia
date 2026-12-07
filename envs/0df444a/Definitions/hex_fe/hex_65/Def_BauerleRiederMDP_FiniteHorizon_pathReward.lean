@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fe.hex_65.Def_BauerleRiederMDP_FiniteHorizon_pathReward
 -- name    : BauerleRiederMDP_FiniteHorizon_pathReward
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:23:10.643188+00:00
 -- url     : https://prove2.me/theorems/fe65592f-be53-4c6e-b3a4-5dcee0e42e99
 -- title:

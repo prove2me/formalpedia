@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1f.hex_69.Thm_SharpConsist_repair_gain
 -- name    : SharpConsist.repair_gain
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:14:04.612791+00:00
 -- url     : https://prove2.me/theorems/1f69cf6c-de99-4091-975d-37e7dc201afb
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8d.hex_71.Def_QPSpinParisi_StepPath
 -- name    : QPSpinParisi_StepPath
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:00:54.473206+00:00
 -- url     : https://prove2.me/theorems/8d71108d-908f-4aea-a002-025e62dace6d
 -- title:

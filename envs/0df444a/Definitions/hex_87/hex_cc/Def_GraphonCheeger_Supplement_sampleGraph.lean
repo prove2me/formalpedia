@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_87.hex_cc.Def_GraphonCheeger_Supplement_sampleGraph
 -- name    : GraphonCheeger_Supplement_sampleGraph
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:18:42.380312+00:00
 -- url     : https://prove2.me/theorems/87cc4711-769d-4fba-b0bf-0eeac62bb29b
 -- title:

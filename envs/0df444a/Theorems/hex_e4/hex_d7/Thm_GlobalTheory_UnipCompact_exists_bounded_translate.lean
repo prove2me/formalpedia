@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_d7.Thm_GlobalTheory_UnipCompact_exists_bounded_translate
 -- name    : GlobalTheory.UnipCompact.exists_bounded_translate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:24:55.10984+00:00
 -- url     : https://prove2.me/theorems/e4d7f592-3f63-5f10-92b1-80872c728ac5

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3e.hex_1b.Def_NAMatchEst_smallTrial
 -- name    : NAMatchEst_smallTrial
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T02:54:39.076855+00:00
 -- url     : https://prove2.me/theorems/3e1be64c-d511-426c-b237-b2ece49bf1dc
 -- title:

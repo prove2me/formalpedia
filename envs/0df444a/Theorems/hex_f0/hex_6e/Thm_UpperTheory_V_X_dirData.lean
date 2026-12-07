@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_6e.Thm_UpperTheory_V_X_dirData
 -- name    : UpperTheory.V.X.dirData
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:36:28.869882+00:00
 -- url     : https://prove2.me/theorems/f06e16bb-2c69-5786-a7e7-a9f6a88aef7f

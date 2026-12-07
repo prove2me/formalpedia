@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_f5.Thm_GlobalTheory_RowEx_nfChars
 -- name    : GlobalTheory.RowEx.nfChars
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T19:58:13.807626+00:00
 -- url     : https://prove2.me/theorems/a8f55222-322b-56d3-b7eb-4cd8326d2855

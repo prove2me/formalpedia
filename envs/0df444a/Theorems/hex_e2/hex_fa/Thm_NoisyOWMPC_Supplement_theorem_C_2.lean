@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e2.hex_fa.Thm_NoisyOWMPC_Supplement_theorem_C_2
 -- name    : NoisyOWMPC.Supplement.theorem_C_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:06:37.732704+00:00
 -- url     : https://prove2.me/theorems/e2fa5dee-51e7-49b6-aadc-4bbd01118502
 -- title:

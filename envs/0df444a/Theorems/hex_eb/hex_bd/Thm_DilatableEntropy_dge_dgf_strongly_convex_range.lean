@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_eb.hex_bd.Thm_DilatableEntropy_dge_dgf_strongly_convex_range
 -- name    : DilatableEntropy.dge_dgf_strongly_convex_range
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T07:55:12.443378+00:00
 -- url     : https://prove2.me/theorems/ebbdad6a-0d27-4b2c-90e8-ae25f82239e7
 -- title:

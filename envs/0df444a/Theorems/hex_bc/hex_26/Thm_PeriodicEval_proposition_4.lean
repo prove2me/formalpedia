@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_bc.hex_26.Thm_PeriodicEval_proposition_4
 -- name    : PeriodicEval.proposition_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:08:05.506733+00:00
 -- url     : https://prove2.me/theorems/bc261ae7-e597-4661-8262-d8d933ae7845
 -- title:

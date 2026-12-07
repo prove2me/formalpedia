@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_31.hex_7d.Thm_GeoQAC_corollary_3_10
 -- name    : GeoQAC.corollary_3_10
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:32:10.130042+00:00
 -- url     : https://prove2.me/theorems/317d0e7f-eca7-4c1b-9684-7601c7fbcde5
 -- title:

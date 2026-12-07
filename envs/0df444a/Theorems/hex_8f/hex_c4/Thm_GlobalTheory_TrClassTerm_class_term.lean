@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_c4.Thm_GlobalTheory_TrClassTerm_class_term
 -- name    : GlobalTheory.TrClassTerm.class_term
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:17:42.53634+00:00
 -- url     : https://prove2.me/theorems/8fc4d0ab-feb2-5e16-95d2-21a9fc50c248

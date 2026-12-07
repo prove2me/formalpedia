@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_55.hex_39.Def_SecondBestBT_Gnorm
 -- name    : SecondBestBT_Gnorm
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:44:12.214193+00:00
 -- url     : https://prove2.me/theorems/553979a9-5e60-4fe7-9ebe-fbbcd062f7e9
 -- title:

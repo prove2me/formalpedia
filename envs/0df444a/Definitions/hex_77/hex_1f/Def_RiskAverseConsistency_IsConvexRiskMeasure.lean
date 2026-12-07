@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_77.hex_1f.Def_RiskAverseConsistency_IsConvexRiskMeasure
 -- name    : RiskAverseConsistency_IsConvexRiskMeasure
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:21:00.58021+00:00
 -- url     : https://prove2.me/theorems/771fd278-220f-47be-ba04-20c05c913b52
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_0c.hex_22.Thm_TransitoryQueue_theorem_2_8
 -- name    : TransitoryQueue.theorem_2_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:03:41.771106+00:00
 -- url     : https://prove2.me/theorems/0c22619f-f39b-42e5-9d3e-af71b7f208ff
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_31.hex_17.Thm_CompNonlocal_Supplement_theorem_8_commitments_from_certification
 -- name    : CompNonlocal.Supplement.theorem_8_commitments_from_certification
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:12:44.223252+00:00
 -- url     : https://prove2.me/theorems/3117d8b9-dd9e-4686-a95c-11c4678a4f04
 -- title:

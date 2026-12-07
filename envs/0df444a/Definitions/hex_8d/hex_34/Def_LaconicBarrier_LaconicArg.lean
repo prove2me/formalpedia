@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8d.hex_34.Def_LaconicBarrier_LaconicArg
 -- name    : LaconicBarrier_LaconicArg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:41:48.969202+00:00
 -- url     : https://prove2.me/theorems/8d34be1b-9630-4c4a-af53-226443c5d434
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a7.hex_79.Thm_DecrNbhdCover_theorem_3_29
 -- name    : DecrNbhdCover.theorem_3_29
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:05:34.173426+00:00
 -- url     : https://prove2.me/theorems/a779af66-6209-4f64-bd7e-9d2cd4fe3130
 -- title:

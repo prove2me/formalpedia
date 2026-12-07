@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_62.hex_51.Thm_SmoothedMIS_lemma_3_5
 -- name    : SmoothedMIS.lemma_3_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:47:31.302249+00:00
 -- url     : https://prove2.me/theorems/6251d96e-3a07-4f56-bd96-720278f149b3
 -- title:

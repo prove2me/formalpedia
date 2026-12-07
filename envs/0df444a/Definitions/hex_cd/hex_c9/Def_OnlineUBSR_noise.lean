@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cd.hex_c9.Def_OnlineUBSR_noise
 -- name    : OnlineUBSR_noise
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:18:54.819866+00:00
 -- url     : https://prove2.me/theorems/cdc9671e-b518-41b1-87a6-b2471cc27705
 -- title:

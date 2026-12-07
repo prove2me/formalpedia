@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8e.hex_ba.Def_DecodablePOMDP_Controller
 -- name    : DecodablePOMDP_Controller
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:25:46.956212+00:00
 -- url     : https://prove2.me/theorems/8eba9f7d-9434-4c0c-b34d-e9264ff22994
 -- title:

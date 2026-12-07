@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_71.Thm_GlobalTheory_DimFull_alg_comp
 -- name    : GlobalTheory.DimFull.alg_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:29:59.003137+00:00
 -- url     : https://prove2.me/theorems/4971496d-87f7-5ff7-9d66-d12dbd255ad8

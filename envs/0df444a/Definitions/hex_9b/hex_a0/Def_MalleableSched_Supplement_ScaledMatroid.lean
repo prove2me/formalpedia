@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9b.hex_a0.Def_MalleableSched_Supplement_ScaledMatroid
 -- name    : MalleableSched_Supplement_ScaledMatroid
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T01:40:08.375369+00:00
 -- url     : https://prove2.me/theorems/9ba0d7fe-d508-445d-851a-bca70600b098
 -- title:

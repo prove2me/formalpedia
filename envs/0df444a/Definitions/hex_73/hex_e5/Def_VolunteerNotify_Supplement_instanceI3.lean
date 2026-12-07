@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_73.hex_e5.Def_VolunteerNotify_Supplement_instanceI3
 -- name    : VolunteerNotify_Supplement_instanceI3
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-26T22:24:53.383978+00:00
 -- url     : https://prove2.me/theorems/73e51867-0664-5e52-9142-2991ba4337c2
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_cf.Thm_GlobalTheory_FinLatHeis_unitary_mtF
 -- name    : GlobalTheory.FinLatHeis.unitary_mtF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:25:36.18081+00:00
 -- url     : https://prove2.me/theorems/cacf7fae-921f-5061-9501-e3af1d8a959f

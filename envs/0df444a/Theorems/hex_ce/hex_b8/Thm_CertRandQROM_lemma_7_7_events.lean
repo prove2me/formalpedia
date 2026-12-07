@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ce.hex_b8.Thm_CertRandQROM_lemma_7_7_events
 -- name    : CertRandQROM.lemma_7_7_events
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:37:58.290449+00:00
 -- url     : https://prove2.me/theorems/ceb8631e-38ae-43cb-aedf-f850371ad34e
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5b.hex_d2.Def_StrategicNRM_Mechanism
 -- name    : StrategicNRM_Mechanism
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:27:38.404976+00:00
 -- url     : https://prove2.me/theorems/5bd20636-b216-4407-b39f-041a74df8377
 -- title:

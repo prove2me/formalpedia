@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a3.hex_3c.Def_SkipListConc_Supplement_costXb
 -- name    : SkipListConc_Supplement_costXb
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:55:45.266358+00:00
 -- url     : https://prove2.me/theorems/a33c860a-4a04-47ea-b0fe-45f86f5681bb
 -- title:

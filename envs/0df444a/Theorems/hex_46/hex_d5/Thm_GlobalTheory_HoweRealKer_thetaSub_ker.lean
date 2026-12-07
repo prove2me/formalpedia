@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_d5.Thm_GlobalTheory_HoweRealKer_thetaSub_ker
 -- name    : GlobalTheory.HoweRealKer.thetaSub_ker
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:38:02.72745+00:00
 -- url     : https://prove2.me/theorems/46d50358-e15c-5ebf-a9fa-bfbf2f4b0513

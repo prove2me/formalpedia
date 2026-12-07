@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9f.hex_86.Def_RGMISFast_gammaA
 -- name    : RGMISFast_gammaA
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:27:44.908882+00:00
 -- url     : https://prove2.me/theorems/9f863347-def2-4356-b19f-df07fe59455f
 -- title:

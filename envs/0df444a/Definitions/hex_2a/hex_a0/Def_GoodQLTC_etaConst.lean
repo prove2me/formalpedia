@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2a.hex_a0.Def_GoodQLTC_etaConst
 -- name    : GoodQLTC_etaConst
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:49:21.537233+00:00
 -- url     : https://prove2.me/theorems/2aa00bf3-285f-47b9-8b19-491f2ac4ca6f
 -- title:

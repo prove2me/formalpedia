@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f1.hex_42.Def_TetraOT_Supplement_expectedYield
 -- name    : TetraOT_Supplement_expectedYield
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:41:53.013226+00:00
 -- url     : https://prove2.me/theorems/f142883b-fd1f-4b64-91f3-3bb9841c4de8
 -- title:

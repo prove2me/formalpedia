@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_be.Thm_GlobalTheory_InertSkewRescale_form_smul_left
 -- name    : GlobalTheory.InertSkewRescale.form_smul_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:43:03.881627+00:00
 -- url     : https://prove2.me/theorems/88bec75f-234c-5854-9e95-3b7ea6cd1e60

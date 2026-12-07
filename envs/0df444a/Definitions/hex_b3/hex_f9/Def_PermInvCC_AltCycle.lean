@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b3.hex_f9.Def_PermInvCC_AltCycle
 -- name    : PermInvCC_AltCycle
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T20:23:09.252501+00:00
 -- url     : https://prove2.me/theorems/b3f9df17-b39f-48af-ac94-6e925e7fe42d
 -- title:

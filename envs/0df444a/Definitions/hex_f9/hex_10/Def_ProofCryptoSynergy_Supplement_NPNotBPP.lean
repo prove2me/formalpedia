@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f9.hex_10.Def_ProofCryptoSynergy_Supplement_NPNotBPP
 -- name    : ProofCryptoSynergy_Supplement_NPNotBPP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:50:07.890428+00:00
 -- url     : https://prove2.me/theorems/f9101eb0-03ce-40a4-ae2e-fe3fdc7ef278
 -- title:

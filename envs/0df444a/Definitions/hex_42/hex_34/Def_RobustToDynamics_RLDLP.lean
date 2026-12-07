@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_42.hex_34.Def_RobustToDynamics_RLDLP
 -- name    : RobustToDynamics_RLDLP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:37:29.122302+00:00
 -- url     : https://prove2.me/theorems/42347650-f2b2-4da3-9fd4-bc7283823d80
 -- title:

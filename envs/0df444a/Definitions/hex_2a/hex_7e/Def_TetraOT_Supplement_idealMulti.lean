@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2a.hex_7e.Def_TetraOT_Supplement_idealMulti
 -- name    : TetraOT_Supplement_idealMulti
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:41:02.857554+00:00
 -- url     : https://prove2.me/theorems/2a7ef198-9299-4344-b4d3-dcfb8a15aa3e
 -- title:

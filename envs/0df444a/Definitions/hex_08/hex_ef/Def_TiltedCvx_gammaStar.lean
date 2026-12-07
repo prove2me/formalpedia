@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_08.hex_ef.Def_TiltedCvx_gammaStar
 -- name    : TiltedCvx_gammaStar
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:42:15.165753+00:00
 -- url     : https://prove2.me/theorems/08ef9b85-1fbd-4d14-bb11-084259f03754
 -- title:

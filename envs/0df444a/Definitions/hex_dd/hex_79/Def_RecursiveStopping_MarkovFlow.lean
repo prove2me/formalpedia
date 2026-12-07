@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_dd.hex_79.Def_RecursiveStopping_MarkovFlow
 -- name    : RecursiveStopping_MarkovFlow
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:41:01.447061+00:00
 -- url     : https://prove2.me/theorems/dd79eeaa-9ff6-42d0-a172-6eeb22837133
 -- title:

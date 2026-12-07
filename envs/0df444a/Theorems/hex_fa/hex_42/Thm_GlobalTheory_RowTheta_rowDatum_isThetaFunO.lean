@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_42.Thm_GlobalTheory_RowTheta_rowDatum_isThetaFunO
 -- name    : GlobalTheory.RowTheta.rowDatum_isThetaFunO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:01:33.118912+00:00
 -- url     : https://prove2.me/theorems/fa426550-4321-575a-a2cd-8fc3077c4d49

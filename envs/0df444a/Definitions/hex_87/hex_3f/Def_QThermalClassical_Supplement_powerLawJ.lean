@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_87.hex_3f.Def_QThermalClassical_Supplement_powerLawJ
 -- name    : QThermalClassical_Supplement_powerLawJ
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:39:03.014418+00:00
 -- url     : https://prove2.me/theorems/873f7b51-336c-4c34-b644-fbf87276a62c
 -- title:

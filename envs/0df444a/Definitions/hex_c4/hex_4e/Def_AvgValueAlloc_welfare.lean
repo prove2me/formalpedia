@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c4.hex_4e.Def_AvgValueAlloc_welfare
 -- name    : AvgValueAlloc_welfare
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:37:08.487452+00:00
 -- url     : https://prove2.me/theorems/c44ecee2-7c53-48be-809e-63d685e74098
 -- title:

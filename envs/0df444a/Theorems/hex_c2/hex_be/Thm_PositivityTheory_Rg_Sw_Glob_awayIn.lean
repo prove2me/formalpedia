@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_be.Thm_PositivityTheory_Rg_Sw_Glob_awayIn
 -- name    : PositivityTheory.Rg.Sw.Glob.awayIn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T05:28:14.926046+00:00
 -- url     : https://prove2.me/theorems/c2be1779-35e2-5fb3-961d-a042e173fad5

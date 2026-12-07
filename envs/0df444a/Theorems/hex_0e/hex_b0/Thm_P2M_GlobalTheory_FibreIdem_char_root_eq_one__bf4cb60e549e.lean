@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_b0.Thm_P2M_GlobalTheory_FibreIdem_char_root_eq_one__bf4cb60e549e
 -- name    : P2M_GlobalTheory_FibreIdem_char_root_eq_one__bf4cb60e549e
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:26:12.288575+00:00
 -- url     : https://prove2.me/theorems/0eb0ecc9-1621-58eb-8e6c-2b89b60272bf

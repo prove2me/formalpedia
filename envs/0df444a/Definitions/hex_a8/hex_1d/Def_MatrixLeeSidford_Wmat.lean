@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a8.hex_1d.Def_MatrixLeeSidford_Wmat
 -- name    : MatrixLeeSidford_Wmat
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:34:20.480024+00:00
 -- url     : https://prove2.me/theorems/a81d27c5-613a-49b8-b170-3af7582b27d5
 -- title:

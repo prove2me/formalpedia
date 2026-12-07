@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c1.hex_be.Thm_EuclidDiamStream_theorem_1
 -- name    : EuclidDiamStream.theorem_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:58:43.505635+00:00
 -- url     : https://prove2.me/theorems/c1beb298-620c-43c1-a778-b185876a2541
 -- title:

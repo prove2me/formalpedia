@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2a.hex_02.Def_GeomDRSub_Supplement_OnlineAchievable
 -- name    : GeomDRSub_Supplement_OnlineAchievable
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T18:44:53.062523+00:00
 -- url     : https://prove2.me/theorems/2a025bb9-6060-486d-8620-ed804bcdc583
 -- title:

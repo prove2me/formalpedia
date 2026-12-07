@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_25.hex_56.Thm_DraftPoA_claim_B_3
 -- name    : DraftPoA.claim_B_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:39:16.916201+00:00
 -- url     : https://prove2.me/theorems/2556a903-8796-411f-866f-0b1e35986862
 -- title:

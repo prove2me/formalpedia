@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8c.hex_07.Thm_ZeroOneSCO_eq_85
 -- name    : ZeroOneSCO.eq_85
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:53:22.898234+00:00
 -- url     : https://prove2.me/theorems/8c070ac7-0dfb-4e31-a6fb-6b6de67ff83a
 -- title:

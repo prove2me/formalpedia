@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7d.hex_14.Def_TIEMaximin_Comparison
 -- name    : TIEMaximin_Comparison
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:42:17.475231+00:00
 -- url     : https://prove2.me/theorems/7d14ee2b-2754-4170-a0a3-0e0ae0708126
 -- title:

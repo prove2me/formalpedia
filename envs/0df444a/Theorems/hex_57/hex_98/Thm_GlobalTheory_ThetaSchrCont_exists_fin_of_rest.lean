@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_98.Thm_GlobalTheory_ThetaSchrCont_exists_fin_of_rest
 -- name    : GlobalTheory.ThetaSchrCont.exists_fin_of_rest
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:17:23.021874+00:00
 -- url     : https://prove2.me/theorems/57985689-b163-5e84-9384-fa5b4f8bcd7a

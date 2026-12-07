@@ -1,0 +1,121 @@
+-- Prove2me | solution 1 for GlobalTheory.T.set_point_good
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-1
+-- created : 2026-12-07T02:56:25.973491+00:00
+-- url     : https://prove2.me/submissions/745c6735-adf3-4004-bb93-a360c74383a8
+
+import Mathlib
+import Definitions.hex_18.hex_02.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_SetPointGood
+import Definitions.hex_ca.hex_39.Def_Development_AbelianVarietyTheory_Definitions_NonGaloisDescent_BoundAtTwoAndThreeForFamily
+import Definitions.hex_59.hex_40.Def_Formalism_SharpRestriction_GlobalTheoremInputs
+import Definitions.hex_e5.hex_a3.Def_Formalism_SharpRestriction_LevelLetterCocycles_JointConditionsZpowers_JointConditionTameBound
+import Definitions.hex_80.hex_ca.Def_Formalism_SharpRestriction_LevelLetterCocycles_JointConditionsZpowers_CrysOnCond
+import Definitions.hex_f1.hex_81.Def_Formalism_SharpRestriction_LevelLetterCocycles_WachCoordinates
+import Definitions.hex_1c.hex_49.Def_Formalism_SharpRestriction_LevelLetterCocycles_RamifiedCoefficientChains
+import Definitions.hex_f6.hex_33.Def_Formalism_SharpRestriction_LevelLetterCocycles_ArcLiftingSetup
+import Definitions.hex_44.hex_aa.Def_Development_AbelianVarietyTheory_BlockTheory_NonGaloisCusps_BaseSizes
+import Definitions.hex_d1.hex_9c.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_SetPointGoodStatement
+import Theorems.hex_9f.hex_0b.Thm_CrisExtensionUnit_Bridge_CrisLoc_CrisExtensionUnitLemmas_main
+import Theorems.hex_6c.hex_75.Thm_CrisExtension_Bridge_CrisLoc_CrisExtensionLemmas_main
+import Theorems.hex_03.hex_1a.Thm_Formalism_BaseCaseIdentities_OrdGE_X
+import Theorems.hex_76.hex_ae.Thm_Formalism_BranchingDeterminantCap_OrthogonalSumAlt_main
+import Theorems.hex_18.hex_d0.Thm_Formalism_CyclotomicNorms_PermutationFixedPoints_main
+import Theorems.hex_36.hex_78.Thm_Formalism_DivisionValues_ReductionFirst_main
+import Theorems.hex_36.hex_1c.Thm_Formalism_GaloisIrreducibility_BorderedIndexCases_main
+import Theorems.hex_4a.hex_c5.Thm_Formalism_LIFT_CocyclePolynomialSubmodules_main
+import Theorems.hex_21.hex_5f.Thm_GlobalTheory_AdmissibleCore_main
+import Theorems.hex_72.hex_60.Thm_GlobalTheory_AmbBlockDecomp_main
+import Theorems.hex_43.hex_f6.Thm_GlobalTheory_AmbWT_main
+import Theorems.hex_a9.hex_9f.Thm_GlobalTheory_AmbientDual_main
+import Theorems.hex_62.hex_d7.Thm_GlobalTheory_ArtinSchreierWitt_main
+import Theorems.hex_c1.hex_00.Thm_GlobalTheory_BCGal_main
+import Theorems.hex_3d.hex_96.Thm_GlobalTheory_BlockDet_main
+import Theorems.hex_d1.hex_6d.Thm_GlobalTheory_CharCancel_main
+import Theorems.hex_ad.hex_ae.Thm_GlobalTheory_ChiOneNoPt_main
+import Theorems.hex_5c.hex_e8.Thm_GlobalTheory_ConsEveryFamilyWild_main
+import Theorems.hex_62.hex_f2.Thm_GlobalTheory_CrysChiOne_main
+import Theorems.hex_b9.hex_af.Thm_GlobalTheory_CrysFromGTwo_main
+import Theorems.hex_69.hex_73.Thm_GlobalTheory_CuspRep_CG_IsLoc_loc
+import Theorems.hex_fe.hex_90.Thm_GlobalTheory_CuspRep_CuspSub_HasCentral_apply
+import Theorems.hex_7e.hex_0d.Thm_GlobalTheory_CycInertial_main
+import Theorems.hex_68.hex_1c.Thm_GlobalTheory_DeRhamSplit_main
+import Theorems.hex_fb.hex_da.Thm_GlobalTheory_DecompForms_main
+import Theorems.hex_11.hex_1a.Thm_GlobalTheory_DiscEval_main
+import Theorems.hex_6a.hex_31.Thm_GlobalTheory_DoubleCosetIndicatorSum_main
+import Theorems.hex_2e.hex_1c.Thm_GlobalTheory_DualTwistCrys_main
+import Theorems.hex_54.hex_4f.Thm_GlobalTheory_GTwoTheta_main
+import Theorems.hex_77.hex_10.Thm_GlobalTheory_GalSum_main
+import Theorems.hex_e5.hex_fb.Thm_GlobalTheory_HostJumpSets_main
+import Theorems.hex_fe.hex_8c.Thm_GlobalTheory_HubFon_main
+import Theorems.hex_87.hex_83.Thm_GlobalTheory_HubX_Assembly_main
+import Theorems.hex_5c.hex_c6.Thm_GlobalTheory_HubX_SplitDecl_main
+import Theorems.hex_e5.hex_81.Thm_GlobalTheory_InertiaLift_main
+import Theorems.hex_43.hex_2e.Thm_GlobalTheory_IntegerShiftSingle_main
+import Theorems.hex_02.hex_8f.Thm_GlobalTheory_IntegralMultiples_main
+import Theorems.hex_ff.hex_f6.Thm_GlobalTheory_IsolatedTheoremThree_main
+import Theorems.hex_a7.hex_06.Thm_GlobalTheory_IterationConvergence_main
+import Theorems.hex_ea.hex_5e.Thm_GlobalTheory_LatticeBoundedAction_main
+import Theorems.hex_4e.hex_e8.Thm_GlobalTheory_LenUnitPow_main
+import Theorems.hex_cf.hex_f9.Thm_GlobalTheory_LocalNormBound_main
+import Theorems.hex_a9.hex_f1.Thm_GlobalTheory_LocalNormNegOne_main
+import Theorems.hex_18.hex_aa.Thm_GlobalTheory_MatrixEntryBound_main
+import Theorems.hex_03.hex_2c.Thm_GlobalTheory_MemLoc_SecUniq_main
+import Theorems.hex_5f.hex_fd.Thm_GlobalTheory_MiscellaneousLemmas_main
+import Theorems.hex_26.hex_4d.Thm_GlobalTheory_NRows_LamUsed_loc
+import Theorems.hex_57.hex_17.Thm_GlobalTheory_NatMulMemUnitaryExistence_main
+import Theorems.hex_e3.hex_c1.Thm_GlobalTheory_NatMulMem_main
+import Theorems.hex_bf.hex_3d.Thm_GlobalTheory_NormPowSubOne_main
+import Theorems.hex_dc.hex_b0.Thm_GlobalTheory_OrbitGrowth_main
+import Theorems.hex_b7.hex_88.Thm_GlobalTheory_PadicComplexHost_main
+import Theorems.hex_d4.hex_d2.Thm_GlobalTheory_Per_AinfComplete_main
+import Theorems.hex_d6.hex_92.Thm_GlobalTheory_Per_AmbFil_main
+import Theorems.hex_a3.hex_84.Thm_GlobalTheory_PointConditions_main
+import Theorems.hex_cd.hex_fd.Thm_GlobalTheory_PointRepConj_main
+import Theorems.hex_4f.hex_d7.Thm_GlobalTheory_PolynomialCoeffEq_main
+import Theorems.hex_23.hex_0a.Thm_GlobalTheory_PolynomialNormBound_main
+import Theorems.hex_99.hex_ed.Thm_GlobalTheory_PowerImageOpen_main
+import Theorems.hex_6e.hex_fc.Thm_GlobalTheory_PowerTwoNormLowerBound_main
+import Theorems.hex_c3.hex_b5.Thm_GlobalTheory_ProductLeftMaps_main
+import Theorems.hex_f1.hex_b5.Thm_GlobalTheory_ProofStatement_main
+import Theorems.hex_04.hex_86.Thm_GlobalTheory_Proof_BlockDeterminant_main
+import Theorems.hex_78.hex_38.Thm_GlobalTheory_Proof_LocalGlobalAssembly_main
+import Theorems.hex_6a.hex_a2.Thm_GlobalTheory_Proof_pointObjects_transport_along_conjugation_over_fraction_field_main
+import Theorems.hex_db.hex_eb.Thm_GlobalTheory_Pst_NoLogTheta_main
+import Theorems.hex_8a.hex_d7.Thm_GlobalTheory_RootsOfUnityInjectiveInertiaEigenvalues_main
+import Theorems.hex_27.hex_6f.Thm_GlobalTheory_SetPtOff_main
+import Theorems.hex_75.hex_f6.Thm_GlobalTheory_SimpStatement_main
+import Theorems.hex_24.hex_34.Thm_GlobalTheory_SmoothForms_SecondKind_main
+import Theorems.hex_6d.hex_df.Thm_GlobalTheory_SpanQuotientTensor_main
+import Theorems.hex_60.hex_45.Thm_GlobalTheory_SplitDecl_main
+import Theorems.hex_71.hex_9b.Thm_GlobalTheory_SplittingAlgebra_main
+import Theorems.hex_05.hex_e7.Thm_GlobalTheory_SummandJumps_main
+import Theorems.hex_c1.hex_45.Thm_GlobalTheory_TameDesign_main
+import Theorems.hex_99.hex_c6.Thm_GlobalTheory_TameFixedLift_main
+import Theorems.hex_e6.hex_96.Thm_GlobalTheory_TypeUeHalf_main
+import Theorems.hex_1e.hex_da.Thm_GlobalTheory_UltrametricPowerBound_main
+import Theorems.hex_b1.hex_96.Thm_GlobalTheory_UnRep_StdInhab_main
+import Theorems.hex_93.hex_a2.Thm_GlobalTheory_WildAdditive_main
+import Theorems.hex_7e.hex_d8.Thm_GlobalTheory_WildSetSQ_main
+import Theorems.hex_92.hex_71.Thm_GlobalTheory_WildUnipotent_main
+import Theorems.hex_7c.hex_22.Thm_GlobalTheory_admissible_shape_and_epsilon_at_every_localisation_main
+import Theorems.hex_c1.hex_98.Thm_GlobalTheory_main
+import Theorems.hex_50.hex_8c.Thm_MulPowEq_Bridge_CrisLoc_MulPowEqLemmas_main
+import Theorems.hex_55.hex_a3.Thm_P2M_GlobalTheory_ExistsNatMulIsIntegral__main_38cfb947c5e1
+import Theorems.hex_67.hex_26.Thm_PowMulEqZero_Bridge_CrisLoc_PowMulEqZeroLemmas_main
+import Theorems.hex_cb.hex_30.Thm_UpperTheory_Reformulated_B_SelectionLemmas_main
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open NumberField IsDedekindDomain Formalism Formalism.ConjugateSelfDual ReciprocityTheory.Gal Formalism.BasicNotions Formalism.BasicNotions.Loc Formalism.MainNotions Formalism.MainNotions.N Formalism.WeaklyAdmissibleFiltrations GlobalTheory.NLink
+set_option maxHeartbeats 1000000
+namespace _root_.GlobalTheory.T
+theorem _root_.solution : Hypotheses₂ → ∀ (D : D7) (L : SizeData₂ D) (P : ParameterChoice' D L) (nch : NChoice D) (HW : HWOf D.loc) (F : FonOf D.loc D.locA HW) (Cm : CmpOf D.loc D.locA HW F) (X : KillingConditions.HubData D) (C₂ : ℝ), Setup L nch HW X C₂ → ∀ i, D.nd.l i ∉ TwistedPlaces.gset D → ∀ π ∈ D.nd.Zgood i, SetPt i (X.r i) (X.ρ i) π := by
+  first | exact @GlobalTheory.SetPtOff.main | exact GlobalTheory.SetPtOff.main | (intros; apply GlobalTheory.SetPtOff.main <;> assumption)
+end _root_.GlobalTheory.T

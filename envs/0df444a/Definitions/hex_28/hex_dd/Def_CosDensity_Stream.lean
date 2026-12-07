@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_28.hex_dd.Def_CosDensity_Stream
 -- name    : CosDensity_Stream
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:37:44.322861+00:00
 -- url     : https://prove2.me/theorems/28ddc4de-8646-46ed-ad90-56d15452fffd
 -- title:

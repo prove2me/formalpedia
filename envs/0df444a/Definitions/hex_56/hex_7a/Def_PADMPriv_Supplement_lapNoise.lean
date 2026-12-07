@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_56.hex_7a.Def_PADMPriv_Supplement_lapNoise
 -- name    : PADMPriv_Supplement_lapNoise
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:48:28.478208+00:00
 -- url     : https://prove2.me/theorems/567af883-3539-494d-b305-7e7c200c347d
 -- title:

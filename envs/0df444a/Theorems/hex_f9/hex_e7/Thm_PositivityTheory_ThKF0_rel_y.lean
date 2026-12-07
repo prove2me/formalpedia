@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_e7.Thm_PositivityTheory_ThKF0_rel_y
 -- name    : PositivityTheory.ThKF0.rel_y
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:12:35.139964+00:00
 -- url     : https://prove2.me/theorems/f9e702ba-4564-552f-b74e-d82ddf2fe07a

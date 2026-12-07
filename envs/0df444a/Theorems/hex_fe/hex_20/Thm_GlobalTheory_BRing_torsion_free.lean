@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_20.Thm_GlobalTheory_BRing_torsion_free
 -- name    : GlobalTheory.BRing.torsion_free
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T23:28:08.312075+00:00
 -- url     : https://prove2.me/theorems/fe20b1bd-e546-5def-a253-3bf46e155b33

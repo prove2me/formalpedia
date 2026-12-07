@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_dc.hex_f0.Def_SQMeanEstimation_highPart
 -- name    : SQMeanEstimation_highPart
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:16:03.812994+00:00
 -- url     : https://prove2.me/theorems/dcf0412c-8c49-4e17-95f8-fb51b8526bc8
 -- title:

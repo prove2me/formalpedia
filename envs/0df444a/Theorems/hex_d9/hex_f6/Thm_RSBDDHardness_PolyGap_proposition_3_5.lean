@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_f6.Thm_RSBDDHardness_PolyGap_proposition_3_5
 -- name    : RSBDDHardness.PolyGap.proposition_3_5
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-10T20:26:57.403985+00:00
 -- url     : https://prove2.me/theorems/d9f669f9-9013-46fe-9b48-3b9a20f82469

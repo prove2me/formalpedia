@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6e.hex_71.Def_FreeOrderEPTAS_R
 -- name    : FreeOrderEPTAS_R
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:24:58.829128+00:00
 -- url     : https://prove2.me/theorems/6e719f20-25ca-4b34-8246-3c133ffbab40
 -- title:

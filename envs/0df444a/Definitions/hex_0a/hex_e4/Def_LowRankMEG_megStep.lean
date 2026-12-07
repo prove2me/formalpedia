@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0a.hex_e4.Def_LowRankMEG_megStep
 -- name    : LowRankMEG_megStep
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:50:30.473389+00:00
 -- url     : https://prove2.me/theorems/0ae45cc8-d70f-4052-b3e6-78ff8fb87a2e
 -- title:

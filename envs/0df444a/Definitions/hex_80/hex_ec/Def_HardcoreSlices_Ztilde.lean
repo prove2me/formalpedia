@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_80.hex_ec.Def_HardcoreSlices_Ztilde
 -- name    : HardcoreSlices_Ztilde
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:36:07.870192+00:00
 -- url     : https://prove2.me/theorems/80ec9114-3215-4250-9bc7-25877d50eb2c
 -- title:

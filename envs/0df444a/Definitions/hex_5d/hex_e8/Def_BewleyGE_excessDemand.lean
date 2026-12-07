@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5d.hex_e8.Def_BewleyGE_excessDemand
 -- name    : BewleyGE_excessDemand
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:31:49.724987+00:00
 -- url     : https://prove2.me/theorems/5de801c7-ccca-4e95-b824-5c0713767a86
 -- title:

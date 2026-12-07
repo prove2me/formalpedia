@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_27.Thm_P2M_PositivityTheory_LocInh__B_injective_of_6f97c607fdcb
 -- name    : P2M_PositivityTheory_LocInh__B_injective_of_6f97c607fdcb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:51:25.926774+00:00
 -- url     : https://prove2.me/theorems/272762cd-0e89-581d-947f-3cd27c2d07ce

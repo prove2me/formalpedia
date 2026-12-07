@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_a4.Thm_GlobalTheory_CutAtGood_main
 -- name    : GlobalTheory.CutAtGood.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:58:18.453689+00:00
 -- url     : https://prove2.me/theorems/dfa4d6a7-0451-5802-bfa7-6fd907409b77

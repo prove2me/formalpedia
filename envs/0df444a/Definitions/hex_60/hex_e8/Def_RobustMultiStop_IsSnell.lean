@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_60.hex_e8.Def_RobustMultiStop_IsSnell
 -- name    : RobustMultiStop_IsSnell
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:30:22.156356+00:00
 -- url     : https://prove2.me/theorems/60e8be81-fca3-46ef-aeb3-5066c343789f
 -- title:

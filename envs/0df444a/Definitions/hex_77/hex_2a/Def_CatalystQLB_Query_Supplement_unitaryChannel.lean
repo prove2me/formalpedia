@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_77.hex_2a.Def_CatalystQLB_Query_Supplement_unitaryChannel
 -- name    : CatalystQLB_Query_Supplement_unitaryChannel
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T21:57:32.40739+00:00
 -- url     : https://prove2.me/theorems/772af153-b1bc-4420-8c91-f552ab6dbbb1
 -- title:

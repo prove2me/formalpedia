@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_87.hex_2a.Thm_RecursiveStopping_lemma_3_2
 -- name    : RecursiveStopping.lemma_3_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:44:24.458556+00:00
 -- url     : https://prove2.me/theorems/872ad87f-2bbf-43c4-a016-6c8bf109aff5
 -- title:

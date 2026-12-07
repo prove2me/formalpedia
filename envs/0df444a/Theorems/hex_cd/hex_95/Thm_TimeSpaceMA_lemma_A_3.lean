@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_cd.hex_95.Thm_TimeSpaceMA_lemma_A_3
 -- name    : TimeSpaceMA.lemma_A_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:57:15.481374+00:00
 -- url     : https://prove2.me/theorems/cd95637c-1122-49ba-8c5c-a90e91867b54
 -- title:

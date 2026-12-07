@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_76.hex_23.Def_QubitPhaseEst_blochState
 -- name    : QubitPhaseEst_blochState
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:17:14.139587+00:00
 -- url     : https://prove2.me/theorems/762324b6-5627-4f39-b988-ff61cdbb3c08
 -- title:

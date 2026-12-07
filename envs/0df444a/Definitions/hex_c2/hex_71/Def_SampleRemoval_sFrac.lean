@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c2.hex_71.Def_SampleRemoval_sFrac
 -- name    : SampleRemoval_sFrac
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T05:13:36.22858+00:00
 -- url     : https://prove2.me/theorems/c271c30d-8bdb-47f0-8db2-702173b34841
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_46.hex_74.Thm_AC02Frege_lemma_4_3_majority_ideal
 -- name    : AC02Frege.lemma_4_3_majority_ideal
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:48:47.94755+00:00
 -- url     : https://prove2.me/theorems/467456c9-4afd-4fba-90bb-76da62dde06e
 -- title:

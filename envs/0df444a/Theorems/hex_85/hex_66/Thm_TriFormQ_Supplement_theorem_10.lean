@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_85.hex_66.Thm_TriFormQ_Supplement_theorem_10
 -- name    : TriFormQ.Supplement.theorem_10
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:00:30.809048+00:00
 -- url     : https://prove2.me/theorems/856602e1-6086-4805-b0c9-df67c4d4eeb0
 -- title:

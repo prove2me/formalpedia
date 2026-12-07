@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_26.hex_be.Def_ArgmaxDeFinetti_matSym
 -- name    : ArgmaxDeFinetti_matSym
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:40:36.10729+00:00
 -- url     : https://prove2.me/theorems/26bebcb9-a16a-4308-a19d-8dbd7d9511e5
 -- title:

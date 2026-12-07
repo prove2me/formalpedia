@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_46.Thm_PositivityTheory_ThKH_Evl_space_split
 -- name    : PositivityTheory.ThKH.Evl.space_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:43:50.391337+00:00
 -- url     : https://prove2.me/theorems/db464a30-5dc4-5107-b21d-c5f44b933940

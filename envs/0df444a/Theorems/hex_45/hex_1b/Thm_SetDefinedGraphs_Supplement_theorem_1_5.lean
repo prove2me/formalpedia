@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_45.hex_1b.Thm_SetDefinedGraphs_Supplement_theorem_1_5
 -- name    : SetDefinedGraphs.Supplement.theorem_1_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T17:44:19.363039+00:00
 -- url     : https://prove2.me/theorems/451b6001-5218-4adb-8931-22eebb49eaef
 -- title:

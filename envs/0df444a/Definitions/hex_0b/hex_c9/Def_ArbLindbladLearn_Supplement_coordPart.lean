@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0b.hex_c9.Def_ArbLindbladLearn_Supplement_coordPart
 -- name    : ArbLindbladLearn_Supplement_coordPart
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:16:14.916111+00:00
 -- url     : https://prove2.me/theorems/0bc9f633-2a23-48eb-b083-3e80ba7ae55d
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_44.hex_33.Thm_QRetrieval_Adaptive_trivial_scheme
 -- name    : QRetrieval.Adaptive.trivial_scheme
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:53:52.690838+00:00
 -- url     : https://prove2.me/theorems/44330790-931e-4a35-b16a-30c6ad41dc1c
 -- title:

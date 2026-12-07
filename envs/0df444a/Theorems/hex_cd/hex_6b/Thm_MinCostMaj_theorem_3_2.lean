@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_cd.hex_6b.Thm_MinCostMaj_theorem_3_2
 -- name    : MinCostMaj.theorem_3_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T06:35:53.984245+00:00
 -- url     : https://prove2.me/theorems/cd6b5482-71a5-4dce-af10-1495ad2d962d
 -- title:

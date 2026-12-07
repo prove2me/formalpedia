@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f6.hex_61.Thm_ConstrSOSP_fGrid_contDiff
 -- name    : ConstrSOSP.fGrid_contDiff
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T21:06:38.516445+00:00
 -- url     : https://prove2.me/theorems/f6611d9d-672c-43b8-bc78-c7cec0820137
 -- title:

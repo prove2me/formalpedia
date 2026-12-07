@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_2e.Thm_GlobalTheory_ConjTwist_isThetaAt_vP_twoStep
 -- name    : GlobalTheory.ConjTwist.isThetaAt_vP_twoStep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:31:49.54222+00:00
 -- url     : https://prove2.me/theorems/a62e0d09-f155-5fee-be60-c737cdd7a30c

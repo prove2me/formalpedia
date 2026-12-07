@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f2.hex_37.Def_ProjFPOracle_En
 -- name    : ProjFPOracle_En
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:31:40.216826+00:00
 -- url     : https://prove2.me/theorems/f23729ae-76f8-4893-99b2-c3d3e613b408
 -- title:

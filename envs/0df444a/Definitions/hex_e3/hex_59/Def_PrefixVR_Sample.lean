@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e3.hex_59.Def_PrefixVR_Sample
 -- name    : PrefixVR_Sample
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:35:45.581196+00:00
 -- url     : https://prove2.me/theorems/e359c08d-2902-4ad5-9e7c-03528322718f
 -- title:

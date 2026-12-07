@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_7f.Thm_PositivityTheory_ThKEnd_Cusp_isChar
 -- name    : PositivityTheory.ThKEnd.Cusp.isChar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:17:04.433003+00:00
 -- url     : https://prove2.me/theorems/f57f0f73-ae8c-50da-812f-27e433083398

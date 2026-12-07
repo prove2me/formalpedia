@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ac.hex_ca.Def_MemQueryFeas_EgtV
 -- name    : MemQueryFeas_EgtV
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:34:13.848696+00:00
 -- url     : https://prove2.me/theorems/accaa9fd-bd28-4e2b-82ee-9ca5e8c3ef76
 -- title:

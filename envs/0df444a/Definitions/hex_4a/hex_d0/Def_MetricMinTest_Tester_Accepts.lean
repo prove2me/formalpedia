@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4a.hex_d0.Def_MetricMinTest_Tester_Accepts
 -- name    : MetricMinTest_Tester_Accepts
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:07:09.851422+00:00
 -- url     : https://prove2.me/theorems/4ad080e2-3379-4dae-af54-96d9543fc6cc
 -- title:

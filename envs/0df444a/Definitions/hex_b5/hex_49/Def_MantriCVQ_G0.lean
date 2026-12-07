@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b5.hex_49.Def_MantriCVQ_G0
 -- name    : MantriCVQ_G0
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:09:17.371233+00:00
 -- url     : https://prove2.me/theorems/b549b9ce-58f9-48e0-8343-048c993049b1
 -- title:

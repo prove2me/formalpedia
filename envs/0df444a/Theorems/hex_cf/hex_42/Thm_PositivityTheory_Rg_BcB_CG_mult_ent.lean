@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_42.Thm_PositivityTheory_Rg_BcB_CG_mult_ent
 -- name    : PositivityTheory.Rg.BcB.CG.mult_ent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:38:57.828395+00:00
 -- url     : https://prove2.me/theorems/cf428886-a3c3-5448-b5a6-6267039242ff

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a9.hex_f5.Def_MVBlossoms_IsBaseChain
 -- name    : MVBlossoms_IsBaseChain
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:43:00.323921+00:00
 -- url     : https://prove2.me/theorems/a9f54e7e-31b7-4f22-a0d2-f29c06bc17ef
 -- title:

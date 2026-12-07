@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1c.hex_a0.Thm_SerialBatchTardy_lemma_5
 -- name    : SerialBatchTardy.lemma_5
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T07:53:41.916398+00:00
 -- url     : https://prove2.me/theorems/1ca049d8-142e-4480-94b6-6e01187ae481
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7c.hex_33.Def_TightClock_TreeNode
 -- name    : TightClock_TreeNode
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T05:00:24.893785+00:00
 -- url     : https://prove2.me/theorems/7c33c816-3f09-4f11-a3e3-f71ee82bea6a
 -- title:

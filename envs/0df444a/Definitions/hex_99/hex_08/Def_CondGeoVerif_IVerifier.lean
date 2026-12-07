@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_99.hex_08.Def_CondGeoVerif_IVerifier
 -- name    : CondGeoVerif_IVerifier
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:25:29.207377+00:00
 -- url     : https://prove2.me/theorems/9908f96a-8631-441b-8bd1-57ff66b5bf0a
 -- title:

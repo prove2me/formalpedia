@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_55.hex_ec.Def_RedundancyHT_lamStar
 -- name    : RedundancyHT_lamStar
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:26:01.208+00:00
 -- url     : https://prove2.me/theorems/55ece827-5d01-4fcf-a101-bf9e5334cc05
 -- title:

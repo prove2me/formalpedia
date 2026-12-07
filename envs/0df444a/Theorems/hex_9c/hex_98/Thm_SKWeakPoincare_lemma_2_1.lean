@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9c.hex_98.Thm_SKWeakPoincare_lemma_2_1
 -- name    : SKWeakPoincare.lemma_2_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:40:59.820996+00:00
 -- url     : https://prove2.me/theorems/9c980be9-79b2-44da-b391-e0747572c8a5
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_50.Thm_GlobalTheory_AcrisDisc_approx
 -- name    : GlobalTheory.AcrisDisc.approx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:18:51.548408+00:00
 -- url     : https://prove2.me/theorems/8e50cf11-230e-58f0-8cd5-272e11fc2d1f

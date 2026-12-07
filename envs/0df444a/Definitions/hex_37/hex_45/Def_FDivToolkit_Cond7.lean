@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_37.hex_45.Def_FDivToolkit_Cond7
 -- name    : FDivToolkit_Cond7
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:22:01.508257+00:00
 -- url     : https://prove2.me/theorems/3745cf7f-fd55-4a12-825b-4a0a61b26ddf
 -- title:

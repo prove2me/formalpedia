@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6d.hex_f4.Thm_HousingImprove_ttc_linear_time
 -- name    : HousingImprove.ttc_linear_time
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:29:11.905992+00:00
 -- url     : https://prove2.me/theorems/6df4b6f8-90f7-4352-9584-a712db2b0779
 -- title:

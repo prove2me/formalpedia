@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1e.hex_4d.Def_OnlineReviewPricing_IsPiecewiseContinuousOn
 -- name    : OnlineReviewPricing_IsPiecewiseContinuousOn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T04:25:36.785234+00:00
 -- url     : https://prove2.me/theorems/1e4dff41-b426-44bb-a70c-c36bed7c4fd4
 -- title:

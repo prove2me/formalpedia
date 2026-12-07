@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_4d.Thm_P2M_period_ring_base_BaseC___aB_f4bbae51a6fc
 -- name    : P2M_period_ring_base_BaseC___aB_f4bbae51a6fc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:05:58.224661+00:00
 -- url     : https://prove2.me/theorems/4a4d6c66-14c9-54b3-9069-d4763ea764e9

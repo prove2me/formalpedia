@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_78.Thm_GlobalTheory_InertHomIdx_rmul_apply
 -- name    : GlobalTheory.InertHomIdx.rmul_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:43:31.289477+00:00
 -- url     : https://prove2.me/theorems/4d78763d-4126-5c97-9f02-3f10e0072bd1

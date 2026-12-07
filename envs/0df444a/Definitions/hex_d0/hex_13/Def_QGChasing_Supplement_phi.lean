@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d0.hex_13.Def_QGChasing_Supplement_phi
 -- name    : QGChasing_Supplement_phi
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:24:30.758992+00:00
 -- url     : https://prove2.me/theorems/d013f8e7-6fae-4045-a47d-c81387dc6ee2
 -- title:

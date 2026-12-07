@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_b0.Thm_GlobalTheory_T_diagonalHermitianFrame_signs_pos_of_definite
 -- name    : GlobalTheory.T.diagonalHermitianFrame_signs_pos_of_definite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:18:06.372913+00:00
 -- url     : https://prove2.me/theorems/83b0dd77-a3d8-53f3-9ab2-4b6606cc7204

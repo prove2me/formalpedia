@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_db.hex_1f.Def_SysBathGibbs_Algorithm
 -- name    : SysBathGibbs_Algorithm
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:34:03.355776+00:00
 -- url     : https://prove2.me/theorems/db1f9034-dc4d-4711-8288-f3dd289ee9e3
 -- title:

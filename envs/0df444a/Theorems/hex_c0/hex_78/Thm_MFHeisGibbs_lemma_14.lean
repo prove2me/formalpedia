@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c0.hex_78.Thm_MFHeisGibbs_lemma_14
 -- name    : MFHeisGibbs.lemma_14
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:57:29.226148+00:00
 -- url     : https://prove2.me/theorems/c07854b7-19b4-48ec-b670-650a4b5e78d8
 -- title:

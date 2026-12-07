@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b9.hex_c2.Def_ParetoIneff_SP
 -- name    : ParetoIneff_SP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:25:59.375914+00:00
 -- url     : https://prove2.me/theorems/b9c2826a-e57c-43f8-9bfd-1bb4d3b75937
 -- title:

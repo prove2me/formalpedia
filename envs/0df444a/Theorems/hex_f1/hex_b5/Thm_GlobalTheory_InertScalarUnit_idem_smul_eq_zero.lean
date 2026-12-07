@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_b5.Thm_GlobalTheory_InertScalarUnit_idem_smul_eq_zero
 -- name    : GlobalTheory.InertScalarUnit.idem_smul_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:43:49.15849+00:00
 -- url     : https://prove2.me/theorems/f1b5c9a0-6826-55b7-bd44-566d7b514a6c

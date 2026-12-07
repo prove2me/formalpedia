@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_22.Thm_GlobalTheory_UnipConj_LineModulus_cA_eq_sigR
 -- name    : GlobalTheory.UnipConj.LineModulus.cA_eq_sigR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:18:37.238357+00:00
 -- url     : https://prove2.me/theorems/25224de1-11eb-5e7f-b965-b05b5b1a26c5

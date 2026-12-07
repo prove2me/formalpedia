@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_31.hex_85.Def_LocalBreadth_historyTopology
 -- name    : LocalBreadth_historyTopology
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:54:04.470774+00:00
 -- url     : https://prove2.me/theorems/3185aef2-bdd7-49c2-a5d5-afdac52ec1de
 -- title:

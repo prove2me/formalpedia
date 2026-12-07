@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f8.hex_a8.Def_DotySW_Deranged_slTensor
 -- name    : DotySW_Deranged_slTensor
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:34:07.261585+00:00
 -- url     : https://prove2.me/theorems/f8a8ca2b-e9a9-41be-b41d-02e7e008bf6c
 -- title:

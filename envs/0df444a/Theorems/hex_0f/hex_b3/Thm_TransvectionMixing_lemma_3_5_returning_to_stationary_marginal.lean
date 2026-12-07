@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_0f.hex_b3.Thm_TransvectionMixing_lemma_3_5_returning_to_stationary_marginal
 -- name    : TransvectionMixing.lemma_3_5_returning_to_stationary_marginal
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:20:45.567865+00:00
 -- url     : https://prove2.me/theorems/0fb38d4e-2f3f-4c62-9a7b-f770b53e7e00
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_57.hex_ea.Def_TreeEdgeRankPC_TreeGadget
 -- name    : TreeEdgeRankPC_TreeGadget
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:33:32.229004+00:00
 -- url     : https://prove2.me/theorems/57ea7da2-1fac-410b-bcec-b7fbf0541e69
 -- title:

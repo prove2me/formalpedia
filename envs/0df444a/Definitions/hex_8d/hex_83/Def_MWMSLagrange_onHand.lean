@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8d.hex_83.Def_MWMSLagrange_onHand
 -- name    : MWMSLagrange_onHand
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:02:36.683731+00:00
 -- url     : https://prove2.me/theorems/8d834e78-9b95-4c5c-a931-6f9ade8629e2
 -- title:

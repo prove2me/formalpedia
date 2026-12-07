@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bd.hex_40.Def_DQILocal_Recon_Supplement_UnionBound
 -- name    : DQILocal_Recon_Supplement_UnionBound
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T23:26:53.887201+00:00
 -- url     : https://prove2.me/theorems/bd409cbd-d1b9-4318-8b92-2f8dea3ea3ef
 -- title:

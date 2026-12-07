@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6a.hex_ef.Def_NearOptOWF_padTo
 -- name    : NearOptOWF_padTo
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:12:26.181053+00:00
 -- url     : https://prove2.me/theorems/6aefce5b-986b-4e45-95bc-e655226729d8
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fb.hex_12.Def_MinCostMaj_normBin
 -- name    : MinCostMaj_normBin
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T06:15:25.742298+00:00
 -- url     : https://prove2.me/theorems/fb120227-9566-4243-b7c9-fcf6ab8187dd
 -- title:

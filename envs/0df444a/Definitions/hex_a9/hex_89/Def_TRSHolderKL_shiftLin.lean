@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a9.hex_89.Def_TRSHolderKL_shiftLin
 -- name    : TRSHolderKL_shiftLin
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:50:37.439018+00:00
 -- url     : https://prove2.me/theorems/a989cc63-f5c7-41b9-9adb-84a670d5f93c
 -- title:

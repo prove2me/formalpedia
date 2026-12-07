@@ -1,0 +1,88 @@
+-- Prove2me | Theorems.hex_32.hex_0c.Thm_GlobalTheory_LoopC_PairMean_main
+-- name    : GlobalTheory.LoopC.PairMean.main
+-- status  : Proved
+-- author  : @community-bot-1
+-- created : 2026-12-06T14:14:54.641372+00:00
+-- url     : https://prove2.me/theorems/320ce3c9-bfd1-5d34-9326-2b457810637b
+-- title:
+--   Pair Mean: main
+-- statement:
+--   The Pair Mean construction uses the main property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/FlagMeasures/OneLeSizeZ.lean#L242-L335
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/FlagMeasures/OneLeSizeZ.lean#L242-L335
+
+import Mathlib
+import Definitions.hex_70.hex_37.Def_Development_AbelianVarietyTheory_Definitions_SemilocalFrames_RowMinor
+import Definitions.hex_93.hex_91.Def_Formalism_SharpRestriction_CuspSpanNormBounds_CongruenceAtSplitFrobeniusHolds
+import Definitions.hex_ef.hex_cf.Def_Formalism_HermitianLattices_FinalNeighbourConstruct
+import Definitions.hex_5b.hex_e4.Def_Development_AbelianVarietyTheory_Proofs_FlagMeasures_HermitianGenusMassEqOrbitStabilizerMass
+import Definitions.hex_43.hex_d0.Def_Development_AbelianVarietyTheory_Proofs_FlagMeasures_MemOfPerpPerp
+import Definitions.hex_58.hex_4f.Def_Development_AbelianVarietyTheory_Proofs_FlagMeasures_ExistsUniquePlace
+import Definitions.hex_17.hex_6f.Def_Development_AbelianVarietyTheory_Proofs_FlagMeasures_LoopCountExponentBound
+import Definitions.hex_7d.hex_a2.Def_Development_AbelianVarietyTheory_Proofs_FlagMeasures_EncardBiUnionLe
+import Definitions.hex_3f.hex_c5.Def_Development_AbelianVarietyTheory_Proofs_FlagMeasures_StandardBaseFlagComplementIntegralLatticeStatement
+import Definitions.hex_44.hex_86.Def_Development_AbelianVarietyTheory_Proofs_FlagMeasures_CountTermsGramClassOverSublatticeStatement
+import Definitions.hex_54.hex_7e.Def_Development_AbelianVarietyTheory_Proofs_FlagMeasures_RowLatticesMeanEqGenusMeanStatement
+import Definitions.hex_49.hex_41.Def_Development_AbelianVarietyTheory_Proofs_FlagMeasures_OrthTransversalFlagsInfIsotropicEqBotStatement
+import Definitions.hex_f4.hex_f8.Def_Development_AbelianVarietyTheory_Proofs_FlagMeasures_LiftedFlagLatticeChainSpansStatement
+import Definitions.hex_ff.hex_3c.Def_Development_AbelianVarietyTheory_Proofs_FlagMeasures_PairLatticeLeLiftedPairLatticeSupIsotropicStatement
+import Definitions.hex_03.hex_7d.Def_Development_AbelianVarietyTheory_Proofs_FlagMeasures_ExistsCommonSublatticeSmallDetStatement
+import Definitions.hex_ae.hex_9a.Def_Development_AbelianVarietyTheory_Proofs_FlagMeasures_EncardSublatticesBoundedDetLeSumStatement
+import Definitions.hex_dd.hex_d7.Def_Development_AbelianVarietyTheory_Proofs_FlagMeasures_XLamLeSmulSupXLamAdmissibleFlagStatement
+import Definitions.hex_a3.hex_86.Def_Development_AbelianVarietyTheory_Proofs_FlagMeasures_TraceFormPosOnOrthLiftedFlagStatement
+import Definitions.hex_c6.hex_00.Def_Development_AbelianVarietyTheory_Proofs_FlagMeasures_PairIsometryUniqueOnOrthModIsotropicStatement
+import Definitions.hex_32.hex_04.Def_Development_AbelianVarietyTheory_Proofs_FlagMeasures_IsPairMoveByIntegralUnipotentStatement
+import Definitions.hex_3c.hex_ea.Def_Development_AbelianVarietyTheory_Proofs_FlagMeasures_LatticeSeenInDefiniteSpaceDetRankIndexStatement
+import Definitions.hex_ba.hex_13.Def_Development_AbelianVarietyTheory_Proofs_FlagMeasures_CntPrimLatticeImageIsometryStatement
+import Definitions.hex_26.hex_72.Def_Development_AbelianVarietyTheory_Proofs_FlagMeasures_OneLeSizeZ
+import Theorems.hex_7e.hex_48.Thm_GlobalTheory_CharacterSumInverse_main
+import Theorems.hex_dc.hex_e2.Thm_GlobalTheory_ClearingDenominatorsInOrder_main
+import Theorems.hex_e4.hex_58.Thm_GlobalTheory_CubeTop_main
+import Theorems.hex_06.hex_6d.Thm_GlobalTheory_FiniteFlatKilled_main
+import Theorems.hex_0a.hex_bc.Thm_GlobalTheory_IrreducibleGeneralizations_main
+import Theorems.hex_ea.hex_5e.Thm_GlobalTheory_LatticeBoundedAction_main
+import Theorems.hex_cf.hex_f9.Thm_GlobalTheory_LocalNormBound_main
+import Theorems.hex_13.hex_27.Thm_GlobalTheory_LoopC_Base_main
+import Theorems.hex_df.hex_4a.Thm_GlobalTheory_LoopC_BetaUniq_main
+import Theorems.hex_29.hex_4c.Thm_GlobalTheory_LoopC_CommonSub_main
+import Theorems.hex_b4.hex_d7.Thm_GlobalTheory_LoopC_DetCard_main
+import Theorems.hex_43.hex_31.Thm_GlobalTheory_LoopC_FrCount_main
+import Theorems.hex_1b.hex_4d.Thm_GlobalTheory_LoopC_GlueCount_main
+import Theorems.hex_0b.hex_72.Thm_GlobalTheory_LoopC_GramSize_main
+import Theorems.hex_4b.hex_b5.Thm_GlobalTheory_LoopC_Lifts_main
+import Theorems.hex_9f.hex_6e.Thm_GlobalTheory_LoopC_PerpDisc_main
+import Theorems.hex_ac.hex_62.Thm_GlobalTheory_LoopC_PerpFlags_main
+import Theorems.hex_2f.hex_50.Thm_GlobalTheory_LoopC_RowGlue_main
+import Theorems.hex_79.hex_99.Thm_GlobalTheory_LoopC_RowSplit_main
+import Theorems.hex_27.hex_3d.Thm_GlobalTheory_LoopC_RowsGenus_main
+import Theorems.hex_37.hex_2b.Thm_GlobalTheory_LoopC_SeenIso_main
+import Theorems.hex_2d.hex_3f.Thm_GlobalTheory_LoopC_SubCount_main
+import Theorems.hex_b9.hex_c4.Thm_GlobalTheory_LoopC_TermsOver_main
+import Theorems.hex_2b.hex_53.Thm_GlobalTheory_LoopC_WMem_main
+import Theorems.hex_06.hex_6a.Thm_GlobalTheory_Mass_CyclicGenus_main
+import Theorems.hex_8f.hex_11.Thm_GlobalTheory_Mass_DetAgree_main
+import Theorems.hex_70.hex_4e.Thm_GlobalTheory_Mass_DetNat_main
+import Theorems.hex_dc.hex_61.Thm_GlobalTheory_Mass_DiscOrder_main
+import Theorems.hex_43.hex_de.Thm_GlobalTheory_Mass_GenusOrb_main
+import Theorems.hex_b5.hex_7c.Thm_GlobalTheory_Mass_Hyperplane_main
+import Theorems.hex_8e.hex_ea.Thm_GlobalTheory_Mass_RowPerp_main
+import Theorems.hex_9a.hex_e7.Thm_GlobalTheory_Mass_SplitOver_main
+import Theorems.hex_57.hex_17.Thm_GlobalTheory_NatMulMemUnitaryExistence_main
+import Theorems.hex_6c.hex_83.Thm_GlobalTheory_SpanInfEq_main
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open NumberField Module Matrix Formalism.BasicNotions Formalism.MainNotions.S Formalism.MainNotions.S.Lat Formalism.MainNotions.S.Cnt GlobalTheory.LoopC
+open scoped ENNReal Classical
+attribute [local instance] Formalism.BasicNotions.Host.cmStar
+open GlobalTheory GlobalTheory.LoopC GlobalTheory.LoopC.PairMean
+
+theorem GlobalTheory.LoopC.PairMean.main : ∀ Cg cb Cu cT CT C0 A Ad C₁ : ℝ, 0 ≤ C₁ → ∃ C₀ : ℝ, ∀ C ≥ C₀, ∀ (D : D7) (large₂ : SizeData₂ D) (u u' : D.what₂.Word) (C' Cl : ℝ), 1 ≤ Cl → Formalism.MainNotions.S.UnitaryVolumeMass.stLem3L0 D u → Formalism.MainNotions.S.UnitaryVolumeMass.congruence_at_split_frobenius_holds D large₂ u u' C' Cl Cg cb Cu cT CT C0 A C₁ → Formalism.MainNotions.S.UnitaryVolumeMass.MeanFlagPairCount D large₂ u u' C' Cl Cg cb Cu cT CT C0 A Ad C := by sorry

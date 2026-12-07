@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_51.Thm_GlobalTheory_PMon_MooreDeterminant_moore_core
 -- name    : GlobalTheory.PMon.MooreDeterminant.moore_core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:58:59.79459+00:00
 -- url     : https://prove2.me/theorems/7b51c94d-066e-584a-ba5a-b993aabcbbda

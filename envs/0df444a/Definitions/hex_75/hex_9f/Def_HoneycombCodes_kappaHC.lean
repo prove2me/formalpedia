@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_75.hex_9f.Def_HoneycombCodes_kappaHC
 -- name    : HoneycombCodes_kappaHC
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T22:29:40.437984+00:00
 -- url     : https://prove2.me/theorems/759fa5f5-b7d1-41e0-840c-24125522be0c
 -- title:

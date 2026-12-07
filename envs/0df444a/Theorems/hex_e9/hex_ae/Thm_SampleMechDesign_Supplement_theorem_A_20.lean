@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e9.hex_ae.Thm_SampleMechDesign_Supplement_theorem_A_20
 -- name    : SampleMechDesign.Supplement.theorem_A_20
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-26T22:54:15.602232+00:00
 -- url     : https://prove2.me/theorems/e9ae3a6c-f87b-584d-ae5b-e99ed131a61e
 -- title:

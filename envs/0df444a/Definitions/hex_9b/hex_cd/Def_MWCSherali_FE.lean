@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9b.hex_cd.Def_MWCSherali_FE
 -- name    : MWCSherali_FE
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:10:19.219107+00:00
 -- url     : https://prove2.me/theorems/9bcd9b7a-b293-4755-8169-b04c194efeb2
 -- title:

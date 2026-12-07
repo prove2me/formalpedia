@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_11.Thm_GlobalTheory_SeeConjComb_sum_eq_of_inj
 -- name    : GlobalTheory.SeeConjComb.sum_eq_of_inj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:58:20.434853+00:00
 -- url     : https://prove2.me/theorems/12114a00-38a0-5d9f-aa1e-afdb2ff6a1d5

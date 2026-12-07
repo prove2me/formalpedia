@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_36.hex_72.Def_AlgoTransparency_uHNotO
 -- name    : AlgoTransparency_uHNotO
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:49:28.433626+00:00
 -- url     : https://prove2.me/theorems/36724fd1-3ffc-44eb-818c-040641213b2c
 -- title:

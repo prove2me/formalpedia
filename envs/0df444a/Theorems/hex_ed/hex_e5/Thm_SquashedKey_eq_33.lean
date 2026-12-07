@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ed.hex_e5.Thm_SquashedKey_eq_33
 -- name    : SquashedKey.eq_33
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:33:13.138876+00:00
 -- url     : https://prove2.me/theorems/ede593b2-0467-4e91-a8ed-c5b0b59f295f
 -- title:

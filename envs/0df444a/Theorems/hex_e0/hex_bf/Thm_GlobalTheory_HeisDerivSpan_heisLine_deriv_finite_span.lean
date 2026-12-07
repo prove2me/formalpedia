@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_bf.Thm_GlobalTheory_HeisDerivSpan_heisLine_deriv_finite_span
 -- name    : GlobalTheory.HeisDerivSpan.heisLine_deriv_finite_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:48:56.975464+00:00
 -- url     : https://prove2.me/theorems/e0bfd801-80ba-54f7-8022-2b2268f9f2c0

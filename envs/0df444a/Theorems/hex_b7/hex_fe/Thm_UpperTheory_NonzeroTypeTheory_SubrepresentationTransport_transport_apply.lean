@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_fe.Thm_UpperTheory_NonzeroTypeTheory_SubrepresentationTransport_transport_apply
 -- name    : UpperTheory.NonzeroTypeTheory.SubrepresentationTransport.transport_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:36:15.093664+00:00
 -- url     : https://prove2.me/theorems/b7fe2243-174b-5838-b919-0ae306a21861

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_a4.Thm_GlobalTheory_ThK_HypSplit_invol
 -- name    : GlobalTheory.ThK.HypSplit.invol
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:17:54.133626+00:00
 -- url     : https://prove2.me/theorems/f1a40f77-d1e5-5dc3-a377-e33e0a420fa0

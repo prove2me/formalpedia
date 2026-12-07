@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_f0.Thm_GlobalTheory_HoweLocal_HoweTransport_pair_from
 -- name    : GlobalTheory.HoweLocal.HoweTransport.pair_from
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:38:47.940495+00:00
 -- url     : https://prove2.me/theorems/7af0445d-215a-5aa4-89d5-7d51d1bc6dfd

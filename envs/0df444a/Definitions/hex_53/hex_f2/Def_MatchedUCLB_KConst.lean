@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_53.hex_f2.Def_MatchedUCLB_KConst
 -- name    : MatchedUCLB_KConst
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:29:20.325384+00:00
 -- url     : https://prove2.me/theorems/53f26a68-70e0-4584-b74d-04db96d0e253
 -- title:

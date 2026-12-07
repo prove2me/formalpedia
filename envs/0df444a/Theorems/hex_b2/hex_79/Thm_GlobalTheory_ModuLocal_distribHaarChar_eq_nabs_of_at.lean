@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_79.Thm_GlobalTheory_ModuLocal_distribHaarChar_eq_nabs_of_at
 -- name    : GlobalTheory.ModuLocal.distribHaarChar_eq_nabs_of_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:13:02.701415+00:00
 -- url     : https://prove2.me/theorems/b2797dc2-6a8a-5b7a-9052-5b9ee7d0f720

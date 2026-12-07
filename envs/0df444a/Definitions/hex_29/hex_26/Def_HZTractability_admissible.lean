@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_29.hex_26.Def_HZTractability_admissible
 -- name    : HZTractability_admissible
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T04:06:52.688043+00:00
 -- url     : https://prove2.me/theorems/2926edd9-c2ad-4e87-85a8-84168147fd46
 -- title:

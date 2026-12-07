@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_14.hex_a4.Def_BauerleRiederMDP_LQ_Supplement_BayesModel_Jpi
 -- name    : BauerleRiederMDP_LQ_Supplement_BayesModel_Jpi
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-26T22:58:20.976129+00:00
 -- url     : https://prove2.me/theorems/14a48ed5-e3c2-5b95-9ba5-16fa25cf118d
 -- title:

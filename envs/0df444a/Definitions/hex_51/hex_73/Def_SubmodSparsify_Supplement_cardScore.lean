@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_51.hex_73.Def_SubmodSparsify_Supplement_cardScore
 -- name    : SubmodSparsify_Supplement_cardScore
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:08:28.440628+00:00
 -- url     : https://prove2.me/theorems/51732a0e-52c8-4964-a477-02088371a511
 -- title:

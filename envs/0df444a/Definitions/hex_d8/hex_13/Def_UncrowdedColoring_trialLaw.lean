@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d8.hex_13.Def_UncrowdedColoring_trialLaw
 -- name    : UncrowdedColoring_trialLaw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:13:21.301338+00:00
 -- url     : https://prove2.me/theorems/d8137504-ddf7-48b9-8a47-6b8c830fb72d
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_94.hex_91.Thm_SingleInteraction_Supplement_theorem_76
 -- name    : SingleInteraction.Supplement.theorem_76
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:14:23.239838+00:00
 -- url     : https://prove2.me/theorems/94917e4f-d206-44b9-8ed5-d9cdb2b226aa
 -- title:

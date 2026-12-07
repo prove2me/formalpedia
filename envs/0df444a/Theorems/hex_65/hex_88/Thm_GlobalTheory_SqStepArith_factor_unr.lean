@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_88.Thm_GlobalTheory_SqStepArith_factor_unr
 -- name    : GlobalTheory.SqStepArith.factor_unr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:10:37.050992+00:00
 -- url     : https://prove2.me/theorems/65885fff-28ed-50fb-94c5-845e606dd4cc

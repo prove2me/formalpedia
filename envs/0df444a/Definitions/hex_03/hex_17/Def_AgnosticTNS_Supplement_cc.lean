@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_03.hex_17.Def_AgnosticTNS_Supplement_cc
 -- name    : AgnosticTNS_Supplement_cc
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:28:16.463207+00:00
 -- url     : https://prove2.me/theorems/03173a22-24a3-443c-abe3-eb94ab9bff04
 -- title:

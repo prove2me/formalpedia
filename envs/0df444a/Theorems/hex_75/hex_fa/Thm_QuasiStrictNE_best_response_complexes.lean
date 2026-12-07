@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_75.hex_fa.Thm_QuasiStrictNE_best_response_complexes
 -- name    : QuasiStrictNE.best_response_complexes
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T13:10:09.019735+00:00
 -- url     : https://prove2.me/theorems/75fa9dd1-7934-4db0-8f88-5b5b57d0a8cb
 -- title:

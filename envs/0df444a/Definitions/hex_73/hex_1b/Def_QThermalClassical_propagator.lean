@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_73.hex_1b.Def_QThermalClassical_propagator
 -- name    : QThermalClassical_propagator
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:11:43.737825+00:00
 -- url     : https://prove2.me/theorems/731b2d05-cb8e-4e9b-8754-2e8e8e08bd0b
 -- title:

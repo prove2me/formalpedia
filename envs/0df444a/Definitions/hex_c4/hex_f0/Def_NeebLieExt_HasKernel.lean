@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c4.hex_f0.Def_NeebLieExt_HasKernel
 -- name    : NeebLieExt_HasKernel
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:17:25.731991+00:00
 -- url     : https://prove2.me/theorems/c4f0a472-3f23-4f79-809b-80935a90d3dc
 -- title:

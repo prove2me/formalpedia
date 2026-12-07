@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_53.hex_a9.Thm_BaconThesis_DFS_eq_2_12
 -- name    : BaconThesis.DFS.eq_2_12
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:59:26.35127+00:00
 -- url     : https://prove2.me/theorems/53a91ff2-9d57-4205-9e32-9a1ef86a5485
 -- title:

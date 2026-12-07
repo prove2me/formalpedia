@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cc.hex_db.Def_LawLocalComp_IsCondIFR
 -- name    : LawLocalComp_IsCondIFR
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:12:03.194975+00:00
 -- url     : https://prove2.me/theorems/ccdb8b89-0e56-46c4-8b83-062cf9b4444e
 -- title:

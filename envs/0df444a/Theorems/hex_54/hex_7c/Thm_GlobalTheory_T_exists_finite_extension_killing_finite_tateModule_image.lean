@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_7c.Thm_GlobalTheory_T_exists_finite_extension_killing_finite_tateModule_image
 -- name    : GlobalTheory.T.exists_finite_extension_killing_finite_tateModule_image
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:06:57.850008+00:00
 -- url     : https://prove2.me/theorems/547cb28f-6c81-57d5-9873-f8c2f5d1e016

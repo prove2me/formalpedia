@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0c.hex_48.Def_LinfContractionFP_IsAccurateLabeling
 -- name    : LinfContractionFP_IsAccurateLabeling
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:14:05.654373+00:00
 -- url     : https://prove2.me/theorems/0c4800b5-82fa-4821-8430-b9853fce2ab7
 -- title:

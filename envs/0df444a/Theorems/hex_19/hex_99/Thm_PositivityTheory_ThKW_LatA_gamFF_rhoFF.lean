@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_99.Thm_PositivityTheory_ThKW_LatA_gamFF_rhoFF
 -- name    : PositivityTheory.ThKW.LatA.gamFF_rhoFF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:45:21.547478+00:00
 -- url     : https://prove2.me/theorems/199953ed-6e20-506c-a20f-d107b0235e3e

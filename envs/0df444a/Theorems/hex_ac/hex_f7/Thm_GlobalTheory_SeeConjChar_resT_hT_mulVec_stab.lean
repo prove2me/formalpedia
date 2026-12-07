@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_f7.Thm_GlobalTheory_SeeConjChar_resT_hT_mulVec_stab
 -- name    : GlobalTheory.SeeConjChar.resT_hT_mulVec_stab
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:56:44.486109+00:00
 -- url     : https://prove2.me/theorems/acf7b1d6-13f6-5d77-953f-37e213d45f7c

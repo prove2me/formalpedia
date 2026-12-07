@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5b.hex_1d.Thm_NondetConn_Supplement_theorem_5_1
 -- name    : NondetConn.Supplement.theorem_5_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T04:10:52.906437+00:00
 -- url     : https://prove2.me/theorems/5b1d06ea-0c84-4a0d-bd68-a80c9391dae6
 -- title:

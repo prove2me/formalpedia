@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3e.hex_7f.Def_WeightedCongestionBR_bitLen
 -- name    : WeightedCongestionBR_bitLen
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:16:09.856197+00:00
 -- url     : https://prove2.me/theorems/3e7f1692-2c6c-4057-a063-0f3b00b54384
 -- title:

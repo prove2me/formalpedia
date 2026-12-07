@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ba.hex_4b.Thm_StochCoordProx_theorem_1_high_prob_rate
 -- name    : StochCoordProx.theorem_1_high_prob_rate
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:35:21.067997+00:00
 -- url     : https://prove2.me/theorems/ba4b390a-6c07-4a8e-9a17-dc67bc742e1b
 -- title:

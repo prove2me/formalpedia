@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ec.hex_2b.Thm_SecSampling_lemma_10
 -- name    : SecSampling.lemma_10
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:32:13.945065+00:00
 -- url     : https://prove2.me/theorems/ec2bdb80-14a2-42b5-b0af-bf927d79ec01
 -- title:

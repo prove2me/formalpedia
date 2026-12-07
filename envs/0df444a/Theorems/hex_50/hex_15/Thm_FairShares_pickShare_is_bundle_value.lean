@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_50.hex_15.Thm_FairShares_pickShare_is_bundle_value
 -- name    : FairShares.pickShare_is_bundle_value
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:14:04.336384+00:00
 -- url     : https://prove2.me/theorems/501592e8-72d4-431b-a95a-1b8db523054a
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0e.hex_a7.Def_SelfCorrect3D_Memory_superNorm
 -- name    : SelfCorrect3D_Memory_superNorm
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:31:33.302988+00:00
 -- url     : https://prove2.me/theorems/0ea7fbfc-7409-4e4a-8f3a-4b179b49bf55
 -- title:

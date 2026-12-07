@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_78.hex_4c.Def_VecBalPoly_Phi
 -- name    : VecBalPoly_Phi
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T23:15:27.924222+00:00
 -- url     : https://prove2.me/theorems/784c99ae-539f-429e-9c8b-fd833ebbc21c
 -- title:

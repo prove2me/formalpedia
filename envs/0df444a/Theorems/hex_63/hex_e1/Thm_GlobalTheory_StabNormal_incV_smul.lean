@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_e1.Thm_GlobalTheory_StabNormal_incV_smul
 -- name    : GlobalTheory.StabNormal.incV_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:01:30.959814+00:00
 -- url     : https://prove2.me/theorems/63e186f0-1f8d-59d9-9184-2d38d51043bf

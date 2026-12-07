@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6c.hex_15.Thm_RelaxedIndexability_renewal_equations
 -- name    : RelaxedIndexability.renewal_equations
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:20:57.90435+00:00
 -- url     : https://prove2.me/theorems/6c15f254-1af5-4e8d-88b0-8a2d820dcde2
 -- title:

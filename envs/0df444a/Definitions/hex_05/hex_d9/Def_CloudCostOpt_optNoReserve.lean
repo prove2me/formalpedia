@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_05.hex_d9.Def_CloudCostOpt_optNoReserve
 -- name    : CloudCostOpt_optNoReserve
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T12:11:27.913712+00:00
 -- url     : https://prove2.me/theorems/05d9cfdb-42cc-4178-a72c-f46115f11ee6
 -- title:

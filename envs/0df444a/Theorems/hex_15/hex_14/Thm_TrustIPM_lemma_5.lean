@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_15.hex_14.Thm_TrustIPM_lemma_5
 -- name    : TrustIPM.lemma_5
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:18:04.452819+00:00
 -- url     : https://prove2.me/theorems/1514cbdb-eb0c-4081-b1cb-3f02fc06a52c
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d6.hex_74.Def_QPACLarge_IsConstructive
 -- name    : QPACLarge_IsConstructive
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:05:12.788091+00:00
 -- url     : https://prove2.me/theorems/d67437d0-ea49-464f-afc3-8a69f0ba3467
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_8d.Thm_GlobalTheory_T_acris_log_teichmuller_associated_sub_one_on_disc
 -- name    : GlobalTheory.T.acris_log_teichmuller_associated_sub_one_on_disc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:01:03.824541+00:00
 -- url     : https://prove2.me/theorems/1e8df4f0-4543-5a28-b66b-dadc98fc03cf

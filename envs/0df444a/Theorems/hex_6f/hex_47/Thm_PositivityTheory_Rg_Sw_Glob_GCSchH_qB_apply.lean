@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_47.Thm_PositivityTheory_Rg_Sw_Glob_GCSchH_qB_apply
 -- name    : PositivityTheory.Rg.Sw.Glob.GCSchH.qB_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:33:00.685899+00:00
 -- url     : https://prove2.me/theorems/6f47be3d-f47a-5b6f-9678-51543c2a7739

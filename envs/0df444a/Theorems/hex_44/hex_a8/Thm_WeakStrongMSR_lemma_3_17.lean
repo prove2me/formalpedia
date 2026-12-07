@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_44.hex_a8.Thm_WeakStrongMSR_lemma_3_17
 -- name    : WeakStrongMSR.lemma_3_17
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T08:28:59.98409+00:00
 -- url     : https://prove2.me/theorems/44a845c8-315e-41c1-80de-3a01983fe4b6
 -- title:

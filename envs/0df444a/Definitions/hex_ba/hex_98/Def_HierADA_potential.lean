@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ba.hex_98.Def_HierADA_potential
 -- name    : HierADA_potential
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T18:00:12.21433+00:00
 -- url     : https://prove2.me/theorems/ba98f016-ecb0-4cce-a698-fbf5559b1468
 -- title:

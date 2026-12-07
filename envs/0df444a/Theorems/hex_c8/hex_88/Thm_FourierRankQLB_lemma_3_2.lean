@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c8.hex_88.Thm_FourierRankQLB_lemma_3_2
 -- name    : FourierRankQLB.lemma_3_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:43:54.994537+00:00
 -- url     : https://prove2.me/theorems/c88879c8-2bd9-46dd-aed8-08ac76cadb9d
 -- title:

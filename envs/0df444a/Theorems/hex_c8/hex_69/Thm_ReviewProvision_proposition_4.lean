@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c8.hex_69.Thm_ReviewProvision_proposition_4
 -- name    : ReviewProvision.proposition_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:57:52.801999+00:00
 -- url     : https://prove2.me/theorems/c86985d7-05d0-4ac4-82b0-62a36bbf7bfa
 -- title:

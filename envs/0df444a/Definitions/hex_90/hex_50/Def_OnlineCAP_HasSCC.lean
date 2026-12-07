@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_90.hex_50.Def_OnlineCAP_HasSCC
 -- name    : OnlineCAP_HasSCC
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:23:47.584935+00:00
 -- url     : https://prove2.me/theorems/905017e3-1223-4650-b82e-9029d433c7c5
 -- title:

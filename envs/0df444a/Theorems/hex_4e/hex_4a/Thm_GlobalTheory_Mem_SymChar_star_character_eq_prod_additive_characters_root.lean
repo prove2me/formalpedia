@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_4a.Thm_GlobalTheory_Mem_SymChar_star_character_eq_prod_additive_characters_root
 -- name    : GlobalTheory.Mem.SymChar.star_character_eq_prod_additive_characters_root
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:49:17.539323+00:00
 -- url     : https://prove2.me/theorems/4e4a379a-d5d0-595c-8e90-587e8ce77e9a

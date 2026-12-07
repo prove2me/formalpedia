@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_9b.Thm_PositivityTheory_ThKEst_integral_sq_eq
 -- name    : PositivityTheory.ThKEst.integral_sq_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:37:00.09621+00:00
 -- url     : https://prove2.me/theorems/cb9b077b-845b-5130-adf7-3e8b5a1532e3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_bf.Thm_GlobalTheory_SiegelTorusMat_inv_scales
 -- name    : GlobalTheory.SiegelTorusMat.inv_scales
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:58:38.080598+00:00
 -- url     : https://prove2.me/theorems/e3bf2b0a-06a5-5b1d-8436-683b8220a1d7

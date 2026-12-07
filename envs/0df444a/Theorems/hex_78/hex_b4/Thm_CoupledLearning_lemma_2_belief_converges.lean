@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_78.hex_b4.Thm_CoupledLearning_lemma_2_belief_converges
 -- name    : CoupledLearning.lemma_2_belief_converges
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:40:04.505563+00:00
 -- url     : https://prove2.me/theorems/78b43b56-f120-42d3-b236-4aa4af8700d8
 -- title:

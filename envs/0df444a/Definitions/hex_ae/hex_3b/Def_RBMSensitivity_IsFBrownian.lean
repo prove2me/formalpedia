@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ae.hex_3b.Def_RBMSensitivity_IsFBrownian
 -- name    : RBMSensitivity_IsFBrownian
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:28:21.042029+00:00
 -- url     : https://prove2.me/theorems/ae3b8c56-d429-4898-8c53-23f3017fef2a
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_12.hex_7f.Thm_ABPOnline_lemma_4_5
 -- name    : ABPOnline.lemma_4_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:56:36.515437+00:00
 -- url     : https://prove2.me/theorems/127fd4a0-ac91-4929-808b-24be916bcba9
 -- title:

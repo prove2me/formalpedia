@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fe.hex_28.Def_KnapsackFacets_ShiftedFib
 -- name    : KnapsackFacets_ShiftedFib
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:12:45.624299+00:00
 -- url     : https://prove2.me/theorems/fe28c006-8c2a-4c5f-a920-9ead29e0beb1
 -- title:

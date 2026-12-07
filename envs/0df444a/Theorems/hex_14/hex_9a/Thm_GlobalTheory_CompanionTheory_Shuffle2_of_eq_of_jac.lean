@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_9a.Thm_GlobalTheory_CompanionTheory_Shuffle2_of_eq_of_jac
 -- name    : GlobalTheory.CompanionTheory.Shuffle2.of_eq_of_jac
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:24:30.066762+00:00
 -- url     : https://prove2.me/theorems/149a9977-7fbd-5065-b837-dbd486ca3397

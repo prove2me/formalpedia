@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_29.hex_32.Thm_HMBinPacking_lemma_6
 -- name    : HMBinPacking.lemma_6
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:02:09.860542+00:00
 -- url     : https://prove2.me/theorems/29321f6a-099d-4e60-9493-8d4f03bb9569
 -- title:

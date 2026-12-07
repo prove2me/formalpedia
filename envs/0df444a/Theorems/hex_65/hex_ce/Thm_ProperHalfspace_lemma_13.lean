@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_65.hex_ce.Thm_ProperHalfspace_lemma_13
 -- name    : ProperHalfspace.lemma_13
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:04:09.677775+00:00
 -- url     : https://prove2.me/theorems/65ce3abb-a00a-4317-99e8-ee583aa31358
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3d.hex_41.Def_CompetingAgents_quantile
 -- name    : CompetingAgents_quantile
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:22:53.017854+00:00
 -- url     : https://prove2.me/theorems/3d41a42c-eed2-4c7b-8448-b6c1a6328a24
 -- title:

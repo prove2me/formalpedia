@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cf.hex_e7.Def_FTPLLinBandit_shapeMat
 -- name    : FTPLLinBandit_shapeMat
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:00:29.697024+00:00
 -- url     : https://prove2.me/theorems/cfe71e01-11cb-4053-a26e-e6ca90cef4b4
 -- title:

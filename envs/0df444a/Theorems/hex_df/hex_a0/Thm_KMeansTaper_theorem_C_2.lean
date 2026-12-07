@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_df.hex_a0.Thm_KMeansTaper_theorem_C_2
 -- name    : KMeansTaper.theorem_C_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T17:06:08.085199+00:00
 -- url     : https://prove2.me/theorems/dfa06914-f3b8-4bbd-9f12-44ecac1eed9e
 -- title:

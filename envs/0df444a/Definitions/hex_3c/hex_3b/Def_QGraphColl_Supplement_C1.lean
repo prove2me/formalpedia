@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3c.hex_3b.Def_QGraphColl_Supplement_C1
 -- name    : QGraphColl_Supplement_C1
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:31:27.392343+00:00
 -- url     : https://prove2.me/theorems/3c3b14c0-6a70-44dd-bad4-a539087474e8
 -- title:

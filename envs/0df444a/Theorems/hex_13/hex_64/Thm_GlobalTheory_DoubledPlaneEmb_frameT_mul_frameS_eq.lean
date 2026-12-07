@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_64.Thm_GlobalTheory_DoubledPlaneEmb_frameT_mul_frameS_eq
 -- name    : GlobalTheory.DoubledPlaneEmb.frameT_mul_frameS_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:31:12.637753+00:00
 -- url     : https://prove2.me/theorems/136483ad-4e5e-5e87-9a89-ef24286bbcd0

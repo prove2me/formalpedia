@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_51.hex_9d.Def_SubexpPrimes_RunsWithin
 -- name    : SubexpPrimes_RunsWithin
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:56:40.408701+00:00
 -- url     : https://prove2.me/theorems/519dd13d-7199-4cd6-86d6-9adc10ce77c1
 -- title:

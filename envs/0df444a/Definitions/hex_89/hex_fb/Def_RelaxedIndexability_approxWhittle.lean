@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_89.hex_fb.Def_RelaxedIndexability_approxWhittle
 -- name    : RelaxedIndexability_approxWhittle
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:20:06.427364+00:00
 -- url     : https://prove2.me/theorems/89fb4668-2a2f-494f-900c-520247ac2b86
 -- title:

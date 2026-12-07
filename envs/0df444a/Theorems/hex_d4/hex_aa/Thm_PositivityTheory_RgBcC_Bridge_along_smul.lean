@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_aa.Thm_PositivityTheory_RgBcC_Bridge_along_smul
 -- name    : PositivityTheory.RgBcC.Bridge.along_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:00:05.316564+00:00
 -- url     : https://prove2.me/theorems/d4aac64f-5311-54f1-90ae-773d4e5b6f47

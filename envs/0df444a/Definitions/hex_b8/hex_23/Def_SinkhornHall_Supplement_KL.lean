@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b8.hex_23.Def_SinkhornHall_Supplement_KL
 -- name    : SinkhornHall_Supplement_KL
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T02:03:48.236607+00:00
 -- url     : https://prove2.me/theorems/b8230453-bfad-53a2-b41a-c0f889b16607
 -- title:

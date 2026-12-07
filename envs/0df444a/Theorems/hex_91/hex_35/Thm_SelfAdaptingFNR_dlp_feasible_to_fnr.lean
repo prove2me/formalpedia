@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_91.hex_35.Thm_SelfAdaptingFNR_dlp_feasible_to_fnr
 -- name    : SelfAdaptingFNR.dlp_feasible_to_fnr
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:39:27.185409+00:00
 -- url     : https://prove2.me/theorems/9135eb16-f3f7-4111-9442-6a4390250a78
 -- title:

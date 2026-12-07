@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_67.hex_a7.Def_FractionalSpectralGP_IsRealHilbertBasis
 -- name    : FractionalSpectralGP_IsRealHilbertBasis
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:22:58.265454+00:00
 -- url     : https://prove2.me/theorems/67a782d7-4cbf-4202-a1cd-fef0bb6764fd
 -- title:

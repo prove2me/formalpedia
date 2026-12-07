@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_6b.Thm_GlobalTheory_T_standardParabolicUnipotent_mono
 -- name    : GlobalTheory.T.standardParabolicUnipotent_mono
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:59:43.861642+00:00
 -- url     : https://prove2.me/theorems/346b82f7-2b17-5408-bc05-ad721ac34fb8

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_93.hex_4a.Thm_LowDimMeanEst_lemma_43
 -- name    : LowDimMeanEst.lemma_43
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T04:53:38.160972+00:00
 -- url     : https://prove2.me/theorems/934a2be2-b5ee-4d00-9b05-a3be1053ae19
 -- title:

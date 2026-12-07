@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_1d.Thm_GlobalTheory_Pass_stepType_proof
 -- name    : GlobalTheory.Pass.stepType_proof
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:54:54.127113+00:00
 -- url     : https://prove2.me/theorems/5b1dcde6-6969-59ef-bc8d-c27992172afb

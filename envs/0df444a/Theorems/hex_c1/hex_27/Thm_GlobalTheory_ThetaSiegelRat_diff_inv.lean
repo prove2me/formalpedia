@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_27.Thm_GlobalTheory_ThetaSiegelRat_diff_inv
 -- name    : GlobalTheory.ThetaSiegelRat.diff_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:15:54.397486+00:00
 -- url     : https://prove2.me/theorems/c1273dda-4c7a-5dde-9076-2feb67304516

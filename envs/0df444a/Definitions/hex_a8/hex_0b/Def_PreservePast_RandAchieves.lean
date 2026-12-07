@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a8.hex_0b.Def_PreservePast_RandAchieves
 -- name    : PreservePast_RandAchieves
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T10:41:37.368587+00:00
 -- url     : https://prove2.me/theorems/a80be4da-0306-4a3b-a99b-822e7cdc8663
 -- title:

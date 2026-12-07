@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_b5.Thm_P2M_GlobalTheory_DblEvalLaw_row_mul_blkA__mem_725477ef871f
 -- name    : P2M_GlobalTheory_DblEvalLaw_row_mul_blkA__mem_725477ef871f
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:27:15.304422+00:00
 -- url     : https://prove2.me/theorems/59b59fa7-c761-5480-9914-c2547bce8857

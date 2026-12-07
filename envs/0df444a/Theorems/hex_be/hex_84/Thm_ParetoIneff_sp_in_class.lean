@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_be.hex_84.Thm_ParetoIneff_sp_in_class
 -- name    : ParetoIneff.sp_in_class
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:29:37.953076+00:00
 -- url     : https://prove2.me/theorems/be846b01-d7eb-4f2a-814a-98964deaa6ab
 -- title:

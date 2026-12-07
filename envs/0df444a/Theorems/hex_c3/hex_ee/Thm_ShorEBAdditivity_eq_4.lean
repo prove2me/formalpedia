@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c3.hex_ee.Thm_ShorEBAdditivity_eq_4
 -- name    : ShorEBAdditivity.eq_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T03:19:55.033431+00:00
 -- url     : https://prove2.me/theorems/c3ee5b93-b102-4fa9-91ed-ca3baa792ef4
 -- title:

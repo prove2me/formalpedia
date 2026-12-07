@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_44.hex_b0.Def_BlindNRMLS_nu
 -- name    : BlindNRMLS_nu
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:46:58.134545+00:00
 -- url     : https://prove2.me/theorems/44b0da05-4b36-4159-b574-ca776208a1c5
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4f.hex_f1.Def_ParamSDPTraj_frob
 -- name    : ParamSDPTraj_frob
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:11:45.366759+00:00
 -- url     : https://prove2.me/theorems/4ff1ea11-c52b-4d2f-9434-8f37f1dc7edd
 -- title:

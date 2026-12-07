@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_dc.hex_43.Def_PottsCIZeroFree_normPinnedPoly
 -- name    : PottsCIZeroFree_normPinnedPoly
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T20:26:16.615298+00:00
 -- url     : https://prove2.me/theorems/dc4329b9-d757-4260-9818-c1beb4060a01
 -- title:

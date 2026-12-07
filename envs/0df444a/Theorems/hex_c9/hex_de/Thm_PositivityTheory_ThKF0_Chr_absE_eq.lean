@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_de.Thm_PositivityTheory_ThKF0_Chr_absE_eq
 -- name    : PositivityTheory.ThKF0.Chr.absE_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T20:55:19.795156+00:00
 -- url     : https://prove2.me/theorems/c9de6a6b-efac-5692-9738-cc5202743d4b

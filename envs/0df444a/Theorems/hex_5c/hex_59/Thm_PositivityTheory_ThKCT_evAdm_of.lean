@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_59.Thm_PositivityTheory_ThKCT_evAdm_of
 -- name    : PositivityTheory.ThKCT.evAdm_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:39:09.514241+00:00
 -- url     : https://prove2.me/theorems/5c597c9a-ec4c-53be-9d52-cb6e1ec748a7

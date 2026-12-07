@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ae.hex_76.Thm_CanadaCTP_Supplement_theorem_5
 -- name    : CanadaCTP.Supplement.theorem_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T17:38:14.412876+00:00
 -- url     : https://prove2.me/theorems/ae76c519-0b57-40b2-b9be-1959670c8ad9
 -- title:

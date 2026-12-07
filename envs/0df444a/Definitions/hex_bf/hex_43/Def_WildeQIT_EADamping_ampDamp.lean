@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bf.hex_43.Def_WildeQIT_EADamping_ampDamp
 -- name    : WildeQIT_EADamping_ampDamp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T18:36:53.488059+00:00
 -- url     : https://prove2.me/theorems/bf436e3b-ca7b-4422-abd3-48c125f76462
 -- title:

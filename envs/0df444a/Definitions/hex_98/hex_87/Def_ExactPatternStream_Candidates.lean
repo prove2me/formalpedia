@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_98.hex_87.Def_ExactPatternStream_Candidates
 -- name    : ExactPatternStream_Candidates
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:05:14.958338+00:00
 -- url     : https://prove2.me/theorems/9887a098-cc1b-4375-8eaf-fadc21375c33
 -- title:

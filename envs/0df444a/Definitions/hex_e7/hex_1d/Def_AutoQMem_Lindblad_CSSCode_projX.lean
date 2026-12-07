@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e7.hex_1d.Def_AutoQMem_Lindblad_CSSCode_projX
 -- name    : AutoQMem_Lindblad_CSSCode_projX
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:55:40.102169+00:00
 -- url     : https://prove2.me/theorems/e71dbf59-8f66-4a1a-82b8-4a611ccbd079
 -- title:

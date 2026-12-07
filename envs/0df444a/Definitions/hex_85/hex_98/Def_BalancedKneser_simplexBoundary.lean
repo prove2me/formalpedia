@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_85.hex_98.Def_BalancedKneser_simplexBoundary
 -- name    : BalancedKneser_simplexBoundary
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:44:12.186017+00:00
 -- url     : https://prove2.me/theorems/859851bd-b09e-4438-ae60-aef0417f4727
 -- title:

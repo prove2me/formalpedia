@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_47.hex_f5.Thm_BSCvsBEC_Supplement_theorem_3_3
 -- name    : BSCvsBEC.Supplement.theorem_3_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:38:34.313341+00:00
 -- url     : https://prove2.me/theorems/47f508a7-f95f-4ffd-8911-0e1fbd9a5410
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_31.Thm_GlobalTheory_T_exists_basis_averaged_series_of_class_sums
 -- name    : GlobalTheory.T.exists_basis_averaged_series_of_class_sums
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:16:27.599506+00:00
 -- url     : https://prove2.me/theorems/0b311488-1ba9-5d7f-839a-f287f1ea1951

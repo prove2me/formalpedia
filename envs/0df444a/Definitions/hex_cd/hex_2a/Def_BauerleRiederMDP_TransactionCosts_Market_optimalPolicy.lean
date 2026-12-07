@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cd.hex_2a.Def_BauerleRiederMDP_TransactionCosts_Market_optimalPolicy
 -- name    : BauerleRiederMDP_TransactionCosts_Market_optimalPolicy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:31:30.997913+00:00
 -- url     : https://prove2.me/theorems/cd2a9352-dd5e-4ccf-a09d-7ee0cd66333e
 -- title:

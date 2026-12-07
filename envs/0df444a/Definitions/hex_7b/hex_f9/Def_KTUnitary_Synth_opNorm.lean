@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7b.hex_f9.Def_KTUnitary_Synth_opNorm
 -- name    : KTUnitary_Synth_opNorm
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:28:34.649189+00:00
 -- url     : https://prove2.me/theorems/7bf98583-adc0-4757-8bef-82b9f1958eda
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ee.hex_f7.Def_BauerleRiederMDP_PDMDP_pathLaw
 -- name    : BauerleRiederMDP_PDMDP_pathLaw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:29:15.311242+00:00
 -- url     : https://prove2.me/theorems/eef7bfe1-db9e-4ae4-98fe-980c8a5959cb
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_72.hex_ef.Def_StochAutoreg_classG
 -- name    : StochAutoreg_classG
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:19:27.779728+00:00
 -- url     : https://prove2.me/theorems/72ef238f-0765-44d1-a118-40318bec4d28
 -- title:

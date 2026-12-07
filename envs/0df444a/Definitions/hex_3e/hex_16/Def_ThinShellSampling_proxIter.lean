@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3e.hex_16.Def_ThinShellSampling_proxIter
 -- name    : ThinShellSampling_proxIter
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:46:12.974562+00:00
 -- url     : https://prove2.me/theorems/3e16b53f-e288-4828-a4fc-df414939d45a
 -- title:

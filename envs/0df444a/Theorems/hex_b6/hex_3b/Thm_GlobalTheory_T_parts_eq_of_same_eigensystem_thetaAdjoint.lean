@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_3b.Thm_GlobalTheory_T_parts_eq_of_same_eigensystem_thetaAdjoint
 -- name    : GlobalTheory.T.parts_eq_of_same_eigensystem_thetaAdjoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T06:21:09.041817+00:00
 -- url     : https://prove2.me/theorems/b63b18d5-21f4-5fc5-a072-f38cdfbe048b

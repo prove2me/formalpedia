@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1e.hex_76.Def_SingleInteraction_Gadget_epsEff
 -- name    : SingleInteraction_Gadget_epsEff
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:55:08.588894+00:00
 -- url     : https://prove2.me/theorems/1e760f13-4f4d-4f60-b7cc-6f8b6c44cbbe
 -- title:

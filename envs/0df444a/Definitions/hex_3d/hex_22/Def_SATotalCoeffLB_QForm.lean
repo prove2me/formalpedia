@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3d.hex_22.Def_SATotalCoeffLB_QForm
 -- name    : SATotalCoeffLB_QForm
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:17:10.561641+00:00
 -- url     : https://prove2.me/theorems/3d2255a7-ae9a-430a-b083-a64896e57c1a
 -- title:

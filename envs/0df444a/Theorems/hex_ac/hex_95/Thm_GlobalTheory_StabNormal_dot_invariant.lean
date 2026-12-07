@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_95.Thm_GlobalTheory_StabNormal_dot_invariant
 -- name    : GlobalTheory.StabNormal.dot_invariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:15:02.40493+00:00
 -- url     : https://prove2.me/theorems/ac955e82-1d88-5e37-9894-142c5c9ad6b0

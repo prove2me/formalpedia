@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c7.hex_34.Def_PreservePast_IsHaarFrame
 -- name    : PreservePast_IsHaarFrame
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T10:39:33.167203+00:00
 -- url     : https://prove2.me/theorems/c734e126-ea01-479a-b78f-fa9e0d108583
 -- title:

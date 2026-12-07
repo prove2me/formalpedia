@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_c3.Thm_GlobalTheory_FlipRun_sand_liftP_three
 -- name    : GlobalTheory.FlipRun.sand_liftP_three
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:35:03.652423+00:00
 -- url     : https://prove2.me/theorems/66c344dd-6d03-51dc-bbde-f40b53e18f58

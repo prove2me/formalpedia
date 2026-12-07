@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_5b.Thm_PositivityTheory_Rg_BcB_G3_supp_pf
 -- name    : PositivityTheory.Rg.BcB.G3.supp_pf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:30:41.354151+00:00
 -- url     : https://prove2.me/theorems/dd5baa22-454d-5cbc-9110-ee8981841d49

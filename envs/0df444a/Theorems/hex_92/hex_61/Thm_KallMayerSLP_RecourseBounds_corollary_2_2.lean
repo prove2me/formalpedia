@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_92.hex_61.Thm_KallMayerSLP_RecourseBounds_corollary_2_2
 -- name    : KallMayerSLP.RecourseBounds.corollary_2_2
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:12:17.294109+00:00
 -- url     : https://prove2.me/theorems/9261f9a5-f5d5-4001-aa41-d89407dae54d
 -- title:

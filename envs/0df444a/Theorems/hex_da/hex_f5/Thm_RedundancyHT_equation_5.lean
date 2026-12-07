@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_da.hex_f5.Thm_RedundancyHT_equation_5
 -- name    : RedundancyHT.equation_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:29:03.234859+00:00
 -- url     : https://prove2.me/theorems/daf5686d-3d2a-490d-a09a-8771d85c2880
 -- title:

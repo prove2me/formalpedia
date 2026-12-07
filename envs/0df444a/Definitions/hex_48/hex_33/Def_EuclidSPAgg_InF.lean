@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_48.hex_33.Def_EuclidSPAgg_InF
 -- name    : EuclidSPAgg_InF
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:41:48.869369+00:00
 -- url     : https://prove2.me/theorems/483309b3-155b-4478-907b-5da48656ed8c
 -- title:

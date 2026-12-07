@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_32.Thm_Formalism_L2_SG_Pf_ProdE_mem_CZ_glob
 -- name    : Formalism.L2.SG.Pf.ProdE.mem_CZ_glob
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T21:18:57.483815+00:00
 -- url     : https://prove2.me/theorems/1f3223ca-26cf-5cfd-bf42-2f6f90d389e1

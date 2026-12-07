@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f2.hex_9e.Def_StochCoordProx_IsCurvBound
 -- name    : StochCoordProx_IsCurvBound
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:33:21.295984+00:00
 -- url     : https://prove2.me/theorems/f29eb990-25b1-4461-b84f-7f2c8c392bb3
 -- title:

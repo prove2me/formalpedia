@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b6.hex_27.Def_SharedControl_Standing
 -- name    : SharedControl_Standing
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:06:52.725519+00:00
 -- url     : https://prove2.me/theorems/b6272bb2-9419-4f33-97df-c396fd41ff00
 -- title:

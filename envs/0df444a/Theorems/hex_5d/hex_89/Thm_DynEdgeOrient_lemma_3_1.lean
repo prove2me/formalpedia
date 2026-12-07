@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5d.hex_89.Thm_DynEdgeOrient_lemma_3_1
 -- name    : DynEdgeOrient.lemma_3_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:36:46.802429+00:00
 -- url     : https://prove2.me/theorems/5d89d58d-e61f-4c6a-99bf-9f703351b770
 -- title:

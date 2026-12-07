@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c8.hex_7e.Thm_SeqHolevo_eps_prime_bound
 -- name    : SeqHolevo.eps_prime_bound
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T18:02:41.436549+00:00
 -- url     : https://prove2.me/theorems/c87e11f7-3816-4929-9331-84773047e132
 -- title:

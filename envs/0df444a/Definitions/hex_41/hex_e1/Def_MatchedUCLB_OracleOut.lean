@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_41.hex_e1.Def_MatchedUCLB_OracleOut
 -- name    : MatchedUCLB_OracleOut
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:28:26.203203+00:00
 -- url     : https://prove2.me/theorems/41e14bc8-f7cb-41ae-ae1f-444be5e795b0
 -- title:

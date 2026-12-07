@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_aa.hex_f9.Def_InfHorizonVP_IsGateauxDifferentiableAt
 -- name    : InfHorizonVP_IsGateauxDifferentiableAt
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:17:08.276784+00:00
 -- url     : https://prove2.me/theorems/aaf9e392-99a8-4e7f-8bed-c7d5a488cefd
 -- title:

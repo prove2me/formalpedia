@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_47.hex_c9.Thm_RailwayRM_theorem_2
 -- name    : RailwayRM.theorem_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:36:18.342359+00:00
 -- url     : https://prove2.me/theorems/47c9e5de-0346-4a82-9278-28f351f24da3
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_61.Thm_PositivityTheory_Pf1_LDual2_isCusp_dual
 -- name    : PositivityTheory.Pf1.LDual2.isCusp_dual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:31:26.389329+00:00
 -- url     : https://prove2.me/theorems/b76109db-2bf4-5bec-83a1-ec8776299a60

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_08.hex_c4.Def_TractableComposite_FJ
 -- name    : TractableComposite_FJ
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:50:45.976295+00:00
 -- url     : https://prove2.me/theorems/08c454cc-604c-46bf-bac3-279059e77872
 -- title:

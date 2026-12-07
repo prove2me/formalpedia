@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_24.hex_b6.Thm_UnionVolEst_lemma_18
 -- name    : UnionVolEst.lemma_18
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T08:06:06.475232+00:00
 -- url     : https://prove2.me/theorems/24b65ebc-96d5-4b84-8863-153cd40207b4
 -- title:

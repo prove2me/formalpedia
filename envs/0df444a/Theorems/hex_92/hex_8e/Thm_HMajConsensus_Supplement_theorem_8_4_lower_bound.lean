@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_92.hex_8e.Thm_HMajConsensus_Supplement_theorem_8_4_lower_bound
 -- name    : HMajConsensus.Supplement.theorem_8_4_lower_bound
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:44:54.877954+00:00
 -- url     : https://prove2.me/theorems/928ea611-8fa0-4a82-a026-6e48fd7c7b67
 -- title:

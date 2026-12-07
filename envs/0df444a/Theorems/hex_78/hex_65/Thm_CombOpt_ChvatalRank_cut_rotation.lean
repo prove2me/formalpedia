@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_78.hex_65.Thm_CombOpt_ChvatalRank_cut_rotation
 -- name    : CombOpt.ChvatalRank.cut_rotation
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:08:32.423056+00:00
 -- url     : https://prove2.me/theorems/786593ad-06e4-478f-9bb5-1b6048c38d06
 -- title:

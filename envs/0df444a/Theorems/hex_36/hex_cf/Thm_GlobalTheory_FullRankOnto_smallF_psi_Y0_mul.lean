@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_cf.Thm_GlobalTheory_FullRankOnto_smallF_psi_Y0_mul
 -- name    : GlobalTheory.FullRankOnto.smallF_psi_Y0_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T20:14:24.087032+00:00
 -- url     : https://prove2.me/theorems/36cf9313-06c8-558a-b32e-ee07a3e6d9b0

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_48.hex_ee.Def_EThetaPoula_Risk_IsStandardBrownian
 -- name    : EThetaPoula_Risk_IsStandardBrownian
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:22:22.709202+00:00
 -- url     : https://prove2.me/theorems/48eeb538-0cfc-42f9-bbf4-db8ba6c9bcb6
 -- title:

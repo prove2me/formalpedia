@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8b.hex_37.Def_MemQueryFeas_SucceedsNonAdaptive
 -- name    : MemQueryFeas_SucceedsNonAdaptive
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:35:50.207713+00:00
 -- url     : https://prove2.me/theorems/8b37e8cc-5db8-4330-acd6-eb0a7df0bd48
 -- title:

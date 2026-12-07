@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7a.hex_7a.Def_QBFBackdoor_guardedSat
 -- name    : QBFBackdoor_guardedSat
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:32:11.369649+00:00
 -- url     : https://prove2.me/theorems/7a7abdb2-65aa-4619-b1e4-663d01171c7f
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1c.hex_91.Def_LocalBreadth_Supplement_IsProtectedTree
 -- name    : LocalBreadth_Supplement_IsProtectedTree
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:21:50.82949+00:00
 -- url     : https://prove2.me/theorems/1c91f4e1-da0d-462b-b260-a70e8f14d1a9
 -- title:

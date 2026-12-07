@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_78.hex_26.Thm_SurrogateOps_Supplement_theorem_22
 -- name    : SurrogateOps.Supplement.theorem_22
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-27T00:40:29.091803+00:00
 -- url     : https://prove2.me/theorems/78266147-ecdb-4182-8da0-d1a800736e3d
 -- title:

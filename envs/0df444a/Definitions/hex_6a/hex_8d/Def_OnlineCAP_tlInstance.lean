@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6a.hex_8d.Def_OnlineCAP_tlInstance
 -- name    : OnlineCAP_tlInstance
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:26:01.893125+00:00
 -- url     : https://prove2.me/theorems/6a8d3392-f6cc-47be-a596-9ace1517e98e
 -- title:

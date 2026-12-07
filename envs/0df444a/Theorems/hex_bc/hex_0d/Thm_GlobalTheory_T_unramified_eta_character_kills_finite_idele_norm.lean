@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_0d.Thm_GlobalTheory_T_unramified_eta_character_kills_finite_idele_norm
 -- name    : GlobalTheory.T.unramified_eta_character_kills_finite_idele_norm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:15:08.971483+00:00
 -- url     : https://prove2.me/theorems/bc0d0a0c-c974-5984-9239-e738366dc3c7

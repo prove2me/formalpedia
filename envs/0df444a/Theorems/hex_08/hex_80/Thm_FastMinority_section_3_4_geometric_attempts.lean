@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_08.hex_80.Thm_FastMinority_section_3_4_geometric_attempts
 -- name    : FastMinority.section_3_4_geometric_attempts
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:04:41.608207+00:00
 -- url     : https://prove2.me/theorems/0880e06b-70b5-477c-bb72-dd86179a85b3
 -- title:

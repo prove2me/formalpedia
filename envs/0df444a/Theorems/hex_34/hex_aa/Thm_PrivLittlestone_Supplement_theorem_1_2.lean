@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_34.hex_aa.Thm_PrivLittlestone_Supplement_theorem_1_2
 -- name    : PrivLittlestone.Supplement.theorem_1_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:59:16.164786+00:00
 -- url     : https://prove2.me/theorems/34aa8bdd-4302-47bc-b16c-61bf2e7efe6d
 -- title:

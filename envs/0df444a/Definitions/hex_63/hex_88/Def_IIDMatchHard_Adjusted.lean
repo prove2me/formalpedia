@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_63.hex_88.Def_IIDMatchHard_Adjusted
 -- name    : IIDMatchHard_Adjusted
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T08:06:11.822199+00:00
 -- url     : https://prove2.me/theorems/6388112f-2f6f-4511-83e8-eb82dc47ab08
 -- title:

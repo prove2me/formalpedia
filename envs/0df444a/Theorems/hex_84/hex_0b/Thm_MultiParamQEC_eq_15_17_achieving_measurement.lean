@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_84.hex_0b.Thm_MultiParamQEC_eq_15_17_achieving_measurement
 -- name    : MultiParamQEC.eq_15_17_achieving_measurement
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:37:55.534473+00:00
 -- url     : https://prove2.me/theorems/840b4668-ec6f-49a7-81eb-6815ae82a123
 -- title:

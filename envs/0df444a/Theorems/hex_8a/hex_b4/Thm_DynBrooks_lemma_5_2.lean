@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8a.hex_b4.Thm_DynBrooks_lemma_5_2
 -- name    : DynBrooks.lemma_5_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T04:10:04.488878+00:00
 -- url     : https://prove2.me/theorems/8ab4155c-6520-4d0b-a774-9b794e919400
 -- title:

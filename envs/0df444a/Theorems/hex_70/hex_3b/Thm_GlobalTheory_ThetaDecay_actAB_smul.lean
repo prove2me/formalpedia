@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_3b.Thm_GlobalTheory_ThetaDecay_actAB_smul
 -- name    : GlobalTheory.ThetaDecay.actAB_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:13:02.101653+00:00
 -- url     : https://prove2.me/theorems/703b41d6-a44c-5792-b83d-d01af237349e

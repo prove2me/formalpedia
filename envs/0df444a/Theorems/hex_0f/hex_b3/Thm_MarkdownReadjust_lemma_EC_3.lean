@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_0f.hex_b3.Thm_MarkdownReadjust_lemma_EC_3
 -- name    : MarkdownReadjust.lemma_EC_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:17:09.949989+00:00
 -- url     : https://prove2.me/theorems/0fb3ed9d-fd5c-40d5-a7e3-a2a4e69b11b3
 -- title:

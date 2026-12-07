@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_36.Thm_GlobalTheory_LogDR_formOf_eq_regAt_smul
 -- name    : GlobalTheory.LogDR.formOf_eq_regAt_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:41:56.222172+00:00
 -- url     : https://prove2.me/theorems/8d36cdd3-500e-59bb-8702-52b288047bae

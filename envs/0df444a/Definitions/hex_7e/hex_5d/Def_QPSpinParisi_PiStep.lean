@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7e.hex_5d.Def_QPSpinParisi_PiStep
 -- name    : QPSpinParisi_PiStep
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:06:40.713563+00:00
 -- url     : https://prove2.me/theorems/7e5d00e0-be9e-492f-9651-7f377ba22ec7
 -- title:

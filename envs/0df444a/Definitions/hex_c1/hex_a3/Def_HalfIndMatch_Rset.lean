@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c1.hex_a3.Def_HalfIndMatch_Rset
 -- name    : HalfIndMatch_Rset
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:11:10.55906+00:00
 -- url     : https://prove2.me/theorems/c1a3f3e8-56c4-4b79-926e-be287a4eeb85
 -- title:

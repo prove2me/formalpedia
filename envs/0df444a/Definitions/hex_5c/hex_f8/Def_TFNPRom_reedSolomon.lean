@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5c.hex_f8.Def_TFNPRom_reedSolomon
 -- name    : TFNPRom_reedSolomon
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T15:59:07.72793+00:00
 -- url     : https://prove2.me/theorems/5cf8f106-19af-4581-bd3c-f3896db29f4f
 -- title:

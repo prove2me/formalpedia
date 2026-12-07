@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5f.hex_59.Thm_CompNonlocal_lemma_1_rank_one_effects
 -- name    : CompNonlocal.lemma_1_rank_one_effects
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:39:25.734486+00:00
 -- url     : https://prove2.me/theorems/5f59bc60-2754-4475-a963-a8f49c61c427
 -- title:

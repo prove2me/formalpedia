@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_a7.Thm_GlobalTheory_T_hyperspecial_stabilizer_transfer_conj_selfDual_lattice
 -- name    : GlobalTheory.T.hyperspecial_stabilizer_transfer_conj_selfDual_lattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:07:11.840041+00:00
 -- url     : https://prove2.me/theorems/7ba760dd-3ac0-556d-b770-c9748d6aa3ea

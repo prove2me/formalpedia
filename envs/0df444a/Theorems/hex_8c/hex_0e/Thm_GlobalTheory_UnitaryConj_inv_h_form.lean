@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_0e.Thm_GlobalTheory_UnitaryConj_inv_h_form
 -- name    : GlobalTheory.UnitaryConj.inv_h_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:21:04.756142+00:00
 -- url     : https://prove2.me/theorems/8c0ef936-ec02-5042-b9f6-6508007626c5

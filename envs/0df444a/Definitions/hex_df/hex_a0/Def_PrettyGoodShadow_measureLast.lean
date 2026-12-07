@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_df.hex_a0.Def_PrettyGoodShadow_measureLast
 -- name    : PrettyGoodShadow_measureLast
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:22:31.404441+00:00
 -- url     : https://prove2.me/theorems/dfa0acc9-a9f8-4f48-a8b8-03677f69b835
 -- title:

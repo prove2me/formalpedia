@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_af.hex_b0.Def_ModFormPIR_CharForms
 -- name    : ModFormPIR_CharForms
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:00:00.011364+00:00
 -- url     : https://prove2.me/theorems/afb01fa1-5d34-4e10-b070-382cfbeccc89
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0a.hex_6d.Def_DivideChooseBayes_pileTwoValue
 -- name    : DivideChooseBayes_pileTwoValue
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:27:03.294766+00:00
 -- url     : https://prove2.me/theorems/0a6df03a-196e-44e8-a2a1-2bfc531f5bc2
 -- title:

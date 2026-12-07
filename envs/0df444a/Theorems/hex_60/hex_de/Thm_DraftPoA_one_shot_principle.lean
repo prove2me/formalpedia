@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_60.hex_de.Thm_DraftPoA_one_shot_principle
 -- name    : DraftPoA.one_shot_principle
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:39:14.20203+00:00
 -- url     : https://prove2.me/theorems/60de14d3-fad2-4fe1-a074-8e23a64fd6aa
 -- title:

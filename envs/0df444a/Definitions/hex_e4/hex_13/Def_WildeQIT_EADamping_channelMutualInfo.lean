@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e4.hex_13.Def_WildeQIT_EADamping_channelMutualInfo
 -- name    : WildeQIT_EADamping_channelMutualInfo
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T18:37:30.205138+00:00
 -- url     : https://prove2.me/theorems/e4133f2a-e1f3-45f9-aff1-9c8cc182bb66
 -- title:

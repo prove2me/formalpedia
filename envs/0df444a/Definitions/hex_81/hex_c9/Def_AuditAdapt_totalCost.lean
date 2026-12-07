@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_81.hex_c9.Def_AuditAdapt_totalCost
 -- name    : AuditAdapt_totalCost
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-12T06:00:31.831263+00:00
 -- url     : https://prove2.me/theorems/81c96e50-bb6f-4c05-af29-7e905059d8ba
 -- title:

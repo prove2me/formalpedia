@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f8.hex_10.Def_DualRCD_IsSmoothGrad
 -- name    : DualRCD_IsSmoothGrad
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:44:30.969897+00:00
 -- url     : https://prove2.me/theorems/f810b8bf-b6eb-4a71-90b5-1f8ef3f1e26f
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_87.hex_8c.Def_BenignDegen_SDP
 -- name    : BenignDegen_SDP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:53:58.696097+00:00
 -- url     : https://prove2.me/theorems/878c171a-a03a-4961-bd93-7acd50e81684
 -- title:

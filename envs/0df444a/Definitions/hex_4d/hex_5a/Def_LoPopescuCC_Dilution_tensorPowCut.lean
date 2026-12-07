@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4d.hex_5a.Def_LoPopescuCC_Dilution_tensorPowCut
 -- name    : LoPopescuCC_Dilution_tensorPowCut
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:41:08.287109+00:00
 -- url     : https://prove2.me/theorems/4d5a59eb-1be6-420f-abe4-313fd264d6b5
 -- title:

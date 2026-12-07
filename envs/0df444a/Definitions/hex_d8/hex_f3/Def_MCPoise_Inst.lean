@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d8.hex_f3.Def_MCPoise_Inst
 -- name    : MCPoise_Inst
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:25:47.096583+00:00
 -- url     : https://prove2.me/theorems/d8f33ffa-4897-4032-adbd-dcae2c43afbc
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_79.Thm_GlobalTheory_T_thetaTransform_rational_translate_quasiInvariant
 -- name    : GlobalTheory.T.thetaTransform_rational_translate_quasiInvariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:59:26.69623+00:00
 -- url     : https://prove2.me/theorems/617955b9-f918-5e54-af2d-a00859ac42f3

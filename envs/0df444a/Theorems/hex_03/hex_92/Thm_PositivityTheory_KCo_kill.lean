@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_92.Thm_PositivityTheory_KCo_kill
 -- name    : PositivityTheory.KCo.kill
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:28:13.027894+00:00
 -- url     : https://prove2.me/theorems/0392d9ad-531d-5dd9-a4c3-6cc36effc2fd

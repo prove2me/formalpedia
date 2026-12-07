@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f3.hex_ee.Def_FTPLLinBandit_FTPLRun_estimate
 -- name    : FTPLLinBandit_FTPLRun_estimate
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:06:41.538947+00:00
 -- url     : https://prove2.me/theorems/f3ee827c-3853-42f6-9268-6d3a40c4eeb7
 -- title:

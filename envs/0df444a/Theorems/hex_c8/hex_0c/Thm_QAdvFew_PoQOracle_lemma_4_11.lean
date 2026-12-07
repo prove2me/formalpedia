@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c8.hex_0c.Thm_QAdvFew_PoQOracle_lemma_4_11
 -- name    : QAdvFew.PoQOracle.lemma_4_11
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:53:10.168491+00:00
 -- url     : https://prove2.me/theorems/c80cc0c2-e3ff-4aab-9e88-2eb85afa2e18
 -- title:

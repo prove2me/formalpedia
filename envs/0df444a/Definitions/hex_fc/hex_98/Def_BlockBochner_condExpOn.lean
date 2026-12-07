@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fc.hex_98.Def_BlockBochner_condExpOn
 -- name    : BlockBochner_condExpOn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:36:19.032743+00:00
 -- url     : https://prove2.me/theorems/fc985cdf-f599-4b5d-8f56-514f7c3b0b12
 -- title:

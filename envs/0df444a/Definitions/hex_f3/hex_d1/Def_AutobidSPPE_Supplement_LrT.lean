@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f3.hex_d1.Def_AutobidSPPE_Supplement_LrT
 -- name    : AutobidSPPE_Supplement_LrT
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:46:33.516214+00:00
 -- url     : https://prove2.me/theorems/f3d12106-60a3-4ae6-924c-47730a5f3111
 -- title:

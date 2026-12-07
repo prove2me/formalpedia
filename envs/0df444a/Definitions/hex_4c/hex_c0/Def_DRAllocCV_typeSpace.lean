@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4c.hex_c0.Def_DRAllocCV_typeSpace
 -- name    : DRAllocCV_typeSpace
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:12:12.963195+00:00
 -- url     : https://prove2.me/theorems/4cc09179-8952-40f2-a6ba-6f5ad5b93be5
 -- title:

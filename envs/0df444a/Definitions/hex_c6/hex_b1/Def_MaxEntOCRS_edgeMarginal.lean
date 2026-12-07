@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c6.hex_b1.Def_MaxEntOCRS_edgeMarginal
 -- name    : MaxEntOCRS_edgeMarginal
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:31:15.193859+00:00
 -- url     : https://prove2.me/theorems/c6b1629c-37c3-4e8a-9049-162262983995
 -- title:

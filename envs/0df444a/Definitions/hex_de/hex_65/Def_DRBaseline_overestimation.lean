@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_de.hex_65.Def_DRBaseline_overestimation
 -- name    : DRBaseline_overestimation
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:39:51.883748+00:00
 -- url     : https://prove2.me/theorems/de653a20-3715-4bc8-8931-f27c34df34c1
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_12.hex_2b.Thm_AlickiFannes_mixing_lemma
 -- name    : AlickiFannes.mixing_lemma
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T15:22:20.74066+00:00
 -- url     : https://prove2.me/theorems/122b77ac-ad8e-4707-949f-9d6b4fec5990
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b8.hex_40.Thm_ARTreeCover_Supplement_theorem_15
 -- name    : ARTreeCover.Supplement.theorem_15
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:05:15.941827+00:00
 -- url     : https://prove2.me/theorems/b840a460-eec0-4e4e-8ad4-6fb09ec5ecf7
 -- title:

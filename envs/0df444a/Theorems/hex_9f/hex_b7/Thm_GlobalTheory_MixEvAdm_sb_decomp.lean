@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_b7.Thm_GlobalTheory_MixEvAdm_sb_decomp
 -- name    : GlobalTheory.MixEvAdm.sb_decomp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T22:38:49.495571+00:00
 -- url     : https://prove2.me/theorems/9fb7617c-7d61-55fb-a8e7-a9757ddeebba

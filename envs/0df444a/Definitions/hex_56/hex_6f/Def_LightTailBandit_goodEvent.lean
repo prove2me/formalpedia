@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_56.hex_6f.Def_LightTailBandit_goodEvent
 -- name    : LightTailBandit_goodEvent
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:24:55.090337+00:00
 -- url     : https://prove2.me/theorems/566f2dcc-8300-43e2-aff8-4db6b41b10e1
 -- title:

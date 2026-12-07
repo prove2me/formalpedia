@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_05.hex_8c.Def_MultiStageAlloc_Lagrangian
 -- name    : MultiStageAlloc_Lagrangian
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:31:35.14988+00:00
 -- url     : https://prove2.me/theorems/058c12c8-63de-474b-82ca-0c516de05049
 -- title:

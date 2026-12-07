@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fa.hex_dc.Def_KallMayerSLP_Bonferroni_bivariateCDF
 -- name    : KallMayerSLP_Bonferroni_bivariateCDF
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:13:06.082979+00:00
 -- url     : https://prove2.me/theorems/fadca2ef-5f55-44ad-8050-e3d05db4fcae
 -- title:

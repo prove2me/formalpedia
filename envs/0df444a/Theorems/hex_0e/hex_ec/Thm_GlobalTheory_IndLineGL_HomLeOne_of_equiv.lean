@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_ec.Thm_GlobalTheory_IndLineGL_HomLeOne_of_equiv
 -- name    : GlobalTheory.IndLineGL.HomLeOne.of_equiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:38:16.679534+00:00
 -- url     : https://prove2.me/theorems/0eec899a-dcc4-5e88-898b-6c86446c2dfd

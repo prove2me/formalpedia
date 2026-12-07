@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5b.hex_86.Thm_CompPermOracle_Supplement_theorem_5_3
 -- name    : CompPermOracle.Supplement.theorem_5_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:49:05.755093+00:00
 -- url     : https://prove2.me/theorems/5b865172-79fe-4f80-bb9c-354db8dc5df9
 -- title:

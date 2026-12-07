@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ab.hex_8a.Def_PctDistortion_Supplement_totalDistortion
 -- name    : PctDistortion_Supplement_totalDistortion
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:29:29.432968+00:00
 -- url     : https://prove2.me/theorems/ab8a53d5-afc8-406b-b596-1ac1063fbda8
 -- title:

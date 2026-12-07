@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9b.hex_a3.Thm_MonoidProdQ_subset_product_summary
 -- name    : MonoidProdQ.subset_product_summary
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T04:58:47.359639+00:00
 -- url     : https://prove2.me/theorems/9ba368ff-edb5-4ef8-834a-dd2dcf4f3f77
 -- title:

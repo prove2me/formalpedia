@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2d.hex_f5.Def_LindenReversibility_Protocol_IsLocal
 -- name    : LindenReversibility_Protocol_IsLocal
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T03:17:24.401975+00:00
 -- url     : https://prove2.me/theorems/2df5fc5e-aa00-4034-a06e-21e69465096b
 -- title:

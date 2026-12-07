@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ab.hex_bc.Def_RiemSmoothSD_IsSmoothRetraction
 -- name    : RiemSmoothSD_IsSmoothRetraction
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:26:45.037666+00:00
 -- url     : https://prove2.me/theorems/abbcd4df-a9cc-4a88-8987-c311c5fb5a5d
 -- title:

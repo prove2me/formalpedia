@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_88.hex_b5.Thm_MatroidSensOracle_Supplement_theorem_5_9
 -- name    : MatroidSensOracle.Supplement.theorem_5_9
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:12:14.677546+00:00
 -- url     : https://prove2.me/theorems/88b53993-e2fb-4948-8523-d2aff1d28e8b
 -- title:

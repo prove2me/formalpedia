@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_53.hex_91.Thm_NCQuadLB_theorem_4_2
 -- name    : NCQuadLB.theorem_4_2
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T20:28:54.676918+00:00
 -- url     : https://prove2.me/theorems/5391d533-96f2-43cd-9e09-9184bd7b30b6
 -- title:

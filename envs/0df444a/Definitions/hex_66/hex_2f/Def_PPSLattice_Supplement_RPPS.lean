@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_66.hex_2f.Def_PPSLattice_Supplement_RPPS
 -- name    : PPSLattice_Supplement_RPPS
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-18T07:30:01.861966+00:00
 -- url     : https://prove2.me/theorems/662fc125-a026-4d2c-bd99-c48cfbb28310
 -- title:

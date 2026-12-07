@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_07.hex_6f.Thm_EffHorizonProphet_theorem_6
 -- name    : EffHorizonProphet.theorem_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:46:20.603518+00:00
 -- url     : https://prove2.me/theorems/076fd91b-7da4-49d7-92cc-d697e964ad85
 -- title:

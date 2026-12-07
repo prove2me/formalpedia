@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c2.hex_f4.Def_RecoveringBandits_roundUp
 -- name    : RecoveringBandits_roundUp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T07:53:27.710646+00:00
 -- url     : https://prove2.me/theorems/c2f4b2f1-2bef-4d92-baca-49017808424c
 -- title:

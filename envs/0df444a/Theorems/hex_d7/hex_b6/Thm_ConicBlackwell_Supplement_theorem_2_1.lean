@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d7.hex_b6.Thm_ConicBlackwell_Supplement_theorem_2_1
 -- name    : ConicBlackwell.Supplement.theorem_2_1
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-27T01:47:05.279479+00:00
 -- url     : https://prove2.me/theorems/d7b6f6f1-e041-4f53-93ae-10a78be89392
 -- title:

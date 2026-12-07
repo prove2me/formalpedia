@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0f.hex_98.Def_CalibeatBandit_etaStar
 -- name    : CalibeatBandit_etaStar
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:39:30.351973+00:00
 -- url     : https://prove2.me/theorems/0f98eb18-33b0-4814-806d-01867de75a7d
 -- title:

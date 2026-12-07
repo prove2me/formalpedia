@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_36.Thm_PositivityTheory_Rg_BcB_One_fieldN_of
 -- name    : PositivityTheory.Rg.BcB.One.fieldN_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T07:17:22.405145+00:00
 -- url     : https://prove2.me/theorems/1c364b6e-eac9-5a8f-99c0-7ad441ebe48b

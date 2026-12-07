@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_ae.Thm_GlobalTheory_CompanionTheory_WeilSiegel_HypWitt_witt_e0
 -- name    : GlobalTheory.CompanionTheory.WeilSiegel.HypWitt.witt_e0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:20:13.186605+00:00
 -- url     : https://prove2.me/theorems/1cae6bb5-7550-5831-81ef-dc1743918453

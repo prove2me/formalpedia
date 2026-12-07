@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_46.hex_5e.Def_IncrementalER_Op
 -- name    : IncrementalER_Op
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T17:04:58.604182+00:00
 -- url     : https://prove2.me/theorems/465e8d65-6abd-4203-aaa6-95c567feb319
 -- title:

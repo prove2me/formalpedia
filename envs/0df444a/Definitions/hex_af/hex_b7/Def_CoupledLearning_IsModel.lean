@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_af.hex_b7.Def_CoupledLearning_IsModel
 -- name    : CoupledLearning_IsModel
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:38:13.993166+00:00
 -- url     : https://prove2.me/theorems/afb7790c-6981-4ea6-8051-f691cef7c842
 -- title:

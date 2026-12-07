@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1a.hex_29.Thm_DraftPoA_claim_B_4
 -- name    : DraftPoA.claim_B_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:39:12.241149+00:00
 -- url     : https://prove2.me/theorems/1a29db72-5bdd-4cd9-ac52-3a18c82c57f6
 -- title:

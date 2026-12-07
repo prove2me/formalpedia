@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_06.hex_2f.Thm_SumReLU_lemma_4_2
 -- name    : SumReLU.lemma_4_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T08:27:47.616216+00:00
 -- url     : https://prove2.me/theorems/062ff267-a5fe-44df-8854-dba3b2646b35
 -- title:

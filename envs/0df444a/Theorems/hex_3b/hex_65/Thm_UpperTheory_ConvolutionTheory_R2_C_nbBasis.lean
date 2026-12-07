@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_65.Thm_UpperTheory_ConvolutionTheory_R2_C_nbBasis
 -- name    : UpperTheory.ConvolutionTheory.R2.C.nbBasis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:34:26.983582+00:00
 -- url     : https://prove2.me/theorems/3b65e04c-5563-583b-9d62-5a406919d950

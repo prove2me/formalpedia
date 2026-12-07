@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_aa.hex_0c.Def_MNLStability_IsUpSetOff
 -- name    : MNLStability_IsUpSetOff
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:26:21.453811+00:00
 -- url     : https://prove2.me/theorems/aa0c4206-e6bd-4eee-a34d-791e7d37d3b3
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_90.hex_dc.Def_FairKMeans_Supplement_Hardness
 -- name    : FairKMeans_Supplement_Hardness
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:01:36.476193+00:00
 -- url     : https://prove2.me/theorems/90dce311-bc3a-48f6-9460-6f6f71b1116a
 -- title:

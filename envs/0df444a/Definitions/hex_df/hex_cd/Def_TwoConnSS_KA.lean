@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_df.hex_cd.Def_TwoConnSS_KA
 -- name    : TwoConnSS_KA
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:45:42.799861+00:00
 -- url     : https://prove2.me/theorems/dfcd8fdd-82c8-4cc1-8241-58ede47ee872
 -- title:

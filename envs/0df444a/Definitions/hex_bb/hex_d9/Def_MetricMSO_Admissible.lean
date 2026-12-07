@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bb.hex_d9.Def_MetricMSO_Admissible
 -- name    : MetricMSO_Admissible
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:41:20.085344+00:00
 -- url     : https://prove2.me/theorems/bbd9c584-567e-4ba2-8996-06faff119776
 -- title:

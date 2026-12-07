@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_62.Thm_GlobalTheory_IntegralDetModule_modu_norm_det_triple
 -- name    : GlobalTheory.IntegralDetModule.modu_norm_det_triple
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:06:42.404503+00:00
 -- url     : https://prove2.me/theorems/9362ce49-8edd-5cb7-9fde-db0e7598a37f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_2e.Thm_P2M_GlobalTheory_Mem_SRe_SPack_re___2621025aefe1
 -- name    : P2M_GlobalTheory_Mem_SRe_SPack_re___2621025aefe1
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:41:20.771187+00:00
 -- url     : https://prove2.me/theorems/a42e08e5-716b-5863-9aa3-d9a438a2f790

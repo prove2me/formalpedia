@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3e.hex_b3.Def_HoneycombCodes_kappaCW
 -- name    : HoneycombCodes_kappaCW
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T22:28:41.238189+00:00
 -- url     : https://prove2.me/theorems/3eb3557d-af0b-44d8-a27e-68e200132d0e
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_11.hex_c1.Def_TSDRiem_RiemSetting_ExpInv
 -- name    : TSDRiem_RiemSetting_ExpInv
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:26:23.334153+00:00
 -- url     : https://prove2.me/theorems/11c1c8fe-d805-474d-bebf-ffcdcf52204b
 -- title:

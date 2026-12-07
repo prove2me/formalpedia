@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_24.hex_ea.Def_MetricMSO_CorrectAnswer
 -- name    : MetricMSO_CorrectAnswer
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:43:16.774538+00:00
 -- url     : https://prove2.me/theorems/24ea2d6e-9441-46c1-b800-4fe5984898bc
 -- title:

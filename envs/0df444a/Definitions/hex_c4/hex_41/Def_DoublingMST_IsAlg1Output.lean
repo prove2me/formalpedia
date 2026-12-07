@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c4.hex_41.Def_DoublingMST_IsAlg1Output
 -- name    : DoublingMST_IsAlg1Output
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:37:58.539885+00:00
 -- url     : https://prove2.me/theorems/c441f417-c7f0-4961-9a7b-77721ed15b59
 -- title:

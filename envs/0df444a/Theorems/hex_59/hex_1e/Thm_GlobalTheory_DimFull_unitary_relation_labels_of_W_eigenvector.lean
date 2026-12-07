@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_1e.Thm_GlobalTheory_DimFull_unitary_relation_labels_of_W_eigenvector
 -- name    : GlobalTheory.DimFull.unitary_relation_labels_of_W_eigenvector
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:29:51.018561+00:00
 -- url     : https://prove2.me/theorems/591e9913-5c3a-5eef-9eb9-0959636880dc

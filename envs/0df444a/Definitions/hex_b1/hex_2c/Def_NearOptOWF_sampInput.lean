@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b1.hex_2c.Def_NearOptOWF_sampInput
 -- name    : NearOptOWF_sampInput
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:15:34.233198+00:00
 -- url     : https://prove2.me/theorems/b12c862b-3adb-48dd-b19c-389120da0e8c
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_b2.Thm_GlobalTheory_T_partial_fourier_open_subgroup_support
 -- name    : GlobalTheory.T.partial_fourier_open_subgroup_support
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T05:52:21.016803+00:00
 -- url     : https://prove2.me/theorems/f2b2479e-c83c-583c-b01b-b68a497339c1

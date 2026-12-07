@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_d5.Thm_GlobalTheory_SerVec_isScalar_scale
 -- name    : GlobalTheory.SerVec.isScalar_scale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:56:42.449863+00:00
 -- url     : https://prove2.me/theorems/0ad5fa56-267a-54c5-bbd1-7212c5607a63

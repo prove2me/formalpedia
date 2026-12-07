@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f7.hex_73.Def_QPSpinProfile_maxEnergy
 -- name    : QPSpinProfile_maxEnergy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T03:26:58.136824+00:00
 -- url     : https://prove2.me/theorems/f773462c-44c1-4ebb-9794-56f982edf4a5
 -- title:

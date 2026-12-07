@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ec.hex_a3.Def_MVBlossoms_baseSet
 -- name    : MVBlossoms_baseSet
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:41:09.04227+00:00
 -- url     : https://prove2.me/theorems/eca3c3ee-9ce0-4494-a7b5-048dc9dff753
 -- title:

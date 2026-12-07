@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_97.hex_36.Def_CombOpt_HeldKarp_Graph_subtourBound
 -- name    : CombOpt_HeldKarp_Graph_subtourBound
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:08:26.390003+00:00
 -- url     : https://prove2.me/theorems/97364c28-e2a7-46d9-8bfd-3588ce477eec
 -- title:

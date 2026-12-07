@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_56.hex_5e.Def_TimeSpaceMA_EncodesFamily
 -- name    : TimeSpaceMA_EncodesFamily
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:56:08.36085+00:00
 -- url     : https://prove2.me/theorems/565eb92d-cf91-4bba-847f-e59d1d66c2ea
 -- title:

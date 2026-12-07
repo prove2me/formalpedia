@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_95.hex_25.Def_DoublyEffIP_Supplement_Outputs
 -- name    : DoublyEffIP_Supplement_Outputs
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:33:08.784041+00:00
 -- url     : https://prove2.me/theorems/9525e6ff-3657-45bc-b309-8f9ae74a5f8a
 -- title:

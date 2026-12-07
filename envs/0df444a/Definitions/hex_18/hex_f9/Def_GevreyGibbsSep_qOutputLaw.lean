@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_18.hex_f9.Def_GevreyGibbsSep_qOutputLaw
 -- name    : GevreyGibbsSep_qOutputLaw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T16:44:33.885064+00:00
 -- url     : https://prove2.me/theorems/18f990d2-4869-4dda-ac1a-a612b660d302
 -- title:

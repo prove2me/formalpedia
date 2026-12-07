@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_54.hex_46.Thm_FowlerLSQC_Shor_useful_convergent
 -- name    : FowlerLSQC.Shor.useful_convergent
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:36:08.386882+00:00
 -- url     : https://prove2.me/theorems/5446f558-469f-4b9a-88fc-e4b919a0e932
 -- title:

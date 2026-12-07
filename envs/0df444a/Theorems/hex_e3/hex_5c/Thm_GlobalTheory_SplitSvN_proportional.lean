@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_5c.Thm_GlobalTheory_SplitSvN_proportional
 -- name    : GlobalTheory.SplitSvN.proportional
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:00:58.520764+00:00
 -- url     : https://prove2.me/theorems/e35c730d-864d-5706-93a5-fa67434a1327

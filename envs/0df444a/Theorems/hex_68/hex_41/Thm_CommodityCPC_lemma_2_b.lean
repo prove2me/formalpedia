@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_68.hex_41.Thm_CommodityCPC_lemma_2_b
 -- name    : CommodityCPC.lemma_2_b
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:51:29.434029+00:00
 -- url     : https://prove2.me/theorems/684170c7-6f1e-4e0c-b6e3-097f16ea6fec
 -- title:

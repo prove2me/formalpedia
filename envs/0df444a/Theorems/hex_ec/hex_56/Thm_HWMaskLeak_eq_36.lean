@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ec.hex_56.Thm_HWMaskLeak_eq_36
 -- name    : HWMaskLeak.eq_36
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:29:41.64779+00:00
 -- url     : https://prove2.me/theorems/ec56170a-35c6-4e42-96f8-dd34df51fab8
 -- title:

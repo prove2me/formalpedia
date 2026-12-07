@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d4.hex_59.Thm_UltrametricFit_lemma_14
 -- name    : UltrametricFit.lemma_14
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:46:35.623538+00:00
 -- url     : https://prove2.me/theorems/d4590a1f-a789-4cb3-a6e1-1bddb40f8a8e
 -- title:

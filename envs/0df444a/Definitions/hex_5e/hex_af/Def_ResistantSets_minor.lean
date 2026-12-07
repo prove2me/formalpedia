@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5e.hex_af.Def_ResistantSets_minor
 -- name    : ResistantSets_minor
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:25:17.736584+00:00
 -- url     : https://prove2.me/theorems/5eaf936a-8fd6-49af-acf5-d7ad6339b4a6
 -- title:

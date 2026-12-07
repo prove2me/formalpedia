@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f5.hex_73.Thm_HierADA_theorem_3_8
 -- name    : HierADA.theorem_3_8
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:59:17.66783+00:00
 -- url     : https://prove2.me/theorems/f573c88a-e7d4-4a03-819f-b22920dffbce
 -- title:

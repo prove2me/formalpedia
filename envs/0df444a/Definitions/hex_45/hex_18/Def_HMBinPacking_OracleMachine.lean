@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_45.hex_18.Def_HMBinPacking_OracleMachine
 -- name    : HMBinPacking_OracleMachine
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T23:58:29.501364+00:00
 -- url     : https://prove2.me/theorems/4518a106-d0b6-4e39-abc8-389f2b3891ac
 -- title:

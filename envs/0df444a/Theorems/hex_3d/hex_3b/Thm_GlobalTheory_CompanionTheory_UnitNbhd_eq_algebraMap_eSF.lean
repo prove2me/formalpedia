@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_3b.Thm_GlobalTheory_CompanionTheory_UnitNbhd_eq_algebraMap_eSF
 -- name    : GlobalTheory.CompanionTheory.UnitNbhd.eq_algebraMap_eSF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T22:27:33.102982+00:00
 -- url     : https://prove2.me/theorems/3d3b28f3-5aba-516e-9b5b-33c4d22cf2a2

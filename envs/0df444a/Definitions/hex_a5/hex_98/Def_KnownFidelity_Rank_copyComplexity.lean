@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a5.hex_98.Def_KnownFidelity_Rank_copyComplexity
 -- name    : KnownFidelity_Rank_copyComplexity
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T21:48:10.438897+00:00
 -- url     : https://prove2.me/theorems/a5984c73-74f1-4845-be4e-152f7c00ad4a
 -- title:

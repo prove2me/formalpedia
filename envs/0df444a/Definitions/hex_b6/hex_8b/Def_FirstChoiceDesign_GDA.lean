@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b6.hex_8b.Def_FirstChoiceDesign_GDA
 -- name    : FirstChoiceDesign_GDA
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:22:13.838891+00:00
 -- url     : https://prove2.me/theorems/b68b0540-7b12-474e-bef6-744ad8bcbef0
 -- title:

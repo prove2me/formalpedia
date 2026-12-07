@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4c.hex_56.Def_DynPricingCov_UCBPricing
 -- name    : DynPricingCov_UCBPricing
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T14:03:40.904728+00:00
 -- url     : https://prove2.me/theorems/4c56692d-4922-49e7-bc35-b6f55b7d8b7b
 -- title:

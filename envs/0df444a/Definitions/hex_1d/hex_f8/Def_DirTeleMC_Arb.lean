@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1d.hex_f8.Def_DirTeleMC_Arb
 -- name    : DirTeleMC_Arb
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T11:29:37.37628+00:00
 -- url     : https://prove2.me/theorems/1df8d8a2-4055-4407-ac3b-b50a22277c01
 -- title:

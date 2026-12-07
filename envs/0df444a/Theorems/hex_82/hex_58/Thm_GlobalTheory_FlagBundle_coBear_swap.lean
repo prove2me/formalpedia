@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_58.Thm_GlobalTheory_FlagBundle_coBear_swap
 -- name    : GlobalTheory.FlagBundle.coBear_swap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:31:35.38835+00:00
 -- url     : https://prove2.me/theorems/8258752e-9663-5b27-8e02-80fa0f18a8aa

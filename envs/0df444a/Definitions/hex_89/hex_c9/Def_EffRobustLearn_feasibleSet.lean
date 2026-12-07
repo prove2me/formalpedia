@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_89.hex_c9.Def_EffRobustLearn_feasibleSet
 -- name    : EffRobustLearn_feasibleSet
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:34:15.455521+00:00
 -- url     : https://prove2.me/theorems/89c9aed5-a274-4756-887e-5ce39b81b7a0
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c0.hex_98.Thm_AvgWorstGap_lemma_3_13_gap_to_distph
 -- name    : AvgWorstGap.lemma_3_13_gap_to_distph
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:51:02.672375+00:00
 -- url     : https://prove2.me/theorems/c0989d23-1d13-496a-915e-02308bd2f566
 -- title:

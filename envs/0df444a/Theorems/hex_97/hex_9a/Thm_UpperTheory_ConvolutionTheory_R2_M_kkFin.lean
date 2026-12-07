@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_9a.Thm_UpperTheory_ConvolutionTheory_R2_M_kkFin
 -- name    : UpperTheory.ConvolutionTheory.R2.M.kkFin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:35:16.413506+00:00
 -- url     : https://prove2.me/theorems/979a04ae-87b1-5d94-a5d0-1b9eeb83f5fe

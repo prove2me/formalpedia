@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2a.hex_53.Def_KempeCloning_cloneState
 -- name    : KempeCloning_cloneState
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T15:23:31.865261+00:00
 -- url     : https://prove2.me/theorems/2a533575-8292-418a-ae67-69fcf47bfcc5
 -- title:

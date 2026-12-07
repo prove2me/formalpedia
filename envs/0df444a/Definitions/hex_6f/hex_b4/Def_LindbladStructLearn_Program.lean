@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6f.hex_b4.Def_LindbladStructLearn_Program
 -- name    : LindbladStructLearn_Program
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T21:47:49.576949+00:00
 -- url     : https://prove2.me/theorems/6fb41a66-6748-473c-8fc7-08adcebda0b3
 -- title:

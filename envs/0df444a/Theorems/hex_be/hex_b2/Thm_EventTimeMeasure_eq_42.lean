@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_be.hex_b2.Thm_EventTimeMeasure_eq_42
 -- name    : EventTimeMeasure.eq_42
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T20:25:28.690527+00:00
 -- url     : https://prove2.me/theorems/beb2a33d-4445-4d8e-b164-a68f0f28813e
 -- title:

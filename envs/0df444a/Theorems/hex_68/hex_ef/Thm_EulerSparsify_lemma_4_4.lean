@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_68.hex_ef.Thm_EulerSparsify_lemma_4_4
 -- name    : EulerSparsify.lemma_4_4
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:38:48.848903+00:00
 -- url     : https://prove2.me/theorems/68ef907a-48d3-423a-8ca4-77e57b935120
 -- title:

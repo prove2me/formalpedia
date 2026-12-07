@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9e.hex_d4.Def_NoSignalPA_pairing
 -- name    : NoSignalPA_pairing
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T16:02:35.274391+00:00
 -- url     : https://prove2.me/theorems/9ed42850-132a-40e0-81a4-032359f37805
 -- title:

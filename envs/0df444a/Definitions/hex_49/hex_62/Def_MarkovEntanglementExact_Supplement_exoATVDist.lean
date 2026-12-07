@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_49.hex_62.Def_MarkovEntanglementExact_Supplement_exoATVDist
 -- name    : MarkovEntanglementExact_Supplement_exoATVDist
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T00:50:17.853797+00:00
 -- url     : https://prove2.me/theorems/49620e5d-90d2-5409-b783-b46d4b57eeaf
 -- title:

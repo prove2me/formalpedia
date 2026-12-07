@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_ba.Thm_GlobalTheory_T_thetaChainStep_vector_twoLevel_law
 -- name    : GlobalTheory.T.thetaChainStep_vector_twoLevel_law
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:54:08.845849+00:00
 -- url     : https://prove2.me/theorems/feba369d-aeb8-5404-a03e-b515d79a30e8

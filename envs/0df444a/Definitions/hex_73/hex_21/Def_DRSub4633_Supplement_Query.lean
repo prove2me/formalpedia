@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_73.hex_21.Def_DRSub4633_Supplement_Query
 -- name    : DRSub4633_Supplement_Query
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T18:25:45.549224+00:00
 -- url     : https://prove2.me/theorems/73219e95-3c35-473e-9c20-3fe960f08bef
 -- title:

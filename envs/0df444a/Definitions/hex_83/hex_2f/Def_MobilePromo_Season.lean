@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_83.hex_2f.Def_MobilePromo_Season
 -- name    : MobilePromo_Season
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:15:08.44926+00:00
 -- url     : https://prove2.me/theorems/832f4bd9-3121-4c00-b64a-935790ed5b9e
 -- title:

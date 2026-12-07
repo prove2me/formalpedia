@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_85.hex_9d.Def_FractionalSpectralGP_chiT
 -- name    : FractionalSpectralGP_chiT
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:22:55.294557+00:00
 -- url     : https://prove2.me/theorems/859dee98-fd53-4283-bdf4-26db21021837
 -- title:

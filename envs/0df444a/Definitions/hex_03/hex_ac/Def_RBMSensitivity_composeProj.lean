@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_03.hex_ac.Def_RBMSensitivity_composeProj
 -- name    : RBMSensitivity_composeProj
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:28:25.131013+00:00
 -- url     : https://prove2.me/theorems/03ac8011-1919-413e-b5a4-72a618032135
 -- title:

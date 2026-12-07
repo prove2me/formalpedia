@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7f.hex_21.Def_VertexSampleCSP_supportFn
 -- name    : VertexSampleCSP_supportFn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T15:53:31.363336+00:00
 -- url     : https://prove2.me/theorems/7f21e415-9300-4a32-92d6-bb3819b3dddb
 -- title:

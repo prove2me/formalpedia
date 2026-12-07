@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6e.hex_ec.Thm_QuantumKtSoI_lemma_5_20
 -- name    : QuantumKtSoI.lemma_5_20
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T08:41:36.907858+00:00
 -- url     : https://prove2.me/theorems/6eec6813-162b-4879-99f9-b654af699615
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_06.hex_35.Def_BernoulliPoA_beta
 -- name    : BernoulliPoA_beta
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T12:42:58.552719+00:00
 -- url     : https://prove2.me/theorems/06356bad-28ae-49e2-b9d7-a5cbcc9cf2ab
 -- title:

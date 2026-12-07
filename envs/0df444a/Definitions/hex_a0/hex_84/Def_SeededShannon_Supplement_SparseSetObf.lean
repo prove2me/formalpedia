@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a0.hex_84.Def_SeededShannon_Supplement_SparseSetObf
 -- name    : SeededShannon_Supplement_SparseSetObf
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:37:19.254997+00:00
 -- url     : https://prove2.me/theorems/a0845c7e-2548-4780-abb7-0571bf1a9203
 -- title:

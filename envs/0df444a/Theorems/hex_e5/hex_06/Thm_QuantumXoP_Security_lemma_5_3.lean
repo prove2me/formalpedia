@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_06.Thm_QuantumXoP_Security_lemma_5_3
 -- name    : QuantumXoP.Security.lemma_5_3
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-10T21:05:27.400922+00:00
 -- url     : https://prove2.me/theorems/e506e558-3be2-4fb0-908e-8d6c50a73de4

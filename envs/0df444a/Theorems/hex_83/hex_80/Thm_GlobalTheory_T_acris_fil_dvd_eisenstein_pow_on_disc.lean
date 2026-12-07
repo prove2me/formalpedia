@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_80.Thm_GlobalTheory_T_acris_fil_dvd_eisenstein_pow_on_disc
 -- name    : GlobalTheory.T.acris_fil_dvd_eisenstein_pow_on_disc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:28:15.087883+00:00
 -- url     : https://prove2.me/theorems/83802f3f-a6b5-5d28-bcee-e1df84e972c6

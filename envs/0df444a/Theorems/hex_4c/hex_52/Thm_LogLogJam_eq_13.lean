@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4c.hex_52.Thm_LogLogJam_eq_13
 -- name    : LogLogJam.eq_13
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T20:25:45.318672+00:00
 -- url     : https://prove2.me/theorems/4c525374-dedc-4776-82e2-499b8eac6c48
 -- title:

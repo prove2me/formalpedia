@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_5e.Thm_GlobalTheory_RankCoinv_exists_fullRank_sub_mem_twistSpan
 -- name    : GlobalTheory.RankCoinv.exists_fullRank_sub_mem_twistSpan
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T23:07:00.954583+00:00
 -- url     : https://prove2.me/theorems/9d5ea043-1c26-5de9-b394-a19f57d789f0

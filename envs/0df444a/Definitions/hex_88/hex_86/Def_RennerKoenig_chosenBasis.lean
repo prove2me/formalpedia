@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_88.hex_86.Def_RennerKoenig_chosenBasis
 -- name    : RennerKoenig_chosenBasis
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:43:58.512008+00:00
 -- url     : https://prove2.me/theorems/88860566-d98e-4676-b166-782916bea82e
 -- title:

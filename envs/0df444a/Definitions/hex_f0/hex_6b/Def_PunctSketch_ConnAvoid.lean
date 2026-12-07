@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f0.hex_6b.Def_PunctSketch_ConnAvoid
 -- name    : PunctSketch_ConnAvoid
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:41:31.190196+00:00
 -- url     : https://prove2.me/theorems/f06bdbdd-5f1b-4aa4-8a49-86dfc43fa82d
 -- title:

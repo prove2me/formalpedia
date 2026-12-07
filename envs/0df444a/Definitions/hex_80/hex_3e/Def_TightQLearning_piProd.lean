@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_80.hex_3e.Def_TightQLearning_piProd
 -- name    : TightQLearning_piProd
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:31:48.410313+00:00
 -- url     : https://prove2.me/theorems/803ea90f-a35e-4ee5-a13d-7e218b45bb20
 -- title:

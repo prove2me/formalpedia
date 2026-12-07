@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_36.Thm_GlobalTheory_T_local_points_integral_almost_all
 -- name    : GlobalTheory.T.local_points_integral_almost_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:50:24.452466+00:00
 -- url     : https://prove2.me/theorems/493653bb-be20-5879-a350-48700281059a

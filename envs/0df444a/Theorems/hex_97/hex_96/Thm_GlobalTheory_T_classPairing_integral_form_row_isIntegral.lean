@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_96.Thm_GlobalTheory_T_classPairing_integral_form_row_isIntegral
 -- name    : GlobalTheory.T.classPairing_integral_form_row_isIntegral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T21:14:32.174118+00:00
 -- url     : https://prove2.me/theorems/97967689-4205-5e14-884c-6aa0341a2e8e

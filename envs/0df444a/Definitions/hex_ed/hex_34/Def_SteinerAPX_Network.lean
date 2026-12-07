@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ed.hex_34.Def_SteinerAPX_Network
 -- name    : SteinerAPX_Network
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:33:13.931541+00:00
 -- url     : https://prove2.me/theorems/ed342e98-3e6d-4819-9e63-728d202eddeb
 -- title:

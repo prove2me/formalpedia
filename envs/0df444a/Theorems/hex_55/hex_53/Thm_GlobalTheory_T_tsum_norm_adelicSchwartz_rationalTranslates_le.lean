@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_53.Thm_GlobalTheory_T_tsum_norm_adelicSchwartz_rationalTranslates_le
 -- name    : GlobalTheory.T.tsum_norm_adelicSchwartz_rationalTranslates_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:19:46.764854+00:00
 -- url     : https://prove2.me/theorems/555357c6-8e9e-5425-9b00-cd1bacaf46fd

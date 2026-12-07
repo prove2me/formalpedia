@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f4.hex_ad.Thm_WHMultiplicativity_eq_11
 -- name    : WHMultiplicativity.eq_11
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T15:23:39.414226+00:00
 -- url     : https://prove2.me/theorems/f4ad4a0d-d6c4-420f-ac62-59418327e57b
 -- title:

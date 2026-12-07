@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ab.hex_77.Def_RecruitSmaller_buyerOrd
 -- name    : RecruitSmaller_buyerOrd
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:09:02.049238+00:00
 -- url     : https://prove2.me/theorems/ab772cea-d419-4ab5-a7ad-52e972d17ee2
 -- title:

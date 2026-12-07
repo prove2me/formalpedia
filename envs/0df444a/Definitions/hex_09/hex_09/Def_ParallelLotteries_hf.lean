@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_09.hex_09.Def_ParallelLotteries_hf
 -- name    : ParallelLotteries_hf
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:36:09.306006+00:00
 -- url     : https://prove2.me/theorems/0909f288-0376-46f4-8403-cbe36ccfb8d8
 -- title:

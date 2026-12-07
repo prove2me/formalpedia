@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_06.hex_26.Thm_DistortedCondExp_condE_eq_condExpQ_of_eq_3_17
 -- name    : DistortedCondExp.condE_eq_condExpQ_of_eq_3_17
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:59:32.931996+00:00
 -- url     : https://prove2.me/theorems/0626971f-9a15-4e20-8a32-ef9685b9cba8
 -- title:

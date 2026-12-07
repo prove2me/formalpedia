@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_38.Thm_GlobalTheory_BSP_discAinf_isDomain
 -- name    : GlobalTheory.BSP.discAinf_isDomain
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T22:33:29.673553+00:00
 -- url     : https://prove2.me/theorems/8238eabf-f397-5340-b636-291142ce3693

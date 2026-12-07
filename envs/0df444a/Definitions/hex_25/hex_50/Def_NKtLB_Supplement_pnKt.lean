@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_25.hex_50.Def_NKtLB_Supplement_pnKt
 -- name    : NKtLB_Supplement_pnKt
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:21:29.181528+00:00
 -- url     : https://prove2.me/theorems/25506fbb-0c93-4fe3-95f7-fe979bdb51ab
 -- title:

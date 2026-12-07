@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_11.Thm_GlobalTheory_SerVec_exists_cell
 -- name    : GlobalTheory.SerVec.exists_cell
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:56:57.791489+00:00
 -- url     : https://prove2.me/theorems/fd119d03-f157-54fe-bd27-19f424c3b2f3

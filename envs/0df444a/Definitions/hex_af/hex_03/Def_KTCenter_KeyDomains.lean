@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_af.hex_03.Def_KTCenter_KeyDomains
 -- name    : KTCenter_KeyDomains
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:28:18.434946+00:00
 -- url     : https://prove2.me/theorems/af039416-8308-425e-a2b9-8b523ad2afac
 -- title:

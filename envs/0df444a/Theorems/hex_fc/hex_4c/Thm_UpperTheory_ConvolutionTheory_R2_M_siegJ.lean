@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_4c.Thm_UpperTheory_ConvolutionTheory_R2_M_siegJ
 -- name    : UpperTheory.ConvolutionTheory.R2.M.siegJ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:18:11.668825+00:00
 -- url     : https://prove2.me/theorems/fc4cba41-0725-53c9-9499-6897f50771a8

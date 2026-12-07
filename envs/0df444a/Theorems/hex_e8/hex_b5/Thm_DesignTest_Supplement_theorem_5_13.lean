@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e8.hex_b5.Thm_DesignTest_Supplement_theorem_5_13
 -- name    : DesignTest.Supplement.theorem_5_13
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:14:18.085068+00:00
 -- url     : https://prove2.me/theorems/e8b5ee4e-6b36-43fe-92e7-4e82e6c69499
 -- title:

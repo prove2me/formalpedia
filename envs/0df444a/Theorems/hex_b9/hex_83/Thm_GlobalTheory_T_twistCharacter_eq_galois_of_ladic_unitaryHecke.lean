@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_83.Thm_GlobalTheory_T_twistCharacter_eq_galois_of_ladic_unitaryHecke
 -- name    : GlobalTheory.T.twistCharacter_eq_galois_of_ladic_unitaryHecke
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:12:41.741747+00:00
 -- url     : https://prove2.me/theorems/b9832e44-eed6-5a3d-862f-72bd275963c9

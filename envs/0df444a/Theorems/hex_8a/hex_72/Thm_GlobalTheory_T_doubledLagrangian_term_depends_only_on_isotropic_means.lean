@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_72.Thm_GlobalTheory_T_doubledLagrangian_term_depends_only_on_isotropic_means
 -- name    : GlobalTheory.T.doubledLagrangian_term_depends_only_on_isotropic_means
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:04:16.84948+00:00
 -- url     : https://prove2.me/theorems/8a72fd28-fabb-5b5d-afb7-68f11412344e

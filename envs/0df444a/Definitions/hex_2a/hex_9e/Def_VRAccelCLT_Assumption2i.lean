@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2a.hex_9e.Def_VRAccelCLT_Assumption2i
 -- name    : VRAccelCLT_Assumption2i
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:20:11.585486+00:00
 -- url     : https://prove2.me/theorems/2a9e59bb-29f5-4ece-aa32-04549ea1cfbb
 -- title:

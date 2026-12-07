@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bd.hex_2a.Def_QuantumHMMR_GateCode
 -- name    : QuantumHMMR_GateCode
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:34:54.483876+00:00
 -- url     : https://prove2.me/theorems/bd2a84e8-b557-4c58-b18e-191b7d8c0557
 -- title:

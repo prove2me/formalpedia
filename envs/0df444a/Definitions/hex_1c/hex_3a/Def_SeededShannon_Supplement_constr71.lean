@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1c.hex_3a.Def_SeededShannon_Supplement_constr71
 -- name    : SeededShannon_Supplement_constr71
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:40:18.753745+00:00
 -- url     : https://prove2.me/theorems/1c3a2080-af3b-42a9-bd99-2371c8e3f225
 -- title:

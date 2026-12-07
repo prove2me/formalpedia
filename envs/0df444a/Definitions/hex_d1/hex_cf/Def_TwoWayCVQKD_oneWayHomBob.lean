@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d1.hex_cf.Def_TwoWayCVQKD_oneWayHomBob
 -- name    : TwoWayCVQKD_oneWayHomBob
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:46:58.464235+00:00
 -- url     : https://prove2.me/theorems/d1cf88e3-18ed-4459-978c-7d7833627cea
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a2.hex_a6.Def_LCPlanarSteiner_IsWalk
 -- name    : LCPlanarSteiner_IsWalk
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T17:03:24.151016+00:00
 -- url     : https://prove2.me/theorems/a2a674f5-5012-4d80-974e-f1d37ccf64e9
 -- title:

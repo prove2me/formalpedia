@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_d1.Thm_PositivityTheory_AdelicQuotientData_PKLt1_unipotent_zero_of_level
 -- name    : PositivityTheory.AdelicQuotientData.PKLt1.unipotent_zero_of_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:29:13.427374+00:00
 -- url     : https://prove2.me/theorems/bbd1ec01-9cf0-5c58-b0c9-b6e589ae3719

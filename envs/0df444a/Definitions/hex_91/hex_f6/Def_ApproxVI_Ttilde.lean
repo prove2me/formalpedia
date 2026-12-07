@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_91.hex_f6.Def_ApproxVI_Ttilde
 -- name    : ApproxVI_Ttilde
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:15:00.451423+00:00
 -- url     : https://prove2.me/theorems/91f60256-48d9-41e0-b2fe-f0768b90dbf7
 -- title:

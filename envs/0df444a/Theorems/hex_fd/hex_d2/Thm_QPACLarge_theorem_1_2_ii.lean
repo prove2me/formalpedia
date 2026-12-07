@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fd.hex_d2.Thm_QPACLarge_theorem_1_2_ii
 -- name    : QPACLarge.theorem_1_2_ii
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:08:10.725167+00:00
 -- url     : https://prove2.me/theorems/fdd2eb52-411e-44ed-ae50-ca62c9b031ad
 -- title:

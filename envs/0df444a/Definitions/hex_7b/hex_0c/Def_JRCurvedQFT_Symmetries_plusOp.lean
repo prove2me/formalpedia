@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7b.hex_0c.Def_JRCurvedQFT_Symmetries_plusOp
 -- name    : JRCurvedQFT_Symmetries_plusOp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T07:01:16.928195+00:00
 -- url     : https://prove2.me/theorems/7b0c4893-2868-4b94-8a6a-5682ea5ea134
 -- title:

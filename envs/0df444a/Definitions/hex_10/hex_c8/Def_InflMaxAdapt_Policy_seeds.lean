@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_10.hex_c8.Def_InflMaxAdapt_Policy_seeds
 -- name    : InflMaxAdapt_Policy_seeds
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T16:33:58.910678+00:00
 -- url     : https://prove2.me/theorems/10c8ab2a-b4b8-4950-86fa-f61bd3fe3d2c
 -- title:

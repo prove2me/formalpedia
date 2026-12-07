@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_07.hex_51.Def_RobustFracMP_ball
 -- name    : RobustFracMP_ball
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:56:51.435164+00:00
 -- url     : https://prove2.me/theorems/0751a3b9-2140-4c99-b91d-ef3367ca030c
 -- title:

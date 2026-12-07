@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_68.hex_fd.Def_PlantedIQP_Supplement_SymSliceRank
 -- name    : PlantedIQP_Supplement_SymSliceRank
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:02:18.810322+00:00
 -- url     : https://prove2.me/theorems/68fdc0ad-381c-4d78-985f-df448075cfc0
 -- title:

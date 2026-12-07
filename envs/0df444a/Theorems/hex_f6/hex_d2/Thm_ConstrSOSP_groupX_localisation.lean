@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f6.hex_d2.Thm_ConstrSOSP_groupX_localisation
 -- name    : ConstrSOSP.groupX_localisation
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T21:06:48.253941+00:00
 -- url     : https://prove2.me/theorems/f6d2dd09-8299-4bf4-a8f9-b59812c3c26e
 -- title:

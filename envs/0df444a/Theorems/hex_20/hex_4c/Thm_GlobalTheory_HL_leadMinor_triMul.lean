@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_4c.Thm_GlobalTheory_HL_leadMinor_triMul
 -- name    : GlobalTheory.HL.leadMinor_triMul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:37:26.362669+00:00
 -- url     : https://prove2.me/theorems/204c1ef4-81e7-5f01-8a45-9abe0b8a0e26

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bf.hex_fd.Def_SubmodMFG_Supplement_SingularCommon
 -- name    : SubmodMFG_Supplement_SingularCommon
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T01:21:34.130188+00:00
 -- url     : https://prove2.me/theorems/bffd7eb0-2933-4531-acb0-d7518e502759
 -- title:

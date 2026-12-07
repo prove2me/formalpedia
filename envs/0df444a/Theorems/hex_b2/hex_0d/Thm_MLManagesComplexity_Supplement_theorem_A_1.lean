@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b2.hex_0d.Thm_MLManagesComplexity_Supplement_theorem_A_1
 -- name    : MLManagesComplexity.Supplement.theorem_A_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:07:48.644793+00:00
 -- url     : https://prove2.me/theorems/b20dd4f8-d22a-4843-adba-dd9033010bc3
 -- title:

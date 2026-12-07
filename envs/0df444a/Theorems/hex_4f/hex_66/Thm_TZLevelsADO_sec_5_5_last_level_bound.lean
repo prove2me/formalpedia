@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4f.hex_66.Thm_TZLevelsADO_sec_5_5_last_level_bound
 -- name    : TZLevelsADO.sec_5_5_last_level_bound
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:51:26.519716+00:00
 -- url     : https://prove2.me/theorems/4f660a68-79ce-4c26-974e-3f7b736f469b
 -- title:

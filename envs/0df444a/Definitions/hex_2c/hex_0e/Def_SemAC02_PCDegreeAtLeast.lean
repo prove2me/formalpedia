@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2c.hex_0e.Def_SemAC02_PCDegreeAtLeast
 -- name    : SemAC02_PCDegreeAtLeast
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T11:27:32.304872+00:00
 -- url     : https://prove2.me/theorems/2c0e5dba-0d26-40a7-bec2-8fd9a22ef706
 -- title:

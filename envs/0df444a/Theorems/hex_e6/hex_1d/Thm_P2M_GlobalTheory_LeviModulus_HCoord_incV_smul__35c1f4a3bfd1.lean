@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_1d.Thm_P2M_GlobalTheory_LeviModulus_HCoord_incV_smul__35c1f4a3bfd1
 -- name    : P2M_GlobalTheory_LeviModulus_HCoord_incV_smul__35c1f4a3bfd1
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:18:06.10351+00:00
 -- url     : https://prove2.me/theorems/e61dd01b-19ea-5ec6-8cce-b1d7a5484d15

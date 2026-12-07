@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fe.hex_62.Thm_MetricTSPSublinear_corollary_5_4
 -- name    : MetricTSPSublinear.corollary_5_4
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T22:28:15.367464+00:00
 -- url     : https://prove2.me/theorems/fe6214fb-ccd8-4011-90a9-7e887abda558
 -- title:

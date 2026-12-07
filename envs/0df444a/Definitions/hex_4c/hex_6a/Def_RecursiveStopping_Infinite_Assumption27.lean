@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4c.hex_6a.Def_RecursiveStopping_Infinite_Assumption27
 -- name    : RecursiveStopping_Infinite_Assumption27
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:42:13.588648+00:00
 -- url     : https://prove2.me/theorems/4c6a7300-9f14-4cae-889d-bdd6962df61e
 -- title:

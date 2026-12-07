@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_98.hex_ad.Thm_LDPSelect_single_circuit
 -- name    : LDPSelect.single_circuit
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T15:58:21.768337+00:00
 -- url     : https://prove2.me/theorems/98ad4214-319d-40f9-831b-a29b8c7d3fe9
 -- title:

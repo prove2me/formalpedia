@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d5.hex_06.Thm_NieYangPareto_exists_neg_feasible_iff_mem_V
 -- name    : NieYangPareto.exists_neg_feasible_iff_mem_V
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:04:49.703988+00:00
 -- url     : https://prove2.me/theorems/d5069405-7dc2-4305-8897-2d7ef30227b6
 -- title:

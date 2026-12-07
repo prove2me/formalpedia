@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_be.hex_6a.Thm_OnlineBinCover_lemma_B_4
 -- name    : OnlineBinCover.lemma_B_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:52:51.420415+00:00
 -- url     : https://prove2.me/theorems/be6aa267-bb9f-41cf-b528-1fa1231654dc
 -- title:

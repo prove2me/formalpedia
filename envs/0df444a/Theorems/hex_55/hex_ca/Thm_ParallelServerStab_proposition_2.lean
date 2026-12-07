@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_55.hex_ca.Thm_ParallelServerStab_proposition_2
 -- name    : ParallelServerStab.proposition_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:24:23.288391+00:00
 -- url     : https://prove2.me/theorems/55ca09ce-e0c7-4960-994a-e52840483fc2
 -- title:

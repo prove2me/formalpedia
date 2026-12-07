@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_ef.Thm_GlobalTheory_FlipRun_sand_vecAll_big
 -- name    : GlobalTheory.FlipRun.sand_vecAll_big
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:32:23.50647+00:00
 -- url     : https://prove2.me/theorems/a2efb042-dab0-5b30-8a50-b719dc812914

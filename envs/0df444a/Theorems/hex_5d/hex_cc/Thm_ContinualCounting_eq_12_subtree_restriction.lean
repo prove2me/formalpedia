@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5d.hex_cc.Thm_ContinualCounting_eq_12_subtree_restriction
 -- name    : ContinualCounting.eq_12_subtree_restriction
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:44:03.607989+00:00
 -- url     : https://prove2.me/theorems/5dcc6e8c-02c1-42f7-ad04-72c95ea660da
 -- title:

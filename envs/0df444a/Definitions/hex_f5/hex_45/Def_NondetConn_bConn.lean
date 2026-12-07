@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f5.hex_45.Def_NondetConn_bConn
 -- name    : NondetConn_bConn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T06:23:31.354021+00:00
 -- url     : https://prove2.me/theorems/f5451114-3a6a-42f8-a85c-fc195540e49e
 -- title:

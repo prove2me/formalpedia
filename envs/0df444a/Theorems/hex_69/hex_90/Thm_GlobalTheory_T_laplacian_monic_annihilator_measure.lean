@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_90.Thm_GlobalTheory_T_laplacian_monic_annihilator_measure
 -- name    : GlobalTheory.T.laplacian_monic_annihilator_measure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T17:48:00.575502+00:00
 -- url     : https://prove2.me/theorems/69900870-5855-54b3-94c4-183790cd53a5

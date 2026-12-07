@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_db.hex_c7.Def_PacingComplexity_highBid
 -- name    : PacingComplexity_highBid
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:26:19.996411+00:00
 -- url     : https://prove2.me/theorems/dbc7016c-d851-42b4-9d32-e0b1334e3b89
 -- title:

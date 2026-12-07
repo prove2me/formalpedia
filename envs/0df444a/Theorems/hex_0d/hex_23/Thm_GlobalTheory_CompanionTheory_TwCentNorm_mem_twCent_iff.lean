@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_23.Thm_GlobalTheory_CompanionTheory_TwCentNorm_mem_twCent_iff
 -- name    : GlobalTheory.CompanionTheory.TwCentNorm.mem_twCent_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:31:50.706253+00:00
 -- url     : https://prove2.me/theorems/0d237fb6-7746-5898-bdcf-46ab282a2787

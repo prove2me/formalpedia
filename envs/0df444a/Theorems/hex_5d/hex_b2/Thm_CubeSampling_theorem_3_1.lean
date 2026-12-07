@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5d.hex_b2.Thm_CubeSampling_theorem_3_1
 -- name    : CubeSampling.theorem_3_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:18:50.186327+00:00
 -- url     : https://prove2.me/theorems/5db2b2b6-ee22-4719-9652-602bf9fec8a1
 -- title:

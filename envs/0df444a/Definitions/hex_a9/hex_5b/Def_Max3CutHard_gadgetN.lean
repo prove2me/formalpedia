@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a9.hex_5b.Def_Max3CutHard_gadgetN
 -- name    : Max3CutHard_gadgetN
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:46:22.404027+00:00
 -- url     : https://prove2.me/theorems/a95b1e0a-3bc5-43d7-9d74-4f43546deb14
 -- title:

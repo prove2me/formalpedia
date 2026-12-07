@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_23.hex_5b.Def_BauerleRiederMDP_RegimeSwitching_valueFunction
 -- name    : BauerleRiederMDP_RegimeSwitching_valueFunction
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:26:47.001083+00:00
 -- url     : https://prove2.me/theorems/235bcc3f-d80b-451d-9d4a-e976d8e6a640
 -- title:

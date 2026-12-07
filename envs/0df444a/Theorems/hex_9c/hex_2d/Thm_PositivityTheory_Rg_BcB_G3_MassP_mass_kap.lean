@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_2d.Thm_PositivityTheory_Rg_BcB_G3_MassP_mass_kap
 -- name    : PositivityTheory.Rg.BcB.G3.MassP.mass_kap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:33:50.74436+00:00
 -- url     : https://prove2.me/theorems/9c2d0648-ffa5-5842-a64c-d1e80fb425c9

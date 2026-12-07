@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e1.hex_61.Def_StrategyproofMultidim_IsMechanism
 -- name    : StrategyproofMultidim_IsMechanism
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:12:18.327295+00:00
 -- url     : https://prove2.me/theorems/e161742c-cd66-44bb-b884-01381bd0266f
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3b.hex_59.Thm_FowlerLSQC_GateDistance_gateDist_phase_invariant
 -- name    : FowlerLSQC.GateDistance.gateDist_phase_invariant
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:37:07.658568+00:00
 -- url     : https://prove2.me/theorems/3b596828-b15c-4e2c-b163-b3b148eda277
 -- title:

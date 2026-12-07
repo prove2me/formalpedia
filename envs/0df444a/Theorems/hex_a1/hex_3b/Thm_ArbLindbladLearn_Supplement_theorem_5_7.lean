@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a1.hex_3b.Thm_ArbLindbladLearn_Supplement_theorem_5_7
 -- name    : ArbLindbladLearn.Supplement.theorem_5_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:24:55.340214+00:00
 -- url     : https://prove2.me/theorems/a13b181a-d8f6-489e-b735-d56a2df3360e
 -- title:

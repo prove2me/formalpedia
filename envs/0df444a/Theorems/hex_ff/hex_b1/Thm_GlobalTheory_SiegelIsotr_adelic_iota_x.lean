@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_b1.Thm_GlobalTheory_SiegelIsotr_adelic_iota_x
 -- name    : GlobalTheory.SiegelIsotr.adelic_iota_x
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:58:49.272377+00:00
 -- url     : https://prove2.me/theorems/ffb11f80-c9e4-5484-b032-cde64542dc76

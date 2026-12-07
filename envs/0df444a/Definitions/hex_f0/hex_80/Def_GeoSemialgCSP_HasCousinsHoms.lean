@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f0.hex_80.Def_GeoSemialgCSP_HasCousinsHoms
 -- name    : GeoSemialgCSP_HasCousinsHoms
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:50:40.019607+00:00
 -- url     : https://prove2.me/theorems/f0807437-0e5e-421f-a7ee-6b204f797f20
 -- title:

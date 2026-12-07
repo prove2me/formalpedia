@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7a.hex_2a.Def_HSElemKernel_bitLen
 -- name    : HSElemKernel_bitLen
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:22:53.185879+00:00
 -- url     : https://prove2.me/theorems/7a2ae297-f335-447e-9294-629e7a61610d
 -- title:

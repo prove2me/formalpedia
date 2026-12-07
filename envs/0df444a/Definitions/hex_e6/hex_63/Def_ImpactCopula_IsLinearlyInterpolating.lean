@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e6.hex_63.Def_ImpactCopula_IsLinearlyInterpolating
 -- name    : ImpactCopula_IsLinearlyInterpolating
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:54:47.38283+00:00
 -- url     : https://prove2.me/theorems/e6631792-976e-4311-a326-ad9a11b462c4
 -- title:

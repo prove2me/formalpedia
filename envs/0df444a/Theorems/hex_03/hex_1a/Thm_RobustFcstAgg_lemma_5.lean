@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_03.hex_1a.Thm_RobustFcstAgg_lemma_5
 -- name    : RobustFcstAgg.lemma_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:57:32.486356+00:00
 -- url     : https://prove2.me/theorems/031a44c9-6fc5-4602-bb6b-3ce8566f08ae
 -- title:

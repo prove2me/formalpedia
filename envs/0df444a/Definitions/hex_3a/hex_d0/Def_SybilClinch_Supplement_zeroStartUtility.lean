@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3a.hex_d0.Def_SybilClinch_Supplement_zeroStartUtility
 -- name    : SybilClinch_Supplement_zeroStartUtility
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T04:16:31.447275+00:00
 -- url     : https://prove2.me/theorems/3ad03ce2-711c-483e-b572-90d26ad76ea7
 -- title:

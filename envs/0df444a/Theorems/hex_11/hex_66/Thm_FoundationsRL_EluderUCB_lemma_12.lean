@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_11.hex_66.Thm_FoundationsRL_EluderUCB_lemma_12
 -- name    : FoundationsRL.EluderUCB.lemma_12
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:21:22.611771+00:00
 -- url     : https://prove2.me/theorems/1166483b-c119-4d2e-8dfe-87cb53b33d74
 -- title:

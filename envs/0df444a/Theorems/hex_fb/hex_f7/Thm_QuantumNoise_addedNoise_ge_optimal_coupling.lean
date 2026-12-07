@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fb.hex_f7.Thm_QuantumNoise_addedNoise_ge_optimal_coupling
 -- name    : QuantumNoise.addedNoise_ge_optimal_coupling
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T04:27:59.883955+00:00
 -- url     : https://prove2.me/theorems/fbf7d397-48b7-464f-8ac5-f7f6448a3fa7
 -- title:

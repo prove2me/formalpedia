@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_bf.hex_11.Thm_AcceptSubcube_lemma_2_2
 -- name    : AcceptSubcube.lemma_2_2
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:58:19.897356+00:00
 -- url     : https://prove2.me/theorems/bf115ddf-a13e-40c0-8a4d-d06d327a5b1e
 -- title:

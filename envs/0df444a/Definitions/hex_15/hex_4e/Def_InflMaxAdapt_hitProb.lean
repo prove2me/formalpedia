@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_15.hex_4e.Def_InflMaxAdapt_hitProb
 -- name    : InflMaxAdapt_hitProb
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T16:35:30.510202+00:00
 -- url     : https://prove2.me/theorems/154e8ad4-94b7-439a-8a24-b5ed4b6b56fd
 -- title:

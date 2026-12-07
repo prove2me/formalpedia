@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_a9.Thm_ABHS2004V2_theorem_2_25
 -- name    : ABHS2004V2.theorem_2_25
--- status  : Open
+-- status  : Proved
 -- author  : @kmehltretter82
 -- created : 2026-11-21T05:21:25.863758+00:00
 -- url     : https://prove2.me/theorems/baa9713c-75d0-4714-b9af-92dad587b778

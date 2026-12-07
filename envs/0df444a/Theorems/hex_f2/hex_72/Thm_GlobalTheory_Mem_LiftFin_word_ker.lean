@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_72.Thm_GlobalTheory_Mem_LiftFin_word_ker
 -- name    : GlobalTheory.Mem.LiftFin.word_ker
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:46:44.084411+00:00
 -- url     : https://prove2.me/theorems/f2724e44-eaea-53b4-b32b-cb177ca8735e

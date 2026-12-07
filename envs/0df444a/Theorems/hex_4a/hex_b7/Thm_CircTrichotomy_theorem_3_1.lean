@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4a.hex_b7.Thm_CircTrichotomy_theorem_3_1
 -- name    : CircTrichotomy.theorem_3_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T22:01:47.611983+00:00
 -- url     : https://prove2.me/theorems/4ab7889f-d121-4212-97b7-7e6333d90675
 -- title:

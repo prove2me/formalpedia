@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_18.hex_8a.Def_FasterPrimeEnum_Supplement_MulAlgorithm
 -- name    : FasterPrimeEnum_Supplement_MulAlgorithm
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:47:03.38222+00:00
 -- url     : https://prove2.me/theorems/188af3a2-6f01-477b-87fa-052afdc619e7
 -- title:

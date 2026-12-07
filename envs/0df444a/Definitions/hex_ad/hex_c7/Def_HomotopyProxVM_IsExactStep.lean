@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ad.hex_c7.Def_HomotopyProxVM_IsExactStep
 -- name    : HomotopyProxVM_IsExactStep
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:36:21.050198+00:00
 -- url     : https://prove2.me/theorems/adc75acd-7d3a-405e-815b-621c4ba653e4
 -- title:

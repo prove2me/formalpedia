@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_a9.Thm_GlobalTheory_T_hermLBLeBySmallSection_tensor_isometric_trans_shift
 -- name    : GlobalTheory.T.hermLBLeBySmallSection_tensor_isometric_trans_shift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:20:58.925479+00:00
 -- url     : https://prove2.me/theorems/f9a9876c-0a9c-51df-8fb2-da103eea19c3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_50.Thm_P2M_GlobalTheory_DoubledPlaneEmb_incM_fromBlocks__7ffcc7df8ee6
 -- name    : P2M_GlobalTheory_DoubledPlaneEmb_incM_fromBlocks__7ffcc7df8ee6
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:24:16.413149+00:00
 -- url     : https://prove2.me/theorems/ca504962-e7b9-54f5-8d22-18bfd245d91e

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d5.hex_af.Def_CompInvestBayes_Params
 -- name    : CompInvestBayes_Params
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:02:54.188259+00:00
 -- url     : https://prove2.me/theorems/d5afce35-0c54-436e-85aa-8004d2c9ac68
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_ec.Thm_GlobalTheory_CptTorus_main
 -- name    : GlobalTheory.CptTorus.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:34:29.592724+00:00
 -- url     : https://prove2.me/theorems/b8ecd6c9-e25a-5901-9aad-276649e90ea6

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1f.hex_81.Thm_SDEConvexOpt_theorem_A_7
 -- name    : SDEConvexOpt.theorem_A_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:26:37.181822+00:00
 -- url     : https://prove2.me/theorems/1f81d3f9-6f2c-4109-877e-cd3ea2ff6082
 -- title:

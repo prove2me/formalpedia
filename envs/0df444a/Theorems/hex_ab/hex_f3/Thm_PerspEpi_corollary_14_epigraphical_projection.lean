@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ab.hex_f3.Thm_PerspEpi_corollary_14_epigraphical_projection
 -- name    : PerspEpi.corollary_14_epigraphical_projection
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:52:13.60836+00:00
 -- url     : https://prove2.me/theorems/abf3be5f-9cab-4b58-8e52-81180cf13098
 -- title:

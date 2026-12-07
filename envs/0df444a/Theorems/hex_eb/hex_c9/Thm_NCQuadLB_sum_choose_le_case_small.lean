@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_eb.hex_c9.Thm_NCQuadLB_sum_choose_le_case_small
 -- name    : NCQuadLB.sum_choose_le_case_small
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T20:28:50.294256+00:00
 -- url     : https://prove2.me/theorems/ebc9d844-e366-4eeb-b209-ad80ea3b522f
 -- title:

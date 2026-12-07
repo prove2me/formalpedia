@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_78.Thm_GlobalTheory_SquareAgree_HeisCov_hO_eq_trace
 -- name    : GlobalTheory.SquareAgree.HeisCov.hO_eq_trace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:05:18.720825+00:00
 -- url     : https://prove2.me/theorems/ef78fb96-a25f-5843-8f67-7b4a2b20f146

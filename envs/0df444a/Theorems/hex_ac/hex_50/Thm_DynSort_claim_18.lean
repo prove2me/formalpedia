@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ac.hex_50.Thm_DynSort_claim_18
 -- name    : DynSort.claim_18
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:38:26.922735+00:00
 -- url     : https://prove2.me/theorems/ac502ac9-e238-4b0d-a442-866615b0ebce
 -- title:

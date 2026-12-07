@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ef.hex_96.Def_KnownFidelity_Rank_rhoMix
 -- name    : KnownFidelity_Rank_rhoMix
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T21:48:02.173216+00:00
 -- url     : https://prove2.me/theorems/ef962e3d-5ffd-4e31-ad43-f3530de08d2a
 -- title:

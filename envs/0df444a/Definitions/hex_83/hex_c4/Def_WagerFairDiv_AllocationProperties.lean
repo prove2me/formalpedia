@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_83.hex_c4.Def_WagerFairDiv_AllocationProperties
 -- name    : WagerFairDiv_AllocationProperties
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:15:01.219253+00:00
 -- url     : https://prove2.me/theorems/83c4af0f-f167-4f05-b66e-69633ff73c4e
 -- title:

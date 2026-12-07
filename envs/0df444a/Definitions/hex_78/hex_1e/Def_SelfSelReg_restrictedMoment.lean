@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_78.hex_1e.Def_SelfSelReg_restrictedMoment
 -- name    : SelfSelReg_restrictedMoment
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:47:10.712401+00:00
 -- url     : https://prove2.me/theorems/781ef521-937b-4e4e-a2a7-2d60a26fb247
 -- title:

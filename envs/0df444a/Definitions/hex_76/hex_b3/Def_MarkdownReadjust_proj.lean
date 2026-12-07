@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_76.hex_b3.Def_MarkdownReadjust_proj
 -- name    : MarkdownReadjust_proj
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:11:51.471099+00:00
 -- url     : https://prove2.me/theorems/76b39e5a-b0e8-4de3-85e6-959c33fbd525
 -- title:

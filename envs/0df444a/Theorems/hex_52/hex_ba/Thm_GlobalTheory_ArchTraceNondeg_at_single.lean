@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_ba.Thm_GlobalTheory_ArchTraceNondeg_at_single
 -- name    : GlobalTheory.ArchTraceNondeg.at_single
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:44:22.619766+00:00
 -- url     : https://prove2.me/theorems/52baacdc-85c1-549a-8d76-89b71f96bcab

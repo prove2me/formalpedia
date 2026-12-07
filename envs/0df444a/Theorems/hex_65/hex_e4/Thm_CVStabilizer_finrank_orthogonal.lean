@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_65.hex_e4.Thm_CVStabilizer_finrank_orthogonal
 -- name    : CVStabilizer.finrank_orthogonal
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:20:59.775037+00:00
 -- url     : https://prove2.me/theorems/65e47dc0-e8a8-417c-a01c-137c302eca2e
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9c.hex_75.Def_FisherInfoIneq_mmse
 -- name    : FisherInfoIneq_mmse
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:55:54.753258+00:00
 -- url     : https://prove2.me/theorems/9c75b959-38a9-4b50-875b-421979dab11d
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_45.hex_4f.Thm_SysBathGibbs_lemma_7_2
 -- name    : SysBathGibbs.lemma_7_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:37:43.064791+00:00
 -- url     : https://prove2.me/theorems/454fba89-4c33-4318-979d-673b29164ebf
 -- title:

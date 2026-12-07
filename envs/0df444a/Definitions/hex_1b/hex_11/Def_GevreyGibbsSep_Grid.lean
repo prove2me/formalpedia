@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1b.hex_11.Def_GevreyGibbsSep_Grid
 -- name    : GevreyGibbsSep_Grid
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T16:34:50.573406+00:00
 -- url     : https://prove2.me/theorems/1b11e988-3ca5-4d4e-9995-655772112aa5
 -- title:

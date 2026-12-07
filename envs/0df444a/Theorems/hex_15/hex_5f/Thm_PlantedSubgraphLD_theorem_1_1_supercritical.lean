@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_15.hex_5f.Thm_PlantedSubgraphLD_theorem_1_1_supercritical
 -- name    : PlantedSubgraphLD.theorem_1_1_supercritical
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:23:17.609203+00:00
 -- url     : https://prove2.me/theorems/155ffe2d-3135-4edc-8182-e6bfe3962b4d
 -- title:

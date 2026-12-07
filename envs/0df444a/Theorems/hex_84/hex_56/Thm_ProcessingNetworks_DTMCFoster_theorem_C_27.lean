@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_84.hex_56.Thm_ProcessingNetworks_DTMCFoster_theorem_C_27
 -- name    : ProcessingNetworks.DTMCFoster.theorem_C_27
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:26:51.510565+00:00
 -- url     : https://prove2.me/theorems/84568bb3-76dc-4e2f-8b74-92767ab03205
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_82.hex_c9.Thm_ConvBoundsQA_proposition_1
 -- name    : ConvBoundsQA.proposition_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:27:47.37538+00:00
 -- url     : https://prove2.me/theorems/82c9207e-aa22-4a4a-812d-1077da4620c1
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_37.hex_6e.Def_PPSLattice_figCode
 -- name    : PPSLattice_figCode
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T22:35:25.860165+00:00
 -- url     : https://prove2.me/theorems/376efa07-9c7c-4ba4-b505-8a3952d6e433
 -- title:

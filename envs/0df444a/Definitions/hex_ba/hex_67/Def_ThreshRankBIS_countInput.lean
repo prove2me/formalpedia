@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ba.hex_67.Def_ThreshRankBIS_countInput
 -- name    : ThreshRankBIS_countInput
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T06:00:29.969004+00:00
 -- url     : https://prove2.me/theorems/ba671f92-3b06-49ac-a86c-62b9d116dd7b
 -- title:

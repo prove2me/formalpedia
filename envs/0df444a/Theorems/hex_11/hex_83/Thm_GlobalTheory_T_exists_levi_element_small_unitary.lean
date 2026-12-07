@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_83.Thm_GlobalTheory_T_exists_levi_element_small_unitary
 -- name    : GlobalTheory.T.exists_levi_element_small_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T07:42:40.448949+00:00
 -- url     : https://prove2.me/theorems/11837334-ce07-52fe-8ee8-dca0b9692fa1

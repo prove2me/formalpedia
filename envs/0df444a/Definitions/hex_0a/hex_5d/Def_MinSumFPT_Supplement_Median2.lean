@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0a.hex_5d.Def_MinSumFPT_Supplement_Median2
 -- name    : MinSumFPT_Supplement_Median2
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:17:17.912198+00:00
 -- url     : https://prove2.me/theorems/0a5d11da-fec7-4944-aacb-1c5ffa0bd2da
 -- title:

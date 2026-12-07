@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_44.Thm_GlobalTheory_PureML_eventually_evFin_mem
 -- name    : GlobalTheory.PureML.eventually_evFin_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:13:49.163132+00:00
 -- url     : https://prove2.me/theorems/0a44b09c-92d1-5e12-8a17-252a207e4aec

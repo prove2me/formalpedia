@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_57.hex_ed.Thm_ProdMixedTomo_theorem_1_8
 -- name    : ProdMixedTomo.theorem_1_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:19:20.382854+00:00
 -- url     : https://prove2.me/theorems/57ed954c-fe4e-4c68-8425-e370ee707258
 -- title:

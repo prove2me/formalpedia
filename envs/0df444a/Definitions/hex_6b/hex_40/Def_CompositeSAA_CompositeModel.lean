@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6b.hex_40.Def_CompositeSAA_CompositeModel
 -- name    : CompositeSAA_CompositeModel
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:31:43.758463+00:00
 -- url     : https://prove2.me/theorems/6b40ba1a-8e75-467b-9f79-cdfa955df587
 -- title:

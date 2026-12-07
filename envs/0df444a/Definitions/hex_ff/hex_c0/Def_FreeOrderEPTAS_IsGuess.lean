@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ff.hex_c0.Def_FreeOrderEPTAS_IsGuess
 -- name    : FreeOrderEPTAS_IsGuess
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:27:14.848658+00:00
 -- url     : https://prove2.me/theorems/ffc08c4f-f08a-43c4-b764-2dd471ca075d
 -- title:

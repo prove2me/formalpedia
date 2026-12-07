@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_56.Thm_GlobalTheory_T_finite_nonsplit_sign_places
 -- name    : GlobalTheory.T.finite_nonsplit_sign_places
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T05:42:15.372253+00:00
 -- url     : https://prove2.me/theorems/2c565cb2-0a04-5de1-9e15-eb3a7c5eafaa

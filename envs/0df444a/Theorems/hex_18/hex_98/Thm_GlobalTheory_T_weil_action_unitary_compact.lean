@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_98.Thm_GlobalTheory_T_weil_action_unitary_compact
 -- name    : GlobalTheory.T.weil_action_unitary_compact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:00:17.014071+00:00
 -- url     : https://prove2.me/theorems/1898e17e-54f4-5a5d-8ace-18befee74274

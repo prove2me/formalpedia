@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_57.hex_f3.Thm_SquashedKey_eq_4_fuchs_van_de_graaf
 -- name    : SquashedKey.eq_4_fuchs_van_de_graaf
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:29:07.079611+00:00
 -- url     : https://prove2.me/theorems/57f35c31-7573-4785-9eda-1e0970227ea8
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_36.hex_d0.Def_SparseDisc_IsBlockCandidate
 -- name    : SparseDisc_IsBlockCandidate
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:49:58.942586+00:00
 -- url     : https://prove2.me/theorems/36d0b26d-e5ba-4719-8415-86826af88ff2
 -- title:

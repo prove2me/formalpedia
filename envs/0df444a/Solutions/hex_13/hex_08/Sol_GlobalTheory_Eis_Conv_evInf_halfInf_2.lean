@@ -1,0 +1,28 @@
+-- Prove2me | solution 2 for GlobalTheory.Eis.Conv.evInf_halfInf
+-- status  : ACCEPTED   (prove)
+-- author  : @もち
+-- created : 2026-12-07T13:26:43.519676+00:00
+-- url     : https://prove2.me/submissions/7021b5c2-4a7e-4b3f-827f-f523ba401709
+
+import Mathlib
+import Definitions.hex_56.hex_8d.Def_Development_AbelianVarietyTheory_Proofs_FoundationProofs_ValHalfInf
+import Definitions.hex_92.hex_52.Def_Development_AbelianVarietyTheory_Proofs_HeightProofs_ExistsCompactAdeleRingModNumberField
+import Definitions.hex_2e.hex_46.Def_Development_AbelianVarietyTheory_Proofs_HeightProofs_CocompactTensor
+import Definitions.hex_66.hex_3c.Def_Development_AbelianVarietyTheory_Proofs_FoundationProofs_TensorIdeleNormalizedAbsIdeleHalfAtInfinity
+import Theorems.hex_47.hex_50.Thm_Formalism_GradedWeylDivisibility_CoeffHom_algebraMap
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open GlobalTheory GlobalTheory.Eis GlobalTheory.Eis.Conv
+open scoped TensorProduct NNReal Matrix
+open NumberField IsDedekindDomain Formalism.MainNotions.GlobalTheoryTheory.GenusMassVolumes Formalism.UG GlobalTheory.Doubling GlobalTheory.AdelicU
+theorem solution (F : Type) [Field F] [NumberField F] (w : InfinitePlace F) :
+    evInf F w (halfInf F).1 = algebraMap F _ 2⁻¹ := by 
+  first | rfl | exact Iff.rfl | (ext; rfl) | simp

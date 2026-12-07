@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2b.hex_8c.Def_QStateSearch_prefixBranch
 -- name    : QStateSearch_prefixBranch
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:17:35.49921+00:00
 -- url     : https://prove2.me/theorems/2b8c7ba3-a53e-4d21-ae75-dec067a2ecd9
 -- title:

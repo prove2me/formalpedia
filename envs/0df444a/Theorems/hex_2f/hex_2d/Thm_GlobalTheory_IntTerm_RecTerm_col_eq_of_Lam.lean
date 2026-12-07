@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_2d.Thm_GlobalTheory_IntTerm_RecTerm_col_eq_of_Lam
 -- name    : GlobalTheory.IntTerm.RecTerm.col_eq_of_Lam
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:39:58.285432+00:00
 -- url     : https://prove2.me/theorems/2f2d1eef-5cb2-5bc6-9cad-2fe6f6b84bcb

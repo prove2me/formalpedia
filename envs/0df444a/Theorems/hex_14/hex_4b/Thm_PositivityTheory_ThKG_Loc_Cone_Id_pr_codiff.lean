@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_4b.Thm_PositivityTheory_ThKG_Loc_Cone_Id_pr_codiff
 -- name    : PositivityTheory.ThKG.Loc.Cone.Id.pr_codiff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:17:45.252579+00:00
 -- url     : https://prove2.me/theorems/144be080-b544-5dc9-978b-c663462247e0

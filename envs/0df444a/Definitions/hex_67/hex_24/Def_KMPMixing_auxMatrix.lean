@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_67.hex_24.Def_KMPMixing_auxMatrix
 -- name    : KMPMixing_auxMatrix
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:11:20.106548+00:00
 -- url     : https://prove2.me/theorems/67243d3f-ecbb-4cbc-b081-7c7d2f19096b
 -- title:

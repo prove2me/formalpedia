@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_68.hex_1c.Def_TRSHolderKL_grad
 -- name    : TRSHolderKL_grad
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:49:53.937237+00:00
 -- url     : https://prove2.me/theorems/681caea1-805b-4aae-b4ae-15cd4b3123e0
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_48.hex_78.Thm_ConstrSOSP_proposition_5_3_groups_A_E
 -- name    : ConstrSOSP.proposition_5_3_groups_A_E
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T21:01:16.212208+00:00
 -- url     : https://prove2.me/theorems/4878d675-3ee1-49cd-939b-f966554c8d8a
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d5.hex_ec.Def_CompDesignBFM_RandMechanism
 -- name    : CompDesignBFM_RandMechanism
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:33:09.800511+00:00
 -- url     : https://prove2.me/theorems/d5ecfca5-3b49-4a3a-bb1b-5bbe1b51e59e
 -- title:

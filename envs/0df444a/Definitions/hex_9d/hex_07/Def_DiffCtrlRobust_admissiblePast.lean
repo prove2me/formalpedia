@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9d.hex_07.Def_DiffCtrlRobust_admissiblePast
 -- name    : DiffCtrlRobust_admissiblePast
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:46:55.811623+00:00
 -- url     : https://prove2.me/theorems/9d077f12-e933-4165-9a35-fe847e2bbd91
 -- title:

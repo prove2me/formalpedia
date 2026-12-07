@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_c7.Thm_GlobalTheory_UnitaryClasses_BaseChangeSign_toMatrix_det_ne
 -- name    : GlobalTheory.UnitaryClasses.BaseChangeSign.toMatrix_det_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:19:42.637343+00:00
 -- url     : https://prove2.me/theorems/39c76b11-a8da-5005-8c82-4ba07c3d9024

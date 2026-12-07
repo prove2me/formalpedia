@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_59.hex_ff.Thm_QVolKLS_lemma_5_4
 -- name    : QVolKLS.lemma_5_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:38:42.142884+00:00
 -- url     : https://prove2.me/theorems/59ff4837-f25e-4e2b-9e79-f76055758fe8
 -- title:

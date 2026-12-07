@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_5a.Thm_UpperTheory_ConvolutionTheory_R2_M_cptMeas
 -- name    : UpperTheory.ConvolutionTheory.R2.M.cptMeas
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:34:51.626647+00:00
 -- url     : https://prove2.me/theorems/715a4851-204e-5a87-8ddb-2bd659373fb8

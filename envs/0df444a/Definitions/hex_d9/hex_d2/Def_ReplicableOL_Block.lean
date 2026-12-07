@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d9.hex_d2.Def_ReplicableOL_Block
 -- name    : ReplicableOL_Block
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:44:15.158648+00:00
 -- url     : https://prove2.me/theorems/d9d277ac-daa8-49e7-87a0-566bd258ce74
 -- title:

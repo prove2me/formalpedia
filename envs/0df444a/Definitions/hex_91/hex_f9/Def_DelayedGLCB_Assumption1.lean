@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_91.hex_f9.Def_DelayedGLCB_Assumption1
 -- name    : DelayedGLCB_Assumption1
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T08:25:15.580637+00:00
 -- url     : https://prove2.me/theorems/91f9ec93-e1ce-42ea-94e2-8310785c9e30
 -- title:

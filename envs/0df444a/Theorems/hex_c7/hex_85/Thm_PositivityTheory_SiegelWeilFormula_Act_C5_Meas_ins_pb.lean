@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_85.Thm_PositivityTheory_SiegelWeilFormula_Act_C5_Meas_ins_pb
 -- name    : PositivityTheory.SiegelWeilFormula.Act.C5.Meas.ins_pb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:44:44.393126+00:00
 -- url     : https://prove2.me/theorems/c785d4a2-909d-51a9-952c-77d78535178b

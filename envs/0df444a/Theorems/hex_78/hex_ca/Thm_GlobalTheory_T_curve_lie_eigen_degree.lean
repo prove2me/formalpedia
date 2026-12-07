@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_ca.Thm_GlobalTheory_T_curve_lie_eigen_degree
 -- name    : GlobalTheory.T.curve_lie_eigen_degree
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:04:05.808294+00:00
 -- url     : https://prove2.me/theorems/78ca8310-2894-5641-8364-2f94a4a3995d

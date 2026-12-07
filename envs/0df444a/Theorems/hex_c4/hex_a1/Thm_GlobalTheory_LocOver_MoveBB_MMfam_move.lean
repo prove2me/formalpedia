@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_a1.Thm_GlobalTheory_LocOver_MoveBB_MMfam_move
 -- name    : GlobalTheory.LocOver.MoveBB.MMfam_move
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:45:31.392191+00:00
 -- url     : https://prove2.me/theorems/c4a13f4a-0ffe-5d8d-9f51-c5029eb03c16

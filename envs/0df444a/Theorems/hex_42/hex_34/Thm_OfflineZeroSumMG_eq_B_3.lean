@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_42.hex_34.Thm_OfflineZeroSumMG_eq_B_3
 -- name    : OfflineZeroSumMG.eq_B_3
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:28:46.284637+00:00
 -- url     : https://prove2.me/theorems/423400e0-cb68-4b43-8bf4-e5faf094a5c5
 -- title:

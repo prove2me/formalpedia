@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_97.hex_3e.Def_IncrementalER_ustExpDeg
 -- name    : IncrementalER_ustExpDeg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T17:06:33.435558+00:00
 -- url     : https://prove2.me/theorems/973ecc59-e95e-42ba-9e47-93fc75303f67
 -- title:

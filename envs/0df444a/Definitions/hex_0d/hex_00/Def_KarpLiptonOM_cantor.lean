@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0d.hex_00.Def_KarpLiptonOM_cantor
 -- name    : KarpLiptonOM_cantor
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:37:47.31919+00:00
 -- url     : https://prove2.me/theorems/0d00ac5b-cad6-460f-9029-1b297efe3506
 -- title:

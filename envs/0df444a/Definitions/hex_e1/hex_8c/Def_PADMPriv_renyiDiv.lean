@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e1.hex_8c.Def_PADMPriv_renyiDiv
 -- name    : PADMPriv_renyiDiv
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:07:13.874028+00:00
 -- url     : https://prove2.me/theorems/e18ca8d8-0530-4c6f-b60d-dd7c8ef09855
 -- title:

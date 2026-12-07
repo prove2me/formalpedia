@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3c.hex_dc.Thm_PADMPriv_lemma_A7
 -- name    : PADMPriv.lemma_A7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:08:33.469208+00:00
 -- url     : https://prove2.me/theorems/3cdc2b30-55bf-4bee-95e7-aea1bd369aa2
 -- title:

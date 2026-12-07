@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_eb.hex_9e.Thm_LowErrExt_theorem_7_5
 -- name    : LowErrExt.theorem_7_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:54:09.167277+00:00
 -- url     : https://prove2.me/theorems/eb9e0f44-00b6-41cb-adc6-5b6e8bbfb119
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_58.Thm_GlobalTheory_MtIn_UniMem_blkOf_lt_iff
 -- name    : GlobalTheory.MtIn.UniMem.blkOf_lt_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:48:55.186995+00:00
 -- url     : https://prove2.me/theorems/1458b941-084e-5034-9860-a6c14f8d25b6

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5b.hex_eb.Def_AvoidPlast_PolyTime
 -- name    : AvoidPlast_PolyTime
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:45:08.39747+00:00
 -- url     : https://prove2.me/theorems/5beb96b8-e0bf-45ab-8435-6a852ee6201f
 -- title:

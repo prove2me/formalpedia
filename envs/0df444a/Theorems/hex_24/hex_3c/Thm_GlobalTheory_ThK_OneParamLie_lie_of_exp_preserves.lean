@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_3c.Thm_GlobalTheory_ThK_OneParamLie_lie_of_exp_preserves
 -- name    : GlobalTheory.ThK.OneParamLie.lie_of_exp_preserves
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:14:20.903068+00:00
 -- url     : https://prove2.me/theorems/243cea85-1d1c-51a5-8953-8be021203f72

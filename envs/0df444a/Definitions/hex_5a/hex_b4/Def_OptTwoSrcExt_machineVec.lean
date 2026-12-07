@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5a.hex_b4.Def_OptTwoSrcExt_machineVec
 -- name    : OptTwoSrcExt_machineVec
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T20:24:57.516584+00:00
 -- url     : https://prove2.me/theorems/5ab4bbed-31e2-4059-a7c6-adce81f5e1a6
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c0.hex_14.Def_RockafellianRelax_Supplement_euclidNorm
 -- name    : RockafellianRelax_Supplement_euclidNorm
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T03:10:39.521797+00:00
 -- url     : https://prove2.me/theorems/c014b56e-4be5-4a8a-8318-d5d36501c819
 -- title:

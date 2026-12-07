@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_6f.Thm_PositivityTheory_AdelicQuotientData_local_unramified_of
 -- name    : PositivityTheory.AdelicQuotientData.local_unramified_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:31:01.93732+00:00
 -- url     : https://prove2.me/theorems/236fd493-e667-58d8-963b-f94f02970be1

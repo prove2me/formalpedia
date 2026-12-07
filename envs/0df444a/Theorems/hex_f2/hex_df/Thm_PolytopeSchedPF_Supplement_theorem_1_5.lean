@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f2.hex_df.Thm_PolytopeSchedPF_Supplement_theorem_1_5
 -- name    : PolytopeSchedPF.Supplement.theorem_1_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:21:46.175147+00:00
 -- url     : https://prove2.me/theorems/f2dfdffb-a0dc-4ff1-acdf-20ceb4631624
 -- title:

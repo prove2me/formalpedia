@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_8a.Thm_GlobalTheory_BSP_mem_pow_of_mul_mem_pow_pair
 -- name    : GlobalTheory.BSP.mem_pow_of_mul_mem_pow_pair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T23:27:18.733157+00:00
 -- url     : https://prove2.me/theorems/e58a8a16-dd27-5535-8308-843f2dede54d

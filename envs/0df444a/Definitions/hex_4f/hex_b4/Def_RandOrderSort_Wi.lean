@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4f.hex_b4.Def_RandOrderSort_Wi
 -- name    : RandOrderSort_Wi
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:06:40.627918+00:00
 -- url     : https://prove2.me/theorems/4fb49327-7ecf-4210-bff4-0a9cfa11163c
 -- title:

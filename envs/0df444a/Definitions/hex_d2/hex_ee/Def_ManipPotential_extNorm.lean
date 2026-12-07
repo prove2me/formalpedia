@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d2.hex_ee.Def_ManipPotential_extNorm
 -- name    : ManipPotential_extNorm
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T21:45:48.532272+00:00
 -- url     : https://prove2.me/theorems/d2ee2296-f59b-47f8-9510-cdd3ffa7dab0
 -- title:

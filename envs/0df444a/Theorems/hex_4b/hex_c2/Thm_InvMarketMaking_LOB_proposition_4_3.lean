@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4b.hex_c2.Thm_InvMarketMaking_LOB_proposition_4_3
 -- name    : InvMarketMaking.LOB.proposition_4_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:19:40.744732+00:00
 -- url     : https://prove2.me/theorems/4bc29ec3-ee82-42af-9aaa-e8d679f4c2e8
 -- title:

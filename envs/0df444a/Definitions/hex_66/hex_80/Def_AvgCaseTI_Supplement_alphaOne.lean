@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_66.hex_80.Def_AvgCaseTI_Supplement_alphaOne
 -- name    : AvgCaseTI_Supplement_alphaOne
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T11:33:59.529884+00:00
 -- url     : https://prove2.me/theorems/6680b512-b1bc-4c20-b6bf-e403c65fd0d3
 -- title:

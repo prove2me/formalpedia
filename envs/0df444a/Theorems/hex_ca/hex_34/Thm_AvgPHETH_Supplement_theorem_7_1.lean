@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ca.hex_34.Thm_AvgPHETH_Supplement_theorem_7_1
 -- name    : AvgPHETH.Supplement.theorem_7_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-22T05:01:54.459613+00:00
 -- url     : https://prove2.me/theorems/ca340fbe-4aaf-4116-8bfe-4ffd837eda4d
 -- title:

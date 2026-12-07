@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a2.hex_a8.Def_SmoothedMIS_activeSet
 -- name    : SmoothedMIS_activeSet
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:48:40.281721+00:00
 -- url     : https://prove2.me/theorems/a2a84189-5fee-4d4f-9fef-5e75d02103ac
 -- title:

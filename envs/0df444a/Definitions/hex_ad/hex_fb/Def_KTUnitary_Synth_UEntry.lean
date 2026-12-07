@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ad.hex_fb.Def_KTUnitary_Synth_UEntry
 -- name    : KTUnitary_Synth_UEntry
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:29:18.97187+00:00
 -- url     : https://prove2.me/theorems/adfbb17b-3bb7-4812-8cb6-09c7f7771135
 -- title:

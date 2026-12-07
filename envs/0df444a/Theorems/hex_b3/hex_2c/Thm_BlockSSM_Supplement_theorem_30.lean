@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b3.hex_2c.Thm_BlockSSM_Supplement_theorem_30
 -- name    : BlockSSM.Supplement.theorem_30
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:08:59.687198+00:00
 -- url     : https://prove2.me/theorems/b32c0824-e6db-428e-8ec7-0008f3316f71
 -- title:

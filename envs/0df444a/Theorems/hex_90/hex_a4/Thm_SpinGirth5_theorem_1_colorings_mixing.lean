@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_90.hex_a4.Thm_SpinGirth5_theorem_1_colorings_mixing
 -- name    : SpinGirth5.theorem_1_colorings_mixing
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:10:34.455207+00:00
 -- url     : https://prove2.me/theorems/90a415fc-f784-47ea-92f6-6ad75514163e
 -- title:

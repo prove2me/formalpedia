@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_b3.Thm_UpperTheory_Dv_LagrForm_integrable_of_mem
 -- name    : UpperTheory.Dv.LagrForm.integrable_of_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:37:36.949564+00:00
 -- url     : https://prove2.me/theorems/83b3304f-ef12-581b-b636-a2a6a5c8b0dc

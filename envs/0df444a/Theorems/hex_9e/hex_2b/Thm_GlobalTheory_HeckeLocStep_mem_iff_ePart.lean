@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_2b.Thm_GlobalTheory_HeckeLocStep_mem_iff_ePart
 -- name    : GlobalTheory.HeckeLocStep.mem_iff_ePart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:39:33.682243+00:00
 -- url     : https://prove2.me/theorems/9e2b1a8a-1790-5372-9273-d0126ebf8196

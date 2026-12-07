@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1a.hex_1f.Thm_IntervalToDynamic_theorem_5
 -- name    : IntervalToDynamic.theorem_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:22:45.781201+00:00
 -- url     : https://prove2.me/theorems/1a1f228a-5a75-4700-96f3-9d753535dba0
 -- title:

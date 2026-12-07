@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e0.hex_fe.Def_CongruencyTU_Sums
 -- name    : CongruencyTU_Sums
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:44:42.726996+00:00
 -- url     : https://prove2.me/theorems/e0feb941-8e43-4ce9-b810-5497b27f680b
 -- title:

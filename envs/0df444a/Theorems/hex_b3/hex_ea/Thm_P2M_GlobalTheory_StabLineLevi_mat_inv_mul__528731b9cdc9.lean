@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_ea.Thm_P2M_GlobalTheory_StabLineLevi_mat_inv_mul__528731b9cdc9
 -- name    : P2M_GlobalTheory_StabLineLevi_mat_inv_mul__528731b9cdc9
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:46:15.641714+00:00
 -- url     : https://prove2.me/theorems/b3ead948-b570-5a01-87f7-7287a6883bb9

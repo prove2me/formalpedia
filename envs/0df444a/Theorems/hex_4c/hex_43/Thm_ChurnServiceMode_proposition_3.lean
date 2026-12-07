@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4c.hex_43.Thm_ChurnServiceMode_proposition_3
 -- name    : ChurnServiceMode.proposition_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:54:48.004973+00:00
 -- url     : https://prove2.me/theorems/4c431fe1-7a3c-48dc-b3c1-d4debcde657b
 -- title:

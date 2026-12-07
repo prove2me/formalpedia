@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7d.hex_9a.Def_CoverModular_alphaBar
 -- name    : CoverModular_alphaBar
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:13:32.551205+00:00
 -- url     : https://prove2.me/theorems/7d9a3092-dcb8-4e51-a1ff-f9316d8b614a
 -- title:

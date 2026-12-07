@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d0.hex_ea.Def_DoublyEffIP_Supplement_encGate
 -- name    : DoublyEffIP_Supplement_encGate
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:26:57.614163+00:00
 -- url     : https://prove2.me/theorems/d0eae4f4-626e-4136-84f6-75117e678260
 -- title:

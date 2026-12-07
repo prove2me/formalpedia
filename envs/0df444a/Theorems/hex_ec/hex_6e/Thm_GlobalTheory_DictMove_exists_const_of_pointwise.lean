@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_6e.Thm_GlobalTheory_DictMove_exists_const_of_pointwise
 -- name    : GlobalTheory.DictMove.exists_const_of_pointwise
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:31:05.047264+00:00
 -- url     : https://prove2.me/theorems/ec6eee52-39ad-5cd9-b9e8-9a510ba55270

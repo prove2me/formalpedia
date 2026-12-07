@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_30.hex_64.Thm_MultiStageAlloc_run_feasible
 -- name    : MultiStageAlloc.run_feasible
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:32:33.879339+00:00
 -- url     : https://prove2.me/theorems/3064cdf2-2f8e-4cfa-9bf2-7d17810291c2
 -- title:

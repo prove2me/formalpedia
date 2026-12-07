@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8d.hex_43.Def_BernoulliPoA_Psi
 -- name    : BernoulliPoA_Psi
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T12:43:47.429207+00:00
 -- url     : https://prove2.me/theorems/8d43a3df-0835-4098-8508-a614869ab6f0
 -- title:

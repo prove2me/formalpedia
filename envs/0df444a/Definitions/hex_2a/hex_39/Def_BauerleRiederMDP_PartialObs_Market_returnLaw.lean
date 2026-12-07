@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2a.hex_39.Def_BauerleRiederMDP_PartialObs_Market_returnLaw
 -- name    : BauerleRiederMDP_PartialObs_Market_returnLaw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T07:02:22.423228+00:00
 -- url     : https://prove2.me/theorems/2a39a516-b1c1-4ec4-9141-9474da63356d
 -- title:

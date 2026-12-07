@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_0f.hex_fa.Thm_OnlineBinCover_theorem_1_2_whp
 -- name    : OnlineBinCover.theorem_1_2_whp
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:52:18.896385+00:00
 -- url     : https://prove2.me/theorems/0ffa2565-73cf-488e-a1a3-25f820ab87dc
 -- title:

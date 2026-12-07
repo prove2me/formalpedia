@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d1.hex_d7.Thm_ReusableMatching_lemma_1
 -- name    : ReusableMatching.lemma_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:32:08.503881+00:00
 -- url     : https://prove2.me/theorems/d1d7c8ed-bc43-4801-b4b1-abaf510e9306
 -- title:

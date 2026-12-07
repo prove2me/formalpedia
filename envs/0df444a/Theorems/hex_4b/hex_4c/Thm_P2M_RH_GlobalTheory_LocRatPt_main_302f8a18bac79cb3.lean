@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_4c.Thm_P2M_RH_GlobalTheory_LocRatPt_main_302f8a18bac79cb3
 -- name    : P2M_RH_GlobalTheory_LocRatPt_main_302f8a18bac79cb3
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:19:54.513895+00:00
 -- url     : https://prove2.me/theorems/4b4c8981-7362-5814-be42-4b30d932f254

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9d.hex_67.Thm_BenyOreshkov_AQEC_eq_4
 -- name    : BenyOreshkov.AQEC.eq_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:22:30.721835+00:00
 -- url     : https://prove2.me/theorems/9d67c210-53c3-468a-86db-cc3d7b1b26d8
 -- title:

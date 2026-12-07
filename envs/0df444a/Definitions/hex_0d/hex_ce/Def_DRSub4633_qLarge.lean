@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0d.hex_ce.Def_DRSub4633_qLarge
 -- name    : DRSub4633_qLarge
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T23:57:33.675407+00:00
 -- url     : https://prove2.me/theorems/0dce23df-90c8-4d05-8903-d377bd4c4c6b
 -- title:

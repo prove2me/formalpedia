@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_dd.Thm_GlobalTheory_SphLineComm_relIndex_conj_ne_zero
 -- name    : GlobalTheory.SphLineComm.relIndex_conj_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:01:03.923733+00:00
 -- url     : https://prove2.me/theorems/a7dd15f5-4dd3-512f-a6d0-1f4347ea8e88

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_98.hex_d8.Def_TargetedSamplers_HardAgainst
 -- name    : TargetedSamplers_HardAgainst
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T04:07:53.792149+00:00
 -- url     : https://prove2.me/theorems/98d86882-87d2-479d-a165-e11e67380f57
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f6.hex_ae.Thm_ContractionLemma_lemma_A_15_taper
 -- name    : ContractionLemma.lemma_A_15_taper
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:01:16.850332+00:00
 -- url     : https://prove2.me/theorems/f6aefd60-ccc7-470d-9172-4856af2a2146
 -- title:

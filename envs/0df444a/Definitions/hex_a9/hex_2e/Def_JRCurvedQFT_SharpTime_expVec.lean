@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a9.hex_2e.Def_JRCurvedQFT_SharpTime_expVec
 -- name    : JRCurvedQFT_SharpTime_expVec
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T18:35:46.996164+00:00
 -- url     : https://prove2.me/theorems/a92eccf2-62e3-46f2-afbe-5565e1766740
 -- title:

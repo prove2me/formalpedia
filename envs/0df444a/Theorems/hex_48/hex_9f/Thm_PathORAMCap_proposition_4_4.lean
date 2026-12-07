@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_48.hex_9f.Thm_PathORAMCap_proposition_4_4
 -- name    : PathORAMCap.proposition_4_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:48:52.250044+00:00
 -- url     : https://prove2.me/theorems/489f6b92-77c7-4f72-ac8e-65cc06649d19
 -- title:

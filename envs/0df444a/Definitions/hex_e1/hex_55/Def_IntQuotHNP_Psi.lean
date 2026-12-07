@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e1.hex_55.Def_IntQuotHNP_Psi
 -- name    : IntQuotHNP_Psi
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:52:14.28055+00:00
 -- url     : https://prove2.me/theorems/e155b1d2-41f9-466c-800f-79c7e3e29a10
 -- title:

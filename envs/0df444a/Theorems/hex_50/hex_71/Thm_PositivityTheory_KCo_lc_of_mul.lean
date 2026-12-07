@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_71.Thm_PositivityTheory_KCo_lc_of_mul
 -- name    : PositivityTheory.KCo.lc_of_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:29:28.603945+00:00
 -- url     : https://prove2.me/theorems/50711b20-a49d-50b7-bdf4-e7145c2941c1

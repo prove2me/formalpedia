@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_04.hex_0c.Def_RankOneSK_magDirichlet
 -- name    : RankOneSK_magDirichlet
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:29:58.744083+00:00
 -- url     : https://prove2.me/theorems/040c1961-592c-45d9-96d3-920e06c9aca6
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_af.hex_17.Def_OfflineToOnline_payoffDiam
 -- name    : OfflineToOnline_payoffDiam
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:32:57.123864+00:00
 -- url     : https://prove2.me/theorems/af17af78-0a28-4297-b7b7-32ba8955016b
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_e4.Thm_P2M_PositivityTheory_Rg_Rsw_L_LGenK_map_neg__0b84f550c5ef
 -- name    : P2M_PositivityTheory_Rg_Rsw_L_LGenK_map_neg__0b84f550c5ef
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:29:07.944164+00:00
 -- url     : https://prove2.me/theorems/00e40015-a394-5831-af53-b7c16e4524ad

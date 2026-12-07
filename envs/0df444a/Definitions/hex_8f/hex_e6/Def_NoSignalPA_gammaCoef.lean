@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8f.hex_e6.Def_NoSignalPA_gammaCoef
 -- name    : NoSignalPA_gammaCoef
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T16:02:33.753543+00:00
 -- url     : https://prove2.me/theorems/8fe6922a-9599-49f3-8505-7624b7a65dca
 -- title:

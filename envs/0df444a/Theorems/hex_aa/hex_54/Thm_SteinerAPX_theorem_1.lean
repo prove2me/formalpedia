@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_aa.hex_54.Thm_SteinerAPX_theorem_1
 -- name    : SteinerAPX.theorem_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:35:33.694084+00:00
 -- url     : https://prove2.me/theorems/aa544dc9-5048-4e45-ad33-daa2f5bf233b
 -- title:

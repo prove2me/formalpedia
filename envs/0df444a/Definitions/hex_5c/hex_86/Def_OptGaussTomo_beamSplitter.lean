@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5c.hex_86.Def_OptGaussTomo_beamSplitter
 -- name    : OptGaussTomo_beamSplitter
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:06:15.14567+00:00
 -- url     : https://prove2.me/theorems/5c869521-e78f-4cdb-a469-9515e106929a
 -- title:

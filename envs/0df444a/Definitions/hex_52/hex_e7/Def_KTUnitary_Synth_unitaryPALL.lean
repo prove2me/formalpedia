@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_52.hex_e7.Def_KTUnitary_Synth_unitaryPALL
 -- name    : KTUnitary_Synth_unitaryPALL
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:34:48.495211+00:00
 -- url     : https://prove2.me/theorems/52e7612f-fcaf-4e3e-9a0f-15a83b83eb1d
 -- title:

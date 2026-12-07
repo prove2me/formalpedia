@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cf.hex_4b.Def_SparseDisc_IsInstance
 -- name    : SparseDisc_IsInstance
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:53:27.853482+00:00
 -- url     : https://prove2.me/theorems/cf4ba210-d200-4924-b88a-a83c4450453b
 -- title:

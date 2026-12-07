@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_53.hex_81.Def_ReplParity_Supplement_MeasureLearning
 -- name    : ReplParity_Supplement_MeasureLearning
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T14:58:14.258168+00:00
 -- url     : https://prove2.me/theorems/538179cb-597f-4823-9705-e7f70739773a
 -- title:

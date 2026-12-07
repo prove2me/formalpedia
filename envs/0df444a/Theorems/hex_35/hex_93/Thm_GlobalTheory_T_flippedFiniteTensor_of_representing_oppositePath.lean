@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_93.Thm_GlobalTheory_T_flippedFiniteTensor_of_representing_oppositePath
 -- name    : GlobalTheory.T.flippedFiniteTensor_of_representing_oppositePath
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:09:43.509035+00:00
 -- url     : https://prove2.me/theorems/35937ab6-bff4-5b3f-ba3a-206ce4c363ec

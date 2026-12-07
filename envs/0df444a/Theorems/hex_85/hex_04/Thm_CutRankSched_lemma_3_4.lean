@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_85.hex_04.Thm_CutRankSched_lemma_3_4
 -- name    : CutRankSched.lemma_3_4
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T13:34:37.22373+00:00
 -- url     : https://prove2.me/theorems/8504d9d9-a0f3-4f87-8183-bc6dbaebf0cd
 -- title:

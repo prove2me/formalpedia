@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_43.hex_05.Thm_GaussianGLOCC_squeezing_dominates_of_loewner
 -- name    : GaussianGLOCC.squeezing_dominates_of_loewner
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:23:41.666433+00:00
 -- url     : https://prove2.me/theorems/43053848-1748-4a4f-a2d4-9dcfeffed7e8
 -- title:

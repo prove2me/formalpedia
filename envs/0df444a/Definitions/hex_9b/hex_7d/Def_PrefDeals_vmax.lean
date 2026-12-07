@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9b.hex_7d.Def_PrefDeals_vmax
 -- name    : PrefDeals_vmax
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:18:39.728928+00:00
 -- url     : https://prove2.me/theorems/9b7d139a-dec6-4805-a051-ea44064eaeaf
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_8e.Thm_PositivityTheory_ThKF0_Span_exists_sum_cosets
 -- name    : PositivityTheory.ThKF0.Span.exists_sum_cosets
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:56:30.328691+00:00
 -- url     : https://prove2.me/theorems/5d8e868c-39e0-5cf5-9ca2-7c5dc5840d32

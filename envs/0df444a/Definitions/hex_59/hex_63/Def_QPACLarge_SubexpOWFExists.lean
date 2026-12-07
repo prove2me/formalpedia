@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_59.hex_63.Def_QPACLarge_SubexpOWFExists
 -- name    : QPACLarge_SubexpOWFExists
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:06:16.822917+00:00
 -- url     : https://prove2.me/theorems/596308a7-18f5-4db0-af85-c4705e330a9f
 -- title:

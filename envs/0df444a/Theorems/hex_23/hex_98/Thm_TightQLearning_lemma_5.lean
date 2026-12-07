@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_23.hex_98.Thm_TightQLearning_lemma_5
 -- name    : TightQLearning.lemma_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:33:31.996877+00:00
 -- url     : https://prove2.me/theorems/2398c2bb-c5bb-4f18-a882-8249c7f9e002
 -- title:

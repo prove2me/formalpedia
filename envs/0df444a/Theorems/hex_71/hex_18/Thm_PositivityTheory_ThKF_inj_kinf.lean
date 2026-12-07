@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_18.Thm_PositivityTheory_ThKF_inj_kinf
 -- name    : PositivityTheory.ThKF.inj_kinf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:36:24.006867+00:00
 -- url     : https://prove2.me/theorems/71181b99-ddad-5b8a-bf9b-67c5dd9dcca6

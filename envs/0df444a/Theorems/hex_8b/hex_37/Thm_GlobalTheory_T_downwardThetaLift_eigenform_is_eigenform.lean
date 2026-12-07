@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_37.Thm_GlobalTheory_T_downwardThetaLift_eigenform_is_eigenform
 -- name    : GlobalTheory.T.downwardThetaLift_eigenform_is_eigenform
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:42:03.065997+00:00
 -- url     : https://prove2.me/theorems/8b378af2-72ba-58b9-a7f6-d75cecf22d90

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_4d.Thm_GlobalTheory_InertFrameLoc_pair_mem_intL
 -- name    : GlobalTheory.InertFrameLoc.pair_mem_intL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:47:30.686945+00:00
 -- url     : https://prove2.me/theorems/314d0fbe-b5b5-5e35-ac55-a7657faf352f

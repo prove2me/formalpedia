@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9f.hex_31.Thm_GuhaBroadcast_eq_16
 -- name    : GuhaBroadcast.eq_16
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:25:58.859517+00:00
 -- url     : https://prove2.me/theorems/9f315b85-eb77-442c-93d5-ea05bd2c1eb4
 -- title:

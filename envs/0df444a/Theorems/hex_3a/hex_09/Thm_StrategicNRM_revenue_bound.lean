@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3a.hex_09.Thm_StrategicNRM_revenue_bound
 -- name    : StrategicNRM.revenue_bound
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:29:39.556257+00:00
 -- url     : https://prove2.me/theorems/3a0944d1-4354-411d-9151-c056feac55d1
 -- title:

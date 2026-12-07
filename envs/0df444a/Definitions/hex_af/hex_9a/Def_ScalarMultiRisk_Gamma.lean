@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_af.hex_9a.Def_ScalarMultiRisk_Gamma
 -- name    : ScalarMultiRisk_Gamma
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:18:08.103743+00:00
 -- url     : https://prove2.me/theorems/af9adc95-6044-476a-9924-ba4d7798b12b
 -- title:

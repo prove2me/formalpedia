@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_41.hex_44.Def_HopRamsey_Supplement_IsStochTreeEmbedding
 -- name    : HopRamsey_Supplement_IsStochTreeEmbedding
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:07:25.114831+00:00
 -- url     : https://prove2.me/theorems/414421a2-9bf9-47e2-b968-7836332697b0
 -- title:

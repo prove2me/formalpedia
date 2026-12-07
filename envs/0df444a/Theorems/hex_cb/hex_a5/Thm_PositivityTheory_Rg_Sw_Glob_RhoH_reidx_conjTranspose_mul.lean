@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_a5.Thm_PositivityTheory_Rg_Sw_Glob_RhoH_reidx_conjTranspose_mul
 -- name    : PositivityTheory.Rg.Sw.Glob.RhoH.reidx_conjTranspose_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:43:22.48637+00:00
 -- url     : https://prove2.me/theorems/cba5201a-7d41-51ec-ac48-d5d77982edcb

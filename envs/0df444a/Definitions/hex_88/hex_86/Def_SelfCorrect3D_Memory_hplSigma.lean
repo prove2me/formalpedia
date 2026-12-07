@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_88.hex_86.Def_SelfCorrect3D_Memory_hplSigma
 -- name    : SelfCorrect3D_Memory_hplSigma
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:30:48.876024+00:00
 -- url     : https://prove2.me/theorems/8886f5d4-c898-4b98-aaa4-cfeb882271d2
 -- title:

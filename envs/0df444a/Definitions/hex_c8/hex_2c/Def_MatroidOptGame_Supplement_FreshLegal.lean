@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c8.hex_2c.Def_MatroidOptGame_Supplement_FreshLegal
 -- name    : MatroidOptGame_Supplement_FreshLegal
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:54:26.852179+00:00
 -- url     : https://prove2.me/theorems/c82ce815-5d3e-4ce1-8e68-7c254c180ff1
 -- title:

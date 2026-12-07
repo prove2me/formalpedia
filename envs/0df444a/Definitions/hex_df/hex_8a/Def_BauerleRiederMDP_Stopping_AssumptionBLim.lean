@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_df.hex_8a.Def_BauerleRiederMDP_Stopping_AssumptionBLim
 -- name    : BauerleRiederMDP_Stopping_AssumptionBLim
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:29:36.601194+00:00
 -- url     : https://prove2.me/theorems/df8a2894-1975-4f77-b578-bbc36663dfb7
 -- title:

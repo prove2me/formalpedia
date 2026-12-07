@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_93.hex_3a.Def_InflMaxAdapt_edgeWeight
 -- name    : InflMaxAdapt_edgeWeight
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T16:32:40.383921+00:00
 -- url     : https://prove2.me/theorems/933adda9-274b-48d6-8c52-da7156675e1f
 -- title:

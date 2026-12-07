@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_88.Thm_CompanionTheory_WaveGrid_Ball_wave_ball_estimate
 -- name    : CompanionTheory.WaveGrid.Ball.wave_ball_estimate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T23:29:47.770925+00:00
 -- url     : https://prove2.me/theorems/1b88a2e6-cfa9-5ea7-81a9-e9b4bd80e5a0

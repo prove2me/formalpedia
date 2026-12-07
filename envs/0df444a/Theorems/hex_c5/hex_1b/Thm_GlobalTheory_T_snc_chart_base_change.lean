@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_1b.Thm_GlobalTheory_T_snc_chart_base_change
 -- name    : GlobalTheory.T.snc_chart_base_change
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:09:32.224578+00:00
 -- url     : https://prove2.me/theorems/c51b3f0e-ba37-5272-b410-c45a4999a1c8

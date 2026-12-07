@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_32.hex_39.Def_IncentiveFinNet_Stable
 -- name    : IncentiveFinNet_Stable
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:17:54.576856+00:00
 -- url     : https://prove2.me/theorems/3239e6b9-91ad-47ed-861f-d280c584f03a
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_05.hex_38.Def_MemoryRegret_berBlock
 -- name    : MemoryRegret_berBlock
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:38:24.597327+00:00
 -- url     : https://prove2.me/theorems/0538034e-1150-46bf-9aee-7d95dd22cc87
 -- title:

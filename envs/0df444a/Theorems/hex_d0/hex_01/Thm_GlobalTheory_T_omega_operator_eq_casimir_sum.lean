@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_01.Thm_GlobalTheory_T_omega_operator_eq_casimir_sum
 -- name    : GlobalTheory.T.omega_operator_eq_casimir_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T18:47:51.440039+00:00
 -- url     : https://prove2.me/theorems/d001fdd1-2fe3-526e-96fb-053cf912e971

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_80.Thm_GlobalTheory_CompanionTheory_SplitSwap_stab_pair
 -- name    : GlobalTheory.CompanionTheory.SplitSwap.stab_pair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:24:55.559155+00:00
 -- url     : https://prove2.me/theorems/1780b208-5bb6-5bf9-b192-23ad53c10397

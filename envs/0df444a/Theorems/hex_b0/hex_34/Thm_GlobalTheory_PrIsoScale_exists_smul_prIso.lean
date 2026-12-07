@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_34.Thm_GlobalTheory_PrIsoScale_exists_smul_prIso
 -- name    : GlobalTheory.PrIsoScale.exists_smul_prIso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T20:47:49.034483+00:00
 -- url     : https://prove2.me/theorems/b0348b61-9e29-5319-9c95-15c70252ac1c

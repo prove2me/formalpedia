@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8d.hex_94.Def_OnlineCAP_RandOnlineAlg_IsDeterministic
 -- name    : OnlineCAP_RandOnlineAlg_IsDeterministic
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:24:32.822528+00:00
 -- url     : https://prove2.me/theorems/8d9494f4-575d-4bf9-8a21-15d72801f834
 -- title:

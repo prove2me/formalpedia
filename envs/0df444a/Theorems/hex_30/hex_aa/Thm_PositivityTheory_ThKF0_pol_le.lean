@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_aa.Thm_PositivityTheory_ThKF0_pol_le
 -- name    : PositivityTheory.ThKF0.pol_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:16:42.021329+00:00
 -- url     : https://prove2.me/theorems/30aabf67-c128-5dcc-b3e3-2ce98e4c0f3a

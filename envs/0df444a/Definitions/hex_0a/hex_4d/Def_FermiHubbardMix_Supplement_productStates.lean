@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0a.hex_4d.Def_FermiHubbardMix_Supplement_productStates
 -- name    : FermiHubbardMix_Supplement_productStates
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:04:31.42593+00:00
 -- url     : https://prove2.me/theorems/0a4d2836-8001-44a3-ae04-c8f70f1abf45
 -- title:

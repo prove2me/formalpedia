@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e3.hex_a6.Thm_CorrelatedLocalSearch_theorem_4_1_robustness
 -- name    : CorrelatedLocalSearch.theorem_4_1_robustness
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:40:16.815886+00:00
 -- url     : https://prove2.me/theorems/e3a62d57-aa70-4c0f-92da-c07268712374
 -- title:

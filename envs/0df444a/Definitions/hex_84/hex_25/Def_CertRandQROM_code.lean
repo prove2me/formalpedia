@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_84.hex_25.Def_CertRandQROM_code
 -- name    : CertRandQROM_code
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:30:57.108603+00:00
 -- url     : https://prove2.me/theorems/8425ecdc-3ddc-41f9-ab09-0894fbd04fe8
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_98.hex_05.Thm_PolySampIso_lemma_3
 -- name    : PolySampIso.lemma_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:27:38.442423+00:00
 -- url     : https://prove2.me/theorems/98050121-6e4d-454b-9d71-92b09638da82
 -- title:

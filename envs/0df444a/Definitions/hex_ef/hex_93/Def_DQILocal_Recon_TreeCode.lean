@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ef.hex_93.Def_DQILocal_Recon_TreeCode
 -- name    : DQILocal_Recon_TreeCode
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:07:18.000322+00:00
 -- url     : https://prove2.me/theorems/ef93a53f-d07f-4299-9909-8fa079e6a382
 -- title:

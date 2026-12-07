@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cc.hex_6a.Def_HybridXorLift_ParallelHybridAlg_ampl
 -- name    : HybridXorLift_ParallelHybridAlg_ampl
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:14:54.334183+00:00
 -- url     : https://prove2.me/theorems/cc6a35e6-6699-4cfa-874f-7570ecdf433a
 -- title:

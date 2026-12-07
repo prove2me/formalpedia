@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_fd.Thm_GlobalTheory_BKLim_WSeed_exists_disc_cocycle
 -- name    : GlobalTheory.BKLim.WSeed.exists_disc_cocycle
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T06:30:06.25757+00:00
 -- url     : https://prove2.me/theorems/72fdaa88-c49f-566f-aa46-70398fd596a8

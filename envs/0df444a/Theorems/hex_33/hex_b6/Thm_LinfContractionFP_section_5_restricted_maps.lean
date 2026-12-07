@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_33.hex_b6.Thm_LinfContractionFP_section_5_restricted_maps
 -- name    : LinfContractionFP.section_5_restricted_maps
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:16:32.316294+00:00
 -- url     : https://prove2.me/theorems/33b611d2-e958-4523-acb6-23b66d601190
 -- title:

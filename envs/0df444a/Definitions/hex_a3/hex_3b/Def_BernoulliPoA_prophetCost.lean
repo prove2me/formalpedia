@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a3.hex_3b.Def_BernoulliPoA_prophetCost
 -- name    : BernoulliPoA_prophetCost
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T12:43:14.567766+00:00
 -- url     : https://prove2.me/theorems/a33bd1d6-56f1-41a1-bf7d-c6b2e482899b
 -- title:

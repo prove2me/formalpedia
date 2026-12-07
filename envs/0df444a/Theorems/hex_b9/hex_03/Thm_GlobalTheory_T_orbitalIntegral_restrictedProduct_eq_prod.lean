@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_03.Thm_GlobalTheory_T_orbitalIntegral_restrictedProduct_eq_prod
 -- name    : GlobalTheory.T.orbitalIntegral_restrictedProduct_eq_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:09:43.227297+00:00
 -- url     : https://prove2.me/theorems/b9036079-f6fd-59c3-9b26-2d16addf7ce1

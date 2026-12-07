@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9f.hex_c6.Def_SamplingAC0_Supplement_slice
 -- name    : SamplingAC0_Supplement_slice
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T13:38:31.490201+00:00
 -- url     : https://prove2.me/theorems/9fc6f80f-f10d-4e2d-927f-098655ddd3ba
 -- title:

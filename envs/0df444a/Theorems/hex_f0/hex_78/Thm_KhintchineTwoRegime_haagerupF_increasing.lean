@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f0.hex_78.Thm_KhintchineTwoRegime_haagerupF_increasing
 -- name    : KhintchineTwoRegime.haagerupF_increasing
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:35:07.058329+00:00
 -- url     : https://prove2.me/theorems/f0785978-daaf-45ef-9a32-36d028316b71
 -- title:

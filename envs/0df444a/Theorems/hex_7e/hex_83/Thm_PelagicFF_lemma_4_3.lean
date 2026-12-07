@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7e.hex_83.Thm_PelagicFF_lemma_4_3
 -- name    : PelagicFF.lemma_4_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:55:55.636789+00:00
 -- url     : https://prove2.me/theorems/7e836053-8f52-4527-ae3a-d07f6171b6a6
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b2.hex_7b.Def_LinearChoresCLS_EpsKKT
 -- name    : LinearChoresCLS_EpsKKT
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T21:45:54.595393+00:00
 -- url     : https://prove2.me/theorems/b27b686f-df9b-4371-9c9b-4b37b3f9c141
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4e.hex_19.Def_ParetoIneff_IsDummyList
 -- name    : ParetoIneff_IsDummyList
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:23:56.571037+00:00
 -- url     : https://prove2.me/theorems/4e194403-9743-4bbd-bd53-a4e3e929415d
 -- title:

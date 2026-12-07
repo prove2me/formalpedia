@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7b.hex_4e.Def_QNoiseStab_singleNoiseOp
 -- name    : QNoiseStab_singleNoiseOp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T20:22:00.273203+00:00
 -- url     : https://prove2.me/theorems/7b4e428a-d699-47f1-a6e0-ef19ea94d5a0
 -- title:

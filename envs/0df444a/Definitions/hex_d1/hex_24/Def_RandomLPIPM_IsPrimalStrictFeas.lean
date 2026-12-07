@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d1.hex_24.Def_RandomLPIPM_IsPrimalStrictFeas
 -- name    : RandomLPIPM_IsPrimalStrictFeas
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:05:18.489246+00:00
 -- url     : https://prove2.me/theorems/d124084a-b80d-460c-b4d7-bc66332c06e9
 -- title:

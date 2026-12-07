@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5a.hex_10.Def_BalancedKneser_IsConnectedUpTo
 -- name    : BalancedKneser_IsConnectedUpTo
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:44:15.438771+00:00
 -- url     : https://prove2.me/theorems/5a107e1c-0dc8-45e7-a6c7-f2f3a608cc42
 -- title:

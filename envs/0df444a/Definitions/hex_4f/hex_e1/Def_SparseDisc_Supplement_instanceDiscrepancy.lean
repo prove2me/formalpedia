@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4f.hex_e1.Def_SparseDisc_Supplement_instanceDiscrepancy
 -- name    : SparseDisc_Supplement_instanceDiscrepancy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T03:02:51.770046+00:00
 -- url     : https://prove2.me/theorems/4fe1a4ff-88b9-4ac5-9238-2d36ad4bbcc6
 -- title:

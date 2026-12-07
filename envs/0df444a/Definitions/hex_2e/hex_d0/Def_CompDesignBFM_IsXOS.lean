@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2e.hex_d0.Def_CompDesignBFM_IsXOS
 -- name    : CompDesignBFM_IsXOS
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:32:31.532713+00:00
 -- url     : https://prove2.me/theorems/2ed0c112-1e5b-48fb-85a2-28e8c43a1d24
 -- title:

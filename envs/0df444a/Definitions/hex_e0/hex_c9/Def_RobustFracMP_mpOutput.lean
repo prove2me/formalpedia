@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e0.hex_c9.Def_RobustFracMP_mpOutput
 -- name    : RobustFracMP_mpOutput
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:57:44.826197+00:00
 -- url     : https://prove2.me/theorems/e0c98579-3703-4be5-a438-e1d61e75185c
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_13.hex_16.Def_DDNNFNeg_Supplement_IsAcceptingRun
 -- name    : DDNNFNeg_Supplement_IsAcceptingRun
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T21:44:09.267886+00:00
 -- url     : https://prove2.me/theorems/1316050b-e0b9-4aa1-87f0-18b5b5f18f5c
 -- title:

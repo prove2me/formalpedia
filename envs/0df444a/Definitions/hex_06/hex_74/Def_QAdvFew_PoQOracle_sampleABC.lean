@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_06.hex_74.Def_QAdvFew_PoQOracle_sampleABC
 -- name    : QAdvFew_PoQOracle_sampleABC
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:54:22.888962+00:00
 -- url     : https://prove2.me/theorems/06746854-8a3d-452f-9edf-be4ca9ba4c60
 -- title:

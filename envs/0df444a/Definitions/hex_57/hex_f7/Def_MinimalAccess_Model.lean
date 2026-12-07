@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_57.hex_f7.Def_MinimalAccess_Model
 -- name    : MinimalAccess_Model
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:41:24.277323+00:00
 -- url     : https://prove2.me/theorems/57f78b34-55fb-45a5-8d26-7b53f68775eb
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_85.hex_0c.Thm_LimitedPersuasion_lemma_1
 -- name    : LimitedPersuasion.lemma_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:24:39.098982+00:00
 -- url     : https://prove2.me/theorems/850c5e5a-683b-4030-afd4-773e87c14250
 -- title:

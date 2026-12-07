@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_05.hex_0e.Def_PCLAssort_DFeasible
 -- name    : PCLAssort_DFeasible
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:21:02.03807+00:00
 -- url     : https://prove2.me/theorems/050ee82c-8faa-4092-8882-813e46637b18
 -- title:

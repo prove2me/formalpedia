@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9d.hex_75.Def_CombOpt_MatroidIntersectionPolytope_coverSum
 -- name    : CombOpt_MatroidIntersectionPolytope_coverSum
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:39:52.099487+00:00
 -- url     : https://prove2.me/theorems/9d7590d3-3ee7-4c26-8731-b254d695d6a9
 -- title:

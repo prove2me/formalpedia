@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ad.hex_39.Def_RepairSched_Model_IsKappa
 -- name    : RepairSched_Model_IsKappa
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:46:38.233988+00:00
 -- url     : https://prove2.me/theorems/ad39f5e9-6e1d-456f-b252-c344a21a237c
 -- title:

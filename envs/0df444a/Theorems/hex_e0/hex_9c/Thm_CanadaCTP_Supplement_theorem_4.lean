@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e0.hex_9c.Thm_CanadaCTP_Supplement_theorem_4
 -- name    : CanadaCTP.Supplement.theorem_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T17:37:42.837203+00:00
 -- url     : https://prove2.me/theorems/e09cd954-157a-4747-87b2-480308040340
 -- title:

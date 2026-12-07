@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1d.hex_c8.Def_HolevoCQ_wordProb
 -- name    : HolevoCQ_wordProb
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T03:14:30.349981+00:00
 -- url     : https://prove2.me/theorems/1dc81aaf-0139-4ab5-b227-65b760984765
 -- title:

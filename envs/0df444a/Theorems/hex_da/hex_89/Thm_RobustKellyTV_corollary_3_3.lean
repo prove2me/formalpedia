@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_da.hex_89.Thm_RobustKellyTV_corollary_3_3
 -- name    : RobustKellyTV.corollary_3_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:36:39.674208+00:00
 -- url     : https://prove2.me/theorems/da89e148-4d02-4e10-8b76-695f9240e07d
 -- title:

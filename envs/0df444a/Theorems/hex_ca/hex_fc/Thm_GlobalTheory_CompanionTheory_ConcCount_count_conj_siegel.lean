@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_fc.Thm_GlobalTheory_CompanionTheory_ConcCount_count_conj_siegel
 -- name    : GlobalTheory.CompanionTheory.ConcCount.count_conj_siegel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T20:17:59.678461+00:00
 -- url     : https://prove2.me/theorems/cafc0792-404c-5966-a5eb-aa85a77fd2f3

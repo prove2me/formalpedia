@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_64.Thm_GlobalTheory_ThetaTrCont_continuous_thetaTr
 -- name    : GlobalTheory.ThetaTrCont.continuous_thetaTr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:15:22.654239+00:00
 -- url     : https://prove2.me/theorems/ae644914-17bc-58ff-8300-34994a212e45

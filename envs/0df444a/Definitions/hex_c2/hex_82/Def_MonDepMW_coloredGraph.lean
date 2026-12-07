@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c2.hex_82.Def_MonDepMW_coloredGraph
 -- name    : MonDepMW_coloredGraph
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:47:02.33544+00:00
 -- url     : https://prove2.me/theorems/c282b2e4-54d4-449e-8e84-2a4b9bef7068
 -- title:

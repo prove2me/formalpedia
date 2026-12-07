@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3a.hex_7c.Thm_RandOrderCSP_lemma_5_6
 -- name    : RandOrderCSP.lemma_5_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:10:35.770825+00:00
 -- url     : https://prove2.me/theorems/3a7c2109-e1ec-4031-a971-7eec0dca3ce4
 -- title:

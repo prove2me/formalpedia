@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8e.hex_60.Def_BauerleRiederMDP_PartialObs_Market_Phi
 -- name    : BauerleRiederMDP_PartialObs_Market_Phi
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T07:01:15.524929+00:00
 -- url     : https://prove2.me/theorems/8e602511-19a9-48a0-b47a-eca0be25a3e6
 -- title:

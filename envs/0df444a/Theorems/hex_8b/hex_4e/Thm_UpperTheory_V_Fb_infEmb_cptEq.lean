@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_4e.Thm_UpperTheory_V_Fb_infEmb_cptEq
 -- name    : UpperTheory.V.Fb.infEmb_cptEq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T22:34:44.789178+00:00
 -- url     : https://prove2.me/theorems/8b4ef4de-0377-59d3-8449-12fdc48ec031

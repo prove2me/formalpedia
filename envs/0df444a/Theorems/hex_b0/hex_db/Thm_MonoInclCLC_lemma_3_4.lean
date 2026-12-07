@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b0.hex_db.Thm_MonoInclCLC_lemma_3_4
 -- name    : MonoInclCLC.lemma_3_4
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:20:09.24126+00:00
 -- url     : https://prove2.me/theorems/b0dbe5c0-f4b6-4b23-8897-1e3cbe6905fd
 -- title:

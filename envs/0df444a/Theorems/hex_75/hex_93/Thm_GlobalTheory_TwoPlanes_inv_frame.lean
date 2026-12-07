@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_93.Thm_GlobalTheory_TwoPlanes_inv_frame
 -- name    : GlobalTheory.TwoPlanes.inv_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:21:14.178964+00:00
 -- url     : https://prove2.me/theorems/7593a1dc-01c9-5a3a-9fb1-d0b35240aa43

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e7.hex_10.Def_SYKLearn_Direction
 -- name    : SYKLearn_Direction
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:15:33.368766+00:00
 -- url     : https://prove2.me/theorems/e7101792-443e-42b8-86f9-44a84b6afe1e
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1c.hex_19.Def_CardinalMatching_IsParetoOptimal
 -- name    : CardinalMatching_IsParetoOptimal
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:27:23.663071+00:00
 -- url     : https://prove2.me/theorems/1c19bc06-1e73-4710-8d66-67294861f70f
 -- title:

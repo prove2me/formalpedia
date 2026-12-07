@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d7.hex_a1.Thm_RandMatDisc_lemma_3_4
 -- name    : RandMatDisc.lemma_3_4
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T04:49:47.656264+00:00
 -- url     : https://prove2.me/theorems/d7a11673-05af-4745-a8ba-1649720a8a31
 -- title:

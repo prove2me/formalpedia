@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f4.hex_34.Def_FASTournament_FASMengerian
 -- name    : FASTournament_FASMengerian
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:33:16.093236+00:00
 -- url     : https://prove2.me/theorems/f434903e-6ad5-48e7-8539-377e6883975d
 -- title:

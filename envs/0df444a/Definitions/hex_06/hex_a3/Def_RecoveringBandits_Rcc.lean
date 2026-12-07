@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_06.hex_a3.Def_RecoveringBandits_Rcc
 -- name    : RecoveringBandits_Rcc
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T07:53:30.062287+00:00
 -- url     : https://prove2.me/theorems/06a35877-2a0c-4ec5-81c0-a8c71a9c45be
 -- title:

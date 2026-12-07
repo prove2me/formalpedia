@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_f3.Thm_GlobalTheory_BigTop_Fun_Model_not_leafMM_zero
 -- name    : GlobalTheory.BigTop.Fun.Model.not_leafMM_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:40:59.645006+00:00
 -- url     : https://prove2.me/theorems/3df32c9b-8099-53cd-a6e5-642e14bcef04

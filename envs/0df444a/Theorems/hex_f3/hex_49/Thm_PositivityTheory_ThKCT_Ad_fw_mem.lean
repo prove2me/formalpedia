@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_49.Thm_PositivityTheory_ThKCT_Ad_fw_mem
 -- name    : PositivityTheory.ThKCT.Ad.fw_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:22:59.100485+00:00
 -- url     : https://prove2.me/theorems/f349c312-6a09-5abc-82a1-00b6085b6bda

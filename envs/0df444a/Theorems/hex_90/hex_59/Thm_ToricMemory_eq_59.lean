@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_90.hex_59.Thm_ToricMemory_eq_59
 -- name    : ToricMemory.eq_59
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:23:46.097253+00:00
 -- url     : https://prove2.me/theorems/90599c0f-5938-4ee9-854e-6ed847cd31c4
 -- title:

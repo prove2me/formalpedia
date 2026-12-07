@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a5.hex_63.Thm_RandModSubsetSum_eq_54
 -- name    : RandModSubsetSum.eq_54
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:59:28.427024+00:00
 -- url     : https://prove2.me/theorems/a56352da-283d-4a3f-b45b-a73d359bfe91
 -- title:

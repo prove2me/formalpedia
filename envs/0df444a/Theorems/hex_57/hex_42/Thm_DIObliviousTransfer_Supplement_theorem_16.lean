@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_57.hex_42.Thm_DIObliviousTransfer_Supplement_theorem_16
 -- name    : DIObliviousTransfer.Supplement.theorem_16
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:16:27.741831+00:00
 -- url     : https://prove2.me/theorems/57429d97-746b-459e-a44b-8bcde8691e32
 -- title:

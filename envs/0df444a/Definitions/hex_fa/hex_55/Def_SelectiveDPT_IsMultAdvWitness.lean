@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fa.hex_55.Def_SelectiveDPT_IsMultAdvWitness
 -- name    : SelectiveDPT_IsMultAdvWitness
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:50:06.112668+00:00
 -- url     : https://prove2.me/theorems/fa55271c-b5d0-46fa-af63-582be8423b3c
 -- title:

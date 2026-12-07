@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_28.hex_0e.Thm_AutoregLTF_Supplement_theorem_2
 -- name    : AutoregLTF.Supplement.theorem_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:56:19.526611+00:00
 -- url     : https://prove2.me/theorems/280eb2ab-d665-4c7b-9902-7b3251547e45
 -- title:

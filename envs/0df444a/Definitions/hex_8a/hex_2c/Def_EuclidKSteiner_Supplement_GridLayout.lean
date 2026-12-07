@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8a.hex_2c.Def_EuclidKSteiner_Supplement_GridLayout
 -- name    : EuclidKSteiner_Supplement_GridLayout
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:56:31.396117+00:00
 -- url     : https://prove2.me/theorems/8a2c07e8-39c7-449c-b5d1-7ce55ee869c9
 -- title:

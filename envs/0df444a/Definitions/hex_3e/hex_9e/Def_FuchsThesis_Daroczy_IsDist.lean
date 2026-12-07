@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3e.hex_9e.Def_FuchsThesis_Daroczy_IsDist
 -- name    : FuchsThesis_Daroczy_IsDist
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T15:20:57.558807+00:00
 -- url     : https://prove2.me/theorems/3e9e631f-ac10-451e-8797-195b2ae533a8
 -- title:

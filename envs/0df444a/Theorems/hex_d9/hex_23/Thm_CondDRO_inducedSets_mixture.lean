@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d9.hex_23.Thm_CondDRO_inducedSets_mixture
 -- name    : CondDRO.inducedSets_mixture
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:25:48.183997+00:00
 -- url     : https://prove2.me/theorems/d923cabf-212d-4d6e-a1b0-cbd0c689572c
 -- title:

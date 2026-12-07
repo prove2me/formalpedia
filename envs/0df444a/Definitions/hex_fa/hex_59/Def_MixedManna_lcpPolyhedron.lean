@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fa.hex_59.Def_MixedManna_lcpPolyhedron
 -- name    : MixedManna_lcpPolyhedron
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:14:21.475146+00:00
 -- url     : https://prove2.me/theorems/fa5995b6-d93d-4764-93da-c3b20aae3bba
 -- title:

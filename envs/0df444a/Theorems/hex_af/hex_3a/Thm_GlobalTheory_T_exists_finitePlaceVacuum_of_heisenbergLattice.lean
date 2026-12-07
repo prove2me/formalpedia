@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_3a.Thm_GlobalTheory_T_exists_finitePlaceVacuum_of_heisenbergLattice
 -- name    : GlobalTheory.T.exists_finitePlaceVacuum_of_heisenbergLattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:07:32.617781+00:00
 -- url     : https://prove2.me/theorems/af3ad393-7650-5216-b038-62e29b6f45f3

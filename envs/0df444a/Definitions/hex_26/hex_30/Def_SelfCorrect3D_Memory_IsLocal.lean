@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_26.hex_30.Def_SelfCorrect3D_Memory_IsLocal
 -- name    : SelfCorrect3D_Memory_IsLocal
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:34:11.947863+00:00
 -- url     : https://prove2.me/theorems/2630a0e3-85dd-44c5-be9b-6f92723ccff8
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9f.hex_f3.Def_GreedyReusableNet_GRD
 -- name    : GreedyReusableNet_GRD
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:36:48.309109+00:00
 -- url     : https://prove2.me/theorems/9ff35fc7-a69e-4a59-ad2b-99bcd2be110e
 -- title:

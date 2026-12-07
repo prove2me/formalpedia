@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7e.hex_8a.Def_KarpLiptonOM_LP2
 -- name    : KarpLiptonOM_LP2
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:40:26.541966+00:00
 -- url     : https://prove2.me/theorems/7e8a22e5-2f9e-4903-b96e-0956b513d0a6
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4d.hex_be.Thm_CombOpt_SpanningTree_kruskal_finds_mst
 -- name    : CombOpt.SpanningTree.kruskal_finds_mst
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:07:13.770972+00:00
 -- url     : https://prove2.me/theorems/4dbed109-e1a5-41b1-b4fe-661839f04a6b
 -- title:

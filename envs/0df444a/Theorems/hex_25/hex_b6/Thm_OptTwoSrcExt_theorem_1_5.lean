@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_25.hex_b6.Thm_OptTwoSrcExt_theorem_1_5
 -- name    : OptTwoSrcExt.theorem_1_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T20:25:35.319159+00:00
 -- url     : https://prove2.me/theorems/25b6c767-b724-4f53-9f95-19f0081b016f
 -- title:

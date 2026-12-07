@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5e.hex_36.Def_RvsCert_bitsVal
 -- name    : RvsCert_bitsVal
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-12T06:38:19.666502+00:00
 -- url     : https://prove2.me/theorems/5e36c19b-aff9-440c-8797-2db6d3a30fd6
 -- title:

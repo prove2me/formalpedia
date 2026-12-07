@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c1.hex_01.Def_OnlineCAP_cycleEnds
 -- name    : OnlineCAP_cycleEnds
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:23:34.362208+00:00
 -- url     : https://prove2.me/theorems/c101d75f-3696-486c-933f-41a103beec39
 -- title:

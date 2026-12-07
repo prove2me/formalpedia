@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_df.hex_98.Def_SemAC02_multiplierSpace
 -- name    : SemAC02_multiplierSpace
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T11:26:59.821313+00:00
 -- url     : https://prove2.me/theorems/df98d4d3-5cd2-438d-a074-3c33bab79cbd
 -- title:

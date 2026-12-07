@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_37.hex_1b.Thm_LiftSAParity_item_4_full_rank
 -- name    : LiftSAParity.item_4_full_rank
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T13:11:12.794861+00:00
 -- url     : https://prove2.me/theorems/371bca5b-f387-4ff3-9816-ff1ef3e781b5
 -- title:

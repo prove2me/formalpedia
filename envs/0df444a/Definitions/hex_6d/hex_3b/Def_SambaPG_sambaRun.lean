@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6d.hex_3b.Def_SambaPG_sambaRun
 -- name    : SambaPG_sambaRun
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:38:40.742401+00:00
 -- url     : https://prove2.me/theorems/6d3bd28e-c38c-4723-a518-3b6ee9e79008
 -- title:

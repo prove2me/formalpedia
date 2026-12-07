@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_98.hex_62.Thm_TentNoise_lemma_A_6
 -- name    : TentNoise.lemma_A_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-12T06:44:50.906445+00:00
 -- url     : https://prove2.me/theorems/98629185-9196-442e-94d8-995616911523
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d9.hex_f1.Def_PredAdvice_HF
 -- name    : PredAdvice_HF
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:35:52.080455+00:00
 -- url     : https://prove2.me/theorems/d9f18544-e000-41c5-bde6-33a4ffefb5b0
 -- title:

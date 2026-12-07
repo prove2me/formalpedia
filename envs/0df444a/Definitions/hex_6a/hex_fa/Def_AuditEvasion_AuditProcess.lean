@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6a.hex_fa.Def_AuditEvasion_AuditProcess
 -- name    : AuditEvasion_AuditProcess
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:27:48.715983+00:00
 -- url     : https://prove2.me/theorems/6aface33-0f7b-40fd-b011-1c5213dbeac9
 -- title:

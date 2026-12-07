@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_af.hex_70.Def_SmoothedNash_Game
 -- name    : SmoothedNash_Game
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:46:39.309875+00:00
 -- url     : https://prove2.me/theorems/af709eaa-a7b7-4ca6-905a-1cfd4adc78c5
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_96.hex_fc.Thm_LEDPCount_lemma_2_17
 -- name    : LEDPCount.lemma_2_17
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:06:13.294286+00:00
 -- url     : https://prove2.me/theorems/96fcaaa7-90e6-4969-944c-0db59752e4ab
 -- title:

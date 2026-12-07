@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_67.Thm_GlobalTheory_DblBox_join_top_bot
 -- name    : GlobalTheory.DblBox.join_top_bot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:43:18.428004+00:00
 -- url     : https://prove2.me/theorems/56673da4-34f8-487d-9018-53cd656a3fd4

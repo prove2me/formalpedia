@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bd.hex_29.Def_TIESharp_opt
 -- name    : TIESharp_opt
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:35:54.900704+00:00
 -- url     : https://prove2.me/theorems/bd29ecfa-b09c-4f0d-9674-1f52a87dd967
 -- title:

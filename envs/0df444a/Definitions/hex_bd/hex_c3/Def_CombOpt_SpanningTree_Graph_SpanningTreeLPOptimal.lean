@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bd.hex_c3.Def_CombOpt_SpanningTree_Graph_SpanningTreeLPOptimal
 -- name    : CombOpt_SpanningTree_Graph_SpanningTreeLPOptimal
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:02:46.084389+00:00
 -- url     : https://prove2.me/theorems/bdc3a4af-4bd0-42e7-ab64-db1753ef631b
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_29.Thm_GlobalTheory_LoopVol_ratCoord_eq_matOn
 -- name    : GlobalTheory.LoopVol.ratCoord_eq_matOn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:46:09.802926+00:00
 -- url     : https://prove2.me/theorems/2529dbb8-5f0d-57cc-ae86-14df7db97e16

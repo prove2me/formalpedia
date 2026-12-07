@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2b.hex_63.Def_ForkJoinDelay_coefB
 -- name    : ForkJoinDelay_coefB
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:29:30.807501+00:00
 -- url     : https://prove2.me/theorems/2b630c2b-91c2-43f6-8850-0069cf8627c3
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_88.hex_cc.Def_CoupledLearning_Assumption3
 -- name    : CoupledLearning_Assumption3
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:39:37.52061+00:00
 -- url     : https://prove2.me/theorems/88cca30d-fbb1-43c9-b966-92f2a9688c7f
 -- title:

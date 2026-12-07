@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_bf.hex_73.Thm_QRetrieval_Adaptive_recursion_length_bound
 -- name    : QRetrieval.Adaptive.recursion_length_bound
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:52:18.405866+00:00
 -- url     : https://prove2.me/theorems/bf730fe0-137e-42f6-acb6-fb5478bb9794
 -- title:

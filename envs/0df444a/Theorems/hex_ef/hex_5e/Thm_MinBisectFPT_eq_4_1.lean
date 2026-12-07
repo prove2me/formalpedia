@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ef.hex_5e.Thm_MinBisectFPT_eq_4_1
 -- name    : MinBisectFPT.eq_4_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T15:56:49.05676+00:00
 -- url     : https://prove2.me/theorems/ef5e73e1-4428-4b7c-b58f-34f83d63f195
 -- title:

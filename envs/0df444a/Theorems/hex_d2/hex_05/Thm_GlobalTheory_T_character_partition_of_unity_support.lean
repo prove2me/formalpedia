@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_05.Thm_GlobalTheory_T_character_partition_of_unity_support
 -- name    : GlobalTheory.T.character_partition_of_unity_support
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:03:10.9023+00:00
 -- url     : https://prove2.me/theorems/d2057cbe-9773-5498-8786-a9d69343a30c

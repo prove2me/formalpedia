@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_01.hex_0c.Def_SharpConsist_uA
 -- name    : SharpConsist_uA
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:09:35.96221+00:00
 -- url     : https://prove2.me/theorems/010ccdbb-3526-4283-84b0-7083bf73962e
 -- title:

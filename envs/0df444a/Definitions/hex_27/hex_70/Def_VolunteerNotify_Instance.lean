@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_27.hex_70.Def_VolunteerNotify_Instance
 -- name    : VolunteerNotify_Instance
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:36:57.407947+00:00
 -- url     : https://prove2.me/theorems/2770cd83-6540-471a-b040-557f19319844
 -- title:

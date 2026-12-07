@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_94.hex_ea.Thm_MCPoise_lemma_2_12
 -- name    : MCPoise.lemma_2_12
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:30:14.855376+00:00
 -- url     : https://prove2.me/theorems/94eaa419-4295-4d6e-a5a8-2f861830c498
 -- title:

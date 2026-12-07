@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cb.hex_09.Def_UninformedMG_potQ
 -- name    : UninformedMG_potQ
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:42:07.430221+00:00
 -- url     : https://prove2.me/theorems/cb0938ad-2602-4950-ae85-453153632670
 -- title:

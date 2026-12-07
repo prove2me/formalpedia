@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_95.hex_c9.Def_BSCvsBEC_expectSubset
 -- name    : BSCvsBEC_expectSubset
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T08:29:35.280197+00:00
 -- url     : https://prove2.me/theorems/95c92a4c-6688-48b2-9361-6fd6f89d3f8c
 -- title:

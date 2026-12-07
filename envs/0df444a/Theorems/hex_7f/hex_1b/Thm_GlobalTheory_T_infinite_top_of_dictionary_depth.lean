@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_1b.Thm_GlobalTheory_T_infinite_top_of_dictionary_depth
 -- name    : GlobalTheory.T.infinite_top_of_dictionary_depth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T07:06:29.472062+00:00
 -- url     : https://prove2.me/theorems/7f1b1a6b-904e-5df7-ab90-780ac6972f3a

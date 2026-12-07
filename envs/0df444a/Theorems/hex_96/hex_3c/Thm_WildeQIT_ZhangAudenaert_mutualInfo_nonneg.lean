@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_96.hex_3c.Thm_WildeQIT_ZhangAudenaert_mutualInfo_nonneg
 -- name    : WildeQIT.ZhangAudenaert.mutualInfo_nonneg
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:56:16.371605+00:00
 -- url     : https://prove2.me/theorems/963c84eb-4484-48ab-be7c-4657e32b813f
 -- title:

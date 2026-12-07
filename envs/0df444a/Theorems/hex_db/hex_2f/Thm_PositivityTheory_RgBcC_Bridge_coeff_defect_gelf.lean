@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_2f.Thm_PositivityTheory_RgBcC_Bridge_coeff_defect_gelf
 -- name    : PositivityTheory.RgBcC.Bridge.coeff_defect_gelf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:40:06.657278+00:00
 -- url     : https://prove2.me/theorems/db2f63f5-0cd7-564b-92bf-fee5381fca49

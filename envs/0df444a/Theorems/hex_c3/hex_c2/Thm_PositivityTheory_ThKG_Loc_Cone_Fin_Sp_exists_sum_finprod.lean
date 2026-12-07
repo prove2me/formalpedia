@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_c2.Thm_PositivityTheory_ThKG_Loc_Cone_Fin_Sp_exists_sum_finprod
 -- name    : PositivityTheory.ThKG.Loc.Cone.Fin.Sp.exists_sum_finprod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:42:01.714647+00:00
 -- url     : https://prove2.me/theorems/c3c2e360-12f1-5e95-b794-5c9fc0247cb6

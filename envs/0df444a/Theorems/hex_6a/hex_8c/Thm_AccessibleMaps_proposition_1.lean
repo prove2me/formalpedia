@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6a.hex_8c.Thm_AccessibleMaps_proposition_1
 -- name    : AccessibleMaps.proposition_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T16:08:36.439406+00:00
 -- url     : https://prove2.me/theorems/6a8c83fa-39f8-4b73-8856-36b1b8435eaf
 -- title:

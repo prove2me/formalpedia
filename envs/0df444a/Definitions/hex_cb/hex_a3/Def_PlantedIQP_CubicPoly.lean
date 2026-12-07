@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cb.hex_a3.Def_PlantedIQP_CubicPoly
 -- name    : PlantedIQP_CubicPoly
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:18:28.317227+00:00
 -- url     : https://prove2.me/theorems/cba30668-e272-428a-86a4-1917007bc577
 -- title:

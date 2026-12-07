@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5c.hex_54.Def_TreeEdgeRankPC_CriticalSet
 -- name    : TreeEdgeRankPC_CriticalSet
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:34:07.045509+00:00
 -- url     : https://prove2.me/theorems/5c548aa6-8246-4b7c-af8d-5b39525c2ffe
 -- title:

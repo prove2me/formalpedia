@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5a.hex_e1.Def_IntADSat_Supplement_caterpillarGraph
 -- name    : IntADSat_Supplement_caterpillarGraph
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:51:49.282161+00:00
 -- url     : https://prove2.me/theorems/5ae1370f-2b16-45d2-b8c0-d4a8064181cf
 -- title:

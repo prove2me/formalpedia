@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_6a.Thm_GlobalTheory_CompanionTheory_Ar_RT_Move_matched_move
 -- name    : GlobalTheory.CompanionTheory.Ar.RT.Move.matched_move
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:05:36.74531+00:00
 -- url     : https://prove2.me/theorems/f26a3821-4025-5eee-9696-d328c944eeec

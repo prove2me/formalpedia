@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_71.hex_49.Thm_FourierRankQLB_lemma_4_2
 -- name    : FourierRankQLB.lemma_4_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:43:41.66406+00:00
 -- url     : https://prove2.me/theorems/714907a4-5f8a-40b6-98a8-ca80e25c15be
 -- title:

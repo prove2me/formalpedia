@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_56.hex_fc.Def_SupermodDRO_Assumptions
 -- name    : SupermodDRO_Assumptions
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:34:44.054582+00:00
 -- url     : https://prove2.me/theorems/56fc174f-4eae-4f14-b90b-ef52f120a1d4
 -- title:

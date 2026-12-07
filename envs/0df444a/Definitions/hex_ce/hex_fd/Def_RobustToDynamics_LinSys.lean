@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ce.hex_fd.Def_RobustToDynamics_LinSys
 -- name    : RobustToDynamics_LinSys
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:36:39.688898+00:00
 -- url     : https://prove2.me/theorems/cefd0f40-7a3f-4365-a7d5-fbe46cec439a
 -- title:

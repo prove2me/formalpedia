@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3c.hex_2c.Thm_NCPComm_proposition_4_7
 -- name    : NCPComm.proposition_4_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:04:24.086204+00:00
 -- url     : https://prove2.me/theorems/3c2ce00c-9cca-424f-a26e-b81eaa3ef131
 -- title:

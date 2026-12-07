@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f0.hex_25.Def_LawLocalComp_Supplement_AdmitsShortfall
 -- name    : LawLocalComp_Supplement_AdmitsShortfall
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T14:04:42.774734+00:00
 -- url     : https://prove2.me/theorems/f025c3c1-651b-4f4b-aa6e-e68cdb2aa6c4
 -- title:

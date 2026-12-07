@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_30.hex_84.Thm_TractableComposite_proposition_4
 -- name    : TractableComposite.proposition_4
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:52:44.0403+00:00
 -- url     : https://prove2.me/theorems/30846917-566f-4ee5-b34e-d662a09583fe
 -- title:

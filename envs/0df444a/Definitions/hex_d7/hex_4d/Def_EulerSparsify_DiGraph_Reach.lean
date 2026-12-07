@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d7.hex_4d.Def_EulerSparsify_DiGraph_Reach
 -- name    : EulerSparsify_DiGraph_Reach
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:32:32.239525+00:00
 -- url     : https://prove2.me/theorems/d74d74e0-0b1f-4326-9640-34eb785d2a87
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_61.hex_1d.Def_CompNonlocal_singletAmp
 -- name    : CompNonlocal_singletAmp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:38:44.323385+00:00
 -- url     : https://prove2.me/theorems/611d9e3d-9ac7-4b00-8196-584568b73d17
 -- title:

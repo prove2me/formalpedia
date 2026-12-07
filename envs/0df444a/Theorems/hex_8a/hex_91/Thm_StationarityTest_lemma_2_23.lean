@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8a.hex_91.Thm_StationarityTest_lemma_2_23
 -- name    : StationarityTest.lemma_2_23
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:24:43.385955+00:00
 -- url     : https://prove2.me/theorems/8a91db47-a0d7-4976-ab1b-1f26dde4aa04
 -- title:

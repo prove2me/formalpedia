@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_dd.hex_fc.Def_LaconicBarrier_RunsWithin
 -- name    : LaconicBarrier_RunsWithin
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:39:40.086221+00:00
 -- url     : https://prove2.me/theorems/ddfc00a4-a2d7-4f20-b3c0-84cc2de3cb21
 -- title:

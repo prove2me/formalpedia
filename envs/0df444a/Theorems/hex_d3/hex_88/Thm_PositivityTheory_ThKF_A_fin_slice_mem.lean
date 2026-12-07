@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_88.Thm_PositivityTheory_ThKF_A_fin_slice_mem
 -- name    : PositivityTheory.ThKF.A.fin_slice_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:36:41.703739+00:00
 -- url     : https://prove2.me/theorems/d388acfb-11d5-5310-af1f-d51369da37f3

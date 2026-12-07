@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ad.hex_7c.Thm_CoRSuccGap_theorem_1_1
 -- name    : CoRSuccGap.theorem_1_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T21:48:22.141964+00:00
 -- url     : https://prove2.me/theorems/ad7cb78b-43ae-448a-a38e-a8e15eb4aad7
 -- title:

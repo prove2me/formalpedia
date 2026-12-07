@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2f.hex_27.Def_PCLAssort_IsLP9Optimal
 -- name    : PCLAssort_IsLP9Optimal
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:18:04.691468+00:00
 -- url     : https://prove2.me/theorems/2f27c169-e9b4-465d-8807-0f57d1ae1074
 -- title:

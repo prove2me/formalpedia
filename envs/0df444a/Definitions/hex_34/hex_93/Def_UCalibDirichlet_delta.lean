@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_34.hex_93.Def_UCalibDirichlet_delta
 -- name    : UCalibDirichlet_delta
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:25:11.373605+00:00
 -- url     : https://prove2.me/theorems/3493ce5f-a3c7-40b3-9e69-c97dad1eb58f
 -- title:

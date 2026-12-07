@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_8a.Thm_UpperTheory_V_Lit_Bor_holId
 -- name    : UpperTheory.V.Lit.Bor.holId
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T23:29:00.027585+00:00
 -- url     : https://prove2.me/theorems/228a310a-7130-5014-b54a-53392f8b1621

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1b.hex_6a.Def_RobustToDynamics_specRadius
 -- name    : RobustToDynamics_specRadius
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:36:16.979525+00:00
 -- url     : https://prove2.me/theorems/1b6a79df-a654-4165-a63e-bd58f03c1801
 -- title:

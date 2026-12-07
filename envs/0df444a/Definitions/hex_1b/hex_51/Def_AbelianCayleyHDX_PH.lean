@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1b.hex_51.Def_AbelianCayleyHDX_PH
 -- name    : AbelianCayleyHDX_PH
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T22:33:50.507521+00:00
 -- url     : https://prove2.me/theorems/1b516834-f4a6-4ff4-b218-c57a57333080
 -- title:

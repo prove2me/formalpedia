@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ac.hex_d7.Def_WildeQIT_Compression_Supplement_depolarizingChannel
 -- name    : WildeQIT_Compression_Supplement_depolarizingChannel
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T04:00:01.122227+00:00
 -- url     : https://prove2.me/theorems/acd7fa2d-64d6-508f-9086-d71754fa721d
 -- title:

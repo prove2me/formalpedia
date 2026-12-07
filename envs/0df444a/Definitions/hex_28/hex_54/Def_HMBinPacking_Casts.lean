@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_28.hex_54.Def_HMBinPacking_Casts
 -- name    : HMBinPacking_Casts
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T23:58:26.905199+00:00
 -- url     : https://prove2.me/theorems/2854c698-9ce9-4ff3-911e-a2f5c3b9944b
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_cb.Thm_GlobalTheory_T_definiteLevelForms_iff_stdGroupTypeSpace
 -- name    : GlobalTheory.T.definiteLevelForms_iff_stdGroupTypeSpace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:38:00.528081+00:00
 -- url     : https://prove2.me/theorems/c9cbd563-c1fb-55a2-9371-efd062d4fbf8

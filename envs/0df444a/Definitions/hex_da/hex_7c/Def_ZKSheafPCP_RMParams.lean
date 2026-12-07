@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_da.hex_7c.Def_ZKSheafPCP_RMParams
 -- name    : ZKSheafPCP_RMParams
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:12:55.920696+00:00
 -- url     : https://prove2.me/theorems/da7c7dc0-6e35-4bb7-885c-20804085f0fd
 -- title:

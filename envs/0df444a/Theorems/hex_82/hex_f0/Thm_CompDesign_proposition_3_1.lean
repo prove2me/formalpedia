@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_82.hex_f0.Thm_CompDesign_proposition_3_1
 -- name    : CompDesign.proposition_3_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T05:53:18.779492+00:00
 -- url     : https://prove2.me/theorems/82f06b39-59ba-4b58-9f0a-654091d16ee3
 -- title:

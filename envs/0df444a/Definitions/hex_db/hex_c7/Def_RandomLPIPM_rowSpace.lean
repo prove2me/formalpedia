@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_db.hex_c7.Def_RandomLPIPM_rowSpace
 -- name    : RandomLPIPM_rowSpace
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:05:21.349424+00:00
 -- url     : https://prove2.me/theorems/dbc71d69-cc66-40e2-9f34-ef33d1d408b3
 -- title:

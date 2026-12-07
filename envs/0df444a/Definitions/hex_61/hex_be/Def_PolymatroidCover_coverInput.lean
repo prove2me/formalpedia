@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_61.hex_be.Def_PolymatroidCover_coverInput
 -- name    : PolymatroidCover_coverInput
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:18:39.201565+00:00
 -- url     : https://prove2.me/theorems/61bedc8b-9912-4648-b305-ed80243d5614
 -- title:

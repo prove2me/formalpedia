@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_68.hex_f1.Thm_AgnosticTNS_proposition_3_8
 -- name    : AgnosticTNS.proposition_3_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T16:39:18.062466+00:00
 -- url     : https://prove2.me/theorems/68f17ce2-1948-4d48-94eb-fdd2c2866824
 -- title:

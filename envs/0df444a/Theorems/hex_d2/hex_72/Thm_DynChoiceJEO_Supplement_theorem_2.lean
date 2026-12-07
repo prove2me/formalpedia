@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d2.hex_72.Thm_DynChoiceJEO_Supplement_theorem_2
 -- name    : DynChoiceJEO.Supplement.theorem_2
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-27T02:13:05.550825+00:00
 -- url     : https://prove2.me/theorems/d272d6d0-565d-549c-8e10-df55c457ad07
 -- title:

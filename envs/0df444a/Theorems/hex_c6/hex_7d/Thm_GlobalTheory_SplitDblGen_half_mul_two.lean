@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_7d.Thm_GlobalTheory_SplitDblGen_half_mul_two
 -- name    : GlobalTheory.SplitDblGen.half_mul_two
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:01:33.563143+00:00
 -- url     : https://prove2.me/theorems/c67dcf3b-25d7-5e03-9e76-5c3234efa5f9

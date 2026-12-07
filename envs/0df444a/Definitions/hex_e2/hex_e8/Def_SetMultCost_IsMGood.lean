@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e2.hex_e8.Def_SetMultCost_IsMGood
 -- name    : SetMultCost_IsMGood
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T15:53:03.26242+00:00
 -- url     : https://prove2.me/theorems/e2e8fce7-35cd-4739-ad85-985945606707
 -- title:

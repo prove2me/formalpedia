@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_97.hex_b6.Def_RBMSensitivity_IsStrongMarkovAt
 -- name    : RBMSensitivity_IsStrongMarkovAt
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:28:25.820392+00:00
 -- url     : https://prove2.me/theorems/97b6f7d8-6645-412f-83e0-3646966529b6
 -- title:

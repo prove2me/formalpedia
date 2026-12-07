@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_63.Thm_GlobalTheory_T_tiltedSeriesRow_sub_untilt_truncatedAdditiveRow
 -- name    : GlobalTheory.T.tiltedSeriesRow_sub_untilt_truncatedAdditiveRow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:11:09.206684+00:00
 -- url     : https://prove2.me/theorems/bb63efa4-b3d4-5e67-a8ec-87b27445f916

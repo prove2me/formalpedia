@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bb.hex_4f.Def_KMeansTaper_cost2
 -- name    : KMeansTaper_cost2
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T17:04:25.134194+00:00
 -- url     : https://prove2.me/theorems/bb4f59f3-877a-423d-819e-d0086d4df3f3
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_94.hex_b3.Def_QuantumLTF_Membership_fpVal
 -- name    : QuantumLTF_Membership_fpVal
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:32:01.250129+00:00
 -- url     : https://prove2.me/theorems/94b3545d-d786-43d3-8ce5-81d09f7d28d2
 -- title:

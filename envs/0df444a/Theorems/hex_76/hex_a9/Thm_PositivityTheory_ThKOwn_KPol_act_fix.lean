@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_a9.Thm_PositivityTheory_ThKOwn_KPol_act_fix
 -- name    : PositivityTheory.ThKOwn.KPol.act_fix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:44:14.356863+00:00
 -- url     : https://prove2.me/theorems/76a9fe79-b7a6-5f74-adea-be063b5130c5

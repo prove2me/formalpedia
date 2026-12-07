@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_be.hex_a0.Thm_GyoriLovasz_Supplement_theorem_7
 -- name    : GyoriLovasz.Supplement.theorem_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:15:28.073211+00:00
 -- url     : https://prove2.me/theorems/bea0f140-43d9-47b1-a538-453632c9bebe
 -- title:

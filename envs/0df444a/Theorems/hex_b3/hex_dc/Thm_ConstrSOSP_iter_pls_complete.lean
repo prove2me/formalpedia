@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b3.hex_dc.Thm_ConstrSOSP_iter_pls_complete
 -- name    : ConstrSOSP.iter_pls_complete
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T21:03:54.330638+00:00
 -- url     : https://prove2.me/theorems/b3dcfad3-4e42-47f3-b69c-320eac89dd76
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c3.hex_d6.Thm_PNormReg_theorem_9
 -- name    : PNormReg.theorem_9
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:41:01.947456+00:00
 -- url     : https://prove2.me/theorems/c3d6f937-745f-409f-8b6c-9fd3a30b0b8d
 -- title:

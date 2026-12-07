@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ba.hex_3b.Thm_SeededShannon_theorem_5_5
 -- name    : SeededShannon.theorem_5_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:46:53.175167+00:00
 -- url     : https://prove2.me/theorems/ba3b225e-3ea9-4a78-8e37-94ed42a39329
 -- title:

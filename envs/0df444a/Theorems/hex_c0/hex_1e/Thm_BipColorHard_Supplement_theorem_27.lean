@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c0.hex_1e.Thm_BipColorHard_Supplement_theorem_27
 -- name    : BipColorHard.Supplement.theorem_27
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:45:16.689623+00:00
 -- url     : https://prove2.me/theorems/c01e7eec-8a49-4b89-9f5d-63d2daa99072
 -- title:

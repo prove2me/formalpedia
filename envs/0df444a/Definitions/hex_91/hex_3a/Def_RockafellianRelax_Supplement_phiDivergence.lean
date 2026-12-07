@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_91.hex_3a.Def_RockafellianRelax_Supplement_phiDivergence
 -- name    : RockafellianRelax_Supplement_phiDivergence
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T03:13:21.475477+00:00
 -- url     : https://prove2.me/theorems/913a484d-2661-44f7-97cb-d4b1e78c82af
 -- title:

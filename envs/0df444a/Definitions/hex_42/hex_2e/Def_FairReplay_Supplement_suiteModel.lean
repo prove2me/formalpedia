@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_42.hex_2e.Def_FairReplay_Supplement_suiteModel
 -- name    : FairReplay_Supplement_suiteModel
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T13:46:28.549777+00:00
 -- url     : https://prove2.me/theorems/422e9286-316b-48e1-b4ec-548cded1ce84
 -- title:

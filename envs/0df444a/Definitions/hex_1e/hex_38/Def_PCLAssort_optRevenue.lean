@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1e.hex_38.Def_PCLAssort_optRevenue
 -- name    : PCLAssort_optRevenue
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:21:52.900532+00:00
 -- url     : https://prove2.me/theorems/1e383eb2-51f4-4768-a754-e2a2245eba34
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bd.hex_8f.Def_SingleOrSample_IsSafe
 -- name    : SingleOrSample_IsSafe
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:48:19.903498+00:00
 -- url     : https://prove2.me/theorems/bd8f4a83-2708-4482-b88a-9576fc9081cc
 -- title:

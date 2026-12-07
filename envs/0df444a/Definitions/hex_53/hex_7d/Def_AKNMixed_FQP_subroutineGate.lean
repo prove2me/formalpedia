@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_53.hex_7d.Def_AKNMixed_FQP_subroutineGate
 -- name    : AKNMixed_FQP_subroutineGate
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T03:15:48.147387+00:00
 -- url     : https://prove2.me/theorems/537db34c-b32b-4465-bea7-02f800baa9d2
 -- title:

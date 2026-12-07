@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7c.hex_6f.Thm_PPSLattice_Supplement_theorem_A_11
 -- name    : PPSLattice.Supplement.theorem_A_11
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-18T09:23:10.911226+00:00
 -- url     : https://prove2.me/theorems/7c6fb468-f4a9-4c9f-8763-05e4df2e2a35
 -- title:

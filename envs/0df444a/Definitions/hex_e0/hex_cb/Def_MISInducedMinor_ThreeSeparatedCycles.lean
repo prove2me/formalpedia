@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e0.hex_cb.Def_MISInducedMinor_ThreeSeparatedCycles
 -- name    : MISInducedMinor_ThreeSeparatedCycles
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:18:19.502105+00:00
 -- url     : https://prove2.me/theorems/e0cbbc95-6265-4e25-8dae-74f14ee1502f
 -- title:

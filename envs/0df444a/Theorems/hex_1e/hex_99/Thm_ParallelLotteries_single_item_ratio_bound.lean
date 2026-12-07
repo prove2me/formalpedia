@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1e.hex_99.Thm_ParallelLotteries_single_item_ratio_bound
 -- name    : ParallelLotteries.single_item_ratio_bound
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:36:47.325577+00:00
 -- url     : https://prove2.me/theorems/1e9901c8-1586-489d-aa3e-66f4e80fd858
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_c1.Thm_GlobalTheory_CompHS_exists_thickLift
 -- name    : GlobalTheory.CompHS.exists_thickLift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:24:46.175979+00:00
 -- url     : https://prove2.me/theorems/a2c1a984-b346-5fcc-ad66-9d016d3313b0

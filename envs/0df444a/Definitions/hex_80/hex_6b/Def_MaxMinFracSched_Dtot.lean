@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_80.hex_6b.Def_MaxMinFracSched_Dtot
 -- name    : MaxMinFracSched_Dtot
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:21:35.062833+00:00
 -- url     : https://prove2.me/theorems/806bbc8c-8150-438f-be80-1ab9c479e7e3
 -- title:

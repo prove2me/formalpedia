@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_de.hex_bd.Def_FewInnerTSP_Supplement_BitModel
 -- name    : FewInnerTSP_Supplement_BitModel
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:13:09.881293+00:00
 -- url     : https://prove2.me/theorems/debd840f-ed3c-4904-b53c-abe3ac24fa2e
 -- title:

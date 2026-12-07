@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_be.hex_cf.Def_OnlineDiscUniv_empMeas
 -- name    : OnlineDiscUniv_empMeas
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:12:09.548426+00:00
 -- url     : https://prove2.me/theorems/becf522f-b323-4679-95a1-6427ac141627
 -- title:

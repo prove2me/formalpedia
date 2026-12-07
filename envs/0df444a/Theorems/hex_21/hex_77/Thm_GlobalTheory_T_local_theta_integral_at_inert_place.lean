@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_77.Thm_GlobalTheory_T_local_theta_integral_at_inert_place
 -- name    : GlobalTheory.T.local_theta_integral_at_inert_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:21:04.075492+00:00
 -- url     : https://prove2.me/theorems/21776e0e-e1ea-52e0-bed6-39311ccdfa38

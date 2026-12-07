@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a6.hex_8b.Def_ManipPotential_Supplement_borda
 -- name    : ManipPotential_Supplement_borda
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:58:52.24912+00:00
 -- url     : https://prove2.me/theorems/a68b1135-4153-4a9c-b3a1-a3680ae0c384
 -- title:

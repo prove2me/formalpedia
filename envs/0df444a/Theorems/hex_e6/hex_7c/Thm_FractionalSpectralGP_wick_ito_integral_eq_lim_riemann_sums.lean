@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e6.hex_7c.Thm_FractionalSpectralGP_wick_ito_integral_eq_lim_riemann_sums
 -- name    : FractionalSpectralGP.wick_ito_integral_eq_lim_riemann_sums
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:31:25.450035+00:00
 -- url     : https://prove2.me/theorems/e67cb253-e4f9-4260-9629-d9d2cd69b7e6
 -- title:

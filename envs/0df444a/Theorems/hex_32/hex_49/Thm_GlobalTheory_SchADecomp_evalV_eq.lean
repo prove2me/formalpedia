@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_49.Thm_GlobalTheory_SchADecomp_evalV_eq
 -- name    : GlobalTheory.SchADecomp.evalV_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:58:33.355676+00:00
 -- url     : https://prove2.me/theorems/32498186-2d3b-5e17-8366-0c2ba7354bf8

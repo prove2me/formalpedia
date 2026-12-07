@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_62.Thm_GlobalTheory_DegCmp_isIntDeg_of_bounded
 -- name    : GlobalTheory.DegCmp.isIntDeg_of_bounded
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:28:03.073588+00:00
 -- url     : https://prove2.me/theorems/b762e2f0-319c-57f5-acf7-594b413891cb

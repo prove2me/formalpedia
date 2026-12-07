@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1f.hex_19.Thm_OverbookBL_theorem_2_steps
 -- name    : OverbookBL.theorem_2_steps
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:55:54.069704+00:00
 -- url     : https://prove2.me/theorems/1f1946db-3953-4811-85c6-9976c8d0fae9
 -- title:

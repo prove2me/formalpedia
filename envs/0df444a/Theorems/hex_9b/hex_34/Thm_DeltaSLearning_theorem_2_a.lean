@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9b.hex_34.Thm_DeltaSLearning_theorem_2_a
 -- name    : DeltaSLearning.theorem_2_a
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:08:19.854931+00:00
 -- url     : https://prove2.me/theorems/9b3406e9-efac-43f0-9127-184c5842d279
 -- title:

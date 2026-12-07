@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_35.hex_bb.Def_ShorAdditivityEquiv_minOutputEntropy
 -- name    : ShorAdditivityEquiv_minOutputEntropy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:28:31.646139+00:00
 -- url     : https://prove2.me/theorems/35bb1e02-9305-4a45-8203-14345df4d231
 -- title:

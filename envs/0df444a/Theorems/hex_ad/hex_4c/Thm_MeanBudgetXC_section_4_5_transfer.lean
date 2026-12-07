@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ad.hex_4c.Thm_MeanBudgetXC_section_4_5_transfer
 -- name    : MeanBudgetXC.section_4_5_transfer
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:44:04.09873+00:00
 -- url     : https://prove2.me/theorems/ad4cb26b-d3fc-4ab8-ab7a-02e34215f036
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_83.hex_14.Def_RhoArbitrage_IsRiskFunctional
 -- name    : RhoArbitrage_IsRiskFunctional
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T04:24:47.27731+00:00
 -- url     : https://prove2.me/theorems/8314166a-fc54-4672-8ad6-6507416d3ecc
 -- title:

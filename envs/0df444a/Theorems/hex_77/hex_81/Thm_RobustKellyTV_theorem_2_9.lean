@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_77.hex_81.Thm_RobustKellyTV_theorem_2_9
 -- name    : RobustKellyTV.theorem_2_9
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:34:18.129203+00:00
 -- url     : https://prove2.me/theorems/77816150-294e-4d70-bc44-3b3c4f57eff8
 -- title:

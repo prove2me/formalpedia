@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_db.hex_96.Def_OnlineCAP_IsBottomless
 -- name    : OnlineCAP_IsBottomless
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:23:40.85325+00:00
 -- url     : https://prove2.me/theorems/db968c3b-edd2-48c3-8081-3ddd68cb8478
 -- title:

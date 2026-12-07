@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_9f.Thm_GlobalTheory_ThetaDecay_DHMem_hasDerivAt_pureA
 -- name    : GlobalTheory.ThetaDecay.DHMem.hasDerivAt_pureA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:14:20.983905+00:00
 -- url     : https://prove2.me/theorems/589feb56-9c3a-52da-acc9-7b7b5b1ff791

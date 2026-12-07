@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_3e.Thm_GlobalTheory_continuousMultilinear_norm_le_basis_sum
 -- name    : GlobalTheory.continuousMultilinear_norm_le_basis_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:24:49.424531+00:00
 -- url     : https://prove2.me/theorems/343e3515-57aa-58b6-bd07-7c6760fec7ae

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_5d.Thm_GlobalTheory_T_haar_scaling_linear_equiv_unit
 -- name    : GlobalTheory.T.haar_scaling_linear_equiv_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:06:08.593192+00:00
 -- url     : https://prove2.me/theorems/f65d347e-19b9-52ee-831f-7305439a8a42

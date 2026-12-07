@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_4d.Thm_GlobalTheory_ArchUniq_Coord_lift_coordI
 -- name    : GlobalTheory.ArchUniq.Coord.lift_coordI
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:38:27.30769+00:00
 -- url     : https://prove2.me/theorems/994d6a7d-034c-52f8-a5e9-9244aa1d4f0e

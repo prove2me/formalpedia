@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_10.Thm_PositivityTheory_Member_ZakTransform_L_exists_one
 -- name    : PositivityTheory.Member.ZakTransform.L_exists_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:20:06.034465+00:00
 -- url     : https://prove2.me/theorems/fe10f4bb-cb01-5abb-a217-a320c150de04

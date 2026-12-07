@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1f.hex_33.Thm_TwoBoxMemory_eq_B19
 -- name    : TwoBoxMemory.eq_B19
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:36:49.744397+00:00
 -- url     : https://prove2.me/theorems/1f33dddc-c521-46e5-ba22-d85df268d272
 -- title:

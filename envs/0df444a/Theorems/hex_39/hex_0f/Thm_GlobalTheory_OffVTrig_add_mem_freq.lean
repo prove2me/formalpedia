@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_0f.Thm_GlobalTheory_OffVTrig_add_mem_freq
 -- name    : GlobalTheory.OffVTrig.add_mem_freq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:52:45.819898+00:00
 -- url     : https://prove2.me/theorems/390f999e-2819-5dc7-842b-6dbfa2bd247e

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0d.hex_51.Def_OWFLocalDesc_InInterval
 -- name    : OWFLocalDesc_InInterval
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:42:28.82866+00:00
 -- url     : https://prove2.me/theorems/0d514441-4e43-485c-b45b-67cfd0ad18a0
 -- title:

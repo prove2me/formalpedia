@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_66.hex_d2.Thm_WildeQIT_AFW_condEntropy_abs_saturation
 -- name    : WildeQIT.AFW.condEntropy_abs_saturation
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T18:36:23.336434+00:00
 -- url     : https://prove2.me/theorems/66d27ddf-7fb2-4096-aca9-6a298aa7a74b
 -- title:

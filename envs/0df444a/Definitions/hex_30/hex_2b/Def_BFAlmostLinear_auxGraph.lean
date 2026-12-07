@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_30.hex_2b.Def_BFAlmostLinear_auxGraph
 -- name    : BFAlmostLinear_auxGraph
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:40:28.868108+00:00
 -- url     : https://prove2.me/theorems/302b9021-c224-4877-9290-84c0fc3683da
 -- title:

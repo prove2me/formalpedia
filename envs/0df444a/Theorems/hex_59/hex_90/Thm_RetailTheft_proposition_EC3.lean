@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_59.hex_90.Thm_RetailTheft_proposition_EC3
 -- name    : RetailTheft.proposition_EC3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:14:08.235977+00:00
 -- url     : https://prove2.me/theorems/5990e78c-a521-4fde-bb51-42e67e3de241
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_98.hex_c9.Def_TransvectionMixing_dS
 -- name    : TransvectionMixing_dS
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:19:20.856451+00:00
 -- url     : https://prove2.me/theorems/98c974c0-20d0-4e7b-8ca6-6f436419f7ec
 -- title:

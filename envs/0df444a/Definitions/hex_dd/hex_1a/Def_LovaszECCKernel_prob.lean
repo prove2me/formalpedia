@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_dd.hex_1a.Def_LovaszECCKernel_prob
 -- name    : LovaszECCKernel_prob
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:55:55.986904+00:00
 -- url     : https://prove2.me/theorems/dd1a71d7-b390-4dc7-b0a8-db8768305b7b
 -- title:

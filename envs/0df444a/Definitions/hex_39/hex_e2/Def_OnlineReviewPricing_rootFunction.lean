@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_39.hex_e2.Def_OnlineReviewPricing_rootFunction
 -- name    : OnlineReviewPricing_rootFunction
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T04:26:52.699961+00:00
 -- url     : https://prove2.me/theorems/39e294a8-064d-4487-8573-53baa32d2fbd
 -- title:

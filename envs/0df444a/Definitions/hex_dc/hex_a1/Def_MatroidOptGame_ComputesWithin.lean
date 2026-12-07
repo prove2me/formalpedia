@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_dc.hex_a1.Def_MatroidOptGame_ComputesWithin
 -- name    : MatroidOptGame_ComputesWithin
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:50:48.187001+00:00
 -- url     : https://prove2.me/theorems/dca1f429-ae8f-43e7-90a9-43e888a0b90b
 -- title:

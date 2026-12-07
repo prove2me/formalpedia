@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_f4.Thm_PositivityTheory_Rg_BcB_F_Eig_InertBorelEigenvalueBounds_isBorelU_of_uni
 -- name    : PositivityTheory.Rg.BcB.F.Eig.InertBorelEigenvalueBounds.isBorelU_of_uni
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:32:32.386966+00:00
 -- url     : https://prove2.me/theorems/f1f44565-4812-5a9f-9ecd-1a1af256d067

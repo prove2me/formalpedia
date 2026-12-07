@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b9.hex_5d.Def_SecondBestBT_Supplement_normResidual
 -- name    : SecondBestBT_Supplement_normResidual
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:36:16.586461+00:00
 -- url     : https://prove2.me/theorems/b95d2ea7-927b-449f-9e19-0f1d7a094cbf
 -- title:

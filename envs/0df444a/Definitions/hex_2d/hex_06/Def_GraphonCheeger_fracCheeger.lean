@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2d.hex_06.Def_GraphonCheeger_fracCheeger
 -- name    : GraphonCheeger_fracCheeger
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T04:39:55.603099+00:00
 -- url     : https://prove2.me/theorems/2d069ecc-e818-4c80-af8b-a4d9c0d71225
 -- title:

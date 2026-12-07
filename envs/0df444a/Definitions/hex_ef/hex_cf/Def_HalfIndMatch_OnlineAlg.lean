@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ef.hex_cf.Def_HalfIndMatch_OnlineAlg
 -- name    : HalfIndMatch_OnlineAlg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:12:05.649848+00:00
 -- url     : https://prove2.me/theorems/efcf6da4-af0a-46c0-b9bb-ac2853ecb0c0
 -- title:

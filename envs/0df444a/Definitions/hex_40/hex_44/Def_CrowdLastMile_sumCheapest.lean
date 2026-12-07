@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_40.hex_44.Def_CrowdLastMile_sumCheapest
 -- name    : CrowdLastMile_sumCheapest
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T20:21:41.596952+00:00
 -- url     : https://prove2.me/theorems/4044d86e-cc2d-4d0f-9b78-f5da0603d0a3
 -- title:

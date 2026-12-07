@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_27.hex_0c.Thm_AvoidPlast_theorem_5_14
 -- name    : AvoidPlast.theorem_5_14
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:51:00.743227+00:00
 -- url     : https://prove2.me/theorems/270c427b-a9f5-40f6-8c2d-7c7244ba0539
 -- title:

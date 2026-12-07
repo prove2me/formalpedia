@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_dc.Thm_GlobalTheory_UnitaryEntriesCompact_exists_compact_of_entries
 -- name    : GlobalTheory.UnitaryEntriesCompact.exists_compact_of_entries
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:20:33.885128+00:00
 -- url     : https://prove2.me/theorems/20dc9832-4623-5142-8ba4-402be046ac38

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_25.Thm_GlobalTheory_ConstAffineLine_spMap_section
 -- name    : GlobalTheory.ConstAffineLine.spMap_section
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T18:55:02.673476+00:00
 -- url     : https://prove2.me/theorems/9125800c-2396-564f-8d4a-729f85623273

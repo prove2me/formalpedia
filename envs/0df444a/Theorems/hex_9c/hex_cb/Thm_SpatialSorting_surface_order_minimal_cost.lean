@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9c.hex_cb.Thm_SpatialSorting_surface_order_minimal_cost
 -- name    : SpatialSorting.surface_order_minimal_cost
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:45:59.059251+00:00
 -- url     : https://prove2.me/theorems/9ccba529-60ac-47ad-ab65-8bda045a05f5
 -- title:

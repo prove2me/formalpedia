@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_dd.Thm_GlobalTheory_ArchPure_fibre
 -- name    : GlobalTheory.ArchPure.fibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:25:46.292924+00:00
 -- url     : https://prove2.me/theorems/96dd4447-8a80-5525-af6d-33d1d21309eb

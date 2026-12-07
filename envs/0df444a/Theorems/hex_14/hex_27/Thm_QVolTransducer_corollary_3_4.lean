@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_14.hex_27.Thm_QVolTransducer_corollary_3_4
 -- name    : QVolTransducer.corollary_3_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:24:42.578468+00:00
 -- url     : https://prove2.me/theorems/142786af-8b8f-4216-b1b3-989f4193926d
 -- title:

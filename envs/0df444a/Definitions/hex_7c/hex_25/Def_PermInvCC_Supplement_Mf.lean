@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7c.hex_25.Def_PermInvCC_Supplement_Mf
 -- name    : PermInvCC_Supplement_Mf
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:53:33.268181+00:00
 -- url     : https://prove2.me/theorems/7c25dee6-9225-411f-8256-3f3860f6e498
 -- title:

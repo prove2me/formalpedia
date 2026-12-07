@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_94.hex_a4.Thm_FlowLatRound_proposition_C_7
 -- name    : FlowLatRound.proposition_C_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:58:33.378198+00:00
 -- url     : https://prove2.me/theorems/94a4669b-e9d7-420c-bf0b-bacf4d3b638a
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1e.hex_b6.Def_PolyEulerFlow_compiledField
 -- name    : PolyEulerFlow_compiledField
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:19:20.873613+00:00
 -- url     : https://prove2.me/theorems/1eb637e0-ef5b-40c8-ac6e-db328decde23
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cb.hex_e5.Def_StochDepartSec_bivariate
 -- name    : StochDepartSec_bivariate
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:57:55.159661+00:00
 -- url     : https://prove2.me/theorems/cbe5368b-19bb-48cc-baaf-6bebc6d697d8
 -- title:

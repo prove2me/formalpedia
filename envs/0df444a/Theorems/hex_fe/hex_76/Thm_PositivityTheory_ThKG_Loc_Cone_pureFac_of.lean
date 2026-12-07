@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_76.Thm_PositivityTheory_ThKG_Loc_Cone_pureFac_of
 -- name    : PositivityTheory.ThKG.Loc.Cone.pureFac_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:40:35.419166+00:00
 -- url     : https://prove2.me/theorems/fe765286-e50b-5164-89fa-80daea53f984

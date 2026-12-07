@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_97.hex_23.Def_PrivPCP_HasPrivatePCP
 -- name    : PrivPCP_HasPrivatePCP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T21:46:04.553488+00:00
 -- url     : https://prove2.me/theorems/9723b744-0209-428c-b58a-3ddf85194f89
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4f.hex_e4.Def_XOSMax_IsKXOS
 -- name    : XOSMax_IsKXOS
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:24:20.522021+00:00
 -- url     : https://prove2.me/theorems/4fe42e84-c087-4d36-b70a-157c4c798996
 -- title:

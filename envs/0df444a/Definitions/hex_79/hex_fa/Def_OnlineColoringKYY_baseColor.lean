@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_79.hex_fa.Def_OnlineColoringKYY_baseColor
 -- name    : OnlineColoringKYY_baseColor
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:27:45.581031+00:00
 -- url     : https://prove2.me/theorems/79faa065-15df-4f3a-8d20-0de1d54260e0
 -- title:

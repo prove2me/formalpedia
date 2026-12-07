@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_b5.Thm_Gp91_GlobalTheory_T_isometric_bessel_compare
 -- name    : Gp91.GlobalTheory.T.isometric_bessel_compare
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:50:00.567811+00:00
 -- url     : https://prove2.me/theorems/ebb5547a-ab54-5b74-a61f-64aadb6fd2d8

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8c.hex_46.Thm_CoCoNet_lemma_3
 -- name    : CoCoNet.lemma_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:28:57.982385+00:00
 -- url     : https://prove2.me/theorems/8c469bf1-a9e6-4fc8-8d86-a4c75960e343
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_29.hex_f3.Def_BauerleRiederMDP_FiniteHorizon_IsUpperBoundingFunction
 -- name    : BauerleRiederMDP_FiniteHorizon_IsUpperBoundingFunction
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:23:11.919953+00:00
 -- url     : https://prove2.me/theorems/29f3b1b8-cbde-4f58-beed-6dfa73a0692d
 -- title:

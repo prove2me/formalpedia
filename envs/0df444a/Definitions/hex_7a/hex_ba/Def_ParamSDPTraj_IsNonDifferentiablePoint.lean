@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7a.hex_ba.Def_ParamSDPTraj_IsNonDifferentiablePoint
 -- name    : ParamSDPTraj_IsNonDifferentiablePoint
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:14:59.170427+00:00
 -- url     : https://prove2.me/theorems/7abae5e2-0322-4229-84aa-869506bb3459
 -- title:

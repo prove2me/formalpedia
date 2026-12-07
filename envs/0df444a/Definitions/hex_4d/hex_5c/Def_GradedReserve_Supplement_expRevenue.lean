@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4d.hex_5c.Def_GradedReserve_Supplement_expRevenue
 -- name    : GradedReserve_Supplement_expRevenue
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:37:51.107887+00:00
 -- url     : https://prove2.me/theorems/4d5c5b1d-a0b4-4729-8463-2839b5da3cbf
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_1d.Thm_GlobalTheory_LoopVol_act_sgn_mem
 -- name    : GlobalTheory.LoopVol.act_sgn_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:11:46.860591+00:00
 -- url     : https://prove2.me/theorems/a81d4f69-e46f-5844-83de-6685be0eb98f

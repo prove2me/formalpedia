@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_53.hex_8a.Def_GroupIsoPoly_Supplement_encFlagData
 -- name    : GroupIsoPoly_Supplement_encFlagData
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T13:25:35.529653+00:00
 -- url     : https://prove2.me/theorems/538abe5f-32c3-4ff5-9176-628a16bcb73f
 -- title:

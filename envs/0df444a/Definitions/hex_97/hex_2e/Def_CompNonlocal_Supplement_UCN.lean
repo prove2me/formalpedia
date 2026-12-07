@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_97.hex_2e.Def_CompNonlocal_Supplement_UCN
 -- name    : CompNonlocal_Supplement_UCN
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:08:43.862631+00:00
 -- url     : https://prove2.me/theorems/972eea32-14ac-456a-9307-358392dfa0fb
 -- title:

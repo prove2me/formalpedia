@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f0.hex_06.Def_QStateSearch_Supplement_bitAt
 -- name    : QStateSearch_Supplement_bitAt
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:06:04.547301+00:00
 -- url     : https://prove2.me/theorems/f0060e4c-a320-4ac9-922b-c0c241ae5c2a
 -- title:

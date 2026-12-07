@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7a.hex_33.Def_SingleFactorPricing_LogBound_tightPrice
 -- name    : SingleFactorPricing_LogBound_tightPrice
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:15:02.602525+00:00
 -- url     : https://prove2.me/theorems/7a334554-c93f-4ae1-bb6c-d6aac5f72f11
 -- title:

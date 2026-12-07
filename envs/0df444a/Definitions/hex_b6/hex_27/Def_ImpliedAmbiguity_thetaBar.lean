@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b6.hex_27.Def_ImpliedAmbiguity_thetaBar
 -- name    : ImpliedAmbiguity_thetaBar
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:05:05.396108+00:00
 -- url     : https://prove2.me/theorems/b627e379-3a7d-4a19-8c6e-c48d07b39bca
 -- title:

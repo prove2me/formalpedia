@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2e.hex_e1.Def_DDNNFNeg_condFrac
 -- name    : DDNNFNeg_condFrac
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:18:11.417923+00:00
 -- url     : https://prove2.me/theorems/2ee1df51-e197-43a1-8709-42f822e402ad
 -- title:

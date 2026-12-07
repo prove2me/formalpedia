@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a9.hex_fc.Def_ResAllocGaps_muBeta
 -- name    : ResAllocGaps_muBeta
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:29:33.360082+00:00
 -- url     : https://prove2.me/theorems/a9fc065f-34c3-4471-92e8-67824a1debf2
 -- title:

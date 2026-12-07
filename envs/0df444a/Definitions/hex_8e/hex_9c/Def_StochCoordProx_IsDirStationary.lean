@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8e.hex_9c.Def_StochCoordProx_IsDirStationary
 -- name    : StochCoordProx_IsDirStationary
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:32:50.378488+00:00
 -- url     : https://prove2.me/theorems/8e9c355c-15fc-496c-9368-4179f9e74eb1
 -- title:

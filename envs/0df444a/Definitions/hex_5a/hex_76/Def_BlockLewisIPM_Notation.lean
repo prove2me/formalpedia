@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5a.hex_76.Def_BlockLewisIPM_Notation
 -- name    : BlockLewisIPM_Notation
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:46:12.516081+00:00
 -- url     : https://prove2.me/theorems/5a7637a2-69d9-4379-b584-cdbbe52bf648
 -- title:

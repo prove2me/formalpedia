@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_19.Thm_GlobalTheory_finsum_finprod_local_sums_expand
 -- name    : GlobalTheory.finsum_finprod_local_sums_expand
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:22:10.215762+00:00
 -- url     : https://prove2.me/theorems/ec196251-e6cf-549f-9f8f-dafd238d8d8a

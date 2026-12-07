@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_42.hex_bd.Def_DecodablePOMDP_Grid
 -- name    : DecodablePOMDP_Grid
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:22:54.131053+00:00
 -- url     : https://prove2.me/theorems/42bdef80-c8f4-4e81-bd52-c88147ceb404
 -- title:

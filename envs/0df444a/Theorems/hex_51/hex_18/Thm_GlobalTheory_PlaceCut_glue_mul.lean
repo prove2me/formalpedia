@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_18.Thm_GlobalTheory_PlaceCut_glue_mul
 -- name    : GlobalTheory.PlaceCut.glue_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:15:38.033261+00:00
 -- url     : https://prove2.me/theorems/5118c096-2e8e-5def-ac54-39122bc77545

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_19.hex_95.Def_MatchedUCLB_aQ
 -- name    : MatchedUCLB_aQ
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:28:24.988459+00:00
 -- url     : https://prove2.me/theorems/1995ae6d-f16a-4e95-a366-b2a25760bd70
 -- title:

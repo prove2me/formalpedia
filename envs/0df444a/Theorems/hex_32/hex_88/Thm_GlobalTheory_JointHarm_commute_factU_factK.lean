@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_88.Thm_GlobalTheory_JointHarm_commute_factU_factK
 -- name    : GlobalTheory.JointHarm.commute_factU_factK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:11:17.794104+00:00
 -- url     : https://prove2.me/theorems/328807b7-3b64-5e97-ab25-b70ccf7acedc

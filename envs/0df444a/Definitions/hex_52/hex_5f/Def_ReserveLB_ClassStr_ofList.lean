@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_52.hex_5f.Def_ReserveLB_ClassStr_ofList
 -- name    : ReserveLB_ClassStr_ofList
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:30:02.148068+00:00
 -- url     : https://prove2.me/theorems/525f1a34-4f7a-435e-84cc-4905df0bba99
 -- title:

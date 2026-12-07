@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_07.Thm_P2M_period_ring_base_BaseC_ainf___1b57c9a1be74
 -- name    : P2M_period_ring_base_BaseC_ainf___1b57c9a1be74
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:11:40.412026+00:00
 -- url     : https://prove2.me/theorems/8f07fd0a-ddd5-5237-bd05-b1d22b527189

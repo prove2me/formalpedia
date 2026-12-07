@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a3.hex_3e.Def_QuasiStrictNE_Supplement_QSNEExistsZS
 -- name    : QuasiStrictNE_Supplement_QSNEExistsZS
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:43:39.411193+00:00
 -- url     : https://prove2.me/theorems/a33e6646-3689-4869-bfa0-f3129731166f
 -- title:

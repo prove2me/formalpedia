@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_78.hex_b3.Thm_RollingProbeQN_Convex_theorem_3_1
 -- name    : RollingProbeQN.Convex.theorem_3_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:30:44.02096+00:00
 -- url     : https://prove2.me/theorems/78b3944e-3c53-4cea-927f-958e1e0e13d7
 -- title:

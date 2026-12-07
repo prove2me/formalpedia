@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_57.hex_00.Def_DynOracleConn_Supplement_Exec
 -- name    : DynOracleConn_Supplement_Exec
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T22:46:18.548567+00:00
 -- url     : https://prove2.me/theorems/5700648d-5066-4e8f-bbdd-cad3483c5ee3
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5d.hex_ba.Def_FirstOrderFG_Alg2_maxOn
 -- name    : FirstOrderFG_Alg2_maxOn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:53:32.797074+00:00
 -- url     : https://prove2.me/theorems/5dba7284-f649-4aca-b478-22c42c481342
 -- title:

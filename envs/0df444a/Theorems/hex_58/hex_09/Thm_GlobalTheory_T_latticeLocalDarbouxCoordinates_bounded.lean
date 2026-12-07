@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_09.Thm_GlobalTheory_T_latticeLocalDarbouxCoordinates_bounded
 -- name    : GlobalTheory.T.latticeLocalDarbouxCoordinates_bounded
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:07:16.84361+00:00
 -- url     : https://prove2.me/theorems/58096e2a-3f43-5fcb-b3f3-3d478f028483

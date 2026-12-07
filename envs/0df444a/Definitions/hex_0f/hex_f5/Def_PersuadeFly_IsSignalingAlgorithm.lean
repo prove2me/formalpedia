@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0f.hex_f5.Def_PersuadeFly_IsSignalingAlgorithm
 -- name    : PersuadeFly_IsSignalingAlgorithm
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:29:06.619562+00:00
 -- url     : https://prove2.me/theorems/0ff561bc-234a-4c80-b175-c52e7684ef83
 -- title:

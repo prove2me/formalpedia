@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e5.hex_d8.Thm_PathRecording_claim_5_4
 -- name    : PathRecording.claim_5_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T08:09:21.649562+00:00
 -- url     : https://prove2.me/theorems/e5d844c6-8d72-4f05-a1b8-d26405926d58
 -- title:

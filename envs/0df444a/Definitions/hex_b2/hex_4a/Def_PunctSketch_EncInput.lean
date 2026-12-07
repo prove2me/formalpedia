@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b2.hex_4a.Def_PunctSketch_EncInput
 -- name    : PunctSketch_EncInput
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:42:21.102206+00:00
 -- url     : https://prove2.me/theorems/b24adba8-de18-465b-bf5f-0566dbf83877
 -- title:

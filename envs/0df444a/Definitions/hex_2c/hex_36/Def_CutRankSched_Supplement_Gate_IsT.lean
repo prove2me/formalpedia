@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2c.hex_36.Def_CutRankSched_Supplement_Gate_IsT
 -- name    : CutRankSched_Supplement_Gate_IsT
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:41:27.705057+00:00
 -- url     : https://prove2.me/theorems/2c363771-c5b3-4e10-a6f2-3b67983b37de
 -- title:

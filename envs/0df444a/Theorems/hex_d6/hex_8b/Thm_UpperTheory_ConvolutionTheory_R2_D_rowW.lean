@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_8b.Thm_UpperTheory_ConvolutionTheory_R2_D_rowW
 -- name    : UpperTheory.ConvolutionTheory.R2.D.rowW
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:36:53.735338+00:00
 -- url     : https://prove2.me/theorems/d68b6587-b13b-57d2-b782-1ca54c6b5dfd

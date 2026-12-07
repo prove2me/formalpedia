@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_46.Thm_GlobalTheory_ArchSch_OrthPlane_inner_left
 -- name    : GlobalTheory.ArchSch.OrthPlane.inner_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:22:14.551261+00:00
 -- url     : https://prove2.me/theorems/9446c8ea-c036-5e47-91a7-30858feccd6e

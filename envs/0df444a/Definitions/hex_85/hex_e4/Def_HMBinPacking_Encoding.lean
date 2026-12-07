@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_85.hex_e4.Def_HMBinPacking_Encoding
 -- name    : HMBinPacking_Encoding
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T23:59:15.44154+00:00
 -- url     : https://prove2.me/theorems/85e406ee-2954-4c1c-a55d-9d017f3ac98e
 -- title:

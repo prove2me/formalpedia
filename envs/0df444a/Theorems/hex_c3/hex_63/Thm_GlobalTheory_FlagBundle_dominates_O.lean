@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_63.Thm_GlobalTheory_FlagBundle_dominates_O
 -- name    : GlobalTheory.FlagBundle.dominates_O
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T21:06:52.619026+00:00
 -- url     : https://prove2.me/theorems/c36366ed-5b31-595d-b6c1-93782afce342

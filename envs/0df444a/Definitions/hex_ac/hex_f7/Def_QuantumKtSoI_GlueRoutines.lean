@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ac.hex_f7.Def_QuantumKtSoI_GlueRoutines
 -- name    : QuantumKtSoI_GlueRoutines
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T08:34:37.815051+00:00
 -- url     : https://prove2.me/theorems/acf7d6c8-056b-4dba-af3b-44bd099dae33
 -- title:

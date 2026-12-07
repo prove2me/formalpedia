@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e4.hex_07.Thm_CombOpt_MatroidIntersection_weak_duality
 -- name    : CombOpt.MatroidIntersection.weak_duality
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:08:15.430846+00:00
 -- url     : https://prove2.me/theorems/e4072efa-fd56-4793-9a01-f2013cd1b61d
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_03.Thm_GlobalTheory_T_exists_mixedSpace_dual_vector_traceForm
 -- name    : GlobalTheory.T.exists_mixedSpace_dual_vector_traceForm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:06:21.3579+00:00
 -- url     : https://prove2.me/theorems/71034e5f-7b84-5af9-8915-92fac62b4164

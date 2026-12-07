@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_60.hex_44.Def_GhostPenalty_kappa
 -- name    : GhostPenalty_kappa
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:35:10.918993+00:00
 -- url     : https://prove2.me/theorems/60445570-73b4-45fe-91b9-538f4200e815
 -- title:

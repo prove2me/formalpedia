@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ba.hex_74.Thm_CompetitionComplexity_proposition_4
 -- name    : CompetitionComplexity.proposition_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:29:10.664345+00:00
 -- url     : https://prove2.me/theorems/ba740bcf-b175-42f3-8fa9-3316385b2254
 -- title:

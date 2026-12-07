@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ac.hex_53.Thm_MayersQKD_rhoX_entry
 -- name    : MayersQKD.rhoX_entry
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:43:50.966806+00:00
 -- url     : https://prove2.me/theorems/ac535bdd-5aca-4977-9d05-7e49c6dbcc6e
 -- title:

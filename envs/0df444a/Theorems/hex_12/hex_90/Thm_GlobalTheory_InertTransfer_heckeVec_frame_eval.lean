@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_90.Thm_GlobalTheory_InertTransfer_heckeVec_frame_eval
 -- name    : GlobalTheory.InertTransfer.heckeVec_frame_eval
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:41:58.965748+00:00
 -- url     : https://prove2.me/theorems/12909bb0-5404-5234-a801-783dbb57ae21

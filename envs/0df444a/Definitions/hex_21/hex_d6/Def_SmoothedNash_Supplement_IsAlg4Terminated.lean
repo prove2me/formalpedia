@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_21.hex_d6.Def_SmoothedNash_Supplement_IsAlg4Terminated
 -- name    : SmoothedNash_Supplement_IsAlg4Terminated
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T23:06:29.799182+00:00
 -- url     : https://prove2.me/theorems/21d659bf-965e-473f-80a5-9f471e8b5466
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_be.hex_2e.Thm_ModFormPIR_lemma_12_40
 -- name    : ModFormPIR.lemma_12_40
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:03:07.590907+00:00
 -- url     : https://prove2.me/theorems/be2ec77d-41ad-4e88-aa28-c024e315312e
 -- title:

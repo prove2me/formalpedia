@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e1.hex_a1.Def_IntervalToDynamic_OnlineAlgorithm
 -- name    : IntervalToDynamic_OnlineAlgorithm
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:19:46.470201+00:00
 -- url     : https://prove2.me/theorems/e1a16875-079d-4c38-8690-35db74da79c7
 -- title:

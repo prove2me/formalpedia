@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_46.hex_be.Def_ConstrSOSP_MCode
 -- name    : ConstrSOSP_MCode
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:57:54.153297+00:00
 -- url     : https://prove2.me/theorems/46be45e7-0560-4b03-a61e-141b53eabdac
 -- title:

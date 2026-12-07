@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_d8.Thm_UpperTheory_ConvolutionTheory_R2_M_detK
 -- name    : UpperTheory.ConvolutionTheory.R2.M.detK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:36:23.781028+00:00
 -- url     : https://prove2.me/theorems/c1d8918a-7e25-5039-9162-0a61c3baeb41

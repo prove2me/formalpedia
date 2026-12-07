@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_10.hex_da.Def_SpikyCVP_gStable
 -- name    : SpikyCVP_gStable
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T04:38:19.902256+00:00
 -- url     : https://prove2.me/theorems/10dab318-1f8c-42e0-b321-ac2f21210555
 -- title:

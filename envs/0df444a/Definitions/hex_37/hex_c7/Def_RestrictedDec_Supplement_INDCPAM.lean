@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_37.hex_c7.Def_RestrictedDec_Supplement_INDCPAM
 -- name    : RestrictedDec_Supplement_INDCPAM
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T13:23:25.560194+00:00
 -- url     : https://prove2.me/theorems/37c7164a-ddb7-4ecc-a327-5a708080f532
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8f.hex_1e.Thm_ZeroOneSimplex_lemma_6
 -- name    : ZeroOneSimplex.lemma_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:51:46.530207+00:00
 -- url     : https://prove2.me/theorems/8f1ec9b3-9c96-4054-8d06-f5adde9a2a09
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_7f.Thm_GlobalTheory_T_toricValueHeightBound_of_denominatorsMeans
 -- name    : GlobalTheory.T.toricValueHeightBound_of_denominatorsMeans
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T23:09:13.133829+00:00
 -- url     : https://prove2.me/theorems/ca7f6bf9-c701-546e-b5c2-d3eac97a2c38

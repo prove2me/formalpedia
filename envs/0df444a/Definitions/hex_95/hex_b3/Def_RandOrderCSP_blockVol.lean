@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_95.hex_b3.Def_RandOrderCSP_blockVol
 -- name    : RandOrderCSP_blockVol
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:06:16.715206+00:00
 -- url     : https://prove2.me/theorems/95b3fa95-a3a8-4dd6-b9f1-3babb49ad48b
 -- title:

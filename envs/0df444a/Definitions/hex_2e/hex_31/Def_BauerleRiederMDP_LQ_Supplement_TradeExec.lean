@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2e.hex_31.Def_BauerleRiederMDP_LQ_Supplement_TradeExec
 -- name    : BauerleRiederMDP_LQ_Supplement_TradeExec
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-26T23:37:51.020165+00:00
 -- url     : https://prove2.me/theorems/2e31e875-3ce3-4c7a-918d-fe3e1ec3bb0d
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_05.hex_10.Def_TSDRiem_Lmin
 -- name    : TSDRiem_Lmin
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:25:45.992409+00:00
 -- url     : https://prove2.me/theorems/05108488-3dc5-4422-84c5-89706e0e1e08
 -- title:

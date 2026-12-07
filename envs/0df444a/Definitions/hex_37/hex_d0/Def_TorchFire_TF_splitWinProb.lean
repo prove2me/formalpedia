@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_37.hex_d0.Def_TorchFire_TF_splitWinProb
 -- name    : TorchFire_TF_splitWinProb
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T08:46:41.9673+00:00
 -- url     : https://prove2.me/theorems/37d06788-8388-4245-9ab6-b3a247abada1
 -- title:

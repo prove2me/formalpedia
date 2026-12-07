@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_99.hex_dd.Def_MatchedUCLB_gVec
 -- name    : MatchedUCLB_gVec
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:32:05.802769+00:00
 -- url     : https://prove2.me/theorems/99dd40f3-2c14-445f-adff-3e24bd67a33b
 -- title:

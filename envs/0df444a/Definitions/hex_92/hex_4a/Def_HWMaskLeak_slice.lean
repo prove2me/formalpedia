@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_92.hex_4a.Def_HWMaskLeak_slice
 -- name    : HWMaskLeak_slice
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:30:49.193454+00:00
 -- url     : https://prove2.me/theorems/924a8641-eb69-4951-8014-6488e1f7f3df
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6a.hex_d3.Def_BauerleRiederMDP_NoArbitrage_admissibleSet
 -- name    : BauerleRiederMDP_NoArbitrage_admissibleSet
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:24:34.303002+00:00
 -- url     : https://prove2.me/theorems/6ad3822f-96cc-4366-a41c-0f34fbe2b9b2
 -- title:

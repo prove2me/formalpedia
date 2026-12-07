@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5a.hex_b7.Def_BundleGerbeStable_Iso
 -- name    : BundleGerbeStable_Iso
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:44:55.259729+00:00
 -- url     : https://prove2.me/theorems/5ab7fbe1-5e33-4c89-a796-47fdcf1873d1
 -- title:

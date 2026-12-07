@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d4.hex_af.Thm_FullPathSCC_eq_A_10_verification
 -- name    : FullPathSCC.eq_A_10_verification
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:23:33.40731+00:00
 -- url     : https://prove2.me/theorems/d4af57f2-eae6-466a-b911-109fff02f921
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1f.hex_08.Def_SteinerCutDominants_IsSteinerCut
 -- name    : SteinerCutDominants_IsSteinerCut
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:14:20.273272+00:00
 -- url     : https://prove2.me/theorems/1f08dd54-43e5-4607-926b-b34357e3c814
 -- title:

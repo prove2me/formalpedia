@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4a.hex_8d.Thm_SinkhornHall_log_kappa_sinkhorn_le
 -- name    : SinkhornHall.log_kappa_sinkhorn_le
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:38:28.637549+00:00
 -- url     : https://prove2.me/theorems/4a8df223-fbb3-4dbc-a720-64fc3b232328
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e3.hex_25.Def_OmniThreshold_lp2Objective
 -- name    : OmniThreshold_lp2Objective
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:34:06.051368+00:00
 -- url     : https://prove2.me/theorems/e325bcc6-5abd-4113-b78a-7e0ee4b048cb
 -- title:

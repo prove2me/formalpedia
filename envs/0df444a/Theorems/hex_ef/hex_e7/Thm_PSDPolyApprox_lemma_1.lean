@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ef.hex_e7.Thm_PSDPolyApprox_lemma_1
 -- name    : PSDPolyApprox.lemma_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T07:52:44.421044+00:00
 -- url     : https://prove2.me/theorems/efe76455-3a27-4ed4-9b15-ea5f4f393b18
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4c.hex_c8.Def_BlockSSM_Tracker_IsLeastRankIdempotent
 -- name    : BlockSSM_Tracker_IsLeastRankIdempotent
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:27:26.495545+00:00
 -- url     : https://prove2.me/theorems/4cc8e080-730a-4866-9407-ef569fc911c5
 -- title:

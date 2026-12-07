@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_bd.Thm_GlobalTheory_TwistLinModel_placeModel_isometry_borel
 -- name    : GlobalTheory.TwistLinModel.placeModel_isometry_borel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:37:59.64738+00:00
 -- url     : https://prove2.me/theorems/dbbd17a5-bccd-5785-9b84-e0eba87caa9b

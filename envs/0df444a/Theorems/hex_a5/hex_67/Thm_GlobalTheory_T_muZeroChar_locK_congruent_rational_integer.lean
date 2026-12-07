@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_67.Thm_GlobalTheory_T_muZeroChar_locK_congruent_rational_integer
 -- name    : GlobalTheory.T.muZeroChar_locK_congruent_rational_integer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:08:26.137317+00:00
 -- url     : https://prove2.me/theorems/a56761a2-e684-5664-8cde-4e9ace834f9e

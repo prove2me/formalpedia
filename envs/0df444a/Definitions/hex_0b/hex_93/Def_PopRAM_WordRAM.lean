@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0b.hex_93.Def_PopRAM_WordRAM
 -- name    : PopRAM_WordRAM
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:22:12.525207+00:00
 -- url     : https://prove2.me/theorems/0b934887-b2ef-4555-a6e3-6d92e57e98e9
 -- title:

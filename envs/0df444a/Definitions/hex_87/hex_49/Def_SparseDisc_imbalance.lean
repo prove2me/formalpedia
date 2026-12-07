@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_87.hex_49.Def_SparseDisc_imbalance
 -- name    : SparseDisc_imbalance
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:52:29.115929+00:00
 -- url     : https://prove2.me/theorems/874965fe-1223-4ea7-ba65-67157938240e
 -- title:

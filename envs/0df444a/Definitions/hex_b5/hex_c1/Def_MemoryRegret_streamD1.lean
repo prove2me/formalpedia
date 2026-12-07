@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b5.hex_c1.Def_MemoryRegret_streamD1
 -- name    : MemoryRegret_streamD1
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:39:05.683103+00:00
 -- url     : https://prove2.me/theorems/b5c186f2-bbb5-425b-88b5-c9cfff7b1225
 -- title:

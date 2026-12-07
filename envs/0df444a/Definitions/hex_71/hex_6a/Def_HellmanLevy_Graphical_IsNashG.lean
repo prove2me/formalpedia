@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_71.hex_6a.Def_HellmanLevy_Graphical_IsNashG
 -- name    : HellmanLevy_Graphical_IsNashG
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:54:24.214058+00:00
 -- url     : https://prove2.me/theorems/716a980c-bcc2-41ff-a7c5-20550f1c813a
 -- title:

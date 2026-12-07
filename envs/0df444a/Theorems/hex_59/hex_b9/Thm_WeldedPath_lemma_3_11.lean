@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_59.hex_b9.Thm_WeldedPath_lemma_3_11
 -- name    : WeldedPath.lemma_3_11
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T06:19:40.52021+00:00
 -- url     : https://prove2.me/theorems/59b92bc1-e154-42c3-b34e-3a6e0d885a20
 -- title:

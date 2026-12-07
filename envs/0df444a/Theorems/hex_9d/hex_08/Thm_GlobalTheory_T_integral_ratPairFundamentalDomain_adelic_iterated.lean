@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_08.Thm_GlobalTheory_T_integral_ratPairFundamentalDomain_adelic_iterated
 -- name    : GlobalTheory.T.integral_ratPairFundamentalDomain_adelic_iterated
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:22:54.499285+00:00
 -- url     : https://prove2.me/theorems/9d08d022-4fb2-553e-8843-51503c4c93d7

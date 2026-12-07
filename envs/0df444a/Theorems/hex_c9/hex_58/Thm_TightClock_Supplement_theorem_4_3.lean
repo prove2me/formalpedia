@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c9.hex_58.Thm_TightClock_Supplement_theorem_4_3
 -- name    : TightClock.Supplement.theorem_4_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T18:24:05.526423+00:00
 -- url     : https://prove2.me/theorems/c958cfa3-782f-49a4-9395-e01e6aa54cea
 -- title:

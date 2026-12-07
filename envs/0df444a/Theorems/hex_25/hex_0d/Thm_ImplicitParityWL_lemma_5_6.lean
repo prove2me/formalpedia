@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_25.hex_0d.Thm_ImplicitParityWL_lemma_5_6
 -- name    : ImplicitParityWL.lemma_5_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:18:01.356008+00:00
 -- url     : https://prove2.me/theorems/250dd156-776e-4564-a149-25aad72c7c2e
 -- title:

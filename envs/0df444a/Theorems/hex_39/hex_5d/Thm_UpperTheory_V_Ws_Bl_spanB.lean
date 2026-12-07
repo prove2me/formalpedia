@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_5d.Thm_UpperTheory_V_Ws_Bl_spanB
 -- name    : UpperTheory.V.Ws.Bl.spanB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:38:51.532257+00:00
 -- url     : https://prove2.me/theorems/395d3db2-5644-5c34-9abd-6566f9b3d783

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_39.hex_88.Thm_SeededShannon_Supplement_theorem_3_6
 -- name    : SeededShannon.Supplement.theorem_3_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:43:41.860206+00:00
 -- url     : https://prove2.me/theorems/3988e102-7fd0-4dba-afb4-36b1c80b2b2b
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9a.hex_a8.Thm_ImpatientQPTAS_theorem_2_7
 -- name    : ImpatientQPTAS.theorem_2_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:59:36.19277+00:00
 -- url     : https://prove2.me/theorems/9aa8e276-fae7-44f0-af94-365f2d6894f2
 -- title:

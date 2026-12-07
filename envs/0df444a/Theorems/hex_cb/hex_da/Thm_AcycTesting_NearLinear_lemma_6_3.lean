@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_da.Thm_AcycTesting_NearLinear_lemma_6_3
 -- name    : AcycTesting.NearLinear.lemma_6_3
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T00:36:42.841247+00:00
 -- url     : https://prove2.me/theorems/cbdad11d-5e45-4a2d-ab5d-034e6c460765

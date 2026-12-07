@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3f.hex_ce.Thm_GenExactSched_lemma_9
 -- name    : GenExactSched.lemma_9
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:45:59.921913+00:00
 -- url     : https://prove2.me/theorems/3fcea74a-99d6-48a7-8521-491f1a533ad1
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_83.hex_9e.Def_BinaryQueryLB_QueriesInBox
 -- name    : BinaryQueryLB_QueriesInBox
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:45:26.947958+00:00
 -- url     : https://prove2.me/theorems/839e2c13-c599-4a0e-b03e-f2c88eabb6ee
 -- title:

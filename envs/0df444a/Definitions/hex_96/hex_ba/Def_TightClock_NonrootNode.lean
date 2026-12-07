@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_96.hex_ba.Def_TightClock_NonrootNode
 -- name    : TightClock_NonrootNode
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T05:00:21.481399+00:00
 -- url     : https://prove2.me/theorems/96bac146-35af-4199-8be2-4f908117e448
 -- title:

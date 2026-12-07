@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_d9.Thm_GlobalTheory_T_exists_tamagawa_measure_normalization
 -- name    : GlobalTheory.T.exists_tamagawa_measure_normalization
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:06:02.350495+00:00
 -- url     : https://prove2.me/theorems/63d9001b-c1a0-546c-a243-b7a059b366e5

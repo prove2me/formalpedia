@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_50.hex_d4.Def_BauerleRiederMDP_RegimeSwitching_dReg
 -- name    : BauerleRiederMDP_RegimeSwitching_dReg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:25:06.792369+00:00
 -- url     : https://prove2.me/theorems/50d4d0b5-9c02-4808-8daa-963018771690
 -- title:

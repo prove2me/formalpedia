@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2d.hex_39.Def_FasterPrimeEnum_H
 -- name    : FasterPrimeEnum_H
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T10:38:36.998186+00:00
 -- url     : https://prove2.me/theorems/2d39e351-9373-4435-ad2c-d60f0ba9a937
 -- title:

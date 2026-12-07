@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_44.hex_4e.Thm_CondBasedProd_lambda_delta_increasing
 -- name    : CondBasedProd.lambda_delta_increasing
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:32:06.140196+00:00
 -- url     : https://prove2.me/theorems/444e7591-5887-4404-a17d-f37eccf85cf0
 -- title:

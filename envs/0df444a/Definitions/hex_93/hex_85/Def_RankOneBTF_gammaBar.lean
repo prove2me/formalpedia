@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_93.hex_85.Def_RankOneBTF_gammaBar
 -- name    : RankOneBTF_gammaBar
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:24:19.058149+00:00
 -- url     : https://prove2.me/theorems/93859b5c-4a0b-4bc3-87e3-7ab9437f9102
 -- title:

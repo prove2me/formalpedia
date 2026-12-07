@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_23.Thm_GlobalTheory_T_exists_unique_levi_element
 -- name    : GlobalTheory.T.exists_unique_levi_element
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:55:12.817649+00:00
 -- url     : https://prove2.me/theorems/6523ba76-fb3f-5f3f-b268-96b999d65764

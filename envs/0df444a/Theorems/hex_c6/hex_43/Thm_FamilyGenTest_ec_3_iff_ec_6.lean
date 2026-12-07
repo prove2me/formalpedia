@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c6.hex_43.Thm_FamilyGenTest_ec_3_iff_ec_6
 -- name    : FamilyGenTest.ec_3_iff_ec_6
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:14:27.070122+00:00
 -- url     : https://prove2.me/theorems/c6437636-37d8-4547-8cd4-99f4e0b246cd
 -- title:

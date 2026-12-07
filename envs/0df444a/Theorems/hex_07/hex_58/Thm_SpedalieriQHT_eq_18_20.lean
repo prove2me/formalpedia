@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_07.hex_58.Thm_SpedalieriQHT_eq_18_20
 -- name    : SpedalieriQHT.eq_18_20
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:49:32.601966+00:00
 -- url     : https://prove2.me/theorems/0758b092-6734-41a6-bff8-0546592cb526
 -- title:

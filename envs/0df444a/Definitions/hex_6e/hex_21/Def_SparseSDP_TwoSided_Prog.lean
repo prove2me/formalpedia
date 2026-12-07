@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6e.hex_21.Def_SparseSDP_TwoSided_Prog
 -- name    : SparseSDP_TwoSided_Prog
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:53:19.834349+00:00
 -- url     : https://prove2.me/theorems/6e2198c2-aee0-4a1b-adf1-442416051801
 -- title:

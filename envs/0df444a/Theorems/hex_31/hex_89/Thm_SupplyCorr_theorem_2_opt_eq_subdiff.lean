@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_31.hex_89.Thm_SupplyCorr_theorem_2_opt_eq_subdiff
 -- name    : SupplyCorr.theorem_2_opt_eq_subdiff
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:27:42.804786+00:00
 -- url     : https://prove2.me/theorems/31898f07-e044-4acb-8266-0fbfd96a98a5
 -- title:

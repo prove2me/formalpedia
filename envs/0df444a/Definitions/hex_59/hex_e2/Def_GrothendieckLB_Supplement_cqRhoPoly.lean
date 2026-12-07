@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_59.hex_e2.Def_GrothendieckLB_Supplement_cqRhoPoly
 -- name    : GrothendieckLB_Supplement_cqRhoPoly
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T14:38:03.480257+00:00
 -- url     : https://prove2.me/theorems/59e2e89a-8815-4cc9-879b-4d069ae3d3cf
 -- title:

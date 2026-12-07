@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a6.hex_9d.Def_RotationLadder_Protocol_ladderProb
 -- name    : RotationLadder_Protocol_ladderProb
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:34:33.066825+00:00
 -- url     : https://prove2.me/theorems/a69d7db9-a181-4681-9bad-c201862c093b
 -- title:

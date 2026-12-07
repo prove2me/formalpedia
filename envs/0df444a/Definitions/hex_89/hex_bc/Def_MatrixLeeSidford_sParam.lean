@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_89.hex_bc.Def_MatrixLeeSidford_sParam
 -- name    : MatrixLeeSidford_sParam
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:30:15.785062+00:00
 -- url     : https://prove2.me/theorems/89bcbe6b-a1dd-49f5-8269-dabcacc20f06
 -- title:

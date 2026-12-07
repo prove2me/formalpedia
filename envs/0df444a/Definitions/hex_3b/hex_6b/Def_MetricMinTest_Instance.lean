@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3b.hex_6b.Def_MetricMinTest_Instance
 -- name    : MetricMinTest_Instance
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:04:42.221746+00:00
 -- url     : https://prove2.me/theorems/3b6b47e5-966b-4f28-b7c3-94a08bac71f9
 -- title:

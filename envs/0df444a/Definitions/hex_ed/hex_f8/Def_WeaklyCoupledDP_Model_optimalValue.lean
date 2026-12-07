@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ed.hex_f8.Def_WeaklyCoupledDP_Model_optimalValue
 -- name    : WeaklyCoupledDP_Model_optimalValue
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:13:14.597507+00:00
 -- url     : https://prove2.me/theorems/edf877b0-a085-4cee-a63a-bb6afd2b6acd
 -- title:

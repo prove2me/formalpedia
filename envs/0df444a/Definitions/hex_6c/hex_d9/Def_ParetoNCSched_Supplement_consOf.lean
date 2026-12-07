@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6c.hex_d9.Def_ParetoNCSched_Supplement_consOf
 -- name    : ParetoNCSched_Supplement_consOf
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:32:02.264838+00:00
 -- url     : https://prove2.me/theorems/6cd94b1a-8a11-414a-ae4e-0cda96b7de1e
 -- title:

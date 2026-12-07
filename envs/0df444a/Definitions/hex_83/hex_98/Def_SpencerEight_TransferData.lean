@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_83.hex_98.Def_SpencerEight_TransferData
 -- name    : SpencerEight_TransferData
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:11:53.824554+00:00
 -- url     : https://prove2.me/theorems/839876d3-5d8a-4067-9774-2119509f56b9
 -- title:

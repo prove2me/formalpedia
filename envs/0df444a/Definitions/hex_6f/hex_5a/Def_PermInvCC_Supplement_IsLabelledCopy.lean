@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6f.hex_5a.Def_PermInvCC_Supplement_IsLabelledCopy
 -- name    : PermInvCC_Supplement_IsLabelledCopy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:55:26.821193+00:00
 -- url     : https://prove2.me/theorems/6f5a57e2-654b-4473-8bec-cd30759756ca
 -- title:

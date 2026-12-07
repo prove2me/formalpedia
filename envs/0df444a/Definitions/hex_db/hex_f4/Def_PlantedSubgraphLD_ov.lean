@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_db.hex_f4.Def_PlantedSubgraphLD_ov
 -- name    : PlantedSubgraphLD_ov
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:19:47.164804+00:00
 -- url     : https://prove2.me/theorems/dbf40971-973b-48eb-af11-24589f5a2086
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ec.hex_42.Def_GeoQAC_Supplement_outProb
 -- name    : GeoQAC_Supplement_outProb
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:17:45.893826+00:00
 -- url     : https://prove2.me/theorems/ec420fc1-a7e2-41b2-95ca-f5d94dd8f5d9
 -- title:

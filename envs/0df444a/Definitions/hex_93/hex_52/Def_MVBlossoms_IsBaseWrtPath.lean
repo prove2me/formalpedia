@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_93.hex_52.Def_MVBlossoms_IsBaseWrtPath
 -- name    : MVBlossoms_IsBaseWrtPath
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:40:11.342531+00:00
 -- url     : https://prove2.me/theorems/935253c7-2e86-4d96-93db-f3b54ca7d875
 -- title:

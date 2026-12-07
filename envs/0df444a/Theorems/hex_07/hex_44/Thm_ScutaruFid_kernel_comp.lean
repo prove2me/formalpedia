@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_07.hex_44.Thm_ScutaruFid_kernel_comp
 -- name    : ScutaruFid.kernel_comp
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:57:58.03106+00:00
 -- url     : https://prove2.me/theorems/07446a59-98e8-40e6-bf0e-138a0da35b9c
 -- title:

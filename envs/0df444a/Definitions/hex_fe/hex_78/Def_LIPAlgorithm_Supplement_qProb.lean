@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fe.hex_78.Def_LIPAlgorithm_Supplement_qProb
 -- name    : LIPAlgorithm_Supplement_qProb
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T18:53:52.476477+00:00
 -- url     : https://prove2.me/theorems/fe78be05-93c5-455c-a318-1b2f69608194
 -- title:

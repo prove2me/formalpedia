@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_33.hex_e5.Def_HellmanLevy_Graphical_IsGraph
 -- name    : HellmanLevy_Graphical_IsGraph
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:54:19.275873+00:00
 -- url     : https://prove2.me/theorems/33e5bb05-5d94-4f09-b31b-2c6f56c31d22
 -- title:

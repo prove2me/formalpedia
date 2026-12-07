@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_66.hex_8c.Def_WildeQIT_Compression_Supplement_IsAchievableQFeedbackRate
 -- name    : WildeQIT_Compression_Supplement_IsAchievableQFeedbackRate
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T04:03:55.324883+00:00
 -- url     : https://prove2.me/theorems/668c3949-22c9-4cbb-9768-fd0e178a586d
 -- title:

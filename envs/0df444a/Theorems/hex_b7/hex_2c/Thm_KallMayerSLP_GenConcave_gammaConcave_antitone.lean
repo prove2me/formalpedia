@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b7.hex_2c.Thm_KallMayerSLP_GenConcave_gammaConcave_antitone
 -- name    : KallMayerSLP.GenConcave.gammaConcave_antitone
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:11:28.037067+00:00
 -- url     : https://prove2.me/theorems/b72ccb59-2da7-4ea5-bfb3-b664b55d8cc7
 -- title:

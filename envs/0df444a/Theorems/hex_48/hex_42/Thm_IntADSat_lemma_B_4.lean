@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_48.hex_42.Thm_IntADSat_lemma_B_4
 -- name    : IntADSat.lemma_B_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:51:51.728565+00:00
 -- url     : https://prove2.me/theorems/4842d33f-5fb6-4bf3-88c8-51570a2660bd
 -- title:

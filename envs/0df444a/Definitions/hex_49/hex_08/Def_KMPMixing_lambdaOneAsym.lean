@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_49.hex_08.Def_KMPMixing_lambdaOneAsym
 -- name    : KMPMixing_lambdaOneAsym
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:11:27.713953+00:00
 -- url     : https://prove2.me/theorems/490872a5-8f0e-4ca5-a13b-8941de803d93
 -- title:

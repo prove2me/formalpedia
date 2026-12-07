@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_4e.Thm_GlobalTheory_ThK_PlaneCo_Std_planeMat_mulVec
 -- name    : GlobalTheory.ThK.PlaneCo.Std.planeMat_mulVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:15:42.916546+00:00
 -- url     : https://prove2.me/theorems/784ef154-e532-5590-9b09-766ae4e7085d

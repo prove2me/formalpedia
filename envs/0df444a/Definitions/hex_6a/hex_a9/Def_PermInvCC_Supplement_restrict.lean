@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6a.hex_a9.Def_PermInvCC_Supplement_restrict
 -- name    : PermInvCC_Supplement_restrict
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:53:00.094468+00:00
 -- url     : https://prove2.me/theorems/6aa90247-c558-4f79-96e4-1b47f9a46f5e
 -- title:

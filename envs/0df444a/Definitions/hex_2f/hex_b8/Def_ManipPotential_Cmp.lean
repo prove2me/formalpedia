@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2f.hex_b8.Def_ManipPotential_Cmp
 -- name    : ManipPotential_Cmp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T21:44:51.776326+00:00
 -- url     : https://prove2.me/theorems/2fb854c8-d93e-439b-98bf-8078f4099b38
 -- title:

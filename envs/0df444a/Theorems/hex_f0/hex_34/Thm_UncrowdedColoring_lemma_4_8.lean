@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f0.hex_34.Thm_UncrowdedColoring_lemma_4_8
 -- name    : UncrowdedColoring.lemma_4_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:15:44.243392+00:00
 -- url     : https://prove2.me/theorems/f034d0d0-e90e-43e7-8ffd-a0e361652b8a
 -- title:

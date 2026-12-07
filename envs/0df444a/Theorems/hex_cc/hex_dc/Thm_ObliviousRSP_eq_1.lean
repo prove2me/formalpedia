@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_cc.hex_dc.Thm_ObliviousRSP_eq_1
 -- name    : ObliviousRSP.eq_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T15:23:32.718483+00:00
 -- url     : https://prove2.me/theorems/ccdc028e-31df-4a1e-9974-f93dd4d04c0f
 -- title:

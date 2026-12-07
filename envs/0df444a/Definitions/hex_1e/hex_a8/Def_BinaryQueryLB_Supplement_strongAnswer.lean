@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1e.hex_a8.Def_BinaryQueryLB_Supplement_strongAnswer
 -- name    : BinaryQueryLB_Supplement_strongAnswer
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T14:49:49.822004+00:00
 -- url     : https://prove2.me/theorems/1ea8c8e0-81e6-4d09-b402-bc1a971983f9
 -- title:

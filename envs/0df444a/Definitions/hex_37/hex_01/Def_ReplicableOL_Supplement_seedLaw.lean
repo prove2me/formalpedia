@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_37.hex_01.Def_ReplicableOL_Supplement_seedLaw
 -- name    : ReplicableOL_Supplement_seedLaw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:16:18.449333+00:00
 -- url     : https://prove2.me/theorems/37014a62-6488-4517-825d-d5aa9331a562
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_2f.Thm_GlobalTheory_MultFinite_isContRep_kRep
 -- name    : GlobalTheory.MultFinite.isContRep_kRep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:48:50.693595+00:00
 -- url     : https://prove2.me/theorems/202f8931-90f3-5b67-8662-3d41abe2f70d

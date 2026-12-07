@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_58.hex_98.Def_ForecastAggLearn_benchmarkLoss
 -- name    : ForecastAggLearn_benchmarkLoss
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:27:29.009968+00:00
 -- url     : https://prove2.me/theorems/589812fc-cb4f-476f-8581-039b9311c63a
 -- title:

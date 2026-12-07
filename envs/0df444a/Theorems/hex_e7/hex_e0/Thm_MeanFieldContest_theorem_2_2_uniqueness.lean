@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e7.hex_e0.Thm_MeanFieldContest_theorem_2_2_uniqueness
 -- name    : MeanFieldContest.theorem_2_2_uniqueness
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T07:55:12.312628+00:00
 -- url     : https://prove2.me/theorems/e7e08752-820f-4df1-bda2-426333749b7d
 -- title:

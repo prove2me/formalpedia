@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4e.hex_6a.Def_MNLStability_demand
 -- name    : MNLStability_demand
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:27:51.082638+00:00
 -- url     : https://prove2.me/theorems/4e6aac8c-2ea0-4544-bf83-d16e68827287
 -- title:

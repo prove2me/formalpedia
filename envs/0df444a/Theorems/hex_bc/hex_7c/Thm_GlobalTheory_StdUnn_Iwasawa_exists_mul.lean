@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_7c.Thm_GlobalTheory_StdUnn_Iwasawa_exists_mul
 -- name    : GlobalTheory.StdUnn.Iwasawa.exists_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:27:30.791795+00:00
 -- url     : https://prove2.me/theorems/bc7cae64-3320-54d5-b32d-6db92e2cb14f

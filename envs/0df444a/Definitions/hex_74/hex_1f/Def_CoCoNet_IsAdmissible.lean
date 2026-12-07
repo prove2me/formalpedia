@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_74.hex_1f.Def_CoCoNet_IsAdmissible
 -- name    : CoCoNet_IsAdmissible
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:25:17.124612+00:00
 -- url     : https://prove2.me/theorems/741fb0f6-c26c-4ac9-b561-a210110e270d
 -- title:

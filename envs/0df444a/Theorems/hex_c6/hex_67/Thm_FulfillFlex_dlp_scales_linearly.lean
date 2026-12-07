@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c6.hex_67.Thm_FulfillFlex_dlp_scales_linearly
 -- name    : FulfillFlex.dlp_scales_linearly
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T04:26:16.940189+00:00
 -- url     : https://prove2.me/theorems/c667bd5a-9de7-4a6b-a67c-2f7ddd46249d
 -- title:

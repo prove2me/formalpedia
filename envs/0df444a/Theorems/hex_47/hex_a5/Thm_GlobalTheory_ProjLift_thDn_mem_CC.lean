@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_a5.Thm_GlobalTheory_ProjLift_thDn_mem_CC
 -- name    : GlobalTheory.ProjLift.thDn_mem_CC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:51:10.793758+00:00
 -- url     : https://prove2.me/theorems/47a5a05f-aa2e-5c78-9e41-5f848fd76f4a

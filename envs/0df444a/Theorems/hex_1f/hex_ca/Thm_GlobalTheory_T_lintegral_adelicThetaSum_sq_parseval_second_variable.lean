@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_ca.Thm_GlobalTheory_T_lintegral_adelicThetaSum_sq_parseval_second_variable
 -- name    : GlobalTheory.T.lintegral_adelicThetaSum_sq_parseval_second_variable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T07:14:32.993483+00:00
 -- url     : https://prove2.me/theorems/1fcae43a-b634-5608-80a4-af4792b2ae0e

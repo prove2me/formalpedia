@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6a.hex_11.Def_LinfContractionFP_clipExt
 -- name    : LinfContractionFP_clipExt
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:13:56.807257+00:00
 -- url     : https://prove2.me/theorems/6a11272b-d465-48b3-b9c3-8427d76d6e56
 -- title:

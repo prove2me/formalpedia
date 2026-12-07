@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c7.hex_f2.Def_SingleInteraction_Supplement_Variants
 -- name    : SingleInteraction_Supplement_Variants
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:03:45.561983+00:00
 -- url     : https://prove2.me/theorems/c7f2d0fa-ebc8-4c55-a618-f70abc51b4f8
 -- title:

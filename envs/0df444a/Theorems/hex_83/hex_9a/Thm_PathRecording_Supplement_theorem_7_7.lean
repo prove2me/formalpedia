@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_83.hex_9a.Thm_PathRecording_Supplement_theorem_7_7
 -- name    : PathRecording.Supplement.theorem_7_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:34:46.044504+00:00
 -- url     : https://prove2.me/theorems/839a2a33-d1b0-4997-93ef-2d6641aba8ab
 -- title:

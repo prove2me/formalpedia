@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_ea.Thm_PositivityTheory_Rg_Sw_Glob_DCalcH_pderiv_mul_X
 -- name    : PositivityTheory.Rg.Sw.Glob.DCalcH.pderiv_mul_X
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:31:05.748177+00:00
 -- url     : https://prove2.me/theorems/a6ea4e97-cf82-56cd-903e-2e4250643fb5

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_cc.hex_ed.Thm_WHMultiplicativity_eq_13
 -- name    : WHMultiplicativity.eq_13
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T15:26:47.825824+00:00
 -- url     : https://prove2.me/theorems/ccedcc9e-c6e5-45f5-a3e8-266623157e48
 -- title:

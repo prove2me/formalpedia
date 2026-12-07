@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_73.hex_43.Def_DissolveCDF_sigmaMin
 -- name    : DissolveCDF_sigmaMin
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:29:52.174528+00:00
 -- url     : https://prove2.me/theorems/73431012-f73f-4da9-ad31-365c03c05a27
 -- title:

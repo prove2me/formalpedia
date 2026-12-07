@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_5e.Thm_UpperTheory_NonzeroTypeTheory_MaschkeCompactGroup_ker_isOpen
 -- name    : UpperTheory.NonzeroTypeTheory.MaschkeCompactGroup.ker_isOpen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:36:07.984941+00:00
 -- url     : https://prove2.me/theorems/e25e54db-c73e-548f-9882-9a515aecb8b1

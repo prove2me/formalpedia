@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_94.Thm_PositivityTheory_ThKF0_Grow_dR_sum
 -- name    : PositivityTheory.ThKF0.Grow.dR_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:35:56.324041+00:00
 -- url     : https://prove2.me/theorems/4e94a887-3c77-51c7-8364-80c810f4ac43

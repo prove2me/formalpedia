@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for RoughSurfaceScattering.singleLayer_bc1_bound_lower
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @もち
 -- created : 2026-12-04T03:06:48.692415+00:00
 -- url     : https://prove2.me/submissions/a00ee140-6840-4851-ae81-52a128bfd8c7
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Definitions.hex_93.hex_e2.Def_RoughSurfaceScattering_Basic

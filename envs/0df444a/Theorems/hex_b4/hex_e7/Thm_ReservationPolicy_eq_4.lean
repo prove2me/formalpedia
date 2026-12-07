@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b4.hex_e7.Thm_ReservationPolicy_eq_4
 -- name    : ReservationPolicy.eq_4
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T20:22:55.90206+00:00
 -- url     : https://prove2.me/theorems/b4e7bb25-7dda-4a3a-9f90-20e89d58fad4
 -- title:

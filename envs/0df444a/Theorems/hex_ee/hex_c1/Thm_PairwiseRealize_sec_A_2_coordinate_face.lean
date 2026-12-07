@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ee.hex_c1.Thm_PairwiseRealize_sec_A_2_coordinate_face
 -- name    : PairwiseRealize.sec_A_2_coordinate_face
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:55:36.103376+00:00
 -- url     : https://prove2.me/theorems/eec12a37-e272-42e2-84bb-d9f0ee923a27
 -- title:

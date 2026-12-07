@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_24.Thm_GlobalTheory_T_gaussian_real_lift_expansion
 -- name    : GlobalTheory.T.gaussian_real_lift_expansion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:39:44.300786+00:00
 -- url     : https://prove2.me/theorems/a324f0b4-9322-5e31-86e0-5bd8dd93fe6b

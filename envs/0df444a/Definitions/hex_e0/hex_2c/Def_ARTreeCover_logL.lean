@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e0.hex_2c.Def_ARTreeCover_logL
 -- name    : ARTreeCover_logL
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:52:02.151813+00:00
 -- url     : https://prove2.me/theorems/e02c03d7-41fc-455d-836d-0eebb79fca1f
 -- title:

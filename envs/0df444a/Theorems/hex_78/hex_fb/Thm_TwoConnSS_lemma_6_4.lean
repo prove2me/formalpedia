@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_78.hex_fb.Thm_TwoConnSS_lemma_6_4
 -- name    : TwoConnSS.lemma_6_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:46:42.833795+00:00
 -- url     : https://prove2.me/theorems/78fb3a22-e945-461e-b90a-e50ee63c4b24
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_24.hex_87.Thm_MixedManna_claim_1
 -- name    : MixedManna.claim_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:16:02.002017+00:00
 -- url     : https://prove2.me/theorems/2487b8a6-c2fe-4807-8583-7ed7d012f95d
 -- title:

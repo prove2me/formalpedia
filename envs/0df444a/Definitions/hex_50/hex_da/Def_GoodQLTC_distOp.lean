@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_50.hex_da.Def_GoodQLTC_distOp
 -- name    : GoodQLTC_distOp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:44:41.863369+00:00
 -- url     : https://prove2.me/theorems/50daa53f-3ef5-4c1d-b983-e012169964d7
 -- title:

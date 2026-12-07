@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_d5.Thm_GlobalTheory_T_addHaar_leftRightMul_adelicMatrices_module
 -- name    : GlobalTheory.T.addHaar_leftRightMul_adelicMatrices_module
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:01:19.562984+00:00
 -- url     : https://prove2.me/theorems/5ad5ae18-baef-5fa0-9c32-cfc564fc0657

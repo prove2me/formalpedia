@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_df.hex_c0.Def_MulticastPoS_IsGlobalMin
 -- name    : MulticastPoS_IsGlobalMin
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:38:52.670437+00:00
 -- url     : https://prove2.me/theorems/dfc0a1d5-29e4-4989-aa93-9f2d30fde28b
 -- title:

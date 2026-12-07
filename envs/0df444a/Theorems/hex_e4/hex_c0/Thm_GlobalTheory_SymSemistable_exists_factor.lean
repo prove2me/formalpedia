@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_c0.Thm_GlobalTheory_SymSemistable_exists_factor
 -- name    : GlobalTheory.SymSemistable.exists_factor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:03:19.663679+00:00
 -- url     : https://prove2.me/theorems/e4c06cfb-a17c-506d-945e-adcf8d4c432a

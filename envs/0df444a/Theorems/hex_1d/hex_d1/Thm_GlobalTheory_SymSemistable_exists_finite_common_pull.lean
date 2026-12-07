@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_d1.Thm_GlobalTheory_SymSemistable_exists_finite_common_pull
 -- name    : GlobalTheory.SymSemistable.exists_finite_common_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:04:15.439285+00:00
 -- url     : https://prove2.me/theorems/1dd1e248-948b-5492-9817-a9164d2f2dcc

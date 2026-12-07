@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_41.Thm_GlobalTheory_LoopVol_act_neg_one_mp
 -- name    : GlobalTheory.LoopVol.act_neg_one_mp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:44:40.051668+00:00
 -- url     : https://prove2.me/theorems/f4418a51-37d8-5b30-95a5-93d2023d02e1

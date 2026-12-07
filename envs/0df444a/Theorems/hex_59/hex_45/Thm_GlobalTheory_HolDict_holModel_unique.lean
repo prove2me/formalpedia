@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_45.Thm_GlobalTheory_HolDict_holModel_unique
 -- name    : GlobalTheory.HolDict.holModel_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T20:16:33.047004+00:00
 -- url     : https://prove2.me/theorems/5945fcb3-3e17-5692-b8df-bf47d7fc0970

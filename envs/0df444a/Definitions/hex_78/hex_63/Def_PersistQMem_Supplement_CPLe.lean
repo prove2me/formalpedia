@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_78.hex_63.Def_PersistQMem_Supplement_CPLe
 -- name    : PersistQMem_Supplement_CPLe
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T00:15:46.469395+00:00
 -- url     : https://prove2.me/theorems/78630865-0733-47a8-acc9-a46c6e483500
 -- title:

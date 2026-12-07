@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_45.Thm_PositivityTheory_Rg_BcB_CG_Slice_eqA_symm_apply
 -- name    : PositivityTheory.Rg.BcB.CG.Slice.eqA_symm_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:20:01.965806+00:00
 -- url     : https://prove2.me/theorems/4c4525ff-95cf-5e92-ae20-fe5e3e4b751a

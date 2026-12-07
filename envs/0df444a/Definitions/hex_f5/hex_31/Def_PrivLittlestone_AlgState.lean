@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f5.hex_31.Def_PrivLittlestone_AlgState
 -- name    : PrivLittlestone_AlgState
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:23:06.902747+00:00
 -- url     : https://prove2.me/theorems/f531ea7b-4e80-4cea-a08b-c926967ea8d2
 -- title:

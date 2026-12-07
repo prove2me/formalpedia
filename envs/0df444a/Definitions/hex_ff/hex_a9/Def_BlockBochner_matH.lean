@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ff.hex_a9.Def_BlockBochner_matH
 -- name    : BlockBochner_matH
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:38:04.352676+00:00
 -- url     : https://prove2.me/theorems/ffa95954-7363-47f3-94bd-18cf7d9ba6e3
 -- title:

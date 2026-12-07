@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4c.hex_99.Def_GeomRescale_rescaled
 -- name    : GeomRescale_rescaled
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:15:58.444116+00:00
 -- url     : https://prove2.me/theorems/4c9981b2-5dce-4f95-b857-8732ba62ee8b
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b6.hex_ba.Def_QiOPoQ_Supplement_Assumption65
 -- name    : QiOPoQ_Supplement_Assumption65
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:10:24.993393+00:00
 -- url     : https://prove2.me/theorems/b6ba0772-3d6a-4693-86d8-78f153d7a4ae
 -- title:

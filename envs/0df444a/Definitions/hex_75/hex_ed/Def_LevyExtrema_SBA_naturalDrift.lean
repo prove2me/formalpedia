@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_75.hex_ed.Def_LevyExtrema_SBA_naturalDrift
 -- name    : LevyExtrema_SBA_naturalDrift
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:39:36.808585+00:00
 -- url     : https://prove2.me/theorems/75edbc76-c9b8-41ea-aebc-19b49d7cdc3e
 -- title:

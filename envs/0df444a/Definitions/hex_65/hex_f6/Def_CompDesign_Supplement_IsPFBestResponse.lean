@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_65.hex_f6.Def_CompDesign_Supplement_IsPFBestResponse
 -- name    : CompDesign_Supplement_IsPFBestResponse
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T20:50:33.814+00:00
 -- url     : https://prove2.me/theorems/65f6313a-7bdd-4098-b72c-51e5e195d7e5
 -- title:

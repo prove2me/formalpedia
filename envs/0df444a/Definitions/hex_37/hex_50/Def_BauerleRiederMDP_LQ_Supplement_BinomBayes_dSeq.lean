@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_37.hex_50.Def_BauerleRiederMDP_LQ_Supplement_BinomBayes_dSeq
 -- name    : BauerleRiederMDP_LQ_Supplement_BinomBayes_dSeq
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-26T23:03:00.953817+00:00
 -- url     : https://prove2.me/theorems/37505eec-4d4c-56e0-a0ff-302b1f50a0a0
 -- title:

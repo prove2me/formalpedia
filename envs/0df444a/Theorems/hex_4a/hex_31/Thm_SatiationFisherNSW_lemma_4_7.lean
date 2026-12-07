@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4a.hex_31.Thm_SatiationFisherNSW_lemma_4_7
 -- name    : SatiationFisherNSW.lemma_4_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:26:01.87547+00:00
 -- url     : https://prove2.me/theorems/4a31908b-562e-484e-bb7e-464cda88157b
 -- title:

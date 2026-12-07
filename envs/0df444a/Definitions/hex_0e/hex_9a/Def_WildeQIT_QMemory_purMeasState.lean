@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0e.hex_9a.Def_WildeQIT_QMemory_purMeasState
 -- name    : WildeQIT_QMemory_purMeasState
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:56:30.969882+00:00
 -- url     : https://prove2.me/theorems/0e9a8e8f-a022-4202-9750-3ec92633933e
 -- title:

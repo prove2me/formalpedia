@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_07.hex_08.Thm_CongestionTaxes_lemma_1_a_ratio
 -- name    : CongestionTaxes.lemma_1_a_ratio
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:32:45.805544+00:00
 -- url     : https://prove2.me/theorems/0708df86-8e0a-4a4f-9e13-845a56396b55
 -- title:

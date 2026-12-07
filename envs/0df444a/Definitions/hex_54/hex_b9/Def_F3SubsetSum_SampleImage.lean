@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_54.hex_b9.Def_F3SubsetSum_SampleImage
 -- name    : F3SubsetSum_SampleImage
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:29:38.938085+00:00
 -- url     : https://prove2.me/theorems/54b9119c-a851-4076-9e30-271bb6a4db96
 -- title:

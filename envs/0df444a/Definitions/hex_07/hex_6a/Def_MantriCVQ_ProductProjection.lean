@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_07.hex_6a.Def_MantriCVQ_ProductProjection
 -- name    : MantriCVQ_ProductProjection
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:08:31.60486+00:00
 -- url     : https://prove2.me/theorems/076a36b4-a267-4a55-9c42-23976fa5760b
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_94.Thm_GlobalTheory_UnipMass_StdMat_hA_skew_eq
 -- name    : GlobalTheory.UnipMass.StdMat.hA_skew_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:19:24.172799+00:00
 -- url     : https://prove2.me/theorems/eb947170-21c9-5e81-a2e3-7d21f84fd758

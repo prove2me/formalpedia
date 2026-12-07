@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_02.hex_4d.Def_ObsArrivalPricing_PeriodicPolicy
 -- name    : ObsArrivalPricing_PeriodicPolicy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T12:42:51.148149+00:00
 -- url     : https://prove2.me/theorems/024dbab7-d88a-4205-8798-769475d3a2fb
 -- title:

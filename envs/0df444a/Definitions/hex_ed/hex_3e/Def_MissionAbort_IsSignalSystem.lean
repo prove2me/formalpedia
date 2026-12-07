@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ed.hex_3e.Def_MissionAbort_IsSignalSystem
 -- name    : MissionAbort_IsSignalSystem
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:49:54.047138+00:00
 -- url     : https://prove2.me/theorems/ed3e8144-5662-4a3e-b78d-792f541fab30
 -- title:

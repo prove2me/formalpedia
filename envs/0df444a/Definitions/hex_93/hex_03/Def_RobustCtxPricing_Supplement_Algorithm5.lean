@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_93.hex_03.Def_RobustCtxPricing_Supplement_Algorithm5
 -- name    : RobustCtxPricing_Supplement_Algorithm5
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:03:38.537201+00:00
 -- url     : https://prove2.me/theorems/9303cfb7-f96b-413c-a7d7-0551d0edb6c3
 -- title:

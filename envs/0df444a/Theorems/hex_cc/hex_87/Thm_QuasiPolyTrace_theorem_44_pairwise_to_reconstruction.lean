@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_cc.hex_87.Thm_QuasiPolyTrace_theorem_44_pairwise_to_reconstruction
 -- name    : QuasiPolyTrace.theorem_44_pairwise_to_reconstruction
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:33:13.04686+00:00
 -- url     : https://prove2.me/theorems/cc871c08-70bd-455e-8ba8-9eb3cbe01543
 -- title:

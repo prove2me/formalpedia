@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c6.hex_55.Def_FirstOrderFG_Alg2_eta
 -- name    : FirstOrderFG_Alg2_eta
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:46:43.576419+00:00
 -- url     : https://prove2.me/theorems/c655b004-1c78-46f1-a1e8-5f672bada19e
 -- title:

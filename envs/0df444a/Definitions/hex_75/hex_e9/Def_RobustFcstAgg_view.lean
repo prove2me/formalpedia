@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_75.hex_e9.Def_RobustFcstAgg_view
 -- name    : RobustFcstAgg_view
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:45:13.626799+00:00
 -- url     : https://prove2.me/theorems/75e91267-e588-443f-adfe-f2ccc5f90ba3
 -- title:

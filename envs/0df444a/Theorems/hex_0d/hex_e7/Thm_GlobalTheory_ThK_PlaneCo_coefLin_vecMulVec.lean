@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_e7.Thm_GlobalTheory_ThK_PlaneCo_coefLin_vecMulVec
 -- name    : GlobalTheory.ThK.PlaneCo.coefLin_vecMulVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:18:00.315973+00:00
 -- url     : https://prove2.me/theorems/0de7fd05-f8c0-5c60-87bc-3e0b831f5780

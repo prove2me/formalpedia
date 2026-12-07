@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_3f.Thm_UpperTheory_ConvolutionTheory_R2_Fo_perpCpt
 -- name    : UpperTheory.ConvolutionTheory.R2.Fo.perpCpt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:36:10.623677+00:00
 -- url     : https://prove2.me/theorems/e63f9ba7-d77a-5f6a-b173-1f7e06ff2497

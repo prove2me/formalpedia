@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b8.hex_4c.Def_PreservePast_Supplement_logScoreExp
 -- name    : PreservePast_Supplement_logScoreExp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-22T04:32:11.949499+00:00
 -- url     : https://prove2.me/theorems/b84c2c45-c6b1-40fd-ade1-f488e424269e
 -- title:

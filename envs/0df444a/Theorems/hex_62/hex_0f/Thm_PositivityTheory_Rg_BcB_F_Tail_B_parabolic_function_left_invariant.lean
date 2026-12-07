@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_0f.Thm_PositivityTheory_Rg_BcB_F_Tail_B_parabolic_function_left_invariant
 -- name    : PositivityTheory.Rg.BcB.F.Tail.B.parabolic_function_left_invariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:44:27.729147+00:00
 -- url     : https://prove2.me/theorems/620f582e-e6a3-5e84-99a6-b0836d51c5f0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_8b.Thm_GlobalTheory_MovedDict_isSelfDualC_inV
 -- name    : GlobalTheory.MovedDict.isSelfDualC_inV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T20:59:11.825962+00:00
 -- url     : https://prove2.me/theorems/8b8b7bc6-99ba-53de-9db4-e9b19260f2e1

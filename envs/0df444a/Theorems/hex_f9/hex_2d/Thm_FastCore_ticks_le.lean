@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f9.hex_2d.Thm_FastCore_ticks_le
 -- name    : FastCore.ticks_le
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:34:01.794037+00:00
 -- url     : https://prove2.me/theorems/f92de0bd-8ea7-482e-98e0-0e4ab43d1c0d
 -- title:

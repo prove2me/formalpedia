@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a7.hex_0b.Thm_WildeQIT_DiamondDist_theorem_9_1_1
 -- name    : WildeQIT.DiamondDist.theorem_9_1_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:20:04.389612+00:00
 -- url     : https://prove2.me/theorems/a70bcc8a-eed5-442d-abd1-c7660b6797ea
 -- title:

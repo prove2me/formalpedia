@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_db.hex_c0.Thm_ValiantModel_remark_3_1
 -- name    : ValiantModel.remark_3_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:39:01.620765+00:00
 -- url     : https://prove2.me/theorems/dbc0370c-ae96-4c73-aed2-6c1bda6c602c
 -- title:

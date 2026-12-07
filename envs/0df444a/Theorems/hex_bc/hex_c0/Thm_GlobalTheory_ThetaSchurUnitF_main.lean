@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_c0.Thm_GlobalTheory_ThetaSchurUnitF_main
 -- name    : GlobalTheory.ThetaSchurUnitF.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T23:09:57.759739+00:00
 -- url     : https://prove2.me/theorems/bcc0ed3d-f377-53da-b45c-d8b96561bec9

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8a.hex_fd.Def_AubinLipschitz_invMap
 -- name    : AubinLipschitz_invMap
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:50:07.357991+00:00
 -- url     : https://prove2.me/theorems/8afde918-e11b-49aa-9f43-7a218153f490
 -- title:

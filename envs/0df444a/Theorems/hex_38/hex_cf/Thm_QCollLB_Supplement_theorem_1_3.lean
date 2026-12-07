@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_38.hex_cf.Thm_QCollLB_Supplement_theorem_1_3
 -- name    : QCollLB.Supplement.theorem_1_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T10:11:26.61152+00:00
 -- url     : https://prove2.me/theorems/38cf3a19-000d-46bd-ad52-ba4e33c4b799
 -- title:

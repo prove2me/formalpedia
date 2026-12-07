@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_12.Thm_GlobalTheory_CompanionTheory_BcAcris_l_nil
 -- name    : GlobalTheory.CompanionTheory.BcAcris.l_nil
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T21:20:02.222506+00:00
 -- url     : https://prove2.me/theorems/6312a080-4907-5909-ae32-1f442ec4e07a

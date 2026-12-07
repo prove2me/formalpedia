@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_cf.hex_e2.Thm_StretchDepth_prob_mem_Q
 -- name    : StretchDepth.prob_mem_Q
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:08:05.930163+00:00
 -- url     : https://prove2.me/theorems/cfe2261f-a8a6-4eb7-82f8-cb5a001c824b
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_66.hex_39.Def_MeanBudgetXC_OPair
 -- name    : MeanBudgetXC_OPair
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:39:29.777512+00:00
 -- url     : https://prove2.me/theorems/66397937-798c-4c7b-812b-4011c6e0bc52
 -- title:

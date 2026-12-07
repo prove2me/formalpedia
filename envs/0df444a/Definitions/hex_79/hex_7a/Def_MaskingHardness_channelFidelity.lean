@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_79.hex_7a.Def_MaskingHardness_channelFidelity
 -- name    : MaskingHardness_channelFidelity
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T02:45:41.42244+00:00
 -- url     : https://prove2.me/theorems/797ac0e6-82e3-4860-8984-ea4fdda287f0
 -- title:

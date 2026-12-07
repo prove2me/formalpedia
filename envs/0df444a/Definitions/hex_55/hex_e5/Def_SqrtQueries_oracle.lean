@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_55.hex_e5.Def_SqrtQueries_oracle
 -- name    : SqrtQueries_oracle
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T13:30:32.098934+00:00
 -- url     : https://prove2.me/theorems/55e52959-7e67-4385-b2fa-218de285cc9c
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_da.Thm_GlobalTheory_ThK_PlaneEvSB_continuous_second_projection
 -- name    : GlobalTheory.ThK.PlaneEvSB.continuous_second_projection
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:12:36.850039+00:00
 -- url     : https://prove2.me/theorems/bbda1440-9743-57c4-a064-b5f78e6791a4

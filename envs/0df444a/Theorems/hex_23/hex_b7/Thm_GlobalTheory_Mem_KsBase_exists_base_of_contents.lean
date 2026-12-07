@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_b7.Thm_GlobalTheory_Mem_KsBase_exists_base_of_contents
 -- name    : GlobalTheory.Mem.KsBase.exists_base_of_contents
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:47:10.134587+00:00
 -- url     : https://prove2.me/theorems/23b77c67-bb56-5f54-b379-3e936d130a41

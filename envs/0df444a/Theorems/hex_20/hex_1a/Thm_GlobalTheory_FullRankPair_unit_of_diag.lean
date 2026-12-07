@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_1a.Thm_GlobalTheory_FullRankPair_unit_of_diag
 -- name    : GlobalTheory.FullRankPair.unit_of_diag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:35:39.820896+00:00
 -- url     : https://prove2.me/theorems/201aab67-1965-54cc-9acc-7d4462ee230f

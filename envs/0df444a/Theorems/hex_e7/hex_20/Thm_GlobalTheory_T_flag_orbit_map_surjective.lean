@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_20.Thm_GlobalTheory_T_flag_orbit_map_surjective
 -- name    : GlobalTheory.T.flag_orbit_map_surjective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:05:18.205101+00:00
 -- url     : https://prove2.me/theorems/e7202f5f-0d6c-55b1-93c8-19143429f59d

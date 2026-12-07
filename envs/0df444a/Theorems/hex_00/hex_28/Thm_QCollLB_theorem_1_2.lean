@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_00.hex_28.Thm_QCollLB_theorem_1_2
 -- name    : QCollLB.theorem_1_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:15:16.988578+00:00
 -- url     : https://prove2.me/theorems/0028a699-6952-4853-888d-391cbb723139
 -- title:

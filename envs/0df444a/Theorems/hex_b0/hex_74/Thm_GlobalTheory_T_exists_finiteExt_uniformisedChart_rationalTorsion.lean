@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_74.Thm_GlobalTheory_T_exists_finiteExt_uniformisedChart_rationalTorsion
 -- name    : GlobalTheory.T.exists_finiteExt_uniformisedChart_rationalTorsion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:08:06.386157+00:00
 -- url     : https://prove2.me/theorems/b074a132-b3d0-5728-8c9f-33c4b0d61492

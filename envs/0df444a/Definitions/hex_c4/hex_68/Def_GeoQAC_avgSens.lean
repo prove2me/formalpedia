@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c4.hex_68.Def_GeoQAC_avgSens
 -- name    : GeoQAC_avgSens
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:29:14.158201+00:00
 -- url     : https://prove2.me/theorems/c4680be0-0aa6-4216-a3e9-f7752cc3d649
 -- title:

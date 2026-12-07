@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_03.hex_d9.Thm_CombOpt_MatroidPolytope_maxWeightBasis_iff
 -- name    : CombOpt.MatroidPolytope.maxWeightBasis_iff
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:08:25.38031+00:00
 -- url     : https://prove2.me/theorems/03d95f0b-6b5e-442f-b99a-6e72ccf87fce
 -- title:

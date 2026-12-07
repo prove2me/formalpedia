@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b9.hex_85.Thm_FreeSpencer_Supplement_theorem_4_6
 -- name    : FreeSpencer.Supplement.theorem_4_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:33:17.704243+00:00
 -- url     : https://prove2.me/theorems/b985c535-8345-451f-b1e3-f7e9cad9e01b
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e4.hex_52.Thm_MultitaskContracts_lemma_15
 -- name    : MultitaskContracts.lemma_15
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T22:33:37.569135+00:00
 -- url     : https://prove2.me/theorems/e452efeb-85a9-4c51-ad25-33b791e7ed4e
 -- title:

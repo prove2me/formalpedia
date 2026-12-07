@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_a0.Thm_GlobalTheory_MultLatDecomp_heisO_eq_root_smul_finRat
 -- name    : GlobalTheory.MultLatDecomp.heisO_eq_root_smul_finRat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:54:32.161695+00:00
 -- url     : https://prove2.me/theorems/d2a03f76-6a20-5426-9545-06e8ce17098c

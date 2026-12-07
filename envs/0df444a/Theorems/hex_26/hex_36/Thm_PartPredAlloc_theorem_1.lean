@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_26.hex_36.Thm_PartPredAlloc_theorem_1
 -- name    : PartPredAlloc.theorem_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:17:37.382206+00:00
 -- url     : https://prove2.me/theorems/2636544b-6a05-44cb-80c6-71d343aa0ca8
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_db.hex_c0.Def_Chi2QEC_annihilation
 -- name    : Chi2QEC_annihilation
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:43:25.80784+00:00
 -- url     : https://prove2.me/theorems/dbc0afba-52cc-4779-a368-326ef0cd24bc
 -- title:

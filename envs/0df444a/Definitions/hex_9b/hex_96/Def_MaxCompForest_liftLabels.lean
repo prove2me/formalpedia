@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9b.hex_96.Def_MaxCompForest_liftLabels
 -- name    : MaxCompForest_liftLabels
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:35:50.711762+00:00
 -- url     : https://prove2.me/theorems/9b968d8e-d990-48e2-9187-0ef0ee1e713d
 -- title:

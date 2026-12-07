@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_04.Thm_GlobalTheory_ThK_PlaneCo_Std_posS_injective
 -- name    : GlobalTheory.ThK.PlaneCo.Std.posS_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:12:42.966026+00:00
 -- url     : https://prove2.me/theorems/51041301-a3d3-5c82-b395-4a98248ab44d

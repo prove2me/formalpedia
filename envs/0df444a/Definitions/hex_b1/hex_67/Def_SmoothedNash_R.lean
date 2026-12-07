@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b1.hex_67.Def_SmoothedNash_R
 -- name    : SmoothedNash_R
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:47:41.002639+00:00
 -- url     : https://prove2.me/theorems/b167a1dd-4058-430b-92cd-3f65a441662b
 -- title:

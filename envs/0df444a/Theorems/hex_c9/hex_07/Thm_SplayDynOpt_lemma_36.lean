@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c9.hex_07.Thm_SplayDynOpt_lemma_36
 -- name    : SplayDynOpt.lemma_36
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:00:35.915434+00:00
 -- url     : https://prove2.me/theorems/c907821e-1fd7-4936-a578-fd3b62e8e1d1
 -- title:

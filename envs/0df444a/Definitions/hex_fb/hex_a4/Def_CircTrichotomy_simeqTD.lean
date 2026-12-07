@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fb.hex_a4.Def_CircTrichotomy_simeqTD
 -- name    : CircTrichotomy_simeqTD
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T22:02:19.736507+00:00
 -- url     : https://prove2.me/theorems/fba47118-175e-4527-a9aa-2788a2b82efe
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_98.hex_71.Thm_DistQuantumQuery_theorem_3_8
 -- name    : DistQuantumQuery.theorem_3_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:18:57.003396+00:00
 -- url     : https://prove2.me/theorems/9871a6df-2ccd-4cef-8889-e2e121248bbb
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_33.hex_e5.Thm_LegalAssign_lemma_A_5
 -- name    : LegalAssign.lemma_A_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T20:21:11.143058+00:00
 -- url     : https://prove2.me/theorems/33e57d07-57f8-4e89-9dff-014637485e80
 -- title:

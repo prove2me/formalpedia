@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f8.hex_2a.Thm_OptGaussTomo_theorem_5_2
 -- name    : OptGaussTomo.theorem_5_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:08:11.646382+00:00
 -- url     : https://prove2.me/theorems/f82a7dfb-d109-4a58-bb10-f0b459b56f5a
 -- title:

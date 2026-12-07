@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8a.hex_ea.Def_DoublingMST_IsPacking
 -- name    : DoublingMST_IsPacking
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:25:31.892587+00:00
 -- url     : https://prove2.me/theorems/8aea7153-423f-4524-99c7-cfdf1953700b
 -- title:

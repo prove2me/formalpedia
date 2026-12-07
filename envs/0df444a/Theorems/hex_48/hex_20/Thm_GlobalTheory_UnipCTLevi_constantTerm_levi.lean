@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_20.Thm_GlobalTheory_UnipCTLevi_constantTerm_levi
 -- name    : GlobalTheory.UnipCTLevi.constantTerm_levi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:20:29.104004+00:00
 -- url     : https://prove2.me/theorems/4820a562-051c-53d8-93cf-da298c283c16

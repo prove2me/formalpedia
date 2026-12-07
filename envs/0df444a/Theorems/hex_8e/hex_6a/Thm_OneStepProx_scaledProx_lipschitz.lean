@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8e.hex_6a.Thm_OneStepProx_scaledProx_lipschitz
 -- name    : OneStepProx.scaledProx_lipschitz
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:10:16.379392+00:00
 -- url     : https://prove2.me/theorems/8e6a165e-1cf9-4169-95fb-1f5916e50f6a
 -- title:

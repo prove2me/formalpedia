@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c2.hex_7b.Thm_BipColorHard_lemma_33
 -- name    : BipColorHard.lemma_33
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:35:13.577226+00:00
 -- url     : https://prove2.me/theorems/c27ba815-4c64-4334-86dc-13ae54c97030
 -- title:

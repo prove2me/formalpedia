@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_77.hex_a4.Thm_MLManagesComplexity_Supplement_theorem_C_2
 -- name    : MLManagesComplexity.Supplement.theorem_C_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:08:39.186824+00:00
 -- url     : https://prove2.me/theorems/77a4d397-fb3f-4d09-88c9-f89a34dd6b29
 -- title:

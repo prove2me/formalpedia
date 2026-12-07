@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_bd.Thm_GlobalTheory_CuspSmooth_mem_Sm_blockEmb
 -- name    : GlobalTheory.CuspSmooth.mem_Sm_blockEmb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T06:53:31.664822+00:00
 -- url     : https://prove2.me/theorems/52bd3757-5486-5625-a827-a26b5037f7a4

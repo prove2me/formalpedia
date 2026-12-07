@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_40.hex_fb.Thm_BosonicLearn_theorem_3
 -- name    : BosonicLearn.theorem_3
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:40:52.54121+00:00
 -- url     : https://prove2.me/theorems/40fb0006-f630-4bce-92cd-7d0ef4705eef
 -- title:

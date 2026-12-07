@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_bd.hex_45.Thm_SteinerAPX_Supplement_theorem_3
 -- name    : SteinerAPX.Supplement.theorem_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:13:46.319437+00:00
 -- url     : https://prove2.me/theorems/bd459489-a329-4d13-bcaa-1d5083ba7793
 -- title:

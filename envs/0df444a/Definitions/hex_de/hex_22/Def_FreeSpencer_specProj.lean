@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_de.hex_22.Def_FreeSpencer_specProj
 -- name    : FreeSpencer_specProj
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:05:00.573166+00:00
 -- url     : https://prove2.me/theorems/de222e30-2a70-449c-9579-3f3f30974f2a
 -- title:

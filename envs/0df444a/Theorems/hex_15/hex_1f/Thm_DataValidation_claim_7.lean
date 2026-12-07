@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_15.hex_1f.Thm_DataValidation_claim_7
 -- name    : DataValidation.claim_7
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:46:54.486195+00:00
 -- url     : https://prove2.me/theorems/151f9fb8-81da-4e95-8505-ffaff569d054
 -- title:

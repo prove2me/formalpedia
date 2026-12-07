@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3a.hex_4d.Def_ZeroOneExpansion_Sn
 -- name    : ZeroOneExpansion_Sn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:22:10.702331+00:00
 -- url     : https://prove2.me/theorems/3a4d23d7-f311-4765-afc6-40d51090090f
 -- title:

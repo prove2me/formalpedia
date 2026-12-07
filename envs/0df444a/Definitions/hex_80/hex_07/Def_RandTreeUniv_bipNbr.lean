@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_80.hex_07.Def_RandTreeUniv_bipNbr
 -- name    : RandTreeUniv_bipNbr
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:10:08.985776+00:00
 -- url     : https://prove2.me/theorems/80078cf6-7379-4b37-b25c-9e30e865377d
 -- title:

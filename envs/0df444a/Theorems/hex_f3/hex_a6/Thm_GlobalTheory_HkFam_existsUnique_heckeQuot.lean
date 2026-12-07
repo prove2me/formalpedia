@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_a6.Thm_GlobalTheory_HkFam_existsUnique_heckeQuot
 -- name    : GlobalTheory.HkFam.existsUnique_heckeQuot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:40:42.160317+00:00
 -- url     : https://prove2.me/theorems/f3a6d683-8990-5b57-ba39-95eeec25e8b8

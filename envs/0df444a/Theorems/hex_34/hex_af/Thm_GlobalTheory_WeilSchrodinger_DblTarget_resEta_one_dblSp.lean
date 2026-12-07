@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_af.Thm_GlobalTheory_WeilSchrodinger_DblTarget_resEta_one_dblSp
 -- name    : GlobalTheory.WeilSchrodinger.DblTarget.resEta_one_dblSp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:29:23.475312+00:00
 -- url     : https://prove2.me/theorems/34af8e4e-5412-5939-a6c8-c7af9e6af4ae

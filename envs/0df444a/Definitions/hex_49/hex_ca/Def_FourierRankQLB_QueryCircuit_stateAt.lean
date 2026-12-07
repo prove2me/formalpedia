@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_49.hex_ca.Def_FourierRankQLB_QueryCircuit_stateAt
 -- name    : FourierRankQLB_QueryCircuit_stateAt
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:39:25.004235+00:00
 -- url     : https://prove2.me/theorems/49cad87a-8b0c-4c5d-9adf-92aa12d45378
 -- title:

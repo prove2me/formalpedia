@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_67.Thm_GlobalTheory_T_real_point_moves_adelic_theta_by_det_character
 -- name    : GlobalTheory.T.real_point_moves_adelic_theta_by_det_character
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:10:31.235529+00:00
 -- url     : https://prove2.me/theorems/ca673923-3187-53ce-a833-c0167e77bdae

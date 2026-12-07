@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_86.hex_d7.Def_BaconThesis_WeakUniv_gens
 -- name    : BaconThesis_WeakUniv_gens
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T16:37:24.934648+00:00
 -- url     : https://prove2.me/theorems/86d7a772-ffa3-4e09-83fc-4fb63dc69054
 -- title:

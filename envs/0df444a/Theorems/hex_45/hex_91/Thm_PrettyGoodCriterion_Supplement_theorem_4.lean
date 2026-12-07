@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_45.hex_91.Thm_PrettyGoodCriterion_Supplement_theorem_4
 -- name    : PrettyGoodCriterion.Supplement.theorem_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T20:33:47.113207+00:00
 -- url     : https://prove2.me/theorems/4591e4a5-4306-41f1-8e1c-ff4b40836bd7
 -- title:

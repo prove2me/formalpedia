@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_66.hex_1e.Thm_ErrAmpOV_Supplement_theorem_5_1
 -- name    : ErrAmpOV.Supplement.theorem_5_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:19:45.33764+00:00
 -- url     : https://prove2.me/theorems/661e0b26-d383-4e0a-8a40-c8a0af4add16
 -- title:

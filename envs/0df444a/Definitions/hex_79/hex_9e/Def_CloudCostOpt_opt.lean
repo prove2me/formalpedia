@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_79.hex_9e.Def_CloudCostOpt_opt
 -- name    : CloudCostOpt_opt
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T12:09:49.074052+00:00
 -- url     : https://prove2.me/theorems/799e000d-7e2c-4fc8-904b-df22113e2bef
 -- title:

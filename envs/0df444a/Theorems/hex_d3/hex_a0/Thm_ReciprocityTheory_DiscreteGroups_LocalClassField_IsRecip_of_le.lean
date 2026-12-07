@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_a0.Thm_ReciprocityTheory_DiscreteGroups_LocalClassField_IsRecip_of_le
 -- name    : ReciprocityTheory.DiscreteGroups.LocalClassField.IsRecip.of_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:31:49.909018+00:00
 -- url     : https://prove2.me/theorems/d3a0b5a5-6ab6-57b6-8749-22c122c187d3

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ce.hex_8e.Thm_DynOracleConn_list_to_matrix
 -- name    : DynOracleConn.list_to_matrix
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:49:52.1772+00:00
 -- url     : https://prove2.me/theorems/ce8ede9e-ec2e-4054-950d-30f385d942b3
 -- title:

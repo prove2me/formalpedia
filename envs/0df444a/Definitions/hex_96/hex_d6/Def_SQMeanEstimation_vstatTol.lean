@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_96.hex_d6.Def_SQMeanEstimation_vstatTol
 -- name    : SQMeanEstimation_vstatTol
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:15:59.378577+00:00
 -- url     : https://prove2.me/theorems/96d618ec-2c2a-43b5-98d9-8f391ebe17cb
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_64.hex_db.Def_MonoIncExtrap_Algorithm2
 -- name    : MonoIncExtrap_Algorithm2
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:29:17.295432+00:00
 -- url     : https://prove2.me/theorems/64db915b-1d6d-4eed-99c5-a70ee8a9f1c1
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_88.hex_23.Def_ComplementarySourcing_Supplement_uncappedDemand
 -- name    : ComplementarySourcing_Supplement_uncappedDemand
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T03:41:04.673987+00:00
 -- url     : https://prove2.me/theorems/8823d7e1-50d6-4144-b31a-de3335fef630
 -- title:

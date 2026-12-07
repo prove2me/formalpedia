@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1f.hex_79.Def_FoundationsRL_PosteriorSampling_OptimalSelection
 -- name    : FoundationsRL_PosteriorSampling_OptimalSelection
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:19:14.724077+00:00
 -- url     : https://prove2.me/theorems/1f792458-4dd5-40f2-991e-f43097dbf5a2
 -- title:

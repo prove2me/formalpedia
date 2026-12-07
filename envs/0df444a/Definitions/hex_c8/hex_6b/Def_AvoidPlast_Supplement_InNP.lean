@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c8.hex_6b.Def_AvoidPlast_Supplement_InNP
 -- name    : AvoidPlast_Supplement_InNP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:49:20.132208+00:00
 -- url     : https://prove2.me/theorems/c86bc527-c81e-48e2-aa2f-6737a19f354b
 -- title:

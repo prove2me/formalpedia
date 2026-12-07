@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_55.hex_bd.Def_DynHaussler_sCount
 -- name    : DynHaussler_sCount
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:34:39.460398+00:00
 -- url     : https://prove2.me/theorems/55bd11fc-98bc-4acf-95d3-795985cce162
 -- title:

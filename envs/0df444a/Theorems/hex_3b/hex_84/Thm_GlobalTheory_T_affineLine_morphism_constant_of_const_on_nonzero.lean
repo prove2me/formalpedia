@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_84.Thm_GlobalTheory_T_affineLine_morphism_constant_of_const_on_nonzero
 -- name    : GlobalTheory.T.affineLine_morphism_constant_of_const_on_nonzero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:02:39.323578+00:00
 -- url     : https://prove2.me/theorems/3b8423da-f4fb-59cc-a631-50b1a7c24ca0

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8d.hex_89.Def_OnlineDiscUniv_Supplement_optDiscArr
 -- name    : OnlineDiscUniv_Supplement_optDiscArr
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:28:46.320243+00:00
 -- url     : https://prove2.me/theorems/8d89fbc1-3381-4242-8e41-a8427eb66648
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_9f.Thm_GlobalTheory_T_nonsplit_centraliser_norm_element
 -- name    : GlobalTheory.T.nonsplit_centraliser_norm_element
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:08:44.659575+00:00
 -- url     : https://prove2.me/theorems/249f6938-b17e-5927-a350-1af423f5c99a

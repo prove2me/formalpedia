@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_e1.Thm_GlobalTheory_Hk3_HoweDuality_rho_mem_of_mk_eq
 -- name    : GlobalTheory.Hk3.HoweDuality.rho_mem_of_mk_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T23:01:20.343408+00:00
 -- url     : https://prove2.me/theorems/03e1ace6-7f47-586e-9066-6b2c55b8144a

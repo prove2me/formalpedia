@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2f.hex_99.Def_LowAccLTC_IsLambdaProduct
 -- name    : LowAccLTC_IsLambdaProduct
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:37:23.055006+00:00
 -- url     : https://prove2.me/theorems/2f991264-7833-4fab-bfb5-f10809ccd82e
 -- title:

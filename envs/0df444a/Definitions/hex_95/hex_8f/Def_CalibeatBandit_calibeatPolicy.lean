@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_95.hex_8f.Def_CalibeatBandit_calibeatPolicy
 -- name    : CalibeatBandit_calibeatPolicy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:41:42.898929+00:00
 -- url     : https://prove2.me/theorems/958f7a93-a765-440e-99bf-da1a64ce7c81
 -- title:

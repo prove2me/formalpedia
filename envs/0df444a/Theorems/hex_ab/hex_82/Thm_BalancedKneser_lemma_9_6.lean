@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ab.hex_82.Thm_BalancedKneser_lemma_9_6
 -- name    : BalancedKneser.lemma_9_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:47:09.743434+00:00
 -- url     : https://prove2.me/theorems/ab82c86d-b5af-494e-a2cd-f63712e3422e
 -- title:

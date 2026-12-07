@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6f.hex_97.Thm_OnlineCAP_theorem_4_3
 -- name    : OnlineCAP.theorem_4_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:26:29.43946+00:00
 -- url     : https://prove2.me/theorems/6f97ca3d-a5a1-4be9-a673-82f9dcf975ed
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_87.Thm_GlobalTheory_T_splitPlaceCharacterComponent_smooth_unitary_conductor
 -- name    : GlobalTheory.T.splitPlaceCharacterComponent_smooth_unitary_conductor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:48:20.546506+00:00
 -- url     : https://prove2.me/theorems/5a876dad-5c8f-52ef-85d4-19b8ace209b1

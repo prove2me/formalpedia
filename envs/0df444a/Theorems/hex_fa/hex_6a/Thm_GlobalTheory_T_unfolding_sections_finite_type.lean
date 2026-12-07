@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_6a.Thm_GlobalTheory_T_unfolding_sections_finite_type
 -- name    : GlobalTheory.T.unfolding_sections_finite_type
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:11:44.568264+00:00
 -- url     : https://prove2.me/theorems/fa6a0ef0-d0cf-521a-9b4f-64845c9093e4

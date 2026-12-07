@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_58.hex_33.Thm_QNatProofs_lemma_4_4
 -- name    : QNatProofs.lemma_4_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T22:03:41.306194+00:00
 -- url     : https://prove2.me/theorems/5833cb42-fa88-4159-bf2e-8bc412ee85d3
 -- title:

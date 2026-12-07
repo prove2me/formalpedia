@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_0e.hex_f8.Thm_LRTempElim_Supplement_theorem_B_22
 -- name    : LRTempElim.Supplement.theorem_B_22
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:39:15.902377+00:00
 -- url     : https://prove2.me/theorems/0ef8bcd4-1b22-4509-a99d-f34909b2e0b0
 -- title:

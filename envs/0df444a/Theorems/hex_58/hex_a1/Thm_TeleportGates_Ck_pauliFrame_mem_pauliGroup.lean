@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_58.hex_a1.Thm_TeleportGates_Ck_pauliFrame_mem_pauliGroup
 -- name    : TeleportGates.Ck.pauliFrame_mem_pauliGroup
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T03:15:40.443963+00:00
 -- url     : https://prove2.me/theorems/58a1554c-1108-4e27-80b4-1863a79bc1e5
 -- title:

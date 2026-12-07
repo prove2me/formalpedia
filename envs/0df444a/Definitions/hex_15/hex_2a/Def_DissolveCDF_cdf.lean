@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_15.hex_2a.Def_DissolveCDF_cdf
 -- name    : DissolveCDF_cdf
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:30:09.986966+00:00
 -- url     : https://prove2.me/theorems/152aa778-dd52-40e1-aedf-cd6462d8a00b
 -- title:

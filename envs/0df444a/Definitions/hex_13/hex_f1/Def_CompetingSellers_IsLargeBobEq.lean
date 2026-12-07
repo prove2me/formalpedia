@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_13.hex_f1.Def_CompetingSellers_IsLargeBobEq
 -- name    : CompetingSellers_IsLargeBobEq
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:07:22.370143+00:00
 -- url     : https://prove2.me/theorems/13f124ed-4afa-4498-bc45-5b1bc66e9848
 -- title:

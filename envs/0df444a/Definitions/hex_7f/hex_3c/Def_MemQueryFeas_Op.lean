@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7f.hex_3c.Def_MemQueryFeas_Op
 -- name    : MemQueryFeas_Op
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:33:24.598557+00:00
 -- url     : https://prove2.me/theorems/7f3c4d1c-9a1e-45b9-9ff4-cff4d6930e2f
 -- title:

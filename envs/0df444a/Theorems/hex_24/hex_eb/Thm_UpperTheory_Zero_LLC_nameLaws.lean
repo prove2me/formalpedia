@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_eb.Thm_UpperTheory_Zero_LLC_nameLaws
 -- name    : UpperTheory.Zero.LLC.nameLaws
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:40:16.022423+00:00
 -- url     : https://prove2.me/theorems/24eb58a2-72f3-576c-9080-9631596b23d1

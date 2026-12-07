@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8b.hex_c6.Thm_LowDimMeanEst_lemma_13
 -- name    : LowDimMeanEst.lemma_13
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T04:40:08.882707+00:00
 -- url     : https://prove2.me/theorems/8bc6aa8c-0fc6-48c6-9d6e-720825875023
 -- title:

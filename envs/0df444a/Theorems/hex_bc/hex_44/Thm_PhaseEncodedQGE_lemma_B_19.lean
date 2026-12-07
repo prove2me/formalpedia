@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_bc.hex_44.Thm_PhaseEncodedQGE_lemma_B_19
 -- name    : PhaseEncodedQGE.lemma_B_19
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-12T06:50:26.638202+00:00
 -- url     : https://prove2.me/theorems/bc441523-f518-4780-9bdb-4dcede037ba9
 -- title:

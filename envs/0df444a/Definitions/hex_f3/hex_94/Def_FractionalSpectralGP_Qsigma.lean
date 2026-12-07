@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f3.hex_94.Def_FractionalSpectralGP_Qsigma
 -- name    : FractionalSpectralGP_Qsigma
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:27:10.385818+00:00
 -- url     : https://prove2.me/theorems/f39402a2-9609-4134-84a9-23171630f860
 -- title:

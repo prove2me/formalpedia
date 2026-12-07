@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_98.hex_cd.Def_RobustQSC_dirichletOne
 -- name    : RobustQSC_dirichletOne
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:47:34.940188+00:00
 -- url     : https://prove2.me/theorems/98cd6c17-d444-44d0-9482-9c5e80360c24
 -- title:

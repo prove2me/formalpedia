@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fb.hex_4a.Def_PPSLattice_Supplement_BIBE
 -- name    : PPSLattice_Supplement_BIBE
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-18T07:36:28.316282+00:00
 -- url     : https://prove2.me/theorems/fb4ae6d6-f1b2-49a8-9537-feb727d5faf0
 -- title:

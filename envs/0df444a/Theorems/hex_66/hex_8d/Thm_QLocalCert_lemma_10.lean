@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_66.hex_8d.Thm_QLocalCert_lemma_10
 -- name    : QLocalCert.lemma_10
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:41:35.450786+00:00
 -- url     : https://prove2.me/theorems/668dcc94-fa35-4872-9728-6d6ad1c40b0a
 -- title:

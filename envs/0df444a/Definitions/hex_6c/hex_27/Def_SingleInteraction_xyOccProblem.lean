@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6c.hex_27.Def_SingleInteraction_xyOccProblem
 -- name    : SingleInteraction_xyOccProblem
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:56:36.552547+00:00
 -- url     : https://prove2.me/theorems/6c2782c9-0e14-4726-bd01-3c37b13dd3e0
 -- title:

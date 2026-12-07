@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_69.hex_42.Def_GradedReserve_Supplement_expUtility
 -- name    : GradedReserve_Supplement_expUtility
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:38:24.588989+00:00
 -- url     : https://prove2.me/theorems/6942543f-b2c1-4de5-95b5-554ec56a0465
 -- title:

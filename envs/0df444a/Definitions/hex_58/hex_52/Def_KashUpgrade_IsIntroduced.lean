@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_58.hex_52.Def_KashUpgrade_IsIntroduced
 -- name    : KashUpgrade_IsIntroduced
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:20:03.500555+00:00
 -- url     : https://prove2.me/theorems/5852dc4a-49ab-4d76-8ce9-660290e910c3
 -- title:

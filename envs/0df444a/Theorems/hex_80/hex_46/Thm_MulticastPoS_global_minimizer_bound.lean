@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_80.hex_46.Thm_MulticastPoS_global_minimizer_bound
 -- name    : MulticastPoS.global_minimizer_bound
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:41:34.416823+00:00
 -- url     : https://prove2.me/theorems/80468b4d-4dca-4aac-9f33-66a7732ec298
 -- title:

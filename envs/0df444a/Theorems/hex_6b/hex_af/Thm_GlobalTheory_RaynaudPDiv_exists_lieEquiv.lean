@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_af.Thm_GlobalTheory_RaynaudPDiv_exists_lieEquiv
 -- name    : GlobalTheory.RaynaudPDiv.exists_lieEquiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T06:04:14.654364+00:00
 -- url     : https://prove2.me/theorems/6baf320b-cea2-54de-8d3b-4bcbfef7236a

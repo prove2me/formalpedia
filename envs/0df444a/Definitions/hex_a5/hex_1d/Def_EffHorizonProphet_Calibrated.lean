@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a5.hex_1d.Def_EffHorizonProphet_Calibrated
 -- name    : EffHorizonProphet_Calibrated
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:43:37.299515+00:00
 -- url     : https://prove2.me/theorems/a51d2118-fc82-4304-a03e-e3af4f66e88d
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ce.hex_9d.Def_WildeQIT_Gentle_averageState
 -- name    : WildeQIT_Gentle_averageState
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:56:06.889969+00:00
 -- url     : https://prove2.me/theorems/ce9d3428-192c-4ae1-9e52-de02bf296bd3
 -- title:

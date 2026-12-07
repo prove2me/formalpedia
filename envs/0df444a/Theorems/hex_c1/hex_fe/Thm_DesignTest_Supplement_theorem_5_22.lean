@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c1.hex_fe.Thm_DesignTest_Supplement_theorem_5_22
 -- name    : DesignTest.Supplement.theorem_5_22
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:15:43.664198+00:00
 -- url     : https://prove2.me/theorems/c1fe41a8-45fd-4c27-b39d-09abab572022
 -- title:

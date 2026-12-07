@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_c3.Thm_PositivityTheory_Rg_BcB_N3_Pee_exists_sph
 -- name    : PositivityTheory.Rg.BcB.N3.Pee.exists_sph
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T23:12:28.696803+00:00
 -- url     : https://prove2.me/theorems/a4c398c5-3411-597f-87b4-8aede9d57719

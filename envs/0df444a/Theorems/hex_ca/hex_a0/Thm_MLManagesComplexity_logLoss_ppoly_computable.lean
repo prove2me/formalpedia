@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ca.hex_a0.Thm_MLManagesComplexity_logLoss_ppoly_computable
 -- name    : MLManagesComplexity.logLoss_ppoly_computable
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-12T06:42:47.029208+00:00
 -- url     : https://prove2.me/theorems/caa01bf8-53ae-4cb0-9ead-a4f29c0c6616
 -- title:

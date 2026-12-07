@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_65.hex_a7.Def_SingleInteraction_XYOccInstance
 -- name    : SingleInteraction_XYOccInstance
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:54:30.940388+00:00
 -- url     : https://prove2.me/theorems/65a7acc4-796f-48cc-b863-c8168615899a
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_07.hex_1c.Def_BorelRobustMDP_Feasible
 -- name    : BorelRobustMDP_Feasible
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:11:05.619203+00:00
 -- url     : https://prove2.me/theorems/071c778b-8608-4b69-97a5-a852089a04d9
 -- title:

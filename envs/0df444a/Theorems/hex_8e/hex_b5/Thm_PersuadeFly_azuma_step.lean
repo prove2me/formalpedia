@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8e.hex_b5.Thm_PersuadeFly_azuma_step
 -- name    : PersuadeFly.azuma_step
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:31:01.728042+00:00
 -- url     : https://prove2.me/theorems/8eb5e608-f243-4026-9f9b-eb407f5c77a5
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_ce.Thm_GlobalTheory_RankReps_exists_rep_split_levJ
 -- name    : GlobalTheory.RankReps.exists_rep_split_levJ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:53:33.857489+00:00
 -- url     : https://prove2.me/theorems/e5cef508-855e-590d-9c0c-207b1c4e1133

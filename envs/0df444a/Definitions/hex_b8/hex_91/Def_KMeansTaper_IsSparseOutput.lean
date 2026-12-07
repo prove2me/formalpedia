@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b8.hex_91.Def_KMeansTaper_IsSparseOutput
 -- name    : KMeansTaper_IsSparseOutput
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T17:05:28.401186+00:00
 -- url     : https://prove2.me/theorems/b891134f-961f-4bea-b324-de3c52ca28d6
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_5f.Thm_GlobalTheory_FinSchrIrred_exists_pair_ne_one
 -- name    : GlobalTheory.FinSchrIrred.exists_pair_ne_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:38:27.297892+00:00
 -- url     : https://prove2.me/theorems/845fe24e-80ec-505a-b9e2-73c3d3601d20

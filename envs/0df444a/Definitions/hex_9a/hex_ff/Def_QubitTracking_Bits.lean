@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9a.hex_ff.Def_QubitTracking_Bits
 -- name    : QubitTracking_Bits
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T08:26:34.751825+00:00
 -- url     : https://prove2.me/theorems/9aff584c-c005-4b23-8002-5a265fc567ce
 -- title:

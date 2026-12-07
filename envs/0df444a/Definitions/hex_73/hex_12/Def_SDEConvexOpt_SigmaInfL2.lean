@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_73.hex_12.Def_SDEConvexOpt_SigmaInfL2
 -- name    : SDEConvexOpt_SigmaInfL2
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:26:26.066758+00:00
 -- url     : https://prove2.me/theorems/73127aa4-4b0b-4f24-ab00-ee9ae097d832
 -- title:

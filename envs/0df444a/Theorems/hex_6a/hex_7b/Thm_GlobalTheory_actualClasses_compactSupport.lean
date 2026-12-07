@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_7b.Thm_GlobalTheory_actualClasses_compactSupport
 -- name    : GlobalTheory.actualClasses_compactSupport
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:23:59.319973+00:00
 -- url     : https://prove2.me/theorems/6a7b2cb8-743c-5d05-84fc-da2fa5587875

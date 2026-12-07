@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c3.hex_0f.Def_NKtLB_Dense
 -- name    : NKtLB_Dense
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T05:56:17.931798+00:00
 -- url     : https://prove2.me/theorems/c30f06c1-89ab-4487-99c5-ff31d193e1e9
 -- title:

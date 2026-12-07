@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1d.hex_91.Thm_NewtonLCP_theorem_1_2
 -- name    : NewtonLCP.theorem_1_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:32:44.298986+00:00
 -- url     : https://prove2.me/theorems/1d918e4f-1d1b-41a5-ab90-5071c35533c4
 -- title:

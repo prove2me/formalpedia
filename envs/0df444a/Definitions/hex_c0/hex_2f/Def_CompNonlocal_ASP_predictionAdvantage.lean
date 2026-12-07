@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c0.hex_2f.Def_CompNonlocal_ASP_predictionAdvantage
 -- name    : CompNonlocal_ASP_predictionAdvantage
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:44:31.077421+00:00
 -- url     : https://prove2.me/theorems/c02ff3f4-627c-450f-bb1e-c89d3ee04281
 -- title:

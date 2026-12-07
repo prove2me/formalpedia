@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_83.hex_7c.Def_AuditAdapt_jointMinusProduct
 -- name    : AuditAdapt_jointMinusProduct
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-12T06:03:57.291484+00:00
 -- url     : https://prove2.me/theorems/837cff81-14a0-4d78-b7f2-4b5971f23b5c
 -- title:

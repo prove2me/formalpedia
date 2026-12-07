@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2c.hex_05.Thm_SelfCorrect3D_Memory_exists_3d_self_correcting_memory
 -- name    : SelfCorrect3D.Memory.exists_3d_self_correcting_memory
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:37:15.185244+00:00
 -- url     : https://prove2.me/theorems/2c05cb01-d0a4-47ba-944f-d42cf9fbd5e2
 -- title:

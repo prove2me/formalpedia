@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_68.Thm_GlobalTheory_ThK_UnipDom_PlaneRatC_gam_mulVec
 -- name    : GlobalTheory.ThK.UnipDom.PlaneRatC.gam_mulVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:14:23.741777+00:00
 -- url     : https://prove2.me/theorems/47688596-ebe0-5c69-8e1b-d3045a42742b

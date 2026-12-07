@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6c.hex_5e.Thm_OverlapRouting_lemma_6
 -- name    : OverlapRouting.lemma_6
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:37:26.604981+00:00
 -- url     : https://prove2.me/theorems/6c5e901d-20d9-417b-ba28-780148423c52
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_d4.Thm_GlobalTheory_GapAmp_schur_along_family
 -- name    : GlobalTheory.GapAmp.schur_along_family
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:09:08.881481+00:00
 -- url     : https://prove2.me/theorems/55d42e45-5673-56c6-8af1-1f51fccf70ff

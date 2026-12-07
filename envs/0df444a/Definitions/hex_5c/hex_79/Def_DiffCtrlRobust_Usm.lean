@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5c.hex_79.Def_DiffCtrlRobust_Usm
 -- name    : DiffCtrlRobust_Usm
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:46:52.920813+00:00
 -- url     : https://prove2.me/theorems/5c798e1a-af7c-4bcf-97da-e4179b654fd7
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_a6.Thm_GlobalTheory_HatNF_tendsto_list_map_sum_real
 -- name    : GlobalTheory.HatNF.tendsto_list_map_sum_real
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:38:21.810733+00:00
 -- url     : https://prove2.me/theorems/2ca6f932-5eb2-50f8-ba01-1068a029f8ff

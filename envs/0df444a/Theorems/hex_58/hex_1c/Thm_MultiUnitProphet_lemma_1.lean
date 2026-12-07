@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_58.hex_1c.Thm_MultiUnitProphet_lemma_1
 -- name    : MultiUnitProphet.lemma_1
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:13:17.94299+00:00
 -- url     : https://prove2.me/theorems/581c518e-a494-4b41-999b-e90d66c82b7e
 -- title:

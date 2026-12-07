@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_be.Thm_GlobalTheory_Mem_SymChar_ResBar_symVec_mem
 -- name    : GlobalTheory.Mem.SymChar.ResBar.symVec_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:47:17.254427+00:00
 -- url     : https://prove2.me/theorems/dfbee1cc-1cbc-56ba-960b-f340b3c90c2d

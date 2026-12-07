@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_28.hex_b4.Thm_ProxGapTight_lemma_3_4_shortenings
 -- name    : ProxGapTight.lemma_3_4_shortenings
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:57:06.830843+00:00
 -- url     : https://prove2.me/theorems/28b4bdd7-d037-44f6-ab32-64791af40998
 -- title:

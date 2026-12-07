@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_89.hex_e3.Thm_StationaryBwK_theorem_5_2
 -- name    : StationaryBwK.theorem_5_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:52:28.597071+00:00
 -- url     : https://prove2.me/theorems/89e34126-4785-40c2-aad2-1f9338c03e42
 -- title:

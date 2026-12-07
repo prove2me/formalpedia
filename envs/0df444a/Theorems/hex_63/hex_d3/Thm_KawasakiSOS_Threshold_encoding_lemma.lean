@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_63.hex_d3.Thm_KawasakiSOS_Threshold_encoding_lemma
 -- name    : KawasakiSOS.Threshold.encoding_lemma
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T21:05:24.050019+00:00
 -- url     : https://prove2.me/theorems/63d3aa41-c7c5-49f4-b23d-42bb805693cc
 -- title:

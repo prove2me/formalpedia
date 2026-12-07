@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_68.hex_68.Def_PCNonBool_redBool
 -- name    : PCNonBool_redBool
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:27:02.54413+00:00
 -- url     : https://prove2.me/theorems/6868e668-ff94-4de0-8acf-be9567693c85
 -- title:

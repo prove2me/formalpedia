@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_eb.hex_ca.Def_NeebLieExt_IsCochain2
 -- name    : NeebLieExt_IsCochain2
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:17:17.710155+00:00
 -- url     : https://prove2.me/theorems/ebca4c23-9496-4a6e-b636-e79ad4a72d28
 -- title:

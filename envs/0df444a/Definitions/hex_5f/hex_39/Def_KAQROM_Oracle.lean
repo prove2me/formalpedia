@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5f.hex_39.Def_KAQROM_Oracle
 -- name    : KAQROM_Oracle
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:29:35.774696+00:00
 -- url     : https://prove2.me/theorems/5f3979fd-d28e-4795-95a2-2ee175b87701
 -- title:

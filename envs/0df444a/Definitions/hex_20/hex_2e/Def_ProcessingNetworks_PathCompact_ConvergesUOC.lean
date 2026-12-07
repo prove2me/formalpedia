@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_20.hex_2e.Def_ProcessingNetworks_PathCompact_ConvergesUOC
 -- name    : ProcessingNetworks_PathCompact_ConvergesUOC
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:29:31.016905+00:00
 -- url     : https://prove2.me/theorems/202ef27a-1a8d-427d-9bae-4317bd7353e1
 -- title:

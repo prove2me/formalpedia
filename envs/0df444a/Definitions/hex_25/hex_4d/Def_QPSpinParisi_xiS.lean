@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_25.hex_4d.Def_QPSpinParisi_xiS
 -- name    : QPSpinParisi_xiS
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:00:50.552353+00:00
 -- url     : https://prove2.me/theorems/254d1151-089e-4e02-97b8-7a0ff925dc2f
 -- title:

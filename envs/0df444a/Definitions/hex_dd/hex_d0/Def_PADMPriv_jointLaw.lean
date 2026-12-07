@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_dd.hex_d0.Def_PADMPriv_jointLaw
 -- name    : PADMPriv_jointLaw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:09:53.621196+00:00
 -- url     : https://prove2.me/theorems/ddd0ee42-fbd9-41ff-904b-5f93bc513151
 -- title:

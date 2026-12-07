@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_03.hex_ac.Thm_AutobidSPPE_Supplement_theorem_3_19
 -- name    : AutobidSPPE.Supplement.theorem_3_19
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:07:19.374349+00:00
 -- url     : https://prove2.me/theorems/03acf59b-be4c-4ab0-8aca-b7372ae66fce
 -- title:

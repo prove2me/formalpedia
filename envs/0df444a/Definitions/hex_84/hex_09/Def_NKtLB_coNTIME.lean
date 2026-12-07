@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_84.hex_09.Def_NKtLB_coNTIME
 -- name    : NKtLB_coNTIME
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T06:08:18.827777+00:00
 -- url     : https://prove2.me/theorems/84099f67-f9e0-4cb6-8f34-72915c12e29c
 -- title:

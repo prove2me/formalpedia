@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_65.hex_fb.Def_MarkovSA_T2
 -- name    : MarkovSA_T2
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:50:21.369286+00:00
 -- url     : https://prove2.me/theorems/65fb84fa-5777-4ac9-9fc9-7c5b68a02d7c
 -- title:

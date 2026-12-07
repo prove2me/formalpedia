@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4d.hex_de.Thm_OfflineToOnline_lemma_2
 -- name    : OfflineToOnline.lemma_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:33:33.77484+00:00
 -- url     : https://prove2.me/theorems/4dde500a-301d-41e0-983b-0fdfa93e04cc
 -- title:

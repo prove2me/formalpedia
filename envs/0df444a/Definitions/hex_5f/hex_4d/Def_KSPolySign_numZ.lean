@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5f.hex_4d.Def_KSPolySign_numZ
 -- name    : KSPolySign_numZ
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T22:36:22.66943+00:00
 -- url     : https://prove2.me/theorems/5f4d00c9-e724-4a9a-a953-698d2e83f127
 -- title:

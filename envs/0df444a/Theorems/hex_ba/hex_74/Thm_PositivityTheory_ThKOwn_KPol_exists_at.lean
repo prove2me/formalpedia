@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_74.Thm_PositivityTheory_ThKOwn_KPol_exists_at
 -- name    : PositivityTheory.ThKOwn.KPol.exists_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T23:13:03.96791+00:00
 -- url     : https://prove2.me/theorems/ba7418a3-ada6-5d85-a1e9-9b7d33f371ab

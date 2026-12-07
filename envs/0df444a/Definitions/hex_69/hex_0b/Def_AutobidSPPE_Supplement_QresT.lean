@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_69.hex_0b.Def_AutobidSPPE_Supplement_QresT
 -- name    : AutobidSPPE_Supplement_QresT
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:57:21.982858+00:00
 -- url     : https://prove2.me/theorems/690b1cba-6bd8-4ebf-bed7-e973e57cbbbc
 -- title:

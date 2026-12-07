@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_de.hex_b2.Thm_CNFLearnMQ_theorem_4_5
 -- name    : CNFLearnMQ.theorem_4_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:15:21.189198+00:00
 -- url     : https://prove2.me/theorems/deb2ee46-e01f-406b-af43-9679b64eef7c
 -- title:

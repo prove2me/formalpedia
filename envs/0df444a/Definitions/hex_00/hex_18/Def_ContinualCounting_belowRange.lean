@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_00.hex_18.Def_ContinualCounting_belowRange
 -- name    : ContinualCounting_belowRange
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:41:41.927529+00:00
 -- url     : https://prove2.me/theorems/0018dd27-0517-4e0d-b740-b9172505ee5a
 -- title:

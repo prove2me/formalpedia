@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c4.hex_6b.Def_KMSHolder_realChain
 -- name    : KMSHolder_realChain
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:39:16.772449+00:00
 -- url     : https://prove2.me/theorems/c46b2bf7-37fb-46c5-b88b-49788ea6da00
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_09.hex_41.Thm_QuantumPRC_claim_7_8
 -- name    : QuantumPRC.claim_7_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:40:11.697007+00:00
 -- url     : https://prove2.me/theorems/094158ef-40c7-4577-8b7f-c522d5cc72c9
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e3.hex_a0.Def_TimeVaryingGames_MirrorDescent
 -- name    : TimeVaryingGames_MirrorDescent
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:30:24.680613+00:00
 -- url     : https://prove2.me/theorems/e3a03d01-9ddf-4352-97df-7a18e13981ce
 -- title:

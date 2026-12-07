@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0c.hex_6b.Def_ALAVI_IsSubproblemSol
 -- name    : ALAVI_IsSubproblemSol
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:38:35.674972+00:00
 -- url     : https://prove2.me/theorems/0c6bdf16-b1c6-4b29-8df3-f92e238836a8
 -- title:

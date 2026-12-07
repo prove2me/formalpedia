@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1b.hex_53.Def_FuchsVdGraaf_outcomeDist
 -- name    : FuchsVdGraaf_outcomeDist
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T03:14:18.429025+00:00
 -- url     : https://prove2.me/theorems/1b5351f2-a8e3-4b63-bcbb-9b66168974a2
 -- title:

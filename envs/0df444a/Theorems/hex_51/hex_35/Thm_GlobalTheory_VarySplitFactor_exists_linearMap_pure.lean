@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_35.Thm_GlobalTheory_VarySplitFactor_exists_linearMap_pure
 -- name    : GlobalTheory.VarySplitFactor.exists_linearMap_pure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:29:59.273499+00:00
 -- url     : https://prove2.me/theorems/51356fbe-794c-5476-bcf7-94854fd7e2d7

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6d.hex_05.Def_AgnosticTNS_Supplement_lcSeq
 -- name    : AgnosticTNS_Supplement_lcSeq
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:25:27.925521+00:00
 -- url     : https://prove2.me/theorems/6d05210a-7f8b-4ca6-bc0f-74e031a3c617
 -- title:

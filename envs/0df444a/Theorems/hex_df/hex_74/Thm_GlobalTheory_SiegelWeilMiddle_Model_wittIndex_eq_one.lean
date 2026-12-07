@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_74.Thm_GlobalTheory_SiegelWeilMiddle_Model_wittIndex_eq_one
 -- name    : GlobalTheory.SiegelWeilMiddle.Model.wittIndex_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:59:41.50149+00:00
 -- url     : https://prove2.me/theorems/df74acd8-b80e-5d4e-969d-58b24f8e4e19

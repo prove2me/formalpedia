@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_61.hex_72.Thm_GuardedSSSP_lemma_7_2
 -- name    : GuardedSSSP.lemma_7_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:47:46.070184+00:00
 -- url     : https://prove2.me/theorems/6172f615-50d5-462e-8fc6-84625a66498c
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_22.hex_8d.Def_DRSub4633_psi
 -- name    : DRSub4633_psi
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:06:44.52043+00:00
 -- url     : https://prove2.me/theorems/228d1b63-15c5-49ba-bdd6-b70add58178f
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cb.hex_2f.Def_CtrlVolMFG_Assumption_3_1
 -- name    : CtrlVolMFG_Assumption_3_1
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:22:29.129586+00:00
 -- url     : https://prove2.me/theorems/cb2fe3d7-cce3-4f34-9234-c445fe6cbef7
 -- title:

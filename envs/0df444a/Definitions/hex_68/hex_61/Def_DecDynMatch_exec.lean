@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_68.hex_61.Def_DecDynMatch_exec
 -- name    : DecDynMatch_exec
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:58:11.796403+00:00
 -- url     : https://prove2.me/theorems/6861be48-d1f7-4d56-bc51-c4421b21adf1
 -- title:

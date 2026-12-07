@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4c.hex_9a.Def_OverbookBL_Instance
 -- name    : OverbookBL_Instance
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:50:39.084266+00:00
 -- url     : https://prove2.me/theorems/4c9a03ea-8c45-4807-834d-228c882254ce
 -- title:

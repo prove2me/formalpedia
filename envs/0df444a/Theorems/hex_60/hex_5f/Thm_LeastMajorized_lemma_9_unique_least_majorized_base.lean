@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_60.hex_5f.Thm_LeastMajorized_lemma_9_unique_least_majorized_base
 -- name    : LeastMajorized.lemma_9_unique_least_majorized_base
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:51:14.757765+00:00
 -- url     : https://prove2.me/theorems/605fc53b-d47c-44c6-89df-3cddcb915ea9
 -- title:

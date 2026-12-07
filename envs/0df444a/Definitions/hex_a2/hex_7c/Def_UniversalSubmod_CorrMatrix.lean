@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a2.hex_7c.Def_UniversalSubmod_CorrMatrix
 -- name    : UniversalSubmod_CorrMatrix
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:51:30.344222+00:00
 -- url     : https://prove2.me/theorems/a27c232d-4380-4ef9-a0bf-9b3995d1d787
 -- title:

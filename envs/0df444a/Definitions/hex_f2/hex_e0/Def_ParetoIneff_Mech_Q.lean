@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f2.hex_e0.Def_ParetoIneff_Mech_Q
 -- name    : ParetoIneff_Mech_Q
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:27:03.797722+00:00
 -- url     : https://prove2.me/theorems/f2e0ba3d-800c-46d9-888c-7b6a991e02c6
 -- title:

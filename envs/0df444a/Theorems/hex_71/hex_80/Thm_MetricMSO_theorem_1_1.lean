@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_71.hex_80.Thm_MetricMSO_theorem_1_1
 -- name    : MetricMSO.theorem_1_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:46:21.42822+00:00
 -- url     : https://prove2.me/theorems/7180149c-7ebc-4566-b836-07c182a6c250
 -- title:

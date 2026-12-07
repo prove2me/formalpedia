@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d1.hex_ef.Def_Chi2QEC_pumpIndex
 -- name    : Chi2QEC_pumpIndex
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:43:35.125955+00:00
 -- url     : https://prove2.me/theorems/d1efd396-deef-452e-b793-de98ae3a8e47
 -- title:

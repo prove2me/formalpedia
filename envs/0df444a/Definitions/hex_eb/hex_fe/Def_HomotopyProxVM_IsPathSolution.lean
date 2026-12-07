@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_eb.hex_fe.Def_HomotopyProxVM_IsPathSolution
 -- name    : HomotopyProxVM_IsPathSolution
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:36:35.095045+00:00
 -- url     : https://prove2.me/theorems/ebfeb949-94c0-4264-9640-e7aa5e3bd949
 -- title:

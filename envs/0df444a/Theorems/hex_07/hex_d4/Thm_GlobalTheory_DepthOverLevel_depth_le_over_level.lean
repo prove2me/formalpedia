@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_d4.Thm_GlobalTheory_DepthOverLevel_depth_le_over_level
 -- name    : GlobalTheory.DepthOverLevel.depth_le_over_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:34:46.145026+00:00
 -- url     : https://prove2.me/theorems/07d4d73f-f548-54da-a60c-38585489c407

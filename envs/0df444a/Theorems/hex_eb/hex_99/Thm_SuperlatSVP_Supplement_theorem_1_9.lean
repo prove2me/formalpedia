@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_eb.hex_99.Thm_SuperlatSVP_Supplement_theorem_1_9
 -- name    : SuperlatSVP.Supplement.theorem_1_9
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:38:31.341208+00:00
 -- url     : https://prove2.me/theorems/eb99d26c-82f8-4f96-8385-edd3f5aa7774
 -- title:

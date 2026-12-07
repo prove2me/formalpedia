@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c9.hex_07.Def_LiuZhangBRW_Concentration_doobIncrement
 -- name    : LiuZhangBRW_Concentration_doobIncrement
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:19:17.492052+00:00
 -- url     : https://prove2.me/theorems/c907188b-ef1c-4fbd-a4a4-12da061254a4
 -- title:

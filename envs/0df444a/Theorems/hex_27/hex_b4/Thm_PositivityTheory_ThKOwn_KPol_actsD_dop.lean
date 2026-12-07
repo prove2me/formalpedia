@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_b4.Thm_PositivityTheory_ThKOwn_KPol_actsD_dop
 -- name    : PositivityTheory.ThKOwn.KPol.actsD_dop
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T22:45:36.43827+00:00
 -- url     : https://prove2.me/theorems/27b486c6-e68b-5e1e-a771-931c06e744ae

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_bb.hex_64.Thm_SplayDynOpt_lemma_13
 -- name    : SplayDynOpt.lemma_13
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T15:58:25.396407+00:00
 -- url     : https://prove2.me/theorems/bb64026d-abce-480d-b052-15fbaa251987
 -- title:

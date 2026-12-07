@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_70.hex_77.Def_TIESharp_slotStart
 -- name    : TIESharp_slotStart
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:37:59.522756+00:00
 -- url     : https://prove2.me/theorems/70779526-2242-4d9d-9126-19ba7d18bdfc
 -- title:

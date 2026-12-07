@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b3.hex_79.Thm_DecodablePOMDP_lemma_5
 -- name    : DecodablePOMDP.lemma_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:28:14.015136+00:00
 -- url     : https://prove2.me/theorems/b379f721-293f-4dfe-a315-a779ce0209ca
 -- title:

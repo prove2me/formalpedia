@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_ac.Thm_GlobalTheory_NL_IntegralScalarUnits_occ
 -- name    : GlobalTheory.NL.IntegralScalarUnits.occ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T16:53:00.157161+00:00
 -- url     : https://prove2.me/theorems/82ac1e7d-5033-5b25-82a5-93ec3ff3e8b6

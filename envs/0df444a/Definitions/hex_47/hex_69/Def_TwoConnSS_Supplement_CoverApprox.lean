@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_47.hex_69.Def_TwoConnSS_Supplement_CoverApprox
 -- name    : TwoConnSS_Supplement_CoverApprox
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T20:45:40.412685+00:00
 -- url     : https://prove2.me/theorems/4769bac7-2f1c-48cd-b341-cff8329d5d79
 -- title:

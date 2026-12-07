@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_96.hex_47.Def_CombOpt_ChvatalRank_IsValid
 -- name    : CombOpt_ChvatalRank_IsValid
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:05:20.671041+00:00
 -- url     : https://prove2.me/theorems/96478265-0e0f-4f63-950c-c8a372a83808
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_45.hex_0c.Def_ReservationPolicy_noise
 -- name    : ReservationPolicy_noise
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T20:20:21.131992+00:00
 -- url     : https://prove2.me/theorems/450c1d5f-2ad6-47a5-88a7-c5c6bffe23e3
 -- title:

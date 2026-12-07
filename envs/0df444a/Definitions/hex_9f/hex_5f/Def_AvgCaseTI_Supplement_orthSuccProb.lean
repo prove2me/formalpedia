@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9f.hex_5f.Def_AvgCaseTI_Supplement_orthSuccProb
 -- name    : AvgCaseTI_Supplement_orthSuccProb
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T11:31:57.139962+00:00
 -- url     : https://prove2.me/theorems/9f5fb261-f09b-43f3-80a2-a8e77f2979c7
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_de.hex_3d.Thm_LinSysAmp_lemma_4_5_cost
 -- name    : LinSysAmp.lemma_4_5_cost
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T15:57:47.188197+00:00
 -- url     : https://prove2.me/theorems/de3d2923-c009-47a9-bf0b-cbe1d04d6bff
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_40.hex_3c.Def_LindbladStructLearn_FinDist
 -- name    : LindbladStructLearn_FinDist
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T21:46:59.584213+00:00
 -- url     : https://prove2.me/theorems/403c494d-2992-43db-afba-25bdc6c4c10a
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bd.hex_6d.Def_AnchoredEP_Supplement_IsNewtonSolver
 -- name    : AnchoredEP_Supplement_IsNewtonSolver
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:04:01.732508+00:00
 -- url     : https://prove2.me/theorems/bd6d2c7a-9464-41b3-a314-9d56f2397c5d
 -- title:

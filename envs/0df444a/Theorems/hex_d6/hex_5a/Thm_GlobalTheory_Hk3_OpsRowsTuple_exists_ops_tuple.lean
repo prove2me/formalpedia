@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_5a.Thm_GlobalTheory_Hk3_OpsRowsTuple_exists_ops_tuple
 -- name    : GlobalTheory.Hk3.OpsRowsTuple.exists_ops_tuple
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T07:38:06.68551+00:00
 -- url     : https://prove2.me/theorems/d65a67cd-8da3-5564-a763-50c475fef4ca

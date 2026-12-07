@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_36.Thm_GlobalTheory_T_exists_affine_cover_with_dual_number_derivations
 -- name    : GlobalTheory.T.exists_affine_cover_with_dual_number_derivations
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T07:45:28.003915+00:00
 -- url     : https://prove2.me/theorems/57366e34-97e1-5040-8c5f-c5cecdbcdb39

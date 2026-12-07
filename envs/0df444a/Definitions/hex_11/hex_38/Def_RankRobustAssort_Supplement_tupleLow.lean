@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_11.hex_38.Def_RankRobustAssort_Supplement_tupleLow
 -- name    : RankRobustAssort_Supplement_tupleLow
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T03:31:01.278808+00:00
 -- url     : https://prove2.me/theorems/113867c3-03d9-5e74-93fa-0c0718944d9c
 -- title:

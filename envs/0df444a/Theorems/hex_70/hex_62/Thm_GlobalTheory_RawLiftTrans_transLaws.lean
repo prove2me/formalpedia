@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_62.Thm_GlobalTheory_RawLiftTrans_transLaws
 -- name    : GlobalTheory.RawLiftTrans.transLaws
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:53:33.301646+00:00
 -- url     : https://prove2.me/theorems/706233ed-c6b7-5568-8a3f-2c0679e9dea5

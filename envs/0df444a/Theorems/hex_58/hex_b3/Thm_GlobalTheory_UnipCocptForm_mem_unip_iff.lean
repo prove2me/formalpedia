@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_b3.Thm_GlobalTheory_UnipCocptForm_mem_unip_iff
 -- name    : GlobalTheory.UnipCocptForm.mem_unip_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:41:59.809724+00:00
 -- url     : https://prove2.me/theorems/58b32d82-d488-5ae3-981d-5d7b2167b5e0

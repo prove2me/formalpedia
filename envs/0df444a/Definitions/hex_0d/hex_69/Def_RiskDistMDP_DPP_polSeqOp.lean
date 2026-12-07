@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0d.hex_69.Def_RiskDistMDP_DPP_polSeqOp
 -- name    : RiskDistMDP_DPP_polSeqOp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:57:57.419909+00:00
 -- url     : https://prove2.me/theorems/0d69370f-e52c-4ae4-bdf2-7bd7baa7987d
 -- title:

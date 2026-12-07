@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_f8.Thm_PositivityTheory_Rg_BcB_G3_Invar2P_index_ne_zero_of_open_le
 -- name    : PositivityTheory.Rg.BcB.G3.Invar2P.index_ne_zero_of_open_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:33:39.094578+00:00
 -- url     : https://prove2.me/theorems/3af830fa-ffdb-5fe2-82d6-24697ff3f1dd

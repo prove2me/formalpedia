@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_4c.Thm_GlobalTheory_ThK_CuspTransfer_continuous_of_isInd
 -- name    : GlobalTheory.ThK.CuspTransfer.continuous_of_isInd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:37:50.783283+00:00
 -- url     : https://prove2.me/theorems/b14c4005-d3fc-5761-9393-73ed5c4f61e3

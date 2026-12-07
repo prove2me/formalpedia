@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_92.hex_b2.Def_SparseHistComm_Supplement_Algorithm1Output
 -- name    : SparseHistComm_Supplement_Algorithm1Output
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T02:41:10.152665+00:00
 -- url     : https://prove2.me/theorems/92b298b2-1fed-4bc1-948b-696e64c89ad3
 -- title:

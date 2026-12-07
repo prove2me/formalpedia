@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_76.Thm_GlobalTheory_LeviHC_frame_alt
 -- name    : GlobalTheory.LeviHC.frame_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:21:56.050774+00:00
 -- url     : https://prove2.me/theorems/5376246f-2813-5daa-9e9f-64d49405eb25

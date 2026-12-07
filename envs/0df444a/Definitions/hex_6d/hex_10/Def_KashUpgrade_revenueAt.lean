@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6d.hex_10.Def_KashUpgrade_revenueAt
 -- name    : KashUpgrade_revenueAt
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:23:10.237764+00:00
 -- url     : https://prove2.me/theorems/6d10c07b-6dcc-4815-90ad-29793ecbc3b2
 -- title:

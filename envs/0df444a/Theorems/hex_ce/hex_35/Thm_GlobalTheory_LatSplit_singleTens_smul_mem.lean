@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_35.Thm_GlobalTheory_LatSplit_singleTens_smul_mem
 -- name    : GlobalTheory.LatSplit.singleTens_smul_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T20:48:37.895125+00:00
 -- url     : https://prove2.me/theorems/ce35de8d-7c27-5fea-8177-a0ff184f5370

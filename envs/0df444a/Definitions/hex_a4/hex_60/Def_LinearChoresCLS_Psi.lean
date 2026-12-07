@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a4.hex_60.Def_LinearChoresCLS_Psi
 -- name    : LinearChoresCLS_Psi
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T21:46:33.636515+00:00
 -- url     : https://prove2.me/theorems/a46078ac-d8d9-432c-a987-3f3d0b82c4a6
 -- title:

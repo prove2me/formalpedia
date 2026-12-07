@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_8d.Thm_GlobalTheory_UnitConst_halfVec_neg
 -- name    : GlobalTheory.UnitConst.halfVec_neg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:02:06.684119+00:00
 -- url     : https://prove2.me/theorems/938d21fb-fb83-5b4c-9f46-a4117cbe43df

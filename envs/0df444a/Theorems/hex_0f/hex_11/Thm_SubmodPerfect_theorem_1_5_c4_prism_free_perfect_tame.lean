@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_0f.hex_11.Thm_SubmodPerfect_theorem_1_5_c4_prism_free_perfect_tame
 -- name    : SubmodPerfect.theorem_1_5_c4_prism_free_perfect_tame
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T07:51:33.588401+00:00
 -- url     : https://prove2.me/theorems/0f113b2d-1f7b-4ef4-ba6d-f38a95557de5
 -- title:

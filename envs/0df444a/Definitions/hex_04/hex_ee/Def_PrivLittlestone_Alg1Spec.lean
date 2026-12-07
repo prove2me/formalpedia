@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_04.hex_ee.Def_PrivLittlestone_Alg1Spec
 -- name    : PrivLittlestone_Alg1Spec
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:27:49.594216+00:00
 -- url     : https://prove2.me/theorems/04ee67d7-c48b-4476-a22c-9a3e007b2565
 -- title:

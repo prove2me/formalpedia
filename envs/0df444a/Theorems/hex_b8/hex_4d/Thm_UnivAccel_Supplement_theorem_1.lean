@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b8.hex_4d.Thm_UnivAccel_Supplement_theorem_1
 -- name    : UnivAccel.Supplement.theorem_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T17:59:06.23148+00:00
 -- url     : https://prove2.me/theorems/b84d9f84-6199-46e4-8673-f0796b353141
 -- title:

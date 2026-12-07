@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_33.hex_04.Def_GroupIsoPoly_Supplement_homAct
 -- name    : GroupIsoPoly_Supplement_homAct
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T13:28:38.573148+00:00
 -- url     : https://prove2.me/theorems/3304aa32-1ca1-4bb2-90ac-abd032a0945b
 -- title:

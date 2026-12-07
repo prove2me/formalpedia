@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b4.hex_9c.Def_GoodQLTC_IsPolyTimeInBlocklength
 -- name    : GoodQLTC_IsPolyTimeInBlocklength
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:39:23.672416+00:00
 -- url     : https://prove2.me/theorems/b49ccdaf-2ee6-4d05-bbf3-27e95d47195d
 -- title:

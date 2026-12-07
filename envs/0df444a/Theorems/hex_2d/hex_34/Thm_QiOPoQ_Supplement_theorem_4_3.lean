@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2d.hex_34.Thm_QiOPoQ_Supplement_theorem_4_3
 -- name    : QiOPoQ.Supplement.theorem_4_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:11:22.244476+00:00
 -- url     : https://prove2.me/theorems/2d34ef9f-65ea-4d40-acfc-27b974ca7ec0
 -- title:

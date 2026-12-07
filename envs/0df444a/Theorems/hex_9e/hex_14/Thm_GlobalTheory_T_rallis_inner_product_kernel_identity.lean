@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_14.Thm_GlobalTheory_T_rallis_inner_product_kernel_identity
 -- name    : GlobalTheory.T.rallis_inner_product_kernel_identity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:10:14.110826+00:00
 -- url     : https://prove2.me/theorems/9e14295b-d995-5087-8290-21904ee15030

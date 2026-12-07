@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_0a.hex_20.Thm_FewExperts_theorem_4_polylog_subscriptions
 -- name    : FewExperts.theorem_4_polylog_subscriptions
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:55:42.104149+00:00
 -- url     : https://prove2.me/theorems/0a202b0b-9c14-40a0-9d13-8884a475e1f4
 -- title:

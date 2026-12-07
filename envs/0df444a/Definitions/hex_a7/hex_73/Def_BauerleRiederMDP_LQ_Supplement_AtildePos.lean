@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a7.hex_73.Def_BauerleRiederMDP_LQ_Supplement_AtildePos
 -- name    : BauerleRiederMDP_LQ_Supplement_AtildePos
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-26T22:55:35.92167+00:00
 -- url     : https://prove2.me/theorems/a7732470-c5a2-5534-b935-37a277d06664
 -- title:

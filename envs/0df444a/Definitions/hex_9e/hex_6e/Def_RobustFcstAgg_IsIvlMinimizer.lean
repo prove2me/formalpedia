@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9e.hex_6e.Def_RobustFcstAgg_IsIvlMinimizer
 -- name    : RobustFcstAgg_IsIvlMinimizer
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:43:26.185113+00:00
 -- url     : https://prove2.me/theorems/9e6e580b-8304-4065-852f-6fa23facac4a
 -- title:

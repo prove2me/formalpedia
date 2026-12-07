@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2b.hex_1e.Thm_GapAgnosticGS_theorem_1_1
 -- name    : GapAgnosticGS.theorem_1_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:37:00.858807+00:00
 -- url     : https://prove2.me/theorems/2b1e813e-81c2-4a20-a5b6-a45a111c9e7c
 -- title:

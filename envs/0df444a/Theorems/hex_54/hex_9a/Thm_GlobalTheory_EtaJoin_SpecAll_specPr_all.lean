@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_9a.Thm_GlobalTheory_EtaJoin_SpecAll_specPr_all
 -- name    : GlobalTheory.EtaJoin.SpecAll.specPr_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:34:50.453689+00:00
 -- url     : https://prove2.me/theorems/549a5ed6-0bb4-58d5-b7eb-97aef0015db5

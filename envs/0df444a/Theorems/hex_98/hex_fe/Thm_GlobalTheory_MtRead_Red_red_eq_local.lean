@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_fe.Thm_GlobalTheory_MtRead_Red_red_eq_local
 -- name    : GlobalTheory.MtRead.Red.red_eq_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:49:18.29324+00:00
 -- url     : https://prove2.me/theorems/98fef796-9e45-5b11-a3eb-ea7cd6513e56

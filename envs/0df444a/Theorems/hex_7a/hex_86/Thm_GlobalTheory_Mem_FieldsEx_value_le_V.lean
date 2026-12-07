@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_86.Thm_GlobalTheory_Mem_FieldsEx_value_le_V
 -- name    : GlobalTheory.Mem.FieldsEx.value_le_V
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T21:04:10.585239+00:00
 -- url     : https://prove2.me/theorems/7a867beb-6f27-5d4f-b3c2-82fbd549adc1

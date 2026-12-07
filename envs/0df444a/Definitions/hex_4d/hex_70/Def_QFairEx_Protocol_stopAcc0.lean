@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4d.hex_70.Def_QFairEx_Protocol_stopAcc0
 -- name    : QFairEx_Protocol_stopAcc0
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:23:05.548094+00:00
 -- url     : https://prove2.me/theorems/4d705078-9407-494d-8b64-76642fee5722
 -- title:

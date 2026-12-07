@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_0d.Thm_GlobalTheory_ConjScalar_LiftPart_rep_of_not
 -- name    : GlobalTheory.ConjScalar.LiftPart.rep_of_not
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:28:27.728218+00:00
 -- url     : https://prove2.me/theorems/aa0dcb79-2395-57de-9cc9-a438dfb24bb8

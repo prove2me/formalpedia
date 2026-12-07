@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_61.hex_f4.Def_BetheKS_vertexFieldGraph
 -- name    : BetheKS_vertexFieldGraph
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:34:51.642975+00:00
 -- url     : https://prove2.me/theorems/61f43035-3178-421a-b140-8a6aec23a4b8
 -- title:

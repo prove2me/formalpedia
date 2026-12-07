@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_91.Thm_GlobalTheory_ShortBound_class_bound
 -- name    : GlobalTheory.ShortBound.class_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:14:12.25559+00:00
 -- url     : https://prove2.me/theorems/ac911443-ea51-583b-9057-37dfe5f5f52f

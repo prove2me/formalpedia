@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_95.hex_cd.Thm_MosonyiPetz_modular_invariance
 -- name    : MosonyiPetz.modular_invariance
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:46:41.394539+00:00
 -- url     : https://prove2.me/theorems/95cdc2c7-9a26-49ec-bbb5-d02365e59f5b
 -- title:

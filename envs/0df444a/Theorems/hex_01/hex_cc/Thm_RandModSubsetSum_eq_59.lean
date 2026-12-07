@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_01.hex_cc.Thm_RandModSubsetSum_eq_59
 -- name    : RandModSubsetSum.eq_59
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T22:03:16.408611+00:00
 -- url     : https://prove2.me/theorems/01cccf52-807a-4332-bbdf-cf978c144fec
 -- title:

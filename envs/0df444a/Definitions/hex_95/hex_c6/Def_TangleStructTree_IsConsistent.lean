@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_95.hex_c6.Def_TangleStructTree_IsConsistent
 -- name    : TangleStructTree_IsConsistent
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:52:15.882445+00:00
 -- url     : https://prove2.me/theorems/95c6fe3b-46d0-49cc-842a-08a4c0b8af06
 -- title:

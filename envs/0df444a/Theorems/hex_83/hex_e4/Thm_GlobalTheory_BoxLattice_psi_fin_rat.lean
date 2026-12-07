@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_e4.Thm_GlobalTheory_BoxLattice_psi_fin_rat
 -- name    : GlobalTheory.BoxLattice.psi_fin_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:04:48.25587+00:00
 -- url     : https://prove2.me/theorems/83e4cbc0-54c7-5b51-bdd8-70c7b5f59141

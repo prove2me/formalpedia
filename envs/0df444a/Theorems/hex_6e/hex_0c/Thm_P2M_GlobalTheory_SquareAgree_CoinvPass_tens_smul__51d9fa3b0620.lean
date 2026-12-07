@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_0c.Thm_P2M_GlobalTheory_SquareAgree_CoinvPass_tens_smul__51d9fa3b0620
 -- name    : P2M_GlobalTheory_SquareAgree_CoinvPass_tens_smul__51d9fa3b0620
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:29:36.533097+00:00
 -- url     : https://prove2.me/theorems/6e0cdf22-ac2f-5db1-9fca-0aeaba182cd2

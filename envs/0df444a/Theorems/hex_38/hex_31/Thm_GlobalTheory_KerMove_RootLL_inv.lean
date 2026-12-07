@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_31.Thm_GlobalTheory_KerMove_RootLL_inv
 -- name    : GlobalTheory.KerMove.RootLL.inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:26:37.762507+00:00
 -- url     : https://prove2.me/theorems/38310fc8-6e5e-5087-aa50-07ac0984201e

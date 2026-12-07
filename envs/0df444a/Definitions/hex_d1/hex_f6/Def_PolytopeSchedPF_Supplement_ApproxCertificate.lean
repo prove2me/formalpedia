@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d1.hex_f6.Def_PolytopeSchedPF_Supplement_ApproxCertificate
 -- name    : PolytopeSchedPF_Supplement_ApproxCertificate
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:19:30.279194+00:00
 -- url     : https://prove2.me/theorems/d1f6dd64-220d-4938-8ec3-62758ac56228
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8b.hex_cb.Thm_CausalFailureRank_theorem_3_1
 -- name    : CausalFailureRank.theorem_3_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:16:09.23024+00:00
 -- url     : https://prove2.me/theorems/8bcb7808-4379-47e0-a648-f22458afcacb
 -- title:

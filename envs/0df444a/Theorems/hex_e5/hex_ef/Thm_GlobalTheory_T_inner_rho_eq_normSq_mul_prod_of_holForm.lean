@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_ef.Thm_GlobalTheory_T_inner_rho_eq_normSq_mul_prod_of_holForm
 -- name    : GlobalTheory.T.inner_rho_eq_normSq_mul_prod_of_holForm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:05:46.013777+00:00
 -- url     : https://prove2.me/theorems/e5efd1e8-328d-5d2e-889c-1751ec3db6aa

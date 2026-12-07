@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d4.hex_30.Def_ReservationPolicy_PlainGroup
 -- name    : ReservationPolicy_PlainGroup
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T20:23:45.147343+00:00
 -- url     : https://prove2.me/theorems/d4305a96-7066-4d30-a628-87f085e69029
 -- title:

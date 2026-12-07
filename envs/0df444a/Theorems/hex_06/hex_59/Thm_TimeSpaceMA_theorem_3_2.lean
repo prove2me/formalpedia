@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_06.hex_59.Thm_TimeSpaceMA_theorem_3_2
 -- name    : TimeSpaceMA.theorem_3_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:00:18.493206+00:00
 -- url     : https://prove2.me/theorems/06594864-afb1-470e-9038-b2f3221650cf
 -- title:

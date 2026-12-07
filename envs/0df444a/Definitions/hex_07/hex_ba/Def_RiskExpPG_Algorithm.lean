@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_07.hex_ba.Def_RiskExpPG_Algorithm
 -- name    : RiskExpPG_Algorithm
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T20:26:39.847914+00:00
 -- url     : https://prove2.me/theorems/07badcf6-40a7-41ed-80d6-a6801bf16cce
 -- title:

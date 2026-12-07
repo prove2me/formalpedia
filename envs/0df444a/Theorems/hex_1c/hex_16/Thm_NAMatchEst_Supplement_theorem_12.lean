@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1c.hex_16.Thm_NAMatchEst_Supplement_theorem_12
 -- name    : NAMatchEst.Supplement.theorem_12
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:45:28.831188+00:00
 -- url     : https://prove2.me/theorems/1c160e66-ed3d-4eb6-9a0b-5a15117e4b2d
 -- title:

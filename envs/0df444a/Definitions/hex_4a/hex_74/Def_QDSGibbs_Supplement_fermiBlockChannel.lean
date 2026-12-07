@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4a.hex_74.Def_QDSGibbs_Supplement_fermiBlockChannel
 -- name    : QDSGibbs_Supplement_fermiBlockChannel
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T14:27:33.653933+00:00
 -- url     : https://prove2.me/theorems/4a74d95f-50d9-4753-9ef7-460b22a85f33
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_83.hex_30.Def_SubmodOrder_gapSet
 -- name    : SubmodOrder_gapSet
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:36:19.306842+00:00
 -- url     : https://prove2.me/theorems/833055c9-67e9-46c0-8408-21cdd5da0a42
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_72.hex_02.Def_MaxEntSampling_zPC
 -- name    : MaxEntSampling_zPC
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:59:18.540291+00:00
 -- url     : https://prove2.me/theorems/72021883-4e3b-4712-add8-6bac04addef9
 -- title:

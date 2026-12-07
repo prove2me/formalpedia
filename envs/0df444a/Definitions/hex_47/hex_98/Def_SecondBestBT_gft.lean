@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_47.hex_98.Def_SecondBestBT_gft
 -- name    : SecondBestBT_gft
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:42:38.619465+00:00
 -- url     : https://prove2.me/theorems/47982908-8cd6-4529-8306-f016e4b233cc
 -- title:

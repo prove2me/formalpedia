@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_09.hex_c5.Thm_CorrelatedLocalSearch_source_class_mono
 -- name    : CorrelatedLocalSearch.source_class_mono
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:40:12.730193+00:00
 -- url     : https://prove2.me/theorems/09c56b66-ab0e-4fcf-b0e5-900fb4c15134
 -- title:

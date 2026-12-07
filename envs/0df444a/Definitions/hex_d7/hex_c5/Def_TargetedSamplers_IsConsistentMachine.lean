@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d7.hex_c5.Def_TargetedSamplers_IsConsistentMachine
 -- name    : TargetedSamplers_IsConsistentMachine
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T04:06:29.939925+00:00
 -- url     : https://prove2.me/theorems/d7c5309d-9cd8-4ca2-9c35-13050433906d
 -- title:

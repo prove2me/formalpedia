@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_f4.Thm_GlobalTheory_ThK_EvAt0_PolD_mulOp_apply
 -- name    : GlobalTheory.ThK.EvAt0.PolD.mulOp_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:16:37.191685+00:00
 -- url     : https://prove2.me/theorems/27f4a3cd-b4af-5349-a456-e5fc416df4dc

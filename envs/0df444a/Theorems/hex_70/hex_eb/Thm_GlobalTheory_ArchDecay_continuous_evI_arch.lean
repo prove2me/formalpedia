@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_eb.Thm_GlobalTheory_ArchDecay_continuous_evI_arch
 -- name    : GlobalTheory.ArchDecay.continuous_evI_arch
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:20:19.141087+00:00
 -- url     : https://prove2.me/theorems/70eb1b48-f38d-509b-af99-b7644bcab0ed

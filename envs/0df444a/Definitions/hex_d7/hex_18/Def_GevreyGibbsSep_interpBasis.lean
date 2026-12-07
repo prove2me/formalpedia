@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d7.hex_18.Def_GevreyGibbsSep_interpBasis
 -- name    : GevreyGibbsSep_interpBasis
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T16:36:43.873194+00:00
 -- url     : https://prove2.me/theorems/d718efd7-d28d-4dc2-9895-4e284d51bf6a
 -- title:

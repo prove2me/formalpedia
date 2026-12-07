@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2c.hex_8d.Thm_DetCCHard_theorem_6_12
 -- name    : DetCCHard.theorem_6_12
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:38:24.127669+00:00
 -- url     : https://prove2.me/theorems/2c8d9dc0-edb8-4d4e-aff1-c16b83a14691
 -- title:

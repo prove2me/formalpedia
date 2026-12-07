@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_26.hex_d0.Thm_AFIsingKS_cm_simple_prob
 -- name    : AFIsingKS.cm_simple_prob
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T10:16:27.595079+00:00
 -- url     : https://prove2.me/theorems/26d0714b-1d8e-40b3-86a5-41e0f00babb2
 -- title:

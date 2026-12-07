@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6c.hex_79.Def_GSRandomOrder_Supplement_IsOptimalAllocation
 -- name    : GSRandomOrder_Supplement_IsOptimalAllocation
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:06:44.144682+00:00
 -- url     : https://prove2.me/theorems/6c799f1f-e973-4d3a-942a-12edf2df2459
 -- title:

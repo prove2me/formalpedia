@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f3.hex_c3.Thm_RollingProbeQN_Convex_Supplement_theorem_5_2
 -- name    : RollingProbeQN.Convex.Supplement.theorem_5_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:49:34.916874+00:00
 -- url     : https://prove2.me/theorems/f3c3d311-3aba-4001-98e9-3b9f1b692b2c
 -- title:

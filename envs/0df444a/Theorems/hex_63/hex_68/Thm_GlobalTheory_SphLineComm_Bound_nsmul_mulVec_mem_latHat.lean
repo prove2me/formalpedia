@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_68.Thm_GlobalTheory_SphLineComm_Bound_nsmul_mulVec_mem_latHat
 -- name    : GlobalTheory.SphLineComm.Bound.nsmul_mulVec_mem_latHat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:20:55.458845+00:00
 -- url     : https://prove2.me/theorems/63681aef-71e0-5b1d-860a-a833f631202f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_45.Thm_PositivityTheory_ThKG_Loc_Bump_pv_act
 -- name    : PositivityTheory.ThKG.Loc.Bump.pv_act
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:01:47.5233+00:00
 -- url     : https://prove2.me/theorems/43456b79-52c8-5bab-878c-cd4dc0d3bd74

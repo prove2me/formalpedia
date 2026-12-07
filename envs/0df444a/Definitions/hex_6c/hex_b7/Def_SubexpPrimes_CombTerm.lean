@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6c.hex_b7.Def_SubexpPrimes_CombTerm
 -- name    : SubexpPrimes_CombTerm
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:00:49.142296+00:00
 -- url     : https://prove2.me/theorems/6cb7ebbe-d457-49eb-a761-fcf6048cc3ef
 -- title:

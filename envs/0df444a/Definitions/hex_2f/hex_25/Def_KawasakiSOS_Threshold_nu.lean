@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2f.hex_25.Def_KawasakiSOS_Threshold_nu
 -- name    : KawasakiSOS_Threshold_nu
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T21:01:47.535871+00:00
 -- url     : https://prove2.me/theorems/2f25114e-b81a-4dd5-8c8d-1b48d3b7f4f3
 -- title:

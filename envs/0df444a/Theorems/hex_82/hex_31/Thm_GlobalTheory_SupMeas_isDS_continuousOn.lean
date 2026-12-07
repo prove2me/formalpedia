@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_31.Thm_GlobalTheory_SupMeas_isDS_continuousOn
 -- name    : GlobalTheory.SupMeas.isDS_continuousOn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:02:10.858944+00:00
 -- url     : https://prove2.me/theorems/82314acf-0cdb-58e1-9579-5deb90d17db1

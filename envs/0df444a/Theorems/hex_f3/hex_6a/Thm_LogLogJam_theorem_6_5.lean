@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f3.hex_6a.Thm_LogLogJam_theorem_6_5
 -- name    : LogLogJam.theorem_6_5
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T20:27:35.146386+00:00
 -- url     : https://prove2.me/theorems/f36a1b5d-9006-4187-a2f1-d1d73d2b4065
 -- title:

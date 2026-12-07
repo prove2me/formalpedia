@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_34.hex_4a.Def_KnownFidelity_Rank_psiVec
 -- name    : KnownFidelity_Rank_psiVec
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T21:47:10.740848+00:00
 -- url     : https://prove2.me/theorems/344ab8e4-9e68-4d0a-aa7b-8f8b1097fba9
 -- title:

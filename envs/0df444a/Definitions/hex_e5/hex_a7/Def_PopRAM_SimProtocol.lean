@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e5.hex_a7.Def_PopRAM_SimProtocol
 -- name    : PopRAM_SimProtocol
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:25:52.039303+00:00
 -- url     : https://prove2.me/theorems/e5a72e91-fb3d-4d7c-aa93-e2c3a31c11bb
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_76.hex_83.Def_NearestDSM_Mset
 -- name    : NearestDSM_Mset
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:18:17.160613+00:00
 -- url     : https://prove2.me/theorems/76837758-7404-4a87-a9ac-1cfebe4249a9
 -- title:

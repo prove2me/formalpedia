@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_03.Thm_GlobalTheory_IwEmb_leviM_mul_leviM
 -- name    : GlobalTheory.IwEmb.leviM_mul_leviM
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:08:50.983544+00:00
 -- url     : https://prove2.me/theorems/50032b5e-c2af-5fb6-ac70-db231cc611df

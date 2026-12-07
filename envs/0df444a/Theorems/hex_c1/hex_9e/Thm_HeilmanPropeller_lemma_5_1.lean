@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c1.hex_9e.Thm_HeilmanPropeller_lemma_5_1
 -- name    : HeilmanPropeller.lemma_5_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:36:09.163537+00:00
 -- url     : https://prove2.me/theorems/c19e37b1-f7da-4773-8e95-d584be210d39
 -- title:

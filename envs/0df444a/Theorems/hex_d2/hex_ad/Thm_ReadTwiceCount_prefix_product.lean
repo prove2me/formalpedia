@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d2.hex_ad.Thm_ReadTwiceCount_prefix_product
 -- name    : ReadTwiceCount.prefix_product
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:41:44.080193+00:00
 -- url     : https://prove2.me/theorems/d2ad21a6-9a8b-474f-b92f-dbc2ffee4bc9
 -- title:

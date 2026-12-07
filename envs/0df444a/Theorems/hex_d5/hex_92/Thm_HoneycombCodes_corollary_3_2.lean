@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d5.hex_92.Thm_HoneycombCodes_corollary_3_2
 -- name    : HoneycombCodes.corollary_3_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T22:28:20.106204+00:00
 -- url     : https://prove2.me/theorems/d592ee17-72bf-4d5d-81bd-786a32d9a48e
 -- title:

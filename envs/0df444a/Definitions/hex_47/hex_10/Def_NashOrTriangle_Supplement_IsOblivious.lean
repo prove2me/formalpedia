@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_47.hex_10.Def_NashOrTriangle_Supplement_IsOblivious
 -- name    : NashOrTriangle_Supplement_IsOblivious
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:46:17.590734+00:00
 -- url     : https://prove2.me/theorems/4710e417-89c7-41ed-94ed-9b535ffbe918
 -- title:

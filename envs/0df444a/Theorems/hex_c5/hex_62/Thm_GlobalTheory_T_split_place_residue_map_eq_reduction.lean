@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_62.Thm_GlobalTheory_T_split_place_residue_map_eq_reduction
 -- name    : GlobalTheory.T.split_place_residue_map_eq_reduction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:11:38.966797+00:00
 -- url     : https://prove2.me/theorems/c56298e2-3141-5708-9262-47aef3539d3b

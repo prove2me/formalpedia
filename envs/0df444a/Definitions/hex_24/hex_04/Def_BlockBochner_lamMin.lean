@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_24.hex_04.Def_BlockBochner_lamMin
 -- name    : BlockBochner_lamMin
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:35:32.585807+00:00
 -- url     : https://prove2.me/theorems/2404a63c-3808-4e0b-a47b-f7c5858ec666
 -- title:

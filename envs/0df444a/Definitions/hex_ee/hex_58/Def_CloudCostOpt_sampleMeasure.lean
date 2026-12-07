@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ee.hex_58.Def_CloudCostOpt_sampleMeasure
 -- name    : CloudCostOpt_sampleMeasure
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T12:02:18.206102+00:00
 -- url     : https://prove2.me/theorems/ee58bd50-89ae-496a-8f1f-eae317d37d40
 -- title:

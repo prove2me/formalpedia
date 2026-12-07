@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c2.hex_bb.Thm_AggCG_Supplement_theorem_C_2
 -- name    : AggCG.Supplement.theorem_C_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T23:29:32.220291+00:00
 -- url     : https://prove2.me/theorems/c2bb5818-609f-410b-aeb0-c406f0c60683
 -- title:

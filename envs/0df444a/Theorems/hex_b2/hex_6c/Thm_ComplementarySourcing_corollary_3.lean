@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b2.hex_6c.Thm_ComplementarySourcing_corollary_3
 -- name    : ComplementarySourcing.corollary_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:08:40.147303+00:00
 -- url     : https://prove2.me/theorems/b26cb959-c73c-4175-a11e-9e444fb1fce7
 -- title:

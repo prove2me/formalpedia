@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_12.hex_87.Thm_ShorEBAdditivity_eq_12
 -- name    : ShorEBAdditivity.eq_12
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T03:17:54.265441+00:00
 -- url     : https://prove2.me/theorems/128726d3-743f-42af-a963-037dcadcd3b7
 -- title:

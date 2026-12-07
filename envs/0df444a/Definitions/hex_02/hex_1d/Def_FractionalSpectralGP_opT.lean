@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_02.hex_1d.Def_FractionalSpectralGP_opT
 -- name    : FractionalSpectralGP_opT
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:25:55.717838+00:00
 -- url     : https://prove2.me/theorems/021dd1dc-42d4-4a28-904e-b5f9179dc080
 -- title:

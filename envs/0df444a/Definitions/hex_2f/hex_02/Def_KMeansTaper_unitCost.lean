@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2f.hex_02.Def_KMeansTaper_unitCost
 -- name    : KMeansTaper_unitCost
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T17:04:17.625574+00:00
 -- url     : https://prove2.me/theorems/2f02e752-5122-4a15-9b1e-3cc7ac1cd9ae
 -- title:

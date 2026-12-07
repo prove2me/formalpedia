@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_db.hex_fc.Def_QThermalClassical_Supplement_betaStab
 -- name    : QThermalClassical_Supplement_betaStab
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:38:23.177029+00:00
 -- url     : https://prove2.me/theorems/dbfc5b5c-5265-4b03-8a18-fc5f8442747c
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f5.hex_bb.Def_ZOGlobalLB_Field
 -- name    : ZOGlobalLB_Field
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:47:36.748864+00:00
 -- url     : https://prove2.me/theorems/f5bb6451-4d48-4661-a3d6-506693cfe868
 -- title:

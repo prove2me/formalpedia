@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_74.hex_2e.Thm_ShapleyNV_thm1_proof_lambda_zero
 -- name    : ShapleyNV.thm1_proof_lambda_zero
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:54:05.906516+00:00
 -- url     : https://prove2.me/theorems/742e3f21-05bd-4e6c-ac19-5f5c49c78aa2
 -- title:

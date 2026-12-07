@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_f7.Thm_GlobalTheory_HkIntegral_HkOver_up
 -- name    : GlobalTheory.HkIntegral.HkOver.up
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T22:37:38.365502+00:00
 -- url     : https://prove2.me/theorems/2df7aacd-f4d1-5a59-aaa9-5377ba4e4704

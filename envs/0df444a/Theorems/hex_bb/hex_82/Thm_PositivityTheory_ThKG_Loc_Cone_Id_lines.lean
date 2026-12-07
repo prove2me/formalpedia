@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_82.Thm_PositivityTheory_ThKG_Loc_Cone_Id_lines
 -- name    : PositivityTheory.ThKG.Loc.Cone.Id.lines
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:29:06.004708+00:00
 -- url     : https://prove2.me/theorems/bb829c21-35fc-5503-96d1-6e7f888649ce

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b2.hex_dd.Def_ValiantModel_Supplement_OnePointClosure
 -- name    : ValiantModel_Supplement_OnePointClosure
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:22:07.855038+00:00
 -- url     : https://prove2.me/theorems/b2dd527f-1f4c-409e-96c6-068f0f464c1b
 -- title:

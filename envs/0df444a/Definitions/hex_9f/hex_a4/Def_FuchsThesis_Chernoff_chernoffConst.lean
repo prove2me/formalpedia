@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9f.hex_a4.Def_FuchsThesis_Chernoff_chernoffConst
 -- name    : FuchsThesis_Chernoff_chernoffConst
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T15:55:58.371123+00:00
 -- url     : https://prove2.me/theorems/9fa432a4-01e7-4d3d-a714-44f5cdf436e0
 -- title:

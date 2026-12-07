@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_45.hex_06.Def_DDNNFNeg_Supplement_InNP
 -- name    : DDNNFNeg_Supplement_InNP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T21:46:42.605193+00:00
 -- url     : https://prove2.me/theorems/4506efb0-47d9-48e6-b2e6-bd395b0ded15
 -- title:

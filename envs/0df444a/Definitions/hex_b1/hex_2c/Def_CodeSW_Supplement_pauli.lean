@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b1.hex_2c.Def_CodeSW_Supplement_pauli
 -- name    : CodeSW_Supplement_pauli
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:48:22.581201+00:00
 -- url     : https://prove2.me/theorems/b12cc488-f71b-4e43-86ad-525e2fe6a6ce
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_14.hex_40.Def_QAdvFew_PoQOracle_Supplement_Commitment
 -- name    : QAdvFew_PoQOracle_Supplement_Commitment
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:21:59.025538+00:00
 -- url     : https://prove2.me/theorems/1440becf-8a6c-4a7e-a517-c6e04fe897e3
 -- title:

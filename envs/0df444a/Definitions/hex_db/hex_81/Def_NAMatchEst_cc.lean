@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_db.hex_81.Def_NAMatchEst_cc
 -- name    : NAMatchEst_cc
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T02:48:38.216388+00:00
 -- url     : https://prove2.me/theorems/db8193d5-ad9e-47e7-a96e-eea57c25cdb7
 -- title:

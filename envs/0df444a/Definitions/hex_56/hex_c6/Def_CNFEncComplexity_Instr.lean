@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_56.hex_c6.Def_CNFEncComplexity_Instr
 -- name    : CNFEncComplexity_Instr
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:30:02.329337+00:00
 -- url     : https://prove2.me/theorems/56c6feef-3128-4a2e-a82f-bf761411c851
 -- title:

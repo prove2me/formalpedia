@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c3.hex_94.Def_FeedbackSwitching_sampleFin
 -- name    : FeedbackSwitching_sampleFin
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:38:19.526901+00:00
 -- url     : https://prove2.me/theorems/c394dc5c-1ab9-4dfb-9225-3c98795a99df
 -- title:

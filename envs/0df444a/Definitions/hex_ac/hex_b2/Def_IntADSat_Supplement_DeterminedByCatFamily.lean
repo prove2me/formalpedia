@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ac.hex_b2.Def_IntADSat_Supplement_DeterminedByCatFamily
 -- name    : IntADSat_Supplement_DeterminedByCatFamily
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:53:58.357864+00:00
 -- url     : https://prove2.me/theorems/acb2eb87-12a5-4ed8-a3a4-e212b2f079e0
 -- title:

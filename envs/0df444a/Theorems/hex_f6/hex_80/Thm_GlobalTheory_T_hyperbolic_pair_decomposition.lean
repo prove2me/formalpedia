@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_80.Thm_GlobalTheory_T_hyperbolic_pair_decomposition
 -- name    : GlobalTheory.T.hyperbolic_pair_decomposition
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:49:46.432627+00:00
 -- url     : https://prove2.me/theorems/f6802dc4-0455-523c-8b64-29349439f25e

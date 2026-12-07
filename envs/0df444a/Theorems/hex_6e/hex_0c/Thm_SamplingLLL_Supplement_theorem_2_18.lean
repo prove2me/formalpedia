@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6e.hex_0c.Thm_SamplingLLL_Supplement_theorem_2_18
 -- name    : SamplingLLL.Supplement.theorem_2_18
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-22T04:58:07.674811+00:00
 -- url     : https://prove2.me/theorems/6e0cbf83-fc3d-4e6b-b595-9d3a0f133d45
 -- title:

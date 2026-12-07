@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c2.hex_a6.Def_RotationLadder_Protocol_Coins
 -- name    : RotationLadder_Protocol_Coins
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:33:55.124455+00:00
 -- url     : https://prove2.me/theorems/c2a6e262-e3d2-4649-83db-15f4d40337d8
 -- title:

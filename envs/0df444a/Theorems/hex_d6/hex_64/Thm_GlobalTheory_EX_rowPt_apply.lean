@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_64.Thm_GlobalTheory_EX_rowPt_apply
 -- name    : GlobalTheory.EX.rowPt_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:10:29.330751+00:00
 -- url     : https://prove2.me/theorems/d6647e84-49ca-5708-94b7-0ab6ca93e422

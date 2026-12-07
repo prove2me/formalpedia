@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_cf.hex_71.Thm_UninformedMG_pathwise_regret_bound
 -- name    : UninformedMG.pathwise_regret_bound
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:43:19.444057+00:00
 -- url     : https://prove2.me/theorems/cf719bce-6e28-4c96-b4df-b8a2f0e7391f
 -- title:

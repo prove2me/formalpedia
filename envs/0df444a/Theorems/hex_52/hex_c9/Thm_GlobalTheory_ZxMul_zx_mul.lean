@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_c9.Thm_GlobalTheory_ZxMul_zx_mul
 -- name    : GlobalTheory.ZxMul.zx_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:22:47.115736+00:00
 -- url     : https://prove2.me/theorems/52c9e43a-e6ac-5572-a6ad-05f46c88f906

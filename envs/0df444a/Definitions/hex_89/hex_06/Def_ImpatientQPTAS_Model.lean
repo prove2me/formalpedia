@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_89.hex_06.Def_ImpatientQPTAS_Model
 -- name    : ImpatientQPTAS_Model
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:58:56.545513+00:00
 -- url     : https://prove2.me/theorems/8906a3bd-fc2c-4451-838f-c5907123fd7f
 -- title:

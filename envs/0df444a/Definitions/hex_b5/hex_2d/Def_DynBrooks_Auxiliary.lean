@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b5.hex_2d.Def_DynBrooks_Auxiliary
 -- name    : DynBrooks_Auxiliary
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T04:08:06.30627+00:00
 -- url     : https://prove2.me/theorems/b52dfcd5-22f3-423a-ba3f-8bcf81e74a0e
 -- title:

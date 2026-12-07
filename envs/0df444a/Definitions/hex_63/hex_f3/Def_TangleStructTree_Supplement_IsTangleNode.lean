@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_63.hex_f3.Def_TangleStructTree_Supplement_IsTangleNode
 -- name    : TangleStructTree_Supplement_IsTangleNode
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:07:37.075813+00:00
 -- url     : https://prove2.me/theorems/63f37fe8-b166-4fb2-9623-6ff45103b77d
 -- title:

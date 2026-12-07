@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_71.hex_83.Def_TFNPRom_Supplement_ueoplActive
 -- name    : TFNPRom_Supplement_ueoplActive
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:24:51.522523+00:00
 -- url     : https://prove2.me/theorems/71836f18-0029-4668-aedb-fcadb3215630
 -- title:

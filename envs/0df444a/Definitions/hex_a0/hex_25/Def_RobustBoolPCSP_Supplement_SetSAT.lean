@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a0.hex_25.Def_RobustBoolPCSP_Supplement_SetSAT
 -- name    : RobustBoolPCSP_Supplement_SetSAT
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:26:43.681753+00:00
 -- url     : https://prove2.me/theorems/a025a679-419d-4ac9-82a6-f0917be81394
 -- title:

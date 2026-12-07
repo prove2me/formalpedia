@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fa.hex_6a.Def_IntroDelayAMDP_coverEvent
 -- name    : IntroDelayAMDP_coverEvent
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:51:33.843194+00:00
 -- url     : https://prove2.me/theorems/fa6ac639-4702-45a3-9e88-6d83b4705ee0
 -- title:

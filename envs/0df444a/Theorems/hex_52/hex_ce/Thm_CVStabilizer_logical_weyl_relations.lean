@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_52.hex_ce.Thm_CVStabilizer_logical_weyl_relations
 -- name    : CVStabilizer.logical_weyl_relations
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:21:08.801428+00:00
 -- url     : https://prove2.me/theorems/52ce9f9f-a4d3-4cc3-9aa5-b336550c4b8f
 -- title:

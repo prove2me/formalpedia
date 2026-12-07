@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ce.hex_62.Def_SparseSDP_TwoSided_Supplement_FamOracle
 -- name    : SparseSDP_TwoSided_Supplement_FamOracle
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:30:52.494278+00:00
 -- url     : https://prove2.me/theorems/ce62c15f-5a28-41eb-92ee-a56c637ea8dc
 -- title:

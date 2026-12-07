@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_36.hex_49.Thm_MultiwaySoS_walk_mean_bound
 -- name    : MultiwaySoS.walk_mean_bound
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:17:20.852987+00:00
 -- url     : https://prove2.me/theorems/3649bbb5-c515-4b1a-ac7f-7729c7de43d6
 -- title:

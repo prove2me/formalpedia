@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_0b.hex_53.Thm_LindbladShallow_lemma_2_2
 -- name    : LindbladShallow.lemma_2_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T04:14:25.226535+00:00
 -- url     : https://prove2.me/theorems/0b538ef7-1142-4e14-900f-0d05487c90ef
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_13.hex_4f.Thm_MatMulTimeLP_Supplement_theorem_5_13
 -- name    : MatMulTimeLP.Supplement.theorem_5_13
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T04:58:18.485338+00:00
 -- url     : https://prove2.me/theorems/134ff038-3fc4-4c5e-9999-9a2eb7fa4010
 -- title:

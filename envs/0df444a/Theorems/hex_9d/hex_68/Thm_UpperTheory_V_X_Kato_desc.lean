@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_68.Thm_UpperTheory_V_X_Kato_desc
 -- name    : UpperTheory.V.X.Kato.desc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:39:27.830482+00:00
 -- url     : https://prove2.me/theorems/9d688d3a-a6d4-5306-959d-1b71de5d2885

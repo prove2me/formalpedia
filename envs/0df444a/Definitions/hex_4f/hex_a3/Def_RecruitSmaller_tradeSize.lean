@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4f.hex_a3.Def_RecruitSmaller_tradeSize
 -- name    : RecruitSmaller_tradeSize
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:09:58.814463+00:00
 -- url     : https://prove2.me/theorems/4fa390c2-3383-4524-bc7c-78fa24bd67bd
 -- title:

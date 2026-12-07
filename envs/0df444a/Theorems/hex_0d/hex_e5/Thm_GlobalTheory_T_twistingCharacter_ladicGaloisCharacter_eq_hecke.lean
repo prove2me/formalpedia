@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_e5.Thm_GlobalTheory_T_twistingCharacter_ladicGaloisCharacter_eq_hecke
 -- name    : GlobalTheory.T.twistingCharacter_ladicGaloisCharacter_eq_hecke
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:13:07.994102+00:00
 -- url     : https://prove2.me/theorems/0de50fba-23e1-5299-bde5-218a941ac5ff

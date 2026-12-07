@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_5d.Thm_GlobalTheory_FockLieQuad_comb
 -- name    : GlobalTheory.FockLieQuad.comb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T21:07:17.828481+00:00
 -- url     : https://prove2.me/theorems/145dded5-4ad5-5be4-96da-56de3a85e8f8

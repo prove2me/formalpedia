@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0f.hex_06.Def_AdaptiveSparsify_Supplement_MatMul
 -- name    : AdaptiveSparsify_Supplement_MatMul
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T11:51:04.152208+00:00
 -- url     : https://prove2.me/theorems/0f06fef1-7fdb-404b-b187-ddf46996a660
 -- title:

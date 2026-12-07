@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b4.hex_2c.Thm_BorelRobustMDP_corollary_3_9
 -- name    : BorelRobustMDP.corollary_3_9
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:17:11.382222+00:00
 -- url     : https://prove2.me/theorems/b42c0c6a-46f0-4411-a229-c64b39eecc43
 -- title:

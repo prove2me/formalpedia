@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f1.hex_ca.Thm_CombOpt_TJoin_proposition_5_24
 -- name    : CombOpt.TJoin.proposition_5_24
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:06:47.356+00:00
 -- url     : https://prove2.me/theorems/f1ca178b-7b84-4b3a-baaf-61cce9b57881
 -- title:

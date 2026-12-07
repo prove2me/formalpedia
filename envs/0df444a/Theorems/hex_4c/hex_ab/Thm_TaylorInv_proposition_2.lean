@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4c.hex_ab.Thm_TaylorInv_proposition_2
 -- name    : TaylorInv.proposition_2
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:32:24.954516+00:00
 -- url     : https://prove2.me/theorems/4cabfff3-4c90-4c36-97e0-8555e3bd7092
 -- title:

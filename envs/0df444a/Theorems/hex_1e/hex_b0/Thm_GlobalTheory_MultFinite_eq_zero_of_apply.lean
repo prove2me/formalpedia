@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_b0.Thm_GlobalTheory_MultFinite_eq_zero_of_apply
 -- name    : GlobalTheory.MultFinite.eq_zero_of_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:48:49.027496+00:00
 -- url     : https://prove2.me/theorems/1eb062ea-4239-52a8-b018-6eedcb6ca70b

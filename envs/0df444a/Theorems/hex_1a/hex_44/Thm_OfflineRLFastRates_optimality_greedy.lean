@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1a.hex_44.Thm_OfflineRLFastRates_optimality_greedy
 -- name    : OfflineRLFastRates.optimality_greedy
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:27:24.281458+00:00
 -- url     : https://prove2.me/theorems/1a4425db-d290-49c3-ac40-4340829c0124
 -- title:

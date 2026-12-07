@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_21.Thm_GlobalTheory_TowerSurj_embMat_e
 -- name    : GlobalTheory.TowerSurj.embMat_e
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:20:02.131707+00:00
 -- url     : https://prove2.me/theorems/a6217f5a-440f-5656-a657-d971774195ed

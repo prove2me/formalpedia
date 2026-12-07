@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ca.hex_a5.Thm_CompNonlocal_lemma_13_sender_moments
 -- name    : CompNonlocal.lemma_13_sender_moments
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:49:54.966222+00:00
 -- url     : https://prove2.me/theorems/caa5b00c-3aaa-4505-98c4-90cb18486a52
 -- title:

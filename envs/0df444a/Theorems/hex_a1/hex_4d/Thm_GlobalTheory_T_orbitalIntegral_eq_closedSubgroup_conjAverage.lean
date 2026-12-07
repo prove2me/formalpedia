@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_4d.Thm_GlobalTheory_T_orbitalIntegral_eq_closedSubgroup_conjAverage
 -- name    : GlobalTheory.T.orbitalIntegral_eq_closedSubgroup_conjAverage
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T19:10:24.527962+00:00
 -- url     : https://prove2.me/theorems/a14d9603-179d-537e-a0c0-311de4dcd407

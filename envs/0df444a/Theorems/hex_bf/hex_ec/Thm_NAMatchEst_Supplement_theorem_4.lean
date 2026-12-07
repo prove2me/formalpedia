@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_bf.hex_ec.Thm_NAMatchEst_Supplement_theorem_4
 -- name    : NAMatchEst.Supplement.theorem_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:39:14.597781+00:00
 -- url     : https://prove2.me/theorems/bfece57a-57ae-42c8-ba95-4ac4b99958b9
 -- title:

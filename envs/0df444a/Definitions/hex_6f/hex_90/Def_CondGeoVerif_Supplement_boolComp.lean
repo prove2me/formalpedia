@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6f.hex_90.Def_CondGeoVerif_Supplement_boolComp
 -- name    : CondGeoVerif_Supplement_boolComp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:09:22.783728+00:00
 -- url     : https://prove2.me/theorems/6f90647c-e8d3-4f15-bf4b-74a7d22d1236
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3d.hex_90.Def_DepthOneQExp_bit
 -- name    : DepthOneQExp_bit
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T02:44:02.485092+00:00
 -- url     : https://prove2.me/theorems/3d9075b5-7656-4f8b-83a4-b33d6188b3e4
 -- title:

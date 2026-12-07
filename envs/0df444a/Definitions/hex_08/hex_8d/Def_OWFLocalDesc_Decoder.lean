@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_08.hex_8d.Def_OWFLocalDesc_Decoder
 -- name    : OWFLocalDesc_Decoder
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:42:15.873098+00:00
 -- url     : https://prove2.me/theorems/088db79d-edf4-49de-afea-07bdb0eebf41
 -- title:

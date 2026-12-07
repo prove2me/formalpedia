@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7e.hex_a3.Def_EnvelopeMSLP_MSLP_IsFeasible
 -- name    : EnvelopeMSLP_MSLP_IsFeasible
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:28:07.663181+00:00
 -- url     : https://prove2.me/theorems/7ea343bf-d37b-44ce-87b2-86d45183a395
 -- title:

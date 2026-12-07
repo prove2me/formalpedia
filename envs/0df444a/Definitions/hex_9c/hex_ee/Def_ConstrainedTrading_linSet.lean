@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9c.hex_ee.Def_ConstrainedTrading_linSet
 -- name    : ConstrainedTrading_linSet
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:20:44.738395+00:00
 -- url     : https://prove2.me/theorems/9cee6a1b-96e5-4d47-ba64-c848378c9955
 -- title:

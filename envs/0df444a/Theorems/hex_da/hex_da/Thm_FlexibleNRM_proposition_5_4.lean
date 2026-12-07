@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_da.hex_da.Thm_FlexibleNRM_proposition_5_4
 -- name    : FlexibleNRM.proposition_5_4
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:28:12.067027+00:00
 -- url     : https://prove2.me/theorems/dadab281-64f1-4a0c-a612-4a70bcdf8f6c
 -- title:

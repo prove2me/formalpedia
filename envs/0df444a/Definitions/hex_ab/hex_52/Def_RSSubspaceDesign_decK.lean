@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ab.hex_52.Def_RSSubspaceDesign_decK
 -- name    : RSSubspaceDesign_decK
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T22:23:15.918697+00:00
 -- url     : https://prove2.me/theorems/ab52fbbd-f8fa-4597-8bd5-a7860deb9747
 -- title:

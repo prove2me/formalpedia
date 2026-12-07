@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0f.hex_c0.Def_KSPolySign_etaC
 -- name    : KSPolySign_etaC
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T22:28:12.390935+00:00
 -- url     : https://prove2.me/theorems/0fc01d13-26ab-49fd-b20a-6c991eb43d1a
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1c.hex_df.Thm_DuanEP_Pure_outcome_entanglement
 -- name    : DuanEP.Pure.outcome_entanglement
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:23:09.876283+00:00
 -- url     : https://prove2.me/theorems/1cdf1f3c-1e1b-47e1-9df2-d7954bf279a9
 -- title:

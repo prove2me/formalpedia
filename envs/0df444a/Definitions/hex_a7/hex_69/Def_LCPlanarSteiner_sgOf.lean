@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a7.hex_69.Def_LCPlanarSteiner_sgOf
 -- name    : LCPlanarSteiner_sgOf
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T17:02:26.408949+00:00
 -- url     : https://prove2.me/theorems/a76952db-f420-4b12-8e5d-916561e2cb61
 -- title:

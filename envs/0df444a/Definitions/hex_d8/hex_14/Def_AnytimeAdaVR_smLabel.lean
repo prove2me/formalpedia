@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d8.hex_14.Def_AnytimeAdaVR_smLabel
 -- name    : AnytimeAdaVR_smLabel
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:31:57.331247+00:00
 -- url     : https://prove2.me/theorems/d8147dd2-77bc-4883-84a6-6f404d4d9ded
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_17.hex_6c.Def_ClawFreeChoosable_IsElementary
 -- name    : ClawFreeChoosable_IsElementary
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:44:00.802208+00:00
 -- url     : https://prove2.me/theorems/176cc571-7cab-4717-a335-82421fa72bdf
 -- title:

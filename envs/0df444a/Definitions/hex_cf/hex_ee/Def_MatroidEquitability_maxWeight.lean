@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cf.hex_ee.Def_MatroidEquitability_maxWeight
 -- name    : MatroidEquitability_maxWeight
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:30:50.24399+00:00
 -- url     : https://prove2.me/theorems/cfee8257-9ee2-4d3a-a90e-0e12e213ed63
 -- title:

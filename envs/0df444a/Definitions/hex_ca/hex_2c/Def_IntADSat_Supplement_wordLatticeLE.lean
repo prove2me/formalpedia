@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ca.hex_2c.Def_IntADSat_Supplement_wordLatticeLE
 -- name    : IntADSat_Supplement_wordLatticeLE
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:41:59.992279+00:00
 -- url     : https://prove2.me/theorems/ca2c2298-a146-42a5-b95d-401d08ec16c0
 -- title:

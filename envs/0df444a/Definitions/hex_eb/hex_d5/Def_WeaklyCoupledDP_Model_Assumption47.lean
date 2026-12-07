@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_eb.hex_d5.Def_WeaklyCoupledDP_Model_Assumption47
 -- name    : WeaklyCoupledDP_Model_Assumption47
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:12:53.295207+00:00
 -- url     : https://prove2.me/theorems/ebd5ba58-5376-420b-9a42-b46710c74f3b
 -- title:

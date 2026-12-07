@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_52.hex_1e.Def_GradedReserve_Supplement_IsTauAdmissibleAll
 -- name    : GradedReserve_Supplement_IsTauAdmissibleAll
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:44:37.439135+00:00
 -- url     : https://prove2.me/theorems/521e4861-29c2-43ce-ae54-83d52a3d0c80
 -- title:

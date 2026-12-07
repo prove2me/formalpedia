@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_cc.hex_48.Thm_CubeSampling_theorem_2_1
 -- name    : CubeSampling.theorem_2_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:20:11.389074+00:00
 -- url     : https://prove2.me/theorems/cc486ed1-5d29-404f-816b-23de7454661c
 -- title:

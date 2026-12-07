@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fb.hex_4c.Thm_BSCvsBEC_section4_necessity
 -- name    : BSCvsBEC.section4_necessity
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T08:41:15.212914+00:00
 -- url     : https://prove2.me/theorems/fb4ca07c-4aee-4c0c-bdb6-c51dd2807b5a
 -- title:

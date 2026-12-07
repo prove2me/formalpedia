@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bf.hex_b2.Def_NearOptOWF_accepts
 -- name    : NearOptOWF_accepts
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:12:39.716617+00:00
 -- url     : https://prove2.me/theorems/bfb29102-c16d-4670-8097-c0fd6e910266
 -- title:

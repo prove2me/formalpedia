@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ee.hex_d3.Def_CommitFrontRun_Model_stateValueA
 -- name    : CommitFrontRun_Model_stateValueA
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:40:59.291611+00:00
 -- url     : https://prove2.me/theorems/eed386ec-0c2e-4a4f-86a9-91e60093c61a
 -- title:

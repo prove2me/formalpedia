@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ea.hex_60.Thm_AvgCaseTI_lemma_3_2
 -- name    : AvgCaseTI.lemma_3_2
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:42:22.75891+00:00
 -- url     : https://prove2.me/theorems/ea6067ee-b0ee-4f0f-8046-72132c65aa3d
 -- title:

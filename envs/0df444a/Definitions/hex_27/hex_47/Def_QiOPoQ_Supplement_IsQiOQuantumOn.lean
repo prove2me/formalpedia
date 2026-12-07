@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_27.hex_47.Def_QiOPoQ_Supplement_IsQiOQuantumOn
 -- name    : QiOPoQ_Supplement_IsQiOQuantumOn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:45:41.153286+00:00
 -- url     : https://prove2.me/theorems/2747b607-72fe-407b-b764-cef041aa86b3
 -- title:

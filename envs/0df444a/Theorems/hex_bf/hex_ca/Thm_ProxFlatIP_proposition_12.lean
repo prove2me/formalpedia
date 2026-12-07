@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_bf.hex_ca.Thm_ProxFlatIP_proposition_12
 -- name    : ProxFlatIP.proposition_12
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:13:32.06395+00:00
 -- url     : https://prove2.me/theorems/bfcaab97-7fcb-4d71-bbe9-0d5b91f530c3
 -- title:

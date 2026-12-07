@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_cc.Thm_GlobalTheory_T_unitary_operator_commutes_schrodinger
 -- name    : GlobalTheory.T.unitary_operator_commutes_schrodinger
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:43:09.249862+00:00
 -- url     : https://prove2.me/theorems/aacc6dfd-fac3-58bd-861d-55a9caf7087c

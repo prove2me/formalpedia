@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_16.hex_9a.Def_MSetBandit_Supplement_History
 -- name    : MSetBandit_Supplement_History
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T23:44:58.376194+00:00
 -- url     : https://prove2.me/theorems/169a6d23-c0b7-48de-a5c0-bdb8aa4517c3
 -- title:

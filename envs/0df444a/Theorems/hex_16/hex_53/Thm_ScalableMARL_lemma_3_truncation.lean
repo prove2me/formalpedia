@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_16.hex_53.Thm_ScalableMARL_lemma_3_truncation
 -- name    : ScalableMARL.lemma_3_truncation
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:47:33.555738+00:00
 -- url     : https://prove2.me/theorems/1653a303-4529-4366-aa04-b834f4f48aa7
 -- title:

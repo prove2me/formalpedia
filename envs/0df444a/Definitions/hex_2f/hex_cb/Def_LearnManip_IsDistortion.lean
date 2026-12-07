@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2f.hex_cb.Def_LearnManip_IsDistortion
 -- name    : LearnManip_IsDistortion
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:56:59.314079+00:00
 -- url     : https://prove2.me/theorems/2fcbc385-7010-4e3e-80c2-932f635efc8a
 -- title:

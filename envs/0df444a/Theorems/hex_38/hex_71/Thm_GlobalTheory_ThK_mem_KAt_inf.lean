@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_71.Thm_GlobalTheory_ThK_mem_KAt_inf
 -- name    : GlobalTheory.ThK.mem_KAt_inf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:23:57.73533+00:00
 -- url     : https://prove2.me/theorems/3871d96a-bf72-584c-ae90-7ac6b5ff3562

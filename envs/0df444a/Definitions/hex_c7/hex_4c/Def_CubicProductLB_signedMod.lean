@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c7.hex_4c.Def_CubicProductLB_signedMod
 -- name    : CubicProductLB_signedMod
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:14:40.121289+00:00
 -- url     : https://prove2.me/theorems/c74c5b7e-9ad7-4831-9d66-2f97244e3a41
 -- title:

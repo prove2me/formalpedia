@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_7e.Thm_GlobalTheory_LevModel_mark_of_exp
 -- name    : GlobalTheory.LevModel.mark_of_exp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:51:09.661505+00:00
 -- url     : https://prove2.me/theorems/8b7e1860-e43a-53a8-b72a-d095de851dc0

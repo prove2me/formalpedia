@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_18.hex_71.Def_RegimeDRCVaR_feasEC3
 -- name    : RegimeDRCVaR_feasEC3
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:23:22.324491+00:00
 -- url     : https://prove2.me/theorems/187126e4-81e1-4ab1-9d53-1c88eb1593f3
 -- title:

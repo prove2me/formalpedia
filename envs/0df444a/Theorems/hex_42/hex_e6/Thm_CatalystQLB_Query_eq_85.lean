@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_42.hex_e6.Thm_CatalystQLB_Query_eq_85
 -- name    : CatalystQLB.Query.eq_85
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T20:24:05.34728+00:00
 -- url     : https://prove2.me/theorems/42e625bb-7854-45d9-b919-0fbcdb616b54
 -- title:

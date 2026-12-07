@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2a.hex_cc.Def_MayersQKD_condLaw
 -- name    : MayersQKD_condLaw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:41:29.201789+00:00
 -- url     : https://prove2.me/theorems/2acce1df-1551-4a75-bc16-50c9b83e54fe
 -- title:

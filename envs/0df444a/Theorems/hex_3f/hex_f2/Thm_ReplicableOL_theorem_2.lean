@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3f.hex_f2.Thm_ReplicableOL_theorem_2
 -- name    : ReplicableOL.theorem_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:50:57.189483+00:00
 -- url     : https://prove2.me/theorems/3ff2f898-1dde-4e7d-851e-94b0d638c68e
 -- title:

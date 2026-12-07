@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_50.hex_3b.Def_AubinLipschitz_subdiffConj
 -- name    : AubinLipschitz_subdiffConj
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:50:31.296991+00:00
 -- url     : https://prove2.me/theorems/503b4ff1-5cc1-4235-8b44-e78b783d1ef9
 -- title:

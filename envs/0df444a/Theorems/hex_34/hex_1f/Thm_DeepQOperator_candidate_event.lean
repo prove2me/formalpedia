@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_34.hex_1f.Thm_DeepQOperator_candidate_event
 -- name    : DeepQOperator.candidate_event
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-12T06:03:07.512202+00:00
 -- url     : https://prove2.me/theorems/341f534e-4f6c-40f9-91f3-d4f57c036c22
 -- title:

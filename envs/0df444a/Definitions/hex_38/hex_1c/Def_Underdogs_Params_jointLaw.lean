@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_38.hex_1c.Def_Underdogs_Params_jointLaw
 -- name    : Underdogs_Params_jointLaw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:51:35.445982+00:00
 -- url     : https://prove2.me/theorems/381cadd4-3cbc-4c12-b879-1e28b8d8e50c
 -- title:

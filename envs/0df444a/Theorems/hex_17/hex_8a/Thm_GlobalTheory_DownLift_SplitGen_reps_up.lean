@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_8a.Thm_GlobalTheory_DownLift_SplitGen_reps_up
 -- name    : GlobalTheory.DownLift.SplitGen.reps_up
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:06:57.739256+00:00
 -- url     : https://prove2.me/theorems/178a4ab5-ad1c-53a9-bab8-210300319c23

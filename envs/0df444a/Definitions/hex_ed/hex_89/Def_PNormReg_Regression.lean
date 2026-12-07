@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ed.hex_89.Def_PNormReg_Regression
 -- name    : PNormReg_Regression
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:38:55.009376+00:00
 -- url     : https://prove2.me/theorems/ed895c92-7d84-4613-a889-7a48e9eea31e
 -- title:

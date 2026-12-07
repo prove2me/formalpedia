@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d8.hex_d8.Def_IntADSat_firstLabels
 -- name    : IntADSat_firstLabels
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:50:44.545565+00:00
 -- url     : https://prove2.me/theorems/d8d87f2f-cd9b-4d40-8a59-8cd7cab54125
 -- title:

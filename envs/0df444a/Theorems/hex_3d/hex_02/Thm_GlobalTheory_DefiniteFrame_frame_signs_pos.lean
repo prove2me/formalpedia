@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_02.Thm_GlobalTheory_DefiniteFrame_frame_signs_pos
 -- name    : GlobalTheory.DefiniteFrame.frame_signs_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:30:47.743636+00:00
 -- url     : https://prove2.me/theorems/3d021652-25ab-54e5-8a8a-ac271f93e75a

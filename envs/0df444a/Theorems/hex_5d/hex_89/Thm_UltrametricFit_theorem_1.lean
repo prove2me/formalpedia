@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5d.hex_89.Thm_UltrametricFit_theorem_1
 -- name    : UltrametricFit.theorem_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:45:50.749655+00:00
 -- url     : https://prove2.me/theorems/5d89a880-3724-47ad-a034-2611c5ac2cb0
 -- title:

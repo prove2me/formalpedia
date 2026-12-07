@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_6b.Thm_PositivityTheory_AdelicQuotientData_ColumnBlockEquiv_conj_blkU
 -- name    : PositivityTheory.AdelicQuotientData.ColumnBlockEquiv.conj_blkU
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:25:38.669406+00:00
 -- url     : https://prove2.me/theorems/026b65eb-d14f-5db0-b10b-48b97b952e19

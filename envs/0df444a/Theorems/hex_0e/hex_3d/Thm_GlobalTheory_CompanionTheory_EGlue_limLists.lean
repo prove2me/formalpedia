@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_3d.Thm_GlobalTheory_CompanionTheory_EGlue_limLists
 -- name    : GlobalTheory.CompanionTheory.EGlue.limLists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T06:21:47.076373+00:00
 -- url     : https://prove2.me/theorems/0e3d4042-2d3c-5c1f-807b-0fff19da424b

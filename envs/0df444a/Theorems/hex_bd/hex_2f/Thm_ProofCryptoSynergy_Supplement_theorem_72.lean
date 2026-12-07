@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_bd.hex_2f.Thm_ProofCryptoSynergy_Supplement_theorem_72
 -- name    : ProofCryptoSynergy.Supplement.theorem_72
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:57:25.310199+00:00
 -- url     : https://prove2.me/theorems/bd2f3162-278a-4f79-b68b-0d16758087ee
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_b4.Thm_GlobalTheory_LevModel_exists_frOver_down
 -- name    : GlobalTheory.LevModel.exists_frOver_down
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:49:54.319821+00:00
 -- url     : https://prove2.me/theorems/f7b4f8d3-8a1e-55a2-86d4-d647fa0c349c

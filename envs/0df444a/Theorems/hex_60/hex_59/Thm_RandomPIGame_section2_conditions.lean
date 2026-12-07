@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_60.hex_59.Thm_RandomPIGame_section2_conditions
 -- name    : RandomPIGame.section2_conditions
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T20:27:04.796857+00:00
 -- url     : https://prove2.me/theorems/60596252-0b4b-4bd4-8afc-5305f900778d
 -- title:

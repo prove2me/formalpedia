@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_b0.Thm_GlobalTheory_GoodDescW_mul_sq
 -- name    : GlobalTheory.GoodDescW.mul_sq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:37:47.061394+00:00
 -- url     : https://prove2.me/theorems/84b0cfc9-afef-57fa-a6da-f87385da0f13

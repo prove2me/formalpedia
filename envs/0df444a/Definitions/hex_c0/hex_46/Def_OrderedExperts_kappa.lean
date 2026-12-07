@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c0.hex_46.Def_OrderedExperts_kappa
 -- name    : OrderedExperts_kappa
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:34:37.930106+00:00
 -- url     : https://prove2.me/theorems/c046dec5-097d-48fd-ab99-7e2b02841dc5
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6a.hex_db.Def_CardinalMatching_EFPO
 -- name    : CardinalMatching_EFPO
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:28:20.735597+00:00
 -- url     : https://prove2.me/theorems/6adbc27c-3434-4bc7-9230-6db8344e44d4
 -- title:

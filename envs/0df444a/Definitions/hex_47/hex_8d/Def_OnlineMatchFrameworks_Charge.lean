@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_47.hex_8d.Def_OnlineMatchFrameworks_Charge
 -- name    : OnlineMatchFrameworks_Charge
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:31:49.270237+00:00
 -- url     : https://prove2.me/theorems/478d9a34-c73b-4003-afcd-f440d5cf7908
 -- title:

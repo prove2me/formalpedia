@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fa.hex_00.Def_QuarticGap_lenSqDist
 -- name    : QuarticGap_lenSqDist
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:41:15.722333+00:00
 -- url     : https://prove2.me/theorems/fa005403-4e01-449b-936b-ab97cc90fadc
 -- title:

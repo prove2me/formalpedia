@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cb.hex_0d.Def_MantriCVQ_PH
 -- name    : MantriCVQ_PH
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:09:49.873299+00:00
 -- url     : https://prove2.me/theorems/cb0dfe66-e06e-4f49-a990-6545b9551f51
 -- title:

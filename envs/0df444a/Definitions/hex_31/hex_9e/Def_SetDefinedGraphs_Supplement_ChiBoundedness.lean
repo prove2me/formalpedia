@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_31.hex_9e.Def_SetDefinedGraphs_Supplement_ChiBoundedness
 -- name    : SetDefinedGraphs_Supplement_ChiBoundedness
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T17:41:37.537171+00:00
 -- url     : https://prove2.me/theorems/319e6ea6-79ac-42b4-bad6-34a46a246ecb
 -- title:

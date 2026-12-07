@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bf.hex_40.Def_TIESharp_IsBSSlotLaw
 -- name    : TIESharp_IsBSSlotLaw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:41:07.131362+00:00
 -- url     : https://prove2.me/theorems/bf401c55-9eb1-4e91-be50-6375f9431928
 -- title:

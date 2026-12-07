@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_18.hex_3d.Def_JRCurvedQFT_SharpTime_sharpTime
 -- name    : JRCurvedQFT_SharpTime_sharpTime
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T18:37:44.229697+00:00
 -- url     : https://prove2.me/theorems/183dc62c-6fd2-464b-a1c5-270df32c3361
 -- title:

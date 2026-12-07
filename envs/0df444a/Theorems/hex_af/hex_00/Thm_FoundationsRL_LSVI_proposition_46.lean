@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_af.hex_00.Thm_FoundationsRL_LSVI_proposition_46
 -- name    : FoundationsRL.LSVI.proposition_46
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:25:09.560689+00:00
 -- url     : https://prove2.me/theorems/af004f13-0ff4-4cad-a2b6-57275d2ee4c1
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_a5.Thm_GlobalTheory_NormDict_vacuum_smul_realA
 -- name    : GlobalTheory.NormDict.vacuum_smul_realA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:49:54.563262+00:00
 -- url     : https://prove2.me/theorems/17a5ac3c-4b50-5d45-884b-0a209a528fc5

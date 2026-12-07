@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_c5.Thm_GlobalTheory_Adopt_finiteSumDenominatorBound_of_factor_claims
 -- name    : GlobalTheory.Adopt.finiteSumDenominatorBound_of_factor_claims
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T20:06:17.191323+00:00
 -- url     : https://prove2.me/theorems/a6c55d81-395f-522e-abf9-e8919ea86295

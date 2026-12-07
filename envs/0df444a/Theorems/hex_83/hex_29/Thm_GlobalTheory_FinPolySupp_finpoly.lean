@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_29.Thm_GlobalTheory_FinPolySupp_finpoly
 -- name    : GlobalTheory.FinPolySupp.finpoly
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T07:15:02.332174+00:00
 -- url     : https://prove2.me/theorems/8329edf4-fb37-5392-9661-49a8b2333e0d

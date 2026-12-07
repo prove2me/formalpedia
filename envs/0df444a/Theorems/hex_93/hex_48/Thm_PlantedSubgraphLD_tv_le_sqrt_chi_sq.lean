@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_93.hex_48.Thm_PlantedSubgraphLD_tv_le_sqrt_chi_sq
 -- name    : PlantedSubgraphLD.tv_le_sqrt_chi_sq
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:22:58.880533+00:00
 -- url     : https://prove2.me/theorems/93480147-dc83-4583-b5a9-4ad4edbf3420
 -- title:

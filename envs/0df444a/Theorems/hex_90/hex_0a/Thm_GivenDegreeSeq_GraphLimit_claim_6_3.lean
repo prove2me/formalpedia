@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_0a.Thm_GivenDegreeSeq_GraphLimit_claim_6_3
 -- name    : GivenDegreeSeq.GraphLimit.claim_6_3
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-07T05:42:27.613976+00:00
 -- url     : https://prove2.me/theorems/900a9def-77e9-441e-b638-508001a1b262

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7a.hex_76.Def_FourierRankQLB_Supplement_deltaPlus
 -- name    : FourierRankQLB_Supplement_deltaPlus
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T23:16:52.625192+00:00
 -- url     : https://prove2.me/theorems/7a7697bc-0bc5-498c-9ea8-25f0fbcfe378
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_92.hex_df.Def_DynBrooks_ListColoring
 -- name    : DynBrooks_ListColoring
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T04:08:03.518199+00:00
 -- url     : https://prove2.me/theorems/92df5b66-1c6d-4d83-a425-3c8d67f6101c
 -- title:

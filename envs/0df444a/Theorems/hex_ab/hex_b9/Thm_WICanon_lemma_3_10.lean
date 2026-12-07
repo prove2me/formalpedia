@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ab.hex_b9.Thm_WICanon_lemma_3_10
 -- name    : WICanon.lemma_3_10
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:05:27.60166+00:00
 -- url     : https://prove2.me/theorems/abb9a6cf-8e34-4a4a-a8c9-3d9acde78b46
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5f.hex_76.Def_SpatialSorting_glueFillings
 -- name    : SpatialSorting_glueFillings
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:45:00.44194+00:00
 -- url     : https://prove2.me/theorems/5f7684cb-e1f3-4672-8b23-e8c979d1e83e
 -- title:

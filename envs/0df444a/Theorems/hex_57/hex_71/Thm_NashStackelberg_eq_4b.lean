@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_57.hex_71.Thm_NashStackelberg_eq_4b
 -- name    : NashStackelberg.eq_4b
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:18:13.173129+00:00
 -- url     : https://prove2.me/theorems/5771f341-2e85-461e-b6ff-fb5857551a53
 -- title:

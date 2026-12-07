@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ea.hex_cc.Def_QMultiMean_quantile
 -- name    : QMultiMean_quantile
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T04:07:55.947208+00:00
 -- url     : https://prove2.me/theorems/eacc90c6-848c-458e-940d-5c22bfbb5abe
 -- title:

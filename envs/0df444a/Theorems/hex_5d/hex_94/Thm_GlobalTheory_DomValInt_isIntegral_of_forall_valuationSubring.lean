@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_94.Thm_GlobalTheory_DomValInt_isIntegral_of_forall_valuationSubring
 -- name    : GlobalTheory.DomValInt.isIntegral_of_forall_valuationSubring
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:31:59.789073+00:00
 -- url     : https://prove2.me/theorems/5d9433c2-82e9-55ac-ae11-d6fe38d75e89

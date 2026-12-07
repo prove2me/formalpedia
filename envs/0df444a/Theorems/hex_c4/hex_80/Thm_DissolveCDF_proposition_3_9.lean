@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c4.hex_80.Thm_DissolveCDF_proposition_3_9
 -- name    : DissolveCDF.proposition_3_9
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:32:14.83863+00:00
 -- url     : https://prove2.me/theorems/c4800cd3-9ff3-41ab-8000-2a2368b7328c
 -- title:

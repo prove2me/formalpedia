@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_79.Thm_GlobalTheory_T_unitary_commuting_eq_mul_normOneTorus
 -- name    : GlobalTheory.T.unitary_commuting_eq_mul_normOneTorus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:10:48.666911+00:00
 -- url     : https://prove2.me/theorems/1a79f379-18d0-55e4-825d-68488697115a

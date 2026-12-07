@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_68.hex_dc.Def_PrivBayesTest_klTvValue
 -- name    : PrivBayesTest_klTvValue
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:24:10.324251+00:00
 -- url     : https://prove2.me/theorems/68dcd9ab-993a-4dff-9f7b-fe1de8d602e7
 -- title:

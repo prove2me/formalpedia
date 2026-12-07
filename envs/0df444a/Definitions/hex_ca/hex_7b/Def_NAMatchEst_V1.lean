@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ca.hex_7b.Def_NAMatchEst_V1
 -- name    : NAMatchEst_V1
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T02:52:50.240199+00:00
 -- url     : https://prove2.me/theorems/ca7b6043-8ff5-4250-8a3a-479419418e6e
 -- title:

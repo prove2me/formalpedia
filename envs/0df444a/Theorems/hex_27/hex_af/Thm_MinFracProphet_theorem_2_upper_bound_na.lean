@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_27.hex_af.Thm_MinFracProphet_theorem_2_upper_bound_na
 -- name    : MinFracProphet.theorem_2_upper_bound_na
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:35:28.008276+00:00
 -- url     : https://prove2.me/theorems/27af19fd-b7be-4c3b-a983-849fa21a88b7
 -- title:

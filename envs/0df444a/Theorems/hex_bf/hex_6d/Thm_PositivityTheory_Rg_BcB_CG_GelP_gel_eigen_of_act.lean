@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_6d.Thm_PositivityTheory_Rg_BcB_CG_GelP_gel_eigen_of_act
 -- name    : PositivityTheory.Rg.BcB.CG.GelP.gel_eigen_of_act
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:50:32.789487+00:00
 -- url     : https://prove2.me/theorems/bf6db004-cadb-5fb6-b3e6-0104bcc8545d

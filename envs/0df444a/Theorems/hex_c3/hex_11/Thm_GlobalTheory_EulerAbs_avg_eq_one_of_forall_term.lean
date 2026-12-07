@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_11.Thm_GlobalTheory_EulerAbs_avg_eq_one_of_forall_term
 -- name    : GlobalTheory.EulerAbs.avg_eq_one_of_forall_term
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:32:28.898709+00:00
 -- url     : https://prove2.me/theorems/c3113b1d-9729-5232-8e58-c27031746155

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e3.hex_3b.Thm_DecQueueLearning_lemma_3_4
 -- name    : DecQueueLearning.lemma_3_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T14:41:11.699327+00:00
 -- url     : https://prove2.me/theorems/e33b8f7d-c95d-44b2-97f9-5f032bd4b206
 -- title:

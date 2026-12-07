@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_27.hex_d7.Def_PrivLittlestone_endpointProb
 -- name    : PrivLittlestone_endpointProb
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:31:15.64556+00:00
 -- url     : https://prove2.me/theorems/27d700bd-eedf-4515-88ac-8bf058480de6
 -- title:

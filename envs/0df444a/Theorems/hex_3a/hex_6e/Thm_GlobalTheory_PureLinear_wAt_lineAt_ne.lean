@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_6e.Thm_GlobalTheory_PureLinear_wAt_lineAt_ne
 -- name    : GlobalTheory.PureLinear.wAt_lineAt_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:53:17.340778+00:00
 -- url     : https://prove2.me/theorems/3a6ebe08-325e-5f71-a4ef-f4937cb58a09

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_22.Thm_PositivityTheory_Rg_Sw_Glob_GaussH_epsT_nonpos
 -- name    : PositivityTheory.Rg.Sw.Glob.GaussH.epsT_nonpos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:32:42.999827+00:00
 -- url     : https://prove2.me/theorems/2522b46f-98c2-5d16-aaed-f3f321d863eb

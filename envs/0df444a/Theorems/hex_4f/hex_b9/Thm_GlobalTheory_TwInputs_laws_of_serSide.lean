@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_b9.Thm_GlobalTheory_TwInputs_laws_of_serSide
 -- name    : GlobalTheory.TwInputs.laws_of_serSide
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:36:19.10533+00:00
 -- url     : https://prove2.me/theorems/4fb93508-2a3f-5140-a205-e4f3f09ffe70

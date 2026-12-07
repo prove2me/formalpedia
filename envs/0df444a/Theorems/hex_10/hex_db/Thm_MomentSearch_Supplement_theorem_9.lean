@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_10.hex_db.Thm_MomentSearch_Supplement_theorem_9
 -- name    : MomentSearch.Supplement.theorem_9
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:34:45.2422+00:00
 -- url     : https://prove2.me/theorems/10db2c3b-6c32-4993-9ccb-33a9898ad103
 -- title:

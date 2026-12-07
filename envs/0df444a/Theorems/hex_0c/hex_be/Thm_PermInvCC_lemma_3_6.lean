@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_0c.hex_be.Thm_PermInvCC_lemma_3_6
 -- name    : PermInvCC.lemma_3_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T20:28:01.527652+00:00
 -- url     : https://prove2.me/theorems/0cbeb025-841b-45a6-8b59-da331c2cf01b
 -- title:

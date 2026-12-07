@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_22.hex_fb.Def_NondetConn_coverNumber
 -- name    : NondetConn_coverNumber
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T06:21:38.835189+00:00
 -- url     : https://prove2.me/theorems/22fbe0bf-5884-4855-921a-aa9acbf64d95
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ae.hex_f5.Thm_SYKEdge_theorem_1_1
 -- name    : SYKEdge.theorem_1_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T13:06:52.969847+00:00
 -- url     : https://prove2.me/theorems/aef59593-784f-453b-9de5-aec2a0197c14
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9e.hex_64.Def_BlockSSM_Supplement_VbSeries
 -- name    : BlockSSM_Supplement_VbSeries
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:03:49.656839+00:00
 -- url     : https://prove2.me/theorems/9e6402ef-ff41-4354-aa91-51b72ad353ae
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e1.hex_92.Def_MinBisectFPT_cutSize
 -- name    : MinBisectFPT_cutSize
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T15:52:39.682201+00:00
 -- url     : https://prove2.me/theorems/e1922f5c-da70-4a80-9256-d08563beef5f
 -- title:

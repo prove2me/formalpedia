@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_da.Thm_GlobalTheory_SplitDictHerm_at_tensAt
 -- name    : GlobalTheory.SplitDictHerm.at_tensAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:02:32.340019+00:00
 -- url     : https://prove2.me/theorems/43da6afb-1052-5d90-a4d5-b8126dd79752

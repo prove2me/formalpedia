@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_a1.Thm_GlobalTheory_CompanionTheory_CuspShuffle_decWord_eq_decW
 -- name    : GlobalTheory.CompanionTheory.CuspShuffle.decWord_eq_decW
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:29:32.659509+00:00
 -- url     : https://prove2.me/theorems/4da1eb8d-8a32-5e56-a0c9-c048b0c2c378

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_60.hex_78.Thm_PushInfoShare_proposition_5c
 -- name    : PushInfoShare.proposition_5c
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:51:20.392325+00:00
 -- url     : https://prove2.me/theorems/60783fe0-b509-4cc0-97c3-340b2ddd5e45
 -- title:

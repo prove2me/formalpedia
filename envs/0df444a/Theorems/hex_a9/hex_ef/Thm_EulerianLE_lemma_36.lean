@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a9.hex_ef.Thm_EulerianLE_lemma_36
 -- name    : EulerianLE.lemma_36
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T17:02:38.785905+00:00
 -- url     : https://prove2.me/theorems/a9efb206-adab-4b66-ab01-95716d6964c5
 -- title:

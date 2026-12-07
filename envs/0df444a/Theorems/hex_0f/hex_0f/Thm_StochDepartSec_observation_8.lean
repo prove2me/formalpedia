@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_0f.hex_0f.Thm_StochDepartSec_observation_8
 -- name    : StochDepartSec.observation_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:58:00.10199+00:00
 -- url     : https://prove2.me/theorems/0f0fcf7e-3b5c-4db0-a8cd-a84f27f94189
 -- title:

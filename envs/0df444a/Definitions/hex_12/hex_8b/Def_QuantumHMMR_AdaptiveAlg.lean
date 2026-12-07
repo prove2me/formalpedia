@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_12.hex_8b.Def_QuantumHMMR_AdaptiveAlg
 -- name    : QuantumHMMR_AdaptiveAlg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:34:34.936173+00:00
 -- url     : https://prove2.me/theorems/128ba1f3-205f-4c0b-8778-2201213d075c
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_71.hex_9b.Def_MissionAbort_decisionGrid
 -- name    : MissionAbort_decisionGrid
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:48:45.09409+00:00
 -- url     : https://prove2.me/theorems/719b9503-aeef-484a-865f-a31a7b226bb0
 -- title:

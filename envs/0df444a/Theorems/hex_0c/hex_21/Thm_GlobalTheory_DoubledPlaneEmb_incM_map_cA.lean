@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_21.Thm_GlobalTheory_DoubledPlaneEmb_incM_map_cA
 -- name    : GlobalTheory.DoubledPlaneEmb.incM_map_cA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:33:51.569025+00:00
 -- url     : https://prove2.me/theorems/0c213d59-7c87-5e61-859a-49f94dedeb85

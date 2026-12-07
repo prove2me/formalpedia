@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d1.hex_5b.Def_NKtLB_rK
 -- name    : NKtLB_rK
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T06:00:06.291589+00:00
 -- url     : https://prove2.me/theorems/d15b73d8-a525-4d5f-8a5a-7eda02246725
 -- title:

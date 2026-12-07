@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_1d.Thm_Formalism_L2_SG_Pf_CountAt_retr_K
 -- name    : Formalism.L2.SG.Pf.CountAt.retr_K
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:20:47.799714+00:00
 -- url     : https://prove2.me/theorems/fd1d9f5d-b2b4-5007-b3c0-5a7fb83aea3b

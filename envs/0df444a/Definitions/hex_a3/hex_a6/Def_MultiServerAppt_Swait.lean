@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a3.hex_a6.Def_MultiServerAppt_Swait
 -- name    : MultiServerAppt_Swait
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:56:56.561901+00:00
 -- url     : https://prove2.me/theorems/a3a6672a-a4a1-4886-8c3b-d1dcf2c270e2
 -- title:

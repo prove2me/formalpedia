@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_d9.Thm_GlobalTheory_T_theta_tower_properties
 -- name    : GlobalTheory.T.theta_tower_properties
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:16:35.76666+00:00
 -- url     : https://prove2.me/theorems/81d9830f-66a8-5359-99b3-409fdd898ace

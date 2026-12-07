@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_ee.Thm_GlobalTheory_SplitDblNab_blkN_unitary
 -- name    : GlobalTheory.SplitDblNab.blkN_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:01:09.304267+00:00
 -- url     : https://prove2.me/theorems/fceed874-a676-5285-9319-a3835812c766

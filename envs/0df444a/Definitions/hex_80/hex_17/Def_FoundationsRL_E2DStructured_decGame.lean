@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_80.hex_17.Def_FoundationsRL_E2DStructured_decGame
 -- name    : FoundationsRL_E2DStructured_decGame
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:23:20.787721+00:00
 -- url     : https://prove2.me/theorems/801789d7-4ee8-45e7-bb40-34a98fc60742
 -- title:

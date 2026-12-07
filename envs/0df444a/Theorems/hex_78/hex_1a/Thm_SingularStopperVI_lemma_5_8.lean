@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_78.hex_1a.Thm_SingularStopperVI_lemma_5_8
 -- name    : SingularStopperVI.lemma_5_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:40:36.844799+00:00
 -- url     : https://prove2.me/theorems/781a130b-d3bb-4252-8553-72347a827205
 -- title:

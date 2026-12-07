@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_9d.Thm_PositivityTheory_AdelicQuotientData_UnipotentMeasureProperties_blk_of_mir
 -- name    : PositivityTheory.AdelicQuotientData.UnipotentMeasureProperties.blk_of_mir
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:29:36.125388+00:00
 -- url     : https://prove2.me/theorems/ee9d41f3-9686-59d1-b175-fa5903a583c8

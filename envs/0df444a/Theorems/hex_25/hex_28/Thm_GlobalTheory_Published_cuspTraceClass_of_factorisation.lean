@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_28.Thm_GlobalTheory_Published_cuspTraceClass_of_factorisation
 -- name    : GlobalTheory.Published.cuspTraceClass_of_factorisation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:52:44.810381+00:00
 -- url     : https://prove2.me/theorems/25288235-5d0d-5b10-b810-e2e352998fee

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_df.hex_2c.Def_NestedLogitFPTAS_Neighbourhood
 -- name    : NestedLogitFPTAS_Neighbourhood
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:26:26.167302+00:00
 -- url     : https://prove2.me/theorems/df2c803d-ecdd-4e73-b6de-a97912eee71e
 -- title:

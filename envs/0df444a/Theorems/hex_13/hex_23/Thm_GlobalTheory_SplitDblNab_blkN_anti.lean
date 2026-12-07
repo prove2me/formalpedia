@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_23.Thm_GlobalTheory_SplitDblNab_blkN_anti
 -- name    : GlobalTheory.SplitDblNab.blkN_anti
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:00:12.28449+00:00
 -- url     : https://prove2.me/theorems/1323fcca-f55d-550a-8b05-ce836d4a9dc2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_f4.Thm_GlobalTheory_T_conj_resultant_of_ell_polys
 -- name    : GlobalTheory.T.conj_resultant_of_ell_polys
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T19:58:45.848005+00:00
 -- url     : https://prove2.me/theorems/12f49f8f-19eb-58e4-981f-5d2ffce6f604

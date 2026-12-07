@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_46.hex_1c.Thm_MWCSherali_theorem_3_4
 -- name    : MWCSherali.theorem_3_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:13:50.275257+00:00
 -- url     : https://prove2.me/theorems/461c7e38-caad-4b1b-83b3-86407a5ed5e1
 -- title:

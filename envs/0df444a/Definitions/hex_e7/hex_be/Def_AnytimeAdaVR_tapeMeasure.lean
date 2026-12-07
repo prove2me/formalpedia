@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e7.hex_be.Def_AnytimeAdaVR_tapeMeasure
 -- name    : AnytimeAdaVR_tapeMeasure
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:28:41.307573+00:00
 -- url     : https://prove2.me/theorems/e7beb38a-2bac-4f0c-bbde-d5873c907301
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_14.hex_8b.Def_GraphNNSphere_nnGraph
 -- name    : GraphNNSphere_nnGraph
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:39:14.936791+00:00
 -- url     : https://prove2.me/theorems/148b944d-9d2d-4505-a4fc-807e0f2e2550
 -- title:

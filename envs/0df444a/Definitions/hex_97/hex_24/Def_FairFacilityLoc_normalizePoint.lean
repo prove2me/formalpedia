@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_97.hex_24.Def_FairFacilityLoc_normalizePoint
 -- name    : FairFacilityLoc_normalizePoint
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:12:22.647296+00:00
 -- url     : https://prove2.me/theorems/97248c5a-d513-4fa7-b447-15f4184cbe70
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b4.hex_8b.Def_CompNonlocal_Supplement_partyMem
 -- name    : CompNonlocal_Supplement_partyMem
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:01:37.4633+00:00
 -- url     : https://prove2.me/theorems/b48b87d3-6623-42d9-b6ab-27636a2324d2
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3e.hex_c5.Def_AggCG_Supplement_PQObj
 -- name    : AggCG_Supplement_PQObj
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T23:25:58.814202+00:00
 -- url     : https://prove2.me/theorems/3ec57765-999b-4c82-b759-80e948ee3554
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f5.hex_8d.Def_NashOrTriangle_lower
 -- name    : NashOrTriangle_lower
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T21:44:28.578243+00:00
 -- url     : https://prove2.me/theorems/f58d08cc-131c-48ba-8176-aaf1eb57e256
 -- title:

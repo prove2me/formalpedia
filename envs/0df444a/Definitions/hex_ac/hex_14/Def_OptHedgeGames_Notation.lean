@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ac.hex_14.Def_OptHedgeGames_Notation
 -- name    : OptHedgeGames_Notation
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:38:52.485037+00:00
 -- url     : https://prove2.me/theorems/ac14700f-63ee-4a21-9ff8-678e71c3a10f
 -- title:

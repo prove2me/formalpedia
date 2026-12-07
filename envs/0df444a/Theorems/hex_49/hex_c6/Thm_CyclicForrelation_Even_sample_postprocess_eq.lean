@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_c6.Thm_CyclicForrelation_Even_sample_postprocess_eq
 -- name    : CyclicForrelation.Even.sample_postprocess_eq
--- status  : Open
+-- status  : Proved
 -- author  : @Yuxin
 -- created : 2026-11-27T22:00:59.82687+00:00
 -- url     : https://prove2.me/theorems/49c662c8-ee07-4a32-8b3a-3c0da5d6cb52

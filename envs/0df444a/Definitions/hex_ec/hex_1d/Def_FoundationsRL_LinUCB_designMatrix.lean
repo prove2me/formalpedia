@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ec.hex_1d.Def_FoundationsRL_LinUCB_designMatrix
 -- name    : FoundationsRL_LinUCB_designMatrix
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:21:10.656884+00:00
 -- url     : https://prove2.me/theorems/ec1d4052-8159-4632-b429-bc79ef914287
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5f.hex_2a.Def_DegenNRM_algorithm2
 -- name    : DegenNRM_algorithm2
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:35:42.799026+00:00
 -- url     : https://prove2.me/theorems/5f2a07af-d9c2-48ad-9204-97b416a21ac9
 -- title:

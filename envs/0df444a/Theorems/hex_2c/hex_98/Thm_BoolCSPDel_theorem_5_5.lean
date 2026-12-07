@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2c.hex_98.Thm_BoolCSPDel_theorem_5_5
 -- name    : BoolCSPDel.theorem_5_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T15:58:28.160384+00:00
 -- url     : https://prove2.me/theorems/2c989a24-83dc-478a-98c7-577fe2271993
 -- title:

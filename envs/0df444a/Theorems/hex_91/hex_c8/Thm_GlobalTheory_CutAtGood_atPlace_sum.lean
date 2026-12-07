@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_c8.Thm_GlobalTheory_CutAtGood_atPlace_sum
 -- name    : GlobalTheory.CutAtGood.atPlace_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T22:45:16.923932+00:00
 -- url     : https://prove2.me/theorems/91c84b41-b1da-5a63-b392-87462b836e9c

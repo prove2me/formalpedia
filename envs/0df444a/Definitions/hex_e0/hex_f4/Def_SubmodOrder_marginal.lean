@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e0.hex_f4.Def_SubmodOrder_marginal
 -- name    : SubmodOrder_marginal
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:35:52.612673+00:00
 -- url     : https://prove2.me/theorems/e0f48c1a-e15c-493b-943b-dc29bfa8aa70
 -- title:

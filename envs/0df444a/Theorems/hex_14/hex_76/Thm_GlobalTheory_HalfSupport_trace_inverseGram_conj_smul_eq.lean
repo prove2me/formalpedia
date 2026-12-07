@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_76.Thm_GlobalTheory_HalfSupport_trace_inverseGram_conj_smul_eq
 -- name    : GlobalTheory.HalfSupport.trace_inverseGram_conj_smul_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:36:35.175433+00:00
 -- url     : https://prove2.me/theorems/1476163f-c71f-54fc-87a6-07be6feb01f4

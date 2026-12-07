@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_09.hex_27.Def_ImpatientMatching_Input
 -- name    : ImpatientMatching_Input
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:46:07.72991+00:00
 -- url     : https://prove2.me/theorems/09273add-666e-4a08-a79d-452c51788fbc
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_88.hex_77.Def_MarkdownReadjust_seqPoissonLaw
 -- name    : MarkdownReadjust_seqPoissonLaw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:11:52.871662+00:00
 -- url     : https://prove2.me/theorems/8877b5b4-58b8-48fc-a2d2-475b1121563a
 -- title:

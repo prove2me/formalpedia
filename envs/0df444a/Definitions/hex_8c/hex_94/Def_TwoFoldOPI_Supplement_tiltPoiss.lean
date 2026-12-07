@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8c.hex_94.Def_TwoFoldOPI_Supplement_tiltPoiss
 -- name    : TwoFoldOPI_Supplement_tiltPoiss
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T13:49:29.156367+00:00
 -- url     : https://prove2.me/theorems/8c948d19-1318-41d7-b5da-9a25e567d82e
 -- title:

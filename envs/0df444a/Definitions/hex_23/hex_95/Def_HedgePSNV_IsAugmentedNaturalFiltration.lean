@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_23.hex_95.Def_HedgePSNV_IsAugmentedNaturalFiltration
 -- name    : HedgePSNV_IsAugmentedNaturalFiltration
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T12:00:29.05024+00:00
 -- url     : https://prove2.me/theorems/239529ec-639f-4e63-b369-2729d4510b4d
 -- title:

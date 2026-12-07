@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_88.hex_3e.Def_InfHorizonVP_HasImproperIntegral
 -- name    : InfHorizonVP_HasImproperIntegral
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:16:21.398183+00:00
 -- url     : https://prove2.me/theorems/883e5b63-bbc3-4c62-83f5-f30cb01db482
 -- title:

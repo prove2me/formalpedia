@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4c.hex_3c.Def_PCLAssort_Alg1Output
 -- name    : PCLAssort_Alg1Output
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:20:48.163261+00:00
 -- url     : https://prove2.me/theorems/4c3cdc53-5684-4661-955a-bc0ec566d3a2
 -- title:

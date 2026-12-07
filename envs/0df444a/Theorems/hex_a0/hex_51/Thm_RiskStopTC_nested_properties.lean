@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a0.hex_51.Thm_RiskStopTC_nested_properties
 -- name    : RiskStopTC.nested_properties
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:35:39.622391+00:00
 -- url     : https://prove2.me/theorems/a0518049-18ff-4844-b62f-11cb956e13cb
 -- title:

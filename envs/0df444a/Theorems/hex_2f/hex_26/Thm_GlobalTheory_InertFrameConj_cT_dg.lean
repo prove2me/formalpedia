@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_26.Thm_GlobalTheory_InertFrameConj_cT_dg
 -- name    : GlobalTheory.InertFrameConj.cT_dg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T23:05:34.308736+00:00
 -- url     : https://prove2.me/theorems/2f263bfc-90f4-5928-a9c7-a2a0d1175e41

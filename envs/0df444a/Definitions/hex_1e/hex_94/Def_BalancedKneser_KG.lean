@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1e.hex_94.Def_BalancedKneser_KG
 -- name    : BalancedKneser_KG
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:44:01.404763+00:00
 -- url     : https://prove2.me/theorems/1e9401e1-5cc1-40e5-bf01-f519345aa4f9
 -- title:

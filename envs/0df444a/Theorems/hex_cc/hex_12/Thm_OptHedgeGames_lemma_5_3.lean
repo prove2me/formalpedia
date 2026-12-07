@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_cc.hex_12.Thm_OptHedgeGames_lemma_5_3
 -- name    : OptHedgeGames.lemma_5_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:42:02.751788+00:00
 -- url     : https://prove2.me/theorems/cc12fe98-4f99-4e87-9e96-436061f851a9
 -- title:

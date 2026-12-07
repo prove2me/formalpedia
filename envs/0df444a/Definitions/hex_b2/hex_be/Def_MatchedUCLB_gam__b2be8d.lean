@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b2.hex_be.Def_MatchedUCLB_gam__b2be8d
 -- name    : MatchedUCLB_gam
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:30:25.593226+00:00
 -- url     : https://prove2.me/theorems/b2be8dd3-fb75-46ad-947f-bf1eaf45c9a2
 -- title:

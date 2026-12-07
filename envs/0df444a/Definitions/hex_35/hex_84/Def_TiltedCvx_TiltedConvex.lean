@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_35.hex_84.Def_TiltedCvx_TiltedConvex
 -- name    : TiltedCvx_TiltedConvex
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:41:16.443206+00:00
 -- url     : https://prove2.me/theorems/35846fd1-234e-4418-9076-3a082e36603c
 -- title:

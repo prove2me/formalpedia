@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5e.hex_23.Thm_ForkJoinDelay_eq_6_boundary
 -- name    : ForkJoinDelay.eq_6_boundary
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:32:09.012993+00:00
 -- url     : https://prove2.me/theorems/5e2336f3-a317-4309-8222-d82590ccb656
 -- title:

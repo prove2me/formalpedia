@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e7.hex_49.Def_SpiderDiameter_Candidate
 -- name    : SpiderDiameter_Candidate
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:36:11.41257+00:00
 -- url     : https://prove2.me/theorems/e7491936-be6e-4ba8-be10-875820b68584
 -- title:

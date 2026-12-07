@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_68.hex_20.Thm_CombOpt_ChvatalRank_finite_chvatal_rank
 -- name    : CombOpt.ChvatalRank.finite_chvatal_rank
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:09:28.608448+00:00
 -- url     : https://prove2.me/theorems/68203c7c-741b-4e9b-b8c7-74b691a3e944
 -- title:

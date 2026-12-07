@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_dc.hex_16.Def_SelfGuidedALP_feat
 -- name    : SelfGuidedALP_feat
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:22:43.564987+00:00
 -- url     : https://prove2.me/theorems/dc167a64-5394-42c2-99b2-fe61b7385cdb
 -- title:

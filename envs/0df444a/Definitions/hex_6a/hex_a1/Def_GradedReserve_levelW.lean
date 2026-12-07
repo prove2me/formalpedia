@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6a.hex_a1.Def_GradedReserve_levelW
 -- name    : GradedReserve_levelW
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:35:49.426715+00:00
 -- url     : https://prove2.me/theorems/6aa15c4e-24a1-4ea8-b075-7e8c5a9b09df
 -- title:

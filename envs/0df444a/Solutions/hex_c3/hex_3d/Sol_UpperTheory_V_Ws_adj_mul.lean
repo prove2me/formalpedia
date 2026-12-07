@@ -1,0 +1,29 @@
+-- Prove2me | solution 1 for UpperTheory.V.Ws.adj_mul
+-- status  : ACCEPTED   (prove)
+-- author  : @garyholm
+-- created : 2026-12-06T09:16:02.565303+00:00
+-- url     : https://prove2.me/submissions/efb46ca6-79d8-4947-bba2-f3a4e1f1e8e4
+
+import Definitions.hex_6b.hex_85.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_WeakShimuraTheory_NearSplit
+import Definitions.hex_70.hex_64.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_SymplecticGSp4_SgnMulSelf
+import Definitions.hex_f8.hex_a2.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_SymplecticGSp4_LMemMax
+import Definitions.hex_b6.hex_10.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_WeakShimuraTheory_FlagsAndDiagonals_WMConjDiagonal
+import Theorems.hex_54.hex_ee.Thm_GlobalTheory_AutFunCompare_adj_mul
+import Theorems.hex_11.hex_9a.Thm_GlobalTheory_FockCompare_IsCart_adj_mul
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open NumberField IsDedekindDomain Formalism.ConjugateSelfDual Formalism.HC ReciprocityTheory.Gal IsLocalRing Polynomial UpperTheory.V.Base UpperTheory.V.Alg UpperTheory.V.HV UpperTheory.V.GradeZeroInterpolatingElement UpperTheory.V.Ws
+open UpperTheory UpperTheory.V UpperTheory.V.Ws
+variable {R R' : Type} [CommRing R] [CommRing R']
+theorem solution (X Y : M4 R) : adj (X * Y) = adj Y * adj X := by
+  ext i j
+  fin_cases i <;> fin_cases j <;>
+    simp [UpperTheory.V.GradeZeroInterpolatingElement.adj, UpperTheory.V.GradeZeroInterpolatingElement.sgn, Matrix.mul_apply, Fin.sum_univ_four] <;> ring

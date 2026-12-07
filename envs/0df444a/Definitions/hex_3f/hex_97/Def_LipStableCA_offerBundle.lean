@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3f.hex_97.Def_LipStableCA_offerBundle
 -- name    : LipStableCA_offerBundle
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:47:20.833212+00:00
 -- url     : https://prove2.me/theorems/3f97d634-85c5-40ba-ac29-808940cf296c
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d0.hex_49.Def_BundleGerbeStable_CxBundle
 -- name    : BundleGerbeStable_CxBundle
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:43:08.80052+00:00
 -- url     : https://prove2.me/theorems/d049350d-4d5e-4453-bd68-122595a5540e
 -- title:

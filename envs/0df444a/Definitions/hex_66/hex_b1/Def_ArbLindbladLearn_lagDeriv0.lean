@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_66.hex_b1.Def_ArbLindbladLearn_lagDeriv0
 -- name    : ArbLindbladLearn_lagDeriv0
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:20:58.632605+00:00
 -- url     : https://prove2.me/theorems/66b11b94-e016-44c7-a245-223e1f5b1f47
 -- title:

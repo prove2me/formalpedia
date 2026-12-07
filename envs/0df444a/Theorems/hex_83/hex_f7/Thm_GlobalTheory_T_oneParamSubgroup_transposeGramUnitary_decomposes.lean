@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_f7.Thm_GlobalTheory_T_oneParamSubgroup_transposeGramUnitary_decomposes
 -- name    : GlobalTheory.T.oneParamSubgroup_transposeGramUnitary_decomposes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T07:45:43.747335+00:00
 -- url     : https://prove2.me/theorems/83f742ef-5096-5c2a-9916-0f1150a9c6a9

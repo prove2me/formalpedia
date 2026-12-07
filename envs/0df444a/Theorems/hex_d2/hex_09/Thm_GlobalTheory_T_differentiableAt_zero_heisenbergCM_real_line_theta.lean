@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_09.Thm_GlobalTheory_T_differentiableAt_zero_heisenbergCM_real_line_theta
 -- name    : GlobalTheory.T.differentiableAt_zero_heisenbergCM_real_line_theta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:17:48.569109+00:00
 -- url     : https://prove2.me/theorems/d20973a5-55c8-5da3-bbb9-f48661fed4b4

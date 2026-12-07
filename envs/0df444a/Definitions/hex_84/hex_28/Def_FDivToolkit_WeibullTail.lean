@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_84.hex_28.Def_FDivToolkit_WeibullTail
 -- name    : FDivToolkit_WeibullTail
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:21:09.710995+00:00
 -- url     : https://prove2.me/theorems/8428d77c-f8f8-41b7-9f9d-61d9ec7fecae
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_10.Thm_GlobalTheory_ArchIntertw_evIHom_apply
 -- name    : GlobalTheory.ArchIntertw.evIHom_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:04:51.965373+00:00
 -- url     : https://prove2.me/theorems/35103979-6f2f-53eb-87b6-8a19a922527d

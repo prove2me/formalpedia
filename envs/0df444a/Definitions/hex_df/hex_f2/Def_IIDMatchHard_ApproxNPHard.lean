@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_df.hex_f2.Def_IIDMatchHard_ApproxNPHard
 -- name    : IIDMatchHard_ApproxNPHard
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T08:04:28.693709+00:00
 -- url     : https://prove2.me/theorems/dff26c5a-6da7-4c7c-a05c-342c784c159a
 -- title:

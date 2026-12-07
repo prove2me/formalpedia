@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fa.hex_7f.Def_NoPerfectRandComp_cq
 -- name    : NoPerfectRandComp_cq
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:42:09.548183+00:00
 -- url     : https://prove2.me/theorems/fa7f1545-7e77-4cf3-8cbb-ada0d9492a37
 -- title:

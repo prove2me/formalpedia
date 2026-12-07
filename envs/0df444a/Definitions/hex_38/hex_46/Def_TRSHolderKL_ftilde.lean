@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_38.hex_46.Def_TRSHolderKL_ftilde
 -- name    : TRSHolderKL_ftilde
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:50:42.567328+00:00
 -- url     : https://prove2.me/theorems/3846f488-e798-4158-8d88-2a9669bb0eaa
 -- title:

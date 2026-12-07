@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fb.hex_88.Def_StationarityTest_Lindbladian
 -- name    : StationarityTest_Lindbladian
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:23:13.144977+00:00
 -- url     : https://prove2.me/theorems/fb8840b9-c133-4842-ba6d-0904e55918c3
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d5.hex_c2.Def_DesignTest_haarState
 -- name    : DesignTest_haarState
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T04:08:20.540786+00:00
 -- url     : https://prove2.me/theorems/d5c26937-9b1c-413f-b859-69c83cbf5cad
 -- title:

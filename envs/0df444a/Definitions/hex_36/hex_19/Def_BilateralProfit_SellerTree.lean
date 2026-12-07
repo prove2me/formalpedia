@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_36.hex_19.Def_BilateralProfit_SellerTree
 -- name    : BilateralProfit_SellerTree
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:19:44.632183+00:00
 -- url     : https://prove2.me/theorems/36194446-6ff3-47d6-9f47-4ade7af2e925
 -- title:

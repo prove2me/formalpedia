@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_1e.Thm_GlobalTheory_T_adelicLinearCoordinates_rational_surjective_of_CM
 -- name    : GlobalTheory.T.adelicLinearCoordinates_rational_surjective_of_CM
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:17:13.324395+00:00
 -- url     : https://prove2.me/theorems/d81e952e-bd1b-5289-af34-430c7c33661a

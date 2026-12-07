@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_12.hex_d9.Def_ARTreeCover_WForest
 -- name    : ARTreeCover_WForest
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:54:17.181215+00:00
 -- url     : https://prove2.me/theorems/12d97337-1925-45be-9405-60994390dab9
 -- title:

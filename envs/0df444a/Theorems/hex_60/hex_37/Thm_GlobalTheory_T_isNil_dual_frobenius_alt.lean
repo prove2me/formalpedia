@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_37.Thm_GlobalTheory_T_isNil_dual_frobenius_alt
 -- name    : GlobalTheory.T.isNil_dual_frobenius_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:06:34.36595+00:00
 -- url     : https://prove2.me/theorems/6037ce2b-d2cc-5709-821c-93666d75975e

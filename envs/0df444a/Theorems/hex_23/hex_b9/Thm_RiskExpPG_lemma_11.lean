@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_23.hex_b9.Thm_RiskExpPG_lemma_11
 -- name    : RiskExpPG.lemma_11
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T20:27:25.028997+00:00
 -- url     : https://prove2.me/theorems/23b94cb5-ce8f-46df-b6b9-2dc415b41d31
 -- title:

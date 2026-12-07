@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ba.hex_7b.Def_PolygonPack_Pose
 -- name    : PolygonPack_Pose
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:53:22.614812+00:00
 -- url     : https://prove2.me/theorems/ba7b367b-1db9-4bcf-9f50-060e75306c85
 -- title:

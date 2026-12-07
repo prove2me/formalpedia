@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_e6.Thm_GlobalTheory_FrameTransport_Cong_adSwap_mem_intAf
 -- name    : GlobalTheory.FrameTransport.Cong.adSwap_mem_intAf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:03:22.051137+00:00
 -- url     : https://prove2.me/theorems/41e653b9-cdb7-571c-af9c-d0ec5e9a6f80

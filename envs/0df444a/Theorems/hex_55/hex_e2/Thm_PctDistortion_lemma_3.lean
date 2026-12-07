@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_55.hex_e2.Thm_PctDistortion_lemma_3
 -- name    : PctDistortion.lemma_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:41:59.043907+00:00
 -- url     : https://prove2.me/theorems/55e2c87f-baaa-4503-90fb-15e9df992928
 -- title:

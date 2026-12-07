@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_77.hex_91.Def_MosonyiPetz_IsCentralProjection
 -- name    : MosonyiPetz_IsCentralProjection
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:42:18.268644+00:00
 -- url     : https://prove2.me/theorems/77910eb7-d9a2-4592-8b57-faa3cc5fb7fb
 -- title:

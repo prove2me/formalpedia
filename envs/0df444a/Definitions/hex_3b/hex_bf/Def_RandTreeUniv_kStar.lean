@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3b.hex_bf.Def_RandTreeUniv_kStar
 -- name    : RandTreeUniv_kStar
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:10:17.899478+00:00
 -- url     : https://prove2.me/theorems/3bbf2475-f0c1-4f76-9ae8-042096fcb807
 -- title:

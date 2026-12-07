@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_1f.Thm_GlobalTheory_ChrLocal_map_eq_zero_of_at
 -- name    : GlobalTheory.ChrLocal.map_eq_zero_of_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:28:26.419753+00:00
 -- url     : https://prove2.me/theorems/6c1fe981-9c84-5119-972a-3e50ed1f2a8e

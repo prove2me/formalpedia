@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_38.hex_e9.Thm_SetDefinedGraphs_Supplement_theorem_4_15
 -- name    : SetDefinedGraphs.Supplement.theorem_4_15
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T17:47:17.616148+00:00
 -- url     : https://prove2.me/theorems/38e990ab-c789-42ea-a971-0206f308d47f
 -- title:

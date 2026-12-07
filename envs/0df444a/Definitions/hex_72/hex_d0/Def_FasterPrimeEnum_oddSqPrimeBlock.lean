@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_72.hex_d0.Def_FasterPrimeEnum_oddSqPrimeBlock
 -- name    : FasterPrimeEnum_oddSqPrimeBlock
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T10:38:39.536199+00:00
 -- url     : https://prove2.me/theorems/72d00b6b-80e1-485e-9ea6-0a8f4de75c54
 -- title:

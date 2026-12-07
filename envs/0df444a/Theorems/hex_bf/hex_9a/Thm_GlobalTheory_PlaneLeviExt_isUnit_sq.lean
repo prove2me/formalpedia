@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_9a.Thm_GlobalTheory_PlaneLeviExt_isUnit_sq
 -- name    : GlobalTheory.PlaneLeviExt.isUnit_sq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T22:37:05.857391+00:00
 -- url     : https://prove2.me/theorems/bf9aaeea-7bab-5c15-90b1-059ed3942720

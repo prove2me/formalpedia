@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_71.hex_a5.Def_OfflineToOnline_Approaches
 -- name    : OfflineToOnline_Approaches
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:34:01.423541+00:00
 -- url     : https://prove2.me/theorems/71a57a6c-45a0-41d0-bf9e-45bbc25f80f8
 -- title:

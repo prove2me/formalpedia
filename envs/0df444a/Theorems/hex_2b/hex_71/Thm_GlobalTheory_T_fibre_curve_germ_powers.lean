@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_71.Thm_GlobalTheory_T_fibre_curve_germ_powers
 -- name    : GlobalTheory.T.fibre_curve_germ_powers
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:16:20.84596+00:00
 -- url     : https://prove2.me/theorems/2b714303-ec45-5999-a972-04eed5e53662

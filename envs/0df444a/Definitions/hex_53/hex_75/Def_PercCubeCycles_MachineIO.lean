@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_53.hex_75.Def_PercCubeCycles_MachineIO
 -- name    : PercCubeCycles_MachineIO
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:32:55.072485+00:00
 -- url     : https://prove2.me/theorems/5375c83a-fa22-4be4-b05a-7f7cb6f96141
 -- title:

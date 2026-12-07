@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fe.hex_a1.Def_SpatialSorting_extSet
 -- name    : SpatialSorting_extSet
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:41:39.361789+00:00
 -- url     : https://prove2.me/theorems/fea1788b-5aeb-4159-b323-066649ed1006
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2f.hex_07.Def_QCSepTotal_IsOneMsgTest
 -- name    : QCSepTotal_IsOneMsgTest
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T08:29:48.495769+00:00
 -- url     : https://prove2.me/theorems/2f07942c-3ad0-48ca-8081-29a9315afc0a
 -- title:

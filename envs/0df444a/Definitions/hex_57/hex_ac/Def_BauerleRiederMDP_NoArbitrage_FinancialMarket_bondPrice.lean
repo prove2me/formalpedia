@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_57.hex_ac.Def_BauerleRiederMDP_NoArbitrage_FinancialMarket_bondPrice
 -- name    : BauerleRiederMDP_NoArbitrage_FinancialMarket_bondPrice
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:23:27.394309+00:00
 -- url     : https://prove2.me/theorems/57ac0638-fb69-479e-938b-3d040b5089eb
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ce.hex_01.Def_IntroDelayAMDP_EpisodeCoins
 -- name    : IntroDelayAMDP_EpisodeCoins
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:44:01.590021+00:00
 -- url     : https://prove2.me/theorems/ce0123a0-5923-41cb-b9fe-1611ca53efe6
 -- title:

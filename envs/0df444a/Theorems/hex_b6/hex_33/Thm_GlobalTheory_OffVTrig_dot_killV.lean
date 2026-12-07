@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_33.Thm_GlobalTheory_OffVTrig_dot_killV
 -- name    : GlobalTheory.OffVTrig.dot_killV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:53:55.459282+00:00
 -- url     : https://prove2.me/theorems/b6335756-f639-57d8-9489-d17fcdd20dc7

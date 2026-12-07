@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_49.hex_21.Def_MetricMSO_signedSum
 -- name    : MetricMSO_signedSum
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:41:43.381455+00:00
 -- url     : https://prove2.me/theorems/4921a708-e33f-4905-bf5f-811715215fd4
 -- title:

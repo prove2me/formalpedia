@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a1.hex_3d.Thm_FreeSpencer_lemma_5_5
 -- name    : FreeSpencer.lemma_5_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:07:58.711211+00:00
 -- url     : https://prove2.me/theorems/a13d3932-854b-42d7-8daa-4579b1df8df3
 -- title:

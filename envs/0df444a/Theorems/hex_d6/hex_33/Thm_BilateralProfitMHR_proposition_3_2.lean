@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d6.hex_33.Thm_BilateralProfitMHR_proposition_3_2
 -- name    : BilateralProfitMHR.proposition_3_2
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-13T19:19:34.622126+00:00
 -- url     : https://prove2.me/theorems/d63310a7-1bf3-4958-bcc2-20a2c3522478
 -- title:

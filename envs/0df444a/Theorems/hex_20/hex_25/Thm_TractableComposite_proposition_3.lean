@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_20.hex_25.Thm_TractableComposite_proposition_3
 -- name    : TractableComposite.proposition_3
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:52:57.443987+00:00
 -- url     : https://prove2.me/theorems/20256da3-9ba6-495c-b4dd-2eac037ce26e
 -- title:

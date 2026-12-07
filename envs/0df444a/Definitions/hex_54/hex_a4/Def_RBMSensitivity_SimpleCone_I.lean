@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_54.hex_a4.Def_RBMSensitivity_SimpleCone_I
 -- name    : RBMSensitivity_SimpleCone_I
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:29:10.087566+00:00
 -- url     : https://prove2.me/theorems/54a4bf9e-5f39-4c61-b2d6-cb9e3ec84047
 -- title:

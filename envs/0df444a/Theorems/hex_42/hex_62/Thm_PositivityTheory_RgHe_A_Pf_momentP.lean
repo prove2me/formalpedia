@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_62.Thm_PositivityTheory_RgHe_A_Pf_momentP
 -- name    : PositivityTheory.RgHe.A.Pf.momentP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:34:39.094433+00:00
 -- url     : https://prove2.me/theorems/42626fcd-20d3-5647-9a1b-a7d436691b1f

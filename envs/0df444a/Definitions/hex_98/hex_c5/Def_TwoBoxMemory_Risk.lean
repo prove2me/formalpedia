@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_98.hex_c5.Def_TwoBoxMemory_Risk
 -- name    : TwoBoxMemory_Risk
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:34:03.81962+00:00
 -- url     : https://prove2.me/theorems/98c5e399-dc3c-469c-8d4c-3505895fff20
 -- title:

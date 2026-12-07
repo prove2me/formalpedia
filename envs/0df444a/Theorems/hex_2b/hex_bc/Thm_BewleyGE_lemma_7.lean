@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2b.hex_bc.Thm_BewleyGE_lemma_7
 -- name    : BewleyGE.lemma_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:35:46.947005+00:00
 -- url     : https://prove2.me/theorems/2bbc22b3-c38c-46ed-9e7d-479483ac6208
 -- title:

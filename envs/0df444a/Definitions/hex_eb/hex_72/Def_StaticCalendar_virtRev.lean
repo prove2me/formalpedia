@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_eb.hex_72.Def_StaticCalendar_virtRev
 -- name    : StaticCalendar_virtRev
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T04:27:45.911204+00:00
 -- url     : https://prove2.me/theorems/eb72240a-b713-451a-89bb-8539f5cf4f12
 -- title:

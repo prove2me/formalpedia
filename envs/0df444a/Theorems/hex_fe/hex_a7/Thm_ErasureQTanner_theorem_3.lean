@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fe.hex_a7.Thm_ErasureQTanner_theorem_3
 -- name    : ErasureQTanner.theorem_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:09:25.45229+00:00
 -- url     : https://prove2.me/theorems/fea79584-ce8c-446e-8aec-0482f9ce7ae4
 -- title:

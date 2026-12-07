@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_38.Thm_GlobalTheory_T_rationalClass_lattices_iff_rationalClass_localFramePairs
 -- name    : GlobalTheory.T.rationalClass_lattices_iff_rationalClass_localFramePairs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T19:12:06.170687+00:00
 -- url     : https://prove2.me/theorems/a0383261-8d1d-5872-95a5-50d11d00d741

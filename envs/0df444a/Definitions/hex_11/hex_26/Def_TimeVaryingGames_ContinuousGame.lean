@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_11.hex_26.Def_TimeVaryingGames_ContinuousGame
 -- name    : TimeVaryingGames_ContinuousGame
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:29:33.813414+00:00
 -- url     : https://prove2.me/theorems/1126cfb1-d70c-4627-841b-a198690d2568
 -- title:

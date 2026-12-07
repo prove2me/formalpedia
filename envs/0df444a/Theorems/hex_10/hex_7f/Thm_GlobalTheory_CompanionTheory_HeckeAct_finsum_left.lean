@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_7f.Thm_GlobalTheory_CompanionTheory_HeckeAct_finsum_left
 -- name    : GlobalTheory.CompanionTheory.HeckeAct.finsum_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:24:06.961282+00:00
 -- url     : https://prove2.me/theorems/107f25a1-e9ef-5805-9559-45cd2c7c373e

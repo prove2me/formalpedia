@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8d.hex_1f.Thm_AvgPHETH_Supplement_theorem_8_7
 -- name    : AvgPHETH.Supplement.theorem_8_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-22T05:06:40.543671+00:00
 -- url     : https://prove2.me/theorems/8d1fe4e4-613a-41cf-b0bf-1c141d5c227a
 -- title:

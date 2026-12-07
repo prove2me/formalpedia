@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_84.hex_7b.Def_StabTestMem_cliffordImage
 -- name    : StabTestMem_cliffordImage
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:11:12.641706+00:00
 -- url     : https://prove2.me/theorems/847bb793-b501-41a7-96c7-f2174948d363
 -- title:

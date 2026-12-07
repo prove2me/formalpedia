@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_29.hex_85.Thm_OnlineDiscUniv_theorem_1_1
 -- name    : OnlineDiscUniv.theorem_1_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:15:20.239358+00:00
 -- url     : https://prove2.me/theorems/2985b92c-31df-4338-8072-0169a45cb732
 -- title:

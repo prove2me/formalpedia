@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1b.hex_c1.Def_BauerleRiederMDP_PartialObs_Market
 -- name    : BauerleRiederMDP_PartialObs_Market
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T07:00:32.507709+00:00
 -- url     : https://prove2.me/theorems/1bc1f600-07a9-45ed-97a2-b0622159da5c
 -- title:

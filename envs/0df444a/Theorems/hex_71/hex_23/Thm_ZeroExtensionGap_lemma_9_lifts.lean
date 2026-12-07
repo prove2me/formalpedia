@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_71.hex_23.Thm_ZeroExtensionGap_lemma_9_lifts
 -- name    : ZeroExtensionGap.lemma_9_lifts
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:06:00.395475+00:00
 -- url     : https://prove2.me/theorems/7123984b-da21-47f4-8554-103bcca63deb
 -- title:

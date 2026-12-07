@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_02.hex_11.Def_SampleRemoval_Supplement_IsLiftedPlaneRangeOn
 -- name    : SampleRemoval_Supplement_IsLiftedPlaneRangeOn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T02:19:27.673045+00:00
 -- url     : https://prove2.me/theorems/02116328-5535-4686-a6a4-55e484126ff1
 -- title:

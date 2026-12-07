@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3c.hex_85.Def_TiltedCvx_theta
 -- name    : TiltedCvx_theta
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:40:08.573741+00:00
 -- url     : https://prove2.me/theorems/3c8505b3-550b-4fc4-bb4d-66e58fe382db
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_76.Thm_GlobalTheory_CompanionTheory_TwCentNorm_commute_of_mem_twCent
 -- name    : GlobalTheory.CompanionTheory.TwCentNorm.commute_of_mem_twCent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:34:04.092483+00:00
 -- url     : https://prove2.me/theorems/a476fe68-deeb-5ede-b4d3-5a0afaf5f819

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2b.hex_5d.Def_IntroDelayAMDP_lossToGo
 -- name    : IntroDelayAMDP_lossToGo
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:43:28.920296+00:00
 -- url     : https://prove2.me/theorems/2b5dc942-38d6-4416-b7d3-104d50509e96
 -- title:

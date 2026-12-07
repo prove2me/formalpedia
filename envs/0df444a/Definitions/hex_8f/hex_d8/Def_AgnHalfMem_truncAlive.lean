@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8f.hex_d8.Def_AgnHalfMem_truncAlive
 -- name    : AgnHalfMem_truncAlive
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:13:06.7657+00:00
 -- url     : https://prove2.me/theorems/8fd8b83d-3520-4c3e-88b0-d98db32de843
 -- title:

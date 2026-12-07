@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_5a.Thm_GlobalTheory_IndLineGL_leviTgt_torusPt
 -- name    : GlobalTheory.IndLineGL.leviTgt_torusPt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:35:43.005275+00:00
 -- url     : https://prove2.me/theorems/f95a0e21-2ceb-58ea-adcb-6c1a17bd51af

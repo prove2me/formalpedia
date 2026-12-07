@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_63.hex_48.Def_SecondBestMatch_IsFiniteSupportMarket
 -- name    : SecondBestMatch_IsFiniteSupportMarket
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:16:43.973896+00:00
 -- url     : https://prove2.me/theorems/6348b6da-5d78-4dff-add9-c411734da7ab
 -- title:

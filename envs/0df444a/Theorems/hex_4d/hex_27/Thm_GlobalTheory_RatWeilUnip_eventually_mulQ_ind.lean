@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_27.Thm_GlobalTheory_RatWeilUnip_eventually_mulQ_ind
 -- name    : GlobalTheory.RatWeilUnip.eventually_mulQ_ind
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:55:42.523977+00:00
 -- url     : https://prove2.me/theorems/4d276610-f3a5-5b7a-bc23-b7c62b517f5a

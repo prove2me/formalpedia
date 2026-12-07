@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f2.hex_6e.Def_PersistQMem_Protocol
 -- name    : PersistQMem_Protocol
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T08:30:52.200196+00:00
 -- url     : https://prove2.me/theorems/f26eb64a-3725-4f96-9786-cedf925f8a23
 -- title:

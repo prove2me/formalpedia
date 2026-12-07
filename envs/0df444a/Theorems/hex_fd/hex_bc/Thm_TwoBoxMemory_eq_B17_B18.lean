@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fd.hex_bc.Thm_TwoBoxMemory_eq_B17_B18
 -- name    : TwoBoxMemory.eq_B17_B18
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:36:53.98346+00:00
 -- url     : https://prove2.me/theorems/fdbc7c0f-6af7-41c7-adc2-fa21a6c55899
 -- title:

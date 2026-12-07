@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_bb.hex_d4.Thm_InsiderDonations_eq_A3
 -- name    : InsiderDonations.eq_A3
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T20:21:02.673735+00:00
 -- url     : https://prove2.me/theorems/bbd49d97-ac29-4ce6-9c34-9c006c6d64f7
 -- title:

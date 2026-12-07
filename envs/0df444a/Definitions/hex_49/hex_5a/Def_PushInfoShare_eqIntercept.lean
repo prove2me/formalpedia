@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_49.hex_5a.Def_PushInfoShare_eqIntercept
 -- name    : PushInfoShare_eqIntercept
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:47:34.831578+00:00
 -- url     : https://prove2.me/theorems/495a7f0b-31f2-48e6-bc71-7cc977657a29
 -- title:

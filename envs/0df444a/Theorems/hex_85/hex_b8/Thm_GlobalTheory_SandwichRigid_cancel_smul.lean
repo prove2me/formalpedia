@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_b8.Thm_GlobalTheory_SandwichRigid_cancel_smul
 -- name    : GlobalTheory.SandwichRigid.cancel_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:57:44.018124+00:00
 -- url     : https://prove2.me/theorems/85b8cbfb-16bb-555b-ac6d-0ff14ca300d4

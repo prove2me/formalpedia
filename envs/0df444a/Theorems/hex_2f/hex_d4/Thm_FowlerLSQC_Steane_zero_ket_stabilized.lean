@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2f.hex_d4.Thm_FowlerLSQC_Steane_zero_ket_stabilized
 -- name    : FowlerLSQC.Steane.zero_ket_stabilized
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:37:05.418048+00:00
 -- url     : https://prove2.me/theorems/2fd4f0c0-6112-4b0c-a2ab-424fd0e3be07
 -- title:

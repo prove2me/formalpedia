@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_10.hex_cf.Thm_LowDimMeanEst_lemma_4
 -- name    : LowDimMeanEst.lemma_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T04:52:17.99342+00:00
 -- url     : https://prove2.me/theorems/10cf1910-118f-4dce-865e-88e9f5c1671f
 -- title:

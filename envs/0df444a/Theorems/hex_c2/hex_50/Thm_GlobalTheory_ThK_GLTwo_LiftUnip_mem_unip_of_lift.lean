@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_50.Thm_GlobalTheory_ThK_GLTwo_LiftUnip_mem_unip_of_lift
 -- name    : GlobalTheory.ThK.GLTwo.LiftUnip.mem_unip_of_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:34:06.283105+00:00
 -- url     : https://prove2.me/theorems/c250b5da-bde8-54f9-ae92-a47027f67137

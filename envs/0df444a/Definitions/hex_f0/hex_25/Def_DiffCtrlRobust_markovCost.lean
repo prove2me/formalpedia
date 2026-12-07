@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f0.hex_25.Def_DiffCtrlRobust_markovCost
 -- name    : DiffCtrlRobust_markovCost
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:48:22.075114+00:00
 -- url     : https://prove2.me/theorems/f0258fea-6588-465c-a19a-f558b83b90f6
 -- title:

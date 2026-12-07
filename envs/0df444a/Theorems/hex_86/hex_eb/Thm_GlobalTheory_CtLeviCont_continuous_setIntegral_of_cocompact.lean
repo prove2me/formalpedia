@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_eb.Thm_GlobalTheory_CtLeviCont_continuous_setIntegral_of_cocompact
 -- name    : GlobalTheory.CtLeviCont.continuous_setIntegral_of_cocompact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:45:17.147141+00:00
 -- url     : https://prove2.me/theorems/86ebd162-a34d-50d6-9229-fc5a8020cdac

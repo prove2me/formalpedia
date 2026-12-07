@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f8.hex_d0.Def_DerandSq_Supplement_conjAdjOp
 -- name    : DerandSq_Supplement_conjAdjOp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T20:04:50.063114+00:00
 -- url     : https://prove2.me/theorems/f8d081e5-f95e-4535-ba46-50b5df37f314
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_05.Thm_PositivityTheory_AdelicQuotientData_primeSetTwoBounds_lastRow_unipotent_mul
 -- name    : PositivityTheory.AdelicQuotientData.primeSetTwoBounds.lastRow_unipotent_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T20:09:05.615161+00:00
 -- url     : https://prove2.me/theorems/a605416b-d31b-5d96-87c2-b8f3ad1337c6

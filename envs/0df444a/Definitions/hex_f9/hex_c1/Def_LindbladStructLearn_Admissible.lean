@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f9.hex_c1.Def_LindbladStructLearn_Admissible
 -- name    : LindbladStructLearn_Admissible
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T21:51:24.500196+00:00
 -- url     : https://prove2.me/theorems/f9c1054a-9a3c-4b84-b2d4-7b6b7123920b
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_53.hex_ec.Def_LoPopescuCC_Dilution_IsSchmidtDegenerate
 -- name    : LoPopescuCC_Dilution_IsSchmidtDegenerate
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:41:48.061117+00:00
 -- url     : https://prove2.me/theorems/53ecb397-91a8-42fb-bab9-9fc78042808a
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c6.hex_3c.Def_TractableComposite_IsPolyhedralOn
 -- name    : TractableComposite_IsPolyhedralOn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:50:38.677385+00:00
 -- url     : https://prove2.me/theorems/c63cae7c-9f61-4d2f-8ba1-9321cd7ab520
 -- title:

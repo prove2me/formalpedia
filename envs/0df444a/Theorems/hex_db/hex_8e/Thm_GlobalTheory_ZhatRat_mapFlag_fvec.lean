@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_8e.Thm_GlobalTheory_ZhatRat_mapFlag_fvec
 -- name    : GlobalTheory.ZhatRat.mapFlag_fvec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:23:18.833633+00:00
 -- url     : https://prove2.me/theorems/db8eaf65-ce07-55ad-828c-a59af6fb8cbc

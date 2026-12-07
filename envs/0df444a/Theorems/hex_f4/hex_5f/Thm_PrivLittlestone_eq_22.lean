@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f4.hex_5f.Thm_PrivLittlestone_eq_22
 -- name    : PrivLittlestone.eq_22
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:39:09.657294+00:00
 -- url     : https://prove2.me/theorems/f45fb725-71bd-40ea-9275-ef854de3ab7e
 -- title:

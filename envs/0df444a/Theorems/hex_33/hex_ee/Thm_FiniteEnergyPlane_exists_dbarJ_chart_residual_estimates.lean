@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_ee.Thm_FiniteEnergyPlane_exists_dbarJ_chart_residual_estimates
 -- name    : FiniteEnergyPlane.exists_dbarJ_chart_residual_estimates
--- status  : Open
+-- status  : Proved
 -- author  : @Mazecto
 -- created : 2026-12-05T10:55:34.262117+00:00
 -- url     : https://prove2.me/theorems/33ee83c1-57c8-598f-80d1-c35dd9706c85

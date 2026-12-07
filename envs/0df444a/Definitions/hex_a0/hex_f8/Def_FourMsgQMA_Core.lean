@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a0.hex_f8.Def_FourMsgQMA_Core
 -- name    : FourMsgQMA_Core
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T08:29:06.22128+00:00
 -- url     : https://prove2.me/theorems/a0f81b7e-265b-4c4d-9373-986d9b79073a
 -- title:

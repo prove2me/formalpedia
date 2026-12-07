@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_cc.Thm_GlobalTheory_RawLiftTrans_heckeOn_mem_wall
 -- name    : GlobalTheory.RawLiftTrans.heckeOn_mem_wall
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:53:08.926392+00:00
 -- url     : https://prove2.me/theorems/23cc9dbb-b332-5628-a78c-f1691c8fa624

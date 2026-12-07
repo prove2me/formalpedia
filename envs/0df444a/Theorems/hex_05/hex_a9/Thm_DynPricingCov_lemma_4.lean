@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_05.hex_a9.Thm_DynPricingCov_lemma_4
 -- name    : DynPricingCov.lemma_4
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-10-31T14:02:57.554721+00:00
 -- url     : https://prove2.me/theorems/05a9fc5f-ee72-45d3-8342-430e6e067e1a
 -- title:

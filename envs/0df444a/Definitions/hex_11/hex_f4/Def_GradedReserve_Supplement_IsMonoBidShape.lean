@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_11.hex_f4.Def_GradedReserve_Supplement_IsMonoBidShape
 -- name    : GradedReserve_Supplement_IsMonoBidShape
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:48:39.229942+00:00
 -- url     : https://prove2.me/theorems/11f41369-b9cb-45cf-8a89-84634fc9b7e2
 -- title:

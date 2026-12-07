@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5c.hex_24.Def_RollingProbeQN_Convex_iterData__5c24ab
 -- name    : RollingProbeQN_Convex_iterData
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:22:54.787199+00:00
 -- url     : https://prove2.me/theorems/5c24abb1-0d1a-4538-93ff-06c66c1ec9e8
 -- title:

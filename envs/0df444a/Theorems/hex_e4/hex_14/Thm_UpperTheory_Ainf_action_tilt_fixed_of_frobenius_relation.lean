@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_14.Thm_UpperTheory_Ainf_action_tilt_fixed_of_frobenius_relation
 -- name    : UpperTheory.Ainf_action_tilt_fixed_of_frobenius_relation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:36:02.877612+00:00
 -- url     : https://prove2.me/theorems/e4147052-983f-5cd9-b56b-02d0b24e1d75

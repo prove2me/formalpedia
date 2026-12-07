@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6a.hex_7c.Def_ProphetMatchingEFGT_ActiveProcess
 -- name    : ProphetMatchingEFGT_ActiveProcess
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:51:23.514917+00:00
 -- url     : https://prove2.me/theorems/6a7c3c92-388b-4435-86fa-d8fa69695b12
 -- title:

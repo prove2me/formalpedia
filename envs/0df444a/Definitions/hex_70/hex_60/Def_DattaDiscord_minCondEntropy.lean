@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_70.hex_60.Def_DattaDiscord_minCondEntropy
 -- name    : DattaDiscord_minCondEntropy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:23:53.419973+00:00
 -- url     : https://prove2.me/theorems/7060fbd4-75de-4c57-94ae-9b9af6677eec
 -- title:

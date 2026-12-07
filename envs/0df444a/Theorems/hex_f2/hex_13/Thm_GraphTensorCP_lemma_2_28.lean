@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f2.hex_13.Thm_GraphTensorCP_lemma_2_28
 -- name    : GraphTensorCP.lemma_2_28
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T17:06:03.091206+00:00
 -- url     : https://prove2.me/theorems/f213b03f-b509-45d0-820f-2bb62d94b19a
 -- title:

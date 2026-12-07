@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fa.hex_09.Thm_CEPolytopeHard_theorem_4
 -- name    : CEPolytopeHard.theorem_4
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:19:49.787357+00:00
 -- url     : https://prove2.me/theorems/fa09b2c2-0f10-4712-9dc5-c8967cb672e2
 -- title:

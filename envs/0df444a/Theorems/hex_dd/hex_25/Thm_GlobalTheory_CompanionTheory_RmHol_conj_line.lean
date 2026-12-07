@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_25.Thm_GlobalTheory_CompanionTheory_RmHol_conj_line
 -- name    : GlobalTheory.CompanionTheory.RmHol.conj_line
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:22:18.878644+00:00
 -- url     : https://prove2.me/theorems/dd2549d3-98d5-5deb-88b2-719fa5a17748

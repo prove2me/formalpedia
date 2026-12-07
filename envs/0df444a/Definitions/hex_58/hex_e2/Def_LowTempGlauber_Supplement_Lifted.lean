@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_58.hex_e2.Def_LowTempGlauber_Supplement_Lifted
 -- name    : LowTempGlauber_Supplement_Lifted
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:28:06.26439+00:00
 -- url     : https://prove2.me/theorems/58e2af81-7253-42a3-be38-b9568044636f
 -- title:

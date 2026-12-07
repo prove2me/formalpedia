@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_96.hex_8f.Thm_PolygonPack_Supplement_theorem_1_3
 -- name    : PolygonPack.Supplement.theorem_1_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:15:46.358021+00:00
 -- url     : https://prove2.me/theorems/968fcffb-9869-48d0-8de2-7480ebb4e64e
 -- title:

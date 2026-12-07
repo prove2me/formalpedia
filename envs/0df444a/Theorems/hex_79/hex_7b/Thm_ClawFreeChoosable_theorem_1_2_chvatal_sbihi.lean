@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_79.hex_7b.Thm_ClawFreeChoosable_theorem_1_2_chvatal_sbihi
 -- name    : ClawFreeChoosable.theorem_1_2_chvatal_sbihi
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:47:48.034852+00:00
 -- url     : https://prove2.me/theorems/797beb7c-2dd8-4a38-9e52-45385e61ff61
 -- title:

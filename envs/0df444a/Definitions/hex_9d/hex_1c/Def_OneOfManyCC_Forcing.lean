@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9d.hex_1c.Def_OneOfManyCC_Forcing
 -- name    : OneOfManyCC_Forcing
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:52:45.445196+00:00
 -- url     : https://prove2.me/theorems/9d1c63e6-3d29-4dd0-803d-69bd2c19922d
 -- title:

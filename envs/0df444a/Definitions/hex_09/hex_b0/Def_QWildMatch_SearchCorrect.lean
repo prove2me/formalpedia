@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_09.hex_b0.Def_QWildMatch_SearchCorrect
 -- name    : QWildMatch_SearchCorrect
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T10:15:21.090484+00:00
 -- url     : https://prove2.me/theorems/09b03f71-ff01-4ee6-8d53-1bb3aa0b86aa
 -- title:

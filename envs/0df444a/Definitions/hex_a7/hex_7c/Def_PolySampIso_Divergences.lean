@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a7.hex_7c.Def_PolySampIso_Divergences
 -- name    : PolySampIso_Divergences
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:26:23.349759+00:00
 -- url     : https://prove2.me/theorems/a77c74e1-cb81-49f0-8a3b-0b2493d63b0b
 -- title:

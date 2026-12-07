@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_19.hex_78.Thm_HorodeckiBoundKey_separable_no_key
 -- name    : HorodeckiBoundKey.separable_no_key
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T03:15:49.224932+00:00
 -- url     : https://prove2.me/theorems/1978326a-bd91-4521-bc5e-b7cdd8e830e3
 -- title:

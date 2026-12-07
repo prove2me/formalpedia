@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_81.Thm_GlobalTheory_UnipHaar_RadMem_incM_mul
 -- name    : GlobalTheory.UnipHaar.RadMem.incM_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:18:50.450168+00:00
 -- url     : https://prove2.me/theorems/ef810a41-b4af-57db-841b-8462c3ca4aaa

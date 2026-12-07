@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_0c.Thm_GlobalTheory_IsotropicWitt_form_eq_hform
 -- name    : GlobalTheory.IsotropicWitt.form_eq_hform
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:44:44.307737+00:00
 -- url     : https://prove2.me/theorems/e20cbab6-659d-5523-a2dd-6e56bc7330a5

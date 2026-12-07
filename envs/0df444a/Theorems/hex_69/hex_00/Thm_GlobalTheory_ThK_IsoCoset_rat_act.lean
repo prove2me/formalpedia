@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_00.Thm_GlobalTheory_ThK_IsoCoset_rat_act
 -- name    : GlobalTheory.ThK.IsoCoset.rat_act
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:12:39.729757+00:00
 -- url     : https://prove2.me/theorems/69003a7c-955e-5ba7-8109-b207d34a4fa9

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_29.hex_a6.Def_FourierRankQLB_Zstat
 -- name    : FourierRankQLB_Zstat
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:43:18.579466+00:00
 -- url     : https://prove2.me/theorems/29a6c34f-ed75-4803-b82b-5cc0b69565e1
 -- title:

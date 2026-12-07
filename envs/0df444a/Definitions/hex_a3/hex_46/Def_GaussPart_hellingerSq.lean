@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a3.hex_46.Def_GaussPart_hellingerSq
 -- name    : GaussPart_hellingerSq
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:28:27.098251+00:00
 -- url     : https://prove2.me/theorems/a3467095-6bd2-40c9-888f-5800c9e7bd89
 -- title:

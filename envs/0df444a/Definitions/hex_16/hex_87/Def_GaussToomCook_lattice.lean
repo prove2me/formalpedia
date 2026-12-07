@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_16.hex_87.Def_GaussToomCook_lattice
 -- name    : GaussToomCook_lattice
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:45:14.390963+00:00
 -- url     : https://prove2.me/theorems/168736d6-b47f-4dd6-ab9d-3ea67bc0d588
 -- title:

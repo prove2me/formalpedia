@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0e.hex_f2.Def_BaconThesis_Commutant_spectralProj
 -- name    : BaconThesis_Commutant_spectralProj
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T16:36:41.918655+00:00
 -- url     : https://prove2.me/theorems/0ef2bbce-ee63-40bd-9b62-860c7a8ad48a
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_96.hex_30.Thm_ReviewInfoShare_theorem_3_limit_cases
 -- name    : ReviewInfoShare.theorem_3_limit_cases
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:40:24.249845+00:00
 -- url     : https://prove2.me/theorems/9630da8d-16a2-4705-9b7b-2fb4cf4ec9c7
 -- title:

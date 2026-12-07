@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_ee.Thm_P2M_GlobalTheory_LiftClassSum_sum_eq_classSum__P_0180bc4850e8
 -- name    : P2M_GlobalTheory_LiftClassSum_sum_eq_classSum__P_0180bc4850e8
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:29:25.672972+00:00
 -- url     : https://prove2.me/theorems/f3ee959a-a441-57c7-b5dd-42f5e79c7dea

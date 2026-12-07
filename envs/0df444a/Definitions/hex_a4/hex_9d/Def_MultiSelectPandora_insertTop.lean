@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a4.hex_9d.Def_MultiSelectPandora_insertTop
 -- name    : MultiSelectPandora_insertTop
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:02:30.777931+00:00
 -- url     : https://prove2.me/theorems/a49d01dc-0514-4593-b849-4774c73d4e12
 -- title:

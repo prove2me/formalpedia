@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c8.hex_c7.Thm_LocalDOvS_SUS_case_II
 -- name    : LocalDOvS.SUS.case_II
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:25:32.063987+00:00
 -- url     : https://prove2.me/theorems/c8c75f5d-28b1-46d5-9454-0b6a449948ac
 -- title:

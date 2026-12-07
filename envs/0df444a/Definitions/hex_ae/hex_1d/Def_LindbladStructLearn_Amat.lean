@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ae.hex_1d.Def_LindbladStructLearn_Amat
 -- name    : LindbladStructLearn_Amat
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T21:56:56.253123+00:00
 -- url     : https://prove2.me/theorems/ae1d5444-0974-43f7-b237-4dd04b431cff
 -- title:

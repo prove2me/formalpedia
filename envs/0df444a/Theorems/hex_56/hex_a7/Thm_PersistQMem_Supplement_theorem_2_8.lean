@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_56.hex_a7.Thm_PersistQMem_Supplement_theorem_2_8
 -- name    : PersistQMem.Supplement.theorem_2_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T00:17:49.14263+00:00
 -- url     : https://prove2.me/theorems/56a77939-1ec0-4d51-bb50-59fc210999b3
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_66.Thm_GlobalTheory_KerRel_kerTh_common
 -- name    : GlobalTheory.KerRel.kerTh_common
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:40:56.151535+00:00
 -- url     : https://prove2.me/theorems/e9669fd2-c059-5916-955f-2d8d3ce8fd29

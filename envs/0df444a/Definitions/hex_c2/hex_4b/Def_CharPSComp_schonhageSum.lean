@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c2.hex_4b.Def_CharPSComp_schonhageSum
 -- name    : CharPSComp_schonhageSum
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T13:07:16.586194+00:00
 -- url     : https://prove2.me/theorems/c24b9497-6912-44a1-9e90-47a859e3914f
 -- title:

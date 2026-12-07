@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_11.hex_d2.Def_PRUPermLayer_advOpt
 -- name    : PRUPermLayer_advOpt
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:30:33.172286+00:00
 -- url     : https://prove2.me/theorems/11d201c9-aaf9-49cf-b760-1ced9216a5c5
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5b.hex_11.Thm_AuctionsOfAuctions_lemma_2_equilibrium
 -- name    : AuctionsOfAuctions.lemma_2_equilibrium
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:27:31.996775+00:00
 -- url     : https://prove2.me/theorems/5b11e54f-bbb2-4d0d-8033-b14235f6cb95
 -- title:

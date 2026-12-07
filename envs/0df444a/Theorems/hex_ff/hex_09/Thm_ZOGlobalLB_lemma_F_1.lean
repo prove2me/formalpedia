@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ff.hex_09.Thm_ZOGlobalLB_lemma_F_1
 -- name    : ZOGlobalLB.lemma_F_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:49:43.446198+00:00
 -- url     : https://prove2.me/theorems/ff09f57e-b1a5-421a-a2b3-642cfce8f61a
 -- title:

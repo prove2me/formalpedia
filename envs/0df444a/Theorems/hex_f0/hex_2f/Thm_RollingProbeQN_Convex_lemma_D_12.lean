@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f0.hex_2f.Thm_RollingProbeQN_Convex_lemma_D_12
 -- name    : RollingProbeQN.Convex.lemma_D_12
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:19:46.606352+00:00
 -- url     : https://prove2.me/theorems/f02f359c-b122-4f50-b1fb-dd336d66cc2f
 -- title:

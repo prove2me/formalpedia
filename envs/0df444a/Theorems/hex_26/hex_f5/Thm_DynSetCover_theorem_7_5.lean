@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_26.hex_f5.Thm_DynSetCover_theorem_7_5
 -- name    : DynSetCover.theorem_7_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:46:07.035225+00:00
 -- url     : https://prove2.me/theorems/26f5dbeb-e7c4-4540-8efa-2f2c63c39d88
 -- title:

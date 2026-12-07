@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5a.hex_78.Thm_GaussPart_Supplement_theorem_5_12
 -- name    : GaussPart.Supplement.theorem_5_12
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:09:50.287707+00:00
 -- url     : https://prove2.me/theorems/5a783cdb-cd8a-4622-aaa9-600dfe792a7a
 -- title:

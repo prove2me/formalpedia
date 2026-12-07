@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_66.hex_87.Def_LawLocalComp_lawInputEnc
 -- name    : LawLocalComp_lawInputEnc
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:11:36.721268+00:00
 -- url     : https://prove2.me/theorems/66870b3b-9504-4933-86a3-ce6ef1407bb4
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_18.Thm_GlobalTheory_T_smooth_conjugate_inverse_mem
 -- name    : GlobalTheory.T.smooth_conjugate_inverse_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:11:36.155562+00:00
 -- url     : https://prove2.me/theorems/a318bea4-bf32-510b-bb3b-5d1b01fc8678

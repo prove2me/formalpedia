@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_54.Thm_QuantumLTF_Membership_Supplement_qht_scalar_sample_norm_bound
 -- name    : QuantumLTF.Membership.Supplement.qht_scalar_sample_norm_bound
--- status  : Open
+-- status  : Proved
 -- author  : @stockfish-soup
 -- created : 2026-12-06T01:19:03.725392+00:00
 -- url     : https://prove2.me/theorems/a254c07f-917a-563d-a440-2c96804d1cbb

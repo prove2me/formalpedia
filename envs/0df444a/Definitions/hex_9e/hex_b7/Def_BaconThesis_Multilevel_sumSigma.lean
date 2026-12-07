@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9e.hex_b7.Def_BaconThesis_Multilevel_sumSigma
 -- name    : BaconThesis_Multilevel_sumSigma
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T16:36:42.541286+00:00
 -- url     : https://prove2.me/theorems/9eb7ac52-eb42-4261-b84c-b9c0ba7b0c71
 -- title:

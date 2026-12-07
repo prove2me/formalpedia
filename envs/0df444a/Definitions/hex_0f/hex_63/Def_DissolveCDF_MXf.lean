@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0f.hex_63.Def_DissolveCDF_MXf
 -- name    : DissolveCDF_MXf
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:32:55.293671+00:00
 -- url     : https://prove2.me/theorems/0f63a778-13c8-40c6-99c8-0d06ea439416
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_c2.Thm_PositivityTheory_ThKF0_omega_pure
 -- name    : PositivityTheory.ThKF0.omega_pure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:00:03.571067+00:00
 -- url     : https://prove2.me/theorems/28c28395-31a5-520e-a0a8-5a0f20b8955f

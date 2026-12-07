@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c7.hex_a2.Def_ManipPotential_BoundedMP
 -- name    : ManipPotential_BoundedMP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T21:44:38.423649+00:00
 -- url     : https://prove2.me/theorems/c7a2d5f5-ba4f-42ff-b663-f6cc7580c3cb
 -- title:

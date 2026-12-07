@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_81.hex_e4.Def_CNFLearnMQ_memOracle
 -- name    : CNFLearnMQ_memOracle
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:12:15.291747+00:00
 -- url     : https://prove2.me/theorems/81e483f0-7488-47ba-b120-12c68e3b46c7
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_af.Thm_Gp91_GlobalTheory_isMod_smooth_of_isDS
 -- name    : Gp91.GlobalTheory.isMod_smooth_of_isDS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T21:31:15.303768+00:00
 -- url     : https://prove2.me/theorems/10aff29a-8e35-561c-8c11-f86aa63ff85d

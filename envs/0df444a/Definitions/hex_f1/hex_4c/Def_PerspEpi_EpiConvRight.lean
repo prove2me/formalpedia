@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f1.hex_4c.Def_PerspEpi_EpiConvRight
 -- name    : PerspEpi_EpiConvRight
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:50:29.522988+00:00
 -- url     : https://prove2.me/theorems/f14c65ff-dfb4-4001-bae0-872a3a68065a
 -- title:

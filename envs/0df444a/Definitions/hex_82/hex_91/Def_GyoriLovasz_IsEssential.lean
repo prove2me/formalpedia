@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_82.hex_91.Def_GyoriLovasz_IsEssential
 -- name    : GyoriLovasz_IsEssential
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:50:57.89264+00:00
 -- url     : https://prove2.me/theorems/8291fd73-3a16-4deb-b835-ba6bbb253e96
 -- title:

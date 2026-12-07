@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_29.hex_6f.Def_IntConeFPT_Residue
 -- name    : IntConeFPT_Residue
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:41:05.979231+00:00
 -- url     : https://prove2.me/theorems/296fb52a-8be8-4bee-a592-bbfccf1ef31a
 -- title:

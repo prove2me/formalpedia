@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_05.Thm_GlobalTheory_T_sum_twistedOrbitalIntegrals_eq_finsum_parametrised
 -- name    : GlobalTheory.T.sum_twistedOrbitalIntegrals_eq_finsum_parametrised
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:10:02.311264+00:00
 -- url     : https://prove2.me/theorems/8d05fc73-73d8-5406-b808-9c3792f2f4d9

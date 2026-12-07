@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_12.hex_17.Def_PushInfoShare_onlyShares
 -- name    : PushInfoShare_onlyShares
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:45:03.163149+00:00
 -- url     : https://prove2.me/theorems/12177696-dff4-4a67-b3b6-f84ae71db260
 -- title:

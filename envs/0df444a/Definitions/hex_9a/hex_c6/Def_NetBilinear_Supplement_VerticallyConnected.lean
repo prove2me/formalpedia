@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9a.hex_c6.Def_NetBilinear_Supplement_VerticallyConnected
 -- name    : NetBilinear_Supplement_VerticallyConnected
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T02:43:07.025946+00:00
 -- url     : https://prove2.me/theorems/9ac66ca0-0c7e-41eb-b35e-9ef59a6a4605
 -- title:

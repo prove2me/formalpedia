@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6f.hex_e4.Def_SemAC02_Supplement_expansionRank
 -- name    : SemAC02_Supplement_expansionRank
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T19:43:40.399718+00:00
 -- url     : https://prove2.me/theorems/6fe4fe85-1057-486d-84be-9433daa59c34
 -- title:

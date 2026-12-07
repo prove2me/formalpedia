@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_c7.Thm_PositivityTheory_Mix_hTens_frame
 -- name    : PositivityTheory.Mix.hTens_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:32:46.186697+00:00
 -- url     : https://prove2.me/theorems/c9c7e284-59d1-594c-b5ab-433ed668b200

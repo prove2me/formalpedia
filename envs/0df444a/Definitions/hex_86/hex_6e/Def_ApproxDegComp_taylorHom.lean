@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_86.hex_6e.Def_ApproxDegComp_taylorHom
 -- name    : ApproxDegComp_taylorHom
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:30:51.686142+00:00
 -- url     : https://prove2.me/theorems/866e53d1-dd6e-4e03-9742-c861481f6848
 -- title:

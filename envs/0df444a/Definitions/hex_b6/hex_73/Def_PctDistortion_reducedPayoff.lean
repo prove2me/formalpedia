@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b6.hex_73.Def_PctDistortion_reducedPayoff
 -- name    : PctDistortion_reducedPayoff
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:40:58.656396+00:00
 -- url     : https://prove2.me/theorems/b673154c-f0d0-43e2-9113-9ddeb6e26264
 -- title:

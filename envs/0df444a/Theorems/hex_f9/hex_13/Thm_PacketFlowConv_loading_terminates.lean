@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f9.hex_13.Thm_PacketFlowConv_loading_terminates
 -- name    : PacketFlowConv.loading_terminates
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:27:49.63878+00:00
 -- url     : https://prove2.me/theorems/f913e5fe-7b3b-44bc-8422-a7d63ada8f99
 -- title:

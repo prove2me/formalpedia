@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_89.hex_0b.Def_PrivGaussMS_GoalLayout
 -- name    : PrivGaussMS_GoalLayout
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:08:53.405401+00:00
 -- url     : https://prove2.me/theorems/890b05cf-5e41-4d6f-b65a-937cee8ada4a
 -- title:

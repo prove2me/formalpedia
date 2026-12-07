@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_26.Thm_GlobalTheory_LowSmooth_lowSm_MW
 -- name    : GlobalTheory.LowSmooth.lowSm_MW
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T19:46:11.44951+00:00
 -- url     : https://prove2.me/theorems/e426735d-06ee-5880-a6ab-bce6ce10e2fc

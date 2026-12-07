@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_06.hex_5a.Thm_FuchsThesis_Helstrom_eq_3_23
 -- name    : FuchsThesis.Helstrom.eq_3_23
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T15:57:20.650471+00:00
 -- url     : https://prove2.me/theorems/065afa97-dae2-4d04-978d-f2bf7389fb2a
 -- title:

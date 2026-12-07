@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d5.hex_7f.Def_ObliviousRSP_povmElement
 -- name    : ObliviousRSP_povmElement
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T15:21:44.483899+00:00
 -- url     : https://prove2.me/theorems/d57f9b15-13c9-4402-8eea-a2b4d437f0a2
 -- title:

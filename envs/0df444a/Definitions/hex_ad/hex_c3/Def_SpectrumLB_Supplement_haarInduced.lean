@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ad.hex_c3.Def_SpectrumLB_Supplement_haarInduced
 -- name    : SpectrumLB_Supplement_haarInduced
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:58:16.789197+00:00
 -- url     : https://prove2.me/theorems/adc319f3-f587-4231-8545-e1318d112de2
 -- title:

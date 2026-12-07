@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c9.hex_71.Def_CombOpt_TutteBerge_Multigraph_Path_nodes
 -- name    : CombOpt_TutteBerge_Multigraph_Path_nodes
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:04:56.798447+00:00
 -- url     : https://prove2.me/theorems/c971c1e3-7510-41ff-adb2-4c1955ab7a8d
 -- title:

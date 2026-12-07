@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ee.hex_e1.Thm_CosDensity_perturbation
 -- name    : CosDensity.perturbation
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:38:30.559551+00:00
 -- url     : https://prove2.me/theorems/eee1afc9-e6d6-4d9b-aef6-e7f8c1466887
 -- title:

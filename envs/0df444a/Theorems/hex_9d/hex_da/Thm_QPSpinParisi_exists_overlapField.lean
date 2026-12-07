@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9d.hex_da.Thm_QPSpinParisi_exists_overlapField
 -- name    : QPSpinParisi.exists_overlapField
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:05:57.868044+00:00
 -- url     : https://prove2.me/theorems/9dda63b3-5578-4bcc-8404-d7d5e6b15057
 -- title:

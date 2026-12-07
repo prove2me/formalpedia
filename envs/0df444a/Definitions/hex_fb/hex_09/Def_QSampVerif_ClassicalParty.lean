@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fb.hex_09.Def_QSampVerif_ClassicalParty
 -- name    : QSampVerif_ClassicalParty
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T08:35:00.394605+00:00
 -- url     : https://prove2.me/theorems/fb093981-4657-4d68-ab23-557234223147
 -- title:

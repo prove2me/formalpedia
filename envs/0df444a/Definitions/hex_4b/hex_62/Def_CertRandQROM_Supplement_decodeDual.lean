@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4b.hex_62.Def_CertRandQROM_Supplement_decodeDual
 -- name    : CertRandQROM_Supplement_decodeDual
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-22T04:41:42.24048+00:00
 -- url     : https://prove2.me/theorems/4b62a71f-89bd-4f08-ac50-2cf1c17e1b7f
 -- title:

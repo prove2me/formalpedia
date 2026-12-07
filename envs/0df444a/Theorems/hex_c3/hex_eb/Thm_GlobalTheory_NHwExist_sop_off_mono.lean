@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_eb.Thm_GlobalTheory_NHwExist_sop_off_mono
 -- name    : GlobalTheory.NHwExist.sop_off_mono
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:51:11.40141+00:00
 -- url     : https://prove2.me/theorems/c3eb0619-f18e-5609-9004-74812ebe38c4

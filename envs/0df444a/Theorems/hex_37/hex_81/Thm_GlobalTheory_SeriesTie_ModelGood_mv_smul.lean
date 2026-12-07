@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_81.Thm_GlobalTheory_SeriesTie_ModelGood_mv_smul
 -- name    : GlobalTheory.SeriesTie.ModelGood.mv_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:56:50.334737+00:00
 -- url     : https://prove2.me/theorems/378103af-5f6c-584f-8d31-b4a0ef571ebe

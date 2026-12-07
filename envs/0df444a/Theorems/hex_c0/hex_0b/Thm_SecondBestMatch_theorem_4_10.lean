@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c0.hex_0b.Thm_SecondBestMatch_theorem_4_10
 -- name    : SecondBestMatch.theorem_4_10
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:22:56.485386+00:00
 -- url     : https://prove2.me/theorems/c00be2e9-b048-4fe3-b5a7-aa26d1e3276f
 -- title:

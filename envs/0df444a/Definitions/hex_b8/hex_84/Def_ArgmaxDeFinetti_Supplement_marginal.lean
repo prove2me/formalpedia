@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b8.hex_84.Def_ArgmaxDeFinetti_Supplement_marginal
 -- name    : ArgmaxDeFinetti_Supplement_marginal
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:38:51.200506+00:00
 -- url     : https://prove2.me/theorems/b884b273-62c1-4cdd-ab91-251595559bb3
 -- title:

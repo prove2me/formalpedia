@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7a.hex_0c.Def_NoPerfectRandComp_ghat
 -- name    : NoPerfectRandComp_ghat
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:45:18.165288+00:00
 -- url     : https://prove2.me/theorems/7a0c2712-f655-4745-821d-5889130d3833
 -- title:

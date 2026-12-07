@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_64.hex_1e.Def_WildeQIT_Feedback_FeedbackCode
 -- name    : WildeQIT_Feedback_FeedbackCode
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T18:35:52.761248+00:00
 -- url     : https://prove2.me/theorems/641e2f61-c974-4d4c-a248-fb1690ff83ca
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a5.hex_47.Def_ArcFlowBPP_labelFlow
 -- name    : ArcFlowBPP_labelFlow
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:05:54.139988+00:00
 -- url     : https://prove2.me/theorems/a547fe16-a87e-455f-a68a-3df041830922
 -- title:

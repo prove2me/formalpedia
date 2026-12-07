@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9b.hex_68.Thm_ImplicitParityWL_Supplement_theorem_2_5
 -- name    : ImplicitParityWL.Supplement.theorem_2_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:29:45.911923+00:00
 -- url     : https://prove2.me/theorems/9b6894e9-c25c-4b01-998e-f4628e271c2d
 -- title:

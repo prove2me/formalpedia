@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f8.hex_9e.Def_RhoArbitrage_SensitiveToLargeExpectedLossesOn
 -- name    : RhoArbitrage_SensitiveToLargeExpectedLossesOn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T04:24:47.75225+00:00
 -- url     : https://prove2.me/theorems/f89ebe2b-ef89-43d1-b6ce-2d01780222b9
 -- title:

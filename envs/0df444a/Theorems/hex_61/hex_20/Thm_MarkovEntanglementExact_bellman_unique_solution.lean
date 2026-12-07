@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_61.hex_20.Thm_MarkovEntanglementExact_bellman_unique_solution
 -- name    : MarkovEntanglementExact.bellman_unique_solution
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T20:20:33.233983+00:00
 -- url     : https://prove2.me/theorems/6120c32c-deda-4bb9-9afb-053ee59f10d3
 -- title:

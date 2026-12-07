@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_86.Thm_GlobalTheory_T_lattice_integral_hermitian_completion
 -- name    : GlobalTheory.T.lattice_integral_hermitian_completion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:06:20.878825+00:00
 -- url     : https://prove2.me/theorems/59867ebb-e2ad-59f6-b184-fc0a270b6951

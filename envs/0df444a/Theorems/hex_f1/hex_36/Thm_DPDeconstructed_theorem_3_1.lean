@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f1.hex_36.Thm_DPDeconstructed_theorem_3_1
 -- name    : DPDeconstructed.theorem_3_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:48:02.96735+00:00
 -- url     : https://prove2.me/theorems/f136fca0-1479-488a-9c0a-8c7b1a03f1b5
 -- title:

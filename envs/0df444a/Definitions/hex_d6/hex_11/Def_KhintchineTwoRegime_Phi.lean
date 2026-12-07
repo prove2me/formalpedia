@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d6.hex_11.Def_KhintchineTwoRegime_Phi
 -- name    : KhintchineTwoRegime_Phi
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:33:47.003133+00:00
 -- url     : https://prove2.me/theorems/d6117346-385e-4649-b87f-13bfbe186c47
 -- title:

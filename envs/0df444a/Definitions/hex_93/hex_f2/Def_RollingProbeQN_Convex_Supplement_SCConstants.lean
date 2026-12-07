@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_93.hex_f2.Def_RollingProbeQN_Convex_Supplement_SCConstants
 -- name    : RollingProbeQN_Convex_Supplement_SCConstants
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:43:15.061991+00:00
 -- url     : https://prove2.me/theorems/93f20d10-e20f-49ae-96e7-d78c6b64033a
 -- title:

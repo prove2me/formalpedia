@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ab.hex_85.Thm_CompDesignBFM_lemma_2_1
 -- name    : CompDesignBFM.lemma_2_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:35:26.04758+00:00
 -- url     : https://prove2.me/theorems/ab85f24b-8595-4ff6-94cb-3c58497ff84e
 -- title:

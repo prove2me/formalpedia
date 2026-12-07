@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0e.hex_dd.Def_SweepingDesing_IsPACOrbit
 -- name    : SweepingDesing_IsPACOrbit
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:16:35.359481+00:00
 -- url     : https://prove2.me/theorems/0edd1317-6cdd-4382-b073-8927d8764a81
 -- title:

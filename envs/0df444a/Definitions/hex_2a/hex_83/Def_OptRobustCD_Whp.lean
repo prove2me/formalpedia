@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2a.hex_83.Def_OptRobustCD_Whp
 -- name    : OptRobustCD_Whp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:50:09.135093+00:00
 -- url     : https://prove2.me/theorems/2a83e0c3-4146-4393-af37-5ed21c29faa7
 -- title:

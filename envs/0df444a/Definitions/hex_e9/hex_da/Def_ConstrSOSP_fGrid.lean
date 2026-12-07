@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e9.hex_da.Def_ConstrSOSP_fGrid
 -- name    : ConstrSOSP_fGrid
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T21:05:21.489709+00:00
 -- url     : https://prove2.me/theorems/e9da2bbf-7301-451e-b160-61fe1ff5a134
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f7.hex_15.Thm_ALAVI_eq_43
 -- name    : ALAVI.eq_43
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:40:35.851367+00:00
 -- url     : https://prove2.me/theorems/f715b7c7-eadb-4bf1-a322-80f6d3b3918a
 -- title:

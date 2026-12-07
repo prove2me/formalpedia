@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_6d.Thm_PositivityTheory_ThKG_Loc_det_of_sig
 -- name    : PositivityTheory.ThKG.Loc.det_of_sig
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:42:53.951624+00:00
 -- url     : https://prove2.me/theorems/f16dbb15-0ebc-5686-8173-6be584bfd56d

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_98.hex_fe.Thm_PrettyGoodShadow_data_processing_label
 -- name    : PrettyGoodShadow.data_processing_label
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:24:35.287327+00:00
 -- url     : https://prove2.me/theorems/98fe9876-199e-42c0-88a0-661b3628d24b
 -- title:

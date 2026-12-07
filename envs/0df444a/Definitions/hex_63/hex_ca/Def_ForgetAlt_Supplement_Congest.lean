@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_63.hex_ca.Def_ForgetAlt_Supplement_Congest
 -- name    : ForgetAlt_Supplement_Congest
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:16:40.712618+00:00
 -- url     : https://prove2.me/theorems/63cabb42-adc0-497d-ba9f-2479c1f4a612
 -- title:

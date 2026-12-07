@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c5.hex_d5.Thm_VAS5Reach_lemma_6_4
 -- name    : VAS5Reach.lemma_6_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T22:30:44.000044+00:00
 -- url     : https://prove2.me/theorems/c5d5a9ee-c59d-4592-9992-78990ec9caea
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4c.hex_c1.Def_ShadowBootstrap_suffixEnsemble
 -- name    : ShadowBootstrap_suffixEnsemble
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:23:49.114068+00:00
 -- url     : https://prove2.me/theorems/4cc1c7fe-3579-40ec-a71b-dbbaec450c07
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_79.hex_19.Thm_TIESharp_theorem_3_1
 -- name    : TIESharp.theorem_3_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:38:37.304606+00:00
 -- url     : https://prove2.me/theorems/791982c2-5eaf-4ce1-b4da-a97bc4eb3f59
 -- title:

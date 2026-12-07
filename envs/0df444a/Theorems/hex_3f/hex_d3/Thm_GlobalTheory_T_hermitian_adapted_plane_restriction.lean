@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_d3.Thm_GlobalTheory_T_hermitian_adapted_plane_restriction
 -- name    : GlobalTheory.T.hermitian_adapted_plane_restriction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:07:07.744475+00:00
 -- url     : https://prove2.me/theorems/3fd3dcd7-d6c7-51de-9f4c-de39c467ef69

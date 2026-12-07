@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5d.hex_56.Thm_EnvelopeMSLP_display_5
 -- name    : EnvelopeMSLP.display_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:29:10.652002+00:00
 -- url     : https://prove2.me/theorems/5d56618f-21e0-4825-9233-2805e7c723f3
 -- title:

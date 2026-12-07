@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_57.Thm_GlobalTheory_T_exists_gaussVacuum_nondegenerate_gaussian_dualPair
 -- name    : GlobalTheory.T.exists_gaussVacuum_nondegenerate_gaussian_dualPair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:27:48.524412+00:00
 -- url     : https://prove2.me/theorems/17575ce8-8d9e-5008-be94-1f06b3c46812

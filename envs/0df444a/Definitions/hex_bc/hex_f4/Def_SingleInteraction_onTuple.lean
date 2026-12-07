@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bc.hex_f4.Def_SingleInteraction_onTuple
 -- name    : SingleInteraction_onTuple
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:53:29.56775+00:00
 -- url     : https://prove2.me/theorems/bcf4842b-97f9-4fab-816d-54c0670a430e
 -- title:

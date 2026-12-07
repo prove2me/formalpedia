@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3d.hex_d4.Thm_TrustIPM_taylor_eq_4
 -- name    : TrustIPM.taylor_eq_4
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:16:48.805286+00:00
 -- url     : https://prove2.me/theorems/3dd4c9de-3bcc-4c81-920e-1ab98b86b465
 -- title:

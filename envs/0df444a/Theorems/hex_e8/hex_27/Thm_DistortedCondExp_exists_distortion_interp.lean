@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e8.hex_27.Thm_DistortedCondExp_exists_distortion_interp
 -- name    : DistortedCondExp.exists_distortion_interp
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:59:42.068165+00:00
 -- url     : https://prove2.me/theorems/e8270924-19d5-4998-86b0-4d30835e88d7
 -- title:

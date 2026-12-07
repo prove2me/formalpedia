@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3b.hex_b8.Def_QaryCVP_Supplement_svpExponents
 -- name    : QaryCVP_Supplement_svpExponents
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:13:34.013522+00:00
 -- url     : https://prove2.me/theorems/3bb83115-2b89-4cf5-b2db-8b3db16ebb15
 -- title:

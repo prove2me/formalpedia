@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f9.hex_17.Thm_StengelZeroSum_lemma_2
 -- name    : StengelZeroSum.lemma_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:03:33.925785+00:00
 -- url     : https://prove2.me/theorems/f9175407-974b-46e4-9680-4a94a0f4314b
 -- title:

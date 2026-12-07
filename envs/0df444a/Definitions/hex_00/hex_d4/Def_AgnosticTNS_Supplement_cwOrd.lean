@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_00.hex_d4.Def_AgnosticTNS_Supplement_cwOrd
 -- name    : AgnosticTNS_Supplement_cwOrd
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:32:07.989564+00:00
 -- url     : https://prove2.me/theorems/00d469a2-47de-4c37-baca-a094be69d1fb
 -- title:

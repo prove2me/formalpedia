@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d6.hex_22.Thm_QuantumNoise_sbar_and_gain_asymmetry
 -- name    : QuantumNoise.sbar_and_gain_asymmetry
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T04:27:24.946591+00:00
 -- url     : https://prove2.me/theorems/d62248e9-9a3b-4269-8279-f1731b443f97
 -- title:

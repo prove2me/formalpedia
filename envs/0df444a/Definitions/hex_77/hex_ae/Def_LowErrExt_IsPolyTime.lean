@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_77.hex_ae.Def_LowErrExt_IsPolyTime
 -- name    : LowErrExt_IsPolyTime
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:52:48.856199+00:00
 -- url     : https://prove2.me/theorems/77ae02ab-a3b0-4227-bc48-dd0359fbdc9c
 -- title:

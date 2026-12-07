@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_30.hex_da.Def_LowTempGlauber_IsNPowLittleO
 -- name    : LowTempGlauber_IsNPowLittleO
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:26:00.321143+00:00
 -- url     : https://prove2.me/theorems/30dafa56-7177-4c8d-a32b-ae30b324f189
 -- title:

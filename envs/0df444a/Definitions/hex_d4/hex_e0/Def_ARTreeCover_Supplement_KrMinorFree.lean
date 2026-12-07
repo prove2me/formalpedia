@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d4.hex_e0.Def_ARTreeCover_Supplement_KrMinorFree
 -- name    : ARTreeCover_Supplement_KrMinorFree
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:01:45.940255+00:00
 -- url     : https://prove2.me/theorems/d4e0540a-81bc-4eb9-8478-e410445f2822
 -- title:

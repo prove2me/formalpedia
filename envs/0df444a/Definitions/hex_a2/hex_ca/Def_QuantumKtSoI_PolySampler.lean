@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a2.hex_ca.Def_QuantumKtSoI_PolySampler
 -- name    : QuantumKtSoI_PolySampler
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T08:34:40.881985+00:00
 -- url     : https://prove2.me/theorems/a2ca2ef6-7643-47d0-941e-2516dcc188cc
 -- title:

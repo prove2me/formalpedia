@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_31.hex_dd.Def_RiskStopTC_IsStoppingFamily
 -- name    : RiskStopTC_IsStoppingFamily
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:34:27.947914+00:00
 -- url     : https://prove2.me/theorems/31ddd3b0-eb02-4806-b362-ed089850573e
 -- title:

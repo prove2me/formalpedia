@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f0.hex_6a.Thm_GaussianGLOCC_glocc_iff_squeezing_dominates
 -- name    : GaussianGLOCC.glocc_iff_squeezing_dominates
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:24:59.888476+00:00
 -- url     : https://prove2.me/theorems/f06a50b4-ebeb-4f54-81ea-2d21a32ae7d2
 -- title:

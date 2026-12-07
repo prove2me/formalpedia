@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ef.hex_95.Def_MLManagesComplexity_Negligible
 -- name    : MLManagesComplexity_Negligible
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-12T06:38:56.6892+00:00
 -- url     : https://prove2.me/theorems/ef956e3d-9d2e-4e11-b5a5-ab419daea60a
 -- title:

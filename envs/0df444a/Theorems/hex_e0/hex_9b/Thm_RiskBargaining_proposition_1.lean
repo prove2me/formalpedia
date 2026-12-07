@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e0.hex_9b.Thm_RiskBargaining_proposition_1
 -- name    : RiskBargaining.proposition_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T20:28:51.227107+00:00
 -- url     : https://prove2.me/theorems/e09bbd5f-ac8b-4d75-84f5-8f01a900da80
 -- title:

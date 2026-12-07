@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_c4.Thm_GlobalTheory_WeilSchComm_subst_mem_and_comm
 -- name    : GlobalTheory.WeilSchComm.subst_mem_and_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:52:58.008625+00:00
 -- url     : https://prove2.me/theorems/0bc4d68b-69d7-56e4-a022-2cf6693d32f5

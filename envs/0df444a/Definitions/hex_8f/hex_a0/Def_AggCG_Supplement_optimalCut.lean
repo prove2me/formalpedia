@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8f.hex_a0.Def_AggCG_Supplement_optimalCut
 -- name    : AggCG_Supplement_optimalCut
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T23:22:47.129969+00:00
 -- url     : https://prove2.me/theorems/8fa0c6b3-9c04-4dc6-870e-5b29b6b83572
 -- title:

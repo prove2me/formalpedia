@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1c.hex_4b.Def_SybilClinch_WeakPO
 -- name    : SybilClinch_WeakPO
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:40:33.279202+00:00
 -- url     : https://prove2.me/theorems/1c4b8571-aab8-4247-8be9-ccfb61472636
 -- title:

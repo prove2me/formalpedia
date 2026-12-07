@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f6.hex_30.Thm_RandOrderSort_lemma_4_7
 -- name    : RandOrderSort.lemma_4_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:07:35.515602+00:00
 -- url     : https://prove2.me/theorems/f630a508-4003-4333-b762-7bf88f91af5f
 -- title:

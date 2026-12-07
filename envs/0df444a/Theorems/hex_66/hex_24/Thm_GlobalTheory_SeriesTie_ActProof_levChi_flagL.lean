@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_24.Thm_GlobalTheory_SeriesTie_ActProof_levChi_flagL
 -- name    : GlobalTheory.SeriesTie.ActProof.levChi_flagL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:57:00.218492+00:00
 -- url     : https://prove2.me/theorems/662423fd-a206-59ba-9c97-cec7ab59a65b

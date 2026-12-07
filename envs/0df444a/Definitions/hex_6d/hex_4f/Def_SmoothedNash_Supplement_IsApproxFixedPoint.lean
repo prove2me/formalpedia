@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6d.hex_4f.Def_SmoothedNash_Supplement_IsApproxFixedPoint
 -- name    : SmoothedNash_Supplement_IsApproxFixedPoint
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T22:57:23.52786+00:00
 -- url     : https://prove2.me/theorems/6d4f55e9-e8a7-4409-8085-2ec8c02cb6d0
 -- title:

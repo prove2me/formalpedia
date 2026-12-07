@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7a.hex_54.Def_TangleStructTree_IsStandard
 -- name    : TangleStructTree_IsStandard
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:53:06.365869+00:00
 -- url     : https://prove2.me/theorems/7a54c220-1cce-4761-87a9-8ad5a0abcc81
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_c2.Thm_PositivityTheory_Member_ZakTransform_trace_tmul
 -- name    : PositivityTheory.Member.ZakTransform.trace_tmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:40:14.64633+00:00
 -- url     : https://prove2.me/theorems/4ec226e1-2daf-5a69-959f-c8405eeefc4e

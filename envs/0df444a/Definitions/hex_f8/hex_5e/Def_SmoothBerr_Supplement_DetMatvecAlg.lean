@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f8.hex_5e.Def_SmoothBerr_Supplement_DetMatvecAlg
 -- name    : SmoothBerr_Supplement_DetMatvecAlg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:52:53.315315+00:00
 -- url     : https://prove2.me/theorems/f85ec3ec-3968-49e8-9de0-5fded089b919
 -- title:

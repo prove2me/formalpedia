@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_32.hex_cf.Thm_QCopyMono_eq_5_6
 -- name    : QCopyMono.eq_5_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:44:37.076297+00:00
 -- url     : https://prove2.me/theorems/32cf825b-007f-4b7b-b713-ce599dbb1e2c
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ea.hex_54.Def_NeebLieExt_twistedBracket
 -- name    : NeebLieExt_twistedBracket
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:17:24.342435+00:00
 -- url     : https://prove2.me/theorems/ea54efc5-1d92-4534-9e10-a044a6ad379c
 -- title:

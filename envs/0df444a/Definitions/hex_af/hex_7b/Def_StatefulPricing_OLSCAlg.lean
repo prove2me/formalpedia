@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_af.hex_7b.Def_StatefulPricing_OLSCAlg
 -- name    : StatefulPricing_OLSCAlg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T08:24:35.188975+00:00
 -- url     : https://prove2.me/theorems/af7bd9f3-9453-47ce-836e-73026c788d7a
 -- title:

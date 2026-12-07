@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ff.hex_d4.Def_DirTeleMC_arbSchedule
 -- name    : DirTeleMC_arbSchedule
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T11:31:40.569201+00:00
 -- url     : https://prove2.me/theorems/ffd4a3d3-4a02-45c4-be1f-f0af84cf994e
 -- title:

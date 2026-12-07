@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_34.hex_37.Thm_TransvectionMixing_lemma_5_6_combining_four_quasi_shears
 -- name    : TransvectionMixing.lemma_5_6_combining_four_quasi_shears
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:21:27.346539+00:00
 -- url     : https://prove2.me/theorems/34370dd8-4fda-4551-a007-c000c180e41a
 -- title:

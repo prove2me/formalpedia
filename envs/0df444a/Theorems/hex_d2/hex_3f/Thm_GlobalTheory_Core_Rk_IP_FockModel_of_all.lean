@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_3f.Thm_GlobalTheory_Core_Rk_IP_FockModel_of_all
 -- name    : GlobalTheory.Core.Rk.IP.FockModel.of_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:38:58.400129+00:00
 -- url     : https://prove2.me/theorems/d23f7e2b-de5e-5f32-bf88-4e776dd49d28

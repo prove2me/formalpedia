@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_5a.Thm_GlobalTheory_T_exists_blockUpperParabolic_mul_integralGL
 -- name    : GlobalTheory.T.exists_blockUpperParabolic_mul_integralGL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T19:09:15.922049+00:00
 -- url     : https://prove2.me/theorems/9f5aac65-8a94-5f8c-b9d1-44a116f3b885

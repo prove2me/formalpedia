@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_88.hex_df.Def_BernoulliPoA_triples
 -- name    : BernoulliPoA_triples
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T12:42:15.730022+00:00
 -- url     : https://prove2.me/theorems/88dfab7b-75e2-4dfc-ba1e-292d60be2e2f
 -- title:

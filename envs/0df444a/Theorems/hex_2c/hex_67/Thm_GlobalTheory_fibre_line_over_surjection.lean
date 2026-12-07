@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_67.Thm_GlobalTheory_fibre_line_over_surjection
 -- name    : GlobalTheory.fibre_line_over_surjection
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T19:13:32.052571+00:00
 -- url     : https://prove2.me/theorems/2c67cbde-269c-5a1b-b2fb-6aa920aebb08

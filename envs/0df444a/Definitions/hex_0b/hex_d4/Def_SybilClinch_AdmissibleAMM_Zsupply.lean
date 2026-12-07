@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0b.hex_d4.Def_SybilClinch_AdmissibleAMM_Zsupply
 -- name    : SybilClinch_AdmissibleAMM_Zsupply
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:40:05.75414+00:00
 -- url     : https://prove2.me/theorems/0bd401b4-30eb-4828-979c-c5ba21e3fa19
 -- title:

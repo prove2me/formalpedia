@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d1.hex_2d.Thm_DIObliviousTransfer_corollary_11
 -- name    : DIObliviousTransfer.corollary_11
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T09:16:46.164864+00:00
 -- url     : https://prove2.me/theorems/d12dbb81-201a-4b7e-92ef-e667cc16fd24
 -- title:

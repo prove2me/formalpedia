@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_de.hex_b3.Def_CompetitionComplexity_Program
 -- name    : CompetitionComplexity_Program
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:27:43.403795+00:00
 -- url     : https://prove2.me/theorems/deb35ce6-a8a4-4cdf-89e5-c02941ac7a76
 -- title:

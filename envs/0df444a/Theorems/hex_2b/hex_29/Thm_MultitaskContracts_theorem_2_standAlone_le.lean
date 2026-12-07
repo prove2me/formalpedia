@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2b.hex_29.Thm_MultitaskContracts_theorem_2_standAlone_le
 -- name    : MultitaskContracts.theorem_2_standAlone_le
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T22:34:26.937957+00:00
 -- url     : https://prove2.me/theorems/2b294b13-6bb4-41ec-854d-a2a2ae405295
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ef.hex_0c.Def_MaxWeightInstab_departure
 -- name    : MaxWeightInstab_departure
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:13:33.378094+00:00
 -- url     : https://prove2.me/theorems/ef0c568e-ca52-44ad-a2bb-d340a3a96452
 -- title:

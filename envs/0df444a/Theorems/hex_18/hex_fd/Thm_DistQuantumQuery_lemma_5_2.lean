@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_18.hex_fd.Thm_DistQuantumQuery_lemma_5_2
 -- name    : DistQuantumQuery.lemma_5_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:17:36.251189+00:00
 -- url     : https://prove2.me/theorems/18fd505c-8589-47e8-a359-2c4f047f6214
 -- title:

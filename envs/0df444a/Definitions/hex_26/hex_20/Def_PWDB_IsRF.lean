@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_26.hex_20.Def_PWDB_IsRF
 -- name    : PWDB_IsRF
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:36:16.528955+00:00
 -- url     : https://prove2.me/theorems/26209315-5a84-4a6b-95d4-7024e207e929
 -- title:

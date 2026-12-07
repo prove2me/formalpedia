@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c3.hex_e8.Def_SemAC02_Supplement_ACirc
 -- name    : SemAC02_Supplement_ACirc
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T19:39:53.285125+00:00
 -- url     : https://prove2.me/theorems/c3e8dbf6-6664-4373-90fe-a36db72fa326
 -- title:

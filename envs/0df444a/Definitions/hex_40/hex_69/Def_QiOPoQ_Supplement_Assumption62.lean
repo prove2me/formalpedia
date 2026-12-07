@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_40.hex_69.Def_QiOPoQ_Supplement_Assumption62
 -- name    : QiOPoQ_Supplement_Assumption62
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:07:49.134797+00:00
 -- url     : https://prove2.me/theorems/40696f0b-d6fa-4456-9127-d7f2cb7f1db1
 -- title:

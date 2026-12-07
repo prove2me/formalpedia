@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_6b.Thm_GlobalTheory_DoubledPlaneEmb_coef_mulVec
 -- name    : GlobalTheory.DoubledPlaneEmb.coef_mulVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:06:59.349983+00:00
 -- url     : https://prove2.me/theorems/626b0d5c-0059-50cd-8f77-b27896bd3ea9

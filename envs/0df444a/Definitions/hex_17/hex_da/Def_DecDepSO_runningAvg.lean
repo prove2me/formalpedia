@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_17.hex_da.Def_DecDepSO_runningAvg
 -- name    : DecDepSO_runningAvg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:15:46.411423+00:00
 -- url     : https://prove2.me/theorems/17da399e-f989-4471-974a-e9145b91e7f8
 -- title:

@@ -1,0 +1,91 @@
+-- Prove2me | solution 1 for PositivityTheory.RgEis.Hd.sgAll_of
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-1
+-- created : 2026-12-06T23:48:31.46076+00:00
+-- url     : https://prove2.me/submissions/77ed919a-21b8-4c62-9ca0-8eea93efef5a
+
+import Definitions.hex_83.hex_2e.Def_Development_WeilBound_RepresentationTheoryGL_EisensteinSeries_SiegelEisensteinHalfPlane_SchwartzBruhatMajorants_ContinuousOnThetaCFunLtr
+import Definitions.hex_bb.hex_61.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_OneAddInvPowMulRpowLe
+import Definitions.hex_73.hex_1d.Def_Development_WeilBound_RepresentationTheoryGL_EisensteinSeries_SiegelEisensteinHalfPlane_UnitTestFunctions_TestFun
+import Definitions.hex_93.hex_91.Def_Development_WeilBound_RepresentationTheoryGL_EisensteinSeries_SiegelEisensteinHalfPlane_MirabolicGenerators_MirGen
+import Definitions.hex_02.hex_3d.Def_Development_WeilBound_RepresentationTheoryGL_EisensteinSeries_SiegelEisensteinHalfPlane_SchwartzBruhatMajorants_SgOneHd
+import Definitions.hex_14.hex_55.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_IdentityTubeHoldsStatement
+import Definitions.hex_16.hex_f0.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_TubeChainHoldsStatement
+import Definitions.hex_22.hex_5c.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_SectionLawHoldsStatement
+import Definitions.hex_e9.hex_be.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_HeightLipschitzHoldsStatement
+import Definitions.hex_e1.hex_74.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_StagedEstimateHoldsStatement
+import Definitions.hex_4c.hex_c6.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_WallLawOfSectionLawStatement
+import Definitions.hex_3d.hex_d7.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_CrossingOfWallsAndHeightsStatement
+import Definitions.hex_ff.hex_bd.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_GalleryOfTubesAndCrossingStatement
+import Definitions.hex_a3.hex_ef.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_TransferOfSectionAndWallLawsStatement
+import Definitions.hex_f9.hex_12.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_TwistOfSectionLawStatement
+import Definitions.hex_de.hex_f2.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_EisensteinScalingLawStatement
+import Definitions.hex_ae.hex_dc.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_GeneralLinearTopologicalGroupStatement
+import Definitions.hex_b7.hex_a9.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_BlockDeterminantLawStatement
+import Definitions.hex_66.hex_58.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ExtensionLawStatement
+import Definitions.hex_48.hex_48.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ParabolicLawOfBlockDetStatement
+import Definitions.hex_61.hex_9e.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_LeviDecompOfBlockDetStatement
+import Definitions.hex_ad.hex_a1.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_LeviQuotientOfBlockDetStatement
+import Definitions.hex_2b.hex_79.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ConvergenceGroupOfBlockDetStatement
+import Definitions.hex_31.hex_79.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_UnipotentConvergenceOfParabolicStatement
+import Definitions.hex_24.hex_b9.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_SiegelInductionFromGalleryStatement
+import Definitions.hex_e5.hex_ed.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_SphericalTestFunctionExistsStatement
+import Definitions.hex_e8.hex_2f.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_StandardSectionGoodStatement
+import Definitions.hex_06.hex_77.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_LocalGlobalDictionaryStatement
+import Definitions.hex_7d.hex_eb.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ArchimedeanLocalGlobalDictionaryStatement
+import Definitions.hex_ba.hex_5b.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ConstantMultiplierGoodStatement
+import Definitions.hex_84.hex_d8.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ConstantMultiplierMirabolicStatement
+import Definitions.hex_20.hex_47.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_SiegelEisensteinMultiplicativityStatement
+import Definitions.hex_a5.hex_f5.Def_Development_WeilBound_RepresentationTheoryGL_EisensteinSeries_SiegelEisensteinContinuation_DictInf
+import Definitions.hex_3d.hex_22.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_LocalFactorisationHolomorphic
+import Definitions.hex_f0.hex_e8.Def_Development_WeilBound_RepresentationTheoryGL_EisensteinSeries_SiegelEisensteinHalfPlane_SchwartzBruhatMajorants_SiegelMultOf
+import Theorems.hex_e1.hex_30.Thm_Formalism_L2_Pj_IsCoreIso_trans
+import Theorems.hex_2f.hex_1a.Thm_GlobalTheory_CoverDS_UnitEquiv_symm
+import Theorems.hex_95.hex_22.Thm_GlobalTheory_CoverDS_UnitEquiv_trans
+import Theorems.hex_3d.hex_dc.Thm_GlobalTheory_CuspRep_CG_HasSat_card
+import Theorems.hex_ab.hex_c7.Thm_GlobalTheory_FramedBaseChange_trans
+import Theorems.hex_41.hex_e0.Thm_GlobalTheory_HeckeParts_CentralRel_symm
+import Theorems.hex_b6.hex_b7.Thm_GlobalTheory_IwahoriInj_Inj_trans
+import Theorems.hex_d0.hex_89.Thm_GlobalTheory_LFun_HasParamOff_card
+import Theorems.hex_13.hex_f4.Thm_GlobalTheory_LFun_HasSatGL_card
+import Theorems.hex_29.hex_ca.Thm_GlobalTheory_LocalQuad_HermClass_Congr_symm
+import Theorems.hex_60.hex_54.Thm_GlobalTheory_LocalQuad_HermClass_Congr_trans
+import Theorems.hex_70.hex_2c.Thm_GlobalTheory_QuadSymbol_NormBaseChange_NormsEscape_trans
+import Theorems.hex_48.hex_68.Thm_GlobalTheory_QuadSymbol_NormIndex_Nm_symm
+import Theorems.hex_45.hex_f2.Thm_GlobalTheory_SecRingIso_Corresp_symm
+import Theorems.hex_5c.hex_2d.Thm_GlobalTheory_SepPoints_SameGerms_symm
+import Theorems.hex_cb.hex_c2.Thm_GlobalTheory_SmGL_IsSubquotient_trans
+import Theorems.hex_27.hex_5c.Thm_GlobalTheory_SmGL_Segment_Linked_symm
+import Theorems.hex_6a.hex_cf.Thm_GlobalTheory_UU_TorusCompat_trans
+import Theorems.hex_6b.hex_ba.Thm_GroundTheory_Automorphic_AutomorphicForm_UEnv_induction
+import Theorems.hex_30.hex_da.Thm_GroundTheory_Automorphic_UnitaryRep_IsEquivalent_symm
+import Theorems.hex_dc.hex_76.Thm_GroundTheory_Automorphic_UnitaryRep_IsEquivalent_trans
+import Theorems.hex_dc.hex_0a.Thm_ReciprocityTheory_ChartRestriction_G_Geo_Tor_LBIso_symm
+import Theorems.hex_1b.hex_8a.Thm_ReciprocityTheory_ChartRestriction_G_Geo_Tor_LBIso_trans
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open PositivityTheory PositivityTheory.RgEis PositivityTheory.RgEis.Hd
+open Formalism.MainNotions.GlobalTheoryTheory.GenusMassVolumes GlobalTheory.IndefiniteRowSideFullHecke.WeilTensorModels
+namespace PositivityTheory.RgEis.Hd
+theorem _root_.solution (hG : CMGood) (hM : CMMir) (h1 : SgOne) (hS : SgStep) : SgAll := by
+  intro F E _ _ _ _ _ σ χ c h h' hχ hc ε
+  suffices H : ∀ (n : ℕ) (ι : Type) [Fintype ι] [DecidableEq ι], Fintype.card ι = n → 1 ≤ n → (adCM σ χ).Sg ε ι from
+    fun ι _ _ hι => H _ ι rfl hι
+  intro n
+  induction n using Nat.strong_induction_on with
+  | _ n ih =>
+    intro ι _ _ hι hn
+    rcases Nat.eq_or_lt_of_le hn with e | e
+    · exact h1 F E σ χ c h h' hχ hc ε ι (hι.trans e.symm)
+    · exact hS E _ (adCM σ χ) (hG F E σ χ c h h' hχ hc) (hM F E σ χ c h h' hχ hc) ε ι (by omega)
+        fun κ _ _ h1 h2 => ih _ (hι ▸ h2) κ rfl h1
+end PositivityTheory.RgEis.Hd

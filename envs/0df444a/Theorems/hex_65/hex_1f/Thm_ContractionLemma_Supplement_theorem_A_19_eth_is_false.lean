@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_65.hex_1f.Thm_ContractionLemma_Supplement_theorem_A_19_eth_is_false
 -- name    : ContractionLemma.Supplement.theorem_A_19_eth_is_false
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:31:05.567795+00:00
 -- url     : https://prove2.me/theorems/651fab63-5a80-40da-b131-876aae5100b3
 -- title:

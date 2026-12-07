@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_bd.Thm_GlobalTheory_TwInputs_HEig_toC_delta
 -- name    : GlobalTheory.TwInputs.HEig.toC_delta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:26:43.479165+00:00
 -- url     : https://prove2.me/theorems/5ebdee0f-c652-5846-b8c0-0a0dd35fee82

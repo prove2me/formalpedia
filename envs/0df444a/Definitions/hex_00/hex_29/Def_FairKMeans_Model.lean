@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_00.hex_29.Def_FairKMeans_Model
 -- name    : FairKMeans_Model
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:29:53.966337+00:00
 -- url     : https://prove2.me/theorems/0029f462-01a5-414e-9afe-de2a1c5666c6
 -- title:

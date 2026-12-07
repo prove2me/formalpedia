@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_95.hex_12.Thm_AdaOGD_nash_exists_unique
 -- name    : AdaOGD.nash_exists_unique
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:20:23.859613+00:00
 -- url     : https://prove2.me/theorems/95125416-d2e2-445d-821f-9120ab70d038
 -- title:

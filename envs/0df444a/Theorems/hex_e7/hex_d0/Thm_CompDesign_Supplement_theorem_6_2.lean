@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e7.hex_d0.Thm_CompDesign_Supplement_theorem_6_2
 -- name    : CompDesign.Supplement.theorem_6_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T20:58:52.497313+00:00
 -- url     : https://prove2.me/theorems/e7d01667-072a-44d3-bd4b-2c1bbec7e9d1
 -- title:

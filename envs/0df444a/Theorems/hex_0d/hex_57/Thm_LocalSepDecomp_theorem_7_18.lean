@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_0d.hex_57.Thm_LocalSepDecomp_theorem_7_18
 -- name    : LocalSepDecomp.theorem_7_18
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:45:10.408136+00:00
 -- url     : https://prove2.me/theorems/0d57a874-638b-4359-aa4d-94c5fdb68a86
 -- title:

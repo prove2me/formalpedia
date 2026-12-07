@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5b.hex_50.Def_PersuasionNetworks_Mechanism
 -- name    : PersuasionNetworks_Mechanism
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:28:56.526837+00:00
 -- url     : https://prove2.me/theorems/5b502a23-a1c5-433e-a7d3-e2e7e755ac58
 -- title:

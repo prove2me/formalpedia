@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_41.hex_9e.Def_QStateSearch_ctrlQuery
 -- name    : QStateSearch_ctrlQuery
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:16:17.633349+00:00
 -- url     : https://prove2.me/theorems/419e08c9-cd8b-4b1f-8df1-a12bcf628a8a
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4a.hex_39.Def_SubmodOrder_Lsigma
 -- name    : SubmodOrder_Lsigma
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:36:09.434736+00:00
 -- url     : https://prove2.me/theorems/4a39568b-e685-4892-942c-ca5d556b720a
 -- title:

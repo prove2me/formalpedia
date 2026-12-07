@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_73.hex_da.Def_RefWPHP_Supplement_Unsat
 -- name    : RefWPHP_Supplement_Unsat
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T22:19:34.351757+00:00
 -- url     : https://prove2.me/theorems/73dabe07-9683-49fd-89f1-91f8d004c4dd
 -- title:

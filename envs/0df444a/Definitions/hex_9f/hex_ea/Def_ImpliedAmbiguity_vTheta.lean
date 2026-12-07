@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9f.hex_ea.Def_ImpliedAmbiguity_vTheta
 -- name    : ImpliedAmbiguity_vTheta
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:05:12.151883+00:00
 -- url     : https://prove2.me/theorems/9feae234-616a-43fd-87cb-3053872f0154
 -- title:

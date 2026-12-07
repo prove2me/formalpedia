@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_29.hex_f5.Def_MatroidOptGame_weight
 -- name    : MatroidOptGame_weight
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:49:45.747517+00:00
 -- url     : https://prove2.me/theorems/29f582c3-8381-451e-81b8-83ad24b942bd
 -- title:

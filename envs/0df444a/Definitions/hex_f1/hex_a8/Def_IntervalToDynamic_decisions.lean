@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f1.hex_a8.Def_IntervalToDynamic_decisions
 -- name    : IntervalToDynamic_decisions
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:20:57.235926+00:00
 -- url     : https://prove2.me/theorems/f1a8f26b-2d30-4291-8ec6-207c80b85810
 -- title:

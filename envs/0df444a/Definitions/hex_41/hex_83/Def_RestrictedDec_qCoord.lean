@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_41.hex_83.Def_RestrictedDec_qCoord
 -- name    : RestrictedDec_qCoord
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:51:00.765714+00:00
 -- url     : https://prove2.me/theorems/4183824c-4d78-40d7-b5e1-26b3a35842a2
 -- title:

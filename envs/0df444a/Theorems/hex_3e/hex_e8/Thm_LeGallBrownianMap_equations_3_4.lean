@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3e.hex_e8.Thm_LeGallBrownianMap_equations_3_4
 -- name    : LeGallBrownianMap.equations_3_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:41:21.978572+00:00
 -- url     : https://prove2.me/theorems/3ee8f71e-8dfa-473e-80f6-69d59753ef96
 -- title:

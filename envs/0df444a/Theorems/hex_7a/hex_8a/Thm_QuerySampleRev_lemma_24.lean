@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7a.hex_8a.Thm_QuerySampleRev_lemma_24
 -- name    : QuerySampleRev.lemma_24
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:36:58.094825+00:00
 -- url     : https://prove2.me/theorems/7a8ad57c-a48f-41c7-b758-746747019ab6
 -- title:

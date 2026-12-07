@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_24.hex_21.Def_StochAutoreg_qE2E
 -- name    : StochAutoreg_qE2E
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:16:21.899221+00:00
 -- url     : https://prove2.me/theorems/242120e2-063e-4943-bb32-9984bca6e159
 -- title:

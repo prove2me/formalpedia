@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a1.hex_8d.Thm_DetAuctions_proposition_3_1
 -- name    : DetAuctions.proposition_3_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:17:31.080203+00:00
 -- url     : https://prove2.me/theorems/a18dd833-2737-4ed7-a23c-ae7be1ad1abd
 -- title:

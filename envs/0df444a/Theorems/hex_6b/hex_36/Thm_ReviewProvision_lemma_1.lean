@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6b.hex_36.Thm_ReviewProvision_lemma_1
 -- name    : ReviewProvision.lemma_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:58:14.884207+00:00
 -- url     : https://prove2.me/theorems/6b36ef14-ced7-4564-abf3-0b8e0f26a700
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9c.hex_75.Thm_RainsSep_Distill_theorem2_sep_distillable_le
 -- name    : RainsSep.Distill.theorem2_sep_distillable_le
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T15:58:50.689291+00:00
 -- url     : https://prove2.me/theorems/9c759429-3f20-47eb-87b9-83cc12786a64
 -- title:

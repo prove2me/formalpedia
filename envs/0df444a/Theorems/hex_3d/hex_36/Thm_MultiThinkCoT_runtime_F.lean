@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3d.hex_36.Thm_MultiThinkCoT_runtime_F
 -- name    : MultiThinkCoT.runtime_F
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-12T06:45:59.116257+00:00
 -- url     : https://prove2.me/theorems/3d3624cc-d1bc-477d-bf5b-124aabca8b79
 -- title:

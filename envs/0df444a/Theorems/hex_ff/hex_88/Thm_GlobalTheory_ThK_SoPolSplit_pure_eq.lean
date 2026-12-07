@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_88.Thm_GlobalTheory_ThK_SoPolSplit_pure_eq
 -- name    : GlobalTheory.ThK.SoPolSplit.pure_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:17:33.743993+00:00
 -- url     : https://prove2.me/theorems/ff88af21-e18a-5768-b3eb-bbb0cf0fed50

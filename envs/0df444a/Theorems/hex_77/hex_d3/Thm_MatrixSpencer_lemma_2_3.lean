@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_77.hex_d3.Thm_MatrixSpencer_lemma_2_3
 -- name    : MatrixSpencer.lemma_2_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:42:15.841208+00:00
 -- url     : https://prove2.me/theorems/77d37e55-b02a-4943-a073-dd25328d0be3
 -- title:

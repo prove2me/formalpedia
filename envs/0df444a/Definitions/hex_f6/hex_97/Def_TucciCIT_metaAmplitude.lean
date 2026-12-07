@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f6.hex_97.Def_TucciCIT_metaAmplitude
 -- name    : TucciCIT_metaAmplitude
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:28:20.196147+00:00
 -- url     : https://prove2.me/theorems/f697180b-3848-4452-95e4-9d52753f98f6
 -- title:

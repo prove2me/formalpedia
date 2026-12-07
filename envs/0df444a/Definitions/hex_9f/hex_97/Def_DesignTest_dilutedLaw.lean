@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9f.hex_97.Def_DesignTest_dilutedLaw
 -- name    : DesignTest_dilutedLaw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T04:08:21.890544+00:00
 -- url     : https://prove2.me/theorems/9f975da8-581f-4cfd-a172-cc6110896c14
 -- title:

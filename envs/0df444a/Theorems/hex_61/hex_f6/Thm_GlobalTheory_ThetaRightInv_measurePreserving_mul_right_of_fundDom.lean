@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_f6.Thm_GlobalTheory_ThetaRightInv_measurePreserving_mul_right_of_fundDom
 -- name    : GlobalTheory.ThetaRightInv.measurePreserving_mul_right_of_fundDom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:13:39.25596+00:00
 -- url     : https://prove2.me/theorems/61f6a3d0-7186-57c2-9c4a-d286707034e2

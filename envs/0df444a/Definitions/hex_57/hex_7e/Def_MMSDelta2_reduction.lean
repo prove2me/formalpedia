@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_57.hex_7e.Def_MMSDelta2_reduction
 -- name    : MMSDelta2_reduction
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T17:02:07.552676+00:00
 -- url     : https://prove2.me/theorems/577e24ca-d93c-45ec-939e-2155a5eced75
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a5.hex_c1.Def_RepairSched_Model_singleBackorderAlloc
 -- name    : RepairSched_Model_singleBackorderAlloc
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:46:32.434982+00:00
 -- url     : https://prove2.me/theorems/a5c18842-ca8c-4e92-a77a-be4c310c8b88
 -- title:

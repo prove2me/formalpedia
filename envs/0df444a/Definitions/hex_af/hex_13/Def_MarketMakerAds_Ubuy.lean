@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_af.hex_13.Def_MarketMakerAds_Ubuy
 -- name    : MarketMakerAds_Ubuy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:31:47.790619+00:00
 -- url     : https://prove2.me/theorems/af133e74-d3b9-4ea2-9d16-01eeb6528763
 -- title:

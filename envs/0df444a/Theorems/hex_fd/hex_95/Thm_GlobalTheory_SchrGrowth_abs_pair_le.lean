@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_95.Thm_GlobalTheory_SchrGrowth_abs_pair_le
 -- name    : GlobalTheory.SchrGrowth.abs_pair_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:58:15.918244+00:00
 -- url     : https://prove2.me/theorems/fd956794-a498-566f-8477-9710d5f0f4a2

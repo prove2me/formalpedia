@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_b0.Thm_GlobalTheory_T_fockVector_pureTensor_coefficient_splits_trivial_place
 -- name    : GlobalTheory.T.fockVector_pureTensor_coefficient_splits_trivial_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:35:39.242021+00:00
 -- url     : https://prove2.me/theorems/2fb03e48-3f8c-5b6e-ab6a-051a583165f8

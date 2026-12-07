@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_39.hex_37.Def_DRSubmodHull_Zset
 -- name    : DRSubmodHull_Zset
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:23:38.433584+00:00
 -- url     : https://prove2.me/theorems/39373fad-dacb-4118-9246-763fed5043e4
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_36.hex_a3.Thm_MatroidOptGame_lemma_5
 -- name    : MatroidOptGame.lemma_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:58:50.169075+00:00
 -- url     : https://prove2.me/theorems/36a3f03a-83ac-478c-ae13-2aadd9fb35a5
 -- title:

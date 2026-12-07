@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_86.hex_71.Def_BaconThesis_Commutant_blockC
 -- name    : BaconThesis_Commutant_blockC
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T16:36:43.553053+00:00
 -- url     : https://prove2.me/theorems/867191f2-e720-4a5e-8711-2a1412a28029
 -- title:

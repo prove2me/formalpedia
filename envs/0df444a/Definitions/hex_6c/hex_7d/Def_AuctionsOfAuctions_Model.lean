@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6c.hex_7d.Def_AuctionsOfAuctions_Model
 -- name    : AuctionsOfAuctions_Model
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:26:49.708764+00:00
 -- url     : https://prove2.me/theorems/6c7de456-f511-40fe-9b31-ca6b1e14c6b7
 -- title:

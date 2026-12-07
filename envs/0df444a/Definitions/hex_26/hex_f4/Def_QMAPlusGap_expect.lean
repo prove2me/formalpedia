@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_26.hex_f4.Def_QMAPlusGap_expect
 -- name    : QMAPlusGap_expect
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T04:05:20.383021+00:00
 -- url     : https://prove2.me/theorems/26f47d33-8039-4eb4-b6cb-4fad323b6698
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a9.hex_46.Def_AvoidPlast_Supplement_expBound
 -- name    : AvoidPlast_Supplement_expBound
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:09:33.075552+00:00
 -- url     : https://prove2.me/theorems/a9461b04-e8e2-473e-b5e5-32ad396a5cb7
 -- title:

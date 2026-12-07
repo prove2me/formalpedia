@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_40.hex_4b.Def_ClawFreeChoosable_IsAttachable
 -- name    : ClawFreeChoosable_IsAttachable
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:43:54.21263+00:00
 -- url     : https://prove2.me/theorems/404b7659-a941-49c1-a28a-142b56b78b67
 -- title:

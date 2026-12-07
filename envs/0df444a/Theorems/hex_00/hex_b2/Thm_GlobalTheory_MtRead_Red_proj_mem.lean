@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_b2.Thm_GlobalTheory_MtRead_Red_proj_mem
 -- name    : GlobalTheory.MtRead.Red.proj_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:12:54.180068+00:00
 -- url     : https://prove2.me/theorems/00b28f25-8cf5-575a-beb0-28af37c25d3f

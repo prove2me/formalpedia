@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_18.hex_6c.Def_QiOPoQ_Supplement_QMAO
 -- name    : QiOPoQ_Supplement_QMAO
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:58:14.411858+00:00
 -- url     : https://prove2.me/theorems/186cdff8-8bab-40f0-abad-6a2787f25371
 -- title:

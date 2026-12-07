@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_82.hex_9a.Def_KallMayerSLP_NormalCC_stdCauchy
 -- name    : KallMayerSLP_NormalCC_stdCauchy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:09:57.667721+00:00
 -- url     : https://prove2.me/theorems/829a994f-d15b-4e8e-b2f5-ca43a32ae5b8
 -- title:

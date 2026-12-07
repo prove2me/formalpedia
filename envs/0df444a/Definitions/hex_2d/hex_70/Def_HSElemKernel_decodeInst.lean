@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2d.hex_70.Def_HSElemKernel_decodeInst
 -- name    : HSElemKernel_decodeInst
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:23:47.507235+00:00
 -- url     : https://prove2.me/theorems/2d705ad0-7fc5-447d-87fc-e89c9c31c781
 -- title:

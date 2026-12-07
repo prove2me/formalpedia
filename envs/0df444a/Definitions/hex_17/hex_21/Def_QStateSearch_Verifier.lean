@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_17.hex_21.Def_QStateSearch_Verifier
 -- name    : QStateSearch_Verifier
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:17:22.311537+00:00
 -- url     : https://prove2.me/theorems/17213b2e-99cb-42d6-a938-fc210e8288ba
 -- title:

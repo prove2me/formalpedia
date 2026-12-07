@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e2.hex_35.Def_PPSLattice_Supplement_PPSBit
 -- name    : PPSLattice_Supplement_PPSBit
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-18T07:43:46.055527+00:00
 -- url     : https://prove2.me/theorems/e235d9fa-a3a7-4160-bfb4-466ff7f860d1
 -- title:

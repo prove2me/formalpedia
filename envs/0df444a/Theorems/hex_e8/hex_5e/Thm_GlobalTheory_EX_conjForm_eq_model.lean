@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_5e.Thm_GlobalTheory_EX_conjForm_eq_model
 -- name    : GlobalTheory.EX.conjForm_eq_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:41:14.418363+00:00
 -- url     : https://prove2.me/theorems/e85e7334-4d80-555c-9e5a-daad6ff9b2de

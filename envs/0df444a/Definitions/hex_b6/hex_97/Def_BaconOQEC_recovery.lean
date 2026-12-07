@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b6.hex_97.Def_BaconOQEC_recovery
 -- name    : BaconOQEC_recovery
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:25:25.939915+00:00
 -- url     : https://prove2.me/theorems/b69762f2-caae-429f-b9ca-b3fdfa41b4eb
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_b9.Thm_GlobalTheory_TowerRestrict_res_heis_iso
 -- name    : GlobalTheory.TowerRestrict.res_heis_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T20:07:58.32461+00:00
 -- url     : https://prove2.me/theorems/acb9afd4-63ea-5de3-ac22-9114100f2cef

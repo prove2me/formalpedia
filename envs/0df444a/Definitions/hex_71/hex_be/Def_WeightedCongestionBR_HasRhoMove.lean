@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_71.hex_be.Def_WeightedCongestionBR_HasRhoMove
 -- name    : WeightedCongestionBR_HasRhoMove
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:16:00.992721+00:00
 -- url     : https://prove2.me/theorems/71beb247-abd0-4383-9187-120ed35081d6
 -- title:

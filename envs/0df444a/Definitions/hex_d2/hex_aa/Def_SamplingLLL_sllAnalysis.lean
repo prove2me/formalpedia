@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d2.hex_aa.Def_SamplingLLL_sllAnalysis
 -- name    : SamplingLLL_sllAnalysis
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T15:58:36.5402+00:00
 -- url     : https://prove2.me/theorems/d2aabd0c-ba72-4277-9b74-f8611a0640a3
 -- title:

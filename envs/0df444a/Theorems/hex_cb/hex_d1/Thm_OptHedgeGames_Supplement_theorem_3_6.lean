@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_cb.hex_d1.Thm_OptHedgeGames_Supplement_theorem_3_6
 -- name    : OptHedgeGames.Supplement.theorem_3_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:22:10.240162+00:00
 -- url     : https://prove2.me/theorems/cbd13ff6-4b3f-4f72-b0a4-deb7c06f8d61
 -- title:

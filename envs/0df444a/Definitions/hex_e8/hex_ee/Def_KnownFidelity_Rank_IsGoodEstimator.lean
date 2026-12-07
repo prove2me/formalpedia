@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e8.hex_ee.Def_KnownFidelity_Rank_IsGoodEstimator
 -- name    : KnownFidelity_Rank_IsGoodEstimator
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T21:46:40.877722+00:00
 -- url     : https://prove2.me/theorems/e8eeff49-6e58-4a40-a4e5-3bcf76ec5256
 -- title:

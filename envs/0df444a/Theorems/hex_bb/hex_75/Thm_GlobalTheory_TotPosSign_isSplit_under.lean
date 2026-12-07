@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_75.Thm_GlobalTheory_TotPosSign_isSplit_under
 -- name    : GlobalTheory.TotPosSign.isSplit_under
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:14:31.207177+00:00
 -- url     : https://prove2.me/theorems/bb756d8b-e7eb-5a88-84b7-dc60faca6acc

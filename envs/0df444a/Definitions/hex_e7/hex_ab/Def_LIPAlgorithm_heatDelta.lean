@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e7.hex_ab.Def_LIPAlgorithm_heatDelta
 -- name    : LIPAlgorithm_heatDelta
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T15:54:48.653205+00:00
 -- url     : https://prove2.me/theorems/e7abcc05-bf72-43cd-9387-cbce661d99e2
 -- title:

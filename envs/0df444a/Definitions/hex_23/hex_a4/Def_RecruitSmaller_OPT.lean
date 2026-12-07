@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_23.hex_a4.Def_RecruitSmaller_OPT
 -- name    : RecruitSmaller_OPT
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:12:19.555639+00:00
 -- url     : https://prove2.me/theorems/23a4a5b3-2047-443c-89d4-e4bbc9c3667d
 -- title:

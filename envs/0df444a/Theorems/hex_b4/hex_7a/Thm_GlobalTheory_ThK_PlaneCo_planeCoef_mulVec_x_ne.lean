@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_7a.Thm_GlobalTheory_ThK_PlaneCo_planeCoef_mulVec_x_ne
 -- name    : GlobalTheory.ThK.PlaneCo.planeCoef_mulVec_x_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:15:45.055776+00:00
 -- url     : https://prove2.me/theorems/b47a06da-00b4-51c0-90a6-84a72fedaaee

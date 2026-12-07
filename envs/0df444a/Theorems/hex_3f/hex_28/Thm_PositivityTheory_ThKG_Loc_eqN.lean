@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_28.Thm_PositivityTheory_ThKG_Loc_eqN
 -- name    : PositivityTheory.ThKG.Loc.eqN
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:28:19.282972+00:00
 -- url     : https://prove2.me/theorems/3f282cb7-362e-5dde-823d-c7a8bcda38e3

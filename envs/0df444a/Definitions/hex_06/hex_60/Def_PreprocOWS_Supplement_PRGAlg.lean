@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_06.hex_60.Def_PreprocOWS_Supplement_PRGAlg
 -- name    : PreprocOWS_Supplement_PRGAlg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:10:45.617211+00:00
 -- url     : https://prove2.me/theorems/0660faad-6983-4dfa-99d5-f25c8161f05a
 -- title:

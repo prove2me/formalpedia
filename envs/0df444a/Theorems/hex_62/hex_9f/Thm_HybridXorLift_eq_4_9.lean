@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_62.hex_9f.Thm_HybridXorLift_eq_4_9
 -- name    : HybridXorLift.eq_4_9
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:19:30.724197+00:00
 -- url     : https://prove2.me/theorems/629f4b77-4534-45d5-bfea-78813907a6c4
 -- title:

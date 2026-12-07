@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_32.hex_4b.Thm_RandomPIGame_section2_optimal_strategies
 -- name    : RandomPIGame.section2_optimal_strategies
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T20:26:27.167999+00:00
 -- url     : https://prove2.me/theorems/324b49f5-81d6-4aa7-93d9-88661821c888
 -- title:

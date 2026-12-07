@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_29.hex_a8.Def_AuctionMatroidInt_maxBaseWeight
 -- name    : AuctionMatroidInt_maxBaseWeight
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:26:00.512195+00:00
 -- url     : https://prove2.me/theorems/29a8d89e-0f29-42ae-ad78-4038ec732599
 -- title:

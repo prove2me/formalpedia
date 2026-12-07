@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_27.hex_ba.Def_MomentSearch_SearchTree
 -- name    : MomentSearch_SearchTree
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:07:36.817931+00:00
 -- url     : https://prove2.me/theorems/27bac855-fcd3-4f0a-bc55-1ac7bc86b15e
 -- title:

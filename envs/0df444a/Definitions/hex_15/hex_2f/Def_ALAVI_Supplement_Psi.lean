@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_15.hex_2f.Def_ALAVI_Supplement_Psi
 -- name    : ALAVI_Supplement_Psi
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T04:27:47.881268+00:00
 -- url     : https://prove2.me/theorems/152f23cb-924f-5d79-b10d-83b8ad010250
 -- title:

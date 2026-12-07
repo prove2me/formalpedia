@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_52.Thm_GlobalTheory_RawLiftTrans_int_tr
 -- name    : GlobalTheory.RawLiftTrans.int_tr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T21:08:24.076856+00:00
 -- url     : https://prove2.me/theorems/51524126-5154-5eb3-9b22-dde54c265dcb

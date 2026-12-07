@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1e.hex_32.Thm_ShamirLLR_lemma_2_1
 -- name    : ShamirLLR.lemma_2_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T08:27:58.940455+00:00
 -- url     : https://prove2.me/theorems/1e324b80-4843-43be-a167-8d68b21d32d1
 -- title:

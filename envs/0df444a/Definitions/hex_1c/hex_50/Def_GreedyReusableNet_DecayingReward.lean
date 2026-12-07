@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1c.hex_50.Def_GreedyReusableNet_DecayingReward
 -- name    : GreedyReusableNet_DecayingReward
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:34:50.003159+00:00
 -- url     : https://prove2.me/theorems/1c503ddf-71e8-4a62-99d9-977e200a65c3
 -- title:

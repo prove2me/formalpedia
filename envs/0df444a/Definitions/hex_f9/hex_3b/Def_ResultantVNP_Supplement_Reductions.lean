@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f9.hex_3b.Def_ResultantVNP_Supplement_Reductions
 -- name    : ResultantVNP_Supplement_Reductions
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:54:23.514476+00:00
 -- url     : https://prove2.me/theorems/f93b681c-62f5-4a4a-8baa-a0e9ae5875fd
 -- title:

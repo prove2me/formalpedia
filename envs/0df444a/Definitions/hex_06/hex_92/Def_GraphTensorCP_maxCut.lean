@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_06.hex_92.Def_GraphTensorCP_maxCut
 -- name    : GraphTensorCP_maxCut
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T17:04:09.044489+00:00
 -- url     : https://prove2.me/theorems/06926ac4-8c96-41a0-b725-8e4a772a01f9
 -- title:

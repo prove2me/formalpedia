@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fa.hex_65.Thm_SupplyCorr_theorem_2_profitFn_proper_lsc
 -- name    : SupplyCorr.theorem_2_profitFn_proper_lsc
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:27:51.288739+00:00
 -- url     : https://prove2.me/theorems/fa654f37-f351-4a8b-be84-e1d72be3d394
 -- title:

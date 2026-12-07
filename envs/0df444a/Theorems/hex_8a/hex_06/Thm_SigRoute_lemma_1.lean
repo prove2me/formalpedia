@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8a.hex_06.Thm_SigRoute_lemma_1
 -- name    : SigRoute.lemma_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-12T06:38:51.585205+00:00
 -- url     : https://prove2.me/theorems/8a06d4ec-bb47-40b5-bc4c-13fa7bc8f3ae
 -- title:

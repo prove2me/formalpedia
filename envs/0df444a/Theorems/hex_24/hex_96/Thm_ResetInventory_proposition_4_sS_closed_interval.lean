@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_24.hex_96.Thm_ResetInventory_proposition_4_sS_closed_interval
 -- name    : ResetInventory.proposition_4_sS_closed_interval
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:19:44.608004+00:00
 -- url     : https://prove2.me/theorems/2496df23-d2d4-484e-8cb5-2807944ab8df
 -- title:

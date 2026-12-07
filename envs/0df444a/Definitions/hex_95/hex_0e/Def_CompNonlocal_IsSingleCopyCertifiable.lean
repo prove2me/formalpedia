@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_95.hex_0e.Def_CompNonlocal_IsSingleCopyCertifiable
 -- name    : CompNonlocal_IsSingleCopyCertifiable
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:48:16.613483+00:00
 -- url     : https://prove2.me/theorems/950e06f9-2e57-4b39-a684-19af364e1508
 -- title:

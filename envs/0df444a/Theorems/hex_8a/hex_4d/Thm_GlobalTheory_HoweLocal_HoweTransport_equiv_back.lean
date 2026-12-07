@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_4d.Thm_GlobalTheory_HoweLocal_HoweTransport_equiv_back
 -- name    : GlobalTheory.HoweLocal.HoweTransport.equiv_back
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:41:06.145015+00:00
 -- url     : https://prove2.me/theorems/8a4d5d06-e565-534e-b220-482bb6790437

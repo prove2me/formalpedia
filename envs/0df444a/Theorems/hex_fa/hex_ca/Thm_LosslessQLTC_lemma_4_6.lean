@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fa.hex_ca.Thm_LosslessQLTC_lemma_4_6
 -- name    : LosslessQLTC.lemma_4_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:23:34.644148+00:00
 -- url     : https://prove2.me/theorems/facaa72d-882c-457d-828a-e3e2ce533bc3
 -- title:

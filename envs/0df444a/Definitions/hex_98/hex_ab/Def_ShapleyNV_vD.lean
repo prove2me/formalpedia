@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_98.hex_ab.Def_ShapleyNV_vD
 -- name    : ShapleyNV_vD
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:54:37.463226+00:00
 -- url     : https://prove2.me/theorems/98ab2d96-b29b-4e4b-a30a-43abf40eac9e
 -- title:

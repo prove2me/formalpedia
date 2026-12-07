@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0d.hex_cd.Def_RevRedSAT_frequency
 -- name    : RevRedSAT_frequency
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:45:37.18199+00:00
 -- url     : https://prove2.me/theorems/0dcde3a4-316c-4e72-bbd8-39b385c3a1f5
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a8.hex_b4.Def_RandomRateMSQ_fairness
 -- name    : RandomRateMSQ_fairness
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T08:27:22.456719+00:00
 -- url     : https://prove2.me/theorems/a8b47e97-a1e6-47ee-8989-19b06a09b6cc
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_78.Thm_GlobalTheory_RepSmooth_hasDerivAt_switch
 -- name    : GlobalTheory.RepSmooth.hasDerivAt_switch
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:54:09.819399+00:00
 -- url     : https://prove2.me/theorems/e1786a87-c2c2-5804-b67d-0f0a39377b48

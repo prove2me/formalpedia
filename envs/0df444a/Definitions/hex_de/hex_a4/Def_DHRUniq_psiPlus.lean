@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_de.hex_a4.Def_DHRUniq_psiPlus
 -- name    : DHRUniq_psiPlus
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:32:43.549512+00:00
 -- url     : https://prove2.me/theorems/dea4b5d9-f54c-4775-aa16-37455d26ecb3
 -- title:

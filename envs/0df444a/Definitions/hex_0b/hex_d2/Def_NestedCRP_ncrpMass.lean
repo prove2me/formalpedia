@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0b.hex_d2.Def_NestedCRP_ncrpMass
 -- name    : NestedCRP_ncrpMass
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:27:45.208396+00:00
 -- url     : https://prove2.me/theorems/0bd21230-dc4f-4c87-aa91-ab934c52af47
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c0.hex_26.Thm_RandPurIso_Completion_Supplement_theorem_7_10
 -- name    : RandPurIso.Completion.Supplement.theorem_7_10
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:57:18.757298+00:00
 -- url     : https://prove2.me/theorems/c0264735-ee2c-4d58-8c7b-8628fe52487c
 -- title:

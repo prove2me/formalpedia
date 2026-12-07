@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_89.hex_05.Def_UnivAccel_IsIERun
 -- name    : UnivAccel_IsIERun
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:19:01.739863+00:00
 -- url     : https://prove2.me/theorems/8905fda8-33a2-4c19-ae19-61f174741428
 -- title:

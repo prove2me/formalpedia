@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_98.hex_1c.Def_RainsSep_Distill_HasNonnegCoeffs
 -- name    : RainsSep_Distill_HasNonnegCoeffs
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T15:56:30.687037+00:00
 -- url     : https://prove2.me/theorems/981cd425-691f-44dc-bbc3-c9034206e1a8
 -- title:

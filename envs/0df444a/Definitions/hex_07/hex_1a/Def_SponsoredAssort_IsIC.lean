@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_07.hex_1a.Def_SponsoredAssort_IsIC
 -- name    : SponsoredAssort_IsIC
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:51:58.969037+00:00
 -- url     : https://prove2.me/theorems/071a53e9-1af6-431a-92c2-7a771fb03ef7
 -- title:

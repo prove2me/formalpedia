@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8b.hex_3f.Def_NCQuadLB_Supplement_middleCoeffMatrix
 -- name    : NCQuadLB_Supplement_middleCoeffMatrix
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T01:46:48.526026+00:00
 -- url     : https://prove2.me/theorems/8b3f9b57-653c-404b-b6b6-f098f74cf368
 -- title:

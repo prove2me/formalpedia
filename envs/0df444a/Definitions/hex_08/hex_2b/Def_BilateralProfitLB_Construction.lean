@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_08.hex_2b.Def_BilateralProfitLB_Construction
 -- name    : BilateralProfitLB_Construction
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-13T19:18:29.3632+00:00
 -- url     : https://prove2.me/theorems/082b5f10-683b-4b1a-aaff-3b21daefb276
 -- title:

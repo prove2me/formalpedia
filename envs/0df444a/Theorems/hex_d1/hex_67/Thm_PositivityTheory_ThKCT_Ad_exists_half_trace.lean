@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_67.Thm_PositivityTheory_ThKCT_Ad_exists_half_trace
 -- name    : PositivityTheory.ThKCT.Ad.exists_half_trace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:34:11.97859+00:00
 -- url     : https://prove2.me/theorems/d167384a-aa15-5cbf-ad15-b34584c8536c

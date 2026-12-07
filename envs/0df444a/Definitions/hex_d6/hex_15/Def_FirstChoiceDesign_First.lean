@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d6.hex_15.Def_FirstChoiceDesign_First
 -- name    : FirstChoiceDesign_First
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:24:23.097344+00:00
 -- url     : https://prove2.me/theorems/d6159f0d-af9c-4c3e-b440-c56c83c8697a
 -- title:

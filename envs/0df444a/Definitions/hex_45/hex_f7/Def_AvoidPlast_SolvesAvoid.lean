@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_45.hex_f7.Def_AvoidPlast_SolvesAvoid
 -- name    : AvoidPlast_SolvesAvoid
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:37:13.481578+00:00
 -- url     : https://prove2.me/theorems/45f79001-00bf-4792-b764-edb0e5a2accb
 -- title:

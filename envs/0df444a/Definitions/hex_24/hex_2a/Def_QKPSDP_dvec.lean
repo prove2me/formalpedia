@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_24.hex_2a.Def_QKPSDP_dvec
 -- name    : QKPSDP_dvec
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:47:48.199384+00:00
 -- url     : https://prove2.me/theorems/242abec0-681d-4d4c-8c1a-ced17ce21c8e
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_63.hex_32.Def_ForestBackdoorFPT_cycleEdgeSets
 -- name    : ForestBackdoorFPT_cycleEdgeSets
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:29:34.436198+00:00
 -- url     : https://prove2.me/theorems/6332240d-1344-4e95-98cd-5623659b5385
 -- title:

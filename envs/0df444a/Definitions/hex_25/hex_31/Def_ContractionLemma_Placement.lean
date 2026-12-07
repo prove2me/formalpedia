@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_25.hex_31.Def_ContractionLemma_Placement
 -- name    : ContractionLemma_Placement
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:57:11.607213+00:00
 -- url     : https://prove2.me/theorems/2531275b-4bf0-4ca1-a706-9c17f5012cd0
 -- title:

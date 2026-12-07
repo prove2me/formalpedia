@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bc.hex_3f.Def_MaxCompForest_physAllLow
 -- name    : MaxCompForest_physAllLow
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:40:03.640805+00:00
 -- url     : https://prove2.me/theorems/bc3f6f16-839f-4305-87aa-cdbc18aea131
 -- title:

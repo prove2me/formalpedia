@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_56.hex_0e.Thm_FairFacilityLoc_theorem_3_1
 -- name    : FairFacilityLoc.theorem_3_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:16:33.026197+00:00
 -- url     : https://prove2.me/theorems/560e043d-41f2-4028-bd64-1c9fc9f016f9
 -- title:

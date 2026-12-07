@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_90.hex_bb.Def_ShorAdditivityEquiv_HolevoCapacityAdditive
 -- name    : ShorAdditivityEquiv_HolevoCapacityAdditive
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:30:56.961634+00:00
 -- url     : https://prove2.me/theorems/90bbea18-baa1-40b7-bc53-b750f9c711d5
 -- title:

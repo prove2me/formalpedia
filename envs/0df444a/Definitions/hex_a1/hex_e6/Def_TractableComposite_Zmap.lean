@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a1.hex_e6.Def_TractableComposite_Zmap
 -- name    : TractableComposite_Zmap
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:49:47.183986+00:00
 -- url     : https://prove2.me/theorems/a1e60b2e-204e-43f1-9d4b-83b54427a2fd
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6e.hex_bb.Def_RecursiveStopping_Infinite_Gam
 -- name    : RecursiveStopping_Infinite_Gam
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:41:08.972984+00:00
 -- url     : https://prove2.me/theorems/6ebb1930-e7f4-4caa-8c6a-c57aef03aeb7
 -- title:

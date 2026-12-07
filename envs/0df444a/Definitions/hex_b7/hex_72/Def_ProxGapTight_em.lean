@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b7.hex_72.Def_ProxGapTight_em
 -- name    : ProxGapTight_em
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:44:49.984028+00:00
 -- url     : https://prove2.me/theorems/b772635a-e70b-4206-83d1-aedc32ac1665
 -- title:

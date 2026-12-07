@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_61.Thm_GlobalTheory_T_twistedOrbitalIntegral_parabolic_unfold_levi
 -- name    : GlobalTheory.T.twistedOrbitalIntegral_parabolic_unfold_levi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T05:47:06.796491+00:00
 -- url     : https://prove2.me/theorems/dd6191a3-5960-5d89-9e17-72a67fea473f

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b4.hex_d7.Def_NashOrTriangle_IsNorTAnswerBinary
 -- name    : NashOrTriangle_IsNorTAnswerBinary
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T21:51:03.514094+00:00
 -- url     : https://prove2.me/theorems/b4d7dd57-3212-4ec2-a2a2-23baefbc6476
 -- title:

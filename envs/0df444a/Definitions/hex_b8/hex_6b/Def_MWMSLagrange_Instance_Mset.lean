@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b8.hex_6b.Def_MWMSLagrange_Instance_Mset
 -- name    : MWMSLagrange_Instance_Mset
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:01:38.465556+00:00
 -- url     : https://prove2.me/theorems/b86bd812-a079-4849-a376-49df9522d2ce
 -- title:

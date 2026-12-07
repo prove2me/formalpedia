@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_77.hex_70.Def_IntADSat_binomGE
 -- name    : IntADSat_binomGE
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:50:22.199204+00:00
 -- url     : https://prove2.me/theorems/7770fde9-a90f-4a64-889a-e646936ef5c4
 -- title:

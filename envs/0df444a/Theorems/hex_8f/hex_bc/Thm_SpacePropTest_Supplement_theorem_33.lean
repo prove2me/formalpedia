@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8f.hex_bc.Thm_SpacePropTest_Supplement_theorem_33
 -- name    : SpacePropTest.Supplement.theorem_33
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:44:49.61627+00:00
 -- url     : https://prove2.me/theorems/8fbc0e85-b238-4d74-9235-23bef83f2f4c
 -- title:

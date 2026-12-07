@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7c.hex_16.Def_TSPSDPGap_coeffA
 -- name    : TSPSDPGap_coeffA
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:37:27.573452+00:00
 -- url     : https://prove2.me/theorems/7c164eea-bf90-4e20-8ada-bee330b29218
 -- title:

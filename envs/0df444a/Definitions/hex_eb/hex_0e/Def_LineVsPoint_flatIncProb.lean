@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_eb.hex_0e.Def_LineVsPoint_flatIncProb
 -- name    : LineVsPoint_flatIncProb
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T08:03:48.637321+00:00
 -- url     : https://prove2.me/theorems/eb0ea51b-9226-424d-bce7-0f214c42437d
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ed.hex_f9.Thm_ConstDepthUnitary_Supplement_continuous_three_query_synthesis
 -- name    : ConstDepthUnitary.Supplement.continuous_three_query_synthesis
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:23:55.150208+00:00
 -- url     : https://prove2.me/theorems/edf9ffc5-88be-4360-9b8f-bccfe62171b1
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_be.Thm_GlobalTheory_ThK_EvUniq_infRel_of_isEv
 -- name    : GlobalTheory.ThK.EvUniq.infRel_of_isEv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:43:07.34158+00:00
 -- url     : https://prove2.me/theorems/65be14b1-f8b4-546e-aada-1dc939278845

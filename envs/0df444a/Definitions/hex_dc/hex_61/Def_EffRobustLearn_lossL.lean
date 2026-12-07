@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_dc.hex_61.Def_EffRobustLearn_lossL
 -- name    : EffRobustLearn_lossL
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:34:16.942445+00:00
 -- url     : https://prove2.me/theorems/dc618b24-4ae8-4d23-a6e2-216d44ea01d6
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d4.hex_fd.Def_MaxCompForest_normLap
 -- name    : MaxCompForest_normLap
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:33:57.145404+00:00
 -- url     : https://prove2.me/theorems/d4fd431d-a51a-495f-8d1d-6bd70de17731
 -- title:

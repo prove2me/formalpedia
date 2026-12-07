@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_94.hex_01.Def_RBMSensitivity_IsStationaryLaw
 -- name    : RBMSensitivity_IsStationaryLaw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:27:41.123295+00:00
 -- url     : https://prove2.me/theorems/94018cf0-1cfe-49d2-afa2-80e88b1c43ed
 -- title:

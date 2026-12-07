@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5b.hex_57.Thm_HZTractability_threshold_ppad_complete
 -- name    : HZTractability.threshold_ppad_complete
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T04:11:58.862747+00:00
 -- url     : https://prove2.me/theorems/5b57e52b-9057-444c-923a-8255a619c0ae
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_eb.hex_78.Def_GenExactSched_Model
 -- name    : GenExactSched_Model
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:45:08.99681+00:00
 -- url     : https://prove2.me/theorems/eb78609b-fe95-4075-9461-b47017b0d959
 -- title:

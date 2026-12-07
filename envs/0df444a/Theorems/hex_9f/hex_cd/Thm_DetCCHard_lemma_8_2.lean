@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9f.hex_cd.Thm_DetCCHard_lemma_8_2
 -- name    : DetCCHard.lemma_8_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:37:26.377547+00:00
 -- url     : https://prove2.me/theorems/9fcd8b6e-039e-4cb7-8c6e-238b5e1fa557
 -- title:

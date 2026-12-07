@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b1.hex_30.Def_WeightedCongestionBR_IsPd
 -- name    : WeightedCongestionBR_IsPd
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:15:36.908194+00:00
 -- url     : https://prove2.me/theorems/b130a1bd-eac2-4848-90e4-e937a40da045
 -- title:

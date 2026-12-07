@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_90.hex_29.Thm_RotationLadder_Protocol_ladder_step
 -- name    : RotationLadder.Protocol.ladder_step
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:35:35.464761+00:00
 -- url     : https://prove2.me/theorems/902918a0-e832-43bb-96a0-0f6ecb573c06
 -- title:

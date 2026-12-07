@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6d.hex_62.Def_FairDiffusionLimit_Network
 -- name    : FairDiffusionLimit_Network
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:26:37.051654+00:00
 -- url     : https://prove2.me/theorems/6d625569-23bc-4074-8e8e-e7c9da542b4c
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ea.hex_77.Def_FTPLLinBandit_ellInfoQ
 -- name    : FTPLLinBandit_ellInfoQ
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:02:22.316629+00:00
 -- url     : https://prove2.me/theorems/ea77a3aa-bfad-459a-858d-d6a78d8d47fc
 -- title:

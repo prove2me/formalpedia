@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cc.hex_23.Def_MaxMinFracSched_Supplement_IsDensestInterval
 -- name    : MaxMinFracSched_Supplement_IsDensestInterval
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T19:13:29.784935+00:00
 -- url     : https://prove2.me/theorems/cc237166-1630-4ea7-a710-9ac124e4d706
 -- title:

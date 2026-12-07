@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ce.hex_cb.Def_ShorEBAdditivity_IsEntanglementBreaking
 -- name    : ShorEBAdditivity_IsEntanglementBreaking
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T03:17:56.932385+00:00
 -- url     : https://prove2.me/theorems/cecbd112-6a5b-4684-a87d-beaec76f52d1
 -- title:

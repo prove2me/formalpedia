@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a8.hex_df.Def_KallMayerSLP_ValueOfInfo_WS
 -- name    : KallMayerSLP_ValueOfInfo_WS
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:14:02.307958+00:00
 -- url     : https://prove2.me/theorems/a8dfd3dd-b505-448b-b2c5-cb7dd079d37f
 -- title:

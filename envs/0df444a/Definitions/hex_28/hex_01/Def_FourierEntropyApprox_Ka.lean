@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_28.hex_01.Def_FourierEntropyApprox_Ka
 -- name    : FourierEntropyApprox_Ka
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:43:32.459309+00:00
 -- url     : https://prove2.me/theorems/280192e0-ff96-49de-add7-07c0892e25af
 -- title:

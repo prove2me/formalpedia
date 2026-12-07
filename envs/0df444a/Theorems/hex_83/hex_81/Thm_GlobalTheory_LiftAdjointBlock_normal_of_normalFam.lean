@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_81.Thm_GlobalTheory_LiftAdjointBlock_normal_of_normalFam
 -- name    : GlobalTheory.LiftAdjointBlock.normal_of_normalFam
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:43:34.503779+00:00
 -- url     : https://prove2.me/theorems/83813acb-d5bb-5d7a-b545-b27810d6fc6f

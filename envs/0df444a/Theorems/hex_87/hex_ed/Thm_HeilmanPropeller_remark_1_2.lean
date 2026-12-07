@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_87.hex_ed.Thm_HeilmanPropeller_remark_1_2
 -- name    : HeilmanPropeller.remark_1_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:35:28.350273+00:00
 -- url     : https://prove2.me/theorems/87ed47e9-0235-41ed-8e0f-e033fe4c875e
 -- title:

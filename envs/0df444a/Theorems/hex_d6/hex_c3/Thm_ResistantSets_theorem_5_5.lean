@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d6.hex_c3.Thm_ResistantSets_theorem_5_5
 -- name    : ResistantSets.theorem_5_5
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:28:32.428344+00:00
 -- url     : https://prove2.me/theorems/d6c3a7ff-b769-48b2-bdeb-440ac3d6e6d0
 -- title:

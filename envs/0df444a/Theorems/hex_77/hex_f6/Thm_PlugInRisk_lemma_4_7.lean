@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_77.hex_f6.Thm_PlugInRisk_lemma_4_7
 -- name    : PlugInRisk.lemma_4_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:26:49.396414+00:00
 -- url     : https://prove2.me/theorems/77f6634f-22ef-475c-87f8-162b623ae753
 -- title:

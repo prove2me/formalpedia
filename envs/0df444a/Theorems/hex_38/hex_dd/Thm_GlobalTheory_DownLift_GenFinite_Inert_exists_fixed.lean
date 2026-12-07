@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_dd.Thm_GlobalTheory_DownLift_GenFinite_Inert_exists_fixed
 -- name    : GlobalTheory.DownLift.GenFinite.Inert.exists_fixed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:32:07.356373+00:00
 -- url     : https://prove2.me/theorems/38dd669a-87a3-5b89-a20e-fecc845624aa

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d3.hex_09.Def_IncentiveFinNet_Supplement_ResultingNetwork
 -- name    : IncentiveFinNet_Supplement_ResultingNetwork
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T02:27:46.797278+00:00
 -- url     : https://prove2.me/theorems/d3099da1-3431-47fe-be63-fd913caf049b
 -- title:

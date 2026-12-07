@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_05.hex_ba.Thm_SymCircMM_proposition_4_2_bilinear_reduction
 -- name    : SymCircMM.proposition_4_2_bilinear_reduction
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T17:32:37.454612+00:00
 -- url     : https://prove2.me/theorems/05ba881f-238b-4ebf-814a-307d5184bea7
 -- title:

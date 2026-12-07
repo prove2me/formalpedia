@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6f.hex_58.Thm_MenuCostPricing_revenue_guarantee
 -- name    : MenuCostPricing.revenue_guarantee
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:38:27.163822+00:00
 -- url     : https://prove2.me/theorems/6f58af6c-5f91-4757-8ffd-591758bbf8c7
 -- title:

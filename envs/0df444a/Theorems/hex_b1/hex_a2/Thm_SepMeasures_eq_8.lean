@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b1.hex_a2.Thm_SepMeasures_eq_8
 -- name    : SepMeasures.eq_8
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:10:46.636294+00:00
 -- url     : https://prove2.me/theorems/b1a2fea2-bad5-432a-869e-e428430fa9c2
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b7.hex_3b.Def_ArgmaxDeFinetti_tau
 -- name    : ArgmaxDeFinetti_tau
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:42:49.617912+00:00
 -- url     : https://prove2.me/theorems/b73b2d0c-ebba-41df-b142-2ae1dbafd395
 -- title:

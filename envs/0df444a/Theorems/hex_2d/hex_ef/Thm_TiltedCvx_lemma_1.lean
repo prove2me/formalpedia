@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2d.hex_ef.Thm_TiltedCvx_lemma_1
 -- name    : TiltedCvx.lemma_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:40:19.907828+00:00
 -- url     : https://prove2.me/theorems/2defe2db-184a-4350-8c56-5bb9bda37a3c
 -- title:

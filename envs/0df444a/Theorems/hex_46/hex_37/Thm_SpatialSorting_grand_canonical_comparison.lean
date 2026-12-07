@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_46.hex_37.Thm_SpatialSorting_grand_canonical_comparison
 -- name    : SpatialSorting.grand_canonical_comparison
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:55:28.310313+00:00
 -- url     : https://prove2.me/theorems/46375469-447e-41d6-be2d-2cafb224901b
 -- title:

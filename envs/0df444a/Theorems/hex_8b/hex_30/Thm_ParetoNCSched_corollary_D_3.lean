@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8b.hex_30.Thm_ParetoNCSched_corollary_D_3
 -- name    : ParetoNCSched.corollary_D_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:29:11.73765+00:00
 -- url     : https://prove2.me/theorems/8b30b28e-44a9-4823-b13d-5f4aa210995d
 -- title:

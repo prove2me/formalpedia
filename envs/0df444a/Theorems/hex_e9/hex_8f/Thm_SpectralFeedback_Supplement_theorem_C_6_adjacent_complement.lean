@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e9.hex_8f.Thm_SpectralFeedback_Supplement_theorem_C_6_adjacent_complement
 -- name    : SpectralFeedback.Supplement.theorem_C_6_adjacent_complement
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T13:58:15.190902+00:00
 -- url     : https://prove2.me/theorems/e98f113f-c725-45a9-8273-c151f444e214
 -- title:

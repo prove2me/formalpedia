@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_df.hex_79.Def_AnchoredEP_LineSearchReturnsWithin
 -- name    : AnchoredEP_LineSearchReturnsWithin
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:42:32.309723+00:00
 -- url     : https://prove2.me/theorems/df792968-0d7c-4a78-9b5d-944fe833cccd
 -- title:

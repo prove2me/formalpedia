@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_56.hex_bb.Thm_ImpatientQPTAS_greedy_true_process
 -- name    : ImpatientQPTAS.greedy_true_process
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:59:44.46819+00:00
 -- url     : https://prove2.me/theorems/56bb02b3-3884-4b9e-a328-1d59ee5d78f6
 -- title:

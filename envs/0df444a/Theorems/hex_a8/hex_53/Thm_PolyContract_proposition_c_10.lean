@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a8.hex_53.Thm_PolyContract_proposition_c_10
 -- name    : PolyContract.proposition_c_10
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:52:20.988781+00:00
 -- url     : https://prove2.me/theorems/a853f0e7-cb66-4e85-9f95-b3c8f0d24d91
 -- title:

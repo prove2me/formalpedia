@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a3.hex_55.Thm_SubmodPerfect_lemma_4_8_star_free_bag_properties
 -- name    : SubmodPerfect.lemma_4_8_star_free_bag_properties
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T07:52:07.260693+00:00
 -- url     : https://prove2.me/theorems/a355e239-90a0-4ad5-aea0-c53ed0757e32
 -- title:

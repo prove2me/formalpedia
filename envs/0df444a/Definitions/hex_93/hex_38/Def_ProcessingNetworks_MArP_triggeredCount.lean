@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_93.hex_38.Def_ProcessingNetworks_MArP_triggeredCount
 -- name    : ProcessingNetworks_MArP_triggeredCount
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:32:49.176514+00:00
 -- url     : https://prove2.me/theorems/93384e8a-60b2-4fff-a9d7-6fce2168e40c
 -- title:

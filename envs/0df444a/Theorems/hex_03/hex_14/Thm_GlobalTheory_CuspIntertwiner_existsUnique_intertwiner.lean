@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_14.Thm_GlobalTheory_CuspIntertwiner_existsUnique_intertwiner
 -- name    : GlobalTheory.CuspIntertwiner.existsUnique_intertwiner
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:56:49.21251+00:00
 -- url     : https://prove2.me/theorems/0314edda-f6d7-5275-b72b-fa5892035f01

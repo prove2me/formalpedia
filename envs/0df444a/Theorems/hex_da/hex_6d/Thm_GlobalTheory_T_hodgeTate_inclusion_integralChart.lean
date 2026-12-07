@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_6d.Thm_GlobalTheory_T_hodgeTate_inclusion_integralChart
 -- name    : GlobalTheory.T.hodgeTate_inclusion_integralChart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:07:20.601245+00:00
 -- url     : https://prove2.me/theorems/da6da976-8311-5e10-b0b4-a951a27e9f30

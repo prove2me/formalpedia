@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bd.hex_f7.Def_SinkhornHall_Supplement_Extreme
 -- name    : SinkhornHall_Supplement_Extreme
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T02:04:13.091977+00:00
 -- url     : https://prove2.me/theorems/bdf76ef4-bbcb-507c-94fa-854c78538300
 -- title:

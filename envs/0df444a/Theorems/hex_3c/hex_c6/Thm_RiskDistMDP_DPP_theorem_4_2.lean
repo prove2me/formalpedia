@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3c.hex_c6.Thm_RiskDistMDP_DPP_theorem_4_2
 -- name    : RiskDistMDP.DPP.theorem_4_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T21:00:23.554497+00:00
 -- url     : https://prove2.me/theorems/3cc6c699-6954-4e00-8c1d-658c25e3a746
 -- title:

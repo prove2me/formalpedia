@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e0.hex_db.Def_AgnGaussTomo_optG
 -- name    : AgnGaussTomo_optG
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T20:22:38.738976+00:00
 -- url     : https://prove2.me/theorems/e0dba86b-25b7-4408-ab50-b548bd965e77
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ff.hex_3a.Def_ShamirLLR_charSubgroup
 -- name    : ShamirLLR_charSubgroup
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T08:27:27.627362+00:00
 -- url     : https://prove2.me/theorems/ff3a5238-b360-4284-9602-ff0a16a35ced
 -- title:

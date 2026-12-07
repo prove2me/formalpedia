@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fa.hex_da.Thm_DynStrings_theorem_1_3_size_tail_bound
 -- name    : DynStrings.theorem_1_3_size_tail_bound
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:54:47.233539+00:00
 -- url     : https://prove2.me/theorems/fada06b2-c0ad-462f-ae22-7f211b8aebcb
 -- title:

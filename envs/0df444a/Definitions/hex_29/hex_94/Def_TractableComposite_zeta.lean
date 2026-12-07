@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_29.hex_94.Def_TractableComposite_zeta
 -- name    : TractableComposite_zeta
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:49:46.980434+00:00
 -- url     : https://prove2.me/theorems/2994bcfe-b1f1-46d3-8538-1296989ec0b1
 -- title:

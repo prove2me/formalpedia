@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_70.hex_54.Def_ReserveLB_coefV
 -- name    : ReserveLB_coefV
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:30:58.971267+00:00
 -- url     : https://prove2.me/theorems/7054a499-e347-424b-be7a-f37527dbfbf8
 -- title:

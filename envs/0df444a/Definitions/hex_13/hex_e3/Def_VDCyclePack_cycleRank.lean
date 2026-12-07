@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_13.hex_e3.Def_VDCyclePack_cycleRank
 -- name    : VDCyclePack_cycleRank
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T13:06:12.212827+00:00
 -- url     : https://prove2.me/theorems/13e35d09-06c0-4a9f-8e37-7f2e942ebfdc
 -- title:

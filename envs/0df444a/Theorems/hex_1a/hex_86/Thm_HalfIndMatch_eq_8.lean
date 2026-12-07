@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1a.hex_86.Thm_HalfIndMatch_eq_8
 -- name    : HalfIndMatch.eq_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:16:00.331927+00:00
 -- url     : https://prove2.me/theorems/1a86637d-4a21-4e77-b938-f8ef405cb901
 -- title:

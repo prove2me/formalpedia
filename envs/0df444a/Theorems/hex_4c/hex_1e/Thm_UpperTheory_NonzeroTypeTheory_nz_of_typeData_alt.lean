@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_1e.Thm_UpperTheory_NonzeroTypeTheory_nz_of_typeData_alt
 -- name    : UpperTheory.NonzeroTypeTheory.nz_of_typeData_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:42:53.681138+00:00
 -- url     : https://prove2.me/theorems/4c1e783d-27aa-5cb1-abe2-73e6d1042d97

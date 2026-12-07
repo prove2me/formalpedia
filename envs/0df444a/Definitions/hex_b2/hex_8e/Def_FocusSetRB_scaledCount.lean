@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b2.hex_8e.Def_FocusSetRB_scaledCount
 -- name    : FocusSetRB_scaledCount
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:17:53.18344+00:00
 -- url     : https://prove2.me/theorems/b28e9c77-4eb4-49c3-a370-34a382df3de9
 -- title:

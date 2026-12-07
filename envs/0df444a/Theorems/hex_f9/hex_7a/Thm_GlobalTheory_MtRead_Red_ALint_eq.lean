@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_7a.Thm_GlobalTheory_MtRead_Red_ALint_eq
 -- name    : GlobalTheory.MtRead.Red.ALint_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:12:59.749791+00:00
 -- url     : https://prove2.me/theorems/f97ac61b-b62e-5026-8666-5a3d3391ac2e

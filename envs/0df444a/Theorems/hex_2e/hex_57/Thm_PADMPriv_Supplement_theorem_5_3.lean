@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2e.hex_57.Thm_PADMPriv_Supplement_theorem_5_3
 -- name    : PADMPriv.Supplement.theorem_5_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:52:51.78823+00:00
 -- url     : https://prove2.me/theorems/2e5774c2-2cd2-439c-b802-2803143dd620
 -- title:

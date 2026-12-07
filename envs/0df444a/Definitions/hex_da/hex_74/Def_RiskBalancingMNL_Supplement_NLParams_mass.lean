@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_da.hex_74.Def_RiskBalancingMNL_Supplement_NLParams_mass
 -- name    : RiskBalancingMNL_Supplement_NLParams_mass
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T02:56:34.895729+00:00
 -- url     : https://prove2.me/theorems/da74c0d6-8ccb-5e93-a96b-82de83b671b4
 -- title:

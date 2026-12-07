@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d4.hex_ce.Def_SkipListConc_Wlev
 -- name    : SkipListConc_Wlev
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:54:26.485193+00:00
 -- url     : https://prove2.me/theorems/d4ce42b4-ed77-4d74-9e15-09b2610baed7
 -- title:

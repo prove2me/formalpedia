@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bb.hex_0b.Def_NearLinIsing_Polymer
 -- name    : NearLinIsing_Polymer
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:40:08.041577+00:00
 -- url     : https://prove2.me/theorems/bb0b07e9-76b8-4014-849a-c3e283362f43
 -- title:

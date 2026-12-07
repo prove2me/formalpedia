@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ea.hex_49.Thm_RobustSPUA_proposition_6
 -- name    : RobustSPUA.proposition_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T12:44:06.608505+00:00
 -- url     : https://prove2.me/theorems/ea492749-cc6d-45b8-aaa5-5905f5fa4378
 -- title:

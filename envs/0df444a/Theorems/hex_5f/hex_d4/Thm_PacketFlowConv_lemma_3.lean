@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5f.hex_d4.Thm_PacketFlowConv_lemma_3
 -- name    : PacketFlowConv.lemma_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:28:14.492772+00:00
 -- url     : https://prove2.me/theorems/5fd4fb61-11dd-48cb-93e4-8b15f06a7342
 -- title:

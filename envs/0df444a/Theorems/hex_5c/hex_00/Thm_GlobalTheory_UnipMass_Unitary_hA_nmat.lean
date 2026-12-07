@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_00.Thm_GlobalTheory_UnipMass_Unitary_hA_nmat
 -- name    : GlobalTheory.UnipMass.Unitary.hA_nmat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:19:16.410487+00:00
 -- url     : https://prove2.me/theorems/5c004a12-f52a-5060-bff2-13c897910048

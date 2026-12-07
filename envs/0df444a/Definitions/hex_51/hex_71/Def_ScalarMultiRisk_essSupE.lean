@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_51.hex_71.Def_ScalarMultiRisk_essSupE
 -- name    : ScalarMultiRisk_essSupE
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:15:42.401733+00:00
 -- url     : https://prove2.me/theorems/51715db3-abdc-44cc-b959-84628b803abb
 -- title:

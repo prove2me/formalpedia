@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a3.hex_4f.Def_WeaklyCoupledDP_Model_ALPFeasible
 -- name    : WeaklyCoupledDP_Model_ALPFeasible
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:12:48.367395+00:00
 -- url     : https://prove2.me/theorems/a34fac2d-5dca-4b80-8906-b544bac2a9ca
 -- title:

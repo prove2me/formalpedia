@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_49.hex_2c.Def_BFAlmostLinear_sampleMass
 -- name    : BFAlmostLinear_sampleMass
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:37:52.393978+00:00
 -- url     : https://prove2.me/theorems/492c591a-4936-46fa-8410-b1e5258b5d66
 -- title:

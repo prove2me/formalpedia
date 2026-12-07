@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ef.hex_51.Thm_HomotopyProxVM_eq_64
 -- name    : HomotopyProxVM.eq_64
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:37:38.236222+00:00
 -- url     : https://prove2.me/theorems/ef513e31-7d57-454c-8f4b-b280f3bc840e
 -- title:

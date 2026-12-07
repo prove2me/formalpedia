@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_52.Thm_GlobalTheory_T_thetaSeries_integralSourceTranslation_right_mul
 -- name    : GlobalTheory.T.thetaSeries_integralSourceTranslation_right_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:55:41.862661+00:00
 -- url     : https://prove2.me/theorems/f452e62d-9b20-5fbe-8794-825b4afbb145

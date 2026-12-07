@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_85.Thm_GlobalTheory_UnivGood_univOf_good
 -- name    : GlobalTheory.UnivGood.univOf_good
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:52:07.306975+00:00
 -- url     : https://prove2.me/theorems/2c85abc0-e425-5965-8d3d-1eb38d128aab

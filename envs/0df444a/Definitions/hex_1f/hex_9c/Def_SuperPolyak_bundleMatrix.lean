@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1f.hex_9c.Def_SuperPolyak_bundleMatrix
 -- name    : SuperPolyak_bundleMatrix
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:11:59.141008+00:00
 -- url     : https://prove2.me/theorems/1f9c29c1-bf82-4144-86cc-222c828874c3
 -- title:

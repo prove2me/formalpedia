@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_59.hex_d6.Def_SpinGirth5_starModel
 -- name    : SpinGirth5_starModel
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:11:48.435747+00:00
 -- url     : https://prove2.me/theorems/59d6f447-b49d-4b58-8035-4cda1f843d2d
 -- title:

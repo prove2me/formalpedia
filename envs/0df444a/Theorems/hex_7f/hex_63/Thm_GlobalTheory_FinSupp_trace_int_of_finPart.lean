@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_63.Thm_GlobalTheory_FinSupp_trace_int_of_finPart
 -- name    : GlobalTheory.FinSupp.trace_int_of_finPart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:33:02.623939+00:00
 -- url     : https://prove2.me/theorems/7f633fd0-54fc-5973-b9b7-fef874e196f2

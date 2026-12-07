@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_2f.Thm_GlobalTheory_JacquetLine_jacKer_le_ker
 -- name    : GlobalTheory.JacquetLine.jacKer_le_ker
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:41:37.902276+00:00
 -- url     : https://prove2.me/theorems/d12f0297-385a-539f-a0b3-7b93b1c6966d

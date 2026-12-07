@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b5.hex_a6.Def_SeqHolevo_SeqAchievable
 -- name    : SeqHolevo_SeqAchievable
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T18:00:57.354151+00:00
 -- url     : https://prove2.me/theorems/b5a6a8ee-fde9-426c-b4dc-4b3b8f8616e7
 -- title:

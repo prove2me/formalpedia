@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d8.hex_46.Def_LinearZeroSumMG_gapDelta
 -- name    : LinearZeroSumMG_gapDelta
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:53:49.124555+00:00
 -- url     : https://prove2.me/theorems/d846ceca-155a-4727-ac9b-5c95a8263deb
 -- title:

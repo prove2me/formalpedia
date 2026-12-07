@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7b.hex_8d.Def_QuasiStrictNE_EndOfLine
 -- name    : QuasiStrictNE_EndOfLine
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T13:07:11.937279+00:00
 -- url     : https://prove2.me/theorems/7b8d1c36-15f2-4f2e-88cd-103f4906569d
 -- title:

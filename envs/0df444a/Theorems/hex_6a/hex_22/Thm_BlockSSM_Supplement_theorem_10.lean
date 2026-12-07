@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6a.hex_22.Thm_BlockSSM_Supplement_theorem_10
 -- name    : BlockSSM.Supplement.theorem_10
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:05:03.786612+00:00
 -- url     : https://prove2.me/theorems/6a22d154-14c9-4841-b6a0-6151f8b62621
 -- title:

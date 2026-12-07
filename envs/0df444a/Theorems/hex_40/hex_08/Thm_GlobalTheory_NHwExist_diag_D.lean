@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_08.Thm_GlobalTheory_NHwExist_diag_D
 -- name    : GlobalTheory.NHwExist.diag_D
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:52:48.684109+00:00
 -- url     : https://prove2.me/theorems/4008f9e2-e1fa-57a9-8649-f5c2886f0efe

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1e.hex_34.Def_CutSetEnum_Coll
 -- name    : CutSetEnum_Coll
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:14:55.738197+00:00
 -- url     : https://prove2.me/theorems/1e3474a3-7b66-4f9d-a19d-6230bda8b41c
 -- title:

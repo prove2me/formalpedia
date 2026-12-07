@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_df.hex_cc.Def_RobersonCx_IsCyclicInterval
 -- name    : RobersonCx_IsCyclicInterval
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:12:47.32239+00:00
 -- url     : https://prove2.me/theorems/dfccfe9e-6707-450e-a58d-bd5cbfc35159
 -- title:

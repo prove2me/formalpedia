@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_0d.hex_ee.Thm_CongestionTaxes_lemma_4
 -- name    : CongestionTaxes.lemma_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:32:57.280098+00:00
 -- url     : https://prove2.me/theorems/0deec685-da4d-475d-bacd-008335e6164e
 -- title:

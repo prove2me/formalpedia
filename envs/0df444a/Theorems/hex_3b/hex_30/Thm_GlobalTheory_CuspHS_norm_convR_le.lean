@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_30.Thm_GlobalTheory_CuspHS_norm_convR_le
 -- name    : GlobalTheory.CuspHS.norm_convR_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:37:50.041247+00:00
 -- url     : https://prove2.me/theorems/3b30dea9-1643-59ed-860a-777dcba28811

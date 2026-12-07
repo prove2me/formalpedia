@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c8.hex_9d.Def_KSPolySign_hess
 -- name    : KSPolySign_hess
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T22:39:44.646021+00:00
 -- url     : https://prove2.me/theorems/c89d0443-d227-427e-9cc5-3e2a5740517e
 -- title:

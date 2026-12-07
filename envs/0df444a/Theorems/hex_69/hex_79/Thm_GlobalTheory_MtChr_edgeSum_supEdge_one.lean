@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_79.Thm_GlobalTheory_MtChr_edgeSum_supEdge_one
 -- name    : GlobalTheory.MtChr.edgeSum_supEdge_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:51:42.267479+00:00
 -- url     : https://prove2.me/theorems/69793d8c-e0ce-5eca-a7a5-b7f353a76af7

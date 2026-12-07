@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_c6.Thm_GlobalTheory_T_adelic_modulus_norm_eq_abs
 -- name    : GlobalTheory.T.adelic_modulus_norm_eq_abs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T07:45:12.983636+00:00
 -- url     : https://prove2.me/theorems/e5c6e432-5b15-5342-9801-1ae59f0cf714

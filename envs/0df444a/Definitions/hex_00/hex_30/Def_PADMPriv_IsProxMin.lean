@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_00.hex_30.Def_PADMPriv_IsProxMin
 -- name    : PADMPriv_IsProxMin
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:06:02.670196+00:00
 -- url     : https://prove2.me/theorems/00307959-0350-4c6a-9f9c-5c4560d73f77
 -- title:

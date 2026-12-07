@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_12.Thm_GlobalTheory_RowReal_measurePreserving_mul_right
 -- name    : GlobalTheory.RowReal.measurePreserving_mul_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T07:41:35.515182+00:00
 -- url     : https://prove2.me/theorems/1312d27d-f843-5e9f-9717-45d4b9c5916d

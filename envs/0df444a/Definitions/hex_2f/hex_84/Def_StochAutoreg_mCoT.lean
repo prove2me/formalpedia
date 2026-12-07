@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2f.hex_84.Def_StochAutoreg_mCoT
 -- name    : StochAutoreg_mCoT
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:23:15.70545+00:00
 -- url     : https://prove2.me/theorems/2f84b541-34c5-4b95-a99d-07d60eb28935
 -- title:

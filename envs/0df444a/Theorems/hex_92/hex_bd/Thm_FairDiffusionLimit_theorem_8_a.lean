@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_92.hex_bd.Thm_FairDiffusionLimit_theorem_8_a
 -- name    : FairDiffusionLimit.theorem_8_a
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:29:05.033727+00:00
 -- url     : https://prove2.me/theorems/92bddb3a-7442-4804-9585-d68f40825032
 -- title:

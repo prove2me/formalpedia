@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fe.hex_3d.Thm_ParetoDDO_eq_E_9
 -- name    : ParetoDDO.eq_E_9
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:35:10.71393+00:00
 -- url     : https://prove2.me/theorems/fe3d1993-1489-43c4-ab32-fcbc04c8c74a
 -- title:

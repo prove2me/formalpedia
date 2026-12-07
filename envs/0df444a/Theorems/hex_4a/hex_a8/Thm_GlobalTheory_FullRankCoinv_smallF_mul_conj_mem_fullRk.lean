@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_a8.Thm_GlobalTheory_FullRankCoinv_smallF_mul_conj_mem_fullRk
 -- name    : GlobalTheory.FullRankCoinv.smallF_mul_conj_mem_fullRk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:35:43.383616+00:00
 -- url     : https://prove2.me/theorems/4aa895de-b29c-5240-9077-ad978b04b5cb

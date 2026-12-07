@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_c7.Thm_GlobalTheory_SysFin_ptSys_finite_alt
 -- name    : GlobalTheory.SysFin.ptSys_finite_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T05:49:34.38794+00:00
 -- url     : https://prove2.me/theorems/3bc74202-0b1e-53e7-9759-6e7b2121ae6d

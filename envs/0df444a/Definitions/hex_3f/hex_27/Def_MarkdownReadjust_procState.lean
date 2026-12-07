@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3f.hex_27.Def_MarkdownReadjust_procState
 -- name    : MarkdownReadjust_procState
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:13:43.772394+00:00
 -- url     : https://prove2.me/theorems/3f278987-7ceb-447e-b405-1642fd79f39a
 -- title:

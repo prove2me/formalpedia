@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c6.hex_7e.Def_MinrankTW_Supplement_thm5Output
 -- name    : MinrankTW_Supplement_thm5Output
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T13:04:33.048199+00:00
 -- url     : https://prove2.me/theorems/c67e7716-14b7-4914-88ba-5497ef788375
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_aa.hex_28.Def_NNPartTree_Learner
 -- name    : NNPartTree_Learner
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:10:19.444222+00:00
 -- url     : https://prove2.me/theorems/aa28c2ba-8990-4d20-9f97-832ca62669f2
 -- title:

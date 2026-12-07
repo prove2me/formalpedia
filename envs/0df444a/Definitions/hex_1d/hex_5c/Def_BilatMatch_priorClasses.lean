@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1d.hex_5c.Def_BilatMatch_priorClasses
 -- name    : BilatMatch_priorClasses
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:13:32.335205+00:00
 -- url     : https://prove2.me/theorems/1d5c8349-8f1b-461d-a156-b1c34f50c552
 -- title:

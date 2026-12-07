@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a2.hex_59.Def_ResultantVNP_symTensorDet
 -- name    : ResultantVNP_symTensorDet
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T22:37:16.217191+00:00
 -- url     : https://prove2.me/theorems/a2598be8-4148-43ce-be04-729f380e7a75
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_82.hex_94.Thm_DetAuctions_footnote_7_homogeneity
 -- name    : DetAuctions.footnote_7_homogeneity
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:16:46.062356+00:00
 -- url     : https://prove2.me/theorems/8294e0ed-ef22-4fab-9810-92bba2802dc4
 -- title:

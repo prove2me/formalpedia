@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_86.hex_af.Def_CallCountPOPBR_Supplement_LTree
 -- name    : CallCountPOPBR_Supplement_LTree
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T00:02:24.086657+00:00
 -- url     : https://prove2.me/theorems/86afe6c0-3667-4f1a-a9c9-50b538a05663
 -- title:

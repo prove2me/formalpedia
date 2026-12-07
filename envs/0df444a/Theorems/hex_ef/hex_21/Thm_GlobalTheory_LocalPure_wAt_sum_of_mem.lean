@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_21.Thm_GlobalTheory_LocalPure_wAt_sum_of_mem
 -- name    : GlobalTheory.LocalPure.wAt_sum_of_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:44:43.597482+00:00
 -- url     : https://prove2.me/theorems/ef218e1d-e0fe-5860-9d60-1a9a5a3b5028

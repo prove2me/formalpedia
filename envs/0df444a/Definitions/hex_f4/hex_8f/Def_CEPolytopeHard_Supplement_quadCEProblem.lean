@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f4.hex_8f.Def_CEPolytopeHard_Supplement_quadCEProblem
 -- name    : CEPolytopeHard_Supplement_quadCEProblem
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T21:11:47.895268+00:00
 -- url     : https://prove2.me/theorems/f48f1874-bac9-4a8e-baf1-137ce0f1145c
 -- title:

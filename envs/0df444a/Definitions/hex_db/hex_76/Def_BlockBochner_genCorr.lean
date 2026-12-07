@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_db.hex_76.Def_BlockBochner_genCorr
 -- name    : BlockBochner_genCorr
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:38:42.11497+00:00
 -- url     : https://prove2.me/theorems/db7677a4-052b-4384-b5a1-f6c6cac1da21
 -- title:

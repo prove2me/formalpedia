@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_37.Thm_GlobalTheory_CoefLatIso_map_mem_nabAtr
 -- name    : GlobalTheory.CoefLatIso.map_mem_nabAtr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:24:07.174152+00:00
 -- url     : https://prove2.me/theorems/6c379196-8dd5-5a3f-9d41-7cd5227ce5c1

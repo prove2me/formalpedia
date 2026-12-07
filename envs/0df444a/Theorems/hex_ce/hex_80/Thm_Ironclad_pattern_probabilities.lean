@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ce.hex_80.Thm_Ironclad_pattern_probabilities
 -- name    : Ironclad.pattern_probabilities
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:26:27.332985+00:00
 -- url     : https://prove2.me/theorems/ce80a07b-f4f3-40b3-962a-f7c37906fd55
 -- title:

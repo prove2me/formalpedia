@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_4d.Thm_GlobalTheory_ThK_InducedCons_exists_realIdem
 -- name    : GlobalTheory.ThK.InducedCons.exists_realIdem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:55:07.961843+00:00
 -- url     : https://prove2.me/theorems/da4dfd97-db9c-5ed1-87f7-53ef1ed17ddc

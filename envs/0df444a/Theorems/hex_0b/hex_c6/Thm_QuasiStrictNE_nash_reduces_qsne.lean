@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_0b.hex_c6.Thm_QuasiStrictNE_nash_reduces_qsne
 -- name    : QuasiStrictNE.nash_reduces_qsne
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T13:10:16.696234+00:00
 -- url     : https://prove2.me/theorems/0bc6be80-3283-4653-999f-df634ffb9d93
 -- title:

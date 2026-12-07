@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_50.hex_3c.Def_BeatingGV42_Fgap
 -- name    : BeatingGV42_Fgap
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:32:23.264132+00:00
 -- url     : https://prove2.me/theorems/503c49c1-734e-4ae5-8b8d-0da876742cab
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0a.hex_75.Def_SepMeasures_Families
 -- name    : SepMeasures_Families
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:10:26.318211+00:00
 -- url     : https://prove2.me/theorems/0a755380-f8b6-46af-932e-ac48ad233efd
 -- title:

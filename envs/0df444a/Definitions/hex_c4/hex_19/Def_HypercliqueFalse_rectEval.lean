@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c4.hex_19.Def_HypercliqueFalse_rectEval
 -- name    : HypercliqueFalse_rectEval
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T17:29:59.398203+00:00
 -- url     : https://prove2.me/theorems/c4199b06-17a7-4407-92f3-a11aed09e73f
 -- title:

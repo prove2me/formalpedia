@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_df.hex_3a.Def_AutobidSPPE_Supplement_lossT
 -- name    : AutobidSPPE_Supplement_lossT
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:39:41.798298+00:00
 -- url     : https://prove2.me/theorems/df3ae93a-9984-4cee-b66d-fcb276e164aa
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_94.hex_04.Thm_ZOGlobalLB_theorem_3_3
 -- name    : ZOGlobalLB.theorem_3_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:50:15.715224+00:00
 -- url     : https://prove2.me/theorems/94042546-ae00-43af-a9e0-aa4e4e381a4c
 -- title:

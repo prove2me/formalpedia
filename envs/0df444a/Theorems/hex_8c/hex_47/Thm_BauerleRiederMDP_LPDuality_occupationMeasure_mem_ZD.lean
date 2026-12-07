@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8c.hex_47.Thm_BauerleRiederMDP_LPDuality_occupationMeasure_mem_ZD
 -- name    : BauerleRiederMDP.LPDuality.occupationMeasure_mem_ZD
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:31:06.134113+00:00
 -- url     : https://prove2.me/theorems/8c47ddc8-ec54-437c-81cd-59f3b909875a
 -- title:

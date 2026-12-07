@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ec.hex_cb.Def_MaxWeightInstab_arrivalLaw
 -- name    : MaxWeightInstab_arrivalLaw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:12:40.69856+00:00
 -- url     : https://prove2.me/theorems/eccba8f3-1b2e-4007-9b98-70324f520fb2
 -- title:

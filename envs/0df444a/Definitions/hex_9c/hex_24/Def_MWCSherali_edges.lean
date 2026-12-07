@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9c.hex_24.Def_MWCSherali_edges
 -- name    : MWCSherali_edges
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:09:54.786354+00:00
 -- url     : https://prove2.me/theorems/9c24fa8d-36e0-4154-a7e3-89dc712e10a3
 -- title:

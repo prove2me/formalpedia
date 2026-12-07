@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_0e.hex_33.Thm_BaconOQEC_card_T_S
 -- name    : BaconOQEC.card_T_S
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:25:55.116859+00:00
 -- url     : https://prove2.me/theorems/0e33c22a-957e-422d-bbf1-563f819d6ff3
 -- title:

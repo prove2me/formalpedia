@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1c.hex_8c.Thm_LinMaxLoad_Supplement_theorem_18
 -- name    : LinMaxLoad.Supplement.theorem_18
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:27:15.69921+00:00
 -- url     : https://prove2.me/theorems/1c8c619a-873a-4063-b61f-b7def19a5ff0
 -- title:

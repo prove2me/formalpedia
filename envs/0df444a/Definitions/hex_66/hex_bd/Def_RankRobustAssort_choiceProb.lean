@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_66.hex_bd.Def_RankRobustAssort_choiceProb
 -- name    : RankRobustAssort_choiceProb
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:24:48.304327+00:00
 -- url     : https://prove2.me/theorems/66bdfa3b-3f8a-4267-bc82-fb5ba2bd412f
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d5.hex_7d.Def_ValiantModel_ConceptSequence
 -- name    : ValiantModel_ConceptSequence
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:33:49.244713+00:00
 -- url     : https://prove2.me/theorems/d57d505f-2165-4791-8e79-11a7d6fdca89
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4e.hex_2a.Def_HDXConc_logMGF
 -- name    : HDXConc_logMGF
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T15:59:24.373493+00:00
 -- url     : https://prove2.me/theorems/4e2ae7c0-f10f-4ce0-8c7c-6dbd72071b3f
 -- title:

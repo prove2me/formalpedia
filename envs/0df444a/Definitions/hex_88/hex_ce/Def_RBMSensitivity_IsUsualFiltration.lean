@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_88.hex_ce.Def_RBMSensitivity_IsUsualFiltration
 -- name    : RBMSensitivity_IsUsualFiltration
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:28:22.155374+00:00
 -- url     : https://prove2.me/theorems/88cebd89-f6a8-496e-bfc0-c5a7f5760eaf
 -- title:

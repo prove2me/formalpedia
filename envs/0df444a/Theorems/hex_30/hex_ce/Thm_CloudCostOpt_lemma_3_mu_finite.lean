@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_30.hex_ce.Thm_CloudCostOpt_lemma_3_mu_finite
 -- name    : CloudCostOpt.lemma_3_mu_finite
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T12:09:09.292905+00:00
 -- url     : https://prove2.me/theorems/30ce722c-6af4-45d7-b84a-d751fee075dd
 -- title:

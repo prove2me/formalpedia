@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_79.hex_b4.Def_InvMarketMaking_LOB_J
 -- name    : InvMarketMaking_LOB_J
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:18:42.925057+00:00
 -- url     : https://prove2.me/theorems/79b48705-8212-4efa-ae82-ccf0f3ae086b
 -- title:

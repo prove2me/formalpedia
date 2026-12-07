@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_44.Thm_PositivityTheory_AdelicQuotientData_BaseRankDimension_nrm_pi
 -- name    : PositivityTheory.AdelicQuotientData.BaseRankDimension.nrm_pi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:26:14.431953+00:00
 -- url     : https://prove2.me/theorems/6744b9ba-4ac8-5954-a782-947244079fb1

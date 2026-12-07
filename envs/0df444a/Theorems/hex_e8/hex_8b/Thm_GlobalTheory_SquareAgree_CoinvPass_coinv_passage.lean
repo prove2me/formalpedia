@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_8b.Thm_GlobalTheory_SquareAgree_CoinvPass_coinv_passage
 -- name    : GlobalTheory.SquareAgree.CoinvPass.coinv_passage
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T21:08:03.597488+00:00
 -- url     : https://prove2.me/theorems/e88b94b2-8c8f-5a3d-8f26-ffbac657087c

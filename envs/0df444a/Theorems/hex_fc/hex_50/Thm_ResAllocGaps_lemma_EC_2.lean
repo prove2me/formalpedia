@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fc.hex_50.Thm_ResAllocGaps_lemma_EC_2
 -- name    : ResAllocGaps.lemma_EC_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:31:07.084198+00:00
 -- url     : https://prove2.me/theorems/fc50bf51-7bc2-4e79-a6b0-1763b3186e39
 -- title:

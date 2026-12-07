@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5c.hex_48.Def_RobustKellyTV_seqLaw
 -- name    : RobustKellyTV_seqLaw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:33:11.012726+00:00
 -- url     : https://prove2.me/theorems/5c489cc9-67f1-4636-ab75-ea5c9ec47431
 -- title:

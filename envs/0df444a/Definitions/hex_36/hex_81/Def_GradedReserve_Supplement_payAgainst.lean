@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_36.hex_81.Def_GradedReserve_Supplement_payAgainst
 -- name    : GradedReserve_Supplement_payAgainst
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:34:19.359188+00:00
 -- url     : https://prove2.me/theorems/368105aa-d8c9-40b9-8fc2-0b86f8534ee9
 -- title:

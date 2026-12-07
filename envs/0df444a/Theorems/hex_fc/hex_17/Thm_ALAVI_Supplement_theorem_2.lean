@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fc.hex_17.Thm_ALAVI_Supplement_theorem_2
 -- name    : ALAVI.Supplement.theorem_2
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-27T04:28:36.571676+00:00
 -- url     : https://prove2.me/theorems/fc1772d4-015c-5f57-a285-fd8da2320928
 -- title:

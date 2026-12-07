@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0e.hex_6e.Def_TargetedSamplers_bitonicNet
 -- name    : TargetedSamplers_bitonicNet
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T04:04:06.96763+00:00
 -- url     : https://prove2.me/theorems/0e6e4e4c-a020-4201-9acd-b05c7531b8a7
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_70.hex_0e.Def_OnlineBudgetAlloc_revenue
 -- name    : OnlineBudgetAlloc_revenue
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:30:21.293017+00:00
 -- url     : https://prove2.me/theorems/700e9804-5bee-4d34-a573-b9b36c80db67
 -- title:

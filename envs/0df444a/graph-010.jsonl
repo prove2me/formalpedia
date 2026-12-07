@@ -3570,7 +3570,7 @@
 {"parent": "Formalism.L2.Th1.A.Fgl1.coeff_Wi", "child": "Formalism_EllipticTorsion_FormalGroupPointsNoTorsion", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.Th1.A.Fgl1.coeff_Wi", "child": "Formalism_LocalToGlobal_TorsionIntegrality_WeierstrassTwoTorsion_StatementG", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.Th1.A.Fgl1.coeff_Wi", "child": "Formalism_LocalToGlobal_TorsionIntegrality_WeierstrassTwoTorsion_WeierstrassSubstitution_FormalGroupEqWSeries", "via": ["solution", "statement"]}
-{"parent": "Formalism.L2.Th1.A.Fgl1.coeff_lam", "child": "Formalism.ELL.WeierstrassChordSeries.coeff_lam", "via": ["statement"]}
+{"parent": "Formalism.L2.Th1.A.Fgl1.coeff_lam", "child": "Formalism.ELL.WeierstrassChordSeries.coeff_lam", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.Th1.A.Fgl1.coeff_lam", "child": "Formalism_EllipticTorsion_FormalGroupPointsNoTorsion", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.Th1.A.Fgl1.coeff_lam", "child": "Formalism_LocalToGlobal_TorsionIntegrality_WeierstrassTwoTorsion_StatementG", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.Th1.A.Fgl1.coeff_lam", "child": "Formalism_LocalToGlobal_TorsionIntegrality_WeierstrassTwoTorsion_WeierstrassSubstitution_FormalGroupEqWSeries", "via": ["solution", "statement"]}
@@ -16729,7 +16729,7 @@
 {"parent": "Formalism.L2.Th1.E.CompatibleChartOperations.isPt_X", "child": "Formalism_LocalToGlobal_TorsionIntegrality_TorsionTranslationPowers_NonsingularJetNorms_ConstantCoeffInVarEqZero", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.Th1.E.CompatibleChartOperations.isPt_X", "child": "Formalism_LocalToGlobal_TorsionIntegrality_TorsionTranslationPowers_StatementP", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.Th1.E.CompatibleChartOperations.isPt_X", "child": "Formalism_ThetaLogCoordinates_UniformThetaSubstitution_FrobeniusLiftNorms_CoeffSubstLgFOfDegreeOne", "via": ["solution", "statement"]}
-{"parent": "Formalism.L2.Th1.E.CompatibleChartOperations.mem_ball", "child": "Formalism.ELL.VeluIntegrality.mem_ball", "via": ["statement"]}
+{"parent": "Formalism.L2.Th1.E.CompatibleChartOperations.mem_ball", "child": "Formalism.ELL.VeluIntegrality.mem_ball", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.Th1.E.CompatibleChartOperations.mem_ball", "child": "Formalism_LocalToGlobal_TorsionIntegrality_SecondCoefficientNorms_BinomialSeriesCoefficients_ConstantCoeffVecConsPairEqZero", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.Th1.E.CompatibleChartOperations.mem_ball", "child": "Formalism_LocalToGlobal_TorsionIntegrality_TorsionTranslationPowers_NonsingularJetNorms_ConstantCoeffInVarEqZero", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.Th1.E.CompatibleChartOperations.mem_ball", "child": "Formalism_LocalToGlobal_TorsionIntegrality_TorsionTranslationPowers_StatementP", "via": ["solution", "statement"]}
@@ -17051,7 +17051,7 @@
 {"parent": "Formalism.L2.Th1.E.Ser.unitAt_pow", "child": "Formalism_LocalToGlobal_TorsionIntegrality_TorsionTranslationPowers_NonsingularJetNorms_Series", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.Th1.E.Ser.unitAt_pow", "child": "Formalism_LocalToGlobal_TorsionIntegrality_TorsionTranslationPowers_StatementU", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.Th1.E.Shape.mem_ball", "child": "Development_AutomorphicArithmetic_IntegralCasts_CapelliIdentities_SeriesSubgroup", "via": ["solution", "statement"]}
-{"parent": "Formalism.L2.Th1.E.Shape.mem_ball", "child": "Formalism.ELL.VeluIntegrality.mem_ball", "via": ["statement"]}
+{"parent": "Formalism.L2.Th1.E.Shape.mem_ball", "child": "Formalism.ELL.VeluIntegrality.mem_ball", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.Th1.E.Shape.mem_ball", "child": "Formalism_LocalToGlobal_TorsionIntegrality_TorsionTranslationPowers_NonsingularJetNorms_ConstantCoeffInvTDen", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.Th1.E.Shape.mem_ball", "child": "Formalism_LocalToGlobal_TorsionIntegrality_TorsionTranslationPowers_StatementT", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.Th1.E.Shape.mem_ball", "child": "Formalism_LocalToGlobal_TorsionIntegrality_WeierstrassTwoTorsion_TwoTorsionU", "via": ["solution", "statement"]}
@@ -28416,7 +28416,7 @@
 {"parent": "Formalism.LFunctionChainParameters.LHost.galois_map_sign", "child": "Formalism_SizeWindowBrackets_ChainSlopeWindows_GaloisMapComplexConjugation", "via": ["solution", "statement"]}
 {"parent": "Formalism.LFunctionChainParameters.LHost.galois_map_sign", "child": "Formalism_SizeWindowBrackets_ChainSlopeWindows_StronglyIrreducible", "via": ["solution", "statement"]}
 {"parent": "Formalism.LFunctionChainParameters.LHost.galois_map_sign", "child": "Formalism_SizeWindowBrackets_GaloisToProductIsIso", "via": ["solution", "statement"]}
-{"parent": "Formalism.LFunctionChainParameters.LHost.hcl_one", "child": "Formalism.FrobeniusOrbits.Inertia.hcl_one", "via": ["statement"]}
+{"parent": "Formalism.LFunctionChainParameters.LHost.hcl_one", "child": "Formalism.FrobeniusOrbits.Inertia.hcl_one", "via": ["solution", "statement"]}
 {"parent": "Formalism.LFunctionChainParameters.LHost.hcl_one", "child": "Formalism_FrobeniusOrbits_FrobeniusOrbitsProofs_CoprimeTwoPow", "via": ["solution", "statement"]}
 {"parent": "Formalism.LFunctionChainParameters.LHost.hcl_one", "child": "Formalism_FrobeniusOrbits_FrobeniusOrbitsProofs_Decomp", "via": ["solution", "statement"]}
 {"parent": "Formalism.LFunctionChainParameters.LHost.hcl_one", "child": "Formalism_FrobeniusOrbits_FrobeniusOrbitsProofs_FrobMulInertia", "via": ["solution", "statement"]}
@@ -34000,7 +34000,7 @@
 {"parent": "Formalism.MainNotions.BridgeLemVR.hcompl_le_primeCompl", "child": "Formalism_GL3MeanSquares_GenusMeanAsymptotics_UnimodularClassRepresentatives_ExistsMassConstOne", "via": ["solution", "statement"]}
 {"parent": "Formalism.MainNotions.BridgeLemVR.hcompl_le_primeCompl", "child": "Formalism_GL3MeanSquares_GenusMeanAsymptotics_UnimodularClassRepresentatives_MassLandA", "via": ["solution", "statement"]}
 {"parent": "Formalism.MainNotions.BridgeLemVR.hcompl_le_primeCompl", "child": "Formalism_SharpRestriction_CuspSpanNormBounds_BridgeLemVR", "via": ["solution", "statement"]}
-{"parent": "Formalism.MainNotions.BridgeLemVR.mem_locR_iff", "child": "Formalism.HermitianLattices.Ext.L3.WA.mem_locR_iff", "via": ["statement"]}
+{"parent": "Formalism.MainNotions.BridgeLemVR.mem_locR_iff", "child": "Formalism.HermitianLattices.Ext.L3.WA.mem_locR_iff", "via": ["solution", "statement"]}
 {"parent": "Formalism.MainNotions.BridgeLemVR.mem_locR_iff", "child": "Formalism_GL3MeanSquares_GenusMeanAsymptotics_UnimodularClassRepresentatives_ExistsMassConstOne", "via": ["solution", "statement"]}
 {"parent": "Formalism.MainNotions.BridgeLemVR.mem_locR_iff", "child": "Formalism_GL3MeanSquares_GenusMeanAsymptotics_UnimodularClassRepresentatives_MassLandA", "via": ["solution", "statement"]}
 {"parent": "Formalism.MainNotions.BridgeLemVR.mem_locR_iff", "child": "Formalism_SharpRestriction_CuspSpanNormBounds_BridgeLemVR", "via": ["solution", "statement"]}
@@ -96524,16 +96524,16 @@
 {"parent": "FournierGuillin_Conc_Setting", "child": "WassersteinLinOpt_Ball_wassersteinDist", "via": ["statement"]}
 {"parent": "FournierGuillin_Moment_Setting", "child": "WassersteinDRO_Duality_empiricalDistribution", "via": ["statement"]}
 {"parent": "FournierGuillin_Moment_Setting", "child": "WassersteinLinOpt_Ball_wassersteinDist", "via": ["statement"]}
-{"parent": "FowlerLSQC.Canonical.O2_special_orthogonal", "child": "FowlerLSQC_Canonical_magicQ", "via": ["statement"]}
-{"parent": "FowlerLSQC.Canonical.canonical_decomposition", "child": "FowlerLSQC_Canonical_InChamber", "via": ["statement"]}
-{"parent": "FowlerLSQC.Canonical.canonical_decomposition", "child": "FowlerLSQC_Canonical_IsCanonicalDecomposition", "via": ["statement"]}
-{"parent": "FowlerLSQC.Canonical.exists_real_orthogonal_diagonalization", "child": "FowlerLSQC_Canonical_magicQ", "via": ["statement"]}
+{"parent": "FowlerLSQC.Canonical.O2_special_orthogonal", "child": "FowlerLSQC_Canonical_magicQ", "via": ["solution", "statement"]}
+{"parent": "FowlerLSQC.Canonical.canonical_decomposition", "child": "FowlerLSQC_Canonical_InChamber", "via": ["solution", "statement"]}
+{"parent": "FowlerLSQC.Canonical.canonical_decomposition", "child": "FowlerLSQC_Canonical_IsCanonicalDecomposition", "via": ["solution", "statement"]}
+{"parent": "FowlerLSQC.Canonical.exists_real_orthogonal_diagonalization", "child": "FowlerLSQC_Canonical_magicQ", "via": ["solution", "statement"]}
 {"parent": "FowlerLSQC.Canonical.magic_nonlocalGate_diagonal", "child": "FowlerLSQC_Canonical_magicQ", "via": ["solution", "statement"]}
 {"parent": "FowlerLSQC.Canonical.magic_nonlocalGate_diagonal", "child": "FowlerLSQC_Canonical_nonlocalGate", "via": ["solution", "statement"]}
-{"parent": "FowlerLSQC.Canonical.nonlocalGate_local_conj", "child": "FowlerLSQC_Canonical_nonlocalGate", "via": ["statement"]}
-{"parent": "FowlerLSQC.Canonical.nonlocalGate_local_conj", "child": "FowlerLSQC_Canonical_singleQubitExp", "via": ["statement"]}
-{"parent": "FowlerLSQC.Canonical.nonlocalGate_shift_half_pi", "child": "FowlerLSQC_Canonical_nonlocalGate", "via": ["statement"]}
-{"parent": "FowlerLSQC.Canonical.so4_eq_magic_su2_tensor_su2", "child": "FowlerLSQC_Canonical_magicQ", "via": ["statement"]}
+{"parent": "FowlerLSQC.Canonical.nonlocalGate_local_conj", "child": "FowlerLSQC_Canonical_nonlocalGate", "via": ["solution", "statement"]}
+{"parent": "FowlerLSQC.Canonical.nonlocalGate_local_conj", "child": "FowlerLSQC_Canonical_singleQubitExp", "via": ["solution", "statement"]}
+{"parent": "FowlerLSQC.Canonical.nonlocalGate_shift_half_pi", "child": "FowlerLSQC_Canonical_nonlocalGate", "via": ["solution", "statement"]}
+{"parent": "FowlerLSQC.Canonical.so4_eq_magic_su2_tensor_su2", "child": "FowlerLSQC_Canonical_magicQ", "via": ["solution", "statement"]}
 {"parent": "FowlerLSQC.GateDistance.gateDist_phase_invariant", "child": "FowlerLSQC_GateDistance_gateDist", "via": ["solution", "statement"]}
 {"parent": "FowlerLSQC.GateDistance.gateDist_phase_invariant", "child": "FowlerLSQC_GateDistance_phaseShift", "via": ["solution", "statement"]}
 {"parent": "FowlerLSQC.GateDistance.gateDist_triangle", "child": "FowlerLSQC_GateDistance_gateDist", "via": ["solution", "statement"]}
@@ -98129,7 +98129,7 @@
 {"parent": "FreeCode.dropWhile_header", "child": "FreeCode_Code", "via": ["solution", "statement"]}
 {"parent": "FreeCode.dropWhile_header", "child": "FreeCode_Defs", "via": ["solution", "statement"]}
 {"parent": "FreeCode.dropWhile_header", "child": "FreeCode_Reader", "via": ["solution", "statement"]}
-{"parent": "FreeCode.dropWhile_header", "child": "Groundwork.Decode.dropWhile_header", "via": ["statement"]}
+{"parent": "FreeCode.dropWhile_header", "child": "Groundwork.Decode.dropWhile_header", "via": ["solution", "statement"]}
 {"parent": "FreeCode.dropWhile_header", "child": "Groundwork.Host.upd_none", "via": ["solution"]}
 {"parent": "FreeCode.dropWhile_header", "child": "Groundwork.Host.withIO_none", "via": ["solution"]}
 {"parent": "FreeCode.dropWhile_header", "child": "Groundwork.Host.withIO_some", "via": ["solution"]}
@@ -99342,7 +99342,7 @@
 {"parent": "FreeCode.takeWhile_header", "child": "FreeCode_Code", "via": ["solution", "statement"]}
 {"parent": "FreeCode.takeWhile_header", "child": "FreeCode_Defs", "via": ["solution", "statement"]}
 {"parent": "FreeCode.takeWhile_header", "child": "FreeCode_Reader", "via": ["solution", "statement"]}
-{"parent": "FreeCode.takeWhile_header", "child": "Groundwork.Decode.takeWhile_header", "via": ["statement"]}
+{"parent": "FreeCode.takeWhile_header", "child": "Groundwork.Decode.takeWhile_header", "via": ["solution", "statement"]}
 {"parent": "FreeCode.takeWhile_header", "child": "Groundwork.Host.upd_none", "via": ["solution"]}
 {"parent": "FreeCode.takeWhile_header", "child": "Groundwork.Host.withIO_none", "via": ["solution"]}
 {"parent": "FreeCode.takeWhile_header", "child": "Groundwork.Host.withIO_some", "via": ["solution"]}
@@ -99527,16 +99527,16 @@
 {"parent": "FreeGroupFactorProof31", "child": "FreeGroupFactorProof30", "via": ["statement"]}
 {"parent": "FreeGroupFactorProof32", "child": "FreeGroupFactorProof31", "via": ["statement"]}
 {"parent": "FreeGroupFactorProof33", "child": "FreeGroupFactorProof32", "via": ["statement"]}
-{"parent": "FreeOrderEPTAS.Supplement.claim_6_2", "child": "FreeOrderEPTAS_OPT", "via": ["statement"]}
-{"parent": "FreeOrderEPTAS.Supplement.claim_6_2", "child": "FreeOrderEPTAS_Supplement_Ylaw", "via": ["statement"]}
-{"parent": "FreeOrderEPTAS.Supplement.claim_6_2", "child": "FreeOrderEPTAS_Supplement_pandoraOPT", "via": ["statement"]}
-{"parent": "FreeOrderEPTAS.Supplement.claim_6_3", "child": "FreeOrderEPTAS_Supplement_convert", "via": ["statement"]}
-{"parent": "FreeOrderEPTAS.Supplement.claim_6_3", "child": "FreeOrderEPTAS_V", "via": ["statement"]}
+{"parent": "FreeOrderEPTAS.Supplement.claim_6_2", "child": "FreeOrderEPTAS_OPT", "via": ["solution", "statement"]}
+{"parent": "FreeOrderEPTAS.Supplement.claim_6_2", "child": "FreeOrderEPTAS_Supplement_Ylaw", "via": ["solution", "statement"]}
+{"parent": "FreeOrderEPTAS.Supplement.claim_6_2", "child": "FreeOrderEPTAS_Supplement_pandoraOPT", "via": ["solution", "statement"]}
+{"parent": "FreeOrderEPTAS.Supplement.claim_6_3", "child": "FreeOrderEPTAS_Supplement_convert", "via": ["solution", "statement"]}
+{"parent": "FreeOrderEPTAS.Supplement.claim_6_3", "child": "FreeOrderEPTAS_V", "via": ["solution", "statement"]}
 {"parent": "FreeOrderEPTAS.Supplement.theorem_1_4", "child": "FreeOrderEPTAS_Supplement_pandoraEPTAS", "via": ["statement"]}
 {"parent": "FreeOrderEPTAS.Supplement.theorem_1_4", "child": "FreeOrderEPTAS_orc", "via": ["statement"]}
-{"parent": "FreeOrderEPTAS.Supplement.theorem_6_1", "child": "FreeOrderEPTAS_OPT", "via": ["statement"]}
-{"parent": "FreeOrderEPTAS.Supplement.theorem_6_1", "child": "FreeOrderEPTAS_Supplement_pandoraReduce", "via": ["statement"]}
-{"parent": "FreeOrderEPTAS.Supplement.theorem_6_1", "child": "FreeOrderEPTAS_orc", "via": ["statement"]}
+{"parent": "FreeOrderEPTAS.Supplement.theorem_6_1", "child": "FreeOrderEPTAS_OPT", "via": ["solution", "statement"]}
+{"parent": "FreeOrderEPTAS.Supplement.theorem_6_1", "child": "FreeOrderEPTAS_Supplement_pandoraReduce", "via": ["solution", "statement"]}
+{"parent": "FreeOrderEPTAS.Supplement.theorem_6_1", "child": "FreeOrderEPTAS_orc", "via": ["solution", "statement"]}
 {"parent": "FreeOrderEPTAS.bucket_facts", "child": "FreeOrderEPTAS_bucket", "via": ["solution", "statement"]}
 {"parent": "FreeOrderEPTAS.claim_2_4", "child": "FreeOrderEPTAS_IsDependentRounding", "via": ["solution", "statement"]}
 {"parent": "FreeOrderEPTAS.claim_2_4", "child": "FreeOrderEPTAS_mkLP", "via": ["solution", "statement"]}

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_29.hex_c9.Thm_DynStrings_lemma_5_3_witness_fragments
 -- name    : DynStrings.lemma_5_3_witness_fragments
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:55:39.091224+00:00
 -- url     : https://prove2.me/theorems/29c94c09-1ff4-48eb-b49e-597408b4eab5
 -- title:

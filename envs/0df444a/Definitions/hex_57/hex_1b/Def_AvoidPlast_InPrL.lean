@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_57.hex_1b.Def_AvoidPlast_InPrL
 -- name    : AvoidPlast_InPrL
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:47:24.65159+00:00
 -- url     : https://prove2.me/theorems/571b63fb-d365-4c4c-93c7-aa8f22df2254
 -- title:

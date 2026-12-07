@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c2.hex_a3.Def_PrideGuilt_unitProfit
 -- name    : PrideGuilt_unitProfit
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:57:41.75398+00:00
 -- url     : https://prove2.me/theorems/c2a34ddb-8c87-4240-b615-f26b37781bed
 -- title:

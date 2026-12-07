@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9b.hex_28.Thm_ColumnRandLP_lemma_EC_2
 -- name    : ColumnRandLP.lemma_EC_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:23:59.960358+00:00
 -- url     : https://prove2.me/theorems/9b282f8b-59d7-434c-9c0b-aef7b96ab3a0
 -- title:

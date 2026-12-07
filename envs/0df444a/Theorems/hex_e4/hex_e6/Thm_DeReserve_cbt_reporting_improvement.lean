@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e4.hex_e6.Thm_DeReserve_cbt_reporting_improvement
 -- name    : DeReserve.cbt_reporting_improvement
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T20:22:53.445991+00:00
 -- url     : https://prove2.me/theorems/e4e6cde9-1373-48ee-9b56-f526e6cb2619
 -- title:

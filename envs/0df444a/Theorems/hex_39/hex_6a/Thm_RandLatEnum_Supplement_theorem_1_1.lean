@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_39.hex_6a.Thm_RandLatEnum_Supplement_theorem_1_1
 -- name    : RandLatEnum.Supplement.theorem_1_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:02:15.423212+00:00
 -- url     : https://prove2.me/theorems/396a0d86-4cbb-4f94-a818-19b5b09e85f8
 -- title:

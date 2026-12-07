@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_9d.Thm_GlobalTheory_RowTransport_exists_lie
 -- name    : GlobalTheory.RowTransport.exists_lie
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:00:27.565464+00:00
 -- url     : https://prove2.me/theorems/839dcb06-c33b-5c8e-82c4-361f30db1a7b

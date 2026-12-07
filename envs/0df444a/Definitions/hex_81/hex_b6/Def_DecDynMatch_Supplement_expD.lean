@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_81.hex_b6.Def_DecDynMatch_Supplement_expD
 -- name    : DecDynMatch_Supplement_expD
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:24:18.963239+00:00
 -- url     : https://prove2.me/theorems/81b628cd-9f08-4ece-9037-441cb3c1e6bc
 -- title:

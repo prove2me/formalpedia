@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a2.hex_d1.Def_ParamSDPTraj_RightContLossOfUniqueness
 -- name    : ParamSDPTraj_RightContLossOfUniqueness
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:15:18.305227+00:00
 -- url     : https://prove2.me/theorems/a2d1060a-cb7e-41bc-8960-a933ee9008db
 -- title:

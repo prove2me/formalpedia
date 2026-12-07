@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f3.hex_f8.Def_AgnosticTNS_decodeTTN
 -- name    : AgnosticTNS_decodeTTN
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T16:35:54.286011+00:00
 -- url     : https://prove2.me/theorems/f3f80935-19c1-4ea9-a7c0-2097e2d8faaf
 -- title:

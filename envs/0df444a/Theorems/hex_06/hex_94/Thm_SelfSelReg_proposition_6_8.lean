@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_06.hex_94.Thm_SelfSelReg_proposition_6_8
 -- name    : SelfSelReg.proposition_6_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:47:43.674739+00:00
 -- url     : https://prove2.me/theorems/069400f5-793d-4927-9566-8b7ae2a401a3
 -- title:

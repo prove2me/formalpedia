@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fb.hex_c3.Thm_OptGaussTomo_Supplement_theorem_E_1
 -- name    : OptGaussTomo.Supplement.theorem_E_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:46:40.41221+00:00
 -- url     : https://prove2.me/theorems/fbc3d044-d6e2-4df5-a49f-c585cba04653
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_77.Thm_GlobalTheory_SplitDetChr_alpha_det_eq_one
 -- name    : GlobalTheory.SplitDetChr.alpha_det_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:06:29.061649+00:00
 -- url     : https://prove2.me/theorems/c6774d05-e61d-5009-a842-90bb75a80c8e

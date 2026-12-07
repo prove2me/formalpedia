@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5a.hex_17.Def_QiOPoQ_Supplement_IsRowsCols
 -- name    : QiOPoQ_Supplement_IsRowsCols
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:50:09.443867+00:00
 -- url     : https://prove2.me/theorems/5a171615-18f3-4d10-b9c2-e169dfafe556
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_dc.hex_e7.Def_RobustBoolPCSP_Supplement_Lambda
 -- name    : RobustBoolPCSP_Supplement_Lambda
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:23:11.435196+00:00
 -- url     : https://prove2.me/theorems/dce7b00f-6412-41ce-8178-e4af91c41e27
 -- title:

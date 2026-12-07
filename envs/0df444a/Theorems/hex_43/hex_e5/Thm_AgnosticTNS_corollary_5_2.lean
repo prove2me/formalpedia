@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_43.hex_e5.Thm_AgnosticTNS_corollary_5_2
 -- name    : AgnosticTNS.corollary_5_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T16:40:44.86986+00:00
 -- url     : https://prove2.me/theorems/43e5a0a7-3e76-40f9-9ba9-c3212196164b
 -- title:

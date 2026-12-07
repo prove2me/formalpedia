@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fb.hex_0c.Def_RGGDetect_Zsup
 -- name    : RGGDetect_Zsup
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:39:59.222352+00:00
 -- url     : https://prove2.me/theorems/fb0c5ee0-cc00-4945-b1bd-178c292bb97e
 -- title:

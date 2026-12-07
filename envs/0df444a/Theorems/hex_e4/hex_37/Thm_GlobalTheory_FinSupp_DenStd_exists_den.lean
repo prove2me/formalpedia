@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_37.Thm_GlobalTheory_FinSupp_DenStd_exists_den
 -- name    : GlobalTheory.FinSupp.DenStd.exists_den
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:10:18.203892+00:00
 -- url     : https://prove2.me/theorems/e43775be-228b-53dc-a7ce-fc909212e46c

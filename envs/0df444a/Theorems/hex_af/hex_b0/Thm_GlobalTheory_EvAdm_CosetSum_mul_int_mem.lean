@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_b0.Thm_GlobalTheory_EvAdm_CosetSum_mul_int_mem
 -- name    : GlobalTheory.EvAdm.CosetSum.mul_int_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:32:44.647033+00:00
 -- url     : https://prove2.me/theorems/afb0a86c-c0f5-5a9b-9121-83e7cab90b4d

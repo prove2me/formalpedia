@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8b.hex_fd.Def_QStateSearch_IsMeasurableProverFamily
 -- name    : QStateSearch_IsMeasurableProverFamily
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:16:20.511179+00:00
 -- url     : https://prove2.me/theorems/8bfd16f2-2d91-4993-bab1-7a8ebf270c80
 -- title:

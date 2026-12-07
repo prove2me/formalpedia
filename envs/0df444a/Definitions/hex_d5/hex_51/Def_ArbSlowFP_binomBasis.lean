@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d5.hex_51.Def_ArbSlowFP_binomBasis
 -- name    : ArbSlowFP_binomBasis
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:45:51.974432+00:00
 -- url     : https://prove2.me/theorems/d551e600-5a1d-4a37-8e92-9fdfb779fc5d
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ad.hex_00.Def_SeededShannon_Supplement_HasPermLinear
 -- name    : SeededShannon_Supplement_HasPermLinear
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:39:35.181624+00:00
 -- url     : https://prove2.me/theorems/ad00a9d5-7900-481f-9044-99312f76b9ea
 -- title:

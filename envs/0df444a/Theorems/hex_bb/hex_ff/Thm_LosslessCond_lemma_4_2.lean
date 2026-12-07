@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_bb.hex_ff.Thm_LosslessCond_lemma_4_2
 -- name    : LosslessCond.lemma_4_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:33:45.192892+00:00
 -- url     : https://prove2.me/theorems/bbff2925-a098-4ed8-991d-57f6d88e2cc2
 -- title:

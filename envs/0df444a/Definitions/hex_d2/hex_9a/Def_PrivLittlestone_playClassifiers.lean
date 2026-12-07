@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d2.hex_9a.Def_PrivLittlestone_playClassifiers
 -- name    : PrivLittlestone_playClassifiers
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:24:47.12374+00:00
 -- url     : https://prove2.me/theorems/d29a973b-64ca-400a-9ed7-d6bf2e6c84ab
 -- title:

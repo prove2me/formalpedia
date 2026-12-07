@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_44.hex_48.Def_GreedNorm_POS
 -- name    : GreedNorm_POS
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T21:43:45.946768+00:00
 -- url     : https://prove2.me/theorems/4448aba4-16e7-4fac-8e47-b25cb13b701d
 -- title:

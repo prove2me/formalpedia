@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f7.hex_62.Def_ArgmaxDeFinetti_Supplement_sepT
 -- name    : ArgmaxDeFinetti_Supplement_sepT
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:39:22.446104+00:00
 -- url     : https://prove2.me/theorems/f76227e4-9726-41e7-845b-8d64cee140ce
 -- title:

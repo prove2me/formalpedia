@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3b.hex_ef.Def_CatalystQLB_Query_firstQueryProj
 -- name    : CatalystQLB_Query_firstQueryProj
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T20:21:47.854322+00:00
 -- url     : https://prove2.me/theorems/3beff213-ac9f-40ea-80ba-d0f3ccc6331d
 -- title:

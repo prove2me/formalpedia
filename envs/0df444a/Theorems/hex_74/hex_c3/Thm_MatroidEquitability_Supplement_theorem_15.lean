@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_74.hex_c3.Thm_MatroidEquitability_Supplement_theorem_15
 -- name    : MatroidEquitability.Supplement.theorem_15
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:26:29.024957+00:00
 -- url     : https://prove2.me/theorems/74c323cd-2456-4a33-a855-a9cc8eb17c6d
 -- title:

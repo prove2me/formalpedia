@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a9.hex_1e.Thm_MissionAbort_eq_3_weakConvergence
 -- name    : MissionAbort.eq_3_weakConvergence
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:49:25.21199+00:00
 -- url     : https://prove2.me/theorems/a91eae0c-5dba-451d-a2dc-1f0befc48aaa
 -- title:

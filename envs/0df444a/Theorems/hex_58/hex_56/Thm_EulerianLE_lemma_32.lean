@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_58.hex_56.Thm_EulerianLE_lemma_32
 -- name    : EulerianLE.lemma_32
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:58:53.792586+00:00
 -- url     : https://prove2.me/theorems/5856e519-936f-4ceb-924d-08b6e5d7b941
 -- title:

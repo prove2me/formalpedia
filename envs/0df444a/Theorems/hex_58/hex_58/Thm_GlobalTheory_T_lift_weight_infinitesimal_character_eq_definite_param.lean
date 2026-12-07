@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_58.Thm_GlobalTheory_T_lift_weight_infinitesimal_character_eq_definite_param
 -- name    : GlobalTheory.T.lift_weight_infinitesimal_character_eq_definite_param
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:08:24.487037+00:00
 -- url     : https://prove2.me/theorems/58587eeb-88d5-5326-b7f0-0a647bcd7e93

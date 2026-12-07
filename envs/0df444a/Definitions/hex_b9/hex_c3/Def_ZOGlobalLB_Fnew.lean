@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b9.hex_c3.Def_ZOGlobalLB_Fnew
 -- name    : ZOGlobalLB_Fnew
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:47:17.070816+00:00
 -- url     : https://prove2.me/theorems/b9c312d7-0cb4-400a-ad68-a1402297fc0d
 -- title:

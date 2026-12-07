@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_53.hex_b7.Def_TriFormQ_fiberSub
 -- name    : TriFormQ_fiberSub
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T21:46:46.085669+00:00
 -- url     : https://prove2.me/theorems/53b7e013-0092-4fbf-bcb4-4d698bbd6ad4
 -- title:

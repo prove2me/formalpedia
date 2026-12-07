@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_cb.Thm_GlobalTheory_T_symplectic_pair_rank_one_trace
 -- name    : GlobalTheory.T.symplectic_pair_rank_one_trace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:10:34.942825+00:00
 -- url     : https://prove2.me/theorems/90cba915-0109-55da-9573-f751db28ece5

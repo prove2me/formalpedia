@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_82.hex_d8.Def_NeebLieExt_InZ2Center
 -- name    : NeebLieExt_InZ2Center
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:18:09.314403+00:00
 -- url     : https://prove2.me/theorems/82d87fe0-cafc-44b4-8579-e2da68496bb2
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c9.hex_d1.Def_LinfContractionFP_bands
 -- name    : LinfContractionFP_bands
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:12:07.72305+00:00
 -- url     : https://prove2.me/theorems/c9d12671-5ba3-463c-9f64-b738ec506816
 -- title:

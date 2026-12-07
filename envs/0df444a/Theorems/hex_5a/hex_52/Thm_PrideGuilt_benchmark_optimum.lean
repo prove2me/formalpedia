@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5a.hex_52.Thm_PrideGuilt_benchmark_optimum
 -- name    : PrideGuilt.benchmark_optimum
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:57:44.531686+00:00
 -- url     : https://prove2.me/theorems/5a525873-6802-4c8f-b528-dede5a6d836e
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_38.hex_19.Thm_EntangledPIR_proposition_5_5
 -- name    : EntangledPIR.proposition_5_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:14:24.796808+00:00
 -- url     : https://prove2.me/theorems/3819d009-73b5-4646-8cd3-703ec6f9d70e
 -- title:

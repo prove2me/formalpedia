@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6d.hex_98.Thm_DistortedCondExp_uniqueness_one_step
 -- name    : DistortedCondExp.uniqueness_one_step
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:59:52.558056+00:00
 -- url     : https://prove2.me/theorems/6d985d53-dccc-4612-a7ab-b9ca9e08e5c1
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b6.hex_cd.Thm_DarkKnights_eq_15
 -- name    : DarkKnights.eq_15
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:42:49.818998+00:00
 -- url     : https://prove2.me/theorems/b6cd93a1-9df1-445f-a87b-c4a95e58a286
 -- title:

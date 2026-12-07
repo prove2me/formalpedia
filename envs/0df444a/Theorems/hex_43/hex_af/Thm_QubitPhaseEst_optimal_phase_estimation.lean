@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_43.hex_af.Thm_QubitPhaseEst_optimal_phase_estimation
 -- name    : QubitPhaseEst.optimal_phase_estimation
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:21:31.367625+00:00
 -- url     : https://prove2.me/theorems/43af0a35-b584-4741-b664-2cbcdc700dd1
 -- title:

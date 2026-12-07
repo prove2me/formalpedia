@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_e9.Thm_GlobalTheory_T_levi_normalizes_unipotent
 -- name    : GlobalTheory.T.levi_normalizes_unipotent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:06:50.474917+00:00
 -- url     : https://prove2.me/theorems/5ce9ded3-f369-5368-875e-5c399a242bf8

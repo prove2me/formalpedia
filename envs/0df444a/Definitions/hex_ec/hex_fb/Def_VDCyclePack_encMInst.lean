@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ec.hex_fb.Def_VDCyclePack_encMInst
 -- name    : VDCyclePack_encMInst
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T13:09:31.045203+00:00
 -- url     : https://prove2.me/theorems/ecfb2cde-c508-4664-8cff-1a9529306a97
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fb.hex_6b.Thm_TwoConnSS_theorem_8_29
 -- name    : TwoConnSS.theorem_8_29
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:50:30.261899+00:00
 -- url     : https://prove2.me/theorems/fb6b6f33-c934-4175-bb65-49a449202d40
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_d4.Thm_GlobalTheory_AdmOfHom_isAdmissible_finRep
 -- name    : GlobalTheory.AdmOfHom.isAdmissible_finRep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:45:40.729048+00:00
 -- url     : https://prove2.me/theorems/10d4b855-9cd7-5e20-9f3f-833e2c4d4894

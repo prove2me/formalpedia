@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_6f.Thm_GlobalTheory_SeriesTie_isScale_iff
 -- name    : GlobalTheory.SeriesTie.isScale_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:41:44.075476+00:00
 -- url     : https://prove2.me/theorems/f06fdc8c-48c1-5143-a2eb-eb1382567f89

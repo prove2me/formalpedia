@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ae.hex_5e.Def_LowErrExt_IsTwoSourceExtList
 -- name    : LowErrExt_IsTwoSourceExtList
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:54:50.026208+00:00
 -- url     : https://prove2.me/theorems/ae5e1611-26bc-4b7e-a0ea-83267a38f81d
 -- title:

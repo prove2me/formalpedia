@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_75.Thm_GlobalTheory_ThetaDecay_arch_bound_functional
 -- name    : GlobalTheory.ThetaDecay.arch_bound_functional
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:23:42.78414+00:00
 -- url     : https://prove2.me/theorems/d975759d-0334-563d-8abc-a18269975656

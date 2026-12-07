@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_57.Thm_GlobalTheory_T_card_torsion_torusExtension_abelianVariety_le
 -- name    : GlobalTheory.T.card_torsion_torusExtension_abelianVariety_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:05:19.862417+00:00
 -- url     : https://prove2.me/theorems/8857d136-b568-52a7-abb2-023b8ab5e03a

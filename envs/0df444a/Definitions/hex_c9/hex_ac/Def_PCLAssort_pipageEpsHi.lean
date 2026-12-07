@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c9.hex_ac.Def_PCLAssort_pipageEpsHi
 -- name    : PCLAssort_pipageEpsHi
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:17:23.069145+00:00
 -- url     : https://prove2.me/theorems/c9ac58b8-9800-4bc9-b8e4-06c14b05c359
 -- title:

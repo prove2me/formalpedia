@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_12.hex_ea.Def_DeltaSLearning_regret
 -- name    : DeltaSLearning_regret
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:10:17.487549+00:00
 -- url     : https://prove2.me/theorems/12ea43f6-5c4b-4f29-bb4a-e8bf1b5d072a
 -- title:

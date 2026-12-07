@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_51.hex_f8.Def_DecrNbhdCover_NeighborhoodCover
 -- name    : DecrNbhdCover_NeighborhoodCover
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:03:10.782199+00:00
 -- url     : https://prove2.me/theorems/51f843dc-50af-4f19-93d6-c7e7b7e93abf
 -- title:

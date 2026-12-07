@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_61.hex_08.Def_CombOpt_TJoin_Graph_IsPerfectMatching
 -- name    : CombOpt_TJoin_Graph_IsPerfectMatching
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:04:24.930984+00:00
 -- url     : https://prove2.me/theorems/61087784-56b4-4549-9387-085107b6f249
 -- title:

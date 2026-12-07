@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_19.hex_d5.Def_AdaDiscRL_adaMB
 -- name    : AdaDiscRL_adaMB
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:29:20.264893+00:00
 -- url     : https://prove2.me/theorems/19d515a6-6ba9-465d-9d8e-cf5e5f63e39a
 -- title:

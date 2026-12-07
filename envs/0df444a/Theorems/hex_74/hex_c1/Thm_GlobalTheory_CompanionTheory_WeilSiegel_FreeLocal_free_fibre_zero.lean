@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_c1.Thm_GlobalTheory_CompanionTheory_WeilSiegel_FreeLocal_free_fibre_zero
 -- name    : GlobalTheory.CompanionTheory.WeilSiegel.FreeLocal.free_fibre_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:04:25.80345+00:00
 -- url     : https://prove2.me/theorems/74c15303-bcb0-5b8a-96ff-a076b958c111

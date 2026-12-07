@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a2.hex_be.Def_DepthOneQExp_zMat
 -- name    : DepthOneQExp_zMat
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T02:45:29.881417+00:00
 -- url     : https://prove2.me/theorems/a2be2f6f-d325-4508-94ed-ae56437f2607
 -- title:

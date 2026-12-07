@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c5.hex_30.Thm_SurrogateOps_theorem_6
 -- name    : SurrogateOps.theorem_6
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:51:03.213836+00:00
 -- url     : https://prove2.me/theorems/c5303a5f-17a7-4ff7-887b-1cffce9e5544
 -- title:

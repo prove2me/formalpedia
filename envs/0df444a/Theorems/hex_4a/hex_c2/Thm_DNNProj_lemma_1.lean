@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4a.hex_c2.Thm_DNNProj_lemma_1
 -- name    : DNNProj.lemma_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:16:23.551624+00:00
 -- url     : https://prove2.me/theorems/4ac2783d-09c1-4fa5-bd9e-9a1d1ddded45
 -- title:

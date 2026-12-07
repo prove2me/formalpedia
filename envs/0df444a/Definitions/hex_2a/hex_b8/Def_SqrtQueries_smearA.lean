@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2a.hex_b8.Def_SqrtQueries_smearA
 -- name    : SqrtQueries_smearA
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T13:29:35.021762+00:00
 -- url     : https://prove2.me/theorems/2ab8a777-af1a-40ed-8738-3210fbb90761
 -- title:

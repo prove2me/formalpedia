@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_33.hex_1f.Def_DSICCompComp_Supplement_IsAdmissibleBIC
 -- name    : DSICCompComp_Supplement_IsAdmissibleBIC
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T14:21:55.539207+00:00
 -- url     : https://prove2.me/theorems/331fbb25-887b-48cc-8ba6-dab8d796fe3b
 -- title:

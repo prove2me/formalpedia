@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_85.hex_e8.Def_UnitaryQIPPSPACE_predPhaseState
 -- name    : UnitaryQIPPSPACE_predPhaseState
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:30:39.253412+00:00
 -- url     : https://prove2.me/theorems/85e828f7-badf-4bab-a66f-dccd9fc74728
 -- title:

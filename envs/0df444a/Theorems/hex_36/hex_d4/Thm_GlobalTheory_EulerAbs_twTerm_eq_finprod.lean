@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_d4.Thm_GlobalTheory_EulerAbs_twTerm_eq_finprod
 -- name    : GlobalTheory.EulerAbs.twTerm_eq_finprod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:31:01.640348+00:00
 -- url     : https://prove2.me/theorems/36d47fda-d0d8-55f3-bdda-71077a8ec620

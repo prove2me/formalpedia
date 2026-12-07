@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_40.hex_ac.Thm_BinaryQueryLB_lemma_3_2
 -- name    : BinaryQueryLB.lemma_3_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:50:16.705142+00:00
 -- url     : https://prove2.me/theorems/40ac2111-b71a-42ac-8d76-df0fcac441c0
 -- title:

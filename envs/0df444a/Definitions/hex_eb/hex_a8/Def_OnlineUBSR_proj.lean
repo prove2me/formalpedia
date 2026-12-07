@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_eb.hex_a8.Def_OnlineUBSR_proj
 -- name    : OnlineUBSR_proj
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:18:14.277582+00:00
 -- url     : https://prove2.me/theorems/eba88baa-b2d6-4dd1-89cf-8868d467e894
 -- title:

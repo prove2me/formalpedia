@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7c.hex_96.Def_PctDistortion_compositeRanking
 -- name    : PctDistortion_compositeRanking
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:40:54.902931+00:00
 -- url     : https://prove2.me/theorems/7c96c55d-2ea5-4357-b731-99bbb843e752
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_dd.hex_d0.Def_BauerleRiederMDP_ConvexModels_SupermodularOnVia
 -- name    : BauerleRiederMDP_ConvexModels_SupermodularOnVia
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:22:49.087701+00:00
 -- url     : https://prove2.me/theorems/ddd01a7b-c61a-4a13-b88b-b5c9eae4346c
 -- title:

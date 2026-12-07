@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bd.hex_d4.Def_LiftSAParity_CNF
 -- name    : LiftSAParity_CNF
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T13:06:29.32519+00:00
 -- url     : https://prove2.me/theorems/bdd4ba71-f554-4bab-869d-9ccbcd852aca
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_16.hex_ed.Thm_CopylessCRA_lemma_5
 -- name    : CopylessCRA.lemma_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:47:50.587813+00:00
 -- url     : https://prove2.me/theorems/16edbac1-b25b-4a28-bfb8-fcdb33ebdf65
 -- title:

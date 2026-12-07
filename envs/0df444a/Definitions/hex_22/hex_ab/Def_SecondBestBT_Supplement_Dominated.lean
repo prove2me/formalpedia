@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_22.hex_ab.Def_SecondBestBT_Supplement_Dominated
 -- name    : SecondBestBT_Supplement_Dominated
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:34:45.524197+00:00
 -- url     : https://prove2.me/theorems/22ab8c68-c65b-496b-91a7-0829d28f6090
 -- title:

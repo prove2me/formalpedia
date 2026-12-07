@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_39.hex_fc.Def_DynChoiceJEO_epsCirc
 -- name    : DynChoiceJEO_epsCirc
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:39:06.51106+00:00
 -- url     : https://prove2.me/theorems/39fcd5fc-b96f-438b-ba2f-8f63039b29cc
 -- title:

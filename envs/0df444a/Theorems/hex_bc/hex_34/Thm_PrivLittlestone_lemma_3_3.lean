@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_bc.hex_34.Thm_PrivLittlestone_lemma_3_3
 -- name    : PrivLittlestone.lemma_3_3
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:38:03.57081+00:00
 -- url     : https://prove2.me/theorems/bc34b2bc-a901-45e5-8325-00682280c040
 -- title:

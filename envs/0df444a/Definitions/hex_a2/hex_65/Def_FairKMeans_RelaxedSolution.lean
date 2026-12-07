@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a2.hex_65.Def_FairKMeans_RelaxedSolution
 -- name    : FairKMeans_RelaxedSolution
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:31:11.802057+00:00
 -- url     : https://prove2.me/theorems/a2659b5f-603b-42f7-af74-f26fd539436b
 -- title:

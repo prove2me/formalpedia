@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_62.Thm_PositivityTheory_ThKW_LatA_sum_unitary
 -- name    : PositivityTheory.ThKW.LatA.sum_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:47:13.641478+00:00
 -- url     : https://prove2.me/theorems/de62e989-a311-5f34-9661-4bf71cd1331c

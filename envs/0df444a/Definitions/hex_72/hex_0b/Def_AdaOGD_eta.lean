@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_72.hex_0b.Def_AdaOGD_eta
 -- name    : AdaOGD_eta
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:19:18.061608+00:00
 -- url     : https://prove2.me/theorems/720b46cc-a816-4c43-a29e-942f3a39b6e2
 -- title:

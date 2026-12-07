@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_56.Thm_UpperTheory_V_Af_CuspFin_skewCurve
 -- name    : UpperTheory.V.Af.CuspFin.skewCurve
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:35:16.649152+00:00
 -- url     : https://prove2.me/theorems/595674e1-220e-5605-9cab-fcaf54fb71f9

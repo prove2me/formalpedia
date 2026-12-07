@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bd.hex_a7.Def_ParamSDPTraj_Assumption31
 -- name    : ParamSDPTraj_Assumption31
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:15:41.710848+00:00
 -- url     : https://prove2.me/theorems/bda74159-66a3-45d2-a5c4-657f7f20de05
 -- title:

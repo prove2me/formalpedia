@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_b7.Thm_GlobalTheory_ArchTransportDir_archDir_transport
 -- name    : GlobalTheory.ArchTransportDir.archDir_transport
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T23:00:00.143219+00:00
 -- url     : https://prove2.me/theorems/82b7768e-1ad1-5fa5-9f07-d584c130e7d1

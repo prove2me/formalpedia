@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_18.Thm_GlobalTheory_SeeConjRead_over_g
 -- name    : GlobalTheory.SeeConjRead.over_g
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:57:35.685871+00:00
 -- url     : https://prove2.me/theorems/d51847f2-274d-5931-9fe0-7366285cd3a3

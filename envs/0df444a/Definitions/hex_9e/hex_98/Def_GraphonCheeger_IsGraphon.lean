@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9e.hex_98.Def_GraphonCheeger_IsGraphon
 -- name    : GraphonCheeger_IsGraphon
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T04:39:23.201723+00:00
 -- url     : https://prove2.me/theorems/9e98e20e-6b4d-4910-89dd-414b9c5d1184
 -- title:

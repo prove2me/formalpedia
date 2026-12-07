@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_66.hex_15.Thm_StochCoordProx_display_24_aligned_min_bound
 -- name    : StochCoordProx.display_24_aligned_min_bound
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:35:05.432553+00:00
 -- url     : https://prove2.me/theorems/6615b946-ad6a-49ea-ab24-1b9ffb47e57e
 -- title:

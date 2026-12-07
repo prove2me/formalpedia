@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e4.hex_52.Def_ProxGapTight_J32
 -- name    : ProxGapTight_J32
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:44:33.600536+00:00
 -- url     : https://prove2.me/theorems/e452e87c-cd5c-47ee-9d31-40f27e580528
 -- title:

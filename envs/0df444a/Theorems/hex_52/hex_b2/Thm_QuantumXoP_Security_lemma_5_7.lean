@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_b2.Thm_QuantumXoP_Security_lemma_5_7
 -- name    : QuantumXoP.Security.lemma_5_7
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-10T21:05:36.922752+00:00
 -- url     : https://prove2.me/theorems/52b2fe8d-3dda-40e9-a4f7-217fcfef2a6b

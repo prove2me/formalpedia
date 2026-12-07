@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_99.hex_22.Thm_ResolvingPricing_eq_13
 -- name    : ResolvingPricing.eq_13
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:25:42.66921+00:00
 -- url     : https://prove2.me/theorems/9922f71e-aa5c-4174-b10f-adc4e83ae040
 -- title:

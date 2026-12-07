@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_31.hex_40.Def_QRetrieval_Adaptive_CompressionScheme
 -- name    : QRetrieval_Adaptive_CompressionScheme
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:53:09.304192+00:00
 -- url     : https://prove2.me/theorems/3140f71b-3c71-461e-a64d-9d73bc3aba8c
 -- title:

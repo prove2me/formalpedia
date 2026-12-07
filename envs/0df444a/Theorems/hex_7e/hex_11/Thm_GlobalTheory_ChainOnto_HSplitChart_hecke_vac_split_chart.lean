@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_11.Thm_GlobalTheory_ChainOnto_HSplitChart_hecke_vac_split_chart
 -- name    : GlobalTheory.ChainOnto.HSplitChart.hecke_vac_split_chart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T05:46:13.465646+00:00
 -- url     : https://prove2.me/theorems/7e11481e-b49e-512f-8b98-088927e6395a

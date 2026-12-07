@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ce.hex_3d.Def_FairFacilityLoc_Mechanism
 -- name    : FairFacilityLoc_Mechanism
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:12:16.380542+00:00
 -- url     : https://prove2.me/theorems/ce3dc65d-af05-4357-9a3d-67c936935f2f
 -- title:

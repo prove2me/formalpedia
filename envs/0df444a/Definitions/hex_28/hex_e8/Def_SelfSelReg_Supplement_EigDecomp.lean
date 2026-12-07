@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_28.hex_e8.Def_SelfSelReg_Supplement_EigDecomp
 -- name    : SelfSelReg_Supplement_EigDecomp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-22T05:16:03.426855+00:00
 -- url     : https://prove2.me/theorems/28e88a0a-4edd-4115-aa52-792dd569ab8b
 -- title:

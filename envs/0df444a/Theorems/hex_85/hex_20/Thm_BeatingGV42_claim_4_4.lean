@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_85.hex_20.Thm_BeatingGV42_claim_4_4
 -- name    : BeatingGV42.claim_4_4
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:32:59.040646+00:00
 -- url     : https://prove2.me/theorems/852016f2-34fd-4092-9f07-c080a9871ef3
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_0b.Thm_GlobalTheory_T_unitaryAutomorphicCounting_of_compactDualVolumeRatio
 -- name    : GlobalTheory.T.unitaryAutomorphicCounting_of_compactDualVolumeRatio
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:12:32.170937+00:00
 -- url     : https://prove2.me/theorems/710b222b-4d07-5deb-90d7-45cf046da61b

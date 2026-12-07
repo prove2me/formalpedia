@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e2.hex_d7.Def_QuasiStrictNE_ell
 -- name    : QuasiStrictNE_ell
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T13:06:00.355915+00:00
 -- url     : https://prove2.me/theorems/e2d7f9e4-ad2e-43a4-a9c8-c7b2c2ce0336
 -- title:

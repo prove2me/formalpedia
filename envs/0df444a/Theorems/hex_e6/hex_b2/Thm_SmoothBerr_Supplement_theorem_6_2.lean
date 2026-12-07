@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e6.hex_b2.Thm_SmoothBerr_Supplement_theorem_6_2
 -- name    : SmoothBerr.Supplement.theorem_6_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:59:21.641714+00:00
 -- url     : https://prove2.me/theorems/e6b2360b-6ce5-4d67-ac43-a785003ba823
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9b.hex_74.Thm_PolygonPack_corollary_A_6
 -- name    : PolygonPack.corollary_A_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:58:14.98874+00:00
 -- url     : https://prove2.me/theorems/9b746fbb-54c5-4e8b-b2a5-b0ac7a820a00
 -- title:

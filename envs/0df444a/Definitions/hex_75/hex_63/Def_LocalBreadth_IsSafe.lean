@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_75.hex_63.Def_LocalBreadth_IsSafe
 -- name    : LocalBreadth_IsSafe
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:54:16.358796+00:00
 -- url     : https://prove2.me/theorems/75636f3e-2154-49f1-808e-383bdee872a6
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_98.hex_33.Thm_GaussPart_Supplement_theorem_7_3
 -- name    : GaussPart.Supplement.theorem_7_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:13:58.006803+00:00
 -- url     : https://prove2.me/theorems/9833b3e3-c2c4-4085-a0fc-0edd96b9cfaa
 -- title:

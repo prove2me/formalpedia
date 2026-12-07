@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9e.hex_2d.Thm_MVBlossoms_lemma_1
 -- name    : MVBlossoms.lemma_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:44:27.968696+00:00
 -- url     : https://prove2.me/theorems/9e2d70dd-f08e-4d9c-a72f-1be272e5b0c9
 -- title:

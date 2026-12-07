@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4b.hex_2f.Thm_SmoothedNash_Supplement_theorem_4_5
 -- name    : SmoothedNash.Supplement.theorem_4_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T23:10:28.717646+00:00
 -- url     : https://prove2.me/theorems/4b2f05b4-84fa-4657-aafc-780f84e3ab03
 -- title:

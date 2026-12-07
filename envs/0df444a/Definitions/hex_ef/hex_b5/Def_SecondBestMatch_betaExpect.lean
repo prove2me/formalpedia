@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ef.hex_b5.Def_SecondBestMatch_betaExpect
 -- name    : SecondBestMatch_betaExpect
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:16:36.595276+00:00
 -- url     : https://prove2.me/theorems/efb548d5-3e1a-45ed-b019-c1158ab16a48
 -- title:

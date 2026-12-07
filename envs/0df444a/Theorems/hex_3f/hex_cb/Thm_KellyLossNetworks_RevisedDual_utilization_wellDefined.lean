@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_cb.Thm_KellyLossNetworks_RevisedDual_utilization_wellDefined
 -- name    : KellyLossNetworks.RevisedDual.utilization_wellDefined
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-06T11:08:50.857077+00:00
 -- url     : https://prove2.me/theorems/3fcb4d12-0770-40d7-9ea4-7819a548ec3c

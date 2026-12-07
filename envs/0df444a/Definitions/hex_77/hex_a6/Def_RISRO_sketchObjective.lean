@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_77.hex_a6.Def_RISRO_sketchObjective
 -- name    : RISRO_sketchObjective
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T10:31:01.038535+00:00
 -- url     : https://prove2.me/theorems/77a641c7-0181-4330-a6c7-991389a27bb6
 -- title:

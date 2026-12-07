@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9d.hex_65.Def_GeomDRSub_IsAlg1Run
 -- name    : GeomDRSub_IsAlg1Run
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:13:37.439793+00:00
 -- url     : https://prove2.me/theorems/9d65b7ac-290f-4132-ad79-b42906033032
 -- title:

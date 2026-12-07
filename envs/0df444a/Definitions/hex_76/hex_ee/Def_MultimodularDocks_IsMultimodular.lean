@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_76.hex_ee.Def_MultimodularDocks_IsMultimodular
 -- name    : MultimodularDocks_IsMultimodular
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:34:43.286274+00:00
 -- url     : https://prove2.me/theorems/76ee2032-3121-48c2-9008-0bda18cd5844
 -- title:

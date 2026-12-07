@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ef.hex_ca.Def_TriFormQ_YtH
 -- name    : TriFormQ_YtH
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T21:56:08.660355+00:00
 -- url     : https://prove2.me/theorems/efcacc4e-3df5-46f1-a7b0-d0ee6a9da928
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_22.Thm_GlobalTheory_ThK_SoPolSplit_glue_self
 -- name    : GlobalTheory.ThK.SoPolSplit.glue_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:18:14.982376+00:00
 -- url     : https://prove2.me/theorems/df2297da-cf38-5f91-83a3-2e8a711fcd56

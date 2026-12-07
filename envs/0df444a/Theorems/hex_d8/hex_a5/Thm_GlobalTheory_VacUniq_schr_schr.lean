@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_a5.Thm_GlobalTheory_VacUniq_schr_schr
 -- name    : GlobalTheory.VacUniq.schr_schr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:22:40.310308+00:00
 -- url     : https://prove2.me/theorems/d8a5b105-08a6-599b-86e3-c9f6b31bc53a

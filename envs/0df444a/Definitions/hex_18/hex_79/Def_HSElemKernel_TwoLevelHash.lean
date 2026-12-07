@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_18.hex_79.Def_HSElemKernel_TwoLevelHash
 -- name    : HSElemKernel_TwoLevelHash
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:23:00.628287+00:00
 -- url     : https://prove2.me/theorems/1879ab00-aee0-4aa9-bdba-7510913de5b7
 -- title:

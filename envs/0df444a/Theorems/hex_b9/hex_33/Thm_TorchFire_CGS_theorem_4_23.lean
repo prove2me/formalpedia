@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b9.hex_33.Thm_TorchFire_CGS_theorem_4_23
 -- name    : TorchFire.CGS.theorem_4_23
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T08:44:39.686952+00:00
 -- url     : https://prove2.me/theorems/b933e995-bb9f-4294-9f93-1852cb2ace4d
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e7.hex_74.Thm_LipStableCA_claim_4_21
 -- name    : LipStableCA.claim_4_21
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:54:24.563768+00:00
 -- url     : https://prove2.me/theorems/e774190d-af19-4201-9627-f8ab546bde5b
 -- title:

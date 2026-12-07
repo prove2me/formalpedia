@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_72.hex_ef.Thm_SelectiveDPT_Supplement_theorem_5_5
 -- name    : SelectiveDPT.Supplement.theorem_5_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:36:05.800464+00:00
 -- url     : https://prove2.me/theorems/72ef93aa-c20b-4312-9c93-f72b5f035b3d
 -- title:

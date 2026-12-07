@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_eb.hex_fb.Thm_TransvectionMixing_lemma_4_2_routed_paths_nonzero_minor
 -- name    : TransvectionMixing.lemma_4_2_routed_paths_nonzero_minor
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:20:09.159129+00:00
 -- url     : https://prove2.me/theorems/ebfba258-fc37-48bd-be29-93ce443e4fc2
 -- title:

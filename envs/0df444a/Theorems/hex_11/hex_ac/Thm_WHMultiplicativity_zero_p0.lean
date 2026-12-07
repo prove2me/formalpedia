@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_11.hex_ac.Thm_WHMultiplicativity_zero_p0
 -- name    : WHMultiplicativity.zero_p0
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T15:26:18.237256+00:00
 -- url     : https://prove2.me/theorems/11ac8841-3382-4734-87af-5048a7aeba91
 -- title:

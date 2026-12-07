@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ae.hex_79.Def_ApproxDegComp_zOf
 -- name    : ApproxDegComp_zOf
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:31:00.239827+00:00
 -- url     : https://prove2.me/theorems/ae793e09-c61e-4b8e-9fe8-4321e6ea2a22
 -- title:

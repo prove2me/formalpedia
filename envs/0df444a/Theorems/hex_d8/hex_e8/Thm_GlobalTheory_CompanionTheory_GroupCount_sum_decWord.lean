@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_e8.Thm_GlobalTheory_CompanionTheory_GroupCount_sum_decWord
 -- name    : GlobalTheory.CompanionTheory.GroupCount.sum_decWord
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:25:15.938+00:00
 -- url     : https://prove2.me/theorems/d8e8c4f7-3dc5-59e8-89a9-bd539c7c3676

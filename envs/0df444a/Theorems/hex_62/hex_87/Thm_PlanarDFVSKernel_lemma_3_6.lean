@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_62.hex_87.Thm_PlanarDFVSKernel_lemma_3_6
 -- name    : PlanarDFVSKernel.lemma_3_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:35:33.946453+00:00
 -- url     : https://prove2.me/theorems/62874398-234a-4b67-89fa-388db35d493a
 -- title:

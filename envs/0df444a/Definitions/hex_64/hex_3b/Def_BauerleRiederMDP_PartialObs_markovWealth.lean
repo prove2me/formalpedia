@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_64.hex_3b.Def_BauerleRiederMDP_PartialObs_markovWealth
 -- name    : BauerleRiederMDP_PartialObs_markovWealth
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T07:03:12.741177+00:00
 -- url     : https://prove2.me/theorems/643bb940-e795-4994-99ef-232b25c55048
 -- title:

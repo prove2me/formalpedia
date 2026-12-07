@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_13.hex_98.Def_GreedNorm_IsThreshold
 -- name    : GreedNorm_IsThreshold
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T21:44:33.963893+00:00
 -- url     : https://prove2.me/theorems/1398f88d-3b44-408f-a66b-e20a38ae0da3
 -- title:

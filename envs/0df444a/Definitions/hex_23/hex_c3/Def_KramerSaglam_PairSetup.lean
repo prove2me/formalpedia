@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_23.hex_c3.Def_KramerSaglam_PairSetup
 -- name    : KramerSaglam_PairSetup
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:05:05.434827+00:00
 -- url     : https://prove2.me/theorems/23c3d2d6-ca49-491a-992a-42f9f8d486be
 -- title:

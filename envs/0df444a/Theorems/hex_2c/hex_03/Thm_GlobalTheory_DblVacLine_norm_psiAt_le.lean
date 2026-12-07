@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_03.Thm_GlobalTheory_DblVacLine_norm_psiAt_le
 -- name    : GlobalTheory.DblVacLine.norm_psiAt_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:30:29.11752+00:00
 -- url     : https://prove2.me/theorems/2c034400-f864-5da9-b526-2874d7dc01fa

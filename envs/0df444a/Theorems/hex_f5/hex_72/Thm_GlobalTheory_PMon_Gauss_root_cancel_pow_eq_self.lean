@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_72.Thm_GlobalTheory_PMon_Gauss_root_cancel_pow_eq_self
 -- name    : GlobalTheory.PMon.Gauss.root_cancel_pow_eq_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T06:19:58.519592+00:00
 -- url     : https://prove2.me/theorems/f572bc0d-e135-5e5c-bcb7-91abeaba831c

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e4.hex_c9.Def_SparseDisc_Supplement_PortCondition
 -- name    : SparseDisc_Supplement_PortCondition
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T03:04:24.4862+00:00
 -- url     : https://prove2.me/theorems/e4c9addb-efe1-4192-bb27-41ae6fffe284
 -- title:

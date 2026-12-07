@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bc.hex_56.Def_PPSLattice_dGaussZq
 -- name    : PPSLattice_dGaussZq
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T22:34:15.147252+00:00
 -- url     : https://prove2.me/theorems/bc56fbe6-01a1-4ebb-b0d1-15bead1731bd
 -- title:

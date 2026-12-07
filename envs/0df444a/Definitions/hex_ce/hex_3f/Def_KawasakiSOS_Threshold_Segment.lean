@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ce.hex_3f.Def_KawasakiSOS_Threshold_Segment
 -- name    : KawasakiSOS_Threshold_Segment
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T21:01:06.805199+00:00
 -- url     : https://prove2.me/theorems/ce3f7e07-894b-4043-beae-ec71ef0e99d7
 -- title:

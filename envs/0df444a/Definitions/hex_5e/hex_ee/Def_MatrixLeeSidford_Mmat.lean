@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5e.hex_ee.Def_MatrixLeeSidford_Mmat
 -- name    : MatrixLeeSidford_Mmat
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:35:58.817505+00:00
 -- url     : https://prove2.me/theorems/5eeed78b-754f-4a4b-8bd6-46c99d481564
 -- title:

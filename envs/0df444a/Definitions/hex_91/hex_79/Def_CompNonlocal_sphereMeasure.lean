@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_91.hex_79.Def_CompNonlocal_sphereMeasure
 -- name    : CompNonlocal_sphereMeasure
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:38:47.194196+00:00
 -- url     : https://prove2.me/theorems/9179e8a3-a9ca-468d-a774-1274fd235a75
 -- title:

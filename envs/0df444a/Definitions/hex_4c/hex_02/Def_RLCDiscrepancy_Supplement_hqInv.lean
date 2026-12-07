@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4c.hex_02.Def_RLCDiscrepancy_Supplement_hqInv
 -- name    : RLCDiscrepancy_Supplement_hqInv
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:51:00.243468+00:00
 -- url     : https://prove2.me/theorems/4c02ff88-0203-4833-94e8-549f25c32ee8
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_d6.Thm_GlobalTheory_T_hasSum_norm_sphericalZetaKernelGL_trivialRep
 -- name    : GlobalTheory.T.hasSum_norm_sphericalZetaKernelGL_trivialRep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:06:18.627564+00:00
 -- url     : https://prove2.me/theorems/e3d6aa49-1631-5ea0-9297-01fa6e0ae07e

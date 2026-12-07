@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cb.hex_64.Def_MissionAbort_cost
 -- name    : MissionAbort_cost
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:49:32.069987+00:00
 -- url     : https://prove2.me/theorems/cb640481-bc8e-49c2-9547-52f43bfb15a6
 -- title:

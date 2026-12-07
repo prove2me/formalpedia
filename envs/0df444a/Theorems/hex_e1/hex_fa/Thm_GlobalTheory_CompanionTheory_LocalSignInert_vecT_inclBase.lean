@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_fa.Thm_GlobalTheory_CompanionTheory_LocalSignInert_vecT_inclBase
 -- name    : GlobalTheory.CompanionTheory.LocalSignInert.vecT_inclBase
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:25:31.253629+00:00
 -- url     : https://prove2.me/theorems/e1fa49e3-4f1b-573c-872b-1c167cd5d205

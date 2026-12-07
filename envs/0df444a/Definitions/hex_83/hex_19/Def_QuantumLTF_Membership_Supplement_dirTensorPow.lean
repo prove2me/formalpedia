@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_83.hex_19.Def_QuantumLTF_Membership_Supplement_dirTensorPow
 -- name    : QuantumLTF_Membership_Supplement_dirTensorPow
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T10:39:45.331776+00:00
 -- url     : https://prove2.me/theorems/8319bb5e-07a1-4c2a-8c5e-862838363f02
 -- title:

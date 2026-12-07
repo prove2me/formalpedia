@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_35.Thm_PositivityTheory_ThKEnd_Cusp_sig_mod
 -- name    : PositivityTheory.ThKEnd.Cusp.sig_mod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:18:39.508091+00:00
 -- url     : https://prove2.me/theorems/9a354a0b-f3d6-52ee-a6ac-b8592a5670ae

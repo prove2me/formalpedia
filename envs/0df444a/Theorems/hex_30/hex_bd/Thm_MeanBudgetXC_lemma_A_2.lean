@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_30.hex_bd.Thm_MeanBudgetXC_lemma_A_2
 -- name    : MeanBudgetXC.lemma_A_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:42:59.661878+00:00
 -- url     : https://prove2.me/theorems/30bd2119-cd4b-4a26-b8ea-073bdf77291b
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_24.hex_ed.Def_QAdvFew_PoQOracle_agreeProb
 -- name    : QAdvFew_PoQOracle_agreeProb
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:55:21.935899+00:00
 -- url     : https://prove2.me/theorems/24ed13bf-d8f7-4d4d-b73f-e187e4f7c096
 -- title:

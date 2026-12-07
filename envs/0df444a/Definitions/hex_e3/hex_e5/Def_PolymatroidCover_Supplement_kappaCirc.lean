@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e3.hex_e5.Def_PolymatroidCover_Supplement_kappaCirc
 -- name    : PolymatroidCover_Supplement_kappaCirc
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:50:15.046253+00:00
 -- url     : https://prove2.me/theorems/e3e5f664-25f8-425b-acca-22be8054950c
 -- title:

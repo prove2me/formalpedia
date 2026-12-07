@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7d.hex_b6.Thm_GaussPart_lemma_3_5_finder
 -- name    : GaussPart.lemma_3_5_finder
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:29:51.468354+00:00
 -- url     : https://prove2.me/theorems/7db6ad1e-8bba-425b-afe7-6159c0244659
 -- title:

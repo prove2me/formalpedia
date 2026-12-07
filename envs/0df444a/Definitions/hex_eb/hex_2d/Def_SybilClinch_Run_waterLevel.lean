@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_eb.hex_2d.Def_SybilClinch_Run_waterLevel
 -- name    : SybilClinch_Run_waterLevel
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:41:39.785193+00:00
 -- url     : https://prove2.me/theorems/eb2d30e0-03e7-4a0a-8ec7-910b6e20ca6e
 -- title:

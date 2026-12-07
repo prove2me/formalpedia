@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4e.hex_d6.Def_FracTruthSched_pairSliceDisutility
 -- name    : FracTruthSched_pairSliceDisutility
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:31:15.530386+00:00
 -- url     : https://prove2.me/theorems/4ed69bf7-4987-4e40-8493-9514f7a61102
 -- title:

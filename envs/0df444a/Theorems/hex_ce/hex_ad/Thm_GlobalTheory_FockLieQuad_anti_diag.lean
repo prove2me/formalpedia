@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_ad.Thm_GlobalTheory_FockLieQuad_anti_diag
 -- name    : GlobalTheory.FockLieQuad.anti_diag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:39:23.980829+00:00
 -- url     : https://prove2.me/theorems/cead37a8-5b27-5757-b7cc-d2e3c48b3815

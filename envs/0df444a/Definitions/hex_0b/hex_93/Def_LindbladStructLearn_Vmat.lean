@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0b.hex_93.Def_LindbladStructLearn_Vmat
 -- name    : LindbladStructLearn_Vmat
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T21:57:03.715604+00:00
 -- url     : https://prove2.me/theorems/0b93b4da-665b-416d-bacf-c0b30b8f859c
 -- title:

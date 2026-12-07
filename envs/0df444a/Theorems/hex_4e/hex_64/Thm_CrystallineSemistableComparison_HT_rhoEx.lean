@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_64.Thm_CrystallineSemistableComparison_HT_rhoEx
 -- name    : CrystallineSemistableComparison.HT.rhoEx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T06:34:35.109118+00:00
 -- url     : https://prove2.me/theorems/4e644049-531f-5b81-992c-3fd12c0df83c

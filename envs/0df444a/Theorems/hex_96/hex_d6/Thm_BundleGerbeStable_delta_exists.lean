@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_96.hex_d6.Thm_BundleGerbeStable_delta_exists
 -- name    : BundleGerbeStable.delta_exists
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:45:46.968923+00:00
 -- url     : https://prove2.me/theorems/96d6bd52-8ee6-485f-9e0b-6b79443d72bf
 -- title:

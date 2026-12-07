@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a4.hex_bd.Def_QuantumLTF_Membership_Supplement_nonOracleDepth
 -- name    : QuantumLTF_Membership_Supplement_nonOracleDepth
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T10:33:24.77718+00:00
 -- url     : https://prove2.me/theorems/a4bd4825-936e-4a53-ad6d-79077e15fefa
 -- title:

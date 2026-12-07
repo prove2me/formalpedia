@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3b.hex_99.Def_NKtLB_tupleEnc
 -- name    : NKtLB_tupleEnc
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T05:58:33.108848+00:00
 -- url     : https://prove2.me/theorems/3b9944bc-9eec-45fb-914f-47513eff6155
 -- title:

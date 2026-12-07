@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_17.hex_b2.Def_PathRecording_reweight
 -- name    : PathRecording_reweight
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T08:06:28.880956+00:00
 -- url     : https://prove2.me/theorems/17b2cd86-35c7-423a-8aca-d5aabed1b5e0
 -- title:

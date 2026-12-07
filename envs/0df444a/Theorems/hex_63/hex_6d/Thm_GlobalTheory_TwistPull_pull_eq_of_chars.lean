@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_6d.Thm_GlobalTheory_TwistPull_pull_eq_of_chars
 -- name    : GlobalTheory.TwistPull.pull_eq_of_chars
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T23:12:08.446814+00:00
 -- url     : https://prove2.me/theorems/636d49dc-827c-5838-ae20-a0b9a9535ccf

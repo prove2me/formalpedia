@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_81.hex_23.Def_LaconicBarrier_HasDescription
 -- name    : LaconicBarrier_HasDescription
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:42:41.511492+00:00
 -- url     : https://prove2.me/theorems/81231a31-0135-41fa-863d-659e934bb1bb
 -- title:

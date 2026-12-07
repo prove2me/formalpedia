@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ea.hex_dc.Thm_BorderDiffEq_lemma_4_10
 -- name    : BorderDiffEq.lemma_4_10
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T22:29:00.822828+00:00
 -- url     : https://prove2.me/theorems/eadc92da-3b25-41d9-8b58-244a0e64e1ef
 -- title:

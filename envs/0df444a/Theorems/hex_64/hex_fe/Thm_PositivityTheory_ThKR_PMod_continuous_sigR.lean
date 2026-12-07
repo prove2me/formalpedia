@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_fe.Thm_PositivityTheory_ThKR_PMod_continuous_sigR
 -- name    : PositivityTheory.ThKR.PMod.continuous_sigR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:39:15.333714+00:00
 -- url     : https://prove2.me/theorems/64fea17d-9b40-5458-9f33-2fbfb18a4f9f

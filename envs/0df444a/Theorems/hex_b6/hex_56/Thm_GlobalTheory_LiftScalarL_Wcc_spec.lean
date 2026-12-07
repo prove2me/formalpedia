@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_56.Thm_GlobalTheory_LiftScalarL_Wcc_spec
 -- name    : GlobalTheory.LiftScalarL.Wcc_spec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:43:19.303176+00:00
 -- url     : https://prove2.me/theorems/b656d958-98f0-5f0f-a04b-0f1bfbe4915e

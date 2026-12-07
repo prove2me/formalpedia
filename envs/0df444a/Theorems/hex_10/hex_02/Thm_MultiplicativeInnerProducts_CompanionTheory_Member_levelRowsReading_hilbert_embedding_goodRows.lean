@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_02.Thm_MultiplicativeInnerProducts_CompanionTheory_Member_levelRowsReading_hilbert_embedding_goodRows
 -- name    : MultiplicativeInnerProducts.CompanionTheory.Member.levelRowsReading_hilbert_embedding_goodRows
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T07:12:11.623303+00:00
 -- url     : https://prove2.me/theorems/100247dd-99c5-50be-9421-839b8c2db22a

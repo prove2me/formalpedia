@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_83.hex_16.Thm_RandomLPIPM_theorem_2_2
 -- name    : RandomLPIPM.theorem_2_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:10:17.27142+00:00
 -- url     : https://prove2.me/theorems/83160923-9335-4c91-92c7-a871902a347d
 -- title:

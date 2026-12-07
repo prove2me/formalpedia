@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8b.hex_52.Thm_FreeSpencer_proposition_7_9
 -- name    : FreeSpencer.proposition_7_9
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:10:34.792212+00:00
 -- url     : https://prove2.me/theorems/8b525204-6e2c-4598-a2b9-65592d62c3ed
 -- title:

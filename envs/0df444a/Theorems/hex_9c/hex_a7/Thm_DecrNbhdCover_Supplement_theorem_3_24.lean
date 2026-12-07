@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9c.hex_a7.Thm_DecrNbhdCover_Supplement_theorem_3_24
 -- name    : DecrNbhdCover.Supplement.theorem_3_24
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-22T04:32:24.490886+00:00
 -- url     : https://prove2.me/theorems/9ca73136-9aad-491d-b125-b9e48764061a
 -- title:

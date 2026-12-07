@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c5.hex_f1.Def_IntADSat_maxResidue
 -- name    : IntADSat_maxResidue
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:51:14.833814+00:00
 -- url     : https://prove2.me/theorems/c5f1b30f-6d59-42fe-8c3a-d765cf46dbdc
 -- title:

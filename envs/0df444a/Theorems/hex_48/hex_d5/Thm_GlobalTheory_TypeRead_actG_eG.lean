@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_d5.Thm_GlobalTheory_TypeRead_actG_eG
 -- name    : GlobalTheory.TypeRead.actG_eG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:19:34.05017+00:00
 -- url     : https://prove2.me/theorems/48d55953-b239-5e8f-89e7-c7ef67858e38

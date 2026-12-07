@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a3.hex_13.Thm_SYKCavity_lemma_61
 -- name    : SYKCavity.lemma_61
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:35:49.848739+00:00
 -- url     : https://prove2.me/theorems/a313eb4e-f28e-4367-996d-8f24e9cd439f
 -- title:

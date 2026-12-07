@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_77.hex_00.Thm_ClawFreeChoosable_lemma_7_4_minimum_counterexamples
 -- name    : ClawFreeChoosable.lemma_7_4_minimum_counterexamples
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:45:54.16466+00:00
 -- url     : https://prove2.me/theorems/770056da-1b9c-4327-b59b-0b585288749f
 -- title:

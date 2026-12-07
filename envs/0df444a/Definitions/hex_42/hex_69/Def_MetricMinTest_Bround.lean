@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_42.hex_69.Def_MetricMinTest_Bround
 -- name    : MetricMinTest_Bround
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:11:10.561645+00:00
 -- url     : https://prove2.me/theorems/4269a8c6-f323-4658-9178-412a5eab5b5a
 -- title:

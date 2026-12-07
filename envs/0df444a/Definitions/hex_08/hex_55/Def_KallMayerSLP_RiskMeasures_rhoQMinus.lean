@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_08.hex_55.Def_KallMayerSLP_RiskMeasures_rhoQMinus
 -- name    : KallMayerSLP_RiskMeasures_rhoQMinus
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:40:08.960744+00:00
 -- url     : https://prove2.me/theorems/08555643-97fb-46d7-b3ab-d440feac27ff
 -- title:

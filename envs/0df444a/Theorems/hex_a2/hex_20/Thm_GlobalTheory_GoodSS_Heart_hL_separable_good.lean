@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_20.Thm_GlobalTheory_GoodSS_Heart_hL_separable_good
 -- name    : GlobalTheory.GoodSS.Heart.hL_separable_good
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:41:12.633343+00:00
 -- url     : https://prove2.me/theorems/a220ea4a-eea0-50bb-9990-8243b6bbac65

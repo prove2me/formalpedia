@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_f3.Thm_GlobalTheory_SourceOperatorLemmas_cpt_tgt
 -- name    : GlobalTheory.SourceOperatorLemmas.cpt_tgt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:03:04.499738+00:00
 -- url     : https://prove2.me/theorems/83f35a8c-0465-5348-babf-19555f966280

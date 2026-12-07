@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_90.Thm_GlobalTheory_LocLanglands_SatakeLaw_sat_of_lawsLit
 -- name    : GlobalTheory.LocLanglands.SatakeLaw.sat_of_lawsLit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:45:16.26248+00:00
 -- url     : https://prove2.me/theorems/2b90fe8d-bfb2-56c0-8fd7-ac0cb289f33a

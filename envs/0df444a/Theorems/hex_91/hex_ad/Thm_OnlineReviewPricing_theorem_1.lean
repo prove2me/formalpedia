@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_91.hex_ad.Thm_OnlineReviewPricing_theorem_1
 -- name    : OnlineReviewPricing.theorem_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T04:29:34.978291+00:00
 -- url     : https://prove2.me/theorems/91ad21a9-de2a-4099-98ba-45140329f6dd
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8d.hex_c7.Def_RefWPHP_Supplement_PKAutomatable
 -- name    : RefWPHP_Supplement_PKAutomatable
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T22:25:11.361979+00:00
 -- url     : https://prove2.me/theorems/8dc74d49-0dc3-4ff9-8537-f7186f077cfe
 -- title:

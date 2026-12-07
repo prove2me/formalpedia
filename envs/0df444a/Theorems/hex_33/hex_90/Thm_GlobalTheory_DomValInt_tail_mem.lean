@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_90.Thm_GlobalTheory_DomValInt_tail_mem
 -- name    : GlobalTheory.DomValInt.tail_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:33:12.309722+00:00
 -- url     : https://prove2.me/theorems/3390e787-f5d8-5226-bea1-cafe17b5d93f

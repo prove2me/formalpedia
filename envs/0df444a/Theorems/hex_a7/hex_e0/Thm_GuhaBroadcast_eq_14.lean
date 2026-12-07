@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a7.hex_e0.Thm_GuhaBroadcast_eq_14
 -- name    : GuhaBroadcast.eq_14
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:26:35.304177+00:00
 -- url     : https://prove2.me/theorems/a7e0301c-b65b-47bd-a66d-dd84770d9c7d
 -- title:

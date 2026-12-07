@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_f2.Thm_UpperTheory_One_M_New_sphMk
 -- name    : UpperTheory.One.M.New.sphMk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:37:07.158998+00:00
 -- url     : https://prove2.me/theorems/56f23f2b-fe2e-58e3-93f2-bcde073091ec

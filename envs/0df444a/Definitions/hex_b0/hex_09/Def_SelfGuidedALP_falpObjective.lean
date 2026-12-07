@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b0.hex_09.Def_SelfGuidedALP_falpObjective
 -- name    : SelfGuidedALP_falpObjective
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:23:44.53018+00:00
 -- url     : https://prove2.me/theorems/b00969c5-9577-4ce3-8888-7b86f57f3d87
 -- title:

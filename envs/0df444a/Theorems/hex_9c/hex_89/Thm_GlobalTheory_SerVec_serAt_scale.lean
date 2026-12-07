@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_89.Thm_GlobalTheory_SerVec_serAt_scale
 -- name    : GlobalTheory.SerVec.serAt_scale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:56:46.027495+00:00
 -- url     : https://prove2.me/theorems/9c890400-d5f6-57fe-b064-8ea8df5ee685

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b1.hex_d2.Thm_PLIAG_condition_4_4
 -- name    : PLIAG.condition_4_4
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:27:42.733539+00:00
 -- url     : https://prove2.me/theorems/b1d26cfb-2456-4dda-8c62-2225bb67917d
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_41.Thm_PositivityTheory_ThKF_exists_pureML
 -- name    : PositivityTheory.ThKF.exists_pureML
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:36:05.146846+00:00
 -- url     : https://prove2.me/theorems/5e41fca0-0451-5d7f-ae7d-c213f7d72020

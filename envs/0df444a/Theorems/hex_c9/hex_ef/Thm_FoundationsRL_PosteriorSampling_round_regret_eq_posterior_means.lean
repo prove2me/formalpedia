@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c9.hex_ef.Thm_FoundationsRL_PosteriorSampling_round_regret_eq_posterior_means
 -- name    : FoundationsRL.PosteriorSampling.round_regret_eq_posterior_means
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:21:57.549814+00:00
 -- url     : https://prove2.me/theorems/c9efbf63-a737-4f40-aef3-64120451fc4d
 -- title:

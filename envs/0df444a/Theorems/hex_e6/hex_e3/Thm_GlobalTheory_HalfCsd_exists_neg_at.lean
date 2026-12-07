@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_e3.Thm_GlobalTheory_HalfCsd_exists_neg_at
 -- name    : GlobalTheory.HalfCsd.exists_neg_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:37:25.898674+00:00
 -- url     : https://prove2.me/theorems/e6e3ee46-0918-5eeb-a147-671a2942c7bd

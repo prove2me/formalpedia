@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8b.hex_db.Thm_DynTargetMV_theorem_1_i
 -- name    : DynTargetMV.theorem_1_i
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:44:24.535753+00:00
 -- url     : https://prove2.me/theorems/8bdba501-7dd7-4783-a999-f702cc56720a
 -- title:

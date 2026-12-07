@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fa.hex_2b.Def_QIndInf_QuantumProcess
 -- name    : QIndInf_QuantumProcess
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T08:25:51.650373+00:00
 -- url     : https://prove2.me/theorems/fa2bb230-237b-4685-9e4d-812c683d5349
 -- title:

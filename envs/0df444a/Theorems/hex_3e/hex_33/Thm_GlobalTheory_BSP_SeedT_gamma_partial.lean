@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_33.Thm_GlobalTheory_BSP_SeedT_gamma_partial
 -- name    : GlobalTheory.BSP.SeedT.gamma_partial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T21:17:49.629936+00:00
 -- url     : https://prove2.me/theorems/3e3354f5-d021-5d6c-b59d-e1b06e4fc821

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8c.hex_94.Thm_AnchoredEP_theorem_5_1
 -- name    : AnchoredEP.theorem_5_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:48:37.840411+00:00
 -- url     : https://prove2.me/theorems/8c94e1e7-4c57-45e2-b553-834004c57e58
 -- title:

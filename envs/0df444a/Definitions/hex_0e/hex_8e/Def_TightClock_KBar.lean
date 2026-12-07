@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0e.hex_8e.Def_TightClock_KBar
 -- name    : TightClock_KBar
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T04:51:17.002941+00:00
 -- url     : https://prove2.me/theorems/0e8ee99b-00e7-43ea-bf14-c7333918e4b2
 -- title:

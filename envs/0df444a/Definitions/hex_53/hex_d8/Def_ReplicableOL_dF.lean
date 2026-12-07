@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_53.hex_d8.Def_ReplicableOL_dF
 -- name    : ReplicableOL_dF
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:46:52.372403+00:00
 -- url     : https://prove2.me/theorems/53d83bb0-bf2a-4bc7-be23-8e47dd218cb2
 -- title:

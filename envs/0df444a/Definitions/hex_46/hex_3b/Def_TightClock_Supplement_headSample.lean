@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_46.hex_3b.Def_TightClock_Supplement_headSample
 -- name    : TightClock_Supplement_headSample
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T18:18:44.111677+00:00
 -- url     : https://prove2.me/theorems/463b4a6a-b7f1-4d1f-8ba7-6f75ec6fbc69
 -- title:

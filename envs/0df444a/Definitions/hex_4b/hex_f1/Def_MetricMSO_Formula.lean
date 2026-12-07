@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4b.hex_f1.Def_MetricMSO_Formula
 -- name    : MetricMSO_Formula
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:41:23.240367+00:00
 -- url     : https://prove2.me/theorems/4bf129fb-dddc-421c-8fae-16a393390c0c
 -- title:

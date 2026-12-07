@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_09.hex_df.Def_SecSampling_AOSp
 -- name    : SecSampling_AOSp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:29:43.953893+00:00
 -- url     : https://prove2.me/theorems/09df12ee-df3b-4038-906c-abc4b24b1b40
 -- title:

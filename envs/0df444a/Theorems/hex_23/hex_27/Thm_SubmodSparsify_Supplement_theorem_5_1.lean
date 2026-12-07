@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_23.hex_27.Thm_SubmodSparsify_Supplement_theorem_5_1
 -- name    : SubmodSparsify.Supplement.theorem_5_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:11:15.628198+00:00
 -- url     : https://prove2.me/theorems/2327211d-b6ef-451b-b7ba-23cf2b3c21c8
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f1.hex_32.Def_SharpConsist_embedX
 -- name    : SharpConsist_embedX
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:09:33.313524+00:00
 -- url     : https://prove2.me/theorems/f13212fc-4727-407e-a510-716426aa1179
 -- title:

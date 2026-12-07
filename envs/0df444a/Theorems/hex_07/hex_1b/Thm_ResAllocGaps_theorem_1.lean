@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_07.hex_1b.Thm_ResAllocGaps_theorem_1
 -- name    : ResAllocGaps.theorem_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:31:18.159163+00:00
 -- url     : https://prove2.me/theorems/071b0c5f-77e5-43e6-9ca4-7a9d99cbc496
 -- title:

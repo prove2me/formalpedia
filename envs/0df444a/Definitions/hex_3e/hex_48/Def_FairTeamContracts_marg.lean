@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3e.hex_48.Def_FairTeamContracts_marg
 -- name    : FairTeamContracts_marg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:29:47.441346+00:00
 -- url     : https://prove2.me/theorems/3e48b292-132c-411e-ad72-7ce22dccefbe
 -- title:

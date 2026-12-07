@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_44.hex_a9.Thm_SamplingLLL_fpras_estimator
 -- name    : SamplingLLL.fpras_estimator
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T15:59:06.527662+00:00
 -- url     : https://prove2.me/theorems/44a9285d-e813-4b72-b3aa-eb79291b52d6
 -- title:

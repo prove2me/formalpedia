@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c4.hex_f1.Def_HDXConc_linkWeight
 -- name    : HDXConc_linkWeight
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T15:58:30.205656+00:00
 -- url     : https://prove2.me/theorems/c4f175ef-bffa-460b-b20e-85e1016eb40a
 -- title:

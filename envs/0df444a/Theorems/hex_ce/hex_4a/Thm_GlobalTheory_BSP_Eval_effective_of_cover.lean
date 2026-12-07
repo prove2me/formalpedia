@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_4a.Thm_GlobalTheory_BSP_Eval_effective_of_cover
 -- name    : GlobalTheory.BSP.Eval.effective_of_cover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:19:09.961528+00:00
 -- url     : https://prove2.me/theorems/ce4a5b01-af96-59a0-b579-6f3cebfd7b98

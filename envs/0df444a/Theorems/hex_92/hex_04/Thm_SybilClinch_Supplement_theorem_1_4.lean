@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_92.hex_04.Thm_SybilClinch_Supplement_theorem_1_4
 -- name    : SybilClinch.Supplement.theorem_1_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T04:17:52.285017+00:00
 -- url     : https://prove2.me/theorems/9204e134-f1a2-48c9-942f-972e9e67039a
 -- title:

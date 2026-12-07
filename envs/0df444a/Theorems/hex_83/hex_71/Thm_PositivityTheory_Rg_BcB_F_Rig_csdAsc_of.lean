@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_71.Thm_PositivityTheory_Rg_BcB_F_Rig_csdAsc_of
 -- name    : PositivityTheory.Rg.BcB.F.Rig.csdAsc_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:32:14.115458+00:00
 -- url     : https://prove2.me/theorems/8371987f-7ae0-530d-94ab-0dea82686a0d

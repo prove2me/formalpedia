@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_5f.Thm_GlobalTheory_OneMapRef_FrameConst_frOf_injective
 -- name    : GlobalTheory.OneMapRef.FrameConst.frOf_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:50:14.509375+00:00
 -- url     : https://prove2.me/theorems/fa5f33bd-8b2f-5754-8cdc-9ec699f926b4

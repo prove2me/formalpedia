@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_18.Thm_GlobalTheory_T_topDensity_cutoff_eventually_eq_smoothCoefficient
 -- name    : GlobalTheory.T.topDensity_cutoff_eventually_eq_smoothCoefficient
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T11:37:19.740269+00:00
 -- url     : https://prove2.me/theorems/1f180aee-8e7c-5ecb-833d-1fc23dee6169

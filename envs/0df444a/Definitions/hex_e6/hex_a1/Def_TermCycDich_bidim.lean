@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e6.hex_a1.Def_TermCycDich_bidim
 -- name    : TermCycDich_bidim
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T21:45:08.714202+00:00
 -- url     : https://prove2.me/theorems/e6a16639-3f1e-4c05-97f8-e044111c3b30
 -- title:

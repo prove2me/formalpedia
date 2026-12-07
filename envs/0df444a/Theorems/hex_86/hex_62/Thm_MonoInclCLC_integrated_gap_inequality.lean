@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_86.hex_62.Thm_MonoInclCLC_integrated_gap_inequality
 -- name    : MonoInclCLC.integrated_gap_inequality
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:20:05.402479+00:00
 -- url     : https://prove2.me/theorems/8662585c-e922-40e6-bf5c-c4fb63c42402
 -- title:

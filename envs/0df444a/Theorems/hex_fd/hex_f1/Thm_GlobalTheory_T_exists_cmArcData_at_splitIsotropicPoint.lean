@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_f1.Thm_GlobalTheory_T_exists_cmArcData_at_splitIsotropicPoint
 -- name    : GlobalTheory.T.exists_cmArcData_at_splitIsotropicPoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:03:09.472358+00:00
 -- url     : https://prove2.me/theorems/fdf128f7-76d6-59df-b963-945daaaf0b61

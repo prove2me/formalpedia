@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_7d.Thm_PositivityTheory_LocInh_aB_frobenius
 -- name    : PositivityTheory.LocInh.aB_frobenius
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:50:46.777791+00:00
 -- url     : https://prove2.me/theorems/057d0874-c4d1-5b01-9d17-6e580c64d45b

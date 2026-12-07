@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_25.hex_89.Def_DynBrooks_MatchingWalk
 -- name    : DynBrooks_MatchingWalk
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T04:05:18.430392+00:00
 -- url     : https://prove2.me/theorems/25891b64-82e6-455b-987f-a974918da6db
 -- title:

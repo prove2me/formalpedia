@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_92.hex_34.Def_ReplicableOL_sigmaXSq
 -- name    : ReplicableOL_sigmaXSq
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:44:30.453187+00:00
 -- url     : https://prove2.me/theorems/92345da5-4ccc-414c-b6ed-bca384b641db
 -- title:

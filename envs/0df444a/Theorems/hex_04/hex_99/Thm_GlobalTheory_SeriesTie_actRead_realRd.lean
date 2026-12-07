@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_99.Thm_GlobalTheory_SeriesTie_actRead_realRd
 -- name    : GlobalTheory.SeriesTie.actRead_realRd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T19:56:08.458172+00:00
 -- url     : https://prove2.me/theorems/0499ae83-c134-59d6-a4b3-2bde0b2947c7

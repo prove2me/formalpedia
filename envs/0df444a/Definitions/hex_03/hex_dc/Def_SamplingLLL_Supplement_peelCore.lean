@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_03.hex_dc.Def_SamplingLLL_Supplement_peelCore
 -- name    : SamplingLLL_Supplement_peelCore
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-22T04:55:39.891841+00:00
 -- url     : https://prove2.me/theorems/03dc4f0f-c90f-4505-8a4b-8f3707c35ddc
 -- title:

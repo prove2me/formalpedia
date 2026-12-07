@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_e5.Thm_GlobalTheory_FockSubstComm_chain_X
 -- name    : GlobalTheory.FockSubstComm.chain_X
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:38:14.032247+00:00
 -- url     : https://prove2.me/theorems/36e5abb8-b87b-5578-a072-7b649b06bcc4

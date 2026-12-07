@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a4.hex_77.Def_ChanTomoNB_choi
 -- name    : ChanTomoNB_choi
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T11:28:02.71421+00:00
 -- url     : https://prove2.me/theorems/a477982b-4e26-4eb1-bc7b-8576080fc203
 -- title:

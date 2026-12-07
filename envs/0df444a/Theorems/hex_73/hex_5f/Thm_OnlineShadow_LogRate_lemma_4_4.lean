@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_73.hex_5f.Thm_OnlineShadow_LogRate_lemma_4_4
 -- name    : OnlineShadow.LogRate.lemma_4_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T04:16:16.784628+00:00
 -- url     : https://prove2.me/theorems/735f2e80-1eb2-4d5f-8c12-6c0bc092a234
 -- title:

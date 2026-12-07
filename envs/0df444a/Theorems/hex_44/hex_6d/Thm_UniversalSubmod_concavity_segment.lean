@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_44.hex_6d.Thm_UniversalSubmod_concavity_segment
 -- name    : UniversalSubmod.concavity_segment
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:51:39.501118+00:00
 -- url     : https://prove2.me/theorems/446d0ed2-50eb-459b-9dac-ec651b873026
 -- title:

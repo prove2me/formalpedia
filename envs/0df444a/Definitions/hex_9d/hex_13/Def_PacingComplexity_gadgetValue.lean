@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9d.hex_13.Def_PacingComplexity_gadgetValue
 -- name    : PacingComplexity_gadgetValue
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:27:18.135173+00:00
 -- url     : https://prove2.me/theorems/9d13ecfa-443f-4b38-9ef3-a29fac37acf2
 -- title:

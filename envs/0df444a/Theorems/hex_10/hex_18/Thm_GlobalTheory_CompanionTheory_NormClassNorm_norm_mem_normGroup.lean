@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_18.Thm_GlobalTheory_CompanionTheory_NormClassNorm_norm_mem_normGroup
 -- name    : GlobalTheory.CompanionTheory.NormClassNorm.norm_mem_normGroup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:26:30.453889+00:00
 -- url     : https://prove2.me/theorems/10184775-62de-54a2-8e62-6883bbafba3a

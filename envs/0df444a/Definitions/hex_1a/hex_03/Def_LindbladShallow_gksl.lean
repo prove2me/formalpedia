@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1a.hex_03.Def_LindbladShallow_gksl
 -- name    : LindbladShallow_gksl
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T04:14:02.796504+00:00
 -- url     : https://prove2.me/theorems/1a031447-5103-488f-9f74-4884a57a7dfa
 -- title:

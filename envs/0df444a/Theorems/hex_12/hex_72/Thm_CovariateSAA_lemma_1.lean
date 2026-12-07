@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_12.hex_72.Thm_CovariateSAA_lemma_1
 -- name    : CovariateSAA.lemma_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:29:53.433619+00:00
 -- url     : https://prove2.me/theorems/12728e11-4e0a-47e6-a427-e63ed485e446
 -- title:

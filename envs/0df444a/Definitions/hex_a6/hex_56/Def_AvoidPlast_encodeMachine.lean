@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a6.hex_56.Def_AvoidPlast_encodeMachine
 -- name    : AvoidPlast_encodeMachine
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:39:33.029832+00:00
 -- url     : https://prove2.me/theorems/a656dd8c-0229-400a-8018-9c4a297a8085
 -- title:

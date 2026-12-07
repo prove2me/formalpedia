@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6f.hex_65.Def_HDXHitting_Supplement_faceAvg
 -- name    : HDXHitting_Supplement_faceAvg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T23:50:36.276694+00:00
 -- url     : https://prove2.me/theorems/6f65997f-7c6e-4b81-a93d-7409e010e156
 -- title:

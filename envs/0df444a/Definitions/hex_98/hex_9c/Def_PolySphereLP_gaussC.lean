@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_98.hex_9c.Def_PolySphereLP_gaussC
 -- name    : PolySphereLP_gaussC
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:56:39.587188+00:00
 -- url     : https://prove2.me/theorems/989cfd4c-e08d-4b9c-8670-20b8cb5136c5
 -- title:

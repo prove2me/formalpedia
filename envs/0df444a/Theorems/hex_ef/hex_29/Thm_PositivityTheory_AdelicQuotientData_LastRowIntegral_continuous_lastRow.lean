@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_29.Thm_PositivityTheory_AdelicQuotientData_LastRowIntegral_continuous_lastRow
 -- name    : PositivityTheory.AdelicQuotientData.LastRowIntegral.continuous_lastRow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:28:46.431383+00:00
 -- url     : https://prove2.me/theorems/ef29847d-b70e-508a-8a7b-fdc614b4f600

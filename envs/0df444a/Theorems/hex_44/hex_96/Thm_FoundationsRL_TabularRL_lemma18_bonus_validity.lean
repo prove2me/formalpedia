@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_44.hex_96.Thm_FoundationsRL_TabularRL_lemma18_bonus_validity
 -- name    : FoundationsRL.TabularRL.lemma18_bonus_validity
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:20:37.280359+00:00
 -- url     : https://prove2.me/theorems/4496d053-0a84-4872-bc86-200a72a9af3f
 -- title:

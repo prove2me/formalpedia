@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d0.hex_b6.Thm_AFIsingKS_theorem_3_3
 -- name    : AFIsingKS.theorem_3_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T10:17:01.257972+00:00
 -- url     : https://prove2.me/theorems/d0b63e59-948b-428e-af50-a2170c9e7166
 -- title:

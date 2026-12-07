@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ec.hex_f6.Thm_PreprocOWS_lemma_5_4
 -- name    : PreprocOWS.lemma_5_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:36:14.014056+00:00
 -- url     : https://prove2.me/theorems/ecf6eac1-f535-46a3-8934-8ce3230babcc
 -- title:

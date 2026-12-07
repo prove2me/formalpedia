@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_44.hex_bc.Def_SimpleMenus_BreakpointAssumption
 -- name    : SimpleMenus_BreakpointAssumption
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:37:00.167539+00:00
 -- url     : https://prove2.me/theorems/44bcefab-9049-4a44-bd96-2f5b2ab8f451
 -- title:

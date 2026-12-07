@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_f4.Thm_GlobalTheory_WeilAdm_exists_infLin
 -- name    : GlobalTheory.WeilAdm.exists_infLin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:22:27.020761+00:00
 -- url     : https://prove2.me/theorems/11f4f47f-3eda-5075-a5e7-3f43db73dc5f

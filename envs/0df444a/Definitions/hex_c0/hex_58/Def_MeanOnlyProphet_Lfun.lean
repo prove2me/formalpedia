@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c0.hex_58.Def_MeanOnlyProphet_Lfun
 -- name    : MeanOnlyProphet_Lfun
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:22:54.284196+00:00
 -- url     : https://prove2.me/theorems/c058267b-0a79-400b-95e3-42e9458dfb57
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2c.hex_21.Def_AvgCaseTI_encodeInstance
 -- name    : AvgCaseTI_encodeInstance
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:42:20.953582+00:00
 -- url     : https://prove2.me/theorems/2c213aec-b03c-4e63-ba72-431c52046ec6
 -- title:

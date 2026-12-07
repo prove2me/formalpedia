@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7e.hex_a9.Def_OptRobustCD_Lift
 -- name    : OptRobustCD_Lift
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:50:42.605208+00:00
 -- url     : https://prove2.me/theorems/7ea93049-f643-481d-835b-f7e6449791db
 -- title:

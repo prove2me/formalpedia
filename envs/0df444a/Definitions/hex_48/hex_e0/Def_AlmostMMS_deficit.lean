@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_48.hex_e0.Def_AlmostMMS_deficit
 -- name    : AlmostMMS_deficit
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:48:21.766101+00:00
 -- url     : https://prove2.me/theorems/48e09dcd-b472-438f-a7a1-e5b75fe89040
 -- title:

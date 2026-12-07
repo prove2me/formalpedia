@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_bc.Thm_GlobalTheory_OrbitIsoBasis_unitary_map
 -- name    : GlobalTheory.OrbitIsoBasis.unitary_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:59:34.547603+00:00
 -- url     : https://prove2.me/theorems/8cbc6f62-488b-5453-b1f2-1be6fb560629

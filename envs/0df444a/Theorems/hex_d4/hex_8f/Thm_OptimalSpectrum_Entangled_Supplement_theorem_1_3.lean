@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d4.hex_8f.Thm_OptimalSpectrum_Entangled_Supplement_theorem_1_3
 -- name    : OptimalSpectrum.Entangled.Supplement.theorem_1_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:04:12.6473+00:00
 -- url     : https://prove2.me/theorems/d48f4ec6-88b1-43c1-aa5d-db86d154b7fa
 -- title:

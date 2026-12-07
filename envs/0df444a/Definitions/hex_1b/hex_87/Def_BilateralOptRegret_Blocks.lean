@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1b.hex_87.Def_BilateralOptRegret_Blocks
 -- name    : BilateralOptRegret_Blocks
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:41:41.359298+00:00
 -- url     : https://prove2.me/theorems/1b870492-0c8f-49ef-8195-960986194e67
 -- title:

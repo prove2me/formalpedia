@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_79.hex_a3.Def_MinrankTW_IsNormalizedFit
 -- name    : MinrankTW_IsNormalizedFit
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:32:41.753907+00:00
 -- url     : https://prove2.me/theorems/79a38b86-8c2b-4cd9-990d-3ba0dfbad2d3
 -- title:

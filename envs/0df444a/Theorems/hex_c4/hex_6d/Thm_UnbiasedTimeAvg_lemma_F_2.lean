@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c4.hex_6d.Thm_UnbiasedTimeAvg_lemma_F_2
 -- name    : UnbiasedTimeAvg.lemma_F_2
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:22:07.886835+00:00
 -- url     : https://prove2.me/theorems/c46da049-3d67-4c4a-8f1b-170fb7016b6f
 -- title:

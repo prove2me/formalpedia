@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_29.hex_2f.Thm_SparseHistComm_theorem_3
 -- name    : SparseHistComm.theorem_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:41:26.757322+00:00
 -- url     : https://prove2.me/theorems/292f6627-77a6-4845-9e70-a49247cc197d
 -- title:

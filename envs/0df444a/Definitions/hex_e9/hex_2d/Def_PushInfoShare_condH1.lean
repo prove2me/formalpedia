@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e9.hex_2d.Def_PushInfoShare_condH1
 -- name    : PushInfoShare_condH1
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:45:22.887093+00:00
 -- url     : https://prove2.me/theorems/e92d578c-8246-4c7e-a322-6bf08314d2e5
 -- title:

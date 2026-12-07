@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_0b.Thm_GlobalTheory_LineDerWord_contDiff_snoc
 -- name    : GlobalTheory.LineDerWord.contDiff_snoc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:43:34.36124+00:00
 -- url     : https://prove2.me/theorems/ff0b3855-3cfe-5ac5-8744-86d2f3bee7c4

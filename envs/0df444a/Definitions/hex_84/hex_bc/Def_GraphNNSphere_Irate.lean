@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_84.hex_bc.Def_GraphNNSphere_Irate
 -- name    : GraphNNSphere_Irate
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:37:30.277888+00:00
 -- url     : https://prove2.me/theorems/84bc3f82-7482-4a7c-8ed7-d226d71791de
 -- title:

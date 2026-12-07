@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d0.hex_22.Thm_DDNNFNeg_Supplement_theorem_1_4
 -- name    : DDNNFNeg.Supplement.theorem_1_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T21:49:45.986323+00:00
 -- url     : https://prove2.me/theorems/d022e02f-8664-4016-bdec-24bbf31eee2e
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_88.hex_c0.Thm_MomentSearch_Supplement_theorem_8
 -- name    : MomentSearch.Supplement.theorem_8
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:33:46.452204+00:00
 -- url     : https://prove2.me/theorems/88c0434b-ebb1-4467-8601-0167e9098b93
 -- title:

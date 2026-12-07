@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_2a.Thm_GlobalTheory_CompanionTheory_Ar_Flat_RuleVal_exists_vecs
 -- name    : GlobalTheory.CompanionTheory.Ar.Flat.RuleVal.exists_vecs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:25:49.200638+00:00
 -- url     : https://prove2.me/theorems/6d2a3fdd-a4f7-5ca8-bbaa-e07934d6111b

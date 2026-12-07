@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4e.hex_3c.Def_CongestionApproxPNE_nChoice
 -- name    : CongestionApproxPNE_nChoice
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:17:06.128221+00:00
 -- url     : https://prove2.me/theorems/4e3c8365-2088-43bb-9f16-ffc0ff3f9b4a
 -- title:

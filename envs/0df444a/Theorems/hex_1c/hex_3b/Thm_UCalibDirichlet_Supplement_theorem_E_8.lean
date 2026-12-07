@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1c.hex_3b.Thm_UCalibDirichlet_Supplement_theorem_E_8
 -- name    : UCalibDirichlet.Supplement.theorem_E_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:16:36.815561+00:00
 -- url     : https://prove2.me/theorems/1c3b594a-efbe-4e07-a8b2-601be100abe5
 -- title:

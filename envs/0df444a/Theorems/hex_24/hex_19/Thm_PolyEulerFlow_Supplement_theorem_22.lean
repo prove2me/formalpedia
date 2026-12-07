@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_24.hex_19.Thm_PolyEulerFlow_Supplement_theorem_22
 -- name    : PolyEulerFlow.Supplement.theorem_22
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:11:16.975512+00:00
 -- url     : https://prove2.me/theorems/241927f5-c191-46cc-99d6-6cea10d6e4ba
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_54.hex_04.Thm_LockingAccInfo_eq6_entropy_decomposition
 -- name    : LockingAccInfo.eq6_entropy_decomposition
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:43:18.191612+00:00
 -- url     : https://prove2.me/theorems/540494a2-6815-4d45-86dc-22a24a309acf
 -- title:

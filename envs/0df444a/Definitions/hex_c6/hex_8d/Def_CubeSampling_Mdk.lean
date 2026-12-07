@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c6.hex_8d.Def_CubeSampling_Mdk
 -- name    : CubeSampling_Mdk
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:14:08.907871+00:00
 -- url     : https://prove2.me/theorems/c68da8a8-6d42-423b-a47c-147a6a39a36b
 -- title:

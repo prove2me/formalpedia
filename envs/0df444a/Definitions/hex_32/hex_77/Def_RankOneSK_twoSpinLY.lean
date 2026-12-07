@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_32.hex_77.Def_RankOneSK_twoSpinLY
 -- name    : RankOneSK_twoSpinLY
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:30:08.788894+00:00
 -- url     : https://prove2.me/theorems/32772dc2-6f52-4eea-8133-28d0813bc858
 -- title:

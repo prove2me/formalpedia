@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6d.hex_02.Thm_PhaseEncodedQGE_eq_2_beta_zero
 -- name    : PhaseEncodedQGE.eq_2_beta_zero
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-12T06:50:24.509434+00:00
 -- url     : https://prove2.me/theorems/6d02252c-8c2a-42cb-bae8-e63771c36388
 -- title:

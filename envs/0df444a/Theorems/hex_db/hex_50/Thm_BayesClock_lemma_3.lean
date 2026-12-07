@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_db.hex_50.Thm_BayesClock_lemma_3
 -- name    : BayesClock.lemma_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:14:59.228559+00:00
 -- url     : https://prove2.me/theorems/db500eb3-581a-469f-9675-e2eb15535cb1
 -- title:

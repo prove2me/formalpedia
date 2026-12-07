@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_09.hex_34.Thm_MinSharing_corollary_2_6
 -- name    : MinSharing.corollary_2_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T08:25:48.636824+00:00
 -- url     : https://prove2.me/theorems/09344efc-5b01-468f-9ac0-306fcca7868b
 -- title:

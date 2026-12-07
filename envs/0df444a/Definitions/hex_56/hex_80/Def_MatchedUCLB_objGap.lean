@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_56.hex_80.Def_MatchedUCLB_objGap
 -- name    : MatchedUCLB_objGap
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:43:43.890075+00:00
 -- url     : https://prove2.me/theorems/56805ad6-6906-44f4-ba79-fd116a17e97b
 -- title:

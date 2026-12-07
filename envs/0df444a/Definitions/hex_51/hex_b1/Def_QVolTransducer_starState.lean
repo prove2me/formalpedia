@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_51.hex_b1.Def_QVolTransducer_starState
 -- name    : QVolTransducer_starState
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:21:55.548457+00:00
 -- url     : https://prove2.me/theorems/51b174fc-7a7f-4767-974a-c97898630e00
 -- title:

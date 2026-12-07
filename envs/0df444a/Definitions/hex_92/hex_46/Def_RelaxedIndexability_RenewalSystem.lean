@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_92.hex_46.Def_RelaxedIndexability_RenewalSystem
 -- name    : RelaxedIndexability_RenewalSystem
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:20:17.995662+00:00
 -- url     : https://prove2.me/theorems/9246b18f-9746-4fa0-b51b-9bfb84f301d1
 -- title:

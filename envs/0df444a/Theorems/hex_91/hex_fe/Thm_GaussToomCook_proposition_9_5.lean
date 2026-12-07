@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_91.hex_fe.Thm_GaussToomCook_proposition_9_5
 -- name    : GaussToomCook.proposition_9_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:46:27.985356+00:00
 -- url     : https://prove2.me/theorems/91fec412-031a-411f-a685-d9125e55b640
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_59.hex_cb.Def_OnlineGND_DualFitting
 -- name    : OnlineGND_DualFitting
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:23:00.222519+00:00
 -- url     : https://prove2.me/theorems/59cbcd62-7bde-44bd-9645-f05c99258cdf
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1e.hex_47.Def_AcceptSubcube_encInst
 -- name    : AcceptSubcube_encInst
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:57:35.56546+00:00
 -- url     : https://prove2.me/theorems/1e47736d-de22-4449-b1bb-e588d546d999
 -- title:

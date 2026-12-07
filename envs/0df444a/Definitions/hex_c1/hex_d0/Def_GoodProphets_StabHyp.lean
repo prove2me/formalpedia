@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c1.hex_d0.Def_GoodProphets_StabHyp
 -- name    : GoodProphets_StabHyp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:24:23.205348+00:00
 -- url     : https://prove2.me/theorems/c1d09ddc-f465-4545-ad35-b7bceedb8835
 -- title:

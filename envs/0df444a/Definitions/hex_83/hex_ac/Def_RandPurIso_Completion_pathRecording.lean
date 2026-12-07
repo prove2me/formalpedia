@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_83.hex_ac.Def_RandPurIso_Completion_pathRecording
 -- name    : RandPurIso_Completion_pathRecording
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:31:01.019215+00:00
 -- url     : https://prove2.me/theorems/83accb1e-438a-417d-a4c5-c1fdbdfefc81
 -- title:

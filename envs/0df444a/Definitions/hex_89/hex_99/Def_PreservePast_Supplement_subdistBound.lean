@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_89.hex_99.Def_PreservePast_Supplement_subdistBound
 -- name    : PreservePast_Supplement_subdistBound
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-22T04:25:57.950413+00:00
 -- url     : https://prove2.me/theorems/8999e670-c4ec-47f7-9c0e-00d4d0af5ad3
 -- title:

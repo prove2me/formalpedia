@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6e.hex_32.Def_AvoidPlast_IsSequential
 -- name    : AvoidPlast_IsSequential
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:39:54.310213+00:00
 -- url     : https://prove2.me/theorems/6e32d085-b4a1-41b1-bea3-e5174c845dea
 -- title:

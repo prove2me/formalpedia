@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fb.hex_f0.Thm_BiasVarianceMinimax_uniform_floor
 -- name    : BiasVarianceMinimax.uniform_floor
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:34:20.415408+00:00
 -- url     : https://prove2.me/theorems/fbf016c4-277a-4d8c-95bd-5424ea963309
 -- title:

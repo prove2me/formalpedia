@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c6.hex_ec.Def_UniqueOptScores_UOP
 -- name    : UniqueOptScores_UOP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:28:19.66295+00:00
 -- url     : https://prove2.me/theorems/c6ec3f7f-0116-4bfc-b3ce-da262221e24a
 -- title:

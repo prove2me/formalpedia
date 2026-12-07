@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_01.hex_dc.Def_OptLocalHamSim_IsLocalHam
 -- name    : OptLocalHamSim_IsLocalHam
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:33:45.241179+00:00
 -- url     : https://prove2.me/theorems/01dcd44e-a8bb-4b36-85d5-2b8f03b21908
 -- title:

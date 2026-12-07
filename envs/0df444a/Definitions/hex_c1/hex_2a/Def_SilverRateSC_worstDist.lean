@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c1.hex_2a.Def_SilverRateSC_worstDist
 -- name    : SilverRateSC_worstDist
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:45:16.618756+00:00
 -- url     : https://prove2.me/theorems/c12a5d8a-f49c-4fe8-9368-b17dd3e16aa8
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_16.hex_a9.Def_PctDistortion_cyclePower
 -- name    : PctDistortion_cyclePower
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:40:52.114194+00:00
 -- url     : https://prove2.me/theorems/16a9e372-9e4c-4930-a404-6e1cd017891c
 -- title:

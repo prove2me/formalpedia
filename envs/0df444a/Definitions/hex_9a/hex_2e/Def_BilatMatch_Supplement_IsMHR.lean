@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9a.hex_2e.Def_BilatMatch_Supplement_IsMHR
 -- name    : BilatMatch_Supplement_IsMHR
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:26:57.506316+00:00
 -- url     : https://prove2.me/theorems/9a2e086b-0840-41ef-a6ec-d18a53dbb4d5
 -- title:

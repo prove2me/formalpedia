@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b4.hex_76.Thm_BudgetCoreExchange_theorem_4
 -- name    : BudgetCoreExchange.theorem_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:27:10.454362+00:00
 -- url     : https://prove2.me/theorems/b4764809-4a4d-4ad0-9215-22906fbaaac7
 -- title:

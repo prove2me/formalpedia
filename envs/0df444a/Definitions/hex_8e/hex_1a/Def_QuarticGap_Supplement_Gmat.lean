@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8e.hex_1a.Def_QuarticGap_Supplement_Gmat
 -- name    : QuarticGap_Supplement_Gmat
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:53:12.119402+00:00
 -- url     : https://prove2.me/theorems/8e1afd6f-5234-43f8-9d63-7e740bae5a9d
 -- title:

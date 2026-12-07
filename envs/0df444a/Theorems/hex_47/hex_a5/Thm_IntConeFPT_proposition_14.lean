@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_47.hex_a5.Thm_IntConeFPT_proposition_14
 -- name    : IntConeFPT.proposition_14
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:44:51.675354+00:00
 -- url     : https://prove2.me/theorems/47a5bab0-21d7-4a26-a40f-76c96708555e
 -- title:

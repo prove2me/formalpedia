@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8e.hex_11.Def_GenSort_PhaseOut
 -- name    : GenSort_PhaseOut
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:27:47.508173+00:00
 -- url     : https://prove2.me/theorems/8e11bbba-0026-4b33-ab8c-73010ff7e256
 -- title:

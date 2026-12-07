@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a6.hex_79.Thm_PackingLPAccel_theorem_4_5
 -- name    : PackingLPAccel.theorem_4_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:43:15.433533+00:00
 -- url     : https://prove2.me/theorems/a679cd40-f1db-4535-a9c2-a7ce00192798
 -- title:

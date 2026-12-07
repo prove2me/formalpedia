@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e8.hex_68.Def_HeilmanMax3Cut_R0
 -- name    : HeilmanMax3Cut_R0
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:28:14.910911+00:00
 -- url     : https://prove2.me/theorems/e8681bd4-5318-46db-8778-d588e96efa11
 -- title:

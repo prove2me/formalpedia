@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_42.hex_75.Thm_ShorEBAdditivity_eq_21
 -- name    : ShorEBAdditivity.eq_21
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T03:18:55.728067+00:00
 -- url     : https://prove2.me/theorems/4275683b-08f8-472b-ba6c-b11b18a61c67
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fe.hex_3f.Def_GoodQLTC_HasCollectiveExpansion
 -- name    : GoodQLTC_HasCollectiveExpansion
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:45:11.983571+00:00
 -- url     : https://prove2.me/theorems/fe3fac1e-d740-4935-b98e-5bd8740f1b97
 -- title:

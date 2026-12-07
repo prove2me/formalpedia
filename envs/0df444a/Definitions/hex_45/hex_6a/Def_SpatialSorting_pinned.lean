@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_45.hex_6a.Def_SpatialSorting_pinned
 -- name    : SpatialSorting_pinned
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:40:56.423425+00:00
 -- url     : https://prove2.me/theorems/456a7c08-e5bd-46a6-93e2-c0bb2f76cc57
 -- title:

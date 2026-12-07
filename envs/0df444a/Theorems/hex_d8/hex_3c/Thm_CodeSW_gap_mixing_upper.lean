@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d8.hex_3c.Thm_CodeSW_gap_mixing_upper
 -- name    : CodeSW.gap_mixing_upper
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:23:37.604705+00:00
 -- url     : https://prove2.me/theorems/d83cb8da-da39-4487-b876-92ae51f58344
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_eb.Thm_PositivityTheory_LocInh_tie_u
 -- name    : PositivityTheory.LocInh.tie_u
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:11:33.000332+00:00
 -- url     : https://prove2.me/theorems/c8ebbeef-d82a-5700-865e-302d7b748528

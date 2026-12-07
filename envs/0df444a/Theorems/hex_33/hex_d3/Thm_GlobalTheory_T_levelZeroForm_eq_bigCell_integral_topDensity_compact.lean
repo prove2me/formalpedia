@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_d3.Thm_GlobalTheory_T_levelZeroForm_eq_bigCell_integral_topDensity_compact
 -- name    : GlobalTheory.T.levelZeroForm_eq_bigCell_integral_topDensity_compact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T23:07:43.421868+00:00
 -- url     : https://prove2.me/theorems/33d3e7c3-cb2d-575d-9dd0-3271ece89610

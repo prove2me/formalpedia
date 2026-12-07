@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_51.hex_c2.Def_GibbsCongestion_baseExchangeWalk
 -- name    : GibbsCongestion_baseExchangeWalk
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T12:00:23.260462+00:00
 -- url     : https://prove2.me/theorems/51c26e83-28ce-482a-9142-30c80f2fe8cf
 -- title:

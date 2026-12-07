@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0f.hex_dc.Def_SparseBatchBandit_subInterval
 -- name    : SparseBatchBandit_subInterval
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:27:57.22773+00:00
 -- url     : https://prove2.me/theorems/0fdc2db4-8350-498d-80dd-4d5e5fa7f0cd
 -- title:

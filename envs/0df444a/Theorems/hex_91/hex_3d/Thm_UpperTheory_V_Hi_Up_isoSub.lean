@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_3d.Thm_UpperTheory_V_Hi_Up_isoSub
 -- name    : UpperTheory.V.Hi.Up.isoSub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:35:56.535666+00:00
 -- url     : https://prove2.me/theorems/913d9433-ac41-5e00-856e-8af1d65e178f

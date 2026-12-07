@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5f.hex_86.Thm_SigmoidWire_Supplement_theorem_7_3
 -- name    : SigmoidWire.Supplement.theorem_7_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T11:49:08.134762+00:00
 -- url     : https://prove2.me/theorems/5f862637-e012-4a1b-a9b6-810f83f13ba7
 -- title:

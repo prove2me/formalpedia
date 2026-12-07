@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_e5.Thm_GlobalTheory_ConjFinArch_one_sub_eInf_fst
 -- name    : GlobalTheory.ConjFinArch.one_sub_eInf_fst
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:27:23.492134+00:00
 -- url     : https://prove2.me/theorems/c4e5deac-4043-5853-bd59-ca6f2e363225

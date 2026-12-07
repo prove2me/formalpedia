@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_dd.Thm_GlobalTheory_KBridge_tmul_eq_smul_incV
 -- name    : GlobalTheory.KBridge.tmul_eq_smul_incV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:41:23.179723+00:00
 -- url     : https://prove2.me/theorems/68ddf6a1-8f67-52d0-b6fb-ef1335f7cb4b

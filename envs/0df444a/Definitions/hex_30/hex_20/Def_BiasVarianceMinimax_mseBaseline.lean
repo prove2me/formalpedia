@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_30.hex_20.Def_BiasVarianceMinimax_mseBaseline
 -- name    : BiasVarianceMinimax_mseBaseline
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:30:38.891168+00:00
 -- url     : https://prove2.me/theorems/302029e5-c83f-4d1f-b252-d42e0374daeb
 -- title:

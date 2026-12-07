@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_64.hex_fd.Def_SeqHolevo_seqRemainder
 -- name    : SeqHolevo_seqRemainder
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:57:35.64391+00:00
 -- url     : https://prove2.me/theorems/64fda01d-e5de-499f-b462-d7e08bd31a1e
 -- title:

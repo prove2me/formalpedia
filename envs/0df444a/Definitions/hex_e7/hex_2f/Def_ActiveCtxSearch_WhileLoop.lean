@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e7.hex_2f.Def_ActiveCtxSearch_WhileLoop
 -- name    : ActiveCtxSearch_WhileLoop
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T14:39:17.540653+00:00
 -- url     : https://prove2.me/theorems/e72fe390-7a77-4288-8777-a8528be6b894
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_50.hex_64.Thm_SYKCavity_lemma_39
 -- name    : SYKCavity.lemma_39
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:34:38.449078+00:00
 -- url     : https://prove2.me/theorems/5064c7b6-8f03-455d-a618-e38bdc4c3569
 -- title:

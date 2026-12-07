@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_99.hex_ce.Def_UnivAccel_Supplement_agdRun
 -- name    : UnivAccel_Supplement_agdRun
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T17:58:31.851208+00:00
 -- url     : https://prove2.me/theorems/99ceded4-dd98-46a3-9154-91de3ac8e2ef
 -- title:

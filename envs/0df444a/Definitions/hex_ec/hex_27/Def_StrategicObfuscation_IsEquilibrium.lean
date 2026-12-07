@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ec.hex_27.Def_StrategicObfuscation_IsEquilibrium
 -- name    : StrategicObfuscation_IsEquilibrium
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:50:07.134769+00:00
 -- url     : https://prove2.me/theorems/ec278b4f-50b8-4671-8a9e-d155fc8e755a
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_60.Thm_GlobalTheory_NormLocSplit_norm_at_split
 -- name    : GlobalTheory.NormLocSplit.norm_at_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:55:52.087866+00:00
 -- url     : https://prove2.me/theorems/ad60c5a6-4e77-5f3b-b97e-bd623262b007

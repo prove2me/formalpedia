@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_9f.Thm_GlobalTheory_PlaneHermTransfer_det_smul_map
 -- name    : GlobalTheory.PlaneHermTransfer.det_smul_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:23:22.352344+00:00
 -- url     : https://prove2.me/theorems/c79f4f1f-0306-5c69-a6d9-de7a618debb4

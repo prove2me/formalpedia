@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b7.hex_76.Thm_CompDesign_thm_4_1_potential_increases
 -- name    : CompDesign.thm_4_1_potential_increases
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T05:59:36.470843+00:00
 -- url     : https://prove2.me/theorems/b776ee4d-760c-418e-bbd8-a58129284801
 -- title:

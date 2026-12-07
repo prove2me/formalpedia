@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_87.hex_72.Def_SparseDisc_IsSubgraphOfKqn
 -- name    : SparseDisc_IsSubgraphOfKqn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:51:32.997623+00:00
 -- url     : https://prove2.me/theorems/8772ab17-4dc2-41b1-a3ef-2a5a04d81d3e
 -- title:

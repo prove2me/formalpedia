@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_24.hex_25.Def_EffHorizonProphet_Supplement_infStopReward
 -- name    : EffHorizonProphet_Supplement_infStopReward
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:58:29.162037+00:00
 -- url     : https://prove2.me/theorems/2425a25f-22a3-43d4-901e-9f9a018a12be
 -- title:

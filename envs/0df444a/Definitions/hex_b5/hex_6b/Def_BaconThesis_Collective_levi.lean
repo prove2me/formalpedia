@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b5.hex_6b.Def_BaconThesis_Collective_levi
 -- name    : BaconThesis_Collective_levi
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:12:17.143668+00:00
 -- url     : https://prove2.me/theorems/b56bcba0-c156-4bc2-8e11-5c1143b3cfe3
 -- title:

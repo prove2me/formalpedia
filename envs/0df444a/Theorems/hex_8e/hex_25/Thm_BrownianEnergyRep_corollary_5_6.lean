@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8e.hex_25.Thm_BrownianEnergyRep_corollary_5_6
 -- name    : BrownianEnergyRep.corollary_5_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T07:02:09.76269+00:00
 -- url     : https://prove2.me/theorems/8e2587ce-8962-4977-be20-105c5ef0424a
 -- title:

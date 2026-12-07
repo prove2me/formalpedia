@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e5.hex_35.Def_SubexpPrimes_ExplicitFamily
 -- name    : SubexpPrimes_ExplicitFamily
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:58:30.875849+00:00
 -- url     : https://prove2.me/theorems/e535704b-b345-44ee-b601-c0a35b3cebf2
 -- title:

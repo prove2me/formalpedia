@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_eb.hex_68.Thm_NoisyOWMPC_lemma_5_26
 -- name    : NoisyOWMPC.lemma_5_26
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:59:02.691241+00:00
 -- url     : https://prove2.me/theorems/eb68db14-de48-44f7-b5e6-3443ad60780a
 -- title:

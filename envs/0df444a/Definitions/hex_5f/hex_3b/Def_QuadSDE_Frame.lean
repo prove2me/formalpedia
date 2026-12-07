@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5f.hex_3b.Def_QuadSDE_Frame
 -- name    : QuadSDE_Frame
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:14:19.771554+00:00
 -- url     : https://prove2.me/theorems/5f3b8a89-25ad-4a38-9ab9-c48423c8a117
 -- title:

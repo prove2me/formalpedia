@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_bc.Thm_GlobalTheory_ThK_AdaptEv_restrL_mem_schA
 -- name    : GlobalTheory.ThK.AdaptEv.restrL_mem_schA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T06:17:00.346742+00:00
 -- url     : https://prove2.me/theorems/64bcf03e-3653-5a94-b198-76732631aee1

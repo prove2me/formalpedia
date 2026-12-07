@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_ec.Thm_GlobalTheory_T_exists_ringHom_extend_isAdicCompletionMap
 -- name    : GlobalTheory.T.exists_ringHom_extend_isAdicCompletionMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:15:01.85363+00:00
 -- url     : https://prove2.me/theorems/5bece5e4-4099-5c7b-b2e0-e15b2a36322f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_57.Thm_GlobalTheory_T_exists_pdiv_group_for_point
 -- name    : GlobalTheory.T.exists_pdiv_group_for_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T06:06:36.161553+00:00
 -- url     : https://prove2.me/theorems/935736f8-0fea-53ff-8209-348342f2683e

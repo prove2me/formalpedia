@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_bf.hex_08.Thm_ChoresEFX_display_9
 -- name    : ChoresEFX.display_9
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:09:01.567323+00:00
 -- url     : https://prove2.me/theorems/bf08d80d-667e-4378-bc5e-0f7539fc4050
 -- title:

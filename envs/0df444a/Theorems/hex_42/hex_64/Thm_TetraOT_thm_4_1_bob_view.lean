@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_42.hex_64.Thm_TetraOT_thm_4_1_bob_view
 -- name    : TetraOT.thm_4_1_bob_view
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T22:28:03.356794+00:00
 -- url     : https://prove2.me/theorems/42647d07-ad60-41e0-bf23-45f4fb23112a
 -- title:

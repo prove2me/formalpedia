@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b4.hex_99.Thm_MinSumFPT_Supplement_theorem_38
 -- name    : MinSumFPT.Supplement.theorem_38
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:18:28.98116+00:00
 -- url     : https://prove2.me/theorems/b4998202-03dc-4e1d-830c-c1b99bb0cc01
 -- title:

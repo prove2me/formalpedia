@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_76.hex_da.Def_MPBSelect_Problem_IsOptimal
 -- name    : MPBSelect_Problem_IsOptimal
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:28:47.066099+00:00
 -- url     : https://prove2.me/theorems/76daacb5-bc6f-4ac3-ab89-7eb678f8b426
 -- title:

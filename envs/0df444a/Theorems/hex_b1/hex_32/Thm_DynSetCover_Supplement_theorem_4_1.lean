@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b1.hex_32.Thm_DynSetCover_Supplement_theorem_4_1
 -- name    : DynSetCover.Supplement.theorem_4_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T10:57:16.482249+00:00
 -- url     : https://prove2.me/theorems/b132017c-7906-4b83-abf5-a3c368a14326
 -- title:

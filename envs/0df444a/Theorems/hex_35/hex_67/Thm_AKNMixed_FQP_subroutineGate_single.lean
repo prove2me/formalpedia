@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_35.hex_67.Thm_AKNMixed_FQP_subroutineGate_single
 -- name    : AKNMixed.FQP.subroutineGate_single
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-10-30T03:17:15.912082+00:00
 -- url     : https://prove2.me/theorems/3567d0e2-58b9-47e6-9fd8-c4bcd2358a73
 -- title:

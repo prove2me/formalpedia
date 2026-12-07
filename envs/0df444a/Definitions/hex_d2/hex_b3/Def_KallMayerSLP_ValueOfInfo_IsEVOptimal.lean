@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d2.hex_b3.Def_KallMayerSLP_ValueOfInfo_IsEVOptimal
 -- name    : KallMayerSLP_ValueOfInfo_IsEVOptimal
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:14:58.883401+00:00
 -- url     : https://prove2.me/theorems/d2b3bee5-6c89-4f1a-b009-bc392d6d2c70
 -- title:

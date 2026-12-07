@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_ac.Thm_GlobalTheory_ThK_DescB_PrimeSplit_norm_lawFn
 -- name    : GlobalTheory.ThK.DescB.PrimeSplit.norm_lawFn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:29:32.765471+00:00
 -- url     : https://prove2.me/theorems/a7acc8b5-85d2-52f1-ae58-8ae37a3eb575

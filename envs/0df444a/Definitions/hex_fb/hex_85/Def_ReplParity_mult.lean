@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fb.hex_85.Def_ReplParity_mult
 -- name    : ReplParity_mult
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:38:48.849355+00:00
 -- url     : https://prove2.me/theorems/fb85124f-00a9-4248-8e63-61a2f88168a7
 -- title:

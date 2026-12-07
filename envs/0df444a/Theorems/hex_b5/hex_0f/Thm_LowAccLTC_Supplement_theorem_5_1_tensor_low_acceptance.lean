@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b5.hex_0f.Thm_LowAccLTC_Supplement_theorem_5_1_tensor_low_acceptance
 -- name    : LowAccLTC.Supplement.theorem_5_1_tensor_low_acceptance
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T02:25:27.769995+00:00
 -- url     : https://prove2.me/theorems/b50fb8cd-fad4-4c1a-bff4-ea096e86026e
 -- title:

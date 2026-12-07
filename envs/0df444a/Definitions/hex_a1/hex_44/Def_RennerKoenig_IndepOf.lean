@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a1.hex_44.Def_RennerKoenig_IndepOf
 -- name    : RennerKoenig_IndepOf
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:44:48.918477+00:00
 -- url     : https://prove2.me/theorems/a1444410-b793-4d28-b9c9-396f0432d8b3
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f2.hex_e8.Def_ElimAgree_muD
 -- name    : ElimAgree_muD
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:15:32.702392+00:00
 -- url     : https://prove2.me/theorems/f2e873c1-272b-4217-9642-d83941f8d77e
 -- title:

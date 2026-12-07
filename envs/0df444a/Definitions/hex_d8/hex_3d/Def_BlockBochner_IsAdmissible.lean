@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d8.hex_3d.Def_BlockBochner_IsAdmissible
 -- name    : BlockBochner_IsAdmissible
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:36:16.458655+00:00
 -- url     : https://prove2.me/theorems/d83dae8e-1d56-4351-8308-522b9988c14a
 -- title:

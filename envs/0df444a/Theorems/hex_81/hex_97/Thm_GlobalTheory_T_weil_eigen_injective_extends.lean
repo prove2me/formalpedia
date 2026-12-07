@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_97.Thm_GlobalTheory_T_weil_eigen_injective_extends
 -- name    : GlobalTheory.T.weil_eigen_injective_extends
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:43:34.216609+00:00
 -- url     : https://prove2.me/theorems/81977b08-4691-51b0-888e-13bbf781bd84

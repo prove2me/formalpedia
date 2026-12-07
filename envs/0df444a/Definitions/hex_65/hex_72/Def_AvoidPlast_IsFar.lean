@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_65.hex_72.Def_AvoidPlast_IsFar
 -- name    : AvoidPlast_IsFar
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:38:34.247586+00:00
 -- url     : https://prove2.me/theorems/65721e11-0cf1-4053-969b-f2a1bd22eb85
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_ad.Thm_GlobalTheory_BSP_seed_coeff_recurrence
 -- name    : GlobalTheory.BSP.seed_coeff_recurrence
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T06:32:55.035481+00:00
 -- url     : https://prove2.me/theorems/5dad92c3-fb54-5cd2-ac2d-e964e805a4d8

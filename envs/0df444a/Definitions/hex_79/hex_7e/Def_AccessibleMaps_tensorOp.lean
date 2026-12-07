@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_79.hex_7e.Def_AccessibleMaps_tensorOp
 -- name    : AccessibleMaps_tensorOp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:59:54.886985+00:00
 -- url     : https://prove2.me/theorems/797e1e39-a126-4092-81d2-5753ecf59b41
 -- title:

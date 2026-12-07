@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_61.hex_ac.Def_KarpLiptonOM_gateCode
 -- name    : KarpLiptonOM_gateCode
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:39:23.703777+00:00
 -- url     : https://prove2.me/theorems/61ac352a-b5fa-479a-85f9-fa3d8c689055
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4e.hex_0f.Def_NoPerfectRandComp_WIdx
 -- name    : NoPerfectRandComp_WIdx
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:45:20.251986+00:00
 -- url     : https://prove2.me/theorems/4e0fdc5d-3aad-41d8-b870-c162804ad721
 -- title:

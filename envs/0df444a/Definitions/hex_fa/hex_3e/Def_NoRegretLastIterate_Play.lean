@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fa.hex_3e.Def_NoRegretLastIterate_Play
 -- name    : NoRegretLastIterate_Play
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:32:53.89834+00:00
 -- url     : https://prove2.me/theorems/fa3e5c21-ea8d-492f-8f6a-ec63d7defdb8
 -- title:

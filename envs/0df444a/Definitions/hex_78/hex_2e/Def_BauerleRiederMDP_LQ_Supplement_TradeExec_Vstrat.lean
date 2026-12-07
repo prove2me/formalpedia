@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_78.hex_2e.Def_BauerleRiederMDP_LQ_Supplement_TradeExec_Vstrat
 -- name    : BauerleRiederMDP_LQ_Supplement_TradeExec_Vstrat
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-26T23:40:21.546663+00:00
 -- url     : https://prove2.me/theorems/782ec08d-bb69-4cd5-9d83-13d62edfa04b
 -- title:

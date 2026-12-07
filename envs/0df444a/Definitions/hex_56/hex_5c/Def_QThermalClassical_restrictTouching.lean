@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_56.hex_5c.Def_QThermalClassical_restrictTouching
 -- name    : QThermalClassical_restrictTouching
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:11:29.805011+00:00
 -- url     : https://prove2.me/theorems/565c8f59-0a26-4f56-97a2-06af0d00e407
 -- title:

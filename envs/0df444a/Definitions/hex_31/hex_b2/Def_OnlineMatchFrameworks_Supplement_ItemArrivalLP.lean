@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_31.hex_b2.Def_OnlineMatchFrameworks_Supplement_ItemArrivalLP
 -- name    : OnlineMatchFrameworks_Supplement_ItemArrivalLP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T00:22:04.471425+00:00
 -- url     : https://prove2.me/theorems/31b2bf7b-9c43-4447-b620-5ba9147beb35
 -- title:

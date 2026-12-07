@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3d.hex_3f.Def_RepGQML_IsUnitaryRep
 -- name    : RepGQML_IsUnitaryRep
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:43:25.465511+00:00
 -- url     : https://prove2.me/theorems/3d3f9450-4590-4287-a30e-2e08102f9cb7
 -- title:

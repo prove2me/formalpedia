@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8c.hex_86.Thm_NashOrTriangle_Supplement_theorem_B_2
 -- name    : NashOrTriangle.Supplement.theorem_B_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:51:53.231936+00:00
 -- url     : https://prove2.me/theorems/8c861aba-0586-4b5a-9b08-c678d4cc2311
 -- title:

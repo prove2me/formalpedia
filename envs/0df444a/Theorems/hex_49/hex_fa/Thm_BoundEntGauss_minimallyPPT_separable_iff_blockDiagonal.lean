@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_49.hex_fa.Thm_BoundEntGauss_minimallyPPT_separable_iff_blockDiagonal
 -- name    : BoundEntGauss.minimallyPPT_separable_iff_blockDiagonal
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:51:35.862309+00:00
 -- url     : https://prove2.me/theorems/49fac5f1-b069-4374-be65-66d183155c5a
 -- title:

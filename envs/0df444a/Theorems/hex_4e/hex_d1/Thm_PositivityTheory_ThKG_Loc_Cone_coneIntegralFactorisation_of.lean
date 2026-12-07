@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_d1.Thm_PositivityTheory_ThKG_Loc_Cone_coneIntegralFactorisation_of
 -- name    : PositivityTheory.ThKG.Loc.Cone.coneIntegralFactorisation_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T06:43:43.695904+00:00
 -- url     : https://prove2.me/theorems/4ed18ee6-2785-56bc-af9d-91dc5efe6551

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3c.hex_12.Def_AvgPHETH_Supplement_treeValFrom
 -- name    : AvgPHETH_Supplement_treeValFrom
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-22T04:38:52.525719+00:00
 -- url     : https://prove2.me/theorems/3c1217a6-c694-49ed-8de0-748aae5c936a
 -- title:

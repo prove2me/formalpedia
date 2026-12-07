@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_30.Thm_GlobalTheory_ArchDecay_dD_smul
 -- name    : GlobalTheory.ArchDecay.dD_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:01:19.728144+00:00
 -- url     : https://prove2.me/theorems/ee306984-6900-5bde-b818-a6c445618c92

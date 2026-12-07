@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e7.hex_36.Def_RollingProbeQN_Convex_aOf
 -- name    : RollingProbeQN_Convex_aOf
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:19:05.583028+00:00
 -- url     : https://prove2.me/theorems/e736fb23-4476-4c3d-bf71-8a195aabaa07
 -- title:

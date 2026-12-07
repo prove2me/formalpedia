@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1a.hex_f6.Def_DoublyEffIP_Supplement_OProtocol
 -- name    : DoublyEffIP_Supplement_OProtocol
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:32:39.699664+00:00
 -- url     : https://prove2.me/theorems/1af61ba2-3390-4520-99cd-d64ef3cae8f9
 -- title:

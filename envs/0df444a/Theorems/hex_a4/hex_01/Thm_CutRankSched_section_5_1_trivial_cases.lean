@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a4.hex_01.Thm_CutRankSched_section_5_1_trivial_cases
 -- name    : CutRankSched.section_5_1_trivial_cases
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T13:36:17.095198+00:00
 -- url     : https://prove2.me/theorems/a401a8bf-fa73-45b3-ae91-a2531082fe4d
 -- title:

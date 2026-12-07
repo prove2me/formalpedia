@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_dc.Thm_Gp91_GlobalTheory_SupMeas_sup_meas
 -- name    : Gp91.GlobalTheory.SupMeas.sup_meas
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T22:57:10.034868+00:00
 -- url     : https://prove2.me/theorems/78dc590e-242c-5bee-b346-1c73e4aed683

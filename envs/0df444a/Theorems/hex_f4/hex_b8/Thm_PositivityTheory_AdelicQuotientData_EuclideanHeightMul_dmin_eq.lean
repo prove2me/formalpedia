@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_b8.Thm_PositivityTheory_AdelicQuotientData_EuclideanHeightMul_dmin_eq
 -- name    : PositivityTheory.AdelicQuotientData.EuclideanHeightMul.dmin_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T21:14:36.44331+00:00
 -- url     : https://prove2.me/theorems/f4b83ddb-96ba-5133-88e5-3222e10cc7ae

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_40.hex_67.Def_NashOrTriangle_TriangleDimLE
 -- name    : NashOrTriangle_TriangleDimLE
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T21:45:34.863239+00:00
 -- url     : https://prove2.me/theorems/40674cee-5e75-46b8-8ca3-411a2fe8dae8
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9b.hex_4f.Def_DecDynMatch_feedback
 -- name    : DecDynMatch_feedback
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:57:05.389207+00:00
 -- url     : https://prove2.me/theorems/9b4fcd0b-89d8-42d8-864a-cb8c4291d3fe
 -- title:

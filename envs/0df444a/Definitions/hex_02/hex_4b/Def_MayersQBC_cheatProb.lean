@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_02.hex_4b.Def_MayersQBC_cheatProb
 -- name    : MayersQBC_cheatProb
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:26:13.931069+00:00
 -- url     : https://prove2.me/theorems/024b9d52-8a7a-4c58-8f28-cd25e6f1a709
 -- title:

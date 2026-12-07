@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_76.hex_59.Thm_ROLDescent_lemma_5_4
 -- name    : ROLDescent.lemma_5_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T21:45:23.605701+00:00
 -- url     : https://prove2.me/theorems/76597e2f-12f7-4c53-a702-e183f9a28592
 -- title:

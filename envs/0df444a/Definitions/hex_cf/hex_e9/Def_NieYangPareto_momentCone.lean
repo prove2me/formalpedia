@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cf.hex_e9.Def_NieYangPareto_momentCone
 -- name    : NieYangPareto_momentCone
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:02:00.635793+00:00
 -- url     : https://prove2.me/theorems/cfe913c9-3a47-4849-a439-c95eaa1c9a84
 -- title:

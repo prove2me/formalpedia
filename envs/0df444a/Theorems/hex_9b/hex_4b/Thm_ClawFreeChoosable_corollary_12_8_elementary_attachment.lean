@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9b.hex_4b.Thm_ClawFreeChoosable_corollary_12_8_elementary_attachment
 -- name    : ClawFreeChoosable.corollary_12_8_elementary_attachment
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:48:30.319488+00:00
 -- url     : https://prove2.me/theorems/9b4b6767-9487-4485-929b-74c7cf9f7827
 -- title:

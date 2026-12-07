@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b5.hex_a7.Def_DimFreeShadow_recoveryEffect
 -- name    : DimFreeShadow_recoveryEffect
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:02:17.170609+00:00
 -- url     : https://prove2.me/theorems/b5a74d7e-1c83-45d2-92cc-cc87755c2b7a
 -- title:

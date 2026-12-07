@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b4.hex_b7.Thm_PolyVoting_theorem_6
 -- name    : PolyVoting.theorem_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:50:22.093725+00:00
 -- url     : https://prove2.me/theorems/b4b7d8a6-8c96-47a1-a735-ca48384de002
 -- title:

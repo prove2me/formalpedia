@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_91.Thm_GlobalTheory_CompanionTheory_Ar_RT_Move_const_good_place
 -- name    : GlobalTheory.CompanionTheory.Ar.RT.Move.const_good_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:39:51.841517+00:00
 -- url     : https://prove2.me/theorems/d091f10d-74ac-54d4-8411-728e0f78df26

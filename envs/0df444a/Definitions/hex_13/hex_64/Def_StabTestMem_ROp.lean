@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_13.hex_64.Def_StabTestMem_ROp
 -- name    : StabTestMem_ROp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:09:21.763377+00:00
 -- url     : https://prove2.me/theorems/1364968a-0331-499f-af19-a2a966f20e7e
 -- title:

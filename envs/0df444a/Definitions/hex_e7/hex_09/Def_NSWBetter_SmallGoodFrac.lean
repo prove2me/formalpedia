@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e7.hex_09.Def_NSWBetter_SmallGoodFrac
 -- name    : NSWBetter_SmallGoodFrac
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:55:40.69097+00:00
 -- url     : https://prove2.me/theorems/e7093725-0981-4581-9014-ce628c1f30cc
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_ab.Thm_GlobalTheory_CompanionTheory_DiscriminantUnit_sigR_sigR
 -- name    : GlobalTheory.CompanionTheory.DiscriminantUnit.sigR_sigR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:25:33.885511+00:00
 -- url     : https://prove2.me/theorems/ffabf926-3d46-5feb-a8e7-648b13edbab3

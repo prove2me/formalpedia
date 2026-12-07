@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_43.hex_be.Def_Z2PostSamp_Model
 -- name    : Z2PostSamp_Model
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T13:06:14.278195+00:00
 -- url     : https://prove2.me/theorems/43be5680-d70e-46b2-aafa-9421d6971e89
 -- title:

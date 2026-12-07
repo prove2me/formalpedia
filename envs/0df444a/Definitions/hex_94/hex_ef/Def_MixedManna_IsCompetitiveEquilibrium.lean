@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_94.hex_ef.Def_MixedManna_IsCompetitiveEquilibrium
 -- name    : MixedManna_IsCompetitiveEquilibrium
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:12:42.889338+00:00
 -- url     : https://prove2.me/theorems/94efd12a-8aba-4b06-8049-89c3fc5393dc
 -- title:

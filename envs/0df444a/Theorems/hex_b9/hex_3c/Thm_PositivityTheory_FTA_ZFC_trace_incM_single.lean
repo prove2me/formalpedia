@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_3c.Thm_PositivityTheory_FTA_ZFC_trace_incM_single
 -- name    : PositivityTheory.FTA.ZFC.trace_incM_single
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:32:21.693103+00:00
 -- url     : https://prove2.me/theorems/b93ce31e-0cf5-5baf-b0a8-f469ed0261be

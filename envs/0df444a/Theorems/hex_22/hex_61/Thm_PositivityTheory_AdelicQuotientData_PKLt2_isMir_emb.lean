@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_61.Thm_PositivityTheory_AdelicQuotientData_PKLt2_isMir_emb
 -- name    : PositivityTheory.AdelicQuotientData.PKLt2.isMir_emb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:30:34.413638+00:00
 -- url     : https://prove2.me/theorems/2261ab39-13c5-5087-9a29-b50c7d8df37d

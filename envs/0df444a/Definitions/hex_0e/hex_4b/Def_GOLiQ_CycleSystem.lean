@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0e.hex_4b.Def_GOLiQ_CycleSystem
 -- name    : GOLiQ_CycleSystem
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:51:26.017775+00:00
 -- url     : https://prove2.me/theorems/0e4b05de-ee9f-401d-96f5-5744b6e041d8
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ed.hex_44.Def_EuclidDiamStream_hardDist
 -- name    : EuclidDiamStream_hardDist
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:57:41.521573+00:00
 -- url     : https://prove2.me/theorems/ed442818-cdd7-4ccc-9261-018f8f58a274
 -- title:

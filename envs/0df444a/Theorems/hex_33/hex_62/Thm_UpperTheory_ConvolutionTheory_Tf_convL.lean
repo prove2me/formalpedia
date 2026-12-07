@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_62.Thm_UpperTheory_ConvolutionTheory_Tf_convL
 -- name    : UpperTheory.ConvolutionTheory.Tf.convL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:35:59.029734+00:00
 -- url     : https://prove2.me/theorems/33626d95-268b-5fe4-8ef8-be7b82cb5238

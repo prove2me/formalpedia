@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3a.hex_ad.Thm_GuardedSSSP_theorem_1_1_envelope
 -- name    : GuardedSSSP.theorem_1_1_envelope
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:49:24.528554+00:00
 -- url     : https://prove2.me/theorems/3aad2e52-7ab5-4ded-928a-3d4c082d88b8
 -- title:

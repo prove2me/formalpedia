@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c7.hex_19.Def_FoundationsRL_StatLearning_logLoss
 -- name    : FoundationsRL_StatLearning_logLoss
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:17:19.245978+00:00
 -- url     : https://prove2.me/theorems/c7198663-5e4f-499f-bf6d-2eab78688f1d
 -- title:

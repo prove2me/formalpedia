@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7c.hex_c6.Def_CubeSampling_cubeMeasure
 -- name    : CubeSampling_cubeMeasure
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:15:45.675037+00:00
 -- url     : https://prove2.me/theorems/7cc69806-2129-4f6a-ba1b-cb6cb6fd00ff
 -- title:

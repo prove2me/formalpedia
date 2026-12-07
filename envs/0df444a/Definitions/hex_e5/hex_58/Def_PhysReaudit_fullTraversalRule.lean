@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e5.hex_58.Def_PhysReaudit_fullTraversalRule
 -- name    : PhysReaudit_fullTraversalRule
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-12T06:44:05.9284+00:00
 -- url     : https://prove2.me/theorems/e5580e2d-0cd0-4518-ad79-f557c9730fd8
 -- title:

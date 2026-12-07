@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9d.hex_88.Def_BlockBochner_Supplement_IsForestEdges
 -- name    : BlockBochner_Supplement_IsForestEdges
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:32:15.913544+00:00
 -- url     : https://prove2.me/theorems/9d881bb0-0dd9-4931-ae63-c87af9b0c278
 -- title:

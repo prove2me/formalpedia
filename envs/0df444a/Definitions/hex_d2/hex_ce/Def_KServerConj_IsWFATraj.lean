@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d2.hex_ce.Def_KServerConj_IsWFATraj
 -- name    : KServerConj_IsWFATraj
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:50:04.172192+00:00
 -- url     : https://prove2.me/theorems/d2ce4b9a-980a-406f-b89d-0f2714bc094c
 -- title:

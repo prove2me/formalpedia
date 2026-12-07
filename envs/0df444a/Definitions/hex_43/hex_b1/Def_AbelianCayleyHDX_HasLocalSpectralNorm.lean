@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_43.hex_b1.Def_AbelianCayleyHDX_HasLocalSpectralNorm
 -- name    : AbelianCayleyHDX_HasLocalSpectralNorm
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T22:28:48.965012+00:00
 -- url     : https://prove2.me/theorems/43b1ffb9-9b80-42eb-a97f-85f0d27435d7
 -- title:

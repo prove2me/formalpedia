@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_95.hex_0b.Def_HardcoreSlices_IsFPRASRun
 -- name    : HardcoreSlices_IsFPRASRun
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:37:08.290202+00:00
 -- url     : https://prove2.me/theorems/950bc848-af22-4d33-a745-41f0966aacf0
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8d.hex_25.Def_ConstrSOSP_fFrame
 -- name    : ConstrSOSP_fFrame
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T21:05:21.681998+00:00
 -- url     : https://prove2.me/theorems/8d25fed2-e522-4840-9d55-a07670e83fc6
 -- title:

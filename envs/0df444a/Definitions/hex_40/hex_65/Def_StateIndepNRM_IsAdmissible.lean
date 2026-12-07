@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_40.hex_65.Def_StateIndepNRM_IsAdmissible
 -- name    : StateIndepNRM_IsAdmissible
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:37:05.80961+00:00
 -- url     : https://prove2.me/theorems/4065d647-670d-4823-9d16-1b160bac90ee
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d5.hex_de.Thm_TermCycDich_Supplement_theorem_3_9
 -- name    : TermCycDich.Supplement.theorem_3_9
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:51:35.685119+00:00
 -- url     : https://prove2.me/theorems/d5de944b-742b-470c-831d-65da9911dec1
 -- title:

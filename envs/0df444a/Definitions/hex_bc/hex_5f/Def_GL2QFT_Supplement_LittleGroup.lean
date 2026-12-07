@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bc.hex_5f.Def_GL2QFT_Supplement_LittleGroup
 -- name    : GL2QFT_Supplement_LittleGroup
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:37:54.976143+00:00
 -- url     : https://prove2.me/theorems/bc5f20ab-70ad-43d5-b11f-807fbec96c39
 -- title:

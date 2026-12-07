@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_94.hex_3d.Def_ExitSpirals_WellBehaved
 -- name    : ExitSpirals_WellBehaved
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:00:22.91912+00:00
 -- url     : https://prove2.me/theorems/943d72c3-2662-4df0-96ee-001092b64281
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_40.hex_48.Thm_CutRankSched_Supplement_theorem_4_7
 -- name    : CutRankSched.Supplement.theorem_4_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:51:44.222668+00:00
 -- url     : https://prove2.me/theorems/40484519-f529-4b72-894b-ed4e5ab19f76
 -- title:

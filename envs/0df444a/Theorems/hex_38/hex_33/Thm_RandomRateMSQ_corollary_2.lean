@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_38.hex_33.Thm_RandomRateMSQ_corollary_2
 -- name    : RandomRateMSQ.corollary_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T08:28:11.81649+00:00
 -- url     : https://prove2.me/theorems/3833dd5a-31f6-4237-8e74-deb1db2d6d5d
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_15.hex_84.Def_TightClock_Tree
 -- name    : TightClock_Tree
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T05:05:18.14485+00:00
 -- url     : https://prove2.me/theorems/15848aa3-2566-4f73-93d7-ad79afbd4826
 -- title:

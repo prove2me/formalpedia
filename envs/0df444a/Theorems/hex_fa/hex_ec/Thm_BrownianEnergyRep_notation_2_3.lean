@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fa.hex_ec.Thm_BrownianEnergyRep_notation_2_3
 -- name    : BrownianEnergyRep.notation_2_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T07:03:52.679198+00:00
 -- url     : https://prove2.me/theorems/faec4ff0-230e-4485-9c78-bb9528abbcf4
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a5.hex_b9.Def_StaticProphetSec_coinProb
 -- name    : StaticProphetSec_coinProb
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:09:00.85157+00:00
 -- url     : https://prove2.me/theorems/a5b91ebf-acd9-43bf-a727-2f62e9a58917
 -- title:

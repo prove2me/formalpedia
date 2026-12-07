@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7b.hex_51.Thm_AbelianCayleyHDX_eq_2_3_parameters
 -- name    : AbelianCayleyHDX.eq_2_3_parameters
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T22:34:45.332321+00:00
 -- url     : https://prove2.me/theorems/7b51e4f0-1f28-4a27-9fee-ebe0cb874b0c
 -- title:

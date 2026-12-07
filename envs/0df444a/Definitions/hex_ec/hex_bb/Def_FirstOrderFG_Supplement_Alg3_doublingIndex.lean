@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ec.hex_bb.Def_FirstOrderFG_Supplement_Alg3_doublingIndex
 -- name    : FirstOrderFG_Supplement_Alg3_doublingIndex
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T03:52:02.892966+00:00
 -- url     : https://prove2.me/theorems/ecbb1cae-41e8-4696-b109-954309f1daea
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ce.hex_60.Thm_GaussMixHH_Supplement_theorem_21
 -- name    : GaussMixHH.Supplement.theorem_21
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:36:39.306293+00:00
 -- url     : https://prove2.me/theorems/ce607b50-3b36-40ec-857a-c1cb45eb8192
 -- title:

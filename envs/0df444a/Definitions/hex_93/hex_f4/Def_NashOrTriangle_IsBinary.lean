@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_93.hex_f4.Def_NashOrTriangle_IsBinary
 -- name    : NashOrTriangle_IsBinary
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T21:43:27.535686+00:00
 -- url     : https://prove2.me/theorems/93f41478-b6f9-4048-8b1c-189b3ad17263
 -- title:

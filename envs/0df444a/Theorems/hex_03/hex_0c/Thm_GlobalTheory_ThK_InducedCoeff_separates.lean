@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_0c.Thm_GlobalTheory_ThK_InducedCoeff_separates
 -- name    : GlobalTheory.ThK.InducedCoeff.separates
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T05:06:08.87739+00:00
 -- url     : https://prove2.me/theorems/030c971a-9e8a-5292-af96-2a52461ee8b7

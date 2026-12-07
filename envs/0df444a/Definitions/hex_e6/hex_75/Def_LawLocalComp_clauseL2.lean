@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e6.hex_75.Def_LawLocalComp_clauseL2
 -- name    : LawLocalComp_clauseL2
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:13:34.663071+00:00
 -- url     : https://prove2.me/theorems/e675281d-4ed1-4a13-9472-9426ad65b825
 -- title:

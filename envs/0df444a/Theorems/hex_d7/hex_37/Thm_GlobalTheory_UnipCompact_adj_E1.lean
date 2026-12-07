@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_37.Thm_GlobalTheory_UnipCompact_adj_E1
 -- name    : GlobalTheory.UnipCompact.adj_E1
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:24:54.999831+00:00
 -- url     : https://prove2.me/theorems/d7374bae-aaad-5a99-b421-8085a8b7f526

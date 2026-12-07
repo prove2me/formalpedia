@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_8a.Thm_GlobalTheory_ChainEquiv_act_of_rel
 -- name    : GlobalTheory.ChainEquiv.act_of_rel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:28:25.38648+00:00
 -- url     : https://prove2.me/theorems/728a7550-dc1c-5bc1-92bd-35aff9380aba

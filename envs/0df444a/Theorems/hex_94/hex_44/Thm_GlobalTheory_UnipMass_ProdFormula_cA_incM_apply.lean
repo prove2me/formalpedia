@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_44.Thm_GlobalTheory_UnipMass_ProdFormula_cA_incM_apply
 -- name    : GlobalTheory.UnipMass.ProdFormula.cA_incM_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:19:07.112012+00:00
 -- url     : https://prove2.me/theorems/94442778-aabe-5daa-9f52-5d6c7640ddd6

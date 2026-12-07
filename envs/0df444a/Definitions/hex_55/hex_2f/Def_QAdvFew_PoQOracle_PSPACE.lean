@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_55.hex_2f.Def_QAdvFew_PoQOracle_PSPACE
 -- name    : QAdvFew_PoQOracle_PSPACE
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:49:43.963708+00:00
 -- url     : https://prove2.me/theorems/552f9b07-a23f-446c-bcef-9731e6ee028d
 -- title:

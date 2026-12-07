@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a2.hex_0e.Def_TestScoreSubmod_IsGoodScores
 -- name    : TestScoreSubmod_IsGoodScores
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:47:11.055554+00:00
 -- url     : https://prove2.me/theorems/a20ed9e5-d08f-47e0-9b1f-638e723e8213
 -- title:

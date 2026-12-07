@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_82.hex_87.Def_AvgValueAlloc_posSet
 -- name    : AvgValueAlloc_posSet
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:37:08.236846+00:00
 -- url     : https://prove2.me/theorems/8287c129-5439-408a-8682-aac6aa3c31b9
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b6.hex_e6.Def_QueryDepthMIS_maxDegOn
 -- name    : QueryDepthMIS_maxDegOn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T22:25:32.054512+00:00
 -- url     : https://prove2.me/theorems/b6e65921-f4b0-4058-945a-153b6eee7191
 -- title:

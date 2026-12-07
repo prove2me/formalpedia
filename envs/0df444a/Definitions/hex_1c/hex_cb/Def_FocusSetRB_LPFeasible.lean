@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1c.hex_cb.Def_FocusSetRB_LPFeasible
 -- name    : FocusSetRB_LPFeasible
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:16:12.456995+00:00
 -- url     : https://prove2.me/theorems/1ccb5d04-44c8-4c16-8d2f-1e88a521879f
 -- title:

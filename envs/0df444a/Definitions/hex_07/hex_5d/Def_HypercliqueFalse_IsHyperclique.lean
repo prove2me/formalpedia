@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_07.hex_5d.Def_HypercliqueFalse_IsHyperclique
 -- name    : HypercliqueFalse_IsHyperclique
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T17:30:48.703417+00:00
 -- url     : https://prove2.me/theorems/075d93b5-0656-46d3-b78a-e03d6c81f296
 -- title:

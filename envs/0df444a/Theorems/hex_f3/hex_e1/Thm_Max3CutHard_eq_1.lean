@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f3.hex_e1.Thm_Max3CutHard_eq_1
 -- name    : Max3CutHard.eq_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:49:49.531091+00:00
 -- url     : https://prove2.me/theorems/f3e1c966-7ab0-4b87-8b0e-188886bdac01
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_bc.hex_9f.Thm_SalesforceComp_proposition_4
 -- name    : SalesforceComp.proposition_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:25:25.221064+00:00
 -- url     : https://prove2.me/theorems/bc9fef5e-5c63-4fc0-a98d-59cdef85b4c6
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_13.hex_60.Def_GeoQAC_Supplement_InExactClass
 -- name    : GeoQAC_Supplement_InExactClass
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:20:43.004571+00:00
 -- url     : https://prove2.me/theorems/1360716a-1f56-4fc6-b8bb-50cae8bf55db
 -- title:

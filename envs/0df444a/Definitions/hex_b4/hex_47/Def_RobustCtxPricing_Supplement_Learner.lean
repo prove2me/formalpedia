@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b4.hex_47.Def_RobustCtxPricing_Supplement_Learner
 -- name    : RobustCtxPricing_Supplement_Learner
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:04:27.980866+00:00
 -- url     : https://prove2.me/theorems/b4479570-d9f4-42e8-85f4-a8e35914a02a
 -- title:

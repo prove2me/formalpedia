@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_07.hex_7e.Def_CanadaCTP_Supplement_Offline
 -- name    : CanadaCTP_Supplement_Offline
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T17:35:48.994199+00:00
 -- url     : https://prove2.me/theorems/077e74cb-dc84-44aa-839b-383f8b124e1d
 -- title:

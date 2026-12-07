@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f8.hex_c7.Thm_ConstrainedTrading_mnatConcave_sum_disjoint
 -- name    : ConstrainedTrading.mnatConcave_sum_disjoint
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:19:33.365375+00:00
 -- url     : https://prove2.me/theorems/f8c7d057-1c2a-4036-83d2-bd471ef6fc75
 -- title:

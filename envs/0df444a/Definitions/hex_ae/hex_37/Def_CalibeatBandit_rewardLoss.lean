@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ae.hex_37.Def_CalibeatBandit_rewardLoss
 -- name    : CalibeatBandit_rewardLoss
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:39:27.010202+00:00
 -- url     : https://prove2.me/theorems/ae3702f8-4f7e-4c44-87af-8f2dc89b13df
 -- title:

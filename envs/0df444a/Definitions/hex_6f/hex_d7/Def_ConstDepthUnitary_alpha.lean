@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6f.hex_d7.Def_ConstDepthUnitary_alpha
 -- name    : ConstDepthUnitary_alpha
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:43:31.168602+00:00
 -- url     : https://prove2.me/theorems/6fd7dbc9-6e0f-412b-b793-876e10995b24
 -- title:

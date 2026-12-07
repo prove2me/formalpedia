@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_40.hex_02.Def_StochAutoreg_majF
 -- name    : StochAutoreg_majF
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:12:39.678633+00:00
 -- url     : https://prove2.me/theorems/4002122c-9a70-46bf-80ee-e18eae20b017
 -- title:

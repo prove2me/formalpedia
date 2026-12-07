@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_22.hex_0a.Def_DRBaseline_omegaA
 -- name    : DRBaseline_omegaA
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:39:49.444233+00:00
 -- url     : https://prove2.me/theorems/220a6f7c-0a0b-4d99-b37d-780c14f2736a
 -- title:

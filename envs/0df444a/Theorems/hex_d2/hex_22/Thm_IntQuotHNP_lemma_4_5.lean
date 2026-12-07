@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d2.hex_22.Thm_IntQuotHNP_lemma_4_5
 -- name    : IntQuotHNP.lemma_4_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:53:14.71898+00:00
 -- url     : https://prove2.me/theorems/d2229177-f92c-43da-9869-e26c458c797c
 -- title:

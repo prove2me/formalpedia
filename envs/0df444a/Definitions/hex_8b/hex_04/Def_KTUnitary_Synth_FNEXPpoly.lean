@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8b.hex_04.Def_KTUnitary_Synth_FNEXPpoly
 -- name    : KTUnitary_Synth_FNEXPpoly
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:26:49.233742+00:00
 -- url     : https://prove2.me/theorems/8b041534-5bdd-406b-995e-07cca551e895
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_86.Thm_PositivityTheory_SiegelWeilFormula_Act_C5_Meas_pEquiv0
 -- name    : PositivityTheory.SiegelWeilFormula.Act.C5.Meas.pEquiv0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:45:17.221351+00:00
 -- url     : https://prove2.me/theorems/0186fd46-fbe7-5972-a4a2-ad0a4bc36394

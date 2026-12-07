@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b1.hex_99.Thm_NoPerfectRandComp_inner_composition
 -- name    : NoPerfectRandComp.inner_composition
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:45:46.77162+00:00
 -- url     : https://prove2.me/theorems/b19959b2-0c57-43c8-8c02-7cac4cb6c5b2
 -- title:

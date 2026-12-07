@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a8.hex_fa.Thm_QThermalClassical_lemma_7
 -- name    : QThermalClassical.lemma_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:12:20.270797+00:00
 -- url     : https://prove2.me/theorems/a8faaf10-99a6-49bc-a785-6d4e24d08a67
 -- title:

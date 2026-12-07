@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6d.hex_24.Def_NieYangPareto_ParetoNotions
 -- name    : NieYangPareto_ParetoNotions
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:02:01.810348+00:00
 -- url     : https://prove2.me/theorems/6d24311e-07db-4041-83ca-f97a095df604
 -- title:

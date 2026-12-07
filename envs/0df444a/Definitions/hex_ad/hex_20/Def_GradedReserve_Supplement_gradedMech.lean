@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ad.hex_20.Def_GradedReserve_Supplement_gradedMech
 -- name    : GradedReserve_Supplement_gradedMech
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:38:50.213574+00:00
 -- url     : https://prove2.me/theorems/ad206da6-f6c3-4233-bca5-7024eddde156
 -- title:

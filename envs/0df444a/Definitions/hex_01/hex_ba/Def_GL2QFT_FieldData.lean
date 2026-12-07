@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_01.hex_ba.Def_GL2QFT_FieldData
 -- name    : GL2QFT_FieldData
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:14:20.142487+00:00
 -- url     : https://prove2.me/theorems/01ba23c4-31aa-45ae-8d2b-217e2ef690fe
 -- title:

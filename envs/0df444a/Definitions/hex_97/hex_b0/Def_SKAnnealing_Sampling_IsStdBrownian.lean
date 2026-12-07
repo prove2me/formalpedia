@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_97.hex_b0.Def_SKAnnealing_Sampling_IsStdBrownian
 -- name    : SKAnnealing_Sampling_IsStdBrownian
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:14:17.88053+00:00
 -- url     : https://prove2.me/theorems/97b02fed-9799-4e37-a8bb-6bbc91e2d419
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_82.hex_d6.Thm_ClusterDecomp_proposition_3_1
 -- name    : ClusterDecomp.proposition_3_1
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:08:30.765185+00:00
 -- url     : https://prove2.me/theorems/82d690bc-5359-411e-b1e7-e7a2873d297b
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b5.hex_5d.Thm_TwoSidedPI_lemma_4_ineq_4
 -- name    : TwoSidedPI.lemma_4_ineq_4
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:14:21.447886+00:00
 -- url     : https://prove2.me/theorems/b55ddd0b-d6ae-49c8-a003-b3583c1e251f
 -- title:

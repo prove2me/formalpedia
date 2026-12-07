@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_51.hex_ea.Thm_AffDisp4n_lemma_4_2
 -- name    : AffDisp4n.lemma_4_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T08:04:27.336775+00:00
 -- url     : https://prove2.me/theorems/51ea15ee-dc30-4067-b670-a0e4c37470d6
 -- title:

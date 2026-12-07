@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_50.hex_6e.Thm_PlantedSubgraphLD_lemma_5_3
 -- name    : PlantedSubgraphLD.lemma_5_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:20:02.403052+00:00
 -- url     : https://prove2.me/theorems/506ec72c-046c-40e3-a6ea-4dee002bffaf
 -- title:

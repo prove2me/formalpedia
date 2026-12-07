@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_72.hex_46.Def_YuStrategic_Optimality_Optimization
 -- name    : YuStrategic_Optimality_Optimization
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:26:03.436638+00:00
 -- url     : https://prove2.me/theorems/7246fb8d-991a-4abb-b1f4-47369e997dcd
 -- title:

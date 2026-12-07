@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4e.hex_30.Thm_HWMaskLeak_claim_C_1
 -- name    : HWMaskLeak.claim_C_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:32:46.890201+00:00
 -- url     : https://prove2.me/theorems/4e304262-5307-4829-b2ae-fc8298c27e40
 -- title:

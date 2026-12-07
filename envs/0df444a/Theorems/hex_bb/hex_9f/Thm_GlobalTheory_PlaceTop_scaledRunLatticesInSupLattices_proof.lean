@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_9f.Thm_GlobalTheory_PlaceTop_scaledRunLatticesInSupLattices_proof
 -- name    : GlobalTheory.PlaceTop.scaledRunLatticesInSupLattices_proof
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:43:58.894211+00:00
 -- url     : https://prove2.me/theorems/bb9f8fbc-291f-50ca-b433-82b13342481f

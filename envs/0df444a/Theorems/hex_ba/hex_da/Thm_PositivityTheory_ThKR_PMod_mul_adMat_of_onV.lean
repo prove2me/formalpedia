@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_da.Thm_PositivityTheory_ThKR_PMod_mul_adMat_of_onV
 -- name    : PositivityTheory.ThKR.PMod.mul_adMat_of_onV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:39:22.810498+00:00
 -- url     : https://prove2.me/theorems/bada1ef3-745d-5020-97e3-4ba7273ff8ce

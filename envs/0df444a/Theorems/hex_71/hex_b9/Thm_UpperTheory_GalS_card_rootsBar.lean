@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_b9.Thm_UpperTheory_GalS_card_rootsBar
 -- name    : UpperTheory.GalS.card_rootsBar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:35:32.547349+00:00
 -- url     : https://prove2.me/theorems/71b91c0e-33dd-528f-ad1f-d8e29462d63f

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8b.hex_ed.Def_MatroidOptGame_minSet
 -- name    : MatroidOptGame_minSet
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:49:44.714929+00:00
 -- url     : https://prove2.me/theorems/8bed238f-457b-446e-86c8-03c832b37e73
 -- title:

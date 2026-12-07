@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0f.hex_e5.Def_IncrementalER_Supplement_theorem42Spec
 -- name    : IncrementalER_Supplement_theorem42Spec
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T04:48:54.557739+00:00
 -- url     : https://prove2.me/theorems/0fe57877-4b03-440c-99bd-8db1b09c650a
 -- title:

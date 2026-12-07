@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b2.hex_e9.Def_LocalSweepFT_Chain
 -- name    : LocalSweepFT_Chain
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T08:38:21.909206+00:00
 -- url     : https://prove2.me/theorems/b2e9060f-328c-49e7-9270-31603cbaf6e5
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ac.hex_f9.Def_FlexRigidity_Supplement_Syndrome
 -- name    : FlexRigidity_Supplement_Syndrome
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T22:06:43.104217+00:00
 -- url     : https://prove2.me/theorems/acf9f9e3-e2ac-4b95-b0df-ccb6e92dab75
 -- title:

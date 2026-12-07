@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2b.hex_64.Def_InflMaxAdapt_Supplement_IsBidirForest
 -- name    : InflMaxAdapt_Supplement_IsBidirForest
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T23:43:11.940199+00:00
 -- url     : https://prove2.me/theorems/2b6499dc-90bb-41a6-a067-c98738fe9ef1
 -- title:

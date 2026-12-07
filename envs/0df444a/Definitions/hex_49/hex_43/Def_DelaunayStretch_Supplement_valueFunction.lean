@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_49.hex_43.Def_DelaunayStretch_Supplement_valueFunction
 -- name    : DelaunayStretch_Supplement_valueFunction
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T12:38:46.863643+00:00
 -- url     : https://prove2.me/theorems/4943542b-1b42-47d0-a00d-57650d154986
 -- title:

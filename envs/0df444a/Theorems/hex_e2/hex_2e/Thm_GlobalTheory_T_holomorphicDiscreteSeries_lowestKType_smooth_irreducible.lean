@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_2e.Thm_GlobalTheory_T_holomorphicDiscreteSeries_lowestKType_smooth_irreducible
 -- name    : GlobalTheory.T.holomorphicDiscreteSeries_lowestKType_smooth_irreducible
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T18:47:16.763121+00:00
 -- url     : https://prove2.me/theorems/e22ec852-5b89-55be-bc0d-850b0fc1ba6e

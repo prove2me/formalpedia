@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_53.hex_ce.Def_ShorAdditivityEquiv_FormationStronglySuperadditive
 -- name    : ShorAdditivityEquiv_FormationStronglySuperadditive
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:29:23.466315+00:00
 -- url     : https://prove2.me/theorems/53ce9b02-454f-471b-ab3e-d999364f86e4
 -- title:

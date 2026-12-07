@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4b.hex_a6.Thm_PRUPermLayer_collision_test_pl
 -- name    : PRUPermLayer.collision_test_pl
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:30:40.841831+00:00
 -- url     : https://prove2.me/theorems/4ba6b28b-f3d3-4339-920b-e657448d16ef
 -- title:

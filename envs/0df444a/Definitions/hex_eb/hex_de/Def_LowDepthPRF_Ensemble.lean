@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_eb.hex_de.Def_LowDepthPRF_Ensemble
 -- name    : LowDepthPRF_Ensemble
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:36:41.148347+00:00
 -- url     : https://prove2.me/theorems/ebde268b-25e2-4c19-8094-88ae4df4ae29
 -- title:

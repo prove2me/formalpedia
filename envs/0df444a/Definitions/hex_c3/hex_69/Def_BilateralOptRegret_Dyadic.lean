@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c3.hex_69.Def_BilateralOptRegret_Dyadic
 -- name    : BilateralOptRegret_Dyadic
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:39:20.706103+00:00
 -- url     : https://prove2.me/theorems/c36903e1-82a8-4ef6-ae03-8df9bb279253
 -- title:

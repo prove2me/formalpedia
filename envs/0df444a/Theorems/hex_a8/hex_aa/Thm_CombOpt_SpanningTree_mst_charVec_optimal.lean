@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a8.hex_aa.Thm_CombOpt_SpanningTree_mst_charVec_optimal
 -- name    : CombOpt.SpanningTree.mst_charVec_optimal
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:07:43.387379+00:00
 -- url     : https://prove2.me/theorems/a8aa1e05-e043-4fc1-8513-875a708f9016
 -- title:

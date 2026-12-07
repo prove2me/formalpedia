@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_1a.Thm_PositivityTheory_ThKR_PMod_fix_of_perp
 -- name    : PositivityTheory.ThKR.PMod.fix_of_perp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:39:51.709237+00:00
 -- url     : https://prove2.me/theorems/f51a0569-91ef-5bf7-9244-fa7f879f322d

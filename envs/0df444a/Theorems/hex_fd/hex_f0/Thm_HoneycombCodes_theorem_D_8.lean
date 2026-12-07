@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fd.hex_f0.Thm_HoneycombCodes_theorem_D_8
 -- name    : HoneycombCodes.theorem_D_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T22:31:05.751212+00:00
 -- url     : https://prove2.me/theorems/fdf035d2-4912-4ebb-b6e4-d7322a3ef31f
 -- title:

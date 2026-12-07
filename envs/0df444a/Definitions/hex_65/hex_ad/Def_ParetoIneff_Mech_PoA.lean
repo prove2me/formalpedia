@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_65.hex_ad.Def_ParetoIneff_Mech_PoA
 -- name    : ParetoIneff_Mech_PoA
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:28:17.810094+00:00
 -- url     : https://prove2.me/theorems/65ade77b-1f05-4af8-b572-60a1eaec284f
 -- title:

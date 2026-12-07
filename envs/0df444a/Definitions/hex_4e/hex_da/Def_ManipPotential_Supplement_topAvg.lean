@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4e.hex_da.Def_ManipPotential_Supplement_topAvg
 -- name    : ManipPotential_Supplement_topAvg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:59:42.18477+00:00
 -- url     : https://prove2.me/theorems/4edadef9-6fbc-4244-8b49-23ecee1957b3
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a8.hex_f1.Def_FuchsVdGraaf_errorProb
 -- name    : FuchsVdGraaf_errorProb
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T03:14:15.111446+00:00
 -- url     : https://prove2.me/theorems/a8f13669-a57f-4d2b-89d9-0c12ed5f94fa
 -- title:

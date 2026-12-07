@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5f.hex_81.Def_MarkdownReadjust_NCond
 -- name    : MarkdownReadjust_NCond
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:11:52.452656+00:00
 -- url     : https://prove2.me/theorems/5f8166ed-351d-4a24-bd59-1e98bce2675c
 -- title:

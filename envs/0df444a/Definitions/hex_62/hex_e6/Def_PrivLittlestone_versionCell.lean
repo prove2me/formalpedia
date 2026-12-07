@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_62.hex_e6.Def_PrivLittlestone_versionCell
 -- name    : PrivLittlestone_versionCell
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:31:31.833356+00:00
 -- url     : https://prove2.me/theorems/62e6f58c-9560-4ded-820e-fa255dd1e720
 -- title:

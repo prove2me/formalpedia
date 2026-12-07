@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_0f.Thm_GlobalTheory_T_config_a_stabilizer_theta_finite
 -- name    : GlobalTheory.T.config_a_stabilizer_theta_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:02:23.106479+00:00
 -- url     : https://prove2.me/theorems/250fad34-a48b-5052-89bb-55567408462c

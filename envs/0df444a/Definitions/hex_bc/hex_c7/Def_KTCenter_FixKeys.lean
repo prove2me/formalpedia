@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bc.hex_c7.Def_KTCenter_FixKeys
 -- name    : KTCenter_FixKeys
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:27:43.199443+00:00
 -- url     : https://prove2.me/theorems/bcc7fa43-2a37-4418-a6c4-7274a7261491
 -- title:

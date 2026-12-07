@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ab.hex_a1.Thm_WildeQIT_HSW_eq_20_64
 -- name    : WildeQIT.HSW.eq_20_64
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T19:13:04.2338+00:00
 -- url     : https://prove2.me/theorems/aba1a9bf-12e4-415b-bc8d-84edff81869e
 -- title:

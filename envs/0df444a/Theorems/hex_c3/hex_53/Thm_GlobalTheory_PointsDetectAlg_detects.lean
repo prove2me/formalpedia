@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_53.Thm_GlobalTheory_PointsDetectAlg_detects
 -- name    : GlobalTheory.PointsDetectAlg.detects
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T20:49:39.526558+00:00
 -- url     : https://prove2.me/theorems/c353be5b-d443-5468-84a1-20076da598ee

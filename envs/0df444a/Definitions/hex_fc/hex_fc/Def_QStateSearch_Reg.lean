@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fc.hex_fc.Def_QStateSearch_Reg
 -- name    : QStateSearch_Reg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:15:30.275201+00:00
 -- url     : https://prove2.me/theorems/fcfc08b4-6c11-4a16-9f88-a3180e1af2e7
 -- title:

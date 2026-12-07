@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ec.hex_35.Thm_InsiderDonations_proposition_1
 -- name    : InsiderDonations.proposition_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T20:20:55.3746+00:00
 -- url     : https://prove2.me/theorems/ec357d83-e6ec-496b-97ad-673580ec7e5f
 -- title:

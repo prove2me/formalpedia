@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_27.hex_ef.Def_FiniteMemPOMDP_beliefPMF
 -- name    : FiniteMemPOMDP_beliefPMF
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:29:14.468643+00:00
 -- url     : https://prove2.me/theorems/27ef7936-0f42-4b7f-b442-d4a03d3f19f5
 -- title:

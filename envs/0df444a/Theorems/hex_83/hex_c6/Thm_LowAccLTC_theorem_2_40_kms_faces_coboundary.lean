@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_83.hex_c6.Thm_LowAccLTC_theorem_2_40_kms_faces_coboundary
 -- name    : LowAccLTC.theorem_2_40_kms_faces_coboundary
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:40:21.967297+00:00
 -- url     : https://prove2.me/theorems/83c61491-2291-4ded-84db-df274b30f707
 -- title:

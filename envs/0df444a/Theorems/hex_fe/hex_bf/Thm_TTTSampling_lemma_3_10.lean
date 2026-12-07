@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fe.hex_bf.Thm_TTTSampling_lemma_3_10
 -- name    : TTTSampling.lemma_3_10
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:43:02.369954+00:00
 -- url     : https://prove2.me/theorems/febfd39e-a231-4b21-a2d3-178635c1eba9
 -- title:

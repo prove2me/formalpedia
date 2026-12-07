@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_44.hex_04.Def_MarketMakerAds_UA
 -- name    : MarketMakerAds_UA
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:32:40.056554+00:00
 -- url     : https://prove2.me/theorems/4404b926-c8d8-45eb-b83f-3a6575b6d8a4
 -- title:

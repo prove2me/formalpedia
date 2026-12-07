@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1e.hex_3f.Def_SpencerEight_SuffixPhase
 -- name    : SpencerEight_SuffixPhase
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:11:34.875568+00:00
 -- url     : https://prove2.me/theorems/1e3f3900-add8-413f-a49a-9b82cd9439d8
 -- title:

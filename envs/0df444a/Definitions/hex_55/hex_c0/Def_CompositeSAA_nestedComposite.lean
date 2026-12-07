@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_55.hex_c0.Def_CompositeSAA_nestedComposite
 -- name    : CompositeSAA_nestedComposite
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:32:32.201545+00:00
 -- url     : https://prove2.me/theorems/55c047c8-5bf2-457d-9f3a-a307e714aa3f
 -- title:

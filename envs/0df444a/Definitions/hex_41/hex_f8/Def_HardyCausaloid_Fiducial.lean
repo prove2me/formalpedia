@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_41.hex_f8.Def_HardyCausaloid_Fiducial
 -- name    : HardyCausaloid_Fiducial
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:17:04.884084+00:00
 -- url     : https://prove2.me/theorems/41f80ad2-b9c5-4202-bc9f-eb57d21357d1
 -- title:

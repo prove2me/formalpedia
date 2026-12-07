@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c9.hex_81.Thm_MinSumClust_lemma_53
 -- name    : MinSumClust.lemma_53
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:47:26.449041+00:00
 -- url     : https://prove2.me/theorems/c981c2b2-503b-4f1c-9357-5225291fb4a4
 -- title:

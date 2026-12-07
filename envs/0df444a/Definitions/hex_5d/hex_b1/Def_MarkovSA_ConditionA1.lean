@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5d.hex_b1.Def_MarkovSA_ConditionA1
 -- name    : MarkovSA_ConditionA1
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:50:10.734216+00:00
 -- url     : https://prove2.me/theorems/5db1ab0c-bc5f-4aa8-9261-e27b95d77419
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_31.hex_cf.Thm_PRUPermLayer_theorem_1_1
 -- name    : PRUPermLayer.theorem_1_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:31:44.637197+00:00
 -- url     : https://prove2.me/theorems/31cfe526-b2dd-4372-85c3-88c7ed41841b
 -- title:

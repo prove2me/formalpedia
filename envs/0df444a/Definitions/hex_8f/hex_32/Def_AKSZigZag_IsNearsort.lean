@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8f.hex_32.Def_AKSZigZag_IsNearsort
 -- name    : AKSZigZag_IsNearsort
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:18:17.668359+00:00
 -- url     : https://prove2.me/theorems/8f322061-5072-438c-ae66-21f1564a6eaa
 -- title:

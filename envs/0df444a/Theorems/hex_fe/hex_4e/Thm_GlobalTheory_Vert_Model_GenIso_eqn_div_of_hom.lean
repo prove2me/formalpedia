@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_4e.Thm_GlobalTheory_Vert_Model_GenIso_eqn_div_of_hom
 -- name    : GlobalTheory.Vert.Model.GenIso.eqn_div_of_hom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:48:25.146318+00:00
 -- url     : https://prove2.me/theorems/fe4effe1-82f2-510a-b79b-3ddc3161c6f6

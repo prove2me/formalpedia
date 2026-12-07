@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_0a.hex_7c.Thm_StochAutoreg_theorem_7_1
 -- name    : StochAutoreg.theorem_7_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:28:00.617198+00:00
 -- url     : https://prove2.me/theorems/0a7c33f3-61f4-4cfb-88e9-cbb7eef40e50
 -- title:

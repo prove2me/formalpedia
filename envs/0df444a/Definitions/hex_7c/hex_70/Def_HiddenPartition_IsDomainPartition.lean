@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7c.hex_70.Def_HiddenPartition_IsDomainPartition
 -- name    : HiddenPartition_IsDomainPartition
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:26:25.396538+00:00
 -- url     : https://prove2.me/theorems/7c70322f-47c7-4f41-9256-a9ce9dc646aa
 -- title:

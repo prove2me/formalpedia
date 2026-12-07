@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_74.Thm_PositivityTheory_ThKF0_Chr_axInt
 -- name    : PositivityTheory.ThKF0.Chr.axInt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T21:14:25.664484+00:00
 -- url     : https://prove2.me/theorems/f974f3bf-eac3-584b-ba85-94809133f6db

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_42.hex_aa.Def_QRetrieval_Adaptive_B
 -- name    : QRetrieval_Adaptive_B
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:52:23.383286+00:00
 -- url     : https://prove2.me/theorems/42aaf7ae-3d5b-4ab2-9650-3d80ad954081
 -- title:

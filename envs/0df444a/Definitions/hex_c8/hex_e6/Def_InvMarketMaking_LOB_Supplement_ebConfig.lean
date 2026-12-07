@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c8.hex_e6.Def_InvMarketMaking_LOB_Supplement_ebConfig
 -- name    : InvMarketMaking_LOB_Supplement_ebConfig
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T12:30:39.919212+00:00
 -- url     : https://prove2.me/theorems/c8e66475-95a6-4997-9cb7-ee5cf8da1ab6
 -- title:

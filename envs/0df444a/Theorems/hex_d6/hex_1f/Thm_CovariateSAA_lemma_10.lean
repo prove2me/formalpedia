@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d6.hex_1f.Thm_CovariateSAA_lemma_10
 -- name    : CovariateSAA.lemma_10
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:28:18.791002+00:00
 -- url     : https://prove2.me/theorems/d61f362b-8b4d-49a1-b519-160cfbb55c3e
 -- title:

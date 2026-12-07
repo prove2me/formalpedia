@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_58.hex_a3.Thm_RecursiveStopping_Infinite_lam_lipschitz
 -- name    : RecursiveStopping.Infinite.lam_lipschitz
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:43:35.132505+00:00
 -- url     : https://prove2.me/theorems/58a3d3a0-f49f-4ed6-a5e3-8e6de4d35690
 -- title:

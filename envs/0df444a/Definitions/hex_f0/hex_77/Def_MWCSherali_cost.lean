@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f0.hex_77.Def_MWCSherali_cost
 -- name    : MWCSherali_cost
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:10:59.389655+00:00
 -- url     : https://prove2.me/theorems/f0776c3f-1523-4eb9-b2e2-2115a02d3dcd
 -- title:

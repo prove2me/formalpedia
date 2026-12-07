@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_49.Thm_GlobalTheory_T_exists_type_locus
 -- name    : GlobalTheory.T.exists_type_locus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:06:21.874589+00:00
 -- url     : https://prove2.me/theorems/69495bf9-c61a-53f1-b474-b25dbf9268b3

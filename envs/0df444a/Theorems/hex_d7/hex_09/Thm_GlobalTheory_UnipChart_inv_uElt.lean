@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_09.Thm_GlobalTheory_UnipChart_inv_uElt
 -- name    : GlobalTheory.UnipChart.inv_uElt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:18:13.989511+00:00
 -- url     : https://prove2.me/theorems/d7091378-68a9-5351-a944-f33beb2bdbca

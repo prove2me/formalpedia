@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_a1.Thm_GlobalTheory_ProjFml_nonempty_iso_dual
 -- name    : GlobalTheory.ProjFml.nonempty_iso_dual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T20:45:26.172573+00:00
 -- url     : https://prove2.me/theorems/29a127f8-afe2-51d8-92e1-1d6e03a65eb9

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5c.hex_c4.Def_FracTruthSched_pairSliceInput
 -- name    : FracTruthSched_pairSliceInput
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:30:09.467318+00:00
 -- url     : https://prove2.me/theorems/5cc45fb6-607b-41fa-b195-c8317e3cdbf7
 -- title:

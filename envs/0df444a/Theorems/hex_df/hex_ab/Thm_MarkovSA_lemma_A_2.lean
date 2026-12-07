@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_df.hex_ab.Thm_MarkovSA_lemma_A_2
 -- name    : MarkovSA.lemma_A_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:52:26.390213+00:00
 -- url     : https://prove2.me/theorems/dfab7dc0-4489-4994-9fdd-4443966e67c3
 -- title:

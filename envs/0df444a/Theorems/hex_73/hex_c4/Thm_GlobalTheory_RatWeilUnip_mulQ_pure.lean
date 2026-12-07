@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_c4.Thm_GlobalTheory_RatWeilUnip_mulQ_pure
 -- name    : GlobalTheory.RatWeilUnip.mulQ_pure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:55:23.469948+00:00
 -- url     : https://prove2.me/theorems/73c4b31f-2224-59be-b5f1-d23115e0bc46

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e3.hex_1a.Thm_SelectiveDPT_Supplement_theorem_4_11
 -- name    : SelectiveDPT.Supplement.theorem_4_11
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:34:28.960428+00:00
 -- url     : https://prove2.me/theorems/e31a41c4-f857-456d-b4f7-f789c8fb727b
 -- title:

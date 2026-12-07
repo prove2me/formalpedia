@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_39.hex_52.Def_NetBilinear_Supplement_IsECRAssignment
 -- name    : NetBilinear_Supplement_IsECRAssignment
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T02:41:16.794169+00:00
 -- url     : https://prove2.me/theorems/39521053-0519-4e0e-9c03-37150381b60e
 -- title:

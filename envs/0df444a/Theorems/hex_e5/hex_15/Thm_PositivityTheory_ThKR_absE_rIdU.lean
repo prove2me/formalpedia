@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_15.Thm_PositivityTheory_ThKR_absE_rIdU
 -- name    : PositivityTheory.ThKR.absE_rIdU
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T22:54:57.063518+00:00
 -- url     : https://prove2.me/theorems/e515b58e-62c4-55d2-b066-82e2138564ca

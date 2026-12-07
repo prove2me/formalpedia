@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_a1.Thm_P2M_GlobalTheory_CompanionTheory_Ar_OntoDef_germ_pull_inc__mem_4c9372a59ab5
 -- name    : P2M_GlobalTheory_CompanionTheory_Ar_OntoDef_germ_pull_inc__mem_4c9372a59ab5
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:34:12.859061+00:00
 -- url     : https://prove2.me/theorems/67a1f072-3866-5ac1-aa15-9c3109bd01c5

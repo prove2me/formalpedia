@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_0d.hex_22.Thm_RevisitXor_eq_3
 -- name    : RevisitXor.eq_3
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T17:07:18.81638+00:00
 -- url     : https://prove2.me/theorems/0d2208d8-ee4c-4db0-9f16-bc1acb9a7aa7
 -- title:

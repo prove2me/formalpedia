@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a8.hex_bc.Def_PackingLPAccel_ResidualQuery
 -- name    : PackingLPAccel_ResidualQuery
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:43:15.583008+00:00
 -- url     : https://prove2.me/theorems/a8bcef90-10dd-4b9a-a4bb-23354e357b54
 -- title:

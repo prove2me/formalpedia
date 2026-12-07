@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_15.hex_9d.Thm_QCopyMono_eq_4
 -- name    : QCopyMono.eq_4
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:43:12.109702+00:00
 -- url     : https://prove2.me/theorems/159d5ed7-5467-4e3d-b4f7-97ce38d997de
 -- title:

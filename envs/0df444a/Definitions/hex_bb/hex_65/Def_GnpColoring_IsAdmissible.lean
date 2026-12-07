@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bb.hex_65.Def_GnpColoring_IsAdmissible
 -- name    : GnpColoring_IsAdmissible
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:31:51.704014+00:00
 -- url     : https://prove2.me/theorems/bb65d9b3-17fd-4c4f-8876-2445c069cd06
 -- title:

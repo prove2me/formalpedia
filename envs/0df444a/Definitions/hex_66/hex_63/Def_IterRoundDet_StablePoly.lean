@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_66.hex_63.Def_IterRoundDet_StablePoly
 -- name    : IterRoundDet_StablePoly
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T15:52:43.662638+00:00
 -- url     : https://prove2.me/theorems/6663912e-bb70-43b3-ab04-7662c957fca6
 -- title:

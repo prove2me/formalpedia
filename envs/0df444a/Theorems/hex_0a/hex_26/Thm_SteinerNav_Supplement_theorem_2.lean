@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_0a.hex_26.Thm_SteinerNav_Supplement_theorem_2
 -- name    : SteinerNav.Supplement.theorem_2
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:13:11.18567+00:00
 -- url     : https://prove2.me/theorems/0a26c158-a1d2-4d89-aa21-15bab476a391
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3d.hex_6d.Def_AutobidSPPE_spendJac
 -- name    : AutobidSPPE_spendJac
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:58:24.219723+00:00
 -- url     : https://prove2.me/theorems/3d6d6afa-6a3b-42b9-936b-2ada06acb48b
 -- title:

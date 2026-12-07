@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_56.hex_e7.Thm_ShamirLeak_lemma_16
 -- name    : ShamirLeak.lemma_16
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:13:29.575379+00:00
 -- url     : https://prove2.me/theorems/56e7e9a1-2f98-45ad-9c16-4fac83495655
 -- title:

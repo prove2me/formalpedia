@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_c7.Thm_PositivityTheory_ThKOwn_KPol_actsD_unique
 -- name    : PositivityTheory.ThKOwn.KPol.actsD_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T22:47:35.206722+00:00
 -- url     : https://prove2.me/theorems/7fc7f606-15b3-5f8c-b51f-825814b8e1b2

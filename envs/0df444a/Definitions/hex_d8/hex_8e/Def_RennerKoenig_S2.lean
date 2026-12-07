@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d8.hex_8e.Def_RennerKoenig_S2
 -- name    : RennerKoenig_S2
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:46:05.178439+00:00
 -- url     : https://prove2.me/theorems/d88edbd3-fff5-45eb-a8e2-e5ae847ebd05
 -- title:

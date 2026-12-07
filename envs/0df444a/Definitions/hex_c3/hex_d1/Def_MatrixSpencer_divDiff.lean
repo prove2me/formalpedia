@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c3.hex_d1.Def_MatrixSpencer_divDiff
 -- name    : MatrixSpencer_divDiff
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:41:05.394242+00:00
 -- url     : https://prove2.me/theorems/c3d124da-f7e7-4757-afe9-ee2ca4120a8f
 -- title:

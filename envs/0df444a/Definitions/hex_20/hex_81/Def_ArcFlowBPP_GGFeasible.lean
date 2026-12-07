@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_20.hex_81.Def_ArcFlowBPP_GGFeasible
 -- name    : ArcFlowBPP_GGFeasible
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:05:58.979041+00:00
 -- url     : https://prove2.me/theorems/20811e8f-474a-4d0a-80f7-8646f2e24eb1
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_72.hex_fc.Thm_MatchVec3_beta_count_ne
 -- name    : MatchVec3.beta_count_ne
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:41:30.320777+00:00
 -- url     : https://prove2.me/theorems/72fc84ec-35bb-4d6a-b469-74eb869f038e
 -- title:

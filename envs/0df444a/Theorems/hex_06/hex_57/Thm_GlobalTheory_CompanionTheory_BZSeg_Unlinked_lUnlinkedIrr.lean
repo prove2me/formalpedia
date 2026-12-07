@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_57.Thm_GlobalTheory_CompanionTheory_BZSeg_Unlinked_lUnlinkedIrr
 -- name    : GlobalTheory.CompanionTheory.BZSeg.Unlinked.lUnlinkedIrr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:43:27.71076+00:00
 -- url     : https://prove2.me/theorems/0657d0da-42b5-5767-bfb5-e54d7353ba41

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fd.hex_ea.Thm_PolySphereLP_lemma_3_2_covariance
 -- name    : PolySphereLP.lemma_3_2_covariance
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T17:02:24.058145+00:00
 -- url     : https://prove2.me/theorems/fdea242d-932a-4f80-b95d-7e47f7e1116c
 -- title:

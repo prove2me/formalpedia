@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_70.hex_5e.Def_MaxMinFracSched_Supplement_maintInput
 -- name    : MaxMinFracSched_Supplement_maintInput
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T19:20:17.685211+00:00
 -- url     : https://prove2.me/theorems/705e67f0-ea78-4152-92d1-cd31777b2ac7
 -- title:

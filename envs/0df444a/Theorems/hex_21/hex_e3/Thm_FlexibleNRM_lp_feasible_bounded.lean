@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_21.hex_e3.Thm_FlexibleNRM_lp_feasible_bounded
 -- name    : FlexibleNRM.lp_feasible_bounded
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:25:36.272298+00:00
 -- url     : https://prove2.me/theorems/21e3f4d8-8c1c-4acf-b74c-0c313bc143ab
 -- title:

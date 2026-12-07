@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_8f.Thm_GlobalTheory_PlaceCut_exists_cut
 -- name    : GlobalTheory.PlaceCut.exists_cut
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:51:36.815057+00:00
 -- url     : https://prove2.me/theorems/cd8f79ff-36fa-50aa-869e-647634b3a534

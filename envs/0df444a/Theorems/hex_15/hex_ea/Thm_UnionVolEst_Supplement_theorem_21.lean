@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_15.hex_ea.Thm_UnionVolEst_Supplement_theorem_21
 -- name    : UnionVolEst.Supplement.theorem_21
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:10:01.905219+00:00
 -- url     : https://prove2.me/theorems/15ea2c2b-c8a0-4942-af86-6c18b278a359
 -- title:

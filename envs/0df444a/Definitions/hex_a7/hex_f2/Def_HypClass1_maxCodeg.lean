@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a7.hex_f2.Def_HypClass1_maxCodeg
 -- name    : HypClass1_maxCodeg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:24:22.519961+00:00
 -- url     : https://prove2.me/theorems/a7f276e2-ebb0-431c-a9ec-75d57d4cbc76
 -- title:

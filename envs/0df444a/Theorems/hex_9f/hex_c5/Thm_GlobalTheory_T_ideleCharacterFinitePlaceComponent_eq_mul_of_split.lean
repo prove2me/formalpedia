@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_c5.Thm_GlobalTheory_T_ideleCharacterFinitePlaceComponent_eq_mul_of_split
 -- name    : GlobalTheory.T.ideleCharacterFinitePlaceComponent_eq_mul_of_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:06:53.421797+00:00
 -- url     : https://prove2.me/theorems/9fc53350-ef0c-55ae-833a-dfaa27a268eb

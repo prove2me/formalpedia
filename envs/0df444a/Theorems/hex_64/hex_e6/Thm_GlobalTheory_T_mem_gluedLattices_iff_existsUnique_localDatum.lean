@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_e6.Thm_GlobalTheory_T_mem_gluedLattices_iff_existsUnique_localDatum
 -- name    : GlobalTheory.T.mem_gluedLattices_iff_existsUnique_localDatum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:08:30.08062+00:00
 -- url     : https://prove2.me/theorems/64e68cb9-3758-5866-ac01-fb7a4512d089

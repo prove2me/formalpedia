@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6f.hex_21.Def_SemiStreamMWM_Algorithms
 -- name    : SemiStreamMWM_Algorithms
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:26:53.78159+00:00
 -- url     : https://prove2.me/theorems/6f215569-3315-4976-86bd-60a3b353ba86
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_83.hex_09.Def_ChoresEFX_Lambda
 -- name    : ChoresEFX_Lambda
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:07:13.435065+00:00
 -- url     : https://prove2.me/theorems/830962df-9e7a-48a7-acca-8bc70dbea462
 -- title:

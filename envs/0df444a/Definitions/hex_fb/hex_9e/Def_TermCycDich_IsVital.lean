@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fb.hex_9e.Def_TermCycDich_IsVital
 -- name    : TermCycDich_IsVital
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T21:43:17.122008+00:00
 -- url     : https://prove2.me/theorems/fb9ee9fe-74c0-47a8-81fc-9b5af6fc66ba
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_aa.hex_32.Def_MultiThinkCoT_e2e
 -- name    : MultiThinkCoT_e2e
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-12T06:40:25.435199+00:00
 -- url     : https://prove2.me/theorems/aa323d32-4ac7-4a7c-b8df-9655a1119321
 -- title:

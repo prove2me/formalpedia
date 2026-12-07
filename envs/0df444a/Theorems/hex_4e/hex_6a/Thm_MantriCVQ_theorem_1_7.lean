@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4e.hex_6a.Thm_MantriCVQ_theorem_1_7
 -- name    : MantriCVQ.theorem_1_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:11:27.074459+00:00
 -- url     : https://prove2.me/theorems/4e6a438f-b70b-4b76-830f-364c2482695b
 -- title:

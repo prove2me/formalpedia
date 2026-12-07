@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a1.hex_fd.Thm_HZTractability_theorem_4_1
 -- name    : HZTractability.theorem_4_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T04:15:36.074853+00:00
 -- url     : https://prove2.me/theorems/a1fd49a0-a229-4e46-95e2-609ffe174ff2
 -- title:

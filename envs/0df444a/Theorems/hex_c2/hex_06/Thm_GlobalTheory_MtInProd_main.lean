@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_06.Thm_GlobalTheory_MtInProd_main
 -- name    : GlobalTheory.MtInProd.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T22:56:14.258273+00:00
 -- url     : https://prove2.me/theorems/c206982b-dabd-5f16-991a-ea2b3d1bab2e

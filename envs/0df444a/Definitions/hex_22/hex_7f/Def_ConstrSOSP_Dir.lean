@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_22.hex_7f.Def_ConstrSOSP_Dir
 -- name    : ConstrSOSP_Dir
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:57:44.044636+00:00
 -- url     : https://prove2.me/theorems/227f13ad-ce9e-4a8a-a93d-ce85126159ab
 -- title:

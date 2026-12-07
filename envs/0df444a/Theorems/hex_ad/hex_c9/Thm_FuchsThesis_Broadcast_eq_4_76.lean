@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ad.hex_c9.Thm_FuchsThesis_Broadcast_eq_4_76
 -- name    : FuchsThesis.Broadcast.eq_4_76
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T15:56:37.954739+00:00
 -- url     : https://prove2.me/theorems/adc955f0-a950-4e01-913e-8b3a11605eb2
 -- title:

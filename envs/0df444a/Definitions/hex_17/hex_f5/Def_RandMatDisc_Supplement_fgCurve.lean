@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_17.hex_f5.Def_RandMatDisc_Supplement_fgCurve
 -- name    : RandMatDisc_Supplement_fgCurve
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T10:10:00.694121+00:00
 -- url     : https://prove2.me/theorems/17f59ae4-36f4-4cf9-8150-5995d5865cb0
 -- title:

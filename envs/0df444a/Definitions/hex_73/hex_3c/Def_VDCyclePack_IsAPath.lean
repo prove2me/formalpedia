@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_73.hex_3c.Def_VDCyclePack_IsAPath
 -- name    : VDCyclePack_IsAPath
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T13:06:11.937429+00:00
 -- url     : https://prove2.me/theorems/733cb1cd-397f-4851-a664-dae5e8460fcd
 -- title:

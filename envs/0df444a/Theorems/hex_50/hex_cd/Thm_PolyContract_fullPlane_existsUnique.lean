@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_50.hex_cd.Thm_PolyContract_fullPlane_existsUnique
 -- name    : PolyContract.fullPlane_existsUnique
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:51:13.122011+00:00
 -- url     : https://prove2.me/theorems/50cd7245-d25d-4e9c-9049-7f3b07c20dcf
 -- title:

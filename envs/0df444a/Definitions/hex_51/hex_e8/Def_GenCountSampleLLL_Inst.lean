@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_51.hex_e8.Def_GenCountSampleLLL_Inst
 -- name    : GenCountSampleLLL_Inst
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T04:39:32.396555+00:00
 -- url     : https://prove2.me/theorems/51e82a77-428a-4d0f-a1ba-c486068e9efe
 -- title:

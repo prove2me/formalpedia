@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_3a.Thm_GlobalTheory_FockLieQuad_act_conj
 -- name    : GlobalTheory.FockLieQuad.act_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:37:42.951204+00:00
 -- url     : https://prove2.me/theorems/cc3ae11e-ffdd-58a4-8d3e-c6bf27ee33fe

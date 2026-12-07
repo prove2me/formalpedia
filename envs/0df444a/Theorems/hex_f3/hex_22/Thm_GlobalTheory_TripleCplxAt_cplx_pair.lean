@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_22.Thm_GlobalTheory_TripleCplxAt_cplx_pair
 -- name    : GlobalTheory.TripleCplxAt.cplx_pair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:18:00.198328+00:00
 -- url     : https://prove2.me/theorems/f322d622-cedc-5ae3-a32b-d2ff44ce6e4b

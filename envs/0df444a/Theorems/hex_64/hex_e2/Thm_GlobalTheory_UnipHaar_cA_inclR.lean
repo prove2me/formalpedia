@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_e2.Thm_GlobalTheory_UnipHaar_cA_inclR
 -- name    : GlobalTheory.UnipHaar.cA_inclR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:19:04.812371+00:00
 -- url     : https://prove2.me/theorems/64e2415b-9315-5cdb-9f18-3cb2fda11a71

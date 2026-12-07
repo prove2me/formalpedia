@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3c.hex_79.Def_MatSemiBurnside_Supplement_UniformRankStableBound
 -- name    : MatSemiBurnside_Supplement_UniformRankStableBound
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:44:22.572385+00:00
 -- url     : https://prove2.me/theorems/3c791d16-d63c-47ab-9a76-4bf7e17c9b94
 -- title:

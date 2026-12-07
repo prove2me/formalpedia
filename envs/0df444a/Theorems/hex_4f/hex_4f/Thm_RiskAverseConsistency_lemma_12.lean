@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4f.hex_4f.Thm_RiskAverseConsistency_lemma_12
 -- name    : RiskAverseConsistency.lemma_12
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:23:50.676524+00:00
 -- url     : https://prove2.me/theorems/4f4fcfe6-05a0-4d68-9a82-8ec445612339
 -- title:

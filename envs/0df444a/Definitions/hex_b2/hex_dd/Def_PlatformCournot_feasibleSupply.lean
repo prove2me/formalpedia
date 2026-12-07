@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b2.hex_dd.Def_PlatformCournot_feasibleSupply
 -- name    : PlatformCournot_feasibleSupply
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:22:24.608274+00:00
 -- url     : https://prove2.me/theorems/b2dd9d19-a104-43cc-8a2d-8790183cda8f
 -- title:

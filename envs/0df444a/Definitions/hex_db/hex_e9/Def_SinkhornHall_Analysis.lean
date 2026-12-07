@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_db.hex_e9.Def_SinkhornHall_Analysis
 -- name    : SinkhornHall_Analysis
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:37:18.942638+00:00
 -- url     : https://prove2.me/theorems/dbe928b2-6adc-43b0-840a-e500c111fc55
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5c.hex_b4.Def_MatMulTimeLP_LP
 -- name    : MatMulTimeLP_LP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:47:57.903952+00:00
 -- url     : https://prove2.me/theorems/5cb42be7-2118-4ccb-a418-73422f872f83
 -- title:

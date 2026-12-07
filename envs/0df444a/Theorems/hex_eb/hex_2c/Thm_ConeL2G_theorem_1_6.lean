@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_eb.hex_2c.Thm_ConeL2G_theorem_1_6
 -- name    : ConeL2G.theorem_1_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:42:30.162787+00:00
 -- url     : https://prove2.me/theorems/eb2c1815-efa5-41e5-a74f-f74a4f8ca3f8
 -- title:

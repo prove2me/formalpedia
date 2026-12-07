@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_89.Thm_PositivityTheory_RgBcC_Bridge_hasInfCharGL_iff
 -- name    : PositivityTheory.RgBcC.Bridge.hasInfCharGL_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T05:41:18.688027+00:00
 -- url     : https://prove2.me/theorems/dd89da20-7f34-508d-aadf-508a4d6cfba7

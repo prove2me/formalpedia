@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_95.Thm_GlobalTheory_KerConjTransport_kkMap_top_eq
 -- name    : GlobalTheory.KerConjTransport.kkMap_top_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:12:24.880727+00:00
 -- url     : https://prove2.me/theorems/a4959853-5f0e-5e9f-9a21-bc7a217f03c7

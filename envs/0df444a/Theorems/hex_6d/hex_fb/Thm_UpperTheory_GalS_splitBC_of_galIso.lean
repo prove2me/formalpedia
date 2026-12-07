@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_fb.Thm_UpperTheory_GalS_splitBC_of_galIso
 -- name    : UpperTheory.GalS.splitBC_of_galIso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:37:02.162785+00:00
 -- url     : https://prove2.me/theorems/6dfbd280-d45d-5243-b8b9-d162d52aa1b1

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ac.hex_82.Thm_BimatrixStableSet_theorem_4
 -- name    : BimatrixStableSet.theorem_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:20:11.190388+00:00
 -- url     : https://prove2.me/theorems/ac82b581-cb0d-4be4-9f8b-aba2d46cb815
 -- title:

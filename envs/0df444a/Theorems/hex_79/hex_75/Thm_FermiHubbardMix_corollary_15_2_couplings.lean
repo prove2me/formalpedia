@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_79.hex_75.Thm_FermiHubbardMix_corollary_15_2_couplings
 -- name    : FermiHubbardMix.corollary_15_2_couplings
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:35:52.180574+00:00
 -- url     : https://prove2.me/theorems/7975e3dc-97ce-4c0c-bf09-c35e3a372c05
 -- title:

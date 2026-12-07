@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fa.hex_97.Thm_GraphonCheeger_Supplement_theorem_5_13
 -- name    : GraphonCheeger.Supplement.theorem_5_13
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:35:05.78898+00:00
 -- url     : https://prove2.me/theorems/fa97f14a-b625-4ea8-acba-be8ea40de23e
 -- title:

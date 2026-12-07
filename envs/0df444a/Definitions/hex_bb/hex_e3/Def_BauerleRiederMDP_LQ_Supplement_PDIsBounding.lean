@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bb.hex_e3.Def_BauerleRiederMDP_LQ_Supplement_PDIsBounding
 -- name    : BauerleRiederMDP_LQ_Supplement_PDIsBounding
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-26T23:22:39.552663+00:00
 -- url     : https://prove2.me/theorems/bbe388e0-8cd0-4f1f-89f5-0b86ecbcc099
 -- title:

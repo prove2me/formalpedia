@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4b.hex_e4.Def_MissionAbort_NoTies
 -- name    : MissionAbort_NoTies
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:52:39.57815+00:00
 -- url     : https://prove2.me/theorems/4be4db22-830a-4d47-87af-85eae4bcef36
 -- title:

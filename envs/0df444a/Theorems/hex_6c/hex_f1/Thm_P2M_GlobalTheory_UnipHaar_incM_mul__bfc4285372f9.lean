@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_f1.Thm_P2M_GlobalTheory_UnipHaar_incM_mul__bfc4285372f9
 -- name    : P2M_GlobalTheory_UnipHaar_incM_mul__bfc4285372f9
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:27:36.983629+00:00
 -- url     : https://prove2.me/theorems/6cf1f051-968a-5f91-98d4-95f0ce8474d3

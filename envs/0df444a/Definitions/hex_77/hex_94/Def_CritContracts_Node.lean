@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_77.hex_94.Def_CritContracts_Node
 -- name    : CritContracts_Node
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T21:43:35.572721+00:00
 -- url     : https://prove2.me/theorems/7794b9bb-57a4-491c-bfaa-8765604c1e6d
 -- title:

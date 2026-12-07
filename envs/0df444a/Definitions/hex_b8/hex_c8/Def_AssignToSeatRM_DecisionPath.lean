@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b8.hex_c8.Def_AssignToSeatRM_DecisionPath
 -- name    : AssignToSeatRM_DecisionPath
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:26:17.306891+00:00
 -- url     : https://prove2.me/theorems/b8c8e4c5-55d5-4768-8393-9d2394a82e5f
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_01.hex_41.Def_QAdvFew_PoQOracle_Supplement_PlainQ
 -- name    : QAdvFew_PoQOracle_Supplement_PlainQ
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:20:44.198191+00:00
 -- url     : https://prove2.me/theorems/014143a0-7ece-476e-94e7-4ff60f326f83
 -- title:

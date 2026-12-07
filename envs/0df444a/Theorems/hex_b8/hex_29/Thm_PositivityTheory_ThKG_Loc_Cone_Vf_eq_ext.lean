@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_29.Thm_PositivityTheory_ThKG_Loc_Cone_Vf_eq_ext
 -- name    : PositivityTheory.ThKG.Loc.Cone.Vf.eq_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:40:36.378729+00:00
 -- url     : https://prove2.me/theorems/b82902eb-4196-5546-96ee-fa4fb1321fd3

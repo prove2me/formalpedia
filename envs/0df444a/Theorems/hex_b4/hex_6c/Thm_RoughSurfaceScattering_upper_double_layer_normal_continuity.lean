@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_6c.Thm_RoughSurfaceScattering_upper_double_layer_normal_continuity
 -- name    : RoughSurfaceScattering.upper_double_layer_normal_continuity
--- status  : Open
+-- status  : Proved
 -- author  : @もち
 -- created : 2026-12-04T08:09:22.366834+00:00
 -- url     : https://prove2.me/theorems/b46c64d0-ab45-5bf9-8975-55caa3eeaa1b

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_68.hex_4f.Def_ALAVI_Supplement_KKTMap
 -- name    : ALAVI_Supplement_KKTMap
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T04:28:08.43088+00:00
 -- url     : https://prove2.me/theorems/684ff20a-10aa-44be-b696-544bf94e22f7
 -- title:

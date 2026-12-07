@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_94.hex_2d.Def_FourierRankQLB_gd
 -- name    : FourierRankQLB_gd
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:40:21.952054+00:00
 -- url     : https://prove2.me/theorems/942d487a-60b1-461e-9110-546521c880b1
 -- title:

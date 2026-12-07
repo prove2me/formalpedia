@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_38.hex_01.Thm_CondGeoVerif_lemma_A_6
 -- name    : CondGeoVerif.lemma_A_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:24:07.776462+00:00
 -- url     : https://prove2.me/theorems/380125fb-a599-462d-9a9d-75be580daeca
 -- title:

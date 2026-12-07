@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_55.Thm_GlobalTheory_CompanionTheory_SegFine2_sub_ne_top
 -- name    : GlobalTheory.CompanionTheory.SegFine2.sub_ne_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:26:38.53059+00:00
 -- url     : https://prove2.me/theorems/e75541bc-c5a7-5ed8-8571-962338a00ea8

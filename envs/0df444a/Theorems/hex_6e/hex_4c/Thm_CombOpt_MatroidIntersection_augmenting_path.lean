@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6e.hex_4c.Thm_CombOpt_MatroidIntersection_augmenting_path
 -- name    : CombOpt.MatroidIntersection.augmenting_path
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:09:25.092216+00:00
 -- url     : https://prove2.me/theorems/6e4ca9c4-29dc-4967-8cb6-7a81c8c45fd1
 -- title:

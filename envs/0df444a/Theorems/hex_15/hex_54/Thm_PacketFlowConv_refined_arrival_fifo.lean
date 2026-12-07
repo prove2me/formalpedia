@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_15.hex_54.Thm_PacketFlowConv_refined_arrival_fifo
 -- name    : PacketFlowConv.refined_arrival_fifo
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:27:22.435087+00:00
 -- url     : https://prove2.me/theorems/1554bf1a-1461-4a78-814e-c8f33a250849
 -- title:

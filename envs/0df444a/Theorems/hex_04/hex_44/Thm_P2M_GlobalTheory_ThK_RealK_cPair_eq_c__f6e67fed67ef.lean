@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_44.Thm_P2M_GlobalTheory_ThK_RealK_cPair_eq_c__f6e67fed67ef
 -- name    : P2M_GlobalTheory_ThK_RealK_cPair_eq_c__f6e67fed67ef
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:40:43.717487+00:00
 -- url     : https://prove2.me/theorems/0444b9c0-0815-58c2-a9ce-1f418e4f9f38

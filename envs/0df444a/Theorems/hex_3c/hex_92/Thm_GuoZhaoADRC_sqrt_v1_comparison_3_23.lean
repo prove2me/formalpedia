@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3c.hex_92.Thm_GuoZhaoADRC_sqrt_v1_comparison_3_23
 -- name    : GuoZhaoADRC.sqrt_v1_comparison_3_23
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:43:59.027321+00:00
 -- url     : https://prove2.me/theorems/3c92c645-1a47-419b-be99-2101fef19938
 -- title:

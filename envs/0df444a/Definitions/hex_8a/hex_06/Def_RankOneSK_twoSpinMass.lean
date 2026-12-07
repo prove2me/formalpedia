@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8a.hex_06.Def_RankOneSK_twoSpinMass
 -- name    : RankOneSK_twoSpinMass
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:28:34.783666+00:00
 -- url     : https://prove2.me/theorems/8a06ca31-561f-4b79-99e6-570c6405b9cb
 -- title:

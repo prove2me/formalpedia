@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_14.hex_99.Def_PunctSketch_IsPuncturableRetrieval
 -- name    : PunctSketch_IsPuncturableRetrieval
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:44:45.27882+00:00
 -- url     : https://prove2.me/theorems/1499f51d-1b69-48a3-ac31-322a0647dc5f
 -- title:

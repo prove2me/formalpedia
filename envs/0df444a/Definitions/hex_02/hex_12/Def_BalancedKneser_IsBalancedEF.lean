@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_02.hex_12.Def_BalancedKneser_IsBalancedEF
 -- name    : BalancedKneser_IsBalancedEF
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:44:42.689396+00:00
 -- url     : https://prove2.me/theorems/0212733f-186d-480b-b8d9-3bbc80c227f4
 -- title:

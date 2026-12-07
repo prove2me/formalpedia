@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_94.hex_ca.Def_NAMatchEst_AdjList_toGraph
 -- name    : NAMatchEst_AdjList_toGraph
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T02:50:01.937257+00:00
 -- url     : https://prove2.me/theorems/94ca27bf-47d9-444b-934e-f2598bad1d2d
 -- title:

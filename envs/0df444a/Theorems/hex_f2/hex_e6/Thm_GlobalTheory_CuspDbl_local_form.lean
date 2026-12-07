@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_e6.Thm_GlobalTheory_CuspDbl_local_form
 -- name    : GlobalTheory.CuspDbl.local_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:29:37.155704+00:00
 -- url     : https://prove2.me/theorems/f2e60f21-9907-506f-87a1-32516adac3ea

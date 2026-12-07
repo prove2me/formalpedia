@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e1.hex_2d.Def_SigRoute_IsProfile
 -- name    : SigRoute_IsProfile
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-12T06:41:35.832816+00:00
 -- url     : https://prove2.me/theorems/e12d4bfa-2cdd-41e5-8d06-41f729a1f258
 -- title:

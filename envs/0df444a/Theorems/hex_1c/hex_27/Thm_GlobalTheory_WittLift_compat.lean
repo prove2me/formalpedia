@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_27.Thm_GlobalTheory_WittLift_compat
 -- name    : GlobalTheory.WittLift.compat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T22:55:10.223556+00:00
 -- url     : https://prove2.me/theorems/1c27364f-bf8c-54a9-8338-68427cd12956

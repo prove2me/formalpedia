@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f8.hex_a9.Def_MultiServerAppt_pVec
 -- name    : MultiServerAppt_pVec
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:01:32.142623+00:00
 -- url     : https://prove2.me/theorems/f8a96eda-08db-47ff-9481-b942ed3d56c8
 -- title:

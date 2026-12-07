@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6c.hex_20.Def_FreeOrderEPTAS_V
 -- name    : FreeOrderEPTAS_V
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:24:11.157189+00:00
 -- url     : https://prove2.me/theorems/6c2019b5-d107-40a1-b5d1-5b1bd8069680
 -- title:

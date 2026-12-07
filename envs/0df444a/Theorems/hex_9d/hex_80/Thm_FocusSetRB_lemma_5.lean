@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9d.hex_80.Thm_FocusSetRB_lemma_5
 -- name    : FocusSetRB.lemma_5
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:21:48.244977+00:00
 -- url     : https://prove2.me/theorems/9d80491b-6ccd-4ca8-b2cc-53b1e333179d
 -- title:

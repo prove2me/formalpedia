@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_23.hex_ea.Def_FiniteMemPOMDP_IsErgodic
 -- name    : FiniteMemPOMDP_IsErgodic
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:31:59.452281+00:00
 -- url     : https://prove2.me/theorems/23ea0aad-5654-470d-bc8d-9f5a4c263b24
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a7.hex_1a.Def_CritContracts_Construction
 -- name    : CritContracts_Construction
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T21:44:58.136523+00:00
 -- url     : https://prove2.me/theorems/a71a8a10-285a-49e1-a4ba-b74a1dba9a5b
 -- title:

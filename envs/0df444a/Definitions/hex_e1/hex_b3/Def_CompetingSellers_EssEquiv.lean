@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e1.hex_b3.Def_CompetingSellers_EssEquiv
 -- name    : CompetingSellers_EssEquiv
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:07:58.162792+00:00
 -- url     : https://prove2.me/theorems/e1b382bb-9da4-4731-af5c-87b6615b0ade
 -- title:

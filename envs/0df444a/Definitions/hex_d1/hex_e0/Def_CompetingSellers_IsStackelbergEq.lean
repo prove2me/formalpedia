@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d1.hex_e0.Def_CompetingSellers_IsStackelbergEq
 -- name    : CompetingSellers_IsStackelbergEq
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:08:01.563216+00:00
 -- url     : https://prove2.me/theorems/d1e02363-a9cb-4258-88ad-c4a2e7544794
 -- title:

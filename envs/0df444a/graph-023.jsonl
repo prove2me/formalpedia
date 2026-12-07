@@ -524,17 +524,17 @@
 {"parent": "MNatOps_Monotone_Model", "child": "DiscreteConvex_MConvexFunctions_SuppNeg", "via": ["statement"]}
 {"parent": "MNatOps_Monotone_Model", "child": "DiscreteConvex_MConvexFunctions_SuppPos", "via": ["statement"]}
 {"parent": "MOLS.existence", "child": "MOLS", "via": ["statement"]}
-{"parent": "MPBSelect.Supplement.theorem_1", "child": "MPBSelect_Supplement_ExactRates", "via": ["statement"]}
-{"parent": "MPBSelect.Supplement.theorem_1", "child": "MPBSelect_feasibleSet", "via": ["statement"]}
-{"parent": "MPBSelect.Supplement.theorem_2", "child": "MPBSelect_Supplement_ExactRates", "via": ["statement"]}
-{"parent": "MPBSelect.Supplement.theorem_2", "child": "MPBSelect_feasibleSet", "via": ["statement"]}
-{"parent": "MPBSelect.Supplement.theorem_4", "child": "MPBSelect_Supplement_Sequential", "via": ["statement"]}
+{"parent": "MPBSelect.Supplement.theorem_1", "child": "MPBSelect_Supplement_ExactRates", "via": ["solution", "statement"]}
+{"parent": "MPBSelect.Supplement.theorem_1", "child": "MPBSelect_feasibleSet", "via": ["solution", "statement"]}
+{"parent": "MPBSelect.Supplement.theorem_2", "child": "MPBSelect_Supplement_ExactRates", "via": ["solution", "statement"]}
+{"parent": "MPBSelect.Supplement.theorem_2", "child": "MPBSelect_feasibleSet", "via": ["solution", "statement"]}
+{"parent": "MPBSelect.Supplement.theorem_4", "child": "MPBSelect_Supplement_Sequential", "via": ["solution", "statement"]}
 {"parent": "MPBSelect.Supplement.theorem_5", "child": "MPBSelect_Supplement_Sequential", "via": ["statement"]}
-{"parent": "MPBSelect.Supplement.theorem_6", "child": "MPBSelect_Supplement_Favorable", "via": ["statement"]}
+{"parent": "MPBSelect.Supplement.theorem_6", "child": "MPBSelect_Supplement_Favorable", "via": ["solution", "statement"]}
 {"parent": "MPBSelect.Supplement.theorem_7", "child": "MPBSelect_Supplement_Sequential", "via": ["statement"]}
-{"parent": "MPBSelect.Supplement.theorem_8", "child": "MPBSelect_Supplement_KRR", "via": ["statement"]}
-{"parent": "MPBSelect.Supplement.theorem_9", "child": "MPBSelect_Supplement_KRR", "via": ["statement"]}
-{"parent": "MPBSelect.Supplement.theorem_EC_1", "child": "MPBSelect_Supplement_Nonunique", "via": ["statement"]}
+{"parent": "MPBSelect.Supplement.theorem_8", "child": "MPBSelect_Supplement_KRR", "via": ["solution", "statement"]}
+{"parent": "MPBSelect.Supplement.theorem_9", "child": "MPBSelect_Supplement_KRR", "via": ["solution", "statement"]}
+{"parent": "MPBSelect.Supplement.theorem_EC_1", "child": "MPBSelect_Supplement_Nonunique", "via": ["solution", "statement"]}
 {"parent": "MPBSelect.theorem_3", "child": "MPBSelect_Problem", "via": ["statement"]}
 {"parent": "MPBSelect.theorem_3", "child": "MPBSelect_Problem_GlobalBalance", "via": ["solution", "statement"]}
 {"parent": "MPBSelect.theorem_3", "child": "MPBSelect_Problem_IsOptimal", "via": ["solution", "statement"]}
@@ -1022,7 +1022,7 @@
 {"parent": "MTSActionPredictions.SyncRestart.Supplement.theorem_4", "child": "MTSActionPredictions_SyncRestart_Supplement_ConvexChasing", "via": ["statement"]}
 {"parent": "MTSActionPredictions.SyncRestart.Supplement.theorem_5", "child": "MTSActionPredictions_SyncRestart_Supplement_Predictions", "via": ["statement"]}
 {"parent": "MTSActionPredictions.SyncRestart.eq_4", "child": "MTSActionPredictions_SyncRestart_Algorithm", "via": ["statement"]}
-{"parent": "MTSActionPredictions.SyncRestart.eq_5", "child": "MTSActionPredictions_SyncRestart_Algorithm", "via": ["statement"]}
+{"parent": "MTSActionPredictions.SyncRestart.eq_5", "child": "MTSActionPredictions_SyncRestart_Algorithm", "via": ["solution", "statement"]}
 {"parent": "MTSActionPredictions.SyncRestart.theorem_6", "child": "MTSActionPredictions_SyncRestart_Algorithm", "via": ["statement"]}
 {"parent": "MTSActionPredictions_SyncRestart_Algorithm", "child": "MTSActionPredictions_SyncRestart_Model", "via": ["statement"]}
 {"parent": "MTSActionPredictions_SyncRestart_Supplement_ConvexChasing", "child": "CBCLowerBound_EveryNorm_Chasing", "via": ["statement"]}
@@ -1844,10 +1844,10 @@
 {"parent": "MagicSquares_positiveInteriorCount", "child": "MagicSquares", "via": ["statement"]}
 {"parent": "MagnonCode.AQEDC.corollary_3_4", "child": "EastinKnill_Transversal_Setting", "via": ["statement"]}
 {"parent": "MagnonCode.AQEDC.corollary_3_4", "child": "MagnonCode_AQEDC_IsAQEDC", "via": ["statement"]}
-{"parent": "MagnonCode.AQEDC.lemma_7_7", "child": "MagnonCode_AQEDC_psiNorm", "via": ["statement"]}
+{"parent": "MagnonCode.AQEDC.lemma_7_7", "child": "MagnonCode_AQEDC_psiNorm", "via": ["solution", "statement"]}
 {"parent": "MagnonCode.AQEDC.matrix_elements_bound", "child": "MagnonCode_AQEDC_IsLocalOn", "via": ["statement"]}
 {"parent": "MagnonCode.AQEDC.matrix_elements_bound", "child": "MagnonCode_AQEDC_psiNorm", "via": ["statement"]}
-{"parent": "MagnonCode.AQEDC.norm_psiDesc", "child": "MagnonCode_AQEDC_psiNorm", "via": ["statement"]}
+{"parent": "MagnonCode.AQEDC.norm_psiDesc", "child": "MagnonCode_AQEDC_psiNorm", "via": ["solution", "statement"]}
 {"parent": "MagnonCode.AQEDC.theorem_3_2", "child": "EastinKnill_Transversal_Setting", "via": ["statement"]}
 {"parent": "MagnonCode.AQEDC.theorem_3_2", "child": "MagnonCode_AQEDC_IsDetecting", "via": ["statement"]}
 {"parent": "MagnonCode.AQEDC.theorem_3_2", "child": "MagnonCode_AQEDC_epsApprox", "via": ["statement"]}
@@ -2572,11 +2572,11 @@
 {"parent": "Maldacena2003.tensor_tilt_formula", "child": "Maldacena2003_InflationDefs", "via": ["solution", "statement"]}
 {"parent": "Maldacena2003.threeGraviton_squeezed_limit", "child": "Maldacena2003_InflationDefs", "via": ["solution", "statement"]}
 {"parent": "Maldacena2003.zetaGammaGamma_squeezed_limit", "child": "Maldacena2003_InflationDefs", "via": ["solution", "statement"]}
-{"parent": "MalleableSched.Supplement.lemma_28", "child": "ContPatrol_Multigraph", "via": ["statement"]}
-{"parent": "MalleableSched.Supplement.theorem_13", "child": "MalleableSched_Model", "via": ["statement"]}
-{"parent": "MalleableSched.Supplement.theorem_13", "child": "MalleableSched_Supplement_ScaledMatroid", "via": ["statement"]}
-{"parent": "MalleableSched.Supplement.theorem_14", "child": "MalleableSched_Model", "via": ["statement"]}
-{"parent": "MalleableSched.Supplement.theorem_14", "child": "MalleableSched_Supplement_ScaledMatroid", "via": ["statement"]}
+{"parent": "MalleableSched.Supplement.lemma_28", "child": "ContPatrol_Multigraph", "via": ["solution", "statement"]}
+{"parent": "MalleableSched.Supplement.theorem_13", "child": "MalleableSched_Model", "via": ["solution", "statement"]}
+{"parent": "MalleableSched.Supplement.theorem_13", "child": "MalleableSched_Supplement_ScaledMatroid", "via": ["solution", "statement"]}
+{"parent": "MalleableSched.Supplement.theorem_14", "child": "MalleableSched_Model", "via": ["solution", "statement"]}
+{"parent": "MalleableSched.Supplement.theorem_14", "child": "MalleableSched_Supplement_ScaledMatroid", "via": ["solution", "statement"]}
 {"parent": "MalleableSched.lemma_4", "child": "MalleableSched_Model", "via": ["statement"]}
 {"parent": "MalleableSched.pseudoforest_orientation", "child": "MalleableSched_Pseudoforest", "via": ["statement"]}
 {"parent": "MalleableSched.theorem_1", "child": "MalleableSched_Model", "via": ["solution", "statement"]}
@@ -9453,7 +9453,7 @@
 {"parent": "MarketInterference_FluidBias_Supplement_TwoLP", "child": "MarketInterference_FluidBias_Estimators", "via": ["statement"]}
 {"parent": "MarketInterference_FluidBias_Supplement_UniformDesign", "child": "MarketInterference_FluidBias_Supplement_TwoLP", "via": ["statement"]}
 {"parent": "MarketInterference_FluidLimit_PoissonCounts", "child": "MarketInterference_FluidBias_NetworkLP", "via": ["statement"]}
-{"parent": "MarketMakerAds.Supplement.proposition_2", "child": "MarketMakerAds_pStar", "via": ["statement"]}
+{"parent": "MarketMakerAds.Supplement.proposition_2", "child": "MarketMakerAds_pStar", "via": ["solution", "statement"]}
 {"parent": "MarketMakerAds.Supplement.theorem_4", "child": "MarketMakerAds_Supplement_HetMarket", "via": ["statement"]}
 {"parent": "MarketMakerAds.corollary_2", "child": "MarketMakerAds_buysMM", "via": ["statement"]}
 {"parent": "MarketMakerAds.corollary_2", "child": "MarketMakerAds_pStar", "via": ["statement"]}
@@ -9463,8 +9463,8 @@
 {"parent": "MarketMakerAds.proposition_1_closed_form", "child": "MarketMakerAds_Ubuy", "via": ["statement"]}
 {"parent": "MarketMakerAds.proposition_1_closed_form", "child": "MarketMakerAds_pStar", "via": ["statement"]}
 {"parent": "MarketMakerAds.pstar_gt_mean", "child": "MarketMakerAds_pStar", "via": ["statement"]}
-{"parent": "MarketMakerAds.theorem_1", "child": "MarketMakerAds_riskUtility", "via": ["statement"]}
-{"parent": "MarketMakerAds.theorem_2", "child": "MarketMakerAds_buysMM", "via": ["statement"]}
+{"parent": "MarketMakerAds.theorem_1", "child": "MarketMakerAds_riskUtility", "via": ["solution", "statement"]}
+{"parent": "MarketMakerAds.theorem_2", "child": "MarketMakerAds_buysMM", "via": ["solution", "statement"]}
 {"parent": "MarketMakerAds.theorem_3", "child": "MarketMakerAds_Market", "via": ["solution", "statement"]}
 {"parent": "MarketMakerAds_Market", "child": "MarketMakerAds_buysMM", "via": ["statement"]}
 {"parent": "MarketMakerAds_Market", "child": "MarketMakerAds_pStar", "via": ["statement"]}
@@ -10202,39 +10202,39 @@
 {"parent": "MarkovEntanglement.two_agent_value_decomposition_implies_separable", "child": "markov_entanglement", "via": ["solution", "statement"]}
 {"parent": "MarkovEntanglement.weakly_coupled_entanglement_le_policy_mismatch", "child": "MarkovEntanglement.separable_apply_local_reward", "via": ["solution"]}
 {"parent": "MarkovEntanglement.weakly_coupled_entanglement_le_policy_mismatch", "child": "markov_entanglement_policy", "via": ["solution", "statement"]}
-{"parent": "MarkovEntanglementExact.Supplement.atv_entanglement_bound", "child": "MarkovEntanglementExact_IsOccupancy", "via": ["statement"]}
-{"parent": "MarkovEntanglementExact.Supplement.atv_entanglement_bound", "child": "markov_entanglement", "via": ["statement"]}
-{"parent": "MarkovEntanglementExact.Supplement.atv_entanglement_bound_multi", "child": "MarkovEntanglementExact_Supplement_IsOccupancyN", "via": ["statement"]}
-{"parent": "MarkovEntanglementExact.Supplement.atv_entanglement_bound_multi", "child": "markov_entanglement", "via": ["statement"]}
-{"parent": "MarkovEntanglementExact.Supplement.atv_entanglement_bound_multi", "child": "markov_entanglement_multi", "via": ["statement"]}
-{"parent": "MarkovEntanglementExact.Supplement.atv_entanglement_bound_multi", "child": "markov_entanglement_multi_atv", "via": ["statement"]}
-{"parent": "MarkovEntanglementExact.Supplement.exogenous_entanglement_bound", "child": "MarkovEntanglementExact_Supplement_IsLocalTransitionZ", "via": ["statement"]}
-{"parent": "MarkovEntanglementExact.Supplement.exogenous_entanglement_bound", "child": "MarkovEntanglementExact_Supplement_IsOccupancyZ", "via": ["statement"]}
-{"parent": "MarkovEntanglementExact.Supplement.exogenous_entanglement_bound", "child": "MarkovEntanglementExact_Supplement_exoATVDist", "via": ["statement"]}
-{"parent": "MarkovEntanglementExact.Supplement.exogenous_entanglement_bound", "child": "MarkovEntanglementExact_Supplement_exoEntanglement", "via": ["statement"]}
-{"parent": "MarkovEntanglementExact.Supplement.exogenous_entanglement_bound", "child": "markov_entanglement", "via": ["statement"]}
-{"parent": "MarkovEntanglementExact.Supplement.exogenous_entanglement_bound", "child": "markov_entanglement_multi", "via": ["statement"]}
+{"parent": "MarkovEntanglementExact.Supplement.atv_entanglement_bound", "child": "MarkovEntanglementExact_IsOccupancy", "via": ["solution", "statement"]}
+{"parent": "MarkovEntanglementExact.Supplement.atv_entanglement_bound", "child": "markov_entanglement", "via": ["solution", "statement"]}
+{"parent": "MarkovEntanglementExact.Supplement.atv_entanglement_bound_multi", "child": "MarkovEntanglementExact_Supplement_IsOccupancyN", "via": ["solution", "statement"]}
+{"parent": "MarkovEntanglementExact.Supplement.atv_entanglement_bound_multi", "child": "markov_entanglement", "via": ["solution", "statement"]}
+{"parent": "MarkovEntanglementExact.Supplement.atv_entanglement_bound_multi", "child": "markov_entanglement_multi", "via": ["solution", "statement"]}
+{"parent": "MarkovEntanglementExact.Supplement.atv_entanglement_bound_multi", "child": "markov_entanglement_multi_atv", "via": ["solution", "statement"]}
+{"parent": "MarkovEntanglementExact.Supplement.exogenous_entanglement_bound", "child": "MarkovEntanglementExact_Supplement_IsLocalTransitionZ", "via": ["solution", "statement"]}
+{"parent": "MarkovEntanglementExact.Supplement.exogenous_entanglement_bound", "child": "MarkovEntanglementExact_Supplement_IsOccupancyZ", "via": ["solution", "statement"]}
+{"parent": "MarkovEntanglementExact.Supplement.exogenous_entanglement_bound", "child": "MarkovEntanglementExact_Supplement_exoATVDist", "via": ["solution", "statement"]}
+{"parent": "MarkovEntanglementExact.Supplement.exogenous_entanglement_bound", "child": "MarkovEntanglementExact_Supplement_exoEntanglement", "via": ["solution", "statement"]}
+{"parent": "MarkovEntanglementExact.Supplement.exogenous_entanglement_bound", "child": "markov_entanglement", "via": ["solution", "statement"]}
+{"parent": "MarkovEntanglementExact.Supplement.exogenous_entanglement_bound", "child": "markov_entanglement_multi", "via": ["solution", "statement"]}
 {"parent": "MarkovEntanglementExact.Supplement.local_stationary_marginal", "child": "MarkovEntanglementExact_IsOccupancy", "via": ["solution", "statement"]}
 {"parent": "MarkovEntanglementExact.Supplement.local_stationary_marginal", "child": "markov_entanglement", "via": ["solution", "statement"]}
-{"parent": "MarkovEntanglementExact.Supplement.mu_atv_entanglement_bound", "child": "MarkovEntanglementExact_IsOccupancy", "via": ["statement"]}
-{"parent": "MarkovEntanglementExact.Supplement.mu_atv_entanglement_bound", "child": "MarkovEntanglementExact_IsSeparableWitness", "via": ["statement"]}
-{"parent": "MarkovEntanglementExact.Supplement.mu_atv_entanglement_bound", "child": "MarkovEntanglementExact_Supplement_muATVDistA", "via": ["statement"]}
-{"parent": "MarkovEntanglementExact.Supplement.mu_atv_entanglement_bound", "child": "MarkovEntanglementExact_Supplement_muATVDistB", "via": ["statement"]}
-{"parent": "MarkovEntanglementExact.Supplement.mu_atv_entanglement_bound", "child": "MarkovEntanglementExact_Supplement_muEntanglementA", "via": ["statement"]}
-{"parent": "MarkovEntanglementExact.Supplement.mu_atv_entanglement_bound", "child": "MarkovEntanglementExact_Supplement_muEntanglementB", "via": ["statement"]}
-{"parent": "MarkovEntanglementExact.Supplement.mu_atv_entanglement_bound", "child": "MarkovEntanglementExact_Supplement_muInducedNorm", "via": ["statement"]}
-{"parent": "MarkovEntanglementExact.Supplement.mu_atv_entanglement_bound", "child": "markov_entanglement", "via": ["statement"]}
-{"parent": "MarkovEntanglementExact.Supplement.mu_atv_entanglement_bound", "child": "markov_entanglement_multi", "via": ["statement"]}
-{"parent": "MarkovEntanglementExact.Supplement.mu_atv_entanglement_bound_multi", "child": "MarkovEntanglementExact_Supplement_IsOccupancyN", "via": ["statement"]}
-{"parent": "MarkovEntanglementExact.Supplement.mu_atv_entanglement_bound_multi", "child": "MarkovEntanglementExact_Supplement_muATVDistN", "via": ["statement"]}
-{"parent": "MarkovEntanglementExact.Supplement.mu_atv_entanglement_bound_multi", "child": "MarkovEntanglementExact_Supplement_muEntanglementN", "via": ["statement"]}
-{"parent": "MarkovEntanglementExact.Supplement.mu_atv_entanglement_bound_multi", "child": "MarkovEntanglementExact_Supplement_muInducedNorm", "via": ["statement"]}
-{"parent": "MarkovEntanglementExact.Supplement.mu_atv_entanglement_bound_multi", "child": "markov_entanglement", "via": ["statement"]}
-{"parent": "MarkovEntanglementExact.Supplement.mu_atv_entanglement_bound_multi", "child": "markov_entanglement_multi", "via": ["statement"]}
-{"parent": "MarkovEntanglementExact.Supplement.tv_entanglement_bound", "child": "MarkovEntanglementExact_IsOccupancy", "via": ["statement"]}
-{"parent": "MarkovEntanglementExact.Supplement.tv_entanglement_bound", "child": "MarkovEntanglementExact_IsSeparableWitness", "via": ["statement"]}
-{"parent": "MarkovEntanglementExact.Supplement.tv_entanglement_bound", "child": "MarkovEntanglementExact_Supplement_tvEntanglement", "via": ["statement"]}
-{"parent": "MarkovEntanglementExact.Supplement.tv_entanglement_bound", "child": "markov_entanglement", "via": ["statement"]}
+{"parent": "MarkovEntanglementExact.Supplement.mu_atv_entanglement_bound", "child": "MarkovEntanglementExact_IsOccupancy", "via": ["solution", "statement"]}
+{"parent": "MarkovEntanglementExact.Supplement.mu_atv_entanglement_bound", "child": "MarkovEntanglementExact_IsSeparableWitness", "via": ["solution", "statement"]}
+{"parent": "MarkovEntanglementExact.Supplement.mu_atv_entanglement_bound", "child": "MarkovEntanglementExact_Supplement_muATVDistA", "via": ["solution", "statement"]}
+{"parent": "MarkovEntanglementExact.Supplement.mu_atv_entanglement_bound", "child": "MarkovEntanglementExact_Supplement_muATVDistB", "via": ["solution", "statement"]}
+{"parent": "MarkovEntanglementExact.Supplement.mu_atv_entanglement_bound", "child": "MarkovEntanglementExact_Supplement_muEntanglementA", "via": ["solution", "statement"]}
+{"parent": "MarkovEntanglementExact.Supplement.mu_atv_entanglement_bound", "child": "MarkovEntanglementExact_Supplement_muEntanglementB", "via": ["solution", "statement"]}
+{"parent": "MarkovEntanglementExact.Supplement.mu_atv_entanglement_bound", "child": "MarkovEntanglementExact_Supplement_muInducedNorm", "via": ["solution", "statement"]}
+{"parent": "MarkovEntanglementExact.Supplement.mu_atv_entanglement_bound", "child": "markov_entanglement", "via": ["solution", "statement"]}
+{"parent": "MarkovEntanglementExact.Supplement.mu_atv_entanglement_bound", "child": "markov_entanglement_multi", "via": ["solution", "statement"]}
+{"parent": "MarkovEntanglementExact.Supplement.mu_atv_entanglement_bound_multi", "child": "MarkovEntanglementExact_Supplement_IsOccupancyN", "via": ["solution", "statement"]}
+{"parent": "MarkovEntanglementExact.Supplement.mu_atv_entanglement_bound_multi", "child": "MarkovEntanglementExact_Supplement_muATVDistN", "via": ["solution", "statement"]}
+{"parent": "MarkovEntanglementExact.Supplement.mu_atv_entanglement_bound_multi", "child": "MarkovEntanglementExact_Supplement_muEntanglementN", "via": ["solution", "statement"]}
+{"parent": "MarkovEntanglementExact.Supplement.mu_atv_entanglement_bound_multi", "child": "MarkovEntanglementExact_Supplement_muInducedNorm", "via": ["solution", "statement"]}
+{"parent": "MarkovEntanglementExact.Supplement.mu_atv_entanglement_bound_multi", "child": "markov_entanglement", "via": ["solution", "statement"]}
+{"parent": "MarkovEntanglementExact.Supplement.mu_atv_entanglement_bound_multi", "child": "markov_entanglement_multi", "via": ["solution", "statement"]}
+{"parent": "MarkovEntanglementExact.Supplement.tv_entanglement_bound", "child": "MarkovEntanglementExact_IsOccupancy", "via": ["solution", "statement"]}
+{"parent": "MarkovEntanglementExact.Supplement.tv_entanglement_bound", "child": "MarkovEntanglementExact_IsSeparableWitness", "via": ["solution", "statement"]}
+{"parent": "MarkovEntanglementExact.Supplement.tv_entanglement_bound", "child": "MarkovEntanglementExact_Supplement_tvEntanglement", "via": ["solution", "statement"]}
+{"parent": "MarkovEntanglementExact.Supplement.tv_entanglement_bound", "child": "markov_entanglement", "via": ["solution", "statement"]}
 {"parent": "MarkovEntanglementExact.absorbing_step", "child": "MarkovEntanglementExact_IsSeparableWitness", "via": ["solution", "statement"]}
 {"parent": "MarkovEntanglementExact.absorbing_step", "child": "markov_entanglement", "via": ["solution", "statement"]}
 {"parent": "MarkovEntanglementExact.bellman_unique_solution", "child": "MarkovEntanglementExact_HasExactValueDecomposition", "via": ["solution"]}
@@ -20029,21 +20029,21 @@
 {"parent": "MatchVec3.hypergraph_count", "child": "MatchVec3_maxDegree", "via": ["solution", "statement"]}
 {"parent": "MatchVec3.lemma_2_1", "child": "MatchVec3_IsMVFamily", "via": ["statement"]}
 {"parent": "MatchVec3.lemma_2_1", "child": "MatchVec3_MV", "via": ["statement"]}
-{"parent": "MatchVec3.lemma_2_2", "child": "MatchVec3_IsMVFamily", "via": ["statement"]}
-{"parent": "MatchVec3.lemma_2_3", "child": "MatchVec3_IsMVFamily", "via": ["statement"]}
-{"parent": "MatchVec3.lemma_2_3", "child": "MatchVec3_IsRestricted", "via": ["statement"]}
-{"parent": "MatchVec3.lemma_2_3", "child": "MatchVec3_OffDiagIn", "via": ["statement"]}
-{"parent": "MatchVec3.lemma_2_3", "child": "MatchVec3_ResidueStructure", "via": ["statement"]}
-{"parent": "MatchVec3.lemma_2_3", "child": "MatchVec3_reduceList", "via": ["statement"]}
+{"parent": "MatchVec3.lemma_2_2", "child": "MatchVec3_IsMVFamily", "via": ["solution", "statement"]}
+{"parent": "MatchVec3.lemma_2_3", "child": "MatchVec3_IsMVFamily", "via": ["solution", "statement"]}
+{"parent": "MatchVec3.lemma_2_3", "child": "MatchVec3_IsRestricted", "via": ["solution", "statement"]}
+{"parent": "MatchVec3.lemma_2_3", "child": "MatchVec3_OffDiagIn", "via": ["solution", "statement"]}
+{"parent": "MatchVec3.lemma_2_3", "child": "MatchVec3_ResidueStructure", "via": ["solution", "statement"]}
+{"parent": "MatchVec3.lemma_2_3", "child": "MatchVec3_reduceList", "via": ["solution", "statement"]}
 {"parent": "MatchVec3.lemma_4_1", "child": "MatchVec3_ResidueStructure", "via": ["statement"]}
 {"parent": "MatchVec3.lemma_4_1", "child": "MatchVec3_tensorVec", "via": ["statement"]}
-{"parent": "MatchVec3.lemma_5_1", "child": "MatchVec3_IsMVFamily", "via": ["statement"]}
-{"parent": "MatchVec3.lemma_5_1", "child": "MatchVec3_OffDiagIn", "via": ["statement"]}
-{"parent": "MatchVec3.lemma_5_1", "child": "MatchVec3_ResidueStructure", "via": ["statement"]}
-{"parent": "MatchVec3.lemma_5_1", "child": "MatchVec3_fiberMax", "via": ["statement"]}
-{"parent": "MatchVec3.lemma_5_1_key", "child": "MatchVec3_IsMVFamily", "via": ["statement"]}
-{"parent": "MatchVec3.lemma_5_1_key", "child": "MatchVec3_OffDiagIn", "via": ["statement"]}
-{"parent": "MatchVec3.lemma_5_1_key", "child": "MatchVec3_ResidueStructure", "via": ["statement"]}
+{"parent": "MatchVec3.lemma_5_1", "child": "MatchVec3_IsMVFamily", "via": ["solution", "statement"]}
+{"parent": "MatchVec3.lemma_5_1", "child": "MatchVec3_OffDiagIn", "via": ["solution", "statement"]}
+{"parent": "MatchVec3.lemma_5_1", "child": "MatchVec3_ResidueStructure", "via": ["solution", "statement"]}
+{"parent": "MatchVec3.lemma_5_1", "child": "MatchVec3_fiberMax", "via": ["solution", "statement"]}
+{"parent": "MatchVec3.lemma_5_1_key", "child": "MatchVec3_IsMVFamily", "via": ["solution", "statement"]}
+{"parent": "MatchVec3.lemma_5_1_key", "child": "MatchVec3_OffDiagIn", "via": ["solution", "statement"]}
+{"parent": "MatchVec3.lemma_5_1_key", "child": "MatchVec3_ResidueStructure", "via": ["solution", "statement"]}
 {"parent": "MatchVec3.matching_number_bound", "child": "MatchVec3_IsMVFamily", "via": ["statement"]}
 {"parent": "MatchVec3.matching_number_bound", "child": "MatchVec3_OffDiagIn", "via": ["statement"]}
 {"parent": "MatchVec3.matching_number_bound", "child": "MatchVec3_ResidueStructure", "via": ["statement"]}
@@ -27257,7 +27257,7 @@
 {"parent": "MatroidOptGame.lemma_2", "child": "MatroidOptGame_excessPayoff", "via": ["statement"]}
 {"parent": "MatroidOptGame.lemma_2", "child": "MatroidOptGame_excessValue", "via": ["statement"]}
 {"parent": "MatroidOptGame.lemma_2", "child": "MatroidOptGame_gameInput", "via": ["statement"]}
-{"parent": "MatroidOptGame.lemma_3", "child": "MatroidOptGame_IsMinWeightBase", "via": ["statement"]}
+{"parent": "MatroidOptGame.lemma_3", "child": "MatroidOptGame_IsMinWeightBase", "via": ["solution", "statement"]}
 {"parent": "MatroidOptGame.lemma_4", "child": "LSWNewArcAudit_NewArc_OracleRAM", "via": ["statement"]}
 {"parent": "MatroidOptGame.lemma_4", "child": "MatroidOptGame_ComputesWithin", "via": ["statement"]}
 {"parent": "MatroidOptGame.lemma_4", "child": "MatroidOptGame_HasTwoDisjointBases", "via": ["statement"]}
@@ -28245,8 +28245,8 @@
 {"parent": "MaxEntSampling.lemma_5", "child": "PropVolSampling_Reduction_Model", "via": ["statement"]}
 {"parent": "MaxEntSampling.maclaurin_step", "child": "MaxEntSampling_esymm", "via": ["solution", "statement"]}
 {"parent": "MaxEntSampling.maclaurin_step", "child": "MaxEntSampling_feasD", "via": ["solution", "statement"]}
-{"parent": "MaxEntSampling.observation_1", "child": "MaxEntSampling_detTop", "via": ["statement"]}
-{"parent": "MaxEntSampling.observation_1", "child": "PropVolSampling_Reduction_Model", "via": ["statement"]}
+{"parent": "MaxEntSampling.observation_1", "child": "MaxEntSampling_detTop", "via": ["solution", "statement"]}
+{"parent": "MaxEntSampling.observation_1", "child": "PropVolSampling_Reduction_Model", "via": ["solution", "statement"]}
 {"parent": "MaxEntSampling.theorem_1", "child": "MaxEntSampling_detBot", "via": ["statement"]}
 {"parent": "MaxEntSampling.theorem_1", "child": "MaxEntSampling_dualFn", "via": ["statement"]}
 {"parent": "MaxEntSampling.theorem_1", "child": "MaxEntSampling_zLD", "via": ["statement"]}
@@ -55577,11 +55577,11 @@
 {"parent": "MinBuying_Triangular", "child": "MinBuying_CanonicalAlgebra", "via": ["statement"]}
 {"parent": "MinBuying_Triangular", "child": "MinBuying_Model", "via": ["statement"]}
 {"parent": "MinColorPath.MinorFree.corollary_5_4", "child": "MinColorPath_MinorFree_TreeDecomposition", "via": ["statement"]}
-{"parent": "MinColorPath.MinorFree.lemma_3_2", "child": "MinColorPath_MinorFree_Diagram", "via": ["statement"]}
+{"parent": "MinColorPath.MinorFree.lemma_3_2", "child": "MinColorPath_MinorFree_Diagram", "via": ["solution", "statement"]}
 {"parent": "MinColorPath.MinorFree.lemma_3_4", "child": "MinColorPath_MinorFree_TreeDecomposition", "via": ["solution", "statement"]}
 {"parent": "MinColorPath.MinorFree.lemma_3_6", "child": "MinColorPath_MinorFree_ColoredGraph", "via": ["statement"]}
 {"parent": "MinColorPath.MinorFree.lemma_3_6", "child": "MinColorPath_MinorFree_Machine", "via": ["statement"]}
-{"parent": "MinColorPath.MinorFree.lemma_4_3", "child": "MinColorPath_MinorFree_CombineFilter", "via": ["statement"]}
+{"parent": "MinColorPath.MinorFree.lemma_4_3", "child": "MinColorPath_MinorFree_CombineFilter", "via": ["solution", "statement"]}
 {"parent": "MinColorPath.MinorFree.lemma_4_4", "child": "MinColorPath_MinorFree_CombineFilter", "via": ["statement"]}
 {"parent": "MinColorPath.MinorFree.lemma_5_1", "child": "MinColorPath_MinorFree_StarFamily", "via": ["statement"]}
 {"parent": "MinColorPath.MinorFree.lemma_5_2", "child": "MinColorPath_MinorFree_StarFamily", "via": ["statement"]}
@@ -56605,22 +56605,22 @@
 {"parent": "MinSumRadiiPTAS_Main_Machine", "child": "MinSumRadiiPTAS_Main_Basic", "via": ["statement"]}
 {"parent": "MinSumRadiiPTAS_Main_Partition", "child": "MinSumRadiiPTAS_Main_Basic", "via": ["statement"]}
 {"parent": "MinVolEllipsoid.P_eq_cone_slice", "child": "MinVolEllipsoid_liftCone", "via": ["solution", "statement"]}
-{"parent": "MinVolEllipsoid.Supplement.eq_29", "child": "MinVolEllipsoid_Supplement_dual29Value", "via": ["statement"]}
-{"parent": "MinVolEllipsoid.Supplement.eq_29", "child": "MinVolEllipsoid_Supplement_logVolSmvie", "via": ["statement"]}
-{"parent": "MinVolEllipsoid.Supplement.eq_29", "child": "MinVolEllipsoid_Supplement_polytope", "via": ["statement"]}
-{"parent": "MinVolEllipsoid.Supplement.theorem_2", "child": "ConvexOptimization_ellipsoidBody", "via": ["statement"]}
-{"parent": "MinVolEllipsoid.Supplement.theorem_2", "child": "MinVolEllipsoid_Supplement_Cond11", "via": ["statement"]}
-{"parent": "MinVolEllipsoid.Supplement.theorem_2", "child": "MinVolEllipsoid_Supplement_polytope", "via": ["statement"]}
-{"parent": "MinVolEllipsoid.Supplement.theorem_3", "child": "MinVolEllipsoid_Supplement_logVolSdp", "via": ["statement"]}
-{"parent": "MinVolEllipsoid.Supplement.theorem_3", "child": "MinVolEllipsoid_Supplement_logVolSmvie", "via": ["statement"]}
-{"parent": "MinVolEllipsoid.Supplement.theorem_3", "child": "MinVolEllipsoid_Supplement_polytope", "via": ["statement"]}
-{"parent": "MinVolEllipsoid.Supplement.theorem_4", "child": "ConvexOptimization_ellipsoidBody", "via": ["statement"]}
-{"parent": "MinVolEllipsoid.Supplement.theorem_4", "child": "MinVolEllipsoid_Supplement_Jmat", "via": ["statement"]}
-{"parent": "MinVolEllipsoid.Supplement.theorem_4", "child": "MinVolEllipsoid_Supplement_Mmat", "via": ["statement"]}
-{"parent": "MinVolEllipsoid.Supplement.theorem_4", "child": "MinVolEllipsoid_Supplement_calS", "via": ["statement"]}
-{"parent": "MinVolEllipsoid.Supplement.theorem_4", "child": "MinVolEllipsoid_Supplement_quadSet", "via": ["statement"]}
-{"parent": "MinVolEllipsoid.Supplement.theorem_4", "child": "MinVolEllipsoid_borderedMatrix", "via": ["statement"]}
-{"parent": "MinVolEllipsoid.Supplement.theorem_4", "child": "MinVolEllipsoid_ineq3Right", "via": ["statement"]}
+{"parent": "MinVolEllipsoid.Supplement.eq_29", "child": "MinVolEllipsoid_Supplement_dual29Value", "via": ["solution", "statement"]}
+{"parent": "MinVolEllipsoid.Supplement.eq_29", "child": "MinVolEllipsoid_Supplement_logVolSmvie", "via": ["solution", "statement"]}
+{"parent": "MinVolEllipsoid.Supplement.eq_29", "child": "MinVolEllipsoid_Supplement_polytope", "via": ["solution", "statement"]}
+{"parent": "MinVolEllipsoid.Supplement.theorem_2", "child": "ConvexOptimization_ellipsoidBody", "via": ["solution", "statement"]}
+{"parent": "MinVolEllipsoid.Supplement.theorem_2", "child": "MinVolEllipsoid_Supplement_Cond11", "via": ["solution", "statement"]}
+{"parent": "MinVolEllipsoid.Supplement.theorem_2", "child": "MinVolEllipsoid_Supplement_polytope", "via": ["solution", "statement"]}
+{"parent": "MinVolEllipsoid.Supplement.theorem_3", "child": "MinVolEllipsoid_Supplement_logVolSdp", "via": ["solution", "statement"]}
+{"parent": "MinVolEllipsoid.Supplement.theorem_3", "child": "MinVolEllipsoid_Supplement_logVolSmvie", "via": ["solution", "statement"]}
+{"parent": "MinVolEllipsoid.Supplement.theorem_3", "child": "MinVolEllipsoid_Supplement_polytope", "via": ["solution", "statement"]}
+{"parent": "MinVolEllipsoid.Supplement.theorem_4", "child": "ConvexOptimization_ellipsoidBody", "via": ["solution", "statement"]}
+{"parent": "MinVolEllipsoid.Supplement.theorem_4", "child": "MinVolEllipsoid_Supplement_Jmat", "via": ["solution", "statement"]}
+{"parent": "MinVolEllipsoid.Supplement.theorem_4", "child": "MinVolEllipsoid_Supplement_Mmat", "via": ["solution", "statement"]}
+{"parent": "MinVolEllipsoid.Supplement.theorem_4", "child": "MinVolEllipsoid_Supplement_calS", "via": ["solution", "statement"]}
+{"parent": "MinVolEllipsoid.Supplement.theorem_4", "child": "MinVolEllipsoid_Supplement_quadSet", "via": ["solution", "statement"]}
+{"parent": "MinVolEllipsoid.Supplement.theorem_4", "child": "MinVolEllipsoid_borderedMatrix", "via": ["solution", "statement"]}
+{"parent": "MinVolEllipsoid.Supplement.theorem_4", "child": "MinVolEllipsoid_ineq3Right", "via": ["solution", "statement"]}
 {"parent": "MinVolEllipsoid.containment_iff_Z_le_one", "child": "ConvexOptimization_ellipsoidBody", "via": ["solution", "statement"]}
 {"parent": "MinVolEllipsoid.containment_iff_Z_le_one", "child": "MinVolEllipsoid_Zval", "via": ["solution", "statement"]}
 {"parent": "MinVolEllipsoid.eq_7", "child": "MinVolEllipsoid_GenCompletelyPositive", "via": ["solution", "statement"]}
@@ -56831,7 +56831,7 @@
 {"parent": "MinimaxInterventions1429.Separable.contrast_only_estimate", "child": "MinimaxInterventions1429_Separable_ObservationLaws", "via": ["statement"]}
 {"parent": "MinimaxInterventions1429.Separable.diameter_three_alignment", "child": "MinimaxInterventions1429_Separable_ObservationLaws", "via": ["statement"]}
 {"parent": "MinimaxInterventions1429.Separable.exposed_row_contrasts", "child": "MinimaxInterventions1429_Separable_ObservationLaws", "via": ["statement"]}
-{"parent": "MinimaxInterventions1429.Separable.interval_search", "child": "MinimaxInterventions1429_Separable_ObservationLaws", "via": ["statement"]}
+{"parent": "MinimaxInterventions1429.Separable.interval_search", "child": "MinimaxInterventions1429_Separable_ObservationLaws", "via": ["solution", "statement"]}
 {"parent": "MinimaxInterventions1429.Separable.local_two_table_error_floor", "child": "MinimaxInterventions1429_Separable_ObservationLaws", "via": ["statement"]}
 {"parent": "MinimaxInterventions1429.Separable.low_interaction_contrast_classes", "child": "MinimaxInterventions1429_Separable_ObservationLaws", "via": ["statement"]}
 {"parent": "MinimaxInterventions1429.Separable.one_bit_query_lower_bound", "child": "MinimaxInterventions1429_Separable_ObservationLaws", "via": ["statement"]}

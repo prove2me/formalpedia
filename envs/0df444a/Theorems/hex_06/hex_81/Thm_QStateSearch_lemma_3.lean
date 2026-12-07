@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_06.hex_81.Thm_QStateSearch_lemma_3
 -- name    : QStateSearch.lemma_3
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:19:27.079192+00:00
 -- url     : https://prove2.me/theorems/0681d57f-c15a-4ffd-af81-861e918dff50
 -- title:

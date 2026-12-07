@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c3.hex_17.Thm_UnbiasedTimeAvg_theorem_2_1
 -- name    : UnbiasedTimeAvg.theorem_2_1
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:21:35.628998+00:00
 -- url     : https://prove2.me/theorems/c317bdba-30ae-4400-9756-42157e002969
 -- title:

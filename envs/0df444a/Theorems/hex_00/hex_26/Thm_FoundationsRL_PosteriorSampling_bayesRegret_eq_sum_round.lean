@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_00.hex_26.Thm_FoundationsRL_PosteriorSampling_bayesRegret_eq_sum_round
 -- name    : FoundationsRL.PosteriorSampling.bayesRegret_eq_sum_round
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:21:53.670335+00:00
 -- url     : https://prove2.me/theorems/0026beca-b4a2-42ae-b93f-03c077b6c1ca
 -- title:

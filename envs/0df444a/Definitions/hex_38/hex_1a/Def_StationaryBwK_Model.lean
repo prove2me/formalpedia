@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_38.hex_1a.Def_StationaryBwK_Model
 -- name    : StationaryBwK_Model
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:51:07.790862+00:00
 -- url     : https://prove2.me/theorems/381ae32b-7d58-4e8d-8897-7a04ad3e51fa
 -- title:

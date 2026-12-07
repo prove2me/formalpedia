@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_49.hex_af.Thm_OfflineRLFastRates_theorem_1
 -- name    : OfflineRLFastRates.theorem_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:27:47.618573+00:00
 -- url     : https://prove2.me/theorems/49aff174-edf1-4401-b06a-c86274137cdf
 -- title:

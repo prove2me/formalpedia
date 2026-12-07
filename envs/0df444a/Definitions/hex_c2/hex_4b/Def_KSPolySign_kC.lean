@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c2.hex_4b.Def_KSPolySign_kC
 -- name    : KSPolySign_kC
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T22:32:08.516204+00:00
 -- url     : https://prove2.me/theorems/c24b0fb5-b359-459f-9097-a492b4eb755c
 -- title:

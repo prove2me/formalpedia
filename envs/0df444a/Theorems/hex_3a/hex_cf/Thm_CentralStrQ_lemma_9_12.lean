@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3a.hex_cf.Thm_CentralStrQ_lemma_9_12
 -- name    : CentralStrQ.lemma_9_12
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:23:03.919307+00:00
 -- url     : https://prove2.me/theorems/3acfebd0-fb35-4113-ad35-d2de4f60112a
 -- title:

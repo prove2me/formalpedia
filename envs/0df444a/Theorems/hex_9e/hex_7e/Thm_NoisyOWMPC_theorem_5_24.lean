@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9e.hex_7e.Thm_NoisyOWMPC_theorem_5_24
 -- name    : NoisyOWMPC.theorem_5_24
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T08:06:27.536222+00:00
 -- url     : https://prove2.me/theorems/9e7ed367-03de-44e1-b090-99815792c987
 -- title:

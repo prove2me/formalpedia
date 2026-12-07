@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_d5.Thm_PositivityTheory_Rg_BcB_F_Eig_GluingInclusion_chi_eq
 -- name    : PositivityTheory.Rg.BcB.F.Eig.GluingInclusion.chi_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:29:55.535414+00:00
 -- url     : https://prove2.me/theorems/29d51191-f1f7-5bb7-9813-1f9e6b696a1f

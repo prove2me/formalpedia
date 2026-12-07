@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c4.hex_fc.Thm_HedgePSNV_Supplement_lemma_ec_10
 -- name    : HedgePSNV.Supplement.lemma_ec_10
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-27T03:56:19.950075+00:00
 -- url     : https://prove2.me/theorems/c4fc1bc8-395f-4b51-a284-c0fd3310976b
 -- title:

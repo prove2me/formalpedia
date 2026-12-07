@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9b.hex_29.Thm_CollectiveDFS_exchange_commute_collective
 -- name    : CollectiveDFS.exchange_commute_collective
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T16:04:08.55973+00:00
 -- url     : https://prove2.me/theorems/9b291ac3-c7ed-4d47-a55b-5f214ee9405e
 -- title:

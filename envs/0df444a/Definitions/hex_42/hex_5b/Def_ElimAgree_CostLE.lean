@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_42.hex_5b.Def_ElimAgree_CostLE
 -- name    : ElimAgree_CostLE
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:15:53.821188+00:00
 -- url     : https://prove2.me/theorems/425b99e5-7915-4287-bece-5a3cdf10a2ec
 -- title:

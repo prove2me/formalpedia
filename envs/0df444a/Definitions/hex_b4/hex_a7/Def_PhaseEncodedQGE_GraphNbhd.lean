@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b4.hex_a7.Def_PhaseEncodedQGE_GraphNbhd
 -- name    : PhaseEncodedQGE_GraphNbhd
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-12T06:46:56.312587+00:00
 -- url     : https://prove2.me/theorems/b4a79624-bb60-4af0-bd71-2400b8376f6c
 -- title:

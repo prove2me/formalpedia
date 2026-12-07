@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3d.hex_05.Def_QIndInf_successProb
 -- name    : QIndInf_successProb
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T08:29:03.509095+00:00
 -- url     : https://prove2.me/theorems/3d05fe80-caab-436e-a619-07d0087b4731
 -- title:

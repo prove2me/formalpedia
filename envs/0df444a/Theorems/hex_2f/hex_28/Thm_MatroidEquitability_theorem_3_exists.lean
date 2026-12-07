@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2f.hex_28.Thm_MatroidEquitability_theorem_3_exists
 -- name    : MatroidEquitability.theorem_3_exists
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:31:35.830453+00:00
 -- url     : https://prove2.me/theorems/2f288fcb-5a2a-4a69-851b-76e147bf4f35
 -- title:

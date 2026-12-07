@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_aa.hex_cf.Def_QGChasing_IsProxPoint
 -- name    : QGChasing_IsProxPoint
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:24:57.644373+00:00
 -- url     : https://prove2.me/theorems/aacf2fe2-2601-456a-a70d-b5eb5c101437
 -- title:

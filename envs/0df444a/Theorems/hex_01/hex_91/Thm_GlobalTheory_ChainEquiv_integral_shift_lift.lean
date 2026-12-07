@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_91.Thm_GlobalTheory_ChainEquiv_integral_shift_lift
 -- name    : GlobalTheory.ChainEquiv.integral_shift_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:27:29.346503+00:00
 -- url     : https://prove2.me/theorems/01911f07-f2e9-5e12-aa9a-afa25b1777a1

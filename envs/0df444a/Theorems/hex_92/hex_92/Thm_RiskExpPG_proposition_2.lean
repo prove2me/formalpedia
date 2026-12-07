@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_92.hex_92.Thm_RiskExpPG_proposition_2
 -- name    : RiskExpPG.proposition_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T20:25:29.589903+00:00
 -- url     : https://prove2.me/theorems/9292f1a6-aba8-4f30-b671-87143bf2fafe
 -- title:

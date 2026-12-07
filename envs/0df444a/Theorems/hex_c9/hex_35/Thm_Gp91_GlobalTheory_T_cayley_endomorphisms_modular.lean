@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_35.Thm_Gp91_GlobalTheory_T_cayley_endomorphisms_modular
 -- name    : Gp91.GlobalTheory.T.cayley_endomorphisms_modular
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-03T23:32:42.375276+00:00
 -- url     : https://prove2.me/theorems/c935577d-af63-5ae8-8749-373ccb491fe1

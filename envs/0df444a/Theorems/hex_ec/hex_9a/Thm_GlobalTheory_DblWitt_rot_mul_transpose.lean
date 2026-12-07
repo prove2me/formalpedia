@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_9a.Thm_GlobalTheory_DblWitt_rot_mul_transpose
 -- name    : GlobalTheory.DblWitt.rot_mul_transpose
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:32:10.044333+00:00
 -- url     : https://prove2.me/theorems/ec9ab2eb-4652-5076-bb1b-a06f4b20a90c

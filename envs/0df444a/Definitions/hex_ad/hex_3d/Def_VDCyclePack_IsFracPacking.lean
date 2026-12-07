@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ad.hex_3d.Def_VDCyclePack_IsFracPacking
 -- name    : VDCyclePack_IsFracPacking
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T13:09:33.428194+00:00
 -- url     : https://prove2.me/theorems/ad3d0b26-e269-4525-a5ca-0d38358e784b
 -- title:

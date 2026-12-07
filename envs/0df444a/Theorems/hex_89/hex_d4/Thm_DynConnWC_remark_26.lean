@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_89.hex_d4.Thm_DynConnWC_remark_26
 -- name    : DynConnWC.remark_26
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:41:51.608096+00:00
 -- url     : https://prove2.me/theorems/89d42430-1a88-44a2-a4a6-8ca7ae650c84
 -- title:

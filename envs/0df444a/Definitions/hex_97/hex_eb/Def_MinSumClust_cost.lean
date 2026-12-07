@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_97.hex_eb.Def_MinSumClust_cost
 -- name    : MinSumClust_cost
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:46:36.094886+00:00
 -- url     : https://prove2.me/theorems/97eb8cc3-2ea5-4c68-9b14-3d1316b84719
 -- title:

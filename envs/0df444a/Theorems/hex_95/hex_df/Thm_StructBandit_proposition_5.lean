@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_95.hex_df.Thm_StructBandit_proposition_5
 -- name    : StructBandit.proposition_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:35:36.050646+00:00
 -- url     : https://prove2.me/theorems/95dfc134-1c6e-4cc7-a6eb-618599ccfb70
 -- title:

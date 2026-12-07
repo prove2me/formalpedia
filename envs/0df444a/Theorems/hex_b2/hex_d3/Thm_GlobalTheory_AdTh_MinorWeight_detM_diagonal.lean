@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_d3.Thm_GlobalTheory_AdTh_MinorWeight_detM_diagonal
 -- name    : GlobalTheory.AdTh.MinorWeight.detM_diagonal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:40:48.355503+00:00
 -- url     : https://prove2.me/theorems/b2d31371-4112-59d3-b280-2bf5691590ae

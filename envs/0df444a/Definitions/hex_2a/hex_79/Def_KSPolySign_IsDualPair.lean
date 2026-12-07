@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2a.hex_79.Def_KSPolySign_IsDualPair
 -- name    : KSPolySign_IsDualPair
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T22:33:58.661723+00:00
 -- url     : https://prove2.me/theorems/2a7979e2-aee8-4a49-9cdd-ada80be7da94
 -- title:

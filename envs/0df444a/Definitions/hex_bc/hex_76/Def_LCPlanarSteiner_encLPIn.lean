@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bc.hex_76.Def_LCPlanarSteiner_encLPIn
 -- name    : LCPlanarSteiner_encLPIn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T17:04:35.132518+00:00
 -- url     : https://prove2.me/theorems/bc76ff95-ef72-48d9-a971-9e4aec38e657
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_20.Thm_UpperTheory_V_Fb_automorphicForms_le_Sm
 -- name    : UpperTheory.V.Fb.automorphicForms_le_Sm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:36:05.546979+00:00
 -- url     : https://prove2.me/theorems/6120a2c0-5069-531c-ae51-2f9b85ce4e88

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c8.hex_55.Def_FTPLLinBandit_IsArgmaxSel
 -- name    : FTPLLinBandit_IsArgmaxSel
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:00:13.148751+00:00
 -- url     : https://prove2.me/theorems/c855b7ad-8801-4a79-baa7-6427d4fb65bb
 -- title:

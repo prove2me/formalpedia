@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_44.hex_59.Def_RevRedSAT_QuantDSAT
 -- name    : RevRedSAT_QuantDSAT
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:46:53.474908+00:00
 -- url     : https://prove2.me/theorems/4459c94c-9cd3-4dca-a46b-d6aecf7eae36
 -- title:

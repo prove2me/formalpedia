@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f6.hex_40.Thm_IndefPOMFG_proposition_4_11
 -- name    : IndefPOMFG.proposition_4_11
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:14:59.884122+00:00
 -- url     : https://prove2.me/theorems/f640f29f-d92d-4091-a51e-b2c1c08ff214
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_45.Thm_PositivityTheory_Rg_Sw_Glob_FTP_continuous_sIns
 -- name    : PositivityTheory.Rg.Sw.Glob.FTP.continuous_sIns
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:34:34.592198+00:00
 -- url     : https://prove2.me/theorems/bd451a55-028b-594d-b9ce-9b89147aae77

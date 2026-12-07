@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_72.hex_93.Thm_QMCBeyondHK_theorem_2_2
 -- name    : QMCBeyondHK.theorem_2_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:37:08.724201+00:00
 -- url     : https://prove2.me/theorems/72939b90-84d9-4d45-8751-4b88574f4e48
 -- title:

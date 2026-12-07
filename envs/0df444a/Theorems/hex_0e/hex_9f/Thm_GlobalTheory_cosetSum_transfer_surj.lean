@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_9f.Thm_GlobalTheory_cosetSum_transfer_surj
 -- name    : GlobalTheory.cosetSum_transfer_surj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:21:56.487948+00:00
 -- url     : https://prove2.me/theorems/0e9f47bc-69a9-5f80-aa65-53ec31e0b370

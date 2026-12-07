@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9a.hex_2e.Thm_AffDisp4n_deletion_D2
 -- name    : AffDisp4n.deletion_D2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T08:04:19.935195+00:00
 -- url     : https://prove2.me/theorems/9a2eefd6-8526-4963-a3ca-d9a9ceb0de44
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_07.Thm_GlobalTheory_NormInert_main
 -- name    : GlobalTheory.NormInert.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:31:56.933794+00:00
 -- url     : https://prove2.me/theorems/05071f8f-f004-5afe-8085-992fd0008a74

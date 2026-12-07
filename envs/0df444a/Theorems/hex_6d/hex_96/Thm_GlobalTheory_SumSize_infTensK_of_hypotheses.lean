@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_96.Thm_GlobalTheory_SumSize_infTensK_of_hypotheses
 -- name    : GlobalTheory.SumSize.infTensK_of_hypotheses
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T05:48:45.58789+00:00
 -- url     : https://prove2.me/theorems/6d962aeb-11ac-5bba-b20e-7c11f89a6baf

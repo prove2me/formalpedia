@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_18.Thm_PositivityTheory_ThKW_Dbl_heis_delta
 -- name    : PositivityTheory.ThKW.Dbl.heis_delta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:07:08.656478+00:00
 -- url     : https://prove2.me/theorems/4318ded2-7911-5da9-b335-dc9f0bd5306a

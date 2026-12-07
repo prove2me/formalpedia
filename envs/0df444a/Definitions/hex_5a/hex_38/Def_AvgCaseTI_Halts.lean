@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5a.hex_38.Def_AvgCaseTI_Halts
 -- name    : AvgCaseTI_Halts
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:43:16.544075+00:00
 -- url     : https://prove2.me/theorems/5a38d2a3-29d0-4bdc-ba45-badb3da40f72
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_60.Thm_GlobalTheory_HalfSupport_symplO_isoPart_restEmb
 -- name    : GlobalTheory.HalfSupport.symplO_isoPart_restEmb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:36:18.877471+00:00
 -- url     : https://prove2.me/theorems/8060725e-9635-5be4-ac6d-a788e13c295c

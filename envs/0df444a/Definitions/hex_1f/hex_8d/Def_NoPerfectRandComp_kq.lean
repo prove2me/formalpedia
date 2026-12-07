@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1f.hex_8d.Def_NoPerfectRandComp_kq
 -- name    : NoPerfectRandComp_kq
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:42:04.565113+00:00
 -- url     : https://prove2.me/theorems/1f8da95d-d530-472c-9905-253ca43725bc
 -- title:

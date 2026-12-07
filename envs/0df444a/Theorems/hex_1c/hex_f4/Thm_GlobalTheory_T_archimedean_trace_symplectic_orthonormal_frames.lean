@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_f4.Thm_GlobalTheory_T_archimedean_trace_symplectic_orthonormal_frames
 -- name    : GlobalTheory.T.archimedean_trace_symplectic_orthonormal_frames
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:19:35.039479+00:00
 -- url     : https://prove2.me/theorems/1cf4fd4f-3ff7-55d9-a471-4ec5bdecddc6

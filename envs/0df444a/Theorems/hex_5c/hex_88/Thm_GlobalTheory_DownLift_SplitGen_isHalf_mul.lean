@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_88.Thm_GlobalTheory_DownLift_SplitGen_isHalf_mul
 -- name    : GlobalTheory.DownLift.SplitGen.isHalf_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:07:19.207297+00:00
 -- url     : https://prove2.me/theorems/5c88f06f-5915-5de0-b778-29b3f079d8e9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_de.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_SSn_Rep_Core_TC_PR_phase_invariance_holds
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JA.SSn.Rep.Core.TC.PR.phase_invariance_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:20:28.059395+00:00
 -- url     : https://prove2.me/theorems/d0deee99-e0c7-51ad-bb55-1fcb92b7231f

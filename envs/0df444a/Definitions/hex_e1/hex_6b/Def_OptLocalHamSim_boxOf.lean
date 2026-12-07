@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e1.hex_6b.Def_OptLocalHamSim_boxOf
 -- name    : OptLocalHamSim_boxOf
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:34:44.894175+00:00
 -- url     : https://prove2.me/theorems/e16b2bb4-2b27-48a6-a3c6-569bad432516
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0c.hex_b1.Def_BauerleRiederMDP_PDMDP_JumpModel_relaxedStage
 -- name    : BauerleRiederMDP_PDMDP_JumpModel_relaxedStage
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:31:53.818298+00:00
 -- url     : https://prove2.me/theorems/0cb1ec8c-ee7c-4a79-a6f8-095888ab6fba
 -- title:

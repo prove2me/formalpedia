@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_2c.Thm_PositivityTheory_AdelicQuotientData_WeightCoefficients_sf_B
 -- name    : PositivityTheory.AdelicQuotientData.WeightCoefficients.sf_B
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:39:15.518621+00:00
 -- url     : https://prove2.me/theorems/562c441b-3497-5c59-8084-de55dcc9d3b3

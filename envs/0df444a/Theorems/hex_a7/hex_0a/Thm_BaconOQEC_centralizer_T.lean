@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a7.hex_0a.Thm_BaconOQEC_centralizer_T
 -- name    : BaconOQEC.centralizer_T
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:25:49.047331+00:00
 -- url     : https://prove2.me/theorems/a70a71f2-8721-4bdb-88d3-e38c8db4d843
 -- title:

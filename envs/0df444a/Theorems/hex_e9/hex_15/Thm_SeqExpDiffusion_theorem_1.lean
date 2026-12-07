@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e9.hex_15.Thm_SeqExpDiffusion_theorem_1
 -- name    : SeqExpDiffusion.theorem_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:11:04.213803+00:00
 -- url     : https://prove2.me/theorems/e915db56-b86e-4f9f-b288-be055e05023c
 -- title:

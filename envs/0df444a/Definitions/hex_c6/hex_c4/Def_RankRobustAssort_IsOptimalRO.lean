@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c6.hex_c4.Def_RankRobustAssort_IsOptimalRO
 -- name    : RankRobustAssort_IsOptimalRO
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:28:09.958429+00:00
 -- url     : https://prove2.me/theorems/c6c4e6ad-4f53-4037-96a2-c2f699bb99ca
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f2.hex_e4.Def_CubicProductLB_ListedFactor
 -- name    : CubicProductLB_ListedFactor
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:14:42.779963+00:00
 -- url     : https://prove2.me/theorems/f2e48386-2719-460e-88da-e046adcaad2c
 -- title:

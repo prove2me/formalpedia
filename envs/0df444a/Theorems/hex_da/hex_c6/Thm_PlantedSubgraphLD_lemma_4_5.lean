@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_da.hex_c6.Thm_PlantedSubgraphLD_lemma_4_5
 -- name    : PlantedSubgraphLD.lemma_4_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:21:34.547935+00:00
 -- url     : https://prove2.me/theorems/dac6aa93-3ee9-43b1-b188-987d246615b7
 -- title:

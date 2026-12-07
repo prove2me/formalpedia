@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_3d.Thm_GlobalTheory_ThKCtFin_LeftInvLevi_inv_data
 -- name    : GlobalTheory.ThKCtFin.LeftInvLevi.inv_data
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:50:10.82992+00:00
 -- url     : https://prove2.me/theorems/803d27e2-7175-5512-aba9-774703391daf

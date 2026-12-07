@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_35.hex_62.Def_QPACLarge_QexFamily
 -- name    : QPACLarge_QexFamily
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:05:24.63742+00:00
 -- url     : https://prove2.me/theorems/3562bdcd-a929-4fe0-8bef-3c08188fe7a6
 -- title:

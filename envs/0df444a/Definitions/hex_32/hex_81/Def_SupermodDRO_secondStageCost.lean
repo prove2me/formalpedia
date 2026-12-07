@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_32.hex_81.Def_SupermodDRO_secondStageCost
 -- name    : SupermodDRO_secondStageCost
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:30:53.930829+00:00
 -- url     : https://prove2.me/theorems/328148c5-738e-4f9c-8161-468378b64b7e
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_07.hex_7c.Thm_AsymSpecConn_theorem_2_10
 -- name    : AsymSpecConn.theorem_2_10
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:41:08.07494+00:00
 -- url     : https://prove2.me/theorems/077c1caa-b800-4cf5-bab8-f70fe15042a2
 -- title:

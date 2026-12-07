@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_59.Thm_PositivityTheory_ThKH_Evl_frame_alt_alt
 -- name    : PositivityTheory.ThKH.Evl.frame_alt_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:43:08.287219+00:00
 -- url     : https://prove2.me/theorems/75598713-bb39-5ae9-bef9-01c3d8cd3fa3

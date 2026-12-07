@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4c.hex_46.Def_HedgePSNV_Supplement_SectionMax
 -- name    : HedgePSNV_Supplement_SectionMax
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T03:52:00.257347+00:00
 -- url     : https://prove2.me/theorems/4c46e711-f651-4ba3-ba9b-0b59821f4839
 -- title:

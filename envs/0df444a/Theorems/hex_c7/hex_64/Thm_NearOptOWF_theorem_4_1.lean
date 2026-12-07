@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c7.hex_64.Thm_NearOptOWF_theorem_4_1
 -- name    : NearOptOWF.theorem_4_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:50:40.782183+00:00
 -- url     : https://prove2.me/theorems/c764eb21-459e-4482-8e7d-c55302ffb3ec
 -- title:

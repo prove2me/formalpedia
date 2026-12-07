@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cf.hex_1a.Def_ChowFormsCH_affDegree
 -- name    : ChowFormsCH_affDegree
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:59:39.077052+00:00
 -- url     : https://prove2.me/theorems/cf1a1b39-d010-465c-8ccf-d5f2c82c801e
 -- title:

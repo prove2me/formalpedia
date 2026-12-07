@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_40.hex_62.Def_DoublingMST_MinDistGtOne
 -- name    : DoublingMST_MinDistGtOne
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:27:14.354352+00:00
 -- url     : https://prove2.me/theorems/40626297-d73e-4a7d-b3ab-0994c24cce62
 -- title:

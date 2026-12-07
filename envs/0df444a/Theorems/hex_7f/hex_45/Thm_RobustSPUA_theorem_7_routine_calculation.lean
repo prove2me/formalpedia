@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7f.hex_45.Thm_RobustSPUA_theorem_7_routine_calculation
 -- name    : RobustSPUA.theorem_7_routine_calculation
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T12:44:21.130703+00:00
 -- url     : https://prove2.me/theorems/7f4562d3-8b01-4bb1-aa7f-b28a8dde1264
 -- title:

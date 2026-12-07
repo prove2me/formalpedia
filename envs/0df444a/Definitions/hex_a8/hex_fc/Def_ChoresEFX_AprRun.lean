@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a8.hex_fc.Def_ChoresEFX_AprRun
 -- name    : ChoresEFX_AprRun
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:09:26.388202+00:00
 -- url     : https://prove2.me/theorems/a8fc3479-444e-4411-8a16-01afaf0bf051
 -- title:

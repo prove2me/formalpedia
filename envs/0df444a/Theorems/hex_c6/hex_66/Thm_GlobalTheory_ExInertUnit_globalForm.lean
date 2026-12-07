@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_66.Thm_GlobalTheory_ExInertUnit_globalForm
 -- name    : GlobalTheory.ExInertUnit.globalForm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T07:15:43.571513+00:00
 -- url     : https://prove2.me/theorems/c666ee98-13df-51b1-84e2-a17b91e8417f

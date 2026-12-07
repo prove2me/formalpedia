@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_56.hex_4d.Def_LPAllocRM_Policy
 -- name    : LPAllocRM_Policy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:05:05.662677+00:00
 -- url     : https://prove2.me/theorems/564d72a5-fec2-4c7a-b992-35d99972c080
 -- title:

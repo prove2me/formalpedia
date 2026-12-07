@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9a.hex_f8.Def_CompDesignBFM_thresholdMech
 -- name    : CompDesignBFM_thresholdMech
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:33:18.623102+00:00
 -- url     : https://prove2.me/theorems/9af84b61-6a57-4e53-851a-006c207ceab7
 -- title:

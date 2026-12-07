@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4e.hex_d0.Thm_ClawFreeChoosable_lemma_12_1_double_clique_sums
 -- name    : ClawFreeChoosable.lemma_12_1_double_clique_sums
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:47:13.605793+00:00
 -- url     : https://prove2.me/theorems/4ed0fe62-4654-4242-8c2d-6a793565a5d4
 -- title:

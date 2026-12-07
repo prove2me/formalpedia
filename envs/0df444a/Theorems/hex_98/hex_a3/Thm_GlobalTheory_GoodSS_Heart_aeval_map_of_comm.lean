@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_a3.Thm_GlobalTheory_GoodSS_Heart_aeval_map_of_comm
 -- name    : GlobalTheory.GoodSS.Heart.aeval_map_of_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:37:05.203612+00:00
 -- url     : https://prove2.me/theorems/98a3181c-cd3b-51a8-9f01-a8f389a88a07

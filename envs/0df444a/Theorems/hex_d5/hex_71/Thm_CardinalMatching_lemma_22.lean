@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d5.hex_71.Thm_CardinalMatching_lemma_22
 -- name    : CardinalMatching.lemma_22
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:30:19.291438+00:00
 -- url     : https://prove2.me/theorems/d571f7a6-bb82-466a-8540-37ce392dc48f
 -- title:

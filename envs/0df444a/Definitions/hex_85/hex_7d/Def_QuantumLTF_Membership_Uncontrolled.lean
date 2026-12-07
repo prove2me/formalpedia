@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_85.hex_7d.Def_QuantumLTF_Membership_Uncontrolled
 -- name    : QuantumLTF_Membership_Uncontrolled
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:32:40.602683+00:00
 -- url     : https://prove2.me/theorems/857d2bb8-75c7-47c8-a59a-79f493978a1b
 -- title:

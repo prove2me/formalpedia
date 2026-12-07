@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3a.hex_32.Thm_CascadeCC_lemma_EC1_joint_concavity
 -- name    : CascadeCC.lemma_EC1_joint_concavity
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:34:24.445908+00:00
 -- url     : https://prove2.me/theorems/3a326b2f-225a-4355-90a4-05979c8fd8a5
 -- title:

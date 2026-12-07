@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_59.hex_2f.Thm_WildeQIT_AFW_fannes_audenaert_optimal
 -- name    : WildeQIT.AFW.fannes_audenaert_optimal
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T18:36:25.599802+00:00
 -- url     : https://prove2.me/theorems/592f541e-c6c8-4f80-ab20-1459dedeea53
 -- title:

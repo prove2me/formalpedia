@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_49.Thm_GlobalTheory_LatFill_exists_latAtV_coord
 -- name    : GlobalTheory.LatFill.exists_latAtV_coord
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T20:47:15.358334+00:00
 -- url     : https://prove2.me/theorems/b1497b98-b59b-5579-ad0b-5df3c255177a

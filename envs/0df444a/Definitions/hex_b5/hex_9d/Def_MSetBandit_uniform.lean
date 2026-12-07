@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b5.hex_9d.Def_MSetBandit_uniform
 -- name    : MSetBandit_uniform
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:38:45.395201+00:00
 -- url     : https://prove2.me/theorems/b59d8768-ee14-48f4-9e05-38593f0e96ff
 -- title:

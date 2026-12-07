@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b5.hex_e0.Def_KTUnitary_Synth_OKind
 -- name    : KTUnitary_Synth_OKind
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:27:22.743352+00:00
 -- url     : https://prove2.me/theorems/b5e04795-9531-496a-bf7c-b59d251ed1a2
 -- title:

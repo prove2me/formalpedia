@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_77.hex_cb.Def_BauerleRiederMDP_LQ_Supplement_SeqSuffStat_StructureAssumption
 -- name    : BauerleRiederMDP_LQ_Supplement_SeqSuffStat_StructureAssumption
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-26T23:32:58.114667+00:00
 -- url     : https://prove2.me/theorems/77cb6148-6dc5-4d6b-b16d-9674440e6fb5
 -- title:

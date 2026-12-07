@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d9.hex_5e.Def_ProofCryptoSynergy_Indist
 -- name    : ProofCryptoSynergy_Indist
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:04:34.581116+00:00
 -- url     : https://prove2.me/theorems/d95ea870-62c6-4204-bf80-de8adb817fa3
 -- title:

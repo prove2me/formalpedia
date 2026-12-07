@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_4b.Thm_PositivityTheory_ThKR_isClosed_minimal_parabolic
 -- name    : PositivityTheory.ThKR.isClosed_minimal_parabolic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:36:13.201679+00:00
 -- url     : https://prove2.me/theorems/c24b3058-52b0-5aa0-9569-d9f1c0700384

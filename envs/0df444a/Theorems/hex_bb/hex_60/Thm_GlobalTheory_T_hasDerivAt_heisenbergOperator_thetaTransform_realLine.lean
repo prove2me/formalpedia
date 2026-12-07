@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_60.Thm_GlobalTheory_T_hasDerivAt_heisenbergOperator_thetaTransform_realLine
 -- name    : GlobalTheory.T.hasDerivAt_heisenbergOperator_thetaTransform_realLine
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:53:38.931583+00:00
 -- url     : https://prove2.me/theorems/bb600094-37da-5abc-9b42-45458af044b6

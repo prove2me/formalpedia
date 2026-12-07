@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_e7.Thm_GlobalTheory_T_heckeChar_unramified_outside_of_lPower_galois_char
 -- name    : GlobalTheory.T.heckeChar_unramified_outside_of_lPower_galois_char
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:05:48.254123+00:00
 -- url     : https://prove2.me/theorems/94e7a7e8-0afc-529b-866c-84ddc9f27f1b

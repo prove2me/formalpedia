@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_24.hex_fd.Def_BernoulliPoA_expCost
 -- name    : BernoulliPoA_expCost
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T12:43:14.831827+00:00
 -- url     : https://prove2.me/theorems/24fdf89d-98ee-4888-b44e-f2ffccced67f
 -- title:

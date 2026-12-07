@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_37.hex_4d.Def_AnytimeAdaVR_pathReport
 -- name    : AnytimeAdaVR_pathReport
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:34:24.930051+00:00
 -- url     : https://prove2.me/theorems/374d30ef-fff9-4797-b786-76207d026d23
 -- title:

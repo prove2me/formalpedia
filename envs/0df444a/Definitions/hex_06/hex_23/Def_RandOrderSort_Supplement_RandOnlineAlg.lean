@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_06.hex_23.Def_RandOrderSort_Supplement_RandOnlineAlg
 -- name    : RandOrderSort_Supplement_RandOnlineAlg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:00:48.984949+00:00
 -- url     : https://prove2.me/theorems/06236029-3bf2-4d5a-b522-2ce8328a22d7
 -- title:

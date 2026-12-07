@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6a.hex_21.Def_L22EigEst_Supplement_SpecQueryAlg
 -- name    : L22EigEst_Supplement_SpecQueryAlg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T12:36:28.4242+00:00
 -- url     : https://prove2.me/theorems/6a21d43f-6b99-4704-a44e-56250ddefe4a
 -- title:

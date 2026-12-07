@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_be.Thm_GlobalTheory_GaussVacPair_exists_gauss_vacuum
 -- name    : GlobalTheory.GaussVacPair.exists_gauss_vacuum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:24:09.301406+00:00
 -- url     : https://prove2.me/theorems/fabe80e9-1142-53bd-9a52-e333c1f69ee5

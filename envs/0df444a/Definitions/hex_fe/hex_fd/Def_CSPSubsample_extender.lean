@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fe.hex_fd.Def_CSPSubsample_extender
 -- name    : CSPSubsample_extender
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:27:56.021201+00:00
 -- url     : https://prove2.me/theorems/fefdfc62-652c-4b80-b83a-b9078a0800d5
 -- title:

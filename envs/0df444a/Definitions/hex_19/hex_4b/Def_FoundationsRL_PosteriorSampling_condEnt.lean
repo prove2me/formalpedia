@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_19.hex_4b.Def_FoundationsRL_PosteriorSampling_condEnt
 -- name    : FoundationsRL_PosteriorSampling_condEnt
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:21:07.482731+00:00
 -- url     : https://prove2.me/theorems/194bd5f4-0680-4910-9292-385540d94fd6
 -- title:

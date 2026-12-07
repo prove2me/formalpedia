@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_44.hex_5c.Thm_ByzSigT_claim_4_26
 -- name    : ByzSigT.claim_4_26
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:01:42.587403+00:00
 -- url     : https://prove2.me/theorems/445c1257-9813-4f75-be19-0498bc7fabfc
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b3.hex_63.Def_LawLocalComp_baseline
 -- name    : LawLocalComp_baseline
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:11:42.600002+00:00
 -- url     : https://prove2.me/theorems/b3638aa6-5ccd-4ad7-b62f-6ff069b481d6
 -- title:

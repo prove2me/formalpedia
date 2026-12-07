@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_35.hex_4c.Thm_MayersQKD_ratio_bound
 -- name    : MayersQKD.ratio_bound
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:46:54.861405+00:00
 -- url     : https://prove2.me/theorems/354c1342-372b-465a-a1ba-0671aa72a0bf
 -- title:

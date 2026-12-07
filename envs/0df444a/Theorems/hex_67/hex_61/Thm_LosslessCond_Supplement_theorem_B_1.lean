@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_67.hex_61.Thm_LosslessCond_Supplement_theorem_B_1
 -- name    : LosslessCond.Supplement.theorem_B_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:26:10.878819+00:00
 -- url     : https://prove2.me/theorems/67613f5c-2ba2-4ab5-b36e-5fc994d28484
 -- title:

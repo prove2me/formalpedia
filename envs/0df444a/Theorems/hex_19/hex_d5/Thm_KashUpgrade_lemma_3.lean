@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_19.hex_d5.Thm_KashUpgrade_lemma_3
 -- name    : KashUpgrade.lemma_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:23:09.556586+00:00
 -- url     : https://prove2.me/theorems/19d5b8fb-e5f6-48fd-bc88-b1eb735e219c
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_a9.Thm_GlobalTheory_SWQ_Model_count_ratl
 -- name    : GlobalTheory.SWQ.Model.count_ratl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:39:30.252028+00:00
 -- url     : https://prove2.me/theorems/76a93a03-d831-5c03-840c-2aa65bf8c26a

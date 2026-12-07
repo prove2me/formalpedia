@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4b.hex_db.Def_GlobalSinkhorn_Fw
 -- name    : GlobalSinkhorn_Fw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T04:21:27.596735+00:00
 -- url     : https://prove2.me/theorems/4bdb5c58-780c-4758-9aa8-759abcf79cab
 -- title:

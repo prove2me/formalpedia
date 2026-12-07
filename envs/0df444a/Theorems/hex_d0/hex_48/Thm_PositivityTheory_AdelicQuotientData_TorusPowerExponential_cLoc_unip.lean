@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_48.Thm_PositivityTheory_AdelicQuotientData_TorusPowerExponential_cLoc_unip
 -- name    : PositivityTheory.AdelicQuotientData.TorusPowerExponential.cLoc_unip
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:30:07.654991+00:00
 -- url     : https://prove2.me/theorems/d048adf9-886e-5310-9830-f1ddda0dd4d5

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_06.hex_a1.Def_BorderDiffEq_AffineForm
 -- name    : BorderDiffEq_AffineForm
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T22:25:15.414251+00:00
 -- url     : https://prove2.me/theorems/06a194a8-2474-4c8f-ad01-57eaa1c82032
 -- title:

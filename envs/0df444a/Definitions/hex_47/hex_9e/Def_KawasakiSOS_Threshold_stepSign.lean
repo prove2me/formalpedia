@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_47.hex_9e.Def_KawasakiSOS_Threshold_stepSign
 -- name    : KawasakiSOS_Threshold_stepSign
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:59:10.691209+00:00
 -- url     : https://prove2.me/theorems/479ea2db-2322-4db4-a58d-783c8ab7b48d
 -- title:

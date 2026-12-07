@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_63.hex_9c.Thm_OLPDual_lemma_5
 -- name    : OLPDual.lemma_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:21:35.824512+00:00
 -- url     : https://prove2.me/theorems/639c75ff-0e71-468a-bfbd-edadaa763472
 -- title:

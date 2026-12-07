@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6d.hex_d8.Def_AgnosticTNS_Run_Ucomp
 -- name    : AgnosticTNS_Run_Ucomp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T16:36:51.552858+00:00
 -- url     : https://prove2.me/theorems/6dd85f5d-65b6-443e-a530-93b5c672a179
 -- title:

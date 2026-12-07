@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1f.hex_8f.Thm_QMCBeyondHK_proposition_2_4
 -- name    : QMCBeyondHK.proposition_2_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:37:15.414676+00:00
 -- url     : https://prove2.me/theorems/1f8fe446-d3cb-40b7-a9b3-61f2eb304934
 -- title:

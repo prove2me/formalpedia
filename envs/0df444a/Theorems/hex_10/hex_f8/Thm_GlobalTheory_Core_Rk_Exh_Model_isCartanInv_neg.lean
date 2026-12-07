@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_f8.Thm_GlobalTheory_Core_Rk_Exh_Model_isCartanInv_neg
 -- name    : GlobalTheory.Core.Rk.Exh.Model.isCartanInv_neg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:29:28.943685+00:00
 -- url     : https://prove2.me/theorems/10f8afd3-bdbd-5e66-a54a-11fa46fb1099

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_da.hex_58.Thm_RankRobustAssort_lemma_EC_4
 -- name    : RankRobustAssort.lemma_EC_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:28:54.410336+00:00
 -- url     : https://prove2.me/theorems/da589efb-201b-4357-a3ae-9a4232fa041d
 -- title:

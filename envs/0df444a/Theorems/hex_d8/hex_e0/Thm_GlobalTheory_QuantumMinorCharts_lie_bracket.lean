@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_e0.Thm_GlobalTheory_QuantumMinorCharts_lie_bracket
 -- name    : GlobalTheory.QuantumMinorCharts.lie_bracket
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T20:46:23.163749+00:00
 -- url     : https://prove2.me/theorems/d8e020a6-ad8c-524c-894f-16ed9ea9a919

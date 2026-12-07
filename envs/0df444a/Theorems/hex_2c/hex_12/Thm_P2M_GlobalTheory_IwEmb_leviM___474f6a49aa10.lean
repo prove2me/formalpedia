@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_12.Thm_P2M_GlobalTheory_IwEmb_leviM___474f6a49aa10
 -- name    : P2M_GlobalTheory_IwEmb_leviM___474f6a49aa10
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:17:58.828874+00:00
 -- url     : https://prove2.me/theorems/2c12546d-4d5b-5d57-b6eb-aef4e65b8db1

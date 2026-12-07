@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_0a.hex_59.Thm_AgnHalfMem_theorem_4_10
 -- name    : AgnHalfMem.theorem_4_10
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:15:36.111458+00:00
 -- url     : https://prove2.me/theorems/0a598ead-911a-49e9-a459-6bc2ef5ed404
 -- title:

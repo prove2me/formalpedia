@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8f.hex_38.Thm_ThinShellSampling_proposition_4_2
 -- name    : ThinShellSampling.proposition_4_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:46:15.247226+00:00
 -- url     : https://prove2.me/theorems/8f38b5d1-7182-4592-ac42-44826988339a
 -- title:

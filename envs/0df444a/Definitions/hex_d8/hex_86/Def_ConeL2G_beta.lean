@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d8.hex_86.Def_ConeL2G_beta
 -- name    : ConeL2G_beta
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:39:52.91296+00:00
 -- url     : https://prove2.me/theorems/d886b7f0-13a0-46e4-ab6f-7f5835273baf
 -- title:

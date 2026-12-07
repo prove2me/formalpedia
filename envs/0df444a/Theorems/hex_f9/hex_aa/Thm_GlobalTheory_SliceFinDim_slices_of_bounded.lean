@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_aa.Thm_GlobalTheory_SliceFinDim_slices_of_bounded
 -- name    : GlobalTheory.SliceFinDim.slices_of_bounded
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:58:49.161868+00:00
 -- url     : https://prove2.me/theorems/f9aaa9f5-2bba-5bfa-9359-788bc40ac3a8

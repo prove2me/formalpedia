@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_15.hex_0b.Def_GaussMixHH_Gapped
 -- name    : GaussMixHH_Gapped
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:31:54.647382+00:00
 -- url     : https://prove2.me/theorems/150bc585-d384-46e1-94ca-72476886a4e9
 -- title:

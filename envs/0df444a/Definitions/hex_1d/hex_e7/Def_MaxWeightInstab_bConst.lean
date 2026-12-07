@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1d.hex_e7.Def_MaxWeightInstab_bConst
 -- name    : MaxWeightInstab_bConst
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:12:43.816661+00:00
 -- url     : https://prove2.me/theorems/1de72381-95a7-4324-be93-47986b95ab01
 -- title:

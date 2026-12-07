@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e2.hex_12.Thm_QPSpinParisi_exists_noise
 -- name    : QPSpinParisi.exists_noise
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:03:55.031774+00:00
 -- url     : https://prove2.me/theorems/e212b233-25b6-4b30-a5ab-a9e760e9deae
 -- title:

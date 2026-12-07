@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e2.hex_35.Def_BrownianEnergyRep_TimeGrid
 -- name    : BrownianEnergyRep_TimeGrid
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T07:00:32.789195+00:00
 -- url     : https://prove2.me/theorems/e235c9d2-c214-485e-abd7-ded311dbd499
 -- title:

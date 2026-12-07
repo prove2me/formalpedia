@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_b5.Thm_GlobalTheory_T_exists_finset_levW_mul_heckeOn_mem_wall
 -- name    : GlobalTheory.T.exists_finset_levW_mul_heckeOn_mem_wall
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:05:05.52723+00:00
 -- url     : https://prove2.me/theorems/ebb5038e-9d5e-562b-9286-e1910f05efb3

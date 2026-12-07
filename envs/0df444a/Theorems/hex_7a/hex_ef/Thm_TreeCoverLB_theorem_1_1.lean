@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7a.hex_ef.Thm_TreeCoverLB_theorem_1_1
 -- name    : TreeCoverLB.theorem_1_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:25:52.575667+00:00
 -- url     : https://prove2.me/theorems/7aefdcd8-a1de-48e1-9055-82105fc07d70
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_57.hex_20.Def_EntangledPIR_execState
 -- name    : EntangledPIR_execState
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:12:16.531331+00:00
 -- url     : https://prove2.me/theorems/57202fa4-a60c-4bd2-8e3d-3be54a56cc9a
 -- title:

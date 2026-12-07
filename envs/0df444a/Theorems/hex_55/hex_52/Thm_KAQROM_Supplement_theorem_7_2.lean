@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_55.hex_52.Thm_KAQROM_Supplement_theorem_7_2
 -- name    : KAQROM.Supplement.theorem_7_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:56:40.705841+00:00
 -- url     : https://prove2.me/theorems/55524f6a-3480-46ea-8b9e-d013d5eb4d4b
 -- title:

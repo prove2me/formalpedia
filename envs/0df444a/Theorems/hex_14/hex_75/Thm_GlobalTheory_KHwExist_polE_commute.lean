@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_75.Thm_GlobalTheory_KHwExist_polE_commute
 -- name    : GlobalTheory.KHwExist.polE_commute
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:41:34.083602+00:00
 -- url     : https://prove2.me/theorems/14752910-bbeb-5ac2-8807-b2c63c3f486f

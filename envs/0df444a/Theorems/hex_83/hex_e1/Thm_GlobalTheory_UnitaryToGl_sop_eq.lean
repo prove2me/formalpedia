@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_e1.Thm_GlobalTheory_UnitaryToGl_sop_eq
 -- name    : GlobalTheory.UnitaryToGl.sop_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:19:16.46258+00:00
 -- url     : https://prove2.me/theorems/83e16159-3392-598e-a2d2-8b8d17305861

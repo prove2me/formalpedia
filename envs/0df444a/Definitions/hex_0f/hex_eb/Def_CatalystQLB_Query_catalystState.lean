@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0f.hex_eb.Def_CatalystQLB_Query_catalystState
 -- name    : CatalystQLB_Query_catalystState
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T20:21:18.700619+00:00
 -- url     : https://prove2.me/theorems/0feb066c-73aa-4151-a877-7aaf513e42e8
 -- title:

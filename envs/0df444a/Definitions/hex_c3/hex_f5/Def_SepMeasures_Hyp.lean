@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c3.hex_f5.Def_SepMeasures_Hyp
 -- name    : SepMeasures_Hyp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:09:31.018614+00:00
 -- url     : https://prove2.me/theorems/c3f5740f-a33c-460c-8bfa-ee5273c993a8
 -- title:

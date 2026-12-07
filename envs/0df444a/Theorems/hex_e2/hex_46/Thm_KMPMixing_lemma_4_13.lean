@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e2.hex_46.Thm_KMPMixing_lemma_4_13
 -- name    : KMPMixing.lemma_4_13
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:11:43.746074+00:00
 -- url     : https://prove2.me/theorems/e2467700-b348-44b6-9d2d-4b213e0471be
 -- title:

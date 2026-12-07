@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e1.hex_e2.Thm_PacketFlowConv_hypothetical_flow_exists
 -- name    : PacketFlowConv.hypothetical_flow_exists
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:28:12.264581+00:00
 -- url     : https://prove2.me/theorems/e1e25145-4c51-44bb-a92f-81ffcfd095f5
 -- title:

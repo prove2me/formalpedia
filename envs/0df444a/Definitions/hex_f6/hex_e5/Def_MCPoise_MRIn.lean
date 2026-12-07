@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f6.hex_e5.Def_MCPoise_MRIn
 -- name    : MCPoise_MRIn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:32:37.932334+00:00
 -- url     : https://prove2.me/theorems/f6e5c0ab-09d9-42b3-bf21-070d714af479
 -- title:

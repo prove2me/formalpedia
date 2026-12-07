@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_63.hex_fa.Thm_BanditExpDesign_ec_11
 -- name    : BanditExpDesign.ec_11
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:36:33.350257+00:00
 -- url     : https://prove2.me/theorems/63fa3eca-e589-4710-99f4-2426c2274fbc
 -- title:

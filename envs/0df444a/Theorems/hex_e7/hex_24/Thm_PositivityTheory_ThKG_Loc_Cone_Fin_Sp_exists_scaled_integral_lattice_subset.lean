@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_24.Thm_PositivityTheory_ThKG_Loc_Cone_Fin_Sp_exists_scaled_integral_lattice_subset
 -- name    : PositivityTheory.ThKG.Loc.Cone.Fin.Sp.exists_scaled_integral_lattice_subset
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:42:11.77178+00:00
 -- url     : https://prove2.me/theorems/e7240315-1324-5c65-8cf6-e2d3cfc20fc7

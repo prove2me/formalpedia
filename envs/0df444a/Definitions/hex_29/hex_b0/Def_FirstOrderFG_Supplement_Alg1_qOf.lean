@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_29.hex_b0.Def_FirstOrderFG_Supplement_Alg1_qOf
 -- name    : FirstOrderFG_Supplement_Alg1_qOf
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T03:39:14.559099+00:00
 -- url     : https://prove2.me/theorems/29b0014e-7644-41b2-ac3b-ebcba5925778
 -- title:

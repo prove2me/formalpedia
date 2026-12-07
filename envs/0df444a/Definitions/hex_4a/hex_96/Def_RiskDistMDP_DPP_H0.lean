@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4a.hex_96.Def_RiskDistMDP_DPP_H0
 -- name    : RiskDistMDP_DPP_H0
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:55:13.903066+00:00
 -- url     : https://prove2.me/theorems/4a96b738-f3c6-4116-a3e6-e574830934a7
 -- title:

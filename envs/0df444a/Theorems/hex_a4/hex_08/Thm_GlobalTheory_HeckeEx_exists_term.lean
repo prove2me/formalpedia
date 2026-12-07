@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_08.Thm_GlobalTheory_HeckeEx_exists_term
 -- name    : GlobalTheory.HeckeEx.exists_term
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:08:20.483377+00:00
 -- url     : https://prove2.me/theorems/a40881a3-dc88-5e7c-a585-1cae3131f6ca

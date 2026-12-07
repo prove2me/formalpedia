@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b7.hex_ae.Def_OnlineDiscUniv_optDisc
 -- name    : OnlineDiscUniv_optDisc
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:12:49.389107+00:00
 -- url     : https://prove2.me/theorems/b7ae0903-6349-4849-beea-c659273589e7
 -- title:

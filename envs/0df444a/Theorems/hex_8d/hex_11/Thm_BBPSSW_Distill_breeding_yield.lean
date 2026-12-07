@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8d.hex_11.Thm_BBPSSW_Distill_breeding_yield
 -- name    : BBPSSW.Distill.breeding_yield
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T03:46:16.985635+00:00
 -- url     : https://prove2.me/theorems/8d11b167-7598-47fd-83bf-604cddb73024
 -- title:

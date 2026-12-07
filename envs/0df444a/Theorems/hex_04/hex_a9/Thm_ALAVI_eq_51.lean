@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_04.hex_a9.Thm_ALAVI_eq_51
 -- name    : ALAVI.eq_51
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:40:48.710351+00:00
 -- url     : https://prove2.me/theorems/04a98b9a-85f8-4d73-b21a-73bed26d97b2
 -- title:

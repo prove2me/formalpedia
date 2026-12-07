@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0d.hex_db.Def_KawasakiSOS_Threshold_Config
 -- name    : KawasakiSOS_Threshold_Config
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:58:45.0352+00:00
 -- url     : https://prove2.me/theorems/0ddb8af2-c7d9-4f21-9c4a-aa57641a4685
 -- title:

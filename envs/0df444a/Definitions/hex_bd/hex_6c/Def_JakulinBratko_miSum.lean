@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bd.hex_6c.Def_JakulinBratko_miSum
 -- name    : JakulinBratko_miSum
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T16:01:47.93398+00:00
 -- url     : https://prove2.me/theorems/bd6c77b3-d2e0-40b0-9bf3-5540a8505cb5
 -- title:

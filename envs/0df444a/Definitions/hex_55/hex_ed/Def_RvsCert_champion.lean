@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_55.hex_ed.Def_RvsCert_champion
 -- name    : RvsCert_champion
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-12T06:46:17.072603+00:00
 -- url     : https://prove2.me/theorems/55ed5de0-3fea-43a6-b928-914832565211
 -- title:

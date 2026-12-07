@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_f0.Thm_RoughSurfaceScattering_lower_layer_interior_bound
 -- name    : RoughSurfaceScattering.lower_layer_interior_bound
--- status  : Open
+-- status  : Proved
 -- author  : @もち
 -- created : 2026-12-04T01:55:34.291746+00:00
 -- url     : https://prove2.me/theorems/f5f0981f-c68c-51b4-aef0-6f2bd0295108

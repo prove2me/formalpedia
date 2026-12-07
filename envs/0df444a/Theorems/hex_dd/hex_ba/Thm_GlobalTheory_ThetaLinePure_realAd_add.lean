@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_ba.Thm_GlobalTheory_ThetaLinePure_realAd_add
 -- name    : GlobalTheory.ThetaLinePure.realAd_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:17:17.736476+00:00
 -- url     : https://prove2.me/theorems/ddba7c4e-5c99-52d0-ad0a-30ddd91a2e5a

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5d.hex_06.Def_DerandSq_rootPoly
 -- name    : DerandSq_rootPoly
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T05:56:15.35573+00:00
 -- url     : https://prove2.me/theorems/5d06e8f9-37c1-44b2-b66a-430aaafb2e1b
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d6.hex_2b.Thm_ConvexRMDP_change_of_variables
 -- name    : ConvexRMDP.change_of_variables
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:17:55.337952+00:00
 -- url     : https://prove2.me/theorems/d62bf951-4bca-4983-b43c-242112d709d7
 -- title:

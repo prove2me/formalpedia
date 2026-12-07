@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ee.hex_c9.Def_RennerKoenig_block
 -- name    : RennerKoenig_block
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:44:40.501201+00:00
 -- url     : https://prove2.me/theorems/eec936c4-6594-4101-b9a5-80219621bc60
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6e.hex_5d.Thm_IllCondRegMem_lemma_29
 -- name    : IllCondRegMem.lemma_29
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:54:48.299901+00:00
 -- url     : https://prove2.me/theorems/6e5d347d-4c31-49b9-9e3a-d872113ec1cd
 -- title:

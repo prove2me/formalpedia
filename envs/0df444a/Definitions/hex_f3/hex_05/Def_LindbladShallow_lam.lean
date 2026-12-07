@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f3.hex_05.Def_LindbladShallow_lam
 -- name    : LindbladShallow_lam
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T04:19:06.736141+00:00
 -- url     : https://prove2.me/theorems/f30561e8-d91f-47ff-8fef-09e8a66fbc21
 -- title:

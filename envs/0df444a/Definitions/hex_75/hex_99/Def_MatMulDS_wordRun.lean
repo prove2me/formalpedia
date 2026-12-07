@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_75.hex_99.Def_MatMulDS_wordRun
 -- name    : MatMulDS_wordRun
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:00:47.22843+00:00
 -- url     : https://prove2.me/theorems/7599e067-b3dd-4e75-b0fa-82f0da69b6e3
 -- title:

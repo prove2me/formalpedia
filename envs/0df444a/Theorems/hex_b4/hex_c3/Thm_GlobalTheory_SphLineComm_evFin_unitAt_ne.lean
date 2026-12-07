@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_c3.Thm_GlobalTheory_SphLineComm_evFin_unitAt_ne
 -- name    : GlobalTheory.SphLineComm.evFin_unitAt_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:00:35.828383+00:00
 -- url     : https://prove2.me/theorems/b4c3366e-4bdc-562d-a1cf-c58b8415ef36

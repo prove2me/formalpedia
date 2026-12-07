@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c7.hex_9a.Def_SubmodMFG_Supplement_SingularWeak
 -- name    : SubmodMFG_Supplement_SingularWeak
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T01:22:07.200859+00:00
 -- url     : https://prove2.me/theorems/c79a6300-f930-43d4-a11c-9ee220c46782
 -- title:

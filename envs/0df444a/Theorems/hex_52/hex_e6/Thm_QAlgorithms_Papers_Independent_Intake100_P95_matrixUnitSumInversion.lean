@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_e6.Thm_QAlgorithms_Papers_Independent_Intake100_P95_matrixUnitSumInversion
 -- name    : QAlgorithms.Papers.Independent.Intake100.P95.matrixUnitSumInversion
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-30T15:56:12.517374+00:00
 -- url     : https://prove2.me/theorems/52e678b3-185d-4a99-85b4-8e7864f8312c

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f2.hex_9d.Def_MetricMinTest_Supplement_mixedWorkload
 -- name    : MetricMinTest_Supplement_mixedWorkload
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:32:34.285519+00:00
 -- url     : https://prove2.me/theorems/f29d27a1-e300-49e8-99cc-4fd10d8b4d4f
 -- title:

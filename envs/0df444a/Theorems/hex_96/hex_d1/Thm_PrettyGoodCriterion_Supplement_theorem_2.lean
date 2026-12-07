@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_96.hex_d1.Thm_PrettyGoodCriterion_Supplement_theorem_2
 -- name    : PrettyGoodCriterion.Supplement.theorem_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T20:32:37.909862+00:00
 -- url     : https://prove2.me/theorems/96d156d6-5a6d-4a3a-9697-60ce54e38450
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ed.hex_ca.Thm_ConsModCount_minimal_domain_matrix_lemma
 -- name    : ConsModCount.minimal_domain_matrix_lemma
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:29:25.738019+00:00
 -- url     : https://prove2.me/theorems/edca89ec-56ca-4ffc-83d4-f682b1cc39be
 -- title:

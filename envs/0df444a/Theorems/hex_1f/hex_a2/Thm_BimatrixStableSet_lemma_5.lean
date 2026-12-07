@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1f.hex_a2.Thm_BimatrixStableSet_lemma_5
 -- name    : BimatrixStableSet.lemma_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:19:47.644729+00:00
 -- url     : https://prove2.me/theorems/1fa27c4f-9b22-4105-ad02-81ed28d0610d
 -- title:

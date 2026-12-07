@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9f.hex_8b.Def_PreservePast_Supplement_RandAchievesAvg
 -- name    : PreservePast_Supplement_RandAchievesAvg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-22T04:25:01.262087+00:00
 -- url     : https://prove2.me/theorems/9f8bc665-f431-44d5-b32d-e5780d5167ce
 -- title:

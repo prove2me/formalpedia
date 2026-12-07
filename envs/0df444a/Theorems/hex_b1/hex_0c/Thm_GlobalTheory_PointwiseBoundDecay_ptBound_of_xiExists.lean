@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_0c.Thm_GlobalTheory_PointwiseBoundDecay_ptBound_of_xiExists
 -- name    : GlobalTheory.PointwiseBoundDecay.ptBound_of_xiExists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:51:05.814481+00:00
 -- url     : https://prove2.me/theorems/b10c3450-6858-5503-9e7b-ee086481a349

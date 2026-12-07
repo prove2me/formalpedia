@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_73.hex_f2.Thm_HardcoreSlices_proposition_6_3
 -- name    : HardcoreSlices.proposition_6_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:37:16.161347+00:00
 -- url     : https://prove2.me/theorems/73f2c6ac-0c73-4174-b17e-3c7ac142273d
 -- title:

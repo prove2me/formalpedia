@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_14.Thm_GlobalTheory_OrthoFrame_frame
 -- name    : GlobalTheory.OrthoFrame.frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:49:48.457169+00:00
 -- url     : https://prove2.me/theorems/cb14dd42-d2ee-5148-886e-44fd3ad80381

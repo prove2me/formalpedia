@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_13.hex_7f.Thm_PolySampIso_lemma_29
 -- name    : PolySampIso.lemma_29
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:28:13.432896+00:00
 -- url     : https://prove2.me/theorems/137f1432-32b1-45b5-b4be-034e3fca2387
 -- title:

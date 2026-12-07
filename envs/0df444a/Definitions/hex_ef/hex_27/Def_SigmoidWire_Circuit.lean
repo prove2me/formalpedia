@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ef.hex_27.Def_SigmoidWire_Circuit
 -- name    : SigmoidWire_Circuit
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:05:13.284488+00:00
 -- url     : https://prove2.me/theorems/ef27a829-3d02-4ce2-8ad5-b3944b9f5d36
 -- title:

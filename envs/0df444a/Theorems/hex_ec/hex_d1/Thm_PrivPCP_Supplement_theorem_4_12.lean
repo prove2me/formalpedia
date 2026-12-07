@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ec.hex_d1.Thm_PrivPCP_Supplement_theorem_4_12
 -- name    : PrivPCP.Supplement.theorem_4_12
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T23:57:31.898273+00:00
 -- url     : https://prove2.me/theorems/ecd138cc-8a53-4dda-9a48-a038c9bb8a86
 -- title:

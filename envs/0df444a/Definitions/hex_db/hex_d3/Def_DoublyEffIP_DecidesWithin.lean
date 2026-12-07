@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_db.hex_d3.Def_DoublyEffIP_DecidesWithin
 -- name    : DoublyEffIP_DecidesWithin
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:17:25.573848+00:00
 -- url     : https://prove2.me/theorems/dbd36433-d278-4759-96d2-c585442782d9
 -- title:

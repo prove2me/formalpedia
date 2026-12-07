@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3f.hex_e9.Def_MatroidEquitability_IsBasePartition
 -- name    : MatroidEquitability_IsBasePartition
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:30:49.916787+00:00
 -- url     : https://prove2.me/theorems/3fe9239f-af71-4307-8c4e-1c6eca70330f
 -- title:

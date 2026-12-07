@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_02.hex_9a.Def_NSWBetter_Entry
 -- name    : NSWBetter_Entry
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:51:34.644979+00:00
 -- url     : https://prove2.me/theorems/029abdf4-4c34-46d7-a56a-a2111074d3b9
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_c1.Thm_PositivityTheory_Member_ZakTransform_Z_continuous_fi
 -- name    : PositivityTheory.Member.ZakTransform.Z.continuous_fi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:31:37.647835+00:00
 -- url     : https://prove2.me/theorems/67c17ffd-6841-5d1b-8164-0e7ba30e5929

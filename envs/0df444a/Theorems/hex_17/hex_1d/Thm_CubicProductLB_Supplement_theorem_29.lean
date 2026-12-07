@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_17.hex_1d.Thm_CubicProductLB_Supplement_theorem_29
 -- name    : CubicProductLB.Supplement.theorem_29
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:42:36.636061+00:00
 -- url     : https://prove2.me/theorems/171d7c79-cabc-4417-bc72-7b481822c618
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_28.hex_de.Thm_BauerleRiederMDP_LPDuality_theorem_7_5_8
 -- name    : BauerleRiederMDP.LPDuality.theorem_7_5_8
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:29:19.358254+00:00
 -- url     : https://prove2.me/theorems/28de89d4-4249-41ae-95c7-4db7aa7a6a1f
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_88.hex_b4.Thm_GuoZhaoADRC_lyapunov_derivative_3_17
 -- name    : GuoZhaoADRC.lyapunov_derivative_3_17
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:42:44.08831+00:00
 -- url     : https://prove2.me/theorems/88b46e2e-b921-457c-9ee3-0b39610bd93a
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a9.hex_16.Def_ScalarMultiRisk_IsRelevant
 -- name    : ScalarMultiRisk_IsRelevant
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:16:03.465901+00:00
 -- url     : https://prove2.me/theorems/a9162f03-8875-4adb-996b-3dd89f5783c7
 -- title:

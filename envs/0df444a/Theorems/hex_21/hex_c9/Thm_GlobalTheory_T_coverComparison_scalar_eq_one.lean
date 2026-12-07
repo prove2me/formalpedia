@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_c9.Thm_GlobalTheory_T_coverComparison_scalar_eq_one
 -- name    : GlobalTheory.T.coverComparison_scalar_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:04:48.285486+00:00
 -- url     : https://prove2.me/theorems/21c9c011-e920-562b-b639-2f948103e65f

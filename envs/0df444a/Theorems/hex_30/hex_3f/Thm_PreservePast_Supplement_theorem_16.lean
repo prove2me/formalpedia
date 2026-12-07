@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_30.hex_3f.Thm_PreservePast_Supplement_theorem_16
 -- name    : PreservePast.Supplement.theorem_16
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-22T04:40:48.455994+00:00
 -- url     : https://prove2.me/theorems/303f88a8-0141-4707-87f1-5917872fcdb4
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_02.Thm_GlobalTheory_IndLine_LeviK_det_ne_zero_of_hasSig
 -- name    : GlobalTheory.IndLine.LeviK.det_ne_zero_of_hasSig
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:39:09.587734+00:00
 -- url     : https://prove2.me/theorems/3f0297e8-20d1-568f-8568-0aa5f18416f8

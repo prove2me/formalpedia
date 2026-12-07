@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_93.Thm_PositivityTheory_AdelicQuotientData_PKEq1_law_pad
 -- name    : PositivityTheory.AdelicQuotientData.PKEq1.law_pad
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:29:25.260409+00:00
 -- url     : https://prove2.me/theorems/73931385-7873-5402-a7b2-1cec1270e927

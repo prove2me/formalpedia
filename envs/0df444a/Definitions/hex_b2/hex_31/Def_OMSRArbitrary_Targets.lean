@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b2.hex_31.Def_OMSRArbitrary_Targets
 -- name    : OMSRArbitrary_Targets
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:36:05.300496+00:00
 -- url     : https://prove2.me/theorems/b2319aea-deb0-46e9-a773-428ba62ed190
 -- title:

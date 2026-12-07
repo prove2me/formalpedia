@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b8.hex_13.Def_CircTrichotomy_circuitComplexity
 -- name    : CircTrichotomy_circuitComplexity
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:58:38.43794+00:00
 -- url     : https://prove2.me/theorems/b81355b6-e738-4e42-a9b0-07a6d0bca4d1
 -- title:

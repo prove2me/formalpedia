@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_95.hex_20.Thm_EThetaPoula_Risk_lemma_6_1
 -- name    : EThetaPoula.Risk.lemma_6_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:24:33.943904+00:00
 -- url     : https://prove2.me/theorems/95209b04-d009-4656-a982-d8611ca35362
 -- title:

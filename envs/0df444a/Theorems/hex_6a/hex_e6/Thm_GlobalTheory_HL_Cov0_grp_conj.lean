@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_e6.Thm_GlobalTheory_HL_Cov0_grp_conj
 -- name    : GlobalTheory.HL.Cov0.grp_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:34:50.849281+00:00
 -- url     : https://prove2.me/theorems/6ae6dba9-7404-51c7-97b9-a5e4a38a3147

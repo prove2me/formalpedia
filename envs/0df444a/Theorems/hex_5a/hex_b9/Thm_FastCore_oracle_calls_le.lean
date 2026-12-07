@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5a.hex_b9.Thm_FastCore_oracle_calls_le
 -- name    : FastCore.oracle_calls_le
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:35:09.3339+00:00
 -- url     : https://prove2.me/theorems/5ab9d261-ca1a-4b25-9e2a-9bd977c5954e
 -- title:

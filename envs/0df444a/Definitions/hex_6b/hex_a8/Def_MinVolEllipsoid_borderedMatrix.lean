@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6b.hex_a8.Def_MinVolEllipsoid_borderedMatrix
 -- name    : MinVolEllipsoid_borderedMatrix
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:43:39.162874+00:00
 -- url     : https://prove2.me/theorems/6ba863be-8429-468b-84d1-254e04644f1e
 -- title:

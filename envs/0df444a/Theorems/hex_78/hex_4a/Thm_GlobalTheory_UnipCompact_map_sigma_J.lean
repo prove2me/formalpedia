@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_4a.Thm_GlobalTheory_UnipCompact_map_sigma_J
 -- name    : GlobalTheory.UnipCompact.map_sigma_J
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:22:46.038438+00:00
 -- url     : https://prove2.me/theorems/784a0172-570b-546c-9c26-8739c2c5db08

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a1.hex_d7.Def_RandLatEnum_zetaReal
 -- name    : RandLatEnum_zetaReal
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:12:51.832504+00:00
 -- url     : https://prove2.me/theorems/a1d7d43c-4bdd-4ca5-bef1-730ed37348fd
 -- title:

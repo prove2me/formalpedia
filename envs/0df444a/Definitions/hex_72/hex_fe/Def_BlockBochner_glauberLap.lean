@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_72.hex_fe.Def_BlockBochner_glauberLap
 -- name    : BlockBochner_glauberLap
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:38:44.447447+00:00
 -- url     : https://prove2.me/theorems/72fecea7-d61d-4c36-86d6-ca17f1ca4fe5
 -- title:

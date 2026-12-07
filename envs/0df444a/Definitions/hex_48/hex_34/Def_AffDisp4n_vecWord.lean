@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_48.hex_34.Def_AffDisp4n_vecWord
 -- name    : AffDisp4n_vecWord
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:55:32.091392+00:00
 -- url     : https://prove2.me/theorems/4834627a-ae6e-402b-a469-aad30170448b
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_10.hex_99.Thm_LPResolvingRM_lemma_3
 -- name    : LPResolvingRM.lemma_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T14:43:06.862014+00:00
 -- url     : https://prove2.me/theorems/10997034-6b30-4276-a10d-f697f9da8c1e
 -- title:

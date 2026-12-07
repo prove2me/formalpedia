@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e1.hex_61.Def_NSWBetter_WellBehavedAgent
 -- name    : NSWBetter_WellBehavedAgent
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:56:56.231772+00:00
 -- url     : https://prove2.me/theorems/e1619f9e-bfc2-409b-870f-9f485e26e959
 -- title:

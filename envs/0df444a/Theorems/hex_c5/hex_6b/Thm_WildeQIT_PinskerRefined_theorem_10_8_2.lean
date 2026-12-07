@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c5.hex_6b.Thm_WildeQIT_PinskerRefined_theorem_10_8_2
 -- name    : WildeQIT.PinskerRefined.theorem_10_8_2
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:20:10.406061+00:00
 -- url     : https://prove2.me/theorems/c56b7757-18e0-47f8-b7a9-d338d4f08377
 -- title:

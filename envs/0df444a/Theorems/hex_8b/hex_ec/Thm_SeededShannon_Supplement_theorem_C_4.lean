@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8b.hex_ec.Thm_SeededShannon_Supplement_theorem_C_4
 -- name    : SeededShannon.Supplement.theorem_C_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:48:27.256573+00:00
 -- url     : https://prove2.me/theorems/8beccdfe-4836-4af5-afa4-3683fd28a9f2
 -- title:

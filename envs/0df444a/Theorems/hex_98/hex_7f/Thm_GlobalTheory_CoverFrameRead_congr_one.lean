@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_7f.Thm_GlobalTheory_CoverFrameRead_congr_one
 -- name    : GlobalTheory.CoverFrameRead.congr_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:30:48.274423+00:00
 -- url     : https://prove2.me/theorems/987f7d8b-8b97-5d15-a8a4-c4853e73e73d

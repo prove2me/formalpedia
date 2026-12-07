@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d5.hex_15.Def_RandGraphStates_nullity
 -- name    : RandGraphStates_nullity
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:00:38.312579+00:00
 -- url     : https://prove2.me/theorems/d51595b3-8a47-4249-8bef-ea7f6c8d2ec6
 -- title:

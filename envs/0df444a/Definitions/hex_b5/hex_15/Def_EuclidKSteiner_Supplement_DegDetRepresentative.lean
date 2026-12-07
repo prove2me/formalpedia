@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b5.hex_15.Def_EuclidKSteiner_Supplement_DegDetRepresentative
 -- name    : EuclidKSteiner_Supplement_DegDetRepresentative
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:57:09.305944+00:00
 -- url     : https://prove2.me/theorems/b51595f6-d2af-49d4-9ab6-30ae7660addc
 -- title:

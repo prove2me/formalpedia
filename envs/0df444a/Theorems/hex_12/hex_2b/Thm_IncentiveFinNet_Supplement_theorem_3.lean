@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_12.hex_2b.Thm_IncentiveFinNet_Supplement_theorem_3
 -- name    : IncentiveFinNet.Supplement.theorem_3
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T02:32:37.516845+00:00
 -- url     : https://prove2.me/theorems/122bc9ea-49f1-4bf9-b987-2b8154adee38
 -- title:

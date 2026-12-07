@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cd.hex_de.Def_FulfillFlex_DC
 -- name    : FulfillFlex_DC
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T04:24:29.996197+00:00
 -- url     : https://prove2.me/theorems/cddec91d-7f7a-4ced-881f-f8ad00c7af9a
 -- title:

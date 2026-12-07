@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2e.hex_2d.Def_LindbladShallow_occupation
 -- name    : LindbladShallow_occupation
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T04:17:45.363956+00:00
 -- url     : https://prove2.me/theorems/2e2d2895-9c09-4abe-af7f-f18e8999ed1a
 -- title:

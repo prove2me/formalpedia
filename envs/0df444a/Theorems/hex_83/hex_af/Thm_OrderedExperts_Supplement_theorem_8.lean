@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_83.hex_af.Thm_OrderedExperts_Supplement_theorem_8
 -- name    : OrderedExperts.Supplement.theorem_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-18T07:17:06.852875+00:00
 -- url     : https://prove2.me/theorems/83afaaf0-eb32-4805-ad26-e68dd0fa4a6a
 -- title:

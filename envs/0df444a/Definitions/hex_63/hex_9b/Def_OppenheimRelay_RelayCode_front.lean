@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_63.hex_9b.Def_OppenheimRelay_RelayCode_front
 -- name    : OppenheimRelay_RelayCode_front
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:27:20.504984+00:00
 -- url     : https://prove2.me/theorems/639b1215-8583-4331-b383-6c3d0986227b
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_8d.Thm_GlobalTheory_GoodMetric_PureVirt_ptr_tensor_sub_wedge2
 -- name    : GlobalTheory.GoodMetric.PureVirt.ptr_tensor_sub_wedge2
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:38:09.23231+00:00
 -- url     : https://prove2.me/theorems/1c8ddf0e-42ab-566a-bbab-58be0c275b1b

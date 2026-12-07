@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c8.hex_fa.Thm_PelagicFF_fact_3_5
 -- name    : PelagicFF.fact_3_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:54:37.299096+00:00
 -- url     : https://prove2.me/theorems/c8fa6fea-c95e-47bb-972b-7baebd13f4a7
 -- title:

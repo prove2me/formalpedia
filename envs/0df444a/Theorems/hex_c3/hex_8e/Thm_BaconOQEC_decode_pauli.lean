@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c3.hex_8e.Thm_BaconOQEC_decode_pauli
 -- name    : BaconOQEC.decode_pauli
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:25:59.325833+00:00
 -- url     : https://prove2.me/theorems/c38e9f24-fb6e-4bde-8f2b-193fb779e31e
 -- title:

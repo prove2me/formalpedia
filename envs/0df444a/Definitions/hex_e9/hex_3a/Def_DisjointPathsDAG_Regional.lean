@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e9.hex_3a.Def_DisjointPathsDAG_Regional
 -- name    : DisjointPathsDAG_Regional
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:30:36.218381+00:00
 -- url     : https://prove2.me/theorems/e93a56ab-1a0e-4e15-a42c-348e7b35ffd4
 -- title:

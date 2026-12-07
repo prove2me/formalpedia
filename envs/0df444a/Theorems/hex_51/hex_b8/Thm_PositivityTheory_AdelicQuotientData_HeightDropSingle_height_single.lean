@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_b8.Thm_PositivityTheory_AdelicQuotientData_HeightDropSingle_height_single
 -- name    : PositivityTheory.AdelicQuotientData.HeightDropSingle.height_single
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:26:53.404187+00:00
 -- url     : https://prove2.me/theorems/51b86cb0-e183-5d77-8725-9f860e3feb55

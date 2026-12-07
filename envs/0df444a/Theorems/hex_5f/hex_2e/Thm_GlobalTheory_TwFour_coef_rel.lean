@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_2e.Thm_GlobalTheory_TwFour_coef_rel
 -- name    : GlobalTheory.TwFour.coef_rel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T22:55:35.272428+00:00
 -- url     : https://prove2.me/theorems/5f2ec13b-b017-5067-b4cb-acc9e4957f3d

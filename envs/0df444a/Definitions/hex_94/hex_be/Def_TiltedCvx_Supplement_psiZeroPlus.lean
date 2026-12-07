@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_94.hex_be.Def_TiltedCvx_Supplement_psiZeroPlus
 -- name    : TiltedCvx_Supplement_psiZeroPlus
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T13:21:20.253204+00:00
 -- url     : https://prove2.me/theorems/94be4b0f-c57a-4ccc-a06e-a28e1d7db0f8
 -- title:

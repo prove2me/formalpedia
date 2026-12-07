@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_12.Thm_GlobalTheory_SympFrames_symp_frames
 -- name    : GlobalTheory.SympFrames.symp_frames
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:09:35.838888+00:00
 -- url     : https://prove2.me/theorems/a0127334-6de7-5375-a43e-22c9d8b4680e

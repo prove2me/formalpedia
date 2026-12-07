@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_f7.Thm_GlobalTheory_ThK_Dbl_Vf2_gram_fr
 -- name    : GlobalTheory.ThK.Dbl.Vf2.gram_fr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T23:08:34.042928+00:00
 -- url     : https://prove2.me/theorems/1ff70f31-74b7-53a4-b8bd-e7292317a0dc

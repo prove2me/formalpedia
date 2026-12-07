@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ed.hex_4e.Def_CSPIdealMem_Polymorphism
 -- name    : CSPIdealMem_Polymorphism
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T08:27:57.067658+00:00
 -- url     : https://prove2.me/theorems/ed4e50c6-f664-4138-b945-0b6265f224fb
 -- title:

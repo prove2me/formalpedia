@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_25.hex_01.Thm_QSDMixing_GU_exists_covariant_povm
 -- name    : QSDMixing.GU.exists_covariant_povm
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:56:00.111827+00:00
 -- url     : https://prove2.me/theorems/2501024d-afa0-40e7-9e7b-21ea1ab9bdc3
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_72.hex_76.Def_GnpColoring_IsRBreakpoint
 -- name    : GnpColoring_IsRBreakpoint
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:32:36.317481+00:00
 -- url     : https://prove2.me/theorems/72760b4d-e966-4801-becf-9e4068ad040b
 -- title:

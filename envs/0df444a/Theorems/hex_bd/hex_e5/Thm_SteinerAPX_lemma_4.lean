@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_bd.hex_e5.Thm_SteinerAPX_lemma_4
 -- name    : SteinerAPX.lemma_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:34:05.538319+00:00
 -- url     : https://prove2.me/theorems/bde5c68a-f945-478f-91dc-a0e1f2d3a02e
 -- title:

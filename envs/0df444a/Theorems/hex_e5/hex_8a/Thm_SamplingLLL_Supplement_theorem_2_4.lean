@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e5.hex_8a.Thm_SamplingLLL_Supplement_theorem_2_4
 -- name    : SamplingLLL.Supplement.theorem_2_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-22T04:56:19.313794+00:00
 -- url     : https://prove2.me/theorems/e58a949d-a6fa-401d-a059-7f1b6bcc2539
 -- title:

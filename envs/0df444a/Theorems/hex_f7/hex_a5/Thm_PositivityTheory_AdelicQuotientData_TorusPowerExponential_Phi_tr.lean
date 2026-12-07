@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_a5.Thm_PositivityTheory_AdelicQuotientData_TorusPowerExponential_Phi_tr
 -- name    : PositivityTheory.AdelicQuotientData.TorusPowerExponential.Phi_tr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:29:42.101478+00:00
 -- url     : https://prove2.me/theorems/f7a5e43e-1d65-5482-8116-611e5876466b

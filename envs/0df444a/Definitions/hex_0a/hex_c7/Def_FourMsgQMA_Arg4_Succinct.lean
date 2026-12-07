@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0a.hex_c7.Def_FourMsgQMA_Arg4_Succinct
 -- name    : FourMsgQMA_Arg4_Succinct
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T08:37:26.876814+00:00
 -- url     : https://prove2.me/theorems/0ac7b569-1406-47f2-a53f-c918faca11ab
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_69.Thm_PositivityTheory_Rg_BcB_G3_FinCl2P_twConj_of_mk_eq
 -- name    : PositivityTheory.Rg.BcB.G3.FinCl2P.twConj_of_mk_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T21:16:27.669665+00:00
 -- url     : https://prove2.me/theorems/4e6931c7-3204-58f2-b859-1d1fcbb1238c

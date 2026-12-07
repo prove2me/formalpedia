@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_15.hex_1d.Thm_LinSysAmp_Supplement_theorem_5_8
 -- name    : LinSysAmp.Supplement.theorem_5_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:51:30.971776+00:00
 -- url     : https://prove2.me/theorems/151dd68d-7f12-4587-93d8-e80fc15537b5
 -- title:

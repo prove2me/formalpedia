@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e2.hex_57.Thm_NKtLB_Supplement_theorem_59
 -- name    : NKtLB.Supplement.theorem_59
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:43:04.811576+00:00
 -- url     : https://prove2.me/theorems/e2570d3f-a21b-4e9e-b24a-581bc2898385
 -- title:

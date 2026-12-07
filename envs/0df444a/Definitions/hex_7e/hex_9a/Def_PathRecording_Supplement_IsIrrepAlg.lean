@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7e.hex_9a.Def_PathRecording_Supplement_IsIrrepAlg
 -- name    : PathRecording_Supplement_IsIrrepAlg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:31:15.545897+00:00
 -- url     : https://prove2.me/theorems/7e9a0327-f463-4914-89d2-04f6f8172046
 -- title:

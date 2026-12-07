@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b7.hex_ee.Thm_SConvexGS_proof_thm7_superdiff_eq_argmax
 -- name    : SConvexGS.proof_thm7_superdiff_eq_argmax
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:27:55.277957+00:00
 -- url     : https://prove2.me/theorems/b7eeccac-e839-482d-aa37-73202107a149
 -- title:

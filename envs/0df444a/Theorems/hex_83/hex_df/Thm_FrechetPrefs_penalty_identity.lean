@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_83.hex_df.Thm_FrechetPrefs_penalty_identity
 -- name    : FrechetPrefs.penalty_identity
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:04:10.696983+00:00
 -- url     : https://prove2.me/theorems/83df44fc-479e-4e95-b3b3-1768d13204f6
 -- title:

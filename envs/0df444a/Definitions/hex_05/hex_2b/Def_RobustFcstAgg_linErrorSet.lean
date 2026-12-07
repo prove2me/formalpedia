@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_05.hex_2b.Def_RobustFcstAgg_linErrorSet
 -- name    : RobustFcstAgg_linErrorSet
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:57:23.340476+00:00
 -- url     : https://prove2.me/theorems/052bde30-2094-409d-bccc-3602d1fbebc5
 -- title:

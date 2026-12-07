@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a4.hex_08.Thm_AvgCaseTI_theorem_6_12
 -- name    : AvgCaseTI.theorem_6_12
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:44:42.399735+00:00
 -- url     : https://prove2.me/theorems/a4089c44-a3c6-45d4-8d87-af01452991a3
 -- title:

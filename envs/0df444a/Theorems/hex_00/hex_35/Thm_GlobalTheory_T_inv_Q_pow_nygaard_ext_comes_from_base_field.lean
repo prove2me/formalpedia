@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_35.Thm_GlobalTheory_T_inv_Q_pow_nygaard_ext_comes_from_base_field
 -- name    : GlobalTheory.T.inv_Q_pow_nygaard_ext_comes_from_base_field
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T15:18:24.013083+00:00
 -- url     : https://prove2.me/theorems/0035f76f-c24d-54e1-84e2-cc67ea9b979f

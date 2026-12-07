@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_44.hex_b3.Def_FowlerLSQC_Canonical_singleQubitExp
 -- name    : FowlerLSQC_Canonical_singleQubitExp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:34:53.215135+00:00
 -- url     : https://prove2.me/theorems/44b32a70-bafd-464b-9280-3418b30fb8af
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_36.hex_65.Def_LiftSAParity_SARefutation
 -- name    : LiftSAParity_SARefutation
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T13:07:40.943195+00:00
 -- url     : https://prove2.me/theorems/3665d578-f114-4620-b734-6f533a38a7ad
 -- title:

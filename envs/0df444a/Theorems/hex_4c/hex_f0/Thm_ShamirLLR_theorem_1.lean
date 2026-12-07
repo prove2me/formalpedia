@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4c.hex_f0.Thm_ShamirLLR_theorem_1
 -- name    : ShamirLLR.theorem_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T08:28:14.969126+00:00
 -- url     : https://prove2.me/theorems/4cf02af4-1529-4e5b-8fec-455e37ae3530
 -- title:

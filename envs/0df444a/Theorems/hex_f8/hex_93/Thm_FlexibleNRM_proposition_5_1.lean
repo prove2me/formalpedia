@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f8.hex_93.Thm_FlexibleNRM_proposition_5_1
 -- name    : FlexibleNRM.proposition_5_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:26:04.723235+00:00
 -- url     : https://prove2.me/theorems/f893c68d-4699-4a41-a7f4-5659407d4df7
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_06.hex_89.Def_MomentSearch_correctionNorm
 -- name    : MomentSearch_correctionNorm
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:09:55.125359+00:00
 -- url     : https://prove2.me/theorems/0689976c-4565-48d0-8fc4-2d6acff2e40a
 -- title:

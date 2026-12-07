@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2d.hex_60.Thm_GraphTensorCP_lemma_2_25
 -- name    : GraphTensorCP.lemma_2_25
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T17:05:52.837729+00:00
 -- url     : https://prove2.me/theorems/2d60b1ee-9cd5-4c0b-8c7f-a6b9828517e0
 -- title:

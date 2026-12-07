@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c7.hex_7f.Def_SigmoidWire_ComputesSep
 -- name    : SigmoidWire_ComputesSep
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:06:12.008961+00:00
 -- url     : https://prove2.me/theorems/c77fd9f6-2774-470f-8748-af82cac9b4e3
 -- title:

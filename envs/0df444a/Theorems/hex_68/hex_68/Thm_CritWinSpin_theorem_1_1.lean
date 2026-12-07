@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_68.hex_68.Thm_CritWinSpin_theorem_1_1
 -- name    : CritWinSpin.theorem_1_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:42:25.242188+00:00
 -- url     : https://prove2.me/theorems/686896a1-00f5-489a-b8ce-9a56b04eae1f
 -- title:

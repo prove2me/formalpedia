@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_40.hex_07.Def_FuchsThesis_Coding_expLength
 -- name    : FuchsThesis_Coding_expLength
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T15:20:55.574506+00:00
 -- url     : https://prove2.me/theorems/4007a133-bcc3-4f20-ba84-2f7e5d54ae5e
 -- title:

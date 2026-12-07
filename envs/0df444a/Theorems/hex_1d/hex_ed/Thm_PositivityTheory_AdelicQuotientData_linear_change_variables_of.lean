@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_ed.Thm_PositivityTheory_AdelicQuotientData_linear_change_variables_of
 -- name    : PositivityTheory.AdelicQuotientData.linear_change_variables_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:32:56.805514+00:00
 -- url     : https://prove2.me/theorems/1dedb5f1-89fb-537c-9b9a-f2aa66595195

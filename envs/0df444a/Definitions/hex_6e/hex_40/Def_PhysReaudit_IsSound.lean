@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6e.hex_40.Def_PhysReaudit_IsSound
 -- name    : PhysReaudit_IsSound
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-12T06:47:11.624784+00:00
 -- url     : https://prove2.me/theorems/6e4006fc-66e8-4208-877a-788ed502f7eb
 -- title:

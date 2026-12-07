@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9d.hex_a2.Def_TriFormQ_TriForm
 -- name    : TriFormQ_TriForm
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T21:44:06.179424+00:00
 -- url     : https://prove2.me/theorems/9da20f92-ba43-4319-88d6-39f5efe6459b
 -- title:

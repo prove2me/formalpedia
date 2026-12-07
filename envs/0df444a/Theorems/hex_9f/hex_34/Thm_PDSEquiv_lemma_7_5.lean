@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9f.hex_34.Thm_PDSEquiv_lemma_7_5
 -- name    : PDSEquiv.lemma_7_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:02:57.006197+00:00
 -- url     : https://prove2.me/theorems/9f34b43c-0efb-4a42-8cd9-89289fed90f7
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_13.hex_52.Thm_GSRandomOrder_lemma_B_3
 -- name    : GSRandomOrder.lemma_B_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T17:02:43.445983+00:00
 -- url     : https://prove2.me/theorems/135295ea-25de-4927-8990-390e2bc33cc8
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e7.hex_95.Def_OptHedgeGames_TwoPlayerRun
 -- name    : OptHedgeGames_TwoPlayerRun
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:40:26.342862+00:00
 -- url     : https://prove2.me/theorems/e795cf2b-ac17-495a-9659-4ce3543f3650
 -- title:

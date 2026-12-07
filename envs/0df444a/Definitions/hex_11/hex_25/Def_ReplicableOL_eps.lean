@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_11.hex_25.Def_ReplicableOL_eps
 -- name    : ReplicableOL_eps
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:46:26.552198+00:00
 -- url     : https://prove2.me/theorems/1125da9d-987c-46a4-a48e-9004cc6de315
 -- title:

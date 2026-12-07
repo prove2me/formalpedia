@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d2.hex_a4.Def_ShapleyNV_fullDual
 -- name    : ShapleyNV_fullDual
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:52:58.519171+00:00
 -- url     : https://prove2.me/theorems/d2a4815e-8f0b-4736-a6b9-d3e9b6e3e99e
 -- title:

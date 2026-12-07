@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_88.hex_2e.Def_IntADSat_lowSet
 -- name    : IntADSat_lowSet
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:51:35.113135+00:00
 -- url     : https://prove2.me/theorems/882ed73b-8b33-4781-835a-d8439f502227
 -- title:

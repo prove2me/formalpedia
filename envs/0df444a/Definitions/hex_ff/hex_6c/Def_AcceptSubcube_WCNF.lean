@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ff.hex_6c.Def_AcceptSubcube_WCNF
 -- name    : AcceptSubcube_WCNF
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T22:00:41.784465+00:00
 -- url     : https://prove2.me/theorems/ff6c6d45-d317-4597-926e-67f3693d03e6
 -- title:

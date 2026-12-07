@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a5.hex_99.Thm_ModLatSVP_eq_7
 -- name    : ModLatSVP.eq_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:12:52.15242+00:00
 -- url     : https://prove2.me/theorems/a59919e5-4f66-40ab-87a3-72e5b0d134eb
 -- title:

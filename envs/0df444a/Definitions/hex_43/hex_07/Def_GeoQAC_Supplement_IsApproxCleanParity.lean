@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_43.hex_07.Def_GeoQAC_Supplement_IsApproxCleanParity
 -- name    : GeoQAC_Supplement_IsApproxCleanParity
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:21:23.396232+00:00
 -- url     : https://prove2.me/theorems/43078202-3866-40c7-a284-b7b66555367b
 -- title:

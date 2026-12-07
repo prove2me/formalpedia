@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_10.hex_aa.Def_AccelNewtonDinkelbach_Supplement_SubpathMonotone
 -- name    : AccelNewtonDinkelbach_Supplement_SubpathMonotone
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T01:01:05.126256+00:00
 -- url     : https://prove2.me/theorems/10aa683b-452c-4e5f-b38c-f95cf1211e62
 -- title:

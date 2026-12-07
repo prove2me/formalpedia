@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_68.Thm_GlobalTheory_T_pullbackLattice_eq_iff_same_integralGL_coset
 -- name    : GlobalTheory.T.pullbackLattice_eq_iff_same_integralGL_coset
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:08:49.97449+00:00
 -- url     : https://prove2.me/theorems/49685fc0-caca-56b4-93f4-da08474d3e5d

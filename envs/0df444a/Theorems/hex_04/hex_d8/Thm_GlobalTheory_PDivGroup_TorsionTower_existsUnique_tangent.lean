@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_d8.Thm_GlobalTheory_PDivGroup_TorsionTower_existsUnique_tangent
 -- name    : GlobalTheory.PDivGroup.TorsionTower.existsUnique_tangent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T06:02:02.497968+00:00
 -- url     : https://prove2.me/theorems/04d85ec2-57bf-5316-b4c5-26fbdd931b75

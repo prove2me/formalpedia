@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3d.hex_ae.Def_MatchedUCLB_objTau
 -- name    : MatchedUCLB_objTau
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:32:36.337826+00:00
 -- url     : https://prove2.me/theorems/3daea2df-b38d-45bc-b1c1-b53bb29736aa
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d4.hex_b5.Def_FoundationsRL_LSVI_IsLSVIUCBRun
 -- name    : FoundationsRL_LSVI_IsLSVIUCBRun
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:23:58.697983+00:00
 -- url     : https://prove2.me/theorems/d4b5f893-e82e-47af-89c3-a7fade5c60ab
 -- title:

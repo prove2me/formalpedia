@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_c8.Thm_GlobalTheory_LeviModulus_HCoord_hmat_unitary
 -- name    : GlobalTheory.LeviModulus.HCoord.hmat_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:45:59.170514+00:00
 -- url     : https://prove2.me/theorems/83c81db5-58de-5f5d-81fc-5f0a4c5d62b3

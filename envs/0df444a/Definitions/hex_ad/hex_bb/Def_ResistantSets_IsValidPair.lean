@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ad.hex_bb.Def_ResistantSets_IsValidPair
 -- name    : ResistantSets_IsValidPair
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:26:09.941993+00:00
 -- url     : https://prove2.me/theorems/adbb6003-8aec-40f8-815c-e87f0dd935ac
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_66.hex_24.Def_PDSEquiv_Assertions
 -- name    : PDSEquiv_Assertions
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:02:51.066403+00:00
 -- url     : https://prove2.me/theorems/66243e25-c6c2-4a41-9677-d3cc007f9190
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4e.hex_a7.Def_KnownFidelity_Rank_instMeasurableSpaceMatrix
 -- name    : KnownFidelity_Rank_instMeasurableSpaceMatrix
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T21:45:47.915009+00:00
 -- url     : https://prove2.me/theorems/4ea7206c-aef0-4986-aaf9-4255639c7972
 -- title:

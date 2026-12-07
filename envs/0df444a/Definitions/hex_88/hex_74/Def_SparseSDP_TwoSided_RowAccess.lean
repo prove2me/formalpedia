@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_88.hex_74.Def_SparseSDP_TwoSided_RowAccess
 -- name    : SparseSDP_TwoSided_RowAccess
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:54:21.433848+00:00
 -- url     : https://prove2.me/theorems/887463e5-643e-47cc-a456-01f214744948
 -- title:

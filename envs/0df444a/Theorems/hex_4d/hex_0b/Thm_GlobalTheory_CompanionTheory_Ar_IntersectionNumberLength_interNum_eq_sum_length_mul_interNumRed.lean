@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_0b.Thm_GlobalTheory_CompanionTheory_Ar_IntersectionNumberLength_interNum_eq_sum_length_mul_interNumRed
 -- name    : GlobalTheory.CompanionTheory.Ar.IntersectionNumberLength.interNum_eq_sum_length_mul_interNumRed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T23:47:42.632217+00:00
 -- url     : https://prove2.me/theorems/4d0bd4a5-5303-5c7c-ac4c-3f9a6cd048db

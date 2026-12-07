@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_aa.hex_a8.Def_CEPolytopeHard_Supplement_QueryAlg
 -- name    : CEPolytopeHard_Supplement_QueryAlg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T21:12:19.981616+00:00
 -- url     : https://prove2.me/theorems/aaa8f2c5-ed1c-4ac5-9116-de3cdf0010ea
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b5.hex_e5.Def_NKtLB_Supplement_qpoly
 -- name    : NKtLB_Supplement_qpoly
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:26:00.871102+00:00
 -- url     : https://prove2.me/theorems/b5e502f7-4533-4dcf-94eb-dc7375913b1c
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_31.hex_68.Thm_ModFormPIR_corollary_12_4
 -- name    : ModFormPIR.corollary_12_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:04:16.742205+00:00
 -- url     : https://prove2.me/theorems/31689790-a437-4788-b061-b7cfc15720fa
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f9.hex_55.Def_MatrixLeeSidford_dualRegion
 -- name    : MatrixLeeSidford_dualRegion
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:31:02.887007+00:00
 -- url     : https://prove2.me/theorems/f955237d-97db-417a-8980-459afb4b73e8
 -- title:

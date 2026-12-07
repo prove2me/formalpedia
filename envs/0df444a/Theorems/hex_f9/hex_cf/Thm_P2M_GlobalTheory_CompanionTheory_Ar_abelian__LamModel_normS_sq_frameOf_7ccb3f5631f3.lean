@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_cf.Thm_P2M_GlobalTheory_CompanionTheory_Ar_abelian__LamModel_normS_sq_frameOf_7ccb3f5631f3
 -- name    : P2M_GlobalTheory_CompanionTheory_Ar_abelian__LamModel_normS_sq_frameOf_7ccb3f5631f3
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:36:25.094465+00:00
 -- url     : https://prove2.me/theorems/f9cf50f1-f026-5dc8-b0d2-608d36b30bf2

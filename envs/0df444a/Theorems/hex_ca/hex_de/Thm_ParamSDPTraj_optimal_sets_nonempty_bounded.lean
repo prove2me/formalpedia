@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ca.hex_de.Thm_ParamSDPTraj_optimal_sets_nonempty_bounded
 -- name    : ParamSDPTraj.optimal_sets_nonempty_bounded
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:16:35.3959+00:00
 -- url     : https://prove2.me/theorems/cadeeef8-6178-4b2b-aff4-5132d2ca00b5
 -- title:

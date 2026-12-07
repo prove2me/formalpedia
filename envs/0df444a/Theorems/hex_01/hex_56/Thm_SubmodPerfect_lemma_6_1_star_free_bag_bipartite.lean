@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_01.hex_56.Thm_SubmodPerfect_lemma_6_1_star_free_bag_bipartite
 -- name    : SubmodPerfect.lemma_6_1_star_free_bag_bipartite
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T07:52:10.49214+00:00
 -- url     : https://prove2.me/theorems/0156ad58-20c2-4202-9578-29639f397304
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_05.hex_59.Def_BindingEntChannels_IsBoundEntangled
 -- name    : BindingEntChannels_IsBoundEntangled
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:39:05.459918+00:00
 -- url     : https://prove2.me/theorems/0559438e-bbff-4cdf-a6c7-7b7985325f08
 -- title:

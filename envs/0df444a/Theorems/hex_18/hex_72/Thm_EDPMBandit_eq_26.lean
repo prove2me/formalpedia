@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_18.hex_72.Thm_EDPMBandit_eq_26
 -- name    : EDPMBandit.eq_26
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:02:58.403221+00:00
 -- url     : https://prove2.me/theorems/18724ac4-0fd6-407a-b4d7-d4ac32df513b
 -- title:

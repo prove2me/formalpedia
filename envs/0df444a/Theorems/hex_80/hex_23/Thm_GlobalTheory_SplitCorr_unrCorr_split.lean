@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_23.Thm_GlobalTheory_SplitCorr_unrCorr_split
 -- name    : GlobalTheory.SplitCorr.unrCorr_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T23:06:07.741923+00:00
 -- url     : https://prove2.me/theorems/80239a93-de56-502f-a78a-e8572649c191

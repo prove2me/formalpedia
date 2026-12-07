@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3d.hex_04.Def_LeGallBrownianMap_numChildren
 -- name    : LeGallBrownianMap_numChildren
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:36:11.284325+00:00
 -- url     : https://prove2.me/theorems/3d0468c2-5f77-4727-a603-74861818a97e
 -- title:

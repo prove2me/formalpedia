@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_fe.Thm_GlobalTheory_EvPoint_main
 -- name    : GlobalTheory.EvPoint.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T07:25:50.399655+00:00
 -- url     : https://prove2.me/theorems/cbfe9444-1e86-5b9b-897a-a03a6fffc01c

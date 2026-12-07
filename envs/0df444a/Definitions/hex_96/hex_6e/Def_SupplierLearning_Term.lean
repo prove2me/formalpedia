@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_96.hex_6e.Def_SupplierLearning_Term
 -- name    : SupplierLearning_Term
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:42:41.266402+00:00
 -- url     : https://prove2.me/theorems/966e7ccb-e69e-4a5c-a27d-39468b596e76
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5f.hex_04.Def_SparseDisc_IsLevelGood
 -- name    : SparseDisc_IsLevelGood
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:54:46.200198+00:00
 -- url     : https://prove2.me/theorems/5f04fb28-de9c-4ec9-be65-bad74af56c30
 -- title:

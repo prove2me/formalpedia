@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_0f.hex_af.Thm_ApproxNashSet_lemma_4_11
 -- name    : ApproxNashSet.lemma_4_11
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:19:15.184977+00:00
 -- url     : https://prove2.me/theorems/0faf6fcf-aa1e-4875-ada4-57af38533b8a
 -- title:

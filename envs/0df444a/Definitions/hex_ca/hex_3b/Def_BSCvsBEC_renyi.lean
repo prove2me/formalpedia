@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ca.hex_3b.Def_BSCvsBEC_renyi
 -- name    : BSCvsBEC_renyi
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T08:29:48.83323+00:00
 -- url     : https://prove2.me/theorems/ca3b3a82-ff45-481e-9175-f37096fc8af7
 -- title:

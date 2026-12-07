@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2f.hex_78.Thm_ImplicitParityWL_lemma_4_14
 -- name    : ImplicitParityWL.lemma_4_14
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:16:48.372657+00:00
 -- url     : https://prove2.me/theorems/2f7855e7-b7fb-4f26-97e4-126f88eb976d
 -- title:

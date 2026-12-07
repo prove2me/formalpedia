@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6d.hex_11.Def_NearOptOWF_obfPad
 -- name    : NearOptOWF_obfPad
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:13:53.300424+00:00
 -- url     : https://prove2.me/theorems/6d1106db-24de-43fb-b16f-a8f35938e958
 -- title:

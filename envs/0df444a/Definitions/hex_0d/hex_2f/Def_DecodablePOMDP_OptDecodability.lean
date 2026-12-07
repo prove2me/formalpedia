@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0d.hex_2f.Def_DecodablePOMDP_OptDecodability
 -- name    : DecodablePOMDP_OptDecodability
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:22:58.535288+00:00
 -- url     : https://prove2.me/theorems/0d2faf13-41c6-41c3-b021-15cee7115c6c
 -- title:

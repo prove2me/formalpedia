@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d6.hex_ea.Def_QPSpinParisi_d3Psi
 -- name    : QPSpinParisi_d3Psi
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:17:23.363907+00:00
 -- url     : https://prove2.me/theorems/d6ea7692-b2c4-4c1a-a584-ad604e697ac1
 -- title:

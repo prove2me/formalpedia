@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fa.hex_48.Def_SimpleMechMRF_Benchmark
 -- name    : SimpleMechMRF_Benchmark
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:13:25.656747+00:00
 -- url     : https://prove2.me/theorems/fa48df39-2b27-4e54-a080-2951f435f70c
 -- title:

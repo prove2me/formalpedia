@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fd.hex_a9.Def_BauerleRiederMDP_LQ_Supplement_TradeExec_V
 -- name    : BauerleRiederMDP_LQ_Supplement_TradeExec_V
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-26T23:40:55.300934+00:00
 -- url     : https://prove2.me/theorems/fda99284-c530-4a1c-b5c6-ec5192afcd34
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_41.hex_52.Thm_RandomOrderCRS_proposition_8
 -- name    : RandomOrderCRS.proposition_8
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:21:07.482401+00:00
 -- url     : https://prove2.me/theorems/41528000-9993-41f9-8b69-ce175f50ed7d
 -- title:

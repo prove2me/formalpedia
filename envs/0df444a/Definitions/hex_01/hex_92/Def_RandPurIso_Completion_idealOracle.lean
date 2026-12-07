@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_01.hex_92.Def_RandPurIso_Completion_idealOracle
 -- name    : RandPurIso_Completion_idealOracle
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:29:31.882415+00:00
 -- url     : https://prove2.me/theorems/0192c32f-031d-4a8d-b278-6e21f1bfe414
 -- title:

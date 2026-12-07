@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_af.hex_90.Thm_L22EigEst_corollary_4_16
 -- name    : L22EigEst.corollary_4_16
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T06:26:26.614922+00:00
 -- url     : https://prove2.me/theorems/af90d746-f55e-4221-a16c-16c4dafbcea3
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b2.hex_75.Thm_SmoothBerr_Supplement_theorem_2_2
 -- name    : SmoothBerr.Supplement.theorem_2_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:02:02.988546+00:00
 -- url     : https://prove2.me/theorems/b27535f9-712d-4f12-a91e-303469c7269c
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2a.hex_88.Thm_DynStrings_lemma_4_10_locality_across_strings
 -- name    : DynStrings.lemma_4_10_locality_across_strings
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:54:34.361197+00:00
 -- url     : https://prove2.me/theorems/2a8834ef-3781-45a0-9226-9faaf063a26c
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_50.hex_18.Thm_SampleRemoval_Supplement_theorem_5_4
 -- name    : SampleRemoval.Supplement.theorem_5_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T02:23:05.637025+00:00
 -- url     : https://prove2.me/theorems/5018164c-85aa-49b5-8ac3-1d4078b0b41c
 -- title:

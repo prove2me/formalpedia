@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_b2.Thm_GlobalTheory_CompHS_isUnit_det_vertMat
 -- name    : GlobalTheory.CompHS.isUnit_det_vertMat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:24:50.320919+00:00
 -- url     : https://prove2.me/theorems/69b2972d-a36f-5c74-aef4-eed2044c4f82

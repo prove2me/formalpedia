@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9d.hex_7a.Def_NCPComm_poissonSample
 -- name    : NCPComm_poissonSample
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:00:48.845899+00:00
 -- url     : https://prove2.me/theorems/9d7a8dd8-e56c-419d-aa4d-cfbcd0244bcd
 -- title:

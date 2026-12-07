@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_82.hex_e3.Thm_FlowLatRound_eq_13
 -- name    : FlowLatRound.eq_13
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:58:50.33953+00:00
 -- url     : https://prove2.me/theorems/82e3b5a2-0d01-429e-8d36-a40445315adb
 -- title:

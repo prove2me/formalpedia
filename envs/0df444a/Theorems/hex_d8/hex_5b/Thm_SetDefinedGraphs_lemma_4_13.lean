@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d8.hex_5b.Thm_SetDefinedGraphs_lemma_4_13
 -- name    : SetDefinedGraphs.lemma_4_13
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T22:27:43.83494+00:00
 -- url     : https://prove2.me/theorems/d85bd1a4-04bf-4e32-b2ba-64a5478ae5e1
 -- title:

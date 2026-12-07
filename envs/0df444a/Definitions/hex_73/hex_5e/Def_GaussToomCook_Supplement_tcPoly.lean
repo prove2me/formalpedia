@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_73.hex_5e.Def_GaussToomCook_Supplement_tcPoly
 -- name    : GaussToomCook_Supplement_tcPoly
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T23:54:29.183705+00:00
 -- url     : https://prove2.me/theorems/735e7fae-d755-4e5f-b9fc-330571e3ca5e
 -- title:

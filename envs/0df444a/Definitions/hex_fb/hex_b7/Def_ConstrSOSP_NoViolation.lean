@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fb.hex_b7.Def_ConstrSOSP_NoViolation
 -- name    : ConstrSOSP_NoViolation
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:57:50.86946+00:00
 -- url     : https://prove2.me/theorems/fbb74c27-eb44-4e60-8b42-7f2f9720acb6
 -- title:

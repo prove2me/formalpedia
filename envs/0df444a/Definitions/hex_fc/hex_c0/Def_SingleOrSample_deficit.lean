@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fc.hex_c0.Def_SingleOrSample_deficit
 -- name    : SingleOrSample_deficit
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:47:31.100131+00:00
 -- url     : https://prove2.me/theorems/fcc0cf71-0a2a-442e-869e-b5090cb13387
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_66.hex_59.Def_GroupIsoPoly_Supplement_IsStableDerived
 -- name    : GroupIsoPoly_Supplement_IsStableDerived
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T13:26:22.808894+00:00
 -- url     : https://prove2.me/theorems/6659748c-e298-40c2-8f07-e30f72682abf
 -- title:

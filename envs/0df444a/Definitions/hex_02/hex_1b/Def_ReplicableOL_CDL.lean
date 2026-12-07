@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_02.hex_1b.Def_ReplicableOL_CDL
 -- name    : ReplicableOL_CDL
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:45:26.875022+00:00
 -- url     : https://prove2.me/theorems/021b7929-aac6-478d-89b5-af5c01a56670
 -- title:

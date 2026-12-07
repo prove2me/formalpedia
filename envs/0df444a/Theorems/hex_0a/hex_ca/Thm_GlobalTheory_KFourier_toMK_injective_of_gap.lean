@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_ca.Thm_GlobalTheory_KFourier_toMK_injective_of_gap
 -- name    : GlobalTheory.KFourier.toMK_injective_of_gap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:41:22.78975+00:00
 -- url     : https://prove2.me/theorems/0aca888c-a393-5f26-b696-692699d6583b

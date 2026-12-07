@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_ae.Thm_PositivityTheory_Rg_BcB_SpectralAccumulation_Cz_BlockDerivatives_lsF_sub_LS
 -- name    : PositivityTheory.Rg.BcB.SpectralAccumulation.Cz.BlockDerivatives.lsF_sub_LS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:00:12.5598+00:00
 -- url     : https://prove2.me/theorems/a7ae7e72-db17-54d0-a51f-99a2c0e7d9e3

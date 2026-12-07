@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_4a.Thm_GlobalTheory_WtClass_ptOf_mul
 -- name    : GlobalTheory.WtClass.ptOf_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:22:35.187049+00:00
 -- url     : https://prove2.me/theorems/b54a4373-1cf9-5c82-9755-86227354691d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_15.Thm_GlobalTheory_ChainMetric_metEx
 -- name    : GlobalTheory.ChainMetric.metEx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T06:44:26.761748+00:00
 -- url     : https://prove2.me/theorems/4d154220-d7eb-5213-a11c-7284aad2d8bb

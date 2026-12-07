@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f3.hex_ab.Thm_SponsoredAssort_display_p28
 -- name    : SponsoredAssort.display_p28
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:54:58.057575+00:00
 -- url     : https://prove2.me/theorems/f3ab243d-8760-4687-a40a-f8161399b144
 -- title:

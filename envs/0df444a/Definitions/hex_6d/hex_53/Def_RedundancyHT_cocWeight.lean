@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6d.hex_53.Def_RedundancyHT_cocWeight
 -- name    : RedundancyHT_cocWeight
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:25:50.0248+00:00
 -- url     : https://prove2.me/theorems/6d53fc68-c7b9-4d3f-bf49-70d6a489c803
 -- title:

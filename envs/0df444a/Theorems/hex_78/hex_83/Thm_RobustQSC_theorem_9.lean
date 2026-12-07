@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_78.hex_83.Thm_RobustQSC_theorem_9
 -- name    : RobustQSC.theorem_9
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:52:45.354051+00:00
 -- url     : https://prove2.me/theorems/7883a7ad-7db6-404b-a48c-e053d3cc95dd
 -- title:

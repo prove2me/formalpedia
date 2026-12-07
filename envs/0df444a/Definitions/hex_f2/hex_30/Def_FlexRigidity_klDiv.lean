@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f2.hex_30.Def_FlexRigidity_klDiv
 -- name    : FlexRigidity_klDiv
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:14:54.142312+00:00
 -- url     : https://prove2.me/theorems/f2304e8e-311c-4f31-8c3f-9d6ae2f6c608
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9d.hex_14.Def_CardinalMatching_weightedWelfare
 -- name    : CardinalMatching_weightedWelfare
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:26:32.939998+00:00
 -- url     : https://prove2.me/theorems/9d14824b-9e85-4d49-8c88-c466b0134c94
 -- title:

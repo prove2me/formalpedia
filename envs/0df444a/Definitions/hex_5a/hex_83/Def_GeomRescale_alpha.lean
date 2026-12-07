@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5a.hex_83.Def_GeomRescale_alpha
 -- name    : GeomRescale_alpha
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:13:48.493726+00:00
 -- url     : https://prove2.me/theorems/5a83cd72-de62-43d5-8771-bdd81ab8b971
 -- title:

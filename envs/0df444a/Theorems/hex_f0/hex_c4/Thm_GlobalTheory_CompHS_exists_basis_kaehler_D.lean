@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_c4.Thm_GlobalTheory_CompHS_exists_basis_kaehler_D
 -- name    : GlobalTheory.CompHS.exists_basis_kaehler_D
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:25:21.006842+00:00
 -- url     : https://prove2.me/theorems/f0c4152a-cb33-5632-a4f4-5d564ecc055d

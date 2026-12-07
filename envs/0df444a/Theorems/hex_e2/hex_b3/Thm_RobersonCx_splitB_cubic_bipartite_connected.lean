@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e2.hex_b3.Thm_RobersonCx_splitB_cubic_bipartite_connected
 -- name    : RobersonCx.splitB_cubic_bipartite_connected
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:14:24.54581+00:00
 -- url     : https://prove2.me/theorems/e2b3ddb3-2711-4339-b476-9e026774581c
 -- title:

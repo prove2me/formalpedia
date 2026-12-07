@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_91.hex_22.Thm_OnlineBudgetAlloc_deterministic_bound
 -- name    : OnlineBudgetAlloc.deterministic_bound
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:33:41.885731+00:00
 -- url     : https://prove2.me/theorems/91227d8b-b7a3-443a-9c24-aa43f59d71a3
 -- title:

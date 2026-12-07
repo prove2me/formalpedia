@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_67.hex_35.Thm_ExitGamePrivate_proposition_4_6
 -- name    : ExitGamePrivate.proposition_4_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:25:29.932232+00:00
 -- url     : https://prove2.me/theorems/67351a77-c74b-4d85-9faf-e71574af88d1
 -- title:

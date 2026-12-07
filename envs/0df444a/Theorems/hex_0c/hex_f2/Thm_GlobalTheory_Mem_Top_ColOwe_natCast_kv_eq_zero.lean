@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_f2.Thm_GlobalTheory_Mem_Top_ColOwe_natCast_kv_eq_zero
 -- name    : GlobalTheory.Mem.Top.ColOwe.natCast_kv_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:47:45.191246+00:00
 -- url     : https://prove2.me/theorems/0cf28ae2-5e26-5136-91b0-55e8f4cb824a

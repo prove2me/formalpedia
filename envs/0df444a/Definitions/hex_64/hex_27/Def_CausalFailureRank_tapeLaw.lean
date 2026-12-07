@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_64.hex_27.Def_CausalFailureRank_tapeLaw
 -- name    : CausalFailureRank_tapeLaw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:12:18.777648+00:00
 -- url     : https://prove2.me/theorems/64271ffd-b0d7-492b-8cfa-e9d2f65226e9
 -- title:

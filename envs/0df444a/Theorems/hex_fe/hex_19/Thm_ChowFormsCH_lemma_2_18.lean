@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fe.hex_19.Thm_ChowFormsCH_lemma_2_18
 -- name    : ChowFormsCH.lemma_2_18
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:58:48.38335+00:00
 -- url     : https://prove2.me/theorems/fe198691-9f17-4157-89e8-fbb407bf6566
 -- title:

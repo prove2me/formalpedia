@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_88.hex_ac.Def_EulerianLE_Supplement_IsTwoEdgeConnected
 -- name    : EulerianLE_Supplement_IsTwoEdgeConnected
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:16:27.490064+00:00
 -- url     : https://prove2.me/theorems/88ac400d-2fd0-451a-a7d9-5ff897dc7e07
 -- title:

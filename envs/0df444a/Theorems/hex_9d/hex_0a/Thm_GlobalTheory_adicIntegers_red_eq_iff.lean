@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_0a.Thm_GlobalTheory_adicIntegers_red_eq_iff
 -- name    : GlobalTheory.adicIntegers_red_eq_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:24:27.075661+00:00
 -- url     : https://prove2.me/theorems/9d0a9d9d-c4c4-50b8-b1f3-edbb7de97a9f

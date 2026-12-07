@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ae.hex_74.Def_MaxMinFracSched_IsEDF
 -- name    : MaxMinFracSched_IsEDF
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:21:12.018644+00:00
 -- url     : https://prove2.me/theorems/ae740621-bb2c-4a57-8610-e88ecfc0c8aa
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_74.hex_ca.Def_KawasakiSOS_Threshold_tau
 -- name    : KawasakiSOS_Threshold_tau
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T21:05:22.210732+00:00
 -- url     : https://prove2.me/theorems/74cae92b-16ba-48d0-a33a-4f13b7c32dd5
 -- title:

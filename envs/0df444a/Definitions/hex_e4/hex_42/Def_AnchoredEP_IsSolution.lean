@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e4.hex_42.Def_AnchoredEP_IsSolution
 -- name    : AnchoredEP_IsSolution
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:34:57.321202+00:00
 -- url     : https://prove2.me/theorems/e442519c-5f1d-47e6-bb66-bea218124f59
 -- title:

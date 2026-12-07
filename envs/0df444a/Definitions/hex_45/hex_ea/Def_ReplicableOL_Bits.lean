@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_45.hex_ea.Def_ReplicableOL_Bits
 -- name    : ReplicableOL_Bits
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:45:16.896763+00:00
 -- url     : https://prove2.me/theorems/45eab4cf-ac29-4676-ac13-4c8cb2859af7
 -- title:

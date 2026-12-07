@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d6.hex_76.Thm_PopularMixed_lemma_4_3
 -- name    : PopularMixed.lemma_4_3
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:57:07.194292+00:00
 -- url     : https://prove2.me/theorems/d67681aa-6c73-4c36-8a7b-10afdaaf4f2d
 -- title:

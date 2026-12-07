@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_04.hex_2b.Def_ByzSigT_kSigT
 -- name    : ByzSigT_kSigT
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:56:21.97219+00:00
 -- url     : https://prove2.me/theorems/042bf818-0a66-440f-877e-b3fc636e3e35
 -- title:

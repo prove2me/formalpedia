@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_d7.Thm_GlobalTheory_InfTraceNondeg_realTrace_nondeg
 -- name    : GlobalTheory.InfTraceNondeg.realTrace_nondeg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:46:24.108783+00:00
 -- url     : https://prove2.me/theorems/b2d77dcd-de93-5dc2-b499-9306b176f67e

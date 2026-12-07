@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ba.hex_80.Def_TreeEdgeRankPC_Transducer
 -- name    : TreeEdgeRankPC_Transducer
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:33:29.738575+00:00
 -- url     : https://prove2.me/theorems/ba800708-c691-439b-b7cd-96754f06d14c
 -- title:

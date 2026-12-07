@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_0e.Thm_P2M_GlobalTheory_InertiaTate_iterate_map_mul__4af3320efb4b
 -- name    : P2M_GlobalTheory_InertiaTate_iterate_map_mul__4af3320efb4b
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:31:02.992509+00:00
 -- url     : https://prove2.me/theorems/0f0e041c-58e2-5fde-8041-613c358e547e

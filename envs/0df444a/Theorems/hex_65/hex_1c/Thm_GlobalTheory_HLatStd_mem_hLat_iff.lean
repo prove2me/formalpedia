@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_1c.Thm_GlobalTheory_HLatStd_mem_hLat_iff
 -- name    : GlobalTheory.HLatStd.mem_hLat_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T20:15:45.545827+00:00
 -- url     : https://prove2.me/theorems/651c9de3-f680-5790-8525-6293f275da97

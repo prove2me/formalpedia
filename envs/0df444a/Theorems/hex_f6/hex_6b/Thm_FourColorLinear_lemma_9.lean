@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f6.hex_6b.Thm_FourColorLinear_lemma_9
 -- name    : FourColorLinear.lemma_9
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:54:38.522967+00:00
 -- url     : https://prove2.me/theorems/f66b5e4b-d8b9-4eda-bfe9-675c28767ef6
 -- title:

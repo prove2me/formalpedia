@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d5.hex_1b.Def_ShendeQSD_Synthesis_rz
 -- name    : ShendeQSD_Synthesis_rz
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:17:30.712802+00:00
 -- url     : https://prove2.me/theorems/d51b2e37-56e2-4722-8f97-c87ce8aaaa3b
 -- title:

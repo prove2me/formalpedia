@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_dd.hex_e3.Def_CSPSubsample_valbal
 -- name    : CSPSubsample_valbal
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:22:14.00852+00:00
 -- url     : https://prove2.me/theorems/dde357ac-b583-4e7a-9c03-0e6a99146f19
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_98.hex_89.Def_MaxCompForest_edgeMat
 -- name    : MaxCompForest_edgeMat
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:33:22.446244+00:00
 -- url     : https://prove2.me/theorems/98892075-f07f-4f43-8e9c-f2ecdbb74106
 -- title:

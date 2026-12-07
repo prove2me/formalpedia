@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f5.hex_12.Def_BosonicLearn_PhiMap
 -- name    : BosonicLearn_PhiMap
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:26:22.938631+00:00
 -- url     : https://prove2.me/theorems/f512fd9d-1420-44fb-8301-120d25faca9d
 -- title:

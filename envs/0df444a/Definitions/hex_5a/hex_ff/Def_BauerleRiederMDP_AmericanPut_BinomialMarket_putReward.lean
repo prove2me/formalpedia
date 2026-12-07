@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5a.hex_ff.Def_BauerleRiederMDP_AmericanPut_BinomialMarket_putReward
 -- name    : BauerleRiederMDP_AmericanPut_BinomialMarket_putReward
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:32:14.890504+00:00
 -- url     : https://prove2.me/theorems/5aff6df4-a96a-49d2-9b74-bc3bac013bde
 -- title:

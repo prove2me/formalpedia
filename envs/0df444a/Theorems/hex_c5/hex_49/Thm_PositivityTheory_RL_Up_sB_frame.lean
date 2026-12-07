@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_49.Thm_PositivityTheory_RL_Up_sB_frame
 -- name    : PositivityTheory.RL.Up.sB_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:18:55.703065+00:00
 -- url     : https://prove2.me/theorems/c549abc8-19f0-5e8a-b867-a67427d3de81

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c4.hex_20.Thm_GuardedSSSP_lemma_B_1
 -- name    : GuardedSSSP.lemma_B_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:49:16.612357+00:00
 -- url     : https://prove2.me/theorems/c420ab44-3a04-4439-bc66-d0b283e9ad09
 -- title:

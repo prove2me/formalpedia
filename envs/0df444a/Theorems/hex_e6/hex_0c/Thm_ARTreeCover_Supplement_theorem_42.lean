@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e6.hex_0c.Thm_ARTreeCover_Supplement_theorem_42
 -- name    : ARTreeCover.Supplement.theorem_42
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:14:32.416214+00:00
 -- url     : https://prove2.me/theorems/e60c7e14-8cd9-437f-8c7c-d049aa2c7c87
 -- title:

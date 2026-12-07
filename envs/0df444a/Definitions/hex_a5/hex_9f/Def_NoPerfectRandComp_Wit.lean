@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a5.hex_9f.Def_NoPerfectRandComp_Wit
 -- name    : NoPerfectRandComp_Wit
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:42:22.551193+00:00
 -- url     : https://prove2.me/theorems/a59f7757-d0b5-4a27-95af-e174f9e0adc2
 -- title:

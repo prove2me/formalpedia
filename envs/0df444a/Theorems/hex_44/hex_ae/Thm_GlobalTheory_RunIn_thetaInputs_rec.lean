@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_ae.Thm_GlobalTheory_RunIn_thetaInputs_rec
 -- name    : GlobalTheory.RunIn.thetaInputs_rec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T19:05:55.024412+00:00
 -- url     : https://prove2.me/theorems/44aedf85-2cad-5b22-8dbe-45dac3be9986

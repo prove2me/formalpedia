@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_3f.Thm_GlobalTheory_StepVecLaw_om_vac_split
 -- name    : GlobalTheory.StepVecLaw.om_vac_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:03:41.088522+00:00
 -- url     : https://prove2.me/theorems/603f65af-2b48-5444-bb41-c3cc1339cd07

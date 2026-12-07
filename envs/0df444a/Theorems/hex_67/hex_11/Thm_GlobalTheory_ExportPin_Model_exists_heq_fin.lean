@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_11.Thm_GlobalTheory_ExportPin_Model_exists_heq_fin
 -- name    : GlobalTheory.ExportPin.Model.exists_heq_fin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:34:17.412908+00:00
 -- url     : https://prove2.me/theorems/671148fe-4b39-58fd-bedd-6001ba08901f

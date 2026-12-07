@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_78.hex_c7.Def_WildeQIT_QErasure_QCode_IsGood
 -- name    : WildeQIT_QErasure_QCode_IsGood
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T18:37:59.740358+00:00
 -- url     : https://prove2.me/theorems/78c77e8d-f2fe-4171-bd1d-86b333a670af
 -- title:

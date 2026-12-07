@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_61.hex_84.Def_ParityCubes_blockPower
 -- name    : ParityCubes_blockPower
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T10:15:12.345504+00:00
 -- url     : https://prove2.me/theorems/61844ddd-aaa6-47f4-9663-114d40da60ce
 -- title:

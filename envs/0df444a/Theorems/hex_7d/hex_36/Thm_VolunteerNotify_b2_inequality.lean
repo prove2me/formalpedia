@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7d.hex_36.Thm_VolunteerNotify_b2_inequality
 -- name    : VolunteerNotify.b2_inequality
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:38:50.886262+00:00
 -- url     : https://prove2.me/theorems/7d366747-a015-4f6c-b0ca-dc1ff7adaac2
 -- title:

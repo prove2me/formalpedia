@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_41.hex_0e.Def_BaconThesis_Stability_evolvedState
 -- name    : BaconThesis_Stability_evolvedState
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:58:23.011209+00:00
 -- url     : https://prove2.me/theorems/410e5f14-b067-40ff-89a2-372dcb58ca56
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_37.hex_fa.Thm_OptLocalHamSim_eq_34
 -- name    : OptLocalHamSim.eq_34
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:33:51.346993+00:00
 -- url     : https://prove2.me/theorems/37fae3de-5e0f-49d1-97df-7f7d64583b76
 -- title:

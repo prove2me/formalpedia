@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3c.hex_b4.Def_PacingComplexity_WinLoseWSNE
 -- name    : PacingComplexity_WinLoseWSNE
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:27:20.530264+00:00
 -- url     : https://prove2.me/theorems/3cb4a6a2-1fcb-49df-9a0e-c58e10984fb1
 -- title:

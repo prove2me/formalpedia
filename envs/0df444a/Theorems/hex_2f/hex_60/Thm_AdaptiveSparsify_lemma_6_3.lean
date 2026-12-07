@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2f.hex_60.Thm_AdaptiveSparsify_lemma_6_3
 -- name    : AdaptiveSparsify.lemma_6_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:47:36.587067+00:00
 -- url     : https://prove2.me/theorems/2f603ff2-dcdd-4032-b635-8b1ec539df0d
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5e.hex_68.Thm_FWIterates_lemma_3_3
 -- name    : FWIterates.lemma_3_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:25:25.989368+00:00
 -- url     : https://prove2.me/theorems/5e683fe4-0a6c-4bf7-ad99-913552215e5b
 -- title:

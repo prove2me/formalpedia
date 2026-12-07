@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_44.hex_59.Thm_DecDynMatch_lemma_7
 -- name    : DecDynMatch.lemma_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T10:00:52.08968+00:00
 -- url     : https://prove2.me/theorems/44591cb4-c01f-4281-a722-a9d09af29a46
 -- title:

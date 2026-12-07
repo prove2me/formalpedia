@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_a0.Thm_GlobalTheory_SBBlocks_isClosed_support_of_isLocallyConstant
 -- name    : GlobalTheory.SBBlocks.isClosed_support_of_isLocallyConstant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:57:48.342788+00:00
 -- url     : https://prove2.me/theorems/a7a038a6-19ec-5ebd-b191-9b997ca33215

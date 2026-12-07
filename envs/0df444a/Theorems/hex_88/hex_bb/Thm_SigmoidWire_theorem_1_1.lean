@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_88.hex_bb.Thm_SigmoidWire_theorem_1_1
 -- name    : SigmoidWire.theorem_1_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:07:57.497189+00:00
 -- url     : https://prove2.me/theorems/88bbe96f-9520-4351-ad4b-6545bc99712c
 -- title:

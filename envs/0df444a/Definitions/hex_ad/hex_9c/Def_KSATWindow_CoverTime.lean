@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ad.hex_9c.Def_KSATWindow_CoverTime
 -- name    : KSATWindow_CoverTime
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:31:03.857739+00:00
 -- url     : https://prove2.me/theorems/ad9cf7ea-056c-4af2-a8b9-d24293943b43
 -- title:

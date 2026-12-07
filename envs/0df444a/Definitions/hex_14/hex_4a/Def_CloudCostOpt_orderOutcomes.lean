@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_14.hex_4a.Def_CloudCostOpt_orderOutcomes
 -- name    : CloudCostOpt_orderOutcomes
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T12:01:16.521831+00:00
 -- url     : https://prove2.me/theorems/144a564e-0855-45e3-a359-9a5da0ed11dd
 -- title:

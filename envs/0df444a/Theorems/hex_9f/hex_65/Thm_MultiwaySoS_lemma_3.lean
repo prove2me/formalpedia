@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9f.hex_65.Thm_MultiwaySoS_lemma_3
 -- name    : MultiwaySoS.lemma_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:17:33.790685+00:00
 -- url     : https://prove2.me/theorems/9f65dcc4-55b1-4d7a-90f4-b0639d70ab8a
 -- title:

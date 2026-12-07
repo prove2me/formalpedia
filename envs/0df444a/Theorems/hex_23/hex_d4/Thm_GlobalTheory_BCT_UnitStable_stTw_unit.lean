@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_d4.Thm_GlobalTheory_BCT_UnitStable_stTw_unit
 -- name    : GlobalTheory.BCT.UnitStable.stTw_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:21:11.796657+00:00
 -- url     : https://prove2.me/theorems/23d4f401-a0a3-54f6-b123-d082b62f3c76

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f4.hex_9e.Thm_RandPurIso_Completion_Supplement_theorem_6_9
 -- name    : RandPurIso.Completion.Supplement.theorem_6_9
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:54:22.802299+00:00
 -- url     : https://prove2.me/theorems/f49eca04-4b1f-45f8-9d02-5cfd748d0db7
 -- title:

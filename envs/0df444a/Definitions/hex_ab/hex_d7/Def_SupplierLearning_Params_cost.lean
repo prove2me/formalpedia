@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ab.hex_d7.Def_SupplierLearning_Params_cost
 -- name    : SupplierLearning_Params_cost
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:43:43.145272+00:00
 -- url     : https://prove2.me/theorems/abd7aea3-959c-4d86-80eb-5e50874b109d
 -- title:

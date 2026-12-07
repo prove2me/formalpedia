@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a9.hex_33.Thm_MatroidOptGame_theorem_1
 -- name    : MatroidOptGame.theorem_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T13:01:21.849168+00:00
 -- url     : https://prove2.me/theorems/a933a044-3f11-49df-9d1b-4c9d9f4fad36
 -- title:

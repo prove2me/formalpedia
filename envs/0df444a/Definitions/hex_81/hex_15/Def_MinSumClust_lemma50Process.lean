@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_81.hex_15.Def_MinSumClust_lemma50Process
 -- name    : MinSumClust_lemma50Process
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:46:40.564432+00:00
 -- url     : https://prove2.me/theorems/811567d6-046f-475d-a7a8-dc2e22a3d207
 -- title:

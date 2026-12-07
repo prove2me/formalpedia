@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_0d.hex_df.Thm_RISRO_step_4_contraction_chain
 -- name    : RISRO.step_4_contraction_chain
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T10:34:56.106786+00:00
 -- url     : https://prove2.me/theorems/0ddf3581-2fc1-4f77-9749-a4b986397af9
 -- title:

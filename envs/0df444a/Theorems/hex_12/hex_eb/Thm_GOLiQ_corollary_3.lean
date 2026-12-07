@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_12.hex_eb.Thm_GOLiQ_corollary_3
 -- name    : GOLiQ.corollary_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:54:02.107201+00:00
 -- url     : https://prove2.me/theorems/12ebf710-e96c-43bf-927a-2a4d2cd63c9a
 -- title:

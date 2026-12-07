@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_46.hex_88.Def_GraphTensorCP_Supplement_completeSplitGraph
 -- name    : GraphTensorCP_Supplement_completeSplitGraph
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T04:23:03.568785+00:00
 -- url     : https://prove2.me/theorems/46889dcb-4413-4f81-a90c-3012b45ccc17
 -- title:

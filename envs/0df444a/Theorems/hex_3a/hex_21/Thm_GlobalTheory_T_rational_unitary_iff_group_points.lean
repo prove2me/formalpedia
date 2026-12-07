@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_21.Thm_GlobalTheory_T_rational_unitary_iff_group_points
 -- name    : GlobalTheory.T.rational_unitary_iff_group_points
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T06:38:54.885293+00:00
 -- url     : https://prove2.me/theorems/3a21e354-edb9-5c03-8135-bda170b0bf33

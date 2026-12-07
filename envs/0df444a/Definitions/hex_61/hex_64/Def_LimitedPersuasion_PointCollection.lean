@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_61.hex_64.Def_LimitedPersuasion_PointCollection
 -- name    : LimitedPersuasion_PointCollection
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:24:43.086206+00:00
 -- url     : https://prove2.me/theorems/61648e9b-d327-4a00-874b-c917707ccad8
 -- title:

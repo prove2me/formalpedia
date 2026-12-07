@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_06.hex_b9.Thm_ConvBoundsQA_lemma_EC_2
 -- name    : ConvBoundsQA.lemma_EC_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:27:58.556999+00:00
 -- url     : https://prove2.me/theorems/06b93af5-5d8f-4c66-85bb-54dd06f8e019
 -- title:

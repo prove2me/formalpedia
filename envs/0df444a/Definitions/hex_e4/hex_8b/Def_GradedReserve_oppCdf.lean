@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e4.hex_8b.Def_GradedReserve_oppCdf
 -- name    : GradedReserve_oppCdf
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:29:37.659926+00:00
 -- url     : https://prove2.me/theorems/e48baa0c-2c80-486a-87a4-29f5c6832a93
 -- title:

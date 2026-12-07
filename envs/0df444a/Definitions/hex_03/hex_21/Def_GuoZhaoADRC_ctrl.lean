@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_03.hex_21.Def_GuoZhaoADRC_ctrl
 -- name    : GuoZhaoADRC_ctrl
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:38:48.665115+00:00
 -- url     : https://prove2.me/theorems/03214706-cded-4cdb-a12c-262635b1a5f6
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ec.hex_88.Def_WildeQIT_EADamping_leftApply
 -- name    : WildeQIT_EADamping_leftApply
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T18:36:51.304931+00:00
 -- url     : https://prove2.me/theorems/ec883273-bf9c-402e-a169-6cfd9049f90c
 -- title:

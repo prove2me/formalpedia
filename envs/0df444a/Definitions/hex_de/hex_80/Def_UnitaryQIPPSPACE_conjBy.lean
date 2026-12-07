@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_de.hex_80.Def_UnitaryQIPPSPACE_conjBy
 -- name    : UnitaryQIPPSPACE_conjBy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:26:58.084869+00:00
 -- url     : https://prove2.me/theorems/de80cfd1-de5b-469f-af91-c570b51cd82d
 -- title:

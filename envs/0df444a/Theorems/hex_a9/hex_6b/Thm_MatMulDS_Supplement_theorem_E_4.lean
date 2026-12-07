@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a9.hex_6b.Thm_MatMulDS_Supplement_theorem_E_4
 -- name    : MatMulDS.Supplement.theorem_E_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T20:24:27.77638+00:00
 -- url     : https://prove2.me/theorems/a96b11e7-0de4-4f3a-bed1-519f53d00160
 -- title:

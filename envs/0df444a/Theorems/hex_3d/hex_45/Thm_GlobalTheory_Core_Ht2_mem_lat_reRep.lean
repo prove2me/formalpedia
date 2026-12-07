@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_45.Thm_GlobalTheory_Core_Ht2_mem_lat_reRep
 -- name    : GlobalTheory.Core.Ht2.mem_lat_reRep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:28:35.197531+00:00
 -- url     : https://prove2.me/theorems/3d45df56-89b8-535a-adb6-d8ed8b9d4f17

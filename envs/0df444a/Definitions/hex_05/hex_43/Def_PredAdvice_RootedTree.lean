@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_05.hex_43.Def_PredAdvice_RootedTree
 -- name    : PredAdvice_RootedTree
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:33:55.180194+00:00
 -- url     : https://prove2.me/theorems/0543e9eb-f9ed-4b9f-8831-1377d0d56aac
 -- title:

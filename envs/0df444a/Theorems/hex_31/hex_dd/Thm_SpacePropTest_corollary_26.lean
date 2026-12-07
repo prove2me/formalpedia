@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_31.hex_dd.Thm_SpacePropTest_corollary_26
 -- name    : SpacePropTest.corollary_26
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:56:38.166619+00:00
 -- url     : https://prove2.me/theorems/31dd702b-9667-4330-bc28-6b2fadc6ffdd
 -- title:

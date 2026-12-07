@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_bf.Thm_GlobalTheory_SwapHeis_heis_sliceT
 -- name    : GlobalTheory.SwapHeis.heis_sliceT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:20:08.418195+00:00
 -- url     : https://prove2.me/theorems/16bf766a-cf35-5a8d-9bae-5f33bd27d062

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_ab.Thm_GlobalTheory_Chain_RealLine_locW_of_semiW
 -- name    : GlobalTheory.Chain.RealLine.locW_of_semiW
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T21:07:48.143957+00:00
 -- url     : https://prove2.me/theorems/56ab3b47-57db-5d18-9b0e-2603a5df2c59

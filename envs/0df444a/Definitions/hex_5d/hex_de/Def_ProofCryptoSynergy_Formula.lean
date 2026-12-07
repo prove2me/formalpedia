@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5d.hex_de.Def_ProofCryptoSynergy_Formula
 -- name    : ProofCryptoSynergy_Formula
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:03:37.632398+00:00
 -- url     : https://prove2.me/theorems/5dde8f43-af67-4744-92e1-30abd3945304
 -- title:

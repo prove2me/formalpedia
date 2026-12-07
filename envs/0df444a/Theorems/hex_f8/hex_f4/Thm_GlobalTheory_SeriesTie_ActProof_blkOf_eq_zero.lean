@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_f4.Thm_GlobalTheory_SeriesTie_ActProof_blkOf_eq_zero
 -- name    : GlobalTheory.SeriesTie.ActProof.blkOf_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:56:50.079984+00:00
 -- url     : https://prove2.me/theorems/f8f4cfa3-337d-599e-9c20-09073923d224

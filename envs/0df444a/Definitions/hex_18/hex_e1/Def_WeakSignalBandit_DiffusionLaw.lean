@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_18.hex_e1.Def_WeakSignalBandit_DiffusionLaw
 -- name    : WeakSignalBandit_DiffusionLaw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:28:25.411316+00:00
 -- url     : https://prove2.me/theorems/18e1d2a5-c24b-4844-9933-d5b0b1c44d57
 -- title:

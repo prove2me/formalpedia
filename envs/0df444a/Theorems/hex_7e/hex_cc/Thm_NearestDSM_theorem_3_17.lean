@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7e.hex_cc.Thm_NearestDSM_theorem_3_17
 -- name    : NearestDSM.theorem_3_17
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:21:15.388318+00:00
 -- url     : https://prove2.me/theorems/7ecc6a93-621e-4142-8e9a-1ed678f8b523
 -- title:

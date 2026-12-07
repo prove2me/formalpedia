@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_09.hex_0d.Thm_Z2PostSamp_theorem_1_1
 -- name    : Z2PostSamp.theorem_1_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T13:07:58.626974+00:00
 -- url     : https://prove2.me/theorems/090d6199-0052-4e75-81fa-1b458aa701f4
 -- title:

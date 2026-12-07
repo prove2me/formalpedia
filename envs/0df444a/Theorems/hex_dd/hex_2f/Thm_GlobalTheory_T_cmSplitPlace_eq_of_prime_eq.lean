@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_2f.Thm_GlobalTheory_T_cmSplitPlace_eq_of_prime_eq
 -- name    : GlobalTheory.T.cmSplitPlace_eq_of_prime_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T19:20:22.171583+00:00
 -- url     : https://prove2.me/theorems/dd2fcf4d-effb-57af-b63b-65d974e4df3b

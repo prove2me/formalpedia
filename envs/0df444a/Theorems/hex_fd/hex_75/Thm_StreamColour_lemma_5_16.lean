@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fd.hex_75.Thm_StreamColour_lemma_5_16
 -- name    : StreamColour.lemma_5_16
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:52:56.586848+00:00
 -- url     : https://prove2.me/theorems/fd752ab9-9248-46ee-a342-07be3bc6ad4e
 -- title:

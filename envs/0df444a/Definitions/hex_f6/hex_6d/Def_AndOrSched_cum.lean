@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f6.hex_6d.Def_AndOrSched_cum
 -- name    : AndOrSched_cum
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:26:09.923405+00:00
 -- url     : https://prove2.me/theorems/f66ddab8-e553-4ac6-bbd2-ff782f5cbf83
 -- title:

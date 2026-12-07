@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_a9.Thm_GlobalTheory_CompanionTheory_HermFixed_dvd_map_comp_sub
 -- name    : GlobalTheory.CompanionTheory.HermFixed.dvd_map_comp_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:24:44.058518+00:00
 -- url     : https://prove2.me/theorems/15a989f1-b2b3-5468-b862-9aa09b84ccf2

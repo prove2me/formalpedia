@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c1.hex_50.Thm_DRSubmodHull_corollary_4_20_extreme_points_CZ
 -- name    : DRSubmodHull.corollary_4_20_extreme_points_CZ
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:26:23.897983+00:00
 -- url     : https://prove2.me/theorems/c1505db2-43e0-43a1-82fc-292867d1503c
 -- title:

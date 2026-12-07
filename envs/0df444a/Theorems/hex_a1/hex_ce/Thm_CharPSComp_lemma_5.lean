@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a1.hex_ce.Thm_CharPSComp_lemma_5
 -- name    : CharPSComp.lemma_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T13:10:04.831866+00:00
 -- url     : https://prove2.me/theorems/a1ceb9cc-da46-45d6-ac26-d920b603dfe1
 -- title:

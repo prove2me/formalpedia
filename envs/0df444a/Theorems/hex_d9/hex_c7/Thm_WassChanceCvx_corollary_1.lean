@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d9.hex_c7.Thm_WassChanceCvx_corollary_1
 -- name    : WassChanceCvx.corollary_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T08:27:18.677489+00:00
 -- url     : https://prove2.me/theorems/d9c715a0-8a03-4c72-bfce-10f1f5a65f0a
 -- title:

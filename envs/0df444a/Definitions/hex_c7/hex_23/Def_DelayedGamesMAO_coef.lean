@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c7.hex_23.Def_DelayedGamesMAO_coef
 -- name    : DelayedGamesMAO_coef
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:30:03.253398+00:00
 -- url     : https://prove2.me/theorems/c7238d50-ae9c-4134-9b96-7c9b8d031d9c
 -- title:

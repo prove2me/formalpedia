@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_53.hex_6d.Def_DesignTest_Supplement_PState
 -- name    : DesignTest_Supplement_PState
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:02:43.028515+00:00
 -- url     : https://prove2.me/theorems/536dc53a-b645-4443-a953-93a2616e3f74
 -- title:

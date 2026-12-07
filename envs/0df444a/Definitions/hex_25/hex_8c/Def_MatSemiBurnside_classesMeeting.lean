@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_25.hex_8c.Def_MatSemiBurnside_classesMeeting
 -- name    : MatSemiBurnside_classesMeeting
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:39:09.874299+00:00
 -- url     : https://prove2.me/theorems/258c1a01-2d68-4e21-8063-3947dc7f2248
 -- title:

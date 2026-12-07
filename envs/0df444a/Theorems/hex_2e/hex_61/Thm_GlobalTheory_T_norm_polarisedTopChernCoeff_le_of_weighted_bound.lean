@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_61.Thm_GlobalTheory_T_norm_polarisedTopChernCoeff_le_of_weighted_bound
 -- name    : GlobalTheory.T.norm_polarisedTopChernCoeff_le_of_weighted_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:08:26.317359+00:00
 -- url     : https://prove2.me/theorems/2e61e01d-0fd5-52e5-b04b-599d6a15b224

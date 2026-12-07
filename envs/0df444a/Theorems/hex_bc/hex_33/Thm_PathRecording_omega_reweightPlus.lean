@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_bc.hex_33.Thm_PathRecording_omega_reweightPlus
 -- name    : PathRecording.omega_reweightPlus
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T08:07:44.94164+00:00
 -- url     : https://prove2.me/theorems/bc33cab5-90c3-4732-8454-7c0b2aff0e77
 -- title:

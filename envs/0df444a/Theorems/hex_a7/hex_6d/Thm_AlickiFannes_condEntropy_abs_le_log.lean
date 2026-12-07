@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a7.hex_6d.Thm_AlickiFannes_condEntropy_abs_le_log
 -- name    : AlickiFannes.condEntropy_abs_le_log
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T15:22:10.635081+00:00
 -- url     : https://prove2.me/theorems/a76d0a6b-351d-43e2-ab5c-b39884b53dfb
 -- title:

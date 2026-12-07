@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_21.hex_13.Def_CodedSorting_Records
 -- name    : CodedSorting_Records
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T23:06:24.174635+00:00
 -- url     : https://prove2.me/theorems/21134acf-2ad6-4e13-9daa-38ebd4a690e2
 -- title:

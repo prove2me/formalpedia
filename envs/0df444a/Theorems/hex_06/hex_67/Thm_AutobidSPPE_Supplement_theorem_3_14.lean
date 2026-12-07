@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_06.hex_67.Thm_AutobidSPPE_Supplement_theorem_3_14
 -- name    : AutobidSPPE.Supplement.theorem_3_14
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:03:16.251208+00:00
 -- url     : https://prove2.me/theorems/06674fc3-4e0d-425f-ac3a-b23bba3860e4
 -- title:

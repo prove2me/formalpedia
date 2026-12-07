@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6c.hex_c4.Thm_PairwiseRealize_sec_A_3_support_step
 -- name    : PairwiseRealize.sec_A_3_support_step
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:55:45.034213+00:00
 -- url     : https://prove2.me/theorems/6cc42584-d101-429c-b20f-38930a316ee6
 -- title:

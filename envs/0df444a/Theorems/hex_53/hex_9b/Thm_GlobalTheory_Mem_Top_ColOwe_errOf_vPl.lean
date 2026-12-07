@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_9b.Thm_GlobalTheory_Mem_Top_ColOwe_errOf_vPl
 -- name    : GlobalTheory.Mem.Top.ColOwe.errOf_vPl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:47:04.473557+00:00
 -- url     : https://prove2.me/theorems/539b2212-dab3-54e5-8d83-7d343b23308b

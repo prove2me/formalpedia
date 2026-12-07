@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_96.hex_8f.Def_EulerSparsify_nnz
 -- name    : EulerSparsify_nnz
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:31:22.900574+00:00
 -- url     : https://prove2.me/theorems/968f7aaf-3bdd-4fb1-8574-90330ea799ce
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c4.hex_68.Thm_BindingEntChannels_isSeparable_of_obtainable
 -- name    : BindingEntChannels.isSeparable_of_obtainable
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:41:04.928249+00:00
 -- url     : https://prove2.me/theorems/c468f2be-8f1b-4a0e-aeb2-06fc94df4478
 -- title:

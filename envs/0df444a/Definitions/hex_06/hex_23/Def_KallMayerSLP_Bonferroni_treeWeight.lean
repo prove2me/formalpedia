@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_06.hex_23.Def_KallMayerSLP_Bonferroni_treeWeight
 -- name    : KallMayerSLP_Bonferroni_treeWeight
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:13:04.700997+00:00
 -- url     : https://prove2.me/theorems/06234c98-d4c8-400b-9809-643c3eaa8247
 -- title:

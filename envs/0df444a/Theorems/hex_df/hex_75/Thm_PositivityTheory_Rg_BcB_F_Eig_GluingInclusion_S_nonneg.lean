@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_75.Thm_PositivityTheory_Rg_BcB_F_Eig_GluingInclusion_S_nonneg
 -- name    : PositivityTheory.Rg.BcB.F.Eig.GluingInclusion.S_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:32:22.868769+00:00
 -- url     : https://prove2.me/theorems/df754385-f80c-5dee-9a2c-2662e373c694

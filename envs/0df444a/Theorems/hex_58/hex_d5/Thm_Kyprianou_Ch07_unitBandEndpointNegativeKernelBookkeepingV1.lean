@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_d5.Thm_Kyprianou_Ch07_unitBandEndpointNegativeKernelBookkeepingV1
 -- name    : Kyprianou.Ch07.unitBandEndpointNegativeKernelBookkeepingV1
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-04T17:56:31.639956+00:00
 -- url     : https://prove2.me/theorems/58d5fc25-e843-5020-a17b-dbf921620820

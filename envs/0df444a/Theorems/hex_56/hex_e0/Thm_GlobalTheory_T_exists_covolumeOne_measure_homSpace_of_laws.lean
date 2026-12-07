@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_e0.Thm_GlobalTheory_T_exists_covolumeOne_measure_homSpace_of_laws
 -- name    : GlobalTheory.T.exists_covolumeOne_measure_homSpace_of_laws
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:03:40.629712+00:00
 -- url     : https://prove2.me/theorems/56e02c37-4039-5d29-96a5-1f2cedb3726f

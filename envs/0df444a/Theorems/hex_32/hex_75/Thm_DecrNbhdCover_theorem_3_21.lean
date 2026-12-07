@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_32.hex_75.Thm_DecrNbhdCover_theorem_3_21
 -- name    : DecrNbhdCover.theorem_3_21
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:05:41.705142+00:00
 -- url     : https://prove2.me/theorems/32752a02-cd33-4236-9a45-bd183e014be8
 -- title:

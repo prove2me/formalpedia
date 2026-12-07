@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1b.hex_36.Def_AutoregLTF_block
 -- name    : AutoregLTF_block
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:53:21.176938+00:00
 -- url     : https://prove2.me/theorems/1b3680fb-c028-4c49-a645-da64d728c294
 -- title:

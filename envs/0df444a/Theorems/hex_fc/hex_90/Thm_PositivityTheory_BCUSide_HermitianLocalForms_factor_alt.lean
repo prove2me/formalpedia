@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_90.Thm_PositivityTheory_BCUSide_HermitianLocalForms_factor_alt
 -- name    : PositivityTheory.BCUSide.HermitianLocalForms.factor_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T05:46:10.640638+00:00
 -- url     : https://prove2.me/theorems/fc908c85-38a8-504a-aaab-81cfb18ccb86

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e4.hex_1b.Def_HierADA_Params
 -- name    : HierADA_Params
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:57:18.15979+00:00
 -- url     : https://prove2.me/theorems/e41bdcb2-5d6c-49a7-a56d-185b4b95033f
 -- title:

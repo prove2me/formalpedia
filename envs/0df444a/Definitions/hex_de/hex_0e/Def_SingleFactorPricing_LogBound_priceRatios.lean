@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_de.hex_0e.Def_SingleFactorPricing_LogBound_priceRatios
 -- name    : SingleFactorPricing_LogBound_priceRatios
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:14:58.710592+00:00
 -- url     : https://prove2.me/theorems/de0e17f8-fe58-41b9-ab0c-4e253c0658a3
 -- title:

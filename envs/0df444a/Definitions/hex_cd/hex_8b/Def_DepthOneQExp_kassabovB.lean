@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cd.hex_8b.Def_DepthOneQExp_kassabovB
 -- name    : DepthOneQExp_kassabovB
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T02:44:01.361165+00:00
 -- url     : https://prove2.me/theorems/cd8b5e67-e327-40ef-91f8-4586bafd3cfe
 -- title:

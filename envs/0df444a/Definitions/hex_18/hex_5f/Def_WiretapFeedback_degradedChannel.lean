@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_18.hex_5f.Def_WiretapFeedback_degradedChannel
 -- name    : WiretapFeedback_degradedChannel
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:23:53.820858+00:00
 -- url     : https://prove2.me/theorems/185f268a-a937-4f8b-acc3-f902c6990aa9
 -- title:

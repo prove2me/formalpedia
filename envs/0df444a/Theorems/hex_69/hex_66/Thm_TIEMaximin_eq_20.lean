@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_69.hex_66.Thm_TIEMaximin_eq_20
 -- name    : TIEMaximin.eq_20
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:44:20.997874+00:00
 -- url     : https://prove2.me/theorems/69661495-f870-42de-9381-97ae78b74253
 -- title:

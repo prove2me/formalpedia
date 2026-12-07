@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4e.hex_4e.Def_PrivLittlestone_challengeIndicator
 -- name    : PrivLittlestone_challengeIndicator
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:29:09.927836+00:00
 -- url     : https://prove2.me/theorems/4e4edfa3-e014-4ffd-9a5e-b5fd5e70ef68
 -- title:

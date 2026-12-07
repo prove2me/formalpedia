@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e1.hex_98.Def_QAdvFew_PoQOracle_Supplement_DSample
 -- name    : QAdvFew_PoQOracle_Supplement_DSample
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:16:20.31728+00:00
 -- url     : https://prove2.me/theorems/e198db04-3880-41c6-a9f3-d71963266dbb
 -- title:

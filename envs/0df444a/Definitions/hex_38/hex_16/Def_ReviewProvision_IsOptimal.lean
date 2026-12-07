@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_38.hex_16.Def_ReviewProvision_IsOptimal
 -- name    : ReviewProvision_IsOptimal
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:56:37.693997+00:00
 -- url     : https://prove2.me/theorems/3816ece4-3edb-4f50-9338-2a14ab93786a
 -- title:

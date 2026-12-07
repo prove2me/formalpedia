@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_56.hex_44.Thm_RevisitXor_inner_form_corr
 -- name    : RevisitXor.inner_form_corr
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T17:05:18.325445+00:00
 -- url     : https://prove2.me/theorems/5644224b-9899-4dcd-96fc-cc6df27fc13b
 -- title:

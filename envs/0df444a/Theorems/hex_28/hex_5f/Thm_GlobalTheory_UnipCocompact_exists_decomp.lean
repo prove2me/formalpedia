@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_5f.Thm_GlobalTheory_UnipCocompact_exists_decomp
 -- name    : GlobalTheory.UnipCocompact.exists_decomp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:46:26.002482+00:00
 -- url     : https://prove2.me/theorems/285f793a-cc83-5574-8484-abe37f593503

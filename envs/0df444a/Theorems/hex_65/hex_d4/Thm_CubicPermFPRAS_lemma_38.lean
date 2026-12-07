@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_65.hex_d4.Thm_CubicPermFPRAS_lemma_38
 -- name    : CubicPermFPRAS.lemma_38
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:57:59.535191+00:00
 -- url     : https://prove2.me/theorems/65d49b20-d298-4cf0-b54f-2c977fdc042b
 -- title:

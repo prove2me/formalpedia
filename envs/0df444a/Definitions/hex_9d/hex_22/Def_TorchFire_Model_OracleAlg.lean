@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9d.hex_22.Def_TorchFire_Model_OracleAlg
 -- name    : TorchFire_Model_OracleAlg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T08:33:50.680474+00:00
 -- url     : https://prove2.me/theorems/9d22ca45-8bc7-4790-9953-dd22796ea9c4
 -- title:

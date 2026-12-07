@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_83.Thm_GlobalTheory_PointRepAboveL_compat_above
 -- name    : GlobalTheory.PointRepAboveL.compat_above
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T19:05:08.096779+00:00
 -- url     : https://prove2.me/theorems/a2835fb1-9387-54e4-aba0-ef661ecd4f33

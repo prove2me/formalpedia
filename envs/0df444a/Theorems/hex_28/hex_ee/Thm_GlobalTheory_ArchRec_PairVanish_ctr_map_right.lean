@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_ee.Thm_GlobalTheory_ArchRec_PairVanish_ctr_map_right
 -- name    : GlobalTheory.ArchRec.PairVanish.ctr_map_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:22:10.304405+00:00
 -- url     : https://prove2.me/theorems/28ee1f49-8c65-518c-9b00-8068c5a29755

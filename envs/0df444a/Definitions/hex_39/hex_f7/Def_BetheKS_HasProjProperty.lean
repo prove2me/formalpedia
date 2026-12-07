@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_39.hex_f7.Def_BetheKS_HasProjProperty
 -- name    : BetheKS_HasProjProperty
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:36:09.06579+00:00
 -- url     : https://prove2.me/theorems/39f7ef52-c08f-4f8e-b4b0-4d4ff4dc897c
 -- title:

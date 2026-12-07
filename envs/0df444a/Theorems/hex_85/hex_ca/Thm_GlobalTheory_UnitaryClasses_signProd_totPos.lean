@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_ca.Thm_GlobalTheory_UnitaryClasses_signProd_totPos
 -- name    : GlobalTheory.UnitaryClasses.signProd_totPos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:21:11.260857+00:00
 -- url     : https://prove2.me/theorems/85ca8e5c-b26e-51c5-863f-f70e56affc4b

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_26.hex_b9.Thm_BorelRobustMDP_proposition_3_5
 -- name    : BorelRobustMDP.proposition_3_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:16:48.826355+00:00
 -- url     : https://prove2.me/theorems/26b9f480-26b4-4fc4-9f17-f9ceedad7f18
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2a.hex_dd.Def_KSPolySign_deltaC
 -- name    : KSPolySign_deltaC
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T22:31:34.853169+00:00
 -- url     : https://prove2.me/theorems/2add4ba4-a08a-41b3-b83e-2354c6f4ac85
 -- title:

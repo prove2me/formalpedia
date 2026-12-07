@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b2.hex_4d.Def_ApproxGKR_mvNorm1
 -- name    : ApproxGKR_mvNorm1
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:27:00.766278+00:00
 -- url     : https://prove2.me/theorems/b24d7c86-1d86-4b60-bf35-db7715809ea6
 -- title:

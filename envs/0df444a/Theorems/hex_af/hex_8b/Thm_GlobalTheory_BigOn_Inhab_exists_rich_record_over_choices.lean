@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_8b.Thm_GlobalTheory_BigOn_Inhab_exists_rich_record_over_choices
 -- name    : GlobalTheory.BigOn.Inhab.exists_rich_record_over_choices
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T23:30:10.18505+00:00
 -- url     : https://prove2.me/theorems/af8b67d7-ad81-5d4c-913d-681833bdbe34

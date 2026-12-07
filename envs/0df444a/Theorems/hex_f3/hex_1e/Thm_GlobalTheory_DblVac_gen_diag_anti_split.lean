@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_1e.Thm_GlobalTheory_DblVac_gen_diag_anti_split
 -- name    : GlobalTheory.DblVac.gen_diag_anti_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:37:20.539843+00:00
 -- url     : https://prove2.me/theorems/f31e0753-d4c9-5801-a613-26b2664a695d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_f1.Thm_GlobalTheory_XTermFinParts_infOne_mul_pairA
 -- name    : GlobalTheory.XTermFinParts.infOne_mul_pairA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:48:25.488374+00:00
 -- url     : https://prove2.me/theorems/92f1187c-934a-5cea-8481-8b1f09953e83

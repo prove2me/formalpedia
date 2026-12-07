@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d1.hex_f2.Thm_QuadBogolyubov_proposition_4_4
 -- name    : QuadBogolyubov.proposition_4_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:07:15.693204+00:00
 -- url     : https://prove2.me/theorems/d1f2ea25-8f00-4748-ad63-4d982b7e1e97
 -- title:

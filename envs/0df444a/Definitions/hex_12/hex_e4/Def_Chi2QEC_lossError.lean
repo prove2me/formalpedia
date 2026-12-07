@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_12.hex_e4.Def_Chi2QEC_lossError
 -- name    : Chi2QEC_lossError
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:44:26.393698+00:00
 -- url     : https://prove2.me/theorems/12e43761-b309-47d4-bf1c-f73768919c7c
 -- title:

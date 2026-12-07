@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bd.hex_2c.Def_RegimeDRCVaR_feas12
 -- name    : RegimeDRCVaR_feas12
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:23:34.243597+00:00
 -- url     : https://prove2.me/theorems/bd2c7042-e7fa-4809-9742-43e925326955
 -- title:

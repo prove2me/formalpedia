@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_5a.Thm_GlobalTheory_T_mem_twisted_centralizer_block_iff
 -- name    : GlobalTheory.T.mem_twisted_centralizer_block_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:09:27.457627+00:00
 -- url     : https://prove2.me/theorems/ff5a9443-b776-5487-96a9-ca666091d647

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_9b.Thm_PositivityTheory_SA_constOfGood
 -- name    : PositivityTheory.SA.constOfGood
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-03T21:41:55.634434+00:00
 -- url     : https://prove2.me/theorems/729b10f5-bb70-5312-ac7b-48777cbdd088

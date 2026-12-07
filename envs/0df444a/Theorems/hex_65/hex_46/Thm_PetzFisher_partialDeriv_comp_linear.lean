@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_65.hex_46.Thm_PetzFisher_partialDeriv_comp_linear
 -- name    : PetzFisher.partialDeriv_comp_linear
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:28:18.616985+00:00
 -- url     : https://prove2.me/theorems/6546e8b5-1787-4f65-9cfa-9efa283c1ed9
 -- title:

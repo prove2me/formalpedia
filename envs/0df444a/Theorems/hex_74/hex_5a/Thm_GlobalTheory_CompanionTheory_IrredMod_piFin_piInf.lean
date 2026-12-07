@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_5a.Thm_GlobalTheory_CompanionTheory_IrredMod_piFin_piInf
 -- name    : GlobalTheory.CompanionTheory.IrredMod.piFin_piInf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:24:36.223629+00:00
 -- url     : https://prove2.me/theorems/745a0409-736a-54e3-b806-c2d035787480

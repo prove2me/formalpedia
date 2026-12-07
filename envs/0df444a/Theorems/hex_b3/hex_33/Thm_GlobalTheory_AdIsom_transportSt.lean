@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_33.Thm_GlobalTheory_AdIsom_transportSt
 -- name    : GlobalTheory.AdIsom.transportSt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T20:14:46.774479+00:00
 -- url     : https://prove2.me/theorems/b333da3f-c634-510f-b7a1-286c9f9d148c

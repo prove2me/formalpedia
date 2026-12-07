@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7d.hex_26.Def_TreeEdgeRankPC_EdgeRanking
 -- name    : TreeEdgeRankPC_EdgeRanking
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:33:27.742562+00:00
 -- url     : https://prove2.me/theorems/7d263063-3a6f-4e72-ba44-c533b449f0fe
 -- title:

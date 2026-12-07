@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_95.hex_c4.Thm_DivQuotient_coherent_of_portfolioConvex
 -- name    : DivQuotient.coherent_of_portfolioConvex
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T07:54:24.092824+00:00
 -- url     : https://prove2.me/theorems/95c4f638-5ca0-4707-8236-a4fce9ed0515
 -- title:

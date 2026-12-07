@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bb.hex_9f.Def_DerandLDT_newtonApprox
 -- name    : DerandLDT_newtonApprox
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T23:04:46.070911+00:00
 -- url     : https://prove2.me/theorems/bb9ff8f5-a30a-4d19-8da2-c0fdd382494e
 -- title:

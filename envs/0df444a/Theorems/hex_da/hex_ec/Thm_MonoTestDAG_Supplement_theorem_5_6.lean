@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_da.hex_ec.Thm_MonoTestDAG_Supplement_theorem_5_6
 -- name    : MonoTestDAG.Supplement.theorem_5_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T02:50:40.775045+00:00
 -- url     : https://prove2.me/theorems/daeccf57-90ef-47a7-b50d-b8465b21a1c3
 -- title:

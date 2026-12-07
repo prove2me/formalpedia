@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fd.hex_d0.Def_OnlineCAP_IsNode
 -- name    : OnlineCAP_IsNode
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:23:42.46808+00:00
 -- url     : https://prove2.me/theorems/fdd0a1fb-b17d-495d-a3d8-14622f16cbfe
 -- title:

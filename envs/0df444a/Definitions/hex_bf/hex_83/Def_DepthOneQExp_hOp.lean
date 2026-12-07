@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bf.hex_83.Def_DepthOneQExp_hOp
 -- name    : DepthOneQExp_hOp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T02:47:32.187192+00:00
 -- url     : https://prove2.me/theorems/bf83d91b-56ab-4a69-87dc-3086260c4bbc
 -- title:

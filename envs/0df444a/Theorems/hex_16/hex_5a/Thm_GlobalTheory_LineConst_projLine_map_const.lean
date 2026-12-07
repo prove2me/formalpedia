@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_5a.Thm_GlobalTheory_LineConst_projLine_map_const
 -- name    : GlobalTheory.LineConst.projLine_map_const
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:43:37.476486+00:00
 -- url     : https://prove2.me/theorems/165afed4-e143-531d-bd5c-09400d9af5f1

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_62.hex_86.Def_AvgPHETH_resp
 -- name    : AvgPHETH_resp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:29:37.238998+00:00
 -- url     : https://prove2.me/theorems/6286fc5c-4342-4ea5-b92f-8af9ecd91c0f
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_79.hex_5e.Def_StableVotingDistortion_Supplement_lambdaK
 -- name    : StableVotingDistortion_Supplement_lambdaK
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:54:37.317208+00:00
 -- url     : https://prove2.me/theorems/795ee1f1-439b-45fd-b592-6f72f1d4655b
 -- title:

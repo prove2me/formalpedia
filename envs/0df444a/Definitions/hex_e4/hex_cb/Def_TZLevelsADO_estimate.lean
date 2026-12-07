@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e4.hex_cb.Def_TZLevelsADO_estimate
 -- name    : TZLevelsADO_estimate
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:50:27.955888+00:00
 -- url     : https://prove2.me/theorems/e4cbd77a-089d-4db3-b61a-5a6e6aeb57bf
 -- title:

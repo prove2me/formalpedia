@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_23.hex_36.Def_KashUpgrade_typeInterior
 -- name    : KashUpgrade_typeInterior
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:19:05.669679+00:00
 -- url     : https://prove2.me/theorems/2336f1fe-87db-414a-a9c4-512dc6238bbd
 -- title:

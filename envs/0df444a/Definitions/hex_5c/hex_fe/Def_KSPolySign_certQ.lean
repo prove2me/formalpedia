@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5c.hex_fe.Def_KSPolySign_certQ
 -- name    : KSPolySign_certQ
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T22:37:18.4319+00:00
 -- url     : https://prove2.me/theorems/5cfee805-58ee-45c2-a2b7-2bb2a7821e22
 -- title:

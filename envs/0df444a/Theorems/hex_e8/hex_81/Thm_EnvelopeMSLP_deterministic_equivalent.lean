@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e8.hex_81.Thm_EnvelopeMSLP_deterministic_equivalent
 -- name    : EnvelopeMSLP.deterministic_equivalent
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:29:19.792199+00:00
 -- url     : https://prove2.me/theorems/e881b711-d82d-46f6-b05d-c1a8c9c43c1c
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fd.hex_96.Def_ExactAmpDich_Library
 -- name    : ExactAmpDich_Library
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:28:41.335509+00:00
 -- url     : https://prove2.me/theorems/fd967f11-5619-46e9-acbd-65519753fcde
 -- title:

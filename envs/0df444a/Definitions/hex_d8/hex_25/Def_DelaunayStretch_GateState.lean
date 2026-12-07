@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d8.hex_25.Def_DelaunayStretch_GateState
 -- name    : DelaunayStretch_GateState
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T02:49:30.999661+00:00
 -- url     : https://prove2.me/theorems/d8251af6-d2eb-4616-87e9-43008c992707
 -- title:

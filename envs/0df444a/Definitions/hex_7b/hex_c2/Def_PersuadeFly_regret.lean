@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7b.hex_c2.Def_PersuadeFly_regret
 -- name    : PersuadeFly_regret
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:30:54.971959+00:00
 -- url     : https://prove2.me/theorems/7bc2be4e-1492-46e4-9ac0-b87201b2b898
 -- title:

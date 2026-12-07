@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_d9.Thm_GlobalTheory_T_theta_kernel_continuous_functional
 -- name    : GlobalTheory.T.theta_kernel_continuous_functional
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:13:09.609799+00:00
 -- url     : https://prove2.me/theorems/4fd9e24e-751d-561e-bf94-7fc1a4cb1c77

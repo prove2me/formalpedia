@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_92.hex_11.Def_AvoidPlast_HaltsWithin
 -- name    : AvoidPlast_HaltsWithin
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:43:35.375954+00:00
 -- url     : https://prove2.me/theorems/92112673-df76-4a98-9088-fbe161c5756e
 -- title:

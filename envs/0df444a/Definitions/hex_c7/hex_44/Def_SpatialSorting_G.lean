@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c7.hex_44.Def_SpatialSorting_G
 -- name    : SpatialSorting_G
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:43:37.387268+00:00
 -- url     : https://prove2.me/theorems/c7447bd0-65c5-4d49-a065-bc180c2b2441
 -- title:

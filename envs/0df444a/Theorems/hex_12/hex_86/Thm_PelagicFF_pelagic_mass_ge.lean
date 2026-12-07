@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_12.hex_86.Thm_PelagicFF_pelagic_mass_ge
 -- name    : PelagicFF.pelagic_mass_ge
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:55:51.132631+00:00
 -- url     : https://prove2.me/theorems/128633f3-4373-4a46-b18a-0957af6b334f
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3b.hex_69.Thm_HDXConc_upper_tail
 -- name    : HDXConc.upper_tail
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:00:17.874085+00:00
 -- url     : https://prove2.me/theorems/3b69e113-a310-47d0-864f-9c2351fa7afd
 -- title:

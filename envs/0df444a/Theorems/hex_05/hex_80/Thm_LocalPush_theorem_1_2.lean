@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_05.hex_80.Thm_LocalPush_theorem_1_2
 -- name    : LocalPush.theorem_1_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T23:06:22.460528+00:00
 -- url     : https://prove2.me/theorems/05800a44-16d1-4dbf-879a-18488a167e04
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_21.hex_fb.Def_MarkovSA_IsSmoothingData
 -- name    : MarkovSA_IsSmoothingData
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:51:05.236778+00:00
 -- url     : https://prove2.me/theorems/21fbeffa-2815-419b-8f10-27f14307bf0d
 -- title:

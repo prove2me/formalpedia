@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fc.hex_34.Thm_RobersonCx_corollary_18
 -- name    : RobersonCx.corollary_18
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:14:03.366003+00:00
 -- url     : https://prove2.me/theorems/fc3483b8-8eb6-4697-b16d-bbc93154f89f
 -- title:

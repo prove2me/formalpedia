@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9c.hex_30.Thm_AutobidSPPE_lemma_2_8
 -- name    : AutobidSPPE.lemma_2_8
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:57:04.919463+00:00
 -- url     : https://prove2.me/theorems/9c30f003-2786-406c-9c62-2acb83f5d502
 -- title:

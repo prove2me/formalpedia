@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_31.hex_7c.Def_RelDecoding_Supplement_coordDist
 -- name    : RelDecoding_Supplement_coordDist
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T14:11:35.891121+00:00
 -- url     : https://prove2.me/theorems/317c33c3-1313-4677-9203-2cb0f0b1d1e0
 -- title:

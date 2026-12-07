@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_ed.Thm_GlobalTheory_T_generic_fibre_closed_subvariety
 -- name    : GlobalTheory.T.generic_fibre_closed_subvariety
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:08:06.983323+00:00
 -- url     : https://prove2.me/theorems/fced0776-e98f-5759-8812-23d5da0c33e0

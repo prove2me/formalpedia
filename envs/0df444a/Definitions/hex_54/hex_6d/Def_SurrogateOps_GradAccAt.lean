@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_54.hex_6d.Def_SurrogateOps_GradAccAt
 -- name    : SurrogateOps_GradAccAt
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:49:57.571895+00:00
 -- url     : https://prove2.me/theorems/546ddbe1-ab47-46c8-a152-86cd1d2b18fa
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_06.hex_92.Thm_TwoStageMatch_Supplement_theorem_3
 -- name    : TwoStageMatch.Supplement.theorem_3
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-26T22:12:55.389921+00:00
 -- url     : https://prove2.me/theorems/06928aee-b58e-468c-ae41-e6d0702f8276
 -- title:

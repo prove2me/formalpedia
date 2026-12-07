@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9b.hex_d0.Thm_BilateralProfit_claim_4_9
 -- name    : BilateralProfit.claim_4_9
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:21:06.194614+00:00
 -- url     : https://prove2.me/theorems/9bd07a81-3ae2-45b5-b2d9-fd70ad7cc25f
 -- title:

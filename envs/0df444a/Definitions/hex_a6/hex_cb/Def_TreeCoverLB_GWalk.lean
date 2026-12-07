@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a6.hex_cb.Def_TreeCoverLB_GWalk
 -- name    : TreeCoverLB_GWalk
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:24:07.066122+00:00
 -- url     : https://prove2.me/theorems/a6cb76ab-c604-4df6-805c-ce898dd4935f
 -- title:

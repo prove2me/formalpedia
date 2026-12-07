@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e9.hex_89.Def_SpectrumLB_haarProj
 -- name    : SpectrumLB_haarProj
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:37:41.353261+00:00
 -- url     : https://prove2.me/theorems/e989cded-a065-4976-b264-46deb74fa85c
 -- title:

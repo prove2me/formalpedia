@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3b.hex_a7.Def_OWFLocalDesc_intervalSucc
 -- name    : OWFLocalDesc_intervalSucc
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:48:24.358193+00:00
 -- url     : https://prove2.me/theorems/3ba77d20-474b-45f3-956e-aed5e66b9deb
 -- title:

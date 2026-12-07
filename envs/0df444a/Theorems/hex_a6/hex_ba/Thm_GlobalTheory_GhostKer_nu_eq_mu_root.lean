@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_ba.Thm_GlobalTheory_GhostKer_nu_eq_mu_root
 -- name    : GlobalTheory.GhostKer.nu_eq_mu_root
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:35:15.511415+00:00
 -- url     : https://prove2.me/theorems/a6ba3a0e-caad-536f-9e64-de2302091db1

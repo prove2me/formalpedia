@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_14.hex_8c.Thm_CoverModular_dual_feasible_alphaBar_betaBar
 -- name    : CoverModular.dual_feasible_alphaBar_betaBar
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:15:47.90302+00:00
 -- url     : https://prove2.me/theorems/148c47a5-0ccd-4eaf-9823-9d3bf25e8452
 -- title:

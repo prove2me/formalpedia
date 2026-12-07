@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_8a.Thm_GlobalTheory_RealCharF_theta_sigR
 -- name    : GlobalTheory.RealCharF.theta_sigR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:14:37.739617+00:00
 -- url     : https://prove2.me/theorems/9d8ad90e-5d39-50d1-b0b7-4507817a01f5

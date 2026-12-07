@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_39.hex_7b.Def_MeanBudgetXC_Supplement_graphCode
 -- name    : MeanBudgetXC_Supplement_graphCode
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:11:09.913049+00:00
 -- url     : https://prove2.me/theorems/397b90ce-5c33-4d90-b911-01c97958a558
 -- title:

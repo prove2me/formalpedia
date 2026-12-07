@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_47.hex_26.Thm_WeightedCoordGames_mu_range
 -- name    : WeightedCoordGames.mu_range
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:27:16.229712+00:00
 -- url     : https://prove2.me/theorems/47262bb6-6f42-439c-95fd-1504839bb813
 -- title:

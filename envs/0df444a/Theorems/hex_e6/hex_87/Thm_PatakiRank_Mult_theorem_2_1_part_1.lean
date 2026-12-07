@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_87.Thm_PatakiRank_Mult_theorem_2_1_part_1
 -- name    : PatakiRank.Mult.theorem_2_1_part_1
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-07T11:26:21.20499+00:00
 -- url     : https://prove2.me/theorems/e687e9b4-dfda-4b55-8c7a-9fe35727671a

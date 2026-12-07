@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_22.Thm_GlobalTheory_T_exists_uniformiser_eisenstein_not_in_X_pow
 -- name    : GlobalTheory.T.exists_uniformiser_eisenstein_not_in_X_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:04:24.794783+00:00
 -- url     : https://prove2.me/theorems/20223b02-8749-5033-b0b2-13078b666cdf

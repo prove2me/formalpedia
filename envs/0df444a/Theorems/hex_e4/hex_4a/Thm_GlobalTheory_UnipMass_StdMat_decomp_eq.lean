@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_4a.Thm_GlobalTheory_UnipMass_StdMat_decomp_eq
 -- name    : GlobalTheory.UnipMass.StdMat.decomp_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:17:39.489081+00:00
 -- url     : https://prove2.me/theorems/e44a52f6-38ef-58aa-8dbd-dd51d5d813a0

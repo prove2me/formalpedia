@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_65.hex_36.Thm_SubmodOrder_grid_threshold_exists
 -- name    : SubmodOrder.grid_threshold_exists
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:39:08.455069+00:00
 -- url     : https://prove2.me/theorems/6536c8d6-24d3-42f8-85f2-d5c6cdbb6ed6
 -- title:

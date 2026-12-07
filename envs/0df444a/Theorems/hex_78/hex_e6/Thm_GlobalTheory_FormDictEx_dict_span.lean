@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_e6.Thm_GlobalTheory_FormDictEx_dict_span
 -- name    : GlobalTheory.FormDictEx.dict_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:38:11.58227+00:00
 -- url     : https://prove2.me/theorems/78e6e34b-ec9c-564b-85bf-3bb8002778d1

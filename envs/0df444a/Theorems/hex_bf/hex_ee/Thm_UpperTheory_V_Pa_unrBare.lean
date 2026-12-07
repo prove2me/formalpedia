@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_ee.Thm_UpperTheory_V_Pa_unrBare
 -- name    : UpperTheory.V.Pa.unrBare
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:35:34.729933+00:00
 -- url     : https://prove2.me/theorems/bfee1b64-bbc1-570b-bd62-e695bc568505

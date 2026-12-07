@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_55.hex_f3.Def_HeilmanMax3Cut_Supplement_Lin2Inst
 -- name    : HeilmanMax3Cut_Supplement_Lin2Inst
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:04:52.4502+00:00
 -- url     : https://prove2.me/theorems/55f38be7-3ba4-41e0-92dc-3f192c0f81f5
 -- title:

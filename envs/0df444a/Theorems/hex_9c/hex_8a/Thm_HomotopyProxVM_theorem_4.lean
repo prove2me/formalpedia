@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9c.hex_8a.Thm_HomotopyProxVM_theorem_4
 -- name    : HomotopyProxVM.theorem_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:38:37.887273+00:00
 -- url     : https://prove2.me/theorems/9c8a4413-fe5e-4454-8c5f-4d66b6cc40fc
 -- title:

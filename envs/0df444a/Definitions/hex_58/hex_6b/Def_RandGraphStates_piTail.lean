@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_58.hex_6b.Def_RandGraphStates_piTail
 -- name    : RandGraphStates_piTail
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:01:22.803626+00:00
 -- url     : https://prove2.me/theorems/586bbb81-a5d4-47e7-a316-adb6d0a2c1b3
 -- title:

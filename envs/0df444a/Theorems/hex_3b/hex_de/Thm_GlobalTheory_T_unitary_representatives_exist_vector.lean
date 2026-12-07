@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_de.Thm_GlobalTheory_T_unitary_representatives_exist_vector
 -- name    : GlobalTheory.T.unitary_representatives_exist_vector
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:12:21.314971+00:00
 -- url     : https://prove2.me/theorems/3bdeae6b-2a59-5be7-9dbf-b64ccc82ed81

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_69.Thm_GlobalTheory_ConjVacFix_unr_and_vacFix
 -- name    : GlobalTheory.ConjVacFix.unr_and_vacFix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T19:20:32.897102+00:00
 -- url     : https://prove2.me/theorems/58692203-c900-5fe4-b518-d955d16db67b

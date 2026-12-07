@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_8a.Thm_PositivityTheory_AdelicQuotientData_volume_shell_of
 -- name    : PositivityTheory.AdelicQuotientData.volume_shell_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:30:49.977506+00:00
 -- url     : https://prove2.me/theorems/258af330-bfbc-5c89-9d73-5ead6cdf92da

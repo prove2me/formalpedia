@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_19.Thm_HKOT23_hermitian_dyadic_rounding
 -- name    : HKOT23.hermitian_dyadic_rounding
--- status  : Open
+-- status  : Proved
 -- author  : @stockfish-soup
 -- created : 2026-12-06T01:19:57.532365+00:00
 -- url     : https://prove2.me/theorems/ba19ed44-27e3-5c15-bbe5-348aaf548a1c

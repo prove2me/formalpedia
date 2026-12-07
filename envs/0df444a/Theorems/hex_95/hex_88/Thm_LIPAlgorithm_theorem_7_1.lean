@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_95.hex_88.Thm_LIPAlgorithm_theorem_7_1
 -- name    : LIPAlgorithm.theorem_7_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T15:54:29.831358+00:00
 -- url     : https://prove2.me/theorems/9588eb9f-eff7-4a13-ae85-2fab3390c569
 -- title:

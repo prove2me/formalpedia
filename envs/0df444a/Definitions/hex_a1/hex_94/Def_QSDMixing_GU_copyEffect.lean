@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a1.hex_94.Def_QSDMixing_GU_copyEffect
 -- name    : QSDMixing_GU_copyEffect
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:51:54.930389+00:00
 -- url     : https://prove2.me/theorems/a194fbf2-b477-44c2-aff9-613fea0823b6
 -- title:

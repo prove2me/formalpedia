@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e0.hex_8c.Thm_SVFAppt_walkMax_convex_mono
 -- name    : SVFAppt.walkMax_convex_mono
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:21:38.527588+00:00
 -- url     : https://prove2.me/theorems/e08cb710-df1d-41c8-ba8e-b1800e178eed
 -- title:

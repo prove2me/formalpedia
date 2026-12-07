@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_34.Thm_GlobalTheory_SupEq_supG_supFull_of_eq
 -- name    : GlobalTheory.SupEq.supG_supFull_of_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:03:14.688675+00:00
 -- url     : https://prove2.me/theorems/ee34279d-d87a-5a20-a8f2-71ca6191d6b7

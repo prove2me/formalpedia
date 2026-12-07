@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b4.hex_c8.Def_GraphNNSphere_Supplement_DClass
 -- name    : GraphNNSphere_Supplement_DClass
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:44:56.266848+00:00
 -- url     : https://prove2.me/theorems/b4c80d9a-f0d8-4cef-a999-e272d512dc32
 -- title:

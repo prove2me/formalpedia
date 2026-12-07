@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d7.hex_07.Thm_SupplierLearning_claim_3
 -- name    : SupplierLearning.claim_3
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:51:49.104878+00:00
 -- url     : https://prove2.me/theorems/d707bb2b-4b02-4142-95f1-c548a1f35575
 -- title:

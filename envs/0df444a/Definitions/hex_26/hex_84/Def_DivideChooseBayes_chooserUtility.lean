@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_26.hex_84.Def_DivideChooseBayes_chooserUtility
 -- name    : DivideChooseBayes_chooserUtility
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:29:01.016782+00:00
 -- url     : https://prove2.me/theorems/26848cd1-5f83-48cf-9e0b-9b69247d7823
 -- title:

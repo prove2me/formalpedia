@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_37.hex_ac.Thm_GhostPenalty_theorem_1
 -- name    : GhostPenalty.theorem_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:39:19.641013+00:00
 -- url     : https://prove2.me/theorems/37ac5133-f65d-4941-b229-a87352feb67d
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9d.hex_df.Def_KelnerLinSolve_IntInstance
 -- name    : KelnerLinSolve_IntInstance
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:56:33.726968+00:00
 -- url     : https://prove2.me/theorems/9ddfbde3-af9e-4c9f-88f5-750e72656819
 -- title:

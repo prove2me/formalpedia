@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_bc.Thm_ChaChaTree_DynOpt_lemma_8
 -- name    : ChaChaTree.DynOpt.lemma_8
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T01:22:35.981235+00:00
 -- url     : https://prove2.me/theorems/b7bc7b5f-b0bb-4557-921b-b68c974cde7e

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6b.hex_f7.Def_FoundationsRL_OnlineLearning_ExcessRisk
 -- name    : FoundationsRL_OnlineLearning_ExcessRisk
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:17:50.431263+00:00
 -- url     : https://prove2.me/theorems/6bf7e769-f84c-4ebf-81ed-fcb1434de7c8
 -- title:

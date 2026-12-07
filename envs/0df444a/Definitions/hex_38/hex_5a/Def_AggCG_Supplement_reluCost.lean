@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_38.hex_5a.Def_AggCG_Supplement_reluCost
 -- name    : AggCG_Supplement_reluCost
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T23:26:34.79949+00:00
 -- url     : https://prove2.me/theorems/385a7110-97ec-46b8-ae87-d33ee918b149
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8b.hex_be.Def_NadlerCLS_pnSearch
 -- name    : NadlerCLS_pnSearch
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T22:03:36.079189+00:00
 -- url     : https://prove2.me/theorems/8bbe2960-1477-4c7b-98d0-04f5866877e2
 -- title:

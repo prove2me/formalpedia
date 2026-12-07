@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_99.hex_e3.Def_MinCostMaj_HasConsMajPol
 -- name    : MinCostMaj_HasConsMajPol
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T06:10:44.697882+00:00
 -- url     : https://prove2.me/theorems/99e35c0b-133b-4d5a-815c-ad99bb8e4799
 -- title:

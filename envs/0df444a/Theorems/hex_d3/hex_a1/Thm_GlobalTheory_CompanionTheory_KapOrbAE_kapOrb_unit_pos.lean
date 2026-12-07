@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_a1.Thm_GlobalTheory_CompanionTheory_KapOrbAE_kapOrb_unit_pos
 -- name    : GlobalTheory.CompanionTheory.KapOrbAE.kapOrb_unit_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T07:22:58.409766+00:00
 -- url     : https://prove2.me/theorems/d3a1b1a0-b598-5ebc-b9e0-aada25f9a337

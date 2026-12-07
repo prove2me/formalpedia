@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0a.hex_91.Def_ScholtesStab_MPCC_IsNondegCStationary
 -- name    : ScholtesStab_MPCC_IsNondegCStationary
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:23:08.240996+00:00
 -- url     : https://prove2.me/theorems/0a91ceb5-4d09-429a-bebd-2c5245eaf9a8
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a9.hex_26.Def_Holant3Dich_Criterion49
 -- name    : Holant3Dich_Criterion49
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T04:56:04.14278+00:00
 -- url     : https://prove2.me/theorems/a9266430-6b48-44d8-ac7c-e0e5e2bb35c1
 -- title:

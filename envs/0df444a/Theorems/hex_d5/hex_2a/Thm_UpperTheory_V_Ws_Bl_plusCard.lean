@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_2a.Thm_UpperTheory_V_Ws_Bl_plusCard
 -- name    : UpperTheory.V.Ws.Bl.plusCard
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:37:29.523491+00:00
 -- url     : https://prove2.me/theorems/d52ac51d-4374-54be-bff7-3163f4d9519f

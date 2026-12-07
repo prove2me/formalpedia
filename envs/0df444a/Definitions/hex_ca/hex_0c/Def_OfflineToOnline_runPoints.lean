@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ca.hex_0c.Def_OfflineToOnline_runPoints
 -- name    : OfflineToOnline_runPoints
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:34:11.147585+00:00
 -- url     : https://prove2.me/theorems/ca0c1c98-016f-4a7e-9be1-2b8c4070daf3
 -- title:

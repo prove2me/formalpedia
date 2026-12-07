@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_70.hex_f2.Thm_LawLocalComp_lemma_4_3
 -- name    : LawLocalComp.lemma_4_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:14:09.16395+00:00
 -- url     : https://prove2.me/theorems/70f2d794-9493-4275-a73a-7fe8eb27f0bc
 -- title:

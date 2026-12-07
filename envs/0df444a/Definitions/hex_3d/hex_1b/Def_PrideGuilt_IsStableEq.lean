@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3d.hex_1b.Def_PrideGuilt_IsStableEq
 -- name    : PrideGuilt_IsStableEq
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:55:30.07698+00:00
 -- url     : https://prove2.me/theorems/3d1bb40e-199b-49c6-ac40-21dce200789e
 -- title:

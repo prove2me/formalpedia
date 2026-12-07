@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_20.hex_d3.Thm_QCollLB_lemma_5_25
 -- name    : QCollLB.lemma_5_25
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:19:31.19625+00:00
 -- url     : https://prove2.me/theorems/20d3187a-0386-4cdc-9781-44cea64f983d
 -- title:

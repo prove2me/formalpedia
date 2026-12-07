@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_85.hex_5b.Def_QVolKLS_fourthMomentNorm
 -- name    : QVolKLS_fourthMomentNorm
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:37:12.647197+00:00
 -- url     : https://prove2.me/theorems/855bdb47-a5ca-4335-b925-8ee0c2086b97
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b4.hex_17.Def_WassChanceCvx_IsAlphaConcaveMeasure
 -- name    : WassChanceCvx_IsAlphaConcaveMeasure
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T08:25:12.185766+00:00
 -- url     : https://prove2.me/theorems/b4178d8d-d983-470f-95e6-99a4ffda0dbf
 -- title:

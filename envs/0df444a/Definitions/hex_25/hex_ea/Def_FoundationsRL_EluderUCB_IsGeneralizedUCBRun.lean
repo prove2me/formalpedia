@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_25.hex_ea.Def_FoundationsRL_EluderUCB_IsGeneralizedUCBRun
 -- name    : FoundationsRL_EluderUCB_IsGeneralizedUCBRun
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:21:41.529441+00:00
 -- url     : https://prove2.me/theorems/25ea8100-dc54-4513-876b-73e0ec0010df
 -- title:

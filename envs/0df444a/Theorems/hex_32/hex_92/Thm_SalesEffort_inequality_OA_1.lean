@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_32.hex_92.Thm_SalesEffort_inequality_OA_1
 -- name    : SalesEffort.inequality_OA_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:15:41.353504+00:00
 -- url     : https://prove2.me/theorems/3292fd79-aa74-4687-a6de-24c5bb7bc35a
 -- title:

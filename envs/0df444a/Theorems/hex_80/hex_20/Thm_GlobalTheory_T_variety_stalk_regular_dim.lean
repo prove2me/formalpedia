@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_20.Thm_GlobalTheory_T_variety_stalk_regular_dim
 -- name    : GlobalTheory.T.variety_stalk_regular_dim
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:13:20.144284+00:00
 -- url     : https://prove2.me/theorems/8020a9fb-e78a-57e1-a05a-0007122ca626

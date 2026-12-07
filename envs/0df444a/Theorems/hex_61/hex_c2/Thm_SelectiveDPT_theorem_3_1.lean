@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_61.hex_c2.Thm_SelectiveDPT_theorem_3_1
 -- name    : SelectiveDPT.theorem_3_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:54:27.936296+00:00
 -- url     : https://prove2.me/theorems/61c29dde-84a7-41e3-972f-5ea8551a2ddc
 -- title:

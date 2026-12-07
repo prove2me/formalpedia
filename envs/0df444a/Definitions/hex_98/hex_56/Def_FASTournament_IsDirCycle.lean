@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_98.hex_56.Def_FASTournament_IsDirCycle
 -- name    : FASTournament_IsDirCycle
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:31:21.138363+00:00
 -- url     : https://prove2.me/theorems/98567408-bbcd-4c22-af31-c1c20d355e7e
 -- title:

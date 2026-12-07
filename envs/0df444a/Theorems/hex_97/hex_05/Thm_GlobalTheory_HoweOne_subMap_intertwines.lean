@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_05.Thm_GlobalTheory_HoweOne_subMap_intertwines
 -- name    : GlobalTheory.HoweOne.subMap_intertwines
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:36:49.465803+00:00
 -- url     : https://prove2.me/theorems/9705c07c-58c5-5d44-8d7b-2b7cd3a6112e

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_27.hex_23.Def_SmoothBerr_blockView
 -- name    : SmoothBerr_blockView
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:27:04.306918+00:00
 -- url     : https://prove2.me/theorems/27235af2-752f-4ef0-a017-abd502ee01bb
 -- title:

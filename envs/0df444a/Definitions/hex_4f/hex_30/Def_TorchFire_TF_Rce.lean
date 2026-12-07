@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4f.hex_30.Def_TorchFire_TF_Rce
 -- name    : TorchFire_TF_Rce
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T08:44:57.201599+00:00
 -- url     : https://prove2.me/theorems/4f308503-499c-429d-b0fb-843fa68e653d
 -- title:

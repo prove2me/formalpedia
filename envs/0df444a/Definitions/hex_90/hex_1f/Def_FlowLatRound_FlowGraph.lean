@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_90.hex_1f.Def_FlowLatRound_FlowGraph
 -- name    : FlowLatRound_FlowGraph
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:55:50.21057+00:00
 -- url     : https://prove2.me/theorems/901f1fbb-6236-4337-9bcd-fda8f7fa9724
 -- title:

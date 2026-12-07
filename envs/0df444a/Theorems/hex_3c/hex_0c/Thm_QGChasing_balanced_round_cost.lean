@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3c.hex_0c.Thm_QGChasing_balanced_round_cost
 -- name    : QGChasing.balanced_round_cost
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:29:14.380526+00:00
 -- url     : https://prove2.me/theorems/3c0c440c-66de-42b1-858e-269698d371d7
 -- title:

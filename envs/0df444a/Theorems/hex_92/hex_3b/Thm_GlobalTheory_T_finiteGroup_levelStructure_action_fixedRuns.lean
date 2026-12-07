@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_3b.Thm_GlobalTheory_T_finiteGroup_levelStructure_action_fixedRuns
 -- name    : GlobalTheory.T.finiteGroup_levelStructure_action_fixedRuns
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T20:09:52.267099+00:00
 -- url     : https://prove2.me/theorems/923b330d-351a-598c-bbc5-416f49eaad13

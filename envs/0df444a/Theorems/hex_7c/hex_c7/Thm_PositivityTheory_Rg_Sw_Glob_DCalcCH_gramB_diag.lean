@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_c7.Thm_PositivityTheory_Rg_Sw_Glob_DCalcCH_gramB_diag
 -- name    : PositivityTheory.Rg.Sw.Glob.DCalcCH.gramB_diag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:33:59.903669+00:00
 -- url     : https://prove2.me/theorems/7cc7ee6c-d145-5863-ae77-b48345c3b2df

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bc.hex_41.Def_StreamColour_Sketch
 -- name    : StreamColour_Sketch
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:52:00.892232+00:00
 -- url     : https://prove2.me/theorems/bc415371-711c-4f55-a9c5-c8f0c9942b8a
 -- title:

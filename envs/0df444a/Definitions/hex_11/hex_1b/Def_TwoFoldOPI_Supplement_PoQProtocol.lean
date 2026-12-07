@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_11.hex_1b.Def_TwoFoldOPI_Supplement_PoQProtocol
 -- name    : TwoFoldOPI_Supplement_PoQProtocol
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T14:01:00.017202+00:00
 -- url     : https://prove2.me/theorems/111bcf66-11e8-4cee-bba4-99247ca90245
 -- title:

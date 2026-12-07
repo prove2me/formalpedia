@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_ae.Thm_PositivityTheory_AdelicQuotientData_SphericalFunctionIntegral_step
 -- name    : PositivityTheory.AdelicQuotientData.SphericalFunctionIntegral.step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:39:44.511321+00:00
 -- url     : https://prove2.me/theorems/3fae7dc2-91dc-5df3-b6b4-670ed2a9d873

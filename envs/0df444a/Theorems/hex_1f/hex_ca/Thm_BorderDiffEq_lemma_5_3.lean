@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1f.hex_ca.Thm_BorderDiffEq_lemma_5_3
 -- name    : BorderDiffEq.lemma_5_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T22:27:11.211194+00:00
 -- url     : https://prove2.me/theorems/1fca0f6a-b416-4ab3-86e3-69b0877dec8f
 -- title:

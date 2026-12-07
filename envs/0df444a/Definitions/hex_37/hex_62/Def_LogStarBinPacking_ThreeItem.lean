@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_37.hex_62.Def_LogStarBinPacking_ThreeItem
 -- name    : LogStarBinPacking_ThreeItem
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:30:17.643113+00:00
 -- url     : https://prove2.me/theorems/37627fb9-8ca0-4116-be44-bc4115a22725
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ae.hex_e4.Def_TIESharp_IsFeasible
 -- name    : TIESharp_IsFeasible
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:37:02.586959+00:00
 -- url     : https://prove2.me/theorems/aee42fe4-6021-4e19-bc60-e6746f7605c3
 -- title:

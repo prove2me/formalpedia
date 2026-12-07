@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9e.hex_9e.Def_SQMeanEstimation_posPart
 -- name    : SQMeanEstimation_posPart
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:15:56.30559+00:00
 -- url     : https://prove2.me/theorems/9e9e5881-0a73-4b78-9214-1869c59c3e82
 -- title:

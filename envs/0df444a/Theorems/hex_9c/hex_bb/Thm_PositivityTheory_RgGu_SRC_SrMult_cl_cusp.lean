@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_bb.Thm_PositivityTheory_RgGu_SRC_SrMult_cl_cusp
 -- name    : PositivityTheory.RgGu.SRC.SrMult.cl_cusp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:36:24.756361+00:00
 -- url     : https://prove2.me/theorems/9cbb059a-c074-562a-aac8-3333adccc8c2

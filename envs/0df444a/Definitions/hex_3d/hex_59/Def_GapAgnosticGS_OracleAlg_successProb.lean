@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3d.hex_59.Def_GapAgnosticGS_OracleAlg_successProb
 -- name    : GapAgnosticGS_OracleAlg_successProb
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:35:02.849316+00:00
 -- url     : https://prove2.me/theorems/3d591860-589b-4a49-b411-992104fdb823
 -- title:

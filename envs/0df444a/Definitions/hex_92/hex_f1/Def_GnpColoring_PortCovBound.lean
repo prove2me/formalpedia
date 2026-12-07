@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_92.hex_f1.Def_GnpColoring_PortCovBound
 -- name    : GnpColoring_PortCovBound
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:33:00.906344+00:00
 -- url     : https://prove2.me/theorems/92f155ba-e481-43ed-aa3f-9fe40bf1924e
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_00.Thm_GlobalTheory_exists_generic_comp_orbit_eq_comp_cell
 -- name    : GlobalTheory.exists_generic_comp_orbit_eq_comp_cell
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T19:11:45.15779+00:00
 -- url     : https://prove2.me/theorems/4e008994-ad55-5bf2-9f8e-8ce7f6d73b8d

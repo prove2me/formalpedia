@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_77.hex_47.Def_NoPerfectRandComp_Supplement_noisyCost
 -- name    : NoPerfectRandComp_Supplement_noisyCost
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T10:18:45.253981+00:00
 -- url     : https://prove2.me/theorems/77478f3b-ea4a-4f66-9ee0-dda2708a27cb
 -- title:

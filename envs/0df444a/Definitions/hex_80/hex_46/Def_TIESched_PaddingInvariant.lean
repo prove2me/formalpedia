@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_80.hex_46.Def_TIESched_PaddingInvariant
 -- name    : TIESched_PaddingInvariant
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:45:41.302971+00:00
 -- url     : https://prove2.me/theorems/8046efea-916e-4ce6-adb9-1d296cf3c3c3
 -- title:

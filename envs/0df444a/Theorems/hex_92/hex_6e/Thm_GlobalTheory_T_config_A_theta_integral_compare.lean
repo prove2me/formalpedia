@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_6e.Thm_GlobalTheory_T_config_A_theta_integral_compare
 -- name    : GlobalTheory.T.config_A_theta_integral_compare
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T07:04:01.640588+00:00
 -- url     : https://prove2.me/theorems/926e0d0d-e955-584e-b1e1-310600eac8ab

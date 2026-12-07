@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4c.hex_62.Def_LawLocalComp_clauseL3
 -- name    : LawLocalComp_clauseL3
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:13:25.116873+00:00
 -- url     : https://prove2.me/theorems/4c620efd-dd43-4e10-b401-34cfb8523a3a
 -- title:

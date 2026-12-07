@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_51.hex_01.Def_CombOpt_MatchingPolytope_Graph_IsPerfectMatching
 -- name    : CombOpt_MatchingPolytope_Graph_IsPerfectMatching
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:06:14.825591+00:00
 -- url     : https://prove2.me/theorems/5101a0e2-9fb5-43cf-9f01-ed04fdc9fbcb
 -- title:

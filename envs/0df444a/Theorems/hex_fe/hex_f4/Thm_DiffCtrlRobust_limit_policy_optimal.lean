@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fe.hex_f4.Thm_DiffCtrlRobust_limit_policy_optimal
 -- name    : DiffCtrlRobust.limit_policy_optimal
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:51:25.279665+00:00
 -- url     : https://prove2.me/theorems/fef47dee-370b-4601-b6e2-64d756db38db
 -- title:

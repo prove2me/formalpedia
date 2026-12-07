@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3b.hex_a5.Def_StengelZeroSum_C57
 -- name    : StengelZeroSum_C57
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:02:49.305764+00:00
 -- url     : https://prove2.me/theorems/3ba5479f-dcd3-4e95-abd3-10627ad0bb39
 -- title:

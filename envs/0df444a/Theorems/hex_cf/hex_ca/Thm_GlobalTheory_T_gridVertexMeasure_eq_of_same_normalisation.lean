@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_ca.Thm_GlobalTheory_T_gridVertexMeasure_eq_of_same_normalisation
 -- name    : GlobalTheory.T.gridVertexMeasure_eq_of_same_normalisation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:07:26.609422+00:00
 -- url     : https://prove2.me/theorems/cfca156f-fb88-560b-b685-9cf655a0f15d

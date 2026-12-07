@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_6c.Thm_GlobalTheory_HermTransversal_exists_herm_isUnit
 -- name    : GlobalTheory.HermTransversal.exists_herm_isUnit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:22:49.779304+00:00
 -- url     : https://prove2.me/theorems/3d6c9d3d-29a0-5fe2-8199-50bab03eb4c7

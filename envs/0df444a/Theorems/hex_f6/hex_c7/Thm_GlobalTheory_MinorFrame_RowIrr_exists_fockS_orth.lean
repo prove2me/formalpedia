@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_c7.Thm_GlobalTheory_MinorFrame_RowIrr_exists_fockS_orth
 -- name    : GlobalTheory.MinorFrame.RowIrr.exists_fockS_orth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:51:44.190487+00:00
 -- url     : https://prove2.me/theorems/f6c72ab0-1168-58d8-b66d-0b29d5e12a1a

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0c.hex_21.Def_QPSpinParisi_qOv
 -- name    : QPSpinParisi_qOv
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:00:43.809589+00:00
 -- url     : https://prove2.me/theorems/0c2187a1-5968-4036-8993-ab084d335bd9
 -- title:

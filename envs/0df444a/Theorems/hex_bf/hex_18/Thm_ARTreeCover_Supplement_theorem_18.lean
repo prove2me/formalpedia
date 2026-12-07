@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_bf.hex_18.Thm_ARTreeCover_Supplement_theorem_18
 -- name    : ARTreeCover.Supplement.theorem_18
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:06:41.612919+00:00
 -- url     : https://prove2.me/theorems/bf184e18-c992-4e10-ac40-bae6087733d1
 -- title:

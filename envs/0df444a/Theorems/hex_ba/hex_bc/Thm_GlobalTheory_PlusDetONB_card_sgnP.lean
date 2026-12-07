@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_bc.Thm_GlobalTheory_PlusDetONB_card_sgnP
 -- name    : GlobalTheory.PlusDetONB.card_sgnP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:51:21.707815+00:00
 -- url     : https://prove2.me/theorems/babc5c80-d498-5b7b-9c3d-b6fb07755ab9

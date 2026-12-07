@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d2.hex_a3.Def_CascadeCC_Analysis
 -- name    : CascadeCC_Analysis
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:33:34.270907+00:00
 -- url     : https://prove2.me/theorems/d2a3491f-b7f8-4f4f-ba97-ca33f4369664
 -- title:

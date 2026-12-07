@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5b.hex_07.Def_CutRankSched_Supplement_CommSwap
 -- name    : CutRankSched_Supplement_CommSwap
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:42:55.067375+00:00
 -- url     : https://prove2.me/theorems/5b0767d4-51ec-4948-8aff-25435085cfa5
 -- title:

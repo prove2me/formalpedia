@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_c1.Thm_GlobalTheory_AdIsomObj_adelicIsometries_obj
 -- name    : GlobalTheory.AdIsomObj.adelicIsometries_obj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T21:21:09.291822+00:00
 -- url     : https://prove2.me/theorems/aec10064-d092-568c-b2b1-64647fe98408

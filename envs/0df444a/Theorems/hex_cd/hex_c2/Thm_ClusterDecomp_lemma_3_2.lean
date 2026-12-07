@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_cd.hex_c2.Thm_ClusterDecomp_lemma_3_2
 -- name    : ClusterDecomp.lemma_3_2
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:09:32.169199+00:00
 -- url     : https://prove2.me/theorems/cdc2e711-472a-4d14-87d8-c3466586460b
 -- title:

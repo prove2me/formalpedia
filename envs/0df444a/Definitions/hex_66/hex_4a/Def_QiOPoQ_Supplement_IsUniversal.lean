@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_66.hex_4a.Def_QiOPoQ_Supplement_IsUniversal
 -- name    : QiOPoQ_Supplement_IsUniversal
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:02:10.862182+00:00
 -- url     : https://prove2.me/theorems/664a77a9-fbdc-4257-b3d2-7ee5c8900c2a
 -- title:

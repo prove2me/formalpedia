@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_28.hex_17.Def_PrideGuilt_cr
 -- name    : PrideGuilt_cr
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:54:47.142982+00:00
 -- url     : https://prove2.me/theorems/2817fc7c-1fce-4cb9-96fd-61b03c2a6ee8
 -- title:

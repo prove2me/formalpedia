@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1b.hex_a2.Def_MSetBandit_marg
 -- name    : MSetBandit_marg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:39:34.346946+00:00
 -- url     : https://prove2.me/theorems/1ba26a9e-8d0a-45b0-9847-f17c5b46f01c
 -- title:

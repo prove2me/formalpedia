@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_49.Thm_GlobalTheory_KerCommon_locP_eq_of_scale
 -- name    : GlobalTheory.KerCommon.locP_eq_of_scale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:41:50.809742+00:00
 -- url     : https://prove2.me/theorems/f849cc6d-6537-57e4-bc2b-97d3c3e43af2

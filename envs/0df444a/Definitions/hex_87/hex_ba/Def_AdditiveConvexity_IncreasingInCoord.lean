@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_87.hex_ba.Def_AdditiveConvexity_IncreasingInCoord
 -- name    : AdditiveConvexity_IncreasingInCoord
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T07:49:22.374147+00:00
 -- url     : https://prove2.me/theorems/87ba0815-5489-4c50-a67b-c8ad82da157f
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_03.Thm_GlobalTheory_LocOver_bbne_move
 -- name    : GlobalTheory.LocOver.bbne_move
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:46:34.439292+00:00
 -- url     : https://prove2.me/theorems/3e03fcf3-63b7-5e5a-aac9-55ebbbc82628

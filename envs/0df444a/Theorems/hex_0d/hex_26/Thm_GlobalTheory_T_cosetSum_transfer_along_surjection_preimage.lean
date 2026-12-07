@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_26.Thm_GlobalTheory_T_cosetSum_transfer_along_surjection_preimage
 -- name    : GlobalTheory.T.cosetSum_transfer_along_surjection_preimage
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:03:29.836753+00:00
 -- url     : https://prove2.me/theorems/0d263732-7e64-53e7-8756-e10ffa931000

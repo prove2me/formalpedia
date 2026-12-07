@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_53.hex_9c.Thm_SingleOrSample_round_upper_cylinder
 -- name    : SingleOrSample.round_upper_cylinder
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:50:32.128252+00:00
 -- url     : https://prove2.me/theorems/539c55f5-2e4b-4a26-9364-b7623c81a9e1
 -- title:

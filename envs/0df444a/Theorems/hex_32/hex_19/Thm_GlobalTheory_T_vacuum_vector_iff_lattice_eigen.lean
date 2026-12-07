@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_19.Thm_GlobalTheory_T_vacuum_vector_iff_lattice_eigen
 -- name    : GlobalTheory.T.vacuum_vector_iff_lattice_eigen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:14:02.646372+00:00
 -- url     : https://prove2.me/theorems/3219da08-725a-5536-b770-5d14c8fcbdc4

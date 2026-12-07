@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0f.hex_c5.Def_QiOPoQ_Supplement_IsCanonPadding
 -- name    : QiOPoQ_Supplement_IsCanonPadding
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:51:15.520635+00:00
 -- url     : https://prove2.me/theorems/0fc5fd6f-09d5-4422-bc25-5a6ce80dd98c
 -- title:

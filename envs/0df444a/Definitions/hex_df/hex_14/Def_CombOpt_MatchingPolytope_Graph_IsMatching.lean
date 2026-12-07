@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_df.hex_14.Def_CombOpt_MatchingPolytope_Graph_IsMatching
 -- name    : CombOpt_MatchingPolytope_Graph_IsMatching
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:05:26.304986+00:00
 -- url     : https://prove2.me/theorems/df14a7ff-b53b-4dbd-ae36-6d0331d9ff3e
 -- title:

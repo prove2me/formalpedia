@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_f0.Thm_GlobalTheory_T_pair_adapted_plane_theta_lift
 -- name    : GlobalTheory.T.pair_adapted_plane_theta_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T07:27:10.49948+00:00
 -- url     : https://prove2.me/theorems/26f01d18-5716-5aba-8f30-f233e8d6b5e5

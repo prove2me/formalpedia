@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_51.hex_31.Def_KawasakiSOS_Threshold_liftF
 -- name    : KawasakiSOS_Threshold_liftF
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T21:02:16.608833+00:00
 -- url     : https://prove2.me/theorems/5131a3aa-1486-4f12-a223-4628f525cc5f
 -- title:

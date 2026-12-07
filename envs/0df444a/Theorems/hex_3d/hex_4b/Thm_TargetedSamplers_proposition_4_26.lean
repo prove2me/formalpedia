@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3d.hex_4b.Thm_TargetedSamplers_proposition_4_26
 -- name    : TargetedSamplers.proposition_4_26
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T04:08:03.791916+00:00
 -- url     : https://prove2.me/theorems/3d4b3671-fa07-476b-a40f-a9d6ceddc6b9
 -- title:

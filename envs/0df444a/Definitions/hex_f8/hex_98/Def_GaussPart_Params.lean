@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f8.hex_98.Def_GaussPart_Params
 -- name    : GaussPart_Params
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:30:56.222948+00:00
 -- url     : https://prove2.me/theorems/f89846fa-a5c9-4de7-98b4-7bbfe7108455
 -- title:

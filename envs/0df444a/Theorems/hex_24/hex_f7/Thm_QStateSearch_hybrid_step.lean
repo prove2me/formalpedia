@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_24.hex_f7.Thm_QStateSearch_hybrid_step
 -- name    : QStateSearch.hybrid_step
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:20:25.183548+00:00
 -- url     : https://prove2.me/theorems/24f7428e-2287-4bad-b136-8eb0d7f6cf96
 -- title:

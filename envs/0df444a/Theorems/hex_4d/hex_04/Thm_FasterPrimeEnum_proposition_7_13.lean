@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4d.hex_04.Thm_FasterPrimeEnum_proposition_7_13
 -- name    : FasterPrimeEnum.proposition_7_13
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T10:38:57.004637+00:00
 -- url     : https://prove2.me/theorems/4d04c4db-f82e-4b84-bc59-cee31eb587c7
 -- title:

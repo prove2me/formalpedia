@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_10.hex_f3.Thm_PercolationGames_expect_value_dyadic
 -- name    : PercolationGames.expect_value_dyadic
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:24:42.335009+00:00
 -- url     : https://prove2.me/theorems/10f3f540-b9da-4b54-88a9-0f24b0646268
 -- title:

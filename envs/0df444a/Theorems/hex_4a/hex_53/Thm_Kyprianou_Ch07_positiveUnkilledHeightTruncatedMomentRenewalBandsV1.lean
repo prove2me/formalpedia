@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_53.Thm_Kyprianou_Ch07_positiveUnkilledHeightTruncatedMomentRenewalBandsV1
 -- name    : Kyprianou.Ch07.positiveUnkilledHeightTruncatedMomentRenewalBandsV1
--- status  : Open
+-- status  : Proved
 -- author  : @WillR
 -- created : 2026-12-04T17:48:59.935941+00:00
 -- url     : https://prove2.me/theorems/4a534f29-c677-5a14-a8b7-c0e6b82153dc

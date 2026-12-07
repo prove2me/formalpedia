@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_05.Thm_GlobalTheory_SiegelConv_smul_incM_lagP
 -- name    : GlobalTheory.SiegelConv.smul_incM_lagP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:59:18.861934+00:00
 -- url     : https://prove2.me/theorems/67052a2a-ee22-5e1e-b834-ad72453361d9

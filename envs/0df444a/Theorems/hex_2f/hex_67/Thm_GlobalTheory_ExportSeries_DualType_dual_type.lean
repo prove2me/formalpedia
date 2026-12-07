@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_67.Thm_GlobalTheory_ExportSeries_DualType_dual_type
 -- name    : GlobalTheory.ExportSeries.DualType.dual_type
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:42:26.038286+00:00
 -- url     : https://prove2.me/theorems/2f67ecd7-2cc7-5af4-a17b-cf0c7e8caeb6

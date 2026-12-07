@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1b.hex_cb.Def_PhysReaudit_mu
 -- name    : PhysReaudit_mu
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-12T06:42:17.622197+00:00
 -- url     : https://prove2.me/theorems/1bcba32c-fc5f-4793-a592-aa5c6875fe55
 -- title:

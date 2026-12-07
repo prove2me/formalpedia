@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_68.Thm_GlobalTheory_SquareAgree_HeisDeriv_exists_deriv_algD
 -- name    : GlobalTheory.SquareAgree.HeisDeriv.exists_deriv_algD
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:02:34.940029+00:00
 -- url     : https://prove2.me/theorems/2f68e89e-bae6-5526-8919-12e63f1e1002

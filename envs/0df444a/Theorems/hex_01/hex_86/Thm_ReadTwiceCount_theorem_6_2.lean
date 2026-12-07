@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_01.hex_86.Thm_ReadTwiceCount_theorem_6_2
 -- name    : ReadTwiceCount.theorem_6_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:44:14.785209+00:00
 -- url     : https://prove2.me/theorems/018608c1-032f-4f9e-a457-95cce695e3f9
 -- title:

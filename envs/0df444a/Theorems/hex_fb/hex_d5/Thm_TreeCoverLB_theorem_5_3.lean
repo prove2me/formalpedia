@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fb.hex_d5.Thm_TreeCoverLB_theorem_5_3
 -- name    : TreeCoverLB.theorem_5_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:23:36.784887+00:00
 -- url     : https://prove2.me/theorems/fbd53dc1-a463-407e-84e7-0fa0eb5fc6b4
 -- title:

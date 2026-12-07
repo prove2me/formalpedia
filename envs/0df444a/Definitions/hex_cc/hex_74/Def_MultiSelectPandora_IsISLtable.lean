@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cc.hex_74.Def_MultiSelectPandora_IsISLtable
 -- name    : MultiSelectPandora_IsISLtable
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:27:19.528072+00:00
 -- url     : https://prove2.me/theorems/cc74f470-86be-4af0-8dd4-5b5b17a34e0c
 -- title:

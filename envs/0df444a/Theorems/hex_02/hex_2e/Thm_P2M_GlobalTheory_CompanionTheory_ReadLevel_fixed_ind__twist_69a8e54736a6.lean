@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_2e.Thm_P2M_GlobalTheory_CompanionTheory_ReadLevel_fixed_ind__twist_69a8e54736a6
 -- name    : P2M_GlobalTheory_CompanionTheory_ReadLevel_fixed_ind__twist_69a8e54736a6
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T07:28:25.018326+00:00
 -- url     : https://prove2.me/theorems/022ec053-9e87-5115-81b9-b48894bc3493

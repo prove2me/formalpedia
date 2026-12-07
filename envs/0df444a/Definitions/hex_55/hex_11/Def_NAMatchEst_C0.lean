@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_55.hex_11.Def_NAMatchEst_C0
 -- name    : NAMatchEst_C0
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T02:48:23.183071+00:00
 -- url     : https://prove2.me/theorems/55115619-5052-44af-a41c-66a7cf29464a
 -- title:

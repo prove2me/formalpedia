@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d9.hex_50.Def_LindenReversibility_entA
 -- name    : LindenReversibility_entA
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T03:17:19.907914+00:00
 -- url     : https://prove2.me/theorems/d9501e84-e81e-42da-929a-92dce431e7e8
 -- title:

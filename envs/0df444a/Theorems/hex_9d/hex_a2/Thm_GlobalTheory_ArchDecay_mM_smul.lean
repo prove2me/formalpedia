@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_a2.Thm_GlobalTheory_ArchDecay_mM_smul
 -- name    : GlobalTheory.ArchDecay.mM_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:02:28.814112+00:00
 -- url     : https://prove2.me/theorems/9da2102a-5ddd-59f2-8c66-f59d3eb52e49

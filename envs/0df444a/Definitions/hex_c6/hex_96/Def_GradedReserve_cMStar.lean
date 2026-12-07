@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c6.hex_96.Def_GradedReserve_cMStar
 -- name    : GradedReserve_cMStar
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:33:41.13484+00:00
 -- url     : https://prove2.me/theorems/c696d744-b849-416a-acc5-e497bfdc18f7
 -- title:

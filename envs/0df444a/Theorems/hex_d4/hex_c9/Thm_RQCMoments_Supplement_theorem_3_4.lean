@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d4.hex_c9.Thm_RQCMoments_Supplement_theorem_3_4
 -- name    : RQCMoments.Supplement.theorem_3_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:49:04.749112+00:00
 -- url     : https://prove2.me/theorems/d4c9ce09-832d-41a5-be71-f9020e6fc432
 -- title:

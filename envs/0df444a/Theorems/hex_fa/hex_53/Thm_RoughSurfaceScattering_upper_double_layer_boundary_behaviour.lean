@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_53.Thm_RoughSurfaceScattering_upper_double_layer_boundary_behaviour
 -- name    : RoughSurfaceScattering.upper_double_layer_boundary_behaviour
--- status  : Open
+-- status  : Proved
 -- author  : @もち
 -- created : 2026-12-04T08:23:32.398324+00:00
 -- url     : https://prove2.me/theorems/fa5394cd-61e1-56c9-953b-17181def8245

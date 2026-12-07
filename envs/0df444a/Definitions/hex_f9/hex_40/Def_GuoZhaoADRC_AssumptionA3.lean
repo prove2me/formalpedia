@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f9.hex_40.Def_GuoZhaoADRC_AssumptionA3
 -- name    : GuoZhaoADRC_AssumptionA3
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:38:09.080559+00:00
 -- url     : https://prove2.me/theorems/f940d778-d0ca-45b0-b492-569799ca648c
 -- title:

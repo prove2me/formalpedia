@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_2d.Thm_PositivityTheory_Rg_Rs_indMap_holds
 -- name    : PositivityTheory.Rg.Rs.indMap_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T22:43:43.741336+00:00
 -- url     : https://prove2.me/theorems/3b2d3774-e878-5cb8-873c-70ee94c8eab6

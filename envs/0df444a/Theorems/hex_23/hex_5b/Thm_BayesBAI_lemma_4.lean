@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_23.hex_5b.Thm_BayesBAI_lemma_4
 -- name    : BayesBAI.lemma_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T07:58:14.070921+00:00
 -- url     : https://prove2.me/theorems/235bbb05-662d-45b3-9d95-4216505d6cca
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8e.hex_87.Thm_ExpConMinimax_lemma_3
 -- name    : ExpConMinimax.lemma_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:53:07.605041+00:00
 -- url     : https://prove2.me/theorems/8e87e8e5-a74e-4e84-90d4-8f654558945a
 -- title:

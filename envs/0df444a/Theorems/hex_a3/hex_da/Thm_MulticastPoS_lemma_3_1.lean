@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a3.hex_da.Thm_MulticastPoS_lemma_3_1
 -- name    : MulticastPoS.lemma_3_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:41:14.1297+00:00
 -- url     : https://prove2.me/theorems/a3da6211-c6b6-440c-bf55-76b3a19c17ea
 -- title:

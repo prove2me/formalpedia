@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_54.hex_90.Def_Ironclad_Decomposition
 -- name    : Ironclad_Decomposition
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:24:44.448247+00:00
 -- url     : https://prove2.me/theorems/5490af30-8053-47e9-b589-b42ed5cf951d
 -- title:

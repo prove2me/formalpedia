@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_48.hex_f3.Thm_OnlineBudgetAlloc_eq_9
 -- name    : OnlineBudgetAlloc.eq_9
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:35:26.769697+00:00
 -- url     : https://prove2.me/theorems/48f314ba-545d-4407-a5ee-25825366c527
 -- title:

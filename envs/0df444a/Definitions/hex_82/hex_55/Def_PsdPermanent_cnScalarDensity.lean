@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_82.hex_55.Def_PsdPermanent_cnScalarDensity
 -- name    : PsdPermanent_cnScalarDensity
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:30:41.5467+00:00
 -- url     : https://prove2.me/theorems/8255951a-af38-47ec-a620-a95491c03c37
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ae.hex_ee.Def_RoundOptVSS_PackedIC
 -- name    : RoundOptVSS_PackedIC
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T05:00:41.069276+00:00
 -- url     : https://prove2.me/theorems/aeeec828-5203-4f9b-bae3-e71f89bb3707
 -- title:

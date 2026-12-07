@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_02.Thm_PositivityTheory_AdelicQuotientData_SeparatedThetaSum_real_ineq
 -- name    : PositivityTheory.AdelicQuotientData.SeparatedThetaSum.real_ineq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:32:30.026785+00:00
 -- url     : https://prove2.me/theorems/cf02950b-0053-512a-b702-a5370d0f68db

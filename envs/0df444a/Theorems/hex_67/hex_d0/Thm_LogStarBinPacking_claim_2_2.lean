@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_67.hex_d0.Thm_LogStarBinPacking_claim_2_2
 -- name    : LogStarBinPacking.claim_2_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:31:44.610231+00:00
 -- url     : https://prove2.me/theorems/67d0fb96-5b3e-4c9f-a255-d23e1f615a86
 -- title:

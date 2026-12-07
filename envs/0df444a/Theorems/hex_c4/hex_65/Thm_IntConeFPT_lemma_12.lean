@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c4.hex_65.Thm_IntConeFPT_lemma_12
 -- name    : IntConeFPT.lemma_12
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:43:47.764529+00:00
 -- url     : https://prove2.me/theorems/c465e92f-edf2-4668-a1de-dbe648ca6c4d
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_65.hex_66.Def_DoublyEffIP_Supplement_circuitDepth
 -- name    : DoublyEffIP_Supplement_circuitDepth
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:26:20.186192+00:00
 -- url     : https://prove2.me/theorems/6566eaf0-9869-4104-a207-6afdd3de55bf
 -- title:

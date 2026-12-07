@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_60.hex_44.Thm_MultiwaySoS_basis_facts
 -- name    : MultiwaySoS.basis_facts
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:18:42.374648+00:00
 -- url     : https://prove2.me/theorems/6044a5a6-366a-4029-9a57-fd16f59c3158
 -- title:

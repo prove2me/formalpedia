@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b7.hex_7b.Def_DilatableEntropy_SeqDecisionProblem
 -- name    : DilatableEntropy_SeqDecisionProblem
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T07:49:12.610545+00:00
 -- url     : https://prove2.me/theorems/b77bf0e2-dac1-4697-953e-4052deebc71b
 -- title:

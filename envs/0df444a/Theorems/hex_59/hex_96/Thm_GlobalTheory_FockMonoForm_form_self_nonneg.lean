@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_96.Thm_GlobalTheory_FockMonoForm_form_self_nonneg
 -- name    : GlobalTheory.FockMonoForm.form_self_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:35:58.994393+00:00
 -- url     : https://prove2.me/theorems/59969f41-6237-56c8-8868-03a1f30a920d

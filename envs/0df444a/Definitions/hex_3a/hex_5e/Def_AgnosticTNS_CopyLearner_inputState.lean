@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3a.hex_5e.Def_AgnosticTNS_CopyLearner_inputState
 -- name    : AgnosticTNS_CopyLearner_inputState
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T16:38:35.300074+00:00
 -- url     : https://prove2.me/theorems/3a5e9520-42c8-41bb-b856-3adfce022681
 -- title:

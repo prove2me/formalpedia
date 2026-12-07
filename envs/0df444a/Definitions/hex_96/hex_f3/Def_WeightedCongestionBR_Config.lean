@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_96.hex_f3.Def_WeightedCongestionBR_Config
 -- name    : WeightedCongestionBR_Config
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:16:19.019283+00:00
 -- url     : https://prove2.me/theorems/96f32fff-cd75-4376-9a49-5d9c14d6ae4d
 -- title:

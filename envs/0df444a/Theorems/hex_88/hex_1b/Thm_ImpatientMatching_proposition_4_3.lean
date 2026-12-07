@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_88.hex_1b.Thm_ImpatientMatching_proposition_4_3
 -- name    : ImpatientMatching.proposition_4_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:52:32.415975+00:00
 -- url     : https://prove2.me/theorems/881b3f5e-57e2-4c29-a7c0-ec05fcfcdcf0
 -- title:

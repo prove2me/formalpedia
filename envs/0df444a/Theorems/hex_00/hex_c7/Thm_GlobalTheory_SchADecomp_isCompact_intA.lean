@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_c7.Thm_GlobalTheory_SchADecomp_isCompact_intA
 -- name    : GlobalTheory.SchADecomp.isCompact_intA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:55:41.479943+00:00
 -- url     : https://prove2.me/theorems/00c7ade1-a9c7-5b8b-8b31-bf9240d5ac80

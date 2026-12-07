@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_df.hex_5c.Thm_UnivAccel_discrete_ms_rate
 -- name    : UnivAccel.discrete_ms_rate
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:18:09.595231+00:00
 -- url     : https://prove2.me/theorems/df5c1208-00ca-47b0-8e20-7f8377ea8902
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_26.hex_ac.Def_AdditiveConvexity_SlopeLEInCoord
 -- name    : AdditiveConvexity_SlopeLEInCoord
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T07:49:25.182573+00:00
 -- url     : https://prove2.me/theorems/26aca0a8-0367-45bb-8a19-101ef434ac3e
 -- title:

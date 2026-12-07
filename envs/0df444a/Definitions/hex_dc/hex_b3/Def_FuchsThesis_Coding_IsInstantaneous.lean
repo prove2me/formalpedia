@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_dc.hex_b3.Def_FuchsThesis_Coding_IsInstantaneous
 -- name    : FuchsThesis_Coding_IsInstantaneous
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T15:20:54.475001+00:00
 -- url     : https://prove2.me/theorems/dcb33dd3-d798-40e2-8c8b-516dcb032e0e
 -- title:

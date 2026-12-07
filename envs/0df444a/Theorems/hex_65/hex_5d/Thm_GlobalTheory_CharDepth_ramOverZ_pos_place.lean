@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_5d.Thm_GlobalTheory_CharDepth_ramOverZ_pos_place
 -- name    : GlobalTheory.CharDepth.ramOverZ_pos_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:22:44.30407+00:00
 -- url     : https://prove2.me/theorems/655dcbf5-4ef9-57c7-a1e6-6d3831b90c80

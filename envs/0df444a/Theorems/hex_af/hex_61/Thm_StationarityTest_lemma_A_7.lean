@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_af.hex_61.Thm_StationarityTest_lemma_A_7
 -- name    : StationarityTest.lemma_A_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:25:31.990175+00:00
 -- url     : https://prove2.me/theorems/af61b254-13cc-4988-8ce6-ff723a73bef4
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3e.hex_28.Def_BauerleRiederMDP_LQ_Supplement_SeqSuffStat_IsMaximizer
 -- name    : BauerleRiederMDP_LQ_Supplement_SeqSuffStat_IsMaximizer
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-26T23:27:38.329052+00:00
 -- url     : https://prove2.me/theorems/3e28ea54-61df-4a00-a53f-49467ce516ce
 -- title:

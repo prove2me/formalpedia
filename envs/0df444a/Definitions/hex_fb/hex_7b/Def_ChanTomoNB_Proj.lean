@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fb.hex_7b.Def_ChanTomoNB_Proj
 -- name    : ChanTomoNB_Proj
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T11:27:10.800416+00:00
 -- url     : https://prove2.me/theorems/fb7b14cd-67ee-4c3d-8ab5-7cf4bb2c0839
 -- title:

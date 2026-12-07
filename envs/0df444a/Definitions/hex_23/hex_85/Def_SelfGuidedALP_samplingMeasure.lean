@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_23.hex_85.Def_SelfGuidedALP_samplingMeasure
 -- name    : SelfGuidedALP_samplingMeasure
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:23:41.464695+00:00
 -- url     : https://prove2.me/theorems/23855db3-9a49-4f50-8236-3235e4357e7b
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_84.hex_59.Thm_OptimalSpectrum_Entangled_lemma_7_1
 -- name    : OptimalSpectrum.Entangled.lemma_7_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:25:06.565647+00:00
 -- url     : https://prove2.me/theorems/8459fa62-44eb-4fdc-b2a4-9582acdee969
 -- title:

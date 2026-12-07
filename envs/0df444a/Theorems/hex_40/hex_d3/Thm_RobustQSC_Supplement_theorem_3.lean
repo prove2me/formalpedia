@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_40.hex_d3.Thm_RobustQSC_Supplement_theorem_3
 -- name    : RobustQSC.Supplement.theorem_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:11:59.489365+00:00
 -- url     : https://prove2.me/theorems/40d3be29-3d50-4ddf-9ad7-671cefdbb1c7
 -- title:

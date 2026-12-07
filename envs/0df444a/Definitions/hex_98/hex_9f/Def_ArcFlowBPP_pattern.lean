@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_98.hex_9f.Def_ArcFlowBPP_pattern
 -- name    : ArcFlowBPP_pattern
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:06:15.825542+00:00
 -- url     : https://prove2.me/theorems/989fc102-125c-41dc-bc40-5789950a5a72
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3c.hex_3b.Def_MissionAbort_timeLaw
 -- name    : MissionAbort_timeLaw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:47:49.669747+00:00
 -- url     : https://prove2.me/theorems/3c3b15dd-55ac-4d77-9d41-68c6ab90a52c
 -- title:

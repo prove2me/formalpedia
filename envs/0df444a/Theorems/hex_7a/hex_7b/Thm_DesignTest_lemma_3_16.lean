@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7a.hex_7b.Thm_DesignTest_lemma_3_16
 -- name    : DesignTest.lemma_3_16
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T04:12:24.825901+00:00
 -- url     : https://prove2.me/theorems/7a7b360d-b970-45e6-98a0-90ff7bdcacb3
 -- title:

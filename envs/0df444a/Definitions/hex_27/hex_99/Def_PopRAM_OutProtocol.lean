@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_27.hex_99.Def_PopRAM_OutProtocol
 -- name    : PopRAM_OutProtocol
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:22:17.888422+00:00
 -- url     : https://prove2.me/theorems/2799f2de-0703-47c2-9ace-4080d0927c7f
 -- title:

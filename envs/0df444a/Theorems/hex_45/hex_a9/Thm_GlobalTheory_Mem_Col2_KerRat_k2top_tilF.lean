@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_a9.Thm_GlobalTheory_Mem_Col2_KerRat_k2top_tilF
 -- name    : GlobalTheory.Mem.Col2.KerRat.k2top_tilF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:10:02.698598+00:00
 -- url     : https://prove2.me/theorems/45a914dd-76ac-5886-a472-bfbf6c1c1226

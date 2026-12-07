@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e2.hex_b6.Def_MatchVec3_OffDiagIn
 -- name    : MatchVec3_OffDiagIn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:40:50.664574+00:00
 -- url     : https://prove2.me/theorems/e2b64ff2-e5c4-440b-a73d-a4bf3172e2d9
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_ea.Thm_GlobalTheory_ResHeisCont_continuous_res_heisO
 -- name    : GlobalTheory.ResHeisCont.continuous_res_heisO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T19:03:27.827816+00:00
 -- url     : https://prove2.me/theorems/c2ead773-1e4a-5902-b1cf-1cbd286471e6

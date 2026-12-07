@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d2.hex_3e.Def_RockafellianRelax_Supplement_outerLimit
 -- name    : RockafellianRelax_Supplement_outerLimit
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T03:16:32.984697+00:00
 -- url     : https://prove2.me/theorems/d23e05cd-e976-4a61-9890-7ef3b6a85743
 -- title:

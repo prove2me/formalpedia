@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_33.Thm_GlobalTheory_SplitDictHerm_mem_latAt_iff
 -- name    : GlobalTheory.SplitDictHerm.mem_latAt_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:14:17.101305+00:00
 -- url     : https://prove2.me/theorems/ca3330d9-7a6f-5e00-8218-4af267224b9e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_23.Thm_GlobalTheory_HkFam_heckeInFamilies
 -- name    : GlobalTheory.HkFam.heckeInFamilies
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:00:44.445519+00:00
 -- url     : https://prove2.me/theorems/f0238aba-d95f-50e5-8fa5-f36e0f1b7d70

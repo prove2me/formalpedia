@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_83.hex_9c.Thm_SuperPareto_step_d_decomposition
 -- name    : SuperPareto.step_d_decomposition
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:15:43.699289+00:00
 -- url     : https://prove2.me/theorems/839c23d9-b974-4fe5-be55-dbf2d2fa4175
 -- title:

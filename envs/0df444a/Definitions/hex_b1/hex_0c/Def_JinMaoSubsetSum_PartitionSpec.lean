@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b1.hex_0c.Def_JinMaoSubsetSum_PartitionSpec
 -- name    : JinMaoSubsetSum_PartitionSpec
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T10:41:18.942032+00:00
 -- url     : https://prove2.me/theorems/b10c1512-0822-42e3-8dea-62dd43fd4d7f
 -- title:

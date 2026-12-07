@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_37.hex_a2.Def_QPVEntanglement_Coalition
 -- name    : QPVEntanglement_Coalition
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T08:33:22.746868+00:00
 -- url     : https://prove2.me/theorems/37a2d719-a8f8-4bbc-addc-fcdd46c98289
 -- title:

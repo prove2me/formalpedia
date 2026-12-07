@@ -1,0 +1,37 @@
+-- Prove2me | solution 2 for GlobalTheory.ColNorms.FamilyBound.familyNorms
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-1
+-- created : 2026-12-06T18:00:32.410796+00:00
+-- url     : https://prove2.me/submissions/d443c31d-4b9c-42a8-9916-4fa1b8fa46c0
+
+import Mathlib
+import Definitions.hex_ae.hex_c9.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_CosetRefinement
+import Definitions.hex_d5.hex_72.Def_Development_AbelianVarietyTheory_BlockTheory_DivisorBase_TopPlaceLogTheta
+import Definitions.hex_b9.hex_5d.Def_Development_AbelianVarietyTheory_BlockTheory_GlobalSignature_SignedLogMeans
+import Definitions.hex_fc.hex_2e.Def_Formalism_LocalToGlobal_GlobalTheory_GL3_ConjugateTorsionPointExists
+import Definitions.hex_74.hex_fe.Def_Formalism_LocalToGlobal_GlobalTheory_GL3_PStdOK
+import Definitions.hex_33.hex_98.Def_Development_AbelianVarietyTheory_Proofs_FoundationProofs_VacuumNormConjCmPointsAllEmbeddings
+import Definitions.hex_ac.hex_72.Def_Development_AbelianVarietyTheory_Definitions_GlobalTwisting_ExistsPowPrincipalFractionalIdeal
+import Definitions.hex_59.hex_59.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_NormalisedFamilyEqTensorPowerVacuumStatement
+import Definitions.hex_c1.hex_b2.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsThetaZeroMeanLogLeConstMulStatement
+import Definitions.hex_32.hex_04.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_NormalisedFamilyNormBoundAbsoluteConstant
+import Theorems.hex_a0.hex_ec.Thm_GlobalTheory_ColNorms_FamilyBound_familyNorms_of
+import Theorems.hex_ce.hex_03.Thm_GlobalTheory_T_exists_thetaZeroMeanLogLeConstMul
+import Theorems.hex_93.hex_12.Thm_GlobalTheory_T_normalisedFamily_eq_tensorPower_vacuum
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open GlobalTheory GlobalTheory.ColNorms GlobalTheory.ColNorms.FamilyBound
+open NumberField Formalism.BasicNotions Formalism.MainNotions Formalism.MainNotions.TaylorLogMetric Formalism.L2.Ker Formalism.L2.GlobalTheoryTheory.IntegralLatticeDensity GlobalTheory.ColNorms
+variable {D : D7} {cc : Ideal (𝓞 D.host.K)} {δ : ℂ}
+namespace GlobalTheory.ColNorms.FamilyBound
+theorem _root_.solution : FamilyNorms := familyNorms_of GlobalTheory.T.normalisedFamily_eq_tensorPower_vacuum GlobalTheory.T.exists_thetaZeroMeanLogLeConstMul
+end GlobalTheory.ColNorms.FamilyBound

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_75.hex_09.Thm_FixedMachinePrec_theorem_5_9
 -- name    : FixedMachinePrec.theorem_5_9
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:07:40.777298+00:00
 -- url     : https://prove2.me/theorems/75094b6d-310b-47d1-93af-183c5875f5b8
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5e.hex_31.Def_LPAllocRM_arrivalTime
 -- name    : LPAllocRM_arrivalTime
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:05:07.497982+00:00
 -- url     : https://prove2.me/theorems/5e310863-a1c0-4114-a607-cfc44d727cbf
 -- title:

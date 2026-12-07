@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c4.hex_ae.Thm_CombOpt_MatroidIntersectionPolytope_theorem_8_19
 -- name    : CombOpt.MatroidIntersectionPolytope.theorem_8_19
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:42:29.500852+00:00
 -- url     : https://prove2.me/theorems/c4aea3cd-f138-4fc3-b268-5b3248cef290
 -- title:

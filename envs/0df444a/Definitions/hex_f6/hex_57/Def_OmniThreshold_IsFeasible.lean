@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f6.hex_57.Def_OmniThreshold_IsFeasible
 -- name    : OmniThreshold_IsFeasible
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:33:57.805557+00:00
 -- url     : https://prove2.me/theorems/f657b83e-5d36-4338-a6f4-f94fb29db103
 -- title:

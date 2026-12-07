@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8a.hex_70.Thm_TangleStructTree_Supplement_theorem_3_7
 -- name    : TangleStructTree.Supplement.theorem_3_7
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:10:40.698288+00:00
 -- url     : https://prove2.me/theorems/8a70ac82-21a5-47ec-a6b0-cba58a86c372
 -- title:

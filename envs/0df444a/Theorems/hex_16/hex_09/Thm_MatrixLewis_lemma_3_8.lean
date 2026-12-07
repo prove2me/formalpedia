@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_16.hex_09.Thm_MatrixLewis_lemma_3_8
 -- name    : MatrixLewis.lemma_3_8
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:10:09.717558+00:00
 -- url     : https://prove2.me/theorems/1609089f-92c6-4959-b542-26935c01dd17
 -- title:

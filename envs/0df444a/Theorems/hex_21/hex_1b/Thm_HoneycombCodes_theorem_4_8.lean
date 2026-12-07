@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_21.hex_1b.Thm_HoneycombCodes_theorem_4_8
 -- name    : HoneycombCodes.theorem_4_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T22:28:33.584451+00:00
 -- url     : https://prove2.me/theorems/211b43aa-8fa9-4afa-a5ac-62427dea371f
 -- title:

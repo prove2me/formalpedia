@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_82.Thm_GlobalTheory_UnipCompact_sigma_invol
 -- name    : GlobalTheory.UnipCompact.sigma_invol
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:28:32.982328+00:00
 -- url     : https://prove2.me/theorems/4a82263e-af72-5d23-a712-9c7338046a89

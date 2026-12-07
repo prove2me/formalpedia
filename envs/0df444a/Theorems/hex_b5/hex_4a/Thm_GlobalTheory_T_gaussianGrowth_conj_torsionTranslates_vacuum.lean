@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_4a.Thm_GlobalTheory_T_gaussianGrowth_conj_torsionTranslates_vacuum
 -- name    : GlobalTheory.T.gaussianGrowth_conj_torsionTranslates_vacuum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T23:11:05.046579+00:00
 -- url     : https://prove2.me/theorems/b54ac060-cb5a-5b98-ba2f-d72310f8c872

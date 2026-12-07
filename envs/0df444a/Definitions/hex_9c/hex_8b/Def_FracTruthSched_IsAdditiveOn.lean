@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9c.hex_8b.Def_FracTruthSched_IsAdditiveOn
 -- name    : FracTruthSched_IsAdditiveOn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:28:13.674505+00:00
 -- url     : https://prove2.me/theorems/9c8b7a02-e943-43b3-a38a-d294684ab284
 -- title:

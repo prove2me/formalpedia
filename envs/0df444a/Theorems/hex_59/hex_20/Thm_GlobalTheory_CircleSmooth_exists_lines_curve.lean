@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_20.Thm_GlobalTheory_CircleSmooth_exists_lines_curve
 -- name    : GlobalTheory.CircleSmooth.exists_lines_curve
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:48:19.168569+00:00
 -- url     : https://prove2.me/theorems/592001f7-9c94-5576-aac6-26a27f58b00b

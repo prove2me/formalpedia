@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_5b.Thm_PositivityTheory_Member_ZakTransform_exists_box
 -- name    : PositivityTheory.Member.ZakTransform.exists_box
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:32:21.701227+00:00
 -- url     : https://prove2.me/theorems/7a5b6667-9a15-594a-84ac-8306587e36b1

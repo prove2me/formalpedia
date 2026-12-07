@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_0d.hex_ff.Thm_CEPolytopeHard_polynomial_map
 -- name    : CEPolytopeHard.polynomial_map
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:19:09.551005+00:00
 -- url     : https://prove2.me/theorems/0dff70e5-908b-4b9d-a1bc-01af14c5bb4b
 -- title:

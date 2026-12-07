@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_dd.hex_82.Def_DRSubmodHull_IsDRSubmodularOn
 -- name    : DRSubmodHull_IsDRSubmodularOn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:23:39.146319+00:00
 -- url     : https://prove2.me/theorems/dd822742-74c8-4fcd-b992-f2eee5fed441
 -- title:

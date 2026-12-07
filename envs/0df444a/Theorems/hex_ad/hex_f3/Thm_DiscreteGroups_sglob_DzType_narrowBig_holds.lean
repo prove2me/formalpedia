@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_f3.Thm_DiscreteGroups_sglob_DzType_narrowBig_holds
 -- name    : DiscreteGroups.sglob.DzType.narrowBig_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:37:47.328921+00:00
 -- url     : https://prove2.me/theorems/adf3ae38-89eb-51f3-9801-8f3329dc95c0

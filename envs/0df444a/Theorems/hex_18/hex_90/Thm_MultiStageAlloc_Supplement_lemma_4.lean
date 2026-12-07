@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_18.hex_90.Thm_MultiStageAlloc_Supplement_lemma_4
 -- name    : MultiStageAlloc.Supplement.lemma_4
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-26T22:21:42.985801+00:00
 -- url     : https://prove2.me/theorems/1890526d-fc38-4729-90c0-59abec858147
 -- title:

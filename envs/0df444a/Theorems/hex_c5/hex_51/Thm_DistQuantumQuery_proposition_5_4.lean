@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c5.hex_51.Thm_DistQuantumQuery_proposition_5_4
 -- name    : DistQuantumQuery.proposition_5_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:17:16.194964+00:00
 -- url     : https://prove2.me/theorems/c55136e1-5fc0-4d9f-8f3c-7812bca436d3
 -- title:

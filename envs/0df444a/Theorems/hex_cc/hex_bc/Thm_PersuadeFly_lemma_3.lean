@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_cc.hex_bc.Thm_PersuadeFly_lemma_3
 -- name    : PersuadeFly.lemma_3
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:31:49.830903+00:00
 -- url     : https://prove2.me/theorems/ccbcadd8-509e-4c1b-be9b-6932da2b1cdb
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_08.hex_e4.Def_KMeansTaper_IsDense
 -- name    : KMeansTaper_IsDense
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T17:04:19.428317+00:00
 -- url     : https://prove2.me/theorems/08e4172c-69a0-4bf0-bcfd-75ea92a8b9dd
 -- title:

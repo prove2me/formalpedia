@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c3.hex_e9.Def_QuantumPRC_Supplement_KeyedCode
 -- name    : QuantumPRC_Supplement_KeyedCode
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:32:59.970996+00:00
 -- url     : https://prove2.me/theorems/c3e966d5-ec30-42f9-a765-a19f60afff79
 -- title:

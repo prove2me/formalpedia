@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_53.hex_0c.Thm_DynOracleConn_theorem_4
 -- name    : DynOracleConn.theorem_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:52:13.784392+00:00
 -- url     : https://prove2.me/theorems/530ccf09-e485-48bb-b59c-7eebf3810458
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f2.hex_61.Thm_DetParamSVP_theorem_3_4_point_exists
 -- name    : DetParamSVP.theorem_3_4_point_exists
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:50:56.230195+00:00
 -- url     : https://prove2.me/theorems/f26163ea-0bd8-4b85-8fa5-b47995d6a9a9
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_12.hex_70.Thm_PathORAMCap_lemma_5_1
 -- name    : PathORAMCap.lemma_5_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:50:31.156366+00:00
 -- url     : https://prove2.me/theorems/12701acf-76f8-4f91-9812-10bd21444a1f
 -- title:

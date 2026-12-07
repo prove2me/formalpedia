@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1b.hex_7b.Thm_LocalDOvS_SUS_good_event
 -- name    : LocalDOvS.SUS.good_event
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:28:20.258907+00:00
 -- url     : https://prove2.me/theorems/1b7b8da4-d5ad-46e2-affe-2cf4a77281ae
 -- title:

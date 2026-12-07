@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_65.hex_d5.Def_RandPurIso_Completion_cor42Oracles
 -- name    : RandPurIso_Completion_cor42Oracles
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:31:07.004675+00:00
 -- url     : https://prove2.me/theorems/65d5ed80-842e-436d-b669-e04f702ec2f7
 -- title:

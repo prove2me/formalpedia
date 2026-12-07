@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_06.hex_47.Def_ChanTomoNB_choiDist
 -- name    : ChanTomoNB_choiDist
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T11:29:20.273764+00:00
 -- url     : https://prove2.me/theorems/06474a47-8e00-4132-8579-3c270f1b4e1a
 -- title:

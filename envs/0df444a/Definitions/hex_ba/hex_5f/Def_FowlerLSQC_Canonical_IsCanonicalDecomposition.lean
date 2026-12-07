@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ba.hex_5f.Def_FowlerLSQC_Canonical_IsCanonicalDecomposition
 -- name    : FowlerLSQC_Canonical_IsCanonicalDecomposition
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:36:15.185254+00:00
 -- url     : https://prove2.me/theorems/ba5f5f62-fc89-4998-94a3-6446dcf74d1a
 -- title:

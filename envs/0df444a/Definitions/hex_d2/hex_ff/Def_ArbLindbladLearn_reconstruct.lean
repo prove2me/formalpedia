@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d2.hex_ff.Def_ArbLindbladLearn_reconstruct
 -- name    : ArbLindbladLearn_reconstruct
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:23:52.856339+00:00
 -- url     : https://prove2.me/theorems/d2ff7f10-efb2-433d-abb7-37713002398c
 -- title:

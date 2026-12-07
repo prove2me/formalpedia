@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_67.hex_83.Def_DevContest_Rec
 -- name    : DevContest_Rec
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:49:35.891042+00:00
 -- url     : https://prove2.me/theorems/6783c67b-119a-473d-a2d2-e7b793675501
 -- title:

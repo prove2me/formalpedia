@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a4.hex_d2.Def_AutobidSPPE_Supplement_residualT
 -- name    : AutobidSPPE_Supplement_residualT
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:41:42.10712+00:00
 -- url     : https://prove2.me/theorems/a4d2d7dd-542d-43f3-bdf7-a0e1c41b4dba
 -- title:

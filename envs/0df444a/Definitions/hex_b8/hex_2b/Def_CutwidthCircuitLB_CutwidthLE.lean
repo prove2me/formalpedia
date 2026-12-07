@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b8.hex_2b.Def_CutwidthCircuitLB_CutwidthLE
 -- name    : CutwidthCircuitLB_CutwidthLE
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:25:39.676283+00:00
 -- url     : https://prove2.me/theorems/b82b1ed2-0fa8-4f84-9a1d-6c99552e2ff4
 -- title:

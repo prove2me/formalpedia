@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_99.hex_c3.Def_ApproxDegComp_sqfreePoly
 -- name    : ApproxDegComp_sqfreePoly
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:30:49.889336+00:00
 -- url     : https://prove2.me/theorems/99c3efe3-7145-4b28-84e1-747ec10c8ac4
 -- title:

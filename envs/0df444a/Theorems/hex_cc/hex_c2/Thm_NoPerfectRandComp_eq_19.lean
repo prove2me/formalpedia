@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_cc.hex_c2.Thm_NoPerfectRandComp_eq_19
 -- name    : NoPerfectRandComp.eq_19
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:48:40.180013+00:00
 -- url     : https://prove2.me/theorems/ccc2c680-8508-4fed-8edb-b3c30584a261
 -- title:

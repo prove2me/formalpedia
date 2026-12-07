@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_48.hex_77.Def_FracTruthSched_FracMech
 -- name    : FracTruthSched_FracMech
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:28:14.958233+00:00
 -- url     : https://prove2.me/theorems/487703e7-392e-4963-a328-ee91cd47c2d1
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b5.hex_e0.Thm_ProcessingNetworks_PathCompact_lemma_A_10
 -- name    : ProcessingNetworks.PathCompact.lemma_A_10
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:30:07.573989+00:00
 -- url     : https://prove2.me/theorems/b5e03ef1-ed0b-4d26-ad49-f45908c92a89
 -- title:

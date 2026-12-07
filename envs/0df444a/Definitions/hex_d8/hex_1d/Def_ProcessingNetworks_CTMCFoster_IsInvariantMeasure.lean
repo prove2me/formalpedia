@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d8.hex_1d.Def_ProcessingNetworks_CTMCFoster_IsInvariantMeasure
 -- name    : ProcessingNetworks_CTMCFoster_IsInvariantMeasure
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:26:40.315881+00:00
 -- url     : https://prove2.me/theorems/d81dadb1-853f-4e76-ac4e-21bc627eca2a
 -- title:

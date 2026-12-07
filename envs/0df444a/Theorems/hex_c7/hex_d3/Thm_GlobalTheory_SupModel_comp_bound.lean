@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_d3.Thm_GlobalTheory_SupModel_comp_bound
 -- name    : GlobalTheory.SupModel.comp_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:58:00.750151+00:00
 -- url     : https://prove2.me/theorems/c7d35aec-b492-58ce-af98-5c071acbe10b

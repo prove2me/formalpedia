@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ae.hex_95.Thm_HedgePSNV_lemma_ec_2
 -- name    : HedgePSNV.lemma_ec_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T12:03:43.103737+00:00
 -- url     : https://prove2.me/theorems/ae957e33-22c9-4c05-ae04-de79128fae4d
 -- title:

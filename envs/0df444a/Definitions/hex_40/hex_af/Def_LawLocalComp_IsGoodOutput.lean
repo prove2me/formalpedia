@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_40.hex_af.Def_LawLocalComp_IsGoodOutput
 -- name    : LawLocalComp_IsGoodOutput
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:12:26.796449+00:00
 -- url     : https://prove2.me/theorems/40af3db5-869d-425d-a18f-036692b55fee
 -- title:

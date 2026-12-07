@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_37.hex_0d.Def_ExactPatternStream_Strings
 -- name    : ExactPatternStream_Strings
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:02:09.501431+00:00
 -- url     : https://prove2.me/theorems/370d4216-bdf5-4b48-84e9-c2e812ad23fe
 -- title:

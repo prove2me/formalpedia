@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3b.hex_04.Thm_RegimeDRCVaR_lemma_EC2
 -- name    : RegimeDRCVaR.lemma_EC2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:23:32.934862+00:00
 -- url     : https://prove2.me/theorems/3b041afa-dcd5-4fac-9a1d-3a298b7be323
 -- title:

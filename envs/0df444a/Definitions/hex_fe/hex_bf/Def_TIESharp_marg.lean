@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fe.hex_bf.Def_TIESharp_marg
 -- name    : TIESharp_marg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:36:42.842199+00:00
 -- url     : https://prove2.me/theorems/febfa8e1-ef14-453c-9e7f-04382450565d
 -- title:

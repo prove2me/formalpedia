@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e9.hex_2f.Def_CubeSampling_outsideEnergy
 -- name    : CubeSampling_outsideEnergy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:16:21.132969+00:00
 -- url     : https://prove2.me/theorems/e92fe359-b5bc-4e42-b962-2e87ff43516e
 -- title:

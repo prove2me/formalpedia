@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_bf.Thm_GlobalTheory_T_exists_finiteExt_integralChart_uniformisedModel
 -- name    : GlobalTheory.T.exists_finiteExt_integralChart_uniformisedModel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:07:30.395623+00:00
 -- url     : https://prove2.me/theorems/71bfff14-f164-5644-89fe-544dc7baf78c

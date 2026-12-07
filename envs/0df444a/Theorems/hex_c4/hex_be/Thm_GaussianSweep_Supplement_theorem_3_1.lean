@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c4.hex_be.Thm_GaussianSweep_Supplement_theorem_3_1
 -- name    : GaussianSweep.Supplement.theorem_3_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:39:14.057749+00:00
 -- url     : https://prove2.me/theorems/c4be43b9-82b4-45d5-b66c-3eff318fca3b
 -- title:

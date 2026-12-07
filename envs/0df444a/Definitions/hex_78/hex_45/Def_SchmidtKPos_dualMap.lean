@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_78.hex_45.Def_SchmidtKPos_dualMap
 -- name    : SchmidtKPos_dualMap
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:47:23.749132+00:00
 -- url     : https://prove2.me/theorems/7845d5a6-7113-4bc5-b5c1-27250aea206b
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bf.hex_cb.Def_MinrankTW_supportGraph
 -- name    : MinrankTW_supportGraph
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:31:49.440708+00:00
 -- url     : https://prove2.me/theorems/bfcbab6a-e741-4a1f-bb68-7f80397ae7e9
 -- title:

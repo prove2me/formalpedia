@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_92.hex_87.Def_CalibeatBandit_Supplement_IsRobust
 -- name    : CalibeatBandit_Supplement_IsRobust
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:27:59.930188+00:00
 -- url     : https://prove2.me/theorems/92876181-fd8f-48ec-8a1d-bebe9c3741ea
 -- title:

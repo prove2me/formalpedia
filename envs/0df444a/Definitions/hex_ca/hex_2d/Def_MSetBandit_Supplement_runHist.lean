@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ca.hex_2d.Def_MSetBandit_Supplement_runHist
 -- name    : MSetBandit_Supplement_runHist
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T23:47:26.365855+00:00
 -- url     : https://prove2.me/theorems/ca2d9b65-3d99-4e59-9463-1e26d3aa87ed
 -- title:

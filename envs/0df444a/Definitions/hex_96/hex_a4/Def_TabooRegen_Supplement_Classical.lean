@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_96.hex_a4.Def_TabooRegen_Supplement_Classical
 -- name    : TabooRegen_Supplement_Classical
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T01:41:58.400287+00:00
 -- url     : https://prove2.me/theorems/96a466a1-5d9d-406d-8ceb-8143d5379848
 -- title:

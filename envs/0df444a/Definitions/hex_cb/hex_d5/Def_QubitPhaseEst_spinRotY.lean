@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cb.hex_d5.Def_QubitPhaseEst_spinRotY
 -- name    : QubitPhaseEst_spinRotY
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:16:51.725671+00:00
 -- url     : https://prove2.me/theorems/cbd5f29e-6031-4cfd-9612-ab567395067a
 -- title:

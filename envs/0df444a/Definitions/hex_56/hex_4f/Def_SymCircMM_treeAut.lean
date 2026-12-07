@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_56.hex_4f.Def_SymCircMM_treeAut
 -- name    : SymCircMM_treeAut
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T17:29:37.623948+00:00
 -- url     : https://prove2.me/theorems/564f4fe4-12f3-4b39-8b3f-d145df8e6830
 -- title:

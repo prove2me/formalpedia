@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b1.hex_25.Def_SelectiveDPT_Qfun
 -- name    : SelectiveDPT_Qfun
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:50:31.617707+00:00
 -- url     : https://prove2.me/theorems/b12571b2-15b2-467d-b01d-a54144eb9ce1
 -- title:

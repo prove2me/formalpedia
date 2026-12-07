@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_ac.Thm_P2M_GlobalTheory_CartanLinTransfer_cart_frSgn__cef9975b06e7
 -- name    : P2M_GlobalTheory_CartanLinTransfer_cart_frSgn__cef9975b06e7
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:35:11.676486+00:00
 -- url     : https://prove2.me/theorems/c8ac44ef-4c9e-5d9e-a1b9-c62e4dc15051

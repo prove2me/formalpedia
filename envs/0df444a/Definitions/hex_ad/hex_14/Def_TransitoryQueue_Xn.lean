@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ad.hex_14.Def_TransitoryQueue_Xn
 -- name    : TransitoryQueue_Xn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:02:31.401261+00:00
 -- url     : https://prove2.me/theorems/ad144662-e85f-49b2-b705-4580ff936f51
 -- title:

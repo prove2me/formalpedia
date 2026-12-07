@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d1.hex_8c.Thm_RecoveringBandits_lemma_4_part_1_prefix
 -- name    : RecoveringBandits.lemma_4_part_1_prefix
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T07:54:07.898996+00:00
 -- url     : https://prove2.me/theorems/d18ca124-4cdd-446b-875f-6b688548baad
 -- title:

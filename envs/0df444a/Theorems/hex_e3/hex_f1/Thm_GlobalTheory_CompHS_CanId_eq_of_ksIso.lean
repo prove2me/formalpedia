@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_f1.Thm_GlobalTheory_CompHS_CanId_eq_of_ksIso
 -- name    : GlobalTheory.CompHS.CanId.eq_of_ksIso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:37:34.831924+00:00
 -- url     : https://prove2.me/theorems/e3f1bf01-978e-521d-8fd6-e66ac3ad651b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_f1.Thm_GlobalTheory_ChainEquiv_eq_of_natCast_mem
 -- name    : GlobalTheory.ChainEquiv.eq_of_natCast_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:26:44.22806+00:00
 -- url     : https://prove2.me/theorems/11f1ec1c-dbf8-5299-942f-1fcff8b9f18f

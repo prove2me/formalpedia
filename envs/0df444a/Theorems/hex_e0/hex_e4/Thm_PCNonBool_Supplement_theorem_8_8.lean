@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e0.hex_e4.Thm_PCNonBool_Supplement_theorem_8_8
 -- name    : PCNonBool.Supplement.theorem_8_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:31:22.224995+00:00
 -- url     : https://prove2.me/theorems/e0e400b3-ef0b-46b3-aca4-b09ad9aec514
 -- title:

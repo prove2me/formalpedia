@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d1.hex_42.Def_TaylorInv_Policies
 -- name    : TaylorInv_Policies
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:31:37.785458+00:00
 -- url     : https://prove2.me/theorems/d14243da-c832-426c-bbd4-c78fea0d5707
 -- title:

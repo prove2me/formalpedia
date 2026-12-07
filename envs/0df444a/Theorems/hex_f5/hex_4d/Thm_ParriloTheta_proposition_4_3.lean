@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f5.hex_4d.Thm_ParriloTheta_proposition_4_3
 -- name    : ParriloTheta.proposition_4_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:30:38.5084+00:00
 -- url     : https://prove2.me/theorems/f54de686-91b7-4675-8133-11ab8309289d
 -- title:

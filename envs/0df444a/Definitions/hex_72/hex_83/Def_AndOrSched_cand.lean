@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_72.hex_83.Def_AndOrSched_cand
 -- name    : AndOrSched_cand
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:29:50.859368+00:00
 -- url     : https://prove2.me/theorems/7283f9cb-aff6-40e1-a553-2ad7bb4c2133
 -- title:

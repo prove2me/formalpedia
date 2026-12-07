@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_34.Thm_GlobalTheory_T_regular_and_bounded_torsion_of_adicTopologicalBasis
 -- name    : GlobalTheory.T.regular_and_bounded_torsion_of_adicTopologicalBasis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:09:16.305078+00:00
 -- url     : https://prove2.me/theorems/4234b2c5-d717-518c-837e-6edb5e8827b8

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_35.hex_3c.Thm_Ironclad_stationary_distribution
 -- name    : Ironclad.stationary_distribution
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:26:26.064996+00:00
 -- url     : https://prove2.me/theorems/353c757c-4dea-4188-a257-6f5c372d2c1c
 -- title:

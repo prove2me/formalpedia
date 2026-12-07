@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b3.hex_4d.Def_PrivLittlestone_contInput
 -- name    : PrivLittlestone_contInput
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:27:59.240118+00:00
 -- url     : https://prove2.me/theorems/b34d0bfd-2104-40f5-8cc2-2cea6e55563e
 -- title:

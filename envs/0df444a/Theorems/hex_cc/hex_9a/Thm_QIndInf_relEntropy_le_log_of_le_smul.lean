@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_cc.hex_9a.Thm_QIndInf_relEntropy_le_log_of_le_smul
 -- name    : QIndInf.relEntropy_le_log_of_le_smul
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T08:26:16.557517+00:00
 -- url     : https://prove2.me/theorems/cc9a06fc-28b1-4c28-9534-5d3106dd1764
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_07.hex_0a.Def_NSWBetter_largeSet
 -- name    : NSWBetter_largeSet
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:53:16.567192+00:00
 -- url     : https://prove2.me/theorems/070a56f7-5b73-44cb-89b2-0a6e809bd7a5
 -- title:

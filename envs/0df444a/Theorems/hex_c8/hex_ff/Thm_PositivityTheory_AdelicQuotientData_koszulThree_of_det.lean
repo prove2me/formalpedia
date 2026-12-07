@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_ff.Thm_PositivityTheory_AdelicQuotientData_koszulThree_of_det
 -- name    : PositivityTheory.AdelicQuotientData.koszulThree_of_det
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:34:26.851485+00:00
 -- url     : https://prove2.me/theorems/c8ff51ec-2203-5803-87f2-0ee28385dc31

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_af.hex_b3.Def_QMAPlusGap_reduce
 -- name    : QMAPlusGap_reduce
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T04:05:53.972638+00:00
 -- url     : https://prove2.me/theorems/afb34a9a-b3ea-4ebb-a538-1fe3ccaae3eb
 -- title:

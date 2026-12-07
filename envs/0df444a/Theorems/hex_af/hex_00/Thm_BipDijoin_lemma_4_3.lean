@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_af.hex_00.Thm_BipDijoin_lemma_4_3
 -- name    : BipDijoin.lemma_4_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T21:49:12.723094+00:00
 -- url     : https://prove2.me/theorems/af001c34-1384-4eb8-98e4-08e7a6584c2c
 -- title:

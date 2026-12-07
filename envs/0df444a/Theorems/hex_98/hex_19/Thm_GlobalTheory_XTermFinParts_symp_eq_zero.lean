@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_19.Thm_GlobalTheory_XTermFinParts_symp_eq_zero
 -- name    : GlobalTheory.XTermFinParts.symp_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:46:49.234645+00:00
 -- url     : https://prove2.me/theorems/9819345f-d7d8-52cd-b0d9-687e93ae6173

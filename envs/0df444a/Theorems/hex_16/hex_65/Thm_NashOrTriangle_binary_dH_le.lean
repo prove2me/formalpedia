@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_16.hex_65.Thm_NashOrTriangle_binary_dH_le
 -- name    : NashOrTriangle.binary_dH_le
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T21:46:36.150357+00:00
 -- url     : https://prove2.me/theorems/1665342b-735b-419c-9fef-d8b089f1c3d0
 -- title:

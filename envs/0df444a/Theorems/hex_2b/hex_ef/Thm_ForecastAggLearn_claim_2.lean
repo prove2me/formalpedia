@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2b.hex_ef.Thm_ForecastAggLearn_claim_2
 -- name    : ForecastAggLearn.claim_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:27:37.61199+00:00
 -- url     : https://prove2.me/theorems/2befbfa0-c242-4805-9938-a0fd6f1a0fa7
 -- title:

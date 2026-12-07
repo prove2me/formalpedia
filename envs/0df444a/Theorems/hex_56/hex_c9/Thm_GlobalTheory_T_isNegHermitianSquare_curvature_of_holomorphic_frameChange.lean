@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_c9.Thm_GlobalTheory_T_isNegHermitianSquare_curvature_of_holomorphic_frameChange
 -- name    : GlobalTheory.T.isNegHermitianSquare_curvature_of_holomorphic_frameChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:06:12.308114+00:00
 -- url     : https://prove2.me/theorems/56c93be7-9d19-56b9-9a9f-48f8f6c42386

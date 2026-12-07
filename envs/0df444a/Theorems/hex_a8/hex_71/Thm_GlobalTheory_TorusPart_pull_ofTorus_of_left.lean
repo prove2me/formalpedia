@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_71.Thm_GlobalTheory_TorusPart_pull_ofTorus_of_left
 -- name    : GlobalTheory.TorusPart.pull_ofTorus_of_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:18:08.783415+00:00
 -- url     : https://prove2.me/theorems/a87133c2-9f57-53fc-95ff-7223e3e8e906

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4b.hex_8a.Def_DegenNRM_myopicGood
 -- name    : DegenNRM_myopicGood
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:36:34.056966+00:00
 -- url     : https://prove2.me/theorems/4b8a20e3-81be-4666-a48b-00ca59f2ce20
 -- title:

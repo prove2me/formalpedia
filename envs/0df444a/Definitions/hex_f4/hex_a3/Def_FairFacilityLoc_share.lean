@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f4.hex_a3.Def_FairFacilityLoc_share
 -- name    : FairFacilityLoc_share
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:13:05.541987+00:00
 -- url     : https://prove2.me/theorems/f4a375cc-4d87-4044-9c40-abe7d8e7c276
 -- title:

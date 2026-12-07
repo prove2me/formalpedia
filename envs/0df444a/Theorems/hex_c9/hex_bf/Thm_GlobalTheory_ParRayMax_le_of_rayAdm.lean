@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_bf.Thm_GlobalTheory_ParRayMax_le_of_rayAdm
 -- name    : GlobalTheory.ParRayMax.le_of_rayAdm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:54:34.249199+00:00
 -- url     : https://prove2.me/theorems/c9bf3db1-1dc1-520c-a7fd-2e91d6001a8e

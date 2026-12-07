@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_86.hex_b9.Thm_EffHorizonProphet_f_le_at_xStar
 -- name    : EffHorizonProphet.f_le_at_xStar
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:45:17.371187+00:00
 -- url     : https://prove2.me/theorems/86b98efc-9845-4b88-9f33-36bb1c6e162a
 -- title:

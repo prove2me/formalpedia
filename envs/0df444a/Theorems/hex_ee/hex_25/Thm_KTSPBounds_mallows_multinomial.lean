@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ee.hex_25.Thm_KTSPBounds_mallows_multinomial
 -- name    : KTSPBounds.mallows_multinomial
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:36:50.733863+00:00
 -- url     : https://prove2.me/theorems/ee25d3be-315f-4414-865f-0fd568e43f72
 -- title:

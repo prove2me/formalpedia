@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_41.hex_c0.Def_TargetedSamplers_IsBootstrappingSystem
 -- name    : TargetedSamplers_IsBootstrappingSystem
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T04:05:31.590979+00:00
 -- url     : https://prove2.me/theorems/41c0d49c-c1e4-471c-894c-f699296e8628
 -- title:

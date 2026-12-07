@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c3.hex_56.Def_OnlineColoringKYY_Supplement_cliqueFree
 -- name    : OnlineColoringKYY_Supplement_cliqueFree
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:08:54.336745+00:00
 -- url     : https://prove2.me/theorems/c3569192-0d8d-4df7-b3c4-e9efb88b22e8
 -- title:

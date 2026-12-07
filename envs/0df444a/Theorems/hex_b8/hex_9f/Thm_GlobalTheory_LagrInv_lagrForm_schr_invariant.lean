@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_9f.Thm_GlobalTheory_LagrInv_lagrForm_schr_invariant
 -- name    : GlobalTheory.LagrInv.lagrForm_schr_invariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:44:50.86899+00:00
 -- url     : https://prove2.me/theorems/b89f0d16-c35e-52c5-b88e-aa6de2ecdba0

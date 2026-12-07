@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a6.hex_14.Def_AcceptSubcube_star
 -- name    : AcceptSubcube_star
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:58:31.124228+00:00
 -- url     : https://prove2.me/theorems/a614cf41-5979-472e-b678-6da4589e52b7
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0a.hex_57.Def_MVBlossoms_blossom
 -- name    : MVBlossoms_blossom
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:44:28.552819+00:00
 -- url     : https://prove2.me/theorems/0a57feaf-aa3b-4f6e-b3b4-8056f5877f45
 -- title:

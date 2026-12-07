@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3a.hex_42.Def_MissionAbort_Model
 -- name    : MissionAbort_Model
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:47:51.866606+00:00
 -- url     : https://prove2.me/theorems/3a42c4f2-3381-476c-989f-87e2087e6bac
 -- title:

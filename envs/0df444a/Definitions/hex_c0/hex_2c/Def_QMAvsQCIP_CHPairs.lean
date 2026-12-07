@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c0.hex_2c.Def_QMAvsQCIP_CHPairs
 -- name    : QMAvsQCIP_CHPairs
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T02:51:24.292915+00:00
 -- url     : https://prove2.me/theorems/c02c1db0-d2ec-4a39-832e-002b749a47cc
 -- title:

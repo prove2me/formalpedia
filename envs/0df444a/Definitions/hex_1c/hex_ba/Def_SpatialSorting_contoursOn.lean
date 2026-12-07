@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1c.hex_ba.Def_SpatialSorting_contoursOn
 -- name    : SpatialSorting_contoursOn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:42:58.178719+00:00
 -- url     : https://prove2.me/theorems/1cba7e19-1cdc-4c34-a1fb-3cc1ca57dd76
 -- title:

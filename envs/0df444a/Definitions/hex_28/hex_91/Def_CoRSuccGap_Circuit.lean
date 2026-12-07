@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_28.hex_91.Def_CoRSuccGap_Circuit
 -- name    : CoRSuccGap_Circuit
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T21:47:37.799544+00:00
 -- url     : https://prove2.me/theorems/28912018-362a-4f76-879e-2ad72ae92a82
 -- title:

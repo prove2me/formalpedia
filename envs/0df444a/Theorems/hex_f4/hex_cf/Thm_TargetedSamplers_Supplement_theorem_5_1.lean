@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f4.hex_cf.Thm_TargetedSamplers_Supplement_theorem_5_1
 -- name    : TargetedSamplers.Supplement.theorem_5_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:15:27.630963+00:00
 -- url     : https://prove2.me/theorems/f4cfa497-9d8d-47c6-8c24-aa69c4b68c71
 -- title:

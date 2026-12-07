@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4b.hex_e4.Def_QThermalClassical_Config
 -- name    : QThermalClassical_Config
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:13:19.170935+00:00
 -- url     : https://prove2.me/theorems/4be4d98e-983e-4279-931c-82b15daf3bb2
 -- title:

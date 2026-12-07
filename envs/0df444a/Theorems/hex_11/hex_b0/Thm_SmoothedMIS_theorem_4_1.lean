@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_11.hex_b0.Thm_SmoothedMIS_theorem_4_1
 -- name    : SmoothedMIS.theorem_4_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:48:43.633409+00:00
 -- url     : https://prove2.me/theorems/11b0f8ec-5ff2-4442-9bc5-33e2bb19fbf0
 -- title:

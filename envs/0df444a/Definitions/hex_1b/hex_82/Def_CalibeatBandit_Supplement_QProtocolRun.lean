@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1b.hex_82.Def_CalibeatBandit_Supplement_QProtocolRun
 -- name    : CalibeatBandit_Supplement_QProtocolRun
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:26:44.157196+00:00
 -- url     : https://prove2.me/theorems/1b82e3d6-b138-447b-8a33-5b01fec77387
 -- title:

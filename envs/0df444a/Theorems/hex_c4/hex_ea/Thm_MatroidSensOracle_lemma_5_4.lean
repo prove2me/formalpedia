@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c4.hex_ea.Thm_MatroidSensOracle_lemma_5_4
 -- name    : MatroidSensOracle.lemma_5_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:51:15.495191+00:00
 -- url     : https://prove2.me/theorems/c4eadca2-fdd8-42fc-8ec3-e877a11649e3
 -- title:

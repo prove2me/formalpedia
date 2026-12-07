@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_03.Thm_UpperTheory_ConvolutionTheory_R2_C_contKer
 -- name    : UpperTheory.ConvolutionTheory.R2.C.contKer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:36:52.081175+00:00
 -- url     : https://prove2.me/theorems/bf038ed1-619b-56ac-87d1-b4c5a4b98f0f

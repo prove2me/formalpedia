@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_67.Thm_GlobalTheory_TorusMat_ae_ext
 -- name    : GlobalTheory.TorusMat.ae_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:15:51.684041+00:00
 -- url     : https://prove2.me/theorems/f6678c8e-4f6f-50e5-9b70-dcbfc8a927ce

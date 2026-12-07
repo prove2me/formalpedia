@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d8.hex_59.Def_RobustRiskOpt_Robust
 -- name    : RobustRiskOpt_Robust
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:41:42.533839+00:00
 -- url     : https://prove2.me/theorems/d85914d7-43ab-40f5-ac28-d454eef60caf
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_37.Thm_GlobalTheory_exists_nHw_of_fockS_stable
 -- name    : GlobalTheory.exists_nHw_of_fockS_stable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:22:12.085702+00:00
 -- url     : https://prove2.me/theorems/d53781f5-7338-5527-aa97-24766143787a

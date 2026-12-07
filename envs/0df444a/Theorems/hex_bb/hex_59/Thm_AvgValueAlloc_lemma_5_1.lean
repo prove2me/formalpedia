@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_bb.hex_59.Thm_AvgValueAlloc_lemma_5_1
 -- name    : AvgValueAlloc.lemma_5_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:41:28.992737+00:00
 -- url     : https://prove2.me/theorems/bb59d9b5-f9fa-4bcc-810d-657a226edc2c
 -- title:

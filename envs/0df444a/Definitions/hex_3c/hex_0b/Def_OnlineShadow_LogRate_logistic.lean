@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3c.hex_0b.Def_OnlineShadow_LogRate_logistic
 -- name    : OnlineShadow_LogRate_logistic
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T04:04:28.178548+00:00
 -- url     : https://prove2.me/theorems/3c0b4578-6529-455c-83ec-fd138865fd6c
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_03.hex_ab.Thm_OptRobustCD_theorem_8_2
 -- name    : OptRobustCD.theorem_8_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:50:56.540075+00:00
 -- url     : https://prove2.me/theorems/03ab3b02-418e-4dc5-bcc7-8706567de6ae
 -- title:

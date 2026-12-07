@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4c.hex_51.Thm_DerandSq_theorem_4_7
 -- name    : DerandSq.theorem_4_7
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T06:11:00.573244+00:00
 -- url     : https://prove2.me/theorems/4c51655f-0cb9-4324-ad03-65d12f631049
 -- title:

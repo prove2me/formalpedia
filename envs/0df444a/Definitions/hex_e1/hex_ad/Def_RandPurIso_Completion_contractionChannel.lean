@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e1.hex_ad.Def_RandPurIso_Completion_contractionChannel
 -- name    : RandPurIso_Completion_contractionChannel
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:26:12.322165+00:00
 -- url     : https://prove2.me/theorems/e1add057-fd06-4945-bd02-b7eec6b8a04e
 -- title:

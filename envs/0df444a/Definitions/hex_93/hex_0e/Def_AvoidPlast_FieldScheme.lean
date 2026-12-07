@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_93.hex_0e.Def_AvoidPlast_FieldScheme
 -- name    : AvoidPlast_FieldScheme
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:47:52.329273+00:00
 -- url     : https://prove2.me/theorems/930ea04d-7f01-440e-9fe0-7706032e253a
 -- title:

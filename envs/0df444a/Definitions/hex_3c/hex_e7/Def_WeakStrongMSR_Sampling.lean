@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3c.hex_e7.Def_WeakStrongMSR_Sampling
 -- name    : WeakStrongMSR_Sampling
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T08:27:38.546+00:00
 -- url     : https://prove2.me/theorems/3ce75e67-83c1-45c0-81cd-cc308414effd
 -- title:

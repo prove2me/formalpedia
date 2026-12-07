@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5e.hex_9c.Def_CubeSampling_IsHarmonic
 -- name    : CubeSampling_IsHarmonic
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:17:09.947654+00:00
 -- url     : https://prove2.me/theorems/5e9caa01-e34c-4c71-a503-263bbe170a8f
 -- title:

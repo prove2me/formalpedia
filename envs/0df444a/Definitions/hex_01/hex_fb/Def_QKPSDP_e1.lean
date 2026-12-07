@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_01.hex_fb.Def_QKPSDP_e1
 -- name    : QKPSDP_e1
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:47:50.162922+00:00
 -- url     : https://prove2.me/theorems/01fb040c-e949-461a-83e9-bf0c88b9908e
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_73.hex_a3.Def_PerturbedWF_Supplement_KTaxi
 -- name    : PerturbedWF_Supplement_KTaxi
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:05:18.640378+00:00
 -- url     : https://prove2.me/theorems/73a3b487-e9cd-4e87-9fc9-3354d13c64d5
 -- title:

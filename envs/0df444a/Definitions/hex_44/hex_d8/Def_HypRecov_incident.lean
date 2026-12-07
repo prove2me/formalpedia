@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_44.hex_d8.Def_HypRecov_incident
 -- name    : HypRecov_incident
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T16:36:27.359756+00:00
 -- url     : https://prove2.me/theorems/44d83265-cf01-4828-843e-1215f535ea8a
 -- title:

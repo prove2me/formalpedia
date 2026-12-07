@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fc.hex_b7.Thm_KallMayerSLP_RecourseBounds_remark_2_3
 -- name    : KallMayerSLP.RecourseBounds.remark_2_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:13:43.998003+00:00
 -- url     : https://prove2.me/theorems/fcb7b64b-2847-4613-afd1-cbb75c7f58af
 -- title:

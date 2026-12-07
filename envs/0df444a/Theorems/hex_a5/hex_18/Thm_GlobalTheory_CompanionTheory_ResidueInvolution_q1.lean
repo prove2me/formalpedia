@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_18.Thm_GlobalTheory_CompanionTheory_ResidueInvolution_q1
 -- name    : GlobalTheory.CompanionTheory.ResidueInvolution.q1
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:27:44.906396+00:00
 -- url     : https://prove2.me/theorems/a518035f-a8cb-5d14-8228-a208d3e75faa

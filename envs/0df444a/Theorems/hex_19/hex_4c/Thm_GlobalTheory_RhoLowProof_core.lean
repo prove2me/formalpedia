@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_4c.Thm_GlobalTheory_RhoLowProof_core
 -- name    : GlobalTheory.RhoLowProof.core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:56:47.08375+00:00
 -- url     : https://prove2.me/theorems/194cee48-8b3a-5711-9eeb-20601d183af0

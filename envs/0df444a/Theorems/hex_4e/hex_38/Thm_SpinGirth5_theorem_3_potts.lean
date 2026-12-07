@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4e.hex_38.Thm_SpinGirth5_theorem_3_potts
 -- name    : SpinGirth5.theorem_3_potts
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:12:22.684175+00:00
 -- url     : https://prove2.me/theorems/4e3840ba-2042-4490-a4cb-4cdec0c06ba3
 -- title:

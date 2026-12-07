@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d8.hex_d7.Def_RiskBalancingMNL_Supplement_zeta
 -- name    : RiskBalancingMNL_Supplement_zeta
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T02:55:49.897101+00:00
 -- url     : https://prove2.me/theorems/d8d7a4b7-bb22-416f-b16a-1640a796b3de
 -- title:

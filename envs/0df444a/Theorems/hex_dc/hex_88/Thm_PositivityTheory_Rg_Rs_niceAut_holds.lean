@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_88.Thm_PositivityTheory_Rg_Rs_niceAut_holds
 -- name    : PositivityTheory.Rg.Rs.niceAut_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T21:05:45.548763+00:00
 -- url     : https://prove2.me/theorems/dc88b338-3053-5c09-87d0-70776dd18991

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ef.hex_44.Def_IntervalToDynamic_Supplement_Algorithms34
 -- name    : IntervalToDynamic_Supplement_Algorithms34
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T01:38:17.328723+00:00
 -- url     : https://prove2.me/theorems/ef441851-280d-4b2e-9957-4d027db5d9f3
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a4.hex_a0.Def_BBPSSW_Distill_uxor
 -- name    : BBPSSW_Distill_uxor
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T03:14:40.891994+00:00
 -- url     : https://prove2.me/theorems/a4a0713f-a0a2-4ec3-826f-6bb41a655e66
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0a.hex_23.Def_GeomRescale_IsCorrectOutput
 -- name    : GeomRescale_IsCorrectOutput
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:16:49.702022+00:00
 -- url     : https://prove2.me/theorems/0a2318a8-6985-4542-99c7-a692147440b4
 -- title:

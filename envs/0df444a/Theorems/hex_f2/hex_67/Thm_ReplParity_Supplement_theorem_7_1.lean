@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f2.hex_67.Thm_ReplParity_Supplement_theorem_7_1
 -- name    : ReplParity.Supplement.theorem_7_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T15:00:30.240681+00:00
 -- url     : https://prove2.me/theorems/f267e4f4-dfc0-46d6-a4e2-1c52ac44e8a3
 -- title:

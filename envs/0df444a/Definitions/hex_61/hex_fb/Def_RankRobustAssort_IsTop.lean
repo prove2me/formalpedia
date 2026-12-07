@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_61.hex_fb.Def_RankRobustAssort_IsTop
 -- name    : RankRobustAssort_IsTop
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:24:09.029889+00:00
 -- url     : https://prove2.me/theorems/61fb885d-f9dd-46de-8366-d75f8cf6de02
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_07.hex_7b.Thm_SpectralFeedback_schur_concave_of_symmetric_concave
 -- name    : SpectralFeedback.schur_concave_of_symmetric_concave
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T20:29:05.377093+00:00
 -- url     : https://prove2.me/theorems/077bb2ba-48e3-4d61-afa9-77213d80c880
 -- title:

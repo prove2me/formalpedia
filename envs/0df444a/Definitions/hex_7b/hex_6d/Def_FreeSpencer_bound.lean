@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7b.hex_6d.Def_FreeSpencer_bound
 -- name    : FreeSpencer_bound
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:02:57.166626+00:00
 -- url     : https://prove2.me/theorems/7b6db43f-3a35-402f-bd3f-c0346f5bbcbb
 -- title:

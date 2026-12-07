@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_25.hex_91.Thm_SpinGirth5_corollary_30_psi_bounds
 -- name    : SpinGirth5.corollary_30_psi_bounds
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:12:40.921014+00:00
 -- url     : https://prove2.me/theorems/2591df47-d614-4d43-b883-985217417282
 -- title:

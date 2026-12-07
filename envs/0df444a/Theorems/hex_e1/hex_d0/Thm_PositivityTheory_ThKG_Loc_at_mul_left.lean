@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_d0.Thm_PositivityTheory_ThKG_Loc_at_mul_left
 -- name    : PositivityTheory.ThKG.Loc.at_mul_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:22:18.622865+00:00
 -- url     : https://prove2.me/theorems/e1d0f553-ffcf-57d2-a954-2e804dd398a8

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_85.hex_21.Thm_SquashedKey_eq_32_chain_rule
 -- name    : SquashedKey.eq_32_chain_rule
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:30:54.199583+00:00
 -- url     : https://prove2.me/theorems/8521ba30-b774-41e3-874f-799a2fc2b186
 -- title:

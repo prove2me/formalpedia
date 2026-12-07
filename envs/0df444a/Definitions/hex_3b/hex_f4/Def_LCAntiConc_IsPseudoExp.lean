@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3b.hex_f4.Def_LCAntiConc_IsPseudoExp
 -- name    : LCAntiConc_IsPseudoExp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:47:55.665548+00:00
 -- url     : https://prove2.me/theorems/3bf449ad-1c09-49a8-8a47-90b8f4e119db
 -- title:

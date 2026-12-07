@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d1.hex_a9.Thm_LearnVsOpt_lagrangian_reduction
 -- name    : LearnVsOpt.lagrangian_reduction
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:03:59.300001+00:00
 -- url     : https://prove2.me/theorems/d1a98d6d-f5ca-4521-896f-d2323a8185c9
 -- title:

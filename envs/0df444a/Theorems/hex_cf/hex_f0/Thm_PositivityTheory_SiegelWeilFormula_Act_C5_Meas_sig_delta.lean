@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_f0.Thm_PositivityTheory_SiegelWeilFormula_Act_C5_Meas_sig_delta
 -- name    : PositivityTheory.SiegelWeilFormula.Act.C5.Meas.sig_delta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:44:57.524202+00:00
 -- url     : https://prove2.me/theorems/cff0becd-1f44-5a5a-8409-9a1a5aef3ab2

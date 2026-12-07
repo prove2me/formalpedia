@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ef.hex_fc.Thm_FASTournament_theorem_1_1
 -- name    : FASTournament.theorem_1_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:33:48.607859+00:00
 -- url     : https://prove2.me/theorems/effc3383-bd06-484b-8c0b-e2680124a4ba
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1d.hex_bb.Def_QCopyMono_ObsLaw
 -- name    : QCopyMono_ObsLaw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:44:28.408667+00:00
 -- url     : https://prove2.me/theorems/1dbbc092-a21c-4207-b76d-fd1b226c844d
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1a.hex_e5.Thm_SponsoredAssort_g3_upper_bound
 -- name    : SponsoredAssort.g3_upper_bound
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:52:53.943008+00:00
 -- url     : https://prove2.me/theorems/1ae51c58-3863-42dc-95fe-4b883d0ba2b2
 -- title:

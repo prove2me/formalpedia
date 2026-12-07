@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8d.hex_5b.Def_FractionalSpectralGP_wick
 -- name    : FractionalSpectralGP_wick
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:23:21.830443+00:00
 -- url     : https://prove2.me/theorems/8d5b3fc7-726d-43c3-b9d1-7ad0aea2eab9
 -- title:

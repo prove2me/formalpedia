@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a1.hex_da.Thm_BeatingGV42_exists_asymp_optimal
 -- name    : BeatingGV42.exists_asymp_optimal
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:34:26.614885+00:00
 -- url     : https://prove2.me/theorems/a1da7bdf-ef9b-42f9-acf7-77ac0d324859
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_fa.Thm_GlobalTheory_SquareAgree_isDatum_linear
 -- name    : GlobalTheory.SquareAgree.isDatum_linear
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:39:13.509572+00:00
 -- url     : https://prove2.me/theorems/d6faea3c-78c1-5a74-91db-77003cd8084a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_da.Thm_GlobalTheory_UnipConj_MulLaw_fA_mat
 -- name    : GlobalTheory.UnipConj.MulLaw.fA_mat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:19:31.812766+00:00
 -- url     : https://prove2.me/theorems/ffda3c43-4314-52be-ac94-5c8526308822

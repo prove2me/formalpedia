@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f5.hex_37.Thm_CopylessCRA_proposition_10
 -- name    : CopylessCRA.proposition_10
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:47:41.304197+00:00
 -- url     : https://prove2.me/theorems/f5379afe-f4a6-480d-b8da-0185ba540d9e
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_60.hex_e1.Def_F3SubsetSum_BorelAction
 -- name    : F3SubsetSum_BorelAction
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:29:37.186777+00:00
 -- url     : https://prove2.me/theorems/60e1dd8b-b7be-4e19-8efa-3b3d52aa48f1
 -- title:

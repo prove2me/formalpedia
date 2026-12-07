@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_72.Thm_GlobalTheory_InertFrameLoc_tensAt_one_mul_incA
 -- name    : GlobalTheory.InertFrameLoc.tensAt_one_mul_incA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T21:09:51.2427+00:00
 -- url     : https://prove2.me/theorems/9372aa2d-ed6e-5d41-bbd2-6305b8126912

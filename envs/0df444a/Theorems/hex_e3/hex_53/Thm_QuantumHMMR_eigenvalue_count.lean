@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e3.hex_53.Thm_QuantumHMMR_eigenvalue_count
 -- name    : QuantumHMMR.eigenvalue_count
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:39:37.61608+00:00
 -- url     : https://prove2.me/theorems/e353a34b-4340-474b-9cc7-c916228b32d3
 -- title:

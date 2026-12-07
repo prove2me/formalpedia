@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0b.hex_00.Def_MatroidOptGame_IsMinWeightBase
 -- name    : MatroidOptGame_IsMinWeightBase
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:50:38.718795+00:00
 -- url     : https://prove2.me/theorems/0b007af2-c8e5-42ee-a50c-7e2b2ad60259
 -- title:

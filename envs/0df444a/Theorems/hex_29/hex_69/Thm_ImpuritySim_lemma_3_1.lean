@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_29.hex_69.Thm_ImpuritySim_lemma_3_1
 -- name    : ImpuritySim.lemma_3_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T08:30:49.211852+00:00
 -- url     : https://prove2.me/theorems/29691cf5-2a79-401b-bbe6-ee75527dddcc
 -- title:

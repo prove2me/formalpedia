@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_03.Thm_GlobalTheory_ConjDual_dualIsConj_and_locComp
 -- name    : GlobalTheory.ConjDual.dualIsConj_and_locComp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:36:13.805708+00:00
 -- url     : https://prove2.me/theorems/850353a0-9245-539d-9a0a-c2a2dc0b485b

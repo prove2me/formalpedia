@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cb.hex_4d.Def_VDCyclePack_GraphInst_toGraph
 -- name    : VDCyclePack_GraphInst_toGraph
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T13:07:50.774183+00:00
 -- url     : https://prove2.me/theorems/cb4d1634-b382-4497-a08c-4b1e87f47549
 -- title:

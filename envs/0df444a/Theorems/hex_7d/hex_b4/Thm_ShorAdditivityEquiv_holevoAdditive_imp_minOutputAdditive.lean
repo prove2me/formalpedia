@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7d.hex_b4.Thm_ShorAdditivityEquiv_holevoAdditive_imp_minOutputAdditive
 -- name    : ShorAdditivityEquiv.holevoAdditive_imp_minOutputAdditive
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:32:21.759227+00:00
 -- url     : https://prove2.me/theorems/7db4c5cd-4aac-477b-952a-ad7c5b6bcd86
 -- title:

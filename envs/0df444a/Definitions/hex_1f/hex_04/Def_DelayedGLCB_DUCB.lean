@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1f.hex_04.Def_DelayedGLCB_DUCB
 -- name    : DelayedGLCB_DUCB
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T08:26:01.120814+00:00
 -- url     : https://prove2.me/theorems/1f04f197-1973-4470-9fe4-a3218420702c
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_50.hex_91.Def_MatchedUCLB_phi
 -- name    : MatchedUCLB_phi
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:28:27.970873+00:00
 -- url     : https://prove2.me/theorems/509131cb-93dd-4830-ba03-40feeba7d5c5
 -- title:

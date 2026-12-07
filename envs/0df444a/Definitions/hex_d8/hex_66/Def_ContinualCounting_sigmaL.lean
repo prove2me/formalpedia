@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d8.hex_66.Def_ContinualCounting_sigmaL
 -- name    : ContinualCounting_sigmaL
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:41:54.610844+00:00
 -- url     : https://prove2.me/theorems/d866d002-78df-4a1b-9d01-b3928ed92826
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_15.hex_46.Thm_PetzMix_theorem_4_5
 -- name    : PetzMix.theorem_4_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T04:16:14.732623+00:00
 -- url     : https://prove2.me/theorems/15464592-fe46-49c6-b973-85f6b024cae0
 -- title:

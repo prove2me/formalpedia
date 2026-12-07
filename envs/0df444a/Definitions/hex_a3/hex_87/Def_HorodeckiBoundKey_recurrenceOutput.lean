@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a3.hex_87.Def_HorodeckiBoundKey_recurrenceOutput
 -- name    : HorodeckiBoundKey_recurrenceOutput
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T03:15:35.955167+00:00
 -- url     : https://prove2.me/theorems/a3873abe-d6f3-46f4-b9b7-116d11f1f764
 -- title:

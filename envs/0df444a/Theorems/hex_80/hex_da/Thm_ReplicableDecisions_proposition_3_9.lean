@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_80.hex_da.Thm_ReplicableDecisions_proposition_3_9
 -- name    : ReplicableDecisions.proposition_3_9
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:08:48.23572+00:00
 -- url     : https://prove2.me/theorems/80da8187-4a47-4306-b5c6-e5e29b953f23
 -- title:

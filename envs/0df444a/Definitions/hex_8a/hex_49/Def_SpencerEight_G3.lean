@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8a.hex_49.Def_SpencerEight_G3
 -- name    : SpencerEight_G3
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:10:43.091364+00:00
 -- url     : https://prove2.me/theorems/8a498f67-42bd-482f-8a09-cccf2a080e96
 -- title:

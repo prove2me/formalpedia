@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ea.hex_d0.Def_QuantumLTF_Membership_gridVec
 -- name    : QuantumLTF_Membership_gridVec
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:34:09.070185+00:00
 -- url     : https://prove2.me/theorems/ead09bcc-0ce5-4274-b8e4-4f2448e475a3
 -- title:

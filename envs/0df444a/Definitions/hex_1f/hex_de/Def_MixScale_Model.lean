@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1f.hex_de.Def_MixScale_Model
 -- name    : MixScale_Model
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:09:35.539647+00:00
 -- url     : https://prove2.me/theorems/1fdeaf0f-5d85-4b05-85c5-42c6f77c66e5
 -- title:

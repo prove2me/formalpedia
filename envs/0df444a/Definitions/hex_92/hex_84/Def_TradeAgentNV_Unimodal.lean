@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_92.hex_84.Def_TradeAgentNV_Unimodal
 -- name    : TradeAgentNV_Unimodal
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T10:29:37.199983+00:00
 -- url     : https://prove2.me/theorems/92843032-5d3a-4077-b2de-35a06f1e7762
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_cd.Thm_GlobalTheory_MixedPlane_Pm_form
 -- name    : GlobalTheory.MixedPlane.Pm_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:53:58.939895+00:00
 -- url     : https://prove2.me/theorems/65cdd856-80e7-5481-9aa5-ac263923bf90

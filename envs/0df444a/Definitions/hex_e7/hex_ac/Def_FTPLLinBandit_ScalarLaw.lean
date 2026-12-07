@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e7.hex_ac.Def_FTPLLinBandit_ScalarLaw
 -- name    : FTPLLinBandit_ScalarLaw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:00:30.298043+00:00
 -- url     : https://prove2.me/theorems/e7ac7db0-2e41-4bb4-a468-6ce31110609b
 -- title:

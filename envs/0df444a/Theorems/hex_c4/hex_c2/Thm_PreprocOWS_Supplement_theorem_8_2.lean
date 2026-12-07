@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c4.hex_c2.Thm_PreprocOWS_Supplement_theorem_8_2
 -- name    : PreprocOWS.Supplement.theorem_8_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:12:47.672444+00:00
 -- url     : https://prove2.me/theorems/c4c2a545-9b71-4d4e-bc63-fd23c17c07b5
 -- title:

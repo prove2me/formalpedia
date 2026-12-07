@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fd.hex_36.Def_HeisenbergRep_Knill_GKFamily
 -- name    : HeisenbergRep_Knill_GKFamily
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T16:02:03.635986+00:00
 -- url     : https://prove2.me/theorems/fd36101c-824c-4af9-8451-925c8b0c2658
 -- title:

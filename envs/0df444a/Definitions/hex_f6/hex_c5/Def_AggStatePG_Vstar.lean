@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f6.hex_c5.Def_AggStatePG_Vstar
 -- name    : AggStatePG_Vstar
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T12:42:56.427925+00:00
 -- url     : https://prove2.me/theorems/f6c5992e-e7b0-426c-811c-d106cb125911
 -- title:

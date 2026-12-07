@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ef.hex_f9.Thm_GMRDiversity_lemma_2
 -- name    : GMRDiversity.lemma_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-12T06:42:30.584149+00:00
 -- url     : https://prove2.me/theorems/eff9bd39-26b6-4793-ba01-fc78be86385f
 -- title:

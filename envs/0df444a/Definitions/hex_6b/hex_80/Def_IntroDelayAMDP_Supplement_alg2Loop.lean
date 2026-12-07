@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6b.hex_80.Def_IntroDelayAMDP_Supplement_alg2Loop
 -- name    : IntroDelayAMDP_Supplement_alg2Loop
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:48:15.199461+00:00
 -- url     : https://prove2.me/theorems/6b80ef2e-820e-486b-aa9f-7dfd0fdba850
 -- title:

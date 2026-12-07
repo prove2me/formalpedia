@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5c.hex_bb.Def_TIESharp_IsRApprox
 -- name    : TIESharp_IsRApprox
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:36:45.982692+00:00
 -- url     : https://prove2.me/theorems/5cbbb04e-d332-4871-9c3b-cf2606256321
 -- title:

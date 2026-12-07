@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_29.hex_ae.Thm_RandOrderCSP_lemma_10_15
 -- name    : RandOrderCSP.lemma_10_15
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:10:08.880224+00:00
 -- url     : https://prove2.me/theorems/29ae12d0-3cc0-4d23-83c7-c24db73a7cf7
 -- title:

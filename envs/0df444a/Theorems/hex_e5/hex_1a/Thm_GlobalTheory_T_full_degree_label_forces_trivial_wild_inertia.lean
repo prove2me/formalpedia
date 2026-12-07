@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_1a.Thm_GlobalTheory_T_full_degree_label_forces_trivial_wild_inertia
 -- name    : GlobalTheory.T.full_degree_label_forces_trivial_wild_inertia
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:56:08.198508+00:00
 -- url     : https://prove2.me/theorems/e51a1880-56cb-57b7-a9ab-271159af4eca

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_90.hex_f5.Def_GoodQLTC_kappa
 -- name    : GoodQLTC_kappa
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:41:30.405953+00:00
 -- url     : https://prove2.me/theorems/90f51cac-f601-484f-8cf3-5dd7bf84b319
 -- title:

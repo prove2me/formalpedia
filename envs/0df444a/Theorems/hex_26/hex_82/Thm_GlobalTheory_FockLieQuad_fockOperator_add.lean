@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_82.Thm_GlobalTheory_FockLieQuad_fockOperator_add
 -- name    : GlobalTheory.FockLieQuad.fockOperator_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:36:22.677807+00:00
 -- url     : https://prove2.me/theorems/268222d8-2e1b-5bb8-9d09-17cb36e71588

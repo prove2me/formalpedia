@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_84.hex_dd.Def_AnchoredEP_Assumption51
 -- name    : AnchoredEP_Assumption51
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:34:56.266426+00:00
 -- url     : https://prove2.me/theorems/84ddb4f7-de7d-4573-a61a-afc2c58b912c
 -- title:

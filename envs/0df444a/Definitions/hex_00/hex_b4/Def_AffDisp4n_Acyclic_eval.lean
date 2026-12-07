@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_00.hex_b4.Def_AffDisp4n_Acyclic_eval
 -- name    : AffDisp4n_Acyclic_eval
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:58:33.346141+00:00
 -- url     : https://prove2.me/theorems/00b45ce6-1235-4c07-859b-b6f1f93b233a
 -- title:

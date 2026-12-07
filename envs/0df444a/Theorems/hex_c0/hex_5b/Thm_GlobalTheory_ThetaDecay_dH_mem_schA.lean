@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_5b.Thm_GlobalTheory_ThetaDecay_dH_mem_schA
 -- name    : GlobalTheory.ThetaDecay.dH_mem_schA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:59:07.614229+00:00
 -- url     : https://prove2.me/theorems/c05b3735-3b4d-5d25-9c82-3333688e5983

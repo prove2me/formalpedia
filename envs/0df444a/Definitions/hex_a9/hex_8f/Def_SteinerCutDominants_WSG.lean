@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a9.hex_8f.Def_SteinerCutDominants_WSG
 -- name    : SteinerCutDominants_WSG
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:14:20.611603+00:00
 -- url     : https://prove2.me/theorems/a98fdcbf-4a4e-48ed-b93f-177800968c27
 -- title:

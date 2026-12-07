@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_14.Thm_GlobalTheory_CuspFrechet_tendsto_act_one
 -- name    : GlobalTheory.CuspFrechet.tendsto_act_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T06:19:52.48689+00:00
 -- url     : https://prove2.me/theorems/4e1444d9-66e8-537a-987e-2032d28482ee

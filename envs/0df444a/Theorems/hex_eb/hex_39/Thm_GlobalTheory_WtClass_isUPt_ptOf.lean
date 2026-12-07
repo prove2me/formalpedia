@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_39.Thm_GlobalTheory_WtClass_isUPt_ptOf
 -- name    : GlobalTheory.WtClass.isUPt_ptOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:23:14.709227+00:00
 -- url     : https://prove2.me/theorems/eb39d059-80ac-5513-a46f-8eefa25ee237

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_07.hex_99.Def_BewleyGE_Spread
 -- name    : BewleyGE_Spread
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:28:13.262002+00:00
 -- url     : https://prove2.me/theorems/0799cd83-10c0-4be0-92d5-608e4f420822
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_d0.Thm_MindUpload_EventWindows_pinnedEventWindowFeasible_iff
 -- name    : MindUpload.EventWindows.pinnedEventWindowFeasible_iff
--- status  : Open
+-- status  : Proved
 -- author  : @Yasufumi Nakata
 -- created : 2026-12-05T18:38:56.898286+00:00
 -- url     : https://prove2.me/theorems/d5d0c840-70d4-5162-95c3-911823aa7c31

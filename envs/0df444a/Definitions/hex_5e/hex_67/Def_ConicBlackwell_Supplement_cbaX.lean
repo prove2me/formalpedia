@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5e.hex_67.Def_ConicBlackwell_Supplement_cbaX
 -- name    : ConicBlackwell_Supplement_cbaX
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T01:46:33.419028+00:00
 -- url     : https://prove2.me/theorems/5e67fb5d-d470-58eb-b20a-d5bd31dd3c5f
 -- title:

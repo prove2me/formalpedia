@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_62.hex_09.Def_PCLAssort_DualVars
 -- name    : PCLAssort_DualVars
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:17:33.483994+00:00
 -- url     : https://prove2.me/theorems/6209d647-6b24-416f-b28d-a26ecad959ef
 -- title:

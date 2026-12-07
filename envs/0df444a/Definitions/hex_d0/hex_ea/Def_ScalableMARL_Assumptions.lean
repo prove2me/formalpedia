@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d0.hex_ea.Def_ScalableMARL_Assumptions
 -- name    : ScalableMARL_Assumptions
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:47:11.248037+00:00
 -- url     : https://prove2.me/theorems/d0ea8b0d-9422-4311-9ea1-d2b5fe4b77ec
 -- title:

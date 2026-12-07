@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_86.hex_ba.Def_RedundancyHT_ConvergesInLaw
 -- name    : RedundancyHT_ConvergesInLaw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:23:43.438964+00:00
 -- url     : https://prove2.me/theorems/86baf392-a796-4fdd-b137-5192ae55a7c7
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2a.hex_e4.Def_OnlineBudgetAlloc_DetAlg
 -- name    : OnlineBudgetAlloc_DetAlg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:31:16.003948+00:00
 -- url     : https://prove2.me/theorems/2ae4e8d5-c0c6-40ba-942f-45712cd3f82f
 -- title:

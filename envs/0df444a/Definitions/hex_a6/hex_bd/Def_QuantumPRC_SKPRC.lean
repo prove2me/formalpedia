@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a6.hex_bd.Def_QuantumPRC_SKPRC
 -- name    : QuantumPRC_SKPRC
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:36:27.493345+00:00
 -- url     : https://prove2.me/theorems/a6bd1fb3-bd76-475c-a8f7-c7563f5d1fd9
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_36.hex_36.Def_CondGeoVerif_Mprog
 -- name    : CondGeoVerif_Mprog
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:19:28.580098+00:00
 -- url     : https://prove2.me/theorems/36362647-3806-4a20-809e-7f119272c2a6
 -- title:

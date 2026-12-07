@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_a6.Thm_GlobalTheory_T_exists_pow_valuation_lt_of_integral_algClosure_place
 -- name    : GlobalTheory.T.exists_pow_valuation_lt_of_integral_algClosure_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:04:58.160007+00:00
 -- url     : https://prove2.me/theorems/8ea6779e-e5c2-50cf-86bf-14688e7baeef

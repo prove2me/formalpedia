@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_79.hex_18.Thm_DepthOptQC_Synth_lemma_4
 -- name    : DepthOptQC.Synth.lemma_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T04:18:47.714135+00:00
 -- url     : https://prove2.me/theorems/7918805f-aac8-49e1-b971-f107e334d217
 -- title:

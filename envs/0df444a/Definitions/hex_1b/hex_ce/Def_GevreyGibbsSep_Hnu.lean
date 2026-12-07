@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1b.hex_ce.Def_GevreyGibbsSep_Hnu
 -- name    : GevreyGibbsSep_Hnu
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T16:36:38.062319+00:00
 -- url     : https://prove2.me/theorems/1bce3105-548f-4b1d-8d3c-c6b20df1764c
 -- title:

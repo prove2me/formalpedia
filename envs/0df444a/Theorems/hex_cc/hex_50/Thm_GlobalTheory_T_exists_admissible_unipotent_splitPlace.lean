@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_50.Thm_GlobalTheory_T_exists_admissible_unipotent_splitPlace
 -- name    : GlobalTheory.T.exists_admissible_unipotent_splitPlace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:04:51.507293+00:00
 -- url     : https://prove2.me/theorems/cc5041ab-051b-51b4-acb1-ab244ab29afd

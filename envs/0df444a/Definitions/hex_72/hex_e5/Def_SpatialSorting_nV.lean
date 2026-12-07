@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_72.hex_e5.Def_SpatialSorting_nV
 -- name    : SpatialSorting_nV
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:39:37.247486+00:00
 -- url     : https://prove2.me/theorems/72e53569-692d-423a-8208-c502cb25ab09
 -- title:

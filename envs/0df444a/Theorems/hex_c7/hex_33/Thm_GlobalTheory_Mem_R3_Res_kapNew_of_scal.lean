@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_33.Thm_GlobalTheory_Mem_R3_Res_kapNew_of_scal
 -- name    : GlobalTheory.Mem.R3.Res.kapNew_of_scal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:11:49.89354+00:00
 -- url     : https://prove2.me/theorems/c7336c89-30f8-584e-a1ac-bdf66e15e140

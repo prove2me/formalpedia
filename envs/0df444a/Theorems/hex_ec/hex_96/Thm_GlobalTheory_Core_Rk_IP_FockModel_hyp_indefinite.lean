@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_96.Thm_GlobalTheory_Core_Rk_IP_FockModel_hyp_indefinite
 -- name    : GlobalTheory.Core.Rk.IP.FockModel.hyp_indefinite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:37:36.196661+00:00
 -- url     : https://prove2.me/theorems/ec961ab0-567f-5ce5-b686-63bbca72cf15

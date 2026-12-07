@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_52.hex_d7.Thm_CubicPermFPRAS_proposition_37
 -- name    : CubicPermFPRAS.proposition_37
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:57:43.25+00:00
 -- url     : https://prove2.me/theorems/52d790de-26fb-4648-854a-572e62ad5548
 -- title:

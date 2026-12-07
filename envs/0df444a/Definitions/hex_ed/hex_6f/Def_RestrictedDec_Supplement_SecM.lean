@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ed.hex_6f.Def_RestrictedDec_Supplement_SecM
 -- name    : RestrictedDec_Supplement_SecM
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T13:22:57.565584+00:00
 -- url     : https://prove2.me/theorems/ed6fac05-6ec7-4a68-9d4e-bd32c9eb8d1d
 -- title:

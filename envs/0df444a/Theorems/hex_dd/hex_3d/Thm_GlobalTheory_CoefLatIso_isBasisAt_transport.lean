@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_3d.Thm_GlobalTheory_CoefLatIso_isBasisAt_transport
 -- name    : GlobalTheory.CoefLatIso.isBasisAt_transport
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:23:35.196931+00:00
 -- url     : https://prove2.me/theorems/dd3d8003-8943-571d-9ef8-422298be32b6

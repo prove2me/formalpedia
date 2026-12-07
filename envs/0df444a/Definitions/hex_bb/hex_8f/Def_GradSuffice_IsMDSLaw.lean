@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bb.hex_8f.Def_GradSuffice_IsMDSLaw
 -- name    : GradSuffice_IsMDSLaw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:18:41.166192+00:00
 -- url     : https://prove2.me/theorems/bb8f0faa-bcec-446f-aff1-c9ea915fd58f
 -- title:

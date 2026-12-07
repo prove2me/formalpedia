@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_79.hex_25.Thm_DeReserve_daBT_meritocratic
 -- name    : DeReserve.daBT_meritocratic
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T20:21:05.611916+00:00
 -- url     : https://prove2.me/theorems/79256556-0192-422c-b6e8-0bb207d054c9
 -- title:

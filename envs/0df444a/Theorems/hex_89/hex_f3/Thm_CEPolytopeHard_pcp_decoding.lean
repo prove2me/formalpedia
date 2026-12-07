@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_89.hex_f3.Thm_CEPolytopeHard_pcp_decoding
 -- name    : CEPolytopeHard.pcp_decoding
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:19:16.602636+00:00
 -- url     : https://prove2.me/theorems/89f3a7e2-2745-4386-8a6b-3c980eb0ed52
 -- title:

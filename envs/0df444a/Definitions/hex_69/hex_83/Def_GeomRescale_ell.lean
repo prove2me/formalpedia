@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_69.hex_83.Def_GeomRescale_ell
 -- name    : GeomRescale_ell
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:14:07.747898+00:00
 -- url     : https://prove2.me/theorems/69833d10-02d6-44fa-8e07-7d59562a4dba
 -- title:

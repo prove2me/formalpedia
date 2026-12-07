@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1e.hex_48.Thm_SublinearSteiner_proposition_4_9
 -- name    : SublinearSteiner.proposition_4_9
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:47:57.020297+00:00
 -- url     : https://prove2.me/theorems/1e483e55-ef5b-4035-9351-c82cde36c0ee
 -- title:

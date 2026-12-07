@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_b2.Thm_GlobalTheory_T_inertia_surjective_of_admQ
 -- name    : GlobalTheory.T.inertia_surjective_of_admQ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T23:11:37.619997+00:00
 -- url     : https://prove2.me/theorems/55b2ceca-a860-5ca1-a326-cda42c8a9053

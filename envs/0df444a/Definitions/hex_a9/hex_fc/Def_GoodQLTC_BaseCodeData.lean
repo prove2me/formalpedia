@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a9.hex_fc.Def_GoodQLTC_BaseCodeData
 -- name    : GoodQLTC_BaseCodeData
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:46:52.254237+00:00
 -- url     : https://prove2.me/theorems/a9fcf4a6-fe24-41da-81d7-c03d60a4711e
 -- title:

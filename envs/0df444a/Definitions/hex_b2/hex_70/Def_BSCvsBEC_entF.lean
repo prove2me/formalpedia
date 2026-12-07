@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b2.hex_70.Def_BSCvsBEC_entF
 -- name    : BSCvsBEC_entF
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T08:29:41.053333+00:00
 -- url     : https://prove2.me/theorems/b270a1c6-0cf1-4afc-9e95-0ed4e1408966
 -- title:

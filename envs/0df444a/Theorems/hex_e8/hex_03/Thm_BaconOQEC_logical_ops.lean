@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e8.hex_03.Thm_BaconOQEC_logical_ops
 -- name    : BaconOQEC.logical_ops
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:26:24.220509+00:00
 -- url     : https://prove2.me/theorems/e8034fcb-1812-42be-a7c0-7a9878261bc0
 -- title:

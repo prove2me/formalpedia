@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5a.hex_05.Def_FowlerLSQC_Shor_period
 -- name    : FowlerLSQC_Shor_period
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:35:18.938141+00:00
 -- url     : https://prove2.me/theorems/5a056cb4-d152-451c-8abb-1f6e29832426
 -- title:

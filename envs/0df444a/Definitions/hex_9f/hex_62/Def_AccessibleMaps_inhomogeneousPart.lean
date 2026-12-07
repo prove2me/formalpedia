@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9f.hex_62.Def_AccessibleMaps_inhomogeneousPart
 -- name    : AccessibleMaps_inhomogeneousPart
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T16:07:25.486062+00:00
 -- url     : https://prove2.me/theorems/9f62a34c-0ea8-4328-948c-c976d33f5bff
 -- title:

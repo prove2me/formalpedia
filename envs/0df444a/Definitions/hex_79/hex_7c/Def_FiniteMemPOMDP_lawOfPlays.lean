@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_79.hex_7c.Def_FiniteMemPOMDP_lawOfPlays
 -- name    : FiniteMemPOMDP_lawOfPlays
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:29:56.052983+00:00
 -- url     : https://prove2.me/theorems/797c2c94-1636-4e33-920a-b7f297300850
 -- title:

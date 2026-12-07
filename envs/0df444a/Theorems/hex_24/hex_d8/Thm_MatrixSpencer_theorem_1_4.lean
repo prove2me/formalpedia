@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_24.hex_d8.Thm_MatrixSpencer_theorem_1_4
 -- name    : MatrixSpencer.theorem_1_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:42:11.813451+00:00
 -- url     : https://prove2.me/theorems/24d8593f-6fbd-4b81-a405-fc41f0e03cf6
 -- title:

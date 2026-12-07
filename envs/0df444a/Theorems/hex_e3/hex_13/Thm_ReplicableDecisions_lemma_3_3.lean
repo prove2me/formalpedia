@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e3.hex_13.Thm_ReplicableDecisions_lemma_3_3
 -- name    : ReplicableDecisions.lemma_3_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:07:20.33831+00:00
 -- url     : https://prove2.me/theorems/e3132cef-0447-4571-8c61-701121bc458e
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_0f.Thm_GlobalTheory_IwLine_mem_lineStab
 -- name    : GlobalTheory.IwLine.mem_lineStab
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:40:55.368233+00:00
 -- url     : https://prove2.me/theorems/8c0ffc4c-6432-55eb-aa6b-622f93ebec51

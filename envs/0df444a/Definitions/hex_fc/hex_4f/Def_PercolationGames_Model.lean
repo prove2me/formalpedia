@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fc.hex_4f.Def_PercolationGames_Model
 -- name    : PercolationGames_Model
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:23:46.431977+00:00
 -- url     : https://prove2.me/theorems/fc4f1e72-d849-4304-923e-d01bc79d9bce
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_cf.hex_c4.Thm_DissolveCDF_proposition_3_13
 -- name    : DissolveCDF.proposition_3_13
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:37:02.041046+00:00
 -- url     : https://prove2.me/theorems/cfc4bfe1-e2c7-4156-9755-74520f1f0349
 -- title:

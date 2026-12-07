@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_65.Thm_GlobalTheory_PeriodicIteratedIntegral_integral_ratPair_fundamentalDomain_eq_iterated
 -- name    : GlobalTheory.PeriodicIteratedIntegral.integral_ratPair_fundamentalDomain_eq_iterated
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:08:27.222605+00:00
 -- url     : https://prove2.me/theorems/ce65a5ca-e8bc-5d3e-9aa2-a20f1aae853e

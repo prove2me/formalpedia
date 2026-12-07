@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_35.hex_03.Thm_SmoothBerr_theorem_4_2
 -- name    : SmoothBerr.theorem_4_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:27:39.705199+00:00
 -- url     : https://prove2.me/theorems/3503e69e-286c-45f9-ada8-98029a04f090
 -- title:

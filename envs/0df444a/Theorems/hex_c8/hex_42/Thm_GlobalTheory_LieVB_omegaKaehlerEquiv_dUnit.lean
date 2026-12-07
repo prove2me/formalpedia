@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_42.Thm_GlobalTheory_LieVB_omegaKaehlerEquiv_dUnit
 -- name    : GlobalTheory.LieVB.omegaKaehlerEquiv_dUnit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:41:12.698017+00:00
 -- url     : https://prove2.me/theorems/c842e1d9-517b-5091-b01d-b71579aa7d04

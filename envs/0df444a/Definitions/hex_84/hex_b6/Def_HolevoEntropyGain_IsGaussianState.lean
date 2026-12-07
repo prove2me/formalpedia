@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_84.hex_b6.Def_HolevoEntropyGain_IsGaussianState
 -- name    : HolevoEntropyGain_IsGaussianState
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:19:50.868463+00:00
 -- url     : https://prove2.me/theorems/84b66ae1-c0ab-438d-933c-0206f450829b
 -- title:

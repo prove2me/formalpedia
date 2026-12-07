@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a8.hex_06.Thm_GoodProphets_lemma_3_2
 -- name    : GoodProphets.lemma_3_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:25:10.872777+00:00
 -- url     : https://prove2.me/theorems/a806465e-0030-4e94-9b3b-1d13979d02f6
 -- title:

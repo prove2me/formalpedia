@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ee.hex_dc.Thm_ConstrSOSP_proposition_5_3_colour_gaps
 -- name    : ConstrSOSP.proposition_5_3_colour_gaps
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:59:58.619713+00:00
 -- url     : https://prove2.me/theorems/eedc07ee-baf1-475f-9bfe-8803fdef1d1b
 -- title:

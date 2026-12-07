@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_11.hex_0e.Thm_HolevoEntropyGain_finite_entropy_energy_operator
 -- name    : HolevoEntropyGain.finite_entropy_energy_operator
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:17:31.408851+00:00
 -- url     : https://prove2.me/theorems/110ec627-390a-4ed3-8f23-791130bf66f3
 -- title:

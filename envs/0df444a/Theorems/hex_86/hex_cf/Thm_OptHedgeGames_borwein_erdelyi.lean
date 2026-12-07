@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_86.hex_cf.Thm_OptHedgeGames_borwein_erdelyi
 -- name    : OptHedgeGames.borwein_erdelyi
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:38:47.912585+00:00
 -- url     : https://prove2.me/theorems/86cf6460-b758-4255-a2a9-247b4903958c
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d7.hex_98.Thm_CongestionTaxes_equilibrium_bound
 -- name    : CongestionTaxes.equilibrium_bound
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:36:51.252996+00:00
 -- url     : https://prove2.me/theorems/d798054c-e62b-4526-aa76-cb71bc469b6c
 -- title:

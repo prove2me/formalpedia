@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_cf.hex_7d.Thm_NSWBetter_lemma_3_6
 -- name    : NSWBetter.lemma_3_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:55:51.065997+00:00
 -- url     : https://prove2.me/theorems/cf7d4bbc-8c71-43cf-b189-cd9c75400972
 -- title:

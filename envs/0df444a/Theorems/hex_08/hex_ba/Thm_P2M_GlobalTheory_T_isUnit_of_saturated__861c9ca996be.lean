@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_ba.Thm_P2M_GlobalTheory_T_isUnit_of_saturated__861c9ca996be
 -- name    : P2M_GlobalTheory_T_isUnit_of_saturated__861c9ca996be
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:17:39.410779+00:00
 -- url     : https://prove2.me/theorems/08baa887-44a3-53cc-b384-ffc29bf3bd43

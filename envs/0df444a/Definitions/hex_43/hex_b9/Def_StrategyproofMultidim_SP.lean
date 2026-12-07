@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_43.hex_b9.Def_StrategyproofMultidim_SP
 -- name    : StrategyproofMultidim_SP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:13:15.17625+00:00
 -- url     : https://prove2.me/theorems/43b9459d-a8e1-4ec7-b824-74fef7bbd3f4
 -- title:

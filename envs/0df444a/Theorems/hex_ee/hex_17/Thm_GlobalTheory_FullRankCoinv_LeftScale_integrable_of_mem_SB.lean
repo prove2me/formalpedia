@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_17.Thm_GlobalTheory_FullRankCoinv_LeftScale_integrable_of_mem_SB
 -- name    : GlobalTheory.FullRankCoinv.LeftScale.integrable_of_mem_SB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:37:49.716342+00:00
 -- url     : https://prove2.me/theorems/ee175e98-f58c-5e28-8115-500abc75e1a3

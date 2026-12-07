@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9d.hex_b8.Thm_LRTempElim_proposition_A_2
 -- name    : LRTempElim.proposition_A_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T03:27:07.811496+00:00
 -- url     : https://prove2.me/theorems/9db871b0-3582-4927-ae84-99b76fe8756f
 -- title:

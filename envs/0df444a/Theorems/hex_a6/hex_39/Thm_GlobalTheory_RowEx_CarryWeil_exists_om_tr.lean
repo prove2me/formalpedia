@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_39.Thm_GlobalTheory_RowEx_CarryWeil_exists_om_tr
 -- name    : GlobalTheory.RowEx.CarryWeil.exists_om_tr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:00:01.013492+00:00
 -- url     : https://prove2.me/theorems/a6399b4e-7847-5414-9b7a-872d2f407772

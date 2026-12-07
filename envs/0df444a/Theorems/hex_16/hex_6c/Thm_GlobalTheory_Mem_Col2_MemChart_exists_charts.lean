@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_6c.Thm_GlobalTheory_Mem_Col2_MemChart_exists_charts
 -- name    : GlobalTheory.Mem.Col2.MemChart.exists_charts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T19:54:37.341791+00:00
 -- url     : https://prove2.me/theorems/166c129f-8b91-5c06-a517-8206b7ef7d00

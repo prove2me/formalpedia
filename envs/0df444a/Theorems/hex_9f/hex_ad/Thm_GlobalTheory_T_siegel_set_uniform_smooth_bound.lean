@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_ad.Thm_GlobalTheory_T_siegel_set_uniform_smooth_bound
 -- name    : GlobalTheory.T.siegel_set_uniform_smooth_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:00:42.123951+00:00
 -- url     : https://prove2.me/theorems/9fad183c-8ecc-58c3-8101-26cf6aa1056b

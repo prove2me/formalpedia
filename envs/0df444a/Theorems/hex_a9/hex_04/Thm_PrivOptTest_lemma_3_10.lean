@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a9.hex_04.Thm_PrivOptTest_lemma_3_10
 -- name    : PrivOptTest.lemma_3_10
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:57:53.725531+00:00
 -- url     : https://prove2.me/theorems/a9045d55-ec67-4356-88a5-29a59fdf0e4c
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_15.Thm_GlobalTheory_T_exists_darbouxChangeOperatorWithDouble_lowerUnipotent
 -- name    : GlobalTheory.T.exists_darbouxChangeOperatorWithDouble_lowerUnipotent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:05:29.388865+00:00
 -- url     : https://prove2.me/theorems/3615b3b6-ff41-5514-b81f-3d98c6ac14c3

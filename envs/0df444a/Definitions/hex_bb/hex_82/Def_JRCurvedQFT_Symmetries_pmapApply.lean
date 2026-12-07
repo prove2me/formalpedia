@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bb.hex_82.Def_JRCurvedQFT_Symmetries_pmapApply
 -- name    : JRCurvedQFT_Symmetries_pmapApply
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T07:01:06.494866+00:00
 -- url     : https://prove2.me/theorems/bb82b597-49aa-4177-aa2c-48c9238fa671
 -- title:

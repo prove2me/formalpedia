@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_89.hex_53.Def_ArbLindbladLearn_Reach
 -- name    : ArbLindbladLearn_Reach
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:27:48.828637+00:00
 -- url     : https://prove2.me/theorems/8953ee96-e848-469c-8de5-967e44d34ca8
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_3f.Thm_GlobalTheory_T_twistingCharacter_admissibleGaloisTwist_good
 -- name    : GlobalTheory.T.twistingCharacter_admissibleGaloisTwist_good
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T06:12:49.041188+00:00
 -- url     : https://prove2.me/theorems/e53fedd8-9161-5027-be0a-cabe49aefc34

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b5.hex_50.Thm_BeyondDS_Supplement_theorem_9
 -- name    : BeyondDS.Supplement.theorem_9
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-22T05:13:00.522143+00:00
 -- url     : https://prove2.me/theorems/b55051cf-54cf-4c34-af44-4e9fd0afb078
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_52.hex_0b.Thm_QAdvFew_PoQOracle_theorem_3_11
 -- name    : QAdvFew.PoQOracle.theorem_3_11
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:51:59.032079+00:00
 -- url     : https://prove2.me/theorems/520b0ef0-7cdf-4c33-8c42-8f345c5fab6e
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3d.hex_98.Def_StatefulPricing_DdMDP
 -- name    : StatefulPricing_DdMDP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T08:24:35.794983+00:00
 -- url     : https://prove2.me/theorems/3d982b20-dbaa-4ce7-a538-7823a5254984
 -- title:

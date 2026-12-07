@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_98.hex_1c.Thm_EllsbergLearning_lemma_5_1_case_a_i
 -- name    : EllsbergLearning.lemma_5_1_case_a_i
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T20:23:03.993212+00:00
 -- url     : https://prove2.me/theorems/981c7c72-a491-4689-9c5f-0d32c3d5f88e
 -- title:

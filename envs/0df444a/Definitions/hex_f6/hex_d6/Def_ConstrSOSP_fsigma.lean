@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f6.hex_d6.Def_ConstrSOSP_fsigma
 -- name    : ConstrSOSP_fsigma
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:57:45.782333+00:00
 -- url     : https://prove2.me/theorems/f6d6cec5-69f6-41af-93dd-a99d15aa8f48
 -- title:

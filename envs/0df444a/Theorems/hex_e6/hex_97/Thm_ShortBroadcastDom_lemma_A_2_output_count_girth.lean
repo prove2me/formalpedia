@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e6.hex_97.Thm_ShortBroadcastDom_lemma_A_2_output_count_girth
 -- name    : ShortBroadcastDom.lemma_A_2_output_count_girth
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:28:45.695108+00:00
 -- url     : https://prove2.me/theorems/e697b8f2-de7d-48d9-8a1b-0f8caff9ae64
 -- title:

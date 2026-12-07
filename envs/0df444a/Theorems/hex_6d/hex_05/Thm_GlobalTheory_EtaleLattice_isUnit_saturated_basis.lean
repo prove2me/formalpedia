@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_05.Thm_GlobalTheory_EtaleLattice_isUnit_saturated_basis
 -- name    : GlobalTheory.EtaleLattice.isUnit_saturated_basis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:20:54.290605+00:00
 -- url     : https://prove2.me/theorems/6d05a4e5-b8f9-5f99-a501-8726a410ebe7

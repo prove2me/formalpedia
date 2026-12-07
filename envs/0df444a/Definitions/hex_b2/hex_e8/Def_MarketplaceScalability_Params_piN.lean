@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b2.hex_e8.Def_MarketplaceScalability_Params_piN
 -- name    : MarketplaceScalability_Params_piN
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:51:40.701983+00:00
 -- url     : https://prove2.me/theorems/b2e8a2cf-a054-4ba6-afbd-0715ca4041ac
 -- title:

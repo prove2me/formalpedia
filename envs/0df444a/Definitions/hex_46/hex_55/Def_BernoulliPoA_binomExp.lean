@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_46.hex_55.Def_BernoulliPoA_binomExp
 -- name    : BernoulliPoA_binomExp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T12:42:11.195411+00:00
 -- url     : https://prove2.me/theorems/4655df43-4ff5-4a71-a306-924a16f2876d
 -- title:

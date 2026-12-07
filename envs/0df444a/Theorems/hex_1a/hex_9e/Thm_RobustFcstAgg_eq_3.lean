@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1a.hex_9e.Thm_RobustFcstAgg_eq_3
 -- name    : RobustFcstAgg.eq_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:55:17.957304+00:00
 -- url     : https://prove2.me/theorems/1a9e6d37-62a4-4564-b69e-101a5f1a9868
 -- title:

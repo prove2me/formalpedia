@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6f.hex_38.Thm_DynStrings_Supplement_theorem_6_1_persistent_dynamic_strings
 -- name    : DynStrings.Supplement.theorem_6_1_persistent_dynamic_strings
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:52:07.910254+00:00
 -- url     : https://prove2.me/theorems/6f382eff-5baa-42b8-8a12-d450f90d1d36
 -- title:

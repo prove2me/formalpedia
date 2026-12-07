@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_04.hex_6f.Thm_BeyondDS_section_8_4
 -- name    : BeyondDS.section_8_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:14:19.434467+00:00
 -- url     : https://prove2.me/theorems/046f30f3-dddb-4dba-bc08-8a326534e2ac
 -- title:

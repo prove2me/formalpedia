@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9e.hex_c8.Def_FiniteMemPOMDP_beliefTransition
 -- name    : FiniteMemPOMDP_beliefTransition
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:29:53.300327+00:00
 -- url     : https://prove2.me/theorems/9ec89588-6b62-4719-b057-18bfefb03348
 -- title:

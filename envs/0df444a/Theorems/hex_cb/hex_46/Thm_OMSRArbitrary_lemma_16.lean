@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_cb.hex_46.Thm_OMSRArbitrary_lemma_16
 -- name    : OMSRArbitrary.lemma_16
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:37:02.133623+00:00
 -- url     : https://prove2.me/theorems/cb462d0c-803c-4c40-a27f-947b7a8033b4
 -- title:

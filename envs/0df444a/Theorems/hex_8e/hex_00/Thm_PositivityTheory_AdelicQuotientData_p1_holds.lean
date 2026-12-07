@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_00.Thm_PositivityTheory_AdelicQuotientData_p1_holds
 -- name    : PositivityTheory.AdelicQuotientData.p1_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:35:47.38621+00:00
 -- url     : https://prove2.me/theorems/8e00e551-f13b-5b50-9e9f-4d3d79eb11ec

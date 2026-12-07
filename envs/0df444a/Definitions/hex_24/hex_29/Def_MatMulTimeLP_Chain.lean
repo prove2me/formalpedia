@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_24.hex_29.Def_MatMulTimeLP_Chain
 -- name    : MatMulTimeLP_Chain
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:50:01.329418+00:00
 -- url     : https://prove2.me/theorems/2429efd8-eb31-40c0-8f72-6cca776cdae8
 -- title:

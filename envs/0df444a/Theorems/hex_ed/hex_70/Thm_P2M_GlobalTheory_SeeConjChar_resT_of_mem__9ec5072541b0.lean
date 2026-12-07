@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_70.Thm_P2M_GlobalTheory_SeeConjChar_resT_of_mem__9ec5072541b0
 -- name    : P2M_GlobalTheory_SeeConjChar_resT_of_mem__9ec5072541b0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:28:56.874774+00:00
 -- url     : https://prove2.me/theorems/ed70bed1-16eb-5fdc-9d3e-33ba73546097

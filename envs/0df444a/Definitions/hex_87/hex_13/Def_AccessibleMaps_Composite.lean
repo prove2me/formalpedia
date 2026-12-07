@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_87.hex_13.Def_AccessibleMaps_Composite
 -- name    : AccessibleMaps_Composite
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:58:21.818009+00:00
 -- url     : https://prove2.me/theorems/87130df0-4cb1-4028-8183-06284ae68bb1
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ce.hex_cc.Thm_PottsRapidMixing_lemma_2_7
 -- name    : PottsRapidMixing.lemma_2_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:54:41.03842+00:00
 -- url     : https://prove2.me/theorems/cecc2221-ad63-4fa6-a00b-5115e89ad3f2
 -- title:

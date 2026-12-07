@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_29.Thm_PositivityTheory_ThKF_A_tb_comm
 -- name    : PositivityTheory.ThKF.A.tb_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:36:21.617058+00:00
 -- url     : https://prove2.me/theorems/6f29d3c8-2e4a-5b2f-bf4d-d30611711bd5

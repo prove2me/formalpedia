@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_72.Thm_GlobalTheory_LeviLoc_incV_decomp
 -- name    : GlobalTheory.LeviLoc.incV_decomp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:11:48.236493+00:00
 -- url     : https://prove2.me/theorems/da72757d-b997-5f1b-9d06-f6184b70b55c

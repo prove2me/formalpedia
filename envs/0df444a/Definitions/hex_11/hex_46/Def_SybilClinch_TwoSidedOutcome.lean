@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_11.hex_46.Def_SybilClinch_TwoSidedOutcome
 -- name    : SybilClinch_TwoSidedOutcome
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:45:27.972251+00:00
 -- url     : https://prove2.me/theorems/11460d7d-d4fc-46d4-8597-b53408cbd6b3
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_25.hex_98.Def_FirstOrderFG_cConst
 -- name    : FirstOrderFG_cConst
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:44:26.207685+00:00
 -- url     : https://prove2.me/theorems/25981bf2-9ad0-441c-92f4-b1f40ffa66ab
 -- title:

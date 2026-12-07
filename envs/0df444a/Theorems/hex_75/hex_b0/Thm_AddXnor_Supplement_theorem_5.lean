@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_75.hex_b0.Thm_AddXnor_Supplement_theorem_5
 -- name    : AddXnor.Supplement.theorem_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T01:33:09.673668+00:00
 -- url     : https://prove2.me/theorems/75b00c4f-3608-47be-991d-19479f610980
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_44.hex_a0.Def_RandPurIso_Completion_Supplement_searchEnc
 -- name    : RandPurIso_Completion_Supplement_searchEnc
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:52:40.006574+00:00
 -- url     : https://prove2.me/theorems/44a047f4-b75d-4e63-9be7-0e5864f3c9a9
 -- title:

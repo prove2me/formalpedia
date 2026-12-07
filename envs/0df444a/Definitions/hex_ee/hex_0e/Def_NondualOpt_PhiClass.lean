@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ee.hex_0e.Def_NondualOpt_PhiClass
 -- name    : NondualOpt_PhiClass
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T23:57:42.870279+00:00
 -- url     : https://prove2.me/theorems/ee0e8caf-85f3-4a62-a29f-ca39220b1799
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_68.hex_fd.Def_ArgmaxDeFinetti_IsSym
 -- name    : ArgmaxDeFinetti_IsSym
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:40:17.497642+00:00
 -- url     : https://prove2.me/theorems/68fd611f-9f65-4acc-8958-f37e40cf48b2
 -- title:

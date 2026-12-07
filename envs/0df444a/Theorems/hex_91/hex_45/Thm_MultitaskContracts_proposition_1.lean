@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_91.hex_45.Thm_MultitaskContracts_proposition_1
 -- name    : MultitaskContracts.proposition_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T22:33:43.453409+00:00
 -- url     : https://prove2.me/theorems/91455897-34eb-483a-8cdb-2f3db4eec0f3
 -- title:

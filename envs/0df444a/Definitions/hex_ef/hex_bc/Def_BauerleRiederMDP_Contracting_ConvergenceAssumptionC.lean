@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ef.hex_bc.Def_BauerleRiederMDP_Contracting_ConvergenceAssumptionC
 -- name    : BauerleRiederMDP_Contracting_ConvergenceAssumptionC
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:27:48.73239+00:00
 -- url     : https://prove2.me/theorems/efbcdcfc-2e5e-4dc1-9a4a-55237819de59
 -- title:

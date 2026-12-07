@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a9.hex_4e.Thm_ProphetMatchingEFGT_eq_8
 -- name    : ProphetMatchingEFGT.eq_8
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:52:10.877644+00:00
 -- url     : https://prove2.me/theorems/a94e0ef3-1b0c-4478-92e3-a37fa23abbe7
 -- title:

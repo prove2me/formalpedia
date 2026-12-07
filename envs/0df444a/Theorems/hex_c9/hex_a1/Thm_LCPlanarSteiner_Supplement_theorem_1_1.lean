@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c9.hex_a1.Thm_LCPlanarSteiner_Supplement_theorem_1_1
 -- name    : LCPlanarSteiner.Supplement.theorem_1_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T10:17:37.302418+00:00
 -- url     : https://prove2.me/theorems/c9a19861-8cd7-4817-9930-d9353f3c15ef
 -- title:

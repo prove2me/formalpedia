@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_42.hex_94.Def_NashStackelberg_Supplement_HasStackelbergExtForm
 -- name    : NashStackelberg_Supplement_HasStackelbergExtForm
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T00:32:10.280067+00:00
 -- url     : https://prove2.me/theorems/42945a43-8dac-582d-bbb6-658efd4c97ef
 -- title:

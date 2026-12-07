@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a9.hex_cb.Thm_MultiStageAlloc_Supplement_corollary_1
 -- name    : MultiStageAlloc.Supplement.corollary_1
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-26T22:20:50.079651+00:00
 -- url     : https://prove2.me/theorems/a9cb1bed-c933-53f5-89b6-585b81797d95
 -- title:

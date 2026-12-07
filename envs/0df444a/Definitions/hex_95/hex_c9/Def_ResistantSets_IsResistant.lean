@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_95.hex_c9.Def_ResistantSets_IsResistant
 -- name    : ResistantSets_IsResistant
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:26:22.044853+00:00
 -- url     : https://prove2.me/theorems/95c9e8b6-671a-4f86-b748-fd4f39515451
 -- title:

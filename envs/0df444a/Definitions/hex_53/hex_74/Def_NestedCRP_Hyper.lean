@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_53.hex_74.Def_NestedCRP_Hyper
 -- name    : NestedCRP_Hyper
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:26:30.151972+00:00
 -- url     : https://prove2.me/theorems/53746154-2d24-4b4e-8666-0d2b8f239030
 -- title:

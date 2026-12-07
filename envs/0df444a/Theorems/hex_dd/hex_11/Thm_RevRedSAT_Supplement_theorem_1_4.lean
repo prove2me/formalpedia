@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_dd.hex_11.Thm_RevRedSAT_Supplement_theorem_1_4
 -- name    : RevRedSAT.Supplement.theorem_1_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T10:58:47.009201+00:00
 -- url     : https://prove2.me/theorems/dd11f0c1-3f5c-4e32-9eb5-ea3996676800
 -- title:

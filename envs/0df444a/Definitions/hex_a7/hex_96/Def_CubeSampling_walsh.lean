@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a7.hex_96.Def_CubeSampling_walsh
 -- name    : CubeSampling_walsh
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:16:09.316064+00:00
 -- url     : https://prove2.me/theorems/a7960783-0cdf-487d-9f51-61083599beb4
 -- title:

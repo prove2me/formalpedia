@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b7.hex_b9.Def_NieYangPareto_nonnegCone
 -- name    : NieYangPareto_nonnegCone
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:01:20.718981+00:00
 -- url     : https://prove2.me/theorems/b7b916e3-f8ae-4ba7-a6e5-d703b7c6b86b
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2f.hex_b5.Def_PathORAMCap_Leaf
 -- name    : PathORAMCap_Leaf
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:47:11.341203+00:00
 -- url     : https://prove2.me/theorems/2fb551a2-66fd-4997-8138-a0872e7179e3
 -- title:

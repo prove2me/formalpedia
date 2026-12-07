@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_f6.Thm_GlobalTheory_CompanionTheory_Shuffle2_exists_index
 -- name    : GlobalTheory.CompanionTheory.Shuffle2.exists_index
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:26:21.31465+00:00
 -- url     : https://prove2.me/theorems/46f68152-084a-5b4b-9d98-8ff990c9033a

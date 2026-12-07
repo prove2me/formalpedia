@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_e8.Thm_GlobalTheory_T_secondG_sAnd_of_largeBase
 -- name    : GlobalTheory.T.secondG_sAnd_of_largeBase
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:10:11.015765+00:00
 -- url     : https://prove2.me/theorems/3ee84147-9f49-5405-9554-e3d8a21ed95f

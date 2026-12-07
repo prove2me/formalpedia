@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_8e.Thm_PositivityTheory_Rg_BcB_F_Eig_IndexUAAux_ordL_zpow
 -- name    : PositivityTheory.Rg.BcB.F.Eig.IndexUAAux.ordL_zpow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:43:09.426612+00:00
 -- url     : https://prove2.me/theorems/c38efc5f-070a-5bed-961e-b32ff481a3cb

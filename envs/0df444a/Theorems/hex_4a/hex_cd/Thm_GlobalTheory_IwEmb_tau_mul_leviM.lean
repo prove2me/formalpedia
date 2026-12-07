@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_cd.Thm_GlobalTheory_IwEmb_tau_mul_leviM
 -- name    : GlobalTheory.IwEmb.tau_mul_leviM
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:43:02.768054+00:00
 -- url     : https://prove2.me/theorems/4acdfd1c-7313-50d5-b6ba-ce80e456e8cb

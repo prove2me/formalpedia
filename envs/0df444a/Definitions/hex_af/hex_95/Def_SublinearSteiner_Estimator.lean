@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_af.hex_95.Def_SublinearSteiner_Estimator
 -- name    : SublinearSteiner_Estimator
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:45:51.77331+00:00
 -- url     : https://prove2.me/theorems/af9565ef-156e-4559-96e7-0888afd9d89b
 -- title:

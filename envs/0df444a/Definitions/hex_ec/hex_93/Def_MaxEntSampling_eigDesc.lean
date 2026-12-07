@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ec.hex_93.Def_MaxEntSampling_eigDesc
 -- name    : MaxEntSampling_eigDesc
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:56:44.928207+00:00
 -- url     : https://prove2.me/theorems/ec933469-d8e5-4e50-a915-3c816641f567
 -- title:

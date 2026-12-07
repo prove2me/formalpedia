@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9d.hex_fb.Thm_CodeSW_theorem_27
 -- name    : CodeSW.theorem_27
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:23:43.534846+00:00
 -- url     : https://prove2.me/theorems/9dfbd868-675b-4a2f-a61d-7bdb22a73116
 -- title:

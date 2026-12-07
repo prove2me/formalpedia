@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ab.hex_5c.Def_SweepingDesing_IsLocallyAC
 -- name    : SweepingDesing_IsLocallyAC
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:15:00.99131+00:00
 -- url     : https://prove2.me/theorems/ab5c4678-eba7-411f-8c89-e91fbcb03f37
 -- title:

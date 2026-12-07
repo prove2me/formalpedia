@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fa.hex_67.Def_PelagicFF_Supplement_PreparedWithin
 -- name    : PelagicFF_Supplement_PreparedWithin
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T21:28:33.906312+00:00
 -- url     : https://prove2.me/theorems/fa67ed39-c798-47e7-846b-79db659606d3
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_22.hex_8a.Thm_ArbLindbladLearn_lemma_2_5
 -- name    : ArbLindbladLearn.lemma_2_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:22:35.212331+00:00
 -- url     : https://prove2.me/theorems/228a9f09-1a57-4f24-b09d-101bcef89c90
 -- title:

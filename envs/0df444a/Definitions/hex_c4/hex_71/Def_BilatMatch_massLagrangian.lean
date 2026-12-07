@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c4.hex_71.Def_BilatMatch_massLagrangian
 -- name    : BilatMatch_massLagrangian
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:07:20.477572+00:00
 -- url     : https://prove2.me/theorems/c471f74e-fa88-4eaa-a520-4c6777025dc8
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_dc.hex_68.Def_RelaxRoundPoA_HalfClosed
 -- name    : RelaxRoundPoA_HalfClosed
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T07:49:16.228518+00:00
 -- url     : https://prove2.me/theorems/dc6834aa-8600-44d3-a4f6-c5021cd805b5
 -- title:

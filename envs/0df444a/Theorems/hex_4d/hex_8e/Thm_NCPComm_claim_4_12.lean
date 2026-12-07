@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4d.hex_8e.Thm_NCPComm_claim_4_12
 -- name    : NCPComm.claim_4_12
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:03:15.023271+00:00
 -- url     : https://prove2.me/theorems/4d8e879a-ed75-475c-8874-3b872bfd5f4a
 -- title:

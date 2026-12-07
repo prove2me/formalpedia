@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_61.Thm_GlobalTheory_ArchLocality_fibre
 -- name    : GlobalTheory.ArchLocality.fibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T22:43:50.333098+00:00
 -- url     : https://prove2.me/theorems/2061b986-e679-58cf-9a50-6611ec9f86d0

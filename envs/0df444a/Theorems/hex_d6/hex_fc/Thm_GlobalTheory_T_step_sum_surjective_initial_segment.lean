@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_fc.Thm_GlobalTheory_T_step_sum_surjective_initial_segment
 -- name    : GlobalTheory.T.step_sum_surjective_initial_segment
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:10:39.993318+00:00
 -- url     : https://prove2.me/theorems/d6fcfc26-16c8-5524-aab9-7d25133cec4e

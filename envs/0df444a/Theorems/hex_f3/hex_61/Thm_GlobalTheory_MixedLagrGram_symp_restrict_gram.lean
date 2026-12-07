@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_61.Thm_GlobalTheory_MixedLagrGram_symp_restrict_gram
 -- name    : GlobalTheory.MixedLagrGram.symp_restrict_gram
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:12:27.814494+00:00
 -- url     : https://prove2.me/theorems/f3619b47-98d7-5d18-8220-faa9cb67c146

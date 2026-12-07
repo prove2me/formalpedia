@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_42.Thm_GlobalTheory_HLatStd_isLattice
 -- name    : GlobalTheory.HLatStd.isLattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T20:17:35.243297+00:00
 -- url     : https://prove2.me/theorems/b2421695-edb9-58ac-9462-9b64e6a01bba

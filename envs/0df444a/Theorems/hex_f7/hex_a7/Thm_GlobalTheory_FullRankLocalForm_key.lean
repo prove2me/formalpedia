@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_a7.Thm_GlobalTheory_FullRankLocalForm_key
 -- name    : GlobalTheory.FullRankLocalForm.key
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:38:35.272574+00:00
 -- url     : https://prove2.me/theorems/f7a7f059-c986-5960-9239-423734a2c37e

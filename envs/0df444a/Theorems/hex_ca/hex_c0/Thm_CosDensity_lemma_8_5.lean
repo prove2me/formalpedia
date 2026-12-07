@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ca.hex_c0.Thm_CosDensity_lemma_8_5
 -- name    : CosDensity.lemma_8_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:39:34.801752+00:00
 -- url     : https://prove2.me/theorems/cac0e60c-1125-4aaa-9477-5d0d904a2ff1
 -- title:

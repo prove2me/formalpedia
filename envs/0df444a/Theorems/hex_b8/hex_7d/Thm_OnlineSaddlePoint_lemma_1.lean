@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b8.hex_7d.Thm_OnlineSaddlePoint_lemma_1
 -- name    : OnlineSaddlePoint.lemma_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:13:41.388225+00:00
 -- url     : https://prove2.me/theorems/b87dbb73-9f7e-462e-810b-0015fd1a3942
 -- title:

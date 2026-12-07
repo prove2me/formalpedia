@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ff.hex_6a.Thm_BudgetCoreExchange_qsat2_sigma2Complete
 -- name    : BudgetCoreExchange.qsat2_sigma2Complete
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:24:24.506606+00:00
 -- url     : https://prove2.me/theorems/ff6ab968-9b8c-4f8e-b189-cca4807b5da2
 -- title:

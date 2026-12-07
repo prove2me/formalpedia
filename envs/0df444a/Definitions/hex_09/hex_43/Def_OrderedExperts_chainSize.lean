@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_09.hex_43.Def_OrderedExperts_chainSize
 -- name    : OrderedExperts_chainSize
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:33:38.708194+00:00
 -- url     : https://prove2.me/theorems/09433f36-b6fa-4eec-930b-57a114326d0d
 -- title:

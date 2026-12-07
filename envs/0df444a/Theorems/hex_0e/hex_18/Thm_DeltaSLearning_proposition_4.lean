@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_0e.hex_18.Thm_DeltaSLearning_proposition_4
 -- name    : DeltaSLearning.proposition_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:11:26.945802+00:00
 -- url     : https://prove2.me/theorems/0e18d760-b8f8-4efc-ac4c-61fdf0f101ea
 -- title:

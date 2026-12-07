@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ab.hex_8e.Def_SparseSDP_TwoSided_Supplement_gibbs
 -- name    : SparseSDP_TwoSided_Supplement_gibbs
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:29:57.339663+00:00
 -- url     : https://prove2.me/theorems/ab8edb61-9dca-4dc9-9890-0a3ba548e100
 -- title:

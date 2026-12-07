@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a3.hex_3e.Def_PrefDeals_dealRevenue
 -- name    : PrefDeals_dealRevenue
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:19:27.537545+00:00
 -- url     : https://prove2.me/theorems/a33eebe0-5b76-4702-9a7e-35f0ee6cd984
 -- title:

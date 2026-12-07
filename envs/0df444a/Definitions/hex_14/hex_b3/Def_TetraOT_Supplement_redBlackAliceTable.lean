@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_14.hex_b3.Def_TetraOT_Supplement_redBlackAliceTable
 -- name    : TetraOT_Supplement_redBlackAliceTable
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:37:50.56628+00:00
 -- url     : https://prove2.me/theorems/14b395fc-e0e7-4a65-bece-5514cd68570a
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c3.hex_8d.Def_IntroDelayAMDP_bias2
 -- name    : IntroDelayAMDP_bias2
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:57:03.190856+00:00
 -- url     : https://prove2.me/theorems/c38d175a-4bae-4771-b016-fada9ec854eb
 -- title:

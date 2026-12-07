@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_97.hex_84.Thm_HSElemKernel_phiF_width
 -- name    : HSElemKernel.phiF_width
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:28:17.534699+00:00
 -- url     : https://prove2.me/theorems/97846d2a-1948-4404-bf2e-babfbbf272e1
 -- title:

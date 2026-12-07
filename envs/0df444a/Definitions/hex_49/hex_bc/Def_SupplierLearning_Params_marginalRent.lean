@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_49.hex_bc.Def_SupplierLearning_Params_marginalRent
 -- name    : SupplierLearning_Params_marginalRent
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:45:02.756988+00:00
 -- url     : https://prove2.me/theorems/49bca7cc-4080-412f-80e9-d26bdecbf1aa
 -- title:

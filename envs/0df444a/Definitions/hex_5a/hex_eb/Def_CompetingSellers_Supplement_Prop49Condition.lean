@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5a.hex_eb.Def_CompetingSellers_Supplement_Prop49Condition
 -- name    : CompetingSellers_Supplement_Prop49Condition
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T17:32:28.117294+00:00
 -- url     : https://prove2.me/theorems/5aebaa30-6dbf-4104-ae0c-faaae67656dd
 -- title:

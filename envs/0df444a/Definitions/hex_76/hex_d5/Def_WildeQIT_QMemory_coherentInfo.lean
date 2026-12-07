@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_76.hex_d5.Def_WildeQIT_QMemory_coherentInfo
 -- name    : WildeQIT_QMemory_coherentInfo
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:57:05.374031+00:00
 -- url     : https://prove2.me/theorems/76d5a6d7-8eff-4765-b99d-8a77c16fff86
 -- title:

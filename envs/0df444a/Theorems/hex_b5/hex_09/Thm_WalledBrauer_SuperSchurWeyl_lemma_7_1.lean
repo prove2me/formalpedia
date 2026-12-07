@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_09.Thm_WalledBrauer_SuperSchurWeyl_lemma_7_1
 -- name    : WalledBrauer.SuperSchurWeyl.lemma_7_1
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-22T07:16:06.921975+00:00
 -- url     : https://prove2.me/theorems/b50987e1-6300-431b-bbd9-3dc4f400e30e

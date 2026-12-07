@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_13.hex_6d.Def_CongestionTaxes_taxedGame
 -- name    : CongestionTaxes_taxedGame
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:33:39.11918+00:00
 -- url     : https://prove2.me/theorems/136d92bc-fe11-418f-a8e1-b43ec6e45776
 -- title:

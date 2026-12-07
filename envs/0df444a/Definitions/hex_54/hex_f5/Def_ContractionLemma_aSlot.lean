@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_54.hex_f5.Def_ContractionLemma_aSlot
 -- name    : ContractionLemma_aSlot
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:56:26.584205+00:00
 -- url     : https://prove2.me/theorems/54f504e2-d467-485c-8108-ee7c7c0bbd47
 -- title:

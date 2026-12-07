@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c6.hex_fb.Def_RLCDiscrepancy_relDev
 -- name    : RLCDiscrepancy_relDev
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:52:19.551935+00:00
 -- url     : https://prove2.me/theorems/c6fbf7b4-10f5-49d0-ab92-f12e3f06ba74
 -- title:

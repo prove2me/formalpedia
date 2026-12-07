@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7c.hex_64.Def_CompNonlocal_Certificate_acc
 -- name    : CompNonlocal_Certificate_acc
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:45:04.856103+00:00
 -- url     : https://prove2.me/theorems/7c643034-e825-41b6-9d11-bb15527414b2
 -- title:

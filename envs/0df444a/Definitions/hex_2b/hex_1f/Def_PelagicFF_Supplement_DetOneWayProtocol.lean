@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2b.hex_1f.Def_PelagicFF_Supplement_DetOneWayProtocol
 -- name    : PelagicFF_Supplement_DetOneWayProtocol
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T21:24:46.367319+00:00
 -- url     : https://prove2.me/theorems/2b1f56db-93c5-41ec-ad1a-b7294fb84b1d
 -- title:

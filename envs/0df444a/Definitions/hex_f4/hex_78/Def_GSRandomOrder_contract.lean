@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f4.hex_78.Def_GSRandomOrder_contract
 -- name    : GSRandomOrder_contract
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:59:46.416179+00:00
 -- url     : https://prove2.me/theorems/f478024d-259a-4a21-a422-82efeac1d267
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_b7.Thm_GlobalTheory_T_groupAverage_componentwiseSubgroup_eq_prod
 -- name    : GlobalTheory.T.groupAverage_componentwiseSubgroup_eq_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:05:35.020906+00:00
 -- url     : https://prove2.me/theorems/e0b70ff2-d581-5255-ad08-2a3d889ef47c

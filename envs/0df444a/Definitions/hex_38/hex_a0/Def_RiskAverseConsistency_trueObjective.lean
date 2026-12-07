@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_38.hex_a0.Def_RiskAverseConsistency_trueObjective
 -- name    : RiskAverseConsistency_trueObjective
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:22:13.762862+00:00
 -- url     : https://prove2.me/theorems/38a03d08-7d2f-4eb5-bf64-73948990c2ae
 -- title:

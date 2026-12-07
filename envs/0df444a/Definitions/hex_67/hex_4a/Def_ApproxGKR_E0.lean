@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_67.hex_4a.Def_ApproxGKR_E0
 -- name    : ApproxGKR_E0
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:30:01.069564+00:00
 -- url     : https://prove2.me/theorems/674a1d7e-347e-4867-9dff-23417187ba15
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_57.hex_72.Thm_HellmanLevy_Bayes_lemma_4_6
 -- name    : HellmanLevy.Bayes.lemma_4_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:00:21.667429+00:00
 -- url     : https://prove2.me/theorems/5772e233-25ad-41ff-9e53-207089fd43a8
 -- title:

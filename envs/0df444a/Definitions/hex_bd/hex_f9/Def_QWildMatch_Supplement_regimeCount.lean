@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bd.hex_f9.Def_QWildMatch_Supplement_regimeCount
 -- name    : QWildMatch_Supplement_regimeCount
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T10:19:47.645649+00:00
 -- url     : https://prove2.me/theorems/bdf9e10a-4a91-46db-b627-e670b9976942
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_d0.Thm_GlobalTheory_T_twist_hom_module_iso
 -- name    : GlobalTheory.T.twist_hom_module_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T19:10:07.251483+00:00
 -- url     : https://prove2.me/theorems/3ed0e73e-957d-5379-96e4-1db26ea2bf86

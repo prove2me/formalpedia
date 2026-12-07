@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_24.Thm_GlobalTheory_RowTransport_unitary_inv_transpose
 -- name    : GlobalTheory.RowTransport.unitary_inv_transpose
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:58:50.702483+00:00
 -- url     : https://prove2.me/theorems/4424b9b6-786e-5b38-9b3a-7ad422409a53

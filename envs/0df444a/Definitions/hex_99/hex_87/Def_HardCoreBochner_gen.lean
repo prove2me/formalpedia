@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_99.hex_87.Def_HardCoreBochner_gen
 -- name    : HardCoreBochner_gen
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T17:31:19.336687+00:00
 -- url     : https://prove2.me/theorems/99878ac1-1ed7-46ad-9c75-f2275e968faa
 -- title:

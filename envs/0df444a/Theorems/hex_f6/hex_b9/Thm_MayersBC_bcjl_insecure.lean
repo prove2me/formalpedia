@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f6.hex_b9.Thm_MayersBC_bcjl_insecure
 -- name    : MayersBC.bcjl_insecure
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T16:00:25.522778+00:00
 -- url     : https://prove2.me/theorems/f6b992ec-f802-486c-b43c-90a5f4b87928
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_01.hex_8b.Thm_SurrogateOps_Supplement_lemma_21
 -- name    : SurrogateOps.Supplement.lemma_21
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-27T00:39:55.596783+00:00
 -- url     : https://prove2.me/theorems/018b8e57-e98b-4cf9-9294-f6ad80f1b7f9
 -- title:

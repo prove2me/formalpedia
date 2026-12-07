@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_25.hex_f0.Def_ManipPotential_winnerClosure
 -- name    : ManipPotential_winnerClosure
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T21:45:21.058899+00:00
 -- url     : https://prove2.me/theorems/25f02b54-ffe2-4355-bca1-2c3013250fe5
 -- title:

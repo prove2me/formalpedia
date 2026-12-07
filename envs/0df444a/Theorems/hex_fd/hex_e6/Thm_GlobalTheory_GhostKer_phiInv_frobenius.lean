@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_e6.Thm_GlobalTheory_GhostKer_phiInv_frobenius
 -- name    : GlobalTheory.GhostKer.phiInv_frobenius
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:33:56.132207+00:00
 -- url     : https://prove2.me/theorems/fde64439-4fec-5770-bae6-583af5316839

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_07.hex_33.Thm_DRSubmodHull_proposition_6_20_DR_inequalities_valid
 -- name    : DRSubmodHull.proposition_6_20_DR_inequalities_valid
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:27:08.972407+00:00
 -- url     : https://prove2.me/theorems/07333b5c-4a88-4de3-b1d6-85e6018ed052
 -- title:

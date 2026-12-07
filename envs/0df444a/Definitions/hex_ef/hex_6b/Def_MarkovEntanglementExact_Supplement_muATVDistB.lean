@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ef.hex_6b.Def_MarkovEntanglementExact_Supplement_muATVDistB
 -- name    : MarkovEntanglementExact_Supplement_muATVDistB
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T00:46:37.975621+00:00
 -- url     : https://prove2.me/theorems/ef6baa50-e6e1-590b-8ea1-644f94756dca
 -- title:

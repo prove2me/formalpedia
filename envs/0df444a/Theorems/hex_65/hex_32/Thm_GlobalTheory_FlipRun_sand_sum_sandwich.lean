@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_32.Thm_GlobalTheory_FlipRun_sand_sum_sandwich
 -- name    : GlobalTheory.FlipRun.sand_sum_sandwich
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:32:13.438696+00:00
 -- url     : https://prove2.me/theorems/65322fae-9402-5a51-9cbe-4c08f2202115

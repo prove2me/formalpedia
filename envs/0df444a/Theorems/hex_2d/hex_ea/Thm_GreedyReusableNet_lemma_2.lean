@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2d.hex_ea.Thm_GreedyReusableNet_lemma_2
 -- name    : GreedyReusableNet.lemma_2
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:38:33.817114+00:00
 -- url     : https://prove2.me/theorems/2deabc2b-c65a-4306-8295-c8ba68272bfd
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_af.hex_19.Def_HellmanLevy_Bayes_condPayoff
 -- name    : HellmanLevy_Bayes_condPayoff
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:55:30.258558+00:00
 -- url     : https://prove2.me/theorems/af19ac48-3064-49bd-8133-80b629784ddb
 -- title:

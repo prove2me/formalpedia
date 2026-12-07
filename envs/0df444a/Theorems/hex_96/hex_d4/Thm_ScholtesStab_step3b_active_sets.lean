@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_96.hex_d4.Thm_ScholtesStab_step3b_active_sets
 -- name    : ScholtesStab.step3b_active_sets
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:23:37.416827+00:00
 -- url     : https://prove2.me/theorems/96d41e7a-067e-40b1-9233-32824d426b26
 -- title:

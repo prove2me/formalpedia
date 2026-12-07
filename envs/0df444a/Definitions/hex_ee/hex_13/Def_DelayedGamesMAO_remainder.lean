@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ee.hex_13.Def_DelayedGamesMAO_remainder
 -- name    : DelayedGamesMAO_remainder
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:28:50.337859+00:00
 -- url     : https://prove2.me/theorems/ee1354cb-1b05-4577-af77-670ecc2d6a60
 -- title:

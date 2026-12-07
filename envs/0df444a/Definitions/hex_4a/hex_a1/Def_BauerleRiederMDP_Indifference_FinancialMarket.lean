@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4a.hex_a1.Def_BauerleRiederMDP_Indifference_FinancialMarket
 -- name    : BauerleRiederMDP_Indifference_FinancialMarket
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:27:13.808821+00:00
 -- url     : https://prove2.me/theorems/4aa1f2cd-1b10-475c-aa2a-d8a8a4c447d6
 -- title:

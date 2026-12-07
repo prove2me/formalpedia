@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_f4.Thm_GlobalTheory_Mem_FieldsEx_exists_base_ks
 -- name    : GlobalTheory.Mem.FieldsEx.exists_base_ks
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:46:37.135026+00:00
 -- url     : https://prove2.me/theorems/e3f46174-d3f6-507c-8fcd-ace24b7985ea

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_98.hex_13.Thm_BilatMatch_Supplement_theorem_B_11
 -- name    : BilatMatch.Supplement.theorem_B_11
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:31:25.145229+00:00
 -- url     : https://prove2.me/theorems/98132fd8-4e9c-4867-a860-66c2ab7a8922
 -- title:

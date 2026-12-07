@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3d.hex_f7.Def_TractableComposite_ip
 -- name    : TractableComposite_ip
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:49:41.678442+00:00
 -- url     : https://prove2.me/theorems/3df79e03-e551-47b9-b8fc-2d42381808f9
 -- title:

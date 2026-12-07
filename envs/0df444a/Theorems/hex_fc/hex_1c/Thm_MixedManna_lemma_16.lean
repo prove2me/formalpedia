@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fc.hex_1c.Thm_MixedManna_lemma_16
 -- name    : MixedManna.lemma_16
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:17:30.572832+00:00
 -- url     : https://prove2.me/theorems/fc1c1fb3-fffb-4168-8729-821007794001
 -- title:

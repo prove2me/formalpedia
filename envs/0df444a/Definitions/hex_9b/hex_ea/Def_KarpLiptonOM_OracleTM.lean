@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9b.hex_ea.Def_KarpLiptonOM_OracleTM
 -- name    : KarpLiptonOM_OracleTM
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:38:28.576799+00:00
 -- url     : https://prove2.me/theorems/9bea48ee-b0f2-4094-bf44-a5b62cfdc7eb
 -- title:

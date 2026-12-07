@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_20.hex_82.Def_QueryDepthMIS_aliveSet
 -- name    : QueryDepthMIS_aliveSet
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T22:26:22.917408+00:00
 -- url     : https://prove2.me/theorems/2082d0ca-f44c-4146-b9dd-138ed4d3d861
 -- title:

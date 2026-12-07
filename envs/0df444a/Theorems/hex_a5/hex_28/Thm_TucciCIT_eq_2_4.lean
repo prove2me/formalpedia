@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a5.hex_28.Thm_TucciCIT_eq_2_4
 -- name    : TucciCIT.eq_2_4
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:29:54.923251+00:00
 -- url     : https://prove2.me/theorems/a528eea9-0dce-4de6-bb6d-0b1d6b4ba536
 -- title:

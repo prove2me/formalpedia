@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_d9.Thm_GlobalTheory_ThK_EvCompNe_range_stable
 -- name    : GlobalTheory.ThK.EvCompNe.range_stable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T07:15:33.972878+00:00
 -- url     : https://prove2.me/theorems/fcd94707-d01b-5ebb-8c8a-9b8dd8fb7f25

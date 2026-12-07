@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5c.hex_f0.Def_MinFracProphet_DynamicProgram
 -- name    : MinFracProphet_DynamicProgram
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:35:32.040377+00:00
 -- url     : https://prove2.me/theorems/5cf08965-f37e-42bb-a835-2b65a802631c
 -- title:

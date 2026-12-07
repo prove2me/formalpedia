@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_7e.Thm_GlobalTheory_FiniteGroupUnitary_definiteUnitary
 -- name    : GlobalTheory.FiniteGroupUnitary.definiteUnitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:33:16.38184+00:00
 -- url     : https://prove2.me/theorems/627ea5dc-9030-501b-ae62-f1d23c962fe7

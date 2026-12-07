@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_98.hex_7b.Thm_TreeEdgeRankPC_theorem_1_1
 -- name    : TreeEdgeRankPC.theorem_1_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:37:11.932035+00:00
 -- url     : https://prove2.me/theorems/987bdcec-d0a4-4a2c-8626-e6c52e9fdca3
 -- title:

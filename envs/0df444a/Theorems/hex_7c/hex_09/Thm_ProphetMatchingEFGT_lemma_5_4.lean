@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7c.hex_09.Thm_ProphetMatchingEFGT_lemma_5_4
 -- name    : ProphetMatchingEFGT.lemma_5_4
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:52:53.628035+00:00
 -- url     : https://prove2.me/theorems/7c095718-1c12-4abf-a6c8-d2dea7c07141
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_aa.hex_c5.Def_AsymSpecConn_tensorPreorder
 -- name    : AsymSpecConn_tensorPreorder
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:39:58.078678+00:00
 -- url     : https://prove2.me/theorems/aac5cf9e-1e2e-4632-b18c-ae3fac526b98
 -- title:

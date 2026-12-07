@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_12.hex_51.Def_RhoArbitrage_Market_rhoNu
 -- name    : RhoArbitrage_Market_rhoNu
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T04:25:44.663528+00:00
 -- url     : https://prove2.me/theorems/12517718-6417-4cb7-bdab-82bee36846cd
 -- title:

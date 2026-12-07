@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_90.Thm_PositivityTheory_Mix_T_adapted_basis_hermitian_unique
 -- name    : PositivityTheory.Mix.T.adapted_basis_hermitian_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:42:06.833483+00:00
 -- url     : https://prove2.me/theorems/7b903d58-3e9f-54b4-9416-afb74aaaf012

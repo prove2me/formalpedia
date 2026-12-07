@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1a.hex_5b.Def_QSDMixing_GU_tensorVec
 -- name    : QSDMixing_GU_tensorVec
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:50:18.426725+00:00
 -- url     : https://prove2.me/theorems/1a5bb435-3579-4b09-aa72-8fd9b5053d2b
 -- title:

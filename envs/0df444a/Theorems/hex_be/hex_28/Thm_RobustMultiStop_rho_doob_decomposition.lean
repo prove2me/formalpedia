@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_be.hex_28.Thm_RobustMultiStop_rho_doob_decomposition
 -- name    : RobustMultiStop.rho_doob_decomposition
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:31:05.57476+00:00
 -- url     : https://prove2.me/theorems/be282119-92be-464c-9d0a-7d2331a0be80
 -- title:

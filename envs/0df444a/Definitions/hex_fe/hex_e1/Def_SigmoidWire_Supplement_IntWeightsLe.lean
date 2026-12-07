@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fe.hex_e1.Def_SigmoidWire_Supplement_IntWeightsLe
 -- name    : SigmoidWire_Supplement_IntWeightsLe
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T11:40:42.718537+00:00
 -- url     : https://prove2.me/theorems/fee1a739-a031-4092-bd31-95dcfe196881
 -- title:

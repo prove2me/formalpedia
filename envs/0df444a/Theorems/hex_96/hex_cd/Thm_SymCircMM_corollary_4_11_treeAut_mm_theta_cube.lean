@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_96.hex_cd.Thm_SymCircMM_corollary_4_11_treeAut_mm_theta_cube
 -- name    : SymCircMM.corollary_4_11_treeAut_mm_theta_cube
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T17:32:41.157908+00:00
 -- url     : https://prove2.me/theorems/96cd14d9-fce0-4bc9-b2c9-e10df1738f82
 -- title:

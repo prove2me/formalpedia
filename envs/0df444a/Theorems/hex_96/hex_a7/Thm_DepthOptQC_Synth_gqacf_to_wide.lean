@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_96.hex_a7.Thm_DepthOptQC_Synth_gqacf_to_wide
 -- name    : DepthOptQC.Synth.gqacf_to_wide
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T04:18:24.6521+00:00
 -- url     : https://prove2.me/theorems/96a7a67d-d622-4eae-929e-9ae82e0fc6be
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_d7.Thm_GlobalTheory_ChainEquiv_meas_chain
 -- name    : GlobalTheory.ChainEquiv.meas_chain
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:24:57.356196+00:00
 -- url     : https://prove2.me/theorems/8fd76ef0-30bb-5fd5-ba5c-d2fa58486cca

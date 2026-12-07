@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_09.hex_78.Def_SponsoredAssort_others
 -- name    : SponsoredAssort_others
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:50:01.025715+00:00
 -- url     : https://prove2.me/theorems/09780b7f-a7fa-4565-9359-7c75c0f66572
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8f.hex_42.Def_QKPSDP_IsFeasible29
 -- name    : QKPSDP_IsFeasible29
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:49:46.330071+00:00
 -- url     : https://prove2.me/theorems/8f4288ed-f56f-47a9-88b3-5e9ffd86c900
 -- title:

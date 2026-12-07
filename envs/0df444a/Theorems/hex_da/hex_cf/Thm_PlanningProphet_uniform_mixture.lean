@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_da.hex_cf.Thm_PlanningProphet_uniform_mixture
 -- name    : PlanningProphet.uniform_mixture
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:12:35.822377+00:00
 -- url     : https://prove2.me/theorems/dacfec2d-65b8-43c5-b357-214f13742e40
 -- title:

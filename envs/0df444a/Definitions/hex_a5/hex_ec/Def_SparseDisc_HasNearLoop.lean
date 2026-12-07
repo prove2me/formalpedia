@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a5.hex_ec.Def_SparseDisc_HasNearLoop
 -- name    : SparseDisc_HasNearLoop
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:53:19.050052+00:00
 -- url     : https://prove2.me/theorems/a5ecf406-4c20-4216-8c41-673fd4d36b4b
 -- title:

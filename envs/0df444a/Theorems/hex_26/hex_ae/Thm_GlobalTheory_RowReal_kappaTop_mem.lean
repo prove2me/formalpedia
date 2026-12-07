@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_ae.Thm_GlobalTheory_RowReal_kappaTop_mem
 -- name    : GlobalTheory.RowReal.kappaTop_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T07:41:15.071544+00:00
 -- url     : https://prove2.me/theorems/26ae9643-dac1-50ab-a955-2b5aba848638

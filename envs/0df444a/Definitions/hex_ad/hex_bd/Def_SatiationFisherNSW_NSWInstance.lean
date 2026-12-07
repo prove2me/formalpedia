@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ad.hex_bd.Def_SatiationFisherNSW_NSWInstance
 -- name    : SatiationFisherNSW_NSWInstance
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:24:38.091097+00:00
 -- url     : https://prove2.me/theorems/adbde523-431b-4122-ac1a-b93989ffbf0d
 -- title:

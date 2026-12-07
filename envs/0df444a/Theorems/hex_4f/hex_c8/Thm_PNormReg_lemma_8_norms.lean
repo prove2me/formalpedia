@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4f.hex_c8.Thm_PNormReg_lemma_8_norms
 -- name    : PNormReg.lemma_8_norms
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:41:04.141638+00:00
 -- url     : https://prove2.me/theorems/4fc80376-849f-456a-8edf-e5bb1518ccfd
 -- title:

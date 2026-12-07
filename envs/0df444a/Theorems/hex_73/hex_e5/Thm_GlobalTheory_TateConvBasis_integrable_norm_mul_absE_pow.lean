@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_e5.Thm_GlobalTheory_TateConvBasis_integrable_norm_mul_absE_pow
 -- name    : GlobalTheory.TateConvBasis.integrable_norm_mul_absE_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:14:08.515805+00:00
 -- url     : https://prove2.me/theorems/73e56683-9481-519d-8c15-54e84d7a85ea

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_22.hex_e1.Thm_MinSharing_ef_fpo_exists
 -- name    : MinSharing.ef_fpo_exists
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T08:26:10.468585+00:00
 -- url     : https://prove2.me/theorems/22e18ab4-472d-4f12-8a67-3c399067fd29
 -- title:

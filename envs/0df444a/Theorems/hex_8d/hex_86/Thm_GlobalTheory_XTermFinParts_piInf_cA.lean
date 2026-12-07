@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_86.Thm_GlobalTheory_XTermFinParts_piInf_cA
 -- name    : GlobalTheory.XTermFinParts.piInf_cA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:48:48.06416+00:00
 -- url     : https://prove2.me/theorems/8d86719e-b741-5514-8d88-a898640aaa6b

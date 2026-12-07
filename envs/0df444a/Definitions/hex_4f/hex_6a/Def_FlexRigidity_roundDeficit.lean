@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4f.hex_6a.Def_FlexRigidity_roundDeficit
 -- name    : FlexRigidity_roundDeficit
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:24:58.31812+00:00
 -- url     : https://prove2.me/theorems/4f6a9792-9b7c-47db-b423-511f16bcd508
 -- title:

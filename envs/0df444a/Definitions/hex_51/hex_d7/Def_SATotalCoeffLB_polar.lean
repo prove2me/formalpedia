@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_51.hex_d7.Def_SATotalCoeffLB_polar
 -- name    : SATotalCoeffLB_polar
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:18:55.029986+00:00
 -- url     : https://prove2.me/theorems/51d77080-f359-4096-af77-d43fa9eb3144
 -- title:

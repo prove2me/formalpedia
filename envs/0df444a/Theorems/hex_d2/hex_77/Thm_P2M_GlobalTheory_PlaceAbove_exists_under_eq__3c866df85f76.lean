@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_77.Thm_P2M_GlobalTheory_PlaceAbove_exists_under_eq__3c866df85f76
 -- name    : P2M_GlobalTheory_PlaceAbove_exists_under_eq__3c866df85f76
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:18:41.317503+00:00
 -- url     : https://prove2.me/theorems/d277c840-f906-58d7-85dd-37430f7fe349

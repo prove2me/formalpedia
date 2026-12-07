@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0e.hex_9e.Def_FlexRigidity_RoundJ
 -- name    : FlexRigidity_RoundJ
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:20:28.144872+00:00
 -- url     : https://prove2.me/theorems/0e9ef2ad-e1a7-4a59-9abd-7c4418a0f34a
 -- title:

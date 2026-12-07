@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3d.hex_e0.Thm_ObliviousRSP_eq_9_13
 -- name    : ObliviousRSP.eq_9_13
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-10-30T15:23:36.663288+00:00
 -- url     : https://prove2.me/theorems/3de00f6b-a233-4a2e-9b62-e9cad0d17256
 -- title:

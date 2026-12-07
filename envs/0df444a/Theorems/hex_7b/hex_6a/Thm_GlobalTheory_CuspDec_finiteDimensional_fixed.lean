@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_6a.Thm_GlobalTheory_CuspDec_finiteDimensional_fixed
 -- name    : GlobalTheory.CuspDec.finiteDimensional_fixed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:52:05.788317+00:00
 -- url     : https://prove2.me/theorems/7b6a9c5e-e84f-5361-9bcd-2cf38153ba99

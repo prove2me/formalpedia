@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_99.hex_96.Def_ParetoNCSched_Supplement_rtNext
 -- name    : ParetoNCSched_Supplement_rtNext
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:36:32.91823+00:00
 -- url     : https://prove2.me/theorems/9996e8b9-d8a2-4a58-a5c0-247c379df983
 -- title:

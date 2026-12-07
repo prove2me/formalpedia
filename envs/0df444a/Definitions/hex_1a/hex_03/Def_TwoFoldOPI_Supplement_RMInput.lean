@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1a.hex_03.Def_TwoFoldOPI_Supplement_RMInput
 -- name    : TwoFoldOPI_Supplement_RMInput
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T13:55:41.497149+00:00
 -- url     : https://prove2.me/theorems/1a03d864-9e74-4a98-86a5-74b8c09718d0
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_c5.Thm_GlobalTheory_SqfreeCuspProd_labO_irreducible
 -- name    : GlobalTheory.SqfreeCuspProd.labO_irreducible
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:01:41.350708+00:00
 -- url     : https://prove2.me/theorems/c0c504e3-33e4-5b54-8f01-1e0bbb2f314f

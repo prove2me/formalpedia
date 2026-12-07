@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e7.hex_c7.Def_KallMayerSLP_RiskMeasures_IsPosHomogeneous
 -- name    : KallMayerSLP_RiskMeasures_IsPosHomogeneous
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:40:06.649665+00:00
 -- url     : https://prove2.me/theorems/e7c793b2-a59c-48ca-af36-40eef23d8c94
 -- title:

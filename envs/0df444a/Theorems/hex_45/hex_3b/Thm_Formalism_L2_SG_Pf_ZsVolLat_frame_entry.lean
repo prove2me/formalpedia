@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_3b.Thm_Formalism_L2_SG_Pf_ZsVolLat_frame_entry
 -- name    : Formalism.L2.SG.Pf.ZsVolLat.frame_entry
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:41:30.376084+00:00
 -- url     : https://prove2.me/theorems/453b70c8-1f6b-58f9-a575-8c61d89e55a1

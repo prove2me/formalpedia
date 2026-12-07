@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_96.Thm_RoughSurfaceScattering_singleLayer_jump_limits
 -- name    : RoughSurfaceScattering.singleLayer_jump_limits
--- status  : Open
+-- status  : Proved
 -- author  : @もち
 -- created : 2026-12-03T23:42:08.936824+00:00
 -- url     : https://prove2.me/theorems/6d96f2a6-163e-5397-815b-94b6879f75cb

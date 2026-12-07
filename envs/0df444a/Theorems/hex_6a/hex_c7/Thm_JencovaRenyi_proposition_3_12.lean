@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6a.hex_c7.Thm_JencovaRenyi_proposition_3_12
 -- name    : JencovaRenyi.proposition_3_12
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:43:54.896999+00:00
 -- url     : https://prove2.me/theorems/6ac70b6a-aacd-4101-bb0e-47025aa9bcde
 -- title:

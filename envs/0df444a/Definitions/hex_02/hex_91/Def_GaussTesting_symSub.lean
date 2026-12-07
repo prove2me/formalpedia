@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_02.hex_91.Def_GaussTesting_symSub
 -- name    : GaussTesting_symSub
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:58:14.75346+00:00
 -- url     : https://prove2.me/theorems/0291a0e3-e3a9-42c7-9c39-c82f17e66575
 -- title:

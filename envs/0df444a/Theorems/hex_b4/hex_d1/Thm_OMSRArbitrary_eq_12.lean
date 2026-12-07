@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b4.hex_d1.Thm_OMSRArbitrary_eq_12
 -- name    : OMSRArbitrary.eq_12
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:38:29.999171+00:00
 -- url     : https://prove2.me/theorems/b4d10041-7b19-4ff1-ac12-b65594bb3986
 -- title:

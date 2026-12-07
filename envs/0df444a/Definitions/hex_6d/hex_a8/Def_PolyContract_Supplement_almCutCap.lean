@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6d.hex_a8.Def_PolyContract_Supplement_almCutCap
 -- name    : PolyContract_Supplement_almCutCap
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:58:47.968843+00:00
 -- url     : https://prove2.me/theorems/6da86faa-59c8-4d2b-ac40-c07cb515e887
 -- title:

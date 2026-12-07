@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_17.hex_a5.Thm_SpatialSorting_gluing_ordinary_fillings
 -- name    : SpatialSorting.gluing_ordinary_fillings
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:46:33.567702+00:00
 -- url     : https://prove2.me/theorems/17a52b85-112d-46c6-b293-23fc3329440c
 -- title:

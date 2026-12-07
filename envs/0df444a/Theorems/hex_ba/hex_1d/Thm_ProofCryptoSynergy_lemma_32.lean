@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ba.hex_1d.Thm_ProofCryptoSynergy_lemma_32
 -- name    : ProofCryptoSynergy.lemma_32
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:09:05.722419+00:00
 -- url     : https://prove2.me/theorems/ba1da1b3-3b30-401f-b8be-da3566101f93
 -- title:

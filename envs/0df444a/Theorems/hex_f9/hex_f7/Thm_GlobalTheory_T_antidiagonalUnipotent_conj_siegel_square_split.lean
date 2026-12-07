@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_f7.Thm_GlobalTheory_T_antidiagonalUnipotent_conj_siegel_square_split
 -- name    : GlobalTheory.T.antidiagonalUnipotent_conj_siegel_square_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T05:23:29.316786+00:00
 -- url     : https://prove2.me/theorems/f9f782d2-9174-5d18-a32b-b0025ce75a69

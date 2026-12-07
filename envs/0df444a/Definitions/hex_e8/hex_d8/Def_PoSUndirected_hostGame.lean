@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e8.hex_d8.Def_PoSUndirected_hostGame
 -- name    : PoSUndirected_hostGame
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:58:25.921071+00:00
 -- url     : https://prove2.me/theorems/e8d86bbd-7ed1-4d34-9133-0348f6f86a5a
 -- title:

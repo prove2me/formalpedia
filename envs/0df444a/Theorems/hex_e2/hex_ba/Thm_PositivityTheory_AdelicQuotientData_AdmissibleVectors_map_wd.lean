@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_ba.Thm_PositivityTheory_AdelicQuotientData_AdmissibleVectors_map_wd
 -- name    : PositivityTheory.AdelicQuotientData.AdmissibleVectors.map_wd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:28:07.562489+00:00
 -- url     : https://prove2.me/theorems/e2ba8f3d-5209-51ed-8cca-a58db67c31eb

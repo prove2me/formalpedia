@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_33.hex_45.Def_QStateSearch_transcripts
 -- name    : QStateSearch_transcripts
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:17:28.726193+00:00
 -- url     : https://prove2.me/theorems/33454649-03b3-4063-abc0-c47004ea7b22
 -- title:

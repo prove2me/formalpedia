@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fd.hex_de.Thm_ForkJoinDelay_eq_1_2_key_recursion
 -- name    : ForkJoinDelay.eq_1_2_key_recursion
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:31:16.337787+00:00
 -- url     : https://prove2.me/theorems/fddeaed2-a229-4e01-9ca0-caec62b1b5cf
 -- title:

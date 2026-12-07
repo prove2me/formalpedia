@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3d.hex_01.Def_GeomRescale_St
 -- name    : GeomRescale_St
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:15:17.689004+00:00
 -- url     : https://prove2.me/theorems/3d01b927-00e0-4bb9-a3ac-2473863ae3ec
 -- title:

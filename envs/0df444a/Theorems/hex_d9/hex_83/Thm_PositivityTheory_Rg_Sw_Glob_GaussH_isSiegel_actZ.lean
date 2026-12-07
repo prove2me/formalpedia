@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_83.Thm_PositivityTheory_Rg_Sw_Glob_GaussH_isSiegel_actZ
 -- name    : PositivityTheory.Rg.Sw.Glob.GaussH.isSiegel_actZ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T05:45:45.841616+00:00
 -- url     : https://prove2.me/theorems/d9836c7e-ca19-5ca9-8401-adb04b766b2f

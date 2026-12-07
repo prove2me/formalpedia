@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_33.hex_34.Def_CombOpt_MatroidIntersectionPolytope_FinMatroid
 -- name    : CombOpt_MatroidIntersectionPolytope_FinMatroid
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:39:52.358236+00:00
 -- url     : https://prove2.me/theorems/33343ae9-a2f8-46e8-a537-0bf3d4e4e9e6
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_62.Thm_PositivityTheory_AdelicQuotientData_LevelScalarAction_lev_smul
 -- name    : PositivityTheory.AdelicQuotientData.LevelScalarAction.lev_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:30:15.595341+00:00
 -- url     : https://prove2.me/theorems/0062b134-aeb5-59ff-b572-a673f2222381

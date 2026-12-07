@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8c.hex_d6.Thm_KingDiagonal_theorem_4
 -- name    : KingDiagonal.theorem_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T03:16:22.705148+00:00
 -- url     : https://prove2.me/theorems/8cd633a5-55ab-4dc0-8edf-f56ab6068fff
 -- title:

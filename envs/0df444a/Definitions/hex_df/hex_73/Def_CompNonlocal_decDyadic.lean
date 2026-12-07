@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_df.hex_73.Def_CompNonlocal_decDyadic
 -- name    : CompNonlocal_decDyadic
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:39:06.249165+00:00
 -- url     : https://prove2.me/theorems/df734089-0ca0-41ca-bb27-6b6cba82b86d
 -- title:

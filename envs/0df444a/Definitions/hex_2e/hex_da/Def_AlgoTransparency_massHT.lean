@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2e.hex_da.Def_AlgoTransparency_massHT
 -- name    : AlgoTransparency_massHT
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:49:19.200448+00:00
 -- url     : https://prove2.me/theorems/2eda1de2-e4d7-4ce6-9521-b36f4ca109b2
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_18.hex_62.Def_AgnGaussTomo_LowPhoton
 -- name    : AgnGaussTomo_LowPhoton
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T20:20:51.438215+00:00
 -- url     : https://prove2.me/theorems/1862b1ce-0cd4-4dcb-8a30-4b010b298ef6
 -- title:

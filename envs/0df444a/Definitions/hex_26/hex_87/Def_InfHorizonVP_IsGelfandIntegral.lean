@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_26.hex_87.Def_InfHorizonVP_IsGelfandIntegral
 -- name    : InfHorizonVP_IsGelfandIntegral
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:17:14.226798+00:00
 -- url     : https://prove2.me/theorems/2687cd40-1e03-4329-adb1-709de52de1c4
 -- title:

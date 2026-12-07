@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_3e.Thm_PositivityTheory_RgJS_LocalDeterminantOne_locGL_sc
 -- name    : PositivityTheory.RgJS.LocalDeterminantOne.locGL_sc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:34:58.804587+00:00
 -- url     : https://prove2.me/theorems/5e3e10a1-8c55-5e84-be6d-80a9a4cb50cd

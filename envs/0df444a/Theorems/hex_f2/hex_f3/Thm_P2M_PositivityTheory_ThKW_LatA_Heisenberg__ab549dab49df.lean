@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_f3.Thm_P2M_PositivityTheory_ThKW_LatA_Heisenberg__ab549dab49df
 -- name    : P2M_PositivityTheory_ThKW_LatA_Heisenberg__ab549dab49df
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:47:57.244373+00:00
 -- url     : https://prove2.me/theorems/f2f35f99-087e-50b4-ae9a-67ca95bb170f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_5a.Thm_PositivityTheory_AdelicQuotientData_primePairSetFirst_colT_blkU
 -- name    : PositivityTheory.AdelicQuotientData.primePairSetFirst.colT_blkU
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:39:58.294161+00:00
 -- url     : https://prove2.me/theorems/955ac40a-707d-5abd-ad0e-184cb1a528bd

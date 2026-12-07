@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_e2.Thm_GlobalTheory_LieVB_omega_hom_ext
 -- name    : GlobalTheory.LieVB.omega_hom_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:10:20.965226+00:00
 -- url     : https://prove2.me/theorems/16e2e5c2-4419-5948-8b08-2e43c5eabf48

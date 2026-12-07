@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_29.hex_45.Def_Max3CutHard_Supplement_Sval
 -- name    : Max3CutHard_Supplement_Sval
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T10:45:15.660051+00:00
 -- url     : https://prove2.me/theorems/29459cad-b279-40d1-b637-2d5e0d4e57b0
 -- title:

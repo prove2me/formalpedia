@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_84.hex_9e.Thm_AgnHalfMem_claim_4_9
 -- name    : AgnHalfMem.claim_4_9
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:14:06.624052+00:00
 -- url     : https://prove2.me/theorems/849ed3be-706d-40e2-8d2c-56cc33ca31fb
 -- title:

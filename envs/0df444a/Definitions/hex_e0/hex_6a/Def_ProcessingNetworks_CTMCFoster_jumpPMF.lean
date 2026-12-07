@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e0.hex_6a.Def_ProcessingNetworks_CTMCFoster_jumpPMF
 -- name    : ProcessingNetworks_CTMCFoster_jumpPMF
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:26:45.220108+00:00
 -- url     : https://prove2.me/theorems/e06a1827-221a-4b7b-8791-de79c866f79a
 -- title:

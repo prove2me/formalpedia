@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d5.hex_e1.Def_MonoidProdQ_Supplement_canonicalBasis
 -- name    : MonoidProdQ_Supplement_canonicalBasis
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T11:10:26.311294+00:00
 -- url     : https://prove2.me/theorems/d5e18c29-79aa-4ae0-8460-01d518ce9fa5
 -- title:

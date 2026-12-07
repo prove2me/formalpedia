@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_ff.Thm_GlobalTheory_ThetaExpandInv_rho_rat_rho_rat
 -- name    : GlobalTheory.ThetaExpandInv.rho_rat_rho_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:35:09.217587+00:00
 -- url     : https://prove2.me/theorems/b2ff91d3-5686-53df-9b10-397f6f63ace9

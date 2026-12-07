@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1b.hex_8a.Def_FairFacilityLoc_weightScore
 -- name    : FairFacilityLoc_weightScore
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:10:40.706445+00:00
 -- url     : https://prove2.me/theorems/1b8abdba-e28b-400f-bb92-38f790fc0352
 -- title:

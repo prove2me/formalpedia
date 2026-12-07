@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_2e.Thm_GlobalTheory_FockLieQuad_fockOperator_one_mem
 -- name    : GlobalTheory.FockLieQuad.fockOperator_one_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:35:55.304474+00:00
 -- url     : https://prove2.me/theorems/be2edb8c-51d9-5310-a87e-69d81f833588

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_6a.Thm_GlobalTheory_T_aemeasurable_besselNormIntegrand_bigCell
 -- name    : GlobalTheory.T.aemeasurable_besselNormIntegrand_bigCell
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T19:54:01.09667+00:00
 -- url     : https://prove2.me/theorems/ad6a37f6-ff10-56cf-8383-2befce0d9c21

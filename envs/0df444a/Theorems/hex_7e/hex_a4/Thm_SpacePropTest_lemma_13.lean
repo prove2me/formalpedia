@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7e.hex_a4.Thm_SpacePropTest_lemma_13
 -- name    : SpacePropTest.lemma_13
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:57:10.587038+00:00
 -- url     : https://prove2.me/theorems/7ea4bc5e-60a4-499e-80f0-76b3c0d96d04
 -- title:

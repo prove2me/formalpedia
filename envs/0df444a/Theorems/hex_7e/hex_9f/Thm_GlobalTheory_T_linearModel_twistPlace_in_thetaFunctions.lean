@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_9f.Thm_GlobalTheory_T_linearModel_twistPlace_in_thetaFunctions
 -- name    : GlobalTheory.T.linearModel_twistPlace_in_thetaFunctions
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:52:49.136481+00:00
 -- url     : https://prove2.me/theorems/7e9f21bd-07d0-53c3-8ac6-e66b4871f838

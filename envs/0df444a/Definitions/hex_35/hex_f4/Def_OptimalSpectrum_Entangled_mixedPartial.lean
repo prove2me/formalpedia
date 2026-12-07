@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_35.hex_f4.Def_OptimalSpectrum_Entangled_mixedPartial
 -- name    : OptimalSpectrum_Entangled_mixedPartial
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:18:13.085223+00:00
 -- url     : https://prove2.me/theorems/35f4836a-6f09-4c6e-ac2d-94723a7f27bd
 -- title:

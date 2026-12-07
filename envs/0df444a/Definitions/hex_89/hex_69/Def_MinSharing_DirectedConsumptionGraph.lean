@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_89.hex_69.Def_MinSharing_DirectedConsumptionGraph
 -- name    : MinSharing_DirectedConsumptionGraph
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T08:24:54.549806+00:00
 -- url     : https://prove2.me/theorems/89692107-3326-469d-a582-d347d553a8fb
 -- title:

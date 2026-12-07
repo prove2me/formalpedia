@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8c.hex_86.Def_TwoFoldOPI_embedAt
 -- name    : TwoFoldOPI_embedAt
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:43:33.580724+00:00
 -- url     : https://prove2.me/theorems/8c860ae1-6ea0-41d2-a50b-0df61ef5da37
 -- title:

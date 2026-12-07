@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_f7.Thm_GlobalTheory_T_weilRep_list_prod_distinctPlaces_pureTensor
 -- name    : GlobalTheory.T.weilRep_list_prod_distinctPlaces_pureTensor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:26:04.481915+00:00
 -- url     : https://prove2.me/theorems/e6f7ba47-ba31-5328-88b3-cefb1b3e0cc7

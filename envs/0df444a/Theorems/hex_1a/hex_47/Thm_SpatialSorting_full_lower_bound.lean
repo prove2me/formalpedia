@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1a.hex_47.Thm_SpatialSorting_full_lower_bound
 -- name    : SpatialSorting.full_lower_bound
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:55:57.650283+00:00
 -- url     : https://prove2.me/theorems/1a47165f-0e8a-416a-a8da-8b9c36e47f50
 -- title:

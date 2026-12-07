@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e9.hex_91.Thm_PsdPermanent_log_normSq_gaussian
 -- name    : PsdPermanent.log_normSq_gaussian
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:31:38.026689+00:00
 -- url     : https://prove2.me/theorems/e991f074-b1f0-46ef-8b44-23ebdac7e70b
 -- title:

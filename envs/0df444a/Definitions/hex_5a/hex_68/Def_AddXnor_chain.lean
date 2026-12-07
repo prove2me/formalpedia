@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5a.hex_68.Def_AddXnor_chain
 -- name    : AddXnor_chain
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:56:39.685436+00:00
 -- url     : https://prove2.me/theorems/5a68b253-9751-4a56-9daa-8aad76ec72ec
 -- title:

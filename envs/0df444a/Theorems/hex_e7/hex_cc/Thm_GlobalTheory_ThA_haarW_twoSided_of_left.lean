@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_cc.Thm_GlobalTheory_ThA_haarW_twoSided_of_left
 -- name    : GlobalTheory.ThA.haarW_twoSided_of_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:16:37.826954+00:00
 -- url     : https://prove2.me/theorems/e7cce104-38f2-5109-8679-38848e603a23

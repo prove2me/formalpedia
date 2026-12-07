@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ae.hex_33.Thm_CNFLearnMQ_lemma_5_15
 -- name    : CNFLearnMQ.lemma_5_15
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:18:02.803047+00:00
 -- url     : https://prove2.me/theorems/ae33ccb2-2bb6-4020-8cb1-7704efaa11fb
 -- title:

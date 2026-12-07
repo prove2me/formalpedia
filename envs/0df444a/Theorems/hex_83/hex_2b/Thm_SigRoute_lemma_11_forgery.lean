@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_83.hex_2b.Thm_SigRoute_lemma_11_forgery
 -- name    : SigRoute.lemma_11_forgery
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-12T06:42:18.848018+00:00
 -- url     : https://prove2.me/theorems/832b3080-2966-4817-ab5d-d396ce9c2d71
 -- title:

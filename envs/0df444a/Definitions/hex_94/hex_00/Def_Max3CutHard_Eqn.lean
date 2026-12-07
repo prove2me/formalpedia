@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_94.hex_00.Def_Max3CutHard_Eqn
 -- name    : Max3CutHard_Eqn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:42:40.545226+00:00
 -- url     : https://prove2.me/theorems/9400f95b-6c55-46f4-a49b-f5f38a75389d
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_48.Thm_QPurityAmp_Choi_lemma_S2_3
 -- name    : QPurityAmp.Choi.lemma_S2_3
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-22T02:31:24.106446+00:00
 -- url     : https://prove2.me/theorems/c248cc87-48f0-47da-b3ca-fd8d89e519c0

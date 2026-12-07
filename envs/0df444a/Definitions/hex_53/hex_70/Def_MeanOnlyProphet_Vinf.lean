@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_53.hex_70.Def_MeanOnlyProphet_Vinf
 -- name    : MeanOnlyProphet_Vinf
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:22:59.32305+00:00
 -- url     : https://prove2.me/theorems/53705efe-90fe-4cda-b91b-7c4461f8f2ef
 -- title:

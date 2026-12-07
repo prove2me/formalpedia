@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9f.hex_74.Thm_BimatrixStableSet_theorem_3
 -- name    : BimatrixStableSet.theorem_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:20:00.784903+00:00
 -- url     : https://prove2.me/theorems/9f743083-59a6-4c26-ab9d-4edb2ae0e594
 -- title:

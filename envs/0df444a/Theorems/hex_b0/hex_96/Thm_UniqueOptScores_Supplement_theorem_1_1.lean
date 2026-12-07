@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b0.hex_96.Thm_UniqueOptScores_Supplement_theorem_1_1
 -- name    : UniqueOptScores.Supplement.theorem_1_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T10:55:44.237674+00:00
 -- url     : https://prove2.me/theorems/b096d232-10e3-4176-8e9b-7cdd037bd7a9
 -- title:

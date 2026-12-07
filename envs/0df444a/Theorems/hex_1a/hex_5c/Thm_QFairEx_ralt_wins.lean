@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1a.hex_5c.Thm_QFairEx_ralt_wins
 -- name    : QFairEx.ralt_wins
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:28:17.192739+00:00
 -- url     : https://prove2.me/theorems/1a5c19c4-eb46-4295-ab1f-8252ccdedc43
 -- title:

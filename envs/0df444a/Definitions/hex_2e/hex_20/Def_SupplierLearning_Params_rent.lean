@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2e.hex_20.Def_SupplierLearning_Params_rent
 -- name    : SupplierLearning_Params_rent
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:44:37.49013+00:00
 -- url     : https://prove2.me/theorems/2e2022ae-0129-4b60-aa80-0101bce8bcf7
 -- title:

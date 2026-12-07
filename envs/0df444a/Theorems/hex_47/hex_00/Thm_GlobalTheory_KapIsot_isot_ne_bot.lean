@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_00.Thm_GlobalTheory_KapIsot_isot_ne_bot
 -- name    : GlobalTheory.KapIsot.isot_ne_bot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:35:31.235563+00:00
 -- url     : https://prove2.me/theorems/4700846e-4f36-5dd6-969d-4876af407e7b

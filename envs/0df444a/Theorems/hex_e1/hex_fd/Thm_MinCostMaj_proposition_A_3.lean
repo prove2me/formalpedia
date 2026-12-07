@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e1.hex_fd.Thm_MinCostMaj_proposition_A_3
 -- name    : MinCostMaj.proposition_A_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T06:19:40.180263+00:00
 -- url     : https://prove2.me/theorems/e1fda032-6a6a-479e-81f1-2d52694c777d
 -- title:

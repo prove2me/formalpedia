@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_06.hex_0b.Def_PermInvCC_hell
 -- name    : PermInvCC_hell
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T20:24:08.408286+00:00
 -- url     : https://prove2.me/theorems/060b3873-71d1-47b9-aa2e-a82b8a35b92a
 -- title:

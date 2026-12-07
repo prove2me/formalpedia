@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9a.hex_78.Thm_InvRiskAlloc_first_best_quantity
 -- name    : InvRiskAlloc.first_best_quantity
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:19:12.391449+00:00
 -- url     : https://prove2.me/theorems/9a7810c5-0e5a-49d2-9f71-d7f051cc7842
 -- title:

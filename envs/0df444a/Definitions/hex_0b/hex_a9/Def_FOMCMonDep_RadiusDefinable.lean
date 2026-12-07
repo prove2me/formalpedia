@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0b.hex_a9.Def_FOMCMonDep_RadiusDefinable
 -- name    : FOMCMonDep_RadiusDefinable
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:26:19.219017+00:00
 -- url     : https://prove2.me/theorems/0ba9ac6a-72d1-4082-9c4c-ff588d3fb2a6
 -- title:

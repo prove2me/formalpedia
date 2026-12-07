@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_38.Thm_EmulationSampling_simultaneous_two_sample_switch_bound
 -- name    : EmulationSampling.simultaneous_two_sample_switch_bound
--- status  : Open
+-- status  : Proved
 -- author  : @Yasufumi Nakata
 -- created : 2026-12-06T00:11:07.874677+00:00
 -- url     : https://prove2.me/theorems/ec388d01-ebd3-5122-ad7d-5e2d83003be8

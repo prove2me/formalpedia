@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_40.hex_9e.Thm_ProofCryptoSynergy_lemma_16
 -- name    : ProofCryptoSynergy.lemma_16
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:08:05.732631+00:00
 -- url     : https://prove2.me/theorems/409eb936-6618-4a10-88ed-a81b3f1e69a6
 -- title:

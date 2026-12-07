@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f2.hex_7b.Def_AlgoTransparency_uImpT
 -- name    : AlgoTransparency_uImpT
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:49:31.301764+00:00
 -- url     : https://prove2.me/theorems/f27b7f77-3628-4599-9eeb-4986f7f675ee
 -- title:

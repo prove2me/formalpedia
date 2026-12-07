@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d8.hex_8c.Thm_RandOrderSort_lemma_4_4
 -- name    : RandOrderSort.lemma_4_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:07:14.243836+00:00
 -- url     : https://prove2.me/theorems/d88c6ea0-6f53-4a5b-933e-cb1732f7a2ee
 -- title:

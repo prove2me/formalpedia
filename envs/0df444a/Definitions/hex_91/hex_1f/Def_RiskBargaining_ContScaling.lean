@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_91.hex_1f.Def_RiskBargaining_ContScaling
 -- name    : RiskBargaining_ContScaling
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T20:30:37.327186+00:00
 -- url     : https://prove2.me/theorems/911f96dc-28b1-46e8-b8fe-4b3114b4cb27
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_97.Thm_GlobalTheory_wittVector_ringHom_eq_of_sub_mem
 -- name    : GlobalTheory.wittVector_ringHom_eq_of_sub_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:23:30.065483+00:00
 -- url     : https://prove2.me/theorems/9397029d-8fa3-560b-ab5d-37fec9ceae58

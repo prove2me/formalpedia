@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_58.hex_d0.Def_EnvelopeMSLP_reducedPoly
 -- name    : EnvelopeMSLP_reducedPoly
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:27:29.999112+00:00
 -- url     : https://prove2.me/theorems/58d00cbd-8b99-4bcf-9a70-37d6c689fdc7
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8c.hex_c4.Def_GaussToomCook_vandMatrix
 -- name    : GaussToomCook_vandMatrix
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:45:11.134504+00:00
 -- url     : https://prove2.me/theorems/8cc48439-7fc2-4150-8ef7-f08474794d24
 -- title:

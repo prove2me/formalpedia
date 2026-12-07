@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_71.hex_da.Def_TensorAHPE_model
 -- name    : TensorAHPE_model
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:25:24.140972+00:00
 -- url     : https://prove2.me/theorems/71da6e37-bdd3-40c7-83a0-f0fc60bf4d1e
 -- title:

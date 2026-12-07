@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d8.hex_da.Def_MaxObjBandit_BanditInstance
 -- name    : MaxObjBandit_BanditInstance
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:33:11.495287+00:00
 -- url     : https://prove2.me/theorems/d8da2790-12b9-4d32-9930-4273028fa0d2
 -- title:

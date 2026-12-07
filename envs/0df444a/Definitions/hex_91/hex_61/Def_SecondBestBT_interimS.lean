@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_91.hex_61.Def_SecondBestBT_interimS
 -- name    : SecondBestBT_interimS
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:42:38.963194+00:00
 -- url     : https://prove2.me/theorems/916176c5-b974-4a36-ae31-a12f40deb62b
 -- title:

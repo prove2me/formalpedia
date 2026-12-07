@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_09.hex_e9.Def_MatroidOptGame_rankOf
 -- name    : MatroidOptGame_rankOf
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:49:46.525201+00:00
 -- url     : https://prove2.me/theorems/09e90aee-d9e9-415b-933e-edc18e1fbc03
 -- title:

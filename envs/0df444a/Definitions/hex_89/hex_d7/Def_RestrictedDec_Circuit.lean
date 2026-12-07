@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_89.hex_d7.Def_RestrictedDec_Circuit
 -- name    : RestrictedDec_Circuit
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:50:58.283935+00:00
 -- url     : https://prove2.me/theorems/89d78298-be62-46d2-b291-6571ab7122b6
 -- title:

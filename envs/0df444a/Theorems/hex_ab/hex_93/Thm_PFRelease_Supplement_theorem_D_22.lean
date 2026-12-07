@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ab.hex_93.Thm_PFRelease_Supplement_theorem_D_22
 -- name    : PFRelease.Supplement.theorem_D_22
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T14:48:27.272123+00:00
 -- url     : https://prove2.me/theorems/ab937aa8-e07c-4443-89e9-13cfd40ae014
 -- title:

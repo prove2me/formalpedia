@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_34.Thm_GlobalTheory_EvenMetric_finDim
 -- name    : GlobalTheory.EvenMetric.finDim
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T06:45:46.913231+00:00
 -- url     : https://prove2.me/theorems/e9344541-00ef-5ed4-9778-ff2d37b9458f

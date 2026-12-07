@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_02.hex_41.Def_DynChoiceJEO_sadGap
 -- name    : DynChoiceJEO_sadGap
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:39:40.215523+00:00
 -- url     : https://prove2.me/theorems/0241b756-b52c-482b-8ae8-78245c30da65
 -- title:

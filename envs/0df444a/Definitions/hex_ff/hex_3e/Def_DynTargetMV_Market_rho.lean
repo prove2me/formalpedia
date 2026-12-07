@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ff.hex_3e.Def_DynTargetMV_Market_rho
 -- name    : DynTargetMV_Market_rho
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:39:19.154172+00:00
 -- url     : https://prove2.me/theorems/ff3efb54-d6d5-40f3-9701-65bf26f2dd76
 -- title:

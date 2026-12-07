@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d9.hex_32.Thm_AcceptSubcube_lemma_4_6
 -- name    : AcceptSubcube.lemma_4_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T22:02:10.472526+00:00
 -- url     : https://prove2.me/theorems/d9329d88-3c76-42b9-8618-a1ee9f3d1e65
 -- title:

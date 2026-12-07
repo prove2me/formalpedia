@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f3.hex_bd.Thm_SkewMatching_lemma_15
 -- name    : SkewMatching.lemma_15
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:12:08.541249+00:00
 -- url     : https://prove2.me/theorems/f3bd2cbe-ddb8-466e-87fe-9d4e9d6cd081
 -- title:

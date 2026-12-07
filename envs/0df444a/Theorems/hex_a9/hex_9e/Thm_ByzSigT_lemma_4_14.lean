@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a9.hex_9e.Thm_ByzSigT_lemma_4_14
 -- name    : ByzSigT.lemma_4_14
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:00:57.387501+00:00
 -- url     : https://prove2.me/theorems/a99e494f-8082-447d-a2e1-3d68883bed5d
 -- title:

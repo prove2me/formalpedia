@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_28.hex_0e.Def_ClawFreeChoosable_IsClawFree
 -- name    : ClawFreeChoosable_IsClawFree
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:43:33.88756+00:00
 -- url     : https://prove2.me/theorems/280ec595-1b6a-496e-84c7-976dd4c64c9c
 -- title:

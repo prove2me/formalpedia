@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ae.hex_2e.Thm_RQCMoments_Supplement_theorem_5_7
 -- name    : RQCMoments.Supplement.theorem_5_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:51:04.714189+00:00
 -- url     : https://prove2.me/theorems/ae2e9382-c9aa-41c5-a534-3aee31331931
 -- title:

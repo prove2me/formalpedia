@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_a7.Thm_P2M_PositivityTheory_AdelicQuotientData_PKEq2_enorm_conj__3e2ec41af2c4
 -- name    : P2M_PositivityTheory_AdelicQuotientData_PKEq2_enorm_conj__3e2ec41af2c4
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:26:06.769841+00:00
 -- url     : https://prove2.me/theorems/65a7c355-6387-5e15-bf81-abfccba1e07f

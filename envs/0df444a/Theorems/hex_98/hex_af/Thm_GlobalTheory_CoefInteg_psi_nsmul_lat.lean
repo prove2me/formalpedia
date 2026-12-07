@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_af.Thm_GlobalTheory_CoefInteg_psi_nsmul_lat
 -- name    : GlobalTheory.CoefInteg.psi_nsmul_lat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:22:35.984237+00:00
 -- url     : https://prove2.me/theorems/98af3cb5-68a0-5283-853a-adf21ddc5755

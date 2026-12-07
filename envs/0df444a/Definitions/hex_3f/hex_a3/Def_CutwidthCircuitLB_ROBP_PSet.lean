@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3f.hex_a3.Def_CutwidthCircuitLB_ROBP_PSet
 -- name    : CutwidthCircuitLB_ROBP_PSet
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:26:27.383201+00:00
 -- url     : https://prove2.me/theorems/3fa31f81-fde0-4fdf-8020-a78247462143
 -- title:

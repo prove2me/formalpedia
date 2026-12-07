@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_37.hex_db.Def_MetricMSO_encodeInput
 -- name    : MetricMSO_encodeInput
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:44:26.914389+00:00
 -- url     : https://prove2.me/theorems/37db1f4a-36a2-476e-87dd-4fc7e7606441
 -- title:

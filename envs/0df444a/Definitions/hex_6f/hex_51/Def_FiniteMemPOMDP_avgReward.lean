@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6f.hex_51.Def_FiniteMemPOMDP_avgReward
 -- name    : FiniteMemPOMDP_avgReward
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:29:58.940338+00:00
 -- url     : https://prove2.me/theorems/6f51e26a-8758-47ec-b4e8-32afbd01394e
 -- title:

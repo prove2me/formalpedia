@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_01.hex_31.Def_PolySampIso_DualConditioning
 -- name    : PolySampIso_DualConditioning
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:27:23.818578+00:00
 -- url     : https://prove2.me/theorems/0131844a-34ad-4f5a-9bb0-6c07c914425d
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_93.hex_6e.Def_SecondBestBT_gammaLimit
 -- name    : SecondBestBT_gammaLimit
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:44:12.400223+00:00
 -- url     : https://prove2.me/theorems/936eebf5-8495-4307-9f6d-37230dd7aa20
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_41.hex_ce.Def_OptLocalHamSim_suzuki
 -- name    : OptLocalHamSim_suzuki
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:34:55.205909+00:00
 -- url     : https://prove2.me/theorems/41cef531-67fa-4dc0-b68b-d0168c7668cf
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7f.hex_49.Def_SecondBestBT_lambdaGen
 -- name    : SecondBestBT_lambdaGen
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:44:03.163698+00:00
 -- url     : https://prove2.me/theorems/7f496751-a0b1-4c1e-86d5-f785b500eb7e
 -- title:

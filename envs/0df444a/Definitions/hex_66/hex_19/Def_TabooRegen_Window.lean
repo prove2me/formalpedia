@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_66.hex_19.Def_TabooRegen_Window
 -- name    : TabooRegen_Window
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T20:26:18.230682+00:00
 -- url     : https://prove2.me/theorems/6619b508-1149-483c-88a8-50c4a876415d
 -- title:

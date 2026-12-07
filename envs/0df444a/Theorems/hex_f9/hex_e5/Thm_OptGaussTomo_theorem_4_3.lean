@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f9.hex_e5.Thm_OptGaussTomo_theorem_4_3
 -- name    : OptGaussTomo.theorem_4_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:08:06.162889+00:00
 -- url     : https://prove2.me/theorems/f9e5cb6c-e4e0-4707-b63a-3d835e11d341
 -- title:

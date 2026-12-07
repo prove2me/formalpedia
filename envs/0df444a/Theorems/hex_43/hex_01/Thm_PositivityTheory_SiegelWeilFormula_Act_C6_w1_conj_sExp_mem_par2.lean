@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_01.Thm_PositivityTheory_SiegelWeilFormula_Act_C6_w1_conj_sExp_mem_par2
 -- name    : PositivityTheory.SiegelWeilFormula.Act.C6.w1_conj_sExp_mem_par2
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:18:16.841089+00:00
 -- url     : https://prove2.me/theorems/43012f26-0b6f-5ec2-ac78-21e2f2c2b9de

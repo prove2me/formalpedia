@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_18.hex_2e.Def_TensorAHPE_RateConstants
 -- name    : TensorAHPE_RateConstants
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:27:31.335043+00:00
 -- url     : https://prove2.me/theorems/182e8924-c2cb-4b92-b8b9-a5e18a4d048d
 -- title:

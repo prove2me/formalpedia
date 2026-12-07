@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_90.hex_d7.Thm_StationarityTest_corollary_A_5
 -- name    : StationarityTest.corollary_A_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:24:34.490399+00:00
 -- url     : https://prove2.me/theorems/90d73a53-ab8e-40ba-9256-0711a8f567ad
 -- title:

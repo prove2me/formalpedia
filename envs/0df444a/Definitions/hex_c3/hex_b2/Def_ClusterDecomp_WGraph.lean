@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c3.hex_b2.Def_ClusterDecomp_WGraph
 -- name    : ClusterDecomp_WGraph
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:06:43.4593+00:00
 -- url     : https://prove2.me/theorems/c3b22f4c-60bd-4343-a0e2-99a23e5c4925
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_28.Thm_PositivityTheory_Rg_BcB_CG_GelP_act_congr_GLs
 -- name    : PositivityTheory.Rg.BcB.CG.GelP.act_congr_GLs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:50:49.265593+00:00
 -- url     : https://prove2.me/theorems/f8280071-29b0-5ec8-81ed-a3d3e277210b

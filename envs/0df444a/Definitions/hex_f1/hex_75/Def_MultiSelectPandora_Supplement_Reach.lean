@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f1.hex_75.Def_MultiSelectPandora_Supplement_Reach
 -- name    : MultiSelectPandora_Supplement_Reach
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:29:38.546728+00:00
 -- url     : https://prove2.me/theorems/f1759778-5b5f-4611-8442-73c4c69e3c7c
 -- title:

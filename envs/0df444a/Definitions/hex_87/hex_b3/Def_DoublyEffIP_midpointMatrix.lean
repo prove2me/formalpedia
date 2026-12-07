@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_87.hex_b3.Def_DoublyEffIP_midpointMatrix
 -- name    : DoublyEffIP_midpointMatrix
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:15:54.95986+00:00
 -- url     : https://prove2.me/theorems/87b38d85-421b-4491-aa82-f00caba5623c
 -- title:

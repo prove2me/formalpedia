@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_a9.Thm_GlobalTheory_IdeleTate_absE_eq
 -- name    : GlobalTheory.IdeleTate.absE_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:09:24.622068+00:00
 -- url     : https://prove2.me/theorems/78a93670-8880-55af-88f7-f66072eca44a

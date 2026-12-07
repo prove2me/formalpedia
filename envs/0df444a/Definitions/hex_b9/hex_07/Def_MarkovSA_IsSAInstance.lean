@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b9.hex_07.Def_MarkovSA_IsSAInstance
 -- name    : MarkovSA_IsSAInstance
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:51:06.116006+00:00
 -- url     : https://prove2.me/theorems/b9071ad1-a767-4b42-a450-2e5bd02d5440
 -- title:

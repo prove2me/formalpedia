@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_b2.Thm_PositivityTheory_Xj6_PeriodIn_exists_complex_point
 -- name    : PositivityTheory.Xj6.PeriodIn.exists_complex_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:38:05.250641+00:00
 -- url     : https://prove2.me/theorems/8bb2b65d-8f92-55f9-9382-fd0320f0c4f8

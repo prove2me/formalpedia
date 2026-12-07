@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_94.Thm_GlobalTheory_SupFull_bound_of_trivAt
 -- name    : GlobalTheory.SupFull.bound_of_trivAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:29:35.338473+00:00
 -- url     : https://prove2.me/theorems/e8948ca2-7ccb-5b62-bba6-0779175205b2

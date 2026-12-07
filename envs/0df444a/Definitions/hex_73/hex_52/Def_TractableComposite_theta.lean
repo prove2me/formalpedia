@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_73.hex_52.Def_TractableComposite_theta
 -- name    : TractableComposite_theta
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:50:35.305525+00:00
 -- url     : https://prove2.me/theorems/7352c44c-8522-4926-b004-70e42291efd5
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0b.hex_ff.Def_CoCoNet_restrictTo
 -- name    : CoCoNet_restrictTo
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:25:14.608499+00:00
 -- url     : https://prove2.me/theorems/0bff0959-2e13-4a0c-8fac-eaf71900080a
 -- title:

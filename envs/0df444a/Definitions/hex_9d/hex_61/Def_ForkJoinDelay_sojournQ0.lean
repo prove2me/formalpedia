@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9d.hex_61.Def_ForkJoinDelay_sojournQ0
 -- name    : ForkJoinDelay_sojournQ0
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:28:30.301255+00:00
 -- url     : https://prove2.me/theorems/9d61725d-69ee-4fbb-b6c9-fcb9d75d4692
 -- title:

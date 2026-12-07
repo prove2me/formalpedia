@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_75.Thm_UpperTheory_V_Fb_Zalg_eq_span
 -- name    : UpperTheory.V.Fb.Zalg_eq_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:35:54.493633+00:00
 -- url     : https://prove2.me/theorems/7475feee-cd3f-59e2-b01c-daf0d2ca8301

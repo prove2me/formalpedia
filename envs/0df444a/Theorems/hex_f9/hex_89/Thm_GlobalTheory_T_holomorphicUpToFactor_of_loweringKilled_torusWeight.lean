@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_89.Thm_GlobalTheory_T_holomorphicUpToFactor_of_loweringKilled_torusWeight
 -- name    : GlobalTheory.T.holomorphicUpToFactor_of_loweringKilled_torusWeight
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:06:33.423259+00:00
 -- url     : https://prove2.me/theorems/f9897d3b-379b-549f-85a8-74c730fe5699

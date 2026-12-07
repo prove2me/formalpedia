@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bf.hex_5b.Def_DCAExtrap_lyapunov
 -- name    : DCAExtrap_lyapunov
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:23:38.882212+00:00
 -- url     : https://prove2.me/theorems/bf5bd065-2367-4f6a-80e3-2d2aeb5ca619
 -- title:

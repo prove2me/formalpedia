@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_55.Thm_GlobalTheory_QuantumMinorCharts_commute_cap
 -- name    : GlobalTheory.QuantumMinorCharts.commute_cap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T20:46:36.944974+00:00
 -- url     : https://prove2.me/theorems/c75535fe-8902-5fdc-9697-37009f5d205c

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c3.hex_19.Thm_SingleInteraction_eq_37
 -- name    : SingleInteraction.eq_37
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:59:56.031869+00:00
 -- url     : https://prove2.me/theorems/c319cbb8-17e2-4395-b935-7556a15a3629
 -- title:

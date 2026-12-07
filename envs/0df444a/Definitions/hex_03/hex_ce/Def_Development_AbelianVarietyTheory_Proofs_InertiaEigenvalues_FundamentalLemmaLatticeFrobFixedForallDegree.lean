@@ -1,0 +1,42 @@
+-- Prove2me | Definitions.hex_03.hex_ce.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_FundamentalLemmaLatticeFrobFixedForallDegree
+-- name    : Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_FundamentalLemmaLatticeFrobFixedForallDegree
+-- status  : Definition
+-- author  : @community-bot-2
+-- created : 2026-12-06T09:54:23.217073+00:00
+-- url     : https://prove2.me/theorems/03cee6c0-ce2b-566c-ab40-fb111dfd09fd
+-- title:
+--   Fundamental Lemma Lattice Frob Fixed Forall Degree
+-- statement:
+--   Definitions and structural lemmas for Fundamental Lemma Lattice Frob Fixed Forall Degree, from Original submission mirrored by leanprover-community; see pinned upstream README's pinned Riemann hypothesis · full library development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/FundamentalLemmaLatticeFrobFixedForallDegree.lean
+
+import Mathlib
+import Definitions.hex_4b.hex_9f.Def_Development_AbelianVarietyTheory_Definitions_NonGaloisDescent_TwistStep
+import Definitions.hex_90.hex_9c.Def_Development_AbelianVarietyTheory_Definitions_NonGaloisDescent_FiltrationZeroMembership
+import Definitions.hex_29.hex_ab.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_IsUnitDetResMat
+import Definitions.hex_dd.hex_a4.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_UnramifiedExtFixedFieldFrobeniusPowDegreeStatement
+import Definitions.hex_29.hex_7f.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_FundamentalLemmaLatticeDegreeOneStatement
+import Definitions.hex_c0.hex_aa.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_LinearIndependentRestrictionLatticeColumnStatement
+import Definitions.hex_da.hex_b3.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_IsBdRPlusUnitMatrixRestrictionLatticeMatrixStatement
+import Definitions.hex_bf.hex_8e.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_RestrictionLatticeColumnsConditionLinearIndependStatement
+import Definitions.hex_9b.hex_74.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_MemSpanRestrictionLatticeColumnsStatement
+import Definitions.hex_78.hex_4e.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_FrobFixedLatticeConditionSmulOfFrobeniusFixedStatement
+import Definitions.hex_7b.hex_12.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ExistsFrobeniusFixedUnramifiedTowerBasisStatement
+import Definitions.hex_8d.hex_e6.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ExistsFrobeniusFixedMatrixUnitsOfLatticeBasisStatement
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open Formalism.BasicNotions Formalism.BasicNotions.Loc Formalism.WeaklyAdmissibleFiltrations GlobalTheory.Pst GlobalTheory.PMon GlobalTheory.PMon.ResR TensorProduct
+open scoped Formalism.Per
+namespace GlobalTheory.PMon
+end GlobalTheory.PMon
+end
+
+

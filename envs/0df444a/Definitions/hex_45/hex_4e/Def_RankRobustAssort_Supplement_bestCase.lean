@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_45.hex_4e.Def_RankRobustAssort_Supplement_bestCase
 -- name    : RankRobustAssort_Supplement_bestCase
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T03:33:24.44089+00:00
 -- url     : https://prove2.me/theorems/454e83f7-8f61-420c-bdbe-15f1bc6e8e9e
 -- title:

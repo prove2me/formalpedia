@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_68.hex_1d.Thm_SemiStreamMWM_lemma_2_9
 -- name    : SemiStreamMWM.lemma_2_9
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:30:57.248469+00:00
 -- url     : https://prove2.me/theorems/681d260b-eb28-4898-801e-0e6136466360
 -- title:

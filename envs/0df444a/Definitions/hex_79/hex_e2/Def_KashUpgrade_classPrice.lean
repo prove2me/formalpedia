@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_79.hex_e2.Def_KashUpgrade_classPrice
 -- name    : KashUpgrade_classPrice
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:19:28.343883+00:00
 -- url     : https://prove2.me/theorems/79e2c4ee-f7ab-4fa1-a6e1-08cc86562019
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e8.hex_ac.Thm_LiftSAParity_eq_26_pivot_bound
 -- name    : LiftSAParity.eq_26_pivot_bound
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T13:11:07.685591+00:00
 -- url     : https://prove2.me/theorems/e8ac2ca9-45b1-45e3-8ab6-ab3d5e983b18
 -- title:

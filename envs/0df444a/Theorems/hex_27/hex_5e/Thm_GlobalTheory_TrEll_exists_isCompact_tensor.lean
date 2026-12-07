@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_5e.Thm_GlobalTheory_TrEll_exists_isCompact_tensor
 -- name    : GlobalTheory.TrEll.exists_isCompact_tensor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:16:00.663067+00:00
 -- url     : https://prove2.me/theorems/275e7b65-3a3d-5b83-a3ce-b3bc7d182d26

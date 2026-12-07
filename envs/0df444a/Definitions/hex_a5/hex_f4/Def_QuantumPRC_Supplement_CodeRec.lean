@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a5.hex_f4.Def_QuantumPRC_Supplement_CodeRec
 -- name    : QuantumPRC_Supplement_CodeRec
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:36:55.870486+00:00
 -- url     : https://prove2.me/theorems/a5f44360-a955-4a7e-8057-330cd31ee752
 -- title:

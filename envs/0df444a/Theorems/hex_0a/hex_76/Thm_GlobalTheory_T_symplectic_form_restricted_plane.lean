@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_76.Thm_GlobalTheory_T_symplectic_form_restricted_plane
 -- name    : GlobalTheory.T.symplectic_form_restricted_plane
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:57:53.83949+00:00
 -- url     : https://prove2.me/theorems/0a76683c-2f56-5b80-8be2-4bb6039d8feb

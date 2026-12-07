@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_31.Thm_FiniteEnergyPlane_exists_holoDisk_C1_close_of_isXiClose
 -- name    : FiniteEnergyPlane.exists_holoDisk_C1_close_of_isXiClose
--- status  : Open
+-- status  : Proved
 -- author  : @Mazecto
 -- created : 2026-12-04T20:51:51.872531+00:00
 -- url     : https://prove2.me/theorems/fe31db9c-c8b9-5b08-b5d0-8a1c9d0e3c23

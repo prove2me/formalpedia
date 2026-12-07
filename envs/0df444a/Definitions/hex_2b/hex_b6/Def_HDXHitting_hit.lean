@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2b.hex_b6.Def_HDXHitting_hit
 -- name    : HDXHitting_hit
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:56:28.848094+00:00
 -- url     : https://prove2.me/theorems/2bb604e6-bdfd-4291-a5f6-f072551bb88e
 -- title:

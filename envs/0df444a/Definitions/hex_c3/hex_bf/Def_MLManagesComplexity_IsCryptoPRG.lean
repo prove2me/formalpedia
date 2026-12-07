@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c3.hex_bf.Def_MLManagesComplexity_IsCryptoPRG
 -- name    : MLManagesComplexity_IsCryptoPRG
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-12T06:42:21.501009+00:00
 -- url     : https://prove2.me/theorems/c3bf6387-74b0-4d1b-b050-32033e65b2f9
 -- title:

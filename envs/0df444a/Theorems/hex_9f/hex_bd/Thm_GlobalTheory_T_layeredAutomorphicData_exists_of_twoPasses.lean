@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_bd.Thm_GlobalTheory_T_layeredAutomorphicData_exists_of_twoPasses
 -- name    : GlobalTheory.T.layeredAutomorphicData_exists_of_twoPasses
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:08:55.925928+00:00
 -- url     : https://prove2.me/theorems/9fbd7f44-8e38-562d-a2ed-5c7a3e67c2b4

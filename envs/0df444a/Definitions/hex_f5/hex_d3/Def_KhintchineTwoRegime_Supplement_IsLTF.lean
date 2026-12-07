@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f5.hex_d3.Def_KhintchineTwoRegime_Supplement_IsLTF
 -- name    : KhintchineTwoRegime_Supplement_IsLTF
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:25:37.243818+00:00
 -- url     : https://prove2.me/theorems/f5d37dfd-ddb8-4ff5-93f3-01958004cd8b
 -- title:

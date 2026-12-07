@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_b2.Thm_GlobalTheory_IterBochner_continuous_of_isLevi
 -- name    : GlobalTheory.IterBochner.continuous_of_isLevi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:44:46.234824+00:00
 -- url     : https://prove2.me/theorems/13b2817e-4c20-55f9-9478-eb7adddab196

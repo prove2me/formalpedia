@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4e.hex_45.Def_AvoidPlast_Diag
 -- name    : AvoidPlast_Diag
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:48:34.168872+00:00
 -- url     : https://prove2.me/theorems/4e4506c7-016a-4197-bd90-5fa0a7432005
 -- title:

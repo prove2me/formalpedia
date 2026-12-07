@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_33.hex_d8.Def_EllsbergLearning_IsBrownianWrt
 -- name    : EllsbergLearning_IsBrownianWrt
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T20:20:13.344827+00:00
 -- url     : https://prove2.me/theorems/33d84cac-0cdc-46c9-a892-699422920b8e
 -- title:

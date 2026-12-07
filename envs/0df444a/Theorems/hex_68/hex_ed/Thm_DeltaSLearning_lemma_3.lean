@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_68.hex_ed.Thm_DeltaSLearning_lemma_3
 -- name    : DeltaSLearning.lemma_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:08:26.984586+00:00
 -- url     : https://prove2.me/theorems/68edeca4-d1fe-4dae-ba9d-b71efe153eb1
 -- title:

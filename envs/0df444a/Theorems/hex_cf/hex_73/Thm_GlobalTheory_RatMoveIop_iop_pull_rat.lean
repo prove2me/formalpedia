@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_73.Thm_GlobalTheory_RatMoveIop_iop_pull_rat
 -- name    : GlobalTheory.RatMoveIop.iop_pull_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:57:58.129564+00:00
 -- url     : https://prove2.me/theorems/cf73fd70-1615-5c7d-a11d-131afc6b4778

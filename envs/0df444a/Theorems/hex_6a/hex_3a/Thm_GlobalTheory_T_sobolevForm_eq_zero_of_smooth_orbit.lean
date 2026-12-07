@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_3a.Thm_GlobalTheory_T_sobolevForm_eq_zero_of_smooth_orbit
 -- name    : GlobalTheory.T.sobolevForm_eq_zero_of_smooth_orbit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T19:10:53.439482+00:00
 -- url     : https://prove2.me/theorems/6a3a7895-5f74-5795-a580-54a72a9e0593

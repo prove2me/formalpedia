@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_f1.Thm_UpperTheory_level_twist_cyclotomic_pow
 -- name    : UpperTheory.level_twist_cyclotomic_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T05:15:04.199825+00:00
 -- url     : https://prove2.me/theorems/f0f1ab23-5686-5713-8e7b-09aa91a46c21

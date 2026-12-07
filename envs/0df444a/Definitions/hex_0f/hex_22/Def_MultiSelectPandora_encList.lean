@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0f.hex_22.Def_MultiSelectPandora_encList
 -- name    : MultiSelectPandora_encList
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:01:39.81922+00:00
 -- url     : https://prove2.me/theorems/0f2240b3-7193-40cc-af42-f791e8b3418d
 -- title:

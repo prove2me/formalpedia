@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_c2.Thm_GlobalTheory_TowU_RealComp_isOp2_comp
 -- name    : GlobalTheory.TowU.RealComp.isOp2_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:10:07.895653+00:00
 -- url     : https://prove2.me/theorems/e1c2a54a-8779-5c2d-b2d6-fcd5fa60b982

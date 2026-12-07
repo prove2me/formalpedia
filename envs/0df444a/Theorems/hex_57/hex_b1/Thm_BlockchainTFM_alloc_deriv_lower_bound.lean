@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_57.hex_b1.Thm_BlockchainTFM_alloc_deriv_lower_bound
 -- name    : BlockchainTFM.alloc_deriv_lower_bound
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T14:03:38.314367+00:00
 -- url     : https://prove2.me/theorems/57b1ad61-f3d8-4325-b9d8-3286d88443bd
 -- title:

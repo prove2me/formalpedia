@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_e0.Thm_GlobalTheory_UnipSpNorm_mat_inv_mul
 -- name    : GlobalTheory.UnipSpNorm.mat_inv_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:19:43.198855+00:00
 -- url     : https://prove2.me/theorems/3fe0e20d-6258-51c5-bf79-504ade3cfe35

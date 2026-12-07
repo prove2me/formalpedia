@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_12.hex_a7.Def_AvoidPlast_Supplement_AvoidDemiSound
 -- name    : AvoidPlast_Supplement_AvoidDemiSound
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:07:03.936212+00:00
 -- url     : https://prove2.me/theorems/12a7afa3-4674-4b24-9253-88da7e320fcb
 -- title:

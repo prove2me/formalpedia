@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_62.hex_96.Def_QuantumLTF_Membership_memOracle
 -- name    : QuantumLTF_Membership_memOracle
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:37:36.666187+00:00
 -- url     : https://prove2.me/theorems/62963a60-72c3-4230-af61-086d65e53ccc
 -- title:

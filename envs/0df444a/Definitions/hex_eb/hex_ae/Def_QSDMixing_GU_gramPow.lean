@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_eb.hex_ae.Def_QSDMixing_GU_gramPow
 -- name    : QSDMixing_GU_gramPow
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:55:55.977023+00:00
 -- url     : https://prove2.me/theorems/ebae99a7-9be5-45ee-a2b3-8522e17bdf78
 -- title:

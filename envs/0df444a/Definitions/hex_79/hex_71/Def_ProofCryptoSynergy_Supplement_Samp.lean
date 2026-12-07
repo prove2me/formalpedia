@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_79.hex_71.Def_ProofCryptoSynergy_Supplement_Samp
 -- name    : ProofCryptoSynergy_Supplement_Samp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:45:20.110021+00:00
 -- url     : https://prove2.me/theorems/7971d093-11df-4adc-a824-b0c29a89393f
 -- title:

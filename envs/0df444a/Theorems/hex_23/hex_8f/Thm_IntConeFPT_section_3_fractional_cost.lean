@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_23.hex_8f.Thm_IntConeFPT_section_3_fractional_cost
 -- name    : IntConeFPT.section_3_fractional_cost
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:42:56.46024+00:00
 -- url     : https://prove2.me/theorems/238f677a-ec6a-49a4-9280-d36953ae7c7f
 -- title:

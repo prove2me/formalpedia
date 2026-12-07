@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_c9.Thm_GlobalTheory_DivSum_finsum_monic_divisors_sign
 -- name    : GlobalTheory.DivSum.finsum_monic_divisors_sign
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:30:14.645583+00:00
 -- url     : https://prove2.me/theorems/d9c9a812-f616-5782-b9e0-2ee926b009de

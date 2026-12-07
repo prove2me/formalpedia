@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_69.hex_63.Thm_AubinLipschitz_ekeland_with_distance_bound
 -- name    : AubinLipschitz.ekeland_with_distance_bound
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:50:25.367288+00:00
 -- url     : https://prove2.me/theorems/69631481-57b1-4760-93b9-1753d957d965
 -- title:

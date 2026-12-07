@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_41.hex_7d.Def_CtrlVolMFG_IsSol_3_6
 -- name    : CtrlVolMFG_IsSol_3_6
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:23:35.814324+00:00
 -- url     : https://prove2.me/theorems/417d5f27-ccb8-40ac-becb-e56977d324d8
 -- title:

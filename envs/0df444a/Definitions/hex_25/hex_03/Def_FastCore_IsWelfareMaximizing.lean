@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_25.hex_03.Def_FastCore_IsWelfareMaximizing
 -- name    : FastCore_IsWelfareMaximizing
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:29:01.687692+00:00
 -- url     : https://prove2.me/theorems/25035c3e-39f2-4ba1-808a-6b83f2d66753
 -- title:

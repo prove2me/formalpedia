@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_dd.Thm_GlobalTheory_ExportPin_Model_dim_eq
 -- name    : GlobalTheory.ExportPin.Model.dim_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:32:31.529403+00:00
 -- url     : https://prove2.me/theorems/aedd6c4a-747e-59ed-bb27-ae9930f687e7

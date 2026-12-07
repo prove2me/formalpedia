@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bd.hex_55.Def_RiskStopTC_stoppedRV
 -- name    : RiskStopTC_stoppedRV
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:34:12.506393+00:00
 -- url     : https://prove2.me/theorems/bd553506-723c-40a5-bfe4-597f09d73512
 -- title:

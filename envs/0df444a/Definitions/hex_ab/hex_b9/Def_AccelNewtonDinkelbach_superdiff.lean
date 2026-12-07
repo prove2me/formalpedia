@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ab.hex_b9.Def_AccelNewtonDinkelbach_superdiff
 -- name    : AccelNewtonDinkelbach_superdiff
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:14:36.971991+00:00
 -- url     : https://prove2.me/theorems/abb9bab7-081e-41bf-93e9-ed4f2e7208b3
 -- title:

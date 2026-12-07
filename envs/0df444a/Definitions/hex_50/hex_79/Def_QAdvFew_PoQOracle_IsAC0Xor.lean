@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_50.hex_79.Def_QAdvFew_PoQOracle_IsAC0Xor
 -- name    : QAdvFew_PoQOracle_IsAC0Xor
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:50:35.878277+00:00
 -- url     : https://prove2.me/theorems/5079b2a2-8d35-46fb-bb19-dc325163f5c9
 -- title:

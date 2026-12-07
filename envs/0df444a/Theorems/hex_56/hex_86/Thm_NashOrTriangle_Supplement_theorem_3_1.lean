@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_56.hex_86.Thm_NashOrTriangle_Supplement_theorem_3_1
 -- name    : NashOrTriangle.Supplement.theorem_3_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:48:43.8502+00:00
 -- url     : https://prove2.me/theorems/5686f48d-63c7-45f3-aef3-d0e06d9a01b5
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e5.hex_7f.Thm_CubicPermFPRAS_lemma_19
 -- name    : CubicPermFPRAS.lemma_19
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:57:39.374412+00:00
 -- url     : https://prove2.me/theorems/e57f5fec-f9ac-4831-877c-479d2012e18b
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_15.Thm_GlobalTheory_WeilAtPlace_isDetAt_eq_locIdele
 -- name    : GlobalTheory.WeilAtPlace.isDetAt_eq_locIdele
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:23:24.061522+00:00
 -- url     : https://prove2.me/theorems/b61597d2-955d-5734-97ae-f51a5ea89071

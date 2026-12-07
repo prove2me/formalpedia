@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_69.Thm_GlobalTheory_T_selfDual_lattice_orthogonal_unit_norm_extension
 -- name    : GlobalTheory.T.selfDual_lattice_orthogonal_unit_norm_extension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:09:12.028487+00:00
 -- url     : https://prove2.me/theorems/846924d5-c6b6-5919-8a80-115f946c9025

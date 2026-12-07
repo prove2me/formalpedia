@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_85.Thm_PositivityTheory_AdelicQuotientData_SmoothVectorHyp_smv
 -- name    : PositivityTheory.AdelicQuotientData.SmoothVectorHyp.smv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:33:22.871666+00:00
 -- url     : https://prove2.me/theorems/5085fdb2-4e2c-508a-9b01-1a2e7967f574

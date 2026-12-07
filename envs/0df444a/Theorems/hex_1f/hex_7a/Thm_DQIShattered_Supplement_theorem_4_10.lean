@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1f.hex_7a.Thm_DQIShattered_Supplement_theorem_4_10
 -- name    : DQIShattered.Supplement.theorem_4_10
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T04:37:41.259624+00:00
 -- url     : https://prove2.me/theorems/1f7a12b1-81c7-4c88-8e52-528679083d1f
 -- title:

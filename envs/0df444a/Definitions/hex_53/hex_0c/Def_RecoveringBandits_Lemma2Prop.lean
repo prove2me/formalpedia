@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_53.hex_0c.Def_RecoveringBandits_Lemma2Prop
 -- name    : RecoveringBandits_Lemma2Prop
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T07:54:08.861985+00:00
 -- url     : https://prove2.me/theorems/530cdce1-98df-43d3-b08c-d3160f5bdf98
 -- title:

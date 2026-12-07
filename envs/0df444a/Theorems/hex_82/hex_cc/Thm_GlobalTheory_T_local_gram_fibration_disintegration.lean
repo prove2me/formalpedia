@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_cc.Thm_GlobalTheory_T_local_gram_fibration_disintegration
 -- name    : GlobalTheory.T.local_gram_fibration_disintegration
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T05:14:08.347157+00:00
 -- url     : https://prove2.me/theorems/82cc7d97-ebee-5437-8b9b-760521cb8fbd

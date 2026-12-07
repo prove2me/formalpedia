@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_15.hex_dc.Def_TwoConnSS_HasThreeMatching
 -- name    : TwoConnSS_HasThreeMatching
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:44:02.965894+00:00
 -- url     : https://prove2.me/theorems/15dcf2a4-4aa7-4a1f-9034-2d57e735fb43
 -- title:

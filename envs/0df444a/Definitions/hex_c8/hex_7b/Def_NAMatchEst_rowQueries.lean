@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c8.hex_7b.Def_NAMatchEst_rowQueries
 -- name    : NAMatchEst_rowQueries
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T02:51:46.143768+00:00
 -- url     : https://prove2.me/theorems/c87b6d71-10b1-4738-ba64-5a8dffc30e27
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_da.hex_09.Def_GreedNorm_glbInitState
 -- name    : GreedNorm_glbInitState
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T21:44:51.447096+00:00
 -- url     : https://prove2.me/theorems/da09edd9-aafe-41ab-ad9f-73548e81a480
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_77.hex_eb.Def_PrettyGoodCriterion_pgmError
 -- name    : PrettyGoodCriterion_pgmError
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T08:29:10.560204+00:00
 -- url     : https://prove2.me/theorems/77ebe3b0-ade1-41be-876a-3af4f0f6265e
 -- title:

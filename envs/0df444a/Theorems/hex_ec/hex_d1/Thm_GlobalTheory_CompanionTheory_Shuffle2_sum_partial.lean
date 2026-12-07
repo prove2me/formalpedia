@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_d1.Thm_GlobalTheory_CompanionTheory_Shuffle2_sum_partial
 -- name    : GlobalTheory.CompanionTheory.Shuffle2.sum_partial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:24:36.219495+00:00
 -- url     : https://prove2.me/theorems/ecd17d56-dc2c-5978-be2b-6f4e17e30dad

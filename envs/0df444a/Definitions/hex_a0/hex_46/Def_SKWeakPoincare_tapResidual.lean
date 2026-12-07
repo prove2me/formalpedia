@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a0.hex_46.Def_SKWeakPoincare_tapResidual
 -- name    : SKWeakPoincare_tapResidual
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:40:11.907145+00:00
 -- url     : https://prove2.me/theorems/a0460e25-1bd1-4348-a910-b77992bab348
 -- title:

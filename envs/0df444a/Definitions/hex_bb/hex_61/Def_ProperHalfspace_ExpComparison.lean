@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bb.hex_61.Def_ProperHalfspace_ExpComparison
 -- name    : ProperHalfspace_ExpComparison
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:03:48.795274+00:00
 -- url     : https://prove2.me/theorems/bb6144ff-835d-4b2e-919f-f1c80d4086e0
 -- title:

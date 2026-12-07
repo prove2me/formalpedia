@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f6.hex_5d.Thm_BundleGerbeStable_theorem_2_2
 -- name    : BundleGerbeStable.theorem_2_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:49:53.814217+00:00
 -- url     : https://prove2.me/theorems/f65d984a-ece9-48e3-955e-0e4f52f9d58d
 -- title:

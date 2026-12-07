@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_71.hex_46.Def_OverbookBL_IsAdmissible
 -- name    : OverbookBL_IsAdmissible
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:52:51.857959+00:00
 -- url     : https://prove2.me/theorems/7146c624-f8f9-403a-bf4c-3206b2fa4efb
 -- title:

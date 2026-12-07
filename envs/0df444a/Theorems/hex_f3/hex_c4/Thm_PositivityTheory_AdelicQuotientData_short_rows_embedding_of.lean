@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_c4.Thm_PositivityTheory_AdelicQuotientData_short_rows_embedding_of
 -- name    : PositivityTheory.AdelicQuotientData.short_rows_embedding_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:30:47.660551+00:00
 -- url     : https://prove2.me/theorems/f3c4c726-2dbe-5921-8013-408278494c3a

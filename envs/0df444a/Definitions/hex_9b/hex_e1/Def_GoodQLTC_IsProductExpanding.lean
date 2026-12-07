@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9b.hex_e1.Def_GoodQLTC_IsProductExpanding
 -- name    : GoodQLTC_IsProductExpanding
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:40:47.14296+00:00
 -- url     : https://prove2.me/theorems/9be1815c-050a-4c7c-a7c3-a06ad4b56950
 -- title:

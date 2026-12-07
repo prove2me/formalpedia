@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4b.hex_08.Def_SteinerCutDominants_IsRootBasis
 -- name    : SteinerCutDominants_IsRootBasis
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:17:49.31578+00:00
 -- url     : https://prove2.me/theorems/4b08d2dc-df4b-4cfc-8621-bb2fc78dde54
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_76.hex_e6.Def_RvsCert_claimedPos
 -- name    : RvsCert_claimedPos
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-12T06:43:15.107189+00:00
 -- url     : https://prove2.me/theorems/76e6d719-b148-47d9-8045-97c0512091c5
 -- title:

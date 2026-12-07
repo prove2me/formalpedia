@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6a.hex_b8.Def_MMSDelta2_FourPartition
 -- name    : MMSDelta2_FourPartition
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:58:47.712008+00:00
 -- url     : https://prove2.me/theorems/6ab80d27-3e66-4b23-afe8-fecdfba031d7
 -- title:

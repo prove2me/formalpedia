@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_03.hex_d1.Def_TwoFoldOPI_gateCircuit
 -- name    : TwoFoldOPI_gateCircuit
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:44:04.173045+00:00
 -- url     : https://prove2.me/theorems/03d1e6f7-c3ba-4c69-b3dd-081b9cf106a6
 -- title:

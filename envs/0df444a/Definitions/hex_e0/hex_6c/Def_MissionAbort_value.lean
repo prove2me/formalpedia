@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e0.hex_6c.Def_MissionAbort_value
 -- name    : MissionAbort_value
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:50:50.413715+00:00
 -- url     : https://prove2.me/theorems/e06caee2-9cbe-4fb3-926a-7f72a3190c82
 -- title:

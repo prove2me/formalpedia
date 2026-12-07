@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4a.hex_07.Thm_FrechetPrefs_inada_consequences
 -- name    : FrechetPrefs.inada_consequences
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:03:56.744723+00:00
 -- url     : https://prove2.me/theorems/4a07ce0d-3d15-426b-a4a1-1b69bbc66536
 -- title:

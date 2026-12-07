@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_f1.Thm_RoughSurfaceScattering_upper_layer_grad_trace
 -- name    : RoughSurfaceScattering.upper_layer_grad_trace
--- status  : Open
+-- status  : Proved
 -- author  : @もち
 -- created : 2026-12-04T02:03:11.110519+00:00
 -- url     : https://prove2.me/theorems/eef19dd2-7d50-592b-9026-b080c5cdf98b

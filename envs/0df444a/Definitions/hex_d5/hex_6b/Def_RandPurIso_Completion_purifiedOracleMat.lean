@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d5.hex_6b.Def_RandPurIso_Completion_purifiedOracleMat
 -- name    : RandPurIso_Completion_purifiedOracleMat
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:27:24.876226+00:00
 -- url     : https://prove2.me/theorems/d56b5ca2-f5c5-426a-bebf-8a3dcb696fdf
 -- title:

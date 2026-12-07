@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f7.hex_bc.Def_AdaDiscRL_AlgState
 -- name    : AdaDiscRL_AlgState
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:26:51.16798+00:00
 -- url     : https://prove2.me/theorems/f7bc5ad4-cb13-4488-b0d8-b258c662e798
 -- title:

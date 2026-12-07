@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f1.hex_61.Thm_ProdMomentConc_lemma_A_2_ii_eps_Lambda
 -- name    : ProdMomentConc.lemma_A_2_ii_eps_Lambda
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:13:24.2192+00:00
 -- url     : https://prove2.me/theorems/f1612ce9-403a-470e-8b16-95b74e4716d1
 -- title:

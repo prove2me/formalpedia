@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_36.hex_7f.Def_HeilmanPropeller_MaximizesAmong
 -- name    : HeilmanPropeller_MaximizesAmong
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:35:38.721962+00:00
 -- url     : https://prove2.me/theorems/367ffcd3-9010-4aa0-a8c0-0ff253c9ccb8
 -- title:

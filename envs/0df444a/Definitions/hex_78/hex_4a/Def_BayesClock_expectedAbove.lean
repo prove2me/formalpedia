@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_78.hex_4a.Def_BayesClock_expectedAbove
 -- name    : BayesClock_expectedAbove
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:13:16.851473+00:00
 -- url     : https://prove2.me/theorems/784a5901-f26e-4f7e-935b-663938cfc7c2
 -- title:

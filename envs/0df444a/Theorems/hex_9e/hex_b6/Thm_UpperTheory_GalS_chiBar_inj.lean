@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_b6.Thm_UpperTheory_GalS_chiBar_inj
 -- name    : UpperTheory.GalS.chiBar_inj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:37:53.34759+00:00
 -- url     : https://prove2.me/theorems/9eb6a63e-41c6-5697-a918-9f4ae5657cc8

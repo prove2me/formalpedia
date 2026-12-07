@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a0.hex_bd.Def_LowErrExt_dimSet
 -- name    : LowErrExt_dimSet
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:52:33.507193+00:00
 -- url     : https://prove2.me/theorems/a0bd850d-b3c3-4604-b6e8-96346b99221a
 -- title:

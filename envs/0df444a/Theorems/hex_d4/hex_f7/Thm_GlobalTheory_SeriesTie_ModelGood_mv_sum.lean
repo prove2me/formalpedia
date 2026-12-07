@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_f7.Thm_GlobalTheory_SeriesTie_ModelGood_mv_sum
 -- name    : GlobalTheory.SeriesTie.ModelGood.mv_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:57:02.713037+00:00
 -- url     : https://prove2.me/theorems/d4f7ab55-6fd2-5a29-9927-190be8dacd13

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b1.hex_2f.Thm_PeriodicEval_proposition_3
 -- name    : PeriodicEval.proposition_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:08:07.905352+00:00
 -- url     : https://prove2.me/theorems/b12ff8ed-b219-4bc6-ad9b-67bf8e0a609f
 -- title:

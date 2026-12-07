@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5d.hex_b8.Thm_QubitFreqSensing_corollary_5_10
 -- name    : QubitFreqSensing.corollary_5_10
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:23:12.441203+00:00
 -- url     : https://prove2.me/theorems/5db88028-0061-4c56-a387-dc40c257b2b2
 -- title:

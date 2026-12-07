@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_57.hex_02.Def_DynChoiceJEO_Supplement_weightedRegretAgainst
 -- name    : DynChoiceJEO_Supplement_weightedRegretAgainst
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T02:12:31.844802+00:00
 -- url     : https://prove2.me/theorems/5702d5f8-29a0-5a71-9a38-90c6fd797bc2
 -- title:

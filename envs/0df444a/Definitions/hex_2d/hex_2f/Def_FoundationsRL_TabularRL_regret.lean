@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2d.hex_2f.Def_FoundationsRL_TabularRL_regret
 -- name    : FoundationsRL_TabularRL_regret
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:20:43.724489+00:00
 -- url     : https://prove2.me/theorems/2d2f0591-1aea-495f-819b-9570f199a20f
 -- title:

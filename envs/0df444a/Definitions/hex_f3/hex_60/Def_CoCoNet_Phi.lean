@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f3.hex_60.Def_CoCoNet_Phi
 -- name    : CoCoNet_Phi
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:26:42.419667+00:00
 -- url     : https://prove2.me/theorems/f3602097-b12c-4a78-84e6-3f7b8c0997bf
 -- title:

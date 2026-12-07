@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_74.hex_c7.Def_ScalarMultiRisk_IsCoherent
 -- name    : ScalarMultiRisk_IsCoherent
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:17:56.415+00:00
 -- url     : https://prove2.me/theorems/74c7d052-a1a5-49c1-9bbc-e88debfa2a3d
 -- title:

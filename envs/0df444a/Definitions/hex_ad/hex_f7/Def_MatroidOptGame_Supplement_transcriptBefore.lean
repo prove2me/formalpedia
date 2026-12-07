@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ad.hex_f7.Def_MatroidOptGame_Supplement_transcriptBefore
 -- name    : MatroidOptGame_Supplement_transcriptBefore
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:53:13.400354+00:00
 -- url     : https://prove2.me/theorems/adf7a7f0-e262-445c-91a3-b6ca3e7bc44c
 -- title:

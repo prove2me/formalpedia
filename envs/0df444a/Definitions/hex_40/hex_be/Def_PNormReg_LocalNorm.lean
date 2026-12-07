@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_40.hex_be.Def_PNormReg_LocalNorm
 -- name    : PNormReg_LocalNorm
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:38:16.657388+00:00
 -- url     : https://prove2.me/theorems/40bea7ca-5391-4aad-a703-fd2da855cc28
 -- title:

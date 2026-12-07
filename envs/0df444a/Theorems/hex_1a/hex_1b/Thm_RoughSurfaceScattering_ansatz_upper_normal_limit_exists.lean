@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_1b.Thm_RoughSurfaceScattering_ansatz_upper_normal_limit_exists
 -- name    : RoughSurfaceScattering.ansatz_upper_normal_limit_exists
--- status  : Open
+-- status  : Proved
 -- author  : @もち
 -- created : 2026-12-03T16:54:55.049354+00:00
 -- url     : https://prove2.me/theorems/1a1b8430-21e0-5ee9-b4d4-ee2793592c68

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_49.hex_68.Def_QPSpinProfile_Supplement_Circ
 -- name    : QPSpinProfile_Supplement_Circ
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T19:32:07.013223+00:00
 -- url     : https://prove2.me/theorems/496824c4-8b45-461e-b73c-5ad5e202407b
 -- title:

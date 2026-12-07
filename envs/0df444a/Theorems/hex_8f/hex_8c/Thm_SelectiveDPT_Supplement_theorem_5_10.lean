@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8f.hex_8c.Thm_SelectiveDPT_Supplement_theorem_5_10
 -- name    : SelectiveDPT.Supplement.theorem_5_10
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:39:15.04888+00:00
 -- url     : https://prove2.me/theorems/8f8cd07f-d855-4f48-823f-960ac8a794be
 -- title:

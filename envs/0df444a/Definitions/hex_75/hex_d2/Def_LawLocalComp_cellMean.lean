@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_75.hex_d2.Def_LawLocalComp_cellMean
 -- name    : LawLocalComp_cellMean
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:11:29.547252+00:00
 -- url     : https://prove2.me/theorems/75d228f6-f79b-469e-9967-9f08fae54faf
 -- title:

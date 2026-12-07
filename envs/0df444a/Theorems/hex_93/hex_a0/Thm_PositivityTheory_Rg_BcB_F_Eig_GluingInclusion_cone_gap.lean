@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_a0.Thm_PositivityTheory_Rg_BcB_F_Eig_GluingInclusion_cone_gap
 -- name    : PositivityTheory.Rg.BcB.F.Eig.GluingInclusion.cone_gap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:32:31.334819+00:00
 -- url     : https://prove2.me/theorems/93a081de-4cf0-59c2-9d22-6c316bd5b377

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_25.hex_a3.Def_TwoFoldOPI_targetSet
 -- name    : TwoFoldOPI_targetSet
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:43:21.847201+00:00
 -- url     : https://prove2.me/theorems/25a39ce9-85e1-4c0f-ad70-f4443710be58
 -- title:

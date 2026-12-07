@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1c.hex_de.Def_FastMinority_upperRegion
 -- name    : FastMinority_upperRegion
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:05:23.846758+00:00
 -- url     : https://prove2.me/theorems/1cde8dfb-4d75-458a-8736-0a20444ba785
 -- title:

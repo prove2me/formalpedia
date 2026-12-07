@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a5.hex_3e.Thm_GibbsCongestion_lemma_4_3
 -- name    : GibbsCongestion.lemma_4_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T12:02:20.633339+00:00
 -- url     : https://prove2.me/theorems/a53eec7d-8351-4605-808d-0f04e2daf97a
 -- title:

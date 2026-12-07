@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_22.Thm_CompanionTheory_D_Upq_DoubleCosetLemmas_Mch_sphMatchAll
 -- name    : CompanionTheory.D.Upq.DoubleCosetLemmas.Mch.sphMatchAll
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T19:14:29.676905+00:00
 -- url     : https://prove2.me/theorems/b3226a66-0d08-57ca-b59a-db735d24320e

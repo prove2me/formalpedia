@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_af.hex_db.Thm_DQILocal_Recon_theorem_5_5
 -- name    : DQILocal.Recon.theorem_5_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:06:57.371195+00:00
 -- url     : https://prove2.me/theorems/afdb9aa5-295d-4b3a-afbe-05b640e95054
 -- title:

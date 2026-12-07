@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_61.hex_ad.Thm_ArbSlowFP_proposition_7_7
 -- name    : ArbSlowFP.proposition_7_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:54:10.845101+00:00
 -- url     : https://prove2.me/theorems/61ad2c86-ed72-4693-bf6e-4532565429c3
 -- title:

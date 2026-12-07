@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b3.hex_64.Thm_RiskBargaining_proposition_2
 -- name    : RiskBargaining.proposition_2
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T20:29:46.411019+00:00
 -- url     : https://prove2.me/theorems/b3648d1d-8579-4462-8c3b-fd2b361e6eda
 -- title:

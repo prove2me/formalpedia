@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6b.hex_40.Def_UniqueOptScores_Supplement_NPpoly
 -- name    : UniqueOptScores_Supplement_NPpoly
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T10:53:45.09431+00:00
 -- url     : https://prove2.me/theorems/6b40d761-7bde-4961-a93c-f45cd2548f09
 -- title:

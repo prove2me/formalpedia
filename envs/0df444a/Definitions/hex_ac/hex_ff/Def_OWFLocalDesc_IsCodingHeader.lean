@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ac.hex_ff.Def_OWFLocalDesc_IsCodingHeader
 -- name    : OWFLocalDesc_IsCodingHeader
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:43:23.072409+00:00
 -- url     : https://prove2.me/theorems/acffc226-18f4-4fab-8840-368dd461a370
 -- title:

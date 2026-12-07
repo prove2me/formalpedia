@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bf.hex_25.Def_CalibeatBandit_HSRof
 -- name    : CalibeatBandit_HSRof
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:39:43.50436+00:00
 -- url     : https://prove2.me/theorems/bf25a498-e07b-40e0-a9b6-6baa48cf1321
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_24.hex_15.Def_CopycatSI_ClosedForms
 -- name    : CopycatSI_ClosedForms
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:46:25.29706+00:00
 -- url     : https://prove2.me/theorems/2415a8cb-b83f-4bef-83f6-efef0d7c6490
 -- title:

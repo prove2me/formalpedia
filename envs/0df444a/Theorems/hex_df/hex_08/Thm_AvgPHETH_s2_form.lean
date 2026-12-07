@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_df.hex_08.Thm_AvgPHETH_s2_form
 -- name    : AvgPHETH.s2_form
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:37:18.807967+00:00
 -- url     : https://prove2.me/theorems/df080d19-b8bb-4660-92b7-d799688e8639
 -- title:

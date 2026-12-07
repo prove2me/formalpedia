@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9f.hex_30.Def_QDSGibbs_chainGen
 -- name    : QDSGibbs_chainGen
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:37:41.636535+00:00
 -- url     : https://prove2.me/theorems/9f30da01-8d83-4ba9-9366-80260de58e63
 -- title:

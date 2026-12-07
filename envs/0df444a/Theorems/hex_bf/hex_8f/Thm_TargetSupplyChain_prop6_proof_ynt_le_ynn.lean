@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_bf.hex_8f.Thm_TargetSupplyChain_prop6_proof_ynt_le_ynn
 -- name    : TargetSupplyChain.prop6_proof_ynt_le_ynn
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T20:22:43.23902+00:00
 -- url     : https://prove2.me/theorems/bf8f4431-5bb5-4c86-ae59-563a72a3ffe1
 -- title:

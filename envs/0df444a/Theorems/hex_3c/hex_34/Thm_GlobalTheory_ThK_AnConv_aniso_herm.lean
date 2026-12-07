@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_34.Thm_GlobalTheory_ThK_AnConv_aniso_herm
 -- name    : GlobalTheory.ThK.AnConv.aniso_herm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T23:08:26.919478+00:00
 -- url     : https://prove2.me/theorems/3c34aeb2-f785-5cbe-9084-4f8ea08f841a

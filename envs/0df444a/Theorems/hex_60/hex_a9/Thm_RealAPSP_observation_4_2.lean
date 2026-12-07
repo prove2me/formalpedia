@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_60.hex_a9.Thm_RealAPSP_observation_4_2
 -- name    : RealAPSP.observation_4_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:59:09.904193+00:00
 -- url     : https://prove2.me/theorems/60a9a555-4711-47db-997f-297c1dc7ec6e
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5c.hex_33.Def_SelfGuidedALP_IsRep
 -- name    : SelfGuidedALP_IsRep
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:26:43.009567+00:00
 -- url     : https://prove2.me/theorems/5c335d30-6234-401a-ba24-f2d04069843f
 -- title:

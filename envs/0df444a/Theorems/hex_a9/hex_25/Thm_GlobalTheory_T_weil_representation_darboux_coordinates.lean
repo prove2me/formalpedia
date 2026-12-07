@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_25.Thm_GlobalTheory_T_weil_representation_darboux_coordinates
 -- name    : GlobalTheory.T.weil_representation_darboux_coordinates
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:17:29.41816+00:00
 -- url     : https://prove2.me/theorems/a925eb0b-af2e-596a-be84-26b4b4fc36c4

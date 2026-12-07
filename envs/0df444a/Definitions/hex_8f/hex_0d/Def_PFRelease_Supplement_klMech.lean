@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8f.hex_0d.Def_PFRelease_Supplement_klMech
 -- name    : PFRelease_Supplement_klMech
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T14:43:48.578332+00:00
 -- url     : https://prove2.me/theorems/8f0d5ae1-3c0b-4abf-a93f-08dfade6702c
 -- title:

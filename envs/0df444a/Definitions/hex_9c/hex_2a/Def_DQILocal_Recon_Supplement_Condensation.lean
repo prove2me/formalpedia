@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9c.hex_2a.Def_DQILocal_Recon_Supplement_Condensation
 -- name    : DQILocal_Recon_Supplement_Condensation
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T23:27:24.803383+00:00
 -- url     : https://prove2.me/theorems/9c2ae90a-ac49-4a1e-b9ec-08012953e183
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_67.Thm_GlobalTheory_RankCoinv_OffDiagAssemble_exists_sum_fullRk
 -- name    : GlobalTheory.RankCoinv.OffDiagAssemble.exists_sum_fullRk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:52:59.030427+00:00
 -- url     : https://prove2.me/theorems/0a674aad-66ae-5935-8db5-59f07725d552

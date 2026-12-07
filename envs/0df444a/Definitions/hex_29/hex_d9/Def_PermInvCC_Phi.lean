@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_29.hex_d9.Def_PermInvCC_Phi
 -- name    : PermInvCC_Phi
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T20:23:06.537394+00:00
 -- url     : https://prove2.me/theorems/29d963b5-c05c-4e45-9e57-1399cb1a3580
 -- title:

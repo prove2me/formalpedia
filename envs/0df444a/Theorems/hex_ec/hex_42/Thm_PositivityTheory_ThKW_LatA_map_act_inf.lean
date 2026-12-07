@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_42.Thm_PositivityTheory_ThKW_LatA_map_act_inf
 -- name    : PositivityTheory.ThKW.LatA.map_act_inf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:45:40.803138+00:00
 -- url     : https://prove2.me/theorems/ec422036-a8be-5d01-a6f4-c0cd5a279156

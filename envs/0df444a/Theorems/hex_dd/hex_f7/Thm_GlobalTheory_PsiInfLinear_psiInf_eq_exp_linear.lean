@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_f7.Thm_GlobalTheory_PsiInfLinear_psiInf_eq_exp_linear
 -- name    : GlobalTheory.PsiInfLinear.psiInf_eq_exp_linear
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:01:41.022514+00:00
 -- url     : https://prove2.me/theorems/ddf71526-9ab5-52c6-9adb-4775ef0dbd65

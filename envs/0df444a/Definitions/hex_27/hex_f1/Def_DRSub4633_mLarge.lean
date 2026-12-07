@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_27.hex_f1.Def_DRSub4633_mLarge
 -- name    : DRSub4633_mLarge
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T23:59:05.595698+00:00
 -- url     : https://prove2.me/theorems/27f16592-49ec-412f-8286-c34f619f814f
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_30.Thm_PositivityTheory_Rg_Sw_Glob_DCalcCH_det_aC
 -- name    : PositivityTheory.Rg.Sw.Glob.DCalcCH.det_aC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:33:09.718582+00:00
 -- url     : https://prove2.me/theorems/eb308a60-b9e6-5233-9b85-2f164f06ecea

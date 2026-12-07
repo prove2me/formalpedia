@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_32.hex_88.Def_SymCircMM_MMVar
 -- name    : SymCircMM_MMVar
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T17:29:39.064509+00:00
 -- url     : https://prove2.me/theorems/32880fe8-905b-4cf4-9368-20ee9bcd9184
 -- title:

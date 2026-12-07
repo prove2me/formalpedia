@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fd.hex_5b.Thm_EuclidKSteiner_theorem_1_1
 -- name    : EuclidKSteiner.theorem_1_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:16:18.989626+00:00
 -- url     : https://prove2.me/theorems/fd5bbbc1-baa0-40f9-aaa4-6ffc3d5bcd3a
 -- title:

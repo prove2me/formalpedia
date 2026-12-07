@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_44.Thm_GlobalTheory_SeeConjChar_hY_pair_flag_int
 -- name    : GlobalTheory.SeeConjChar.hY_pair_flag_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:57:58.049123+00:00
 -- url     : https://prove2.me/theorems/104493d8-fb36-50e9-bc55-502a4b53ac48

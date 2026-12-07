@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6b.hex_a0.Def_WolfAreaLaw_thermalState
 -- name    : WolfAreaLaw_thermalState
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:49:35.439951+00:00
 -- url     : https://prove2.me/theorems/6ba04edb-eb32-44c1-b163-8398958eae58
 -- title:

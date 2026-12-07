@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_19.hex_63.Thm_OnlineSaddlePoint_spftl_isSaddlePoint
 -- name    : OnlineSaddlePoint.spftl_isSaddlePoint
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:13:55.469201+00:00
 -- url     : https://prove2.me/theorems/19639f61-b17b-4675-b7ff-3b65eb6de01f
 -- title:

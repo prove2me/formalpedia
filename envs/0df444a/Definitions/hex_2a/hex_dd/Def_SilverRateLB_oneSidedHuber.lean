@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2a.hex_dd.Def_SilverRateLB_oneSidedHuber
 -- name    : SilverRateLB_oneSidedHuber
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:20:11.975431+00:00
 -- url     : https://prove2.me/theorems/2add2c49-2de9-4591-a585-2465ec57eba3
 -- title:

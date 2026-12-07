@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_cb.hex_6f.Thm_DissolveCDF_lemma_3_7
 -- name    : DissolveCDF.lemma_3_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:31:44.43159+00:00
 -- url     : https://prove2.me/theorems/cb6f821e-baca-4668-81d9-03a3cf8a609b
 -- title:

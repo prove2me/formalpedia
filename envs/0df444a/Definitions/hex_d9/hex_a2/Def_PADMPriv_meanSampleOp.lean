@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d9.hex_a2.Def_PADMPriv_meanSampleOp
 -- name    : PADMPriv_meanSampleOp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:09:09.864305+00:00
 -- url     : https://prove2.me/theorems/d9a22f44-f875-4dc0-a9c1-f55ebea527c6
 -- title:

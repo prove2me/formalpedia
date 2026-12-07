@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2d.hex_5c.Def_DecDynMatch_Supplement_workFeedback
 -- name    : DecDynMatch_Supplement_workFeedback
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:28:13.997302+00:00
 -- url     : https://prove2.me/theorems/2d5c6e3d-f306-4910-b528-46d3a8346f22
 -- title:

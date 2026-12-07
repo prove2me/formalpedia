@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_25.hex_18.Thm_QDSGibbs_lemma_3_10
 -- name    : QDSGibbs.lemma_3_10
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:38:53.248252+00:00
 -- url     : https://prove2.me/theorems/2518c37f-cc37-4934-b095-dc75ea800752
 -- title:

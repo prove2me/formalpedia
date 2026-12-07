@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_c0.Thm_GlobalTheory_BlockSum_mapRep_blockRep
 -- name    : GlobalTheory.BlockSum.mapRep_blockRep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:21:00.390715+00:00
 -- url     : https://prove2.me/theorems/3dc0008c-202b-5f73-9c2c-3e9395ea46be

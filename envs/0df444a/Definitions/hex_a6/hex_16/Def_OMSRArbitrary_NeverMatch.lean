@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a6.hex_16.Def_OMSRArbitrary_NeverMatch
 -- name    : OMSRArbitrary_NeverMatch
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:36:23.635633+00:00
 -- url     : https://prove2.me/theorems/a616722c-029f-439f-b98e-12226a3047f0
 -- title:

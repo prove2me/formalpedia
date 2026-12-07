@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d7.hex_1f.Thm_MatMulDS_lemma_A_2
 -- name    : MatMulDS.lemma_A_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:05:15.227415+00:00
 -- url     : https://prove2.me/theorems/d71f4303-acd2-4da2-b4b7-e017293ea76f
 -- title:

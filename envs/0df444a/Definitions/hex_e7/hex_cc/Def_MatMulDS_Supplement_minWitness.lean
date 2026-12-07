@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e7.hex_cc.Def_MatMulDS_Supplement_minWitness
 -- name    : MatMulDS_Supplement_minWitness
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T20:14:00.556696+00:00
 -- url     : https://prove2.me/theorems/e7ccaa9b-bef1-4550-bd5b-1cee1290d420
 -- title:

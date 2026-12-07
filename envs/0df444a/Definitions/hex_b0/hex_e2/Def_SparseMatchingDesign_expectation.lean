@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b0.hex_e2.Def_SparseMatchingDesign_expectation
 -- name    : SparseMatchingDesign_expectation
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:15:43.631193+00:00
 -- url     : https://prove2.me/theorems/b0e22eef-32f8-42ee-abb4-68ca7c1c3b02
 -- title:

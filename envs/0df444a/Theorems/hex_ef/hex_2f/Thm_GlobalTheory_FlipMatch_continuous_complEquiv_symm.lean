@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_2f.Thm_GlobalTheory_FlipMatch_continuous_complEquiv_symm
 -- name    : GlobalTheory.FlipMatch.continuous_complEquiv_symm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:39:21.635818+00:00
 -- url     : https://prove2.me/theorems/ef2f049a-6660-5cc7-82bb-608639c4420a

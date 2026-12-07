@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_af.hex_1f.Def_FracMPGA_liftedRatio
 -- name    : FracMPGA_liftedRatio
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:39:24.516857+00:00
 -- url     : https://prove2.me/theorems/af1f67bc-93ec-4c10-80ba-a539d7f87d06
 -- title:

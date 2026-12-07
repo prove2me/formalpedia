@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3c.hex_bc.Thm_QSampVerif_lemma_12_14
 -- name    : QSampVerif.lemma_12_14
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T08:31:54.383196+00:00
 -- url     : https://prove2.me/theorems/3cbc3ba3-5e5d-43b0-b514-003e4b33835f
 -- title:

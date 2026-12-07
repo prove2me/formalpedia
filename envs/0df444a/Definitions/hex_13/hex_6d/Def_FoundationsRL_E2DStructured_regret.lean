@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_13.hex_6d.Def_FoundationsRL_E2DStructured_regret
 -- name    : FoundationsRL_E2DStructured_regret
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:22:07.657234+00:00
 -- url     : https://prove2.me/theorems/136d87cb-0e57-4a25-b3ed-21b2b844c737
 -- title:

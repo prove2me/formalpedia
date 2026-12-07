@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2e.hex_3d.Def_StableVotingDistortion_IsScoreFunction
 -- name    : StableVotingDistortion_IsScoreFunction
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T01:59:58.464832+00:00
 -- url     : https://prove2.me/theorems/2e3d4ca9-7b9c-4bd4-b29b-62234aa9f9ec
 -- title:

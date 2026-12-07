@@ -18171,7 +18171,7 @@
 {"parent": "GlobalTheory.CompanionTheory.Ar.GR.ROm.mem_aug", "child": "Development_AutomorphicSpectrum_Proofs_AlgebraProofs_FundamentalIdealFrobeniusProduct", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.GR.ROm.mem_aug", "child": "Development_AutomorphicSpectrum_Proofs_AlgebraProofs_StableHopfOrderFundamentalCharacter", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.GR.ROm.mem_aug", "child": "Development_AutomorphicSpectrum_Proofs_AlgebraProofs_TeichmullerCharacterOrderGenerates", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.GR.ROm.mem_aug", "child": "ReciprocityTheory.PGsh.Up.mem_aug", "via": ["statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.GR.ROm.mem_aug", "child": "ReciprocityTheory.PGsh.Up.mem_aug", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.GR.ROm.mem_aug", "child": "ReciprocityTheory_DualLattices_CotangentSurjective", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.GR.ROm.mem_x_ideal_iff", "child": "Development_AutomorphicSpectrum_Definitions_CommutativeAlgebra_IsTight", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.GR.ROm.mem_x_ideal_iff", "child": "Development_AutomorphicSpectrum_Definitions_CommutativeAlgebra_StepOrderRes", "via": ["solution", "statement"]}
@@ -34367,7 +34367,7 @@
 {"parent": "GlobalTheory.CompanionTheory.FormalAlg.Lift.basicOpen_rs", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_ExistsIsAffineOpenPreimageEqOfIsNilpotent", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.FormalAlg.Lift.basicOpen_rs", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_SubPairRight", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.FormalAlg.Lift.basicOpen_rs", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ThickeningVeryAmpleOpensExist", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.CompanionTheory.FormalAlg.Lift.basicOpen_rs", "child": "GlobalTheory.AffineThickening.basicOpen_rs", "via": ["statement"]}
+{"parent": "GlobalTheory.CompanionTheory.FormalAlg.Lift.basicOpen_rs", "child": "GlobalTheory.AffineThickening.basicOpen_rs", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.FormalAlg.Lift.congr_secMulOn", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_SubPairRight", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.FormalAlg.Lift.congr_secMulOn", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ThickeningCechCoverCompatible", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.FormalAlg.Lift.congr_secMulOn", "child": "GlobalTheory.AbLaw.isLB_pw", "via": ["solution", "statement"]}
@@ -47698,7 +47698,7 @@
 {"parent": "GlobalTheory.CompanionTheory.SW.FibreRatio.sigR_tmul", "child": "Formalism.FrobeniusOrbits.galEquiv_apply", "via": ["solution"]}
 {"parent": "GlobalTheory.CompanionTheory.SW.FibreRatio.sigR_tmul", "child": "Formalism.HC.Frame.iotaInv_iota", "via": ["solution"]}
 {"parent": "GlobalTheory.CompanionTheory.SW.FibreRatio.sigR_tmul", "child": "Formalism.HC.Frame.iota_iotaInv", "via": ["solution"]}
-{"parent": "GlobalTheory.CompanionTheory.SW.FibreRatio.sigR_tmul", "child": "GlobalTheory.CompanionTheory.SW.HaarCoord.sigR_tmul", "via": ["statement"]}
+{"parent": "GlobalTheory.CompanionTheory.SW.FibreRatio.sigR_tmul", "child": "GlobalTheory.CompanionTheory.SW.HaarCoord.sigR_tmul", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.SW.FibreRatio.sigR_tmul", "child": "GlobalTheory.CompanionTheory.SW.RingDiag.bd_succ_succ", "via": ["solution"]}
 {"parent": "GlobalTheory.CompanionTheory.SW.FibreRatio.sigR_tmul", "child": "GlobalTheory.CompanionTheory.SW.RingDiag.bd_succ_zero", "via": ["solution"]}
 {"parent": "GlobalTheory.CompanionTheory.SW.FibreRatio.sigR_tmul", "child": "GlobalTheory.CompanionTheory.SW.RingDiag.bd_zero_succ", "via": ["solution"]}
@@ -63420,7 +63420,7 @@
 {"parent": "GlobalTheory.CoveringCompare.goodPrime_iff", "child": "Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_ExistsSplitExtIsGtOfTorusExtension", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CoveringCompare.goodPrime_iff", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_ExistsFiniteTorusExtensionOfModel", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CoveringCompare.goodPrime_iff", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_CoveringAndSmoothnessIffOfSeparableSplitting", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.CoveringCompare.goodPrime_iff", "child": "GlobalTheory.IndefiniteRowSideFullHecke.CoveringAbelianLocusSmooth.goodPrime_iff", "via": ["statement"]}
+{"parent": "GlobalTheory.CoveringCompare.goodPrime_iff", "child": "GlobalTheory.IndefiniteRowSideFullHecke.CoveringAbelianLocusSmooth.goodPrime_iff", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CoveringCompare.goodPrime_iff", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_BCTools", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CoveringCompare.goodPrime_iff", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_SABBaseChangeSt", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CoveringCompare.goodPrime_iff", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_UniformisationConclusion", "via": ["solution", "statement"]}
@@ -71549,7 +71549,7 @@
 {"parent": "GlobalTheory.CyclotomicTowerSubgroupInclusions.mem_inC_iff", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_TateDecompositionCompletedCyclotomicIntegersStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CyclotomicTowerSubgroupInclusions.mem_inC_iff", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_TateInvariantsCyclotomicTwist", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CyclotomicTowerSubgroupInclusions.mem_inC_iff", "child": "Formalism_SharpRestriction_LevelLetterCocycles_DataNLoc", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.CyclotomicTowerSubgroupInclusions.mem_inC_iff", "child": "GlobalTheory.CycPerturb.mem_inC_iff", "via": ["statement"]}
+{"parent": "GlobalTheory.CyclotomicTowerSubgroupInclusions.mem_inC_iff", "child": "GlobalTheory.CycPerturb.mem_inC_iff", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CyclotomicTowerSubgroupInclusions.unramified_subfield_le_Ks", "child": "Development_AbelianVarietyTheory_Definitions_Foundations_HTBasis", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CyclotomicTowerSubgroupInclusions.unramified_subfield_le_Ks", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_CyclotomicCharacterPadicBasicPropertiesStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CyclotomicTowerSubgroupInclusions.unramified_subfield_le_Ks", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_CyclotomicTowerFixedIffMemCompletedIntegersStatement", "via": ["solution", "statement"]}

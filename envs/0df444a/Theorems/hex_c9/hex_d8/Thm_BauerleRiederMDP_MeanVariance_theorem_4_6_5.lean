@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c9.hex_d8.Thm_BauerleRiederMDP_MeanVariance_theorem_4_6_5
 -- name    : BauerleRiederMDP.MeanVariance.theorem_4_6_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:27:11.995297+00:00
 -- url     : https://prove2.me/theorems/c9d8d8b5-e330-4710-b4bc-a2bd8a11cf6a
 -- title:

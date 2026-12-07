@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_88.Thm_GlobalTheory_MovedDict_sum_form_orthoFrame
 -- name    : GlobalTheory.MovedDict.sum_form_orthoFrame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:53:23.724206+00:00
 -- url     : https://prove2.me/theorems/9488fe54-7e67-5a82-9acf-700eb52ece72

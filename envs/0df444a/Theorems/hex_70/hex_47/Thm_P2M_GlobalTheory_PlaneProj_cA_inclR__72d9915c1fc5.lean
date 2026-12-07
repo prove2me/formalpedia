@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_47.Thm_P2M_GlobalTheory_PlaneProj_cA_inclR__72d9915c1fc5
 -- name    : P2M_GlobalTheory_PlaneProj_cA_inclR__72d9915c1fc5
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:18:15.64951+00:00
 -- url     : https://prove2.me/theorems/704751cd-bc4c-5e64-bde1-ce930d7efb64

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d2.hex_38.Thm_LindbladStructLearn_Supplement_theorem_5_5
 -- name    : LindbladStructLearn.Supplement.theorem_5_5
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:43:35.213202+00:00
 -- url     : https://prove2.me/theorems/d238a28b-0780-404a-9074-aa45cd1ce9c1
 -- title:

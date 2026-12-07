@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_26.hex_88.Thm_AggCG_Supplement_theorem_L_3
 -- name    : AggCG.Supplement.theorem_L_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T23:36:20.420198+00:00
 -- url     : https://prove2.me/theorems/26888c6a-cb51-4d97-9f81-19a5408c1d9f
 -- title:

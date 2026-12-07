@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_eb.hex_3e.Thm_MarketplaceScalability_hasDerivAt_ratio
 -- name    : MarketplaceScalability.hasDerivAt_ratio
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:51:40.260375+00:00
 -- url     : https://prove2.me/theorems/eb3e1fc0-053d-4ff8-ad25-a5a0bd74d1ba
 -- title:

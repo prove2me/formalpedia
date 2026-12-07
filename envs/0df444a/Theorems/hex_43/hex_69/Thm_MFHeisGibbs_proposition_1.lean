@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_43.hex_69.Thm_MFHeisGibbs_proposition_1
 -- name    : MFHeisGibbs.proposition_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:56:59.275203+00:00
 -- url     : https://prove2.me/theorems/4369479e-aad1-4a1c-bb27-34e6519fdb77
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_96.Thm_UpperTheory_V_Pa_prokerPL
 -- name    : UpperTheory.V.Pa.prokerPL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:36:03.786327+00:00
 -- url     : https://prove2.me/theorems/3e9613cf-4f7f-5fdb-a46f-0c7476005c47

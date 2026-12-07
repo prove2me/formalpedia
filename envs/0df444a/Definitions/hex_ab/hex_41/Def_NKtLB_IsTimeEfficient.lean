@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ab.hex_41.Def_NKtLB_IsTimeEfficient
 -- name    : NKtLB_IsTimeEfficient
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T06:02:14.09241+00:00
 -- url     : https://prove2.me/theorems/ab413ff0-0d25-4106-9e6b-cc15d0ea13c6
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c1.hex_a8.Def_ObliviousRSP_IsGeneric
 -- name    : ObliviousRSP_IsGeneric
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T15:21:45.081875+00:00
 -- url     : https://prove2.me/theorems/c1a8c525-d3eb-43b4-9783-637472d69672
 -- title:

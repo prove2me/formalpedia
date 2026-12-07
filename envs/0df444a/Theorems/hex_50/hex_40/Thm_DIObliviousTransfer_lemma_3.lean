@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_50.hex_40.Thm_DIObliviousTransfer_lemma_3
 -- name    : DIObliviousTransfer.lemma_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T09:04:29.812028+00:00
 -- url     : https://prove2.me/theorems/50403512-e543-409a-a873-9963a3d3b1b3
 -- title:

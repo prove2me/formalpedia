@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_73.hex_c5.Thm_EuclidSPAgg_Supplement_theorem_9_3
 -- name    : EuclidSPAgg.Supplement.theorem_9_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:47:46.669931+00:00
 -- url     : https://prove2.me/theorems/73c5b002-e655-4039-8387-e1731dd9683b
 -- title:

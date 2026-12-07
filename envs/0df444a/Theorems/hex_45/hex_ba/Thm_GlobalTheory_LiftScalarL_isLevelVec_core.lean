@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_ba.Thm_GlobalTheory_LiftScalarL_isLevelVec_core
 -- name    : GlobalTheory.LiftScalarL.isLevelVec_core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:43:47.786211+00:00
 -- url     : https://prove2.me/theorems/45bad412-7f95-592c-a0d2-8782166fe022

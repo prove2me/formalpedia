@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_23.Thm_GlobalTheory_Mem_FieldsEx_delta_le_V
 -- name    : GlobalTheory.Mem.FieldsEx.delta_le_V
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:45:57.374499+00:00
 -- url     : https://prove2.me/theorems/e2235217-32a4-532e-ae0c-42c2908039c8

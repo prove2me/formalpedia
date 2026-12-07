@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_dc.Thm_GlobalTheory_CompanionTheory_SplitConvHecke_relIndex_ne_zero_of_isOpen
 -- name    : GlobalTheory.CompanionTheory.SplitConvHecke.relIndex_ne_zero_of_isOpen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:25:23.853452+00:00
 -- url     : https://prove2.me/theorems/c4dc352a-4dc7-5aa3-ac04-cdee93ef92f8

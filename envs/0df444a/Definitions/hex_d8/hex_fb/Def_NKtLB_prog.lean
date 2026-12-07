@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d8.hex_fb.Def_NKtLB_prog
 -- name    : NKtLB_prog
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T05:59:54.028992+00:00
 -- url     : https://prove2.me/theorems/d8fbe74f-ca8e-48ac-b17d-5c8d09aabc6d
 -- title:

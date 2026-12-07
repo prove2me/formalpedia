@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_5a.Thm_GlobalTheory_HermUnimod_isMulRightInvariant_of_isHerm
 -- name    : GlobalTheory.HermUnimod.isMulRightInvariant_of_isHerm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:46:47.825534+00:00
 -- url     : https://prove2.me/theorems/8a5a8bc6-096c-53f3-a58e-8396068ae806

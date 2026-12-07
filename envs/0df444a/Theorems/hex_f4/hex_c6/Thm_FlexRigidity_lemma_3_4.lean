@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f4.hex_c6.Thm_FlexRigidity_lemma_3_4
 -- name    : FlexRigidity.lemma_3_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:21:25.977216+00:00
 -- url     : https://prove2.me/theorems/f4c6a1ac-9b7b-4c41-b2e1-775585562959
 -- title:

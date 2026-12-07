@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_48.hex_1a.Def_GeoQAC_Supplement_targetFidelity
 -- name    : GeoQAC_Supplement_targetFidelity
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:17:27.292198+00:00
 -- url     : https://prove2.me/theorems/481af261-bfb2-4537-a060-e9c7aca8533d
 -- title:

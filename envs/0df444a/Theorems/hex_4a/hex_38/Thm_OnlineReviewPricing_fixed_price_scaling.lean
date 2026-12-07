@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4a.hex_38.Thm_OnlineReviewPricing_fixed_price_scaling
 -- name    : OnlineReviewPricing.fixed_price_scaling
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T04:29:15.446407+00:00
 -- url     : https://prove2.me/theorems/4a385c5c-d0d2-41c5-8daf-9a3350d0f710
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6c.hex_3f.Def_HOTrap_taylorConst
 -- name    : HOTrap_taylorConst
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:46:01.123013+00:00
 -- url     : https://prove2.me/theorems/6c3ff437-a277-4db8-92c7-d0bc6c67c885
 -- title:

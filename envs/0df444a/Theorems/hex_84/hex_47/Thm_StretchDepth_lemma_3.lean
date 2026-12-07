@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_84.hex_47.Thm_StretchDepth_lemma_3
 -- name    : StretchDepth.lemma_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:05:59.844106+00:00
 -- url     : https://prove2.me/theorems/8447012f-ca23-4c87-98ed-9a45ac7ec1c0
 -- title:

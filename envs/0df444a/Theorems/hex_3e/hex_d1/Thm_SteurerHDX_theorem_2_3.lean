@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3e.hex_d1.Thm_SteurerHDX_theorem_2_3
 -- name    : SteurerHDX.theorem_2_3
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:35:30.637408+00:00
 -- url     : https://prove2.me/theorems/3ed1c5a7-ac70-4b81-b439-8a67c81844a9
 -- title:

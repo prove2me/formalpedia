@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_80.hex_17.Thm_MaxEntOCRS_proof_of_theorem_1_add_identity
 -- name    : MaxEntOCRS.proof_of_theorem_1_add_identity
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:35:00.20465+00:00
 -- url     : https://prove2.me/theorems/8017ab26-5499-4017-aef1-1cedbc83b0fb
 -- title:

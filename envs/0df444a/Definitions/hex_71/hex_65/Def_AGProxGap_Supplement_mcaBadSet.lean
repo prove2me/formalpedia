@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_71.hex_65.Def_AGProxGap_Supplement_mcaBadSet
 -- name    : AGProxGap_Supplement_mcaBadSet
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:14:47.600995+00:00
 -- url     : https://prove2.me/theorems/7165c5c8-821f-49b7-92fd-593df7fa023d
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b1.hex_cc.Thm_QubitPhaseEst_eq_21
 -- name    : QubitPhaseEst.eq_21
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:19:42.553063+00:00
 -- url     : https://prove2.me/theorems/b1cc097f-e479-4beb-90fc-237016b431b0
 -- title:

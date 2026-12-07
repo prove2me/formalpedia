@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_bd.hex_cb.Thm_PriceDelegation_proposition_4
 -- name    : PriceDelegation.proposition_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T07:50:49.970102+00:00
 -- url     : https://prove2.me/theorems/bdcbdf0b-58c1-47d5-9e3d-97dc1cadbc45
 -- title:

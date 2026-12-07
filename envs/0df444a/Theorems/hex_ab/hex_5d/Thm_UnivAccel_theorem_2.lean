@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ab.hex_5d.Thm_UnivAccel_theorem_2
 -- name    : UnivAccel.theorem_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:21:13.548587+00:00
 -- url     : https://prove2.me/theorems/ab5d2812-13ee-41ee-825c-4340bc956369
 -- title:

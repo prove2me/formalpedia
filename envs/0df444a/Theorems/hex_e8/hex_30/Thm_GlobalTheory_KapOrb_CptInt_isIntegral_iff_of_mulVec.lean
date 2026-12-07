@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_30.Thm_GlobalTheory_KapOrb_CptInt_isIntegral_iff_of_mulVec
 -- name    : GlobalTheory.KapOrb.CptInt.isIntegral_iff_of_mulVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:41:32.75763+00:00
 -- url     : https://prove2.me/theorems/e830d208-c6be-5c5d-b754-a6e2eccbd879

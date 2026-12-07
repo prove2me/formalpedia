@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ec.hex_33.Def_HybridXorLift_queryWeightAt
 -- name    : HybridXorLift_queryWeightAt
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:16:17.065636+00:00
 -- url     : https://prove2.me/theorems/ec334d02-0670-4a5d-add5-bc2eb3c76a9f
 -- title:

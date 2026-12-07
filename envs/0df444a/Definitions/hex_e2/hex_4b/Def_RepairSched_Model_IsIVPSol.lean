@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e2.hex_4b.Def_RepairSched_Model_IsIVPSol
 -- name    : RepairSched_Model_IsIVPSol
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:48:05.14407+00:00
 -- url     : https://prove2.me/theorems/e24badc8-0fba-423e-8b5f-639f76031331
 -- title:

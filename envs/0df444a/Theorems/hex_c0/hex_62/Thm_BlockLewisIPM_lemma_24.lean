@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c0.hex_62.Thm_BlockLewisIPM_lemma_24
 -- name    : BlockLewisIPM.lemma_24
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:52:17.542959+00:00
 -- url     : https://prove2.me/theorems/c062af7f-efc1-4f55-adc0-d88d80683553
 -- title:

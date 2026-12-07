@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_14.Thm_GlobalTheory_DiagLagrMove_exists_compl
 -- name    : GlobalTheory.DiagLagrMove.exists_compl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:33:17.631083+00:00
 -- url     : https://prove2.me/theorems/8614cff9-ed4f-50bb-8474-6f841c4d603b

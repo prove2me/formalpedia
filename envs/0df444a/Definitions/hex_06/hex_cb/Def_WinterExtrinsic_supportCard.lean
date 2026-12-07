@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_06.hex_cb.Def_WinterExtrinsic_supportCard
 -- name    : WinterExtrinsic_supportCard
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T03:17:40.903503+00:00
 -- url     : https://prove2.me/theorems/06cb4de5-17a1-4851-b94a-a65e743460c3
 -- title:

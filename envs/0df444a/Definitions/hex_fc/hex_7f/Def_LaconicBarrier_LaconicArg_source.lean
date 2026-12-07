@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fc.hex_7f.Def_LaconicBarrier_LaconicArg_source
 -- name    : LaconicBarrier_LaconicArg_source
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:43:16.934996+00:00
 -- url     : https://prove2.me/theorems/fc7f29e0-84c8-4eb5-b6a0-0f3b8b038913
 -- title:

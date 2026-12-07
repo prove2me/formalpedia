@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1b.hex_fd.Thm_TwoBoxMemory_theorem_B_4_bounds
 -- name    : TwoBoxMemory.theorem_B_4_bounds
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:35:44.327145+00:00
 -- url     : https://prove2.me/theorems/1bfd62d2-9d43-4219-8e49-63ca557204cd
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bc.hex_79.Def_SmoothedNash_Supplement_homK
 -- name    : SmoothedNash_Supplement_homK
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T23:02:10.686042+00:00
 -- url     : https://prove2.me/theorems/bc7950a1-bc24-4c14-a841-6248bb390712
 -- title:

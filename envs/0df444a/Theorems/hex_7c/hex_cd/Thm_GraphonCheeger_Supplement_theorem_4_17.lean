@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7c.hex_cd.Thm_GraphonCheeger_Supplement_theorem_4_17
 -- name    : GraphonCheeger.Supplement.theorem_4_17
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:33:12.2711+00:00
 -- url     : https://prove2.me/theorems/7ccd0a23-41ee-4996-a984-3d158426d655
 -- title:

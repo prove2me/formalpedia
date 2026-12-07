@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_ca.Thm_GlobalTheory_ThK_PlaneVac_insert_zero_eq_glue
 -- name    : GlobalTheory.ThK.PlaneVac.insert_zero_eq_glue
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:15:26.602045+00:00
 -- url     : https://prove2.me/theorems/69ca22f4-ea8a-51e1-ac60-826b058305d8

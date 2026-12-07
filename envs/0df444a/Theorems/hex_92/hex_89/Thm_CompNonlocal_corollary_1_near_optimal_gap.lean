@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_92.hex_89.Thm_CompNonlocal_corollary_1_near_optimal_gap
 -- name    : CompNonlocal.corollary_1_near_optimal_gap
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:49:36.262998+00:00
 -- url     : https://prove2.me/theorems/92899ed6-a0d5-4c14-b26b-e6ba028f5c8a
 -- title:

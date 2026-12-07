@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_1f.Thm_GlobalTheory_ZetaAbsU_hasSum_norm_kerU
 -- name    : GlobalTheory.ZetaAbsU.hasSum_norm_kerU
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:22:59.846309+00:00
 -- url     : https://prove2.me/theorems/431f2126-f405-52a6-a57e-87396781319b

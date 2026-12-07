@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e6.hex_65.Def_MagnonCode_AQEDC_omega
 -- name    : MagnonCode_AQEDC_omega
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:37:34.653501+00:00
 -- url     : https://prove2.me/theorems/e665003f-aae7-448f-a7a2-c0b0d44a361e
 -- title:

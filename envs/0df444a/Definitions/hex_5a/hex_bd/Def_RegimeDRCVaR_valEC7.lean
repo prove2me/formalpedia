@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5a.hex_bd.Def_RegimeDRCVaR_valEC7
 -- name    : RegimeDRCVaR_valEC7
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:24:13.428213+00:00
 -- url     : https://prove2.me/theorems/5abdaa41-31c6-4444-a26c-ae7b80fbc2e6
 -- title:

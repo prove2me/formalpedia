@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ec.hex_45.Def_QiOPoQ_Supplement_IsCVQC
 -- name    : QiOPoQ_Supplement_IsCVQC
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:47:50.032307+00:00
 -- url     : https://prove2.me/theorems/ec45e446-e3e1-492f-b79a-f02dbebf6801
 -- title:

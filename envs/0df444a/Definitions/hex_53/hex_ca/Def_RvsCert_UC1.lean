@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_53.hex_ca.Def_RvsCert_UC1
 -- name    : RvsCert_UC1
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-12T06:40:36.643206+00:00
 -- url     : https://prove2.me/theorems/53caec66-aedf-4997-bde0-d2a42f21a2fb
 -- title:

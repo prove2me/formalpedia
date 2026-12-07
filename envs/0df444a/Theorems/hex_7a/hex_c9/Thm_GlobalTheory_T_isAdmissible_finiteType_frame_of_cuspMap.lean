@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_c9.Thm_GlobalTheory_T_isAdmissible_finiteType_frame_of_cuspMap
 -- name    : GlobalTheory.T.isAdmissible_finiteType_frame_of_cuspMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:57:45.500427+00:00
 -- url     : https://prove2.me/theorems/7ac9e454-3fa4-5a2e-8b00-29962870ae5c

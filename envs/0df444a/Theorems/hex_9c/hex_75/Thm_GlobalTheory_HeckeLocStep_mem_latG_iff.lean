@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_75.Thm_GlobalTheory_HeckeLocStep_mem_latG_iff
 -- name    : GlobalTheory.HeckeLocStep.mem_latG_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:41:50.319091+00:00
 -- url     : https://prove2.me/theorems/9c75eaca-7408-57c5-84e1-5819c46468a8

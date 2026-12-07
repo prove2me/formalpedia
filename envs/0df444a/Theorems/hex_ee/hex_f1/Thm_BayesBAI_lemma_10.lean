@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ee.hex_f1.Thm_BayesBAI_lemma_10
 -- name    : BayesBAI.lemma_10
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T07:53:06.662227+00:00
 -- url     : https://prove2.me/theorems/eef12f74-27c7-4b91-903d-5739c56f0768
 -- title:

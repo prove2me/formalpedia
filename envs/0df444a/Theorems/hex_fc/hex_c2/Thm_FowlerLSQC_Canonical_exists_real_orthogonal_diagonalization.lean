@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fc.hex_c2.Thm_FowlerLSQC_Canonical_exists_real_orthogonal_diagonalization
 -- name    : FowlerLSQC.Canonical.exists_real_orthogonal_diagonalization
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:35:31.953566+00:00
 -- url     : https://prove2.me/theorems/fcc2c3e4-606d-4359-a21d-b8e7c0feadeb
 -- title:

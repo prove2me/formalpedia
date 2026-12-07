@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9f.hex_b5.Def_FanInSemigroup_IsNoncounting
 -- name    : FanInSemigroup_IsNoncounting
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:31:10.146861+00:00
 -- url     : https://prove2.me/theorems/9fb5470f-835b-43e8-9ff9-61a3602e6fd1
 -- title:

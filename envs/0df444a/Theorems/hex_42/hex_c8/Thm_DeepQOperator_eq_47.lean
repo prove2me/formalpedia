@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_42.hex_c8.Thm_DeepQOperator_eq_47
 -- name    : DeepQOperator.eq_47
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-12T06:08:40.752387+00:00
 -- url     : https://prove2.me/theorems/42c868b8-7518-48b5-b789-314d84320cc0
 -- title:

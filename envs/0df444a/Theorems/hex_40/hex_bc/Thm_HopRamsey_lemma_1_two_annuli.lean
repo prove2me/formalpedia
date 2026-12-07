@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_40.hex_bc.Thm_HopRamsey_lemma_1_two_annuli
 -- name    : HopRamsey.lemma_1_two_annuli
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T21:45:17.747431+00:00
 -- url     : https://prove2.me/theorems/40bcc124-603a-4228-8725-b1ff80071a5c
 -- title:

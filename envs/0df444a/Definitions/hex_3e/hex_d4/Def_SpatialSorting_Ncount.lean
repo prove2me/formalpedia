@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3e.hex_d4.Def_SpatialSorting_Ncount
 -- name    : SpatialSorting_Ncount
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:42:02.15066+00:00
 -- url     : https://prove2.me/theorems/3ed42e79-6a46-4a61-b6d1-507f6779ceca
 -- title:

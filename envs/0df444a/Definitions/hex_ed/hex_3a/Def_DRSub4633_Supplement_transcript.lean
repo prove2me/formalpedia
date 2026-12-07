@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ed.hex_3a.Def_DRSub4633_Supplement_transcript
 -- name    : DRSub4633_Supplement_transcript
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T18:27:49.622275+00:00
 -- url     : https://prove2.me/theorems/ed3a9abc-a9ee-4be6-8acb-ab81f5eda390
 -- title:

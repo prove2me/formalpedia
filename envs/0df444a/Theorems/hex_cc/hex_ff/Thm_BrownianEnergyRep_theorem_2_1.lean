@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_cc.hex_ff.Thm_BrownianEnergyRep_theorem_2_1
 -- name    : BrownianEnergyRep.theorem_2_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T07:03:38.373362+00:00
 -- url     : https://prove2.me/theorems/ccff4bbc-18b9-4183-9e3f-e58c3405a4f7
 -- title:

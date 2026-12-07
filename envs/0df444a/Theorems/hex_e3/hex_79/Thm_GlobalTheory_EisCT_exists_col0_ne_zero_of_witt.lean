@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_79.Thm_GlobalTheory_EisCT_exists_col0_ne_zero_of_witt
 -- name    : GlobalTheory.EisCT.exists_col0_ne_zero_of_witt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:20:51.6419+00:00
 -- url     : https://prove2.me/theorems/e379b6cc-2d58-5a61-896b-42d71935c695

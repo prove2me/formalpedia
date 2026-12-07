@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9b.hex_be.Def_RedundancyHT_cosWait
 -- name    : RedundancyHT_cosWait
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:24:14.42007+00:00
 -- url     : https://prove2.me/theorems/9bbe38b5-6170-40bc-a4f7-3205c8e06a40
 -- title:

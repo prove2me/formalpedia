@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_99.hex_b0.Def_DetANN_MGG
 -- name    : DetANN_MGG
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:26:29.358561+00:00
 -- url     : https://prove2.me/theorems/99b0b302-f718-4190-b8d7-9747a67daea3
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_02.Thm_GlobalTheory_ThK_UnipDom_PlaneRatC_gam_unitary
 -- name    : GlobalTheory.ThK.UnipDom.PlaneRatC.gam_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:13:46.836125+00:00
 -- url     : https://prove2.me/theorems/57027b8a-dac2-5dfe-a7bb-58ed2fd685c9

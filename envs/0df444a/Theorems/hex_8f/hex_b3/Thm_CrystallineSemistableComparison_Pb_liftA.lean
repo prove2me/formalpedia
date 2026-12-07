@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_b3.Thm_CrystallineSemistableComparison_Pb_liftA
 -- name    : CrystallineSemistableComparison.Pb.liftA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T06:32:48.514274+00:00
 -- url     : https://prove2.me/theorems/8fb30307-a972-5cba-8576-803e175a7cb7

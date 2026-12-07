@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_90.Thm_GlobalTheory_ArchIntertw_evIHom_invOf
 -- name    : GlobalTheory.ArchIntertw.evIHom_invOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:30:14.087322+00:00
 -- url     : https://prove2.me/theorems/c7903b5f-ebdc-5372-8209-fd12cfe76452

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_09.hex_be.Thm_GL2QFT_Supplement_theorem_C_2
 -- name    : GL2QFT.Supplement.theorem_C_2
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:47:41.770647+00:00
 -- url     : https://prove2.me/theorems/09bedf76-247a-4871-99ac-0127f0057560
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_dd.hex_4f.Def_PPSLattice_decSet
 -- name    : PPSLattice_decSet
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T22:33:22.9089+00:00
 -- url     : https://prove2.me/theorems/dd4f0ae1-c8ef-4582-90dc-7a9d4bbe7822
 -- title:

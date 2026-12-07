@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_6d.Thm_PositivityTheory_AdelicQuotientData_tableDegreeThreeBase_twist_char
 -- name    : PositivityTheory.AdelicQuotientData.tableDegreeThreeBase.twist_char
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:30:15.047049+00:00
 -- url     : https://prove2.me/theorems/e76da484-c653-5262-ae4a-7e554b9cb3a1

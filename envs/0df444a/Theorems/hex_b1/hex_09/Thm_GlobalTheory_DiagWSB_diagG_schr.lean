@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_09.Thm_GlobalTheory_DiagWSB_diagG_schr
 -- name    : GlobalTheory.DiagWSB.diagG_schr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:30:38.499373+00:00
 -- url     : https://prove2.me/theorems/b1099e40-249f-5dcf-b50c-0a5a4bddabe9

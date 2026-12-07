@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_09.hex_ba.Def_NoPerfectRandComp_Supplement_andF
 -- name    : NoPerfectRandComp_Supplement_andF
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T10:07:23.099469+00:00
 -- url     : https://prove2.me/theorems/09bae7f2-3a15-47da-9818-fa0dbd436d15
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_c6.Thm_GlobalTheory_NormOneProper_main
 -- name    : GlobalTheory.NormOneProper.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:32:36.55974+00:00
 -- url     : https://prove2.me/theorems/98c63d38-8bec-5005-a316-acf342056a1c

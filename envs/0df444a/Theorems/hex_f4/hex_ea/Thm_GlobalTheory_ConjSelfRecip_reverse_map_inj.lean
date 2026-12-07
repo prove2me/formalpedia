@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_ea.Thm_GlobalTheory_ConjSelfRecip_reverse_map_inj
 -- name    : GlobalTheory.ConjSelfRecip.reverse_map_inj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:29:02.185505+00:00
 -- url     : https://prove2.me/theorems/f4ea8b81-a3d7-5a72-846b-057fbfc4ac84

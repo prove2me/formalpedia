@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d1.hex_eb.Thm_KMPMixing_theorem_4_6
 -- name    : KMPMixing.theorem_4_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:12:20.938755+00:00
 -- url     : https://prove2.me/theorems/d1eb2234-c802-4dea-a113-3e6f6b63680d
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d8.hex_78.Def_QMAvsQCIP_CTree_RoundsLE
 -- name    : QMAvsQCIP_CTree_RoundsLE
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T02:46:40.445001+00:00
 -- url     : https://prove2.me/theorems/d8780509-27b0-4318-a622-536d5072572e
 -- title:

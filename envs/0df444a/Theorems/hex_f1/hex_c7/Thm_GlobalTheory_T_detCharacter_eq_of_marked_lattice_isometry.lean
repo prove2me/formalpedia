@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_c7.Thm_GlobalTheory_T_detCharacter_eq_of_marked_lattice_isometry
 -- name    : GlobalTheory.T.detCharacter_eq_of_marked_lattice_isometry
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T06:02:27.755297+00:00
 -- url     : https://prove2.me/theorems/f1c74f5a-2222-50b2-95c0-e9f31eb638ee

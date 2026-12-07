@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_77.Thm_GlobalTheory_LeviIdeleHom_levi_matrix_mulVec_first_vector
 -- name    : GlobalTheory.LeviIdeleHom.levi_matrix_mulVec_first_vector
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:11:53.230918+00:00
 -- url     : https://prove2.me/theorems/2377cbd7-ec86-57c9-9598-dc2317ab93ba

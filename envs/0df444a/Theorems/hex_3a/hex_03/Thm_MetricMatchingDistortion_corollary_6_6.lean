@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3a.hex_03.Thm_MetricMatchingDistortion_corollary_6_6
 -- name    : MetricMatchingDistortion.corollary_6_6
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:20:44.592545+00:00
 -- url     : https://prove2.me/theorems/3a03c844-5099-4a62-bfc5-921599a1e210
 -- title:

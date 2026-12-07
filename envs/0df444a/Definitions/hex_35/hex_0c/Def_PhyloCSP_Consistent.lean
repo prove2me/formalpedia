@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_35.hex_0c.Def_PhyloCSP_Consistent
 -- name    : PhyloCSP_Consistent
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:25:02.063963+00:00
 -- url     : https://prove2.me/theorems/350cfe2b-fbaa-4216-ad6e-8dbb8fc4ec94
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fb.hex_fc.Thm_LinSSWorst_Supplement_theorem_1_5
 -- name    : LinSSWorst.Supplement.theorem_1_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T12:47:16.515276+00:00
 -- url     : https://prove2.me/theorems/fbfcb368-25ed-48ac-84d9-a4cd669ca76c
 -- title:

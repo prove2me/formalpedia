@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_95.Thm_PositivityTheory_AdelicQuotientData_BlockMirrorMap_grow
 -- name    : PositivityTheory.AdelicQuotientData.BlockMirrorMap.grow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:29:06.598589+00:00
 -- url     : https://prove2.me/theorems/4995a935-c3c6-588d-9772-9dfd4582815b

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_53.hex_23.Def_VAS5Reach_VASS_IsSeqDecomp
 -- name    : VAS5Reach_VASS_IsSeqDecomp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T22:28:29.130712+00:00
 -- url     : https://prove2.me/theorems/5323795f-8a5a-4be8-be12-c88207eaf0aa
 -- title:

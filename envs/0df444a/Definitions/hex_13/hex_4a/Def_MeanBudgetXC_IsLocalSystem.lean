@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_13.hex_4a.Def_MeanBudgetXC_IsLocalSystem
 -- name    : MeanBudgetXC_IsLocalSystem
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:38:34.591344+00:00
 -- url     : https://prove2.me/theorems/134ab2d8-3370-444f-9a8c-a0ad8701603a
 -- title:

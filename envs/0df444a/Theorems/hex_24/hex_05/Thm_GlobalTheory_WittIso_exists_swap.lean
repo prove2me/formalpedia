@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_05.Thm_GlobalTheory_WittIso_exists_swap
 -- name    : GlobalTheory.WittIso.exists_swap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:23:07.22229+00:00
 -- url     : https://prove2.me/theorems/24057992-e71a-5540-87bd-557420fed5ed

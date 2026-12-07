@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d0.hex_bd.Def_MetricMinTest_Cround
 -- name    : MetricMinTest_Cround
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:11:42.311061+00:00
 -- url     : https://prove2.me/theorems/d0bdc31d-e4a0-4227-b631-cec65de86341
 -- title:

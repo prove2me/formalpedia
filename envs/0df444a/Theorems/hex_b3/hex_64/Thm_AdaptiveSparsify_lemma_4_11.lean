@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b3.hex_64.Thm_AdaptiveSparsify_lemma_4_11
 -- name    : AdaptiveSparsify.lemma_4_11
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:47:30.422485+00:00
 -- url     : https://prove2.me/theorems/b36450fb-4cf9-40f8-9701-f9e82dd6feac
 -- title:

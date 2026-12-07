@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4c.hex_c2.Def_LowTempGlauber_HardCore
 -- name    : LowTempGlauber_HardCore
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:26:08.634385+00:00
 -- url     : https://prove2.me/theorems/4cc2200a-f48c-40ee-b9a4-8d1cea98c695
 -- title:

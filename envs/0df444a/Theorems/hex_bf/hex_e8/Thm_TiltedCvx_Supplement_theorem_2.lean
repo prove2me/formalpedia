@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_bf.hex_e8.Thm_TiltedCvx_Supplement_theorem_2
 -- name    : TiltedCvx.Supplement.theorem_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T13:26:58.007127+00:00
 -- url     : https://prove2.me/theorems/bfe80b68-6bb5-4546-9a1b-19d89ba397ac
 -- title:

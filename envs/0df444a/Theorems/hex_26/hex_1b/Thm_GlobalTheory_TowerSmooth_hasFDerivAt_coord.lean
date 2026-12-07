@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_1b.Thm_GlobalTheory_TowerSmooth_hasFDerivAt_coord
 -- name    : GlobalTheory.TowerSmooth.hasFDerivAt_coord
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T19:12:19.266382+00:00
 -- url     : https://prove2.me/theorems/261b7232-8c9d-5abf-af56-e3c74e9bec8d

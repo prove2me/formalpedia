@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9e.hex_b3.Def_DDNNFNeg_BDD_IsOrderedBy
 -- name    : DDNNFNeg_BDD_IsOrderedBy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:23:38.446923+00:00
 -- url     : https://prove2.me/theorems/9eb36fc7-128e-4b83-a9e4-4d60277e627c
 -- title:

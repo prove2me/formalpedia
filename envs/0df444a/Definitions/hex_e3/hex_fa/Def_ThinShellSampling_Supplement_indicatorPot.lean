@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e3.hex_fa.Def_ThinShellSampling_Supplement_indicatorPot
 -- name    : ThinShellSampling_Supplement_indicatorPot
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:37:05.859996+00:00
 -- url     : https://prove2.me/theorems/e3fade91-757d-4b3b-aac3-96eb53dc1dff
 -- title:

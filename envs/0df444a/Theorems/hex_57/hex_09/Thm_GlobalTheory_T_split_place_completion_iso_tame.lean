@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_09.Thm_GlobalTheory_T_split_place_completion_iso_tame
 -- name    : GlobalTheory.T.split_place_completion_iso_tame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:10:37.436626+00:00
 -- url     : https://prove2.me/theorems/5709750a-737c-5947-afc3-c75b9fe02e56

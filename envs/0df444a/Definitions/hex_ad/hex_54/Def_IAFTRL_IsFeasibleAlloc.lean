@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ad.hex_54.Def_IAFTRL_IsFeasibleAlloc
 -- name    : IAFTRL_IsFeasibleAlloc
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:44:44.060017+00:00
 -- url     : https://prove2.me/theorems/ad54563d-02a5-42d4-8759-2549e5332ccb
 -- title:

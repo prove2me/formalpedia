@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7b.hex_16.Thm_RandomRateMSQ_theorem_2
 -- name    : RandomRateMSQ.theorem_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T08:28:07.912131+00:00
 -- url     : https://prove2.me/theorems/7b16c96a-5603-43f5-9d0b-ccf1f5e41891
 -- title:

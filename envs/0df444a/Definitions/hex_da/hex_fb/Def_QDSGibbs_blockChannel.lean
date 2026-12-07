@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_da.hex_fb.Def_QDSGibbs_blockChannel
 -- name    : QDSGibbs_blockChannel
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:36:24.43884+00:00
 -- url     : https://prove2.me/theorems/dafb8bff-c483-4bd9-96d1-b4e9d41b4a32
 -- title:

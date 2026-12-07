@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_58.hex_e8.Def_LaconicBarrier_Lang
 -- name    : LaconicBarrier_Lang
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:39:39.172618+00:00
 -- url     : https://prove2.me/theorems/58e81da2-3b00-4321-9597-ddb7fcefe5b5
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1a.hex_d1.Def_DissolveCDF_Assumption12
 -- name    : DissolveCDF_Assumption12
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:30:53.197405+00:00
 -- url     : https://prove2.me/theorems/1ad12544-267e-4b8b-803b-0b13de440853
 -- title:

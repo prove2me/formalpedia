@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_db.Thm_GlobalTheory_LocOver_gval_uni_change
 -- name    : GlobalTheory.LocOver.gval_uni_change
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T19:02:24.56271+00:00
 -- url     : https://prove2.me/theorems/60db73b3-4e52-543e-8d16-eb7e452e80df

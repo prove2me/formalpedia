@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e3.hex_7f.Def_OverbookBL_runState
 -- name    : OverbookBL_runState
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:53:52.755246+00:00
 -- url     : https://prove2.me/theorems/e37f8751-6aa4-49a0-855f-1b522c75a9e8
 -- title:

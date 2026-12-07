@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a0.hex_d1.Thm_FermionModewise_kappa_zero_decouple
 -- name    : FermionModewise.kappa_zero_decouple
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:33:14.503871+00:00
 -- url     : https://prove2.me/theorems/a0d1551e-222c-4666-aca3-67ec7b197ef5
 -- title:

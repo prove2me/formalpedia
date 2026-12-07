@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_d9.Thm_GlobalTheory_ExportSeries_idemAt_mul_idem_add_conj
 -- name    : GlobalTheory.ExportSeries.idemAt_mul_idem_add_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:48:13.873526+00:00
 -- url     : https://prove2.me/theorems/63d92c11-31d7-55f2-8fb2-5d8f218f6b49

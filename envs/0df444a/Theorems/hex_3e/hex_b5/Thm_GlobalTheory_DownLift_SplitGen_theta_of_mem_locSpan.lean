@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_b5.Thm_GlobalTheory_DownLift_SplitGen_theta_of_mem_locSpan
 -- name    : GlobalTheory.DownLift.SplitGen.theta_of_mem_locSpan
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:10:44.972743+00:00
 -- url     : https://prove2.me/theorems/3eb5d62f-4338-5053-9b4c-996a4eb8375f

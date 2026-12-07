@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_33.hex_b4.Def_BFAlmostLinear_IsPreprocessOutput
 -- name    : BFAlmostLinear_IsPreprocessOutput
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:41:26.43855+00:00
 -- url     : https://prove2.me/theorems/33b4c675-1928-4ab2-bf67-3a6fcd047f4b
 -- title:

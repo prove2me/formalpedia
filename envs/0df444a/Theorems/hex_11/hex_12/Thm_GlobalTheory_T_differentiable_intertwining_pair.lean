@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_12.Thm_GlobalTheory_T_differentiable_intertwining_pair
 -- name    : GlobalTheory.T.differentiable_intertwining_pair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:06:53.765632+00:00
 -- url     : https://prove2.me/theorems/1112b596-7489-5427-8a95-c9b2d3dde7ea

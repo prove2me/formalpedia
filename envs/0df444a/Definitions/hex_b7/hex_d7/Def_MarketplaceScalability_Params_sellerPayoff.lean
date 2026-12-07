@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b7.hex_d7.Def_MarketplaceScalability_Params_sellerPayoff
 -- name    : MarketplaceScalability_Params_sellerPayoff
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:48:39.87608+00:00
 -- url     : https://prove2.me/theorems/b7d734bd-2663-4fb5-bba4-4de10e5d27d8
 -- title:

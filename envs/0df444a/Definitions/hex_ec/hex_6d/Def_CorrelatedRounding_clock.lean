@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ec.hex_6d.Def_CorrelatedRounding_clock
 -- name    : CorrelatedRounding_clock
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:35:23.677198+00:00
 -- url     : https://prove2.me/theorems/ec6d77ce-5994-44a7-9d4a-dc6224e4c679
 -- title:

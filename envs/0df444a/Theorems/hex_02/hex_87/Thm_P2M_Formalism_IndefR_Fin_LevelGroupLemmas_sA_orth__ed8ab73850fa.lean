@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_87.Thm_P2M_Formalism_IndefR_Fin_LevelGroupLemmas_sA_orth__ed8ab73850fa
 -- name    : P2M_Formalism_IndefR_Fin_LevelGroupLemmas_sA_orth__ed8ab73850fa
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:26:13.920538+00:00
 -- url     : https://prove2.me/theorems/02879af9-a3dc-5e3b-a9e5-8a7a2444ae7b

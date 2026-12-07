@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_31.hex_30.Thm_TimeVaryingGames_exists_unique_nash
 -- name    : TimeVaryingGames.exists_unique_nash
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:30:23.660728+00:00
 -- url     : https://prove2.me/theorems/31307b97-b195-41a7-8ef1-d82683717354
 -- title:

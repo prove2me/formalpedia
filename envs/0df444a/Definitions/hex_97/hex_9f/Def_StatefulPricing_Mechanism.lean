@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_97.hex_9f.Def_StatefulPricing_Mechanism
 -- name    : StatefulPricing_Mechanism
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T08:25:18.721241+00:00
 -- url     : https://prove2.me/theorems/979f3aed-453f-4ca7-94b5-ee5d3b5da57c
 -- title:

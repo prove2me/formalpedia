@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b1.hex_63.Thm_ActiveSaddleSGD_proposition_5
 -- name    : ActiveSaddleSGD.proposition_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:11:59.648993+00:00
 -- url     : https://prove2.me/theorems/b163fa6f-e48f-45a0-b6bb-657ade5c81e7
 -- title:

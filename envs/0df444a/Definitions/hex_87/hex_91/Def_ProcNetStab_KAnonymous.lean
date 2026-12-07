@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_87.hex_91.Def_ProcNetStab_KAnonymous
 -- name    : ProcNetStab_KAnonymous
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T12:43:38.805345+00:00
 -- url     : https://prove2.me/theorems/87916475-380b-4d9b-9e1c-cc34a8e6527e
 -- title:

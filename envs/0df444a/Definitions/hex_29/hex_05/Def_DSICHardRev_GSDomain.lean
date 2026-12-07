@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_29.hex_05.Def_DSICHardRev_GSDomain
 -- name    : DSICHardRev_GSDomain
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:34:24.891864+00:00
 -- url     : https://prove2.me/theorems/29050103-fb10-408a-9f5e-3e28930b50b5
 -- title:

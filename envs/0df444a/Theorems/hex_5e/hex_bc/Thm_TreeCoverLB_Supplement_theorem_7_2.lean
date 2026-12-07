@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5e.hex_bc.Thm_TreeCoverLB_Supplement_theorem_7_2
 -- name    : TreeCoverLB.Supplement.theorem_7_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:24:04.371999+00:00
 -- url     : https://prove2.me/theorems/5ebcb565-35da-4347-9a26-33b64d383800
 -- title:

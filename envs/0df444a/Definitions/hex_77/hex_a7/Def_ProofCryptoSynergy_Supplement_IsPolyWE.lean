@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_77.hex_a7.Def_ProofCryptoSynergy_Supplement_IsPolyWE
 -- name    : ProofCryptoSynergy_Supplement_IsPolyWE
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:49:12.561197+00:00
 -- url     : https://prove2.me/theorems/77a7bcb9-76bd-457a-afd2-71ec5898bf54
 -- title:

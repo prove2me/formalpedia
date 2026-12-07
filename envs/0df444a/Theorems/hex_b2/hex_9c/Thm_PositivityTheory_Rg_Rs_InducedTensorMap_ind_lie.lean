@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_9c.Thm_PositivityTheory_Rg_Rs_InducedTensorMap_ind_lie
 -- name    : PositivityTheory.Rg.Rs.InducedTensorMap.ind_lie
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T21:15:45.974784+00:00
 -- url     : https://prove2.me/theorems/b29c4df5-5ba8-56a4-9af6-6cdad95ed124

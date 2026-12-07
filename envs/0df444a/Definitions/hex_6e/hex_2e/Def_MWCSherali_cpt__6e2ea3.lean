@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6e.hex_2e.Def_MWCSherali_cpt__6e2ea3
 -- name    : MWCSherali_cpt
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:10:18.146624+00:00
 -- url     : https://prove2.me/theorems/6e2ea383-ebcb-4445-949d-fe65bd6e25f6
 -- title:

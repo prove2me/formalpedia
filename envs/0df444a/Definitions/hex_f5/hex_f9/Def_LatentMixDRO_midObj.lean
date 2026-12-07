@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f5.hex_f9.Def_LatentMixDRO_midObj
 -- name    : LatentMixDRO_midObj
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:24:21.304653+00:00
 -- url     : https://prove2.me/theorems/f5f9b91a-945f-4b84-b0ae-0d2bf9294a15
 -- title:

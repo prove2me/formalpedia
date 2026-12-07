@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_33.hex_b2.Def_KSPolySign_IsOptimal
 -- name    : KSPolySign_IsOptimal
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T22:36:57.396751+00:00
 -- url     : https://prove2.me/theorems/33b2ed3a-252c-468e-b4a9-ac73e7ec857c
 -- title:

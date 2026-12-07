@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d9.hex_d9.Def_AgnosticTNS_Run_IsValid
 -- name    : AgnosticTNS_Run_IsValid
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T16:36:38.574133+00:00
 -- url     : https://prove2.me/theorems/d9d90864-f6b1-4315-a31b-6c78a6f37848
 -- title:

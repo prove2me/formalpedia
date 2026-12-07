@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_e6.Thm_PositivityTheory_RgBcC_Bridge_epow_eq_pow
 -- name    : PositivityTheory.RgBcC.Bridge.epow_eq_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:40:12.004407+00:00
 -- url     : https://prove2.me/theorems/e8e6ee40-9f34-53f1-81f4-d827a1aeaa9e

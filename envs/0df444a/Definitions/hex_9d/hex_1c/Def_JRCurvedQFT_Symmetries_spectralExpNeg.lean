@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9d.hex_1c.Def_JRCurvedQFT_Symmetries_spectralExpNeg
 -- name    : JRCurvedQFT_Symmetries_spectralExpNeg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T07:01:24.613371+00:00
 -- url     : https://prove2.me/theorems/9d1cea81-94eb-415e-a937-f5b4a73629c3
 -- title:

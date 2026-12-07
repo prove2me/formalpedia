@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f0.hex_fb.Def_GrothendieckLB_pmInner
 -- name    : GrothendieckLB_pmInner
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:47:36.706911+00:00
 -- url     : https://prove2.me/theorems/f0fbfbef-1096-479e-8a6c-ff05d14f7a15
 -- title:

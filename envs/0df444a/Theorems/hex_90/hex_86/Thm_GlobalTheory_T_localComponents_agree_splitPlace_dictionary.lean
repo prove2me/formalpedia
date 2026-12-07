@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_86.Thm_GlobalTheory_T_localComponents_agree_splitPlace_dictionary
 -- name    : GlobalTheory.T.localComponents_agree_splitPlace_dictionary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:07:07.73222+00:00
 -- url     : https://prove2.me/theorems/9086b6e9-e56b-50ca-af63-6719c2ac30dc

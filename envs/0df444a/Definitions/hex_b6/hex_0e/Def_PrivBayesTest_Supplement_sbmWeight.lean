@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b6.hex_0e.Def_PrivBayesTest_Supplement_sbmWeight
 -- name    : PrivBayesTest_Supplement_sbmWeight
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:09:58.229799+00:00
 -- url     : https://prove2.me/theorems/b60ee98c-f2a1-4f57-998b-32a9e021cf3b
 -- title:

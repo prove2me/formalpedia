@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_50.hex_16.Def_DeepSets_Supplement_IsPermInvariantOn
 -- name    : DeepSets_Supplement_IsPermInvariantOn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T04:25:42.865854+00:00
 -- url     : https://prove2.me/theorems/5016842b-5390-461b-bd35-b848f2fc21db
 -- title:

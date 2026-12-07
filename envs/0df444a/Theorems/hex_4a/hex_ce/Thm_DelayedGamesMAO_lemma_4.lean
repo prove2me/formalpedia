@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4a.hex_ce.Thm_DelayedGamesMAO_lemma_4
 -- name    : DelayedGamesMAO.lemma_4
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:26:55.244273+00:00
 -- url     : https://prove2.me/theorems/4aceb1f0-0445-4756-9df6-7a2f378a6cd8
 -- title:

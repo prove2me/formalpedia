@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_64.hex_5c.Thm_MultiIssueMediation_adjacent_individuallyRational_efficient
 -- name    : MultiIssueMediation.adjacent_individuallyRational_efficient
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:20:59.122983+00:00
 -- url     : https://prove2.me/theorems/645ce04b-2f9e-42e3-8aee-aeb7fa15cd06
 -- title:

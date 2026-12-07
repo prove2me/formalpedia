@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_85.hex_72.Thm_XOSMax_Supplement_lemma_15
 -- name    : XOSMax.Supplement.lemma_15
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-27T01:37:47.644717+00:00
 -- url     : https://prove2.me/theorems/8572452d-0023-455f-9541-50bb750ddd77
 -- title:

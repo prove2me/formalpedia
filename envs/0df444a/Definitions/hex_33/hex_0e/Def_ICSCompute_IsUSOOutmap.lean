@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_33.hex_0e.Def_ICSCompute_IsUSOOutmap
 -- name    : ICSCompute_IsUSOOutmap
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:45:20.62484+00:00
 -- url     : https://prove2.me/theorems/330e78a3-a997-4369-a948-0e97d3b27c7a
 -- title:

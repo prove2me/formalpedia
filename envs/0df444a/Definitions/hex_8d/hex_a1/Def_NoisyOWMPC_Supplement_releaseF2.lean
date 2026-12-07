@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8d.hex_a1.Def_NoisyOWMPC_Supplement_releaseF2
 -- name    : NoisyOWMPC_Supplement_releaseF2
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:05:21.547991+00:00
 -- url     : https://prove2.me/theorems/8da1d171-fa55-40eb-a207-26e8f32b634b
 -- title:

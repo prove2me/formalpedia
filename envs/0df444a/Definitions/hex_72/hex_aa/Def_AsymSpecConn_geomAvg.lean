@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_72.hex_aa.Def_AsymSpecConn_geomAvg
 -- name    : AsymSpecConn_geomAvg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:39:41.341468+00:00
 -- url     : https://prove2.me/theorems/72aabcb4-ffcd-4c68-9b71-07ac8e1b89b8
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3b.hex_49.Def_SubmodOrder_thresholdAdd
 -- name    : SubmodOrder_thresholdAdd
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:36:56.979984+00:00
 -- url     : https://prove2.me/theorems/3b49095d-389f-4628-95ad-388b37fd7f25
 -- title:

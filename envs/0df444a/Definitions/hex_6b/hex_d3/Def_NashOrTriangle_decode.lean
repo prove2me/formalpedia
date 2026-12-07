@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6b.hex_d3.Def_NashOrTriangle_decode
 -- name    : NashOrTriangle_decode
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T21:48:17.556755+00:00
 -- url     : https://prove2.me/theorems/6bd3701a-0a3e-44e7-9e65-a67d18a97962
 -- title:

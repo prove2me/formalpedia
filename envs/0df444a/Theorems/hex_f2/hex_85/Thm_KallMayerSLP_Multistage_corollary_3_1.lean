@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f2.hex_85.Thm_KallMayerSLP_Multistage_corollary_3_1
 -- name    : KallMayerSLP.Multistage.corollary_3_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:20:58.441249+00:00
 -- url     : https://prove2.me/theorems/f2854740-5416-4d61-988f-43500fff1987
 -- title:

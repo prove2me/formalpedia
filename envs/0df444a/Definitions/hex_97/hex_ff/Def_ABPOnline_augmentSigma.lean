@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_97.hex_ff.Def_ABPOnline_augmentSigma
 -- name    : ABPOnline_augmentSigma
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:53:43.822076+00:00
 -- url     : https://prove2.me/theorems/97ff1b0b-b514-46e5-a6f9-6eb85b4671b9
 -- title:

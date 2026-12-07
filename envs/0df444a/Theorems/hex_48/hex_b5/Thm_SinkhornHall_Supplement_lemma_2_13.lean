@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_48.hex_b5.Thm_SinkhornHall_Supplement_lemma_2_13
 -- name    : SinkhornHall.Supplement.lemma_2_13
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-27T02:07:32.569402+00:00
 -- url     : https://prove2.me/theorems/48b58c5c-718b-438d-a8f1-425e093d6dce
 -- title:

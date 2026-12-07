@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3a.hex_fe.Def_QuantumNoise_S
 -- name    : QuantumNoise_S
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T04:26:03.121208+00:00
 -- url     : https://prove2.me/theorems/3afe9697-cfb1-40d0-8c2b-144e0ee21131
 -- title:

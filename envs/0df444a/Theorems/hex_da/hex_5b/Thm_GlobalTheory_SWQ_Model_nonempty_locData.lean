@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_5b.Thm_GlobalTheory_SWQ_Model_nonempty_locData
 -- name    : GlobalTheory.SWQ.Model.nonempty_locData
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T20:08:52.415346+00:00
 -- url     : https://prove2.me/theorems/da5bd480-26cb-5c5c-8be8-6f1541eb8b14

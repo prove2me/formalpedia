@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0c.hex_a2.Def_MatMulDS_BilinearDS
 -- name    : MatMulDS_BilinearDS
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:01:07.67521+00:00
 -- url     : https://prove2.me/theorems/0ca2cef2-09f1-4e18-b475-2245b3221487
 -- title:

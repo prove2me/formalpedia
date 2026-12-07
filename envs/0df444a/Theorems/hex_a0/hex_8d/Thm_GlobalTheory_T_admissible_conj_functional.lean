@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_8d.Thm_GlobalTheory_T_admissible_conj_functional
 -- name    : GlobalTheory.T.admissible_conj_functional
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:02:50.695362+00:00
 -- url     : https://prove2.me/theorems/a08db8b4-290c-56bf-9aed-ecf01fce6176

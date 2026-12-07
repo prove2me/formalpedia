@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9b.hex_c3.Def_FanInSemigroup_wordProd
 -- name    : FanInSemigroup_wordProd
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:30:59.594044+00:00
 -- url     : https://prove2.me/theorems/9bc3f267-c119-4158-81fb-3ef450884b39
 -- title:

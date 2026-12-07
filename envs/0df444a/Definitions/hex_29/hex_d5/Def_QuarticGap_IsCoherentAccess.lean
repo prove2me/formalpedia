@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_29.hex_d5.Def_QuarticGap_IsCoherentAccess
 -- name    : QuarticGap_IsCoherentAccess
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:43:34.371839+00:00
 -- url     : https://prove2.me/theorems/29d50642-125e-4ba5-917d-810d2f148995
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_69.hex_8e.Def_TeleportGates_Ck_pauliFrame
 -- name    : TeleportGates_Ck_pauliFrame
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T03:14:25.156043+00:00
 -- url     : https://prove2.me/theorems/698edf33-dfed-4505-bf67-214cdcb9b2c4
 -- title:

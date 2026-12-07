@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_68.Thm_GlobalTheory_SplitAdeleTrace_trace_at_split
 -- name    : GlobalTheory.SplitAdeleTrace.trace_at_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:01:38.496506+00:00
 -- url     : https://prove2.me/theorems/59684b0c-f097-554c-8539-1b1076fc67f7

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3c.hex_5d.Def_CoRSuccGap_Supplement_TestSystem
 -- name    : CoRSuccGap_Supplement_TestSystem
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T00:36:59.471712+00:00
 -- url     : https://prove2.me/theorems/3c5daf15-07de-42d1-bd88-888ef810eb1d
 -- title:

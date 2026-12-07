@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_61.hex_11.Def_RISRO_Lop
 -- name    : RISRO_Lop
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T10:31:44.292924+00:00
 -- url     : https://prove2.me/theorems/61119227-9bb9-4c69-8874-e228a2f48b96
 -- title:

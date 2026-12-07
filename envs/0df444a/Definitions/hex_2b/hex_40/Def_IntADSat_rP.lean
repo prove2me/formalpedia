@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2b.hex_40.Def_IntADSat_rP
 -- name    : IntADSat_rP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:50:21.313508+00:00
 -- url     : https://prove2.me/theorems/2b40fb69-67ff-4145-8984-0a7d8339d030
 -- title:

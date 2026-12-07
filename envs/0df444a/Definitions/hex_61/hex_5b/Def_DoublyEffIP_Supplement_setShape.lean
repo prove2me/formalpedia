@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_61.hex_5b.Def_DoublyEffIP_Supplement_setShape
 -- name    : DoublyEffIP_Supplement_setShape
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:28:27.698197+00:00
 -- url     : https://prove2.me/theorems/615bf561-fe63-4156-8003-cefd48fc2f5d
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_c9.Thm_GlobalTheory_UnitaryClasses_SgnConj_ordL_mul_of_ne
 -- name    : GlobalTheory.UnitaryClasses.SgnConj.ordL_mul_of_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:20:02.213924+00:00
 -- url     : https://prove2.me/theorems/54c96de8-e925-55fa-99f1-fab6b2462b4c

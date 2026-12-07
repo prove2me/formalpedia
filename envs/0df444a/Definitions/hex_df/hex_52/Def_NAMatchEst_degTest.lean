@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_df.hex_52.Def_NAMatchEst_degTest
 -- name    : NAMatchEst_degTest
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T02:53:06.84754+00:00
 -- url     : https://prove2.me/theorems/df5241f3-5354-4087-9773-41882eb5131c
 -- title:

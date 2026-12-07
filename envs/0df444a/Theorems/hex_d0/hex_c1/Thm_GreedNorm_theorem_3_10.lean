@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d0.hex_c1.Thm_GreedNorm_theorem_3_10
 -- name    : GreedNorm.theorem_3_10
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T21:47:08.069936+00:00
 -- url     : https://prove2.me/theorems/d0c12117-7690-47e0-ab62-ee345b30bb9d
 -- title:

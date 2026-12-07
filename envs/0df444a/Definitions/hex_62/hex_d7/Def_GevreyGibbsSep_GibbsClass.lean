@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_62.hex_d7.Def_GevreyGibbsSep_GibbsClass
 -- name    : GevreyGibbsSep_GibbsClass
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T16:38:15.132359+00:00
 -- url     : https://prove2.me/theorems/62d7e122-a0cf-4cd4-aadd-efc5bdcaa11c
 -- title:

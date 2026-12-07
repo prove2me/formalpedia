@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_e0.Thm_UpperTheory_V_Ws_Po_ptA
 -- name    : UpperTheory.V.Ws.Po.ptA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:39:21.883026+00:00
 -- url     : https://prove2.me/theorems/eee0772c-5030-598b-ab11-a7c9f1065efb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_1c.Thm_PositivityTheory_Rg_BcB_F_Tail_B_hint_mul_right_comm
 -- name    : PositivityTheory.Rg.BcB.F.Tail.B.hint_mul_right_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:31:38.310468+00:00
 -- url     : https://prove2.me/theorems/641c7e14-fd92-5058-81c8-5845d4ae9dc1

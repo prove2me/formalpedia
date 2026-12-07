@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_97.hex_b5.Def_MatMulTimeLP_RealRAM
 -- name    : MatMulTimeLP_RealRAM
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:47:09.257655+00:00
 -- url     : https://prove2.me/theorems/97b5656d-184a-415a-b8b2-63216be314a4
 -- title:

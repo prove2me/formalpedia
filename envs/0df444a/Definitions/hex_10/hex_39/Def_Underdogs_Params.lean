@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_10.hex_39.Def_Underdogs_Params
 -- name    : Underdogs_Params
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:49:56.186069+00:00
 -- url     : https://prove2.me/theorems/10390570-f64c-46a2-b0e2-a35529caef75
 -- title:

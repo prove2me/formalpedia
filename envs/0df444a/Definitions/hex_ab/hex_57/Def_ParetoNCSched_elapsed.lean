@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ab.hex_57.Def_ParetoNCSched_elapsed
 -- name    : ParetoNCSched_elapsed
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:04:28.765171+00:00
 -- url     : https://prove2.me/theorems/ab57d58f-8ba8-4624-b0f2-e3ae4a5b002f
 -- title:

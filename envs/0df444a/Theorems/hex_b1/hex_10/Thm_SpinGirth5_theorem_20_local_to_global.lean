@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b1.hex_10.Thm_SpinGirth5_theorem_20_local_to_global
 -- name    : SpinGirth5.theorem_20_local_to_global
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:12:07.20656+00:00
 -- url     : https://prove2.me/theorems/b1100bb7-7c6a-468a-a584-ba032cf7cbb9
 -- title:

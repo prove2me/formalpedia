@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_19.hex_80.Def_PWDB_Slater
 -- name    : PWDB_Slater
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:36:59.669992+00:00
 -- url     : https://prove2.me/theorems/1980ec27-2f5f-4f54-b12f-9955d0d11405
 -- title:

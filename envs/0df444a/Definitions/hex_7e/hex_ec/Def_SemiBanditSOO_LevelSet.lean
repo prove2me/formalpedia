@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7e.hex_ec.Def_SemiBanditSOO_LevelSet
 -- name    : SemiBanditSOO_LevelSet
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T23:58:00.951219+00:00
 -- url     : https://prove2.me/theorems/7eeca3f3-8622-465a-82dd-54c51050b680
 -- title:

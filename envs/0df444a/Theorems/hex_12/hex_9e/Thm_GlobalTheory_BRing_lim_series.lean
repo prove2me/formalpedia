@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_9e.Thm_GlobalTheory_BRing_lim_series
 -- name    : GlobalTheory.BRing.lim_series
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:20:36.119151+00:00
 -- url     : https://prove2.me/theorems/129e6223-dc04-5fe8-96e8-3195efaa5882

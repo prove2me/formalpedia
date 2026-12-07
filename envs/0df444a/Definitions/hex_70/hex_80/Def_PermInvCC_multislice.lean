@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_70.hex_80.Def_PermInvCC_multislice
 -- name    : PermInvCC_multislice
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T20:24:19.832375+00:00
 -- url     : https://prove2.me/theorems/70806812-0342-4bf9-b53d-d4917d5a771b
 -- title:

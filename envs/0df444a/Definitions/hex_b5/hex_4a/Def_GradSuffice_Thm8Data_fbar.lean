@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b5.hex_4a.Def_GradSuffice_Thm8Data_fbar
 -- name    : GradSuffice_Thm8Data_fbar
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:25:30.346403+00:00
 -- url     : https://prove2.me/theorems/b54a27c3-aa27-484c-85fe-f95fbc5c39c8
 -- title:

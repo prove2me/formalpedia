@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_15.hex_ea.Thm_LDPSelect_lemma_16
 -- name    : LDPSelect.lemma_16
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T15:58:14.178056+00:00
 -- url     : https://prove2.me/theorems/15ea6a4d-5790-4ff7-b1c4-27630ab27bb7
 -- title:

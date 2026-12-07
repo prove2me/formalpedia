@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_92.hex_8b.Thm_MantriCVQ_Supplement_theorem_B_1
 -- name    : MantriCVQ.Supplement.theorem_B_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:12:01.943738+00:00
 -- url     : https://prove2.me/theorems/928b316a-a775-4e5e-8d9c-73dde4e3ef19
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f3.hex_95.Thm_SVFAppt_eq_3_waiting_max
 -- name    : SVFAppt.eq_3_waiting_max
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:21:58.88445+00:00
 -- url     : https://prove2.me/theorems/f39508ad-e895-4c06-a3b3-cbe7f964eb6d
 -- title:

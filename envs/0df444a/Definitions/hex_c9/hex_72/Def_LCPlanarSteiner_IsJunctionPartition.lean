@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c9.hex_72.Def_LCPlanarSteiner_IsJunctionPartition
 -- name    : LCPlanarSteiner_IsJunctionPartition
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T17:05:37.633196+00:00
 -- url     : https://prove2.me/theorems/c9722355-6d58-48af-8404-4d5ec781f653
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_f3.Thm_GlobalTheory_T_bigCellVector_norm_eq_radialValue_norm
 -- name    : GlobalTheory.T.bigCellVector_norm_eq_radialValue_norm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:02:06.233215+00:00
 -- url     : https://prove2.me/theorems/9ff3cef1-ff69-58b5-8a4b-caca86fbcf7f

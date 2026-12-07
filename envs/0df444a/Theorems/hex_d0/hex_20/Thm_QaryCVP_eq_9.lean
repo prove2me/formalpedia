@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d0.hex_20.Thm_QaryCVP_eq_9
 -- name    : QaryCVP.eq_9
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T10:00:16.001203+00:00
 -- url     : https://prove2.me/theorems/d020188f-8129-4b21-86e4-3f992c39b33c
 -- title:

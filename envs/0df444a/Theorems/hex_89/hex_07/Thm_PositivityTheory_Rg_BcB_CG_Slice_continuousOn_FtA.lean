@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_07.Thm_PositivityTheory_Rg_BcB_CG_Slice_continuousOn_FtA
 -- name    : PositivityTheory.Rg.BcB.CG.Slice.continuousOn_FtA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:59:31.978976+00:00
 -- url     : https://prove2.me/theorems/89073747-68b8-5aac-b6b7-efbc06cc1b6e

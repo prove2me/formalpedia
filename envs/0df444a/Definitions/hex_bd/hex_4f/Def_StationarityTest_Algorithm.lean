@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bd.hex_4f.Def_StationarityTest_Algorithm
 -- name    : StationarityTest_Algorithm
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:24:18.996082+00:00
 -- url     : https://prove2.me/theorems/bd4faf71-99b0-4a30-b547-f30f4720664c
 -- title:

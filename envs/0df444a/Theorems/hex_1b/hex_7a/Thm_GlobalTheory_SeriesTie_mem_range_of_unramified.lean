@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_7a.Thm_GlobalTheory_SeriesTie_mem_range_of_unramified
 -- name    : GlobalTheory.SeriesTie.mem_range_of_unramified
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:57:55.439491+00:00
 -- url     : https://prove2.me/theorems/1b7a04e5-4fd9-5876-887c-971120028077

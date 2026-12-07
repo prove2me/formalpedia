@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_7d.Thm_GlobalTheory_LogDR_mem_chartForms_iff_sum_card
 -- name    : GlobalTheory.LogDR.mem_chartForms_iff_sum_card
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:43:23.888725+00:00
 -- url     : https://prove2.me/theorems/417d725f-0a7e-55c4-a6a5-92e3be2d202b

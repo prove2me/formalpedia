@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c3.hex_a2.Def_AvoidPlast_PrintsProofs
 -- name    : AvoidPlast_PrintsProofs
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:48:32.336819+00:00
 -- url     : https://prove2.me/theorems/c3a27d3d-6e0d-47b6-a04c-8e6292dac10d
 -- title:

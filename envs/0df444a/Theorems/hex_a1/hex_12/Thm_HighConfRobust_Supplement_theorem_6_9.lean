@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a1.hex_12.Thm_HighConfRobust_Supplement_theorem_6_9
 -- name    : HighConfRobust.Supplement.theorem_6_9
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T10:44:45.662063+00:00
 -- url     : https://prove2.me/theorems/a112d9b9-6374-423b-93fa-2d303b820a05
 -- title:

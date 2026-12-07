@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_66.hex_ff.Def_ReserveLB_encInstCoins
 -- name    : ReserveLB_encInstCoins
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:31:43.379208+00:00
 -- url     : https://prove2.me/theorems/66ff230d-ecab-432e-8299-495fc34f0c14
 -- title:

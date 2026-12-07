@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_81.hex_ee.Thm_ProofCryptoSynergy_claim_42
 -- name    : ProofCryptoSynergy.claim_42
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:10:06.680207+00:00
 -- url     : https://prove2.me/theorems/81ee6c5f-9c5c-4afa-9eae-407318b2dd56
 -- title:

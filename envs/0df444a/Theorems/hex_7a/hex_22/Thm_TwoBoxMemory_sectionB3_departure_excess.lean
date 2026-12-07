@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7a.hex_22.Thm_TwoBoxMemory_sectionB3_departure_excess
 -- name    : TwoBoxMemory.sectionB3_departure_excess
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:36:06.037278+00:00
 -- url     : https://prove2.me/theorems/7a225722-6d47-4983-91bd-01cbc6b8ab16
 -- title:

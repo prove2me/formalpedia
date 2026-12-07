@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_63.hex_78.Def_SubspaceConv_Supplement_BCCircuit
 -- name    : SubspaceConv_Supplement_BCCircuit
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T13:46:44.166383+00:00
 -- url     : https://prove2.me/theorems/63789a3c-aaad-4638-9cf1-35e84944b380
 -- title:

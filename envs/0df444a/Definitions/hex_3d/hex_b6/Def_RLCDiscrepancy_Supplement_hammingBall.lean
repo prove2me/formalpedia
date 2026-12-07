@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3d.hex_b6.Def_RLCDiscrepancy_Supplement_hammingBall
 -- name    : RLCDiscrepancy_Supplement_hammingBall
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:47:08.206798+00:00
 -- url     : https://prove2.me/theorems/3db6bc13-3c33-41ba-9a50-b42f1b7b3764
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_57.hex_66.Thm_UCalibDirichlet_Supplement_theorem_E_6
 -- name    : UCalibDirichlet.Supplement.theorem_E_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:15:38.148481+00:00
 -- url     : https://prove2.me/theorems/576644ed-a4fb-4169-91a0-86b328b051de
 -- title:

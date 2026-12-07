@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_d6.Thm_GlobalTheory_HL_GrpCoord_rat_iff
 -- name    : GlobalTheory.HL.GrpCoord.rat_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:37:25.839322+00:00
 -- url     : https://prove2.me/theorems/42d6b5f3-49b0-515f-8cae-f57805d911eb

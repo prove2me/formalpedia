@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_19.hex_01.Thm_PopRAM_lemma_11_counter
 -- name    : PopRAM.lemma_11_counter
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:26:52.462014+00:00
 -- url     : https://prove2.me/theorems/1901433e-f623-490f-8f99-1c5cc48549b6
 -- title:

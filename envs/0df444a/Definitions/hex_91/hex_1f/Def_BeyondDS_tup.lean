@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_91.hex_1f.Def_BeyondDS_tup
 -- name    : BeyondDS_tup
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:06:10.320192+00:00
 -- url     : https://prove2.me/theorems/911f5663-3103-46cc-8022-da3850e88d5a
 -- title:

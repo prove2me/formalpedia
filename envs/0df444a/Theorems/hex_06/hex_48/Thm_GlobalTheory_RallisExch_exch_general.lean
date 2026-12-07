@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_48.Thm_GlobalTheory_RallisExch_exch_general
 -- name    : GlobalTheory.RallisExch.exch_general
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:52:16.504785+00:00
 -- url     : https://prove2.me/theorems/0648674e-5032-56d5-951e-afbee56785d5

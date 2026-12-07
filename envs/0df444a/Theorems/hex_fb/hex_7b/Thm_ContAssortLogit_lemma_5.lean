@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fb.hex_7b.Thm_ContAssortLogit_lemma_5
 -- name    : ContAssortLogit.lemma_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:36:56.945628+00:00
 -- url     : https://prove2.me/theorems/fb7b403f-828c-49bc-a0c4-59069223e61f
 -- title:

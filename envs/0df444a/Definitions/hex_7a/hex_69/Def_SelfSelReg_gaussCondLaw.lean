@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7a.hex_69.Def_SelfSelReg_gaussCondLaw
 -- name    : SelfSelReg_gaussCondLaw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:46:35.077717+00:00
 -- url     : https://prove2.me/theorems/7a696852-1fbe-4a60-9e2b-2fabcb1e21ea
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_06.hex_d6.Def_TangleStructTree_SepSystem
 -- name    : TangleStructTree_SepSystem
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:51:30.802231+00:00
 -- url     : https://prove2.me/theorems/06d6ffb0-cbdc-4183-bc4b-428440f3617b
 -- title:

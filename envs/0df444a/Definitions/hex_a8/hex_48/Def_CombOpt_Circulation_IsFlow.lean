@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a8.hex_48.Def_CombOpt_Circulation_IsFlow
 -- name    : CombOpt_Circulation_IsFlow
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:02:00.022551+00:00
 -- url     : https://prove2.me/theorems/a848f11f-f54a-4e60-9cbd-7d7248335546
 -- title:

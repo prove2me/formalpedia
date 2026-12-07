@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_e7.Thm_GlobalTheory_HLatStd_hLat_props
 -- name    : GlobalTheory.HLatStd.hLat_props
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T19:59:30.157549+00:00
 -- url     : https://prove2.me/theorems/2ae78656-f0ca-55ea-9792-e2011f88ce8f

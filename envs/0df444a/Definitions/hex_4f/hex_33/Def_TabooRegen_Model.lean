@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4f.hex_33.Def_TabooRegen_Model
 -- name    : TabooRegen_Model
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T20:24:15.150355+00:00
 -- url     : https://prove2.me/theorems/4f33f8b3-8422-4cc7-87cc-5c85cbbd7eca
 -- title:

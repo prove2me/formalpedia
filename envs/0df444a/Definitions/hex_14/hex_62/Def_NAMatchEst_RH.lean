@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_14.hex_62.Def_NAMatchEst_RH
 -- name    : NAMatchEst_RH
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T02:54:48.050723+00:00
 -- url     : https://prove2.me/theorems/14627c01-40aa-4129-ae19-6782b28aeac3
 -- title:

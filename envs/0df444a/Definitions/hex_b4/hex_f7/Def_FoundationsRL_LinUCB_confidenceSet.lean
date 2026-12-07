@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b4.hex_f7.Def_FoundationsRL_LinUCB_confidenceSet
 -- name    : FoundationsRL_LinUCB_confidenceSet
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:22:14.010241+00:00
 -- url     : https://prove2.me/theorems/b4f75f53-4eca-414a-a022-2bb79495186b
 -- title:

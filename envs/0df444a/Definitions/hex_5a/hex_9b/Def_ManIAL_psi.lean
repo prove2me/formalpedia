@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5a.hex_9b.Def_ManIAL_psi
 -- name    : ManIAL_psi
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:12:16.817106+00:00
 -- url     : https://prove2.me/theorems/5a9bad58-661e-4624-9acf-4a005254fc70
 -- title:

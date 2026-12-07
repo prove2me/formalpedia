@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_81.hex_be.Thm_PancakeHard_property_8
 -- name    : PancakeHard.property_8
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T07:03:03.476534+00:00
 -- url     : https://prove2.me/theorems/81bea6f4-985f-46d0-aa78-1c2c42c60cb2
 -- title:

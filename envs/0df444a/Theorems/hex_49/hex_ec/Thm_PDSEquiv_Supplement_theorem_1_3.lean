@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_49.hex_ec.Thm_PDSEquiv_Supplement_theorem_1_3
 -- name    : PDSEquiv.Supplement.theorem_1_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:50:58.68729+00:00
 -- url     : https://prove2.me/theorems/49ec2a20-f62f-4fc7-9a1a-218e348695e5
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fd.hex_60.Def_CompNonlocal_decVec
 -- name    : CompNonlocal_decVec
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:41:09.856853+00:00
 -- url     : https://prove2.me/theorems/fd60dd99-0c12-480c-978a-b2f55ed50503
 -- title:

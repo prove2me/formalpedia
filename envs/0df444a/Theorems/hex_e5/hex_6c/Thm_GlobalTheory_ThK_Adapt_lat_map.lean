@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_6c.Thm_GlobalTheory_ThK_Adapt_lat_map
 -- name    : GlobalTheory.ThK.Adapt.lat_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:12:42.62829+00:00
 -- url     : https://prove2.me/theorems/e56c047c-7865-506b-a6f3-b3cab0f7cd29

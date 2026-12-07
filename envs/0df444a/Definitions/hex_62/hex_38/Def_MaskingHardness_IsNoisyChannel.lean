@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_62.hex_38.Def_MaskingHardness_IsNoisyChannel
 -- name    : MaskingHardness_IsNoisyChannel
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T02:45:47.966976+00:00
 -- url     : https://prove2.me/theorems/6238febd-5e4a-4bab-97a1-ca74cb6c55c7
 -- title:

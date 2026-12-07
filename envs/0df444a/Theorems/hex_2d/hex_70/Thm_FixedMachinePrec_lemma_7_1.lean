@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2d.hex_70.Thm_FixedMachinePrec_lemma_7_1
 -- name    : FixedMachinePrec.lemma_7_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:06:58.47622+00:00
 -- url     : https://prove2.me/theorems/2d70b416-a46a-42bb-a334-71902898ef4b
 -- title:

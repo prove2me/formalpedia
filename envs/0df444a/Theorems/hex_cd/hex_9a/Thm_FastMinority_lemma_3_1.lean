@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_cd.hex_9a.Thm_FastMinority_lemma_3_1
 -- name    : FastMinority.lemma_3_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:04:29.780769+00:00
 -- url     : https://prove2.me/theorems/cd9a3f67-7dcf-4b4f-870b-559abb36ad1b
 -- title:

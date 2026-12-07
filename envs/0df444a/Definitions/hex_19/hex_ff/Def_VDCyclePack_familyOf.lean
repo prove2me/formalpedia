@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_19.hex_ff.Def_VDCyclePack_familyOf
 -- name    : VDCyclePack_familyOf
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T13:10:39.834011+00:00
 -- url     : https://prove2.me/theorems/19ff69a4-ff0c-4beb-ace2-9a967780fa3c
 -- title:

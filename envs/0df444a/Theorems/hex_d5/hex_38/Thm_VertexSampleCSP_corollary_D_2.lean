@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d5.hex_38.Thm_VertexSampleCSP_corollary_D_2
 -- name    : VertexSampleCSP.corollary_D_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T15:56:16.597209+00:00
 -- url     : https://prove2.me/theorems/d538d96c-3313-43c7-9154-bdcf13f39ee5
 -- title:

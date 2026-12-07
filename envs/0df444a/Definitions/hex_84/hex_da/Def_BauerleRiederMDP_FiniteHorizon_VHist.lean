@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_84.hex_da.Def_BauerleRiederMDP_FiniteHorizon_VHist
 -- name    : BauerleRiederMDP_FiniteHorizon_VHist
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:25:01.219192+00:00
 -- url     : https://prove2.me/theorems/84da721f-7a00-4895-b29a-484cd9a00422
 -- title:

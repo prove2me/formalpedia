@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b3.hex_ee.Def_CondGeoVerif_Supplement_critA
 -- name    : CondGeoVerif_Supplement_critA
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:08:50.392198+00:00
 -- url     : https://prove2.me/theorems/b3ee02d4-bbfd-4b7f-a19f-bc8c1c1367ad
 -- title:

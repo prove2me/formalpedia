@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_31.hex_7d.Def_MatrixSpencer_matWeight
 -- name    : MatrixSpencer_matWeight
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:44:21.215648+00:00
 -- url     : https://prove2.me/theorems/317d33ec-b45f-4bec-b6c9-5811550af4db
 -- title:

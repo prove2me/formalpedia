@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_de.hex_98.Thm_HomotopyProxVM_lemma_16
 -- name    : HomotopyProxVM.lemma_16
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:37:39.892023+00:00
 -- url     : https://prove2.me/theorems/de988e3b-4f41-4716-a37b-1cfbcc37410f
 -- title:

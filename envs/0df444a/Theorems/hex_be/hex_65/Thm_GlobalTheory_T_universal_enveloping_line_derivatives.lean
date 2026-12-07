@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_65.Thm_GlobalTheory_T_universal_enveloping_line_derivatives
 -- name    : GlobalTheory.T.universal_enveloping_line_derivatives
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:44:32.639848+00:00
 -- url     : https://prove2.me/theorems/be65df6f-8927-552f-b8e5-eb9559d4e6b7

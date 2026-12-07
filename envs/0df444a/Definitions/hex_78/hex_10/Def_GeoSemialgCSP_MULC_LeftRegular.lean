@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_78.hex_10.Def_GeoSemialgCSP_MULC_LeftRegular
 -- name    : GeoSemialgCSP_MULC_LeftRegular
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:51:14.884099+00:00
 -- url     : https://prove2.me/theorems/78105778-a282-4114-ac86-815cde3a405b
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9c.hex_e8.Def_ParetoNCSched_Supplement_PredModel
 -- name    : ParetoNCSched_Supplement_PredModel
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:24:13.072209+00:00
 -- url     : https://prove2.me/theorems/9ce80463-7132-473e-9b45-f323d4e3dc15
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_e7.Thm_PositivityTheory_Rg_Sw_Glob_GaussH_gramB_not
 -- name    : PositivityTheory.Rg.Sw.Glob.GaussH.gramB_not
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:34:12.053144+00:00
 -- url     : https://prove2.me/theorems/f9e77ccd-4852-5a7c-95c1-920ccfdbb834

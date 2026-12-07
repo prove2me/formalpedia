@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_72.hex_11.Thm_BlockSSM_Supplement_theorem_13
 -- name    : BlockSSM.Supplement.theorem_13
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:06:30.138613+00:00
 -- url     : https://prove2.me/theorems/7211b281-9522-4a07-854b-9f55c3d18125
 -- title:

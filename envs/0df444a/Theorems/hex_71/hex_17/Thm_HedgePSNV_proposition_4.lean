@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_71.hex_17.Thm_HedgePSNV_proposition_4
 -- name    : HedgePSNV.proposition_4
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T12:03:11.18388+00:00
 -- url     : https://prove2.me/theorems/7117c23c-aba4-45f4-86f8-9ac3c7c7030a
 -- title:

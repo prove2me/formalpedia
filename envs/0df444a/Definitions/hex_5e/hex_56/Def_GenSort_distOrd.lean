@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5e.hex_56.Def_GenSort_distOrd
 -- name    : GenSort_distOrd
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:23:28.084107+00:00
 -- url     : https://prove2.me/theorems/5e568777-d0b1-47a7-b906-24088c23662d
 -- title:

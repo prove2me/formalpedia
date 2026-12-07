@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ba.hex_02.Def_GeomRescale_IsMinSet
 -- name    : GeomRescale_IsMinSet
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:14:32.207304+00:00
 -- url     : https://prove2.me/theorems/ba02132e-fe82-48ea-af65-23b0db5ae6cc
 -- title:

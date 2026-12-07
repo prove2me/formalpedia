@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_5b.Thm_GlobalTheory_CompanionTheory_SiegelND_Integ_Phase_continuous_integrable
 -- name    : GlobalTheory.CompanionTheory.SiegelND.Integ.Phase.continuous_integrable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-04T15:47:40.881344+00:00
 -- url     : https://prove2.me/theorems/db5bf3bb-aba7-585f-9e7d-f55369991084

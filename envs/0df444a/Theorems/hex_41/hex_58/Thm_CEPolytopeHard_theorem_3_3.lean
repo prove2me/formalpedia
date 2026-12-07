@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_41.hex_58.Thm_CEPolytopeHard_theorem_3_3
 -- name    : CEPolytopeHard.theorem_3_3
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:18:07.946193+00:00
 -- url     : https://prove2.me/theorems/4158c753-4ba2-42f4-8b1b-20628bc3f362
 -- title:

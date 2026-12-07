@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6d.hex_ef.Thm_AccelNewtonDinkelbach_Supplement_theorem_4_8
 -- name    : AccelNewtonDinkelbach.Supplement.theorem_4_8
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-27T01:05:37.114525+00:00
 -- url     : https://prove2.me/theorems/6def7148-47cf-45e5-964c-a2526a6bc7fe
 -- title:

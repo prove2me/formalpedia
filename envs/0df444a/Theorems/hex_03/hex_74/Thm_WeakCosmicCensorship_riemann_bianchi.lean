@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_74.Thm_WeakCosmicCensorship_riemann_bianchi
 -- name    : WeakCosmicCensorship.riemann_bianchi
--- status  : Open
+-- status  : Proved
 -- author  : @BishopWolf
 -- created : 2026-12-05T23:51:59.92074+00:00
 -- url     : https://prove2.me/theorems/03741e80-df9b-58ce-a4c7-8a576945bb32

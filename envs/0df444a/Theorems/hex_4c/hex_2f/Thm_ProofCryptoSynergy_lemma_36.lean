@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4c.hex_2f.Thm_ProofCryptoSynergy_lemma_36
 -- name    : ProofCryptoSynergy.lemma_36
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:08:36.042193+00:00
 -- url     : https://prove2.me/theorems/4c2f76fd-8772-476a-90e2-82796d51b201
 -- title:

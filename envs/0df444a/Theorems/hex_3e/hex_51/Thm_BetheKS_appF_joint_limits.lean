@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3e.hex_51.Thm_BetheKS_appF_joint_limits
 -- name    : BetheKS.appF_joint_limits
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:38:21.194218+00:00
 -- url     : https://prove2.me/theorems/3e517d19-2242-4dbc-93fd-3cde8516242c
 -- title:

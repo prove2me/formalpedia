@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_52.Thm_UpperTheory_ConvolutionTheory_R2_M_ideleSum
 -- name    : UpperTheory.ConvolutionTheory.R2.M.ideleSum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:36:52.495083+00:00
 -- url     : https://prove2.me/theorems/62523772-cc1b-56c6-883f-eecad9428ad2

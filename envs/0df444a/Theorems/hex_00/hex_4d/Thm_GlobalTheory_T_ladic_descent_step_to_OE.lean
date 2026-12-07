@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_4d.Thm_GlobalTheory_T_ladic_descent_step_to_OE
 -- name    : GlobalTheory.T.ladic_descent_step_to_OE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:09:25.874061+00:00
 -- url     : https://prove2.me/theorems/004da84d-25ce-52f2-be7f-134345d687de

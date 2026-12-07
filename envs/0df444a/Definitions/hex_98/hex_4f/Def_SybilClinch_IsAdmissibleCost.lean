@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_98.hex_4f.Def_SybilClinch_IsAdmissibleCost
 -- name    : SybilClinch_IsAdmissibleCost
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:37:05.412588+00:00
 -- url     : https://prove2.me/theorems/984f16ec-a626-4363-bc2e-93d9ce863770
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_0e.hex_ad.Thm_DotySW_Deranged_eIdem_projection
 -- name    : DotySW.Deranged.eIdem_projection
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:36:26.371312+00:00
 -- url     : https://prove2.me/theorems/0ead686c-c823-4b6a-90cd-3bceb5ae860c
 -- title:

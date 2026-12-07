@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_52.Thm_GlobalTheory_GaussDiv_card_res
 -- name    : GlobalTheory.GaussDiv.card_res
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:38:38.928422+00:00
 -- url     : https://prove2.me/theorems/db520fd8-00c1-54c7-9c18-f055c537e559

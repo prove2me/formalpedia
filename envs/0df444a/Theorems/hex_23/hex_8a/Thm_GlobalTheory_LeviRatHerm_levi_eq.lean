@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_8a.Thm_GlobalTheory_LeviRatHerm_levi_eq
 -- name    : GlobalTheory.LeviRatHerm.levi_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:35:29.561915+00:00
 -- url     : https://prove2.me/theorems/238a19ae-579e-55e5-93b8-f5f2bcc1f447

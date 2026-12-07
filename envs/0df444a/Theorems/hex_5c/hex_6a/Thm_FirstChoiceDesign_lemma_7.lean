@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5c.hex_6a.Thm_FirstChoiceDesign_lemma_7
 -- name    : FirstChoiceDesign.lemma_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:26:27.521151+00:00
 -- url     : https://prove2.me/theorems/5c6a1505-66df-407a-8027-1af354377450
 -- title:

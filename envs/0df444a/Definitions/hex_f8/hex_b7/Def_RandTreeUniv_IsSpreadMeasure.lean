@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f8.hex_b7.Def_RandTreeUniv_IsSpreadMeasure
 -- name    : RandTreeUniv_IsSpreadMeasure
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:10:15.480581+00:00
 -- url     : https://prove2.me/theorems/f8b7df43-6ffd-4457-b186-4c1fb0038c36
 -- title:

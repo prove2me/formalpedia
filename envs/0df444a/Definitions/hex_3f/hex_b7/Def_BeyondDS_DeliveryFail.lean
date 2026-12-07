@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3f.hex_b7.Def_BeyondDS_DeliveryFail
 -- name    : BeyondDS_DeliveryFail
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:12:53.82444+00:00
 -- url     : https://prove2.me/theorems/3fb73fbc-d1a2-4f50-b165-ac36c8acc25d
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_15.hex_30.Def_BayesBAI_insertOne
 -- name    : BayesBAI_insertOne
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T07:52:54.451993+00:00
 -- url     : https://prove2.me/theorems/15304df9-98e6-4e42-93a1-4f178230400d
 -- title:

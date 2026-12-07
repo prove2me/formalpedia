@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fc.hex_a4.Thm_PathRecording_theorem_5_3
 -- name    : PathRecording.theorem_5_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T08:10:45.196224+00:00
 -- url     : https://prove2.me/theorems/fca4064d-fadb-4669-a5b9-b7d635993d79
 -- title:

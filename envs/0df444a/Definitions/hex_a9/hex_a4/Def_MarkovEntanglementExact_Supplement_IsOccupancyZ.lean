@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a9.hex_a4.Def_MarkovEntanglementExact_Supplement_IsOccupancyZ
 -- name    : MarkovEntanglementExact_Supplement_IsOccupancyZ
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T00:49:34.236912+00:00
 -- url     : https://prove2.me/theorems/a9a4d1cd-4f60-4a5d-901c-755226a948ac
 -- title:

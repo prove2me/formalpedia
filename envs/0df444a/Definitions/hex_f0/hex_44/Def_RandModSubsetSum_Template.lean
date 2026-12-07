@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f0.hex_44.Def_RandModSubsetSum_Template
 -- name    : RandModSubsetSum_Template
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:59:24.770317+00:00
 -- url     : https://prove2.me/theorems/f044de6b-a2d9-439b-a881-f2a4b47a0e35
 -- title:

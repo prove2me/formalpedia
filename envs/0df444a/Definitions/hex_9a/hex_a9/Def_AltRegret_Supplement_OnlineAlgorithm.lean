@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9a.hex_a9.Def_AltRegret_Supplement_OnlineAlgorithm
 -- name    : AltRegret_Supplement_OnlineAlgorithm
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T00:08:46.817191+00:00
 -- url     : https://prove2.me/theorems/9aa9c355-dd38-4e18-9cab-26ad51e2179f
 -- title:

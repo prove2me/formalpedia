@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_b3.Thm_GlobalTheory_CompanionTheory_PolyDenominator_glue
 -- name    : GlobalTheory.CompanionTheory.PolyDenominator.glue
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T20:17:16.448828+00:00
 -- url     : https://prove2.me/theorems/bab3d58f-36e1-5a5d-a8d9-871f5b0c99aa

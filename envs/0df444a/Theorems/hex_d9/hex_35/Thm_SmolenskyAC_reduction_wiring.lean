@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d9.hex_35.Thm_SmolenskyAC_reduction_wiring
 -- name    : SmolenskyAC.reduction_wiring
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:50:53.687328+00:00
 -- url     : https://prove2.me/theorems/d9355394-2293-4c3b-a3a6-1255f507714b
 -- title:

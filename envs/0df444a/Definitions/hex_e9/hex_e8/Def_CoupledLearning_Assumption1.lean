@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e9.hex_e8.Def_CoupledLearning_Assumption1
 -- name    : CoupledLearning_Assumption1
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:38:05.900791+00:00
 -- url     : https://prove2.me/theorems/e9e8bf0a-30d6-4b98-8b68-91e8ebf19504
 -- title:

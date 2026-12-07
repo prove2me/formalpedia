@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_59.hex_fe.Thm_ShrinkingUCB_eq_5_6
 -- name    : ShrinkingUCB.eq_5_6
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:20:04.79288+00:00
 -- url     : https://prove2.me/theorems/59fef350-763b-42c5-b827-c6b3c5a50a95
 -- title:

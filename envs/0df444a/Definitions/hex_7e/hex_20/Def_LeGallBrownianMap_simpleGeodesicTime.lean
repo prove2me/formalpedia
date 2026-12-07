@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7e.hex_20.Def_LeGallBrownianMap_simpleGeodesicTime
 -- name    : LeGallBrownianMap_simpleGeodesicTime
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:37:12.065591+00:00
 -- url     : https://prove2.me/theorems/7e20e85d-3586-4e62-acfa-e28bb286ef66
 -- title:

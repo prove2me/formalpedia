@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8a.hex_d4.Thm_SparseHistComm_lemma_2_eq_17
 -- name    : SparseHistComm.lemma_2_eq_17
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:41:56.22213+00:00
 -- url     : https://prove2.me/theorems/8ad46ccf-27c1-414f-9aae-29aa9e98f57b
 -- title:

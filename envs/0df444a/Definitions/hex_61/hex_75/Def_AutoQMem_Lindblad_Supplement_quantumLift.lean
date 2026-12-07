@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_61.hex_75.Def_AutoQMem_Lindblad_Supplement_quantumLift
 -- name    : AutoQMem_Lindblad_Supplement_quantumLift
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:41:54.880169+00:00
 -- url     : https://prove2.me/theorems/617533cc-0235-4c7d-a8f3-d07fbd4ed9bf
 -- title:

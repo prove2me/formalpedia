@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_41.hex_c9.Def_ObliviousRSP_IsPOVM
 -- name    : ObliviousRSP_IsPOVM
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T15:21:04.625745+00:00
 -- url     : https://prove2.me/theorems/41c9bf07-4ba1-49d2-8c0a-462af00087b6
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d1.hex_95.Thm_LearnVsOpt_Supplement_theorem_7_4
 -- name    : LearnVsOpt.Supplement.theorem_7_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:23:38.714054+00:00
 -- url     : https://prove2.me/theorems/d1952806-5e39-4015-9867-1ad9d3af7520
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_45.hex_17.Def_AnchoredEP_taylorOp
 -- name    : AnchoredEP_taylorOp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:34:58.520524+00:00
 -- url     : https://prove2.me/theorems/4517cc66-2f94-4463-97ce-18a803da33fc
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8c.hex_6d.Def_HybridXorLift_xorComp
 -- name    : HybridXorLift_xorComp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:13:39.781853+00:00
 -- url     : https://prove2.me/theorems/8c6d0a06-6f46-43d2-bf7f-c3ba620779ce
 -- title:

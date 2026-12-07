@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_9f.Thm_GlobalTheory_AlgSubrep_eval_sandwich
 -- name    : GlobalTheory.AlgSubrep.eval_sandwich
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:14:17.189249+00:00
 -- url     : https://prove2.me/theorems/ec9f05f9-b37a-5d92-baac-5c334aaaf77e

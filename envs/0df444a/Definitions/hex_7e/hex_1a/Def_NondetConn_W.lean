@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7e.hex_1a.Def_NondetConn_W
 -- name    : NondetConn_W
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T06:23:56.011352+00:00
 -- url     : https://prove2.me/theorems/7e1ac794-8194-4484-b82d-f67354309837
 -- title:

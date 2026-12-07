@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e1.hex_72.Def_EffRobustLearn_IsContaminationAdversary
 -- name    : EffRobustLearn_IsContaminationAdversary
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:31:43.810911+00:00
 -- url     : https://prove2.me/theorems/e1725c23-a22a-45f5-9f7e-9333ca0604cc
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1d.hex_a7.Def_LindbladStructLearn_chi
 -- name    : LindbladStructLearn_chi
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T21:46:13.124685+00:00
 -- url     : https://prove2.me/theorems/1da72908-f3a9-4b4f-96ed-e77211fa27a1
 -- title:

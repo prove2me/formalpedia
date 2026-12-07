@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8d.hex_3b.Def_PrivOptTest_Supplement_HhsOn
 -- name    : PrivOptTest_Supplement_HhsOn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:32:45.612116+00:00
 -- url     : https://prove2.me/theorems/8d3bc1ff-c302-43d8-948b-abf14e73365d
 -- title:

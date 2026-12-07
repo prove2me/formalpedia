@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_af.hex_2a.Def_CompPermOracle_oneQuery
 -- name    : CompPermOracle_oneQuery
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:52:29.044321+00:00
 -- url     : https://prove2.me/theorems/af2a0b5c-c193-49cd-8671-c9d31c9a7ef5
 -- title:

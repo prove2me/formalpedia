@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_80.hex_73.Def_ProjFPOracle_kappa
 -- name    : ProjFPOracle_kappa
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:31:57.977468+00:00
 -- url     : https://prove2.me/theorems/8073b959-dc7a-4737-939a-a2b8fb097140
 -- title:

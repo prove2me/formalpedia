@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_e8.Thm_GlobalTheory_Mem_FieldsEx_classNumber_dvd_hstar
 -- name    : GlobalTheory.Mem.FieldsEx.classNumber_dvd_hstar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:46:37.933349+00:00
 -- url     : https://prove2.me/theorems/0ce8773b-64f7-56d8-b03a-9e36639b8f56

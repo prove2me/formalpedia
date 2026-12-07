@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ef.hex_2a.Thm_MarkovSA_lemma_A_5
 -- name    : MarkovSA.lemma_A_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:52:39.916016+00:00
 -- url     : https://prove2.me/theorems/ef2a2996-b752-4dd2-b8d1-7f29f68f11c1
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b3.hex_c4.Def_SeqHolevo_codeVecs
 -- name    : SeqHolevo_codeVecs
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:57:50.344327+00:00
 -- url     : https://prove2.me/theorems/b3c4b9f3-a236-4264-be50-89c29a5ca2c5
 -- title:

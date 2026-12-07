@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_64.Thm_GlobalTheory_T_weilRep_lattice_stabilizer_vacuum_eq_det_char_smul
 -- name    : GlobalTheory.T.weilRep_lattice_stabilizer_vacuum_eq_det_char_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:43:41.839544+00:00
 -- url     : https://prove2.me/theorems/b264ff9f-53b4-59de-be0f-8edcc349b95c

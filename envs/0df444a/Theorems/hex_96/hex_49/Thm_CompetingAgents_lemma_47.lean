@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_96.hex_49.Thm_CompetingAgents_lemma_47
 -- name    : CompetingAgents.lemma_47
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:25:17.858104+00:00
 -- url     : https://prove2.me/theorems/9649440d-a116-4336-8035-5fac789281fc
 -- title:

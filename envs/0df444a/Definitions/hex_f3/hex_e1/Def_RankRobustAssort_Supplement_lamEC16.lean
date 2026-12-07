@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f3.hex_e1.Def_RankRobustAssort_Supplement_lamEC16
 -- name    : RankRobustAssort_Supplement_lamEC16
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T03:32:14.30345+00:00
 -- url     : https://prove2.me/theorems/f3e13b09-5bb2-4174-a0a3-fd0701f46805
 -- title:

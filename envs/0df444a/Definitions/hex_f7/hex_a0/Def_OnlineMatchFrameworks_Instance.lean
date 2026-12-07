@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f7.hex_a0.Def_OnlineMatchFrameworks_Instance
 -- name    : OnlineMatchFrameworks_Instance
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:29:33.609246+00:00
 -- url     : https://prove2.me/theorems/f7a0fd34-8d9a-4323-afed-34e0abb26124
 -- title:

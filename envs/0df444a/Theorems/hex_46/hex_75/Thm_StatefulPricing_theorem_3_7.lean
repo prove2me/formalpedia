@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_46.hex_75.Thm_StatefulPricing_theorem_3_7
 -- name    : StatefulPricing.theorem_3_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T08:25:21.429989+00:00
 -- url     : https://prove2.me/theorems/4675e867-cbe7-49c3-88f4-fa02cd8fa78d
 -- title:

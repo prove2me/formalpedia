@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_c5.Thm_GlobalTheory_ThK_unitsAt_le
 -- name    : GlobalTheory.ThK.unitsAt_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:26:54.958626+00:00
 -- url     : https://prove2.me/theorems/c7c52ea0-e2c7-55ab-bfcc-bbf08cebd1d0

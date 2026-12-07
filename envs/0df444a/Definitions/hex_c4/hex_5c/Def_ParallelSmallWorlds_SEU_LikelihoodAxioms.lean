@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c4.hex_5c.Def_ParallelSmallWorlds_SEU_LikelihoodAxioms
 -- name    : ParallelSmallWorlds_SEU_LikelihoodAxioms
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:52:17.316262+00:00
 -- url     : https://prove2.me/theorems/c45cf9d6-b341-430b-a6ee-d88cd46ec7b1
 -- title:

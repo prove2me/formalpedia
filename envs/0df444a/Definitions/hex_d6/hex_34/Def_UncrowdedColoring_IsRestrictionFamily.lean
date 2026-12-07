@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d6.hex_34.Def_UncrowdedColoring_IsRestrictionFamily
 -- name    : UncrowdedColoring_IsRestrictionFamily
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:10:32.660341+00:00
 -- url     : https://prove2.me/theorems/d6347097-04a3-4a42-b5f0-ef37784faec2
 -- title:

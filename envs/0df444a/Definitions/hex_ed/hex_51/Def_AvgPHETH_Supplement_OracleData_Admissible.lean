@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ed.hex_51.Def_AvgPHETH_Supplement_OracleData_Admissible
 -- name    : AvgPHETH_Supplement_OracleData_Admissible
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-22T04:58:45.982764+00:00
 -- url     : https://prove2.me/theorems/ed51842b-0121-49d0-a45a-86a0506260c8
 -- title:

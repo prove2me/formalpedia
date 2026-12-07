@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_81.Thm_GlobalTheory_T_local_comparison_of_cmpOf
 -- name    : GlobalTheory.T.local_comparison_of_cmpOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T19:02:15.194184+00:00
 -- url     : https://prove2.me/theorems/bc813ccc-aecf-5834-b7a3-2bbb60764398

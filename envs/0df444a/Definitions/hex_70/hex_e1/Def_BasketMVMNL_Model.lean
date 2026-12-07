@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_70.hex_e1.Def_BasketMVMNL_Model
 -- name    : BasketMVMNL_Model
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T10:30:12.704474+00:00
 -- url     : https://prove2.me/theorems/70e1e8a6-cf78-4cbe-8ae6-0deb4b3957f8
 -- title:

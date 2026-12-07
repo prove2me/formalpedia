@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_84.hex_0e.Thm_MinSumClust_theorem_2
 -- name    : MinSumClust.theorem_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:49:40.268936+00:00
 -- url     : https://prove2.me/theorems/840ed572-8223-4ff9-9e49-061e85c5db70
 -- title:

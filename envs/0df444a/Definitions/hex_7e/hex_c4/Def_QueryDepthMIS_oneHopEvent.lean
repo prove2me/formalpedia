@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7e.hex_c4.Def_QueryDepthMIS_oneHopEvent
 -- name    : QueryDepthMIS_oneHopEvent
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T22:31:33.350988+00:00
 -- url     : https://prove2.me/theorems/7ec4cb1f-9418-457b-a000-315fa076907f
 -- title:

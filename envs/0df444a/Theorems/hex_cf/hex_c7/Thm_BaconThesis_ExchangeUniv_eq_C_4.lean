@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_cf.hex_c7.Thm_BaconThesis_ExchangeUniv_eq_C_4
 -- name    : BaconThesis.ExchangeUniv.eq_C_4
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:53:17.293979+00:00
 -- url     : https://prove2.me/theorems/cfc79e3f-6fc5-45bd-bfdb-876aeae43474
 -- title:

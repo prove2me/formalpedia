@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ea.hex_7c.Def_SatisficingTS_IsBenchmark
 -- name    : SatisficingTS_IsBenchmark
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:22:51.400061+00:00
 -- url     : https://prove2.me/theorems/ea7ce524-c192-4551-94d8-980f33ed5d9d
 -- title:

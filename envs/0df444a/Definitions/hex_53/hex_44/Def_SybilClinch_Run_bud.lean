@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_53.hex_44.Def_SybilClinch_Run_bud
 -- name    : SybilClinch_Run_bud
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:39:02.524781+00:00
 -- url     : https://prove2.me/theorems/53447284-f87a-45d0-8c1e-b59be5de2dbb
 -- title:

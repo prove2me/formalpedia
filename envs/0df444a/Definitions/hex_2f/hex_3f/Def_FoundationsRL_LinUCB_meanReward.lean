@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2f.hex_3f.Def_FoundationsRL_LinUCB_meanReward
 -- name    : FoundationsRL_LinUCB_meanReward
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:19:16.266003+00:00
 -- url     : https://prove2.me/theorems/2f3f80a8-e9fd-4520-9fe5-a1a04176ad7e
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_c1.Thm_GlobalTheory_BCT_UnitStable_adjt_mul
 -- name    : GlobalTheory.BCT.UnitStable.adjt_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:20:52.276841+00:00
 -- url     : https://prove2.me/theorems/e1c1b4a2-1431-55b3-8f20-9e99f5f52d27

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_66.hex_c6.Def_ToricMemory_probSAP
 -- name    : ToricMemory_probSAP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:22:41.910508+00:00
 -- url     : https://prove2.me/theorems/66c66180-9188-43cc-bb10-888e3cf58fcd
 -- title:

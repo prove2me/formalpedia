@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_39.hex_29.Def_CharPSComp_crtIdem
 -- name    : CharPSComp_crtIdem
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T13:07:30.087201+00:00
 -- url     : https://prove2.me/theorems/39291067-a16f-475b-ab37-d1a2ae1b7058
 -- title:

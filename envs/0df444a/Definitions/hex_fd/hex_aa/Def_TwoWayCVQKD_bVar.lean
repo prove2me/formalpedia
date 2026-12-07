@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fd.hex_aa.Def_TwoWayCVQKD_bVar
 -- name    : TwoWayCVQKD_bVar
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:43:57.536553+00:00
 -- url     : https://prove2.me/theorems/fdaa6a1a-5f77-4ad4-a405-b0a4ec4dabc5
 -- title:

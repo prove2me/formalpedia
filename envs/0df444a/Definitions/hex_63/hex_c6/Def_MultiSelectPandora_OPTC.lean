@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_63.hex_c6.Def_MultiSelectPandora_OPTC
 -- name    : MultiSelectPandora_OPTC
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:09:36.417269+00:00
 -- url     : https://prove2.me/theorems/63c66087-45f1-4423-baff-52c3f2575956
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b5.hex_17.Def_ChowFormsCH_liftOutputPoly
 -- name    : ChowFormsCH_liftOutputPoly
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:57:13.254068+00:00
 -- url     : https://prove2.me/theorems/b5178f60-95fa-44b9-821f-906f8e3d344c
 -- title:

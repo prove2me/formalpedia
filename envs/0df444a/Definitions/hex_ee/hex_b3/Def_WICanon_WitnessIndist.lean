@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ee.hex_b3.Def_WICanon_WitnessIndist
 -- name    : WICanon_WitnessIndist
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:02:45.499532+00:00
 -- url     : https://prove2.me/theorems/eeb3716d-33a2-4269-bfe7-7a9d2d8d2d4a
 -- title:

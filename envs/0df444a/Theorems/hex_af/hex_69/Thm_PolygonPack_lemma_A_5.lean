@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_af.hex_69.Thm_PolygonPack_lemma_A_5
 -- name    : PolygonPack.lemma_A_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:58:57.547568+00:00
 -- url     : https://prove2.me/theorems/af696159-a23c-455e-bddf-fd6ccb19ca5f
 -- title:

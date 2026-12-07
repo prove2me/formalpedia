@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fe.hex_b1.Def_BilateralProfit_Analysis
 -- name    : BilateralProfit_Analysis
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:19:06.246732+00:00
 -- url     : https://prove2.me/theorems/feb1fdeb-4215-4117-8147-3aacc3eb3f69
 -- title:

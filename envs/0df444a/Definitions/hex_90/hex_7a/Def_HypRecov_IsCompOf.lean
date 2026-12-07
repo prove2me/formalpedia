@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_90.hex_7a.Def_HypRecov_IsCompOf
 -- name    : HypRecov_IsCompOf
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T16:35:56.568089+00:00
 -- url     : https://prove2.me/theorems/907a98c8-df3f-4d02-a90b-c18eda8cfd7c
 -- title:

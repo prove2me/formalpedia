@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_cf.Thm_GlobalTheory_SquareAgree_mem_kerPD
 -- name    : GlobalTheory.SquareAgree.mem_kerPD
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:56:50.977998+00:00
 -- url     : https://prove2.me/theorems/5fcff674-b56e-5f1b-875e-1b413b567559

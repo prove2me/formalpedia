@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_4d.Thm_PositivityTheory_AdelicQuotientData_TorusPowerExponential_A_zero
 -- name    : PositivityTheory.AdelicQuotientData.TorusPowerExponential.A_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:29:41.121481+00:00
 -- url     : https://prove2.me/theorems/d94d8b57-d3b9-5d6b-9766-a940782ae1ec

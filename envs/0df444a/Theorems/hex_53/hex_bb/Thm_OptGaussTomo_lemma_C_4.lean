@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_53.hex_bb.Thm_OptGaussTomo_lemma_C_4
 -- name    : OptGaussTomo.lemma_C_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:06:53.776125+00:00
 -- url     : https://prove2.me/theorems/53bba8fc-b090-4b3a-9092-fdd08fdf3b71
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_3e.Thm_GlobalTheory_T_schrodingerThetaDatum_heisenberg_oriented
 -- name    : GlobalTheory.T.schrodingerThetaDatum_heisenberg_oriented
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T23:08:14.750484+00:00
 -- url     : https://prove2.me/theorems/8e3e33f6-04f4-5ec8-ad3b-6fedd6b8b8c3

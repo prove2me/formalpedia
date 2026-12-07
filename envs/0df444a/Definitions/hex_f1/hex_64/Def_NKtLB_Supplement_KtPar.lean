@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f1.hex_64.Def_NKtLB_Supplement_KtPar
 -- name    : NKtLB_Supplement_KtPar
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:22:49.225188+00:00
 -- url     : https://prove2.me/theorems/f16461e0-e981-4a3d-b1b1-c1ece364bbe3
 -- title:

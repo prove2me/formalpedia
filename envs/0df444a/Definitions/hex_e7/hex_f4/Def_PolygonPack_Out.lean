@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e7.hex_f4.Def_PolygonPack_Out
 -- name    : PolygonPack_Out
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:55:05.858435+00:00
 -- url     : https://prove2.me/theorems/e7f4e131-36a7-4e0c-8f3c-fd9c01ea7064
 -- title:

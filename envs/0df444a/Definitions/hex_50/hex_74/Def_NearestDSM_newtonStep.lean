@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_50.hex_74.Def_NearestDSM_newtonStep
 -- name    : NearestDSM_newtonStep
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:19:48.675937+00:00
 -- url     : https://prove2.me/theorems/50741ba3-7804-4299-81a7-389ead0509df
 -- title:

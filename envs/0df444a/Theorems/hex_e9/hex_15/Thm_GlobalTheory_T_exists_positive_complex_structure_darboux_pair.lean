@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_15.Thm_GlobalTheory_T_exists_positive_complex_structure_darboux_pair
 -- name    : GlobalTheory.T.exists_positive_complex_structure_darboux_pair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:19:08.369483+00:00
 -- url     : https://prove2.me/theorems/e915dd38-d82b-51b3-ac52-a0c289596913

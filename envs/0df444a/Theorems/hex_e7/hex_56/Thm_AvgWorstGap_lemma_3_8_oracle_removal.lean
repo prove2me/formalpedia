@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e7.hex_56.Thm_AvgWorstGap_lemma_3_8_oracle_removal
 -- name    : AvgWorstGap.lemma_3_8_oracle_removal
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:52:46.061485+00:00
 -- url     : https://prove2.me/theorems/e75663af-5fb2-4592-8ca1-c443ae65d449
 -- title:

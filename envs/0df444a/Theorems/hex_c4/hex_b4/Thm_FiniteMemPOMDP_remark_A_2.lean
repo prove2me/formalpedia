@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c4.hex_b4.Thm_FiniteMemPOMDP_remark_A_2
 -- name    : FiniteMemPOMDP.remark_A_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:32:57.926191+00:00
 -- url     : https://prove2.me/theorems/c4b49b9e-b449-4372-8583-81e7255650be
 -- title:

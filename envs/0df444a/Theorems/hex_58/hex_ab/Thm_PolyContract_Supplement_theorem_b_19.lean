@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_58.hex_ab.Thm_PolyContract_Supplement_theorem_b_19
 -- name    : PolyContract.Supplement.theorem_b_19
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:05:28.560174+00:00
 -- url     : https://prove2.me/theorems/58ab5aed-3ab0-45bb-b15d-b573b53038e0
 -- title:

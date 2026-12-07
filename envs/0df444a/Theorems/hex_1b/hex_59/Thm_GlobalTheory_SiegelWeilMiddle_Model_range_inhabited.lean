@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_59.Thm_GlobalTheory_SiegelWeilMiddle_Model_range_inhabited
 -- name    : GlobalTheory.SiegelWeilMiddle.Model.range_inhabited
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T23:09:22.720779+00:00
 -- url     : https://prove2.me/theorems/1b592397-5cd0-5cf3-b677-5766f9c0b054

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ea.hex_58.Def_CoRSuccGap_Supplement_TermSize
 -- name    : CoRSuccGap_Supplement_TermSize
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T00:37:57.955477+00:00
 -- url     : https://prove2.me/theorems/ea58f1bd-ca75-403c-a544-36f73728ff77
 -- title:

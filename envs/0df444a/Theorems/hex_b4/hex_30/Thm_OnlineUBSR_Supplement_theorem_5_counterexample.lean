@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b4.hex_30.Thm_OnlineUBSR_Supplement_theorem_5_counterexample
 -- name    : OnlineUBSR.Supplement.theorem_5_counterexample
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-26T21:40:22.647801+00:00
 -- url     : https://prove2.me/theorems/b43097e7-9565-482a-804e-e051091e1d2a
 -- title:

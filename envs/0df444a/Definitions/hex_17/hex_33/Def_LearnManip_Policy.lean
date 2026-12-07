@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_17.hex_33.Def_LearnManip_Policy
 -- name    : LearnManip_Policy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:58:06.112147+00:00
 -- url     : https://prove2.me/theorems/17335801-f338-47dd-a8b6-dc5219d9af95
 -- title:

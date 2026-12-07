@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_0b.Thm_GlobalTheory_HoweLocal_liftU_compFin_of_at
 -- name    : GlobalTheory.HoweLocal.liftU_compFin_of_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:37:16.932505+00:00
 -- url     : https://prove2.me/theorems/220be775-83c9-53da-8103-391f691bd573

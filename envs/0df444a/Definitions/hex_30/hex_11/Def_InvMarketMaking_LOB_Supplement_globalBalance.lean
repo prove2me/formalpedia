@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_30.hex_11.Def_InvMarketMaking_LOB_Supplement_globalBalance
 -- name    : InvMarketMaking_LOB_Supplement_globalBalance
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T12:31:57.121181+00:00
 -- url     : https://prove2.me/theorems/3011e140-fd27-4b8f-ba8e-b890c8b0a6b9
 -- title:

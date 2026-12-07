@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9c.hex_9d.Thm_GraphNNSphere_proposition_3_2
 -- name    : GraphNNSphere.proposition_3_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:43:45.808848+00:00
 -- url     : https://prove2.me/theorems/9c9da1a2-e97f-4a15-9fbb-b5be2b0e7e80
 -- title:

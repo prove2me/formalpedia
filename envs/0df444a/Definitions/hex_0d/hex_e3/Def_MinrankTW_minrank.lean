@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0d.hex_e3.Def_MinrankTW_minrank
 -- name    : MinrankTW_minrank
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:32:34.84657+00:00
 -- url     : https://prove2.me/theorems/0de30c25-a385-44a6-b6b6-84db6eb024bc
 -- title:

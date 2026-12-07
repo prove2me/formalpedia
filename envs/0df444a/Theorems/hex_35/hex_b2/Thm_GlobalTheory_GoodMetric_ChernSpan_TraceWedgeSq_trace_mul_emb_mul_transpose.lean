@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_b2.Thm_GlobalTheory_GoodMetric_ChernSpan_TraceWedgeSq_trace_mul_emb_mul_transpose
 -- name    : GlobalTheory.GoodMetric.ChernSpan.TraceWedgeSq.trace_mul_emb_mul_transpose
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:37:10.845143+00:00
 -- url     : https://prove2.me/theorems/35b23e62-f4d8-5765-bd30-003d4400a98d

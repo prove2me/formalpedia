@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_77.hex_6b.Def_SimpleMenus_IsMergedGrid
 -- name    : SimpleMenus_IsMergedGrid
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:35:56.370966+00:00
 -- url     : https://prove2.me/theorems/776b821d-471f-42c8-a3c3-9a6765041625
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_f6.Thm_GlobalTheory_T_infinite_compact_levi_lift
 -- name    : GlobalTheory.T.infinite_compact_levi_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:16:48.533701+00:00
 -- url     : https://prove2.me/theorems/31f6bf1a-062d-567a-bd31-714e43b69cd7

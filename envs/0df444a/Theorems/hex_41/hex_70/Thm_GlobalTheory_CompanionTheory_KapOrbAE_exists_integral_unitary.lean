@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_70.Thm_GlobalTheory_CompanionTheory_KapOrbAE_exists_integral_unitary
 -- name    : GlobalTheory.CompanionTheory.KapOrbAE.exists_integral_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T07:24:02.510335+00:00
 -- url     : https://prove2.me/theorems/41705145-cde3-502d-a387-fbd5fe58c6ce

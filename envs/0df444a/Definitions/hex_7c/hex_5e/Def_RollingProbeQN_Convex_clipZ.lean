@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7c.hex_5e.Def_RollingProbeQN_Convex_clipZ
 -- name    : RollingProbeQN_Convex_clipZ
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:19:00.572523+00:00
 -- url     : https://prove2.me/theorems/7c5ed553-08d6-44b6-9a8f-a9aba694b3f5
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e1.hex_0c.Def_PreprocOWS_chal
 -- name    : PreprocOWS_chal
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:22:01.086203+00:00
 -- url     : https://prove2.me/theorems/e10c7477-044d-4c96-8d89-cabfc77f985c
 -- title:

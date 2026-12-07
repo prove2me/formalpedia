@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7a.hex_8e.Def_QMAPlusGap_tpMixture
 -- name    : QMAPlusGap_tpMixture
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T04:05:37.644742+00:00
 -- url     : https://prove2.me/theorems/7a8ebc8f-a0e2-4ba2-b453-68a7e050bf97
 -- title:

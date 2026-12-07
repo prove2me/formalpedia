@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3d.hex_ec.Def_PlatformCournot_efficientWelfare
 -- name    : PlatformCournot_efficientWelfare
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:25:31.292973+00:00
 -- url     : https://prove2.me/theorems/3deccabc-35f9-4191-8381-acb31a9217e4
 -- title:

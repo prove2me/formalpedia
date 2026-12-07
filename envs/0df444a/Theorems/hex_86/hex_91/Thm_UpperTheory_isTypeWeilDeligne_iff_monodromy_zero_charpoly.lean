@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_91.Thm_UpperTheory_isTypeWeilDeligne_iff_monodromy_zero_charpoly
 -- name    : UpperTheory.isTypeWeilDeligne_iff_monodromy_zero_charpoly
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:39:03.325923+00:00
 -- url     : https://prove2.me/theorems/86919acd-94bf-59e7-800a-f6ff566057a0

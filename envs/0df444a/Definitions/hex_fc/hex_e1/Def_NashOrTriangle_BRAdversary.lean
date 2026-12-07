@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fc.hex_e1.Def_NashOrTriangle_BRAdversary
 -- name    : NashOrTriangle_BRAdversary
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T21:45:52.256652+00:00
 -- url     : https://prove2.me/theorems/fce1e71c-360e-444b-a4cc-c3add2a8cf0a
 -- title:

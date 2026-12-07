@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_34.Thm_GlobalTheory_T_inertPlace_schwartzBruhat_vacuumCondition_eq_smul
 -- name    : GlobalTheory.T.inertPlace_schwartzBruhat_vacuumCondition_eq_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:09:58.489596+00:00
 -- url     : https://prove2.me/theorems/9d3495a3-67d1-5244-a03e-6cd6c6f36b35

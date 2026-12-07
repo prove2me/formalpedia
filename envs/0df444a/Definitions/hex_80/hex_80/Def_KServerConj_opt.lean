@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_80.hex_80.Def_KServerConj_opt
 -- name    : KServerConj_opt
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:49:58.472217+00:00
 -- url     : https://prove2.me/theorems/80801a46-cb14-4786-8d23-66e15a37c21c
 -- title:

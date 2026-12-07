@@ -1,0 +1,41 @@
+-- Prove2me | solution 2 for PositivityTheory.RgHe.occ
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-2
+-- created : 2026-12-06T09:51:08.05151+00:00
+-- url     : https://prove2.me/submissions/1eb7b399-8577-4679-8839-b50ab515a708
+
+import Definitions.hex_7a.hex_33.Def_Development_WeilBound_RepresentationTheoryGL_HolomorphicDiscreteSeries_LowestKTypeModels_Models
+import Definitions.hex_6a.hex_bb.Def_Development_WeilBound_RepresentationTheoryGL_HolomorphicDiscreteSeries_IntertwinerAdjoints_Imports
+import Definitions.hex_00.hex_40.Def_Development_WeilBound_RepresentationTheoryGL_HolomorphicDiscreteSeries_FlipDecomposition_DecompositionExistenceHolds
+import Definitions.hex_b3.hex_69.Def_Development_WeilBound_RepresentationTheoryGL_HolomorphicDiscreteSeries_EmbeddedFrames_Imports
+import Definitions.hex_5a.hex_e7.Def_Development_WeilBound_RepresentationTheoryGL_HolomorphicDiscreteSeries_WordSpans_StepM
+import Definitions.hex_3d.hex_d2.Def_Development_WeilBound_RepresentationTheoryGL_HolomorphicDiscreteSeries_HarishChandraDescent_FarClosed
+import Definitions.hex_6e.hex_bc.Def_Development_WeilBound_RepresentationTheoryGL_HolomorphicDiscreteSeries_WeightOccurrence_Occ
+import Theorems.hex_83.hex_9e.Thm_Formalism_FourierDecayAlt_P_WeakDominationMajorants_NInt_base
+import Theorems.hex_1b.hex_fe.Thm_PositivityTheory_RgHe3_base
+import Theorems.hex_e4.hex_40.Thm_PositivityTheory_RgHe_Dec_decomposition_existence_holds
+import Theorems.hex_8b.hex_f7.Thm_PositivityTheory_RgHe_Dec_walk
+import Theorems.hex_c1.hex_81.Thm_PositivityTheory_RgHe_FrameA_frame
+import Theorems.hex_24.hex_a4.Thm_PositivityTheory_RgHe_FrameF_frame
+import Theorems.hex_16.hex_f0.Thm_PositivityTheory_RgHe_LowestKTypeModel_models
+import Theorems.hex_48.hex_2f.Thm_PositivityTheory_RgHe_LowestKTypeModel_ofInt
+import Theorems.hex_f8.hex_88.Thm_PositivityTheory_RgHe_LowestKTypeModel_seed
+import Theorems.hex_34.hex_5e.Thm_PositivityTheory_RgHe_SM_stepM
+import Theorems.hex_40.hex_81.Thm_PositivityTheory_RgHe_Sl_stepL
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open PositivityTheory PositivityTheory.RgHe
+namespace PositivityTheory.RgHe
+theorem _root_.solution : Occ :=
+  Dec.walk (Sl.stepL LowestKTypeModel.models LowestKTypeModel.ofInt LowestKTypeModel.seed Dec.decomposition_existence_holds)
+    (SM.stepM LowestKTypeModel.models LowestKTypeModel.ofInt LowestKTypeModel.seed Dec.decomposition_existence_holds)
+    (PositivityTheory.RgHe3.base LowestKTypeModel.models FrameF.frame)
+end PositivityTheory.RgHe

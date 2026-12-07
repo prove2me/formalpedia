@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cb.hex_d6.Def_SpatialSorting_N
 -- name    : SpatialSorting_N
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:40:20.693574+00:00
 -- url     : https://prove2.me/theorems/cbd66a68-76b1-4932-9aae-b0f73df71a87
 -- title:

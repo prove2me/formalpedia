@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_93.hex_9f.Thm_GevreyGibbsSep_eq_44
 -- name    : GevreyGibbsSep.eq_44
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T16:46:04.757534+00:00
 -- url     : https://prove2.me/theorems/939f52bc-7cd9-4c06-bd29-4e7fcc03ec0b
 -- title:

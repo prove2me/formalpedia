@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b5.hex_32.Def_EnvelopeMSLP_IsOptimalBasis
 -- name    : EnvelopeMSLP_IsOptimalBasis
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:25:44.864441+00:00
 -- url     : https://prove2.me/theorems/b532d2d5-6e86-4e00-8385-c036e6ea87b7
 -- title:

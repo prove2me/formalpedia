@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_b0.Thm_GlobalTheory_TowerRestrict_midPart_ratW
 -- name    : GlobalTheory.TowerRestrict.midPart_ratW
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:26:47.603056+00:00
 -- url     : https://prove2.me/theorems/36b0d04b-4919-5d68-9982-9c50b9e21930

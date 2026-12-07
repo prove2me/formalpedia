@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d6.hex_ee.Def_ReusableMatching_availableSet
 -- name    : ReusableMatching_availableSet
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:32:17.905386+00:00
 -- url     : https://prove2.me/theorems/d6ee64d2-a732-4cc5-ae0a-c4e4b11575e3
 -- title:

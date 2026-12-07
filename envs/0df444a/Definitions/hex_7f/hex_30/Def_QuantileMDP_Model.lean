@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7f.hex_30.Def_QuantileMDP_Model
 -- name    : QuantileMDP_Model
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:41:23.247998+00:00
 -- url     : https://prove2.me/theorems/7f30e319-2147-452c-9821-456d8cc09e3b
 -- title:

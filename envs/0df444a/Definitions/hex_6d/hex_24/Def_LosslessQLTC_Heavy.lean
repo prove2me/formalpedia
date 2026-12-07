@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6d.hex_24.Def_LosslessQLTC_Heavy
 -- name    : LosslessQLTC_Heavy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:17:30.488271+00:00
 -- url     : https://prove2.me/theorems/6d2445ba-c03a-449a-9b22-35b25249b9a9
 -- title:

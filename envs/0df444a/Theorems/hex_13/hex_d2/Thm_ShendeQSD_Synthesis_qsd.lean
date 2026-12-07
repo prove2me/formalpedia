@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_13.hex_d2.Thm_ShendeQSD_Synthesis_qsd
 -- name    : ShendeQSD.Synthesis.qsd
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:18:30.767291+00:00
 -- url     : https://prove2.me/theorems/13d223e9-3c1b-43f0-9dc5-067048fa78ea
 -- title:

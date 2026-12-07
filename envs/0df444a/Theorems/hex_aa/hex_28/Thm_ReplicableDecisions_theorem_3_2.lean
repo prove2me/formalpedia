@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_aa.hex_28.Thm_ReplicableDecisions_theorem_3_2
 -- name    : ReplicableDecisions.theorem_3_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:05:27.025231+00:00
 -- url     : https://prove2.me/theorems/aa28120b-a379-4ac6-87db-17e861403b65
 -- title:

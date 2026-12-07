@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_43.hex_ff.Def_DRSub4633_Supplement_lmoCount
 -- name    : DRSub4633_Supplement_lmoCount
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T18:29:04.920103+00:00
 -- url     : https://prove2.me/theorems/43ff1f61-b06f-4809-b089-d97673fc59a8
 -- title:

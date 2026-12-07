@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_64.hex_d8.Thm_StrategicNRM_lemma_1_ii
 -- name    : StrategicNRM.lemma_1_ii
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:29:33.913625+00:00
 -- url     : https://prove2.me/theorems/64d831fc-c278-4e3d-8f9a-40c8d563c5d6
 -- title:

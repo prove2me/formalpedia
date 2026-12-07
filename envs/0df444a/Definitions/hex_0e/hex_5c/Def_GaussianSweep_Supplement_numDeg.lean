@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0e.hex_5c.Def_GaussianSweep_Supplement_numDeg
 -- name    : GaussianSweep_Supplement_numDeg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:37:30.40145+00:00
 -- url     : https://prove2.me/theorems/0e5c1143-6119-4670-b364-61a7e38185d5
 -- title:

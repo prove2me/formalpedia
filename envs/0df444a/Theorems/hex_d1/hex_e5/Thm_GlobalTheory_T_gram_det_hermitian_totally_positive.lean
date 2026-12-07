@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_e5.Thm_GlobalTheory_T_gram_det_hermitian_totally_positive
 -- name    : GlobalTheory.T.gram_det_hermitian_totally_positive
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:06:24.667414+00:00
 -- url     : https://prove2.me/theorems/d1e50294-9433-5c85-82f5-5f4289349ce8

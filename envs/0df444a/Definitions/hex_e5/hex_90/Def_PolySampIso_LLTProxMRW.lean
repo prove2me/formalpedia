@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e5.hex_90.Def_PolySampIso_LLTProxMRW
 -- name    : PolySampIso_LLTProxMRW
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:29:21.027337+00:00
 -- url     : https://prove2.me/theorems/e590a22a-2af4-4236-8ec3-34d7e4e4b4d9
 -- title:

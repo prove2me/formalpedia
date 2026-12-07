@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_12.hex_e0.Def_AvoidPlast_IsNTimeVerifier
 -- name    : AvoidPlast_IsNTimeVerifier
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:47:47.413315+00:00
 -- url     : https://prove2.me/theorems/12e0a094-c643-4890-bdc3-ba694a76ed0a
 -- title:

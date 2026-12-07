@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a0.hex_55.Def_DynSort_simpleStart2End
 -- name    : DynSort_simpleStart2End
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:36:45.139635+00:00
 -- url     : https://prove2.me/theorems/a0557ec7-f327-4fb8-9ce1-953168a20dfb
 -- title:

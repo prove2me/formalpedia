@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_16.hex_9c.Def_MaxEntOCRS_Kloc
 -- name    : MaxEntOCRS_Kloc
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:35:14.986194+00:00
 -- url     : https://prove2.me/theorems/169cec8a-81b8-431a-937b-313ae712f37c
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_61.hex_7a.Def_MinVolEllipsoid_ineq3Right
 -- name    : MinVolEllipsoid_ineq3Right
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:44:30.52348+00:00
 -- url     : https://prove2.me/theorems/617a877e-9d6a-448e-9497-65d7b7d67db2
 -- title:

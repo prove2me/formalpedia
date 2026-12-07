@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_df.Thm_GlobalTheory_MovedLat_exists_scale
 -- name    : GlobalTheory.MovedLat.exists_scale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T05:12:28.899876+00:00
 -- url     : https://prove2.me/theorems/74dfc0ff-80f6-5f71-9360-62f658e160b4

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_87.hex_67.Def_MaxCompForest_compSigma
 -- name    : MaxCompForest_compSigma
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:37:59.840259+00:00
 -- url     : https://prove2.me/theorems/87678f5b-1161-4444-8037-694732b8a075
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4f.hex_7c.Thm_EThetaPoula_Risk_corollary_4_5
 -- name    : EThetaPoula.Risk.corollary_4_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:22:47.915909+00:00
 -- url     : https://prove2.me/theorems/4f7c9006-acd3-4392-aff9-943a42fb75fe
 -- title:

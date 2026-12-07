@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_aa.hex_84.Def_QuasiStrictNE_RatGame
 -- name    : QuasiStrictNE_RatGame
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T13:05:59.507701+00:00
 -- url     : https://prove2.me/theorems/aa84fac5-3875-47e9-8153-ea837e58adbd
 -- title:

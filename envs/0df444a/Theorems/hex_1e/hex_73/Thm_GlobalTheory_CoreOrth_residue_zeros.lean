@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_73.Thm_GlobalTheory_CoreOrth_residue_zeros
 -- name    : GlobalTheory.CoreOrth.residue_zeros
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:26:45.468898+00:00
 -- url     : https://prove2.me/theorems/1e7341a7-3559-5010-bca6-65d49935ff97

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_60.Thm_GlobalTheory_LocFin_inf_le_cptPart
 -- name    : GlobalTheory.LocFin.inf_le_cptPart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:48:36.201258+00:00
 -- url     : https://prove2.me/theorems/0b60f0f0-dbee-5436-9c2e-21499258c085

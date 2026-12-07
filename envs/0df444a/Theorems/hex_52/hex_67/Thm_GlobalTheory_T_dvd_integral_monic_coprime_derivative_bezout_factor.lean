@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_67.Thm_GlobalTheory_T_dvd_integral_monic_coprime_derivative_bezout_factor
 -- name    : GlobalTheory.T.dvd_integral_monic_coprime_derivative_bezout_factor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:04:55.116688+00:00
 -- url     : https://prove2.me/theorems/52673299-68b1-550c-8f4d-dce8d6323636

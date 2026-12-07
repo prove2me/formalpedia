@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bb.hex_65.Def_RvsCert_raceOf
 -- name    : RvsCert_raceOf
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-12T06:39:40.201484+00:00
 -- url     : https://prove2.me/theorems/bb65a682-e4f5-454a-9fa7-bebbcad3f64a
 -- title:

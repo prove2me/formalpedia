@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1c.hex_69.Thm_SplitPMSGame_proposition_A_1
 -- name    : SplitPMSGame.proposition_A_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:13:51.681699+00:00
 -- url     : https://prove2.me/theorems/1c69ef2d-5ac3-4936-9961-9f6def1e9ee6
 -- title:

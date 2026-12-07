@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e3.hex_e7.Thm_LPResolvingRM_lemma_12
 -- name    : LPResolvingRM.lemma_12
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T14:44:15.463269+00:00
 -- url     : https://prove2.me/theorems/e3e7dc92-4ae6-44f2-b41f-f44b45940fc1
 -- title:

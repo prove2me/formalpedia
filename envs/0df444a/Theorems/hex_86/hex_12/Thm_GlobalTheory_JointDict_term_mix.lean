@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_12.Thm_GlobalTheory_JointDict_term_mix
 -- name    : GlobalTheory.JointDict.term_mix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:40:58.072482+00:00
 -- url     : https://prove2.me/theorems/8612daa0-dd31-56b4-9ae9-6398ffe7a319

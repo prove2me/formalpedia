@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6b.hex_8b.Thm_ApproxGKR_eq_C_3_eqH
 -- name    : ApproxGKR.eq_C_3_eqH
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:28:58.998344+00:00
 -- url     : https://prove2.me/theorems/6b8bac65-cbf1-4bfd-a7b2-8f238b19e602
 -- title:

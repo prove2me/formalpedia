@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f7.hex_59.Def_SharpConsist_fA
 -- name    : SharpConsist_fA
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:12:28.248302+00:00
 -- url     : https://prove2.me/theorems/f75954bb-6135-4e4a-97d5-1c529f895d13
 -- title:

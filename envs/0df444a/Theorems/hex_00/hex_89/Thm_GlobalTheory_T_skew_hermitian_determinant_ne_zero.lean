@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_89.Thm_GlobalTheory_T_skew_hermitian_determinant_ne_zero
 -- name    : GlobalTheory.T.skew_hermitian_determinant_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:13:19.263635+00:00
 -- url     : https://prove2.me/theorems/008953fc-1383-5f7f-9b33-fcb582efc215

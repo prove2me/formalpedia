@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_24.hex_7c.Thm_MemoryRegret_lemma_6_2_mistake_concentration
 -- name    : MemoryRegret.lemma_6_2_mistake_concentration
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:41:23.762914+00:00
 -- url     : https://prove2.me/theorems/247c950f-3ff4-4ee1-9f30-0e2f1b8e744f
 -- title:

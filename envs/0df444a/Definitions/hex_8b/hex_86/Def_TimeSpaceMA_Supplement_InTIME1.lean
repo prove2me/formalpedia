@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8b.hex_86.Def_TimeSpaceMA_Supplement_InTIME1
 -- name    : TimeSpaceMA_Supplement_InTIME1
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T01:44:24.97738+00:00
 -- url     : https://prove2.me/theorems/8b862773-4fae-4547-af68-8f3154bc0d8d
 -- title:

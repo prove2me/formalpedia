@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_84.hex_13.Def_RankOneSK_muInner
 -- name    : RankOneSK_muInner
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:28:30.36826+00:00
 -- url     : https://prove2.me/theorems/8413c912-4802-49fb-a835-134d5fb6ede0
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5d.hex_09.Def_EDPMBandit_Conditions
 -- name    : EDPMBandit_Conditions
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:01:14.674186+00:00
 -- url     : https://prove2.me/theorems/5d0967a4-e3f2-4ee9-845a-0569c3310711
 -- title:

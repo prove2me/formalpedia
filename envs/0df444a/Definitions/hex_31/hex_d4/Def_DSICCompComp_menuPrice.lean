@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_31.hex_d4.Def_DSICCompComp_menuPrice
 -- name    : DSICCompComp_menuPrice
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T13:31:31.605208+00:00
 -- url     : https://prove2.me/theorems/31d47d49-a84f-4744-8d22-36970da34833
 -- title:

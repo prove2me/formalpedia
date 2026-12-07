@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b3.hex_d0.Thm_DNNProj_theorem_1
 -- name    : DNNProj.theorem_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:16:26.353597+00:00
 -- url     : https://prove2.me/theorems/b3d016a4-6dbd-4d3f-9ac7-f1c902ff8770
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f7.hex_46.Thm_ExactPatternStream_observation_8_3
 -- name    : ExactPatternStream.observation_8_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:06:11.291934+00:00
 -- url     : https://prove2.me/theorems/f7463050-e280-4112-bb57-cc15ced61b4b
 -- title:

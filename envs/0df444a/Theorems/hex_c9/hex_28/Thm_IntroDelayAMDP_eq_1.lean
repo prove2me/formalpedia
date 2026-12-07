@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c9.hex_28.Thm_IntroDelayAMDP_eq_1
 -- name    : IntroDelayAMDP.eq_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:47:03.07766+00:00
 -- url     : https://prove2.me/theorems/c9283c9d-5cb2-4306-8aee-a39057bc7cf7
 -- title:

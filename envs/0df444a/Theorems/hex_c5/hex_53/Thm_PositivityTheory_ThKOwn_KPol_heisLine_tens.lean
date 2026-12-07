@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_53.Thm_PositivityTheory_ThKOwn_KPol_heisLine_tens
 -- name    : PositivityTheory.ThKOwn.KPol.heisLine_tens
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T22:48:05.033455+00:00
 -- url     : https://prove2.me/theorems/c553e9b6-4b15-5860-865f-578ea5166648

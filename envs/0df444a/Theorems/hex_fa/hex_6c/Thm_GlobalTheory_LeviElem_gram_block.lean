@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_6c.Thm_GlobalTheory_LeviElem_gram_block
 -- name    : GlobalTheory.LeviElem.gram_block
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T22:33:29.315715+00:00
 -- url     : https://prove2.me/theorems/fa6c073a-6315-5264-b9d1-06f2deb53025

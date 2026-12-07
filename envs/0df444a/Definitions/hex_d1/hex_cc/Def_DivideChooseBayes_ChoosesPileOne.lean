@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d1.hex_cc.Def_DivideChooseBayes_ChoosesPileOne
 -- name    : DivideChooseBayes_ChoosesPileOne
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:28:10.661991+00:00
 -- url     : https://prove2.me/theorems/d1ccd7bb-2d15-4d8d-a07b-9d067e50e92f
 -- title:

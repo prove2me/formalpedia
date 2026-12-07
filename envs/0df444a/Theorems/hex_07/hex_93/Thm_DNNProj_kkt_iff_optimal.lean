@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_07.hex_93.Thm_DNNProj_kkt_iff_optimal
 -- name    : DNNProj.kkt_iff_optimal
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:16:17.235204+00:00
 -- url     : https://prove2.me/theorems/079395c7-124d-439f-86e7-34b4fff132f4
 -- title:

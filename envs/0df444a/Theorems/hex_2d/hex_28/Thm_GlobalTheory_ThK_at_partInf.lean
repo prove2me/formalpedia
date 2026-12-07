@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_28.Thm_GlobalTheory_ThK_at_partInf
 -- name    : GlobalTheory.ThK.at_partInf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:27:25.47113+00:00
 -- url     : https://prove2.me/theorems/2d28b7bd-3166-5390-9af9-e8812856348b

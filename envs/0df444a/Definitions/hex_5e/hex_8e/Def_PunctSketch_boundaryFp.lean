@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5e.hex_8e.Def_PunctSketch_boundaryFp
 -- name    : PunctSketch_boundaryFp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:43:37.540495+00:00
 -- url     : https://prove2.me/theorems/5e8ed33a-b9a1-45fc-8366-c088cd107662
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_db.hex_06.Thm_CloudCostOpt_eq_10_lb_order_values
 -- name    : CloudCostOpt.eq_10_lb_order_values
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T12:11:25.077027+00:00
 -- url     : https://prove2.me/theorems/db06fae3-e925-46f5-b861-f164f0c11595
 -- title:

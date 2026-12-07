@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_de.Thm_PositivityTheory_ThKH_Evl_vecMulVec_mulVec
 -- name    : PositivityTheory.ThKH.Evl.vecMulVec_mulVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:43:58.357865+00:00
 -- url     : https://prove2.me/theorems/e7dea4b7-8b1f-50ce-836e-2e58cd7b6595

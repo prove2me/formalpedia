@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_77.Thm_GlobalTheory_ThetaLinePure_finprod_add
 -- name    : GlobalTheory.ThetaLinePure.finprod_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:17:17.651561+00:00
 -- url     : https://prove2.me/theorems/ab77c0e9-6e72-542f-bc94-a1f44e957aac

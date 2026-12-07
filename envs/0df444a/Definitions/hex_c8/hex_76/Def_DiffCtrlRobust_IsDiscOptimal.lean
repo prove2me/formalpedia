@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c8.hex_76.Def_DiffCtrlRobust_IsDiscOptimal
 -- name    : DiffCtrlRobust_IsDiscOptimal
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:50:20.780001+00:00
 -- url     : https://prove2.me/theorems/c876faa7-a091-4396-9a0b-8da144fc36bb
 -- title:

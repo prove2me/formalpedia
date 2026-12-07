@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_59.hex_be.Def_ShrinkingUCB_regret
 -- name    : ShrinkingUCB_regret
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:19:11.161985+00:00
 -- url     : https://prove2.me/theorems/59be040f-35c3-4e9b-95e9-edc4ee1ede51
 -- title:

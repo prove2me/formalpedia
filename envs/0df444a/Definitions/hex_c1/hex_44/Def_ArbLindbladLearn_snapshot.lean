@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c1.hex_44.Def_ArbLindbladLearn_snapshot
 -- name    : ArbLindbladLearn_snapshot
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:26:39.511987+00:00
 -- url     : https://prove2.me/theorems/c1443d55-f531-4940-8f7c-2276a41e2777
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_39.Thm_GlobalTheory_JointDict_kop_yz
 -- name    : GlobalTheory.JointDict.kop_yz
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:43:45.818452+00:00
 -- url     : https://prove2.me/theorems/3039f857-b6c0-5687-b8c5-a0817dd599bb

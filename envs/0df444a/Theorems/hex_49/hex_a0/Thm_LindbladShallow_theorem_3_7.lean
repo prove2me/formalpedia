@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_49.hex_a0.Thm_LindbladShallow_theorem_3_7
 -- name    : LindbladShallow.theorem_3_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T04:22:58.290044+00:00
 -- url     : https://prove2.me/theorems/49a0fea7-5546-4491-ac6e-add5db170cd3
 -- title:

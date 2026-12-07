@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8b.hex_31.Def_OnlineCAP_IsRounding
 -- name    : OnlineCAP_IsRounding
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:24:39.491771+00:00
 -- url     : https://prove2.me/theorems/8b314d54-99ea-45f9-8f38-437420af7240
 -- title:

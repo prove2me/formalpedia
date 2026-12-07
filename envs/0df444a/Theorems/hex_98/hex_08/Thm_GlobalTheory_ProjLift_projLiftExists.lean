@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_08.Thm_GlobalTheory_ProjLift_projLiftExists
 -- name    : GlobalTheory.ProjLift.projLiftExists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:39:12.162451+00:00
 -- url     : https://prove2.me/theorems/98084204-cc8a-5c26-bf65-5b63efae9438

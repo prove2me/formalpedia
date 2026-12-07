@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5e.hex_b1.Def_PolyContract_InstanceOps
 -- name    : PolyContract_InstanceOps
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:46:42.912735+00:00
 -- url     : https://prove2.me/theorems/5eb15f25-a0eb-459c-9401-db773587186e
 -- title:

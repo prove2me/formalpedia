@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5a.hex_c8.Thm_CausalFailureRank_eq_22
 -- name    : CausalFailureRank.eq_22
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:15:55.999568+00:00
 -- url     : https://prove2.me/theorems/5ac8e4c8-2451-4592-9618-48d13931dd40
 -- title:

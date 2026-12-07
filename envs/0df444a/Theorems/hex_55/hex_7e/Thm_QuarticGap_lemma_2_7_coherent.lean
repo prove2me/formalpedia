@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_55.hex_7e.Thm_QuarticGap_lemma_2_7_coherent
 -- name    : QuarticGap.lemma_2_7_coherent
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:45:21.039272+00:00
 -- url     : https://prove2.me/theorems/557e0fef-f529-42d8-8e52-274b5affe594
 -- title:

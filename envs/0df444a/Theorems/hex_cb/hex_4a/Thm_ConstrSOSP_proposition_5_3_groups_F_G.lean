@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_cb.hex_4a.Thm_ConstrSOSP_proposition_5_3_groups_F_G
 -- name    : ConstrSOSP.proposition_5_3_groups_F_G
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T21:01:23.658206+00:00
 -- url     : https://prove2.me/theorems/cb4a5776-9eae-4e66-96eb-2353e9e5fb94
 -- title:

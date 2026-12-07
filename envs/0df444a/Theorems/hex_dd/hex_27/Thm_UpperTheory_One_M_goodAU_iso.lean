@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_27.Thm_UpperTheory_One_M_goodAU_iso
 -- name    : UpperTheory.One.M.goodAU_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:37:21.024263+00:00
 -- url     : https://prove2.me/theorems/dd275ed9-4f51-54bb-b5da-130288dccfca

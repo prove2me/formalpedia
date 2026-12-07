@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_22.hex_21.Def_MarkovEntanglementExact_Supplement_marginalDistZ
 -- name    : MarkovEntanglementExact_Supplement_marginalDistZ
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T00:49:06.213331+00:00
 -- url     : https://prove2.me/theorems/2221c024-c1a4-4100-ba31-c2c239a48448
 -- title:

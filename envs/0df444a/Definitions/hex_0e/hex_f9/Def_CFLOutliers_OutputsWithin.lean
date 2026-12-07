@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0e.hex_f9.Def_CFLOutliers_OutputsWithin
 -- name    : CFLOutliers_OutputsWithin
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:35:09.522954+00:00
 -- url     : https://prove2.me/theorems/0ef9cdad-1989-4951-8b8c-157d20428eb1
 -- title:

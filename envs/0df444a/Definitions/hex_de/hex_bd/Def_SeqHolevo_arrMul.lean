@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_de.hex_bd.Def_SeqHolevo_arrMul
 -- name    : SeqHolevo_arrMul
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:56:58.873212+00:00
 -- url     : https://prove2.me/theorems/debdfc80-c3a8-46c3-adf8-24ba9b798788
 -- title:

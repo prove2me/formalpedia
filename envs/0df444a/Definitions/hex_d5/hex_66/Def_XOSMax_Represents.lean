@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d5.hex_66.Def_XOSMax_Represents
 -- name    : XOSMax_Represents
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:23:41.602517+00:00
 -- url     : https://prove2.me/theorems/d56665ef-99f9-4898-989b-2a46be1b54a8
 -- title:

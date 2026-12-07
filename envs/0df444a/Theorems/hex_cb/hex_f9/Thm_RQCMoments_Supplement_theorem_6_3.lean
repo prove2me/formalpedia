@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_cb.hex_f9.Thm_RQCMoments_Supplement_theorem_6_3
 -- name    : RQCMoments.Supplement.theorem_6_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:52:10.992406+00:00
 -- url     : https://prove2.me/theorems/cbf9a2df-9af7-46d4-adb2-28efb8e657d7
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5e.hex_b5.Thm_ChenMaxEnt_maxEnt_exists_unique
 -- name    : ChenMaxEnt.maxEnt_exists_unique
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:23:26.340601+00:00
 -- url     : https://prove2.me/theorems/5eb55501-e453-4eec-a622-971c811d032e
 -- title:

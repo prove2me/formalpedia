@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4a.hex_70.Def_PrivGaussMS_Correction
 -- name    : PrivGaussMS_Correction
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:12:10.300067+00:00
 -- url     : https://prove2.me/theorems/4a70da2a-b886-46aa-aeda-0c4866d243b7
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_41.hex_13.Thm_WeaklyCoupledDP_proposition_3_1
 -- name    : WeaklyCoupledDP.proposition_3_1
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:14:07.980675+00:00
 -- url     : https://prove2.me/theorems/41133812-9492-43ec-85ae-0982d0d541e9
 -- title:

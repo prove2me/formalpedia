@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a6.hex_0d.Def_QThermalClassical_pinStep
 -- name    : QThermalClassical_pinStep
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:14:35.99777+00:00
 -- url     : https://prove2.me/theorems/a60d5f69-aef0-43ad-8504-cf8c03ed85c1
 -- title:

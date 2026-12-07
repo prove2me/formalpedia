@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e2.hex_64.Def_FullPriceTime_StandingAssumptions
 -- name    : FullPriceTime_StandingAssumptions
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:46:05.146337+00:00
 -- url     : https://prove2.me/theorems/e2644340-a35c-43cd-a91d-785060e07b69
 -- title:

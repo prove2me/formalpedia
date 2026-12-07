@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8d.hex_ea.Def_BosonicLearn_successProb
 -- name    : BosonicLearn_successProb
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:29:41.573386+00:00
 -- url     : https://prove2.me/theorems/8dea4f62-20d5-4da4-99f6-7333887f1d72
 -- title:

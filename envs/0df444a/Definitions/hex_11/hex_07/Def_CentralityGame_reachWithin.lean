@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_11.hex_07.Def_CentralityGame_reachWithin
 -- name    : CentralityGame_reachWithin
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:12:22.324006+00:00
 -- url     : https://prove2.me/theorems/11073a6d-20c8-4a6e-9c58-ab19bcc6a73a
 -- title:

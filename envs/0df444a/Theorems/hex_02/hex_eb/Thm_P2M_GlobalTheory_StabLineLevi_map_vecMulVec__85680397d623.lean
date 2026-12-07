@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_eb.Thm_P2M_GlobalTheory_StabLineLevi_map_vecMulVec__85680397d623
 -- name    : P2M_GlobalTheory_StabLineLevi_map_vecMulVec__85680397d623
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:45:33.815395+00:00
 -- url     : https://prove2.me/theorems/02eb475e-e943-5951-b241-eb6bbe44a8d3

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0a.hex_17.Def_VDCyclePack_IsMCycle
 -- name    : VDCyclePack_IsMCycle
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T13:06:32.183247+00:00
 -- url     : https://prove2.me/theorems/0a1703d0-58f4-45df-9034-e374aa8fc3f5
 -- title:

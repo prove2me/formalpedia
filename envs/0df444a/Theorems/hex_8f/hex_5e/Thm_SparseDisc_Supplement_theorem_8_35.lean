@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8f.hex_5e.Thm_SparseDisc_Supplement_theorem_8_35
 -- name    : SparseDisc.Supplement.theorem_8_35
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T03:14:55.460647+00:00
 -- url     : https://prove2.me/theorems/8f5e3c9b-58fe-41dc-a750-35b73218e2d2
 -- title:

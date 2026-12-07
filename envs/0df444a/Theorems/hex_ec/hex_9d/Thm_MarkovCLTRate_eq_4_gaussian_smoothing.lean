@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ec.hex_9d.Thm_MarkovCLTRate_eq_4_gaussian_smoothing
 -- name    : MarkovCLTRate.eq_4_gaussian_smoothing
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:26:19.232015+00:00
 -- url     : https://prove2.me/theorems/ec9da0ca-f744-4ee1-ad51-4d499034d7cf
 -- title:

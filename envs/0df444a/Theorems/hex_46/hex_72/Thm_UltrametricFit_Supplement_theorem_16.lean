@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_46.hex_72.Thm_UltrametricFit_Supplement_theorem_16
 -- name    : UltrametricFit.Supplement.theorem_16
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:22:47.522105+00:00
 -- url     : https://prove2.me/theorems/4672270e-9390-433f-b027-b9bc81d62087
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_53.Thm_PositivityTheory_ThKG_Loc_Bump_eiDense_of
 -- name    : PositivityTheory.ThKG.Loc.Bump.eiDense_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T23:12:56.239539+00:00
 -- url     : https://prove2.me/theorems/e3539bb2-a49a-5242-886b-64c4bf5cd46f

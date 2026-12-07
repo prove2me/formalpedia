@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1e.hex_78.Thm_SemiStreamMWM_theorem_1_1
 -- name    : SemiStreamMWM.theorem_1_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:28:58.542227+00:00
 -- url     : https://prove2.me/theorems/1e78038f-b965-445f-a3cc-c215d6a2452e
 -- title:

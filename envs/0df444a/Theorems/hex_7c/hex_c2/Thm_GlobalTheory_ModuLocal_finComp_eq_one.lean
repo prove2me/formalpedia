@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_c2.Thm_GlobalTheory_ModuLocal_finComp_eq_one
 -- name    : GlobalTheory.ModuLocal.finComp_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:53:38.021737+00:00
 -- url     : https://prove2.me/theorems/7cc2c982-3eb5-57f9-aa2b-a642a1605dbb

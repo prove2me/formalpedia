@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_68.hex_f3.Thm_MatroidSensOracle_lemma_3_6
 -- name    : MatroidSensOracle.lemma_3_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:50:49.315822+00:00
 -- url     : https://prove2.me/theorems/68f37713-92a1-4da1-b358-5e86295b5615
 -- title:

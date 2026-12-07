@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_9d.Thm_P2M_GlobalTheory_SquareAgree_HeisCov_hTens_eq_trace__08fdf5a561cb
 -- name    : P2M_GlobalTheory_SquareAgree_HeisCov_hTens_eq_trace__08fdf5a561cb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:30:36.149745+00:00
 -- url     : https://prove2.me/theorems/719d7360-909e-5851-8318-c359674aa956

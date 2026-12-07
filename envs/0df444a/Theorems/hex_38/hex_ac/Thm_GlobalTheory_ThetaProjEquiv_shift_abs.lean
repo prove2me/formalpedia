@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_ac.Thm_GlobalTheory_ThetaProjEquiv_shift_abs
 -- name    : GlobalTheory.ThetaProjEquiv.shift_abs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:40:49.145619+00:00
 -- url     : https://prove2.me/theorems/38ac35d0-01a5-548c-9ff0-7412592723b4

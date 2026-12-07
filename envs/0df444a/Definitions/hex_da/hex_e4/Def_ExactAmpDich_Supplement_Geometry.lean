@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_da.hex_e4.Def_ExactAmpDich_Supplement_Geometry
 -- name    : ExactAmpDich_Supplement_Geometry
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:21:43.713773+00:00
 -- url     : https://prove2.me/theorems/dae4edf9-08d2-4358-945a-5481fac12cce
 -- title:

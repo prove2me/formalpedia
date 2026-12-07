@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7e.hex_5d.Thm_RoundOptVSS_lemma_5_3
 -- name    : RoundOptVSS.lemma_5_3
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T05:05:43.5686+00:00
 -- url     : https://prove2.me/theorems/7e5d13ee-69df-4134-b800-b1d84e90165f
 -- title:

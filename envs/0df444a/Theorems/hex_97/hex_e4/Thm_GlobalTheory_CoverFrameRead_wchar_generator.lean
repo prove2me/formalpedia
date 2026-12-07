@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_e4.Thm_GlobalTheory_CoverFrameRead_wchar_generator
 -- name    : GlobalTheory.CoverFrameRead.wchar_generator
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:32:04.008144+00:00
 -- url     : https://prove2.me/theorems/97e43d2b-1dd2-5a13-bc85-30be4eeff404

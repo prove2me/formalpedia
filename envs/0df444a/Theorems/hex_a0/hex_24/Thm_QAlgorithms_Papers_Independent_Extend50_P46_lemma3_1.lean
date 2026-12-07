@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_24.Thm_QAlgorithms_Papers_Independent_Extend50_P46_lemma3_1
 -- name    : QAlgorithms.Papers.Independent.Extend50.P46.lemma3_1
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-29T21:05:27.488854+00:00
 -- url     : https://prove2.me/theorems/a024b5c6-e8a9-4c76-907b-ce500291aec7

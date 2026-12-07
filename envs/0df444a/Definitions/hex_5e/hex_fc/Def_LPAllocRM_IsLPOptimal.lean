@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5e.hex_fc.Def_LPAllocRM_IsLPOptimal
 -- name    : LPAllocRM_IsLPOptimal
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:05:59.83599+00:00
 -- url     : https://prove2.me/theorems/5efc79da-e9ad-46f0-bfe7-ca7dbac8331b
 -- title:

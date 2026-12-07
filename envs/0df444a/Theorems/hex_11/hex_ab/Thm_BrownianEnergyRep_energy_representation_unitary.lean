@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_11.hex_ab.Thm_BrownianEnergyRep_energy_representation_unitary
 -- name    : BrownianEnergyRep.energy_representation_unitary
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T07:06:15.466763+00:00
 -- url     : https://prove2.me/theorems/11abcd9e-758d-44ca-b0db-cd4befc3345a
 -- title:

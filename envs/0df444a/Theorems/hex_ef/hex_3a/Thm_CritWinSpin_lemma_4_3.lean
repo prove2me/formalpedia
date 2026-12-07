@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ef.hex_3a.Thm_CritWinSpin_lemma_4_3
 -- name    : CritWinSpin.lemma_4_3
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:40:32.481233+00:00
 -- url     : https://prove2.me/theorems/ef3ac46e-fde0-4e86-812e-8825cccb38c9
 -- title:

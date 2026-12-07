@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2f.hex_38.Def_TaylorInv_Quantities
 -- name    : TaylorInv_Quantities
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:30:53.122784+00:00
 -- url     : https://prove2.me/theorems/2f382a46-3821-45b5-a374-db3fb4f43dcb
 -- title:

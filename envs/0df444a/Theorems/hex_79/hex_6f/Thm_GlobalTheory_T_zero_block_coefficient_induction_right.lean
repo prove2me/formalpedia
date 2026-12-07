@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_6f.Thm_GlobalTheory_T_zero_block_coefficient_induction_right
 -- name    : GlobalTheory.T.zero_block_coefficient_induction_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T05:28:36.536575+00:00
 -- url     : https://prove2.me/theorems/796f9920-fbe8-5511-9997-55051bddcbe1

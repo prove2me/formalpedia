@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_99.hex_be.Def_TestScoreSubmod_IsSymmetricValue
 -- name    : TestScoreSubmod_IsSymmetricValue
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:47:01.770064+00:00
 -- url     : https://prove2.me/theorems/99be1974-e4b0-4da9-a252-175ffc85dba9
 -- title:

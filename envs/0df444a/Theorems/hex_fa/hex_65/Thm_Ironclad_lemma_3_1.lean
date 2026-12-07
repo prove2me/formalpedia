@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fa.hex_65.Thm_Ironclad_lemma_3_1
 -- name    : Ironclad.lemma_3_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:26:23.973766+00:00
 -- url     : https://prove2.me/theorems/fa6543b2-a16a-4660-b2a7-54a9e1ce3ea8
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_eb.hex_81.Def_BayesClock_SinglePriceAuction
 -- name    : BayesClock_SinglePriceAuction
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:12:10.958308+00:00
 -- url     : https://prove2.me/theorems/eb81f858-1139-47e9-92a1-9331412a778d
 -- title:

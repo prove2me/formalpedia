@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d3.hex_94.Thm_SingleInteraction_Supplement_theorem_71
 -- name    : SingleInteraction.Supplement.theorem_71
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:12:06.193287+00:00
 -- url     : https://prove2.me/theorems/d394daac-91d4-4dcb-af85-3bb2f1df38b6
 -- title:

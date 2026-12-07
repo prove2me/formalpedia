@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_17.hex_7a.Def_IAFTRL_beta
 -- name    : IAFTRL_beta
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:44:41.44129+00:00
 -- url     : https://prove2.me/theorems/177a85c2-7930-43bc-adb0-cfd97a0edd53
 -- title:

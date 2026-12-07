@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a7.hex_50.Thm_IDEPoA_corollary_2_2
 -- name    : IDEPoA.corollary_2_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T07:51:23.841242+00:00
 -- url     : https://prove2.me/theorems/a750f44b-1690-44f4-ad81-cd6f8593f3df
 -- title:

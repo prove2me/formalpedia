@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_90.hex_94.Def_MantriCVQ_PCVerifier
 -- name    : MantriCVQ_PCVerifier
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:08:21.716607+00:00
 -- url     : https://prove2.me/theorems/909445a2-35f6-4bbf-85ce-5feff9a93a20
 -- title:

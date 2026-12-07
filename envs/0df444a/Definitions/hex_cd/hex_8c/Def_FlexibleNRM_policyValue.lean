@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cd.hex_8c.Def_FlexibleNRM_policyValue
 -- name    : FlexibleNRM_policyValue
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:26:48.455204+00:00
 -- url     : https://prove2.me/theorems/cd8c7c5e-d8ad-467c-9bea-35d14e42b8c1
 -- title:

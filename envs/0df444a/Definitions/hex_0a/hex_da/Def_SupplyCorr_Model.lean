@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0a.hex_da.Def_SupplyCorr_Model
 -- name    : SupplyCorr_Model
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:27:03.176899+00:00
 -- url     : https://prove2.me/theorems/0adad3c2-2cd4-4241-8f70-bce2d058e1c6
 -- title:

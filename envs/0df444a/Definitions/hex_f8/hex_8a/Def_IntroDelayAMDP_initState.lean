@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f8.hex_8a.Def_IntroDelayAMDP_initState
 -- name    : IntroDelayAMDP_initState
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:46:18.584298+00:00
 -- url     : https://prove2.me/theorems/f88ad10f-d9ff-456f-82b5-10e2f94fdd5d
 -- title:

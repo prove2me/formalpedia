@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_86.hex_6b.Def_ConstrSOSP_InGroupXCell
 -- name    : ConstrSOSP_InGroupXCell
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T21:02:37.095828+00:00
 -- url     : https://prove2.me/theorems/866b2975-63c9-4536-a7e0-9dfe92ee3757
 -- title:

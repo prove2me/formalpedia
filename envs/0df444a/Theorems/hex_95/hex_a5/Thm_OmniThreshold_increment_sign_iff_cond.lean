@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_95.hex_a5.Thm_OmniThreshold_increment_sign_iff_cond
 -- name    : OmniThreshold.increment_sign_iff_cond
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:36:46.503896+00:00
 -- url     : https://prove2.me/theorems/95a59b20-eede-4536-9fe4-8b138600c021
 -- title:

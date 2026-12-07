@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c5.hex_ea.Def_RiskDistMDP_DPP_S
 -- name    : RiskDistMDP_DPP_S
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:56:46.757389+00:00
 -- url     : https://prove2.me/theorems/c5ea2828-42e8-4e48-9a0e-74b3bb3837c3
 -- title:

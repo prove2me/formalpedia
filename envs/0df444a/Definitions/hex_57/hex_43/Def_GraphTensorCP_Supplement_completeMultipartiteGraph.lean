@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_57.hex_43.Def_GraphTensorCP_Supplement_completeMultipartiteGraph
 -- name    : GraphTensorCP_Supplement_completeMultipartiteGraph
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T04:22:47.0832+00:00
 -- url     : https://prove2.me/theorems/574308f4-344c-433b-a0a4-f7d5d35dd030
 -- title:

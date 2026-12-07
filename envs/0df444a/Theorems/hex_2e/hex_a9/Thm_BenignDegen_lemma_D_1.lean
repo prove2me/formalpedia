@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2e.hex_a9.Thm_BenignDegen_lemma_D_1
 -- name    : BenignDegen.lemma_D_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:57:08.518311+00:00
 -- url     : https://prove2.me/theorems/2ea9dc0e-4baa-4cb3-a7c0-e45e55a107c7
 -- title:

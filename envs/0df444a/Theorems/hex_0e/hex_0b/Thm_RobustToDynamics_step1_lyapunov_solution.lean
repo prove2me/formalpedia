@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_0e.hex_0b.Thm_RobustToDynamics_step1_lyapunov_solution
 -- name    : RobustToDynamics.step1_lyapunov_solution
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:37:09.755007+00:00
 -- url     : https://prove2.me/theorems/0e0b93ea-8fd9-4d2c-bba0-76ef77e5659f
 -- title:

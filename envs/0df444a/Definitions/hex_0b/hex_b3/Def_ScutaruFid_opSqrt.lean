@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0b.hex_b3.Def_ScutaruFid_opSqrt
 -- name    : ScutaruFid_opSqrt
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:56:07.223117+00:00
 -- url     : https://prove2.me/theorems/0bb361e6-7305-40fc-8707-cf6dd253280b
 -- title:

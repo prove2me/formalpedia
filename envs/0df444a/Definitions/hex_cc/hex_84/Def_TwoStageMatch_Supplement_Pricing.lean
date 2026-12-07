@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cc.hex_84.Def_TwoStageMatch_Supplement_Pricing
 -- name    : TwoStageMatch_Supplement_Pricing
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-26T22:09:45.382833+00:00
 -- url     : https://prove2.me/theorems/cc843450-dc3b-4642-bb0b-9314bb86f124
 -- title:

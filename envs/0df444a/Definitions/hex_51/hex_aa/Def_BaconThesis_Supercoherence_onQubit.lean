@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_51.hex_aa.Def_BaconThesis_Supercoherence_onQubit
 -- name    : BaconThesis_Supercoherence_onQubit
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:16:45.129663+00:00
 -- url     : https://prove2.me/theorems/51aa8550-251e-42a1-9718-0c94c977bc9f
 -- title:

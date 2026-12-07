@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ae.hex_35.Def_LRTempElim_PathEstimator
 -- name    : LRTempElim_PathEstimator
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T03:26:24.010082+00:00
 -- url     : https://prove2.me/theorems/ae35472a-649f-4c38-bdd1-1cb0850fe173
 -- title:

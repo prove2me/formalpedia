@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_d7.Thm_PositivityTheory_Rg_BcB_G3_FactorFieldP_finrank_Kf
 -- name    : PositivityTheory.Rg.BcB.G3.FactorFieldP.finrank_Kf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:31:09.043933+00:00
 -- url     : https://prove2.me/theorems/c7d75b7c-6f6e-58c2-8017-89ce548ea4c4

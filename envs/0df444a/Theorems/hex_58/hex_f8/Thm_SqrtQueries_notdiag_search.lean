@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_58.hex_f8.Thm_SqrtQueries_notdiag_search
 -- name    : SqrtQueries.notdiag_search
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T13:31:41.588208+00:00
 -- url     : https://prove2.me/theorems/58f8b5ae-b8a3-4300-884c-289d221ebcf7
 -- title:

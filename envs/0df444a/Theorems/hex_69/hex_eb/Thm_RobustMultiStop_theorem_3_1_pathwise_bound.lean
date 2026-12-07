@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_69.hex_eb.Thm_RobustMultiStop_theorem_3_1_pathwise_bound
 -- name    : RobustMultiStop.theorem_3_1_pathwise_bound
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:32:16.664998+00:00
 -- url     : https://prove2.me/theorems/69eb94d0-753a-4601-91db-dbda297e9da0
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_bc.hex_0b.Thm_BauerleRiederMDP_LQ_structure_assumption_lq
 -- name    : BauerleRiederMDP.LQ.structure_assumption_lq
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:24:58.351197+00:00
 -- url     : https://prove2.me/theorems/bc0b5976-e537-47fe-b01e-e2f8d3d3050a
 -- title:

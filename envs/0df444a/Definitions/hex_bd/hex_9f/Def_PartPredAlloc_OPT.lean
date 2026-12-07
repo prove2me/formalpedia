@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bd.hex_9f.Def_PartPredAlloc_OPT
 -- name    : PartPredAlloc_OPT
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:16:15.598962+00:00
 -- url     : https://prove2.me/theorems/bd9fbfa5-7ebc-4fe8-8025-9298cfbaf658
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3d.hex_8a.Def_RSCapacity_JetCoefficients
 -- name    : RSCapacity_JetCoefficients
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T11:27:54.521616+00:00
 -- url     : https://prove2.me/theorems/3d8a8c19-3c85-47a6-9c33-679cfd91afd0
 -- title:

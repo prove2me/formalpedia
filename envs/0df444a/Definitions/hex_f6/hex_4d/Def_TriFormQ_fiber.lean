@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f6.hex_4d.Def_TriFormQ_fiber
 -- name    : TriFormQ_fiber
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T21:46:29.410475+00:00
 -- url     : https://prove2.me/theorems/f64ddbc9-dd2e-40d9-8987-851184e167d0
 -- title:

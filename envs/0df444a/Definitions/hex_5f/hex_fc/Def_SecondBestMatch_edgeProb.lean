@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5f.hex_fc.Def_SecondBestMatch_edgeProb
 -- name    : SecondBestMatch_edgeProb
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:16:01.305205+00:00
 -- url     : https://prove2.me/theorems/5ffc5400-c344-4b6c-9bba-292e36f7bd81
 -- title:

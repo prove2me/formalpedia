@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_dc.hex_85.Def_NoPerfectRandComp_Supplement_chi
 -- name    : NoPerfectRandComp_Supplement_chi
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T10:15:20.053261+00:00
 -- url     : https://prove2.me/theorems/dc85b3f1-6818-4faa-bed2-9d4ffda10bee
 -- title:

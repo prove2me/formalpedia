@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_16.hex_93.Def_OnlineCAP_IsTLShape
 -- name    : OnlineCAP_IsTLShape
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:24:44.22522+00:00
 -- url     : https://prove2.me/theorems/1693130b-3e41-49ce-9932-4ea81f9055a9
 -- title:

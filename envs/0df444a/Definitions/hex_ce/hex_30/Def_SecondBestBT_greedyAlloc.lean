@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ce.hex_30.Def_SecondBestBT_greedyAlloc
 -- name    : SecondBestBT_greedyAlloc
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:47:40.119957+00:00
 -- url     : https://prove2.me/theorems/ce30d9ec-a557-4159-ae0b-7f9c4e6532b4
 -- title:

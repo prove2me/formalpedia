@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5f.hex_dc.Def_GeomDRSub_muW
 -- name    : GeomDRSub_muW
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:11:07.654809+00:00
 -- url     : https://prove2.me/theorems/5fdc2983-6491-4302-8d4f-888245422e1f
 -- title:

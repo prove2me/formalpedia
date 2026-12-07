@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c7.hex_8a.Def_OptTwoSrcExt_rank2
 -- name    : OptTwoSrcExt_rank2
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T20:24:29.56395+00:00
 -- url     : https://prove2.me/theorems/c78a203b-140d-4868-bc51-adcb37575f07
 -- title:

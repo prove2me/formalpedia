@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ae.hex_6b.Thm_ErasureQTanner_rates_20_22
 -- name    : ErasureQTanner.rates_20_22
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:09:13.257061+00:00
 -- url     : https://prove2.me/theorems/ae6b627b-cc20-477f-b17a-1d8dd897810b
 -- title:

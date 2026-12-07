@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_49.hex_6a.Thm_BosonicLearn_Supplement_theorem_6
 -- name    : BosonicLearn.Supplement.theorem_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:02:49.356974+00:00
 -- url     : https://prove2.me/theorems/496a7a26-89d3-4ad0-b76a-e1caf204b321
 -- title:

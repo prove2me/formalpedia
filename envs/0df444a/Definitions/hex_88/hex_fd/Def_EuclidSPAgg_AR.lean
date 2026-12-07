@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_88.hex_fd.Def_EuclidSPAgg_AR
 -- name    : EuclidSPAgg_AR
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:42:03.146664+00:00
 -- url     : https://prove2.me/theorems/88fd781b-4903-49ea-bf87-7aaa24fbe93d
 -- title:

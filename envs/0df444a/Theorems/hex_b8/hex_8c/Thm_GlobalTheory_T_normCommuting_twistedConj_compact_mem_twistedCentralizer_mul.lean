@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_8c.Thm_GlobalTheory_T_normCommuting_twistedConj_compact_mem_twistedCentralizer_mul
 -- name    : GlobalTheory.T.normCommuting_twistedConj_compact_mem_twistedCentralizer_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:08:30.55367+00:00
 -- url     : https://prove2.me/theorems/b88cbb7d-7402-5f63-aa59-f37bae435c5a

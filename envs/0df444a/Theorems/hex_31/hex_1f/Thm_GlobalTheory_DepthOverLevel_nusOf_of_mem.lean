@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_1f.Thm_GlobalTheory_DepthOverLevel_nusOf_of_mem
 -- name    : GlobalTheory.DepthOverLevel.nusOf_of_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:35:49.9284+00:00
 -- url     : https://prove2.me/theorems/311fbfb2-a04a-5003-9ce5-25ff47cd20a8

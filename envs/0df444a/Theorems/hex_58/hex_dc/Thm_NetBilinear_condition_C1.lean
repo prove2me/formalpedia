@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_58.hex_dc.Thm_NetBilinear_condition_C1
 -- name    : NetBilinear.condition_C1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:42:57.710046+00:00
 -- url     : https://prove2.me/theorems/58dc1b8f-e269-4222-8476-fe22456b5a88
 -- title:

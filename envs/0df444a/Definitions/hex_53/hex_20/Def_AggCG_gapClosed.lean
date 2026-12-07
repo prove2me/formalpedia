@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_53.hex_20.Def_AggCG_gapClosed
 -- name    : AggCG_gapClosed
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:07:20.605069+00:00
 -- url     : https://prove2.me/theorems/53208343-8f56-4f17-9166-d5119d299cb8
 -- title:

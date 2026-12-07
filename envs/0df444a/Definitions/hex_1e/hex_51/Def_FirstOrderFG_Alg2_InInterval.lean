@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1e.hex_51.Def_FirstOrderFG_Alg2_InInterval
 -- name    : FirstOrderFG_Alg2_InInterval
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:44:23.366565+00:00
 -- url     : https://prove2.me/theorems/1e51f202-853a-42cf-a925-d793c3fa68ed
 -- title:

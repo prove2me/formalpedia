@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4a.hex_9e.Def_BeyondDS_Envelope
 -- name    : BeyondDS_Envelope
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:07:56.990206+00:00
 -- url     : https://prove2.me/theorems/4a9e2121-5f47-4065-8486-c73a4276a9cf
 -- title:

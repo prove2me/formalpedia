@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8a.hex_e3.Thm_MaxEntOCRS_section_6_continuity
 -- name    : MaxEntOCRS.section_6_continuity
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:34:04.391768+00:00
 -- url     : https://prove2.me/theorems/8ae38ef5-5fa2-4d7e-bf34-7293c9be9ed1
 -- title:

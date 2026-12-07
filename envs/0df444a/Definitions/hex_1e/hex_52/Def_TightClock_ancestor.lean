@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1e.hex_52.Def_TightClock_ancestor
 -- name    : TightClock_ancestor
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T05:04:59.477907+00:00
 -- url     : https://prove2.me/theorems/1e526d34-8707-4dc2-a5d1-6b2c5d67cfda
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b3.hex_e5.Thm_TargetedSamplers_Supplement_theorem_8_3
 -- name    : TargetedSamplers.Supplement.theorem_8_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:17:02.407205+00:00
 -- url     : https://prove2.me/theorems/b3e5d43f-500e-48a9-8f55-6309f6d7b57f
 -- title:

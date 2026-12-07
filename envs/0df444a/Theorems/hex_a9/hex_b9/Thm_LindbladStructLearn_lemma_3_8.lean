@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a9.hex_b9.Thm_LindbladStructLearn_lemma_3_8
 -- name    : LindbladStructLearn.lemma_3_8
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T22:00:18.932381+00:00
 -- url     : https://prove2.me/theorems/a9b947f5-ae14-4217-98f2-8289a0260701
 -- title:

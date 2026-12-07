@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_c4.Thm_CompanionTheory_Rg_BcB_G3_ParamLP_param_main
 -- name    : CompanionTheory.Rg.BcB.G3.ParamLP.param_main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T06:13:45.358263+00:00
 -- url     : https://prove2.me/theorems/3ec4912a-5242-57af-b2a6-33af08cd8674

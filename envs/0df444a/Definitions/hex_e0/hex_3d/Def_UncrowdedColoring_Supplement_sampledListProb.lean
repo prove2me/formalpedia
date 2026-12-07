@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e0.hex_3d.Def_UncrowdedColoring_Supplement_sampledListProb
 -- name    : UncrowdedColoring_Supplement_sampledListProb
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:05:06.030206+00:00
 -- url     : https://prove2.me/theorems/e03d0a91-a409-48f9-97f5-6426227da811
 -- title:

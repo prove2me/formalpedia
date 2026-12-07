@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_c0.Thm_GlobalTheory_TwV_Xc_kapG_eq_char_inf
 -- name    : GlobalTheory.TwV.Xc.kapG_eq_char_inf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T19:11:44.672478+00:00
 -- url     : https://prove2.me/theorems/d9c02bbb-ced8-55b9-8bd7-9f8f8a8b4dc1

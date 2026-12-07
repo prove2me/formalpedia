@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_72.hex_f5.Thm_HighConfRobust_fact_4_4
 -- name    : HighConfRobust.fact_4_4
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T23:06:58.359201+00:00
 -- url     : https://prove2.me/theorems/72f57c40-a2c2-43b8-a0a7-5bda4323ad06
 -- title:

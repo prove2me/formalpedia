@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_58.hex_54.Def_CondDRO_mixture
 -- name    : CondDRO_mixture
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:24:17.602583+00:00
 -- url     : https://prove2.me/theorems/58544efb-e6e2-476f-be98-fc4010ee3ae3
 -- title:

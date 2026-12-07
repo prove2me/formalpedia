@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b7.hex_f1.Def_AccelSGDGrowth_totalWeight
 -- name    : AccelSGDGrowth_totalWeight
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:30:48.791864+00:00
 -- url     : https://prove2.me/theorems/b7f19227-7f67-4a06-bf64-60b14bfe35e3
 -- title:

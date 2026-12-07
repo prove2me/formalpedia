@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_b3.Thm_PositivityTheory_Rg_Sw_Glob_GCSchH_quad_pos
 -- name    : PositivityTheory.Rg.Sw.Glob.GCSchH.quad_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:34:09.484431+00:00
 -- url     : https://prove2.me/theorems/74b305a4-1e26-5d5d-a529-b56beb0b1bd3

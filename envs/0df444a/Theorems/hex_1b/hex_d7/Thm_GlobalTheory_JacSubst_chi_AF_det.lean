@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_d7.Thm_GlobalTheory_JacSubst_chi_AF_det
 -- name    : GlobalTheory.JacSubst.chi_AF_det
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:09:53.524278+00:00
 -- url     : https://prove2.me/theorems/1bd7dba7-5077-53fe-92a0-936575f21126

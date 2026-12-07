@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8b.hex_1c.Thm_OverbookBL_claim_1
 -- name    : OverbookBL.claim_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:51:29.066952+00:00
 -- url     : https://prove2.me/theorems/8b1c3f7e-b3be-447c-b705-ca45dd84ba94
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_aa.Thm_PositivityTheory_Rg_Sw_Glob_GCSchH_coercive_of_pos
 -- name    : PositivityTheory.Rg.Sw.Glob.GCSchH.coercive_of_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:33:36.026768+00:00
 -- url     : https://prove2.me/theorems/30aab983-9352-5eb1-bb67-ef12551d1a12

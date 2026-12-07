@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_ae.Thm_GlobalTheory_Mem_R3_EigEx_exists_hasEig
 -- name    : GlobalTheory.Mem.R3.EigEx.exists_hasEig
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:26:46.617734+00:00
 -- url     : https://prove2.me/theorems/63ae0d41-6440-525b-8a29-87a7f1e9d68a

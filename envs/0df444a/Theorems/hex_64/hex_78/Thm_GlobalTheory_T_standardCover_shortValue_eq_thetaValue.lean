@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_78.Thm_GlobalTheory_T_standardCover_shortValue_eq_thetaValue
 -- name    : GlobalTheory.T.standardCover_shortValue_eq_thetaValue
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:36:13.753282+00:00
 -- url     : https://prove2.me/theorems/6478f8d2-df52-596a-b115-e87b7539406b

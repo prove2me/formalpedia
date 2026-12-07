@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_29.hex_30.Def_RobersonCx_IsTopMinor
 -- name    : RobersonCx_IsTopMinor
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:12:33.892835+00:00
 -- url     : https://prove2.me/theorems/293052da-ad9a-4c13-8245-9344832c9d3a
 -- title:

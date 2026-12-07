@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8b.hex_32.Def_ReserveLB_LawOK
 -- name    : ReserveLB_LawOK
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:28:51.0639+00:00
 -- url     : https://prove2.me/theorems/8b321ea4-87ca-43ca-bfc8-faa0b9832926
 -- title:

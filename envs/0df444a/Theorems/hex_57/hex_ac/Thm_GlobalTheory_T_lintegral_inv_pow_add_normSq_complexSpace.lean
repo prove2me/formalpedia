@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_ac.Thm_GlobalTheory_T_lintegral_inv_pow_add_normSq_complexSpace
 -- name    : GlobalTheory.T.lintegral_inv_pow_add_normSq_complexSpace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:06:27.785107+00:00
 -- url     : https://prove2.me/theorems/57ac6404-8905-5eb8-b31a-beefd261debc

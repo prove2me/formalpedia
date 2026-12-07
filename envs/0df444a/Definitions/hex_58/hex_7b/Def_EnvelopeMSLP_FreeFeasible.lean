@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_58.hex_7b.Def_EnvelopeMSLP_FreeFeasible
 -- name    : EnvelopeMSLP_FreeFeasible
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:24:47.8454+00:00
 -- url     : https://prove2.me/theorems/587b96ee-5330-45c3-a170-406a5ff2666c
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_88.Thm_GlobalTheory_T_exists_good_rational_eigenform_hitting_carried_part
 -- name    : GlobalTheory.T.exists_good_rational_eigenform_hitting_carried_part
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T06:24:45.659485+00:00
 -- url     : https://prove2.me/theorems/3c88d475-7b99-51a8-9d29-d4d6e564bc40

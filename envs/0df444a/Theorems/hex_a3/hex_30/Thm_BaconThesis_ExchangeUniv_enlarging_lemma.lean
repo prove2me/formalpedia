@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a3.hex_30.Thm_BaconThesis_ExchangeUniv_enlarging_lemma
 -- name    : BaconThesis.ExchangeUniv.enlarging_lemma
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:51:08.02858+00:00
 -- url     : https://prove2.me/theorems/a3303ba8-ae02-4284-a416-ef3f4a95a1d4
 -- title:

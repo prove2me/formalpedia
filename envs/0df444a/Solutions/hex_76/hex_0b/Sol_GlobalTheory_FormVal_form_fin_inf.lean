@@ -1,0 +1,39 @@
+-- Prove2me | solution 1 for GlobalTheory.FormVal.form_fin_inf
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-2
+-- created : 2026-12-06T16:26:57.983349+00:00
+-- url     : https://prove2.me/submissions/49282293-0e62-4bcd-9f16-0bcc89719440
+
+import Mathlib
+import Definitions.hex_07.hex_2d.Def_Development_AbelianVarietyTheory_Statements_PlaceShiftStatements_InfClassAt
+import Definitions.hex_f1.hex_51.Def_Development_AbelianVarietyTheory_Statements_PlaceShiftStatements_DictAt
+import Definitions.hex_cf.hex_00.Def_Development_AbelianVarietyTheory_Definitions_Divisors_DiscreteSeriesHermitianUnique
+import Definitions.hex_bc.hex_e7.Def_Development_AbelianVarietyTheory_Definitions_Foundations_NormSumPairRankZeroOfCurveCoordNorm
+import Definitions.hex_b1.hex_29.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_IntegralGoodFormValuesMemScaledDualWeylLattice
+import Definitions.hex_61.hex_c3.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_BaseTupleGoodFormValuesBoundedByClassSum
+import Definitions.hex_1a.hex_9a.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_CardLevelQuotientGroupLeProdAbsNormPowSq
+import Definitions.hex_7a.hex_70.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_BigCAnd
+import Definitions.hex_88.hex_f5.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_FiniteInfiniteFormBounds
+import Theorems.hex_7b.hex_51.Thm_GlobalTheory_FormVal_form_fin_inf_of
+import Theorems.hex_49.hex_3c.Thm_GlobalTheory_T_baseTupleGoodForm_values_bounded_by_classSum
+import Theorems.hex_7a.hex_25.Thm_GlobalTheory_T_integralGoodForm_values_mem_scaledDualWeylLattice
+import Theorems.hex_c2.hex_b1.Thm_GlobalTheory_T_kernelLossBound_nonneg_and_level_card_le_exp
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open Formalism.BasicNotions Formalism.BasicNotions.TH Formalism.MainNotions Formalism.MainNotions.GlobalTheoryTheory.GenusMassVolumes Formalism.MainNotions.StandardLattice Formalism.L2.Theta Formalism.IndefR Formalism.IndefR.Datum Formalism.IndefR.Links Formalism.L2.DIV
+open IsDedekindDomain NumberField Matrix GlobalTheory.ChiGrid GlobalTheory.FunObj GlobalTheory.RowTest GlobalTheory.RowClaim GlobalTheory.TestLat GlobalTheory.SumSize
+attribute [local instance] Formalism.BasicNotions.Host.cmStar
+open GlobalTheory GlobalTheory.FormVal
+namespace GlobalTheory.FormVal
+theorem _root_.solution : GlobalTheory.FunPr.Hypotheses₂ → FinFormK ∧ InfFormK := fun _ =>
+  form_fin_inf_of GlobalTheory.T.integralGoodForm_values_mem_scaledDualWeylLattice GlobalTheory.T.baseTupleGoodForm_values_bounded_by_classSum GlobalTheory.T.kernelLossBound_nonneg_and_level_card_le_exp
+end GlobalTheory.FormVal

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2d.hex_be.Def_UnitaryQIPPSPACE_Supplement_PolyTimeRat
 -- name    : UnitaryQIPPSPACE_Supplement_PolyTimeRat
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:45:24.429033+00:00
 -- url     : https://prove2.me/theorems/2dbebbb8-9ea1-4439-977e-b8ff6308f2a6
 -- title:

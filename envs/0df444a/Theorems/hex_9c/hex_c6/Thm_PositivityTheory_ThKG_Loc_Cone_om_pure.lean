@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_c6.Thm_PositivityTheory_ThKG_Loc_Cone_om_pure
 -- name    : PositivityTheory.ThKG.Loc.Cone.om_pure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:41:44.53848+00:00
 -- url     : https://prove2.me/theorems/9cc67360-c995-59fa-97c5-25fca83dd23d

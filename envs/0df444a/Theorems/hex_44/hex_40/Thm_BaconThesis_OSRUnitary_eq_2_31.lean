@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_44.hex_40.Thm_BaconThesis_OSRUnitary_eq_2_31
 -- name    : BaconThesis.OSRUnitary.eq_2_31
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:58:43.373177+00:00
 -- url     : https://prove2.me/theorems/4440bec5-da13-4c83-bdea-478cc3d96e3f
 -- title:

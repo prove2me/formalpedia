@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e7.hex_0f.Thm_SupplyCorr_theorem_1_weak_axiom
 -- name    : SupplyCorr.theorem_1_weak_axiom
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:27:43.847732+00:00
 -- url     : https://prove2.me/theorems/e70f40a2-3e04-437c-a516-19773c73e433
 -- title:

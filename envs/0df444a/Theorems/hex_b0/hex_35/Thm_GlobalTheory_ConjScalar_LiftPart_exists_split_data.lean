@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_35.Thm_GlobalTheory_ConjScalar_LiftPart_exists_split_data
 -- name    : GlobalTheory.ConjScalar.LiftPart.exists_split_data
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:27:57.316485+00:00
 -- url     : https://prove2.me/theorems/b0353cf7-15a1-54ac-a65e-a82381ac49fc

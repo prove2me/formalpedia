@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2e.hex_90.Def_IAFTRL_GA
 -- name    : IAFTRL_GA
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:45:38.644442+00:00
 -- url     : https://prove2.me/theorems/2e908ab4-63d9-4ae5-9874-8aae9f8b8f06
 -- title:

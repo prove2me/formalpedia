@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0d.hex_3e.Def_SubspaceConv_ExtRing
 -- name    : SubspaceConv_ExtRing
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:15:16.810383+00:00
 -- url     : https://prove2.me/theorems/0d3e44c1-2393-45c8-a01e-ecf04fed45ce
 -- title:

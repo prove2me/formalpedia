@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_6e.Thm_PositivityTheory_Rg_Sw_Glob_RhoH_iota_mem_K
 -- name    : PositivityTheory.Rg.Sw.Glob.RhoH.iota_mem_K
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T21:14:39.392655+00:00
 -- url     : https://prove2.me/theorems/906e0a6b-33d6-5b86-ad3a-b540ecf65a6e

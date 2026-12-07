@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_a7.Thm_GlobalTheory_AdelicPlaneLevi_exists_levi
 -- name    : GlobalTheory.AdelicPlaneLevi.exists_levi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:39:03.107481+00:00
 -- url     : https://prove2.me/theorems/6ba73ba2-3338-51c9-bf27-cc82ab1881a1

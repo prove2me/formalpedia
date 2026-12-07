@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_90.Thm_PositivityTheory_ThKG_Loc_Side_linF
 -- name    : PositivityTheory.ThKG.Loc.Side.linF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:28:08.154749+00:00
 -- url     : https://prove2.me/theorems/2c90099c-e798-5abd-8eb7-3a98de97ce8a

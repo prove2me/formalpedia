@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_97.hex_f3.Def_EffHorizonProphet_fS
 -- name    : EffHorizonProphet_fS
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:42:30.924048+00:00
 -- url     : https://prove2.me/theorems/97f36273-9196-49a5-893b-284077ad6e63
 -- title:

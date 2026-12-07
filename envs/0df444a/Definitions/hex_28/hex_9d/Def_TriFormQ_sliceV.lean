@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_28.hex_9d.Def_TriFormQ_sliceV
 -- name    : TriFormQ_sliceV
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T21:45:39.200183+00:00
 -- url     : https://prove2.me/theorems/289d7f47-a02c-4a1e-8e06-8572b3b20f04
 -- title:

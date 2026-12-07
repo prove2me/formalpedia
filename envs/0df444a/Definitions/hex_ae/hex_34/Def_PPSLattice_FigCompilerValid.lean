@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ae.hex_34.Def_PPSLattice_FigCompilerValid
 -- name    : PPSLattice_FigCompilerValid
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T22:37:20.978923+00:00
 -- url     : https://prove2.me/theorems/ae342f6f-5926-4046-b90c-81f7b81c86bd
 -- title:

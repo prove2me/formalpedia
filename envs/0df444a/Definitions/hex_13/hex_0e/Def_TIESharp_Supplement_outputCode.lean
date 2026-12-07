@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_13.hex_0e.Def_TIESharp_Supplement_outputCode
 -- name    : TIESharp_Supplement_outputCode
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:55:06.877973+00:00
 -- url     : https://prove2.me/theorems/130e1959-8a14-4044-b941-a3ec18af489c
 -- title:

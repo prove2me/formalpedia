@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_f6.Thm_GlobalTheory_Core_Rk_IP_hgtL_props
 -- name    : GlobalTheory.Core.Rk.IP.hgtL_props
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:46:40.818758+00:00
 -- url     : https://prove2.me/theorems/66f6b55a-2e24-5282-844e-c437d99778ee

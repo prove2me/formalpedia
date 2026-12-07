@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_76.hex_a5.Def_NondualOpt_vrandStage
 -- name    : NondualOpt_vrandStage
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T23:59:51.673303+00:00
 -- url     : https://prove2.me/theorems/76a5e435-ebf9-4a26-a2f4-ab368c5015a3
 -- title:

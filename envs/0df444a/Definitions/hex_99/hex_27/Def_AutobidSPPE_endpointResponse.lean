@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_99.hex_27.Def_AutobidSPPE_endpointResponse
 -- name    : AutobidSPPE_endpointResponse
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T18:01:33.255818+00:00
 -- url     : https://prove2.me/theorems/99273e28-eef3-4f97-b76c-f43fbc45ce97
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_cb.hex_23.Thm_ImpuritySim_lemma_4_2
 -- name    : ImpuritySim.lemma_4_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T08:34:08.586133+00:00
 -- url     : https://prove2.me/theorems/cb23b5c7-e373-4a97-b8c5-5f6930f75851
 -- title:

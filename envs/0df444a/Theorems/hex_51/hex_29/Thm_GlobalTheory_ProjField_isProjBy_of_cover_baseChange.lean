@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_29.Thm_GlobalTheory_ProjField_isProjBy_of_cover_baseChange
 -- name    : GlobalTheory.ProjField.isProjBy_of_cover_baseChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:51:47.173484+00:00
 -- url     : https://prove2.me/theorems/5129ae99-ed25-5682-893d-282a0db47aa6

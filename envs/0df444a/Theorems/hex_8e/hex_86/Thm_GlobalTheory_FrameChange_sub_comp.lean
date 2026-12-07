@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_86.Thm_GlobalTheory_FrameChange_sub_comp
 -- name    : GlobalTheory.FrameChange.sub_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:38:26.463878+00:00
 -- url     : https://prove2.me/theorems/8e8615c9-1216-5721-95bf-d85527f91122

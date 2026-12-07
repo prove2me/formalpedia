@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ed.hex_e1.Def_CombOpt_TJoin_Graph_cut
 -- name    : CombOpt_TJoin_Graph_cut
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:04:26.680834+00:00
 -- url     : https://prove2.me/theorems/ede14a48-8b8c-4631-bb06-130ba452951c
 -- title:

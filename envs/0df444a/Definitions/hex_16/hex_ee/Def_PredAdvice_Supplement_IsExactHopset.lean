@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_16.hex_ee.Def_PredAdvice_Supplement_IsExactHopset
 -- name    : PredAdvice_Supplement_IsExactHopset
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:29:22.363469+00:00
 -- url     : https://prove2.me/theorems/16eeb7b5-8a8f-4960-9696-0a8b262766e2
 -- title:

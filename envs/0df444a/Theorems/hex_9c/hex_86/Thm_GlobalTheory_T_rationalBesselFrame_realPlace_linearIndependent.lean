@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_86.Thm_GlobalTheory_T_rationalBesselFrame_realPlace_linearIndependent
 -- name    : GlobalTheory.T.rationalBesselFrame_realPlace_linearIndependent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:09:26.517974+00:00
 -- url     : https://prove2.me/theorems/9c868039-6ccf-5a97-afd1-ba182bc8c6a8

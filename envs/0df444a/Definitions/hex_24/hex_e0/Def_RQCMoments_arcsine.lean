@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_24.hex_e0.Def_RQCMoments_arcsine
 -- name    : RQCMoments_arcsine
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T04:08:21.862566+00:00
 -- url     : https://prove2.me/theorems/24e0b897-9420-4950-bae8-ecbbca2489f6
 -- title:

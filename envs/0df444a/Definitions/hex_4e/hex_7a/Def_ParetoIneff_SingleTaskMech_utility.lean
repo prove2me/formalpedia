@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4e.hex_7a.Def_ParetoIneff_SingleTaskMech_utility
 -- name    : ParetoIneff_SingleTaskMech_utility
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:24:33.673082+00:00
 -- url     : https://prove2.me/theorems/4e7a1cc8-1942-4934-89e6-ff121dbe0601
 -- title:

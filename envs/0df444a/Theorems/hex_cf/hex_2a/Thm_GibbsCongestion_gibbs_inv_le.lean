@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_cf.hex_2a.Thm_GibbsCongestion_gibbs_inv_le
 -- name    : GibbsCongestion.gibbs_inv_le
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T12:03:15.66098+00:00
 -- url     : https://prove2.me/theorems/cf2aca23-b842-4a09-b30c-cb7be237eff9
 -- title:

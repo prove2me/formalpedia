@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_32.hex_07.Def_SelectiveDPT_Supplement_parityFn
 -- name    : SelectiveDPT_Supplement_parityFn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:25:47.906472+00:00
 -- url     : https://prove2.me/theorems/32075927-48ce-488d-8fb4-ab9582e51ab9
 -- title:

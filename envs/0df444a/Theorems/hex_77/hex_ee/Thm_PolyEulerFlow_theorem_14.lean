@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_77.hex_ee.Thm_PolyEulerFlow_theorem_14
 -- name    : PolyEulerFlow.theorem_14
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:22:29.387191+00:00
 -- url     : https://prove2.me/theorems/77eea17f-1fbd-49e3-b3d5-0b01f2ae9e8c
 -- title:

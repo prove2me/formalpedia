@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f9.hex_7f.Thm_GeoSemialgCSP_corollary_9_2
 -- name    : GeoSemialgCSP.corollary_9_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:53:37.067446+00:00
 -- url     : https://prove2.me/theorems/f97fc4bb-9d73-432d-8cda-abba78a958eb
 -- title:

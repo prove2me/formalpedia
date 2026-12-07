@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_45.hex_c3.Thm_WildeQIT_Wiretap_channelMutualInfo_additive
 -- name    : WildeQIT.Wiretap.channelMutualInfo_additive
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T04:28:04.394969+00:00
 -- url     : https://prove2.me/theorems/45c3085e-04af-4300-b20a-a97d4636fe75
 -- title:

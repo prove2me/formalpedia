@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c4.hex_a2.Def_HeilmanMax3Cut_hLower
 -- name    : HeilmanMax3Cut_hLower
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:36:36.167307+00:00
 -- url     : https://prove2.me/theorems/c4a2d0f3-3496-4ed3-b315-2db3674a9d42
 -- title:

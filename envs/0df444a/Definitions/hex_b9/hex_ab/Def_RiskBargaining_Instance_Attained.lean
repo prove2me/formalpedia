@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b9.hex_ab.Def_RiskBargaining_Instance_Attained
 -- name    : RiskBargaining_Instance_Attained
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T20:27:58.584534+00:00
 -- url     : https://prove2.me/theorems/b9ab1ead-0655-484b-90d4-4fd48822c9ae
 -- title:

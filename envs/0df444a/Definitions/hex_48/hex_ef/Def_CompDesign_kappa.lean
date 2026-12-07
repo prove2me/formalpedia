@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_48.hex_ef.Def_CompDesign_kappa
 -- name    : CompDesign_kappa
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T05:52:23.459817+00:00
 -- url     : https://prove2.me/theorems/48ef5129-587f-4153-8fed-6205d1095021
 -- title:

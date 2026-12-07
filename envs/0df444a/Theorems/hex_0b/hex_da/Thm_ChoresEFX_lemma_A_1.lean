@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_0b.hex_da.Thm_ChoresEFX_lemma_A_1
 -- name    : ChoresEFX.lemma_A_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:10:22.032209+00:00
 -- url     : https://prove2.me/theorems/0bda3371-a430-4a35-9f76-4a39261b8ee3
 -- title:

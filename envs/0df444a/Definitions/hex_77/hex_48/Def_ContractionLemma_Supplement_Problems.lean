@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_77.hex_48.Def_ContractionLemma_Supplement_Problems
 -- name    : ContractionLemma_Supplement_Problems
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:20:24.200714+00:00
 -- url     : https://prove2.me/theorems/7748805f-32ff-4162-9a57-326151f23c17
 -- title:

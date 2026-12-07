@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_96.Thm_GlobalTheory_gUnit_of_models
 -- name    : GlobalTheory.gUnit_of_models
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T23:12:17.196294+00:00
 -- url     : https://prove2.me/theorems/bb96d38b-8744-5f9e-9737-8f38d4be5614

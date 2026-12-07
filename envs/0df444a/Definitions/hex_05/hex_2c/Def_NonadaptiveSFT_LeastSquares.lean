@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_05.hex_2c.Def_NonadaptiveSFT_LeastSquares
 -- name    : NonadaptiveSFT_LeastSquares
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:22:52.465488+00:00
 -- url     : https://prove2.me/theorems/052c2f88-3c7c-4063-bf6b-c6783eb05dfc
 -- title:

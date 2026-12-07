@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_3b.Thm_CrystallineSemistableComparison_Pb_k_fin_pf
 -- name    : CrystallineSemistableComparison.Pb.k_fin_pf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T06:26:27.094453+00:00
 -- url     : https://prove2.me/theorems/8c3bc0b3-5f06-59e7-9809-0986e6019f94

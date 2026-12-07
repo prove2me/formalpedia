@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_25.Thm_P2M_GlobalTheory_MtInHecke_line__e5328dad038e
 -- name    : P2M_GlobalTheory_MtInHecke_line__e5328dad038e
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:40:14.549094+00:00
 -- url     : https://prove2.me/theorems/cd25f4e6-f130-52e9-920b-7b4d280931c8

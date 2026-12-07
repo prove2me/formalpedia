@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_8d.Thm_GlobalTheory_OffVTrig_finiteAdeleIndicatorAtPlace_mul_self
 -- name    : GlobalTheory.OffVTrig.finiteAdeleIndicatorAtPlace_mul_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:53:06.979499+00:00
 -- url     : https://prove2.me/theorems/908d0268-d041-5dc8-afc1-ff818ae3a2a4

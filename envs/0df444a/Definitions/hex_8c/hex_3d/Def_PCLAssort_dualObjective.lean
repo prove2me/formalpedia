@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8c.hex_3d.Def_PCLAssort_dualObjective
 -- name    : PCLAssort_dualObjective
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:18:31.639279+00:00
 -- url     : https://prove2.me/theorems/8c3d0bfa-eec2-4e35-b00f-00b0be0a2633
 -- title:

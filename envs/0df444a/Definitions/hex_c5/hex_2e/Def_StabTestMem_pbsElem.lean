@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c5.hex_2e.Def_StabTestMem_pbsElem
 -- name    : StabTestMem_pbsElem
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:09:24.273512+00:00
 -- url     : https://prove2.me/theorems/c52ef1b3-5ef9-48f2-9aba-b48c78374ff0
 -- title:

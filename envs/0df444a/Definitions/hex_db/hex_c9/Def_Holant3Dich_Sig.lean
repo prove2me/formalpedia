@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_db.hex_c9.Def_Holant3Dich_Sig
 -- name    : Holant3Dich_Sig
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T04:38:43.131298+00:00
 -- url     : https://prove2.me/theorems/dbc931d1-a9c0-40eb-ba06-90770bc5bb36
 -- title:

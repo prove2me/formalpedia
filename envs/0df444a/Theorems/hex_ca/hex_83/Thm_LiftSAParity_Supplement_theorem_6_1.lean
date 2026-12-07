@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ca.hex_83.Thm_LiftSAParity_Supplement_theorem_6_1
 -- name    : LiftSAParity.Supplement.theorem_6_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T14:17:45.126148+00:00
 -- url     : https://prove2.me/theorems/ca838945-57b2-489e-881a-392086a21cf0
 -- title:

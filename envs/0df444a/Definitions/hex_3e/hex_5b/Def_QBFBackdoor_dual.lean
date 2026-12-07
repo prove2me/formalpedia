@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3e.hex_5b.Def_QBFBackdoor_dual
 -- name    : QBFBackdoor_dual
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:33:09.18448+00:00
 -- url     : https://prove2.me/theorems/3e5bf2ff-6b79-4b72-8f85-8972853ed406
 -- title:

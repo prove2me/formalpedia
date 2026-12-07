@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_29.Thm_GlobalTheory_TwoPlaces_exists_deep_one_sub
 -- name    : GlobalTheory.TwoPlaces.exists_deep_one_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:21:06.376467+00:00
 -- url     : https://prove2.me/theorems/8529d179-09fb-5207-89be-7859ad68cefe

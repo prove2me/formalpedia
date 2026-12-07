@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ab.hex_be.Thm_StochCoordProx_lemma_6_aligned_count
 -- name    : StochCoordProx.lemma_6_aligned_count
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:33:25.42752+00:00
 -- url     : https://prove2.me/theorems/abbe5fcb-fa13-45cb-a911-3e9f02e74272
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_04.hex_95.Thm_UCalibDirichlet_lemma_D_3
 -- name    : UCalibDirichlet.lemma_D_3
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:24:11.560131+00:00
 -- url     : https://prove2.me/theorems/04951174-41b6-4597-84e9-d92d93e8fb0c
 -- title:

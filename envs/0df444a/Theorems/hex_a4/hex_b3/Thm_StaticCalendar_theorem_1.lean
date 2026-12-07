@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a4.hex_b3.Thm_StaticCalendar_theorem_1
 -- name    : StaticCalendar.theorem_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T04:28:04.281432+00:00
 -- url     : https://prove2.me/theorems/a4b32d10-0f8a-4888-b51e-2e25eb9bda77
 -- title:

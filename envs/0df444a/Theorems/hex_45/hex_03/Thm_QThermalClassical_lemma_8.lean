@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_45.hex_03.Thm_QThermalClassical_lemma_8
 -- name    : QThermalClassical.lemma_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:12:52.354119+00:00
 -- url     : https://prove2.me/theorems/45036592-0b05-4c5e-9a0e-a7db3f79a321
 -- title:

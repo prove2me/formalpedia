@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7d.hex_a3.Thm_SPFacilityGraph_theorem_4_5
 -- name    : SPFacilityGraph.theorem_4_5
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T22:02:09.855209+00:00
 -- url     : https://prove2.me/theorems/7da35031-5de6-43ae-941d-2fb381d15d9a
 -- title:

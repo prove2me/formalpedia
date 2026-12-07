@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a4.hex_35.Thm_QuantumPRC_lemma_3_15
 -- name    : QuantumPRC.lemma_3_15
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:35:07.434678+00:00
 -- url     : https://prove2.me/theorems/a435059d-e944-4f5e-88e4-d5a3ca5e5a26
 -- title:

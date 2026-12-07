@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ae.hex_aa.Thm_KMeansTaper_lemma_6_5
 -- name    : KMeansTaper.lemma_6_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T17:07:01.60421+00:00
 -- url     : https://prove2.me/theorems/aeaa3c9d-4583-48e9-9bf4-3b89123e1e0c
 -- title:

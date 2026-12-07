@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bf.hex_4f.Def_ReusableMatching_G__bf4f7e
 -- name    : ReusableMatching_G
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:30:36.316191+00:00
 -- url     : https://prove2.me/theorems/bf4f7e94-8f98-430b-9dff-eef381ae6ba9
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_73.Thm_P2M_PositivityTheory_RL_lieSecond__c9b4ed636469
 -- name    : P2M_PositivityTheory_RL_lieSecond__c9b4ed636469
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:19:40.016744+00:00
 -- url     : https://prove2.me/theorems/8673be37-0642-5a86-b07d-2dd790ff21e9

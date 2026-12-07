@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4c.hex_7e.Def_PrivLittlestone_rankOf
 -- name    : PrivLittlestone_rankOf
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:33:44.35905+00:00
 -- url     : https://prove2.me/theorems/4c7ea62f-5b0d-4802-a2d8-7fa3f7fb81c0
 -- title:

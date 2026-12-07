@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ce.hex_ab.Thm_ICSCompute_lemma_4_1
 -- name    : ICSCompute.lemma_4_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:50:36.738664+00:00
 -- url     : https://prove2.me/theorems/ceab20b3-542c-4ad5-8d5b-fd4debeb9a70
 -- title:

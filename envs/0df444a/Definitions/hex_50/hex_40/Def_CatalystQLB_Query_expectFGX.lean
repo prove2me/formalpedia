@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_50.hex_40.Def_CatalystQLB_Query_expectFGX
 -- name    : CatalystQLB_Query_expectFGX
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T20:20:36.081796+00:00
 -- url     : https://prove2.me/theorems/5040e0bf-1796-4805-b73f-eee9bcc80312
 -- title:

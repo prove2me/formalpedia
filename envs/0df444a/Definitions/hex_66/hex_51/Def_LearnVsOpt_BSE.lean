@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_66.hex_51.Def_LearnVsOpt_BSE
 -- name    : LearnVsOpt_BSE
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:02:47.753198+00:00
 -- url     : https://prove2.me/theorems/66512f09-449e-4a45-8bab-8045f76b859e
 -- title:

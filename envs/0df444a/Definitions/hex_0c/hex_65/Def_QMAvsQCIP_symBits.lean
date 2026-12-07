@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0c.hex_65.Def_QMAvsQCIP_symBits
 -- name    : QMAvsQCIP_symBits
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T02:44:30.054553+00:00
 -- url     : https://prove2.me/theorems/0c65194d-f3e8-4a0c-bb0f-d387444aecda
 -- title:

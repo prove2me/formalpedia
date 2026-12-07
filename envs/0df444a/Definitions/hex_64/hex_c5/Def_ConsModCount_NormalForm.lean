@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_64.hex_c5.Def_ConsModCount_NormalForm
 -- name    : ConsModCount_NormalForm
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:27:57.372262+00:00
 -- url     : https://prove2.me/theorems/64c56fa6-a544-4110-b7ac-e228fb808a23
 -- title:

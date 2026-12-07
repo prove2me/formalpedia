@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_32.hex_62.Def_ShrinkingUCB_IsOptimalSet
 -- name    : ShrinkingUCB_IsOptimalSet
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:17:29.35759+00:00
 -- url     : https://prove2.me/theorems/3262202c-7964-4bb3-8038-e05fb683ecfc
 -- title:

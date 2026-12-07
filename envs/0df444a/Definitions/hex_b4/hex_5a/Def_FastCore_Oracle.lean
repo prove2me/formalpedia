@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b4.hex_5a.Def_FastCore_Oracle
 -- name    : FastCore_Oracle
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:28:45.144986+00:00
 -- url     : https://prove2.me/theorems/b45ad691-8224-41cf-9aef-1e99c4552f5a
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_20.hex_bd.Def_SumReLU_Stensor
 -- name    : SumReLU_Stensor
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T08:27:40.573315+00:00
 -- url     : https://prove2.me/theorems/20bded5d-7195-4ee3-9572-a29cafc1e1cc
 -- title:

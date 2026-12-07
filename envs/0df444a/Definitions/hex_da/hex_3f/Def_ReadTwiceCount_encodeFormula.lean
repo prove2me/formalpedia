@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_da.hex_3f.Def_ReadTwiceCount_encodeFormula
 -- name    : ReadTwiceCount_encodeFormula
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:39:29.57719+00:00
 -- url     : https://prove2.me/theorems/da3f9892-fe6c-41db-a0c8-c5d970d3fc5a
 -- title:

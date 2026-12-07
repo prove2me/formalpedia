@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_cb.Thm_GlobalTheory_T_exists_archOperator_compact_unitaryW
 -- name    : GlobalTheory.T.exists_archOperator_compact_unitaryW
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:57:24.711298+00:00
 -- url     : https://prove2.me/theorems/00cbb039-ec8c-5550-9777-57733a7ca560

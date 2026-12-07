@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_b8.Thm_GlobalTheory_T_mem_rationalUnipotent_of_local_extension
 -- name    : GlobalTheory.T.mem_rationalUnipotent_of_local_extension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:08:51.587753+00:00
 -- url     : https://prove2.me/theorems/52b8cf7f-f2af-5bd9-8239-421335228f94

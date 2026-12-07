@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2e.hex_7d.Def_AltRegret_potential
 -- name    : AltRegret_potential
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:08:36.486215+00:00
 -- url     : https://prove2.me/theorems/2e7d69d5-6ea7-443e-8d75-6785912d9421
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_95.hex_31.Thm_AdvanceSellDistress_step1_low_spot_price
 -- name    : AdvanceSellDistress.step1_low_spot_price
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:25:23.172025+00:00
 -- url     : https://prove2.me/theorems/9531c5c9-7d65-4f65-a062-cc072b278ebf
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_5f.Thm_GlobalTheory_ThKLineCusp_mem_planeSpan
 -- name    : GlobalTheory.ThKLineCusp.mem_planeSpan
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:16:30.850963+00:00
 -- url     : https://prove2.me/theorems/995f7971-3659-5514-b209-a5276a55b3d8

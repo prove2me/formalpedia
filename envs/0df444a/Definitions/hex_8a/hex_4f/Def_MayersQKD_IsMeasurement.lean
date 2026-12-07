@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8a.hex_4f.Def_MayersQKD_IsMeasurement
 -- name    : MayersQKD_IsMeasurement
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:41:27.810173+00:00
 -- url     : https://prove2.me/theorems/8a4f146b-5092-4621-8e32-588ed127b027
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_65.hex_e3.Thm_SpinGirth5_theorem_5_contraction_gap
 -- name    : SpinGirth5.theorem_5_contraction_gap
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:13:40.149137+00:00
 -- url     : https://prove2.me/theorems/65e3127c-c2b5-4bf3-b13b-4755457a244a
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ec.hex_8f.Def_PCLAssort_PipageRun
 -- name    : PCLAssort_PipageRun
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:19:20.098993+00:00
 -- url     : https://prove2.me/theorems/ec8f5c25-86ac-457a-be88-2b6f71441776
 -- title:

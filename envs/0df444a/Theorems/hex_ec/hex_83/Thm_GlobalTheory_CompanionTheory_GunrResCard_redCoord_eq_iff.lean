@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_83.Thm_GlobalTheory_CompanionTheory_GunrResCard_redCoord_eq_iff
 -- name    : GlobalTheory.CompanionTheory.GunrResCard.redCoord_eq_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:24:28.796599+00:00
 -- url     : https://prove2.me/theorems/ec831d48-3ec3-54dc-a107-10376be0cd18

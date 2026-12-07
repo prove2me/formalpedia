@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_fe.Thm_GlobalTheory_LeviK_incM_transpose
 -- name    : GlobalTheory.LeviK.incM_transpose
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:43:24.783508+00:00
 -- url     : https://prove2.me/theorems/02fe3c60-8132-5f07-8a9f-4f4619005f9b

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_30.hex_db.Thm_PolyContract_lemma_c_4
 -- name    : PolyContract.lemma_c_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:54:22.552866+00:00
 -- url     : https://prove2.me/theorems/30db234a-f389-4f8c-98d3-510266380ec1
 -- title:

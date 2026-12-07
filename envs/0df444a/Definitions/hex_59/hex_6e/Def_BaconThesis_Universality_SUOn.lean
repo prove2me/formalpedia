@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_59.hex_6e.Def_BaconThesis_Universality_SUOn
 -- name    : BaconThesis_Universality_SUOn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:58:07.264386+00:00
 -- url     : https://prove2.me/theorems/596e27dd-682e-454b-9030-70fefdd2b5b3
 -- title:

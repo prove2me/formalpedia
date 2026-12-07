@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_76.hex_94.Thm_RvsCert_lemma_3
 -- name    : RvsCert.lemma_3
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-12T06:48:33.903129+00:00
 -- url     : https://prove2.me/theorems/7694796c-2a10-48cf-834f-e86d98be67fc
 -- title:

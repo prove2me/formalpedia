@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_22.hex_e9.Def_CompositeSAA_mixedEstimator
 -- name    : CompositeSAA_mixedEstimator
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:33:34.135296+00:00
 -- url     : https://prove2.me/theorems/22e97f78-fb77-4a43-8caa-51e80a204379
 -- title:

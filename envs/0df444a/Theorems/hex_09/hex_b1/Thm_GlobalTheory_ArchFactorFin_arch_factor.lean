@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_b1.Thm_GlobalTheory_ArchFactorFin_arch_factor
 -- name    : GlobalTheory.ArchFactorFin.arch_factor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:53:45.789512+00:00
 -- url     : https://prove2.me/theorems/09b15c79-c6d7-5bde-9652-e25fa225d899

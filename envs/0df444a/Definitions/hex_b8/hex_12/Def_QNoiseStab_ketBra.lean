@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b8.hex_12.Def_QNoiseStab_ketBra
 -- name    : QNoiseStab_ketBra
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T20:20:46.634751+00:00
 -- url     : https://prove2.me/theorems/b81287d8-c654-4f39-a63e-2d7dc23ef62d
 -- title:

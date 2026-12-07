@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2b.hex_24.Thm_QuadraticRE_lemma_4_8
 -- name    : QuadraticRE.lemma_4_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T05:11:26.014241+00:00
 -- url     : https://prove2.me/theorems/2b241513-1dbf-4279-ac29-d7ef747b839e
 -- title:

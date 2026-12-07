@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f6.hex_59.Def_DQIShattered_Efficient
 -- name    : DQIShattered_Efficient
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T20:29:38.877523+00:00
 -- url     : https://prove2.me/theorems/f65981ab-e1c9-4289-a967-6d80fd2524ab
 -- title:

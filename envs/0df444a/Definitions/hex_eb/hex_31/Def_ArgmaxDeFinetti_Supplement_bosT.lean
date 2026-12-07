@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_eb.hex_31.Def_ArgmaxDeFinetti_Supplement_bosT
 -- name    : ArgmaxDeFinetti_Supplement_bosT
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:40:11.416819+00:00
 -- url     : https://prove2.me/theorems/eb3191b8-fff5-4c1c-bf9b-2a917cfbd2e6
 -- title:

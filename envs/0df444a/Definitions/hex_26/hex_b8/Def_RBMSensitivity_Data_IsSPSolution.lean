@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_26.hex_b8.Def_RBMSensitivity_Data_IsSPSolution
 -- name    : RBMSensitivity_Data_IsSPSolution
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:32:47.543997+00:00
 -- url     : https://prove2.me/theorems/26b86d2d-fc62-4ee0-b843-1917461c5589
 -- title:

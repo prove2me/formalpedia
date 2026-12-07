@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_af.hex_41.Def_OmniMix_dV
 -- name    : OmniMix_dV
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:38:54.881818+00:00
 -- url     : https://prove2.me/theorems/af41b52b-7778-4204-94e5-b294ff7731f2
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1f.hex_ca.Thm_ParallelSmallWorlds_SEU_standard_gamble_exists_unique
 -- name    : ParallelSmallWorlds.SEU.standard_gamble_exists_unique
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:53:30.442183+00:00
 -- url     : https://prove2.me/theorems/1fcae75f-25be-4a5e-8c3b-a5f41706b31c
 -- title:

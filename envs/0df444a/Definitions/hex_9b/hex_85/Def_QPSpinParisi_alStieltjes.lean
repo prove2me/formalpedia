@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9b.hex_85.Def_QPSpinParisi_alStieltjes
 -- name    : QPSpinParisi_alStieltjes
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:01:56.784336+00:00
 -- url     : https://prove2.me/theorems/9b850041-7fcf-43fb-a8f8-75d9443ae39c
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_d6.Thm_GlobalTheory_T_heisenbergStableRelation_of_vacua
 -- name    : GlobalTheory.T.heisenbergStableRelation_of_vacua
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T22:44:51.430684+00:00
 -- url     : https://prove2.me/theorems/9fd6bc15-40e5-5d2d-b0c4-ce99494efbc7

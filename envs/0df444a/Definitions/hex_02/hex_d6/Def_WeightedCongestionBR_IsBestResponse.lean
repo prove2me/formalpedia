@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_02.hex_d6.Def_WeightedCongestionBR_IsBestResponse
 -- name    : WeightedCongestionBR_IsBestResponse
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:16:25.282547+00:00
 -- url     : https://prove2.me/theorems/02d65134-0f61-4266-9173-e66ba25148ea
 -- title:

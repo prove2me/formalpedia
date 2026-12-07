@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_42.hex_98.Def_SecondBestBT_IsGridFeasible
 -- name    : SecondBestBT_IsGridFeasible
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:45:28.110032+00:00
 -- url     : https://prove2.me/theorems/4298c2e2-90bf-43fb-a300-11627719a541
 -- title:

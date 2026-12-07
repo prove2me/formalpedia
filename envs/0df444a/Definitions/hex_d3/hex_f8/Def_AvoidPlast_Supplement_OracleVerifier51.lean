@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d3.hex_f8.Def_AvoidPlast_Supplement_OracleVerifier51
 -- name    : AvoidPlast_Supplement_OracleVerifier51
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:00:21.736311+00:00
 -- url     : https://prove2.me/theorems/d3f876d9-0c94-4a11-9d27-f0699ab0b5c5
 -- title:

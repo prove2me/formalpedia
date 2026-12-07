@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_35.hex_c2.Def_SKWeakPoincare_PathSpace
 -- name    : SKWeakPoincare_PathSpace
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:39:06.351786+00:00
 -- url     : https://prove2.me/theorems/35c2d073-d80e-4cca-91d7-e07e42c7aa49
 -- title:

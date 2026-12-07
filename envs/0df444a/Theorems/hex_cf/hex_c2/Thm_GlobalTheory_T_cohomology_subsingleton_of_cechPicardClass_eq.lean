@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_c2.Thm_GlobalTheory_T_cohomology_subsingleton_of_cechPicardClass_eq
 -- name    : GlobalTheory.T.cohomology_subsingleton_of_cechPicardClass_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:03:35.884923+00:00
 -- url     : https://prove2.me/theorems/cfc2838d-2f96-56b8-8c28-a274c3b8c61b

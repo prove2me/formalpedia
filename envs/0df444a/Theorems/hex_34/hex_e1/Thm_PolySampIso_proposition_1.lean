@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_34.hex_e1.Thm_PolySampIso_proposition_1
 -- name    : PolySampIso.proposition_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:28:08.372965+00:00
 -- url     : https://prove2.me/theorems/34e1f7f0-e11c-4e36-a7dd-af611a049d97
 -- title:

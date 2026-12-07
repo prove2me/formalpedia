@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_69.hex_6f.Thm_SamplingLLL_lemma_A_3
 -- name    : SamplingLLL.lemma_A_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T15:53:53.688857+00:00
 -- url     : https://prove2.me/theorems/696fd320-c156-4428-80d3-66c2b5f957d0
 -- title:

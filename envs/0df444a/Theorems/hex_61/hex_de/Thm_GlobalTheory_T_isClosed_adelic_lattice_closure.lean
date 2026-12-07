@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_de.Thm_GlobalTheory_T_isClosed_adelic_lattice_closure
 -- name    : GlobalTheory.T.isClosed_adelic_lattice_closure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:47:10.595778+00:00
 -- url     : https://prove2.me/theorems/61ded8de-2849-5259-b538-aa59a0d10ce8

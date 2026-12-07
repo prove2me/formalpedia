@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_16.hex_a9.Def_CtxSearchTSR_Supplement_Algorithm4
 -- name    : CtxSearchTSR_Supplement_Algorithm4
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:22:18.507073+00:00
 -- url     : https://prove2.me/theorems/16a96699-d547-453d-a18a-d8e6101c6538
 -- title:

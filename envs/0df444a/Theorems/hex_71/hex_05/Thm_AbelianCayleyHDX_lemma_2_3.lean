@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_71.hex_05.Thm_AbelianCayleyHDX_lemma_2_3
 -- name    : AbelianCayleyHDX.lemma_2_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T22:35:58.228363+00:00
 -- url     : https://prove2.me/theorems/7105dca6-243e-4bd0-b0e2-63ac49b424b2
 -- title:

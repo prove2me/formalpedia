@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f9.hex_02.Def_SparseSDP_TwoSided_Instance
 -- name    : SparseSDP_TwoSided_Instance
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:53:10.216355+00:00
 -- url     : https://prove2.me/theorems/f902609d-cd57-44c5-b750-2c8e9b1a210e
 -- title:

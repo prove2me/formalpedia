@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8a.hex_f6.Thm_AgnGaussTomo_theorem_3_2
 -- name    : AgnGaussTomo.theorem_3_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T20:22:25.480793+00:00
 -- url     : https://prove2.me/theorems/8af6015f-6002-4bf5-813d-d315c1ca94e8
 -- title:

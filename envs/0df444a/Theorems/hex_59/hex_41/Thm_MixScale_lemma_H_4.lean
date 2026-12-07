@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_59.hex_41.Thm_MixScale_lemma_H_4
 -- name    : MixScale.lemma_H_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:11:35.005564+00:00
 -- url     : https://prove2.me/theorems/59418665-65db-4973-b351-1c3e2e7e22da
 -- title:

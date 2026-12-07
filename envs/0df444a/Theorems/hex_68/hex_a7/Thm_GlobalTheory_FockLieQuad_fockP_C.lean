@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_a7.Thm_GlobalTheory_FockLieQuad_fockP_C
 -- name    : GlobalTheory.FockLieQuad.fockP_C
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:35:35.06748+00:00
 -- url     : https://prove2.me/theorems/68a7d538-f837-52d9-af2f-aee9048237a4

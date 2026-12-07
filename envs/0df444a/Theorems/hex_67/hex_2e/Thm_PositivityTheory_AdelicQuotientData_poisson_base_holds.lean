@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_2e.Thm_PositivityTheory_AdelicQuotientData_poisson_base_holds
 -- name    : PositivityTheory.AdelicQuotientData.poisson_base_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:35:06.773149+00:00
 -- url     : https://prove2.me/theorems/672e4c5d-63a9-5d7d-80bc-b4ff7f81e9d9

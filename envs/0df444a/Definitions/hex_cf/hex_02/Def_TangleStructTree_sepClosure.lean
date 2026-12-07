@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cf.hex_02.Def_TangleStructTree_sepClosure
 -- name    : TangleStructTree_sepClosure
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:53:27.963932+00:00
 -- url     : https://prove2.me/theorems/cf0255fa-7d6a-46a9-8bd7-a1f3ad142fb7
 -- title:

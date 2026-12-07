@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b3.hex_d8.Def_AnytimeAdaVR_paramSeq
 -- name    : AnytimeAdaVR_paramSeq
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:28:33.206565+00:00
 -- url     : https://prove2.me/theorems/b3d86de1-c990-4e8f-8fad-a3855ca0c061
 -- title:

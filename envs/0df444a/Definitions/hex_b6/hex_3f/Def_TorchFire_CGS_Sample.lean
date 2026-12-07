@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b6.hex_3f.Def_TorchFire_CGS_Sample
 -- name    : TorchFire_CGS_Sample
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T08:37:51.793586+00:00
 -- url     : https://prove2.me/theorems/b63f7410-fe32-469c-b234-18d87abd5073
 -- title:

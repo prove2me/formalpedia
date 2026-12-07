@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_48.hex_39.Def_RobustBoolPCSP_Template
 -- name    : RobustBoolPCSP_Template
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:21:50.093755+00:00
 -- url     : https://prove2.me/theorems/48391572-cc9d-4840-a2ce-1d8122ab5c92
 -- title:

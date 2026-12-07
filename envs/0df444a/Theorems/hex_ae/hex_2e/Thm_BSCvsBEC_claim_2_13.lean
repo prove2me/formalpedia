@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ae.hex_2e.Thm_BSCvsBEC_claim_2_13
 -- name    : BSCvsBEC.claim_2_13
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T08:33:29.900187+00:00
 -- url     : https://prove2.me/theorems/ae2e4164-5e2b-4378-973a-76e18d7c7b20
 -- title:

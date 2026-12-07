@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3e.hex_2d.Def_MethodFulfillment_mu
 -- name    : MethodFulfillment_mu
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:11:57.684198+00:00
 -- url     : https://prove2.me/theorems/3e2d7db4-5cb5-4bef-be60-c1620df414ac
 -- title:

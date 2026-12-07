@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_38.hex_1e.Def_HWMaskLeak_fhat
 -- name    : HWMaskLeak_fhat
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:29:35.24265+00:00
 -- url     : https://prove2.me/theorems/381ed4c2-5167-4401-aafd-bdd3a44c9bc2
 -- title:

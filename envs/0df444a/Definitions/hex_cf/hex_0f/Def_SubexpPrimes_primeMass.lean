@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cf.hex_0f.Def_SubexpPrimes_primeMass
 -- name    : SubexpPrimes_primeMass
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:57:43.580319+00:00
 -- url     : https://prove2.me/theorems/cf0f097d-245d-4d87-b5e6-913a8bf7c2d1
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_c1.Thm_PositivityTheory_ThKG_Loc_Cone_Vf_mem_intLoc_of_idem
 -- name    : PositivityTheory.ThKG.Loc.Cone.Vf.mem_intLoc_of_idem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:41:52.5361+00:00
 -- url     : https://prove2.me/theorems/55c18696-3f2d-56c6-af15-a9ef993f05fc

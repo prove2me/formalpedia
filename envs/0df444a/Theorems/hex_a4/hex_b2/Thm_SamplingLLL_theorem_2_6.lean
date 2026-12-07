@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a4.hex_b2.Thm_SamplingLLL_theorem_2_6
 -- name    : SamplingLLL.theorem_2_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:00:37.922753+00:00
 -- url     : https://prove2.me/theorems/a4b24f86-bae5-4c94-b90c-51e9dcc98d18
 -- title:

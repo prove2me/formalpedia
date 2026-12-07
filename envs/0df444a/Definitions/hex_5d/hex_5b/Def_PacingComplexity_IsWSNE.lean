@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5d.hex_5b.Def_PacingComplexity_IsWSNE
 -- name    : PacingComplexity_IsWSNE
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:26:23.532501+00:00
 -- url     : https://prove2.me/theorems/5d5b49d1-6976-41e0-98d9-d2e7b5b1b2e3
 -- title:

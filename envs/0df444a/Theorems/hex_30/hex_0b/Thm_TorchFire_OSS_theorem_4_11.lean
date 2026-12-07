@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_30.hex_0b.Thm_TorchFire_OSS_theorem_4_11
 -- name    : TorchFire.OSS.theorem_4_11
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T08:40:52.590456+00:00
 -- url     : https://prove2.me/theorems/300bf5ba-4900-4faa-9678-5d42fd91bc20
 -- title:

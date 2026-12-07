@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_bd.Thm_GlobalTheory_CompanionTheory_RvRingPf_sig_int
 -- name    : GlobalTheory.CompanionTheory.RvRingPf.sig_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:25:43.476632+00:00
 -- url     : https://prove2.me/theorems/02bd787b-9ee7-5257-ac66-57d49208057b

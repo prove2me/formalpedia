@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_34.hex_08.Def_SparseHistComm_Chom
 -- name    : SparseHistComm_Chom
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:40:22.035962+00:00
 -- url     : https://prove2.me/theorems/34089c75-9416-4ca4-87db-7728f8d48931
 -- title:

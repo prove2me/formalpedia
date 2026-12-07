@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_34.hex_de.Thm_BetheKS_theorem_2_2
 -- name    : BetheKS.theorem_2_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:37:25.604452+00:00
 -- url     : https://prove2.me/theorems/34dee599-8c6e-45c7-9c94-9ef175fb889a
 -- title:

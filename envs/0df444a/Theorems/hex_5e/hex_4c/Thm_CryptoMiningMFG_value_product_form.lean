@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5e.hex_4c.Thm_CryptoMiningMFG_value_product_form
 -- name    : CryptoMiningMFG.value_product_form
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:59:53.58595+00:00
 -- url     : https://prove2.me/theorems/5e4c3e22-bece-4a23-bd06-8749ed6c815c
 -- title:

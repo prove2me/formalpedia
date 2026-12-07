@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4a.hex_40.Def_ReplicableOL_gain
 -- name    : ReplicableOL_gain
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:49:17.753377+00:00
 -- url     : https://prove2.me/theorems/4a40c227-bf60-4303-9e6d-4f6372e0d0f9
 -- title:

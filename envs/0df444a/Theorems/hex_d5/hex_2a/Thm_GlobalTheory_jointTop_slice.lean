@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_2a.Thm_GlobalTheory_jointTop_slice
 -- name    : GlobalTheory.jointTop_slice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:22:15.24354+00:00
 -- url     : https://prove2.me/theorems/d52abbe3-e0e2-5f74-ad12-1bfc799c766d

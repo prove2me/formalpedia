@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_38.hex_72.Def_SatiationFisherNSW_FisherMarket
 -- name    : SatiationFisherNSW_FisherMarket
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:24:00.621033+00:00
 -- url     : https://prove2.me/theorems/3872f368-1ecb-4ae1-add8-3d1bf93432bd
 -- title:

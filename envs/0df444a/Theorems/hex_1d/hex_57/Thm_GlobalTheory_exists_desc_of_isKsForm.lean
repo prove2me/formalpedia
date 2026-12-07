@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_57.Thm_GlobalTheory_exists_desc_of_isKsForm
 -- name    : GlobalTheory.exists_desc_of_isKsForm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:22:03.291739+00:00
 -- url     : https://prove2.me/theorems/1d576922-6327-5c90-b2a5-af9afa05c812

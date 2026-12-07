@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_28.hex_3b.Def_StochHiddenConvex_ComponentwiseConvexOn
 -- name    : StochHiddenConvex_ComponentwiseConvexOn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:50:18.022788+00:00
 -- url     : https://prove2.me/theorems/283b47bc-2cb9-4400-b703-e744a8bba0be
 -- title:

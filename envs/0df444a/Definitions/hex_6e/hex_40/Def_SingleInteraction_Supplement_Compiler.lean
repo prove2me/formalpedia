@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6e.hex_40.Def_SingleInteraction_Supplement_Compiler
 -- name    : SingleInteraction_Supplement_Compiler
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:04:45.837967+00:00
 -- url     : https://prove2.me/theorems/6e401458-63f2-4261-b8a2-44eaaff1a469
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b7.hex_6d.Def_DivideChooseBayes_IsCPOptimal
 -- name    : DivideChooseBayes_IsCPOptimal
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:27:07.328989+00:00
 -- url     : https://prove2.me/theorems/b76d0a35-9552-4342-9a7a-5509c97eb523
 -- title:

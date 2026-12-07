@@ -1,0 +1,27 @@
+-- Prove2me | solution 2 for PI.UnitaryGroupMassFormula.UJClassMass.evT_apply
+-- status  : ACCEPTED   (prove)
+-- author  : @もち
+-- created : 2026-12-07T06:05:16.295154+00:00
+-- url     : https://prove2.me/submissions/b29d7f5a-381b-44a9-a4bf-a06e7788e45e
+
+import Definitions.hex_05.hex_45.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_UnitaryClassMass_LSBase
+import Definitions.hex_f2.hex_1f.Def_Formalism_PeriodIntegrals_UnitaryApproxFin
+import Definitions.hex_d8.hex_e4.Def_Formalism_PeriodIntegrals_UnitaryGroupMassFormula_UnitaryClassMass_OneSubEvTInvInt
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open NumberField PI.UJClassFin PI.UnitaryGroupMassFormula.UJClassFin IsDedekindDomain
+open scoped TensorProduct RestrictedProduct
+noncomputable section
+open PI PI.UnitaryGroupMassFormula PI.UnitaryGroupMassFormula.UJClassMass
+open Classical
+variable {F : Type} [Field F] [NumberField F]
+variable (v : HeightOneSpectrum (𝓞 F))
+theorem solution (T : Set (HeightOneSpectrum (𝓞 F))) (w : HeightOneSpectrum (𝓞 F)) :
+    evT T w = if w ∈ T then 1 else 0 := by 
+  rfl

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_06.Thm_GlobalTheory_FockJetBound_jetOp_le
 -- name    : GlobalTheory.FockJetBound.jetOp_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:35:45.340908+00:00
 -- url     : https://prove2.me/theorems/0806a0b3-3554-55f4-8559-919e3948869b

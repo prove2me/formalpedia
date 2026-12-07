@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e4.hex_e0.Def_CompetitionComplexity_Gamma
 -- name    : CompetitionComplexity_Gamma
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:28:35.50786+00:00
 -- url     : https://prove2.me/theorems/e4e09425-7f4c-4c09-9cb8-2e3de9f17b64
 -- title:

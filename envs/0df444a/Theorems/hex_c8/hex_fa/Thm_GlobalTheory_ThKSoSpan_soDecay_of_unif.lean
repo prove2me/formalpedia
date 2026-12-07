@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_fa.Thm_GlobalTheory_ThKSoSpan_soDecay_of_unif
 -- name    : GlobalTheory.ThKSoSpan.soDecay_of_unif
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:15:43.060314+00:00
 -- url     : https://prove2.me/theorems/c8fa23d4-d841-53a0-8f0c-c6913413da80

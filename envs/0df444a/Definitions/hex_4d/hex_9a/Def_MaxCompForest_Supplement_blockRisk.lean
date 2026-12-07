@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4d.hex_9a.Def_MaxCompForest_Supplement_blockRisk
 -- name    : MaxCompForest_Supplement_blockRisk
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:11:01.02701+00:00
 -- url     : https://prove2.me/theorems/4d9aea2d-df33-4015-b613-b75affdb3c02
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7b.hex_2d.Thm_UnitaryQIPPSPACE_corollary_4_8
 -- name    : UnitaryQIPPSPACE.corollary_4_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:35:28.699201+00:00
 -- url     : https://prove2.me/theorems/7b2d695d-c457-4992-abe6-3cca8b6495d0
 -- title:

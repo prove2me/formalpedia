@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_b1.Thm_GlobalTheory_T_isJointHighestWeightHarmonic_slice_outer_variables
 -- name    : GlobalTheory.T.isJointHighestWeightHarmonic_slice_outer_variables
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:09:35.54357+00:00
 -- url     : https://prove2.me/theorems/f2b179a8-8305-5934-b42c-3774b2f54efa

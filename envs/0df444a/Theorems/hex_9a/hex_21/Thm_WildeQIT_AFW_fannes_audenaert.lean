@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9a.hex_21.Thm_WildeQIT_AFW_fannes_audenaert
 -- name    : WildeQIT.AFW.fannes_audenaert
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T18:36:16.074516+00:00
 -- url     : https://prove2.me/theorems/9a21f5a0-d88c-4346-b983-b9d54e7763ea
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_27.hex_a4.Thm_MetricMatchingDistortion_theorem_4
 -- name    : MetricMatchingDistortion.theorem_4
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:21:46.767443+00:00
 -- url     : https://prove2.me/theorems/27a488d3-9562-4d67-866e-a745e25e5d36
 -- title:

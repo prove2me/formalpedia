@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8f.hex_61.Def_RegimeDRCVaR_val12
 -- name    : RegimeDRCVaR_val12
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:24:50.463494+00:00
 -- url     : https://prove2.me/theorems/8f61c307-e6e3-4b94-b00d-c8621162ea65
 -- title:

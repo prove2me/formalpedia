@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_05.hex_89.Def_OnlineShadow_LogRate_slotProj
 -- name    : OnlineShadow_LogRate_slotProj
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T04:04:18.256439+00:00
 -- url     : https://prove2.me/theorems/0589dc9a-b006-45da-a7d9-d2ddf8defe4e
 -- title:

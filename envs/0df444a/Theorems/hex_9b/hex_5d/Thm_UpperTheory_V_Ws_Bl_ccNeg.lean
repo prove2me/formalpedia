@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_5d.Thm_UpperTheory_V_Ws_Bl_ccNeg
 -- name    : UpperTheory.V.Ws.Bl.ccNeg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:37:27.962829+00:00
 -- url     : https://prove2.me/theorems/9b5d2689-8fd6-510c-9d64-bfbc2cf05c73

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8c.hex_b8.Def_NoPerfectRandComp_Supplement_SabSym
 -- name    : NoPerfectRandComp_Supplement_SabSym
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T10:12:14.176413+00:00
 -- url     : https://prove2.me/theorems/8cb8e5c1-3026-41e4-b50a-04ae7e747b1c
 -- title:

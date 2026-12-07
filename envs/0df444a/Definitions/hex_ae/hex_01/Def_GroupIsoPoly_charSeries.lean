@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ae.hex_01.Def_GroupIsoPoly_charSeries
 -- name    : GroupIsoPoly_charSeries
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T02:53:29.607874+00:00
 -- url     : https://prove2.me/theorems/ae011472-b068-4a69-b105-6ac2fcf26b86
 -- title:

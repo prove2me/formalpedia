@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4f.hex_42.Def_BlockSSM_Supplement_l2dist
 -- name    : BlockSSM_Supplement_l2dist
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:01:03.409332+00:00
 -- url     : https://prove2.me/theorems/4f425586-1ea0-4172-b370-c6914d9025e1
 -- title:

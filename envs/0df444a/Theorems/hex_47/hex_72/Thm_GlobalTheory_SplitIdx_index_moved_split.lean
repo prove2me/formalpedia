@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_72.Thm_GlobalTheory_SplitIdx_index_moved_split
 -- name    : GlobalTheory.SplitIdx.index_moved_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:16:21.152719+00:00
 -- url     : https://prove2.me/theorems/4772c419-1a2e-571c-881e-6d4a43abd98f

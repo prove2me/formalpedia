@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_7a.Thm_GlobalTheory_JointDict_fockTargetMatrixUnit_first_block_eq_capelli
 -- name    : GlobalTheory.JointDict.fockTargetMatrixUnit_first_block_eq_capelli
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:41:24.414614+00:00
 -- url     : https://prove2.me/theorems/ce7adc8f-d61f-5367-b47b-c2429bb07e07

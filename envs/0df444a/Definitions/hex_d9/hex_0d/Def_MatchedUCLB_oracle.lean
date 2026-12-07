@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d9.hex_0d.Def_MatchedUCLB_oracle
 -- name    : MatchedUCLB_oracle
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:29:09.177198+00:00
 -- url     : https://prove2.me/theorems/d90d5708-aaed-4fd8-a82f-3fc87f713bb2
 -- title:

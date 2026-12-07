@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ef.hex_91.Def_BrownianEnergyRep_rotation__ef917c
 -- name    : BrownianEnergyRep_rotation
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T07:03:53.957015+00:00
 -- url     : https://prove2.me/theorems/ef917c32-5297-4edf-b5ed-77c52018241f
 -- title:

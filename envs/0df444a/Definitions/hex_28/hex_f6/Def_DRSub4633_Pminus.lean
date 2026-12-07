@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_28.hex_f6.Def_DRSub4633_Pminus
 -- name    : DRSub4633_Pminus
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:01:01.588699+00:00
 -- url     : https://prove2.me/theorems/28f69d24-9ca2-4305-b610-004b06cf2a17
 -- title:

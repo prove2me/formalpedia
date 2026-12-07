@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_a2.Thm_GlobalTheory_Core_Rk_IP_Model_exists_pair_unram
 -- name    : GlobalTheory.Core.Rk.IP.Model.exists_pair_unram
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T20:59:39.44939+00:00
 -- url     : https://prove2.me/theorems/68a25aaf-5477-5e7a-a755-de96fa3eaec9

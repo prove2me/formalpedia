@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_9c.Thm_GlobalTheory_DblBox_bot_actO
 -- name    : GlobalTheory.DblBox.bot_actO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:30:33.531953+00:00
 -- url     : https://prove2.me/theorems/719cde4f-7514-5153-bc43-fa47f9468087

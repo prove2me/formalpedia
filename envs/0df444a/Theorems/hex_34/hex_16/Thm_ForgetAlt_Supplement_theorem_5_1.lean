@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_34.hex_16.Thm_ForgetAlt_Supplement_theorem_5_1
 -- name    : ForgetAlt.Supplement.theorem_5_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:18:00.194587+00:00
 -- url     : https://prove2.me/theorems/34164eb5-212f-434c-8363-94bfeb935407
 -- title:

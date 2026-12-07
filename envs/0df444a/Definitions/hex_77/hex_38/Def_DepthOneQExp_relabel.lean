@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_77.hex_38.Def_DepthOneQExp_relabel
 -- name    : DepthOneQExp_relabel
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T02:44:24.439522+00:00
 -- url     : https://prove2.me/theorems/7738f8df-0fd8-4503-9bea-fb7dc05dd0e7
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_73.hex_d3.Def_CompInvestBayes_discInt
 -- name    : CompInvestBayes_discInt
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:02:58.311968+00:00
 -- url     : https://prove2.me/theorems/73d308d3-00c5-4d03-81ba-5e6ffe7c0046
 -- title:

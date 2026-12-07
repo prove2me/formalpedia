@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_0f.Thm_GlobalTheory_T_arithmetic_zero_dimensional_finite
 -- name    : GlobalTheory.T.arithmetic_zero_dimensional_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:01:34.338475+00:00
 -- url     : https://prove2.me/theorems/030f20d5-93de-5a53-ae55-f49a62dedf45

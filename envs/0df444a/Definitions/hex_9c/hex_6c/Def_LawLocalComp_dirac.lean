@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9c.hex_6c.Def_LawLocalComp_dirac
 -- name    : LawLocalComp_dirac
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:11:18.15911+00:00
 -- url     : https://prove2.me/theorems/9c6cf9c5-d923-49a0-a783-a7244c893366
 -- title:

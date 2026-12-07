@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_cd.Thm_GlobalTheory_GaussUnr_gauss_mul_unram
 -- name    : GlobalTheory.GaussUnr.gauss_mul_unram
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:37:29.113003+00:00
 -- url     : https://prove2.me/theorems/5dcd999b-6dab-53f9-80b3-fd92bd67a234

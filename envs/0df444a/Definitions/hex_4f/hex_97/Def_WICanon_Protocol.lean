@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4f.hex_97.Def_WICanon_Protocol
 -- name    : WICanon_Protocol
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:01:29.54609+00:00
 -- url     : https://prove2.me/theorems/4f976dee-1591-487c-a65b-136154535d54
 -- title:

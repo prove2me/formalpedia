@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b3.hex_88.Thm_QMCBeyondHK_eq_8
 -- name    : QMCBeyondHK.eq_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:38:06.45557+00:00
 -- url     : https://prove2.me/theorems/b3883eea-8188-4b01-8056-c3a608f22753
 -- title:

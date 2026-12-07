@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5f.hex_53.Thm_PottsCIZeroFree_theorem_4_1
 -- name    : PottsCIZeroFree.theorem_4_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T20:29:15.488901+00:00
 -- url     : https://prove2.me/theorems/5f532ac7-b395-4025-9879-46a119e543f4
 -- title:

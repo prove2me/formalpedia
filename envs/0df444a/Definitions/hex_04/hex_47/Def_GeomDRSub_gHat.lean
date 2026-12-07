@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_04.hex_47.Def_GeomDRSub_gHat
 -- name    : GeomDRSub_gHat
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:10:10.032355+00:00
 -- url     : https://prove2.me/theorems/0447e5b1-9cca-4aa6-97e4-5979d1dca57e
 -- title:

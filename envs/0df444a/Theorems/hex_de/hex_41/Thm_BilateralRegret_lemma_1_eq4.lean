@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_de.hex_41.Thm_BilateralRegret_lemma_1_eq4
 -- name    : BilateralRegret.lemma_1_eq4
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:12:43.628933+00:00
 -- url     : https://prove2.me/theorems/de416dd7-b2f5-4122-a963-90034328e8d7
 -- title:

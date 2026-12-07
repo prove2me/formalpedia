@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bb.hex_d3.Def_LowErrExt_IsSeededRankCond
 -- name    : LowErrExt_IsSeededRankCond
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:53:24.044808+00:00
 -- url     : https://prove2.me/theorems/bbd325e4-bc81-411b-876f-762281a43bbf
 -- title:

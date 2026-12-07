@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5e.hex_bd.Def_QPACLarge_labelBits
 -- name    : QPACLarge_labelBits
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:05:45.171197+00:00
 -- url     : https://prove2.me/theorems/5ebdda8f-73b4-4244-9e3a-5bca066de83d
 -- title:

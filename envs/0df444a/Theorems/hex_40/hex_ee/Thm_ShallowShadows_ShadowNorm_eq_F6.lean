@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_40.hex_ee.Thm_ShallowShadows_ShadowNorm_eq_F6
 -- name    : ShallowShadows.ShadowNorm.eq_F6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:35:41.229359+00:00
 -- url     : https://prove2.me/theorems/40ee5df3-b682-4b31-9d97-c6265fae021c
 -- title:

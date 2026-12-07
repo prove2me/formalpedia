@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_1c.Thm_PositivityTheory_HtPt_Cf_family_ex
 -- name    : PositivityTheory.HtPt.Cf.family_ex
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T19:14:43.136407+00:00
 -- url     : https://prove2.me/theorems/271cc2bd-c116-5946-bd53-e81a8d1d969a

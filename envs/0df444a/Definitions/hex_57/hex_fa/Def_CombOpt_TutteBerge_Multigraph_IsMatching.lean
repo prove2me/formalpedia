@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_57.hex_fa.Def_CombOpt_TutteBerge_Multigraph_IsMatching
 -- name    : CombOpt_TutteBerge_Multigraph_IsMatching
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:04:02.297852+00:00
 -- url     : https://prove2.me/theorems/57fab8c3-ebcd-4187-b940-3a05d8c3a429
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6b.hex_0e.Def_AuctionMatroidInt_Alg3RoundStart
 -- name    : AuctionMatroidInt_Alg3RoundStart
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:29:21.305934+00:00
 -- url     : https://prove2.me/theorems/6b0eafb9-71da-4163-9a84-f44ec8a32237
 -- title:

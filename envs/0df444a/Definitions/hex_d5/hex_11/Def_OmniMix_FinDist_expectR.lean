@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d5.hex_11.Def_OmniMix_FinDist_expectR
 -- name    : OmniMix_FinDist_expectR
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:38:55.677874+00:00
 -- url     : https://prove2.me/theorems/d5110e0b-6688-426b-9644-4aeb118d36dd
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a6.hex_f8.Thm_TorchFire_OSS_lemma_4_8
 -- name    : TorchFire.OSS.lemma_4_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T08:37:58.819198+00:00
 -- url     : https://prove2.me/theorems/a6f82164-03bb-4431-80db-e4245404e852
 -- title:

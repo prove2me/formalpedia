@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_0a.hex_9c.Thm_ModFormPIR_proposition_12_7
 -- name    : ModFormPIR.proposition_12_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:01:42.386772+00:00
 -- url     : https://prove2.me/theorems/0a9ccdae-623f-4b48-9bdb-f6624b6202fa
 -- title:

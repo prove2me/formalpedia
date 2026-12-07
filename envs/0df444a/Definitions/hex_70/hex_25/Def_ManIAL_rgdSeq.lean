@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_70.hex_25.Def_ManIAL_rgdSeq
 -- name    : ManIAL_rgdSeq
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:12:11.823364+00:00
 -- url     : https://prove2.me/theorems/7025a5fe-f315-4b91-a8c7-256420cd9583
 -- title:

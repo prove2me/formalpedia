@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8d.hex_8d.Thm_DRSubmodHull_proposition_6_19_case_3
 -- name    : DRSubmodHull.proposition_6_19_case_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:27:14.806896+00:00
 -- url     : https://prove2.me/theorems/8d8dfa84-1bdd-4e1f-8960-57877c14e14a
 -- title:

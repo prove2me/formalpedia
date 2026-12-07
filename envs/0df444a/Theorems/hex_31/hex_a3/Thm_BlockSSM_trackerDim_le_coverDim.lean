@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_31.hex_a3.Thm_BlockSSM_trackerDim_le_coverDim
 -- name    : BlockSSM.trackerDim_le_coverDim
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:26:00.409223+00:00
 -- url     : https://prove2.me/theorems/31a39163-da7c-42f6-81e2-d9ba4c2a1ee6
 -- title:

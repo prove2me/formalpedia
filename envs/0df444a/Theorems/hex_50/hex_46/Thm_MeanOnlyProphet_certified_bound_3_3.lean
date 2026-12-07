@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_50.hex_46.Thm_MeanOnlyProphet_certified_bound_3_3
 -- name    : MeanOnlyProphet.certified_bound_3_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:24:03.340206+00:00
 -- url     : https://prove2.me/theorems/50466927-704c-4e76-bc42-a3e97b881091
 -- title:

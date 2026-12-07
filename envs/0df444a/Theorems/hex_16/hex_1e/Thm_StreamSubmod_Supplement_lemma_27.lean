@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_16.hex_1e.Thm_StreamSubmod_Supplement_lemma_27
 -- name    : StreamSubmod.Supplement.lemma_27
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-26T21:47:54.216257+00:00
 -- url     : https://prove2.me/theorems/161e6d89-6ad9-45c6-90fe-a02af92dec0b
 -- title:

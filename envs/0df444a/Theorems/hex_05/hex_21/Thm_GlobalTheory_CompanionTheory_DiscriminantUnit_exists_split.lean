@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_21.Thm_GlobalTheory_CompanionTheory_DiscriminantUnit_exists_split
 -- name    : GlobalTheory.CompanionTheory.DiscriminantUnit.exists_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:25:26.983679+00:00
 -- url     : https://prove2.me/theorems/052103c0-3b42-5cf2-bf46-68f96de18781

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_19.hex_3f.Def_MarkovSA_Fbar
 -- name    : MarkovSA_Fbar
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:49:12.381521+00:00
 -- url     : https://prove2.me/theorems/193f73ed-eb3b-4c3a-a747-a870743ef74e
 -- title:

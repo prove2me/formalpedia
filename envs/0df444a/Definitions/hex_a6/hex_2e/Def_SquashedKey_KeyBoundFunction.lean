@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a6.hex_2e.Def_SquashedKey_KeyBoundFunction
 -- name    : SquashedKey_KeyBoundFunction
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:28:30.039276+00:00
 -- url     : https://prove2.me/theorems/a62e40a8-8956-4864-ba20-1bce67fdb3fe
 -- title:

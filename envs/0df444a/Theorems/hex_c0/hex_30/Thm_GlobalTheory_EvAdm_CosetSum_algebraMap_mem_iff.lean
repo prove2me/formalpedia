@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_30.Thm_GlobalTheory_EvAdm_CosetSum_algebraMap_mem_iff
 -- name    : GlobalTheory.EvAdm.CosetSum.algebraMap_mem_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:09:36.412186+00:00
 -- url     : https://prove2.me/theorems/c0302523-de59-5f8d-847c-5faa829417e1

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_08.hex_31.Thm_FuchsThesis_HonestExpert_eq_2_50
 -- name    : FuchsThesis.HonestExpert.eq_2_50
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T15:22:27.531169+00:00
 -- url     : https://prove2.me/theorems/0831441f-47c7-434d-b666-01ccd23a00d3
 -- title:

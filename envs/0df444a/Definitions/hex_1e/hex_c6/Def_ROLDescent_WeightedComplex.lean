@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1e.hex_c6.Def_ROLDescent_WeightedComplex
 -- name    : ROLDescent_WeightedComplex
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T21:44:04.597945+00:00
 -- url     : https://prove2.me/theorems/1ec6a1d6-c4c5-4d68-a943-8065eac995cd
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2f.hex_63.Def_CompDesign_util
 -- name    : CompDesign_util
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T05:52:39.265921+00:00
 -- url     : https://prove2.me/theorems/2f63573f-27a0-4546-94c7-127ec15b93b1
 -- title:

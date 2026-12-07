@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_44.hex_5d.Def_FourierRankQLB_phase
 -- name    : FourierRankQLB_phase
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:39:44.202675+00:00
 -- url     : https://prove2.me/theorems/445d123f-3b91-46c3-a59c-4a1a47475e8b
 -- title:

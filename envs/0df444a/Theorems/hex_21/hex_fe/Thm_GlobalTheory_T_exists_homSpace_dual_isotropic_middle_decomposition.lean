@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_fe.Thm_GlobalTheory_T_exists_homSpace_dual_isotropic_middle_decomposition
 -- name    : GlobalTheory.T.exists_homSpace_dual_isotropic_middle_decomposition
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T20:07:09.527845+00:00
 -- url     : https://prove2.me/theorems/21fec90c-8324-5f3a-9d71-3315e5032fb5

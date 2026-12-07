@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3b.hex_41.Def_MaxEntSampling_detTop
 -- name    : MaxEntSampling_detTop
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:57:38.916972+00:00
 -- url     : https://prove2.me/theorems/3b41fd7f-b59f-45a0-bff7-aaf5dad77140
 -- title:

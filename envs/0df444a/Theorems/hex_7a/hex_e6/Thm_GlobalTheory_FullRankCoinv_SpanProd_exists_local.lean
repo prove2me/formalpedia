@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_e6.Thm_GlobalTheory_FullRankCoinv_SpanProd_exists_local
 -- name    : GlobalTheory.FullRankCoinv.SpanProd.exists_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:34:55.89359+00:00
 -- url     : https://prove2.me/theorems/7ae64c85-3105-5c08-b44b-b78cde5ac17c

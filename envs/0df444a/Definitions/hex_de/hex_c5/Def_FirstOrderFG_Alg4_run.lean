@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_de.hex_c5.Def_FirstOrderFG_Alg4_run
 -- name    : FirstOrderFG_Alg4_run
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:56:08.709403+00:00
 -- url     : https://prove2.me/theorems/dec5b53f-63f5-420f-88a3-51bc5ce3f97d
 -- title:

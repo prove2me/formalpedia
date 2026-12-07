@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3b.hex_b1.Def_BauerleRiederMDP_TransactionCosts_Market_Assumptions
 -- name    : BauerleRiederMDP_TransactionCosts_Market_Assumptions
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:25:15.456442+00:00
 -- url     : https://prove2.me/theorems/3bb15861-1900-4941-9b42-9b2d8f05d99a
 -- title:

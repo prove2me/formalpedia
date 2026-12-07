@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_da.hex_ac.Thm_OracleStateHSP_proposition_4_7
 -- name    : OracleStateHSP.proposition_4_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T11:33:30.884387+00:00
 -- url     : https://prove2.me/theorems/daac5444-bd12-46d2-8fad-b3cfe33eb945
 -- title:

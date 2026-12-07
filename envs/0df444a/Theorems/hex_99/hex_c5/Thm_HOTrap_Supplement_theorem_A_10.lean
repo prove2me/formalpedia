@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_99.hex_c5.Thm_HOTrap_Supplement_theorem_A_10
 -- name    : HOTrap.Supplement.theorem_A_10
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T04:32:57.912141+00:00
 -- url     : https://prove2.me/theorems/99c5caef-56a8-4c33-8d76-4ddeb88ab040
 -- title:

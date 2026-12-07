@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_47.hex_0d.Def_QMAPlusGap_prodWitness
 -- name    : QMAPlusGap_prodWitness
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T04:05:36.598602+00:00
 -- url     : https://prove2.me/theorems/470dff8d-44ce-4e9d-8a94-a8960a6dfead
 -- title:

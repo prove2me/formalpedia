@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_cd.hex_eb.Thm_CloudCostOpt_corollary_4_usage_poisson
 -- name    : CloudCostOpt.corollary_4_usage_poisson
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T12:10:26.122405+00:00
 -- url     : https://prove2.me/theorems/cdeb0e97-983b-4095-a214-d51e66a461d7
 -- title:

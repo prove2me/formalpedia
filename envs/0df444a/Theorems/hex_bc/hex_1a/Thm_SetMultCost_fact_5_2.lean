@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_bc.hex_1a.Thm_SetMultCost_fact_5_2
 -- name    : SetMultCost.fact_5_2
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T15:54:00.864224+00:00
 -- url     : https://prove2.me/theorems/bc1a1bdc-342d-4386-967e-57fa71690be3
 -- title:

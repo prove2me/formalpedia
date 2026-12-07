@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_34.hex_da.Thm_BauerleRiederMDP_FiniteHorizon_proposition_2_4_2
 -- name    : BauerleRiederMDP.FiniteHorizon.proposition_2_4_2
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:27:21.829887+00:00
 -- url     : https://prove2.me/theorems/34da2865-9741-4cea-bfa8-825800380621
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2c.hex_3a.Def_LinfContractionFP_clipCube
 -- name    : LinfContractionFP_clipCube
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:12:35.052543+00:00
 -- url     : https://prove2.me/theorems/2c3a8256-7913-4394-9b26-46eabea905e0
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0a.hex_44.Def_KawasakiSOS_Threshold_IsComplement
 -- name    : KawasakiSOS_Threshold_IsComplement
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T21:05:33.174697+00:00
 -- url     : https://prove2.me/theorems/0a445d62-20d6-4dc0-ad37-c887a93c8f85
 -- title:

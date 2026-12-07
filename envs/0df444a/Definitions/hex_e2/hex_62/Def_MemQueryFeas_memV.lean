@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e2.hex_62.Def_MemQueryFeas_memV
 -- name    : MemQueryFeas_memV
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:39:13.339273+00:00
 -- url     : https://prove2.me/theorems/e2623b93-ed31-43cd-8492-c3008b319a61
 -- title:

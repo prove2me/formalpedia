@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cb.hex_1b.Def_NonstatNV_Model_predictionPolicy
 -- name    : NonstatNV_Model_predictionPolicy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T14:03:28.941168+00:00
 -- url     : https://prove2.me/theorems/cb1b08ef-b2a2-4134-a322-6bcd4f783be2
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_30.hex_b6.Thm_LaconicBarrier_corollaries_7_1_7_3
 -- name    : LaconicBarrier.corollaries_7_1_7_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:47:38.257164+00:00
 -- url     : https://prove2.me/theorems/30b62432-57fb-4706-8cb9-05a64bc6eb29
 -- title:

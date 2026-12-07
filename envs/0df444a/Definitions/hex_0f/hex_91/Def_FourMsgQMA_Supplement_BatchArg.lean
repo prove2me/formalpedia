@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0f.hex_91.Def_FourMsgQMA_Supplement_BatchArg
 -- name    : FourMsgQMA_Supplement_BatchArg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:26:11.419557+00:00
 -- url     : https://prove2.me/theorems/0f91933a-e08f-49a7-8b11-8083713f0b26
 -- title:

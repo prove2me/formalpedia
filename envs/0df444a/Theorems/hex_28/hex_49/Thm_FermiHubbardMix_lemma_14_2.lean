@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_28.hex_49.Thm_FermiHubbardMix_lemma_14_2
 -- name    : FermiHubbardMix.lemma_14_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:36:43.99371+00:00
 -- url     : https://prove2.me/theorems/28498dd6-dea0-49b1-9267-05dd947f1a1d
 -- title:

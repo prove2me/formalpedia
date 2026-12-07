@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_91.Thm_GlobalTheory_LeviNormUnip_levi_conj_mem_unip
 -- name    : GlobalTheory.LeviNormUnip.levi_conj_mem_unip
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:45:34.745404+00:00
 -- url     : https://prove2.me/theorems/15918819-35c1-5214-9417-856dfdcad340

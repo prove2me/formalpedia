@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_03.hex_cd.Def_MatrixSpencer_series
 -- name    : MatrixSpencer_series
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:41:07.96876+00:00
 -- url     : https://prove2.me/theorems/03cddc3f-f0c1-4003-8c95-10afe1faed91
 -- title:

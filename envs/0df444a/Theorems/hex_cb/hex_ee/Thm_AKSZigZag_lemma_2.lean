@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_cb.hex_ee.Thm_AKSZigZag_lemma_2
 -- name    : AKSZigZag.lemma_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:20:39.765395+00:00
 -- url     : https://prove2.me/theorems/cbeeb81c-079c-4883-99f7-d8617b56f876
 -- title:

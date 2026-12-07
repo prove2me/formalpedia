@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_a4.Thm_GlobalTheory_CompHt_exists_pointOver
 -- name    : GlobalTheory.CompHt.exists_pointOver
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T23:52:19.161587+00:00
 -- url     : https://prove2.me/theorems/28a42ff0-5290-590f-8cd5-cb54059c0a6b

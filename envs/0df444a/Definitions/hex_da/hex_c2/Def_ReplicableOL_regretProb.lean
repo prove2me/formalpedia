@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_da.hex_c2.Def_ReplicableOL_regretProb
 -- name    : ReplicableOL_regretProb
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:47:23.295386+00:00
 -- url     : https://prove2.me/theorems/dac262df-c9fa-48af-9297-320d547a8334
 -- title:

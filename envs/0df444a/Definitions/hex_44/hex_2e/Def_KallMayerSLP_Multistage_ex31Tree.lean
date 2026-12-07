@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_44.hex_2e.Def_KallMayerSLP_Multistage_ex31Tree
 -- name    : KallMayerSLP_Multistage_ex31Tree
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:18:08.032983+00:00
 -- url     : https://prove2.me/theorems/442e3c6b-b9e2-4a65-8117-f406c174d29d
 -- title:

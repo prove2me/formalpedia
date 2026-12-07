@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c0.hex_15.Thm_TwoBoxMemory_theorem_B_4_ae_separation
 -- name    : TwoBoxMemory.theorem_B_4_ae_separation
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:35:43.433548+00:00
 -- url     : https://prove2.me/theorems/c0153657-4e45-44e8-bf43-f2b9d6c48607
 -- title:

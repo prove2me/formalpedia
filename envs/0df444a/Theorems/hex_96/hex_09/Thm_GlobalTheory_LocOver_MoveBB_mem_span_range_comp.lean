@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_09.Thm_GlobalTheory_LocOver_MoveBB_mem_span_range_comp
 -- name    : GlobalTheory.LocOver.MoveBB.mem_span_range_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:45:31.948339+00:00
 -- url     : https://prove2.me/theorems/9609ce39-b14b-51f0-ac5b-cdecfcc57b42

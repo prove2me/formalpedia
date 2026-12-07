@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_53.hex_5a.Thm_CertRandQROM_corollary_4_2
 -- name    : CertRandQROM.corollary_4_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:33:38.41119+00:00
 -- url     : https://prove2.me/theorems/535ae24f-32f2-4537-a9d1-e38867155c94
 -- title:

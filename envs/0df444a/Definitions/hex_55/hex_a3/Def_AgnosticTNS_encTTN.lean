@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_55.hex_a3.Def_AgnosticTNS_encTTN
 -- name    : AgnosticTNS_encTTN
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T16:34:41.820944+00:00
 -- url     : https://prove2.me/theorems/55a3e17f-34b5-4713-9481-65dd9836ae6d
 -- title:

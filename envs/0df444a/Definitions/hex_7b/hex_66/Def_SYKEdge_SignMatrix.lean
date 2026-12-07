@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7b.hex_66.Def_SYKEdge_SignMatrix
 -- name    : SYKEdge_SignMatrix
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T13:05:56.511019+00:00
 -- url     : https://prove2.me/theorems/7b664d15-e377-4c1a-8452-b0f0ff6b0989
 -- title:

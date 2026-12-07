@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_b9.Thm_GlobalTheory_LatSelfDualAll_smul_mem_latAtV
 -- name    : GlobalTheory.LatSelfDualAll.smul_mem_latAtV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T21:10:23.433279+00:00
 -- url     : https://prove2.me/theorems/49b9d745-a2e7-5cdc-a0e5-80125858a653

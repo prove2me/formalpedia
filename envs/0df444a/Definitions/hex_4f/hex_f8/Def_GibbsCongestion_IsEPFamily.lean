@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4f.hex_f8.Def_GibbsCongestion_IsEPFamily
 -- name    : GibbsCongestion_IsEPFamily
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T12:00:19.344991+00:00
 -- url     : https://prove2.me/theorems/4ff8ed27-a4a4-4839-9971-0686686152e9
 -- title:

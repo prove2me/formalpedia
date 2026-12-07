@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_24.hex_f2.Thm_PolySampIso_proposition_5
 -- name    : PolySampIso.proposition_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:27:47.512459+00:00
 -- url     : https://prove2.me/theorems/24f232e2-2a46-46cd-bb36-b1e3bc73b91f
 -- title:

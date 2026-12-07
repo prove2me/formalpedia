@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_10.Thm_GlobalTheory_PowerSeriesEval_exists_ringHom_powerSeries
 -- name    : GlobalTheory.PowerSeriesEval.exists_ringHom_powerSeries
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:50:11.430088+00:00
 -- url     : https://prove2.me/theorems/44108dfa-9334-5f8e-a92b-4193f51753c4

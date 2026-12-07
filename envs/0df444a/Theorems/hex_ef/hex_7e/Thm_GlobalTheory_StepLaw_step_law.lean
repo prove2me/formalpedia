@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_7e.Thm_GlobalTheory_StepLaw_step_law
 -- name    : GlobalTheory.StepLaw.step_law
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T22:55:46.926512+00:00
 -- url     : https://prove2.me/theorems/ef7ec28e-6582-5597-b0e7-f5e23b1e5799

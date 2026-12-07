@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_39.hex_5a.Thm_StaticCalendar_step2_chain
 -- name    : StaticCalendar.step2_chain
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T04:27:43.191197+00:00
 -- url     : https://prove2.me/theorems/395acb38-91da-4267-b217-d515e209b885
 -- title:

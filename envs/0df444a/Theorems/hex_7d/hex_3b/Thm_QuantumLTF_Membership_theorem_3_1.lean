@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7d.hex_3b.Thm_QuantumLTF_Membership_theorem_3_1
 -- name    : QuantumLTF.Membership.theorem_3_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:38:55.46558+00:00
 -- url     : https://prove2.me/theorems/7d3b2e69-823e-47a3-bb1c-10ee884058dc
 -- title:

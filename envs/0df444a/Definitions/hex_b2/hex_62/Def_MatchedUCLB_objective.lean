@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b2.hex_62.Def_MatchedUCLB_objective
 -- name    : MatchedUCLB_objective
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:42:01.60344+00:00
 -- url     : https://prove2.me/theorems/b26228a9-108d-40e7-aad8-261754dfd9a6
 -- title:

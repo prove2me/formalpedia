@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_86.hex_2a.Thm_SinkhornHall_corollary_2_6_iff
 -- name    : SinkhornHall.corollary_2_6_iff
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:38:29.280986+00:00
 -- url     : https://prove2.me/theorems/862a4446-77b4-4e6c-b686-3618d773f2ac
 -- title:

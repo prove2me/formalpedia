@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_a7.Thm_GlobalTheory_EtaCMType_exists_eta_cmType
 -- name    : GlobalTheory.EtaCMType.exists_eta_cmType
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:19:57.605885+00:00
 -- url     : https://prove2.me/theorems/c0a78003-7cf1-58fa-a485-c893e25d9aac

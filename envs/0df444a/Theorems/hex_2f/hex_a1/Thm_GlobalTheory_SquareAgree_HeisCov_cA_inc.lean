@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_a1.Thm_GlobalTheory_SquareAgree_HeisCov_cA_inc
 -- name    : GlobalTheory.SquareAgree.HeisCov.cA_inc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:02:55.906563+00:00
 -- url     : https://prove2.me/theorems/2fa1434a-5368-5a4d-99f8-d6023e637a5a

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_77.hex_07.Thm_RelPerfMFG_proposition_3_1
 -- name    : RelPerfMFG.proposition_3_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:28:46.921915+00:00
 -- url     : https://prove2.me/theorems/7707a188-fe47-4af5-8150-a48f930f3bbc
 -- title:

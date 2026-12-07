@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_53.hex_18.Def_MagnonCode_AQEDC_psiNorm
 -- name    : MagnonCode_AQEDC_psiNorm
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:40:23.1362+00:00
 -- url     : https://prove2.me/theorems/53187a5e-39be-4c23-b06d-88635c8dbfc9
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_8e.Thm_GlobalTheory_CompanionTheory_FibGr_fin_gen
 -- name    : GlobalTheory.CompanionTheory.FibGr.fin_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T06:04:10.110316+00:00
 -- url     : https://prove2.me/theorems/cc8e80fc-dbd2-5686-9e6c-6cb470baf361

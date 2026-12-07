@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f8.hex_e8.Def_OracleStateHSP_Supplement_IsStateHSPSampleInstance
 -- name    : OracleStateHSP_Supplement_IsStateHSPSampleInstance
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:05:15.278454+00:00
 -- url     : https://prove2.me/theorems/f8e8b54c-065c-4fd8-8bdb-546435aafad0
 -- title:

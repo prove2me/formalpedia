@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ba.hex_62.Def_UniqueOptScores_UniqueMaxOn
 -- name    : UniqueOptScores_UniqueMaxOn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:25:01.8556+00:00
 -- url     : https://prove2.me/theorems/ba624f4d-68d0-41a1-98b1-c2aab59c4701
 -- title:

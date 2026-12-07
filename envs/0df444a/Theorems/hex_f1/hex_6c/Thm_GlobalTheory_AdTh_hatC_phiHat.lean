@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_6c.Thm_GlobalTheory_AdTh_hatC_phiHat
 -- name    : GlobalTheory.AdTh.hatC_phiHat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:39:55.25697+00:00
 -- url     : https://prove2.me/theorems/f16c18e3-fd9a-5d04-a9b1-796956ef2217

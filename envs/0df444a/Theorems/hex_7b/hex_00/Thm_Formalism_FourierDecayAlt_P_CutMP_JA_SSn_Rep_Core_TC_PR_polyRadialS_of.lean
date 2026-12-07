@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_00.Thm_Formalism_FourierDecayAlt_P_CutMP_JA_SSn_Rep_Core_TC_PR_polyRadialS_of
 -- name    : Formalism.FourierDecayAlt.P.CutMP.JA.SSn.Rep.Core.TC.PR.polyRadialS_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:20:33.630591+00:00
 -- url     : https://prove2.me/theorems/7b00843c-5024-58a0-bddd-f6f064e5bffd

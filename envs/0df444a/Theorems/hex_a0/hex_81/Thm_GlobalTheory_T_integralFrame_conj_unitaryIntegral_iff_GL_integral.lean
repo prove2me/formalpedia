@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_81.Thm_GlobalTheory_T_integralFrame_conj_unitaryIntegral_iff_GL_integral
 -- name    : GlobalTheory.T.integralFrame_conj_unitaryIntegral_iff_GL_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:07:14.974808+00:00
 -- url     : https://prove2.me/theorems/a081bc5e-8e04-5efd-921b-7b33bc899350

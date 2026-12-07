@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d9.hex_0f.Def_FourierRankQLB_swapBit
 -- name    : FourierRankQLB_swapBit
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:38:16.610584+00:00
 -- url     : https://prove2.me/theorems/d90fe87e-adee-4556-8574-a3b815180e55
 -- title:

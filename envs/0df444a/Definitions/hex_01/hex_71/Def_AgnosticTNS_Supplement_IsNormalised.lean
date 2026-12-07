@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_01.hex_71.Def_AgnosticTNS_Supplement_IsNormalised
 -- name    : AgnosticTNS_Supplement_IsNormalised
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:26:28.43114+00:00
 -- url     : https://prove2.me/theorems/0171aa61-ed09-496c-a093-0ee0063467f3
 -- title:

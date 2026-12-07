@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3a.hex_64.Def_TechBreakthrough_Model_IsSolution
 -- name    : TechBreakthrough_Model_IsSolution
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:34:08.212964+00:00
 -- url     : https://prove2.me/theorems/3a64ba99-4b0c-470b-ab84-fe2c63b166df
 -- title:

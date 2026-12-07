@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_73.Thm_GlobalTheory_IntTerm_fixedFlag_z_eq_zmOf
 -- name    : GlobalTheory.IntTerm.fixedFlag_z_eq_zmOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:39:24.012673+00:00
 -- url     : https://prove2.me/theorems/7373f1ef-49bc-5192-a9fb-6b90141d07af

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_a2.Thm_GlobalTheory_T_archimedean_character_det_power
 -- name    : GlobalTheory.T.archimedean_character_det_power
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:02:46.587947+00:00
 -- url     : https://prove2.me/theorems/3aa279de-8e20-5569-bb48-e022f5c82975

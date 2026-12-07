@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_84.hex_8c.Thm_SeqExpDiffusion_corollary_2
 -- name    : SeqExpDiffusion.corollary_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:10:20.489544+00:00
 -- url     : https://prove2.me/theorems/848c6211-d44e-4170-b3b7-edbb54fddd3e
 -- title:

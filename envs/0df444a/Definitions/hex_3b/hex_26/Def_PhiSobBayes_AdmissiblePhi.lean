@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3b.hex_26.Def_PhiSobBayes_AdmissiblePhi
 -- name    : PhiSobBayes_AdmissiblePhi
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T23:05:02.960961+00:00
 -- url     : https://prove2.me/theorems/3b269816-5c15-403d-8d32-b152f2a2a006
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_4c.Thm_GlobalTheory_T_latticeSpannedByGLColumns_mulLeftMatrix_eq_mul
 -- name    : GlobalTheory.T.latticeSpannedByGLColumns_mulLeftMatrix_eq_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:06:47.068399+00:00
 -- url     : https://prove2.me/theorems/a64c2acf-ca46-547c-924d-0a9023520632

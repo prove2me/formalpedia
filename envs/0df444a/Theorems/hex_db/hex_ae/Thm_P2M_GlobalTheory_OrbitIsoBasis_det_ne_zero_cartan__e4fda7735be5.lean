@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_ae.Thm_P2M_GlobalTheory_OrbitIsoBasis_det_ne_zero_cartan__e4fda7735be5
 -- name    : P2M_GlobalTheory_OrbitIsoBasis_det_ne_zero_cartan__e4fda7735be5
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:29:59.340353+00:00
 -- url     : https://prove2.me/theorems/dbae1e6f-bdf0-5ed2-afc6-8a1c30cdcc67

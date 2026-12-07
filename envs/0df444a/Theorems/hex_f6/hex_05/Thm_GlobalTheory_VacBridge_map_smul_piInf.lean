@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_05.Thm_GlobalTheory_VacBridge_map_smul_piInf
 -- name    : GlobalTheory.VacBridge.map_smul_piInf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:59:55.932478+00:00
 -- url     : https://prove2.me/theorems/f6053edb-96e6-57e0-9f93-feea21ea0978

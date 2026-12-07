@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_2b.Thm_PositivityTheory_Rg_Sw_Glob_DBoundH_det_aC
 -- name    : PositivityTheory.Rg.Sw.Glob.DBoundH.det_aC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:32:42.999947+00:00
 -- url     : https://prove2.me/theorems/542bef6c-896e-594f-8bc6-dd349536549d

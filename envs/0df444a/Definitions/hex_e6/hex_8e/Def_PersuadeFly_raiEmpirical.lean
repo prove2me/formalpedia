@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e6.hex_8e.Def_PersuadeFly_raiEmpirical
 -- name    : PersuadeFly_raiEmpirical
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:29:03.824808+00:00
 -- url     : https://prove2.me/theorems/e68ee8de-6766-4e46-833e-2dfdc8880212
 -- title:

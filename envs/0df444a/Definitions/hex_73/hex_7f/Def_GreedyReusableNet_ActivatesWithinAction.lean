@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_73.hex_7f.Def_GreedyReusableNet_ActivatesWithinAction
 -- name    : GreedyReusableNet_ActivatesWithinAction
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:34:47.070693+00:00
 -- url     : https://prove2.me/theorems/737f6404-cf61-4cfb-afad-3cd1c73ca492
 -- title:

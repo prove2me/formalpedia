@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bf.hex_71.Def_LaconicBarrier_Breaks
 -- name    : LaconicBarrier_Breaks
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:39:21.881408+00:00
 -- url     : https://prove2.me/theorems/bf71de26-1202-476c-a7cb-33e094c72cee
 -- title:

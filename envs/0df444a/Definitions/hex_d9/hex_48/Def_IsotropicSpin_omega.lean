@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d9.hex_48.Def_IsotropicSpin_omega
 -- name    : IsotropicSpin_omega
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T04:25:17.213564+00:00
 -- url     : https://prove2.me/theorems/d948b598-5615-49d3-8d2a-c8d90b89f98a
 -- title:

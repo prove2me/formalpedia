@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e3.hex_29.Def_HierADA_params__e3298e
 -- name    : HierADA_params
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:58:14.776809+00:00
 -- url     : https://prove2.me/theorems/e3298ed0-545f-448c-9799-0d99040efa73
 -- title:

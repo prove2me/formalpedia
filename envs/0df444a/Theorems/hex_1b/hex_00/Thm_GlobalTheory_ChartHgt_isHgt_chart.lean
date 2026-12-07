@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_00.Thm_GlobalTheory_ChartHgt_isHgt_chart
 -- name    : GlobalTheory.ChartHgt.isHgt_chart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T20:34:57.464524+00:00
 -- url     : https://prove2.me/theorems/1b00de12-1693-5eda-9c31-27209036c4ef

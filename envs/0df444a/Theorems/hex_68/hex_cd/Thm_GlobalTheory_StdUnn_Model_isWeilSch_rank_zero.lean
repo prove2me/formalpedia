@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_cd.Thm_GlobalTheory_StdUnn_Model_isWeilSch_rank_zero
 -- name    : GlobalTheory.StdUnn.Model.isWeilSch_rank_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:43:00.733428+00:00
 -- url     : https://prove2.me/theorems/68cd7e61-4423-5fb8-9976-e4f05f00e2aa

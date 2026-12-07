@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_64.hex_16.Def_ARTreeCover_IsPairwiseCover
 -- name    : ARTreeCover_IsPairwiseCover
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:54:33.307193+00:00
 -- url     : https://prove2.me/theorems/64166085-ca52-4ed9-a6b3-ad2d18f892a2
 -- title:

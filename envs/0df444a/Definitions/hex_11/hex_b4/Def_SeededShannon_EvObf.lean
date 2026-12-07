@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_11.hex_b4.Def_SeededShannon_EvObf
 -- name    : SeededShannon_EvObf
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:45:13.882284+00:00
 -- url     : https://prove2.me/theorems/11b40ca0-97bf-4012-8761-324a6f80323c
 -- title:

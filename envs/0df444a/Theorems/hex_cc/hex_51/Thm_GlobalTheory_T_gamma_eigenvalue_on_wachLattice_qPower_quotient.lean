@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_51.Thm_GlobalTheory_T_gamma_eigenvalue_on_wachLattice_qPower_quotient
 -- name    : GlobalTheory.T.gamma_eigenvalue_on_wachLattice_qPower_quotient
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T17:28:51.296025+00:00
 -- url     : https://prove2.me/theorems/cc51fbc2-390e-56fb-8c93-d3ff00ec2149

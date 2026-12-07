@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_77.hex_22.Def_GuoZhaoADRC_uStar
 -- name    : GuoZhaoADRC_uStar
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:37:44.757505+00:00
 -- url     : https://prove2.me/theorems/77222d23-fb64-4fa2-b24f-8f0309285fb0
 -- title:

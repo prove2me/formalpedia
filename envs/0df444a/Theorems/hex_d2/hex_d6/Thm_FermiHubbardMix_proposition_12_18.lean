@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d2.hex_d6.Thm_FermiHubbardMix_proposition_12_18
 -- name    : FermiHubbardMix.proposition_12_18
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:34:51.936193+00:00
 -- url     : https://prove2.me/theorems/d2d6ce97-770f-412b-9e25-fbe952cf7265
 -- title:

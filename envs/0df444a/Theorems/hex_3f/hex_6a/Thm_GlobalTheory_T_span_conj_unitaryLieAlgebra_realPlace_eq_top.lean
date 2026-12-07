@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_6a.Thm_GlobalTheory_T_span_conj_unitaryLieAlgebra_realPlace_eq_top
 -- name    : GlobalTheory.T.span_conj_unitaryLieAlgebra_realPlace_eq_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:11:11.383004+00:00
 -- url     : https://prove2.me/theorems/3f6a4a23-6b9b-5a97-b123-d1a78f8eaaca

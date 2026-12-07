@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_49.hex_a4.Def_AuditAdapt_stateLaw
 -- name    : AuditAdapt_stateLaw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-12T05:58:07.927619+00:00
 -- url     : https://prove2.me/theorems/49a45fad-06d0-4d51-a2ad-a2c55f5e2015
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2d.hex_11.Def_SteinerCutDominants_Constructable
 -- name    : SteinerCutDominants_Constructable
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:20:00.606728+00:00
 -- url     : https://prove2.me/theorems/2d115fe1-9259-4896-b1aa-2af89191e12f
 -- title:

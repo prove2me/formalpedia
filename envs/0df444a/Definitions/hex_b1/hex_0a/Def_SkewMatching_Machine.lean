@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b1.hex_0a.Def_SkewMatching_Machine
 -- name    : SkewMatching_Machine
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:07:46.05426+00:00
 -- url     : https://prove2.me/theorems/b10ad81b-0fd5-4b7b-8129-71b704856ebc
 -- title:

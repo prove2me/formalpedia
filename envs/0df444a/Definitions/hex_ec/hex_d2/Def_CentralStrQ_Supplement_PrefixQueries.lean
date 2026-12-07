@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ec.hex_d2.Def_CentralStrQ_Supplement_PrefixQueries
 -- name    : CentralStrQ_Supplement_PrefixQueries
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:21:24.421067+00:00
 -- url     : https://prove2.me/theorems/ecd211c4-39ba-43d5-a6b7-998f30680366
 -- title:

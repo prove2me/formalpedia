@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0c.hex_cc.Def_ValiantModel_Compatible
 -- name    : ValiantModel_Compatible
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:34:27.163965+00:00
 -- url     : https://prove2.me/theorems/0cccc891-928f-4a46-b949-b39c2be77343
 -- title:

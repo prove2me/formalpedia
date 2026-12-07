@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_3f.Thm_GlobalTheory_ThetaOfSmF_continuous_theta_infPartF
 -- name    : GlobalTheory.ThetaOfSmF.continuous_theta_infPartF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:18:13.475265+00:00
 -- url     : https://prove2.me/theorems/f43fc26f-6a74-51bc-b5d8-728946efe7b3

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_93.hex_8c.Def_KawasakiSOS_Threshold_rz
 -- name    : KawasakiSOS_Threshold_rz
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T21:02:30.942379+00:00
 -- url     : https://prove2.me/theorems/938cf506-29ca-4fda-8ed9-e60104c24713
 -- title:

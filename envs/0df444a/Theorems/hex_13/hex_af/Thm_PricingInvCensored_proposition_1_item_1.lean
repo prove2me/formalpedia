@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_13.hex_af.Thm_PricingInvCensored_proposition_1_item_1
 -- name    : PricingInvCensored.proposition_1_item_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:51:32.395402+00:00
 -- url     : https://prove2.me/theorems/13aff093-11a2-48eb-a1b9-fd253779994e
 -- title:

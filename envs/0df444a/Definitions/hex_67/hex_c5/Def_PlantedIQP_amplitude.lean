@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_67.hex_c5.Def_PlantedIQP_amplitude
 -- name    : PlantedIQP_amplitude
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:19:17.456369+00:00
 -- url     : https://prove2.me/theorems/67c53404-242e-4f5c-81ef-f706d28a482e
 -- title:

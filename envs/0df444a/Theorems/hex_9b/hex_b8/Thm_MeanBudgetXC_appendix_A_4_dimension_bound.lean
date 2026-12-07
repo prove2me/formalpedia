@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9b.hex_b8.Thm_MeanBudgetXC_appendix_A_4_dimension_bound
 -- name    : MeanBudgetXC.appendix_A_4_dimension_bound
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:38:53.817611+00:00
 -- url     : https://prove2.me/theorems/9bb8acd4-66fe-4334-9b50-a862eec50501
 -- title:

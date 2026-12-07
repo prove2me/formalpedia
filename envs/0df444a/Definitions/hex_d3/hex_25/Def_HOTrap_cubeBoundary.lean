@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d3.hex_25.Def_HOTrap_cubeBoundary
 -- name    : HOTrap_cubeBoundary
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:47:20.013479+00:00
 -- url     : https://prove2.me/theorems/d325ab85-3541-44d1-95aa-9e2a0c437296
 -- title:

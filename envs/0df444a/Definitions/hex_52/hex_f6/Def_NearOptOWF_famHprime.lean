@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_52.hex_f6.Def_NearOptOWF_famHprime
 -- name    : NearOptOWF_famHprime
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:15:31.302307+00:00
 -- url     : https://prove2.me/theorems/52f66d38-36d4-434a-987f-9b29e0f4e4f2
 -- title:

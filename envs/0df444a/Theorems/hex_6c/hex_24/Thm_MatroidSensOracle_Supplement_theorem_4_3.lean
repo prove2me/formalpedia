@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6c.hex_24.Thm_MatroidSensOracle_Supplement_theorem_4_3
 -- name    : MatroidSensOracle.Supplement.theorem_4_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:09:35.452698+00:00
 -- url     : https://prove2.me/theorems/6c241554-92cb-438e-955a-a19b60728cdd
 -- title:

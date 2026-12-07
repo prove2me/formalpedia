@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0c.hex_b6.Def_AltRegret_play
 -- name    : AltRegret_play
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:04:56.063985+00:00
 -- url     : https://prove2.me/theorems/0cb6343a-7c3a-4e7d-a152-a012e4fce051
 -- title:

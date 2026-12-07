@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2a.hex_79.Def_BinaryQueryLB_IsChart
 -- name    : BinaryQueryLB_IsChart
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:44:49.832941+00:00
 -- url     : https://prove2.me/theorems/2a79b1d1-78ff-48f2-97e2-6854e76670e5
 -- title:

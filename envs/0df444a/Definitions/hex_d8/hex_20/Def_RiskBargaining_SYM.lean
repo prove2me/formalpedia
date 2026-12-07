@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d8.hex_20.Def_RiskBargaining_SYM
 -- name    : RiskBargaining_SYM
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T20:30:31.599436+00:00
 -- url     : https://prove2.me/theorems/d820dc56-94d0-4936-9f0b-820852d03e94
 -- title:

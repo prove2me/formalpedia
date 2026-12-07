@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_f8.Thm_PositivityTheory_FTA_ZFC_rat_of_ker
 -- name    : PositivityTheory.FTA.ZFC.rat_of_ker
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:19:45.266163+00:00
 -- url     : https://prove2.me/theorems/8ef80cad-abbe-57d2-b072-3b59faee17c4

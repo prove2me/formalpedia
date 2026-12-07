@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_31.Thm_GlobalTheory_T_skew_hermitian_plane_unipotent_identity
 -- name    : GlobalTheory.T.skew_hermitian_plane_unipotent_identity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T06:24:13.322236+00:00
 -- url     : https://prove2.me/theorems/1e314f38-cf3e-51ab-9b92-0e0ad6e9d464

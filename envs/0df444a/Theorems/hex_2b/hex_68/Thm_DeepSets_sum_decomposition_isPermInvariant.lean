@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2b.hex_68.Thm_DeepSets_sum_decomposition_isPermInvariant
 -- name    : DeepSets.sum_decomposition_isPermInvariant
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:50:15.461195+00:00
 -- url     : https://prove2.me/theorems/2b684da6-63e4-45af-abdc-025c8cccfd35
 -- title:

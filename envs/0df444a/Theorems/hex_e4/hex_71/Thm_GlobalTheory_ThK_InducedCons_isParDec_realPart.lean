@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_71.Thm_GlobalTheory_ThK_InducedCons_isParDec_realPart
 -- name    : GlobalTheory.ThK.InducedCons.isParDec_realPart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:54:13.551418+00:00
 -- url     : https://prove2.me/theorems/e4710ae0-21bf-55c5-93e7-6571eab963a8

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ac.hex_d3.Def_SubsetConvFPRAS_Supplement_CurvatureInput
 -- name    : SubsetConvFPRAS_Supplement_CurvatureInput
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:48:03.851251+00:00
 -- url     : https://prove2.me/theorems/acd3cf7f-01e9-41d7-bc83-c0dca55bb9bd
 -- title:

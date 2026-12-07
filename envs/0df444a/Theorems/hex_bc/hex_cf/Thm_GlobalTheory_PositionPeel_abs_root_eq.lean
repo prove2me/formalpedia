@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_cf.Thm_GlobalTheory_PositionPeel_abs_root_eq
 -- name    : GlobalTheory.PositionPeel.abs_root_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T06:13:23.587099+00:00
 -- url     : https://prove2.me/theorems/bccf5b11-bdad-5d7a-b3dc-947026d41574

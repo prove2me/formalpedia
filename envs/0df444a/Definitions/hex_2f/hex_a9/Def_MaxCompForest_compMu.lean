@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2f.hex_a9.Def_MaxCompForest_compMu
 -- name    : MaxCompForest_compMu
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:37:05.896576+00:00
 -- url     : https://prove2.me/theorems/2fa9d19a-f7d8-47e4-93df-9d3494b9fc61
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_72.hex_bb.Def_MatroidOptGame_minBaseWeight
 -- name    : MatroidOptGame_minBaseWeight
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:50:50.75771+00:00
 -- url     : https://prove2.me/theorems/72bb8d68-a84d-4110-afbb-d2c550e1887e
 -- title:

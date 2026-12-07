@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_16.hex_e8.Def_TangleStructTree_Supplement_GraphSep
 -- name    : TangleStructTree_Supplement_GraphSep
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:08:36.576384+00:00
 -- url     : https://prove2.me/theorems/16e848d9-86e2-4cb8-8200-b5b0dff6734e
 -- title:

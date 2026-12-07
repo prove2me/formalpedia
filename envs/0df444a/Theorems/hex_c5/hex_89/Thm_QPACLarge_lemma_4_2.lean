@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c5.hex_89.Thm_QPACLarge_lemma_4_2
 -- name    : QPACLarge.lemma_4_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:09:37.313191+00:00
 -- url     : https://prove2.me/theorems/c58998f7-5534-4abb-9707-73d97d355c15
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7f.hex_cf.Def_SubmodMFG_DedekindSuperComplete
 -- name    : SubmodMFG_DedekindSuperComplete
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:15:04.732642+00:00
 -- url     : https://prove2.me/theorems/7fcf98c2-933f-4147-a843-292cfe75ffe5
 -- title:

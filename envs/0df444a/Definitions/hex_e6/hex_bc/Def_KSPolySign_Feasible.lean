@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e6.hex_bc.Def_KSPolySign_Feasible
 -- name    : KSPolySign_Feasible
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T22:33:49.209759+00:00
 -- url     : https://prove2.me/theorems/e6bcfe43-e423-473d-8877-c31aedcaf637
 -- title:

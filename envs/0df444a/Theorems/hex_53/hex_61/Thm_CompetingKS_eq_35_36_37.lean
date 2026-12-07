@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_53.hex_61.Thm_CompetingKS_eq_35_36_37
 -- name    : CompetingKS.eq_35_36_37
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:17:50.733677+00:00
 -- url     : https://prove2.me/theorems/536144ce-22c3-43f9-9212-8a4180238a62
 -- title:

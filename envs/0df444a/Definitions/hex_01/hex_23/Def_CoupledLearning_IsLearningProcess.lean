@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_01.hex_23.Def_CoupledLearning_IsLearningProcess
 -- name    : CoupledLearning_IsLearningProcess
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:39:05.835911+00:00
 -- url     : https://prove2.me/theorems/0123e7b6-160b-40fc-b89b-a9f487e7be42
 -- title:

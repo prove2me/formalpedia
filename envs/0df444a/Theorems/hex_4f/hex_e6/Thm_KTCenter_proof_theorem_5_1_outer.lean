@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4f.hex_e6.Thm_KTCenter_proof_theorem_5_1_outer
 -- name    : KTCenter.proof_theorem_5_1_outer
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:31:02.169821+00:00
 -- url     : https://prove2.me/theorems/4fe6c649-142c-4e02-8b77-6669bb4da274
 -- title:

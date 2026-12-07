@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_8c.Thm_GlobalTheory_MixedPlane_md_colF
 -- name    : GlobalTheory.MixedPlane.md_colF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:49:24.54312+00:00
 -- url     : https://prove2.me/theorems/4a8cb941-e852-50e0-bdae-95b8a766a9bb

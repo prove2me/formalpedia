@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c2.hex_d6.Def_GeomDRSub_upperPt
 -- name    : GeomDRSub_upperPt
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:13:14.287801+00:00
 -- url     : https://prove2.me/theorems/c2d6a978-15f3-426d-ab50-4bfb053f1c97
 -- title:

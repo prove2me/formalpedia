@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7a.hex_fa.Def_MonDepMW_IsPredampingSet
 -- name    : MonDepMW_IsPredampingSet
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:50:23.464486+00:00
 -- url     : https://prove2.me/theorems/7afa4212-643e-4931-8a0a-6368b451bdd3
 -- title:

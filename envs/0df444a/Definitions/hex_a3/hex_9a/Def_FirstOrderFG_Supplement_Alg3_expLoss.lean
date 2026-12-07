@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a3.hex_9a.Def_FirstOrderFG_Supplement_Alg3_expLoss
 -- name    : FirstOrderFG_Supplement_Alg3_expLoss
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T03:58:42.639201+00:00
 -- url     : https://prove2.me/theorems/a39a548e-3408-443c-8cb9-971ca088a278
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_62.hex_75.Thm_MatroidSensOracle_theorem_3_5
 -- name    : MatroidSensOracle.theorem_3_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:50:58.195194+00:00
 -- url     : https://prove2.me/theorems/62753e02-aa50-49fc-bc84-0f3d5ac67a4a
 -- title:

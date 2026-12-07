@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_49.hex_52.Def_ProjFPOracle_Assumption1W
 -- name    : ProjFPOracle_Assumption1W
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:31:39.620993+00:00
 -- url     : https://prove2.me/theorems/495265d2-1b68-47db-ab88-ac747f6660c1
 -- title:

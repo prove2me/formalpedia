@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_16.Thm_GlobalTheory_Glob_vol_eq_massI_all_sig
 -- name    : GlobalTheory.Glob.vol_eq_massI_all_sig
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T21:04:41.064251+00:00
 -- url     : https://prove2.me/theorems/dc16a119-9adf-5c76-ad76-e4ea10943bcd

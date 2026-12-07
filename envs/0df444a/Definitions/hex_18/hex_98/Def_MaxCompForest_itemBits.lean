@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_18.hex_98.Def_MaxCompForest_itemBits
 -- name    : MaxCompForest_itemBits
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:36:48.626197+00:00
 -- url     : https://prove2.me/theorems/189876f6-c1c4-46e8-a6b1-91124ea85040
 -- title:

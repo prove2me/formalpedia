@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_df.hex_99.Def_FlexRigidity_zetaCQ
 -- name    : FlexRigidity_zetaCQ
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:31:25.08021+00:00
 -- url     : https://prove2.me/theorems/df99ea36-2a31-432b-bd96-e5346d76e595
 -- title:

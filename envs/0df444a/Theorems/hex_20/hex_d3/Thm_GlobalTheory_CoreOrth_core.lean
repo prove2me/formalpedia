@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_d3.Thm_GlobalTheory_CoreOrth_core
 -- name    : GlobalTheory.CoreOrth.core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:27:36.022903+00:00
 -- url     : https://prove2.me/theorems/20d3eefc-c9a2-576f-8044-d9afc97f291e

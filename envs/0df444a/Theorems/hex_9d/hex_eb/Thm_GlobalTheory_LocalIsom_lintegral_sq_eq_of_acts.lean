@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_eb.Thm_GlobalTheory_LocalIsom_lintegral_sq_eq_of_acts
 -- name    : GlobalTheory.LocalIsom.lintegral_sq_eq_of_acts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:44:39.345123+00:00
 -- url     : https://prove2.me/theorems/9deb5e15-c3c1-51e5-95b9-e26fafa40d87

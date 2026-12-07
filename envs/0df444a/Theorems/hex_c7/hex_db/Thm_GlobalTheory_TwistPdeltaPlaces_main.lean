@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_db.Thm_GlobalTheory_TwistPdeltaPlaces_main
 -- name    : GlobalTheory.TwistPdeltaPlaces.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:43:09.62462+00:00
 -- url     : https://prove2.me/theorems/c7db777f-bb0d-5102-9bef-2c1ab0a1a75c

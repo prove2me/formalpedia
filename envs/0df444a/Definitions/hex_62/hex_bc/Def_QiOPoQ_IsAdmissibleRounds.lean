@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_62.hex_bc.Def_QiOPoQ_IsAdmissibleRounds
 -- name    : QiOPoQ_IsAdmissibleRounds
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T15:59:49.26594+00:00
 -- url     : https://prove2.me/theorems/62bc07ec-97c8-4332-b0c5-04abc064e7d4
 -- title:

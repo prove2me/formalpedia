@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b9.hex_b1.Def_AutobidSPPE_Supplement_StepCondT
 -- name    : AutobidSPPE_Supplement_StepCondT
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:55:40.260027+00:00
 -- url     : https://prove2.me/theorems/b9b107e9-d87e-4146-9f80-7052e0103d3d
 -- title:

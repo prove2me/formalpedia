@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_03.Thm_GlobalTheory_StabCosetDomain_translates_isFundamentalDomain
 -- name    : GlobalTheory.StabCosetDomain.translates_isFundamentalDomain
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T23:06:00.370781+00:00
 -- url     : https://prove2.me/theorems/0a03fc54-8b72-5632-aa87-e7d736ffa2ab

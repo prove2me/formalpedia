@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8e.hex_03.Thm_EffHorizonProphet_Supplement_theorem_9
 -- name    : EffHorizonProphet.Supplement.theorem_9
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T10:05:41.835129+00:00
 -- url     : https://prove2.me/theorems/8e032988-4ef2-4fff-acfb-0c1809b8138e
 -- title:

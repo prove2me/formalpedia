@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c0.hex_30.Def_HZTractability_IsOptDual
 -- name    : HZTractability_IsOptDual
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T04:07:16.371356+00:00
 -- url     : https://prove2.me/theorems/c0302ad3-877d-4b58-88bd-22c33ad2ba34
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_0d.Thm_GlobalTheory_LeviPairing_pairing_eq
 -- name    : GlobalTheory.LeviPairing.pairing_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:49:01.545345+00:00
 -- url     : https://prove2.me/theorems/6b0d7a22-f26a-5cfe-9137-5cf40f9b03fe

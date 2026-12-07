@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0d.hex_55.Def_SteinerCutDominants_rootCuts
 -- name    : SteinerCutDominants_rootCuts
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:16:58.114975+00:00
 -- url     : https://prove2.me/theorems/0d552d4d-1b2c-4141-b551-107c4dfefcf1
 -- title:

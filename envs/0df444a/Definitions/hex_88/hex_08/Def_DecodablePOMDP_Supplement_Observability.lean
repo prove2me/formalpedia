@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_88.hex_08.Def_DecodablePOMDP_Supplement_Observability
 -- name    : DecodablePOMDP_Supplement_Observability
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:44:11.179651+00:00
 -- url     : https://prove2.me/theorems/88087ed6-1e26-466b-822f-7f4b1300d37c
 -- title:

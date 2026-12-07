@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_90.hex_bc.Def_ParetoNCSched_ns
 -- name    : ParetoNCSched_ns
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:04:27.256235+00:00
 -- url     : https://prove2.me/theorems/90bc39b3-5af0-4e64-8b9f-8eb39ba69b38
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f2.hex_2c.Def_LightTailBandit_pseudoRegret
 -- name    : LightTailBandit_pseudoRegret
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:24:01.746573+00:00
 -- url     : https://prove2.me/theorems/f22cb87f-ab3a-4a9d-b741-9ac6cee820ff
 -- title:

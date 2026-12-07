@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2d.hex_02.Def_DynConnWC_Program
 -- name    : DynConnWC_Program
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:30:31.874759+00:00
 -- url     : https://prove2.me/theorems/2d0221d2-97d7-4ecd-829b-31d5c0627727
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c4.hex_f5.Def_FasterSFM_Barrier
 -- name    : FasterSFM_Barrier
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:34:36.083888+00:00
 -- url     : https://prove2.me/theorems/c4f57f24-8d71-44b1-bf8d-24f9a72df851
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6f.hex_ca.Def_SybilClinch_Run_stopTest
 -- name    : SybilClinch_Run_stopTest
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:41:50.203141+00:00
 -- url     : https://prove2.me/theorems/6fcaeec9-64a4-4c2e-8582-209b72e1e97a
 -- title:

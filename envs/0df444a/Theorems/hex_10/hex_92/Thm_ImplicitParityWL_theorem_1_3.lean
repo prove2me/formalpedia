@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_10.hex_92.Thm_ImplicitParityWL_theorem_1_3
 -- name    : ImplicitParityWL.theorem_1_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:09:32.485294+00:00
 -- url     : https://prove2.me/theorems/1092fc66-efc1-485b-851e-34216c12ba72
 -- title:

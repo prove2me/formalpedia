@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_78.hex_dd.Def_BosonicLearn_traceDist
 -- name    : BosonicLearn_traceDist
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:15:11.6196+00:00
 -- url     : https://prove2.me/theorems/78dd70f5-6096-45b8-b0f0-3309f1d5690d
 -- title:

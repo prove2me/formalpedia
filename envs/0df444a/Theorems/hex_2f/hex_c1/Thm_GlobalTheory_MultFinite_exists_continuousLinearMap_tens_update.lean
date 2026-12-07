@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_c1.Thm_GlobalTheory_MultFinite_exists_continuousLinearMap_tens_update
 -- name    : GlobalTheory.MultFinite.exists_continuousLinearMap_tens_update
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:54:08.371182+00:00
 -- url     : https://prove2.me/theorems/2fc15959-86e8-58c4-a8e3-fd27b0210b43

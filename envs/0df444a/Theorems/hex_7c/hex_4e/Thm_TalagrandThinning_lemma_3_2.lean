@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7c.hex_4e.Thm_TalagrandThinning_lemma_3_2
 -- name    : TalagrandThinning.lemma_3_2
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-12T06:45:31.794663+00:00
 -- url     : https://prove2.me/theorems/7c4e2ab0-5e41-4d27-8129-c79837f18e58
 -- title:

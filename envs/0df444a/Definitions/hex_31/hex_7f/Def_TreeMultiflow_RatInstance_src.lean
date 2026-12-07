@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_31.hex_7f.Def_TreeMultiflow_RatInstance_src
 -- name    : TreeMultiflow_RatInstance_src
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:01:03.99525+00:00
 -- url     : https://prove2.me/theorems/317f431f-6961-46e8-a8d6-ff704f892b6a
 -- title:

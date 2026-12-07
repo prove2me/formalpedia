@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e3.hex_17.Def_LowErrExt_ipC
 -- name    : LowErrExt_ipC
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:52:36.37931+00:00
 -- url     : https://prove2.me/theorems/e31741d1-a249-438a-8be9-a7fafb3211fc
 -- title:

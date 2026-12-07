@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_73.hex_c1.Def_HolevoCQ_sqrtMeas
 -- name    : HolevoCQ_sqrtMeas
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T03:16:16.829979+00:00
 -- url     : https://prove2.me/theorems/73c19132-dbfc-4619-beb5-7d087f894d76
 -- title:

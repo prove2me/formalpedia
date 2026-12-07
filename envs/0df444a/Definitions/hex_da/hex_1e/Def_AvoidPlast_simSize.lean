@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_da.hex_1e.Def_AvoidPlast_simSize
 -- name    : AvoidPlast_simSize
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:43:24.828228+00:00
 -- url     : https://prove2.me/theorems/da1eede1-0bcb-4859-abd4-f2fe6e81d060
 -- title:

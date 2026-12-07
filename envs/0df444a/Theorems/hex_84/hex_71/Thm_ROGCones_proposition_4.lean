@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_84.hex_71.Thm_ROGCones_proposition_4
 -- name    : ROGCones.proposition_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T20:23:31.602118+00:00
 -- url     : https://prove2.me/theorems/84713e7b-e829-4ff1-82ad-f6d8dd0d5762
 -- title:

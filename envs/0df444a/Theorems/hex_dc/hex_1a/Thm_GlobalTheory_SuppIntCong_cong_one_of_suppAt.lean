@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_1a.Thm_GlobalTheory_SuppIntCong_cong_one_of_suppAt
 -- name    : GlobalTheory.SuppIntCong.cong_one_of_suppAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:02:45.315108+00:00
 -- url     : https://prove2.me/theorems/dc1aeae2-22e5-5e31-810c-c7b82c6929e0

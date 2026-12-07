@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_fc.Thm_GlobalTheory_TypeBlockPf_main
 -- name    : GlobalTheory.TypeBlockPf.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:50:01.584483+00:00
 -- url     : https://prove2.me/theorems/78fc5a13-09a8-5e01-82a8-2c1de4c6685f

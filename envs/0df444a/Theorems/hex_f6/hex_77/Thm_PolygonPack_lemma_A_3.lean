@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f6.hex_77.Thm_PolygonPack_lemma_A_3
 -- name    : PolygonPack.lemma_A_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:58:02.796209+00:00
 -- url     : https://prove2.me/theorems/f6772ad0-72ca-4dce-be9e-112bf257dacb
 -- title:

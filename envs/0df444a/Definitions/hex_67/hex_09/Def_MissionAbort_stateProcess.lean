@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_67.hex_09.Def_MissionAbort_stateProcess
 -- name    : MissionAbort_stateProcess
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:49:45.850911+00:00
 -- url     : https://prove2.me/theorems/670925c4-a9b1-4ee3-935c-dd10243853f9
 -- title:

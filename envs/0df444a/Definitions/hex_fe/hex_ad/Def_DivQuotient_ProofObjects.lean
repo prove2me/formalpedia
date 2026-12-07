@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fe.hex_ad.Def_DivQuotient_ProofObjects
 -- name    : DivQuotient_ProofObjects
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T07:53:01.620991+00:00
 -- url     : https://prove2.me/theorems/feadec23-a295-43d8-b16a-3faa71212bcb
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_89.hex_94.Def_ReserveLB_lawExpect
 -- name    : ReserveLB_lawExpect
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:28:54.335071+00:00
 -- url     : https://prove2.me/theorems/8994852d-e41e-4b5d-aacc-df6df3d19b58
 -- title:

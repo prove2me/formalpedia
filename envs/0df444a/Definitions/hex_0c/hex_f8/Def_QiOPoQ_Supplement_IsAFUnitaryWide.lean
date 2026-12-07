@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0c.hex_f8.Def_QiOPoQ_Supplement_IsAFUnitaryWide
 -- name    : QiOPoQ_Supplement_IsAFUnitaryWide
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:03:24.711995+00:00
 -- url     : https://prove2.me/theorems/0cf8b572-9a00-4954-96dc-8a68e6400ec4
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_eb.hex_c3.Def_LinSSWorst_construction31
 -- name    : LinSSWorst_construction31
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T04:05:00.431212+00:00
 -- url     : https://prove2.me/theorems/ebc37857-6bc5-4a44-a145-35883490f7a3
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_7a.Thm_GlobalTheory_ArchDecay_slab_open_cube_pos_finite
 -- name    : GlobalTheory.ArchDecay.slab_open_cube_pos_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T06:58:44.977485+00:00
 -- url     : https://prove2.me/theorems/877a6571-6253-5d1c-8ccc-fc3b5da36888

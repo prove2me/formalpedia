@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_f7.Thm_GlobalTheory_SchwartzHadamard_exists_schwartz_prod
 -- name    : GlobalTheory.SchwartzHadamard.exists_schwartz_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:52:45.506552+00:00
 -- url     : https://prove2.me/theorems/d7f71508-ffb2-573e-98df-11c1851069be

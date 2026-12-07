@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_94.hex_94.Def_LearnManip_Gstar
 -- name    : LearnManip_Gstar
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:59:13.028783+00:00
 -- url     : https://prove2.me/theorems/9494530e-7776-4369-871f-467a8bc45dd4
 -- title:

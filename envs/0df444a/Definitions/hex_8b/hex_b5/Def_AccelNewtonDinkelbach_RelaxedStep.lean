@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8b.hex_b5.Def_AccelNewtonDinkelbach_RelaxedStep
 -- name    : AccelNewtonDinkelbach_RelaxedStep
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:15:53.082216+00:00
 -- url     : https://prove2.me/theorems/8bb5619a-26dc-4d16-ae81-0ba5d5d6e235
 -- title:

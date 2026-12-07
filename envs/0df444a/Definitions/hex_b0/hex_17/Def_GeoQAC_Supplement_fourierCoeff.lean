@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b0.hex_17.Def_GeoQAC_Supplement_fourierCoeff
 -- name    : GeoQAC_Supplement_fourierCoeff
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:17:02.652593+00:00
 -- url     : https://prove2.me/theorems/b017290f-762e-4260-9023-9ed73f2552ff
 -- title:

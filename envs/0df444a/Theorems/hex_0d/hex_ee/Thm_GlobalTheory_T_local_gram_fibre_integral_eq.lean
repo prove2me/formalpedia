@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_ee.Thm_GlobalTheory_T_local_gram_fibre_integral_eq
 -- name    : GlobalTheory.T.local_gram_fibre_integral_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:57:16.733132+00:00
 -- url     : https://prove2.me/theorems/0dee78b0-1086-5aae-be51-b60980b9f3dd

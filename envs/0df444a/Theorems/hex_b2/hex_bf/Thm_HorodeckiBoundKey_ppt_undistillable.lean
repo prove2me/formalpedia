@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b2.hex_bf.Thm_HorodeckiBoundKey_ppt_undistillable
 -- name    : HorodeckiBoundKey.ppt_undistillable
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T03:15:30.752929+00:00
 -- url     : https://prove2.me/theorems/b2bfdec4-fdd2-4adc-bbe4-ae25fb1cb234
 -- title:

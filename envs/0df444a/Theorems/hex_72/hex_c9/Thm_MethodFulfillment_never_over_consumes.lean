@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_72.hex_c9.Thm_MethodFulfillment_never_over_consumes
 -- name    : MethodFulfillment.never_over_consumes
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:14:56.85423+00:00
 -- url     : https://prove2.me/theorems/72c9327f-16e6-4fc1-a50a-914a76c67895
 -- title:

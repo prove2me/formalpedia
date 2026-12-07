@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a5.hex_15.Def_EvasivePatterns_Rigid
 -- name    : EvasivePatterns_Rigid
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T22:27:13.586728+00:00
 -- url     : https://prove2.me/theorems/a51538e4-7922-4014-8fd8-9f118ef00509
 -- title:

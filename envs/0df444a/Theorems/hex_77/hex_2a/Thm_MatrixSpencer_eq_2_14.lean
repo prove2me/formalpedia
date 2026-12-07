@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_77.hex_2a.Thm_MatrixSpencer_eq_2_14
 -- name    : MatrixSpencer.eq_2_14
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:41:07.713202+00:00
 -- url     : https://prove2.me/theorems/772ae848-9651-43ea-8271-bea6e107989c
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_01.hex_ec.Thm_MultiServerAppt_mean_idle_time
 -- name    : MultiServerAppt.mean_idle_time
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:01:52.23757+00:00
 -- url     : https://prove2.me/theorems/01ec1035-5585-495b-8c24-a623618830ad
 -- title:

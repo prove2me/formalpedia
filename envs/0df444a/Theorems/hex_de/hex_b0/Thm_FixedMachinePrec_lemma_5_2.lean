@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_de.hex_b0.Thm_FixedMachinePrec_lemma_5_2
 -- name    : FixedMachinePrec.lemma_5_2
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:08:48.676132+00:00
 -- url     : https://prove2.me/theorems/deb08c15-9914-4ae6-98d3-dee3f5d9bf89
 -- title:

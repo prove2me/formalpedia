@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f2.hex_c0.Def_PersuasionNetworks_OPT
 -- name    : PersuasionNetworks_OPT
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:28:54.503713+00:00
 -- url     : https://prove2.me/theorems/f2c05749-d027-44c5-b48c-cb0a11786aa8
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_df.hex_08.Def_SelfAdaptingFNR_WDP
 -- name    : SelfAdaptingFNR_WDP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:37:10.796064+00:00
 -- url     : https://prove2.me/theorems/df08f55c-9365-405c-b883-31189d0a0322
 -- title:

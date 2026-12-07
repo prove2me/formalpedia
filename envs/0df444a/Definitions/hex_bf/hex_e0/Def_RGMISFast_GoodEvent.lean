@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bf.hex_e0.Def_RGMISFast_GoodEvent
 -- name    : RGMISFast_GoodEvent
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:29:47.227216+00:00
 -- url     : https://prove2.me/theorems/bfe037da-343f-4a0f-85ee-5597e24bd8f8
 -- title:

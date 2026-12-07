@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_96.hex_8a.Thm_CatalystQLB_Query_eq_88_89
 -- name    : CatalystQLB.Query.eq_88_89
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T20:25:23.060542+00:00
 -- url     : https://prove2.me/theorems/968a0c82-8435-482e-b858-da44d37c1c5c
 -- title:

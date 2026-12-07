@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_21.hex_9c.Def_UnitalMIP_pauliFold
 -- name    : UnitalMIP_pauliFold
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T10:39:30.820393+00:00
 -- url     : https://prove2.me/theorems/219c3748-b38e-4a08-89e5-85f997444947
 -- title:

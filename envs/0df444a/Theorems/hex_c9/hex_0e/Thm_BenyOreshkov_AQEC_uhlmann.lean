@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c9.hex_0e.Thm_BenyOreshkov_AQEC_uhlmann
 -- name    : BenyOreshkov.AQEC.uhlmann
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:20:59.479157+00:00
 -- url     : https://prove2.me/theorems/c90ed8e8-e12c-44f9-a33f-e2fcdf646dce
 -- title:

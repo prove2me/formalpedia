@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_f9.Thm_GlobalTheory_FourierIsolation_norm_meanExp_le
 -- name    : GlobalTheory.FourierIsolation.norm_meanExp_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:35:39.80081+00:00
 -- url     : https://prove2.me/theorems/56f98e7a-f40c-5558-a71a-685caec55414

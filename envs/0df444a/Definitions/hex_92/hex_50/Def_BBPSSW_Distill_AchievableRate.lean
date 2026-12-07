@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_92.hex_50.Def_BBPSSW_Distill_AchievableRate
 -- name    : BBPSSW_Distill_AchievableRate
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T03:46:00.97849+00:00
 -- url     : https://prove2.me/theorems/9250b675-a460-4e02-9e20-be0e0cc4f39d
 -- title:

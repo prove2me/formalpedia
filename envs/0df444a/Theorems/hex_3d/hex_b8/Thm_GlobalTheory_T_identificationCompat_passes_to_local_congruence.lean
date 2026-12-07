@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_b8.Thm_GlobalTheory_T_identificationCompat_passes_to_local_congruence
 -- name    : GlobalTheory.T.identificationCompat_passes_to_local_congruence
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T06:43:23.074543+00:00
 -- url     : https://prove2.me/theorems/3db8f1e8-a536-55e5-a54c-02f8501adb2d

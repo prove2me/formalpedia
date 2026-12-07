@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b4.hex_41.Def_ParetoNCSched_mixRates
 -- name    : ParetoNCSched_mixRates
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:07:33.486588+00:00
 -- url     : https://prove2.me/theorems/b441c622-4f5a-49bc-9066-736a50281162
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_5e.Thm_P2M_GlobalTheory_ThetaRatInv_invOf_two_eq__26e5a5fbbeef
 -- name    : P2M_GlobalTheory_ThetaRatInv_invOf_two_eq__26e5a5fbbeef
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:18:26.540761+00:00
 -- url     : https://prove2.me/theorems/5b5e87f3-4747-5c61-abe1-53db696ed791

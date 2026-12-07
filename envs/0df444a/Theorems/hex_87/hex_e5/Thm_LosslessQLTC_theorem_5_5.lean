@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_87.hex_e5.Thm_LosslessQLTC_theorem_5_5
 -- name    : LosslessQLTC.theorem_5_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:24:02.190945+00:00
 -- url     : https://prove2.me/theorems/87e5899c-f0a3-410a-a43c-da567bb31b42
 -- title:

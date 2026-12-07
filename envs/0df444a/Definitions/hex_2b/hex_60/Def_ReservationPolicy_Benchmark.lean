@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2b.hex_60.Def_ReservationPolicy_Benchmark
 -- name    : ReservationPolicy_Benchmark
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T20:20:20.624036+00:00
 -- url     : https://prove2.me/theorems/2b604c6a-440b-45e8-bfd9-05c5c592f1fd
 -- title:

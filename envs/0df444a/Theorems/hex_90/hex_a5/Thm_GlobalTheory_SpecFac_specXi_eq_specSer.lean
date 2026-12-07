@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_a5.Thm_GlobalTheory_SpecFac_specXi_eq_specSer
 -- name    : GlobalTheory.SpecFac.specXi_eq_specSer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:00:07.790598+00:00
 -- url     : https://prove2.me/theorems/90a5bd48-93ff-5f72-a3bb-4122414d91c2

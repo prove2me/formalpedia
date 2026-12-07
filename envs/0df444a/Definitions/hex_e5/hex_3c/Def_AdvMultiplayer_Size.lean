@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e5.hex_3c.Def_AdvMultiplayer_Size
 -- name    : AdvMultiplayer_Size
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:53:07.453735+00:00
 -- url     : https://prove2.me/theorems/e53c19f4-e6c9-4483-9ee6-0c2a48fe7b24
 -- title:

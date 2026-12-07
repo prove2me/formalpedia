@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_06.hex_1b.Thm_IsotropicSpin_spectrum_half
 -- name    : IsotropicSpin.spectrum_half
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T04:24:58.28634+00:00
 -- url     : https://prove2.me/theorems/061b2a89-a958-481e-a034-4b802799090f
 -- title:

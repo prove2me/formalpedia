@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_cb.hex_9e.Thm_BimatrixStableSet_theorem_6
 -- name    : BimatrixStableSet.theorem_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:20:04.809957+00:00
 -- url     : https://prove2.me/theorems/cb9e8c25-92ce-479d-bd85-a7153ffb6eba
 -- title:

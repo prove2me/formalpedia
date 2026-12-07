@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2f.hex_06.Def_RollingProbeQN_Convex_subroutine11
 -- name    : RollingProbeQN_Convex_subroutine11
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:21:41.188027+00:00
 -- url     : https://prove2.me/theorems/2f0637c6-d4d4-46f8-b2d9-3412f358c9f3
 -- title:

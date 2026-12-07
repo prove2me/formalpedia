@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_83.Thm_GlobalTheory_T_heckeChar_productFormula_normOne
 -- name    : GlobalTheory.T.heckeChar_productFormula_normOne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-04T11:33:52.180963+00:00
 -- url     : https://prove2.me/theorems/fd83d342-66b0-576e-848e-945daa3e6ec4

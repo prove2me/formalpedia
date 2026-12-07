@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_23.hex_4f.Def_KTUnitary_Synth_unitaryPFNEXPpoly
 -- name    : KTUnitary_Synth_unitaryPFNEXPpoly
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:37:18.784378+00:00
 -- url     : https://prove2.me/theorems/234f71b5-3090-440f-8e0e-7fbfcb4dab13
 -- title:

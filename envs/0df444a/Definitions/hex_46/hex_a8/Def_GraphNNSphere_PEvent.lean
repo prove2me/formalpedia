@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_46.hex_a8.Def_GraphNNSphere_PEvent
 -- name    : GraphNNSphere_PEvent
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:39:14.564534+00:00
 -- url     : https://prove2.me/theorems/46a83a0c-8e68-4193-9510-c11d74d9b17b
 -- title:

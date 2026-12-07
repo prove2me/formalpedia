@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_93.Thm_GlobalTheory_T_sixth_decomposition
 -- name    : GlobalTheory.T.sixth_decomposition
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T19:11:46.247599+00:00
 -- url     : https://prove2.me/theorems/899321a7-3512-5901-8d0b-3cabbd0cad6a

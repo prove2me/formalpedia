@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_76.hex_19.Def_GeomDRSub_Supplement_U
 -- name    : GeomDRSub_Supplement_U
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T18:50:27.641582+00:00
 -- url     : https://prove2.me/theorems/76191dfa-62d2-4198-a5a6-3b20b761d862
 -- title:

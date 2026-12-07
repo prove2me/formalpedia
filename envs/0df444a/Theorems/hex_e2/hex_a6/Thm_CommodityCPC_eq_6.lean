@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e2.hex_a6.Thm_CommodityCPC_eq_6
 -- name    : CommodityCPC.eq_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:51:40.490202+00:00
 -- url     : https://prove2.me/theorems/e2a6bfca-dc1a-4ae9-98c7-0aae913fae1a
 -- title:

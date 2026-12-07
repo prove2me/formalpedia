@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d1.hex_49.Thm_GradSuffice_lemma_4
 -- name    : GradSuffice.lemma_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:19:50.493401+00:00
 -- url     : https://prove2.me/theorems/d14909be-67b1-4ab5-936e-d4c9391deace
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0a.hex_b3.Def_GeoSemialgCSP_msVal
 -- name    : GeoSemialgCSP_msVal
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:47:46.938141+00:00
 -- url     : https://prove2.me/theorems/0ab3d747-7e70-44d2-a805-17c75e427794
 -- title:

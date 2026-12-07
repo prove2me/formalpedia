@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b6.hex_0f.Def_LinSysAmp_Supplement_Triangles
 -- name    : LinSysAmp_Supplement_Triangles
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:48:26.813206+00:00
 -- url     : https://prove2.me/theorems/b60fbc86-6a1a-40bb-9bd3-29f3e31b98f6
 -- title:

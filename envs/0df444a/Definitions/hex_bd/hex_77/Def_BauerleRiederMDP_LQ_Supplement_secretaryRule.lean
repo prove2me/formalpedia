@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bd.hex_77.Def_BauerleRiederMDP_LQ_Supplement_secretaryRule
 -- name    : BauerleRiederMDP_LQ_Supplement_secretaryRule
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-26T23:46:45.548211+00:00
 -- url     : https://prove2.me/theorems/bd772cf8-f3dd-4b99-9039-3a6b6ee4bab4
 -- title:

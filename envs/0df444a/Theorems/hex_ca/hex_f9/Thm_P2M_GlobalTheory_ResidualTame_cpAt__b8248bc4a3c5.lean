@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_f9.Thm_P2M_GlobalTheory_ResidualTame_cpAt__b8248bc4a3c5
 -- name    : P2M_GlobalTheory_ResidualTame_cpAt__b8248bc4a3c5
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:34:18.762032+00:00
 -- url     : https://prove2.me/theorems/caf99130-4bd1-53fa-8a03-83129e193a47

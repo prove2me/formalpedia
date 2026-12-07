@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f9.hex_5b.Def_GradSuffice_signR
 -- name    : GradSuffice_signR
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:18:20.907295+00:00
 -- url     : https://prove2.me/theorems/f95b01e3-1061-4ce2-b5a7-256aadc2d5d3
 -- title:

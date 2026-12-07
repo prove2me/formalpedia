@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4f.hex_d8.Def_WICanon_Soundness
 -- name    : WICanon_Soundness
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:05:08.342784+00:00
 -- url     : https://prove2.me/theorems/4fd839fe-8515-4bac-a777-e1e6d6ccab18
 -- title:

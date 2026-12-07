@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0d.hex_fb.Def_ChowFormsCH_IsUnivResultant
 -- name    : ChowFormsCH_IsUnivResultant
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:56:33.825193+00:00
 -- url     : https://prove2.me/theorems/0dfb3a79-691c-4761-b96f-c9e100a3d6c1
 -- title:

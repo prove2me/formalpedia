@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_99.hex_46.Thm_RobustSPUA_theorem_7_tightening
 -- name    : RobustSPUA.theorem_7_tightening
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T12:44:10.806645+00:00
 -- url     : https://prove2.me/theorems/99464737-6489-4695-aec3-cd7f66c39490
 -- title:

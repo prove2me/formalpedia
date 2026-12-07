@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e6.hex_cf.Def_QNatProofs_OracleAlg
 -- name    : QNatProofs_OracleAlg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:59:19.304049+00:00
 -- url     : https://prove2.me/theorems/e6cf6531-2de7-46b7-85fc-86895a6d8663
 -- title:

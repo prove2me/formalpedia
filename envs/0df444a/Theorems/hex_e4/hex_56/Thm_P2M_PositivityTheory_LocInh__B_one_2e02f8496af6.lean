@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_56.Thm_P2M_PositivityTheory_LocInh__B_one_2e02f8496af6
 -- name    : P2M_PositivityTheory_LocInh__B_one_2e02f8496af6
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:25:34.203288+00:00
 -- url     : https://prove2.me/theorems/e45637db-3509-58da-a4ec-d86fa8500d80

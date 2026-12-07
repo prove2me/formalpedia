@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5d.hex_4c.Thm_SpinGirth5_potts_local_spectral_contraction
 -- name    : SpinGirth5.potts_local_spectral_contraction
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:13:12.629978+00:00
 -- url     : https://prove2.me/theorems/5d4c8171-d3cc-4fc5-8982-9dc9c16a388e
 -- title:

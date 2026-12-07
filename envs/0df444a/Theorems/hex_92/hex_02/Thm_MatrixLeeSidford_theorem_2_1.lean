@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_92.hex_02.Thm_MatrixLeeSidford_theorem_2_1
 -- name    : MatrixLeeSidford.theorem_2_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:37:56.766195+00:00
 -- url     : https://prove2.me/theorems/9202546f-1b7d-462d-8925-e115e3e9fcfb
 -- title:

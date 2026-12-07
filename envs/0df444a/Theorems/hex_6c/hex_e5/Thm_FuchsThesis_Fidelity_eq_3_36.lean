@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6c.hex_e5.Thm_FuchsThesis_Fidelity_eq_3_36
 -- name    : FuchsThesis.Fidelity.eq_3_36
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T15:55:44.611881+00:00
 -- url     : https://prove2.me/theorems/6ce53ae5-39b3-4356-933b-a1b3086b22ad
 -- title:

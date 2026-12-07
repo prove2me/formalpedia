@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_19.hex_2e.Def_MultiCollQ_FwdAlg
 -- name    : MultiCollQ_FwdAlg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:15:28.755229+00:00
 -- url     : https://prove2.me/theorems/192e0072-9012-439e-8c9e-c7717e4c6202
 -- title:

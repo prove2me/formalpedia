@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_de.hex_67.Def_QubitFreqSensing_PulseProtocol
 -- name    : QubitFreqSensing_PulseProtocol
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:22:41.322922+00:00
 -- url     : https://prove2.me/theorems/de67385e-9528-4b2a-8b3c-9382c03187df
 -- title:

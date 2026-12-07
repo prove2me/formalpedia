@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_02.Thm_PositivityTheory_ThKW_character_trivial_of_rational_split
 -- name    : PositivityTheory.ThKW.character_trivial_of_rational_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:06:29.516286+00:00
 -- url     : https://prove2.me/theorems/1702288f-1a1a-59f0-9c6a-999701092310

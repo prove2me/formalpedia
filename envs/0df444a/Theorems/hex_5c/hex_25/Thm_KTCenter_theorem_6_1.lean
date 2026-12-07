@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5c.hex_25.Thm_KTCenter_theorem_6_1
 -- name    : KTCenter.theorem_6_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:28:27.806692+00:00
 -- url     : https://prove2.me/theorems/5c2559f0-61ba-4552-bde2-8439b454f322
 -- title:

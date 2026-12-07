@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_57.hex_f9.Def_ZKSheafPCP_simLaw
 -- name    : ZKSheafPCP_simLaw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:11:34.474525+00:00
 -- url     : https://prove2.me/theorems/57f9a33b-f66e-4988-8b3c-f52dff4fb5c3
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c8.hex_cd.Def_KallMayerSLP_Multistage_value
 -- name    : KallMayerSLP_Multistage_value
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:16:20.533607+00:00
 -- url     : https://prove2.me/theorems/c8cde5c8-ff1b-4cfe-8fd0-a0a43ffb18ab
 -- title:

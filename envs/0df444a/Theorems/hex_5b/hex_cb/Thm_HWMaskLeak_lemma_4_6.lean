@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5b.hex_cb.Thm_HWMaskLeak_lemma_4_6
 -- name    : HWMaskLeak.lemma_4_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:33:04.26825+00:00
 -- url     : https://prove2.me/theorems/5bcb9431-811f-412c-86b7-c9e4a284bda1
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f4.hex_c3.Def_TightClock_Supplement_FourBranchSeed
 -- name    : TightClock_Supplement_FourBranchSeed
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T18:21:14.142695+00:00
 -- url     : https://prove2.me/theorems/f4c346f9-b02c-4445-942f-e0689f9b4723
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_da.hex_ec.Thm_PacketFlowConv_lemma_4
 -- name    : PacketFlowConv.lemma_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:28:32.814022+00:00
 -- url     : https://prove2.me/theorems/daec07de-e095-4504-a6bf-003f8cd1f883
 -- title:

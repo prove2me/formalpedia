@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ee.hex_6a.Def_GraphonLabelGame_Kernel
 -- name    : GraphonLabelGame_Kernel
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:21:51.149+00:00
 -- url     : https://prove2.me/theorems/ee6a694f-f1e2-4e92-9862-de731ba7d944
 -- title:

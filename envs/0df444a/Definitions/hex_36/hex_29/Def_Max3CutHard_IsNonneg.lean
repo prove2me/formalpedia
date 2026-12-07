@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_36.hex_29.Def_Max3CutHard_IsNonneg
 -- name    : Max3CutHard_IsNonneg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:44:03.012201+00:00
 -- url     : https://prove2.me/theorems/3629c2e9-1bd0-45f3-80a3-842dfa1267af
 -- title:

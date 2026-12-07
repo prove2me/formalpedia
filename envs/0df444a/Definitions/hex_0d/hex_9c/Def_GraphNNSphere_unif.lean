@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0d.hex_9c.Def_GraphNNSphere_unif
 -- name    : GraphNNSphere_unif
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:38:20.230507+00:00
 -- url     : https://prove2.me/theorems/0d9c9561-4b81-4a8f-bb14-bc208961219c
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3c.hex_78.Def_FirstOrderFG_piDist
 -- name    : FirstOrderFG_piDist
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:45:43.631065+00:00
 -- url     : https://prove2.me/theorems/3c7809d4-fa52-4fcc-b316-73588e0a6cfe
 -- title:

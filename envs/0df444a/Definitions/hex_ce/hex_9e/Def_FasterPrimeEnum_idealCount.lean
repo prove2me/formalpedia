@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ce.hex_9e.Def_FasterPrimeEnum_idealCount
 -- name    : FasterPrimeEnum_idealCount
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T10:37:49.688198+00:00
 -- url     : https://prove2.me/theorems/ce9e6c50-4207-49e0-aac3-bd527b4b41bb
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3d.hex_ee.Def_LPAllocRM_IsScaledFamily
 -- name    : LPAllocRM_IsScaledFamily
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:06:23.882646+00:00
 -- url     : https://prove2.me/theorems/3dee4032-c87e-460d-83b9-f874982c0887
 -- title:

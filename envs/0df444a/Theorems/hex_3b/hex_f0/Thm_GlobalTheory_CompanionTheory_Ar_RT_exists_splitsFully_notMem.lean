@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_f0.Thm_GlobalTheory_CompanionTheory_Ar_RT_exists_splitsFully_notMem
 -- name    : GlobalTheory.CompanionTheory.Ar.RT.exists_splitsFully_notMem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T21:21:23.915876+00:00
 -- url     : https://prove2.me/theorems/3bf05736-7f96-5aae-a275-06eaf67a0373

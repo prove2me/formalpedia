@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_63.Thm_GlobalTheory_CompInjInt_sum_eq_mulVec
 -- name    : GlobalTheory.CompInjInt.sum_eq_mulVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:22:20.538948+00:00
 -- url     : https://prove2.me/theorems/c463cad9-31c9-55aa-98fb-281ece95e3bd

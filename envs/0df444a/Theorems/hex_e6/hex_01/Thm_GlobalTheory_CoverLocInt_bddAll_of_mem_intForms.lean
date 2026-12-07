@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_01.Thm_GlobalTheory_CoverLocInt_bddAll_of_mem_intForms
 -- name    : GlobalTheory.CoverLocInt.bddAll_of_mem_intForms
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:28:57.097579+00:00
 -- url     : https://prove2.me/theorems/e601834f-fb5c-5de5-8943-253e62888d18

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_55.hex_29.Def_QuasiStrictNE_EOLSolution
 -- name    : QuasiStrictNE_EOLSolution
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T13:06:05.460936+00:00
 -- url     : https://prove2.me/theorems/5529370e-82bb-4e75-b04b-6551fda584c2
 -- title:

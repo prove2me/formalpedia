@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2b.hex_23.Thm_DynTargetMV_vstar_rightCont
 -- name    : DynTargetMV.vstar_rightCont
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:41:10.49337+00:00
 -- url     : https://prove2.me/theorems/2b233f0e-e781-404e-acbf-bff2ee486010
 -- title:

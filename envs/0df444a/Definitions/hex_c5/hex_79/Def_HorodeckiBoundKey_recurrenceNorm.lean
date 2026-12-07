@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c5.hex_79.Def_HorodeckiBoundKey_recurrenceNorm
 -- name    : HorodeckiBoundKey_recurrenceNorm
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T03:14:18.128497+00:00
 -- url     : https://prove2.me/theorems/c57988de-b594-4c79-9deb-1f0bf4f2edf4
 -- title:

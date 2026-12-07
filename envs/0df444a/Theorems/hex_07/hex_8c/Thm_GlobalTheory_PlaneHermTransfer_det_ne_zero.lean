@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_8c.Thm_GlobalTheory_PlaneHermTransfer_det_ne_zero
 -- name    : GlobalTheory.PlaneHermTransfer.det_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:23:06.818643+00:00
 -- url     : https://prove2.me/theorems/078cf3d7-6203-59a8-8d23-c7dacfb61ad1

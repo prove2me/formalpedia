@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_18.hex_c2.Def_VolunteerNotify_mdhr
 -- name    : VolunteerNotify_mdhr
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:36:55.338084+00:00
 -- url     : https://prove2.me/theorems/18c2899e-d890-4152-98c7-61ea929a01d3
 -- title:

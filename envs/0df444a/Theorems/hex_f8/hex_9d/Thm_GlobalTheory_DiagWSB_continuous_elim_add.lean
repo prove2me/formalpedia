@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_9d.Thm_GlobalTheory_DiagWSB_continuous_elim_add
 -- name    : GlobalTheory.DiagWSB.continuous_elim_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:30:57.119026+00:00
 -- url     : https://prove2.me/theorems/f89db44c-1b19-50cd-bd3e-ddda5abcee6d

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e2.hex_73.Def_ManipPotential_Supplement_IsMajoritarian
 -- name    : ManipPotential_Supplement_IsMajoritarian
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:07:11.878775+00:00
 -- url     : https://prove2.me/theorems/e27382d8-888b-474e-a95a-f8e65cb8757e
 -- title:

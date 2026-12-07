@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_bf.Thm_GlobalTheory_InertHomLattice_mem_map_latF_iff_frames
 -- name    : GlobalTheory.InertHomLattice.mem_map_latF_iff_frames
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:44:03.18111+00:00
 -- url     : https://prove2.me/theorems/23bf8313-d45b-5a64-9d55-134104070b42

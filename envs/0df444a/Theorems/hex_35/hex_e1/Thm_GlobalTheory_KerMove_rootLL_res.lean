@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_e1.Thm_GlobalTheory_KerMove_rootLL_res
 -- name    : GlobalTheory.KerMove.rootLL_res
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:28:16.478687+00:00
 -- url     : https://prove2.me/theorems/35e15765-42ae-58f3-9786-888d4bd63272

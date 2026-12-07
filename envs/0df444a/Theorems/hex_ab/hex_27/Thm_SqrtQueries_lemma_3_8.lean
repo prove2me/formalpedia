@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ab.hex_27.Thm_SqrtQueries_lemma_3_8
 -- name    : SqrtQueries.lemma_3_8
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T13:28:59.187217+00:00
 -- url     : https://prove2.me/theorems/ab275cfc-15a0-473e-abe6-4efbfbd256c3
 -- title:

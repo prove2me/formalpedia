@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_a1.Thm_GlobalTheory_CompanionTheory_GunrInert_norm_discr_eq
 -- name    : GlobalTheory.CompanionTheory.GunrInert.norm_discr_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:25:23.493401+00:00
 -- url     : https://prove2.me/theorems/d5a18a62-b273-5d11-b09d-43a32ddbf672

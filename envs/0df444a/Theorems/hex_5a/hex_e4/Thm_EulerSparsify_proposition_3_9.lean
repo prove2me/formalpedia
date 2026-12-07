@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5a.hex_e4.Thm_EulerSparsify_proposition_3_9
 -- name    : EulerSparsify.proposition_3_9
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:31:47.522952+00:00
 -- url     : https://prove2.me/theorems/5ae4fc5a-d080-4f81-9356-eb2b7af6a630
 -- title:

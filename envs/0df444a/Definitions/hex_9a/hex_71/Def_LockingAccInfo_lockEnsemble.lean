@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9a.hex_71.Def_LockingAccInfo_lockEnsemble
 -- name    : LockingAccInfo_lockEnsemble
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:42:06.041197+00:00
 -- url     : https://prove2.me/theorems/9a7186d8-dc85-4ca5-849a-23bbf779d7ed
 -- title:

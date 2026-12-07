@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_4d.Thm_GlobalTheory_EllHermGlobal_exists_herm_of_selfRecip
 -- name    : GlobalTheory.EllHermGlobal.exists_herm_of_selfRecip
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:34:07.947376+00:00
 -- url     : https://prove2.me/theorems/004d7383-b3d7-5555-8a0f-a88d8d79f38c

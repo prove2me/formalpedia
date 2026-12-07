@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_07.hex_1f.Def_AggStatePG_bellmanOpt
 -- name    : AggStatePG_bellmanOpt
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T12:43:00.701482+00:00
 -- url     : https://prove2.me/theorems/071ff2dd-b500-41a8-a5da-b2a1e2a5ec4b
 -- title:

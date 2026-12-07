@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_9e.Thm_GlobalTheory_HCF_norm_le_of_band_wide
 -- name    : GlobalTheory.HCF.norm_le_of_band_wide
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T20:17:34.377724+00:00
 -- url     : https://prove2.me/theorems/529eba70-5d9c-598c-a940-9f3e78ce6203

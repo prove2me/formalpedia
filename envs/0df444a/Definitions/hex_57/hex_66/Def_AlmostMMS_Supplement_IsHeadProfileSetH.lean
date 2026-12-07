@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_57.hex_66.Def_AlmostMMS_Supplement_IsHeadProfileSetH
 -- name    : AlmostMMS_Supplement_IsHeadProfileSetH
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:28:17.18331+00:00
 -- url     : https://prove2.me/theorems/57668d27-eb30-4f1f-84d9-e37aea7f151f
 -- title:

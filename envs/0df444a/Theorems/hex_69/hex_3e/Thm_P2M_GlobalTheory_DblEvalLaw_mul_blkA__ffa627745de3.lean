@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_3e.Thm_P2M_GlobalTheory_DblEvalLaw_mul_blkA__ffa627745de3
 -- name    : P2M_GlobalTheory_DblEvalLaw_mul_blkA__ffa627745de3
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:26:30.215571+00:00
 -- url     : https://prove2.me/theorems/693e15b6-e84f-512d-8a84-54ec8b17d512

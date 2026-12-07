@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_42.Thm_GlobalTheory_UnipMass_Unitary_hA_sub_right
 -- name    : GlobalTheory.UnipMass.Unitary.hA_sub_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:17:51.15464+00:00
 -- url     : https://prove2.me/theorems/4c42b8e2-c42e-5fcb-a565-fefea0a7817b

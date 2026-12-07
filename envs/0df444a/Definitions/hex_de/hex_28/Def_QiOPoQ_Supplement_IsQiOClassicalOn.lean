@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_de.hex_28.Def_QiOPoQ_Supplement_IsQiOClassicalOn
 -- name    : QiOPoQ_Supplement_IsQiOClassicalOn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:44:57.285073+00:00
 -- url     : https://prove2.me/theorems/de282a60-bc5f-4989-8e7a-d212545fde14
 -- title:

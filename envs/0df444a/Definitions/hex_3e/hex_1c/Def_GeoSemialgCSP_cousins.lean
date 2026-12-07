@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3e.hex_1c.Def_GeoSemialgCSP_cousins
 -- name    : GeoSemialgCSP_cousins
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:46:55.306818+00:00
 -- url     : https://prove2.me/theorems/3e1cc1fe-0db7-475c-81f6-7717526dcc5a
 -- title:

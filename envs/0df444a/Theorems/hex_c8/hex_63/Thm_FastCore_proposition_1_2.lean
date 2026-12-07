@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c8.hex_63.Thm_FastCore_proposition_1_2
 -- name    : FastCore.proposition_1_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:34:28.272233+00:00
 -- url     : https://prove2.me/theorems/c8633d40-7a79-4912-abef-3c671028c275
 -- title:

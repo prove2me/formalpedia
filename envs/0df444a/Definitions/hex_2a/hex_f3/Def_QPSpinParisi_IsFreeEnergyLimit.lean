@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2a.hex_f3.Def_QPSpinParisi_IsFreeEnergyLimit
 -- name    : QPSpinParisi_IsFreeEnergyLimit
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:07:45.393442+00:00
 -- url     : https://prove2.me/theorems/2af3bccd-3e14-4653-b8c5-7ce460e5b0ca
 -- title:

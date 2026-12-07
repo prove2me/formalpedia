@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_74.hex_c2.Def_SampleMechDesign_Supplement_priceGroupPrices
 -- name    : SampleMechDesign_Supplement_priceGroupPrices
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-26T22:45:04.35973+00:00
 -- url     : https://prove2.me/theorems/74c25465-ea1b-5a2f-833b-410a25c54d56
 -- title:

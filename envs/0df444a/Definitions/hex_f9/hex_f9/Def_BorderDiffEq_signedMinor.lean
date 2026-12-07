@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f9.hex_f9.Def_BorderDiffEq_signedMinor
 -- name    : BorderDiffEq_signedMinor
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T22:25:21.026308+00:00
 -- url     : https://prove2.me/theorems/f9f95fcc-605e-4d9c-896d-a5e07504296f
 -- title:

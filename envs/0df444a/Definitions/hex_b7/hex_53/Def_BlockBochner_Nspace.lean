@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b7.hex_53.Def_BlockBochner_Nspace
 -- name    : BlockBochner_Nspace
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:38:46.644659+00:00
 -- url     : https://prove2.me/theorems/b753ead0-9a2c-4b49-b2bf-4aa9c4ce1f5c
 -- title:

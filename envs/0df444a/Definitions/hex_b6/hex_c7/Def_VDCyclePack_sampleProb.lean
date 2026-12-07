@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b6.hex_c7.Def_VDCyclePack_sampleProb
 -- name    : VDCyclePack_sampleProb
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T13:06:18.426421+00:00
 -- url     : https://prove2.me/theorems/b6c71bcb-e64c-4807-b0c2-d9b0877ce68c
 -- title:

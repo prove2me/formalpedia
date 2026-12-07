@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_ff.Thm_PositivityTheory_Rg_BcB_CG_Slice_cB_props
 -- name    : PositivityTheory.Rg.BcB.CG.Slice.cB_props
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T07:06:40.62641+00:00
 -- url     : https://prove2.me/theorems/1aff225b-4ddd-5f74-9c49-7a02aab89801

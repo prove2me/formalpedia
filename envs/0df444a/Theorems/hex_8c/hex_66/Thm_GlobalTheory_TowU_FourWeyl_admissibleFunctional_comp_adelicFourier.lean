@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_66.Thm_GlobalTheory_TowU_FourWeyl_admissibleFunctional_comp_adelicFourier
 -- name    : GlobalTheory.TowU.FourWeyl.admissibleFunctional_comp_adelicFourier
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:14:44.117926+00:00
 -- url     : https://prove2.me/theorems/8c66449b-5d80-5917-9945-d74b0467c4a0

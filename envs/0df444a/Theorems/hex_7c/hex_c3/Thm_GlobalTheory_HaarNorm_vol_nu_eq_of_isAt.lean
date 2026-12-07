@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_c3.Thm_GlobalTheory_HaarNorm_vol_nu_eq_of_isAt
 -- name    : GlobalTheory.HaarNorm.vol_nu_eq_of_isAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T20:58:35.235929+00:00
 -- url     : https://prove2.me/theorems/7cc31f19-f5dd-5248-af98-fedbf25ed0fe

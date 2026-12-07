@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_45.Thm_GlobalTheory_LogResBound_mix_swap
 -- name    : GlobalTheory.LogResBound.mix_swap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:46:43.474838+00:00
 -- url     : https://prove2.me/theorems/704507d4-6aa7-5bb0-aaa6-43a46a062956

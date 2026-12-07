@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_09.hex_bd.Def_SingleInteraction_sihProblem
 -- name    : SingleInteraction_sihProblem
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:57:01.522212+00:00
 -- url     : https://prove2.me/theorems/09bd3654-8e4e-4701-9973-8053675993ac
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_24.Thm_GlobalTheory_IdeleAtPlace_exists_idele_char_eq
 -- name    : GlobalTheory.IdeleAtPlace.exists_idele_char_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:39:37.954486+00:00
 -- url     : https://prove2.me/theorems/3024f887-940f-5665-9084-f44bb68cfc9b

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_87.hex_a0.Thm_SKWeakPoincare_corollary_6_5
 -- name    : SKWeakPoincare.corollary_6_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:39:56.070243+00:00
 -- url     : https://prove2.me/theorems/87a09cef-a088-4368-ae1b-06793466cf0e
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ce.hex_ea.Thm_PoSUndirected_lemma_A_8_unique_equilibrium
 -- name    : PoSUndirected.lemma_A_8_unique_equilibrium
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T08:00:41.775209+00:00
 -- url     : https://prove2.me/theorems/ceea1c32-a6f0-4fc2-87f3-e86c5a60f650
 -- title:

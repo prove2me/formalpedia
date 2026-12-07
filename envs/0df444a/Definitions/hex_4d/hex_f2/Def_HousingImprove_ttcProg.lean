@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4d.hex_f2.Def_HousingImprove_ttcProg
 -- name    : HousingImprove_ttcProg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:27:58.979633+00:00
 -- url     : https://prove2.me/theorems/4df2d610-b686-4046-b8df-2ac25d21c70c
 -- title:

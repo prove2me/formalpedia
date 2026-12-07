@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cb.hex_67.Def_MosonyiPetz_IsMinimalCentralProjection
 -- name    : MosonyiPetz_IsMinimalCentralProjection
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:43:14.113816+00:00
 -- url     : https://prove2.me/theorems/cb67a842-e2a6-4b12-b163-92a7c3a5e093
 -- title:

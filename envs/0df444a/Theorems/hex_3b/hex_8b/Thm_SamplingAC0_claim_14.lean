@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3b.hex_8b.Thm_SamplingAC0_claim_14
 -- name    : SamplingAC0.claim_14
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:48:54.303068+00:00
 -- url     : https://prove2.me/theorems/3b8b6d82-2806-4483-8578-80af3020d85e
 -- title:

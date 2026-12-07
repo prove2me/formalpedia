@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_10.hex_9a.Def_AvoidPlast_Supplement_AvoidHardSNTG
 -- name    : AvoidPlast_Supplement_AvoidHardSNTG
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:58:29.175539+00:00
 -- url     : https://prove2.me/theorems/109a709b-0a93-420d-b88a-50854081b559
 -- title:

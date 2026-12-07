@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7d.hex_30.Thm_PathCount2k_lemma_2_5
 -- name    : PathCount2k.lemma_2_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:46:09.172874+00:00
 -- url     : https://prove2.me/theorems/7d308c66-2ba8-430d-8782-c8df7c64d2ef
 -- title:

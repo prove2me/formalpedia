@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a7.hex_64.Def_LDPSelect_Supplement_BinaryRR
 -- name    : LDPSelect_Supplement_BinaryRR
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:03:07.436066+00:00
 -- url     : https://prove2.me/theorems/a7648d7f-f1a0-4483-b0a5-5f6232ec53ed
 -- title:

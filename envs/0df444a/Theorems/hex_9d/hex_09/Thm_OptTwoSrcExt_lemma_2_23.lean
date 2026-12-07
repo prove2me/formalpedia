@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9d.hex_09.Thm_OptTwoSrcExt_lemma_2_23
 -- name    : OptTwoSrcExt.lemma_2_23
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T20:25:33.136027+00:00
 -- url     : https://prove2.me/theorems/9d093758-87a3-4614-9f53-21d36ba88936
 -- title:

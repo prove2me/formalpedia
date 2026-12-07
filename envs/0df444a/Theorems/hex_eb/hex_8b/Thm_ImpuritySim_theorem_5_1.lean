@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_eb.hex_8b.Thm_ImpuritySim_theorem_5_1
 -- name    : ImpuritySim.theorem_5_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T08:36:18.479415+00:00
 -- url     : https://prove2.me/theorems/eb8b55c1-c2ca-4888-a560-a768ba4e66d4
 -- title:

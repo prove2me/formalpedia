@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_18.hex_d3.Thm_CSPSubsample_lemma_3_2
 -- name    : CSPSubsample.lemma_3_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:26:32.021658+00:00
 -- url     : https://prove2.me/theorems/18d3a666-c528-4c4a-9a4e-b599a57dcac1
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f1.hex_f6.Def_VAS5Reach_Supplement_MixedLPS
 -- name    : VAS5Reach_Supplement_MixedLPS
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:48:39.002748+00:00
 -- url     : https://prove2.me/theorems/f1f6a9d0-30e2-40e1-b82a-89dee86b706f
 -- title:

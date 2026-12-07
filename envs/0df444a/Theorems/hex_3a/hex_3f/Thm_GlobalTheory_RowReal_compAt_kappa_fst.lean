@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_3f.Thm_GlobalTheory_RowReal_compAt_kappa_fst
 -- name    : GlobalTheory.RowReal.compAt_kappa_fst
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T07:41:23.098362+00:00
 -- url     : https://prove2.me/theorems/3a3fee33-3bb7-59c0-b0d0-45d146dc1238

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_57.hex_df.Def_QAdvFew_PoQOracle_Supplement_Layout
 -- name    : QAdvFew_PoQOracle_Supplement_Layout
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:11:16.314993+00:00
 -- url     : https://prove2.me/theorems/57df5a11-f34d-4e33-af1c-2342bb04e4c7
 -- title:

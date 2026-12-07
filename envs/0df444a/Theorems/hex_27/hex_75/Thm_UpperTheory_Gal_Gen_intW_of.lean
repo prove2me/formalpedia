@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_75.Thm_UpperTheory_Gal_Gen_intW_of
 -- name    : UpperTheory.Gal.Gen.intW_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:36:10.493797+00:00
 -- url     : https://prove2.me/theorems/277591a1-5423-50db-97e3-b641e73d127c

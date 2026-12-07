@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1b.hex_cd.Def_DRBatchBandit_Estimator
 -- name    : DRBatchBandit_Estimator
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:23:11.810042+00:00
 -- url     : https://prove2.me/theorems/1bcd0054-e775-4370-aaba-d9faeb8cc19e
 -- title:

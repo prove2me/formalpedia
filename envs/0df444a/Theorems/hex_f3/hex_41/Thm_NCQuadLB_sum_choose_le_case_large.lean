@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f3.hex_41.Thm_NCQuadLB_sum_choose_le_case_large
 -- name    : NCQuadLB.sum_choose_le_case_large
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T20:28:49.647098+00:00
 -- url     : https://prove2.me/theorems/f3418c0a-57c7-49ce-8dce-704afdd7f300
 -- title:

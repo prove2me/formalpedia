@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_36.Thm_GlobalTheory_T_rational_finite_places
 -- name    : GlobalTheory.T.rational_finite_places
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T06:26:36.051873+00:00
 -- url     : https://prove2.me/theorems/183631bb-3300-59d6-a52c-3aa244faebf8

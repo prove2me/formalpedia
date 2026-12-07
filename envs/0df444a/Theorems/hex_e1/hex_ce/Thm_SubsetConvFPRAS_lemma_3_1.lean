@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e1.hex_ce.Thm_SubsetConvFPRAS_lemma_3_1
 -- name    : SubsetConvFPRAS.lemma_3_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:19:41.328751+00:00
 -- url     : https://prove2.me/theorems/e1ceda46-1242-4739-88b3-d6e8082e9faa
 -- title:

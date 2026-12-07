@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c0.hex_b8.Thm_FanInSemigroup_theorem_2_1
 -- name    : FanInSemigroup.theorem_2_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:33:46.677226+00:00
 -- url     : https://prove2.me/theorems/c0b88f86-4534-4b14-94f1-c8db20587492
 -- title:

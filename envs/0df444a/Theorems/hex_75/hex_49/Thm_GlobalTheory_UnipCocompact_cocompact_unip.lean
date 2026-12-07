@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_49.Thm_GlobalTheory_UnipCocompact_cocompact_unip
 -- name    : GlobalTheory.UnipCocompact.cocompact_unip
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:45:37.305495+00:00
 -- url     : https://prove2.me/theorems/7549ff8f-a97d-5f0f-b777-d7170c854842

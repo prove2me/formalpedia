@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7c.hex_d7.Def_GeomRescale_vnStart
 -- name    : GeomRescale_vnStart
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:17:00.983982+00:00
 -- url     : https://prove2.me/theorems/7cd70c78-4e9d-4c8f-bb38-f29134db2617
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a2.hex_0c.Def_RBMSensitivity_Data_Assumption_3_4
 -- name    : RBMSensitivity_Data_Assumption_3_4
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:31:00.651772+00:00
 -- url     : https://prove2.me/theorems/a20c47ca-0fde-467f-9a7a-2df92de9f165
 -- title:

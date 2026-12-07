@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_78.Thm_GlobalTheory_CompanionTheory_RS_ColN_main
 -- name    : GlobalTheory.CompanionTheory.RS.ColN.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T20:00:37.062974+00:00
 -- url     : https://prove2.me/theorems/ce785397-fc3d-507b-9bcf-398eea8ac0f0

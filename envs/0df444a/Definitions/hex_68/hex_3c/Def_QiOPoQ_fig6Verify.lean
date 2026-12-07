@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_68.hex_3c.Def_QiOPoQ_fig6Verify
 -- name    : QiOPoQ_fig6Verify
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:00:47.517314+00:00
 -- url     : https://prove2.me/theorems/683c0eca-4d9f-4b91-b9d0-d9b749e70fe7
 -- title:

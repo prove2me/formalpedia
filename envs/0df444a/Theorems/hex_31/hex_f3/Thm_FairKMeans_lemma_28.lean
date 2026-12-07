@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_31.hex_f3.Thm_FairKMeans_lemma_28
 -- name    : FairKMeans.lemma_28
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:34:30.920199+00:00
 -- url     : https://prove2.me/theorems/31f398f5-7625-4a34-b763-553b13e9d422
 -- title:

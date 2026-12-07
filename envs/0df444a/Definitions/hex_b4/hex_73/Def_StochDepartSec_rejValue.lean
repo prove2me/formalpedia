@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b4.hex_73.Def_StochDepartSec_rejValue
 -- name    : StochDepartSec_rejValue
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:59:01.5843+00:00
 -- url     : https://prove2.me/theorems/b473c696-3cb1-49e4-b981-c64b0c1a6961
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c7.hex_2c.Thm_ComplementarySourcing_lemma_3
 -- name    : ComplementarySourcing.lemma_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:06:26.870338+00:00
 -- url     : https://prove2.me/theorems/c72c1780-ad42-4fce-9ca6-d580657da083
 -- title:

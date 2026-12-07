@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1c.hex_4f.Def_DCAExtrap_bregman
 -- name    : DCAExtrap_bregman
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:22:16.465473+00:00
 -- url     : https://prove2.me/theorems/1c4f45b3-5331-4b41-ab0b-f2ad7e683a82
 -- title:

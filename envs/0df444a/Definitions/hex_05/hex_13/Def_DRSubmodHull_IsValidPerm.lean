@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_05.hex_13.Def_DRSubmodHull_IsValidPerm
 -- name    : DRSubmodHull_IsValidPerm
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:25:02.688167+00:00
 -- url     : https://prove2.me/theorems/05131486-3360-4e86-8c18-fd45022a6a18
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_39.hex_e5.Def_HomotopyProxVM_cHatConst
 -- name    : HomotopyProxVM_cHatConst
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:35:57.639495+00:00
 -- url     : https://prove2.me/theorems/39e56e0d-7a0c-4759-aa8e-d5a75cc5712a
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e9.hex_ee.Def_TightClock_IsOnGrid
 -- name    : TightClock_IsOnGrid
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T04:42:37.93711+00:00
 -- url     : https://prove2.me/theorems/e9eed4ad-7d75-417a-930b-60d9f4347d1c
 -- title:

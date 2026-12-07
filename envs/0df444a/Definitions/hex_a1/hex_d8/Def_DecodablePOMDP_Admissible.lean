@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a1.hex_d8.Def_DecodablePOMDP_Admissible
 -- name    : DecodablePOMDP_Admissible
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:26:08.163739+00:00
 -- url     : https://prove2.me/theorems/a1d85de8-ef17-4296-b9a1-994114a53249
 -- title:

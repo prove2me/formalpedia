@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_51.Thm_GlobalTheory_FlipRun_oneFlip_sandwich
 -- name    : GlobalTheory.FlipRun.oneFlip_sandwich
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:32:25.758867+00:00
 -- url     : https://prove2.me/theorems/7151ec00-2623-53d4-b049-c98a77a4100e

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_03.hex_c6.Def_ZeroOneSimplex_LPData_orderedShadowVec
 -- name    : ZeroOneSimplex_LPData_orderedShadowVec
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:49:55.960008+00:00
 -- url     : https://prove2.me/theorems/03c6383c-5f6c-412c-bbea-659a368ac0a0
 -- title:

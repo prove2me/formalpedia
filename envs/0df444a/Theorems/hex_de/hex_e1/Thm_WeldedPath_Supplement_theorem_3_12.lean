@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_de.hex_e1.Thm_WeldedPath_Supplement_theorem_3_12
 -- name    : WeldedPath.Supplement.theorem_3_12
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:17:43.058462+00:00
 -- url     : https://prove2.me/theorems/dee1738c-048d-41be-ab60-d9a180dc2412
 -- title:

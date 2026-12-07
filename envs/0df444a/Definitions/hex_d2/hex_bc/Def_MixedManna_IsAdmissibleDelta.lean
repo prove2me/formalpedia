@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d2.hex_bc.Def_MixedManna_IsAdmissibleDelta
 -- name    : MixedManna_IsAdmissibleDelta
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:12:51.77477+00:00
 -- url     : https://prove2.me/theorems/d2bc29d9-d97a-44ee-afe4-11b3ea3f0035
 -- title:

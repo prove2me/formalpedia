@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_92.hex_58.Def_TSDRiem_eta
 -- name    : TSDRiem_eta
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:26:28.059747+00:00
 -- url     : https://prove2.me/theorems/925843ed-abea-43bd-b4b1-a9c79f521465
 -- title:

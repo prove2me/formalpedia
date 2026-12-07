@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1e.hex_41.Def_ZeroOneExpansion_crossGraph
 -- name    : ZeroOneExpansion_crossGraph
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:22:09.513444+00:00
 -- url     : https://prove2.me/theorems/1e411850-1246-41fd-8456-26be3b5f505f
 -- title:

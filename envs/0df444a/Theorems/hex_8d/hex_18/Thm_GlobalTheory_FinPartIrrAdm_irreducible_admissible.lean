@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_18.Thm_GlobalTheory_FinPartIrrAdm_irreducible_admissible
 -- name    : GlobalTheory.FinPartIrrAdm.irreducible_admissible
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T07:17:37.044997+00:00
 -- url     : https://prove2.me/theorems/8d18a3e7-af04-57e3-92d3-d99b60ab439e

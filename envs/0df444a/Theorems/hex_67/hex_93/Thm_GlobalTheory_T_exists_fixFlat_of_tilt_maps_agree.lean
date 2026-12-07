@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_93.Thm_GlobalTheory_T_exists_fixFlat_of_tilt_maps_agree
 -- name    : GlobalTheory.T.exists_fixFlat_of_tilt_maps_agree
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:05:18.892851+00:00
 -- url     : https://prove2.me/theorems/6793d922-6384-599f-8128-9d75e326b437

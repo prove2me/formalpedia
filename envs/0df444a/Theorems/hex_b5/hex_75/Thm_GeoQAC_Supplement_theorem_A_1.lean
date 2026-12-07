@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b5.hex_75.Thm_GeoQAC_Supplement_theorem_A_1
 -- name    : GeoQAC.Supplement.theorem_A_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:29:15.036818+00:00
 -- url     : https://prove2.me/theorems/b57532c9-180b-4f96-b801-d77c63de714b
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_60.hex_ae.Thm_HMajConsensus_corollary_5_21_remaining_opinions
 -- name    : HMajConsensus.corollary_5_21_remaining_opinions
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:14:44.949521+00:00
 -- url     : https://prove2.me/theorems/60ae43e0-9812-43e7-9f37-258dfc73d011
 -- title:

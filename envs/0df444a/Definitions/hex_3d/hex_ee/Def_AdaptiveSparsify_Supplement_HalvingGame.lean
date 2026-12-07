@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3d.hex_ee.Def_AdaptiveSparsify_Supplement_HalvingGame
 -- name    : AdaptiveSparsify_Supplement_HalvingGame
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T11:52:03.991954+00:00
 -- url     : https://prove2.me/theorems/3dee4ed9-90d9-438b-8482-2f5bbd9f04ac
 -- title:

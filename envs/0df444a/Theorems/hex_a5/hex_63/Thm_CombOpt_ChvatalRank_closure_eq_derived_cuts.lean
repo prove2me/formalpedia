@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a5.hex_63.Thm_CombOpt_ChvatalRank_closure_eq_derived_cuts
 -- name    : CombOpt.ChvatalRank.closure_eq_derived_cuts
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:08:33.325978+00:00
 -- url     : https://prove2.me/theorems/a5632677-9cd7-46f4-baac-43fc7f65a743
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_78.hex_3e.Def_HypClass1_IsIncreasing
 -- name    : HypClass1_IsIncreasing
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:19:44.465222+00:00
 -- url     : https://prove2.me/theorems/783e0ec6-8dbe-47d1-904d-e4ce7e8a52b6
 -- title:

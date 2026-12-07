@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1c.hex_ca.Def_GaussianSweep_Supplement_IsPathwidthSeq
 -- name    : GaussianSweep_Supplement_IsPathwidthSeq
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:38:13.708294+00:00
 -- url     : https://prove2.me/theorems/1cca4b4e-5963-451e-b5c5-02907af14e77
 -- title:

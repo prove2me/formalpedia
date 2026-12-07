@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_be.Thm_P2M_PositivityTheory_RgBcC_Bridge_epow_succ__f41ceb3f55ab
 -- name    : P2M_PositivityTheory_RgBcC_Bridge_epow_succ__f41ceb3f55ab
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T23:12:11.296333+00:00
 -- url     : https://prove2.me/theorems/25be5ea3-8051-50b7-baa7-216b9af7aa37

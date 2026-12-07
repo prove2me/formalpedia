@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fd.hex_51.Def_GeomRescale_vnUpdate
 -- name    : GeomRescale_vnUpdate
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:16:37.039759+00:00
 -- url     : https://prove2.me/theorems/fd51486e-9db5-4615-9416-3ca6e4d0770d
 -- title:

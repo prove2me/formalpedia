@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3b.hex_70.Def_OptimalSignalEnsembles_avgState
 -- name    : OptimalSignalEnsembles_avgState
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T03:17:00.213359+00:00
 -- url     : https://prove2.me/theorems/3b709552-f197-45d8-89a0-b52943099aeb
 -- title:

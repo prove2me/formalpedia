@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_61.hex_c2.Def_GeoSemialgCSP_MSSound
 -- name    : GeoSemialgCSP_MSSound
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:50:36.589932+00:00
 -- url     : https://prove2.me/theorems/61c2d7e3-60fe-440c-af03-85fa7914fc11
 -- title:

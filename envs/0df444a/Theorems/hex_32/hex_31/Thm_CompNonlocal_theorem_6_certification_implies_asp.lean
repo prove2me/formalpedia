@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_32.hex_31.Thm_CompNonlocal_theorem_6_certification_implies_asp
 -- name    : CompNonlocal.theorem_6_certification_implies_asp
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:50:18.327278+00:00
 -- url     : https://prove2.me/theorems/3231db5e-7e2f-4248-8d1e-bf6805dc1396
 -- title:

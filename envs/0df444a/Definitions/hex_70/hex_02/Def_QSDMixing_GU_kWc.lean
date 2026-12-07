@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_70.hex_02.Def_QSDMixing_GU_kWc
 -- name    : QSDMixing_GU_kWc
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:53:51.481127+00:00
 -- url     : https://prove2.me/theorems/70028bb1-bd70-4082-8e25-439023655ace
 -- title:

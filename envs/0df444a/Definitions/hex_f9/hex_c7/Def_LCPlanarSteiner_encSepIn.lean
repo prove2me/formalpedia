@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f9.hex_c7.Def_LCPlanarSteiner_encSepIn
 -- name    : LCPlanarSteiner_encSepIn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T17:02:35.099917+00:00
 -- url     : https://prove2.me/theorems/f9c76411-cb1c-44f5-ba22-97086f866759
 -- title:

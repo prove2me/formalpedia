@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_8d.Thm_GlobalTheory_T_eval_comp_om_rho_equivariant_isoA_invariant
 -- name    : GlobalTheory.T.eval_comp_om_rho_equivariant_isoA_invariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:05:19.632558+00:00
 -- url     : https://prove2.me/theorems/7f8d83e2-4861-5704-8e27-118f3464f1ed

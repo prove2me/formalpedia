@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d0.hex_a0.Def_TetraOT_Supplement_redBlackRun
 -- name    : TetraOT_Supplement_redBlackRun
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:38:47.050197+00:00
 -- url     : https://prove2.me/theorems/d0a0e3c8-116b-4f9d-9f73-78a3d5ed2a44
 -- title:

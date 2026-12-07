@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_49.hex_6d.Def_PPSLattice_LWERegime
 -- name    : PPSLattice_LWERegime
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T22:33:22.635912+00:00
 -- url     : https://prove2.me/theorems/496da770-5f4f-45f3-a8e1-23a061673685
 -- title:

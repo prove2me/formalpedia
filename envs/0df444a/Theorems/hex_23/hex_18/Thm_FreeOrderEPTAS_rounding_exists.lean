@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_23.hex_18.Thm_FreeOrderEPTAS_rounding_exists
 -- name    : FreeOrderEPTAS.rounding_exists
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:25:56.713096+00:00
 -- url     : https://prove2.me/theorems/23187f77-c458-4877-a9a5-949ead775a2c
 -- title:

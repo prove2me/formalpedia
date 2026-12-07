@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_21.hex_d9.Thm_UltrametricFit_lemma_13_first_term
 -- name    : UltrametricFit.lemma_13_first_term
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:46:39.186955+00:00
 -- url     : https://prove2.me/theorems/21d9d0e4-fa14-4589-94f7-506d6d54318f
 -- title:

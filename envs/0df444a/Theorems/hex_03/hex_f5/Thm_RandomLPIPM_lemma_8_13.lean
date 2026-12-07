@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_03.hex_f5.Thm_RandomLPIPM_lemma_8_13
 -- name    : RandomLPIPM.lemma_8_13
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:09:53.808207+00:00
 -- url     : https://prove2.me/theorems/03f516f7-e692-47ac-8d20-1c381c51be07
 -- title:

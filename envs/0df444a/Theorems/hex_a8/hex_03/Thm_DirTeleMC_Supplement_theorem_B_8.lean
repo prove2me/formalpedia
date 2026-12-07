@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a8.hex_03.Thm_DirTeleMC_Supplement_theorem_B_8
 -- name    : DirTeleMC.Supplement.theorem_B_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:47:03.296961+00:00
 -- url     : https://prove2.me/theorems/a80306eb-e163-45f7-acef-ce3abec9d104
 -- title:

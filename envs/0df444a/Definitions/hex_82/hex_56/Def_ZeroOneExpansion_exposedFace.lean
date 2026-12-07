@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_82.hex_56.Def_ZeroOneExpansion_exposedFace
 -- name    : ZeroOneExpansion_exposedFace
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:20:18.882196+00:00
 -- url     : https://prove2.me/theorems/8256fb93-68f4-474a-80a0-62428401acf6
 -- title:

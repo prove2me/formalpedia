@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_65.hex_36.Thm_EffRobustLearn_lemma_3_10
 -- name    : EffRobustLearn.lemma_3_10
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:42:11.161495+00:00
 -- url     : https://prove2.me/theorems/653618da-5aef-4e40-adb9-824c0e0a3114
 -- title:

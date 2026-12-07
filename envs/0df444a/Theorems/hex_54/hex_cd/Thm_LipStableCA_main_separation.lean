@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_54.hex_cd.Thm_LipStableCA_main_separation
 -- name    : LipStableCA.main_separation
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:55:33.412205+00:00
 -- url     : https://prove2.me/theorems/54cd929b-4ddf-4e45-8ccb-2872766c366b
 -- title:

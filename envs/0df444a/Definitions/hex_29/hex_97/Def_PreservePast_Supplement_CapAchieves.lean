@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_29.hex_97.Def_PreservePast_Supplement_CapAchieves
 -- name    : PreservePast_Supplement_CapAchieves
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-22T04:27:22.224208+00:00
 -- url     : https://prove2.me/theorems/2997d5ff-3035-4ff5-83d5-56a84d0e91be
 -- title:

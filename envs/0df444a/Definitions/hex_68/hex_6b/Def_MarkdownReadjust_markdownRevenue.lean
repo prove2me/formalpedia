@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_68.hex_6b.Def_MarkdownReadjust_markdownRevenue
 -- name    : MarkdownReadjust_markdownRevenue
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:14:35.190635+00:00
 -- url     : https://prove2.me/theorems/686b11d1-3060-42f1-b3b6-c742125dfe96
 -- title:

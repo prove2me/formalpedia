@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2c.hex_bc.Def_TorchFire_Model_xorOracle
 -- name    : TorchFire_Model_xorOracle
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T08:29:56.518214+00:00
 -- url     : https://prove2.me/theorems/2cbcc653-87bd-4bc0-b366-4464684ff7c2
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_27.hex_0b.Def_AbelianCayleyHDX_colGraph
 -- name    : AbelianCayleyHDX_colGraph
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T22:37:41.973463+00:00
 -- url     : https://prove2.me/theorems/270b4fdf-624a-4268-9e46-4584781ee5db
 -- title:

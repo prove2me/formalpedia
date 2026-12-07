@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_74.hex_ff.Def_OnlineJRP_LinearDelay_St
 -- name    : OnlineJRP_LinearDelay_St
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:52:23.080195+00:00
 -- url     : https://prove2.me/theorems/74ffe417-a8d6-4cf9-a180-56bfa100126f
 -- title:

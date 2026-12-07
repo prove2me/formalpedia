@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9f.hex_55.Thm_CovariateSAA_theorem_5_er_saa_consistency
 -- name    : CovariateSAA.theorem_5_er_saa_consistency
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:30:34.960339+00:00
 -- url     : https://prove2.me/theorems/9f5532c5-e992-43a7-be85-bea569033769
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b7.hex_8f.Def_RefWPHP_Supplement_CNFSATSubexp
 -- name    : RefWPHP_Supplement_CNFSATSubexp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T22:25:45.085579+00:00
 -- url     : https://prove2.me/theorems/b78f0166-93b1-45c6-a25c-93c5c8cd6dd9
 -- title:

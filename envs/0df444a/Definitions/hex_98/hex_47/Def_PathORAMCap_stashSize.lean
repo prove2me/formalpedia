@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_98.hex_47.Def_PathORAMCap_stashSize
 -- name    : PathORAMCap_stashSize
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:48:06.835886+00:00
 -- url     : https://prove2.me/theorems/98473344-b030-49bd-991d-97d7239ba84a
 -- title:

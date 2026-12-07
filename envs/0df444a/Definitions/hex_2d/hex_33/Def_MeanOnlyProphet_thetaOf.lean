@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2d.hex_33.Def_MeanOnlyProphet_thetaOf
 -- name    : MeanOnlyProphet_thetaOf
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:21:55.772214+00:00
 -- url     : https://prove2.me/theorems/2d330259-5933-48b0-8a72-21b2d21dc8c1
 -- title:

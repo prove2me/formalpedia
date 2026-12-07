@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_9c.Thm_GlobalTheory_Mem_Top_ColOwe_errOf_piT
 -- name    : GlobalTheory.Mem.Top.ColOwe.errOf_piT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:47:01.988773+00:00
 -- url     : https://prove2.me/theorems/7a9ca277-9e56-5b1c-8560-2d9a44f66aee

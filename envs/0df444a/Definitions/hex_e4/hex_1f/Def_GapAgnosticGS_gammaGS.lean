@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e4.hex_1f.Def_GapAgnosticGS_gammaGS
 -- name    : GapAgnosticGS_gammaGS
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:29:24.725194+00:00
 -- url     : https://prove2.me/theorems/e41fb3d8-edf5-4f29-992f-c9f96172f72d
 -- title:

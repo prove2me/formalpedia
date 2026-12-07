@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_60.hex_82.Def_QThermalClassical_HasStepExpect
 -- name    : QThermalClassical_HasStepExpect
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:15:40.152943+00:00
 -- url     : https://prove2.me/theorems/6082336e-0fd6-488a-91b8-a10ee3360c1c
 -- title:

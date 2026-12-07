@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d6.hex_2a.Def_CutRankSched_width
 -- name    : CutRankSched_width
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T13:34:51.462303+00:00
 -- url     : https://prove2.me/theorems/d62acf9b-e2c4-4d89-9220-43b3a1f194ea
 -- title:

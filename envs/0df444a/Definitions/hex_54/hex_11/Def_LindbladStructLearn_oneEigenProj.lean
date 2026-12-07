@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_54.hex_11.Def_LindbladStructLearn_oneEigenProj
 -- name    : LindbladStructLearn_oneEigenProj
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T21:47:47.267006+00:00
 -- url     : https://prove2.me/theorems/541136bb-68d0-4716-883e-ac984f1425f1
 -- title:

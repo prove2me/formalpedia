@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_45.hex_e1.Def_KTUnitary_Synth_IsWitnessOracle
 -- name    : KTUnitary_Synth_IsWitnessOracle
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:24:45.888971+00:00
 -- url     : https://prove2.me/theorems/45e1e281-e3cc-46e8-9a7a-3f2d5d6b0b11
 -- title:

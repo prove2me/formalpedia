@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9b.hex_e1.Def_SmoothNestedSim_krrFit
 -- name    : SmoothNestedSim_krrFit
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:39:06.488088+00:00
 -- url     : https://prove2.me/theorems/9be13514-c930-4027-b732-6d4731e5ee8a
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_52.hex_d8.Thm_TolProdTest_theorem_3_1
 -- name    : TolProdTest.theorem_3_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T03:27:29.911719+00:00
 -- url     : https://prove2.me/theorems/52d8e8bf-30d7-4baa-b139-908bbcd633ec
 -- title:

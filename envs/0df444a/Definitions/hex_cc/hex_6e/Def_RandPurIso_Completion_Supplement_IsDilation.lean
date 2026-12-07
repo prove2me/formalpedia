@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cc.hex_6e.Def_RandPurIso_Completion_Supplement_IsDilation
 -- name    : RandPurIso_Completion_Supplement_IsDilation
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:48:53.766123+00:00
 -- url     : https://prove2.me/theorems/cc6ef1d0-9c56-40f1-961c-6e6d250c077b
 -- title:

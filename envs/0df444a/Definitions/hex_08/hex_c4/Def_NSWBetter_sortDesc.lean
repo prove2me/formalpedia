@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_08.hex_c4.Def_NSWBetter_sortDesc
 -- name    : NSWBetter_sortDesc
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:49:04.596197+00:00
 -- url     : https://prove2.me/theorems/08c45c17-f136-4cc3-a70e-ae9c318c9665
 -- title:

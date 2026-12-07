@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e1.hex_5b.Def_ModFormPIR_Layouts
 -- name    : ModFormPIR_Layouts
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:00:20.497205+00:00
 -- url     : https://prove2.me/theorems/e15ba1c6-7413-48a1-abaa-f793e6bc5eae
 -- title:

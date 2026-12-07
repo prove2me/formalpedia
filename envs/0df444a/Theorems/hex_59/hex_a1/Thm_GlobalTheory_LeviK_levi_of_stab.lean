@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_a1.Thm_GlobalTheory_LeviK_levi_of_stab
 -- name    : GlobalTheory.LeviK.levi_of_stab
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:41:58.24548+00:00
 -- url     : https://prove2.me/theorems/59a1fbd2-5404-5900-9b33-78d14789c8a9

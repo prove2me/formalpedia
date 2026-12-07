@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_1d.Thm_GlobalTheory_BlockSum_isCrysAt_blockRep
 -- name    : GlobalTheory.BlockSum.isCrysAt_blockRep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:21:26.001695+00:00
 -- url     : https://prove2.me/theorems/571d1ec9-1b42-5520-b538-6b74da04984f

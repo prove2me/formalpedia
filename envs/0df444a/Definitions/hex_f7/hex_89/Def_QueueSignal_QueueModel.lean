@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f7.hex_89.Def_QueueSignal_QueueModel
 -- name    : QueueSignal_QueueModel
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:05:44.820561+00:00
 -- url     : https://prove2.me/theorems/f78979f0-ada0-4484-bb56-60c3c529067a
 -- title:

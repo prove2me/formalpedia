@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ae.hex_c2.Thm_MatMulDS_theorem_A_7
 -- name    : MatMulDS.theorem_A_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:08:52.185522+00:00
 -- url     : https://prove2.me/theorems/aec2ee8c-ca8a-4eb7-aded-5a647b0ffbb5
 -- title:

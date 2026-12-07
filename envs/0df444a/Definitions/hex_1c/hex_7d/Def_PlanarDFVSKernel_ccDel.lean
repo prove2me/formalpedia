@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1c.hex_7d.Def_PlanarDFVSKernel_ccDel
 -- name    : PlanarDFVSKernel_ccDel
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:34:05.641025+00:00
 -- url     : https://prove2.me/theorems/1c7d91c3-1a12-444d-9709-154b76258435
 -- title:

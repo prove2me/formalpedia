@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3a.hex_78.Def_MNLStability_estimate
 -- name    : MNLStability_estimate
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:27:59.642653+00:00
 -- url     : https://prove2.me/theorems/3a78aea3-1834-4678-b756-778b16c86ef8
 -- title:

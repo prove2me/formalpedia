@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_da.hex_da.Def_HardcoreSlices_pinInRun
 -- name    : HardcoreSlices_pinInRun
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:36:29.255198+00:00
 -- url     : https://prove2.me/theorems/dadae40c-e7bb-4802-961f-8c5600cb4ce7
 -- title:

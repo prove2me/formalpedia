@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9e.hex_67.Thm_PolySampIso_proposition_7
 -- name    : PolySampIso.proposition_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:27:31.985563+00:00
 -- url     : https://prove2.me/theorems/9e67851b-80f6-4b1b-9c77-c2d844c42cd3
 -- title:

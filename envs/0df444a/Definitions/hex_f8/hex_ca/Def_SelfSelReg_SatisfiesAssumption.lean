@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f8.hex_ca.Def_SelfSelReg_SatisfiesAssumption
 -- name    : SelfSelReg_SatisfiesAssumption
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:45:52.492812+00:00
 -- url     : https://prove2.me/theorems/f8ca331d-7fb5-4ad2-b765-42fd1caeaa13
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_76.hex_01.Thm_MultitaskContracts_observation_3
 -- name    : MultitaskContracts.observation_3
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T22:34:15.274252+00:00
 -- url     : https://prove2.me/theorems/76017059-ad9d-422b-b47e-ee46a7dfefd4
 -- title:

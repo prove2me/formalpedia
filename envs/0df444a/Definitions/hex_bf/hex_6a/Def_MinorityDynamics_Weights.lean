@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bf.hex_6a.Def_MinorityDynamics_Weights
 -- name    : MinorityDynamics_Weights
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:16:26.932292+00:00
 -- url     : https://prove2.me/theorems/bf6a051a-217d-446b-ab96-ad29b71c3195
 -- title:

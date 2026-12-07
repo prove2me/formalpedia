@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_6e.Thm_GlobalTheory_T_card_le_unramifiedTwists_cuspidalSupport_jacquet
 -- name    : GlobalTheory.T.card_le_unramifiedTwists_cuspidalSupport_jacquet
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:28:26.590481+00:00
 -- url     : https://prove2.me/theorems/7f6ef5fc-356c-558a-99bf-a023f27db073

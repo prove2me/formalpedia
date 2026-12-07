@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_37.hex_ad.Def_OptGaussTomo_dFermi
 -- name    : OptGaussTomo_dFermi
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:05:37.092199+00:00
 -- url     : https://prove2.me/theorems/37adf645-254e-4cee-ac1a-268f30579aa0
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_3b.Thm_GlobalTheory_AcrisDisc_psi_alg_pt
 -- name    : GlobalTheory.AcrisDisc.psi_alg_pt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:00:46.366048+00:00
 -- url     : https://prove2.me/theorems/c23b5a29-d9d7-5c3d-990f-8f887b963dbe

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2b.hex_34.Def_PhyloCSP_sampledOrder
 -- name    : PhyloCSP_sampledOrder
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:23:14.158368+00:00
 -- url     : https://prove2.me/theorems/2b345637-6e5f-491b-930f-0e176e9374cb
 -- title:

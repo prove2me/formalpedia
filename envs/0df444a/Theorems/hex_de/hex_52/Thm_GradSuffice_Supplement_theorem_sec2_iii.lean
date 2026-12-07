@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_de.hex_52.Thm_GradSuffice_Supplement_theorem_sec2_iii
 -- name    : GradSuffice.Supplement.theorem_sec2_iii
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T20:28:08.315462+00:00
 -- url     : https://prove2.me/theorems/de5285aa-d324-4e09-8cc1-f72eabbbb3c4
 -- title:

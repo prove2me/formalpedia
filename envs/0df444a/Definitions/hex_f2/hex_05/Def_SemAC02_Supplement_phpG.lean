@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f2.hex_05.Def_SemAC02_Supplement_phpG
 -- name    : SemAC02_Supplement_phpG
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T19:45:03.876395+00:00
 -- url     : https://prove2.me/theorems/f20529eb-7488-4dc0-b7ae-04587a03743e
 -- title:

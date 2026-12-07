@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fc.hex_5e.Thm_DeepQOperator_eq_10
 -- name    : DeepQOperator.eq_10
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-12T06:03:28.107724+00:00
 -- url     : https://prove2.me/theorems/fc5e3389-b361-4ae6-b4c7-78679f886ea0
 -- title:

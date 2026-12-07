@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_91.hex_6c.Thm_PADMPriv_lemma_A6
 -- name    : PADMPriv.lemma_A6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:09:17.985808+00:00
 -- url     : https://prove2.me/theorems/916c5cdf-3f94-4fdc-89b4-3d1ceffc0dc7
 -- title:

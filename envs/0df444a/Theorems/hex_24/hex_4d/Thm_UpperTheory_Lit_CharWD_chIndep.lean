@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_4d.Thm_UpperTheory_Lit_CharWD_chIndep
 -- name    : UpperTheory.Lit.CharWD.chIndep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:34:39.084481+00:00
 -- url     : https://prove2.me/theorems/244d32d7-c283-5f91-bf6e-507be96e41fa

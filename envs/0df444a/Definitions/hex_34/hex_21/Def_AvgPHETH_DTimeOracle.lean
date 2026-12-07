@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_34.hex_21.Def_AvgPHETH_DTimeOracle
 -- name    : AvgPHETH_DTimeOracle
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:29:40.9382+00:00
 -- url     : https://prove2.me/theorems/342163d5-bb3b-4eed-9fcf-3e7df637617f
 -- title:

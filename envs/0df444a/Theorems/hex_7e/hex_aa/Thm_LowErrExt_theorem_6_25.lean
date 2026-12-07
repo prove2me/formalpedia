@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7e.hex_aa.Thm_LowErrExt_theorem_6_25
 -- name    : LowErrExt.theorem_6_25
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:54:27.953323+00:00
 -- url     : https://prove2.me/theorems/7eaac141-fc54-4583-b7a0-2006126c2ff2
 -- title:

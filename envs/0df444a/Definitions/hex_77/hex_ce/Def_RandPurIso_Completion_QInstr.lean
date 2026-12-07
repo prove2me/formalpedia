@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_77.hex_ce.Def_RandPurIso_Completion_QInstr
 -- name    : RandPurIso_Completion_QInstr
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:26:24.361477+00:00
 -- url     : https://prove2.me/theorems/77ce2d44-9969-4fbc-94af-a5cea81d10cc
 -- title:

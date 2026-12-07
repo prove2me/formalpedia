@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f5.hex_6b.Thm_SDEConvexOpt_theorem_A_9
 -- name    : SDEConvexOpt.theorem_A_9
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:25:28.72299+00:00
 -- url     : https://prove2.me/theorems/f56ba436-67b8-4012-bc3b-df1e223eb677
 -- title:

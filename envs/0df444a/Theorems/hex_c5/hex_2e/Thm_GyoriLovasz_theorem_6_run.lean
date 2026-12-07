@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c5.hex_2e.Thm_GyoriLovasz_theorem_6_run
 -- name    : GyoriLovasz.theorem_6_run
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:55:54.856949+00:00
 -- url     : https://prove2.me/theorems/c52ec525-5d70-4c25-9633-5447dd04f89e
 -- title:

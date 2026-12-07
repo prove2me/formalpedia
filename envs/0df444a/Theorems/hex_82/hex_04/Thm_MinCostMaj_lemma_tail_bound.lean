@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_82.hex_04.Thm_MinCostMaj_lemma_tail_bound
 -- name    : MinCostMaj.lemma_tail_bound
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T06:13:29.355262+00:00
 -- url     : https://prove2.me/theorems/8204c609-8334-405a-abde-18592f9049f7
 -- title:

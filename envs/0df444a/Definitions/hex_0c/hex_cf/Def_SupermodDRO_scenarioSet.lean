@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0c.hex_cf.Def_SupermodDRO_scenarioSet
 -- name    : SupermodDRO_scenarioSet
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:30:57.499453+00:00
 -- url     : https://prove2.me/theorems/0ccf072a-58ad-4992-9768-608198f9b760
 -- title:

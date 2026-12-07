@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_d0.Thm_GlobalTheory_IterBochner_incV_decomp
 -- name    : GlobalTheory.IterBochner.incV_decomp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:09:50.639576+00:00
 -- url     : https://prove2.me/theorems/7ed0e4e6-e6cd-59eb-bb11-4d097175286b

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c0.hex_05.Def_TimeSpaceMA_Supplement_TimeConstructible
 -- name    : TimeSpaceMA_Supplement_TimeConstructible
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T01:43:53.821415+00:00
 -- url     : https://prove2.me/theorems/c005f562-de43-465d-a885-4d30f5e27fe9
 -- title:

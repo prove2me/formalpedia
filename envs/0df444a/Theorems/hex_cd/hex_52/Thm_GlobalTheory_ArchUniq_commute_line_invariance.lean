@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_52.Thm_GlobalTheory_ArchUniq_commute_line_invariance
 -- name    : GlobalTheory.ArchUniq.commute_line_invariance
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:21:19.351176+00:00
 -- url     : https://prove2.me/theorems/cd5261b1-eefb-5448-a52b-d485a26a647e

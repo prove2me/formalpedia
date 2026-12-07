@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e5.hex_c1.Def_CanadaCTP_PathExplorer
 -- name    : CanadaCTP_PathExplorer
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:19:25.425292+00:00
 -- url     : https://prove2.me/theorems/e5c11a42-4bb9-423f-8d9c-81b44cc07b83
 -- title:

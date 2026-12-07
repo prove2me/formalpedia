@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c1.hex_92.Def_CopylessCRA_Supplement_WeightedRep
 -- name    : CopylessCRA_Supplement_WeightedRep
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T02:57:46.631207+00:00
 -- url     : https://prove2.me/theorems/c192c959-dd74-45b7-a22f-59cb7df427b6
 -- title:

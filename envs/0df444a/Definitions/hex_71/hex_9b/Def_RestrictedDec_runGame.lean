@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_71.hex_9b.Def_RestrictedDec_runGame
 -- name    : RestrictedDec_runGame
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:52:42.638456+00:00
 -- url     : https://prove2.me/theorems/719b0881-5994-4a0a-80ad-d168defead94
 -- title:

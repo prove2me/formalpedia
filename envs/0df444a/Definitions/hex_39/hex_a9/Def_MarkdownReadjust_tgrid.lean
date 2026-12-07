@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_39.hex_a9.Def_MarkdownReadjust_tgrid
 -- name    : MarkdownReadjust_tgrid
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:11:52.941494+00:00
 -- url     : https://prove2.me/theorems/39a9ceb6-ca59-475f-bcef-11389304f2e9
 -- title:

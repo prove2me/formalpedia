@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6b.hex_47.Def_FoundationsRL_LinUCB_ucbValue
 -- name    : FoundationsRL_LinUCB_ucbValue
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:19:57.817016+00:00
 -- url     : https://prove2.me/theorems/6b477d54-96ec-4e3e-9ddc-665f180957ae
 -- title:

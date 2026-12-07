@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_48.hex_c1.Def_QNoiseStab_noiseKernel
 -- name    : QNoiseStab_noiseKernel
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T20:21:51.264999+00:00
 -- url     : https://prove2.me/theorems/48c1ae7f-28a2-4a4a-ba5e-441bd34b240f
 -- title:

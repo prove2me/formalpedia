@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b5.hex_88.Thm_GeomDRSub_lemma_A_1_ii
 -- name    : GeomDRSub.lemma_A_1_ii
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:10:15.351885+00:00
 -- url     : https://prove2.me/theorems/b5882cd2-d614-4eb7-bece-537c7946a40d
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_00.Thm_GlobalTheory_SchADecomp_locInd_mem_SB
 -- name    : GlobalTheory.SchADecomp.locInd_mem_SB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:56:33.758166+00:00
 -- url     : https://prove2.me/theorems/e7003168-b6b2-53b1-8a8e-c1b48b5285b2

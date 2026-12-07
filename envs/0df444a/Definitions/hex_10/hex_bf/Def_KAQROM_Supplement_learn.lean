@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_10.hex_bf.Def_KAQROM_Supplement_learn
 -- name    : KAQROM_Supplement_learn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:48:15.968353+00:00
 -- url     : https://prove2.me/theorems/10bf8e31-0880-428b-aa7c-af3a3345dbbf
 -- title:

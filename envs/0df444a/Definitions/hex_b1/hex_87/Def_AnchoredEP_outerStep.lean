@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b1.hex_87.Def_AnchoredEP_outerStep
 -- name    : AnchoredEP_outerStep
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:44:22.612656+00:00
 -- url     : https://prove2.me/theorems/b1871055-ff88-49b9-83f4-7921274b857b
 -- title:

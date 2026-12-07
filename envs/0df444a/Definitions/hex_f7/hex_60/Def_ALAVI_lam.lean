@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f7.hex_60.Def_ALAVI_lam
 -- name    : ALAVI_lam
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:38:38.235798+00:00
 -- url     : https://prove2.me/theorems/f760cd8a-73c3-40ef-9293-857076c7e087
 -- title:

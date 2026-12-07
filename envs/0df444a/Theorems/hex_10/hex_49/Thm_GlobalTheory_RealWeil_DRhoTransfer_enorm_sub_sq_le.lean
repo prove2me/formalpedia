@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_49.Thm_GlobalTheory_RealWeil_DRhoTransfer_enorm_sub_sq_le
 -- name    : GlobalTheory.RealWeil.DRhoTransfer.enorm_sub_sq_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:55:15.777978+00:00
 -- url     : https://prove2.me/theorems/10495506-8877-5c80-8bb7-67ef4d9bb1a6

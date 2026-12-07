@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_20.hex_7d.Thm_ShadowBootstrap_lemma_3_8
 -- name    : ShadowBootstrap.lemma_3_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:23:28.349963+00:00
 -- url     : https://prove2.me/theorems/207db39a-83b6-4e6f-b605-a53168683398
 -- title:

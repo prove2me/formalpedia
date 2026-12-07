@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fb.hex_15.Thm_RobersonCx_topMinor_isMinor_isImmersion
 -- name    : RobersonCx.topMinor_isMinor_isImmersion
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:13:24.523254+00:00
 -- url     : https://prove2.me/theorems/fb15c4d0-8e20-4f3e-aa8b-d7d2306ffdf4
 -- title:

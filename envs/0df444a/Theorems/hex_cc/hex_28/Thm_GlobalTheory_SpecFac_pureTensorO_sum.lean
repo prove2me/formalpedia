@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_28.Thm_GlobalTheory_SpecFac_pureTensorO_sum
 -- name    : GlobalTheory.SpecFac.pureTensorO_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T20:56:20.653517+00:00
 -- url     : https://prove2.me/theorems/cc28dbfe-c4b0-5b80-be0c-1dca24a2925a

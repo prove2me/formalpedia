@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6b.hex_c0.Def_GoodQLTC_IsLocallyMinimal
 -- name    : GoodQLTC_IsLocallyMinimal
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:51:40.975413+00:00
 -- url     : https://prove2.me/theorems/6bc0f99f-f5b7-4894-bcd0-9d3c3fb01956
 -- title:

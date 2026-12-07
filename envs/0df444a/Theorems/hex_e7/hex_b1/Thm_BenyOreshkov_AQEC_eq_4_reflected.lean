@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e7.hex_b1.Thm_BenyOreshkov_AQEC_eq_4_reflected
 -- name    : BenyOreshkov.AQEC.eq_4_reflected
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:22:22.827013+00:00
 -- url     : https://prove2.me/theorems/e7b15cc7-2508-4e37-81c3-2a817510679d
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1c.hex_c4.Thm_GeoQAC_parity_gadget
 -- name    : GeoQAC.parity_gadget
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:32:20.34242+00:00
 -- url     : https://prove2.me/theorems/1cc4c4ec-475a-43f3-8fea-0b13c824c00a
 -- title:

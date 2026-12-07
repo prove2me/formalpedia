@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_51.hex_c9.Def_FreeReplExchange_m3Select
 -- name    : FreeReplExchange_m3Select
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:17:30.333832+00:00
 -- url     : https://prove2.me/theorems/51c977f9-305b-452c-b3c5-95ce92992e38
 -- title:

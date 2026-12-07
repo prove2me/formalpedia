@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7c.hex_2f.Thm_KhintchineTwoRegime_two_regime_khintchine
 -- name    : KhintchineTwoRegime.two_regime_khintchine
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:36:22.854598+00:00
 -- url     : https://prove2.me/theorems/7c2f2d17-66cd-42a7-bc22-22b6de53491f
 -- title:

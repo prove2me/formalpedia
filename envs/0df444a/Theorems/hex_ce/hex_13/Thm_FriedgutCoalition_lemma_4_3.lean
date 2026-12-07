@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ce.hex_13.Thm_FriedgutCoalition_lemma_4_3
 -- name    : FriedgutCoalition.lemma_4_3
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:36:00.42231+00:00
 -- url     : https://prove2.me/theorems/ce13efd5-2da8-41f6-90a6-4ad9047edc8d
 -- title:

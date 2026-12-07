@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_42.hex_2b.Def_TRSHolderKL_TRSIll
 -- name    : TRSHolderKL_TRSIll
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:52:27.29511+00:00
 -- url     : https://prove2.me/theorems/422b62a9-96f0-4b63-8c1d-3495e1cb9dc5
 -- title:

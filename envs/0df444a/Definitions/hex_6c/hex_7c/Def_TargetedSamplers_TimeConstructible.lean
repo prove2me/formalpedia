@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6c.hex_7c.Def_TargetedSamplers_TimeConstructible
 -- name    : TargetedSamplers_TimeConstructible
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T04:04:49.457446+00:00
 -- url     : https://prove2.me/theorems/6c7c5f45-05bb-4a5b-afa9-205b3a80aa17
 -- title:

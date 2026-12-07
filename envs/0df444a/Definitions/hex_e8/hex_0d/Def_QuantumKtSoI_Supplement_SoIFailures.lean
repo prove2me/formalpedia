@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e8.hex_0d.Def_QuantumKtSoI_Supplement_SoIFailures
 -- name    : QuantumKtSoI_Supplement_SoIFailures
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-22T04:33:18.010084+00:00
 -- url     : https://prove2.me/theorems/e80d9cec-5911-4ecb-915d-627a9abf76a2
 -- title:

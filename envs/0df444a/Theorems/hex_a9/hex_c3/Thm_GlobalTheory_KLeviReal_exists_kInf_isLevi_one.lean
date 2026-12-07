@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_c3.Thm_GlobalTheory_KLeviReal_exists_kInf_isLevi_one
 -- name    : GlobalTheory.KLeviReal.exists_kInf_isLevi_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:07:29.994816+00:00
 -- url     : https://prove2.me/theorems/a9c378e8-f3fe-57b4-9af6-51886d328d48

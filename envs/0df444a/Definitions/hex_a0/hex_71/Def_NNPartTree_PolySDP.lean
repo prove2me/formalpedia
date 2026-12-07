@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a0.hex_71.Def_NNPartTree_PolySDP
 -- name    : NNPartTree_PolySDP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:09:15.314126+00:00
 -- url     : https://prove2.me/theorems/a071656a-0c3b-451d-bd3c-6204c89cbad6
 -- title:

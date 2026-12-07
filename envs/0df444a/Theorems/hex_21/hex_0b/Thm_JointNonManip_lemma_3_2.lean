@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_21.hex_0b.Thm_JointNonManip_lemma_3_2
 -- name    : JointNonManip.lemma_3_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:12:17.544041+00:00
 -- url     : https://prove2.me/theorems/210b6ad8-dc34-41b8-89cc-10f6bf6e4935
 -- title:

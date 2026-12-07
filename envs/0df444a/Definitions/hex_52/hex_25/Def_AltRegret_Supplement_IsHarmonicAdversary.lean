@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_52.hex_25.Def_AltRegret_Supplement_IsHarmonicAdversary
 -- name    : AltRegret_Supplement_IsHarmonicAdversary
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T00:10:05.623502+00:00
 -- url     : https://prove2.me/theorems/52257f38-351d-47e7-ac75-b73232473b29
 -- title:

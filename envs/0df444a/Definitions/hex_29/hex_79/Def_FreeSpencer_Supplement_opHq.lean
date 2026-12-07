@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_29.hex_79.Def_FreeSpencer_Supplement_opHq
 -- name    : FreeSpencer_Supplement_opHq
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:32:49.559384+00:00
 -- url     : https://prove2.me/theorems/2979f40b-bb31-479f-8b46-a3c4d5a7d67e
 -- title:

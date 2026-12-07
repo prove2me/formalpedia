@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ae.hex_e2.Def_LowAccLTC_kmsComplex
 -- name    : LowAccLTC_kmsComplex
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:37:19.179172+00:00
 -- url     : https://prove2.me/theorems/aee2398a-136f-4257-9dfb-6db57701d340
 -- title:

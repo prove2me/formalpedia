@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7a.hex_ab.Def_DynOracleConn_PPHP
 -- name    : DynOracleConn_PPHP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:48:11.680208+00:00
 -- url     : https://prove2.me/theorems/7aab4764-0bb1-4bd4-b6cb-fef1358b03e8
 -- title:

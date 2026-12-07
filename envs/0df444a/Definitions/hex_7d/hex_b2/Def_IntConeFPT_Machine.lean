@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7d.hex_b2.Def_IntConeFPT_Machine
 -- name    : IntConeFPT_Machine
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:39:20.99019+00:00
 -- url     : https://prove2.me/theorems/7db2f708-7749-4fe0-84d7-8f76d32e5967
 -- title:

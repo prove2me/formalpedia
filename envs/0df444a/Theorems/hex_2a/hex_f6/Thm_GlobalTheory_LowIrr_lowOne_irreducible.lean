@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_f6.Thm_GlobalTheory_LowIrr_lowOne_irreducible
 -- name    : GlobalTheory.LowIrr.lowOne_irreducible
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:47:34.869392+00:00
 -- url     : https://prove2.me/theorems/2af6634d-b071-50fe-acfd-4e731eea2f01

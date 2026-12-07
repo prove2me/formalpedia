@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_09.hex_fc.Def_TargetSupplyChain_ClosedForms
 -- name    : TargetSupplyChain_ClosedForms
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T20:21:38.421992+00:00
 -- url     : https://prove2.me/theorems/09fc595b-1fc4-40c6-9c8a-550cedcd65ee
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_70.Thm_GlobalTheory_CompRat_permutes_id_of_fixesCurve
 -- name    : GlobalTheory.CompRat.permutes_id_of_fixesCurve
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T23:42:08.85215+00:00
 -- url     : https://prove2.me/theorems/9070ad15-880f-57e9-bbc9-90e8f734b6f3

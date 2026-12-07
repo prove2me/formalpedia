@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_96.hex_c6.Thm_MeanBudgetXC_Supplement_theorem_1_3
 -- name    : MeanBudgetXC.Supplement.theorem_1_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:13:49.017988+00:00
 -- url     : https://prove2.me/theorems/96c6bacc-4f6f-493c-be34-a8377a778692
 -- title:

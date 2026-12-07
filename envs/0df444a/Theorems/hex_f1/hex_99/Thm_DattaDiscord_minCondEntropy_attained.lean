@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f1.hex_99.Thm_DattaDiscord_minCondEntropy_attained
 -- name    : DattaDiscord.minCondEntropy_attained
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:24:55.159386+00:00
 -- url     : https://prove2.me/theorems/f1993573-d63f-4395-9349-44029e78ec76
 -- title:

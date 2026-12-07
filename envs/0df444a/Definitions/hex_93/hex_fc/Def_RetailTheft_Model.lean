@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_93.hex_fc.Def_RetailTheft_Model
 -- name    : RetailTheft_Model
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:12:37.148199+00:00
 -- url     : https://prove2.me/theorems/93fc9914-da7a-4e4e-b5e6-1414074c8be1
 -- title:

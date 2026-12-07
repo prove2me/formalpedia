@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_cd.hex_ce.Thm_PWDB_proposition_C_5
 -- name    : PWDB.proposition_C_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:37:08.873407+00:00
 -- url     : https://prove2.me/theorems/cdceb9a6-cc9f-4aec-8084-bc5c9b6aca3d
 -- title:

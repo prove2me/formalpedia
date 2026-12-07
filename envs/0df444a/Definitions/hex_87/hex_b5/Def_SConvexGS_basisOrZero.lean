@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_87.hex_b5.Def_SConvexGS_basisOrZero
 -- name    : SConvexGS_basisOrZero
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:26:22.119135+00:00
 -- url     : https://prove2.me/theorems/87b50c68-bd73-4e6c-b1b2-580112f6c155
 -- title:

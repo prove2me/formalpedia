@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_de.hex_ef.Def_FlexRigidity_PC
 -- name    : FlexRigidity_PC
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:19:03.045788+00:00
 -- url     : https://prove2.me/theorems/deefd314-b41d-4f73-ad18-f69202105ed9
 -- title:

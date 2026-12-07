@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_a7.Thm_GlobalTheory_RelPtLift_relPt_lift
 -- name    : GlobalTheory.RelPtLift.relPt_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T07:21:25.808299+00:00
 -- url     : https://prove2.me/theorems/9ea76a78-7c0a-54dd-bcdd-0c85defcecd0

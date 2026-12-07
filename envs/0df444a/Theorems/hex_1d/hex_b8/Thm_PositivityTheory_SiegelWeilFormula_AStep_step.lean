@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_b8.Thm_PositivityTheory_SiegelWeilFormula_AStep_step
 -- name    : PositivityTheory.SiegelWeilFormula.AStep.step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:34:40.747517+00:00
 -- url     : https://prove2.me/theorems/1db8cd90-2beb-53fd-8768-6b6511152571

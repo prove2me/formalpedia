@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_a5.Thm_GlobalTheory_T_twisted_centralizer_unitary_iff
 -- name    : GlobalTheory.T.twisted_centralizer_unitary_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T06:21:23.657717+00:00
 -- url     : https://prove2.me/theorems/dca56652-7637-5b3f-8325-2c090eee250c

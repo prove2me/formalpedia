@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_19.hex_13.Thm_RobustQSC_trace_accOp_eq_avg
 -- name    : RobustQSC.trace_accOp_eq_avg
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:50:12.317262+00:00
 -- url     : https://prove2.me/theorems/1913cdf9-ab26-413b-ba35-20a291fbe0a5
 -- title:

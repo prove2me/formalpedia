@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7e.hex_dc.Thm_BrownianEnergyRep_theorem_2_9
 -- name    : BrownianEnergyRep.theorem_2_9
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T07:03:42.173279+00:00
 -- url     : https://prove2.me/theorems/7edc9fe0-06fc-49fd-9ece-95b32ba08754
 -- title:

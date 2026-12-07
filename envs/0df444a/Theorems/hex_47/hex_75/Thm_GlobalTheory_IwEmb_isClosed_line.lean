@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_75.Thm_GlobalTheory_IwEmb_isClosed_line
 -- name    : GlobalTheory.IwEmb.isClosed_line
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:43:31.315562+00:00
 -- url     : https://prove2.me/theorems/47759b64-b22b-5a3f-afd8-b4140ec23766

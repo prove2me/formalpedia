@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_23.hex_4d.Def_BenyOreshkov_AQEC_purif
 -- name    : BenyOreshkov_AQEC_purif
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:20:40.430237+00:00
 -- url     : https://prove2.me/theorems/234d0d8c-4be3-46ad-8315-c87cc85c1888
 -- title:

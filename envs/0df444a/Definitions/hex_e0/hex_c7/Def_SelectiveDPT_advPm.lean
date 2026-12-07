@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e0.hex_c7.Def_SelectiveDPT_advPm
 -- name    : SelectiveDPT_advPm
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:50:55.417535+00:00
 -- url     : https://prove2.me/theorems/e0c708ee-4fab-4a7d-a9df-f6700f132455
 -- title:

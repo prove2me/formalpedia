@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_e2.Thm_GlobalTheory_Mem_Th_haar_chain
 -- name    : GlobalTheory.Mem.Th.haar_chain
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:10:26.812817+00:00
 -- url     : https://prove2.me/theorems/27e2b394-a4fd-57ec-a943-628fe50599ed

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_b0.Thm_GlobalTheory_LatHatClosed_incV_zsmul
 -- name    : GlobalTheory.LatHatClosed.incV_zsmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:44:09.878993+00:00
 -- url     : https://prove2.me/theorems/cdb06a84-dc86-5529-be84-8026d41be808

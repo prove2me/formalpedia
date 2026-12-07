@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b5.hex_74.Def_CondGeoVerif_Jprog
 -- name    : CondGeoVerif_Jprog
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:24:37.771209+00:00
 -- url     : https://prove2.me/theorems/b574a41d-09f8-45fc-a82d-bea0e8a028ed
 -- title:

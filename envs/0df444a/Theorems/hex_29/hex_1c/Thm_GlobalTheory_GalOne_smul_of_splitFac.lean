@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_1c.Thm_GlobalTheory_GalOne_smul_of_splitFac
 -- name    : GlobalTheory.GalOne.smul_of_splitFac
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:25:32.982337+00:00
 -- url     : https://prove2.me/theorems/291c0774-a369-5e2d-a1be-5b8facee97cd

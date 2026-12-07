@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_80.hex_bb.Thm_PDSEquiv_lemma_8_6
 -- name    : PDSEquiv.lemma_8_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:04:08.848787+00:00
 -- url     : https://prove2.me/theorems/80bbe674-0418-4837-b726-2ae4f754fc6c
 -- title:

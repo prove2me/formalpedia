@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b2.hex_69.Def_SteurerHDX_IsPure
 -- name    : SteurerHDX_IsPure
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:30:35.440838+00:00
 -- url     : https://prove2.me/theorems/b269396a-8d50-4549-a7dd-fa633492e78d
 -- title:

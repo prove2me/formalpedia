@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_d4.Thm_GlobalTheory_ThK_PlaneBij_plane_mat_inr_one
 -- name    : GlobalTheory.ThK.PlaneBij.plane_mat_inr_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:12:47.81638+00:00
 -- url     : https://prove2.me/theorems/67d425f4-f90f-5ca4-9a2a-23623a99dabe

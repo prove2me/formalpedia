@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_82.hex_f2.Thm_TorchFire_TF_eq_56
 -- name    : TorchFire.TF.eq_56
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T08:47:31.611677+00:00
 -- url     : https://prove2.me/theorems/82f2a4f4-e09b-40c9-89fa-b5bc430845ba
 -- title:

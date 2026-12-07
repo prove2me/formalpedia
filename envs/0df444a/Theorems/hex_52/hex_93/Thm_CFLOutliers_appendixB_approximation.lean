@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_52.hex_93.Thm_CFLOutliers_appendixB_approximation
 -- name    : CFLOutliers.appendixB_approximation
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:41:52.894465+00:00
 -- url     : https://prove2.me/theorems/5293067c-0fd6-4e3f-9c4b-77364f923ace
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_51.hex_5f.Thm_PandoraComb_observation_1
 -- name    : PandoraComb.observation_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:10:27.258852+00:00
 -- url     : https://prove2.me/theorems/515f97be-8784-4b09-a668-5874dbc424be
 -- title:

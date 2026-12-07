@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_cc.Thm_GlobalTheory_Mem_FieldsEx_valueField_le
 -- name    : GlobalTheory.Mem.FieldsEx.valueField_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:46:07.867547+00:00
 -- url     : https://prove2.me/theorems/b6ccd712-4133-5537-ac1f-1b1cb3b5b635

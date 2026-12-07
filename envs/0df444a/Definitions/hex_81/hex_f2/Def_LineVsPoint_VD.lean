@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_81.hex_f2.Def_LineVsPoint_VD
 -- name    : LineVsPoint_VD
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T08:03:04.306247+00:00
 -- url     : https://prove2.me/theorems/81f2ea78-b063-4527-8fa2-030a583be4c6
 -- title:

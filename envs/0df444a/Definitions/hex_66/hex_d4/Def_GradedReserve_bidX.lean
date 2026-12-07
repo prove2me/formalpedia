@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_66.hex_d4.Def_GradedReserve_bidX
 -- name    : GradedReserve_bidX
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:31:41.885198+00:00
 -- url     : https://prove2.me/theorems/66d4e015-54d0-4f61-b04e-19df09327458
 -- title:

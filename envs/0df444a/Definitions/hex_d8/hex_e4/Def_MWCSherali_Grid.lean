@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d8.hex_e4.Def_MWCSherali_Grid
 -- name    : MWCSherali_Grid
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:09:06.729079+00:00
 -- url     : https://prove2.me/theorems/d8e49baa-7d2f-4c3a-bb0b-7a3349ffcc7c
 -- title:

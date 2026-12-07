@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4c.hex_b5.Thm_ExactModKL_proposition_3_9
 -- name    : ExactModKL.proposition_3_9
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T07:57:37.957528+00:00
 -- url     : https://prove2.me/theorems/4cb5b6bf-3e75-433d-97c6-98b5944a2a42
 -- title:

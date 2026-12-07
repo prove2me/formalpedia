@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5d.hex_49.Def_TwoWayCVQKD_zMat
 -- name    : TwoWayCVQKD_zMat
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:43:45.672844+00:00
 -- url     : https://prove2.me/theorems/5d49f733-d28a-41fd-b86b-5e97e5dd4373
 -- title:

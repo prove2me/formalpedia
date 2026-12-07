@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_42.Thm_GlobalTheory_SplitConjPar_evFin_half_mem
 -- name    : GlobalTheory.SplitConjPar.evFin_half_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:01:07.380829+00:00
 -- url     : https://prove2.me/theorems/2a42ff12-dc3b-524e-85b7-46616586c319

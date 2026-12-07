@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_86.Thm_GlobalTheory_OrdLoc_OrdinaryEmbeddings_reg
 -- name    : GlobalTheory.OrdLoc.OrdinaryEmbeddings.reg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T05:11:50.95593+00:00
 -- url     : https://prove2.me/theorems/63863a3f-aace-50e5-bc99-48a106ba7dc5

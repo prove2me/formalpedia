@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_ea.Thm_GlobalTheory_Mem_SymChar_ResBar_symVec_bwd
 -- name    : GlobalTheory.Mem.SymChar.ResBar.symVec_bwd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:47:15.766229+00:00
 -- url     : https://prove2.me/theorems/6dea3d3f-3833-59cd-a78b-5018ae8e5e1b

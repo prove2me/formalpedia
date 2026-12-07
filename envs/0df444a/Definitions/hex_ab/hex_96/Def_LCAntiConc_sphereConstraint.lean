@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ab.hex_96.Def_LCAntiConc_sphereConstraint
 -- name    : LCAntiConc_sphereConstraint
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:46:48.1299+00:00
 -- url     : https://prove2.me/theorems/ab964508-1ee1-45f6-94ef-32765d094a79
 -- title:

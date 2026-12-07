@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fa.hex_be.Def_VertexSampleCSP_numConstraints
 -- name    : VertexSampleCSP_numConstraints
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T15:54:25.271448+00:00
 -- url     : https://prove2.me/theorems/fabeb9e7-a661-4288-a85d-fcc7c6d94aca
 -- title:

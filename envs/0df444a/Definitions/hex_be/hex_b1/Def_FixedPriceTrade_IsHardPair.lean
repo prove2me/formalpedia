@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_be.hex_b1.Def_FixedPriceTrade_IsHardPair
 -- name    : FixedPriceTrade_IsHardPair
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:40:46.389311+00:00
 -- url     : https://prove2.me/theorems/beb18350-a8c9-43bf-8096-cf48a6c7d85c
 -- title:

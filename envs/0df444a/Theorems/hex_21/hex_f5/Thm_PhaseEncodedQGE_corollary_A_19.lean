@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_21.hex_f5.Thm_PhaseEncodedQGE_corollary_A_19
 -- name    : PhaseEncodedQGE.corollary_A_19
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-12T06:50:44.412203+00:00
 -- url     : https://prove2.me/theorems/21f52437-d3d2-46e3-a887-61f30eb59456
 -- title:

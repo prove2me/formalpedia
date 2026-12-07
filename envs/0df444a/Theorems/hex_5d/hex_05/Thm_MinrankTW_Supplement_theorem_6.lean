@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5d.hex_05.Thm_MinrankTW_Supplement_theorem_6
 -- name    : MinrankTW.Supplement.theorem_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T13:08:02.832129+00:00
 -- url     : https://prove2.me/theorems/5d05e7d6-20ca-443d-81ce-28a08819a781
 -- title:

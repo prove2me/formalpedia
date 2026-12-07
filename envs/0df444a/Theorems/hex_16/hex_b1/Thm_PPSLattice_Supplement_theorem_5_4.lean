@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_16.hex_b1.Thm_PPSLattice_Supplement_theorem_5_4
 -- name    : PPSLattice.Supplement.theorem_5_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-18T08:33:48.988096+00:00
 -- url     : https://prove2.me/theorems/16b1b903-b1bb-49a3-8919-6f31e8c74111
 -- title:

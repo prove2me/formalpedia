@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_35.Thm_GlobalTheory_OneMapRef_FrameConst_om_vac_move
 -- name    : GlobalTheory.OneMapRef.FrameConst.om_vac_move
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:59:03.681813+00:00
 -- url     : https://prove2.me/theorems/f335c94c-21b3-5db8-a011-7831f620c788

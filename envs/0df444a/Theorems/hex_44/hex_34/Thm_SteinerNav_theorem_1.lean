@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_44.hex_34.Thm_SteinerNav_theorem_1
 -- name    : SteinerNav.theorem_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:47:29.339879+00:00
 -- url     : https://prove2.me/theorems/4434ee6d-839c-4d8d-bbcd-5a869faa97e7
 -- title:

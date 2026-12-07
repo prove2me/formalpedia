@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_b9.Thm_PositivityTheory_Rg_BcB_CV_LocP_main
 -- name    : PositivityTheory.Rg.BcB.CV.LocP.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:59:28.699417+00:00
 -- url     : https://prove2.me/theorems/54b902ea-2479-5fd1-9e81-2c4bce4446aa

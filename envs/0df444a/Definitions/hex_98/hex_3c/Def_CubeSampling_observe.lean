@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_98.hex_3c.Def_CubeSampling_observe
 -- name    : CubeSampling_observe
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:15:30.387717+00:00
 -- url     : https://prove2.me/theorems/983c04df-d384-44ca-85b8-0d4c9c683dec
 -- title:

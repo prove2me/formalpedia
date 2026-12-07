@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_04.hex_26.Thm_SSNonExt_Supplement_theorem_5_1
 -- name    : SSNonExt.Supplement.theorem_5_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T18:58:25.029577+00:00
 -- url     : https://prove2.me/theorems/042600e0-601c-434c-9ac6-5d2d4a68a286
 -- title:

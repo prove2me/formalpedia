@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_05.Thm_PriceQualityService_Oligopoly_priceRoot_le_add
 -- name    : PriceQualityService.Oligopoly.priceRoot_le_add
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-09T19:18:04.05299+00:00
 -- url     : https://prove2.me/theorems/5a056d11-9cd4-44e7-8247-b7e71ac19ff2

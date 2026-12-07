@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e1.hex_02.Def_SamplingAC0_AvgLipschitz
 -- name    : SamplingAC0_AvgLipschitz
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:47:49.130406+00:00
 -- url     : https://prove2.me/theorems/e102638f-ba73-4ba5-9095-d49951a98398
 -- title:

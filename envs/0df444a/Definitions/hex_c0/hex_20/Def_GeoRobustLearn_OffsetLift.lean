@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c0.hex_20.Def_GeoRobustLearn_OffsetLift
 -- name    : GeoRobustLearn_OffsetLift
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:07:20.99613+00:00
 -- url     : https://prove2.me/theorems/c0209f7e-3e00-44e2-9b2c-730c1a67de41
 -- title:

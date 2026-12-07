@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b5.hex_18.Thm_MarkovSA_lemma_A_7
 -- name    : MarkovSA.lemma_A_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:52:16.647199+00:00
 -- url     : https://prove2.me/theorems/b5182c35-3584-462a-8fcc-19cf3d5df8d5
 -- title:

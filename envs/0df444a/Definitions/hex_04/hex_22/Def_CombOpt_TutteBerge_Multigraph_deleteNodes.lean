@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_04.hex_22.Def_CombOpt_TutteBerge_Multigraph_deleteNodes
 -- name    : CombOpt_TutteBerge_Multigraph_deleteNodes
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:04:17.358751+00:00
 -- url     : https://prove2.me/theorems/0422b269-c51c-4bc5-8c79-91646b05a9e1
 -- title:

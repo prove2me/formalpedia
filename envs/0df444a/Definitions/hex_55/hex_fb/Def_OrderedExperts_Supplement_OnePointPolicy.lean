@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_55.hex_fb.Def_OrderedExperts_Supplement_OnePointPolicy
 -- name    : OrderedExperts_Supplement_OnePointPolicy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-18T06:30:01.503234+00:00
 -- url     : https://prove2.me/theorems/55fb135f-8739-4068-bea9-2eb29d60f9ae
 -- title:

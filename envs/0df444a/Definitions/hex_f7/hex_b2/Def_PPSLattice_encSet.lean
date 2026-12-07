@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f7.hex_b2.Def_PPSLattice_encSet
 -- name    : PPSLattice_encSet
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T22:33:19.557598+00:00
 -- url     : https://prove2.me/theorems/f7b287b0-3a54-4bb0-abff-3eb92beea096
 -- title:

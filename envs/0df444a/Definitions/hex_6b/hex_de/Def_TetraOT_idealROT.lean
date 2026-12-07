@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6b.hex_de.Def_TetraOT_idealROT
 -- name    : TetraOT_idealROT
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T22:25:02.684971+00:00
 -- url     : https://prove2.me/theorems/6bde1a0b-1b8e-47e5-a370-f10ff2fb2d8a
 -- title:

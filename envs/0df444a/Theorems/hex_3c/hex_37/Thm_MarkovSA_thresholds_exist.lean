@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3c.hex_37.Thm_MarkovSA_thresholds_exist
 -- name    : MarkovSA.thresholds_exist
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:51:55.827768+00:00
 -- url     : https://prove2.me/theorems/3c374e52-b40a-4c41-9208-94d11ac3f53b
 -- title:

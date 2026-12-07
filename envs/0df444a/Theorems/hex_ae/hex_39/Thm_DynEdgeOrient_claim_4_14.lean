@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ae.hex_39.Thm_DynEdgeOrient_claim_4_14
 -- name    : DynEdgeOrient.claim_4_14
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:39:52.426542+00:00
 -- url     : https://prove2.me/theorems/ae39e842-d11c-40b8-9565-4a6972563674
 -- title:

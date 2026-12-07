@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f7.hex_df.Def_WildeQIT_Gentle_IsPurification
 -- name    : WildeQIT_Gentle_IsPurification
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:56:05.559729+00:00
 -- url     : https://prove2.me/theorems/f7df7623-4c9e-4964-a802-189379e01fb4
 -- title:

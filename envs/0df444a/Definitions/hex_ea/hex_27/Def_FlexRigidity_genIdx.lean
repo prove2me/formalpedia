@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ea.hex_27.Def_FlexRigidity_genIdx
 -- name    : FlexRigidity_genIdx
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:20:17.101205+00:00
 -- url     : https://prove2.me/theorems/ea2793da-675c-4298-86ab-bea7ec008c68
 -- title:

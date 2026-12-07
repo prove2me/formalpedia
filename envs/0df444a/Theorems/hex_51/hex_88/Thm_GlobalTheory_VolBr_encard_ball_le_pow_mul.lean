@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_88.Thm_GlobalTheory_VolBr_encard_ball_le_pow_mul
 -- name    : GlobalTheory.VolBr.encard_ball_le_pow_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T19:13:29.83433+00:00
 -- url     : https://prove2.me/theorems/51886c9c-c9ac-5adf-ba94-1dd59f060799

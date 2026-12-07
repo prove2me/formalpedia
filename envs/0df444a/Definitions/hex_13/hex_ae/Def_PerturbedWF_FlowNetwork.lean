@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_13.hex_ae.Def_PerturbedWF_FlowNetwork
 -- name    : PerturbedWF_FlowNetwork
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T08:29:23.339205+00:00
 -- url     : https://prove2.me/theorems/13ae0854-afdf-42c7-8d61-e31f1f1651c9
 -- title:

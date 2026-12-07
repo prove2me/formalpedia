@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ba.hex_1c.Def_RestrictedDec_Supplement_nyProbe
 -- name    : RestrictedDec_Supplement_nyProbe
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T13:32:47.719129+00:00
 -- url     : https://prove2.me/theorems/ba1c9b8d-a917-4bc4-b5b7-b0b1de859431
 -- title:

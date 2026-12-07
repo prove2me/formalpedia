@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8b.hex_d7.Thm_CtrlVolMFG_proposition_3_16
 -- name    : CtrlVolMFG.proposition_3_16
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:25:17.444111+00:00
 -- url     : https://prove2.me/theorems/8bd72b21-2858-4a79-9809-c0a9a35f5b6b
 -- title:

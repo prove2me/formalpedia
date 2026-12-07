@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_ce.Thm_GlobalTheory_T_bounded_entries_integral
 -- name    : GlobalTheory.T.bounded_entries_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T19:05:52.496485+00:00
 -- url     : https://prove2.me/theorems/face6ec3-602d-5d10-85dd-5ddd3958b7eb

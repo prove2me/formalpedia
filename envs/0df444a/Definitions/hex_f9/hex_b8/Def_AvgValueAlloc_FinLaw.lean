@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f9.hex_b8.Def_AvgValueAlloc_FinLaw
 -- name    : AvgValueAlloc_FinLaw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:37:02.410917+00:00
 -- url     : https://prove2.me/theorems/f9b80fc5-6f3f-4434-8901-a160ad79834a
 -- title:

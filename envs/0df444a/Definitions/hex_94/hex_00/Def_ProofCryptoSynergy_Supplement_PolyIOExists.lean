@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_94.hex_00.Def_ProofCryptoSynergy_Supplement_PolyIOExists
 -- name    : ProofCryptoSynergy_Supplement_PolyIOExists
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:48:33.90701+00:00
 -- url     : https://prove2.me/theorems/940083ec-4a9d-4159-bb42-7b2502d27816
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a9.hex_01.Thm_NoPerfectRandComp_theorem_1_1
 -- name    : NoPerfectRandComp.theorem_1_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:45:57.631319+00:00
 -- url     : https://prove2.me/theorems/a901b449-c77d-4af7-bb6f-80140abc0d96
 -- title:

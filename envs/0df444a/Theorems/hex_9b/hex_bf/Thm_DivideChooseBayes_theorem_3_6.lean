@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9b.hex_bf.Thm_DivideChooseBayes_theorem_3_6
 -- name    : DivideChooseBayes.theorem_3_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:31:12.486136+00:00
 -- url     : https://prove2.me/theorems/9bbf2219-c1dc-4dca-b39e-cd13b631d73c
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ce.hex_c5.Thm_IntADSat_lemma_B_9
 -- name    : IntADSat.lemma_B_9
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:52:39.036589+00:00
 -- url     : https://prove2.me/theorems/cec542a4-ebea-402e-b78f-53ee2ae1d913
 -- title:

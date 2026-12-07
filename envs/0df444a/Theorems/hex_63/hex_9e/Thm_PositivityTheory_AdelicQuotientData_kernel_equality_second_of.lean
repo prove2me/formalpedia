@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_9e.Thm_PositivityTheory_AdelicQuotientData_kernel_equality_second_of
 -- name    : PositivityTheory.AdelicQuotientData.kernel_equality_second_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:35:59.700886+00:00
 -- url     : https://prove2.me/theorems/639e0d9c-ddbf-550d-b28b-759e8334daf3

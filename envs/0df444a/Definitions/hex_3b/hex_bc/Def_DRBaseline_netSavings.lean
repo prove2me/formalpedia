@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3b.hex_bc.Def_DRBaseline_netSavings
 -- name    : DRBaseline_netSavings
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:40:32.679995+00:00
 -- url     : https://prove2.me/theorems/3bbc1690-0685-4787-b000-94f95a9d94bd
 -- title:

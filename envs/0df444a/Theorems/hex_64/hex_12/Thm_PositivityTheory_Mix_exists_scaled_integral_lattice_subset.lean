@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_12.Thm_PositivityTheory_Mix_exists_scaled_integral_lattice_subset
 -- name    : PositivityTheory.Mix.exists_scaled_integral_lattice_subset
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:20:19.905979+00:00
 -- url     : https://prove2.me/theorems/6412461f-bc70-5aa1-ab68-01e0f34ae01a

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_79.hex_8c.Thm_MagnonCode_AQEDC_theorem_7_6
 -- name    : MagnonCode.AQEDC.theorem_7_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:41:14.636198+00:00
 -- url     : https://prove2.me/theorems/798cf548-9686-4dc9-bbc9-a59e7f9957a1
 -- title:

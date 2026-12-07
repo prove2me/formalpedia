@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b1.hex_0b.Def_ParamSDPTraj_innerLimit
 -- name    : ParamSDPTraj_innerLimit
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:11:48.703994+00:00
 -- url     : https://prove2.me/theorems/b10ba878-1f85-480f-bc30-a592057ba0c0
 -- title:

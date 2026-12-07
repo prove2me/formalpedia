@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_56.hex_1e.Thm_LogStarBinPacking_Supplement_theorem_1_3
 -- name    : LogStarBinPacking.Supplement.theorem_1_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:17:13.106028+00:00
 -- url     : https://prove2.me/theorems/561ed6b5-b4e3-4a97-b802-245a0479e07c
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1f.hex_3c.Thm_QGraphColl_lemma_C_1
 -- name    : QGraphColl.lemma_C_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:11:26.653784+00:00
 -- url     : https://prove2.me/theorems/1f3cca54-5bf9-4460-b385-8339964ee51e
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bb.hex_7a.Def_BiasVarianceMinimax_weightStar
 -- name    : BiasVarianceMinimax_weightStar
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:33:07.208214+00:00
 -- url     : https://prove2.me/theorems/bb7a3fd5-49f0-4f6f-abd2-df944afd459e
 -- title:

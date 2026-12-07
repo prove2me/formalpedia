@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_74.hex_d7.Thm_ImbalPricing_lemma_1
 -- name    : ImbalPricing.lemma_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:37:12.635453+00:00
 -- url     : https://prove2.me/theorems/74d79c2f-ee3b-4a1c-a2c7-208d8d25cbe4
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_3c.Thm_GlobalTheory_EX_rowPt_bijective
 -- name    : GlobalTheory.EX.rowPt_bijective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:41:27.799478+00:00
 -- url     : https://prove2.me/theorems/d93c12a5-d316-58ba-9b76-4ba5a9ba5a0b

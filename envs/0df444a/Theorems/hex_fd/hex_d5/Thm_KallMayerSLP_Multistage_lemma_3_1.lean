@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fd.hex_d5.Thm_KallMayerSLP_Multistage_lemma_3_1
 -- name    : KallMayerSLP.Multistage.lemma_3_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:20:53.754816+00:00
 -- url     : https://prove2.me/theorems/fdd53734-5b0c-4fa9-b74d-22dccf840577
 -- title:

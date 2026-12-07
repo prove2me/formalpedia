@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3c.hex_5e.Def_AvgPHETH_Supplement_Formula
 -- name    : AvgPHETH_Supplement_Formula
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-22T04:27:49.090954+00:00
 -- url     : https://prove2.me/theorems/3c5ee78a-f25a-4892-ba84-806fcaff5496
 -- title:

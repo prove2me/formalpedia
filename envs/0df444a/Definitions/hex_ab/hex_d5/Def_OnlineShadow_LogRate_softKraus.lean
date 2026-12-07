@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ab.hex_d5.Def_OnlineShadow_LogRate_softKraus
 -- name    : OnlineShadow_LogRate_softKraus
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T04:08:39.117545+00:00
 -- url     : https://prove2.me/theorems/abd5e88b-cab8-4499-9bf2-fdcab2c9afd0
 -- title:

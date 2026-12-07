@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a6.hex_0b.Def_CompNonlocal_PKE
 -- name    : CompNonlocal_PKE
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:43:14.48555+00:00
 -- url     : https://prove2.me/theorems/a60bf222-2429-4c87-824e-f8915ab3c55d
 -- title:

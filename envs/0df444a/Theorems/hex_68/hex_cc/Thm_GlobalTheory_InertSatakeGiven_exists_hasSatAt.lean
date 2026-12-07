@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_cc.Thm_GlobalTheory_InertSatakeGiven_exists_hasSatAt
 -- name    : GlobalTheory.InertSatakeGiven.exists_hasSatAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:42:15.809844+00:00
 -- url     : https://prove2.me/theorems/68cc3be3-29ee-562c-9f53-436e1aa76e3e

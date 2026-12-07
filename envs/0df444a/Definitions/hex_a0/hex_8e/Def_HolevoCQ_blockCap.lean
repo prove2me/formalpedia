@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a0.hex_8e.Def_HolevoCQ_blockCap
 -- name    : HolevoCQ_blockCap
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T03:16:41.873969+00:00
 -- url     : https://prove2.me/theorems/a08e72b6-123e-4271-81b9-e6574e7dde4e
 -- title:

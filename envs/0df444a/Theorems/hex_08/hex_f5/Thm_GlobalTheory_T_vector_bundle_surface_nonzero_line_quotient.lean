@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_f5.Thm_GlobalTheory_T_vector_bundle_surface_nonzero_line_quotient
 -- name    : GlobalTheory.T.vector_bundle_surface_nonzero_line_quotient
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:13:32.584348+00:00
 -- url     : https://prove2.me/theorems/08f53cc0-813a-54b0-8e72-9a2eac4e6072

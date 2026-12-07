@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_7e.Thm_UpperTheory_V_Ws_Bl_twistPt
 -- name    : UpperTheory.V.Ws.Bl.twistPt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:39:15.304839+00:00
 -- url     : https://prove2.me/theorems/df7e800e-45be-5fd3-9f61-565ffcab7c17

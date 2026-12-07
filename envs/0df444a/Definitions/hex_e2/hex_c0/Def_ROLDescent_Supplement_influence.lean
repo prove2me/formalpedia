@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e2.hex_c0.Def_ROLDescent_Supplement_influence
 -- name    : ROLDescent_Supplement_influence
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:55:23.934088+00:00
 -- url     : https://prove2.me/theorems/e2c0307c-b9c4-418d-a132-08057b196438
 -- title:

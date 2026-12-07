@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8c.hex_7b.Def_AutobidSPPE_response
 -- name    : AutobidSPPE_response
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T18:01:16.326514+00:00
 -- url     : https://prove2.me/theorems/8c7be2d5-dc7c-4d9f-9821-aed7b41c2208
 -- title:

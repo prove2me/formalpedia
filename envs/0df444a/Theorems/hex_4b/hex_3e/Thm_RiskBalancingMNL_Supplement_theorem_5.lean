@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4b.hex_3e.Thm_RiskBalancingMNL_Supplement_theorem_5
 -- name    : RiskBalancingMNL.Supplement.theorem_5
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-27T02:59:57.034597+00:00
 -- url     : https://prove2.me/theorems/4b3ed07b-2e16-522d-9f99-4a87a87e268a
 -- title:

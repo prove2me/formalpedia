@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9d.hex_ae.Thm_FlowLatRound_upper_bound_display
 -- name    : FlowLatRound.upper_bound_display
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:59:06.840221+00:00
 -- url     : https://prove2.me/theorems/9daeece3-a278-4bae-8198-c6c9ae3591b9
 -- title:

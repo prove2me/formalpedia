@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0b.hex_5b.Def_HybridXorLift_cubeAvg
 -- name    : HybridXorLift_cubeAvg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:11:46.040264+00:00
 -- url     : https://prove2.me/theorems/0b5bb3fc-354c-4ca3-b1d9-285726791b42
 -- title:

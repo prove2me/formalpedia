@@ -67615,7 +67615,7 @@
 {"parent": "MonDepMW.corollary_7_8", "child": "MonDepMW_RunsWithin", "via": ["statement"]}
 {"parent": "MonDepMW.corollary_7_8", "child": "MonDepMW_decodeSet", "via": ["statement"]}
 {"parent": "MonDepMW.corollary_7_8", "child": "TrulySubcubicAPSP_WordRAM", "via": ["statement"]}
-{"parent": "MonDepMW.lemma_4_2", "child": "MonDepMW_oneType", "via": ["statement"]}
+{"parent": "MonDepMW.lemma_4_2", "child": "MonDepMW_oneType", "via": ["solution", "statement"]}
 {"parent": "MonDepMW.lemma_5_1", "child": "MonDepMW_MonadicallyDependent", "via": ["statement"]}
 {"parent": "MonDepMW.lemma_5_1", "child": "MonDepMW_Subpolynomial", "via": ["statement"]}
 {"parent": "MonDepMW.lemma_5_1", "child": "MonDepMW_rType", "via": ["statement"]}
@@ -67637,9 +67637,9 @@
 {"parent": "MonDepMW.lemma_7_2", "child": "MonDepMW_RunsWithin", "via": ["statement"]}
 {"parent": "MonDepMW.lemma_7_2", "child": "MonDepMW_decodeSet", "via": ["statement"]}
 {"parent": "MonDepMW.lemma_7_2", "child": "TrulySubcubicAPSP_WordRAM", "via": ["statement"]}
-{"parent": "MonDepMW.lemma_8_1", "child": "MonDepMW_IsFlip", "via": ["statement"]}
-{"parent": "MonDepMW.lemma_8_1", "child": "MonDepMW_MismatchLE", "via": ["statement"]}
-{"parent": "MonDepMW.lemma_8_1", "child": "MonDepMW_rType", "via": ["statement"]}
+{"parent": "MonDepMW.lemma_8_1", "child": "MonDepMW_IsFlip", "via": ["solution", "statement"]}
+{"parent": "MonDepMW.lemma_8_1", "child": "MonDepMW_MismatchLE", "via": ["solution", "statement"]}
+{"parent": "MonDepMW.lemma_8_1", "child": "MonDepMW_rType", "via": ["solution", "statement"]}
 {"parent": "MonDepMW.theorem_1_1", "child": "MonDepMW_MergeSeq", "via": ["statement"]}
 {"parent": "MonDepMW.theorem_1_1", "child": "MonDepMW_MonadicallyDependent", "via": ["statement"]}
 {"parent": "MonDepMW.theorem_1_1", "child": "MonDepMW_RunsWithin", "via": ["statement"]}
@@ -67882,7 +67882,7 @@
 {"parent": "MoneyBurningTrade_IndependentSurplus_Thresholds", "child": "MoneyBurningTrade_IndependentSurplus_Grid", "via": ["statement"]}
 {"parent": "MongeApprox.Sparsify.eq_13", "child": "MongeApprox_Sparsify_Monge", "via": ["solution", "statement"]}
 {"parent": "MongeApprox.Sparsify.eq_13", "child": "MongeApprox_Sparsify_Quadrant", "via": ["solution", "statement"]}
-{"parent": "MongeApprox.Sparsify.eq_14", "child": "MongeApprox_Sparsify_Quadrant", "via": ["statement"]}
+{"parent": "MongeApprox.Sparsify.eq_14", "child": "MongeApprox_Sparsify_Quadrant", "via": ["solution", "statement"]}
 {"parent": "MongeApprox.Sparsify.eq_4", "child": "MongeApprox_Sparsify_Monge", "via": ["solution", "statement"]}
 {"parent": "MongeApprox.Sparsify.eq_5", "child": "MongeApprox_Sparsify_Monge", "via": ["solution", "statement"]}
 {"parent": "MongeApprox.Sparsify.fact_7_4", "child": "MongeApprox_Sparsify_Machine", "via": ["statement"]}
@@ -67891,7 +67891,7 @@
 {"parent": "MongeApprox.Sparsify.lemma_7_5", "child": "MongeApprox_Sparsify_Machine", "via": ["statement"]}
 {"parent": "MongeApprox.Sparsify.lemma_7_5", "child": "MongeApprox_Sparsify_Quadrant", "via": ["statement"]}
 {"parent": "MongeApprox.Sparsify.lemma_7_5", "child": "SmaleNinth_RealRAM", "via": ["statement"]}
-{"parent": "MongeApprox.Sparsify.lemma_7_6", "child": "MongeApprox_Sparsify_Quadrant", "via": ["statement"]}
+{"parent": "MongeApprox.Sparsify.lemma_7_6", "child": "MongeApprox_Sparsify_Quadrant", "via": ["solution", "statement"]}
 {"parent": "MongeApprox.Sparsify.lemma_7_7", "child": "MongeApprox_Sparsify_Monge", "via": ["statement"]}
 {"parent": "MongeApprox.Sparsify.lemma_7_7", "child": "MongeApprox_Sparsify_Partition", "via": ["statement"]}
 {"parent": "MongeApprox.Sparsify.lemma_7_7", "child": "MongeApprox_Sparsify_Quadrant", "via": ["statement"]}
@@ -70888,12 +70888,12 @@
 {"parent": "MultStretchAPASP.Weighted.observation_2_3", "child": "MultStretchAPASP_Weighted_Graph", "via": ["statement"]}
 {"parent": "MultStretchAPASP.Weighted.observation_2_3", "child": "MultStretchAPASP_Weighted_MinPlus", "via": ["statement"]}
 {"parent": "MultStretchAPASP.Weighted.observation_2_3", "child": "MultStretchAPASP_Weighted_Sampling", "via": ["statement"]}
-{"parent": "MultStretchAPASP.Weighted.observation_4_1", "child": "MultStretchAPASP_Weighted_Alg10", "via": ["statement"]}
-{"parent": "MultStretchAPASP.Weighted.observation_4_1", "child": "MultStretchAPASP_Weighted_Graph", "via": ["statement"]}
-{"parent": "MultStretchAPASP.Weighted.observation_4_1", "child": "MultStretchAPASP_Weighted_MinPlus", "via": ["statement"]}
-{"parent": "MultStretchAPASP.Weighted.observation_4_1_corrected", "child": "MultStretchAPASP_Weighted_Alg10", "via": ["statement"]}
-{"parent": "MultStretchAPASP.Weighted.observation_4_1_corrected", "child": "MultStretchAPASP_Weighted_Graph", "via": ["statement"]}
-{"parent": "MultStretchAPASP.Weighted.observation_4_1_corrected", "child": "MultStretchAPASP_Weighted_MinPlus", "via": ["statement"]}
+{"parent": "MultStretchAPASP.Weighted.observation_4_1", "child": "MultStretchAPASP_Weighted_Alg10", "via": ["solution", "statement"]}
+{"parent": "MultStretchAPASP.Weighted.observation_4_1", "child": "MultStretchAPASP_Weighted_Graph", "via": ["solution", "statement"]}
+{"parent": "MultStretchAPASP.Weighted.observation_4_1", "child": "MultStretchAPASP_Weighted_MinPlus", "via": ["solution", "statement"]}
+{"parent": "MultStretchAPASP.Weighted.observation_4_1_corrected", "child": "MultStretchAPASP_Weighted_Alg10", "via": ["solution", "statement"]}
+{"parent": "MultStretchAPASP.Weighted.observation_4_1_corrected", "child": "MultStretchAPASP_Weighted_Graph", "via": ["solution", "statement"]}
+{"parent": "MultStretchAPASP.Weighted.observation_4_1_corrected", "child": "MultStretchAPASP_Weighted_MinPlus", "via": ["solution", "statement"]}
 {"parent": "MultStretchAPASP.Weighted.observation_5_10", "child": "DynConnWC_Program", "via": ["statement"]}
 {"parent": "MultStretchAPASP.Weighted.observation_5_10", "child": "MinKCutII_Main_Runs", "via": ["statement"]}
 {"parent": "MultStretchAPASP.Weighted.observation_5_10", "child": "MultStretchAPASP_Weighted_OmegaExp", "via": ["statement"]}
@@ -72515,14 +72515,14 @@
 {"parent": "MultiSpinCounting_Positive_Supplement_Metrics", "child": "CompOT_Sinkhorn_Defs", "via": ["statement"]}
 {"parent": "MultiSpinCounting_Positive_Supplement_RandomGraphs", "child": "LPCommunity_SBMRecovery_Setting", "via": ["statement"]}
 {"parent": "MultiSpinCounting_Positive_Supplement_RandomGraphs", "child": "MultiSpinCounting_Positive_Supplement_Parameters", "via": ["statement"]}
-{"parent": "MultiStageAlloc.Supplement.corollary_1", "child": "MultiStageAlloc_Supplement_StageProgramMCA", "via": ["statement"]}
-{"parent": "MultiStageAlloc.Supplement.lemma_2", "child": "MultiStageAlloc_Supplement_StageProgramMCA", "via": ["statement"]}
-{"parent": "MultiStageAlloc.Supplement.lemma_3", "child": "MultiStageAlloc_Supplement_StageProgramMCA", "via": ["statement"]}
-{"parent": "MultiStageAlloc.Supplement.lemma_4", "child": "MultiStageAlloc_Supplement_LPDK", "via": ["statement"]}
-{"parent": "MultiStageAlloc.Supplement.theorem_2", "child": "MultiStageAlloc_Supplement_PrimalMCA", "via": ["statement"]}
-{"parent": "MultiStageAlloc.Supplement.theorem_2", "child": "MultiStageAlloc_Supplement_RunMCA", "via": ["statement"]}
-{"parent": "MultiStageAlloc.Supplement.theorem_3", "child": "MultiStageAlloc_OfflineLP", "via": ["statement"]}
-{"parent": "MultiStageAlloc.Supplement.theorem_3", "child": "MultiStageAlloc_Supplement_MatchingAlgorithm", "via": ["statement"]}
+{"parent": "MultiStageAlloc.Supplement.corollary_1", "child": "MultiStageAlloc_Supplement_StageProgramMCA", "via": ["solution", "statement"]}
+{"parent": "MultiStageAlloc.Supplement.lemma_2", "child": "MultiStageAlloc_Supplement_StageProgramMCA", "via": ["solution", "statement"]}
+{"parent": "MultiStageAlloc.Supplement.lemma_3", "child": "MultiStageAlloc_Supplement_StageProgramMCA", "via": ["solution", "statement"]}
+{"parent": "MultiStageAlloc.Supplement.lemma_4", "child": "MultiStageAlloc_Supplement_LPDK", "via": ["solution", "statement"]}
+{"parent": "MultiStageAlloc.Supplement.theorem_2", "child": "MultiStageAlloc_Supplement_PrimalMCA", "via": ["solution", "statement"]}
+{"parent": "MultiStageAlloc.Supplement.theorem_2", "child": "MultiStageAlloc_Supplement_RunMCA", "via": ["solution", "statement"]}
+{"parent": "MultiStageAlloc.Supplement.theorem_3", "child": "MultiStageAlloc_OfflineLP", "via": ["solution", "statement"]}
+{"parent": "MultiStageAlloc.Supplement.theorem_3", "child": "MultiStageAlloc_Supplement_MatchingAlgorithm", "via": ["solution", "statement"]}
 {"parent": "MultiStageAlloc.certificate", "child": "MultiStageAlloc_OfflineLP", "via": ["solution", "statement"]}
 {"parent": "MultiStageAlloc.certificate", "child": "MultiStageAlloc_Run", "via": ["solution", "statement"]}
 {"parent": "MultiStageAlloc.inequality_1", "child": "MultiStageAlloc_DualAssignment", "via": ["solution", "statement"]}
@@ -72677,13 +72677,13 @@
 {"parent": "MultiThinkCoT_hboost", "child": "MultiThinkCoT_e2e", "via": ["statement"]}
 {"parent": "MultiThinkCoT_prefixClass", "child": "MultiThinkCoT_e2e", "via": ["statement"]}
 {"parent": "MultiUnitProphet.balancing_price_exists", "child": "MultiUnitProphet_Model", "via": ["statement"]}
-{"parent": "MultiUnitProphet.claim_1", "child": "MultiUnitProphet_MinRevenue", "via": ["statement"]}
-{"parent": "MultiUnitProphet.claim_1", "child": "MultiUnitProphet_PoissonBinomial", "via": ["statement"]}
+{"parent": "MultiUnitProphet.claim_1", "child": "MultiUnitProphet_MinRevenue", "via": ["solution", "statement"]}
+{"parent": "MultiUnitProphet.claim_1", "child": "MultiUnitProphet_PoissonBinomial", "via": ["solution", "statement"]}
 {"parent": "MultiUnitProphet.claim_2", "child": "MultiUnitProphet_MinRevenue", "via": ["solution", "statement"]}
-{"parent": "MultiUnitProphet.eq_1_1_rate_well_defined", "child": "MultiUnitProphet_Poisson", "via": ["statement"]}
+{"parent": "MultiUnitProphet.eq_1_1_rate_well_defined", "child": "MultiUnitProphet_Poisson", "via": ["solution", "statement"]}
 {"parent": "MultiUnitProphet.eq_4_1", "child": "MultiUnitProphet_Model", "via": ["solution", "statement"]}
-{"parent": "MultiUnitProphet.eq_4_3", "child": "MultiUnitProphet_Model", "via": ["statement"]}
-{"parent": "MultiUnitProphet.lemma_1", "child": "MultiUnitProphet_Model", "via": ["statement"]}
+{"parent": "MultiUnitProphet.eq_4_3", "child": "MultiUnitProphet_Model", "via": ["solution", "statement"]}
+{"parent": "MultiUnitProphet.lemma_1", "child": "MultiUnitProphet_Model", "via": ["solution", "statement"]}
 {"parent": "MultiUnitProphet.lemma_2", "child": "MultiUnitProphet_Model", "via": ["statement"]}
 {"parent": "MultiUnitProphet.lemma_2", "child": "MultiUnitProphet_Poisson", "via": ["statement"]}
 {"parent": "MultiUnitProphet.lemma_3", "child": "MultiUnitProphet_GenBern", "via": ["statement"]}
@@ -97803,8 +97803,8 @@
 {"parent": "NashPoly_Generic_Coef", "child": "NashPoly_Generic_NEP", "via": ["statement"]}
 {"parent": "NashPoly_Generic_ComplexKKT", "child": "NashPoly_Generic_MultiplierExpr", "via": ["statement"]}
 {"parent": "NashPoly_Generic_MultiplierExpr", "child": "NashPoly_Generic_NEP", "via": ["statement"]}
-{"parent": "NashStackelberg.Supplement.lemma_1", "child": "NashStackelberg_Supplement_HasStackelbergExtForm", "via": ["statement"]}
-{"parent": "NashStackelberg.Supplement.lemma_2", "child": "NashStackelberg_Supplement_HasStackelbergExtForm", "via": ["statement"]}
+{"parent": "NashStackelberg.Supplement.lemma_1", "child": "NashStackelberg_Supplement_HasStackelbergExtForm", "via": ["solution", "statement"]}
+{"parent": "NashStackelberg.Supplement.lemma_2", "child": "NashStackelberg_Supplement_HasStackelbergExtForm", "via": ["solution", "statement"]}
 {"parent": "NashStackelberg.Supplement.theorem_1", "child": "BudgetCoreExchange_Sigma2P", "via": ["statement"]}
 {"parent": "NashStackelberg.Supplement.theorem_1", "child": "NashStackelberg_Supplement_Languages", "via": ["statement"]}
 {"parent": "NashStackelberg.Supplement.theorem_2", "child": "BudgetCoreExchange_Sigma2P", "via": ["statement"]}

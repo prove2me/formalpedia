@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_95.hex_ad.Thm_QKPSDP_lemma_4_10_null_set
 -- name    : QKPSDP.lemma_4_10_null_set
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:48:33.991816+00:00
 -- url     : https://prove2.me/theorems/95adaec5-9157-4796-8abe-237d729094cb
 -- title:

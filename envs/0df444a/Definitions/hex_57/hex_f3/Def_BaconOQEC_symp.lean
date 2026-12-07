@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_57.hex_f3.Def_BaconOQEC_symp
 -- name    : BaconOQEC_symp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:23:32.709514+00:00
 -- url     : https://prove2.me/theorems/57f37362-90ab-4590-a160-72106701dcae
 -- title:

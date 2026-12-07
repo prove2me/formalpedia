@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_66.hex_6e.Thm_SpacePropTest_theorem_62
 -- name    : SpacePropTest.theorem_62
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:55:43.349533+00:00
 -- url     : https://prove2.me/theorems/666e58da-ba3e-440c-8fa1-14a6d0c8cbd9
 -- title:

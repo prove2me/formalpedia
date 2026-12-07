@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_bc.Thm_GlobalTheory_T_residue_conjugatePlace_characterArgument_signedSum
 -- name    : GlobalTheory.T.residue_conjugatePlace_characterArgument_signedSum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T06:30:49.349208+00:00
 -- url     : https://prove2.me/theorems/cebc1dd7-eef3-5282-9bab-7d970c3a3045

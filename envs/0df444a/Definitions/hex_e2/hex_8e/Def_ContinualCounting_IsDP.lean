@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e2.hex_8e.Def_ContinualCounting_IsDP
 -- name    : ContinualCounting_IsDP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:41:45.644183+00:00
 -- url     : https://prove2.me/theorems/e28e3742-3938-4902-be35-e14388c94c28
 -- title:

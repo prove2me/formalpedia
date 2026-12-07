@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f7.hex_dd.Thm_MultiCollQ_theorem_3_4
 -- name    : MultiCollQ.theorem_3_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:16:34.359529+00:00
 -- url     : https://prove2.me/theorems/f7dd95c7-1180-4539-a77f-11ee4aa59a01
 -- title:

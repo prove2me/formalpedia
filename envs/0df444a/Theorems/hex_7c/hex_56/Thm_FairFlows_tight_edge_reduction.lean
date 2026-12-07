@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7c.hex_56.Thm_FairFlows_tight_edge_reduction
 -- name    : FairFlows.tight_edge_reduction
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:15:25.768981+00:00
 -- url     : https://prove2.me/theorems/7c56adb6-604b-40a0-81f9-8c43fb3b87b3
 -- title:

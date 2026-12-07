@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_b0.Thm_GlobalTheory_T_splitPlace_uniformiserIdele_value_unramifiedChar
 -- name    : GlobalTheory.T.splitPlace_uniformiserIdele_value_unramifiedChar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:10:57.405119+00:00
 -- url     : https://prove2.me/theorems/e5b00e9c-e891-5bb9-83cf-aa5e40196191

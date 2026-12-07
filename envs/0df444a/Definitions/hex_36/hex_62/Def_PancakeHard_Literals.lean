@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_36.hex_62.Def_PancakeHard_Literals
 -- name    : PancakeHard_Literals
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T07:02:03.629949+00:00
 -- url     : https://prove2.me/theorems/36620eb3-ac44-4011-b5c5-bd45f6ddeae3
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_1e.Thm_GlobalTheory_FacAtFixed_dec
 -- name    : GlobalTheory.FacAtFixed.dec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:33:10.372375+00:00
 -- url     : https://prove2.me/theorems/aa1e136a-33ab-5460-8a43-8ec1cc9a9e59

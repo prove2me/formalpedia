@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bf.hex_7a.Def_PerturbedWF_MetricAllocation
 -- name    : PerturbedWF_MetricAllocation
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T08:38:14.343586+00:00
 -- url     : https://prove2.me/theorems/bf7ae1d5-67c6-4340-b8b4-51eafeaafb9e
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ed.hex_17.Thm_ContAssortLogit_g_deriv
 -- name    : ContAssortLogit.g_deriv
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:35:05.054057+00:00
 -- url     : https://prove2.me/theorems/ed1756f0-6c5e-4a7f-bdef-69f644aa1d89
 -- title:

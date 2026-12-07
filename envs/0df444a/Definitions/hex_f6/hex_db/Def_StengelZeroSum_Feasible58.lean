@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f6.hex_db.Def_StengelZeroSum_Feasible58
 -- name    : StengelZeroSum_Feasible58
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:02:53.656496+00:00
 -- url     : https://prove2.me/theorems/f6db9e4b-d664-47e5-80d3-2e2b952e558a
 -- title:

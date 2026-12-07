@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_84.hex_fa.Def_PercCubeCycles_Joining
 -- name    : PercCubeCycles_Joining
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:34:32.533341+00:00
 -- url     : https://prove2.me/theorems/84faa83d-3bd9-41f3-8f64-1743647dbc8c
 -- title:

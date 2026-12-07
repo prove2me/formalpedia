@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d2.hex_56.Thm_OptTwoSrcExt_Supplement_theorem_5_5
 -- name    : OptTwoSrcExt.Supplement.theorem_5_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:42:41.174943+00:00
 -- url     : https://prove2.me/theorems/d2563471-ace9-469c-b8db-befb5f260a8e
 -- title:

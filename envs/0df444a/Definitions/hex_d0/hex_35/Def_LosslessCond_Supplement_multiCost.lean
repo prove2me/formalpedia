@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d0.hex_35.Def_LosslessCond_Supplement_multiCost
 -- name    : LosslessCond_Supplement_multiCost
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:24:59.1932+00:00
 -- url     : https://prove2.me/theorems/d035066c-a51f-4d39-a621-6f0653fb366c
 -- title:

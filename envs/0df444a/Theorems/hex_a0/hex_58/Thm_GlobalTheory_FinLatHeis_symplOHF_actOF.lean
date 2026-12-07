@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_58.Thm_GlobalTheory_FinLatHeis_symplOHF_actOF
 -- name    : GlobalTheory.FinLatHeis.symplOHF_actOF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:25:23.496816+00:00
 -- url     : https://prove2.me/theorems/a058f207-f4a9-53f4-bf75-fc44fc4c540f

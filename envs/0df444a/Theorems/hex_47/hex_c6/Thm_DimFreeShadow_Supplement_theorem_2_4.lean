@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_47.hex_c6.Thm_DimFreeShadow_Supplement_theorem_2_4
 -- name    : DimFreeShadow.Supplement.theorem_2_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:00:29.963263+00:00
 -- url     : https://prove2.me/theorems/47c68bb7-4439-4e9d-a5b5-8ef57f69c301
 -- title:

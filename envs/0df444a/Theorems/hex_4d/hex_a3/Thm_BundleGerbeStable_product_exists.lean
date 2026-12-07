@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4d.hex_a3.Thm_BundleGerbeStable_product_exists
 -- name    : BundleGerbeStable.product_exists
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:46:09.930464+00:00
 -- url     : https://prove2.me/theorems/4da3daff-7be1-4523-9b46-544841cce112
 -- title:

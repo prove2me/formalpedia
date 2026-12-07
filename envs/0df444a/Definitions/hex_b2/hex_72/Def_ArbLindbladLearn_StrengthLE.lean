@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b2.hex_72.Def_ArbLindbladLearn_StrengthLE
 -- name    : ArbLindbladLearn_StrengthLE
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:25:20.906193+00:00
 -- url     : https://prove2.me/theorems/b27238ed-30aa-48df-87aa-b185bc7baa03
 -- title:

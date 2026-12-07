@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7b.hex_49.Def_DecDynMatch_Supplement_workAction
 -- name    : DecDynMatch_Supplement_workAction
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:27:32.882197+00:00
 -- url     : https://prove2.me/theorems/7b49c7e2-ecf0-441e-b492-fd3e8d5e5658
 -- title:

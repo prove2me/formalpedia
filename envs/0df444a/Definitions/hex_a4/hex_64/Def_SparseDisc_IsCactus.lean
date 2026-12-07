@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a4.hex_64.Def_SparseDisc_IsCactus
 -- name    : SparseDisc_IsCactus
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:52:29.736345+00:00
 -- url     : https://prove2.me/theorems/a46490fc-bcd8-4d8a-b707-b2b06ad30261
 -- title:

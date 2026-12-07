@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_f2.Thm_GlobalTheory_OneMapRef_Equivar_sameSp_of_isSet
 -- name    : GlobalTheory.OneMapRef.Equivar.sameSp_of_isSet
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:51:12.470992+00:00
 -- url     : https://prove2.me/theorems/32f23bcf-2afd-519c-8875-e63525f31bd1

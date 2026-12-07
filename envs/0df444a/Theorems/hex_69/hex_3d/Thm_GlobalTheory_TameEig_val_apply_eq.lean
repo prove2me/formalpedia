@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_3d.Thm_GlobalTheory_TameEig_val_apply_eq
 -- name    : GlobalTheory.TameEig.val_apply_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:13:46.832604+00:00
 -- url     : https://prove2.me/theorems/693dbedb-7755-58b0-bef2-44172ed27e16

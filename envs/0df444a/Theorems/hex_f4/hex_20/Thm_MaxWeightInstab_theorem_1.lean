@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f4.hex_20.Thm_MaxWeightInstab_theorem_1
 -- name    : MaxWeightInstab.theorem_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:17:32.405576+00:00
 -- url     : https://prove2.me/theorems/f4208e80-f462-43a0-b329-df9619997ae3
 -- title:

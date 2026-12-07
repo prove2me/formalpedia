@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_07.hex_56.Def_UniqueOptScores_HasUniqueMax
 -- name    : UniqueOptScores_HasUniqueMax
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:27:05.167027+00:00
 -- url     : https://prove2.me/theorems/0756bc5c-a39d-471c-9ee2-a8abab7dd7e6
 -- title:

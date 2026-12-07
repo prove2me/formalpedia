@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_95.Thm_GlobalTheory_LeviNormal_conj_mem_closure
 -- name    : GlobalTheory.LeviNormal.conj_mem_closure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:41:39.414207+00:00
 -- url     : https://prove2.me/theorems/9a9561fc-5f56-5965-8432-78afc9812cb6

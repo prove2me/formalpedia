@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_92.hex_e6.Thm_LocalSweepFT_claim_5_5
 -- name    : LocalSweepFT.claim_5_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T08:41:48.30197+00:00
 -- url     : https://prove2.me/theorems/92e68959-3cec-49bd-a568-bf4ed19d55f6
 -- title:

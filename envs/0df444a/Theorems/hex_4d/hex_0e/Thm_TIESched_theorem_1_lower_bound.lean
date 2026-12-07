@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4d.hex_0e.Thm_TIESched_theorem_1_lower_bound
 -- name    : TIESched.theorem_1_lower_bound
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:47:02.953922+00:00
 -- url     : https://prove2.me/theorems/4d0e89d2-c71c-453a-a76c-9919bf950be2
 -- title:

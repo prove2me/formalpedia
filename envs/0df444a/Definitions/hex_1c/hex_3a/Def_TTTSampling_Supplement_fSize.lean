@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1c.hex_3a.Def_TTTSampling_Supplement_fSize
 -- name    : TTTSampling_Supplement_fSize
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:59:36.344908+00:00
 -- url     : https://prove2.me/theorems/1c3a03c2-5b87-4e0f-b78c-3335e0a85973
 -- title:

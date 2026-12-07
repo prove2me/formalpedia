@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_7b.Thm_GlobalTheory_T_character_conductor_condition
 -- name    : GlobalTheory.T.character_conductor_condition
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T23:10:15.524885+00:00
 -- url     : https://prove2.me/theorems/c27b1b6b-5364-5af8-87fb-67eb84ece383

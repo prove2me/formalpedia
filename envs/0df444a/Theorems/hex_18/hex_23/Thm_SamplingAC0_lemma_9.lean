@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_18.hex_23.Thm_SamplingAC0_lemma_9
 -- name    : SamplingAC0.lemma_9
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:45:44.370466+00:00
 -- url     : https://prove2.me/theorems/1823459e-95bc-429b-8ea0-91ba77288b92
 -- title:

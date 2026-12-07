@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ce.hex_45.Def_MemoryRegret_IsL2Extractor
 -- name    : MemoryRegret_IsL2Extractor
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:39:17.962836+00:00
 -- url     : https://prove2.me/theorems/ce458bbd-840f-4354-9049-4488c65b3237
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cb.hex_0c.Def_GMRDiversity_Supplement_gaussFramework
 -- name    : GMRDiversity_Supplement_gaussFramework
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:08:55.195377+00:00
 -- url     : https://prove2.me/theorems/cb0c880a-9a11-462a-8f42-7025e52e3016
 -- title:

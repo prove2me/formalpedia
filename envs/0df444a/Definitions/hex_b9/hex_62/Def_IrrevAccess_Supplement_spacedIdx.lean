@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b9.hex_62.Def_IrrevAccess_Supplement_spacedIdx
 -- name    : IrrevAccess_Supplement_spacedIdx
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:56:37.961931+00:00
 -- url     : https://prove2.me/theorems/b962f913-f25d-4968-adae-a4ad2d750b8e
 -- title:

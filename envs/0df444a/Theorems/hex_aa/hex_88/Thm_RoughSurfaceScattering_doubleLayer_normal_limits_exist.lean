@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_88.Thm_RoughSurfaceScattering_doubleLayer_normal_limits_exist
 -- name    : RoughSurfaceScattering.doubleLayer_normal_limits_exist
--- status  : Open
+-- status  : Proved
 -- author  : @もち
 -- created : 2026-12-04T00:08:11.513256+00:00
 -- url     : https://prove2.me/theorems/aa8808f9-c50c-5613-95fb-cbae7992dddc

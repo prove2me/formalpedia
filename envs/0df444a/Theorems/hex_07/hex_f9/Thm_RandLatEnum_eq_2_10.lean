@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_07.hex_f9.Thm_RandLatEnum_eq_2_10
 -- name    : RandLatEnum.eq_2_10
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:14:45.250194+00:00
 -- url     : https://prove2.me/theorems/07f976de-15f0-4ae1-8ecd-96b95c06353d
 -- title:

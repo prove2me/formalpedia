@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_93.hex_be.Def_SlottingFees_Subgame2
 -- name    : SlottingFees_Subgame2
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:50:45.843985+00:00
 -- url     : https://prove2.me/theorems/93bea094-3256-48a3-8487-0004f64085c3
 -- title:

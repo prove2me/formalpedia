@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_c5.Thm_GlobalTheory_NormEq_normU_mem_filt
 -- name    : GlobalTheory.NormEq.normU_mem_filt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:53:19.434928+00:00
 -- url     : https://prove2.me/theorems/26c5baed-512e-575b-be60-f6567ab06752

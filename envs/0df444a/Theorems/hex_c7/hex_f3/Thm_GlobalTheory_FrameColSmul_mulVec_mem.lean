@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_f3.Thm_GlobalTheory_FrameColSmul_mulVec_mem
 -- name    : GlobalTheory.FrameColSmul.mulVec_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:42:29.128642+00:00
 -- url     : https://prove2.me/theorems/c7f3b1bc-4b9a-5593-ae44-3ebc5061361c

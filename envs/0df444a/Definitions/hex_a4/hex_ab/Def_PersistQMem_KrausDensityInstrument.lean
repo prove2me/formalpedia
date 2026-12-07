@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a4.hex_ab.Def_PersistQMem_KrausDensityInstrument
 -- name    : PersistQMem_KrausDensityInstrument
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T08:47:10.641881+00:00
 -- url     : https://prove2.me/theorems/a4abe617-c2e6-4faa-9641-929768ad1647
 -- title:

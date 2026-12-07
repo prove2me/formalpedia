@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8b.hex_5b.Thm_KelnerLinSolve_perturbed_system_3_1
 -- name    : KelnerLinSolve.perturbed_system_3_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:56:12.708201+00:00
 -- url     : https://prove2.me/theorems/8b5bb48f-4425-4d56-9969-7dab97a4bc16
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c2.hex_90.Thm_DecQueueLearning_lemma_3_10
 -- name    : DecQueueLearning.lemma_3_10
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T14:42:22.197404+00:00
 -- url     : https://prove2.me/theorems/c2907bbc-2421-41ed-a011-cf1f97caf6e9
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a2.hex_c7.Thm_QPACLarge_theorem_1_5
 -- name    : QPACLarge.theorem_1_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:08:31.999352+00:00
 -- url     : https://prove2.me/theorems/a2c7afdc-583c-463a-9fa0-486a1ccb057b
 -- title:

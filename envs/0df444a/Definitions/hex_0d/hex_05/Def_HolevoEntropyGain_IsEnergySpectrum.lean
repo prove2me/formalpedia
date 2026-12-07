@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0d.hex_05.Def_HolevoEntropyGain_IsEnergySpectrum
 -- name    : HolevoEntropyGain_IsEnergySpectrum
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:19:00.279624+00:00
 -- url     : https://prove2.me/theorems/0d05948e-eab0-4202-a15f-a77cc6e84f53
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_43.hex_37.Def_GreedyReusableNet_Finv
 -- name    : GreedyReusableNet_Finv
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:33:02.008853+00:00
 -- url     : https://prove2.me/theorems/4337d31e-2df9-4879-99ea-3d34f0fe564c
 -- title:

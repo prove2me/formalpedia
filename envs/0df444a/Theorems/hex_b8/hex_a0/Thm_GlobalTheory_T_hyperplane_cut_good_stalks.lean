@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_a0.Thm_GlobalTheory_T_hyperplane_cut_good_stalks
 -- name    : GlobalTheory.T.hyperplane_cut_good_stalks
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:06:10.005557+00:00
 -- url     : https://prove2.me/theorems/b8a083db-6457-5a83-942a-e6d017ff9900

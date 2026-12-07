@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a0.hex_56.Thm_UnbiasedTimeAvg_theorem_3_1
 -- name    : UnbiasedTimeAvg.theorem_3_1
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:19:22.629796+00:00
 -- url     : https://prove2.me/theorems/a056e347-e61a-4e9e-a604-8bc0ac46f628
 -- title:

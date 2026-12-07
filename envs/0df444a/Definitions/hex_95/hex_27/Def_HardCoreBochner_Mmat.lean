@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_95.hex_27.Def_HardCoreBochner_Mmat
 -- name    : HardCoreBochner_Mmat
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T17:31:04.876295+00:00
 -- url     : https://prove2.me/theorems/9527c029-b542-415b-aac3-842c20f7b467
 -- title:

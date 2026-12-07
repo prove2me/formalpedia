@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cc.hex_ff.Def_BipDijoin_Supplement_CapNet
 -- name    : BipDijoin_Supplement_CapNet
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:49:54.773073+00:00
 -- url     : https://prove2.me/theorems/ccff9089-5846-4789-8215-c7abe2aa913e
 -- title:

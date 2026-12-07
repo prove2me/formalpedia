@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8a.hex_c5.Def_MarkovSA_polyStep
 -- name    : MarkovSA_polyStep
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:49:18.957782+00:00
 -- url     : https://prove2.me/theorems/8ac5e71a-7933-4d2f-a293-90a58bdf50e9
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8a.hex_33.Def_RankRobustAssort_Supplement_xi
 -- name    : RankRobustAssort_Supplement_xi
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T03:34:18.658826+00:00
 -- url     : https://prove2.me/theorems/8a337207-a5d6-43bb-aaf6-a504e0a52b59
 -- title:

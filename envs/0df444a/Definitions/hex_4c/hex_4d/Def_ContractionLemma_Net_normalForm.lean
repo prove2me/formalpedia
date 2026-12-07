@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4c.hex_4d.Def_ContractionLemma_Net_normalForm
 -- name    : ContractionLemma_Net_normalForm
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:59:11.971651+00:00
 -- url     : https://prove2.me/theorems/4c4d6544-b4a9-467f-ac44-d22f46623f96
 -- title:

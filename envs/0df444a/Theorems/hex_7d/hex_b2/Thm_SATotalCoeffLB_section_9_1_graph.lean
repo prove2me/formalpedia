@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7d.hex_b2.Thm_SATotalCoeffLB_section_9_1_graph
 -- name    : SATotalCoeffLB.section_9_1_graph
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:17:21.456689+00:00
 -- url     : https://prove2.me/theorems/7db21168-69c7-494e-831b-b6f4efa10ff6
 -- title:

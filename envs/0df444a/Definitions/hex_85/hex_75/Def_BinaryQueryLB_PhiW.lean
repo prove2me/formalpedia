@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_85.hex_75.Def_BinaryQueryLB_PhiW
 -- name    : BinaryQueryLB_PhiW
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:45:56.07141+00:00
 -- url     : https://prove2.me/theorems/8575d687-2d65-4a45-99eb-47964c23e699
 -- title:

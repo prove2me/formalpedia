@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d0.hex_2d.Thm_SeqHolevo_theorem_1
 -- name    : SeqHolevo.theorem_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T18:02:16.629551+00:00
 -- url     : https://prove2.me/theorems/d02ddfff-38ae-4909-b440-df03c9cc0420
 -- title:

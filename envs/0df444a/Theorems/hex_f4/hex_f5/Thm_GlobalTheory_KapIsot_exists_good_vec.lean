@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_f5.Thm_GlobalTheory_KapIsot_exists_good_vec
 -- name    : GlobalTheory.KapIsot.exists_good_vec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:36:42.279624+00:00
 -- url     : https://prove2.me/theorems/f4f51e2e-4e8a-5819-bf3d-267fe5e08d76

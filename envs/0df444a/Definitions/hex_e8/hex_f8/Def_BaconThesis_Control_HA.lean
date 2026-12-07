@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e8.hex_f8.Def_BaconThesis_Control_HA
 -- name    : BaconThesis_Control_HA
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:58:10.520906+00:00
 -- url     : https://prove2.me/theorems/e8f8e6f6-14e7-469d-89f7-3473ebf3f1a0
 -- title:

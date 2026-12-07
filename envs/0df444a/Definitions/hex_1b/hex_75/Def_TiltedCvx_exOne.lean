@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1b.hex_75.Def_TiltedCvx_exOne
 -- name    : TiltedCvx_exOne
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:39:17.127741+00:00
 -- url     : https://prove2.me/theorems/1b7597b6-f58b-4a31-9268-d4b155d8ed9f
 -- title:

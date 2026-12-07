@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_86.hex_14.Def_GoldProxGap_label
 -- name    : GoldProxGap_label
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:22:46.520346+00:00
 -- url     : https://prove2.me/theorems/8614b343-1e66-432b-8acf-52dd76909da3
 -- title:

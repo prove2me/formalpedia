@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_d8.Thm_GlobalTheory_UpInj_localSum_hasSum
 -- name    : GlobalTheory.UpInj.localSum_hasSum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:25:56.197718+00:00
 -- url     : https://prove2.me/theorems/6fd8a7a1-18a8-56bd-8625-7f049473b6ce

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_29.hex_47.Thm_CompositeSAA_min_continuous_argmin_usc
 -- name    : CompositeSAA.min_continuous_argmin_usc
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:32:33.664923+00:00
 -- url     : https://prove2.me/theorems/29474ed7-2e08-415e-8821-c8f082a6516a
 -- title:

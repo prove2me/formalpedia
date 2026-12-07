@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_6f.Thm_GlobalTheory_HkFam_second_projection_finite_etale
 -- name    : GlobalTheory.HkFam.second_projection_finite_etale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:41:07.617838+00:00
 -- url     : https://prove2.me/theorems/2d6fcc19-14a3-5d09-a8ae-6671c717e3db

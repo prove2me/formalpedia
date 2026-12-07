@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7b.hex_ab.Thm_QuantumLTF_Membership_Supplement_theorem_5_12
 -- name    : QuantumLTF.Membership.Supplement.theorem_5_12
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T10:50:32.59475+00:00
 -- url     : https://prove2.me/theorems/7bab371e-190e-46c0-9983-72a5d11cfcc5
 -- title:

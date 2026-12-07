@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_b6.Thm_GlobalTheory_CompanionTheory_GroupCount_sum_flat
 -- name    : GlobalTheory.CompanionTheory.GroupCount.sum_flat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:25:26.082068+00:00
 -- url     : https://prove2.me/theorems/9bb6791c-e57e-5d66-add0-5939495c303e

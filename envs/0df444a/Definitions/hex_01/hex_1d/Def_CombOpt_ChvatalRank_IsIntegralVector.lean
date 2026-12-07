@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_01.hex_1d.Def_CombOpt_ChvatalRank_IsIntegralVector
 -- name    : CombOpt_ChvatalRank_IsIntegralVector
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:05:22.841084+00:00
 -- url     : https://prove2.me/theorems/011dfa19-dc7e-47a4-a9aa-9244abfee389
 -- title:

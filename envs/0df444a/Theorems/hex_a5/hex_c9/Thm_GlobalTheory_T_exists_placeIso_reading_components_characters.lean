@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_c9.Thm_GlobalTheory_T_exists_placeIso_reading_components_characters
 -- name    : GlobalTheory.T.exists_placeIso_reading_components_characters
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:47:29.206665+00:00
 -- url     : https://prove2.me/theorems/a5c9eaed-4c6a-5464-a730-ede7f1ff3ae8

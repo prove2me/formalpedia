@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_08.hex_19.Def_QKPSDP_mr
 -- name    : QKPSDP_mr
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:48:26.806247+00:00
 -- url     : https://prove2.me/theorems/0819c12d-1006-459e-8a2b-621084ecd898
 -- title:

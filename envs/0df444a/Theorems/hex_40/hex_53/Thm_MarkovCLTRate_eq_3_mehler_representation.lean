@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_40.hex_53.Thm_MarkovCLTRate_eq_3_mehler_representation
 -- name    : MarkovCLTRate.eq_3_mehler_representation
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:26:12.618997+00:00
 -- url     : https://prove2.me/theorems/40538133-51d1-462f-ad1f-d7e16bed2e2d
 -- title:

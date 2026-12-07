@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_04.hex_a1.Thm_GraphNNSphere_lemma_2_1
 -- name    : GraphNNSphere.lemma_2_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:41:29.281514+00:00
 -- url     : https://prove2.me/theorems/04a1863f-b92a-4a40-9810-c5266da4402f
 -- title:

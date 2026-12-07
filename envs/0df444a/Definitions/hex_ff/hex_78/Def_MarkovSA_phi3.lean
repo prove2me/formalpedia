@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ff.hex_78.Def_MarkovSA_phi3
 -- name    : MarkovSA_phi3
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:49:18.190676+00:00
 -- url     : https://prove2.me/theorems/ff78362d-b418-4e84-ad8f-5f5e63708440
 -- title:

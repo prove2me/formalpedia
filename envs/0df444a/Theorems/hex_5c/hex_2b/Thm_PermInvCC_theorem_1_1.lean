@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5c.hex_2b.Thm_PermInvCC_theorem_1_1
 -- name    : PermInvCC.theorem_1_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T20:27:53.584027+00:00
 -- url     : https://prove2.me/theorems/5c2b8e7f-a2a6-49b6-8dce-b35f676f02ee
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8e.hex_1b.Thm_BlockSSM_Supplement_theorem_12
 -- name    : BlockSSM.Supplement.theorem_12
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:05:55.258743+00:00
 -- url     : https://prove2.me/theorems/8e1bc747-807a-4c46-afca-0619a8158605
 -- title:

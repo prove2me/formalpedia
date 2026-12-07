@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3b.hex_a1.Def_GibbsCongestion_restrictDist
 -- name    : GibbsCongestion_restrictDist
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T12:01:32.530343+00:00
 -- url     : https://prove2.me/theorems/3ba1ff80-dbf3-40e7-a3d9-1196721c0623
 -- title:

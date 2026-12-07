@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ec.hex_e2.Def_RetailTheft_Uniform
 -- name    : RetailTheft_Uniform
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:13:18.310997+00:00
 -- url     : https://prove2.me/theorems/ece2597e-5c4c-4ba2-8ac3-b04998464942
 -- title:

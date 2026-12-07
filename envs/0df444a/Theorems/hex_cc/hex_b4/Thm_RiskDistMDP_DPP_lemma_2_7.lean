@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_cc.hex_b4.Thm_RiskDistMDP_DPP_lemma_2_7
 -- name    : RiskDistMDP.DPP.lemma_2_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:54:50.328983+00:00
 -- url     : https://prove2.me/theorems/ccb40555-3c78-4b74-8513-5aeb767c827f
 -- title:

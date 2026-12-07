@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_68.hex_20.Def_DSICCompComp_phiB4
 -- name    : DSICCompComp_phiB4
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T13:29:04.588843+00:00
 -- url     : https://prove2.me/theorems/68201c23-5f72-4111-848f-3c28fc7b3fd1
 -- title:

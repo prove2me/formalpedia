@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_c8.Thm_PositivityTheory_ThKG_Loc_Bump_bumpA_of
 -- name    : PositivityTheory.ThKG.Loc.Bump.bumpA_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:46:58.528432+00:00
 -- url     : https://prove2.me/theorems/1dc80234-5833-5abd-8729-ce245214d6c4

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_89.hex_95.Thm_DelaunayStretch_theorem_5_1_explicit_function
 -- name    : DelaunayStretch.theorem_5_1_explicit_function
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T02:58:29.152733+00:00
 -- url     : https://prove2.me/theorems/8995e380-c3c4-416c-9470-e8d49cf0f0dc
 -- title:

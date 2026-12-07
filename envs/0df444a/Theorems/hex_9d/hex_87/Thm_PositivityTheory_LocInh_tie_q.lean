@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_87.Thm_PositivityTheory_LocInh_tie_q
 -- name    : PositivityTheory.LocInh.tie_q
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:11:12.156965+00:00
 -- url     : https://prove2.me/theorems/9d8787c3-06dd-556a-8067-88ccfdddc692

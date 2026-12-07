@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_79.hex_2d.Thm_RecordInaccuracy_corollary_1
 -- name    : RecordInaccuracy.corollary_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:14:52.907766+00:00
 -- url     : https://prove2.me/theorems/792df335-5de3-4dcf-98fc-091c4152fa14
 -- title:

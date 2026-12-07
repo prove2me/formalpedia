@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_18.hex_d2.Def_StabTestMem_pbs
 -- name    : StabTestMem_pbs
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:11:06.39026+00:00
 -- url     : https://prove2.me/theorems/18d2e573-cebc-4383-8a07-defa2f0713dd
 -- title:

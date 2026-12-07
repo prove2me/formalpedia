@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_55.Thm_GlobalTheory_ThK_Adapt_exists_isEv
 -- name    : GlobalTheory.ThK.Adapt.exists_isEv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:13:38.430193+00:00
 -- url     : https://prove2.me/theorems/f2550315-39d9-57e0-ba8d-82acfefe5a00

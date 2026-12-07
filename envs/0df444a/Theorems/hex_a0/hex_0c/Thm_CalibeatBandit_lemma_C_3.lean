@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a0.hex_0c.Thm_CalibeatBandit_lemma_C_3
 -- name    : CalibeatBandit.lemma_C_3
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:43:02.436943+00:00
 -- url     : https://prove2.me/theorems/a00c14ea-32c6-4b3e-a49e-d1953329efac
 -- title:

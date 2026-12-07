@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c1.hex_ad.Thm_MultiIssueMediation_exists_precedence_order
 -- name    : MultiIssueMediation.exists_precedence_order
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:22:16.573181+00:00
 -- url     : https://prove2.me/theorems/c1ad883a-fcea-45b5-8fb6-235cf082b987
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_f3.Thm_GlobalTheory_T_polarisedTopChernCoeff_conj
 -- name    : GlobalTheory.T.polarisedTopChernCoeff_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:09:17.462857+00:00
 -- url     : https://prove2.me/theorems/8ef3605d-96d3-5841-a047-3f74695572ee

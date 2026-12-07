@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6a.hex_ab.Def_RedundancyHT_muBar
 -- name    : RedundancyHT_muBar
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:23:45.512472+00:00
 -- url     : https://prove2.me/theorems/6aaba38f-7599-44e8-8170-602fd87a5aec
 -- title:

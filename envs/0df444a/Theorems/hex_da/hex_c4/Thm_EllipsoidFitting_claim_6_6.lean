@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_da.hex_c4.Thm_EllipsoidFitting_claim_6_6
 -- name    : EllipsoidFitting.claim_6_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:45:01.671168+00:00
 -- url     : https://prove2.me/theorems/dac4ca34-9b20-49c9-a90d-757258b6d692
 -- title:

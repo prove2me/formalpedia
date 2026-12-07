@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e2.hex_3d.Thm_PctDistortion_Supplement_theorem_8
 -- name    : PctDistortion.Supplement.theorem_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:32:47.307283+00:00
 -- url     : https://prove2.me/theorems/e23dbac7-b64e-4618-b27a-8f3a39b2ac3d
 -- title:

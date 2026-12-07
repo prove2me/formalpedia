@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_c3.Thm_GlobalTheory_LvT_Built_SplitPts_notMem_QE
 -- name    : GlobalTheory.LvT.Built.SplitPts.notMem_QE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:46:05.338339+00:00
 -- url     : https://prove2.me/theorems/34c327d6-ada0-5586-ac42-feafa4817396

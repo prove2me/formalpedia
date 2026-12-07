@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d0.hex_1b.Def_MonoidProdQ_Supplement_idealRank
 -- name    : MonoidProdQ_Supplement_idealRank
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T11:12:51.785502+00:00
 -- url     : https://prove2.me/theorems/d01b60a1-4384-45a4-ae5c-b7269ee7ee90
 -- title:

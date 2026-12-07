@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a2.hex_0b.Def_TreeCoverLB_IsAgreementIndexMap
 -- name    : TreeCoverLB_IsAgreementIndexMap
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:23:52.116332+00:00
 -- url     : https://prove2.me/theorems/a20b4d52-9f2b-4cc9-b6cc-a061c7c82421
 -- title:

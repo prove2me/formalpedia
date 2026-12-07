@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_cb.hex_0c.Thm_TriFormQ_theorem_7
 -- name    : TriFormQ.theorem_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T21:56:26.587907+00:00
 -- url     : https://prove2.me/theorems/cb0c8459-ceca-433d-bd7c-672a745ce582
 -- title:

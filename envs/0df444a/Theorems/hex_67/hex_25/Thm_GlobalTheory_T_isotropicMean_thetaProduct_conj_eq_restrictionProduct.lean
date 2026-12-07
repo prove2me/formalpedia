@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_25.Thm_GlobalTheory_T_isotropicMean_thetaProduct_conj_eq_restrictionProduct
 -- name    : GlobalTheory.T.isotropicMean_thetaProduct_conj_eq_restrictionProduct
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:06:46.12311+00:00
 -- url     : https://prove2.me/theorems/6725afef-cf86-58a4-b7b0-faec9507e4e5

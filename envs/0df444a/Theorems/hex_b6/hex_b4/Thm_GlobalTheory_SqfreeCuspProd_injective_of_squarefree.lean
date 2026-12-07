@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_b4.Thm_GlobalTheory_SqfreeCuspProd_injective_of_squarefree
 -- name    : GlobalTheory.SqfreeCuspProd.injective_of_squarefree
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:00:44.60518+00:00
 -- url     : https://prove2.me/theorems/b6b43863-cb52-5b6c-8e3b-2c43920210ad

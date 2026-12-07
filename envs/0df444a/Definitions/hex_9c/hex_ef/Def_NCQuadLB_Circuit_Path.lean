@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9c.hex_ef.Def_NCQuadLB_Circuit_Path
 -- name    : NCQuadLB_Circuit_Path
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T20:29:08.189967+00:00
 -- url     : https://prove2.me/theorems/9ceff2e8-15d1-4a5e-929a-5d5492d9da84
 -- title:

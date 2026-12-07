@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3a.hex_53.Def_ProxGapTight_Codim2
 -- name    : ProxGapTight_Codim2
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:44:52.582842+00:00
 -- url     : https://prove2.me/theorems/3a539d75-a1f5-4d9f-9f16-527c8cfb9b07
 -- title:

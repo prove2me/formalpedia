@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7b.hex_d2.Def_RandModSubsetSum_TagJoin
 -- name    : RandModSubsetSum_TagJoin
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:59:20.552989+00:00
 -- url     : https://prove2.me/theorems/7bd2198a-730d-42b1-8360-21d24728c99b
 -- title:

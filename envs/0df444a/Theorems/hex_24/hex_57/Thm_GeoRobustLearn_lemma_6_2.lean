@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_24.hex_57.Thm_GeoRobustLearn_lemma_6_2
 -- name    : GeoRobustLearn.lemma_6_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:09:33.818665+00:00
 -- url     : https://prove2.me/theorems/24577d38-dfe8-4c12-aa13-98395a3e9b51
 -- title:

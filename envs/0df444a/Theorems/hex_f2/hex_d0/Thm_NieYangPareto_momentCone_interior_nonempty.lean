@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f2.hex_d0.Thm_NieYangPareto_momentCone_interior_nonempty
 -- name    : NieYangPareto.momentCone_interior_nonempty
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:02:53.452761+00:00
 -- url     : https://prove2.me/theorems/f2d0d612-55ad-4902-a85d-f8f86bad22dc
 -- title:

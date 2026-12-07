@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c9.hex_5d.Def_AutobidSPPE_gammaLow
 -- name    : AutobidSPPE_gammaLow
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:58:44.09312+00:00
 -- url     : https://prove2.me/theorems/c95d2846-bb7e-41fd-8cce-dd0b53c67ee4
 -- title:

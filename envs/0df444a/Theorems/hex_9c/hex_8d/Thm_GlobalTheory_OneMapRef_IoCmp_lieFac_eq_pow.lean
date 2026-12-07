@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_8d.Thm_GlobalTheory_OneMapRef_IoCmp_lieFac_eq_pow
 -- name    : GlobalTheory.OneMapRef.IoCmp.lieFac_eq_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:59:21.090895+00:00
 -- url     : https://prove2.me/theorems/9c8d3e63-db1e-5075-bc32-cdff748254da

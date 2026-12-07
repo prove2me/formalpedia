@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_3a.Thm_GlobalTheory_CompanionTheory_Ar_RT_Move_opL_pureA
 -- name    : GlobalTheory.CompanionTheory.Ar.RT.Move.opL_pureA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:24:24.174059+00:00
 -- url     : https://prove2.me/theorems/bb3a3ffe-3d3e-5589-8df4-5a27e5f486a8

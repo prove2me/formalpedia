@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_76.hex_8f.Def_ContPatrol_MetricGraph_lowerValue
 -- name    : ContPatrol_MetricGraph_lowerValue
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:14:27.823728+00:00
 -- url     : https://prove2.me/theorems/768f8ee3-2f46-4ac6-aedb-c0df3a3eec99
 -- title:

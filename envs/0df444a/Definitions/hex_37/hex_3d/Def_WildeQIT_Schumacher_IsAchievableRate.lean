@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_37.hex_3d.Def_WildeQIT_Schumacher_IsAchievableRate
 -- name    : WildeQIT_Schumacher_IsAchievableRate
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T18:37:52.220827+00:00
 -- url     : https://prove2.me/theorems/373d2e2c-b5ba-4271-b252-cb5d279eb1a8
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_4a.Thm_UpperTheory_WildA_tabBd
 -- name    : UpperTheory.WildA.tabBd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T19:15:05.717279+00:00
 -- url     : https://prove2.me/theorems/4c4add2b-e732-57e4-bd9e-56e3daca0c9d

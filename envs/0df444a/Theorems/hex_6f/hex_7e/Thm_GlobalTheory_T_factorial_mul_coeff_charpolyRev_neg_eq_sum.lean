@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_7e.Thm_GlobalTheory_T_factorial_mul_coeff_charpolyRev_neg_eq_sum
 -- name    : GlobalTheory.T.factorial_mul_coeff_charpolyRev_neg_eq_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:05:07.043762+00:00
 -- url     : https://prove2.me/theorems/6f7e69c1-dc59-5323-94df-d44f6ecee7ed

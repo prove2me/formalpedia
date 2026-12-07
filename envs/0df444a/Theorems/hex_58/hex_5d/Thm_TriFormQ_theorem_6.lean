@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_58.hex_5d.Thm_TriFormQ_theorem_6
 -- name    : TriFormQ.theorem_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T21:58:06.656471+00:00
 -- url     : https://prove2.me/theorems/585d67d8-6ede-4e14-a734-253f3c3c6d54
 -- title:

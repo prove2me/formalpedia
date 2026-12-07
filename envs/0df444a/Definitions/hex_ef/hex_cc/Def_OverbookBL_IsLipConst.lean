@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ef.hex_cc.Def_OverbookBL_IsLipConst
 -- name    : OverbookBL_IsLipConst
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:52:56.374222+00:00
 -- url     : https://prove2.me/theorems/efccfc84-bfe3-46cc-a370-8ba6223987e2
 -- title:

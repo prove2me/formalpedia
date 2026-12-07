@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_64.hex_93.Def_SeqExpDiffusion_IsTwoActionForm
 -- name    : SeqExpDiffusion_IsTwoActionForm
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:09:44.412705+00:00
 -- url     : https://prove2.me/theorems/649359b6-b736-44ec-8708-1c61cc3f9eaf
 -- title:

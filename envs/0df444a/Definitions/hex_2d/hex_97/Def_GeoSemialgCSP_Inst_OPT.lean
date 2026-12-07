@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2d.hex_97.Def_GeoSemialgCSP_Inst_OPT
 -- name    : GeoSemialgCSP_Inst_OPT
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:49:34.386494+00:00
 -- url     : https://prove2.me/theorems/2d97a885-764c-4c6e-a4ed-2278b6a12fde
 -- title:

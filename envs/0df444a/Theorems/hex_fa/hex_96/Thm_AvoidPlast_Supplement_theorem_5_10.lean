@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fa.hex_96.Thm_AvoidPlast_Supplement_theorem_5_10
 -- name    : AvoidPlast.Supplement.theorem_5_10
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T16:49:03.58221+00:00
 -- url     : https://prove2.me/theorems/fa96a916-9ed9-4613-b4e5-38ad994c90b6
 -- title:

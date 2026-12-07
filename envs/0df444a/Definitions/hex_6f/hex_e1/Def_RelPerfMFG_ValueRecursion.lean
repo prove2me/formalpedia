@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6f.hex_e1.Def_RelPerfMFG_ValueRecursion
 -- name    : RelPerfMFG_ValueRecursion
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:27:36.660728+00:00
 -- url     : https://prove2.me/theorems/6fe16627-16bb-4df8-9d05-879bee99f2ad
 -- title:

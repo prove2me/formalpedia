@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_29.Thm_GlobalTheory_BSP_exists_alg_eq_of_pow_eq
 -- name    : GlobalTheory.BSP.exists_alg_eq_of_pow_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:21:14.744307+00:00
 -- url     : https://prove2.me/theorems/472907dd-150c-57b5-bbfe-d15d7116464c

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_19.hex_5a.Def_LowRankMEG_StrictComplementarity
 -- name    : LowRankMEG_StrictComplementarity
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:50:24.812035+00:00
 -- url     : https://prove2.me/theorems/195affd3-dbe9-4f97-896c-4d04afa6c84e
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_15.hex_1e.Def_ShallowShadows_ShadowNorm_brickPair
 -- name    : ShallowShadows_ShadowNorm_brickPair
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:30:53.201757+00:00
 -- url     : https://prove2.me/theorems/151e23d8-162c-45a1-abbd-a9f87e4a318c
 -- title:

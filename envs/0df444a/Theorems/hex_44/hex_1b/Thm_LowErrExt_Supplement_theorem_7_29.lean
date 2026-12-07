@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_44.hex_1b.Thm_LowErrExt_Supplement_theorem_7_29
 -- name    : LowErrExt.Supplement.theorem_7_29
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:38:13.65264+00:00
 -- url     : https://prove2.me/theorems/441b9d63-064e-408e-9736-fb79fc977ed1
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e8.hex_bc.Def_CompDesignBFM_IsIR
 -- name    : CompDesignBFM_IsIR
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:33:07.422575+00:00
 -- url     : https://prove2.me/theorems/e8bcebc0-ca46-4d82-96ea-73de02928ce6
 -- title:

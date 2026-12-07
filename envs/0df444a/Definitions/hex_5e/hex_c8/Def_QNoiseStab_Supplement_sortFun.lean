@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5e.hex_c8.Def_QNoiseStab_Supplement_sortFun
 -- name    : QNoiseStab_Supplement_sortFun
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:20:33.066567+00:00
 -- url     : https://prove2.me/theorems/5ec82675-4838-405b-98c2-3f425c7f0083
 -- title:

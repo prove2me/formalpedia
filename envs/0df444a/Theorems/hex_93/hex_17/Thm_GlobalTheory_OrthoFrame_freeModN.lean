@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_17.Thm_GlobalTheory_OrthoFrame_freeModN
 -- name    : GlobalTheory.OrthoFrame.freeModN
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:50:00.757571+00:00
 -- url     : https://prove2.me/theorems/93178b9a-adc8-5f90-b501-0ef56796c9a4

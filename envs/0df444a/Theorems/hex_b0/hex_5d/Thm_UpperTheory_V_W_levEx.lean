@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_5d.Thm_UpperTheory_V_W_levEx
 -- name    : UpperTheory.V.W.levEx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:40:16.97334+00:00
 -- url     : https://prove2.me/theorems/b05dba57-3682-510f-998f-989e04a331fd

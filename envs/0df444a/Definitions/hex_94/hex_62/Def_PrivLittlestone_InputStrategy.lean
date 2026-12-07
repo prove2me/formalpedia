@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_94.hex_62.Def_PrivLittlestone_InputStrategy
 -- name    : PrivLittlestone_InputStrategy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:22:55.0242+00:00
 -- url     : https://prove2.me/theorems/9462b697-010e-4a0d-8d07-d72e2de52692
 -- title:

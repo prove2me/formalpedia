@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2c.hex_6e.Def_MWMSLagrange_FeasiblePolicy
 -- name    : MWMSLagrange_FeasiblePolicy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:02:43.772995+00:00
 -- url     : https://prove2.me/theorems/2c6e0e60-dfc5-426e-a768-8c7d6cbf1902
 -- title:

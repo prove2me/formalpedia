@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_70.hex_5f.Thm_DetANN_Supplement_theorem_4_1
 -- name    : DetANN.Supplement.theorem_4_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:18:48.34657+00:00
 -- url     : https://prove2.me/theorems/705f428f-c5a7-4ff9-b470-ff4a46eabe0c
 -- title:

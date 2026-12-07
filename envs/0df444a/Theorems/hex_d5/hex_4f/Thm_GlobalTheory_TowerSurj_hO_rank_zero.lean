@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_4f.Thm_GlobalTheory_TowerSurj_hO_rank_zero
 -- name    : GlobalTheory.TowerSurj.hO_rank_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:26:44.739648+00:00
 -- url     : https://prove2.me/theorems/d54fa9ac-dd7d-5063-b342-316515043802

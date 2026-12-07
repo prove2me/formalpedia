@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_a6.Thm_GlobalTheory_FourierIsolation_meanExp_zero
 -- name    : GlobalTheory.FourierIsolation.meanExp_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:36:40.464495+00:00
 -- url     : https://prove2.me/theorems/7ea69e5f-5996-5059-a325-6b525023848e

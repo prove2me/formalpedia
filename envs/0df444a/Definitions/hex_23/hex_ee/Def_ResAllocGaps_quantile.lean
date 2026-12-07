@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_23.hex_ee.Def_ResAllocGaps_quantile
 -- name    : ResAllocGaps_quantile
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:29:32.218995+00:00
 -- url     : https://prove2.me/theorems/23eee5c4-bcd2-4103-90c4-9dc8e8d7ef24
 -- title:

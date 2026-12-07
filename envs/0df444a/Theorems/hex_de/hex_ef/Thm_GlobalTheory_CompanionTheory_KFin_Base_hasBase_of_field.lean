@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_ef.Thm_GlobalTheory_CompanionTheory_KFin_Base_hasBase_of_field
 -- name    : GlobalTheory.CompanionTheory.KFin.Base.hasBase_of_field
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:23:30.25131+00:00
 -- url     : https://prove2.me/theorems/deefcf51-b268-5c3c-8844-5672a552f19b

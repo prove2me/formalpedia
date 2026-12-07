@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_83.hex_a2.Thm_SoftmaxAttnFD_lemma_6_5
 -- name    : SoftmaxAttnFD.lemma_6_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:03:49.664482+00:00
 -- url     : https://prove2.me/theorems/83a2bf6a-fc10-49d9-b8d0-0d2b71d5a62c
 -- title:

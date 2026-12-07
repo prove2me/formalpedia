@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_9b.Thm_GlobalTheory_UnitaryToGl_expand_tor
 -- name    : GlobalTheory.UnitaryToGl.expand_tor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:19:16.915722+00:00
 -- url     : https://prove2.me/theorems/019b7285-316e-5058-9a3b-064c07747f5a

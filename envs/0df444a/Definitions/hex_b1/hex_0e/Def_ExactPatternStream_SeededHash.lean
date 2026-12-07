@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b1.hex_0e.Def_ExactPatternStream_SeededHash
 -- name    : ExactPatternStream_SeededHash
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:05:27.225217+00:00
 -- url     : https://prove2.me/theorems/b10e814d-93e5-4b62-baf1-0f78e3aef22b
 -- title:

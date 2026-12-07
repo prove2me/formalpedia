@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b2.hex_85.Def_MinrankTW_zetaKer
 -- name    : MinrankTW_zetaKer
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:32:10.178935+00:00
 -- url     : https://prove2.me/theorems/b2859755-7d76-428a-af6a-2705c5cf0a0e
 -- title:

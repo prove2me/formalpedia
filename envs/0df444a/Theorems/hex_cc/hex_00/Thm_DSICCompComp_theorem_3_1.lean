@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_cc.hex_00.Thm_DSICCompComp_theorem_3_1
 -- name    : DSICCompComp.theorem_3_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T13:30:56.141529+00:00
 -- url     : https://prove2.me/theorems/cc0034ab-2d4f-49f9-bc22-46af19c2879f
 -- title:

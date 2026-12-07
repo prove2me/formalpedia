@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_83.hex_3f.Def_RBMSensitivity_Data_LyapunovDrift
 -- name    : RBMSensitivity_Data_LyapunovDrift
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:38:21.89119+00:00
 -- url     : https://prove2.me/theorems/833fbb68-ac11-45c3-8613-2f0aba0507e8
 -- title:

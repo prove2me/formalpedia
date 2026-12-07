@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0c.hex_53.Def_EffRobustLearn_Supplement_IsHypercontractive
 -- name    : EffRobustLearn_Supplement_IsHypercontractive
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T10:14:44.422892+00:00
 -- url     : https://prove2.me/theorems/0c53f016-9797-481f-9bbe-e636411244b1
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2d.hex_9b.Def_CompNonlocal_ICirc_effectOn
 -- name    : CompNonlocal_ICirc_effectOn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:41:23.431823+00:00
 -- url     : https://prove2.me/theorems/2d9bef8b-d98b-49d1-a88a-663f4b6b5506
 -- title:

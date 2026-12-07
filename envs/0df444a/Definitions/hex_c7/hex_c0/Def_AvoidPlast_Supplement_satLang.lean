@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c7.hex_c0.Def_AvoidPlast_Supplement_satLang
 -- name    : AvoidPlast_Supplement_satLang
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:52:13.371196+00:00
 -- url     : https://prove2.me/theorems/c7c04d4a-dd94-4271-b52d-99f1d74bfb15
 -- title:

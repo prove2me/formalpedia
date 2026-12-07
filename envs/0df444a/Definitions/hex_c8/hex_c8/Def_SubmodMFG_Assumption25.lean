@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c8.hex_c8.Def_SubmodMFG_Assumption25
 -- name    : SubmodMFG_Assumption25
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:16:02.956114+00:00
 -- url     : https://prove2.me/theorems/c8c89e5e-314e-4827-8ef4-966f5abe677f
 -- title:

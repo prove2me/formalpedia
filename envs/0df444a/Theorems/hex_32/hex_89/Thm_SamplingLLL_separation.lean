@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_32.hex_89.Thm_SamplingLLL_separation
 -- name    : SamplingLLL.separation
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T15:59:37.687192+00:00
 -- url     : https://prove2.me/theorems/32899d75-9420-4aa2-8b43-7b34fa966b43
 -- title:

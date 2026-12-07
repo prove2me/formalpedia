@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_df.hex_87.Def_ShallowSym_modulus
 -- name    : ShallowSym_modulus
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:58:32.774798+00:00
 -- url     : https://prove2.me/theorems/df8775a5-a4b9-4fc8-8068-6553bb885608
 -- title:

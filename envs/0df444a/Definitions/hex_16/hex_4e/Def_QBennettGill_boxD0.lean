@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_16.hex_4e.Def_QBennettGill_boxD0
 -- name    : QBennettGill_boxD0
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T04:09:14.319383+00:00
 -- url     : https://prove2.me/theorems/164eeafe-19f5-436e-8589-6ddd211355fc
 -- title:

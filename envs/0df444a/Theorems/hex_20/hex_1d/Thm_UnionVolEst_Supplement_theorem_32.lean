@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_20.hex_1d.Thm_UnionVolEst_Supplement_theorem_32
 -- name    : UnionVolEst.Supplement.theorem_32
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:11:01.253289+00:00
 -- url     : https://prove2.me/theorems/201d6166-300a-4409-b683-e4551c6b6069
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f8.hex_3a.Thm_CubicPermFPRAS_lemma_42
 -- name    : CubicPermFPRAS.lemma_42
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:57:52.220846+00:00
 -- url     : https://prove2.me/theorems/f83a742a-c17a-49e8-9cf7-1d95994dc990
 -- title:

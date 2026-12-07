@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7a.hex_ff.Thm_PlanningProphet_focal_dominates
 -- name    : PlanningProphet.focal_dominates
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:13:01.906738+00:00
 -- url     : https://prove2.me/theorems/7affc9ee-2a38-4a3a-af84-00ffda5030d0
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b4.hex_7b.Def_HypercliqueFalse_tPoly
 -- name    : HypercliqueFalse_tPoly
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T17:30:46.599204+00:00
 -- url     : https://prove2.me/theorems/b47b922e-aea2-4ead-8062-6f3dc4455053
 -- title:

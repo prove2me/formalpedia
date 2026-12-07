@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_b2.Thm_GlobalTheory_T_mem_compactPart_centralizer_iff_torus_integral_units
 -- name    : GlobalTheory.T.mem_compactPart_centralizer_iff_torus_integral_units
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:09:30.510116+00:00
 -- url     : https://prove2.me/theorems/2cb2775a-6204-5340-8a7b-0a4e7c9c6240

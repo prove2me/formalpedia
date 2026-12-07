@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_e2.Thm_GlobalTheory_T_eigen_intertwiner_good_models
 -- name    : GlobalTheory.T.eigen_intertwiner_good_models
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T07:24:05.083506+00:00
 -- url     : https://prove2.me/theorems/62e2c8cf-f457-5e4f-8c9c-43cfb3fe8a99

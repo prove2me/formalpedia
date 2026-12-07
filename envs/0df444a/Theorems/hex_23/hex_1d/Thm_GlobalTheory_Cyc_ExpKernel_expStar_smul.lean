@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_1d.Thm_GlobalTheory_Cyc_ExpKernel_expStar_smul
 -- name    : GlobalTheory.Cyc.ExpKernel.expStar_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:27:55.471257+00:00
 -- url     : https://prove2.me/theorems/231df9d4-4f03-5667-a088-56d08fbe1b4a

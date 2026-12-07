@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a8.hex_ad.Thm_ScalableMARL_theorem_5_critic_bound
 -- name    : ScalableMARL.theorem_5_critic_bound
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:48:10.945977+00:00
 -- url     : https://prove2.me/theorems/a8ad5557-db9b-4900-97ba-52c28fedabb0
 -- title:

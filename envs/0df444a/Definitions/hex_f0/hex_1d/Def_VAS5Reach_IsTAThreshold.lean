@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f0.hex_1d.Def_VAS5Reach_IsTAThreshold
 -- name    : VAS5Reach_IsTAThreshold
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T22:28:43.596192+00:00
 -- url     : https://prove2.me/theorems/f01deec4-a4cb-466a-99b9-67de4e0936f0
 -- title:

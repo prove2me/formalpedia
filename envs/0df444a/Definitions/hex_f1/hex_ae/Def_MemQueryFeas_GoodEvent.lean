@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f1.hex_ae.Def_MemQueryFeas_GoodEvent
 -- name    : MemQueryFeas_GoodEvent
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:39:15.93236+00:00
 -- url     : https://prove2.me/theorems/f1aeeeb2-b87e-42e5-834c-c7329217e5bc
 -- title:

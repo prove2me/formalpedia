@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_63.hex_c0.Def_KallMayerSLP_ProbConstr_realizationSet
 -- name    : KallMayerSLP_ProbConstr_realizationSet
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:09:26.326981+00:00
 -- url     : https://prove2.me/theorems/63c060c4-54a1-4727-a06a-02e90a94e2e0
 -- title:

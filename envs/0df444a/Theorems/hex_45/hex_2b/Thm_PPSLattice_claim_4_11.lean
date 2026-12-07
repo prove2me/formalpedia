@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_45.hex_2b.Thm_PPSLattice_claim_4_11
 -- name    : PPSLattice.claim_4_11
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T22:38:28.61029+00:00
 -- url     : https://prove2.me/theorems/452b52d3-0ba6-48f6-b391-6958b9c5488f
 -- title:

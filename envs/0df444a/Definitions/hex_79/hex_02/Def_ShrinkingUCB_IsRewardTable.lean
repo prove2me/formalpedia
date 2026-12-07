@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_79.hex_02.Def_ShrinkingUCB_IsRewardTable
 -- name    : ShrinkingUCB_IsRewardTable
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:17:32.094473+00:00
 -- url     : https://prove2.me/theorems/7902f9d2-4742-4129-867a-1f63afdf572a
 -- title:

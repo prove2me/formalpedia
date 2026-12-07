@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_ea.Thm_GlobalTheory_Mem_Df_ipMt_eq_cSum
 -- name    : GlobalTheory.Mem.Df.ipMt_eq_cSum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:46:50.484487+00:00
 -- url     : https://prove2.me/theorems/46eab12c-99c8-5f7a-aa86-caf0bfc710be

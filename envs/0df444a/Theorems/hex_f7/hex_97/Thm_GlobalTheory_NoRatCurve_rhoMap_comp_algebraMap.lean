@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_97.Thm_GlobalTheory_NoRatCurve_rhoMap_comp_algebraMap
 -- name    : GlobalTheory.NoRatCurve.rhoMap_comp_algebraMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:49:47.292204+00:00
 -- url     : https://prove2.me/theorems/f797e21e-d029-5fc6-9e81-0b3a0a58920b

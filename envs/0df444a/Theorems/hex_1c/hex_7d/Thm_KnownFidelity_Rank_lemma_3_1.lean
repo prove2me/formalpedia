@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1c.hex_7d.Thm_KnownFidelity_Rank_lemma_3_1
 -- name    : KnownFidelity.Rank.lemma_3_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T21:47:46.91288+00:00
 -- url     : https://prove2.me/theorems/1c7d5234-d518-43d3-8ee6-1f23546935a9
 -- title:

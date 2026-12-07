@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5c.hex_61.Thm_ByzSigT_lemma_4_12
 -- name    : ByzSigT.lemma_4_12
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:59:20.585872+00:00
 -- url     : https://prove2.me/theorems/5c61a8fc-e7f1-466b-9d20-3c6df9f8febd
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_60.hex_5b.Def_OrderedExperts_revInterval
 -- name    : OrderedExperts_revInterval
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:32:43.196182+00:00
 -- url     : https://prove2.me/theorems/605b3442-6377-42bd-ac62-3d85c386f60b
 -- title:

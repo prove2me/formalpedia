@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7e.hex_ba.Def_SteinerCutDominants_IsSubdivisionAt
 -- name    : SteinerCutDominants_IsSubdivisionAt
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:16:20.002553+00:00
 -- url     : https://prove2.me/theorems/7ebad75b-98f5-4c5b-b455-dc858385ad4e
 -- title:

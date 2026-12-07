@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b0.hex_84.Thm_ConsModCount_three_state_obstruction_extraction
 -- name    : ConsModCount.three_state_obstruction_extraction
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:29:06.605471+00:00
 -- url     : https://prove2.me/theorems/b0844851-04d5-4b5c-9ec9-dc11ca859f20
 -- title:

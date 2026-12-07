@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_e5.Thm_GlobalTheory_ThKCtFin_idele_classes_finite
 -- name    : GlobalTheory.ThKCtFin.idele_classes_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:13:42.739469+00:00
 -- url     : https://prove2.me/theorems/0ee5ec08-dc6c-5b33-9fd6-cfafbe11aee7

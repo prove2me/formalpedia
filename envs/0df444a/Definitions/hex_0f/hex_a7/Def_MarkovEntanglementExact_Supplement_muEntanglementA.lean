@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0f.hex_a7.Def_MarkovEntanglementExact_Supplement_muEntanglementA
 -- name    : MarkovEntanglementExact_Supplement_muEntanglementA
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T00:47:00.8868+00:00
 -- url     : https://prove2.me/theorems/0fa7d6e7-198b-5ac9-91ac-1c595e1ad385
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_22.Thm_GlobalTheory_T_heckeCorrespondence_secondProjection_finite_etale
 -- name    : GlobalTheory.T.heckeCorrespondence_secondProjection_finite_etale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:06:17.113068+00:00
 -- url     : https://prove2.me/theorems/5a22d4a8-d08d-5406-802d-cab8bb0fe5b1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_e3.Thm_GlobalTheory_ArchDecay_HeisArch_heisD_liftI
 -- name    : GlobalTheory.ArchDecay.HeisArch.heisD_liftI
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T05:33:28.273692+00:00
 -- url     : https://prove2.me/theorems/94e3f21c-cfb6-5043-a229-d140c596bd9c

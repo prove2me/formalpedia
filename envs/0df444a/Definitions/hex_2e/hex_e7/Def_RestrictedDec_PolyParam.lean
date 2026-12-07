@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2e.hex_e7.Def_RestrictedDec_PolyParam
 -- name    : RestrictedDec_PolyParam
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:51:15.495272+00:00
 -- url     : https://prove2.me/theorems/2ee72fa1-6751-430c-9e2c-886eb1a51b13
 -- title:

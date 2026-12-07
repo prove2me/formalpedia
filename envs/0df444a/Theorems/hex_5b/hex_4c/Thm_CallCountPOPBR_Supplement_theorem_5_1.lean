@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5b.hex_4c.Thm_CallCountPOPBR_Supplement_theorem_5_1
 -- name    : CallCountPOPBR.Supplement.theorem_5_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T00:05:31.647723+00:00
 -- url     : https://prove2.me/theorems/5b4caca4-1d75-413b-a631-440acf382567
 -- title:

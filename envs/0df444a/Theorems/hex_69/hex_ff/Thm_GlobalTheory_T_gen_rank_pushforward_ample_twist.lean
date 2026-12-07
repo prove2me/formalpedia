@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_ff.Thm_GlobalTheory_T_gen_rank_pushforward_ample_twist
 -- name    : GlobalTheory.T.gen_rank_pushforward_ample_twist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:07:25.387083+00:00
 -- url     : https://prove2.me/theorems/69ff3e0f-469d-5fbf-b171-22fe136b3634

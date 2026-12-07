@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_4e.Thm_UpperTheory_ConvolutionTheory_R2_M_kkInf
 -- name    : UpperTheory.ConvolutionTheory.R2.M.kkInf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:36:06.527511+00:00
 -- url     : https://prove2.me/theorems/d74e6760-86f1-5d15-9258-ae1f6db22022

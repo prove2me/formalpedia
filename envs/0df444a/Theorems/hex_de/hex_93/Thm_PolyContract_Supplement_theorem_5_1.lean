@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_de.hex_93.Thm_PolyContract_Supplement_theorem_5_1
 -- name    : PolyContract.Supplement.theorem_5_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:03:17.99851+00:00
 -- url     : https://prove2.me/theorems/de93d60e-8697-4189-95de-a06734727ae8
 -- title:

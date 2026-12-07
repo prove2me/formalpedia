@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_ee.Thm_GlobalTheory_T_hyperbolic_plane_isotropic_basis
 -- name    : GlobalTheory.T.hyperbolic_plane_isotropic_basis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:45:56.094573+00:00
 -- url     : https://prove2.me/theorems/beee9414-1e54-581b-8f83-1c6cb8d485db

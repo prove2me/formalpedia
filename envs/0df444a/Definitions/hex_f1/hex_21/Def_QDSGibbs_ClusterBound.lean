@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f1.hex_21.Def_QDSGibbs_ClusterBound
 -- name    : QDSGibbs_ClusterBound
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:38:25.133312+00:00
 -- url     : https://prove2.me/theorems/f121324b-2211-46dc-9f1d-92bdde445294
 -- title:

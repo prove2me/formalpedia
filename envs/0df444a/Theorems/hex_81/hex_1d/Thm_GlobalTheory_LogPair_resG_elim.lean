@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_1d.Thm_GlobalTheory_LogPair_resG_elim
 -- name    : GlobalTheory.LogPair.resG_elim
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:45:49.615859+00:00
 -- url     : https://prove2.me/theorems/811db1e5-255a-52b3-b7f6-6794dcc04d11

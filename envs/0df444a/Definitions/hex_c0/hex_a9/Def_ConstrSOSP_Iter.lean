@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c0.hex_a9.Def_ConstrSOSP_Iter
 -- name    : ConstrSOSP_Iter
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T21:01:56.981454+00:00
 -- url     : https://prove2.me/theorems/c0a90b1f-062c-459b-98db-7c88b5a94840
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2c.hex_d0.Def_IterRoundDet_Covariance
 -- name    : IterRoundDet_Covariance
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T15:53:21.042195+00:00
 -- url     : https://prove2.me/theorems/2cd02789-ab85-4582-917f-84b7f6242a06
 -- title:

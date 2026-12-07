@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fc.hex_0c.Def_AggCG_encodeRatVec
 -- name    : AggCG_encodeRatVec
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:06:25.361212+00:00
 -- url     : https://prove2.me/theorems/fc0cec9d-7a68-4565-9908-32d0e14fea51
 -- title:

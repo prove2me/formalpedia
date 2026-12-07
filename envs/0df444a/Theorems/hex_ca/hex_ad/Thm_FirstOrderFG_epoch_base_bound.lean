@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ca.hex_ad.Thm_FirstOrderFG_epoch_base_bound
 -- name    : FirstOrderFG.epoch_base_bound
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:56:06.984622+00:00
 -- url     : https://prove2.me/theorems/caad00ba-222e-4c38-b825-6a01bbbb7cb8
 -- title:

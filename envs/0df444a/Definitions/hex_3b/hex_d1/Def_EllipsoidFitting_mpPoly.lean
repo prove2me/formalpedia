@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3b.hex_d1.Def_EllipsoidFitting_mpPoly
 -- name    : EllipsoidFitting_mpPoly
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:41:34.439347+00:00
 -- url     : https://prove2.me/theorems/3bd1ddf7-0b41-4824-ad9d-c6e676c37b59
 -- title:

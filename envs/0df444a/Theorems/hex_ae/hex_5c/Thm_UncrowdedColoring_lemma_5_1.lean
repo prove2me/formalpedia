@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ae.hex_5c.Thm_UncrowdedColoring_lemma_5_1
 -- name    : UncrowdedColoring.lemma_5_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:18:43.967515+00:00
 -- url     : https://prove2.me/theorems/ae5c3e8a-e6cd-4746-8b8f-ddabf8099629
 -- title:

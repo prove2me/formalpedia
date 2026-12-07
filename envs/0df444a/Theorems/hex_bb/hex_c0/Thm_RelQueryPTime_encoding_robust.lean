@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_bb.hex_c0.Thm_RelQueryPTime_encoding_robust
 -- name    : RelQueryPTime.encoding_robust
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:42:24.34451+00:00
 -- url     : https://prove2.me/theorems/bbc099ea-e73c-4957-91d2-c86c07cef332
 -- title:

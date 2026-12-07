@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_a8.Thm_GlobalTheory_BCT_UnitStable_clSum_eq_one
 -- name    : GlobalTheory.BCT.UnitStable.clSum_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:21:50.250509+00:00
 -- url     : https://prove2.me/theorems/00a80ec0-e65e-57b8-80c7-b70b3b4e19f6

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_06.hex_a1.Def_FourierRankQLB_Supplement_IsSCSmoothQuadratic
 -- name    : FourierRankQLB_Supplement_IsSCSmoothQuadratic
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T23:14:26.141197+00:00
 -- url     : https://prove2.me/theorems/06a15488-ab59-43ba-8bc2-c375efd10335
 -- title:

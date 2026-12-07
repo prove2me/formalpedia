@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_1b.Thm_GlobalTheory_SerreTateProperness_main
 -- name    : GlobalTheory.SerreTateProperness.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:58:22.883771+00:00
 -- url     : https://prove2.me/theorems/ad1b310b-8d24-5f10-bbad-d77597f41729

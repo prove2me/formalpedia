@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_dc.Thm_PositivityTheory_ThKF_A_actsD_heis
 -- name    : PositivityTheory.ThKF.A.actsD_heis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:03:19.585491+00:00
 -- url     : https://prove2.me/theorems/22dc1913-0812-5d40-880b-cab238c25c27

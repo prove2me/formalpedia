@@ -1,0 +1,108 @@
+-- Prove2me | solution 1 for GlobalTheory.NRows.HypothesesBridge.main
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-1
+-- created : 2026-12-06T22:53:17.332411+00:00
+-- url     : https://prove2.me/submissions/7ea4042e-f5b4-430c-a0b7-2ad6c8a8ad40
+
+import Mathlib
+import Definitions.hex_aa.hex_46.Def_Development_AbelianVarietyTheory_Definitions_GaloisGeometry_GoodIdempotentFixesOfOnlySeriesOfLabelActs
+import Definitions.hex_95.hex_45.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_GaloisGeometry__HypothesesAbsDet_6833bb21ab80e2a5
+import Definitions.hex_bc.hex_f8.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_GaloisGeometry__TotallyDisjointProductIrreducible_1cc3625b64e61d10
+import Definitions.hex_e7.hex_74.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_GaloisGeometry__MoyPrasadJacquetIsoTrivial_8a2e65f5b74627b5
+import Definitions.hex_86.hex_0a.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_GaloisGeometry__ClozelPurity_383706fda025387f
+import Definitions.hex_e2.hex_f4.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_GaloisGeometry__ClozelCohomologicalModel_7476d6a11afa0380
+import Definitions.hex_fd.hex_be.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_GaloisGeometry__AlgebraicCharacterWD_071add0eb4a887ba
+import Definitions.hex_65.hex_c8.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_GaloisGeometry__TemperedProductOfSquareIntegrable_18c0854f52a74ae8
+import Definitions.hex_0f.hex_43.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_GaloisGeometry__EssSquareIntegrableSegments_494181717effd488
+import Definitions.hex_49.hex_97.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_GaloisGeometry__CaraianiTempered_ce47a9e481d5e65e
+import Definitions.hex_d8.hex_d9.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_GaloisGeometry__GelfandKazhdanDual_95b1c2ca7179b087
+import Definitions.hex_60.hex_24.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_GaloisGeometry__CaraianiLocalGlobalDual_a8c68f830737d6c3
+import Definitions.hex_dd.hex_0e.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_GaloisGeometry__GaloisRepOfPolarizedPair_becd909cd37054e1
+import Definitions.hex_78.hex_32.Def_Development_AbelianVarietyTheory_Proofs_SatakeParameters_HoweDualityOfMinguezStatement
+import Definitions.hex_14.hex_ae.Def_Development_AbelianVarietyTheory_Proofs_SatakeParameters_AbsPowValEqZpow
+import Definitions.hex_29.hex_8f.Def_Development_AbelianVarietyTheory_Proofs_SatakeParameters_DepthZeroJacquetInjectiveOfAdmissible
+import Definitions.hex_bd.hex_fa.Def_Development_AbelianVarietyTheory_Proofs_SatakeParameters_RegularAlgebraicPurityOfClozel
+import Definitions.hex_77.hex_f1.Def_Development_AbelianVarietyTheory_Proofs_SatakeParameters_LocalGlobalAboveLStatement
+import Definitions.hex_32.hex_f9.Def_Development_AbelianVarietyTheory_Proofs_SatakeParameters_HeckeLAdicParameterAboveOfAlgebraicCharacterWD
+import Definitions.hex_b8.hex_ce.Def_Development_AbelianVarietyTheory_Proofs_SatakeParameters_CohomologicalCsdTemperedOfSegmentsStatement
+import Definitions.hex_bb.hex_ea.Def_Development_AbelianVarietyTheory_Proofs_SatakeParameters_LocalGlobalOfGelfandKazhdanStatement
+import Definitions.hex_0b.hex_d3.Def_Development_AbelianVarietyTheory_Proofs_SatakeParameters_PublishedInputsCombined
+import Theorems.hex_6c.hex_75.Thm_CrisExtension_Bridge_CrisLoc_CrisExtensionLemmas_main
+import Theorems.hex_76.hex_ae.Thm_Formalism_BranchingDeterminantCap_OrthogonalSumAlt_main
+import Theorems.hex_95.hex_d0.Thm_Formalism_CyclotomicNorms_Sqf_geo
+import Theorems.hex_36.hex_78.Thm_Formalism_DivisionValues_ReductionFirst_main
+import Theorems.hex_36.hex_1c.Thm_Formalism_GaloisIrreducibility_BorderedIndexCases_main
+import Theorems.hex_ff.hex_e3.Thm_GlobalTheory_CaraianiAboveL_main
+import Theorems.hex_a4.hex_ad.Thm_GlobalTheory_ConjGal_main
+import Theorems.hex_6a.hex_31.Thm_GlobalTheory_DoubleCosetIndicatorSum_main
+import Theorems.hex_f8.hex_bb.Thm_GlobalTheory_EmbExt_main
+import Theorems.hex_71.hex_01.Thm_GlobalTheory_HoweBridge_main
+import Theorems.hex_32.hex_7b.Thm_GlobalTheory_HoweZero_main
+import Theorems.hex_43.hex_2e.Thm_GlobalTheory_IntegerShiftSingle_main
+import Theorems.hex_02.hex_8f.Thm_GlobalTheory_IntegralMultiples_main
+import Theorems.hex_a7.hex_06.Thm_GlobalTheory_IterationConvergence_main
+import Theorems.hex_ea.hex_5e.Thm_GlobalTheory_LatticeBoundedAction_main
+import Theorems.hex_cf.hex_f9.Thm_GlobalTheory_LocalNormBound_main
+import Theorems.hex_a9.hex_f1.Thm_GlobalTheory_LocalNormNegOne_main
+import Theorems.hex_18.hex_aa.Thm_GlobalTheory_MatrixEntryBound_main
+import Theorems.hex_5f.hex_fd.Thm_GlobalTheory_MiscellaneousLemmas_main
+import Theorems.hex_57.hex_17.Thm_GlobalTheory_NatMulMemUnitaryExistence_main
+import Theorems.hex_e3.hex_c1.Thm_GlobalTheory_NatMulMem_main
+import Theorems.hex_37.hex_4b.Thm_GlobalTheory_OmTwist_main
+import Theorems.hex_dc.hex_b0.Thm_GlobalTheory_OrbitGrowth_main
+import Theorems.hex_4f.hex_d7.Thm_GlobalTheory_PolynomialCoeffEq_main
+import Theorems.hex_6e.hex_fc.Thm_GlobalTheory_PowerTwoNormLowerBound_main
+import Theorems.hex_c3.hex_b5.Thm_GlobalTheory_ProductLeftMaps_main
+import Theorems.hex_c6.hex_38.Thm_GlobalTheory_PstConj_main
+import Theorems.hex_8a.hex_d7.Thm_GlobalTheory_RootsOfUnityInjectiveInertiaEigenvalues_main
+import Theorems.hex_24.hex_34.Thm_GlobalTheory_SmoothForms_SecondKind_main
+import Theorems.hex_6d.hex_df.Thm_GlobalTheory_SpanQuotientTensor_main
+import Theorems.hex_a1.hex_f6.Thm_GlobalTheory_SqIntUnit_main
+import Theorems.hex_bd.hex_9f.Thm_GlobalTheory_T_cohomological_csd_tempered_of_segments
+import Theorems.hex_bc.hex_4b.Thm_GlobalTheory_T_howe_duality_of_minguez
+import Theorems.hex_10.hex_bf.Thm_GlobalTheory_T_local_global_above_l
+import Theorems.hex_4d.hex_78.Thm_GlobalTheory_T_local_global_of_gelfand_kazhdan
+import Theorems.hex_6a.hex_71.Thm_GlobalTheory_TotDisjUnlinked_main
+import Theorems.hex_19.hex_7f.Thm_GlobalTheory_TraceConjWeil_main
+import Theorems.hex_b1.hex_96.Thm_GlobalTheory_UnRep_StdInhab_main
+import Theorems.hex_f5.hex_30.Thm_GlobalTheory_depthZeroJacquetInjective_of_admissible
+import Theorems.hex_ae.hex_cf.Thm_GlobalTheory_heckeLAdicParameterAbove_of_algebraicCharacterWD
+import Theorems.hex_ee.hex_82.Thm_GlobalTheory_regularAlgebraicPurity_of_clozel
+import Theorems.hex_50.hex_8c.Thm_MulPowEq_Bridge_CrisLoc_MulPowEqLemmas_main
+import Theorems.hex_55.hex_a3.Thm_P2M_GlobalTheory_ExistsNatMulIsIntegral__main_38cfb947c5e1
+import Theorems.hex_67.hex_26.Thm_PowMulEqZero_Bridge_CrisLoc_PowMulEqZeroLemmas_main
+import Theorems.hex_cb.hex_30.Thm_UpperTheory_Reformulated_B_SelectionLemmas_main
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open GlobalTheory GlobalTheory.NRows GlobalTheory.NRows.HypothesesBridge
+namespace GlobalTheory.NRows.HypothesesBridge
+theorem _root_.solution : GlobalTheory.Published.BernsteinZelevinskyFiniteness → GlobalTheory.Published.BernsteinUnitaryProductIrreducible → GlobalTheory.Published.GeometricLemma → GlobalTheory.Published.TotallyDisjointProductIrreducible → GlobalTheory.Published.MoyPrasadJacquetIso → GlobalTheory.Published.MinguezThetaGL → GlobalTheory.Published.JacquetShalika → GlobalTheory.Published.AutomorphicFormsFiniteGL → GlobalTheory.Published.CaraianiTempered → GlobalTheory.Published.TemperedProductOfSquareIntegrable → GlobalTheory.Published.EssSquareIntegrableSegments → GlobalTheory.Published.GelfandKazhdanDual → GlobalTheory.Published.GaloisRepOfPolarizedPair → GlobalTheory.Published.CaraianiLocalGlobalDual → GlobalTheory.Published.ClozelPurity → GlobalTheory.Published.ClozelCohomological → GlobalTheory.Published.GlobalArtinReciprocity → GlobalTheory.Published.HeckeLAdicCharacterAbove → GlobalTheory.Published.AlgebraicCharacterWD → GlobalTheory.Published.DeRhamPotSemistable → GlobalTheory.Published.ChebotarevDegreeOne → GlobalTheory.Published.LocalLanglandsGL → GlobalTheory.NRows.Hypotheses₂ := by
+  intro hBZ hBern hGeo hTD hMP hMin hJS hFin hCT hTSI hESS hGK hGRP hCLGD hCP hCC hArt hChA hAlg hBerger hCheb hLL
+  have hCSD := GlobalTheory.T.local_global_of_gelfand_kazhdan hGK
+  exact
+    { bz := hBZ
+      bern := hBern
+      geo := hGeo
+      unl := GlobalTheory.TotDisjUnlinked.main hTD
+      mp := GlobalTheory.depthZeroJacquetInjective_of_admissible hBZ hMP
+      howe := GlobalTheory.T.howe_duality_of_minguez hMin
+      js := hJS
+      fin := hFin
+      temp := GlobalTheory.T.cohomological_csd_tempered_of_segments hCT hTSI hESS
+      gal := hCSD.2 hGRP
+      car := GlobalTheory.T.local_global_above_l hFin hLL (hCSD.1 hCLGD)
+      clo := GlobalTheory.regularAlgebraicPurity_of_clozel hCP hCC
+      art := hArt
+      chA := hChA
+      chP := GlobalTheory.heckeLAdicParameterAbove_of_algebraicCharacterWD hAlg
+      berger := hBerger
+      cheb := hCheb }
+end GlobalTheory.NRows.HypothesesBridge

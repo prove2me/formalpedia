@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0c.hex_06.Def_BBPSSW_Distill_bxorTable
 -- name    : BBPSSW_Distill_bxorTable
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T03:16:12.802918+00:00
 -- url     : https://prove2.me/theorems/0c06b99e-db98-4484-a263-bded4d6f815c
 -- title:

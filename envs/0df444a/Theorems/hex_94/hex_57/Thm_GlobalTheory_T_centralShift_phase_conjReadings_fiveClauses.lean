@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_57.Thm_GlobalTheory_T_centralShift_phase_conjReadings_fiveClauses
 -- name    : GlobalTheory.T.centralShift_phase_conjReadings_fiveClauses
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T06:13:38.54625+00:00
 -- url     : https://prove2.me/theorems/945721da-c4d3-57b9-aca6-7f6969db2989

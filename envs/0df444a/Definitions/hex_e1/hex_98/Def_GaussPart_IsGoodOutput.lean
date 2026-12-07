@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e1.hex_98.Def_GaussPart_IsGoodOutput
 -- name    : GaussPart_IsGoodOutput
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:29:10.538204+00:00
 -- url     : https://prove2.me/theorems/e1981688-8783-4e7e-aa11-b6cc18f7ff71
 -- title:

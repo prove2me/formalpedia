@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_53.hex_c3.Def_AdaDiscRL_adaQL
 -- name    : AdaDiscRL_adaQL
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:27:48.044879+00:00
 -- url     : https://prove2.me/theorems/53c35660-6d8d-42c9-aec6-1b9042137d7f
 -- title:

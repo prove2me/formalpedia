@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2b.hex_c4.Thm_CliffordHierTest_lemma_12
 -- name    : CliffordHierTest.lemma_12
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:23:58.037201+00:00
 -- url     : https://prove2.me/theorems/2bc45c12-6ebd-44b3-8d3e-0744cd26b316
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_80.hex_f0.Def_CoDecompFO_Supplement_StratTotal
 -- name    : CoDecompFO_Supplement_StratTotal
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:46:34.892196+00:00
 -- url     : https://prove2.me/theorems/80f0558b-24fa-4bcf-b0b0-104f6da84f0c
 -- title:

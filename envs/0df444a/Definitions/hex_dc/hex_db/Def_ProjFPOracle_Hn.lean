@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_dc.hex_db.Def_ProjFPOracle_Hn
 -- name    : ProjFPOracle_Hn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:31:39.597821+00:00
 -- url     : https://prove2.me/theorems/dcdbfd1a-5238-4b96-8bf6-943a62047b04
 -- title:

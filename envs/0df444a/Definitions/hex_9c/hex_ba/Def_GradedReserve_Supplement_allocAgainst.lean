@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9c.hex_ba.Def_GradedReserve_Supplement_allocAgainst
 -- name    : GradedReserve_Supplement_allocAgainst
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:33:51.921605+00:00
 -- url     : https://prove2.me/theorems/9cba76ef-0620-4ba8-8bca-2d660f57e886
 -- title:

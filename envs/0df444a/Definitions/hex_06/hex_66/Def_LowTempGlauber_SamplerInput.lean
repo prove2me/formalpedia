@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_06.hex_66.Def_LowTempGlauber_SamplerInput
 -- name    : LowTempGlauber_SamplerInput
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:26:12.704473+00:00
 -- url     : https://prove2.me/theorems/066699fd-c95c-4ac4-900b-e0def50cc390
 -- title:

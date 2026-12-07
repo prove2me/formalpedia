@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c4.hex_17.Thm_FriedgutCoalition_claim_2_2
 -- name    : FriedgutCoalition.claim_2_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:35:25.346946+00:00
 -- url     : https://prove2.me/theorems/c41743bb-8b07-4382-9650-198b54b6ff82
 -- title:

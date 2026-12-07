@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_45.Thm_GlobalTheory_CompanionTheory_SplitSwap_cover
 -- name    : GlobalTheory.CompanionTheory.SplitSwap.cover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:06:39.112185+00:00
 -- url     : https://prove2.me/theorems/6445aaf5-56d2-5e3c-818f-eef32139ce49

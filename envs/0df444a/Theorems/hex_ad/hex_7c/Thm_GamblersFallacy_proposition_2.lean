@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ad.hex_7c.Thm_GamblersFallacy_proposition_2
 -- name    : GamblersFallacy.proposition_2
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:25:57.164018+00:00
 -- url     : https://prove2.me/theorems/ad7cba60-b56a-45a3-87f7-b13f55ee163c
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_21.hex_1a.Def_PConeEB_Jz
 -- name    : PConeEB_Jz
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:32:36.672639+00:00
 -- url     : https://prove2.me/theorems/211ac570-6f75-404b-b133-e2089cd01f43
 -- title:

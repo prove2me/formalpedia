@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_49.Thm_GlobalTheory_EisRes_levelAll_inv_near_rho
 -- name    : GlobalTheory.EisRes.levelAll_inv_near_rho
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:34:37.305908+00:00
 -- url     : https://prove2.me/theorems/aa49ac3e-a0b4-59c8-af2d-b77733918c6e

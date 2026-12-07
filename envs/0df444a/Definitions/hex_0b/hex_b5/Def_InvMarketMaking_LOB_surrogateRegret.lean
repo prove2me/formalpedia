@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0b.hex_b5.Def_InvMarketMaking_LOB_surrogateRegret
 -- name    : InvMarketMaking_LOB_surrogateRegret
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:19:29.480405+00:00
 -- url     : https://prove2.me/theorems/0bb5aece-92e5-4f0f-8047-44cabda9a42c
 -- title:

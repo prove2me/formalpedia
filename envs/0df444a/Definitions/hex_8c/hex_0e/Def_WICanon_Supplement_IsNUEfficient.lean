@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8c.hex_0e.Def_WICanon_Supplement_IsNUEfficient
 -- name    : WICanon_Supplement_IsNUEfficient
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T21:55:03.41086+00:00
 -- url     : https://prove2.me/theorems/8c0e8af2-d6ca-48d7-8c63-f0d7047af80a
 -- title:

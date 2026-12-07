@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d7.hex_6e.Thm_SpikyCVP_theorem_2_10
 -- name    : SpikyCVP.theorem_2_10
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T04:52:51.416781+00:00
 -- url     : https://prove2.me/theorems/d76e2ba1-b2b3-4e48-b2d0-40c74558bbde
 -- title:

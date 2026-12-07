@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_97.hex_5c.Thm_AdvanceSellDistress_eq_146_low_price_bound
 -- name    : AdvanceSellDistress.eq_146_low_price_bound
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:25:13.885789+00:00
 -- url     : https://prove2.me/theorems/975cb966-84af-40e3-ac45-cf67f650e5c6
 -- title:

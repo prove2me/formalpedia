@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_ca.Thm_GlobalTheory_ArchSch_exists_darboux_lift
 -- name    : GlobalTheory.ArchSch.exists_darboux_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:20:53.369468+00:00
 -- url     : https://prove2.me/theorems/d0ca0520-76f7-5390-a659-65bc3e3caf6f

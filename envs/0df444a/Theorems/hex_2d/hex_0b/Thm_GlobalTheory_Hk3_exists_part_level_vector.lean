@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_0b.Thm_GlobalTheory_Hk3_exists_part_level_vector
 -- name    : GlobalTheory.Hk3.exists_part_level_vector
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:40:52.039483+00:00
 -- url     : https://prove2.me/theorems/2d0b9fe6-f3e2-5767-947e-84c66655012c

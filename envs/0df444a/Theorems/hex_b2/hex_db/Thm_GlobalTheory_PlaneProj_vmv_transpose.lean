@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_db.Thm_GlobalTheory_PlaneProj_vmv_transpose
 -- name    : GlobalTheory.PlaneProj.vmv_transpose
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:50:31.840781+00:00
 -- url     : https://prove2.me/theorems/b2db9d0d-0f15-515d-9f78-a676b2169c79

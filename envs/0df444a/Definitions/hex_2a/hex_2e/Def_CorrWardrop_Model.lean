@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2a.hex_2e.Def_CorrWardrop_Model
 -- name    : CorrWardrop_Model
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:27:44.895388+00:00
 -- url     : https://prove2.me/theorems/2a2e84dd-1101-44eb-8105-4882cd4ce442
 -- title:

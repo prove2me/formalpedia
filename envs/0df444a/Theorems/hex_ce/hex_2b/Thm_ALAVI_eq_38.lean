@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ce.hex_2b.Thm_ALAVI_eq_38
 -- name    : ALAVI.eq_38
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:40:31.221754+00:00
 -- url     : https://prove2.me/theorems/ce2b9562-56d2-4040-a4b9-565555fe844e
 -- title:

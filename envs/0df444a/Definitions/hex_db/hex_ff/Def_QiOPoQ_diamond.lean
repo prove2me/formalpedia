@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_db.hex_ff.Def_QiOPoQ_diamond
 -- name    : QiOPoQ_diamond
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:02:52.809762+00:00
 -- url     : https://prove2.me/theorems/dbffadd2-4fac-4b49-8bca-a8a23f65efc1
 -- title:

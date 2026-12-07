@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_c0.Thm_GlobalTheory_UnitaryClasses_SgnConj_sign_basis
 -- name    : GlobalTheory.UnitaryClasses.SgnConj.sign_basis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:19:55.909914+00:00
 -- url     : https://prove2.me/theorems/99c08aac-e9e0-5615-a826-78aa1938af88

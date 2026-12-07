@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ad.hex_6a.Def_SambaPG_IsDrawRule
 -- name    : SambaPG_IsDrawRule
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:37:01.438871+00:00
 -- url     : https://prove2.me/theorems/ad6a757a-d0ac-4d9d-b79b-61ce5b6ff9dc
 -- title:

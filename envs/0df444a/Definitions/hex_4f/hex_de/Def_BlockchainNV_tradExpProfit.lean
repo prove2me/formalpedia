@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4f.hex_de.Def_BlockchainNV_tradExpProfit
 -- name    : BlockchainNV_tradExpProfit
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:41:16.82757+00:00
 -- url     : https://prove2.me/theorems/4fdebdec-ecf5-442f-8f56-2cab21280f3b
 -- title:

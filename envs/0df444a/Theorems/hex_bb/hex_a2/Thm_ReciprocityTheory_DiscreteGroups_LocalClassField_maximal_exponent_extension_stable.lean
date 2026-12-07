@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_a2.Thm_ReciprocityTheory_DiscreteGroups_LocalClassField_maximal_exponent_extension_stable
 -- name    : ReciprocityTheory.DiscreteGroups.LocalClassField.maximal_exponent_extension_stable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T07:45:59.332932+00:00
 -- url     : https://prove2.me/theorems/bba2d883-cb1f-5cde-b9f7-1847841ed5b0

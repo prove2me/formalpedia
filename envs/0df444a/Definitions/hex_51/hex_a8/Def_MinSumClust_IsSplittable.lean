@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_51.hex_a8.Def_MinSumClust_IsSplittable
 -- name    : MinSumClust_IsSplittable
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:47:15.829305+00:00
 -- url     : https://prove2.me/theorems/51a8938e-a9d8-4a34-9c12-9440202e6191
 -- title:

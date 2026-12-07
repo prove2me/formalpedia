@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_fe.Thm_P2M_GlobalTheory_PsCo_Pc1_maximalCompact_pseudoCoefficientData__8cf48fd73f4e
 -- name    : P2M_GlobalTheory_PsCo_Pc1_maximalCompact_pseudoCoefficientData__8cf48fd73f4e
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:32:47.313625+00:00
 -- url     : https://prove2.me/theorems/2cfe8b61-2529-55c2-8b91-ea4dc3d05bc4

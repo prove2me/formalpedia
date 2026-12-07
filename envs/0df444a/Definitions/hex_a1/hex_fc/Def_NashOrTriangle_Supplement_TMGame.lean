@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a1.hex_fc.Def_NashOrTriangle_Supplement_TMGame
 -- name    : NashOrTriangle_Supplement_TMGame
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:47:47.426442+00:00
 -- url     : https://prove2.me/theorems/a1fceb73-27fd-44a3-982e-28c64c62833d
 -- title:

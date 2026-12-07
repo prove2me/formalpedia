@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_6c.Thm_GlobalTheory_schr_factor_data
 -- name    : GlobalTheory.schr_factor_data
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:26:37.004194+00:00
 -- url     : https://prove2.me/theorems/c16c39de-5e84-5dc2-8bce-ba66d44cfa44

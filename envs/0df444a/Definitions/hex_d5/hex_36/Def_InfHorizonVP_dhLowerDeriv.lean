@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d5.hex_36.Def_InfHorizonVP_dhLowerDeriv
 -- name    : InfHorizonVP_dhLowerDeriv
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:16:37.609237+00:00
 -- url     : https://prove2.me/theorems/d5369a49-1ce3-4179-9d97-ef595b8c2601
 -- title:

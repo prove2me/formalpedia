@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c3.hex_84.Def_OnlineBudgetAlloc_PartitionRule
 -- name    : OnlineBudgetAlloc_PartitionRule
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:30:44.476686+00:00
 -- url     : https://prove2.me/theorems/c3848b92-65ed-4c92-a170-5e37ea0c8ff7
 -- title:

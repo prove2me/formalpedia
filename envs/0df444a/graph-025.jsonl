@@ -1953,13 +1953,13 @@
 {"parent": "NesterovSSAAudit_SSA_historyStates", "child": "PrimalDualSubgrad_Stoch_ProxSetting", "via": ["statement"]}
 {"parent": "NesterovSSAAudit_SSA_randomExecution", "child": "NesterovSSAAudit_SSA_historyStates", "via": ["statement"]}
 {"parent": "NesterovSSAAudit_SSA_rawOracle", "child": "ConvexOptAlg_StochMD_Defs", "via": ["statement"]}
-{"parent": "NetBilinear.Supplement.theorem_1", "child": "NetBilinear_Supplement_BilinearSet", "via": ["statement"]}
-{"parent": "NetBilinear.Supplement.theorem_1", "child": "NetBilinear_Supplement_ECRInequality", "via": ["statement"]}
-{"parent": "NetBilinear.Supplement.theorem_3", "child": "NetBilinear_Network", "via": ["statement"]}
-{"parent": "NetBilinear.Supplement.theorem_3", "child": "NetBilinear_Supplement_Algorithm1", "via": ["statement"]}
-{"parent": "NetBilinear.Supplement.theorem_3", "child": "NetBilinear_Supplement_ForestConditions", "via": ["statement"]}
-{"parent": "NetBilinear.Supplement.theorem_3", "child": "NetBilinear_Supplement_IsECRAssignment", "via": ["statement"]}
-{"parent": "NetBilinear.Supplement.theorem_3", "child": "NetBilinear_Supplement_VerticallyConnected", "via": ["statement"]}
+{"parent": "NetBilinear.Supplement.theorem_1", "child": "NetBilinear_Supplement_BilinearSet", "via": ["solution", "statement"]}
+{"parent": "NetBilinear.Supplement.theorem_1", "child": "NetBilinear_Supplement_ECRInequality", "via": ["solution", "statement"]}
+{"parent": "NetBilinear.Supplement.theorem_3", "child": "NetBilinear_Network", "via": ["solution", "statement"]}
+{"parent": "NetBilinear.Supplement.theorem_3", "child": "NetBilinear_Supplement_Algorithm1", "via": ["solution", "statement"]}
+{"parent": "NetBilinear.Supplement.theorem_3", "child": "NetBilinear_Supplement_ForestConditions", "via": ["solution", "statement"]}
+{"parent": "NetBilinear.Supplement.theorem_3", "child": "NetBilinear_Supplement_IsECRAssignment", "via": ["solution", "statement"]}
+{"parent": "NetBilinear.Supplement.theorem_3", "child": "NetBilinear_Supplement_VerticallyConnected", "via": ["solution", "statement"]}
 {"parent": "NetBilinear.base_arc_cancelled", "child": "NetBilinear_IsECRAssignmentOne", "via": ["statement"]}
 {"parent": "NetBilinear.base_arc_cancelled", "child": "NetBilinear_Network", "via": ["statement"]}
 {"parent": "NetBilinear.base_arc_cancelled", "child": "NetBilinear_Network_IsECRAssignment", "via": ["statement"]}
@@ -5391,18 +5391,18 @@
 {"parent": "NieYangPareto.dual_nonneg_cone_eq_closure_momentCone", "child": "NieYangPareto_nonnegCone", "via": ["statement"]}
 {"parent": "NieYangPareto.epigraph_eq_add_orthant", "child": "NieYangPareto_MOP", "via": ["statement"]}
 {"parent": "NieYangPareto.epigraph_eq_add_orthant", "child": "NieYangPareto_MOP_U", "via": ["solution", "statement"]}
-{"parent": "NieYangPareto.exists_neg_feasible_iff_mem_V", "child": "NieYangPareto_MOP", "via": ["statement"]}
-{"parent": "NieYangPareto.exists_neg_feasible_iff_mem_V", "child": "NieYangPareto_MOP_V", "via": ["statement"]}
-{"parent": "NieYangPareto.exists_neg_feasible_iff_mem_V", "child": "NieYangPareto_Programs", "via": ["statement"]}
+{"parent": "NieYangPareto.exists_neg_feasible_iff_mem_V", "child": "NieYangPareto_MOP", "via": ["solution", "statement"]}
+{"parent": "NieYangPareto.exists_neg_feasible_iff_mem_V", "child": "NieYangPareto_MOP_V", "via": ["solution", "statement"]}
+{"parent": "NieYangPareto.exists_neg_feasible_iff_mem_V", "child": "NieYangPareto_Programs", "via": ["solution", "statement"]}
 {"parent": "NieYangPareto.frontier_iff_frontier_closure", "child": "NieYangPareto_MOP", "via": ["statement"]}
 {"parent": "NieYangPareto.frontier_iff_frontier_closure", "child": "NieYangPareto_MOP_U", "via": ["statement"]}
 {"parent": "NieYangPareto.frontier_iff_frontier_closure", "child": "NieYangPareto_MOP_V", "via": ["statement"]}
 {"parent": "NieYangPareto.mem_interior_iff_omega_neg", "child": "NieYangPareto_MOP", "via": ["statement"]}
 {"parent": "NieYangPareto.mem_interior_iff_omega_neg", "child": "NieYangPareto_MOP_U", "via": ["statement"]}
 {"parent": "NieYangPareto.mem_interior_iff_omega_neg", "child": "NieYangPareto_Programs", "via": ["statement"]}
-{"parent": "NieYangPareto.momentCone_interior_nonempty", "child": "NieYangPareto_MOP", "via": ["statement"]}
-{"parent": "NieYangPareto.momentCone_interior_nonempty", "child": "NieYangPareto_Tms", "via": ["statement"]}
-{"parent": "NieYangPareto.momentCone_interior_nonempty", "child": "NieYangPareto_momentCone", "via": ["statement"]}
+{"parent": "NieYangPareto.momentCone_interior_nonempty", "child": "NieYangPareto_MOP", "via": ["solution", "statement"]}
+{"parent": "NieYangPareto.momentCone_interior_nonempty", "child": "NieYangPareto_Tms", "via": ["solution", "statement"]}
+{"parent": "NieYangPareto.momentCone_interior_nonempty", "child": "NieYangPareto_momentCone", "via": ["solution", "statement"]}
 {"parent": "NieYangPareto.proposition_3_1_i", "child": "NieYangPareto_MOP", "via": ["solution", "statement"]}
 {"parent": "NieYangPareto.proposition_3_1_i", "child": "NieYangPareto_MOP_U", "via": ["solution", "statement"]}
 {"parent": "NieYangPareto.proposition_3_1_i", "child": "NieYangPareto_ParetoNotions", "via": ["solution", "statement"]}
@@ -5411,9 +5411,9 @@
 {"parent": "NieYangPareto.proposition_3_1_ii", "child": "NieYangPareto_ParetoNotions", "via": ["solution", "statement"]}
 {"parent": "NieYangPareto.strong_duality", "child": "NieYangPareto_MOP", "via": ["statement"]}
 {"parent": "NieYangPareto.strong_duality", "child": "NieYangPareto_Programs", "via": ["statement"]}
-{"parent": "NieYangPareto.supporting_iff_omega_nonneg", "child": "NieYangPareto_MOP", "via": ["statement"]}
-{"parent": "NieYangPareto.supporting_iff_omega_nonneg", "child": "NieYangPareto_MOP_U", "via": ["statement"]}
-{"parent": "NieYangPareto.supporting_iff_omega_nonneg", "child": "NieYangPareto_Programs", "via": ["statement"]}
+{"parent": "NieYangPareto.supporting_iff_omega_nonneg", "child": "NieYangPareto_MOP", "via": ["solution", "statement"]}
+{"parent": "NieYangPareto.supporting_iff_omega_nonneg", "child": "NieYangPareto_MOP_U", "via": ["solution", "statement"]}
+{"parent": "NieYangPareto.supporting_iff_omega_nonneg", "child": "NieYangPareto_Programs", "via": ["solution", "statement"]}
 {"parent": "NieYangPareto.supporting_normal_nonneg", "child": "NieYangPareto_MOP", "via": ["solution", "statement"]}
 {"parent": "NieYangPareto.supporting_normal_nonneg", "child": "NieYangPareto_MOP_U", "via": ["solution", "statement"]}
 {"parent": "NieYangPareto.theorem_3_2", "child": "NieYangPareto_MOP", "via": ["statement"]}
@@ -10662,11 +10662,11 @@
 {"parent": "NonstatNV.observation_1a", "child": "NonstatNV_Model_intervalRegret", "via": ["solution", "statement"]}
 {"parent": "NonstatNV.observation_1a", "child": "NonstatNV_Model_predictionPolicy", "via": ["solution", "statement"]}
 {"parent": "NonstatNV.observation_1a", "child": "NonstatNV_demandVariation", "via": ["solution", "statement"]}
-{"parent": "NonstatNV.observation_2", "child": "NonstatNV_Model_IsInstance", "via": ["statement"]}
-{"parent": "NonstatNV.observation_2", "child": "NonstatNV_Model_IsPolicy", "via": ["statement"]}
-{"parent": "NonstatNV.observation_2", "child": "NonstatNV_Model_LipschitzCost", "via": ["statement"]}
-{"parent": "NonstatNV.observation_2", "child": "NonstatNV_Model_Standing", "via": ["statement"]}
-{"parent": "NonstatNV.observation_2", "child": "NonstatNV_Model_intervalRegret", "via": ["statement"]}
+{"parent": "NonstatNV.observation_2", "child": "NonstatNV_Model_IsInstance", "via": ["solution", "statement"]}
+{"parent": "NonstatNV.observation_2", "child": "NonstatNV_Model_IsPolicy", "via": ["solution", "statement"]}
+{"parent": "NonstatNV.observation_2", "child": "NonstatNV_Model_LipschitzCost", "via": ["solution", "statement"]}
+{"parent": "NonstatNV.observation_2", "child": "NonstatNV_Model_Standing", "via": ["solution", "statement"]}
+{"parent": "NonstatNV.observation_2", "child": "NonstatNV_Model_intervalRegret", "via": ["solution", "statement"]}
 {"parent": "NonstatNV.observation_3", "child": "NonstatNV_Model_IsInstance", "via": ["solution", "statement"]}
 {"parent": "NonstatNV.observation_3", "child": "NonstatNV_Model_IsPolicy", "via": ["solution", "statement"]}
 {"parent": "NonstatNV.observation_3", "child": "NonstatNV_Model_LipschitzCost", "via": ["solution", "statement"]}
@@ -11159,10 +11159,10 @@
 {"parent": "NuclearTensor.Membership.lemma_3_2", "child": "NuclearTensor_Membership_Optimization", "via": ["statement"]}
 {"parent": "NuclearTensor.Membership.lemma_3_3", "child": "NuclearTensor_Membership_Optimization", "via": ["solution", "statement"]}
 {"parent": "NuclearTensor.Membership.lemma_3_4", "child": "NuclearTensor_Membership_Optimization", "via": ["solution", "statement"]}
-{"parent": "NuclearTensor.Membership.lemma_4_2", "child": "NuclearTensor_Membership_Optimization", "via": ["statement"]}
+{"parent": "NuclearTensor.Membership.lemma_4_2", "child": "NuclearTensor_Membership_Optimization", "via": ["solution", "statement"]}
 {"parent": "NuclearTensor.Membership.lemma_4_3", "child": "NuclearTensor_Membership_Optimization", "via": ["statement"]}
 {"parent": "NuclearTensor.Membership.lemma_5_1", "child": "NuclearTensor_Membership_Regimes", "via": ["statement"]}
-{"parent": "NuclearTensor.Membership.nuclear_ball_identity", "child": "NuclearTensor_Membership_Optimization", "via": ["statement"]}
+{"parent": "NuclearTensor.Membership.nuclear_ball_identity", "child": "NuclearTensor_Membership_Optimization", "via": ["solution", "statement"]}
 {"parent": "NuclearTensor.Membership.projective_bridge", "child": "NuclearTensor_Membership_ProjectiveBridge", "via": ["statement"]}
 {"parent": "NuclearTensor.Membership.theorem_3_1", "child": "NuclearTensor_Membership_Optimization", "via": ["statement"]}
 {"parent": "NuclearTensor.Membership.theorem_5_2", "child": "NuclearTensor_Membership_Optimization", "via": ["statement"]}

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_2a.Thm_GlobalTheory_T_isAlgWeight_of_contragredient_highestWeight
 -- name    : GlobalTheory.T.isAlgWeight_of_contragredient_highestWeight
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:31:34.072915+00:00
 -- url     : https://prove2.me/theorems/6f2a2d64-46bd-5407-b734-9d034b40982d

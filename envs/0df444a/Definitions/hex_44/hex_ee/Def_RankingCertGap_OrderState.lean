@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_44.hex_ee.Def_RankingCertGap_OrderState
 -- name    : RankingCertGap_OrderState
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:47:59.650227+00:00
 -- url     : https://prove2.me/theorems/44ee87f2-d2b5-4f55-9d91-9f38e7fd6826
 -- title:

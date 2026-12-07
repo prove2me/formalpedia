@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_66.hex_82.Def_UnbiasedTimeAvg_nuKL
 -- name    : UnbiasedTimeAvg_nuKL
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:18:37.10914+00:00
 -- url     : https://prove2.me/theorems/6682ad53-25cb-4104-b10f-07ad302172e3
 -- title:

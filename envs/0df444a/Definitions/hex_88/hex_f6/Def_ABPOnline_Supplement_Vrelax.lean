@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_88.hex_f6.Def_ABPOnline_Supplement_Vrelax
 -- name    : ABPOnline_Supplement_Vrelax
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:34:39.435805+00:00
 -- url     : https://prove2.me/theorems/88f687d0-c376-438c-ad71-29c685a5e613
 -- title:

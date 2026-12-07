@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c3.hex_9b.Def_QueryDepthMIS_ivIdx
 -- name    : QueryDepthMIS_ivIdx
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T22:29:56.640662+00:00
 -- url     : https://prove2.me/theorems/c39ba9d3-398b-4518-bc3a-2d3d2e8428c0
 -- title:

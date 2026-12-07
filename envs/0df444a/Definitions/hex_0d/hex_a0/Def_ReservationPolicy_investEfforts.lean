@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0d.hex_a0.Def_ReservationPolicy_investEfforts
 -- name    : ReservationPolicy_investEfforts
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T20:22:18.673007+00:00
 -- url     : https://prove2.me/theorems/0da0f23d-13d3-4ab5-a616-8916dec3d64a
 -- title:

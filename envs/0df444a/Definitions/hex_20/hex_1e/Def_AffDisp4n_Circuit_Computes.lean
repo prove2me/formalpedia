@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_20.hex_1e.Def_AffDisp4n_Circuit_Computes
 -- name    : AffDisp4n_Circuit_Computes
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:59:54.3375+00:00
 -- url     : https://prove2.me/theorems/201e1f48-6b8a-4da3-8023-79a83ea09a0f
 -- title:

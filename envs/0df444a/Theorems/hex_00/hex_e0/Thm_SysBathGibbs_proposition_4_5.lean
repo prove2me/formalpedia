@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_00.hex_e0.Thm_SysBathGibbs_proposition_4_5
 -- name    : SysBathGibbs.proposition_4_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:36:34.753193+00:00
 -- url     : https://prove2.me/theorems/00e01cbd-6e29-4d56-809a-b42f40c9e21c
 -- title:

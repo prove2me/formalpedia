@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c2.hex_67.Def_DelayedGamesMAO_sigma
 -- name    : DelayedGamesMAO_sigma
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:24:42.262853+00:00
 -- url     : https://prove2.me/theorems/c2672bcc-a144-459b-9d7c-6b364b022dc7
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_00.hex_55.Thm_DeepQOperator_prior_D4
 -- name    : DeepQOperator.prior_D4
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-12T06:03:45.989871+00:00
 -- url     : https://prove2.me/theorems/00550893-9f72-4195-98a7-8cbfc6fbfe03
 -- title:

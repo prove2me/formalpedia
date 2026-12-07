@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_51.hex_f3.Def_DarkKnights_Primitives
 -- name    : DarkKnights_Primitives
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:40:57.984985+00:00
 -- url     : https://prove2.me/theorems/51f3ffe7-b86c-4af8-8083-dabad6e71a9b
 -- title:

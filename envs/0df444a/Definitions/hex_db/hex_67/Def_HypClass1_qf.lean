@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_db.hex_67.Def_HypClass1_qf
 -- name    : HypClass1_qf
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:27:48.718288+00:00
 -- url     : https://prove2.me/theorems/db672fdc-dfc2-4ad7-9d8f-f9fd88281cb4
 -- title:

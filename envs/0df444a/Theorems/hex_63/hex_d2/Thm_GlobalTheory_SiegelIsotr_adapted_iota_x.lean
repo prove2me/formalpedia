@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_d2.Thm_GlobalTheory_SiegelIsotr_adapted_iota_x
 -- name    : GlobalTheory.SiegelIsotr.adapted_iota_x
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:15:33.691253+00:00
 -- url     : https://prove2.me/theorems/63d2cd77-74c0-5153-907a-dd8766a3f85d

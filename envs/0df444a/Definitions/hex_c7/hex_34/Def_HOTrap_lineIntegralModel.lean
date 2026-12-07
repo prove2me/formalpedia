@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c7.hex_34.Def_HOTrap_lineIntegralModel
 -- name    : HOTrap_lineIntegralModel
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:46:06.197168+00:00
 -- url     : https://prove2.me/theorems/c734626c-fa0d-485c-a68e-38c06e73b036
 -- title:

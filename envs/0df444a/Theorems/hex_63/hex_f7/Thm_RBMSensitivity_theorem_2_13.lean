@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_63.hex_f7.Thm_RBMSensitivity_theorem_2_13
 -- name    : RBMSensitivity.theorem_2_13
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:35:13.408982+00:00
 -- url     : https://prove2.me/theorems/63f73180-b786-470e-b0ff-30e574ccd133
 -- title:

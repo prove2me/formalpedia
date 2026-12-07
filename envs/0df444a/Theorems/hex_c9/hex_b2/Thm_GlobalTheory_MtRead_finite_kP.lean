@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_b2.Thm_GlobalTheory_MtRead_finite_kP
 -- name    : GlobalTheory.MtRead.finite_kP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:49:38.576398+00:00
 -- url     : https://prove2.me/theorems/c9b21207-6f3a-5998-bd31-36cde27c0353

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_13.Thm_GlobalTheory_MixedForm_continuous_finRepl
 -- name    : GlobalTheory.MixedForm.continuous_finRepl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:51:51.582481+00:00
 -- url     : https://prove2.me/theorems/421382ea-51b2-513d-a87e-ec40692ca0b6

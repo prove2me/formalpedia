@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bc.hex_cd.Def_TFNPRom_foldedRS
 -- name    : TFNPRom_foldedRS
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:00:08.515971+00:00
 -- url     : https://prove2.me/theorems/bccdfd00-391d-4cf1-8e64-b6b58d3386b0
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_b2.Thm_GlobalTheory_TamePartR_pureA_sum
 -- name    : GlobalTheory.TamePartR.pureA_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:18:43.408595+00:00
 -- url     : https://prove2.me/theorems/e6b2ff27-e452-5f91-a6e0-664bab04eff4

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b6.hex_63.Def_MinrankTW_rankEnum
 -- name    : MinrankTW_rankEnum
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:32:52.844229+00:00
 -- url     : https://prove2.me/theorems/b6638efb-35c9-47e6-8354-dfd303c4eb01
 -- title:

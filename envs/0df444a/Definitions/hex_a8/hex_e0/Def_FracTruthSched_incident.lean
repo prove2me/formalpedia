@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a8.hex_e0.Def_FracTruthSched_incident
 -- name    : FracTruthSched_incident
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:29:55.212693+00:00
 -- url     : https://prove2.me/theorems/a8e0a16f-dcf0-4ece-8f5a-7beed742e62f
 -- title:

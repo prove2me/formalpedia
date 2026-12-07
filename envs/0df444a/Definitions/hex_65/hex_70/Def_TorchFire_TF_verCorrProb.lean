@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_65.hex_70.Def_TorchFire_TF_verCorrProb
 -- name    : TorchFire_TF_verCorrProb
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T08:47:31.361888+00:00
 -- url     : https://prove2.me/theorems/65701c5c-2908-4607-9dee-56481882a314
 -- title:

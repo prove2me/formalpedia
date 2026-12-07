@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_90.hex_43.Def_PacketFlowConv_ArcDynamics
 -- name    : PacketFlowConv_ArcDynamics
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:25:49.990553+00:00
 -- url     : https://prove2.me/theorems/9043d7b1-d94a-429b-b06e-d2503a6fe039
 -- title:

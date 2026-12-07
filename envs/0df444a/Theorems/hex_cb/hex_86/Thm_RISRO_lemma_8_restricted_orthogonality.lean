@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_cb.hex_86.Thm_RISRO_lemma_8_restricted_orthogonality
 -- name    : RISRO.lemma_8_restricted_orthogonality
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T10:30:49.230874+00:00
 -- url     : https://prove2.me/theorems/cb86d119-3b44-45d8-9105-a11480dfefaf
 -- title:

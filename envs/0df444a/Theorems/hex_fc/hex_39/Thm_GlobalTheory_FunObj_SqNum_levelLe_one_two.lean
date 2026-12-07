@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_39.Thm_GlobalTheory_FunObj_SqNum_levelLe_one_two
 -- name    : GlobalTheory.FunObj.SqNum.levelLe_one_two
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:36:47.193638+00:00
 -- url     : https://prove2.me/theorems/fc393e47-e79f-5811-aedb-c432f625e10e

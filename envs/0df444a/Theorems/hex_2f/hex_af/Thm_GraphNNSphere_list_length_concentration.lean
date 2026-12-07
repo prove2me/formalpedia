@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2f.hex_af.Thm_GraphNNSphere_list_length_concentration
 -- name    : GraphNNSphere.list_length_concentration
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:41:30.952204+00:00
 -- url     : https://prove2.me/theorems/2faf2859-d9ea-4ed4-908b-51223461b757
 -- title:

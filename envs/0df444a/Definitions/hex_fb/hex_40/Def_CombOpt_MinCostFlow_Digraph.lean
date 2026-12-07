@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fb.hex_40.Def_CombOpt_MinCostFlow_Digraph
 -- name    : CombOpt_MinCostFlow_Digraph
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:00:20.359316+00:00
 -- url     : https://prove2.me/theorems/fb4068bb-5f7b-402f-9808-279a19607764
 -- title:

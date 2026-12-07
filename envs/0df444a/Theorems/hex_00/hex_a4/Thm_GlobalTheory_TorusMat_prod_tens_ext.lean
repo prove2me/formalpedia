@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_a4.Thm_GlobalTheory_TorusMat_prod_tens_ext
 -- name    : GlobalTheory.TorusMat.prod_tens_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:15:16.107365+00:00
 -- url     : https://prove2.me/theorems/00a457fa-a5de-5610-bb6c-ffd8f1ab9cf9

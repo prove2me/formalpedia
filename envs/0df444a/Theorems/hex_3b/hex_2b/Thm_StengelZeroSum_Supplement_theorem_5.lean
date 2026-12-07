@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3b.hex_2b.Thm_StengelZeroSum_Supplement_theorem_5
 -- name    : StengelZeroSum.Supplement.theorem_5
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-27T03:29:04.327475+00:00
 -- url     : https://prove2.me/theorems/3b2b5b16-f4c3-5c0c-b966-05a043754321
 -- title:

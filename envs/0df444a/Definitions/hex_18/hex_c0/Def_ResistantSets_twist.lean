@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_18.hex_c0.Def_ResistantSets_twist
 -- name    : ResistantSets_twist
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:25:16.656987+00:00
 -- url     : https://prove2.me/theorems/18c02fb8-14c6-4d39-bc67-9b30323ded66
 -- title:

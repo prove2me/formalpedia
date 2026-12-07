@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_0d.Thm_GlobalTheory_LiftScalarL_isLift_core
 -- name    : GlobalTheory.LiftScalarL.isLift_core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:44:02.150387+00:00
 -- url     : https://prove2.me/theorems/960df641-5096-5974-8c6a-91fd930dc84f

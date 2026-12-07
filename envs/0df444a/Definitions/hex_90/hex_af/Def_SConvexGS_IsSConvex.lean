@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_90.hex_af.Def_SConvexGS_IsSConvex
 -- name    : SConvexGS_IsSConvex
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:28:01.231426+00:00
 -- url     : https://prove2.me/theorems/90afab0d-cbff-4b32-acc5-8e3b6c99d6ea
 -- title:

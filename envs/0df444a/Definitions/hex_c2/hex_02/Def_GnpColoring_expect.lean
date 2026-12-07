@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c2.hex_02.Def_GnpColoring_expect
 -- name    : GnpColoring_expect
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:30:50.556482+00:00
 -- url     : https://prove2.me/theorems/c2024820-1929-4118-925a-c2a2702b701c
 -- title:

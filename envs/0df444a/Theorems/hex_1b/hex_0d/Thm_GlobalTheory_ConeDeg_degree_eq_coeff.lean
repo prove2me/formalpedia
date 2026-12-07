@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_0d.Thm_GlobalTheory_ConeDeg_degree_eq_coeff
 -- name    : GlobalTheory.ConeDeg.degree_eq_coeff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T22:25:06.475977+00:00
 -- url     : https://prove2.me/theorems/1b0d3f59-ec95-565e-8f24-61bad9baa6fb

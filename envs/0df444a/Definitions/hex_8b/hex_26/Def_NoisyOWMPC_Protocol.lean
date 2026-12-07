@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8b.hex_26.Def_NoisyOWMPC_Protocol
 -- name    : NoisyOWMPC_Protocol
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:45:44.056487+00:00
 -- url     : https://prove2.me/theorems/8b264861-03bf-4b3f-9838-3234e72101da
 -- title:

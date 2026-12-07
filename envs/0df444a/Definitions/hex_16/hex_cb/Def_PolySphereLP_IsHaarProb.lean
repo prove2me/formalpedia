@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_16.hex_cb.Def_PolySphereLP_IsHaarProb
 -- name    : PolySphereLP_IsHaarProb
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:56:24.19322+00:00
 -- url     : https://prove2.me/theorems/16cb0ad8-3363-4ef1-bae9-a1cf8f86673c
 -- title:

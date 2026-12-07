@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ed.hex_4c.Def_AsymSpecConn_blockObj
 -- name    : AsymSpecConn_blockObj
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:39:07.691692+00:00
 -- url     : https://prove2.me/theorems/ed4c50ff-3b20-49a7-8e70-d4d286e16f8b
 -- title:

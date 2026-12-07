@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_87.hex_c3.Def_MaxWeightInstab_rho
 -- name    : MaxWeightInstab_rho
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:12:37.274977+00:00
 -- url     : https://prove2.me/theorems/87c3b8f0-5a1b-4f2a-b4e9-fd699ba06e58
 -- title:

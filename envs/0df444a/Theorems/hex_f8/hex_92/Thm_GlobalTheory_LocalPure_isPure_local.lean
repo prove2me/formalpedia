@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_92.Thm_GlobalTheory_LocalPure_isPure_local
 -- name    : GlobalTheory.LocalPure.isPure_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:43:58.404684+00:00
 -- url     : https://prove2.me/theorems/f892bfae-941a-5bf7-b493-a689ecdf0943

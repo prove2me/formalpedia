@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2f.hex_68.Thm_SaglamGV_walkProb_lt
 -- name    : SaglamGV.walkProb_lt
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-12T06:49:35.62258+00:00
 -- url     : https://prove2.me/theorems/2f68e91b-ee4a-4671-b2c3-0d688c13f018
 -- title:

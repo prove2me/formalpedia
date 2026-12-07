@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_ea.Thm_GlobalTheory_PMon_FromMat_deRhamPotSemistable_of_matThm
 -- name    : GlobalTheory.PMon.FromMat.deRhamPotSemistable_of_matThm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:49:44.407907+00:00
 -- url     : https://prove2.me/theorems/8ceaeb43-b24a-5994-ad84-93da58a913c1

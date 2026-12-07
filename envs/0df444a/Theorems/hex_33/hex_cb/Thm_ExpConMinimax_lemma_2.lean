@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_33.hex_cb.Thm_ExpConMinimax_lemma_2
 -- name    : ExpConMinimax.lemma_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:52:56.490655+00:00
 -- url     : https://prove2.me/theorems/33cb5349-d76d-4771-a8fa-fa8ae9ec41f8
 -- title:

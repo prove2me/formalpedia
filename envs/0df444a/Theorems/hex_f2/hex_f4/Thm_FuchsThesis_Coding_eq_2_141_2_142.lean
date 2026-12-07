@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f2.hex_f4.Thm_FuchsThesis_Coding_eq_2_141_2_142
 -- name    : FuchsThesis.Coding.eq_2_141_2_142
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T15:22:14.26242+00:00
 -- url     : https://prove2.me/theorems/f2f4b23e-facc-4c7d-b561-f45eee731f47
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_67.hex_a7.Def_LowErrExt_seededOfMachine
 -- name    : LowErrExt_seededOfMachine
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:53:37.682284+00:00
 -- url     : https://prove2.me/theorems/67a77b59-ce05-422b-866d-1b315eaeb5c0
 -- title:

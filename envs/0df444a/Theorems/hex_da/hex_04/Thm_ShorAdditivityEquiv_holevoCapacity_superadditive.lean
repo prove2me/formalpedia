@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_da.hex_04.Thm_ShorAdditivityEquiv_holevoCapacity_superadditive
 -- name    : ShorAdditivityEquiv.holevoCapacity_superadditive
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:31:23.423587+00:00
 -- url     : https://prove2.me/theorems/da04db3a-a4dd-478e-bbc4-b998c86990be
 -- title:

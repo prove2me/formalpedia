@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d4.hex_11.Def_FractionalSpectralGP_expL2
 -- name    : FractionalSpectralGP_expL2
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:22:55.927327+00:00
 -- url     : https://prove2.me/theorems/d4113799-d051-4e50-a542-f3493a0ace5d
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_af.hex_a7.Def_MarkovEntanglementExact_Supplement_exoEntanglement
 -- name    : MarkovEntanglementExact_Supplement_exoEntanglement
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T00:50:43.260933+00:00
 -- url     : https://prove2.me/theorems/afa7c520-bd15-4f1e-84d5-c4c2a59f99e0
 -- title:

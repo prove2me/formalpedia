@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9e.hex_7b.Def_TightClock_Supplement_halfSample
 -- name    : TightClock_Supplement_halfSample
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T18:16:22.48021+00:00
 -- url     : https://prove2.me/theorems/9e7b8cbf-e390-4de0-825f-79dd0a1dacdb
 -- title:

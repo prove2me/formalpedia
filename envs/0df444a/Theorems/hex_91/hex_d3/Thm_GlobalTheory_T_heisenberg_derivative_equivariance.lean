@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_d3.Thm_GlobalTheory_T_heisenberg_derivative_equivariance
 -- name    : GlobalTheory.T.heisenberg_derivative_equivariance
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:52:52.89465+00:00
 -- url     : https://prove2.me/theorems/91d31268-bf0d-5e35-9fb6-679295ecd12d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_fe.Thm_GlobalTheory_WtClass_ptOf_rat
 -- name    : GlobalTheory.WtClass.ptOf_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:23:11.853604+00:00
 -- url     : https://prove2.me/theorems/78fea4b4-c062-5857-8fb8-4cd4bb3c0d87

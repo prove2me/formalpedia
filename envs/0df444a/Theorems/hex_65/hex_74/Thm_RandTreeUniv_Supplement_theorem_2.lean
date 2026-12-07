@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_65.hex_74.Thm_RandTreeUniv_Supplement_theorem_2
 -- name    : RandTreeUniv.Supplement.theorem_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T21:38:22.879201+00:00
 -- url     : https://prove2.me/theorems/65744dfd-d58a-4449-a274-af1fae35d6dc
 -- title:

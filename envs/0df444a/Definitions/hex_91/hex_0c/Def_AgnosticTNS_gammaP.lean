@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_91.hex_0c.Def_AgnosticTNS_gammaP
 -- name    : AgnosticTNS_gammaP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T16:35:39.976761+00:00
 -- url     : https://prove2.me/theorems/910c0f8a-36cd-4349-a0be-0bf79570198b
 -- title:

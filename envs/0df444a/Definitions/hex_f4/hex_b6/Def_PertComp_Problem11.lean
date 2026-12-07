@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f4.hex_b6.Def_PertComp_Problem11
 -- name    : PertComp_Problem11
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:13:04.522198+00:00
 -- url     : https://prove2.me/theorems/f4b66e7d-3ef4-4fa9-b09d-2e0c8558fe10
 -- title:

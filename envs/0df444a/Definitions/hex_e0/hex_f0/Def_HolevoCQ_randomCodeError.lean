@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e0.hex_f0.Def_HolevoCQ_randomCodeError
 -- name    : HolevoCQ_randomCodeError
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T03:17:28.511807+00:00
 -- url     : https://prove2.me/theorems/e0f0defa-ff61-441e-9957-6e251fdb8820
 -- title:

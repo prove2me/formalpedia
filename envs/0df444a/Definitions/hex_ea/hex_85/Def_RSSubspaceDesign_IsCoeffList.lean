@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ea.hex_85.Def_RSSubspaceDesign_IsCoeffList
 -- name    : RSSubspaceDesign_IsCoeffList
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T22:24:37.710717+00:00
 -- url     : https://prove2.me/theorems/ea85f1dd-81d2-4938-9d0b-bdd7b1405f32
 -- title:

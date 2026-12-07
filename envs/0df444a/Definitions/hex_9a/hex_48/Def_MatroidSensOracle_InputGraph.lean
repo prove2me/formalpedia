@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9a.hex_48.Def_MatroidSensOracle_InputGraph
 -- name    : MatroidSensOracle_InputGraph
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:49:47.521648+00:00
 -- url     : https://prove2.me/theorems/9a48de1b-ebaf-46e6-85be-b6546c6d21d5
 -- title:

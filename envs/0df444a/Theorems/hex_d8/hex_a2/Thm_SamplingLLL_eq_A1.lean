@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d8.hex_a2.Thm_SamplingLLL_eq_A1
 -- name    : SamplingLLL.eq_A1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:00:47.673538+00:00
 -- url     : https://prove2.me/theorems/d8a254b7-5d71-4a0f-96a1-204f824264b2
 -- title:

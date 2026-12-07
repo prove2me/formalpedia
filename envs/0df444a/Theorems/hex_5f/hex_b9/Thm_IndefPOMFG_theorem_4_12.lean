@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5f.hex_b9.Thm_IndefPOMFG_theorem_4_12
 -- name    : IndefPOMFG.theorem_4_12
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:15:14.729864+00:00
 -- url     : https://prove2.me/theorems/5fb90b72-daa9-494a-8fe8-629a30079228
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_16.hex_6a.Def_MonoidProdQ_Supplement_strongCertNumber
 -- name    : MonoidProdQ_Supplement_strongCertNumber
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T11:10:08.374931+00:00
 -- url     : https://prove2.me/theorems/166a5948-1ae5-4dc0-9735-ea8c0fb5bca3
 -- title:

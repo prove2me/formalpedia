@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c5.hex_61.Thm_QGChasing_lemma_4_2
 -- name    : QGChasing.lemma_4_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:29:23.795247+00:00
 -- url     : https://prove2.me/theorems/c561d934-ce18-4089-a8ad-2beed7cb11e2
 -- title:

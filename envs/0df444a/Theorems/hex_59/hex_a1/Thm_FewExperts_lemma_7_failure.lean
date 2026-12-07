@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_59.hex_a1.Thm_FewExperts_lemma_7_failure
 -- name    : FewExperts.lemma_7_failure
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:54:12.336202+00:00
 -- url     : https://prove2.me/theorems/59a1791a-0c41-4e41-8cf9-90285dff2fb5
 -- title:

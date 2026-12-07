@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_50.hex_44.Def_PCLAssort_IsLPzOptimal
 -- name    : PCLAssort_IsLPzOptimal
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:21:18.013397+00:00
 -- url     : https://prove2.me/theorems/50445fae-90bc-4ebf-a280-22cf1e6d7c26
 -- title:

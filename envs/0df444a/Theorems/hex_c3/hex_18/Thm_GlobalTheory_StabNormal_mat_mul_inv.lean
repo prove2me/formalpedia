@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_18.Thm_GlobalTheory_StabNormal_mat_mul_inv
 -- name    : GlobalTheory.StabNormal.mat_mul_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:01:54.421656+00:00
 -- url     : https://prove2.me/theorems/c318f00d-fc28-50f4-b5cf-b91b0b9543ed

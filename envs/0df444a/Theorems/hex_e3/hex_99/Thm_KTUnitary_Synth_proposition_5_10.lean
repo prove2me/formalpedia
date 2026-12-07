@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e3.hex_99.Thm_KTUnitary_Synth_proposition_5_10
 -- name    : KTUnitary.Synth.proposition_5_10
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:34:43.476819+00:00
 -- url     : https://prove2.me/theorems/e39971e8-796a-42dc-97f5-bbc3bf038153
 -- title:

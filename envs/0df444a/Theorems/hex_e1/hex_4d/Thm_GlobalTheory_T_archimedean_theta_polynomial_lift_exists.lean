@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_4d.Thm_GlobalTheory_T_archimedean_theta_polynomial_lift_exists
 -- name    : GlobalTheory.T.archimedean_theta_polynomial_lift_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T07:43:13.445996+00:00
 -- url     : https://prove2.me/theorems/e14dbfe9-490a-55c8-948f-ee1fd035729a

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4b.hex_50.Thm_CopycatSI_supplier_profit_continuous
 -- name    : CopycatSI.supplier_profit_continuous
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:47:45.455074+00:00
 -- url     : https://prove2.me/theorems/4b50537c-f7f3-442b-af08-f4ca07ba43af
 -- title:

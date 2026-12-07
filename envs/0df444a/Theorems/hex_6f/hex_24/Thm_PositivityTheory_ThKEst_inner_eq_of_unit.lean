@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_24.Thm_PositivityTheory_ThKEst_inner_eq_of_unit
 -- name    : PositivityTheory.ThKEst.inner_eq_of_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:21:30.390627+00:00
 -- url     : https://prove2.me/theorems/6f241f10-20bb-5037-a569-90035c7f2553

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8e.hex_3a.Def_CorrelatedLocalSearch_Supplement_SharedVoting
 -- name    : CorrelatedLocalSearch_Supplement_SharedVoting
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T02:03:18.239046+00:00
 -- url     : https://prove2.me/theorems/8e3ac6ca-376c-4841-9635-ea264d7a707c
 -- title:

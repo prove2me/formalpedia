@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b4.hex_6c.Def_FlexRigidity_roundT
 -- name    : FlexRigidity_roundT
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:29:23.734352+00:00
 -- url     : https://prove2.me/theorems/b46c0960-398c-4a16-8a85-3f8e7cbb54e3
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f7.hex_ce.Def_MissionAbort_condProb
 -- name    : MissionAbort_condProb
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:48:04.797348+00:00
 -- url     : https://prove2.me/theorems/f7ce8a0f-a837-41de-bd30-27902a0bf316
 -- title:

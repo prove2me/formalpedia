@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_d0.Thm_GlobalTheory_ClassSumIdentity_identity_of_tie
 -- name    : GlobalTheory.ClassSumIdentity.identity_of_tie
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:23:57.016697+00:00
 -- url     : https://prove2.me/theorems/32d0fa1a-a917-5636-9a02-46c9fdbf788b

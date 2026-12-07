@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4e.hex_98.Def_EnvelopeMSLP_MSLP_value
 -- name    : EnvelopeMSLP_MSLP_value
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:28:57.56527+00:00
 -- url     : https://prove2.me/theorems/4e98b6c8-56fe-454a-83a5-6f74cec9784f
 -- title:

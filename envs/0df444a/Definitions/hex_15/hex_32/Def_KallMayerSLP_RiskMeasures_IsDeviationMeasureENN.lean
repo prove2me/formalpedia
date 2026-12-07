@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_15.hex_32.Def_KallMayerSLP_RiskMeasures_IsDeviationMeasureENN
 -- name    : KallMayerSLP_RiskMeasures_IsDeviationMeasureENN
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:40:05.346422+00:00
 -- url     : https://prove2.me/theorems/15322a49-79e2-4491-a81f-ed94255826f1
 -- title:

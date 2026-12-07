@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ff.hex_18.Def_SweepingDesing_IsPAC
 -- name    : SweepingDesing_IsPAC
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:15:44.907+00:00
 -- url     : https://prove2.me/theorems/ff1870fc-0a09-4991-a560-fdff012465d3
 -- title:

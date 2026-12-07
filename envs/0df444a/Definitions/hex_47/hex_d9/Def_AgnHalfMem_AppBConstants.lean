@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_47.hex_d9.Def_AgnHalfMem_AppBConstants
 -- name    : AgnHalfMem_AppBConstants
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:10:46.520955+00:00
 -- url     : https://prove2.me/theorems/47d9e863-9fd8-4e06-8a3c-e44181ba1919
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_e8.Thm_PositivityTheory_AdelicQuotientData_BaseRankDimension_dt_cont
 -- name    : PositivityTheory.AdelicQuotientData.BaseRankDimension.dt_cont
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:28:56.322108+00:00
 -- url     : https://prove2.me/theorems/cbe8f763-3f1c-565e-abd2-0c2bf4d19c3e

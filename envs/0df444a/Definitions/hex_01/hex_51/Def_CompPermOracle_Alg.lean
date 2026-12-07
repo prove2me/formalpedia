@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_01.hex_51.Def_CompPermOracle_Alg
 -- name    : CompPermOracle_Alg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:52:32.867197+00:00
 -- url     : https://prove2.me/theorems/015177cf-61ad-48a5-bb1c-e2d1fb9fb83f
 -- title:

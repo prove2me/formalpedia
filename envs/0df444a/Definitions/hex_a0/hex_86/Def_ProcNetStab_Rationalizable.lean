@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a0.hex_86.Def_ProcNetStab_Rationalizable
 -- name    : ProcNetStab_Rationalizable
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T12:44:42.588725+00:00
 -- url     : https://prove2.me/theorems/a086e5f6-04eb-4233-ac3a-31d9775df370
 -- title:

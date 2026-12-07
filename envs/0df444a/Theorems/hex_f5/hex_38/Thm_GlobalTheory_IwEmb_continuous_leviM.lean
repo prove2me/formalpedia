@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_38.Thm_GlobalTheory_IwEmb_continuous_leviM
 -- name    : GlobalTheory.IwEmb.continuous_leviM
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:08:53.90913+00:00
 -- url     : https://prove2.me/theorems/f5380159-589c-507a-be21-295350d04dd3

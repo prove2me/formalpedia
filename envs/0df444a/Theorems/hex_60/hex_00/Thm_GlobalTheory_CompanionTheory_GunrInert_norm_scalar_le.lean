@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_00.Thm_GlobalTheory_CompanionTheory_GunrInert_norm_scalar_le
 -- name    : GlobalTheory.CompanionTheory.GunrInert.norm_scalar_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:23:57.343619+00:00
 -- url     : https://prove2.me/theorems/600021e9-5a3a-5138-ab5f-59ebfee8b880

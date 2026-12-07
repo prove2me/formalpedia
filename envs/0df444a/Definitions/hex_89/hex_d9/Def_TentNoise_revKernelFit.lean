@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_89.hex_d9.Def_TentNoise_revKernelFit
 -- name    : TentNoise_revKernelFit
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-12T06:41:44.633036+00:00
 -- url     : https://prove2.me/theorems/89d989a5-322a-4a06-986c-64873063d14f
 -- title:

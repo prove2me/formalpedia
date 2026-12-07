@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_e1.Thm_P2M_GlobalTheory_CompanionTheory_LocAssembly_aeval_map_mat__386e72be5efa
 -- name    : P2M_GlobalTheory_CompanionTheory_LocAssembly_aeval_map_mat__386e72be5efa
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:30:19.725173+00:00
 -- url     : https://prove2.me/theorems/dae1298b-92cd-58e7-8ee9-7e922a212181

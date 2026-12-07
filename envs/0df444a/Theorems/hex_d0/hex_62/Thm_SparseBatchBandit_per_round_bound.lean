@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d0.hex_62.Thm_SparseBatchBandit_per_round_bound
 -- name    : SparseBatchBandit.per_round_bound
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:35:44.623268+00:00
 -- url     : https://prove2.me/theorems/d0626860-67c5-443c-9c08-2f41aecb927f
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8f.hex_55.Def_MultitaskContracts_Instance_MMLRP
 -- name    : MultitaskContracts_Instance_MMLRP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T22:32:51.49917+00:00
 -- url     : https://prove2.me/theorems/8f5581aa-7e40-4e5b-9636-d6db750adbdd
 -- title:

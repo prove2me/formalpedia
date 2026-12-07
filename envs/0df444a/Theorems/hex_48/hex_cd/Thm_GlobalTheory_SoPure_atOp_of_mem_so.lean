@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_cd.Thm_GlobalTheory_SoPure_atOp_of_mem_so
 -- name    : GlobalTheory.SoPure.atOp_of_mem_so
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:16:21.163+00:00
 -- url     : https://prove2.me/theorems/48cd9416-dec3-56a4-bf5c-336fbfdfbb13

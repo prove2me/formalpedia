@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_85.hex_c3.Thm_ManIAL_eq_3_36_3_37
 -- name    : ManIAL.eq_3_36_3_37
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:13:21.58008+00:00
 -- url     : https://prove2.me/theorems/85c31b3c-1740-44bd-93a1-679e520453ef
 -- title:

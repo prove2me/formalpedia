@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_17.hex_fa.Thm_SelfSelReg_lemma_8_3
 -- name    : SelfSelReg.lemma_8_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:49:00.208847+00:00
 -- url     : https://prove2.me/theorems/17fa59e6-ff1d-4200-abd7-64aefe25a711
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_dc.hex_7e.Def_OracleStateHSP_Supplement_foldUpdate
 -- name    : OracleStateHSP_Supplement_foldUpdate
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:09:38.423138+00:00
 -- url     : https://prove2.me/theorems/dc7e6486-c970-48b0-adfa-3ecc60140868
 -- title:

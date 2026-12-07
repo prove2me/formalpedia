@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_12.hex_8b.Thm_QuantumNoise_addedNoise_ge_quantum_constraint
 -- name    : QuantumNoise.addedNoise_ge_quantum_constraint
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T04:28:13.288784+00:00
 -- url     : https://prove2.me/theorems/128b3867-b092-4238-ab8f-169e223f04e6
 -- title:

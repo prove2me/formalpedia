@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_58.hex_71.Def_VecBalPoly_M
 -- name    : VecBalPoly_M
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T23:12:43.13864+00:00
 -- url     : https://prove2.me/theorems/587134f7-079c-4a30-8b2e-670cee9af3d8
 -- title:

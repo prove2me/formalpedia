@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_97.hex_d6.Def_AcceptSubcube_Supplement_Lstar
 -- name    : AcceptSubcube_Supplement_Lstar
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:49:33.605267+00:00
 -- url     : https://prove2.me/theorems/97d67376-f82f-4d1e-8ac0-234c6a880ad3
 -- title:

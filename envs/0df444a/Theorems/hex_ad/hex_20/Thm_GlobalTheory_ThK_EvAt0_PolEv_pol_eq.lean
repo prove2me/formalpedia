@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_20.Thm_GlobalTheory_ThK_EvAt0_PolEv_pol_eq
 -- name    : GlobalTheory.ThK.EvAt0.PolEv.pol_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T06:24:22.878153+00:00
 -- url     : https://prove2.me/theorems/ad205978-3041-5c66-bd27-0143a8bb26c5

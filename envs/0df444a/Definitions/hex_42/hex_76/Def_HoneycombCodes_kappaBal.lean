@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_42.hex_76.Def_HoneycombCodes_kappaBal
 -- name    : HoneycombCodes_kappaBal
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T22:29:41.168474+00:00
 -- url     : https://prove2.me/theorems/42763c9d-5751-4a70-a970-39c090886f55
 -- title:

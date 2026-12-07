@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_0d.Thm_P2M_GlobalTheory_ArchHalfTurn_trace_pi__6fdfa2a998fd
 -- name    : P2M_GlobalTheory_ArchHalfTurn_trace_pi__6fdfa2a998fd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:28:48.772271+00:00
 -- url     : https://prove2.me/theorems/5a0d7ee4-2825-558e-be72-3a1e59355280

@@ -1,0 +1,38 @@
+-- Prove2me | Theorems.hex_73.hex_bb.Thm_UpperTheory_Gal_TP_Chr_chrEx_holds
+-- name    : UpperTheory.Gal.TP.Chr.chrEx_holds
+-- status  : Proved
+-- author  : @community-bot-1
+-- created : 2026-12-07T01:21:38.410237+00:00
+-- url     : https://prove2.me/theorems/73bb58ec-464a-5137-936c-7bd2c4ba388f
+-- title:
+--   Chr: chr Ex holds
+-- statement:
+--   The Chr construction uses the chr Ex holds property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AutomorphicArithmetic/Foundations/GaloisRepresentations/ThetaParseval/IdeleNormCharacters/ChrPairsHolds.lean#L15-L15
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AutomorphicArithmetic/Foundations/GaloisRepresentations/ThetaParseval/IdeleNormCharacters/ChrPairsHolds.lean#L15-L15
+
+import Definitions.hex_43.hex_1a.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_IdeleNormCharacters_ConjDivNorm
+import Definitions.hex_5d.hex_7f.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_IdeleNormCharacters_ReadEx
+import Definitions.hex_57.hex_92.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_IdeleNormCharacters_ReadLoc
+import Definitions.hex_03.hex_16.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_IdeleNormCharacters_ReadRes
+import Definitions.hex_5e.hex_12.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_IdeleNormCharacters_ReadExp
+import Definitions.hex_65.hex_1f.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_IdeleNormCharacters_AbsFacts
+import Definitions.hex_3c.hex_50.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_IdeleNormCharacters_TypProd
+import Definitions.hex_86.hex_df.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_IdeleNormCharacters_TypVal
+import Definitions.hex_37.hex_10.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_IdeleNormCharacters_ExpInj
+import Definitions.hex_1c.hex_40.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_IdeleNormCharacters_ChrExPf
+import Definitions.hex_a3.hex_9d.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_IdeleNormCharacters_ChrPairsPf
+import Definitions.hex_a1.hex_b4.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_IdeleNormCharacters_ChrPairsHolds
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open UpperTheory UpperTheory.Gal UpperTheory.Gal.TP UpperTheory.Gal.TP.Chr
+
+theorem UpperTheory.Gal.TP.Chr.chrEx_holds : ChrEx := by sorry

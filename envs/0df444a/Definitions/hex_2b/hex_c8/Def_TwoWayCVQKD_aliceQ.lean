@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2b.hex_c8.Def_TwoWayCVQKD_aliceQ
 -- name    : TwoWayCVQKD_aliceQ
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:44:45.073056+00:00
 -- url     : https://prove2.me/theorems/2bc8f6cd-e36c-4e40-af09-4b8b834610b4
 -- title:

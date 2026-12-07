@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_25.hex_8d.Def_GaussPart_Supplement_Halfspaces
 -- name    : GaussPart_Supplement_Halfspaces
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:02:23.187803+00:00
 -- url     : https://prove2.me/theorems/258da79a-15e0-49f4-b68b-bd368b437f9a
 -- title:

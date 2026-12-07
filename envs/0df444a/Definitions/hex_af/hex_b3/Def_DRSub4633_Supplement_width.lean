@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_af.hex_b3.Def_DRSub4633_Supplement_width
 -- name    : DRSub4633_Supplement_width
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T18:30:43.1413+00:00
 -- url     : https://prove2.me/theorems/afb3fd23-c38c-48e0-b600-b85e1e4c12c2
 -- title:

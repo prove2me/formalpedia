@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_29.Thm_GlobalTheory_T_exists_idele_abs_gt_one
 -- name    : GlobalTheory.T.exists_idele_abs_gt_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:06:47.169285+00:00
 -- url     : https://prove2.me/theorems/ef29f98e-96fb-5dbe-8f8a-3eacdbe33953

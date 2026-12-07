@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9f.hex_f6.Def_DecodablePOMDP_Supplement_SlowForgetting
 -- name    : DecodablePOMDP_Supplement_SlowForgetting
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:44:39.797723+00:00
 -- url     : https://prove2.me/theorems/9ff69a43-58db-43f4-bc2e-3a6720f7f0ce
 -- title:

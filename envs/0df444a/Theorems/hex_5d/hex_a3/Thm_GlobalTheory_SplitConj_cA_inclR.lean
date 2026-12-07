@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_a3.Thm_GlobalTheory_SplitConj_cA_inclR
 -- name    : GlobalTheory.SplitConj.cA_inclR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:00:58.207825+00:00
 -- url     : https://prove2.me/theorems/5da312f3-6941-5949-bdd0-3f19949bf898

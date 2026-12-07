@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d0.hex_f8.Def_KashUpgrade_typeSupport
 -- name    : KashUpgrade_typeSupport
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:19:05.035624+00:00
 -- url     : https://prove2.me/theorems/d0f8c3fd-1cb1-4670-a5dd-fb08a62daf2b
 -- title:

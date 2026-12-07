@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c9.hex_1a.Thm_SumReLU_remark_1_5
 -- name    : SumReLU.remark_1_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T08:26:36.557981+00:00
 -- url     : https://prove2.me/theorems/c91ad231-6202-4249-ade6-6d7adc3f47ff
 -- title:

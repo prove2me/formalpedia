@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_79.hex_6b.Def_BauerleRiederMDP_LQ_Supplement_TradeStrategy
 -- name    : BauerleRiederMDP_LQ_Supplement_TradeStrategy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-26T23:39:11.177835+00:00
 -- url     : https://prove2.me/theorems/796be9a6-0a4b-5f55-8dab-083be63e0091
 -- title:

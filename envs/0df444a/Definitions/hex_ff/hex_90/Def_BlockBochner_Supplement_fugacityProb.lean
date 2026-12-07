@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ff.hex_90.Def_BlockBochner_Supplement_fugacityProb
 -- name    : BlockBochner_Supplement_fugacityProb
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:30:14.265238+00:00
 -- url     : https://prove2.me/theorems/ff90149c-e9ae-4e66-b4d6-7c39403ade52
 -- title:

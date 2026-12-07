@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_13.hex_46.Def_MinrankTW_Fits
 -- name    : MinrankTW_Fits
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:31:45.913371+00:00
 -- url     : https://prove2.me/theorems/1346f720-7353-4f57-827d-5d6cc36bc594
 -- title:

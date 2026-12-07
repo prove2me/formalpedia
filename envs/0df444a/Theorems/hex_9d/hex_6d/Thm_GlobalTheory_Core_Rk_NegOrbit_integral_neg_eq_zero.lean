@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_6d.Thm_GlobalTheory_Core_Rk_NegOrbit_integral_neg_eq_zero
 -- name    : GlobalTheory.Core.Rk.NegOrbit.integral_neg_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T07:15:56.228853+00:00
 -- url     : https://prove2.me/theorems/9d6de932-a56c-5450-a9f7-be3d1d08b0c7

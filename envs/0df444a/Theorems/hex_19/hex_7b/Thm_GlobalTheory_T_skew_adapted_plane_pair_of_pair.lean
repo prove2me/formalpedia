@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_7b.Thm_GlobalTheory_T_skew_adapted_plane_pair_of_pair
 -- name    : GlobalTheory.T.skew_adapted_plane_pair_of_pair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:11:57.288592+00:00
 -- url     : https://prove2.me/theorems/197b3a8f-9afd-57af-825b-09c3d130a85a

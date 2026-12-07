@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_45.hex_ca.Thm_AdaDiscRL_lemma_C_2
 -- name    : AdaDiscRL.lemma_C_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:30:40.057999+00:00
 -- url     : https://prove2.me/theorems/45ca678a-2b05-49da-a8a5-c4a2411e061d
 -- title:

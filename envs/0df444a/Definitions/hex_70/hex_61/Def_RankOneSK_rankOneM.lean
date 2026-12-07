@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_70.hex_61.Def_RankOneSK_rankOneM
 -- name    : RankOneSK_rankOneM
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:31:21.701801+00:00
 -- url     : https://prove2.me/theorems/7061befb-cea2-48b6-aba3-48d5d3b675c9
 -- title:

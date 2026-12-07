@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_78.hex_1d.Thm_BauerleRiederMDP_Contracting_theorem_7_3_6
 -- name    : BauerleRiederMDP.Contracting.theorem_7_3_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:27:48.897396+00:00
 -- url     : https://prove2.me/theorems/781d04d3-129f-4e3a-8cbb-5b9599a47815
 -- title:

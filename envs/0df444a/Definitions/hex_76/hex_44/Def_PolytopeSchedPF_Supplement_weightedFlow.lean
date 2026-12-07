@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_76.hex_44.Def_PolytopeSchedPF_Supplement_weightedFlow
 -- name    : PolytopeSchedPF_Supplement_weightedFlow
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:19:02.800788+00:00
 -- url     : https://prove2.me/theorems/7644ca67-e253-42ce-8035-6f5bdd63d457
 -- title:

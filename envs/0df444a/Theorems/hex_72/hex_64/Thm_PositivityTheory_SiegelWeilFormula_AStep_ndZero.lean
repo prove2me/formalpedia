@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_64.Thm_PositivityTheory_SiegelWeilFormula_AStep_ndZero
 -- name    : PositivityTheory.SiegelWeilFormula.AStep.ndZero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:36:53.88608+00:00
 -- url     : https://prove2.me/theorems/7264d176-f0af-57c5-94a2-e379b0c99534

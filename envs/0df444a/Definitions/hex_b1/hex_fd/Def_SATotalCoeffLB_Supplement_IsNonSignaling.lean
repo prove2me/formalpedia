@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b1.hex_fd.Def_SATotalCoeffLB_Supplement_IsNonSignaling
 -- name    : SATotalCoeffLB_Supplement_IsNonSignaling
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:27:17.26708+00:00
 -- url     : https://prove2.me/theorems/b1fd52eb-614b-4adc-a9f8-24c3ffd7c2e9
 -- title:

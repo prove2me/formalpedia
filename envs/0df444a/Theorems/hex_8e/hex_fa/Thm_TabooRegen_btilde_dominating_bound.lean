@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8e.hex_fa.Thm_TabooRegen_btilde_dominating_bound
 -- name    : TabooRegen.btilde_dominating_bound
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T20:27:26.542+00:00
 -- url     : https://prove2.me/theorems/8efaa8dc-db9a-4299-ae58-1d9dc976ed35
 -- title:

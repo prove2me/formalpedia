@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1e.hex_20.Def_SelectiveDPT_projLe
 -- name    : SelectiveDPT_projLe
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:48:53.208592+00:00
 -- url     : https://prove2.me/theorems/1e20810f-5857-43c4-9c57-820171adddf4
 -- title:

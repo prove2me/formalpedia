@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_f9.Thm_GlobalTheory_T_triple_lattice_invariant_schwartz_global
 -- name    : GlobalTheory.T.triple_lattice_invariant_schwartz_global
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:12:07.655686+00:00
 -- url     : https://prove2.me/theorems/26f9f60c-45e6-5199-9692-88eaf96078ac

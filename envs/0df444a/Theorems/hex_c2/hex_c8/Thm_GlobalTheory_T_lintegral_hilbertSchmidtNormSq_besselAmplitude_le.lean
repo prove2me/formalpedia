@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_c8.Thm_GlobalTheory_T_lintegral_hilbertSchmidtNormSq_besselAmplitude_le
 -- name    : GlobalTheory.T.lintegral_hilbertSchmidtNormSq_besselAmplitude_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:22:27.307881+00:00
 -- url     : https://prove2.me/theorems/c2c8413d-8bc4-5df9-a427-38126de3e534

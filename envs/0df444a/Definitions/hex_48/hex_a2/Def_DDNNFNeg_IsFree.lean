@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_48.hex_a2.Def_DDNNFNeg_IsFree
 -- name    : DDNNFNeg_IsFree
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:19:05.653767+00:00
 -- url     : https://prove2.me/theorems/48a20473-af28-464f-8bc5-7aea6ebb4acd
 -- title:

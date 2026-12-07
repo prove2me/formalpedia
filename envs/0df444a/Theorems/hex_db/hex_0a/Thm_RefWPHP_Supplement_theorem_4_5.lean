@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_db.hex_0a.Thm_RefWPHP_Supplement_theorem_4_5
 -- name    : RefWPHP.Supplement.theorem_4_5
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T22:27:30.63421+00:00
 -- url     : https://prove2.me/theorems/db0a8f53-2dd2-4b71-8cd7-884d0d59c0aa
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a6.hex_f6.Thm_QuantumPRC_corollary_3_25
 -- name    : QuantumPRC.corollary_3_25
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:37:48.925865+00:00
 -- url     : https://prove2.me/theorems/a6f68b4d-4f42-4273-9435-9138ab1d3649
 -- title:

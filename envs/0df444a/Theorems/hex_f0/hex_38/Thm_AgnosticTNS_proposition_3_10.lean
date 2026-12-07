@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f0.hex_38.Thm_AgnosticTNS_proposition_3_10
 -- name    : AgnosticTNS.proposition_3_10
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T16:41:08.38924+00:00
 -- url     : https://prove2.me/theorems/f038774e-7f5c-455d-b371-a985050ce0e8
 -- title:

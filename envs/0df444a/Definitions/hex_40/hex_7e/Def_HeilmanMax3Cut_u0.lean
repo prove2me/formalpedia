@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_40.hex_7e.Def_HeilmanMax3Cut_u0
 -- name    : HeilmanMax3Cut_u0
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:31:06.716207+00:00
 -- url     : https://prove2.me/theorems/407e51a4-2ed9-45b0-b480-316f5a11ec98
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7f.hex_39.Def_FermiHubbardMix_eulerStep
 -- name    : FermiHubbardMix_eulerStep
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:35:49.992813+00:00
 -- url     : https://prove2.me/theorems/7f39d41b-6e0d-4826-985b-8a4eab68ffa3
 -- title:

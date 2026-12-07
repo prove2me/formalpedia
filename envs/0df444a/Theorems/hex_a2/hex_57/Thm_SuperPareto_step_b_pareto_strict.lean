@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a2.hex_57.Thm_SuperPareto_step_b_pareto_strict
 -- name    : SuperPareto.step_b_pareto_strict
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:16:18.97532+00:00
 -- url     : https://prove2.me/theorems/a2572b0c-a2f4-4aba-bb95-d80d1f0a50ff
 -- title:

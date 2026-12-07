@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5f.hex_03.Def_AltRegret_Supplement_ContinuousAAHedgeRun
 -- name    : AltRegret_Supplement_ContinuousAAHedgeRun
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T00:08:18.016858+00:00
 -- url     : https://prove2.me/theorems/5f034171-f2ba-40c4-beac-7a17b7d484ff
 -- title:

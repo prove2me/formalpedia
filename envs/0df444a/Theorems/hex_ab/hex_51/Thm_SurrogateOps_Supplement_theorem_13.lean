@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ab.hex_51.Thm_SurrogateOps_Supplement_theorem_13
 -- name    : SurrogateOps.Supplement.theorem_13
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-27T00:38:22.525785+00:00
 -- url     : https://prove2.me/theorems/ab510870-6e45-514e-8a6e-02fe9f92a333
 -- title:

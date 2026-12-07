@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_35.hex_20.Def_KarpLiptonOM_tupleEnc
 -- name    : KarpLiptonOM_tupleEnc
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:37:03.732242+00:00
 -- url     : https://prove2.me/theorems/3520d0b7-a7df-4a03-a261-ef6d47b20e93
 -- title:

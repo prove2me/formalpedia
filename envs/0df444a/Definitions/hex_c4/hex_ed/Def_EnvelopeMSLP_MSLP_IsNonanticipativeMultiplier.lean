@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c4.hex_ed.Def_EnvelopeMSLP_MSLP_IsNonanticipativeMultiplier
 -- name    : EnvelopeMSLP_MSLP_IsNonanticipativeMultiplier
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:27:23.811599+00:00
 -- url     : https://prove2.me/theorems/c4edb1a6-1339-453c-94bc-5c598d404473
 -- title:

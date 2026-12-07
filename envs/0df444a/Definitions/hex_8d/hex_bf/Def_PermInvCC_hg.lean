@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8d.hex_bf.Def_PermInvCC_hg
 -- name    : PermInvCC_hg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T20:25:36.412256+00:00
 -- url     : https://prove2.me/theorems/8dbfcb2d-9cd1-486d-8bfd-9b60db251831
 -- title:

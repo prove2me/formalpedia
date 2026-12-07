@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5b.hex_32.Thm_ElimAgree_Supplement_theorem_C_2
 -- name    : ElimAgree.Supplement.theorem_C_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:44:30.438963+00:00
 -- url     : https://prove2.me/theorems/5b32057c-7de7-46f7-8b23-cc382546493e
 -- title:

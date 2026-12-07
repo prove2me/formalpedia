@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_2f.Thm_UpperTheory_V_Lit_NTDescent_unit
 -- name    : UpperTheory.V.Lit.NTDescent.unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:43:03.129476+00:00
 -- url     : https://prove2.me/theorems/202f7e1c-5639-5364-81c4-eb0f598cc88f

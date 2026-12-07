@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f5.hex_ef.Thm_QVolKLS_Supplement_theorem_3_1
 -- name    : QVolKLS.Supplement.theorem_3_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T03:34:31.340894+00:00
 -- url     : https://prove2.me/theorems/f5efa23b-70ca-410c-9de9-f7fe35f5e505
 -- title:

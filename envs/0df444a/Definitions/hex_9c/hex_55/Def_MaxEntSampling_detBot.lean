@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9c.hex_55.Def_MaxEntSampling_detBot
 -- name    : MaxEntSampling_detBot
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:57:37.746747+00:00
 -- url     : https://prove2.me/theorems/9c5580e2-1d3e-4b01-bcba-2aba67a1ebaf
 -- title:

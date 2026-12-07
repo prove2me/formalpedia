@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_63.Thm_GlobalTheory_OneVectorMean_siegelMeanCc_of_oneVectorCc
 -- name    : GlobalTheory.OneVectorMean.siegelMeanCc_of_oneVectorCc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T19:04:50.176637+00:00
 -- url     : https://prove2.me/theorems/1763f58f-ca8d-582c-8097-10b013c4250a

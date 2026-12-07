@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_08.hex_4d.Def_TightQLB_Supplement_Hadamard
 -- name    : TightQLB_Supplement_Hadamard
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:24:12.199137+00:00
 -- url     : https://prove2.me/theorems/084df0c1-3512-4a23-b54a-f4fd8e3f1a88
 -- title:

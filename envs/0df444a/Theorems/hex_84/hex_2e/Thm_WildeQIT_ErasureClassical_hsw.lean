@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_84.hex_2e.Thm_WildeQIT_ErasureClassical_hsw
 -- name    : WildeQIT.ErasureClassical.hsw
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T18:38:44.815854+00:00
 -- url     : https://prove2.me/theorems/842efc57-9c60-4847-a9e0-401440d3a39c
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_09.hex_6d.Thm_HolographicSSA_ssa_union_inter
 -- name    : HolographicSSA.ssa_union_inter
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:33:32.994514+00:00
 -- url     : https://prove2.me/theorems/096d01e9-8fd8-4469-b58a-4cb7005d628c
 -- title:

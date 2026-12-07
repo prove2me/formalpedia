@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c5.hex_23.Def_ConstrSOSP_frameM
 -- name    : ConstrSOSP_frameM
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:59:22.711284+00:00
 -- url     : https://prove2.me/theorems/c52349bf-8d17-4e07-95ee-c92f3573c5c5
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_67.hex_d0.Thm_DotySW_Deranged_sigma_mul
 -- name    : DotySW.Deranged.sigma_mul
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:36:38.725161+00:00
 -- url     : https://prove2.me/theorems/67d06b80-9db8-422e-9013-17c86ddf2ff1
 -- title:

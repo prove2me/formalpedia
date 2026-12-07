@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_11.hex_60.Def_MultiSelectPandora_Supplement_Admissible
 -- name    : MultiSelectPandora_Supplement_Admissible
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:30:33.471649+00:00
 -- url     : https://prove2.me/theorems/1160f192-196b-468f-bab2-3b9f575104b1
 -- title:

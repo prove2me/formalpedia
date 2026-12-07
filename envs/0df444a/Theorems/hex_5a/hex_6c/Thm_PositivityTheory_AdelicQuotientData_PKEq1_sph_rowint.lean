@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_6c.Thm_PositivityTheory_AdelicQuotientData_PKEq1_sph_rowint
 -- name    : PositivityTheory.AdelicQuotientData.PKEq1.sph_rowint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:29:07.30111+00:00
 -- url     : https://prove2.me/theorems/5a6cfe00-6a6b-53b6-843e-b8c8fb2d7cc2

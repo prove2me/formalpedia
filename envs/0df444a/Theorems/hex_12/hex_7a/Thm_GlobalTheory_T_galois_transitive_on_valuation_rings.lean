@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_7a.Thm_GlobalTheory_T_galois_transitive_on_valuation_rings
 -- name    : GlobalTheory.T.galois_transitive_on_valuation_rings
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:06:18.444973+00:00
 -- url     : https://prove2.me/theorems/127ac1a0-68e9-5c4c-ad32-020968db4799

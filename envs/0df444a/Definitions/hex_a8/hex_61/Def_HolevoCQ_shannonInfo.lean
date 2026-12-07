@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a8.hex_61.Def_HolevoCQ_shannonInfo
 -- name    : HolevoCQ_shannonInfo
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T03:15:13.547989+00:00
 -- url     : https://prove2.me/theorems/a8612e68-2024-4f17-986c-82d62b3b48fd
 -- title:

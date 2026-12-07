@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_67.hex_23.Thm_SYKLearn_lemma_2_7
 -- name    : SYKLearn.lemma_2_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:15:39.077516+00:00
 -- url     : https://prove2.me/theorems/672342fb-aaa5-4cc7-8a04-3c1484d779e2
 -- title:

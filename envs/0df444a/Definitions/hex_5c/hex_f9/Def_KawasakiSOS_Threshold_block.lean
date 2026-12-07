@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5c.hex_f9.Def_KawasakiSOS_Threshold_block
 -- name    : KawasakiSOS_Threshold_block
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:59:55.111696+00:00
 -- url     : https://prove2.me/theorems/5cf9a9f1-6db8-46c6-bc33-d4e07d3a2707
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_ef.Thm_GlobalTheory_Cyc_ExpKernel_cocycles_dependent
 -- name    : GlobalTheory.Cyc.ExpKernel.cocycles_dependent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:28:39.785005+00:00
 -- url     : https://prove2.me/theorems/aaefdade-14ff-5014-ae0c-eed663f07020

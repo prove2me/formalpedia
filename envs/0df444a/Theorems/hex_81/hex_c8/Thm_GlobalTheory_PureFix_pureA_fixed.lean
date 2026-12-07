@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_c8.Thm_GlobalTheory_PureFix_pureA_fixed
 -- name    : GlobalTheory.PureFix.pureA_fixed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:14:17.239645+00:00
 -- url     : https://prove2.me/theorems/81c837f6-3c50-5fe7-9122-a5a2e243005e

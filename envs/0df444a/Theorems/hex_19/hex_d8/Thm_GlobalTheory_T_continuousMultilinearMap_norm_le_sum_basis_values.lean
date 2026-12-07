@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_d8.Thm_GlobalTheory_T_continuousMultilinearMap_norm_le_sum_basis_values
 -- name    : GlobalTheory.T.continuousMultilinearMap_norm_le_sum_basis_values
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:04:49.883516+00:00
 -- url     : https://prove2.me/theorems/19d86dc3-63f9-5d9a-90e3-f97856016aba

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7d.hex_23.Thm_FairReplay_Supplement_theorem_10_5_eq_49_50
 -- name    : FairReplay.Supplement.theorem_10_5_eq_49_50
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T13:54:59.963194+00:00
 -- url     : https://prove2.me/theorems/7d2305e0-facd-4824-b9dc-94a29adb6071
 -- title:

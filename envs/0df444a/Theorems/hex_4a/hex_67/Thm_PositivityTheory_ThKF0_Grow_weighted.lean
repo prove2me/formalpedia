@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_67.Thm_PositivityTheory_ThKF0_Grow_weighted
 -- name    : PositivityTheory.ThKF0.Grow.weighted
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T23:13:38.734596+00:00
 -- url     : https://prove2.me/theorems/4a670cee-60d0-57d0-a787-cfa637bb27a7

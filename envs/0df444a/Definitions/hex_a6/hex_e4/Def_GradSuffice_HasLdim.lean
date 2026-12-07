@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a6.hex_e4.Def_GradSuffice_HasLdim
 -- name    : GradSuffice_HasLdim
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:19:39.908228+00:00
 -- url     : https://prove2.me/theorems/a6e4ab77-81f5-4327-b0af-076d9fee7d9d
 -- title:

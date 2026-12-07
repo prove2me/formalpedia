@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1c.hex_19.Def_AgnosticTNS_pP
 -- name    : AgnosticTNS_pP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T16:36:19.845217+00:00
 -- url     : https://prove2.me/theorems/1c199d7b-0e50-4493-ba9e-69ea99f807b8
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2b.hex_a1.Def_ReservationPolicy_plainEfforts
 -- name    : ReservationPolicy_plainEfforts
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T20:22:39.869186+00:00
 -- url     : https://prove2.me/theorems/2ba10b05-2edc-4374-8e47-c03d181970fb
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3a.hex_33.Def_CombOpt_Circulation_IsCirculation
 -- name    : CombOpt_Circulation_IsCirculation
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:01:57.92291+00:00
 -- url     : https://prove2.me/theorems/3a334360-1ca0-4f4e-809f-4eaa5c65fb25
 -- title:

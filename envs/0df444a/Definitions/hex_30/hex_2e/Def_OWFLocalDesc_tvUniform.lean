@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_30.hex_2e.Def_OWFLocalDesc_tvUniform
 -- name    : OWFLocalDesc_tvUniform
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:46:20.81593+00:00
 -- url     : https://prove2.me/theorems/302e3219-2f6c-49e9-920d-1d9f55c4aecf
 -- title:

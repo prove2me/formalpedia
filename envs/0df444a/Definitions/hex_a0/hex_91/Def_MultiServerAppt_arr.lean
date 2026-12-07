@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a0.hex_91.Def_MultiServerAppt_arr
 -- name    : MultiServerAppt_arr
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:56:16.61558+00:00
 -- url     : https://prove2.me/theorems/a091e5d8-1f89-4642-badf-6594f0f10950
 -- title:

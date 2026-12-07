@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_9d.Thm_GlobalTheory_MixedLagr_mem_lagr
 -- name    : GlobalTheory.MixedLagr.mem_lagr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:52:19.032376+00:00
 -- url     : https://prove2.me/theorems/869d5707-d047-5494-a78a-5f3a47faa279

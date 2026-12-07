@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c1.hex_dc.Def_RGGDetect_erLaw
 -- name    : RGGDetect_erLaw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:37:54.922164+00:00
 -- url     : https://prove2.me/theorems/c1dc0889-b7a7-4973-92ff-8c287dfec289
 -- title:

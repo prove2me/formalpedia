@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_aa.Thm_GlobalTheory_RealWeil_DRhoTransfer_taylor_bound
 -- name    : GlobalTheory.RealWeil.DRhoTransfer.taylor_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:56:18.953609+00:00
 -- url     : https://prove2.me/theorems/01aa980d-7828-5c5b-82ba-cdf5d4fe8659

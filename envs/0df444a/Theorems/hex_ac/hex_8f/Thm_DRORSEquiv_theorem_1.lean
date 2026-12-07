@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ac.hex_8f.Thm_DRORSEquiv_theorem_1
 -- name    : DRORSEquiv.theorem_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:38:09.606982+00:00
 -- url     : https://prove2.me/theorems/ac8fbc56-bd9d-473e-baf6-ca20c1efc464
 -- title:

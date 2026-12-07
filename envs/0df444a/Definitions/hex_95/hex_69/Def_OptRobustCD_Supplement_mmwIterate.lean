@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_95.hex_69.Def_OptRobustCD_Supplement_mmwIterate
 -- name    : OptRobustCD_Supplement_mmwIterate
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:51:32.256645+00:00
 -- url     : https://prove2.me/theorems/956991c6-7923-4f03-8285-d7ce280f1046
 -- title:

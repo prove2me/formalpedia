@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a7.hex_b8.Def_IllCondRegMem_projMat
 -- name    : IllCondRegMem_projMat
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:54:45.96433+00:00
 -- url     : https://prove2.me/theorems/a7b8d68e-1922-42fb-9c67-71f6b2298c75
 -- title:

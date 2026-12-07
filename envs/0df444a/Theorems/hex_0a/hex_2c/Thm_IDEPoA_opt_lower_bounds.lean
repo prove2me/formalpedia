@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_0a.hex_2c.Thm_IDEPoA_opt_lower_bounds
 -- name    : IDEPoA.opt_lower_bounds
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T07:52:03.033077+00:00
 -- url     : https://prove2.me/theorems/0a2cd133-34d8-4e90-8725-933f5faf12ef
 -- title:

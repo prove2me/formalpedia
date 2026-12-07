@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d8.hex_7a.Def_NKtLB_IsReconstructivePRG
 -- name    : NKtLB_IsReconstructivePRG
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T06:02:20.530257+00:00
 -- url     : https://prove2.me/theorems/d87acc0c-390b-4e02-80e9-4d34ac886d61
 -- title:

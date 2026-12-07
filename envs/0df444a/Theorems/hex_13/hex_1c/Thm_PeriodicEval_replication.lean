@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_13.hex_1c.Thm_PeriodicEval_replication
 -- name    : PeriodicEval.replication
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:09:08.93029+00:00
 -- url     : https://prove2.me/theorems/131c2b06-fba8-46db-b334-0f6338ebb63d
 -- title:

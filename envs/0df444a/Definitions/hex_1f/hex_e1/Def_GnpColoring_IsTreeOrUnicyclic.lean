@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1f.hex_e1.Def_GnpColoring_IsTreeOrUnicyclic
 -- name    : GnpColoring_IsTreeOrUnicyclic
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:32:31.445429+00:00
 -- url     : https://prove2.me/theorems/1fe1ee7f-b6e6-4f52-83e7-aa633d0c1801
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_71.hex_6c.Thm_KAQROM_theorem_5_14
 -- name    : KAQROM.theorem_5_14
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:34:20.832205+00:00
 -- url     : https://prove2.me/theorems/716c751e-0cd3-430c-9c2a-f922c44575ec
 -- title:

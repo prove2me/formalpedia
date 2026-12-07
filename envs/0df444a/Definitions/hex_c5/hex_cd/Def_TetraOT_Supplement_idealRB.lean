@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c5.hex_cd.Def_TetraOT_Supplement_idealRB
 -- name    : TetraOT_Supplement_idealRB
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:39:19.039876+00:00
 -- url     : https://prove2.me/theorems/c5cd2106-e7fb-410a-ae74-321e72557f86
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_bf.Thm_GlobalTheory_DblVacLine_dbl_vac_acts
 -- name    : GlobalTheory.DblVacLine.dbl_vac_acts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:30:24.54824+00:00
 -- url     : https://prove2.me/theorems/6fbfea90-b6c6-5efc-a93f-52944e8731e1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_7e.Thm_GlobalTheory_BSP_E_dvd_of_topBasis
 -- name    : GlobalTheory.BSP.E_dvd_of_topBasis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T21:17:25.614823+00:00
 -- url     : https://prove2.me/theorems/f97e0cbf-6417-5279-91af-fce78d14f822

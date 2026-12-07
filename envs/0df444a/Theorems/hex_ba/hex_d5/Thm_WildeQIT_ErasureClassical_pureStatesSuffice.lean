@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ba.hex_d5.Thm_WildeQIT_ErasureClassical_pureStatesSuffice
 -- name    : WildeQIT.ErasureClassical.pureStatesSuffice
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T18:37:48.08155+00:00
 -- url     : https://prove2.me/theorems/bad5b8a8-8a18-46bb-b6f5-eb05b53a6d3b
 -- title:

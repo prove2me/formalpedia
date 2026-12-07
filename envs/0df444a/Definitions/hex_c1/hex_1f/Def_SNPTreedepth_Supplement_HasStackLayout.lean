@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c1.hex_1f.Def_SNPTreedepth_Supplement_HasStackLayout
 -- name    : SNPTreedepth_Supplement_HasStackLayout
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:53:11.709233+00:00
 -- url     : https://prove2.me/theorems/c11f1de2-e8d8-4494-a06d-99358e1e8780
 -- title:

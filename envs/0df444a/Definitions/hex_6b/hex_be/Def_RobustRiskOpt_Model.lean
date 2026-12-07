@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6b.hex_be.Def_RobustRiskOpt_Model
 -- name    : RobustRiskOpt_Model
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:41:41.313982+00:00
 -- url     : https://prove2.me/theorems/6bbe9f1f-659d-41b7-8919-72039ff2bd60
 -- title:

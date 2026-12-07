@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_89.Thm_GlobalTheory_SourceOperatorLemmas_isItW_of_globIt
 -- name    : GlobalTheory.SourceOperatorLemmas.isItW_of_globIt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T20:54:31.386785+00:00
 -- url     : https://prove2.me/theorems/4e89ae12-8f62-56ed-85f6-850e0eadb819

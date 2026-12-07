@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_04.hex_11.Def_SubmodPerfect_Graphs
 -- name    : SubmodPerfect_Graphs
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T07:49:15.513005+00:00
 -- url     : https://prove2.me/theorems/04112984-dad7-4bc5-b6a8-46cdfefeaa70
 -- title:

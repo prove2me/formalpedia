@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_50.Thm_GlobalTheory_ThK_TorusCentre_unitary_pair
 -- name    : GlobalTheory.ThK.TorusCentre.unitary_pair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:13:24.38758+00:00
 -- url     : https://prove2.me/theorems/7f50bb57-23af-5eb5-9bc0-a8e92a7d8e2a

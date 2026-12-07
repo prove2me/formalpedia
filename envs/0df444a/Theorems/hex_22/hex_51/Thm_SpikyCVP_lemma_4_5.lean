@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_22.hex_51.Thm_SpikyCVP_lemma_4_5
 -- name    : SpikyCVP.lemma_4_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T04:52:10.919603+00:00
 -- url     : https://prove2.me/theorems/22513727-c075-44ad-8e2b-da28e19331b7
 -- title:

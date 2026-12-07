@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_39.hex_6d.Def_EvasivePatterns_periods
 -- name    : EvasivePatterns_periods
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T22:26:11.689149+00:00
 -- url     : https://prove2.me/theorems/396d2f98-0dce-428d-bf96-96d7ac19916f
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8b.hex_6c.Def_BorderD4_SPSP
 -- name    : BorderD4_SPSP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T15:58:14.493196+00:00
 -- url     : https://prove2.me/theorems/8b6c4b79-9727-4dd5-a5bf-6614cfddcd5e
 -- title:

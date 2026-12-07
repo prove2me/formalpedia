@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_58.Thm_GlobalTheory_T_transportedFundDomain_volume_classical
 -- name    : GlobalTheory.T.transportedFundDomain_volume_classical
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:39:04.154808+00:00
 -- url     : https://prove2.me/theorems/68586150-51fe-53ab-b3f8-b4ac39b74034

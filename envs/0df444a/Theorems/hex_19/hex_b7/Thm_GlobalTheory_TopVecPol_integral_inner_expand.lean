@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_b7.Thm_GlobalTheory_TopVecPol_integral_inner_expand
 -- name    : GlobalTheory.TopVecPol.integral_inner_expand
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:15:52.975787+00:00
 -- url     : https://prove2.me/theorems/19b729ea-c8e5-5d66-b4c7-256c60300a48

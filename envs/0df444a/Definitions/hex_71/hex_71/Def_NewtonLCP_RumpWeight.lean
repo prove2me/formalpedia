@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_71.hex_71.Def_NewtonLCP_RumpWeight
 -- name    : NewtonLCP_RumpWeight
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:27:59.394563+00:00
 -- url     : https://prove2.me/theorems/7171db9d-9042-4817-9eb7-1d96018b768f
 -- title:

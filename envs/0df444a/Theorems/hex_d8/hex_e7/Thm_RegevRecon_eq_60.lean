@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d8.hex_e7.Thm_RegevRecon_eq_60
 -- name    : RegevRecon.eq_60
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:04:44.452733+00:00
 -- url     : https://prove2.me/theorems/d8e7cc53-426d-436b-86a2-1e512744e88c
 -- title:

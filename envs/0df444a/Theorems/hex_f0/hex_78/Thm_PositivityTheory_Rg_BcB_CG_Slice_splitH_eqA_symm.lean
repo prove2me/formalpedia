@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_78.Thm_PositivityTheory_Rg_BcB_CG_Slice_splitH_eqA_symm
 -- name    : PositivityTheory.Rg.BcB.CG.Slice.splitH_eqA_symm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:19:22.335002+00:00
 -- url     : https://prove2.me/theorems/f078cfdf-6a11-5ab0-9759-f5d336c05184

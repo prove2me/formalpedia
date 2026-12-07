@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ac.hex_02.Def_PermInvCC_Supplement_labelChanges
 -- name    : PermInvCC_Supplement_labelChanges
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:57:09.630738+00:00
 -- url     : https://prove2.me/theorems/ac02956a-c3e8-4a78-a8e5-e785ed9a8889
 -- title:

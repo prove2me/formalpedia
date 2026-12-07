@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6c.hex_8f.Def_TightClock_clockHist
 -- name    : TightClock_clockHist
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T04:53:09.795845+00:00
 -- url     : https://prove2.me/theorems/6c8f9142-3aef-448c-b8bb-bfdb720476b9
 -- title:

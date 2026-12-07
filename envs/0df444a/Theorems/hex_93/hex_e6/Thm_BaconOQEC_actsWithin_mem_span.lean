@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_93.hex_e6.Thm_BaconOQEC_actsWithin_mem_span
 -- name    : BaconOQEC.actsWithin_mem_span
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:24:37.847587+00:00
 -- url     : https://prove2.me/theorems/93e63383-3711-46d7-ae9b-12565aa9f77d
 -- title:

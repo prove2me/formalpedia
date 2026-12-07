@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_57.hex_7b.Thm_SlottingFees_corollary_1
 -- name    : SlottingFees.corollary_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:51:41.870759+00:00
 -- url     : https://prove2.me/theorems/577bb46f-a5e3-413b-a72f-6d2932e40c6f
 -- title:

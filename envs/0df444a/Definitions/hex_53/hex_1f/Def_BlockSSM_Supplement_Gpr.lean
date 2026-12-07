@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_53.hex_1f.Def_BlockSSM_Supplement_Gpr
 -- name    : BlockSSM_Supplement_Gpr
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:02:32.767034+00:00
 -- url     : https://prove2.me/theorems/531f7254-790e-4e80-8cf4-5ec533cea446
 -- title:

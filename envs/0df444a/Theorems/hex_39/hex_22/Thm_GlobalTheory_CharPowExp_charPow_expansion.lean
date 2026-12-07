@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_22.Thm_GlobalTheory_CharPowExp_charPow_expansion
 -- name    : GlobalTheory.CharPowExp.charPow_expansion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:28:40.817428+00:00
 -- url     : https://prove2.me/theorems/39228479-1a48-51a2-8a41-c5152238aac8

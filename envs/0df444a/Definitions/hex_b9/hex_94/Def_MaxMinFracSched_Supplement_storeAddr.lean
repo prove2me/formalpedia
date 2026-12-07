@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b9.hex_94.Def_MaxMinFracSched_Supplement_storeAddr
 -- name    : MaxMinFracSched_Supplement_storeAddr
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T19:18:10.528987+00:00
 -- url     : https://prove2.me/theorems/b9941454-832a-49ff-b363-cdb9d5dea168
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_3b.Thm_GlobalTheory_LeviUniqueCartan_incV_add
 -- name    : GlobalTheory.LeviUniqueCartan.incV_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:45:09.893413+00:00
 -- url     : https://prove2.me/theorems/ac3b496c-7f21-50ea-8b19-8fd735d3ca5a

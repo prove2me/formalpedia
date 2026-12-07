@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6f.hex_1c.Def_PCLAssort_alg1Shift
 -- name    : PCLAssort_alg1Shift
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:17:23.551802+00:00
 -- url     : https://prove2.me/theorems/6f1cd870-d592-4e09-8657-fbc558395559
 -- title:

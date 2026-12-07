@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_4b.Thm_GlobalTheory_NormExact_area_pos
 -- name    : GlobalTheory.NormExact.area_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:25:22.306886+00:00
 -- url     : https://prove2.me/theorems/ec4b4322-9673-5165-86a0-882a365a526b

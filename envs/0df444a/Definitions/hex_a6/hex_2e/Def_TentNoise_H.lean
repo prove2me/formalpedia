@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a6.hex_2e.Def_TentNoise_H
 -- name    : TentNoise_H
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-12T06:41:29.454126+00:00
 -- url     : https://prove2.me/theorems/a62eab86-1277-4b6e-b899-d85b84b58291
 -- title:

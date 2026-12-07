@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_80.hex_93.Def_FourierRankQLB_Od
 -- name    : FourierRankQLB_Od
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:38:09.438959+00:00
 -- url     : https://prove2.me/theorems/8093d292-f957-4622-95de-e458d3a15159
 -- title:

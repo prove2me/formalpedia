@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7d.hex_a6.Def_PersuadeFly_opt
 -- name    : PersuadeFly_opt
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:30:06.967632+00:00
 -- url     : https://prove2.me/theorems/7da6aee1-2f07-4853-9f8b-414fc80916c3
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7d.hex_4e.Thm_SupplyCorr_theorem_1_subset_opt_closure_hull
 -- name    : SupplyCorr.theorem_1_subset_opt_closure_hull
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:27:45.041675+00:00
 -- url     : https://prove2.me/theorems/7d4e8ef5-2c7c-47d2-93eb-cfca46d77c15
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_48.hex_fa.Thm_MultiSelectPandora_fact_2_1
 -- name    : MultiSelectPandora.fact_2_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:16:39.356727+00:00
 -- url     : https://prove2.me/theorems/48fa2ea5-d094-4110-93cd-3f3e81af3d06
 -- title:

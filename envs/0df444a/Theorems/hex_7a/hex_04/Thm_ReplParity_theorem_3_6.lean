@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7a.hex_04.Thm_ReplParity_theorem_3_6
 -- name    : ReplParity.theorem_3_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:39:50.237261+00:00
 -- url     : https://prove2.me/theorems/7a047684-3a58-4742-b43e-0293d893e223
 -- title:

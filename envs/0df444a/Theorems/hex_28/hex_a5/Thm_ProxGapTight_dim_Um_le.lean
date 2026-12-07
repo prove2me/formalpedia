@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_28.hex_a5.Thm_ProxGapTight_dim_Um_le
 -- name    : ProxGapTight.dim_Um_le
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:57:12.903363+00:00
 -- url     : https://prove2.me/theorems/28a53c7d-ae05-461c-b675-18ff2a199136
 -- title:

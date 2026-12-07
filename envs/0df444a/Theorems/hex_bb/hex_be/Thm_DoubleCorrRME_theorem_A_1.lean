@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_bb.hex_be.Thm_DoubleCorrRME_theorem_A_1
 -- name    : DoubleCorrRME.theorem_A_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:57:09.364348+00:00
 -- url     : https://prove2.me/theorems/bbbe0641-94cf-4823-a6a5-00ad50dd50fb
 -- title:

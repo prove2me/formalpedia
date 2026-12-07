@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_30.hex_d7.Thm_PertComp_theorem_3_3
 -- name    : PertComp.theorem_3_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:15:29.771671+00:00
 -- url     : https://prove2.me/theorems/30d7fe9f-5902-4415-855a-0e8bb05767a0
 -- title:

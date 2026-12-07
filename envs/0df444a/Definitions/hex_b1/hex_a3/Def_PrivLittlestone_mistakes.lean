@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b1.hex_a3.Def_PrivLittlestone_mistakes
 -- name    : PrivLittlestone_mistakes
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:26:28.631603+00:00
 -- url     : https://prove2.me/theorems/b1a3cd2f-34b6-4ff5-a8a7-4b9929afd7be
 -- title:

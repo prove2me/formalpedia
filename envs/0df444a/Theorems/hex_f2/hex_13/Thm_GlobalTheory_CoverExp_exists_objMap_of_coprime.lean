@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_13.Thm_GlobalTheory_CoverExp_exists_objMap_of_coprime
 -- name    : GlobalTheory.CoverExp.exists_objMap_of_coprime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:29:18.933533+00:00
 -- url     : https://prove2.me/theorems/f2131b58-b539-55f4-9ba1-4f8ca9a076c0

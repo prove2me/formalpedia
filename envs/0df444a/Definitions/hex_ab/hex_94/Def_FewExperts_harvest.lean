@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ab.hex_94.Def_FewExperts_harvest
 -- name    : FewExperts_harvest
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:53:10.952782+00:00
 -- url     : https://prove2.me/theorems/ab947ab7-dafd-4076-8d2e-1970ce1cc729
 -- title:

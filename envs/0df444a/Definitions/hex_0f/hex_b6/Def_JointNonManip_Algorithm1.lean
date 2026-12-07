@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0f.hex_b6.Def_JointNonManip_Algorithm1
 -- name    : JointNonManip_Algorithm1
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:11:17.228084+00:00
 -- url     : https://prove2.me/theorems/0fb6e44e-a5de-4c48-92b9-f4497480213f
 -- title:

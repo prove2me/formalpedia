@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_56.hex_64.Def_WeakStrongMSR_Rounding
 -- name    : WeakStrongMSR_Rounding
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T08:27:45.793982+00:00
 -- url     : https://prove2.me/theorems/56641349-f689-4ef7-85b9-75c3955cd322
 -- title:

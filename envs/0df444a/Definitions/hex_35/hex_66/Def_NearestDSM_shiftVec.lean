@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_35.hex_66.Def_NearestDSM_shiftVec
 -- name    : NearestDSM_shiftVec
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:17:38.895202+00:00
 -- url     : https://prove2.me/theorems/3566ed6e-c7af-4d24-8ebf-8300ba1ed076
 -- title:

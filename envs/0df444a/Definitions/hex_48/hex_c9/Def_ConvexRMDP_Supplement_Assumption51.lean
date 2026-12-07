@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_48.hex_c9.Def_ConvexRMDP_Supplement_Assumption51
 -- name    : ConvexRMDP_Supplement_Assumption51
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T01:52:04.825703+00:00
 -- url     : https://prove2.me/theorems/48c90dc6-11e2-516c-ba7a-e294db578a26
 -- title:

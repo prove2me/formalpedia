@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_21.hex_49.Def_QAdvFew_PoQOracle_Supplement_UCirc
 -- name    : QAdvFew_PoQOracle_Supplement_UCirc
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:11:50.526581+00:00
 -- url     : https://prove2.me/theorems/21497f19-9d46-46d8-a563-9a29634c7b1d
 -- title:

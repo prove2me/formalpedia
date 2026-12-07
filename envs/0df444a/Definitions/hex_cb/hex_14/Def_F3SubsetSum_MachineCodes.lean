@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cb.hex_14.Def_F3SubsetSum_MachineCodes
 -- name    : F3SubsetSum_MachineCodes
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:28:36.537508+00:00
 -- url     : https://prove2.me/theorems/cb140c41-9269-4292-b1d6-a1a7e5cbcf0c
 -- title:

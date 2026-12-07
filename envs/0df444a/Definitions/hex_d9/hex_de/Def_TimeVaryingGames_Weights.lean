@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d9.hex_de.Def_TimeVaryingGames_Weights
 -- name    : TimeVaryingGames_Weights
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:30:26.576904+00:00
 -- url     : https://prove2.me/theorems/d9dea494-81d2-47ae-9fee-2d998e3a106c
 -- title:

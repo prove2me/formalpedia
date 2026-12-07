@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1b.hex_77.Thm_AnytimeAdaVR_eq_43
 -- name    : AnytimeAdaVR.eq_43
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:32:05.589477+00:00
 -- url     : https://prove2.me/theorems/1b770a53-c331-49c7-9ce5-762ac32de4ea
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_06.Thm_GlobalTheory_LevScalar_isIntegral_eig_of_congr
 -- name    : GlobalTheory.LevScalar.isIntegral_eig_of_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:42:53.045427+00:00
 -- url     : https://prove2.me/theorems/3c061d02-9885-5aa6-8d6d-c96be651f671

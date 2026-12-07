@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7e.hex_ea.Def_SweepingDesing_ExistenceAssumption
 -- name    : SweepingDesing_ExistenceAssumption
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:17:00.229543+00:00
 -- url     : https://prove2.me/theorems/7eea2ff8-5701-45f2-9a10-18848d42f0bd
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_66.Thm_GlobalTheory_SqStepArith_base_place_factor_zero
 -- name    : GlobalTheory.SqStepArith.base_place_factor_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:26:49.854069+00:00
 -- url     : https://prove2.me/theorems/a666e7e7-7c23-4081-a9f2-2647ccc1a44b

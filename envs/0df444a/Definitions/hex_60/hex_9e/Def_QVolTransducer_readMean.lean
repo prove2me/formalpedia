@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_60.hex_9e.Def_QVolTransducer_readMean
 -- name    : QVolTransducer_readMean
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:22:50.621367+00:00
 -- url     : https://prove2.me/theorems/609e0a23-d761-4d06-a775-a8ab3c08fc80
 -- title:

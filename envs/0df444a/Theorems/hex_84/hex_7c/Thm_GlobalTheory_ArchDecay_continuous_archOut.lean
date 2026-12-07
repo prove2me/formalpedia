@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_7c.Thm_GlobalTheory_ArchDecay_continuous_archOut
 -- name    : GlobalTheory.ArchDecay.continuous_archOut
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:03:31.659193+00:00
 -- url     : https://prove2.me/theorems/847c4d83-f01d-5505-9721-2d9193199e83

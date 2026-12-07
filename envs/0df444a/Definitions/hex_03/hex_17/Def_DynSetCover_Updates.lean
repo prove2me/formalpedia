@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_03.hex_17.Def_DynSetCover_Updates
 -- name    : DynSetCover_Updates
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:42:48.786338+00:00
 -- url     : https://prove2.me/theorems/031761fa-1622-4d5e-9cc3-99e72912506e
 -- title:

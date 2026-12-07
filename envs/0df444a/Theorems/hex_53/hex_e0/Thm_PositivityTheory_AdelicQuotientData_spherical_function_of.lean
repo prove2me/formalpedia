@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_e0.Thm_PositivityTheory_AdelicQuotientData_spherical_function_of
 -- name    : PositivityTheory.AdelicQuotientData.spherical_function_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:30:29.825264+00:00
 -- url     : https://prove2.me/theorems/53e0561d-ad51-5ca8-9017-83b7022c9874

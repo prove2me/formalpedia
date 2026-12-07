@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_11.Thm_GlobalTheory_Core_Rk_IP_Model_heckeForm_hypotheses
 -- name    : GlobalTheory.Core.Rk.IP.Model.heckeForm_hypotheses
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:37:21.203925+00:00
 -- url     : https://prove2.me/theorems/cd1105b7-5bd1-5517-9128-07e98c6198da

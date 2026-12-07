@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_25.hex_53.Def_LiquidWelfareFPA_CR
 -- name    : LiquidWelfareFPA_CR
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:35:20.435096+00:00
 -- url     : https://prove2.me/theorems/2553a2fa-0d4e-42ef-8ab6-ebe0b4d2578d
 -- title:

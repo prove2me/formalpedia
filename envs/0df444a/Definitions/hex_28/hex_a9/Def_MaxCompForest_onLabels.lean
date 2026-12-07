@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_28.hex_a9.Def_MaxCompForest_onLabels
 -- name    : MaxCompForest_onLabels
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:33:08.212202+00:00
 -- url     : https://prove2.me/theorems/28a96fb2-ba78-4ba0-9d06-9933759521d7
 -- title:

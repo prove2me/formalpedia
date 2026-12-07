@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_de.hex_c1.Def_LinMaxLoad_Supplement_doublingRatio
 -- name    : LinMaxLoad_Supplement_doublingRatio
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:20:57.436415+00:00
 -- url     : https://prove2.me/theorems/dec1283f-3f39-4c7d-9325-ed313bde3913
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_ef.Thm_GlobalTheory_T_sphericalSection_graph_splitPlace
 -- name    : GlobalTheory.T.sphericalSection_graph_splitPlace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:10:28.612503+00:00
 -- url     : https://prove2.me/theorems/ecef0209-182c-586b-8196-2b9311d17d74

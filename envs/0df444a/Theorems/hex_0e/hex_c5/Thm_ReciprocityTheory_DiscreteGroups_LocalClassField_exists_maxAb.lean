@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_c5.Thm_ReciprocityTheory_DiscreteGroups_LocalClassField_exists_maxAb
 -- name    : ReciprocityTheory.DiscreteGroups.LocalClassField.exists_maxAb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:17:06.659489+00:00
 -- url     : https://prove2.me/theorems/0ec5d7aa-672b-541a-80ad-c3eed826c79e

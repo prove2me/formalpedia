@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_18.hex_4d.Thm_SemAC02_lemma_8_6_coefficient_degree
 -- name    : SemAC02.lemma_8_6_coefficient_degree
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T11:28:38.591802+00:00
 -- url     : https://prove2.me/theorems/184d25eb-45fc-4b5d-8537-a288ddd6edef
 -- title:

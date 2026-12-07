@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1a.hex_f5.Def_UnionVolEst_IsVolumeApprox
 -- name    : UnionVolEst_IsVolumeApprox
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T08:02:45.197276+00:00
 -- url     : https://prove2.me/theorems/1af51b91-a7d4-49f8-8804-e40185f34e79
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e3.hex_ed.Def_OWFLocalDesc_decodeOut
 -- name    : OWFLocalDesc_decodeOut
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:42:16.031572+00:00
 -- url     : https://prove2.me/theorems/e3ed62a8-d8d5-4aa4-9315-a85558726ab0
 -- title:

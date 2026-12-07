@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_dc.hex_7f.Def_MaxMinFracSched_Supplement_inputOrder
 -- name    : MaxMinFracSched_Supplement_inputOrder
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T19:23:01.303102+00:00
 -- url     : https://prove2.me/theorems/dc7f43c9-49be-4156-93b7-36a87b6dad45
 -- title:

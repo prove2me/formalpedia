@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_88.hex_8a.Def_PerspEpi_eta
 -- name    : PerspEpi_eta
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:50:33.432333+00:00
 -- url     : https://prove2.me/theorems/888a67da-d7d0-4027-b9c0-2372d4822b8b
 -- title:

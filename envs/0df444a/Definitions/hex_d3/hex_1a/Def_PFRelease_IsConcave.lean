@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d3.hex_1a.Def_PFRelease_IsConcave
 -- name    : PFRelease_IsConcave
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:43:44.878297+00:00
 -- url     : https://prove2.me/theorems/d31a6dff-e3fa-4a27-a1ff-b2bd72d275e4
 -- title:

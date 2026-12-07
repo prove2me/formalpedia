@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_8e.Thm_GlobalTheory_TameEig_eigPd_holds
 -- name    : GlobalTheory.TameEig.eigPd_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:14:21.112487+00:00
 -- url     : https://prove2.me/theorems/638ee77a-e00c-508b-86d9-223d7412b168

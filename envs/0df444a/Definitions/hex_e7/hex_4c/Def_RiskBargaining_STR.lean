@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e7.hex_4c.Def_RiskBargaining_STR
 -- name    : RiskBargaining_STR
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T20:30:23.747891+00:00
 -- url     : https://prove2.me/theorems/e74c5efc-8096-4d65-9503-b108810b09b4
 -- title:

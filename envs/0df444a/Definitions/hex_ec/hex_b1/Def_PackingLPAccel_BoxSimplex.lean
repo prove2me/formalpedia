@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ec.hex_b1.Def_PackingLPAccel_BoxSimplex
 -- name    : PackingLPAccel_BoxSimplex
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:40:30.179954+00:00
 -- url     : https://prove2.me/theorems/ecb1990d-4d99-4209-8fbb-df2423414b95
 -- title:

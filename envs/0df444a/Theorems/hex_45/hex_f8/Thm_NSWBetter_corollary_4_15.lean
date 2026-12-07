@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_45.hex_f8.Thm_NSWBetter_corollary_4_15
 -- name    : NSWBetter.corollary_4_15
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:58:01.751901+00:00
 -- url     : https://prove2.me/theorems/45f814e6-247a-4864-b093-c039829c26a6
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3b.hex_4c.Thm_AuditAdapt_lemma_3_3
 -- name    : AuditAdapt.lemma_3_3
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-12T06:04:01.873206+00:00
 -- url     : https://prove2.me/theorems/3b4c591a-211c-43fe-8a05-a780dda76524
 -- title:

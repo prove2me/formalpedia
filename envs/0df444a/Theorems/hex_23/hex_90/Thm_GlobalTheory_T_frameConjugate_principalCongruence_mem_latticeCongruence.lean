@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_90.Thm_GlobalTheory_T_frameConjugate_principalCongruence_mem_latticeCongruence
 -- name    : GlobalTheory.T.frameConjugate_principalCongruence_mem_latticeCongruence
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:12:21.231699+00:00
 -- url     : https://prove2.me/theorems/23909059-8e95-52c4-914f-c7fecda02911

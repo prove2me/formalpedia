@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4d.hex_f7.Def_LatentMixDRO_Beps
 -- name    : LatentMixDRO_Beps
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:23:39.780993+00:00
 -- url     : https://prove2.me/theorems/4df777dc-a888-4de0-96d3-c574abac999e
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_5c.Thm_EdgeTransBiCayley_TwoArc_lemma_3_2
 -- name    : EdgeTransBiCayley.TwoArc.lemma_3_2
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-08T12:36:35.101405+00:00
 -- url     : https://prove2.me/theorems/825c7d26-4f2a-4245-bdeb-65f46f20b56b

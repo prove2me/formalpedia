@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f0.hex_13.Thm_BrionAntiAffine_lemma_1_3
 -- name    : BrionAntiAffine.lemma_1_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:33:29.390456+00:00
 -- url     : https://prove2.me/theorems/f0136995-89df-4c42-b22c-05e42963eec1
 -- title:

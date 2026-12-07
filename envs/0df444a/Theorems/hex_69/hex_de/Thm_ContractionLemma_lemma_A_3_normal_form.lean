@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_69.hex_de.Thm_ContractionLemma_lemma_A_3_normal_form
 -- name    : ContractionLemma.lemma_A_3_normal_form
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:04:29.936093+00:00
 -- url     : https://prove2.me/theorems/69de3ef7-7dab-46fc-a14b-c1cf64d9ddfb
 -- title:

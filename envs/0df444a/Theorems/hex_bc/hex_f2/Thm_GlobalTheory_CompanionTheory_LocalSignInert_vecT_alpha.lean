@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_f2.Thm_GlobalTheory_CompanionTheory_LocalSignInert_vecT_alpha
 -- name    : GlobalTheory.CompanionTheory.LocalSignInert.vecT_alpha
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:25:36.286254+00:00
 -- url     : https://prove2.me/theorems/bcf2b6b9-0b65-50ac-b781-aabaa757d14d

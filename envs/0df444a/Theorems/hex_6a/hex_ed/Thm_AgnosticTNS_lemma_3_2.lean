@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6a.hex_ed.Thm_AgnosticTNS_lemma_3_2
 -- name    : AgnosticTNS.lemma_3_2
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T16:34:23.144289+00:00
 -- url     : https://prove2.me/theorems/6aedf045-072f-42f9-9811-c164f011d1e5
 -- title:

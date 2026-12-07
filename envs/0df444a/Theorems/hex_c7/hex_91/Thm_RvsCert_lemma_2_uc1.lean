@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c7.hex_91.Thm_RvsCert_lemma_2_uc1
 -- name    : RvsCert.lemma_2_uc1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-12T06:48:53.032786+00:00
 -- url     : https://prove2.me/theorems/c791041a-fb73-47d5-a310-3b2f1aeb89a4
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7f.hex_a9.Def_IntervalToDynamic_approxError
 -- name    : IntervalToDynamic_approxError
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:19:48.211119+00:00
 -- url     : https://prove2.me/theorems/7fa954cf-d95f-431c-aa3b-2f52669b51fb
 -- title:

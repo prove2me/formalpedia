@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_60.hex_71.Thm_DetAuctions_rev_le_sevenSixths_srev_add_fourThirds_brev
 -- name    : DetAuctions.rev_le_sevenSixths_srev_add_fourThirds_brev
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:17:06.229776+00:00
 -- url     : https://prove2.me/theorems/607154c1-0440-4cb7-b640-6497147cd2f2
 -- title:

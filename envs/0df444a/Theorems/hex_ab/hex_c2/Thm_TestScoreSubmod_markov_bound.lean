@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ab.hex_c2.Thm_TestScoreSubmod_markov_bound
 -- name    : TestScoreSubmod.markov_bound
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:48:44.121581+00:00
 -- url     : https://prove2.me/theorems/abc253db-c2da-4d8d-8f9a-2cfd19610eda
 -- title:

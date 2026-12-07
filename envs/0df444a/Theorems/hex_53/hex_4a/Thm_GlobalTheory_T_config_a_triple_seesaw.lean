@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_4a.Thm_GlobalTheory_T_config_a_triple_seesaw
 -- name    : GlobalTheory.T.config_a_triple_seesaw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:30:35.088494+00:00
 -- url     : https://prove2.me/theorems/534a885e-e4fe-5662-9122-54c5d73f5952

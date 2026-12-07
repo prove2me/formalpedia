@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_19.hex_32.Def_VAS5Reach_VASS_FwdCoverable
 -- name    : VAS5Reach_VASS_FwdCoverable
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T22:28:34.807747+00:00
 -- url     : https://prove2.me/theorems/1932a18b-92e3-4197-9b64-601d0db15f20
 -- title:

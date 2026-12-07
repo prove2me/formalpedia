@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_14.hex_1a.Def_EffHorizonProphet_phaseOf
 -- name    : EffHorizonProphet_phaseOf
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:40:48.08933+00:00
 -- url     : https://prove2.me/theorems/141ad55e-bc06-4e0a-bf37-549a1bcc5ef5
 -- title:

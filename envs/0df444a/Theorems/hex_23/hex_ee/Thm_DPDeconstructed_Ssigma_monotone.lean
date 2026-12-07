@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_23.hex_ee.Thm_DPDeconstructed_Ssigma_monotone
 -- name    : DPDeconstructed.Ssigma_monotone
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:49:38.413243+00:00
 -- url     : https://prove2.me/theorems/23ee6259-5043-423e-ac3e-686e0a0c67db
 -- title:

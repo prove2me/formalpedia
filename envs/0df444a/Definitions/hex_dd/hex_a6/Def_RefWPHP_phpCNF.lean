@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_dd.hex_a6.Def_RefWPHP_phpCNF
 -- name    : RefWPHP_phpCNF
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:02:04.490546+00:00
 -- url     : https://prove2.me/theorems/dda6b44d-75c8-472b-afe9-d460d935a4e5
 -- title:

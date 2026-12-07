@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_31.hex_67.Def_CongestionTaxes_rho
 -- name    : CongestionTaxes_rho
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:31:44.255481+00:00
 -- url     : https://prove2.me/theorems/31672cdf-df0e-4113-8c06-9fad0682b239
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_53.hex_49.Def_CloudCostOpt_lateRatio
 -- name    : CloudCostOpt_lateRatio
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T12:01:59.349193+00:00
 -- url     : https://prove2.me/theorems/5349f9ce-0b70-4b40-b399-99d86f3e695d
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_42.hex_89.Thm_MetricMinTest_Supplement_theorem_J_1
 -- name    : MetricMinTest.Supplement.theorem_J_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:51:41.258682+00:00
 -- url     : https://prove2.me/theorems/42896084-2c2d-44d4-9e46-8fb1ab7a6e8c
 -- title:

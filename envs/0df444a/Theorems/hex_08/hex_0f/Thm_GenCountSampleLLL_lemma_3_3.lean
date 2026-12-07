@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_08.hex_0f.Thm_GenCountSampleLLL_lemma_3_3
 -- name    : GenCountSampleLLL.lemma_3_3
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T04:39:39.726545+00:00
 -- url     : https://prove2.me/theorems/080f5017-1584-403c-8ec9-b14d9fe37a83
 -- title:

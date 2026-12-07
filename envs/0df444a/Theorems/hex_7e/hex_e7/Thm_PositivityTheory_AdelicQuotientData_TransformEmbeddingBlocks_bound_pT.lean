@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_e7.Thm_PositivityTheory_AdelicQuotientData_TransformEmbeddingBlocks_bound_pT
 -- name    : PositivityTheory.AdelicQuotientData.TransformEmbeddingBlocks.bound_pT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:30:27.03284+00:00
 -- url     : https://prove2.me/theorems/7ee7c4c1-45b2-5731-a162-ceddaead0f65

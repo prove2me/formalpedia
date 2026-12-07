@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_0a.Thm_GlobalTheory_LieVB_dualApp_tangent
 -- name    : GlobalTheory.LieVB.dualApp_tangent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:42:54.175637+00:00
 -- url     : https://prove2.me/theorems/8c0a0498-04e4-571c-8d55-ac23d67f9715

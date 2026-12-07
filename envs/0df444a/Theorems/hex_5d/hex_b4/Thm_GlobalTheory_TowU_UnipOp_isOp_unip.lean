@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_b4.Thm_GlobalTheory_TowU_UnipOp_isOp_unip
 -- name    : GlobalTheory.TowU.UnipOp.isOp_unip
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:16:08.005487+00:00
 -- url     : https://prove2.me/theorems/5db428b5-6099-5715-9091-8ff2f2c499df

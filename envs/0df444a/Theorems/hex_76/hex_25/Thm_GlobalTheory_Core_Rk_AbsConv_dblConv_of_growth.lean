@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_25.Thm_GlobalTheory_Core_Rk_AbsConv_dblConv_of_growth
 -- name    : GlobalTheory.Core.Rk.AbsConv.dblConv_of_growth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:30:04.341332+00:00
 -- url     : https://prove2.me/theorems/76259bbf-010f-59a5-b394-f145ebe1c333

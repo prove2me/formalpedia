@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4a.hex_e1.Def_PrivLittlestone_rankLayer
 -- name    : PrivLittlestone_rankLayer
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:31:28.809189+00:00
 -- url     : https://prove2.me/theorems/4ae12247-c7a1-4c9b-bb5c-6e97fba02f4f
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_09.hex_f9.Thm_SingleInteraction_theorem_25_xy
 -- name    : SingleInteraction.theorem_25_xy
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:57:51.78331+00:00
 -- url     : https://prove2.me/theorems/09f929d7-f15c-4d73-b184-25efc0d119d3
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d8.hex_8e.Def_ReserveLB_portionY
 -- name    : ReserveLB_portionY
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:29:59.301918+00:00
 -- url     : https://prove2.me/theorems/d88e27fd-b21f-420a-8686-960271ad095f
 -- title:

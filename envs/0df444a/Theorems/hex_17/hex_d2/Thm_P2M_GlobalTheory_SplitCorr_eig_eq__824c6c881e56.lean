@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_d2.Thm_P2M_GlobalTheory_SplitCorr_eig_eq__824c6c881e56
 -- name    : P2M_GlobalTheory_SplitCorr_eig_eq__824c6c881e56
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:29:20.394782+00:00
 -- url     : https://prove2.me/theorems/17d21b4b-49bf-55e3-943f-8438b15694b5

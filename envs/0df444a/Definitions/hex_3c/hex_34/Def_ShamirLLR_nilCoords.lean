@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3c.hex_34.Def_ShamirLLR_nilCoords
 -- name    : ShamirLLR_nilCoords
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T08:26:21.629834+00:00
 -- url     : https://prove2.me/theorems/3c341d7b-5580-4d80-ae5e-89ca2776bfd9
 -- title:

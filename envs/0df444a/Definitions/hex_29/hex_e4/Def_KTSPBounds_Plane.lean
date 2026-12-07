@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_29.hex_e4.Def_KTSPBounds_Plane
 -- name    : KTSPBounds_Plane
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:36:10.10223+00:00
 -- url     : https://prove2.me/theorems/29e40ac6-6dc8-43d7-ab21-f1f468191aee
 -- title:

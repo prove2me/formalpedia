@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a5.hex_6d.Def_SparseDisc_Supplement_IsSubdivisionAtLeastTwice
 -- name    : SparseDisc_Supplement_IsSubdivisionAtLeastTwice
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T03:04:58.731215+00:00
 -- url     : https://prove2.me/theorems/a56d0b1d-9718-4717-9556-4b472ae42f0b
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1d.hex_a3.Thm_FairKMeans_Supplement_theorem_4
 -- name    : FairKMeans.Supplement.theorem_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:02:33.924014+00:00
 -- url     : https://prove2.me/theorems/1da34df7-2858-497c-9c67-a6073eb0f513
 -- title:

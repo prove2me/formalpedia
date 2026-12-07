@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_ef.Thm_GlobalTheory_IdeleLogHom_map_pow_eq
 -- name    : GlobalTheory.IdeleLogHom.map_pow_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:40:17.961789+00:00
 -- url     : https://prove2.me/theorems/4cef3854-dcfe-582e-94b8-685a8d80c314

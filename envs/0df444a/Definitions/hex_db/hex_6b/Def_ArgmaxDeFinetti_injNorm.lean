@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_db.hex_6b.Def_ArgmaxDeFinetti_injNorm
 -- name    : ArgmaxDeFinetti_injNorm
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:39:55.574361+00:00
 -- url     : https://prove2.me/theorems/db6b959a-3140-4a51-8a26-3d95b7e4abf3
 -- title:

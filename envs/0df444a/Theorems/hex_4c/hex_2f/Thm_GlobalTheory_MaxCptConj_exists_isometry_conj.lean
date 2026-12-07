@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_2f.Thm_GlobalTheory_MaxCptConj_exists_isometry_conj
 -- name    : GlobalTheory.MaxCptConj.exists_isometry_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:22:01.566231+00:00
 -- url     : https://prove2.me/theorems/4c2f197b-3df4-5a12-9d3e-43b2774f89e7

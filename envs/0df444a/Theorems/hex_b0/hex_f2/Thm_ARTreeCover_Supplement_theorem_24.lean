@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b0.hex_f2.Thm_ARTreeCover_Supplement_theorem_24
 -- name    : ARTreeCover.Supplement.theorem_24
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:09:15.643819+00:00
 -- url     : https://prove2.me/theorems/b0f2227e-9aac-4ab2-bd24-f19628d85710
 -- title:

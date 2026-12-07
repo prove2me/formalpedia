@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_38.hex_5b.Def_FrechetPrefs_Wasserstein
 -- name    : FrechetPrefs_Wasserstein
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:02:31.759497+00:00
 -- url     : https://prove2.me/theorems/385b2117-ff31-41ac-bd7f-2c5c76b095d7
 -- title:

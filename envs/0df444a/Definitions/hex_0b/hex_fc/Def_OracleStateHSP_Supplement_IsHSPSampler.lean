@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0b.hex_fc.Def_OracleStateHSP_Supplement_IsHSPSampler
 -- name    : OracleStateHSP_Supplement_IsHSPSampler
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:07:27.786273+00:00
 -- url     : https://prove2.me/theorems/0bfca329-d4d0-4cf1-bce0-ab5d53aa52a4
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0e.hex_ae.Def_FirstOrderFG_Supplement_Alg3_RegK
 -- name    : FirstOrderFG_Supplement_Alg3_RegK
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T03:59:34.055206+00:00
 -- url     : https://prove2.me/theorems/0eae1db4-c54b-46ee-9ddf-539e384d2d30
 -- title:

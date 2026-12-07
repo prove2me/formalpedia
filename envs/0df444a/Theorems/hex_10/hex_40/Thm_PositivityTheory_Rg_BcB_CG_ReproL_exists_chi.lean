@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_40.Thm_PositivityTheory_Rg_BcB_CG_ReproL_exists_chi
 -- name    : PositivityTheory.Rg.BcB.CG.ReproL.exists_chi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:31:58.985528+00:00
 -- url     : https://prove2.me/theorems/1040eb67-05d5-5f3f-90a9-d56a99437148

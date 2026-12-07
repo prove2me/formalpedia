@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_22.hex_76.Thm_PersistQMem_lemma_6_2
 -- name    : PersistQMem.lemma_6_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T08:47:33.861258+00:00
 -- url     : https://prove2.me/theorems/2276d3ba-e138-480e-a036-803e6640c640
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_ee.Thm_GlobalTheory_ThK_LiftConst_thLift_mul_right
 -- name    : GlobalTheory.ThK.LiftConst.thLift_mul_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:14:03.977149+00:00
 -- url     : https://prove2.me/theorems/39ee1174-ba93-554d-89ea-dee24ca3d917

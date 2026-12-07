@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5a.hex_44.Def_GradSuffice_Supplement_rhoW
 -- name    : GradSuffice_Supplement_rhoW
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T20:25:20.920697+00:00
 -- url     : https://prove2.me/theorems/5a441f5a-c2ea-4678-9447-71ae83b1dc1c
 -- title:

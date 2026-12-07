@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9c.hex_d3.Def_AvgValueAlloc_bandCount
 -- name    : AvgValueAlloc_bandCount
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:39:41.925281+00:00
 -- url     : https://prove2.me/theorems/9cd33ddb-c5c3-4936-82cc-57eae62ed0bc
 -- title:

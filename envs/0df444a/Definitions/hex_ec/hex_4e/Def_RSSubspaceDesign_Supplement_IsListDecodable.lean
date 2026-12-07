@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ec.hex_4e.Def_RSSubspaceDesign_Supplement_IsListDecodable
 -- name    : RSSubspaceDesign_Supplement_IsListDecodable
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T20:34:39.523538+00:00
 -- url     : https://prove2.me/theorems/ec4e11b3-733c-45de-8094-ec86a51c6970
 -- title:

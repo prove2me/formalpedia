@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_34.hex_03.Thm_SteinerAPX_theorem_7
 -- name    : SteinerAPX.theorem_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:36:51.413604+00:00
 -- url     : https://prove2.me/theorems/34032809-8665-4594-8029-bab312285d60
 -- title:

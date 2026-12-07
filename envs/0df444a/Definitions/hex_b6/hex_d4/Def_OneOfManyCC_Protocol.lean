@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b6.hex_d4.Def_OneOfManyCC_Protocol
 -- name    : OneOfManyCC_Protocol
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:52:06.395665+00:00
 -- url     : https://prove2.me/theorems/b6d4ae1d-be04-4879-b899-209935cd2a60
 -- title:

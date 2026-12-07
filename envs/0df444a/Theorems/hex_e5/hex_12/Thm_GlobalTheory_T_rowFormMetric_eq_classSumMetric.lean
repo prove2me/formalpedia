@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_12.Thm_GlobalTheory_T_rowFormMetric_eq_classSumMetric
 -- name    : GlobalTheory.T.rowFormMetric_eq_classSumMetric
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T23:07:49.270524+00:00
 -- url     : https://prove2.me/theorems/e512f73a-0b79-546f-a2eb-cec8c287125a

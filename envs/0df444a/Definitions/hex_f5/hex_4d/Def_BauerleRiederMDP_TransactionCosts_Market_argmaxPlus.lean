@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f5.hex_4d.Def_BauerleRiederMDP_TransactionCosts_Market_argmaxPlus
 -- name    : BauerleRiederMDP_TransactionCosts_Market_argmaxPlus
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:27:03.676669+00:00
 -- url     : https://prove2.me/theorems/f54d4bcf-778b-44d7-a2b8-ba8c245a82dc
 -- title:

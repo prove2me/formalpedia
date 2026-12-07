@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e1.hex_92.Def_FourMsgQMA_SEC
 -- name    : FourMsgQMA_SEC
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T08:29:28.14402+00:00
 -- url     : https://prove2.me/theorems/e192d789-9d31-43f8-bda6-f2237443f21a
 -- title:

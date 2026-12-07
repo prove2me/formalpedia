@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_11.hex_02.Thm_WildeQIT_AFW_afw_inequality
 -- name    : WildeQIT.AFW.afw_inequality
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T18:36:58.960376+00:00
 -- url     : https://prove2.me/theorems/110276ef-29d9-40d4-99fb-5f60c8749849
 -- title:

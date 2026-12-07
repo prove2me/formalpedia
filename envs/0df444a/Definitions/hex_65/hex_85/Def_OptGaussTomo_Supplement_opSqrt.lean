@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_65.hex_85.Def_OptGaussTomo_Supplement_opSqrt
 -- name    : OptGaussTomo_Supplement_opSqrt
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:43:02.262984+00:00
 -- url     : https://prove2.me/theorems/6585ec01-c0b5-4724-b41b-5359d8dd256e
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_d0.Thm_PositivityTheory_AdelicQuotientData_poisson_cutoff_of
 -- name    : PositivityTheory.AdelicQuotientData.poisson_cutoff_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:35:11.613715+00:00
 -- url     : https://prove2.me/theorems/d6d0f349-48cd-5dc4-966c-ad1508c3bd2c

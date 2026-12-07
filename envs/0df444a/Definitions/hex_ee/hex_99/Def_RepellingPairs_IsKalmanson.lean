@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ee.hex_99.Def_RepellingPairs_IsKalmanson
 -- name    : RepellingPairs_IsKalmanson
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:00:41.732255+00:00
 -- url     : https://prove2.me/theorems/ee994244-66d5-4ba0-b9bf-687bc23604b9
 -- title:

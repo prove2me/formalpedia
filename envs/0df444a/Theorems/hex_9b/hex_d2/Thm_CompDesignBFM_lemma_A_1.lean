@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9b.hex_d2.Thm_CompDesignBFM_lemma_A_1
 -- name    : CompDesignBFM.lemma_A_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:33:22.275783+00:00
 -- url     : https://prove2.me/theorems/9bd26543-1156-40a4-8012-e8ecf568e136
 -- title:

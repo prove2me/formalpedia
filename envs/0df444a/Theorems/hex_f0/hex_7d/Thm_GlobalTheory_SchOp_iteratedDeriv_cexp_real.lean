@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_7d.Thm_GlobalTheory_SchOp_iteratedDeriv_cexp_real
 -- name    : GlobalTheory.SchOp.iteratedDeriv_cexp_real
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:55:34.921437+00:00
 -- url     : https://prove2.me/theorems/f07d8dc4-7987-5f29-b26f-73df48904739

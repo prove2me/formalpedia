@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_02.hex_b0.Def_FourColorLinear_encodeAdj
 -- name    : FourColorLinear_encodeAdj
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:52:00.021058+00:00
 -- url     : https://prove2.me/theorems/02b06602-15d5-4236-9ac1-d1f24d4f5db7
 -- title:

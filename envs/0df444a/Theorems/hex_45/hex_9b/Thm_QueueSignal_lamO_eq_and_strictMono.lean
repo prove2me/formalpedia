@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_45.hex_9b.Thm_QueueSignal_lamO_eq_and_strictMono
 -- name    : QueueSignal.lamO_eq_and_strictMono
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:06:41.849709+00:00
 -- url     : https://prove2.me/theorems/459b5132-9a7a-4b59-8790-ce937986066e
 -- title:

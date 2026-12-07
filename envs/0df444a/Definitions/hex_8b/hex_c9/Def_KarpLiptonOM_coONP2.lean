@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8b.hex_c9.Def_KarpLiptonOM_coONP2
 -- name    : KarpLiptonOM_coONP2
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:40:57.589214+00:00
 -- url     : https://prove2.me/theorems/8bc9dcf5-1fef-498a-8dc1-9641e51dc8ac
 -- title:

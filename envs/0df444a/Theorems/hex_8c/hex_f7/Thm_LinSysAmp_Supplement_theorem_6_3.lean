@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8c.hex_f7.Thm_LinSysAmp_Supplement_theorem_6_3
 -- name    : LinSysAmp.Supplement.theorem_6_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:52:42.566214+00:00
 -- url     : https://prove2.me/theorems/8cf7c710-6e06-4cb7-975d-88789e498788
 -- title:

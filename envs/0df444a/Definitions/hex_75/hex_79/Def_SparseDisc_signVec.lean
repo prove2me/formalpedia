@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_75.hex_79.Def_SparseDisc_signVec
 -- name    : SparseDisc_signVec
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:52:41.29992+00:00
 -- url     : https://prove2.me/theorems/7579d185-31e3-4910-8ce2-67b7751dd6b9
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b0.hex_c5.Def_LinfContractionFP_IsApproxFixed
 -- name    : LinfContractionFP_IsApproxFixed
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:12:59.629536+00:00
 -- url     : https://prove2.me/theorems/b0c5d40a-714c-4aa4-abbc-a253aa486bca
 -- title:

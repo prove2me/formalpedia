@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_b3.Thm_GlobalTheory_RowTransport_actT_true
 -- name    : GlobalTheory.RowTransport.actT_true
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:03:30.835946+00:00
 -- url     : https://prove2.me/theorems/34b3fbe1-1e9e-5e38-8ceb-d34109d6f1f9

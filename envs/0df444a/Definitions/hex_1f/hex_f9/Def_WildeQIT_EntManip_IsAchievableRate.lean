@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1f.hex_f9.Def_WildeQIT_EntManip_IsAchievableRate
 -- name    : WildeQIT_EntManip_IsAchievableRate
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T18:39:17.259115+00:00
 -- url     : https://prove2.me/theorems/1ff9918b-9042-46d5-81c2-bc1858180c23
 -- title:

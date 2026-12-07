@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b4.hex_22.Def_SteurerHDX_downUp
 -- name    : SteurerHDX_downUp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:30:50.351192+00:00
 -- url     : https://prove2.me/theorems/b4222e7c-9601-4d96-bb81-dc362929d9f5
 -- title:

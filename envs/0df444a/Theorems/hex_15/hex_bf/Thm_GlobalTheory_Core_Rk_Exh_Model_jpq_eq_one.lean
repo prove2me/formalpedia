@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_bf.Thm_GlobalTheory_Core_Rk_Exh_Model_jpq_eq_one
 -- name    : GlobalTheory.Core.Rk.Exh.Model.jpq_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:07:07.971354+00:00
 -- url     : https://prove2.me/theorems/15bfa328-afe2-54e9-ba50-a108deb8cac5

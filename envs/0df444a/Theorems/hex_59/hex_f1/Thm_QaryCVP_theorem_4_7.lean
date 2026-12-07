@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_59.hex_f1.Thm_QaryCVP_theorem_4_7
 -- name    : QaryCVP.theorem_4_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T10:01:04.693686+00:00
 -- url     : https://prove2.me/theorems/59f106db-44d1-4ed7-ad0f-8e803cf8ccc4
 -- title:

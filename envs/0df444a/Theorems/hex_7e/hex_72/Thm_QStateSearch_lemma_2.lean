@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7e.hex_72.Thm_QStateSearch_lemma_2
 -- name    : QStateSearch.lemma_2
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:16:10.507284+00:00
 -- url     : https://prove2.me/theorems/7e72183d-e00f-484f-b863-1b943957298c
 -- title:

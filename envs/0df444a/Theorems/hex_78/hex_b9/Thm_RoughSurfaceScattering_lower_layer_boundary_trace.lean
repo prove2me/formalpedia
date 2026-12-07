@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_b9.Thm_RoughSurfaceScattering_lower_layer_boundary_trace
 -- name    : RoughSurfaceScattering.lower_layer_boundary_trace
--- status  : Open
+-- status  : Proved
 -- author  : @もち
 -- created : 2026-12-04T01:55:47.761685+00:00
 -- url     : https://prove2.me/theorems/78b909b5-ab45-4da6-bef6-ed4b1bc77ae2

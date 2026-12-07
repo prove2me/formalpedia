@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2f.hex_50.Thm_ImplicitParityWL_lemma_5_12
 -- name    : ImplicitParityWL.lemma_5_12
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:21:26.409534+00:00
 -- url     : https://prove2.me/theorems/2f50cf1b-13ea-478f-b4ce-142d163e84e9
 -- title:

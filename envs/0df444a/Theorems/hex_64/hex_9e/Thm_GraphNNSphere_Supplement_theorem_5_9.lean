@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_64.hex_9e.Thm_GraphNNSphere_Supplement_theorem_5_9
 -- name    : GraphNNSphere.Supplement.theorem_5_9
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:59:43.000699+00:00
 -- url     : https://prove2.me/theorems/649e4dc2-fcc6-4671-9b00-4121a7661cf6
 -- title:

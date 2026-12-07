@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bc.hex_d4.Def_HybridXorLift_signZ
 -- name    : HybridXorLift_signZ
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:12:04.982793+00:00
 -- url     : https://prove2.me/theorems/bcd4ebda-c023-438d-9852-e303127b474b
 -- title:

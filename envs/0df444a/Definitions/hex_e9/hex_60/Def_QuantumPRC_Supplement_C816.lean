@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e9.hex_60.Def_QuantumPRC_Supplement_C816
 -- name    : QuantumPRC_Supplement_C816
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:36:00.59122+00:00
 -- url     : https://prove2.me/theorems/e9609c20-06cd-4c08-945b-1708a5c78859
 -- title:

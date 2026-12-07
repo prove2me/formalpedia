@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b3.hex_6a.Def_LinearChoresCLS_ChoresSearch
 -- name    : LinearChoresCLS_ChoresSearch
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T21:46:44.550725+00:00
 -- url     : https://prove2.me/theorems/b36a9d11-02e0-4f27-92a8-59c0527fd06b
 -- title:

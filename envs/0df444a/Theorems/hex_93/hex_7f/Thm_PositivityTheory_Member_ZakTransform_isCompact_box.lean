@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_7f.Thm_PositivityTheory_Member_ZakTransform_isCompact_box
 -- name    : PositivityTheory.Member.ZakTransform.isCompact_box
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:41:18.650885+00:00
 -- url     : https://prove2.me/theorems/937fdc1b-7f54-5345-b039-7d626632f368

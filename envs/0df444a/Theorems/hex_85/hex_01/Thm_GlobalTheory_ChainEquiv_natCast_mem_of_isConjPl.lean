@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_01.Thm_GlobalTheory_ChainEquiv_natCast_mem_of_isConjPl
 -- name    : GlobalTheory.ChainEquiv.natCast_mem_of_isConjPl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:27:11.346769+00:00
 -- url     : https://prove2.me/theorems/8501741d-330c-5d9a-aff6-8270ccec07c2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_fe.Thm_GlobalTheory_T_thetaSum_doubledWeil_fixed_diagonalStabilizer
 -- name    : GlobalTheory.T.thetaSum_doubledWeil_fixed_diagonalStabilizer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T23:10:23.508246+00:00
 -- url     : https://prove2.me/theorems/99fe708c-6881-53a5-bb83-9cafad518e58

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4d.hex_e1.Thm_ChenMaxEnt_same_expectations
 -- name    : ChenMaxEnt.same_expectations
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:23:51.718519+00:00
 -- url     : https://prove2.me/theorems/4de112ba-83a5-4f8b-8f82-1af92249e8d6
 -- title:

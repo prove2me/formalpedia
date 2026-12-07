@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_a3.Thm_GlobalTheory_TwOrbLat_twOrb_unit_eq_orbSum
 -- name    : GlobalTheory.TwOrbLat.twOrb_unit_eq_orbSum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:22:42.194391+00:00
 -- url     : https://prove2.me/theorems/43a312ad-52fc-5f40-9340-0a8c7ed70f7d

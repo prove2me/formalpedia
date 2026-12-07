@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4e.hex_f3.Def_LiftSAParity_Supplement_canonDist
 -- name    : LiftSAParity_Supplement_canonDist
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T14:14:44.370009+00:00
 -- url     : https://prove2.me/theorems/4ef3106a-76ba-4807-830b-7ffebf36fc69
 -- title:

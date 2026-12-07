@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_a0.Thm_GlobalTheory_T_shortSeries_bound_coprime_torsion_mul
 -- name    : GlobalTheory.T.shortSeries_bound_coprime_torsion_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:53:56.299595+00:00
 -- url     : https://prove2.me/theorems/98a0238d-d0eb-5230-9166-2b6019484bd7

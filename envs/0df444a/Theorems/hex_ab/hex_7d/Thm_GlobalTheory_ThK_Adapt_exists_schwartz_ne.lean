@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_7d.Thm_GlobalTheory_ThK_Adapt_exists_schwartz_ne
 -- name    : GlobalTheory.ThK.Adapt.exists_schwartz_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:12:42.517598+00:00
 -- url     : https://prove2.me/theorems/ab7dd8f3-5850-5bd0-aed3-d649af19afb2

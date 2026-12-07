@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_74.hex_d6.Def_TwoFoldOPI_shorten
 -- name    : TwoFoldOPI_shorten
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:43:21.500633+00:00
 -- url     : https://prove2.me/theorems/74d65de2-f5a8-4736-973f-c0a7a5cd5a14
 -- title:

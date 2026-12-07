@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_24.hex_7a.Thm_MantriCVQ_Supplement_theorem_1_6
 -- name    : MantriCVQ.Supplement.theorem_1_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:08:37.337554+00:00
 -- url     : https://prove2.me/theorems/247aa9c7-10de-4f55-9a31-ea7dff476cd9
 -- title:

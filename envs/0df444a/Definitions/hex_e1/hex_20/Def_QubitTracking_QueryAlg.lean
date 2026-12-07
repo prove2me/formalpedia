@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e1.hex_20.Def_QubitTracking_QueryAlg
 -- name    : QubitTracking_QueryAlg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T08:29:17.060345+00:00
 -- url     : https://prove2.me/theorems/e120de74-c406-4465-9334-af2a3bfc2ae6
 -- title:

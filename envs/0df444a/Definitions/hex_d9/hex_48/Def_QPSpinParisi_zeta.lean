@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d9.hex_48.Def_QPSpinParisi_zeta
 -- name    : QPSpinParisi_zeta
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:00:25.126555+00:00
 -- url     : https://prove2.me/theorems/d9481f7c-48f6-4a98-ace3-9aa1da6305f4
 -- title:

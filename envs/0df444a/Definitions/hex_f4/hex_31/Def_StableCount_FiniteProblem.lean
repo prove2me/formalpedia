@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f4.hex_31.Def_StableCount_FiniteProblem
 -- name    : StableCount_FiniteProblem
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:51:03.451328+00:00
 -- url     : https://prove2.me/theorems/f431edc0-cbcf-41ed-bd9e-9d44fe8f6730
 -- title:

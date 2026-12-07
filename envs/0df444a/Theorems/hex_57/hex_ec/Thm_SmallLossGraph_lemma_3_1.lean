@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_57.hex_ec.Thm_SmallLossGraph_lemma_3_1
 -- name    : SmallLossGraph.lemma_3_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T07:54:52.029293+00:00
 -- url     : https://prove2.me/theorems/57ecdeb6-cacb-414d-8578-a4fd7cbf9691
 -- title:

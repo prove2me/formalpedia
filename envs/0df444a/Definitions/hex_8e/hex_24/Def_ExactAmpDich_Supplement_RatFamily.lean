@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8e.hex_24.Def_ExactAmpDich_Supplement_RatFamily
 -- name    : ExactAmpDich_Supplement_RatFamily
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:22:16.812001+00:00
 -- url     : https://prove2.me/theorems/8e240c27-2389-4c98-9440-52bc126bbc83
 -- title:

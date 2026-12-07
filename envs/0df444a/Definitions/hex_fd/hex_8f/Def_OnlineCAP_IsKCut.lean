@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fd.hex_8f.Def_OnlineCAP_IsKCut
 -- name    : OnlineCAP_IsKCut
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:25:50.210479+00:00
 -- url     : https://prove2.me/theorems/fd8f9f15-1fe7-45b9-b7eb-ea64a45daf24
 -- title:

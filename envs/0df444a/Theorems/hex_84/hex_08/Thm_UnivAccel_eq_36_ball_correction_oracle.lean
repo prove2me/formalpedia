@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_84.hex_08.Thm_UnivAccel_eq_36_ball_correction_oracle
 -- name    : UnivAccel.eq_36_ball_correction_oracle
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:19:42.933208+00:00
 -- url     : https://prove2.me/theorems/8408e3d5-84fb-4601-b4cc-f61ea5ee5c06
 -- title:

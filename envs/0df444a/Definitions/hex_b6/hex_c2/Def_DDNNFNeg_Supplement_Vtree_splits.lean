@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b6.hex_c2.Def_DDNNFNeg_Supplement_Vtree_splits
 -- name    : DDNNFNeg_Supplement_Vtree_splits
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T21:40:47.470205+00:00
 -- url     : https://prove2.me/theorems/b6c2152b-5bbe-4f97-97a6-b40f982aca44
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fc.hex_f7.Thm_DetCCHard_Supplement_theorem_1_2
 -- name    : DetCCHard.Supplement.theorem_1_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:56:34.507699+00:00
 -- url     : https://prove2.me/theorems/fcf7b56c-116e-4bb7-9922-1ae721509d2e
 -- title:

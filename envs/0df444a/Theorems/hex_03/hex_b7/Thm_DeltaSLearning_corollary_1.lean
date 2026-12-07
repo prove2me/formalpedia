@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_03.hex_b7.Thm_DeltaSLearning_corollary_1
 -- name    : DeltaSLearning.corollary_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:06:31.895986+00:00
 -- url     : https://prove2.me/theorems/03b79bb4-8409-4f28-87d3-da69bf2856fc
 -- title:

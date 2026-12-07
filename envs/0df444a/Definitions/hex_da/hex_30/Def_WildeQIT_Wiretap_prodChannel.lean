@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_da.hex_30.Def_WildeQIT_Wiretap_prodChannel
 -- name    : WildeQIT_Wiretap_prodChannel
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T04:26:58.281486+00:00
 -- url     : https://prove2.me/theorems/da30f7a6-4c20-4722-b939-12f7f53a26c6
 -- title:

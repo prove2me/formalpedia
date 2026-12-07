@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5c.hex_73.Def_AccelSGDGrowth_ClassF
 -- name    : AccelSGDGrowth_ClassF
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:29:24.304062+00:00
 -- url     : https://prove2.me/theorems/5c73a846-3f61-43a2-a5eb-84e5c73211a1
 -- title:

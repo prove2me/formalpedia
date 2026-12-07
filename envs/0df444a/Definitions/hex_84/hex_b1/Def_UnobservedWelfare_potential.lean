@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_84.hex_b1.Def_UnobservedWelfare_potential
 -- name    : UnobservedWelfare_potential
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:31:47.962447+00:00
 -- url     : https://prove2.me/theorems/84b1349b-40d4-48d1-88a7-d42d03561fb4
 -- title:

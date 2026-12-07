@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_3f.Thm_GlobalTheory_AdTh_SerCore_ad_value_core
 -- name    : GlobalTheory.AdTh.SerCore.ad_value_core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T06:17:54.33076+00:00
 -- url     : https://prove2.me/theorems/5f3fe48e-8b62-5326-ba79-185497c0de50

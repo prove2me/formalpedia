@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b7.hex_f4.Thm_GeomRescale_greedy_min
 -- name    : GeomRescale.greedy_min
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:15:05.642245+00:00
 -- url     : https://prove2.me/theorems/b7f4df73-af23-4101-8971-a4e83d1e23c1
 -- title:

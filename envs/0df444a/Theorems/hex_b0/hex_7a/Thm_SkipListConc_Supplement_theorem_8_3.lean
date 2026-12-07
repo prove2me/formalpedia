@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b0.hex_7a.Thm_SkipListConc_Supplement_theorem_8_3
 -- name    : SkipListConc.Supplement.theorem_8_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:05:01.205996+00:00
 -- url     : https://prove2.me/theorems/b07a667d-4c72-41da-b921-3e9eb45e6c0a
 -- title:

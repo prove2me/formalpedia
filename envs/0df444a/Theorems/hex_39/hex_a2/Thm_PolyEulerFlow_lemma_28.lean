@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_39.hex_a2.Thm_PolyEulerFlow_lemma_28
 -- name    : PolyEulerFlow.lemma_28
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:21:37.030198+00:00
 -- url     : https://prove2.me/theorems/39a2060d-08ea-4f17-a1be-46e383055d82
 -- title:

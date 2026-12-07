@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_c2.Thm_GlobalTheory_T_cohomology_subsingleton_of_disjoint_open_cover
 -- name    : GlobalTheory.T.cohomology_subsingleton_of_disjoint_open_cover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:02:34.0815+00:00
 -- url     : https://prove2.me/theorems/27c2d80d-f48d-5362-956f-cfb548418823

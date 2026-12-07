@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_81.hex_1f.Def_OmniThreshold_onlineDemand
 -- name    : OmniThreshold_onlineDemand
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:34:03.713379+00:00
 -- url     : https://prove2.me/theorems/811fc724-c6c3-444c-aa95-db32ee136e99
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_19.hex_12.Thm_LearningBasedRO_iStar_valid_iff
 -- name    : LearningBasedRO.iStar_valid_iff
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:30:56.734986+00:00
 -- url     : https://prove2.me/theorems/1912ce69-f7bc-4ed9-ab6a-60312668c1fa
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9b.hex_d7.Def_CompNonlocal_PKE_reuseGood
 -- name    : CompNonlocal_PKE_reuseGood
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:44:36.211078+00:00
 -- url     : https://prove2.me/theorems/9bd7aefc-0de7-4df5-894d-5a630911eb8f
 -- title:

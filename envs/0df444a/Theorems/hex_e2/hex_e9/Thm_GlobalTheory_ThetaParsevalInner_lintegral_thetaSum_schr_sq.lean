@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_e9.Thm_GlobalTheory_ThetaParsevalInner_lintegral_thetaSum_schr_sq
 -- name    : GlobalTheory.ThetaParsevalInner.lintegral_thetaSum_schr_sq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:19:03.385686+00:00
 -- url     : https://prove2.me/theorems/e2e95c1c-11da-5cf7-97e5-20008b7ed942

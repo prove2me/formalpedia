@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_70.hex_00.Def_LatentMixDRO_lpRisk
 -- name    : LatentMixDRO_lpRisk
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:23:40.296767+00:00
 -- url     : https://prove2.me/theorems/7000df09-c9c5-47a4-882b-1781c8e8d2aa
 -- title:

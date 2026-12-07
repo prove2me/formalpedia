@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_92.hex_3e.Thm_AggCG_Supplement_theorem_L_2
 -- name    : AggCG.Supplement.theorem_L_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T23:35:51.665646+00:00
 -- url     : https://prove2.me/theorems/923ea3e8-42be-411f-8444-e32871be71b1
 -- title:

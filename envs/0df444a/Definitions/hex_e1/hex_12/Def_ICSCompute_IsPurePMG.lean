@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e1.hex_12.Def_ICSCompute_IsPurePMG
 -- name    : ICSCompute_IsPurePMG
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:49:18.478823+00:00
 -- url     : https://prove2.me/theorems/e112d62b-41ce-4f95-850b-ee7046fff3b6
 -- title:

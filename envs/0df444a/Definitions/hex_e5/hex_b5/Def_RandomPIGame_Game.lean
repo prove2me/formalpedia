@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e5.hex_b5.Def_RandomPIGame_Game
 -- name    : RandomPIGame_Game
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T20:24:45.775188+00:00
 -- url     : https://prove2.me/theorems/e5b5d4b1-a694-4662-b990-7e548d154b9c
 -- title:

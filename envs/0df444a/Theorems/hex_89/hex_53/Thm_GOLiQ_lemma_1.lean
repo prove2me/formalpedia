@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_89.hex_53.Thm_GOLiQ_lemma_1
 -- name    : GOLiQ.lemma_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:53:10.685159+00:00
 -- url     : https://prove2.me/theorems/89536f77-983e-42ab-b64d-63caa597d67a
 -- title:

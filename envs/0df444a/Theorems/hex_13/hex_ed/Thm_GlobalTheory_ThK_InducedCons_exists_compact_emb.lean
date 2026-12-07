@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_ed.Thm_GlobalTheory_ThK_InducedCons_exists_compact_emb
 -- name    : GlobalTheory.ThK.InducedCons.exists_compact_emb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:40:55.401724+00:00
 -- url     : https://prove2.me/theorems/13edaf68-e896-57b6-9286-ecfae95b6107

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5d.hex_99.Def_KallMayerSLP_ValueOfInfo_gamma
 -- name    : KallMayerSLP_ValueOfInfo_gamma
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:13:15.764886+00:00
 -- url     : https://prove2.me/theorems/5d99d776-adde-4468-8768-ff602dc5bde5
 -- title:

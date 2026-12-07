@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7d.hex_35.Thm_QPSpinParisi_eq_3_25
 -- name    : QPSpinParisi.eq_3_25
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:19:04.269215+00:00
 -- url     : https://prove2.me/theorems/7d3521d1-37cf-4803-9b19-9b330510de88
 -- title:

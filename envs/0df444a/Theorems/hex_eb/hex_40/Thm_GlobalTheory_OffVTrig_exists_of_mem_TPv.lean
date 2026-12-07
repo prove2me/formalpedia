@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_40.Thm_GlobalTheory_OffVTrig_exists_of_mem_TPv
 -- name    : GlobalTheory.OffVTrig.exists_of_mem_TPv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:53:08.531518+00:00
 -- url     : https://prove2.me/theorems/eb4091a5-ffc4-56bb-89c2-6fcc09e4c365

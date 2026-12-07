@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c3.hex_64.Thm_ActiveSaddleSGD_lemma_2
 -- name    : ActiveSaddleSGD.lemma_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:11:04.340432+00:00
 -- url     : https://prove2.me/theorems/c364ff92-d0ee-4c0a-a956-0b2bb9d7cfa2
 -- title:

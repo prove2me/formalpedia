@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_05.Thm_GlobalTheory_T_jetBound_equalTypes_threePlaces_of_xiIntegrable
 -- name    : GlobalTheory.T.jetBound_equalTypes_threePlaces_of_xiIntegrable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:06:54.106917+00:00
 -- url     : https://prove2.me/theorems/ad05ea4e-d8d5-511a-bce9-a9789f8b0621

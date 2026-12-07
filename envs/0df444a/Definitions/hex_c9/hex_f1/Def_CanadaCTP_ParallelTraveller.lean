@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c9.hex_f1.Def_CanadaCTP_ParallelTraveller
 -- name    : CanadaCTP_ParallelTraveller
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:21:33.821032+00:00
 -- url     : https://prove2.me/theorems/c9f1f6b9-6925-45a8-a717-23606621d062
 -- title:

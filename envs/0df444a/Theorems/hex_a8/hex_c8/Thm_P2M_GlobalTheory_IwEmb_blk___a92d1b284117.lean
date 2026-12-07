@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_c8.Thm_P2M_GlobalTheory_IwEmb_blk___a92d1b284117
 -- name    : P2M_GlobalTheory_IwEmb_blk___a92d1b284117
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:28:03.373332+00:00
 -- url     : https://prove2.me/theorems/a8c88d0e-d0b0-57bf-b583-3e85c566b4a5

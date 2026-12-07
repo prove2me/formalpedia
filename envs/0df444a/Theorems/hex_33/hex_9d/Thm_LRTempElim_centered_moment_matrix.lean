@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_33.hex_9d.Thm_LRTempElim_centered_moment_matrix
 -- name    : LRTempElim.centered_moment_matrix
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T03:27:21.181186+00:00
 -- url     : https://prove2.me/theorems/339de1d4-f4fb-4f20-a861-fc74fa3903a0
 -- title:

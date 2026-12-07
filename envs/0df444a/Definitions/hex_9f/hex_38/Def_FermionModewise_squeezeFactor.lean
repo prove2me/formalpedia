@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9f.hex_38.Def_FermionModewise_squeezeFactor
 -- name    : FermionModewise_squeezeFactor
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:31:23.963674+00:00
 -- url     : https://prove2.me/theorems/9f389b35-0060-443d-a01d-1b8de0902e3b
 -- title:

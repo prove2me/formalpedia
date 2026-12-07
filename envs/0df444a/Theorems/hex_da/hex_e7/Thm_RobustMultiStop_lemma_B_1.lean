@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_da.hex_e7.Thm_RobustMultiStop_lemma_B_1
 -- name    : RobustMultiStop.lemma_B_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:31:23.33454+00:00
 -- url     : https://prove2.me/theorems/dae7d53a-9360-43a7-a762-bef3829942e7
 -- title:

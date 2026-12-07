@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a0.hex_28.Def_PetzFisher_scoreOperator
 -- name    : PetzFisher_scoreOperator
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:27:10.859994+00:00
 -- url     : https://prove2.me/theorems/a02892d4-327d-4139-aa4d-a7aada73b695
 -- title:

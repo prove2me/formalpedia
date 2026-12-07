@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_c4.Thm_GlobalTheory_SepPseudo_pseudoCoeffSeparation
 -- name    : GlobalTheory.SepPseudo.pseudoCoeffSeparation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T10:53:39.112485+00:00
 -- url     : https://prove2.me/theorems/dec41f0f-60cc-576f-8a98-15c5633e5f94

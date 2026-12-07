@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_21.hex_5f.Def_RandLatEnum_prefixLogDet
 -- name    : RandLatEnum_prefixLogDet
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:12:52.091659+00:00
 -- url     : https://prove2.me/theorems/215f0a1d-979b-4845-8b68-b902411765d5
 -- title:

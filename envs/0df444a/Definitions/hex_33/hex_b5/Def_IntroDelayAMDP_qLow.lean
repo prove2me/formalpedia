@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_33.hex_b5.Def_IntroDelayAMDP_qLow
 -- name    : IntroDelayAMDP_qLow
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:46:48.113734+00:00
 -- url     : https://prove2.me/theorems/33b587e8-5203-4d07-886a-9ac1e89e20e5
 -- title:

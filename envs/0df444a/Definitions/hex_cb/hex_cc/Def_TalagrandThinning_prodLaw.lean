@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cb.hex_cc.Def_TalagrandThinning_prodLaw
 -- name    : TalagrandThinning_prodLaw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-12T06:40:09.428012+00:00
 -- url     : https://prove2.me/theorems/cbcc03ef-07e1-4680-a04a-18469bb7be87
 -- title:

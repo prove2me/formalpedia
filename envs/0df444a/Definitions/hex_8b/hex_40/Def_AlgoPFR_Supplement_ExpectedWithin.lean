@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8b.hex_40.Def_AlgoPFR_Supplement_ExpectedWithin
 -- name    : AlgoPFR_Supplement_ExpectedWithin
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T22:34:17.603692+00:00
 -- url     : https://prove2.me/theorems/8b40cf14-7795-44bf-aaad-a311b4ad287c
 -- title:

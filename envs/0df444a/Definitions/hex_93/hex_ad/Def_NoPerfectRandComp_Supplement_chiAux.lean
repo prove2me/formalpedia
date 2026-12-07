@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_93.hex_ad.Def_NoPerfectRandComp_Supplement_chiAux
 -- name    : NoPerfectRandComp_Supplement_chiAux
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T10:13:58.250936+00:00
 -- url     : https://prove2.me/theorems/93ad1eb4-3aa0-414a-bce3-8a722463fae9
 -- title:

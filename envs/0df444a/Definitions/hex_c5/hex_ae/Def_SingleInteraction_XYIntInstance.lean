@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c5.hex_ae.Def_SingleInteraction_XYIntInstance
 -- name    : SingleInteraction_XYIntInstance
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:53:42.208188+00:00
 -- url     : https://prove2.me/theorems/c5aeaf27-8475-4bb9-ba68-f97f685adc16
 -- title:

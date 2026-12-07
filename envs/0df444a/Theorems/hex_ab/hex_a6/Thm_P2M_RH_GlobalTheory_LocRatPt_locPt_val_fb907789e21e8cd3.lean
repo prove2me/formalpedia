@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_a6.Thm_P2M_RH_GlobalTheory_LocRatPt_locPt_val_fb907789e21e8cd3
 -- name    : P2M_RH_GlobalTheory_LocRatPt_locPt_val_fb907789e21e8cd3
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:19:04.701568+00:00
 -- url     : https://prove2.me/theorems/aba682a6-4914-5ba4-971c-c3dbf5cabd76

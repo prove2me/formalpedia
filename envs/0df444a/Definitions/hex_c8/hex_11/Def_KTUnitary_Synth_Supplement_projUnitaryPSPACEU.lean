@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c8.hex_11.Def_KTUnitary_Synth_Supplement_projUnitaryPSPACEU
 -- name    : KTUnitary_Synth_Supplement_projUnitaryPSPACEU
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:16:44.59374+00:00
 -- url     : https://prove2.me/theorems/c81192d9-b4f9-4d14-b282-ac72bdc5f641
 -- title:

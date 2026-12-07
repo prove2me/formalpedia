@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_12.hex_61.Thm_DraftPoA_lemma_3_1
 -- name    : DraftPoA.lemma_3_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:39:29.249047+00:00
 -- url     : https://prove2.me/theorems/126105d5-b0fd-4ad9-ad42-9eac6d95016c
 -- title:

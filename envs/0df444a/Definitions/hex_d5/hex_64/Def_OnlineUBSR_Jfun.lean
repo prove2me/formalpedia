@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d5.hex_64.Def_OnlineUBSR_Jfun
 -- name    : OnlineUBSR_Jfun
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:19:46.447982+00:00
 -- url     : https://prove2.me/theorems/d564a379-4c7c-46d3-ba1f-62170bc851ba
 -- title:

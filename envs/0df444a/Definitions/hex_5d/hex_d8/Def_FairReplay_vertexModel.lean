@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5d.hex_d8.Def_FairReplay_vertexModel
 -- name    : FairReplay_vertexModel
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-12T06:48:07.009368+00:00
 -- url     : https://prove2.me/theorems/5dd8e8ff-321b-4d3b-a519-b492edb316ca
 -- title:

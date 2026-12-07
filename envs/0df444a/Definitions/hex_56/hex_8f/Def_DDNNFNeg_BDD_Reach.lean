@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_56.hex_8f.Def_DDNNFNeg_BDD_Reach
 -- name    : DDNNFNeg_BDD_Reach
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:21:58.964342+00:00
 -- url     : https://prove2.me/theorems/568f7959-7e8d-41c3-9b5e-8dd5c5697970
 -- title:

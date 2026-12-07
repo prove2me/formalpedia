@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cc.hex_5e.Def_MatrixSpencer_offSeries
 -- name    : MatrixSpencer_offSeries
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:42:03.140212+00:00
 -- url     : https://prove2.me/theorems/cc5ec685-717d-4668-8246-e67ff5d7ded9
 -- title:

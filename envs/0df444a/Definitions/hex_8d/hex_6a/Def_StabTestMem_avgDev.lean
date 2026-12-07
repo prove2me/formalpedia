@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8d.hex_6a.Def_StabTestMem_avgDev
 -- name    : StabTestMem_avgDev
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:12:44.33759+00:00
 -- url     : https://prove2.me/theorems/8d6a26a8-8a0d-4052-9baa-1d13c9baf314
 -- title:

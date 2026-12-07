@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bc.hex_24.Def_SpencerEight_d8
 -- name    : SpencerEight_d8
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:10:00.064216+00:00
 -- url     : https://prove2.me/theorems/bc24065e-9384-4b02-aec0-2b8caf36b307
 -- title:

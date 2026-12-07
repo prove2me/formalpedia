@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_94.hex_51.Def_CopycatSI_Model
 -- name    : CopycatSI_Model
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:45:33.377912+00:00
 -- url     : https://prove2.me/theorems/94511558-1c13-420e-b8d9-0a146aacaa28
 -- title:

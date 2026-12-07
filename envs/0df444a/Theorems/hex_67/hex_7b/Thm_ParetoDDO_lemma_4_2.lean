@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_67.hex_7b.Thm_ParetoDDO_lemma_4_2
 -- name    : ParetoDDO.lemma_4_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:35:21.773334+00:00
 -- url     : https://prove2.me/theorems/677bcbf6-07c0-4562-98b4-30ec272d6111
 -- title:

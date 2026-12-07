@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_aa.hex_02.Def_SYKCavity_Majorana
 -- name    : SYKCavity_Majorana
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:33:46.573195+00:00
 -- url     : https://prove2.me/theorems/aa02ddcf-8261-4989-934d-6db0f53d72ed
 -- title:

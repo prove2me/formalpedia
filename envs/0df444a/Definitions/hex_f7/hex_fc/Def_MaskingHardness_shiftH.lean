@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f7.hex_fc.Def_MaskingHardness_shiftH
 -- name    : MaskingHardness_shiftH
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T02:45:51.304867+00:00
 -- url     : https://prove2.me/theorems/f7fc4c07-56dd-49c7-9836-b3c1b9f02ddd
 -- title:

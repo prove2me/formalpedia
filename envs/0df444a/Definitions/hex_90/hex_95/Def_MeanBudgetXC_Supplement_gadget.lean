@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_90.hex_95.Def_MeanBudgetXC_Supplement_gadget
 -- name    : MeanBudgetXC_Supplement_gadget
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:09:43.244194+00:00
 -- url     : https://prove2.me/theorems/909563e9-82e6-4411-9a9a-7664c8ff9ff8
 -- title:

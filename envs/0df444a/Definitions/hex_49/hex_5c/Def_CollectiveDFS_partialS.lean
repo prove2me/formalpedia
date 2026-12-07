@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_49.hex_5c.Def_CollectiveDFS_partialS
 -- name    : CollectiveDFS_partialS
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T16:02:20.977387+00:00
 -- url     : https://prove2.me/theorems/495c13e9-d7d6-40d5-97d5-b129d1879b5f
 -- title:

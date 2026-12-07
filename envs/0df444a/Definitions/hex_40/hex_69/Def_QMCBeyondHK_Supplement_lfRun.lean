@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_40.hex_69.Def_QMCBeyondHK_Supplement_lfRun
 -- name    : QMCBeyondHK_Supplement_lfRun
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:16:10.125448+00:00
 -- url     : https://prove2.me/theorems/4069332a-38d6-4691-bf80-db6eb271d807
 -- title:

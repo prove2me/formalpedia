@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_79.hex_f7.Def_WildeQIT_ErasureClassical_classicalCapacity
 -- name    : WildeQIT_ErasureClassical_classicalCapacity
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T18:37:50.013357+00:00
 -- url     : https://prove2.me/theorems/79f7a5b4-89e4-4e7a-953a-179bc8adb2a9
 -- title:

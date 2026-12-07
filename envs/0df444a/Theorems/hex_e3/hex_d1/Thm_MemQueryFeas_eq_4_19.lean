@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e3.hex_d1.Thm_MemQueryFeas_eq_4_19
 -- name    : MemQueryFeas.eq_4_19
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:42:04.89324+00:00
 -- url     : https://prove2.me/theorems/e3d1aa80-39ef-472f-9206-aaf4d5636848
 -- title:

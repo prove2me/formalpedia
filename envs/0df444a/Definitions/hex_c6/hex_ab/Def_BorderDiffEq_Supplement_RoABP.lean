@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c6.hex_ab.Def_BorderDiffEq_Supplement_RoABP
 -- name    : BorderDiffEq_Supplement_RoABP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:49:20.020905+00:00
 -- url     : https://prove2.me/theorems/c6ab9fef-e16d-4221-9160-fef4a43684ea
 -- title:

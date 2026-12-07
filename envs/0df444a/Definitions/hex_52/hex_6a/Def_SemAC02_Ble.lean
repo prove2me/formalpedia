@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_52.hex_6a.Def_SemAC02_Ble
 -- name    : SemAC02_Ble
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T11:27:22.535146+00:00
 -- url     : https://prove2.me/theorems/526af2fc-c147-4534-a541-cdcfc12b8746
 -- title:

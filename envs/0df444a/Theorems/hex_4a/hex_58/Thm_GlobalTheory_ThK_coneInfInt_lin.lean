@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_58.Thm_GlobalTheory_ThK_coneInfInt_lin
 -- name    : GlobalTheory.ThK.coneInfInt_lin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:24:45.801352+00:00
 -- url     : https://prove2.me/theorems/4a58ea36-5843-52e9-8aed-76973f573397

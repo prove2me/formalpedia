@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_b9.Thm_GlobalTheory_T_not_mem_div_uniformizer_pow_alt
 -- name    : GlobalTheory.T.not_mem_div_uniformizer_pow_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:08:24.658211+00:00
 -- url     : https://prove2.me/theorems/cab90632-4f46-5a14-b226-90cd2400b612

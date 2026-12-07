@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_93.Thm_GlobalTheory_DblBox_symplO_dbl
 -- name    : GlobalTheory.DblBox.symplO_dbl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:37:05.77448+00:00
 -- url     : https://prove2.me/theorems/2f936cb0-dd3a-5be0-b7f7-1755518eb6bd

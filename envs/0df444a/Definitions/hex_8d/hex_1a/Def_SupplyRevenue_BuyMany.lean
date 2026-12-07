@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8d.hex_1a.Def_SupplyRevenue_BuyMany
 -- name    : SupplyRevenue_BuyMany
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:46:23.3162+00:00
 -- url     : https://prove2.me/theorems/8d1aeeae-d37d-4208-bed6-0f2e3a3e003e
 -- title:

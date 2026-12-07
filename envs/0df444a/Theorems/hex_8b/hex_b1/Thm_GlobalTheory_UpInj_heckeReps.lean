@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_b1.Thm_GlobalTheory_UpInj_heckeReps
 -- name    : GlobalTheory.UpInj.heckeReps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:27:19.085905+00:00
 -- url     : https://prove2.me/theorems/8bb1f060-17f0-597b-b076-badc55cba40c

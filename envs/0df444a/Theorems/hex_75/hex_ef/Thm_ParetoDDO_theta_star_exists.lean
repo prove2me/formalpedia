@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_75.hex_ef.Thm_ParetoDDO_theta_star_exists
 -- name    : ParetoDDO.theta_star_exists
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:35:28.948732+00:00
 -- url     : https://prove2.me/theorems/75efd14c-796a-4e5d-a862-83d909159342
 -- title:

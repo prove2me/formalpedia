@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_56.Thm_UpperTheory_GalS_halfTwist
 -- name    : UpperTheory.GalS.halfTwist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:35:56.945118+00:00
 -- url     : https://prove2.me/theorems/e1563470-64fa-5a20-b04e-60eb068d903c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_e7.Thm_GlobalTheory_PureAtPlace_mem_Sp
 -- name    : GlobalTheory.PureAtPlace.mem_Sp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:56:00.059657+00:00
 -- url     : https://prove2.me/theorems/f7e7b171-3042-5305-9ab3-ffd62513025f

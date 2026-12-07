@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a5.hex_d4.Def_ScarceIdeas_valueFn
 -- name    : ScarceIdeas_valueFn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:16:58.567993+00:00
 -- url     : https://prove2.me/theorems/a5d48b96-c6da-4c4c-8131-f802171c8b73
 -- title:

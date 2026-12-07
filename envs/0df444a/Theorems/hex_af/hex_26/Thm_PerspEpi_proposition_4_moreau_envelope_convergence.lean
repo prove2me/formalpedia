@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_af.hex_26.Thm_PerspEpi_proposition_4_moreau_envelope_convergence
 -- name    : PerspEpi.proposition_4_moreau_envelope_convergence
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:51:26.393004+00:00
 -- url     : https://prove2.me/theorems/af263601-f0f0-4253-8513-ae8be9424837
 -- title:

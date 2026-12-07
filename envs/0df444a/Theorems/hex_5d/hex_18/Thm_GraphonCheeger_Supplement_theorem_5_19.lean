@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5d.hex_18.Thm_GraphonCheeger_Supplement_theorem_5_19
 -- name    : GraphonCheeger.Supplement.theorem_5_19
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:36:13.685099+00:00
 -- url     : https://prove2.me/theorems/5d185452-b925-4eef-8931-46c013b6478e
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_35.hex_c2.Thm_ActiveCtxSearch_theorem_1
 -- name    : ActiveCtxSearch.theorem_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T14:44:22.163432+00:00
 -- url     : https://prove2.me/theorems/35c29630-865e-4537-ae93-6541191f6feb
 -- title:

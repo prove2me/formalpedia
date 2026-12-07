@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_05.hex_75.Thm_KallMayerSLP_ICC_Supplement_theorem_2_12
 -- name    : KallMayerSLP.ICC.Supplement.theorem_2_12
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-27T02:40:50.836442+00:00
 -- url     : https://prove2.me/theorems/0575c992-175a-4dd7-910a-d943b76637f8
 -- title:

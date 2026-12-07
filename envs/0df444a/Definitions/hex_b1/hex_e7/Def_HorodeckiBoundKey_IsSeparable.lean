@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b1.hex_e7.Def_HorodeckiBoundKey_IsSeparable
 -- name    : HorodeckiBoundKey_IsSeparable
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T03:14:41.715529+00:00
 -- url     : https://prove2.me/theorems/b1e73a58-909d-491d-9882-70391f071547
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_92.hex_7a.Thm_FulfillFlex_proposition_3
 -- name    : FulfillFlex.proposition_3
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T04:27:29.764666+00:00
 -- url     : https://prove2.me/theorems/927a3d04-7f6d-4252-be73-4696d9387b51
 -- title:

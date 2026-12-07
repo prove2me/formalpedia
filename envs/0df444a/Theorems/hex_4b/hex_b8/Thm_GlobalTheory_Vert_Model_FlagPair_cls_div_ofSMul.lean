@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_b8.Thm_GlobalTheory_Vert_Model_FlagPair_cls_div_ofSMul
 -- name    : GlobalTheory.Vert.Model.FlagPair.cls_div_ofSMul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:15:37.534483+00:00
 -- url     : https://prove2.me/theorems/4bb8ee27-9fc0-52af-8921-b22f52502a7e

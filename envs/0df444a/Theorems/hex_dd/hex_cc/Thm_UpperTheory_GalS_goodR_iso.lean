@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_cc.Thm_UpperTheory_GalS_goodR_iso
 -- name    : UpperTheory.GalS.goodR_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:36:09.146326+00:00
 -- url     : https://prove2.me/theorems/ddcca5cb-4280-5826-a6c8-59456de1af66

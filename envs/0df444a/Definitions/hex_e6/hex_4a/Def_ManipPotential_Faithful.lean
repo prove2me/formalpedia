@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e6.hex_4a.Def_ManipPotential_Faithful
 -- name    : ManipPotential_Faithful
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T21:46:13.049992+00:00
 -- url     : https://prove2.me/theorems/e64a8194-03d6-4afe-bbc9-1606c7088317
 -- title:

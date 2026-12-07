@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_e9.Thm_GlobalTheory_SeeConjChar_ResStab_mem_res_eq
 -- name    : GlobalTheory.SeeConjChar.ResStab.mem_res_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:57:42.38435+00:00
 -- url     : https://prove2.me/theorems/5ae970ca-ba05-595b-8771-0756b2beb620

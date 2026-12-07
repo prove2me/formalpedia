@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2a.hex_af.Def_AdvMultiplayer_bootArm
 -- name    : AdvMultiplayer_bootArm
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T21:02:13.154538+00:00
 -- url     : https://prove2.me/theorems/2aafccd2-6c11-47d2-b013-6888eaf161d4
 -- title:

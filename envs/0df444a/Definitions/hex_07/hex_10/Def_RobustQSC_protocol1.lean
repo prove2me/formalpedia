@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_07.hex_10.Def_RobustQSC_protocol1
 -- name    : RobustQSC_protocol1
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:52:54.189201+00:00
 -- url     : https://prove2.me/theorems/07101a6d-adb5-4f85-aea2-1a21bbd94d41
 -- title:

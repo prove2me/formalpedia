@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_46.Thm_GlobalTheory_DownLift_GenSplit_eq_of_forms
 -- name    : GlobalTheory.DownLift.GenSplit.eq_of_forms
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:23:30.014353+00:00
 -- url     : https://prove2.me/theorems/03466402-3791-556c-8b61-ccf6ab17cf00

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_b6.Thm_GlobalTheory_LowForm_op_idem
 -- name    : GlobalTheory.LowForm.op_idem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:27:20.389729+00:00
 -- url     : https://prove2.me/theorems/cfb6f2ec-80b9-55e1-97ff-77a4f6a13641

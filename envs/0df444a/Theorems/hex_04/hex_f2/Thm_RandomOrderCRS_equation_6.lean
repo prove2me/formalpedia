@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_04.hex_f2.Thm_RandomOrderCRS_equation_6
 -- name    : RandomOrderCRS.equation_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:24:16.132831+00:00
 -- url     : https://prove2.me/theorems/04f25fe6-24c3-430f-98e8-b8bd535c218f
 -- title:

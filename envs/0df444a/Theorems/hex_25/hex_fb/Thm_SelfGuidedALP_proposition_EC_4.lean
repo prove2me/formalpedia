@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_25.hex_fb.Thm_SelfGuidedALP_proposition_EC_4
 -- name    : SelfGuidedALP.proposition_EC_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:29:30.458934+00:00
 -- url     : https://prove2.me/theorems/25fb42fd-d95b-40a4-80a7-f1878fd2f6fa
 -- title:

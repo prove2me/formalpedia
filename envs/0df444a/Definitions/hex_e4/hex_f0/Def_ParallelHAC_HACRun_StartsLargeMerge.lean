@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e4.hex_f0.Def_ParallelHAC_HACRun_StartsLargeMerge
 -- name    : ParallelHAC_HACRun_StartsLargeMerge
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:28:57.458411+00:00
 -- url     : https://prove2.me/theorems/e4f06339-2892-4cc6-8b28-8c97eabda516
 -- title:

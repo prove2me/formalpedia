@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_33.hex_90.Def_HypercliqueFalse_secondMain
 -- name    : HypercliqueFalse_secondMain
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T17:30:55.934238+00:00
 -- url     : https://prove2.me/theorems/3390a749-5ce0-45b9-b949-cd94d08086ad
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b0.hex_e5.Def_SmoothNestedSim_IsNoiseKernel
 -- name    : SmoothNestedSim_IsNoiseKernel
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:37:19.576989+00:00
 -- url     : https://prove2.me/theorems/b0e5f512-95cb-415e-9495-aa5e3dbb4cf2
 -- title:

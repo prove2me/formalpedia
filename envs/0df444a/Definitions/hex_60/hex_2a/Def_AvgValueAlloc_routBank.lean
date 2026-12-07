@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_60.hex_2a.Def_AvgValueAlloc_routBank
 -- name    : AvgValueAlloc_routBank
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:37:07.334031+00:00
 -- url     : https://prove2.me/theorems/602ab586-ddda-470d-b07b-a621fd3820db
 -- title:

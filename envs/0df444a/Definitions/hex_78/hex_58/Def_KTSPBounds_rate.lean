@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_78.hex_58.Def_KTSPBounds_rate
 -- name    : KTSPBounds_rate
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:36:11.064668+00:00
 -- url     : https://prove2.me/theorems/7858607d-ae80-4cc5-9362-305d43f4333c
 -- title:

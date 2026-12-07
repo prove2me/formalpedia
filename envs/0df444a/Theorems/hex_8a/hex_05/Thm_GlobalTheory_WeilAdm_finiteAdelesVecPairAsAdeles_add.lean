@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_05.Thm_GlobalTheory_WeilAdm_finiteAdelesVecPairAsAdeles_add
 -- name    : GlobalTheory.WeilAdm.finiteAdelesVecPairAsAdeles_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:21:56.323757+00:00
 -- url     : https://prove2.me/theorems/8a0550d0-e132-58e3-8e9f-5ce5676aa48c

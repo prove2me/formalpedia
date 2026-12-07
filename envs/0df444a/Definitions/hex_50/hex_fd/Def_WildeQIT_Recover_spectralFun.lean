@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_50.hex_fd.Def_WildeQIT_Recover_spectralFun
 -- name    : WildeQIT_Recover_spectralFun
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:20:23.294477+00:00
 -- url     : https://prove2.me/theorems/50fd15ef-91b6-46e9-ba8a-f959f81d6f70
 -- title:

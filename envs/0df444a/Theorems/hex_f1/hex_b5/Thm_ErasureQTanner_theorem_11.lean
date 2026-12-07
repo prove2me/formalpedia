@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f1.hex_b5.Thm_ErasureQTanner_theorem_11
 -- name    : ErasureQTanner.theorem_11
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:07:24.855225+00:00
 -- url     : https://prove2.me/theorems/f1b50eac-64cd-4d57-b3e6-1d393027207b
 -- title:

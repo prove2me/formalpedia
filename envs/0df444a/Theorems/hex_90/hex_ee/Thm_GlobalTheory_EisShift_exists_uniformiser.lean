@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_ee.Thm_GlobalTheory_EisShift_exists_uniformiser
 -- name    : GlobalTheory.EisShift.exists_uniformiser
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T18:54:27.834566+00:00
 -- url     : https://prove2.me/theorems/90ee5478-b152-5712-a69f-7cd7a63ff3a9

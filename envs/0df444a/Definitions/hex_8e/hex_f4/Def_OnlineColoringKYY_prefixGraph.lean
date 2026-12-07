@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8e.hex_f4.Def_OnlineColoringKYY_prefixGraph
 -- name    : OnlineColoringKYY_prefixGraph
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:27:30.875676+00:00
 -- url     : https://prove2.me/theorems/8ef4f89c-bd5b-4205-84f4-b2c80de09081
 -- title:

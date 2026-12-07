@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_27.hex_30.Def_ShallowShadows_ShadowNorm_IsClifford
 -- name    : ShallowShadows_ShadowNorm_IsClifford
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:32:15.789256+00:00
 -- url     : https://prove2.me/theorems/27308763-6c09-4904-aa0b-b474df0e9f7e
 -- title:

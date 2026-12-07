@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9e.hex_23.Thm_NondualOpt_assumption_3_finite_dim
 -- name    : NondualOpt.assumption_3_finite_dim
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:03:54.130646+00:00
 -- url     : https://prove2.me/theorems/9e23cdbd-9ad1-4521-b17c-72d5aa64d202
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_44.hex_79.Def_HyperCheeger_Hypergraph_diffusionConductance
 -- name    : HyperCheeger_Hypergraph_diffusionConductance
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:03:33.468829+00:00
 -- url     : https://prove2.me/theorems/44796cea-9c2a-4dd3-a933-9978764e5bd2
 -- title:

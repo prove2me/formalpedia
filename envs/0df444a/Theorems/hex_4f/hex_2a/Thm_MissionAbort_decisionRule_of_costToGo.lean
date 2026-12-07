@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4f.hex_2a.Thm_MissionAbort_decisionRule_of_costToGo
 -- name    : MissionAbort.decisionRule_of_costToGo
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:54:22.732164+00:00
 -- url     : https://prove2.me/theorems/4f2a47a4-f520-4347-822a-748cbea88645
 -- title:

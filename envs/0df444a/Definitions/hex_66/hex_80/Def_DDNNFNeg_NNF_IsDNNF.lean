@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_66.hex_80.Def_DDNNFNeg_NNF_IsDNNF
 -- name    : DDNNFNeg_NNF_IsDNNF
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:21:26.630926+00:00
 -- url     : https://prove2.me/theorems/668048e3-7c3a-4e85-ac34-d7ff8612b308
 -- title:

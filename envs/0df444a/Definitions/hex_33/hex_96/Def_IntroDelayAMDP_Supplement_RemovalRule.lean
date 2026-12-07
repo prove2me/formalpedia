@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_33.hex_96.Def_IntroDelayAMDP_Supplement_RemovalRule
 -- name    : IntroDelayAMDP_Supplement_RemovalRule
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:46:33.185433+00:00
 -- url     : https://prove2.me/theorems/33961930-1b9e-473a-88e7-43d16129a7e1
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_34.hex_61.Thm_LeastMajorized_lemma_2_extreme_points_greedy
 -- name    : LeastMajorized.lemma_2_extreme_points_greedy
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:49:50.469616+00:00
 -- url     : https://prove2.me/theorems/34612c09-b11c-4476-91c1-c1dd50d9e21f
 -- title:

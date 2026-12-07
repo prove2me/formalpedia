@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f8.hex_72.Def_EnvelopeMSLP_StdOptimal
 -- name    : EnvelopeMSLP_StdOptimal
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:25:38.553527+00:00
 -- url     : https://prove2.me/theorems/f8729293-743f-4649-87ca-fc347d730dae
 -- title:

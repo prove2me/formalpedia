@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_89.Thm_GlobalTheory_SchrCyclic_exists_periodic
 -- name    : GlobalTheory.SchrCyclic.exists_periodic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:55:37.313289+00:00
 -- url     : https://prove2.me/theorems/6689779d-cd54-593e-805f-3809638de56e

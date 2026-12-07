@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_f1.Thm_GlobalTheory_T_twistedConjugacyClasses_equiv_unitsModNorms_nonsplit
 -- name    : GlobalTheory.T.twistedConjugacyClasses_equiv_unitsModNorms_nonsplit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:11:37.175221+00:00
 -- url     : https://prove2.me/theorems/97f1749b-118b-585c-9589-53cc9ca2779e

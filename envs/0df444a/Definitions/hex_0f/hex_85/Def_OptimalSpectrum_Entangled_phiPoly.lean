@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0f.hex_85.Def_OptimalSpectrum_Entangled_phiPoly
 -- name    : OptimalSpectrum_Entangled_phiPoly
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:18:16.98091+00:00
 -- url     : https://prove2.me/theorems/0f853a25-29ba-4b6f-afd0-05bd15fc171c
 -- title:

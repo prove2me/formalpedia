@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_a1.Thm_GlobalTheory_UnitaryToGl_dU_conj
 -- name    : GlobalTheory.UnitaryToGl.dU_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:19:37.933927+00:00
 -- url     : https://prove2.me/theorems/9ba16193-a46e-566e-bba1-d64ee32c8e78

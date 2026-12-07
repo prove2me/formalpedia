@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_0c.Thm_GlobalTheory_UnipCptSub_exists_compact_subgroup_of_isCompact
 -- name    : GlobalTheory.UnipCptSub.exists_compact_subgroup_of_isCompact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T21:06:19.608483+00:00
 -- url     : https://prove2.me/theorems/980c04fe-20a2-580e-977d-e776a88a4ecd

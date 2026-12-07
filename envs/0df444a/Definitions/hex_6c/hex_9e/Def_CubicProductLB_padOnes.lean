@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6c.hex_9e.Def_CubicProductLB_padOnes
 -- name    : CubicProductLB_padOnes
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:17:22.064339+00:00
 -- url     : https://prove2.me/theorems/6c9ec1cc-da4f-44ca-9cff-a21b9dbc15bf
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e3.hex_bc.Def_AffDisp4n_State_arExchange
 -- name    : AffDisp4n_State_arExchange
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:59:30.224891+00:00
 -- url     : https://prove2.me/theorems/e3bc2b66-f6b3-447b-bed9-c831aca901a4
 -- title:

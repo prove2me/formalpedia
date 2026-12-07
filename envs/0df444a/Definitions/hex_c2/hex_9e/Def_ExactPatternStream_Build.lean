@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c2.hex_9e.Def_ExactPatternStream_Build
 -- name    : ExactPatternStream_Build
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:04:00.063088+00:00
 -- url     : https://prove2.me/theorems/c29e6229-fee3-4c9f-add0-2bb3f2761a46
 -- title:

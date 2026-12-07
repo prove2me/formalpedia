@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_25.Thm_GlobalTheory_GoodTop_sum_mixTop_position_sub
 -- name    : GlobalTheory.GoodTop.sum_mixTop_position_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:34:16.791114+00:00
 -- url     : https://prove2.me/theorems/8025ed3a-8abc-53aa-8a91-b91b692743cc

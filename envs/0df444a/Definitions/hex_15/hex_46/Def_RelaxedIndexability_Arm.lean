@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_15.hex_46.Def_RelaxedIndexability_Arm
 -- name    : RelaxedIndexability_Arm
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:19:25.502342+00:00
 -- url     : https://prove2.me/theorems/1546e856-7742-45ce-aff3-100304d0b856
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3e.hex_e6.Def_FourMsgQMA_NandCircuit
 -- name    : FourMsgQMA_NandCircuit
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T08:29:06.699727+00:00
 -- url     : https://prove2.me/theorems/3ee6a2d3-cae9-476d-aeb5-4b5ab5bdbdc2
 -- title:

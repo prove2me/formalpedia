@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f3.hex_34.Thm_DerandLDT_lemma_3_2_ii
 -- name    : DerandLDT.lemma_3_2_ii
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T23:04:46.020521+00:00
 -- url     : https://prove2.me/theorems/f334729a-7aba-4ee7-adb6-9e88b055b059
 -- title:

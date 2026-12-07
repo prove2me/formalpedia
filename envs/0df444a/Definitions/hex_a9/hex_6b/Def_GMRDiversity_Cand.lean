@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a9.hex_6b.Def_GMRDiversity_Cand
 -- name    : GMRDiversity_Cand
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-12T06:38:16.408751+00:00
 -- url     : https://prove2.me/theorems/a96be097-381a-4f25-a7ab-e05c15ad281d
 -- title:

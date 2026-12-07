@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_3a.Thm_GlobalTheory_VolAt_homLat_conj
 -- name    : GlobalTheory.VolAt.homLat_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:21:06.125049+00:00
 -- url     : https://prove2.me/theorems/083a1e2e-431f-5ecb-a639-ef17799bf071

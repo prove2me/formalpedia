@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b6.hex_e8.Def_GreedNorm_Supplement_pwlThreshInitState
 -- name    : GreedNorm_Supplement_pwlThreshInitState
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:51:20.47009+00:00
 -- url     : https://prove2.me/theorems/b6e8198f-04a4-4e1c-a39c-a2f53b13f5a1
 -- title:

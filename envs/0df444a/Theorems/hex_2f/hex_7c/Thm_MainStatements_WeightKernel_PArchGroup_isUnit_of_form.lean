@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_7c.Thm_MainStatements_WeightKernel_PArchGroup_isUnit_of_form
 -- name    : MainStatements.WeightKernel.PArchGroup.isUnit_of_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:25:56.329256+00:00
 -- url     : https://prove2.me/theorems/2f7c75b0-f86a-5640-875d-0ca26fa636f9

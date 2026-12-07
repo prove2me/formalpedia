@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4d.hex_f3.Def_MinBisectFPT_NodeCtx
 -- name    : MinBisectFPT_NodeCtx
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T15:55:16.167294+00:00
 -- url     : https://prove2.me/theorems/4df39cc5-635b-4ad9-98ff-2875ac7b2427
 -- title:

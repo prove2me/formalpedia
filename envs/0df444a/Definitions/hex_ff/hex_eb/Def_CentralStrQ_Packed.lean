@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ff.hex_eb.Def_CentralStrQ_Packed
 -- name    : CentralStrQ_Packed
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:20:45.238734+00:00
 -- url     : https://prove2.me/theorems/ffeb1843-1307-4241-bca5-ae633937b553
 -- title:

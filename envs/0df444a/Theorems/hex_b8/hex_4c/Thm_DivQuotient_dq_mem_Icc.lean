@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b8.hex_4c.Thm_DivQuotient_dq_mem_Icc
 -- name    : DivQuotient.dq_mem_Icc
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T07:54:19.677542+00:00
 -- url     : https://prove2.me/theorems/b84c10da-848a-4c1b-b097-9925926623d4
 -- title:

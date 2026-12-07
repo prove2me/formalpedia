@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ea.hex_f9.Def_QLocalCert_swapOp
 -- name    : QLocalCert_swapOp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:39:12.604161+00:00
 -- url     : https://prove2.me/theorems/eaf9cd34-7f82-4843-bc33-b10b032fbabc
 -- title:

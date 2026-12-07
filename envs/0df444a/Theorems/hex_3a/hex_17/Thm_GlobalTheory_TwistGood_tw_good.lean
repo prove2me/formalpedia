@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_17.Thm_GlobalTheory_TwistGood_tw_good
 -- name    : GlobalTheory.TwistGood.tw_good
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:50:37.86566+00:00
 -- url     : https://prove2.me/theorems/3a178709-5f01-5f89-a154-f8bc4a63f11b

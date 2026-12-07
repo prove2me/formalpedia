@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8e.hex_c7.Thm_AlgoPFR_claim_5_4_localization
 -- name    : AlgoPFR.claim_5_4_localization
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:43:00.92625+00:00
 -- url     : https://prove2.me/theorems/8ec7fe14-50be-4a9d-afca-574f97f035cd
 -- title:

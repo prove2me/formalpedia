@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8e.hex_b1.Thm_GaussTesting_Supplement_theorem_9_3
 -- name    : GaussTesting.Supplement.theorem_9_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:28:35.487976+00:00
 -- url     : https://prove2.me/theorems/8eb18c6f-2ec3-4a67-a5a2-68d82d202bd8
 -- title:

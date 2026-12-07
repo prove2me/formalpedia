@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_d4.Thm_GlobalTheory_ConjScalar_LiftPart_loc_inert
 -- name    : GlobalTheory.ConjScalar.LiftPart.loc_inert
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:26:09.444711+00:00
 -- url     : https://prove2.me/theorems/28d491fe-71cf-5e63-ba9e-d68293706258

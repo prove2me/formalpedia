@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7c.hex_e6.Def_GnpColoring_IsUnicyclicBlock
 -- name    : GnpColoring_IsUnicyclicBlock
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:31:23.235363+00:00
 -- url     : https://prove2.me/theorems/7ce6acb7-3dd6-44f1-aebc-18072434406b
 -- title:

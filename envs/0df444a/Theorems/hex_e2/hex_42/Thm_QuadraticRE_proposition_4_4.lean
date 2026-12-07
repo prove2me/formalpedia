@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e2.hex_42.Thm_QuadraticRE_proposition_4_4
 -- name    : QuadraticRE.proposition_4_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T05:11:32.058764+00:00
 -- url     : https://prove2.me/theorems/e2425f0f-a5b6-439e-84cf-dd781baadfe0
 -- title:

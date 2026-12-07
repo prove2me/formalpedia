@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_16.hex_8d.Def_FastMinority_rMaj
 -- name    : FastMinority_rMaj
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:04:23.291001+00:00
 -- url     : https://prove2.me/theorems/168db662-864c-4b4e-b8fb-c2837618318f
 -- title:

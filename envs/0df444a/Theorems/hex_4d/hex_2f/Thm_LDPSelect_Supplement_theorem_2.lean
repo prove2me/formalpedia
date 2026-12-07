@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4d.hex_2f.Thm_LDPSelect_Supplement_theorem_2
 -- name    : LDPSelect.Supplement.theorem_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:03:45.928502+00:00
 -- url     : https://prove2.me/theorems/4d2f87ad-e780-4409-b42a-5090499fae17
 -- title:

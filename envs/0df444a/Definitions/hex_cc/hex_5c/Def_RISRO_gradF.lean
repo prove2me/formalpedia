@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cc.hex_5c.Def_RISRO_gradF
 -- name    : RISRO_gradF
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T10:30:48.627951+00:00
 -- url     : https://prove2.me/theorems/cc5ce5e9-4540-4765-ba4d-c600d0adfd42
 -- title:

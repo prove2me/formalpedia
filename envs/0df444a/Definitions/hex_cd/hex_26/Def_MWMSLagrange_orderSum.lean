@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cd.hex_26.Def_MWMSLagrange_orderSum
 -- name    : MWMSLagrange_orderSum
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:02:57.406725+00:00
 -- url     : https://prove2.me/theorems/cd269b20-94ed-4851-ae18-34cd2d26ee86
 -- title:

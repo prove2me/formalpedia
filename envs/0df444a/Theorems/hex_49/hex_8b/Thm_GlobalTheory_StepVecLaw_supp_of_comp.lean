@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_8b.Thm_GlobalTheory_StepVecLaw_supp_of_comp
 -- name    : GlobalTheory.StepVecLaw.supp_of_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:03:33.50009+00:00
 -- url     : https://prove2.me/theorems/498be5a9-46fd-549c-9195-1b73213769a0

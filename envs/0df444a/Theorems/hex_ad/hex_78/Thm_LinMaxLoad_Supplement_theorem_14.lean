@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ad.hex_78.Thm_LinMaxLoad_Supplement_theorem_14
 -- name    : LinMaxLoad.Supplement.theorem_14
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:25:00.624207+00:00
 -- url     : https://prove2.me/theorems/ad78e675-325e-40b0-baf8-ac6bfa4d8531
 -- title:

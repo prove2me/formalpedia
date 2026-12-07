@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_bf.hex_df.Thm_RandTreeUniv_Supplement_theorem_4
 -- name    : RandTreeUniv.Supplement.theorem_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T21:39:01.743619+00:00
 -- url     : https://prove2.me/theorems/bfdfc9b0-5824-4338-b658-10f253344fc9
 -- title:

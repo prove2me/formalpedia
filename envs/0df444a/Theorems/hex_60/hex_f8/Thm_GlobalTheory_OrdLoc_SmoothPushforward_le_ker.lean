@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_f8.Thm_GlobalTheory_OrdLoc_SmoothPushforward_le_ker
 -- name    : GlobalTheory.OrdLoc.SmoothPushforward.le_ker
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:12:14.618741+00:00
 -- url     : https://prove2.me/theorems/60f839e5-44be-5d78-b7fa-cdad7e5b0d70

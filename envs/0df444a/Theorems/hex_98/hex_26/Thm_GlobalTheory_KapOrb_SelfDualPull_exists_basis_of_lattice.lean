@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_26.Thm_GlobalTheory_KapOrb_SelfDualPull_exists_basis_of_lattice
 -- name    : GlobalTheory.KapOrb.SelfDualPull.exists_basis_of_lattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:42:27.139437+00:00
 -- url     : https://prove2.me/theorems/982603ad-c3f1-5a60-83f7-790b97eae1c4

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_12.hex_5f.Def_SPQPoly_SigmaPolyLe
 -- name    : SPQPoly_SigmaPolyLe
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:36:18.440874+00:00
 -- url     : https://prove2.me/theorems/125f6374-96ff-4078-9b3e-16a3c73a51a3
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f8.hex_29.Def_TRSHolderKL_EasyCase
 -- name    : TRSHolderKL_EasyCase
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:51:22.984348+00:00
 -- url     : https://prove2.me/theorems/f82930c4-a22a-4d31-82e5-7cc5a95f9841
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3c.hex_b3.Thm_EntangledPIR_Supplement_theorem_3_1_ii
 -- name    : EntangledPIR.Supplement.theorem_3_1_ii
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:27:41.396901+00:00
 -- url     : https://prove2.me/theorems/3cb38207-37d5-4ed4-8b98-11b227bea519
 -- title:

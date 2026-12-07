@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_19.hex_39.Thm_ValiantModel_theorem_4_6
 -- name    : ValiantModel.theorem_4_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:39:08.843952+00:00
 -- url     : https://prove2.me/theorems/193936b1-aa35-4679-834b-0c69a3f13f30
 -- title:

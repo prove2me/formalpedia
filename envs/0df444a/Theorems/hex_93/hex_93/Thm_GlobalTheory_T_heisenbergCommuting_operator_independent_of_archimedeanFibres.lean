@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_93.Thm_GlobalTheory_T_heisenbergCommuting_operator_independent_of_archimedeanFibres
 -- name    : GlobalTheory.T.heisenbergCommuting_operator_independent_of_archimedeanFibres
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:37:00.979341+00:00
 -- url     : https://prove2.me/theorems/93931e0f-cdd2-5bf7-89de-ea8259319a14

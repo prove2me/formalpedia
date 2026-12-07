@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_22.hex_bb.Def_SingleFactorPricing_LogBound_IsSingleFactorOptimum
 -- name    : SingleFactorPricing_LogBound_IsSingleFactorOptimum
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:16:57.618434+00:00
 -- url     : https://prove2.me/theorems/22bb1c89-ebc5-451f-8655-97da10d1ff5d
 -- title:

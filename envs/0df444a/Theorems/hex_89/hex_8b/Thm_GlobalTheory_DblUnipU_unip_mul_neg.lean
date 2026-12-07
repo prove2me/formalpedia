@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_8b.Thm_GlobalTheory_DblUnipU_unip_mul_neg
 -- name    : GlobalTheory.DblUnipU.unip_mul_neg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:30:30.527394+00:00
 -- url     : https://prove2.me/theorems/898b0901-1697-5d37-a5d8-8f4958586d37

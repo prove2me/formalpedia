@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5e.hex_f4.Def_ParityCubes_selectorFormula
 -- name    : ParityCubes_selectorFormula
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T10:15:12.444193+00:00
 -- url     : https://prove2.me/theorems/5ef48a0d-a14d-4229-852c-f79a2fdd14c8
 -- title:

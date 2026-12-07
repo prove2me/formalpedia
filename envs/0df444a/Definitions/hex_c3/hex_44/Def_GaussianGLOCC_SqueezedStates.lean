@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c3.hex_44.Def_GaussianGLOCC_SqueezedStates
 -- name    : GaussianGLOCC_SqueezedStates
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:23:40.327152+00:00
 -- url     : https://prove2.me/theorems/c344aec7-6cba-4540-9cd8-57f02c8047b9
 -- title:

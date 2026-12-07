@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e5.hex_4c.Thm_SharpConsist_lemma_5_2
 -- name    : SharpConsist.lemma_5_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:13:53.655818+00:00
 -- url     : https://prove2.me/theorems/e54c9f20-22f3-4eca-8eee-a009943fa230
 -- title:

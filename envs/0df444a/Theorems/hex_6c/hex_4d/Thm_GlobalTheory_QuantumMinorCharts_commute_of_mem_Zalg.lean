@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_4d.Thm_GlobalTheory_QuantumMinorCharts_commute_of_mem_Zalg
 -- name    : GlobalTheory.QuantumMinorCharts.commute_of_mem_Zalg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T20:46:35.413018+00:00
 -- url     : https://prove2.me/theorems/6c4d9532-9885-556f-b1f5-9c39d60e37fd

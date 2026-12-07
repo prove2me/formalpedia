@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_e9.Thm_GlobalTheory_RealFreq_realAd_mul_at
 -- name    : GlobalTheory.RealFreq.realAd_mul_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:53:58.25938+00:00
 -- url     : https://prove2.me/theorems/b6e98cb3-1e1e-509c-a345-7bd546fbfc14

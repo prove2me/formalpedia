@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b4.hex_ff.Def_Z2PostSamp_RevealPath
 -- name    : Z2PostSamp_RevealPath
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T13:07:06.884812+00:00
 -- url     : https://prove2.me/theorems/b4ff72e8-a9c4-4f5f-99ae-9dd6ce7910c8
 -- title:

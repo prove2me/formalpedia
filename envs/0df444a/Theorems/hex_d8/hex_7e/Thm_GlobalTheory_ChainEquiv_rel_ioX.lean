@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_7e.Thm_GlobalTheory_ChainEquiv_rel_ioX
 -- name    : GlobalTheory.ChainEquiv.rel_ioX
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:28:33.211757+00:00
 -- url     : https://prove2.me/theorems/d87e2a84-f557-58e9-bb4c-4b17d39d8cb1

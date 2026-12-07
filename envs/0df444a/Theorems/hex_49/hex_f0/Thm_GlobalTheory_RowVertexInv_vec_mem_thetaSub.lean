@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_f0.Thm_GlobalTheory_RowVertexInv_vec_mem_thetaSub
 -- name    : GlobalTheory.RowVertexInv.vec_mem_thetaSub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:57:21.827574+00:00
 -- url     : https://prove2.me/theorems/49f0acc6-d063-5082-8123-59182fe31ab8

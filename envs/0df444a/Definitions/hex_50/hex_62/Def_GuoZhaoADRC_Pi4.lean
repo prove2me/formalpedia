@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_50.hex_62.Def_GuoZhaoADRC_Pi4
 -- name    : GuoZhaoADRC_Pi4
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:38:42.725253+00:00
 -- url     : https://prove2.me/theorems/50622cb1-94f4-4ce1-b018-87e46335cb3f
 -- title:

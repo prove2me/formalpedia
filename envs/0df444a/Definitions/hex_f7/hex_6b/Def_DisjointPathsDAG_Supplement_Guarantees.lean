@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f7.hex_6b.Def_DisjointPathsDAG_Supplement_Guarantees
 -- name    : DisjointPathsDAG_Supplement_Guarantees
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:00:46.147292+00:00
 -- url     : https://prove2.me/theorems/f76b93e9-7cc5-4f15-860e-c89fb2eea77a
 -- title:

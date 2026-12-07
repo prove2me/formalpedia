@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_04.hex_6c.Def_QuantumPRC_IsLocalNoise
 -- name    : QuantumPRC_IsLocalNoise
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:35:49.873011+00:00
 -- url     : https://prove2.me/theorems/046c3c64-8444-488b-8b2c-0e9555b78d01
 -- title:

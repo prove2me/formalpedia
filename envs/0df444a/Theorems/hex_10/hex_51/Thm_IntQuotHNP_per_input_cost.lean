@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_10.hex_51.Thm_IntQuotHNP_per_input_cost
 -- name    : IntQuotHNP.per_input_cost
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:53:46.636072+00:00
 -- url     : https://prove2.me/theorems/1051a820-5e29-42ff-b9ca-30e4e4e88c8a
 -- title:

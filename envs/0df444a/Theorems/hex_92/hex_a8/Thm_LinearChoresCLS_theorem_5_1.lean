@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_92.hex_a8.Thm_LinearChoresCLS_theorem_5_1
 -- name    : LinearChoresCLS.theorem_5_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T21:50:40.528408+00:00
 -- url     : https://prove2.me/theorems/92a8cebb-1302-4a18-b9a1-404e56f9e2ba
 -- title:

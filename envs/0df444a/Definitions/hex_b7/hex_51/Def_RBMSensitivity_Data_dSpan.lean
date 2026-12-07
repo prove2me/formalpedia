@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b7.hex_51.Def_RBMSensitivity_Data_dSpan
 -- name    : RBMSensitivity_Data_dSpan
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:32:08.064782+00:00
 -- url     : https://prove2.me/theorems/b751f6b7-6983-4d9d-a5e3-dc51301b9183
 -- title:

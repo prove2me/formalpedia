@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_be.hex_97.Def_KempeCloning_sectorIndex
 -- name    : KempeCloning_sectorIndex
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T15:23:24.310818+00:00
 -- url     : https://prove2.me/theorems/be97ce95-4ae0-400e-a513-2157c71f845b
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_2e.Thm_GlobalTheory_ChainEquiv_lifts_chain
 -- name    : GlobalTheory.ChainEquiv.lifts_chain
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:28:15.498488+00:00
 -- url     : https://prove2.me/theorems/4d2e96ab-333c-529d-a5ad-6408aff77e90

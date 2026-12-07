@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f0.hex_0e.Def_DRORSEquiv_subdiff
 -- name    : DRORSEquiv_subdiff
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:34:35.483986+00:00
 -- url     : https://prove2.me/theorems/f00e9919-237e-4d5f-ae7d-2c2fc26f5fd6
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_a9.Thm_GlobalTheory_LeviK_sigma_invol
 -- name    : GlobalTheory.LeviK.sigma_invol
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:43:06.402291+00:00
 -- url     : https://prove2.me/theorems/dba911c0-988e-51ec-9143-46447a62f7fc

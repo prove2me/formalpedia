@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c3.hex_58.Def_ImpuritySim_Occupation
 -- name    : ImpuritySim_Occupation
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T08:33:55.703669+00:00
 -- url     : https://prove2.me/theorems/c358213b-e0d3-47c2-a717-f3f960c3b16e
 -- title:

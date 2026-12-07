@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_6b.Thm_PositivityTheory_AdelicQuotientData_mean_convergence_of
 -- name    : PositivityTheory.AdelicQuotientData.mean_convergence_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:32:49.616254+00:00
 -- url     : https://prove2.me/theorems/386bd436-8368-54e4-bf6f-c1da3cd71e5b

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_66.hex_20.Def_MinSumFPT_Supplement_OVH
 -- name    : MinSumFPT_Supplement_OVH
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:16:42.279585+00:00
 -- url     : https://prove2.me/theorems/66201c32-f60d-4e53-b9c7-283dcbb8e508
 -- title:

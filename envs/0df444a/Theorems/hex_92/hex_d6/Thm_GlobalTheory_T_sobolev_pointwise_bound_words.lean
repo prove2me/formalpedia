@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_d6.Thm_GlobalTheory_T_sobolev_pointwise_bound_words
 -- name    : GlobalTheory.T.sobolev_pointwise_bound_words
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T05:51:19.227587+00:00
 -- url     : https://prove2.me/theorems/92d60632-a1d6-55af-9a6b-aaab5e57411a

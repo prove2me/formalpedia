@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_09.hex_29.Def_F3SubsetSum_MonomialShadow
 -- name    : F3SubsetSum_MonomialShadow
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:27:45.894178+00:00
 -- url     : https://prove2.me/theorems/0929909b-af2f-48a5-9ff3-0d2481f8bb0a
 -- title:

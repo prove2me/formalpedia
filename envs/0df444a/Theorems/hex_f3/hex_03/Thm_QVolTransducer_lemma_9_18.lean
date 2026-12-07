@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f3.hex_03.Thm_QVolTransducer_lemma_9_18
 -- name    : QVolTransducer.lemma_9_18
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:23:57.371553+00:00
 -- url     : https://prove2.me/theorems/f303c0cb-2094-44ad-8618-2afa35b60b27
 -- title:

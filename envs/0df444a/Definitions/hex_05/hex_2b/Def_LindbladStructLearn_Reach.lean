@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_05.hex_2b.Def_LindbladStructLearn_Reach
 -- name    : LindbladStructLearn_Reach
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T22:02:12.21483+00:00
 -- url     : https://prove2.me/theorems/052b7727-897d-49cd-bb88-9f568c16acdc
 -- title:

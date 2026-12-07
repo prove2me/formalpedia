@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_96.Thm_GlobalTheory_RealCharF_theta_fstA_symplOHF
 -- name    : GlobalTheory.RealCharF.theta_fstA_symplOHF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:15:44.803634+00:00
 -- url     : https://prove2.me/theorems/6f9661f3-773d-5eea-a641-9325c14658a4

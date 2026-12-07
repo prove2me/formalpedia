@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4f.hex_af.Def_DoublyEffIP_Lt
 -- name    : DoublyEffIP_Lt
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:15:52.677781+00:00
 -- url     : https://prove2.me/theorems/4fafeeef-b9f7-4762-a679-6f1a8237eb47
 -- title:

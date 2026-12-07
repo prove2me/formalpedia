@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_0d.Thm_GlobalTheory_T_indefinite_scale_theta_limit
 -- name    : GlobalTheory.T.indefinite_scale_theta_limit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:07:51.375549+00:00
 -- url     : https://prove2.me/theorems/5e0d9717-73b9-56a0-8092-4b2694c7a393

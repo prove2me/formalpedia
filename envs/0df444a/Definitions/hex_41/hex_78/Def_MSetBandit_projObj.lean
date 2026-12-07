@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_41.hex_78.Def_MSetBandit_projObj
 -- name    : MSetBandit_projObj
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:41:02.424225+00:00
 -- url     : https://prove2.me/theorems/4178588b-7930-4fd8-b6d0-666abf28a404
 -- title:

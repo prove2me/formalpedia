@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_d9.Thm_GlobalTheory_EvKer_ker_trivial
 -- name    : GlobalTheory.EvKer.ker_trivial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:14:09.471472+00:00
 -- url     : https://prove2.me/theorems/a6d9afd0-64fa-554c-8f69-9bacd8107ee7

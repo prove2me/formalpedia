@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_cc.hex_57.Thm_CalendarDependentRM_display_4
 -- name    : CalendarDependentRM.display_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:37:20.109843+00:00
 -- url     : https://prove2.me/theorems/cc5737fe-f567-4ace-85fa-dc7153139bad
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f8.hex_2e.Thm_AlgoPFR_claim_4_11_access_cost
 -- name    : AlgoPFR.claim_4_11_access_cost
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:45:40.996237+00:00
 -- url     : https://prove2.me/theorems/f82e4509-62af-40d0-8ee3-90a0160818ec
 -- title:

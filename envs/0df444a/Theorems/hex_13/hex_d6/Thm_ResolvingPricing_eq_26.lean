@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_13.hex_d6.Thm_ResolvingPricing_eq_26
 -- name    : ResolvingPricing.eq_26
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:27:54.229382+00:00
 -- url     : https://prove2.me/theorems/13d65c51-1c1f-437d-a966-dd0507434d32
 -- title:

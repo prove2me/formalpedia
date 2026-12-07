@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5f.hex_76.Def_PADMPriv_padmLaw
 -- name    : PADMPriv_padmLaw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:10:02.462461+00:00
 -- url     : https://prove2.me/theorems/5f762c67-342a-4d78-a02c-378b6d509f85
 -- title:

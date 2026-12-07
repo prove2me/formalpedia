@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_35.Thm_GlobalTheory_IndLineGL_torusPt_one
 -- name    : GlobalTheory.IndLineGL.torusPt_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:39:23.63841+00:00
 -- url     : https://prove2.me/theorems/a5353ad9-fcae-5bc5-9a84-d607fb6c9441

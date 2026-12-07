@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_cd.hex_4b.Thm_NNPartTree_lemma_5_4
 -- name    : NNPartTree.lemma_5_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:09:42.79922+00:00
 -- url     : https://prove2.me/theorems/cd4bc8ac-fe9f-4de2-b4a7-27bba9e6964a
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_36.hex_f1.Def_AgnosticTNS_Supplement_lcGraph
 -- name    : AgnosticTNS_Supplement_lcGraph
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:26:04.993405+00:00
 -- url     : https://prove2.me/theorems/36f1c822-67b1-42ff-82a0-a22d35b41e46
 -- title:

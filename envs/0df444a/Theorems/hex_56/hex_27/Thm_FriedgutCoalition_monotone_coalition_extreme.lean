@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_56.hex_27.Thm_FriedgutCoalition_monotone_coalition_extreme
 -- name    : FriedgutCoalition.monotone_coalition_extreme
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:35:27.087828+00:00
 -- url     : https://prove2.me/theorems/56279fdc-cd23-4c47-8f6e-5be22fb4a4e4
 -- title:

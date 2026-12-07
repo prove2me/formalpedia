@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d6.hex_da.Thm_KSPolySign_lemma_3_7_c
 -- name    : KSPolySign.lemma_3_7_c
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T22:37:48.119105+00:00
 -- url     : https://prove2.me/theorems/d6da2aa3-3f81-4b1b-8298-7fe408323b28
 -- title:

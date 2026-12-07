@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_bf.hex_60.Thm_PolymatroidCover_claim_3_9
 -- name    : PolymatroidCover.claim_3_9
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:21:51.89158+00:00
 -- url     : https://prove2.me/theorems/bf60d5ac-2a33-4fe4-9088-37c2ce69f00c
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c9.hex_cb.Def_FermionModewise_squeezeT
 -- name    : FermionModewise_squeezeT
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:31:27.30068+00:00
 -- url     : https://prove2.me/theorems/c9cb577c-8385-49cf-b20d-19e882553034
 -- title:

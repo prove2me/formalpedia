@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c9.hex_14.Thm_SilverRateSC_lemma_5_2
 -- name    : SilverRateSC.lemma_5_2
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:45:02.53532+00:00
 -- url     : https://prove2.me/theorems/c91438d0-ae1f-483d-a836-ecd67315fd8d
 -- title:

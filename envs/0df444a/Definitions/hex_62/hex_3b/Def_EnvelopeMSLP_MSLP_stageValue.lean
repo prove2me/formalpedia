@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_62.hex_3b.Def_EnvelopeMSLP_MSLP_stageValue
 -- name    : EnvelopeMSLP_MSLP_stageValue
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:29:47.395678+00:00
 -- url     : https://prove2.me/theorems/623bb45a-78e8-4c44-ae10-7b12c3327799
 -- title:

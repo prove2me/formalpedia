@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_db.hex_94.Def_StrategicObfuscation_IsDetection
 -- name    : StrategicObfuscation_IsDetection
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:50:01.672163+00:00
 -- url     : https://prove2.me/theorems/db94f619-401a-424c-b5d0-f640059e9d15
 -- title:

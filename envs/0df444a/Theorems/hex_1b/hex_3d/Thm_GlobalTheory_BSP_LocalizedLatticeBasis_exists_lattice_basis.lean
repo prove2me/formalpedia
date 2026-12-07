@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_3d.Thm_GlobalTheory_BSP_LocalizedLatticeBasis_exists_lattice_basis
 -- name    : GlobalTheory.BSP.LocalizedLatticeBasis.exists_lattice_basis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T20:13:51.996481+00:00
 -- url     : https://prove2.me/theorems/1b3d163a-d5f1-5095-8d16-7542f49f97fe

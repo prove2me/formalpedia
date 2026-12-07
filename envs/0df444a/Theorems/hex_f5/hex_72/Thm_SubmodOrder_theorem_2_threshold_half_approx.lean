@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f5.hex_72.Thm_SubmodOrder_theorem_2_threshold_half_approx
 -- name    : SubmodOrder.theorem_2_threshold_half_approx
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:38:46.567433+00:00
 -- url     : https://prove2.me/theorems/f57210ed-6933-4081-9496-54bc4f952b5f
 -- title:

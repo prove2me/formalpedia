@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_57.hex_55.Thm_LinSSWorst_definition_A_5
 -- name    : LinSSWorst.definition_A_5
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-07T04:06:23.313079+00:00
 -- url     : https://prove2.me/theorems/575560f4-0837-4970-8784-e1c3f944e2a2
 -- title:

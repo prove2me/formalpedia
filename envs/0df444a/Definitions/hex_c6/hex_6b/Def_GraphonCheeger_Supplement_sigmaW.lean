@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c6.hex_6b.Def_GraphonCheeger_Supplement_sigmaW
 -- name    : GraphonCheeger_Supplement_sigmaW
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:20:40.125961+00:00
 -- url     : https://prove2.me/theorems/c66bd0ac-8dba-46ee-969d-8f924575c2fc
 -- title:

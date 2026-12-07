@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_47.hex_ce.Def_GaussianSweep_L0
 -- name    : GaussianSweep_L0
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:54:01.691212+00:00
 -- url     : https://prove2.me/theorems/47cedfc2-9687-445c-b7dd-1c17a3610459
 -- title:

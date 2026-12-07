@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_de.hex_28.Def_SecondBestBT_R3N
 -- name    : SecondBestBT_R3N
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:43:02.732189+00:00
 -- url     : https://prove2.me/theorems/de28d90c-0763-470c-a8f4-4aaa62302cab
 -- title:

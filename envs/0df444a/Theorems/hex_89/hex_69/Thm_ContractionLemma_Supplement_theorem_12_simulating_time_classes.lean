@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_89.hex_69.Thm_ContractionLemma_Supplement_theorem_12_simulating_time_classes
 -- name    : ContractionLemma.Supplement.theorem_12_simulating_time_classes
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:28:27.706867+00:00
 -- url     : https://prove2.me/theorems/896955fa-33ef-4e50-a482-1b63fe331142
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_42.hex_1a.Def_CertRandQROM_Supplement_honestRejProb
 -- name    : CertRandQROM_Supplement_honestRejProb
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-22T04:43:09.610307+00:00
 -- url     : https://prove2.me/theorems/421a646e-1936-4b87-86c2-f2c0ba159368
 -- title:

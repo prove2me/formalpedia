@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8f.hex_05.Def_SparseHistComm_msgMass
 -- name    : SparseHistComm_msgMass
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:37:23.6262+00:00
 -- url     : https://prove2.me/theorems/8f05503a-0ed9-4b14-b01a-dd69450fa1b8
 -- title:

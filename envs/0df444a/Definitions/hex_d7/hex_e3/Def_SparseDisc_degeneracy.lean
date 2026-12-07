@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d7.hex_e3.Def_SparseDisc_degeneracy
 -- name    : SparseDisc_degeneracy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:52:11.352444+00:00
 -- url     : https://prove2.me/theorems/d7e38256-1d77-40f0-bebf-a9232d1b5929
 -- title:

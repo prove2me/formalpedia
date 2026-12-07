@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_5c.Thm_GlobalTheory_BRing_smod_iff
 -- name    : GlobalTheory.BRing.smod_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:02:51.004945+00:00
 -- url     : https://prove2.me/theorems/205c7f25-3b71-504e-a890-b6a3e4d6059c

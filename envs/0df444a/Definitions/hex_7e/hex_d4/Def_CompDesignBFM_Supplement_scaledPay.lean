@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7e.hex_d4.Def_CompDesignBFM_Supplement_scaledPay
 -- name    : CompDesignBFM_Supplement_scaledPay
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T21:04:22.385228+00:00
 -- url     : https://prove2.me/theorems/7ed4beb6-aa82-495b-a29c-721663a7e18c
 -- title:

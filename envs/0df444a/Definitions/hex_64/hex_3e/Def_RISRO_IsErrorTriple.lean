@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_64.hex_3e.Def_RISRO_IsErrorTriple
 -- name    : RISRO_IsErrorTriple
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T10:33:48.031161+00:00
 -- url     : https://prove2.me/theorems/643e46ca-a76e-4b0c-b087-2bd26ae5ae78
 -- title:

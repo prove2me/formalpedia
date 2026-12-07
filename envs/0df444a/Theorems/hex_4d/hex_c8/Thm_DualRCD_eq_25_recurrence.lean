@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4d.hex_c8.Thm_DualRCD_eq_25_recurrence
 -- name    : DualRCD.eq_25_recurrence
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:49:41.217055+00:00
 -- url     : https://prove2.me/theorems/4dc8fedb-5eb1-4eae-ae14-12be776ac549
 -- title:

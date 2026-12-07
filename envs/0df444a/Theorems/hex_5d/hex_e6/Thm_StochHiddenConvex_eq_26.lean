@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5d.hex_e6.Thm_StochHiddenConvex_eq_26
 -- name    : StochHiddenConvex.eq_26
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:55:03.632067+00:00
 -- url     : https://prove2.me/theorems/5de69f1f-3b99-4753-8eaa-f7b7ec99e5e3
 -- title:

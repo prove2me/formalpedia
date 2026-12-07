@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_af.Thm_GlobalTheory_BCT_GoodConj_main
 -- name    : GlobalTheory.BCT.GoodConj.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T21:20:02.445476+00:00
 -- url     : https://prove2.me/theorems/64aff35f-c41a-5a72-bb1d-ea375c0770cc

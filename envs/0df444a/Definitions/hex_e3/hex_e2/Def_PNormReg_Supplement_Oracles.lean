@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e3.hex_e2.Def_PNormReg_Supplement_Oracles
 -- name    : PNormReg_Supplement_Oracles
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T17:52:39.392354+00:00
 -- url     : https://prove2.me/theorems/e3e27989-6c30-4aa7-8028-f9ca4fea49ae
 -- title:

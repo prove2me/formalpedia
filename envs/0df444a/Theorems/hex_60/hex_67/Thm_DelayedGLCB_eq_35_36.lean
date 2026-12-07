@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_60.hex_67.Thm_DelayedGLCB_eq_35_36
 -- name    : DelayedGLCB.eq_35_36
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T08:26:52.483795+00:00
 -- url     : https://prove2.me/theorems/6067b337-a1f3-42ff-b3f4-eb075e5e10da
 -- title:

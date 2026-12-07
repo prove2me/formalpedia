@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_06.Thm_P2M_PositivityTheory_LocInh__B_tB_dcca260501a7
 -- name    : P2M_PositivityTheory_LocInh__B_tB_dcca260501a7
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:50:42.894747+00:00
 -- url     : https://prove2.me/theorems/3306da17-08a7-527d-a0e6-d9cff256359c

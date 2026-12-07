@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e0.hex_66.Def_QSampVerif_Resampler
 -- name    : QSampVerif_Resampler
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T08:33:16.376851+00:00
 -- url     : https://prove2.me/theorems/e06606e6-1e50-43d6-8b5c-0c0dbd8259ac
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_31.hex_ae.Def_CentralityGame_bestResponse
 -- name    : CentralityGame_bestResponse
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:14:27.402988+00:00
 -- url     : https://prove2.me/theorems/31aec679-be23-48b7-8957-f1a1c97bcba8
 -- title:

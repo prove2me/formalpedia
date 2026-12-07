@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_26.hex_93.Def_VRAccelCLT_stack
 -- name    : VRAccelCLT_stack
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:20:12.287301+00:00
 -- url     : https://prove2.me/theorems/2693bb61-297a-4e77-bdc1-6845ddc94815
 -- title:

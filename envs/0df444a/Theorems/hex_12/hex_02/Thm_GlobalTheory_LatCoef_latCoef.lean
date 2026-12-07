@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_02.Thm_GlobalTheory_LatCoef_latCoef
 -- name    : GlobalTheory.LatCoef.latCoef
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:44:32.362844+00:00
 -- url     : https://prove2.me/theorems/12026a20-bdad-5e85-b53a-e736d135cc6b

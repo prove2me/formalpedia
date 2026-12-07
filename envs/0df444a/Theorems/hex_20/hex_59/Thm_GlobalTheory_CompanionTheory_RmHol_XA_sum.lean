@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_59.Thm_GlobalTheory_CompanionTheory_RmHol_XA_sum
 -- name    : GlobalTheory.CompanionTheory.RmHol.XA_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:25:59.818564+00:00
 -- url     : https://prove2.me/theorems/20590255-f4ea-5e03-bc13-21ebd8a654ed

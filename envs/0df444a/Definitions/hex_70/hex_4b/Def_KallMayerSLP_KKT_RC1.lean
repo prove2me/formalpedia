@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_70.hex_4b.Def_KallMayerSLP_KKT_RC1
 -- name    : KallMayerSLP_KKT_RC1
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:09:31.86999+00:00
 -- url     : https://prove2.me/theorems/704b1c73-2c6f-4218-bf6b-8118036baf85
 -- title:

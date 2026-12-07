@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_59.Thm_GlobalTheory_T_definite_bottom_row_transport_contragredient
 -- name    : GlobalTheory.T.definite_bottom_row_transport_contragredient
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:16:43.27219+00:00
 -- url     : https://prove2.me/theorems/ad591d06-1f57-5a7d-ab59-96f0856b706a

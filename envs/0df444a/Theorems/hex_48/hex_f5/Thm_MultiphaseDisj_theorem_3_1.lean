@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_48.hex_f5.Thm_MultiphaseDisj_theorem_3_1
 -- name    : MultiphaseDisj.theorem_3_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:30:34.030358+00:00
 -- url     : https://prove2.me/theorems/48f5fb79-1603-43ef-9c14-0c797f957185
 -- title:

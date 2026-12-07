@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ab.hex_1c.Def_QThermalClassical_PauliProductCone
 -- name    : QThermalClassical_PauliProductCone
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:11:30.929633+00:00
 -- url     : https://prove2.me/theorems/ab1cbba5-67bf-49fc-8c2f-795c7e16cbd2
 -- title:

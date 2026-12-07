@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_e7.Thm_GlobalTheory_FullRankCoinv_LeftScale_exists_eq_mul_matInt
 -- name    : GlobalTheory.FullRankCoinv.LeftScale.exists_eq_mul_matInt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T06:51:03.992966+00:00
 -- url     : https://prove2.me/theorems/bee78843-3f36-58b4-9f98-27dac06f1277

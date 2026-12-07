@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_88.hex_a2.Def_SoftmaxAttnFD_Machine
 -- name    : SoftmaxAttnFD_Machine
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:01:47.11294+00:00
 -- url     : https://prove2.me/theorems/88a28b37-7687-42b5-8450-8836afcda57e
 -- title:

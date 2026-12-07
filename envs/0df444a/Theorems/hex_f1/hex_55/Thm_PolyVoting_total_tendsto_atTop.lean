@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f1.hex_55.Thm_PolyVoting_total_tendsto_atTop
 -- name    : PolyVoting.total_tendsto_atTop
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:50:03.901206+00:00
 -- url     : https://prove2.me/theorems/f155c844-665d-4a5b-8249-b6922a0a9afe
 -- title:

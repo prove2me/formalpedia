@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d8.hex_38.Def_RelDecoding_Supplement_labelKer
 -- name    : RelDecoding_Supplement_labelKer
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T14:11:22.021234+00:00
 -- url     : https://prove2.me/theorems/d838140c-c865-4ab5-9ec9-22e7d33e6c35
 -- title:

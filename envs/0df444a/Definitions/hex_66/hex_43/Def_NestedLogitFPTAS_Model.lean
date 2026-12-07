@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_66.hex_43.Def_NestedLogitFPTAS_Model
 -- name    : NestedLogitFPTAS_Model
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:25:50.680882+00:00
 -- url     : https://prove2.me/theorems/6643755e-7a78-498a-9687-7f08f52f5755
 -- title:

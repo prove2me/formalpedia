@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fa.hex_cd.Def_PhiSobBayes_phiDiv
 -- name    : PhiSobBayes_phiDiv
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T23:05:20.328848+00:00
 -- url     : https://prove2.me/theorems/facdf2d2-d9e3-48d5-8afa-9afb91be08eb
 -- title:

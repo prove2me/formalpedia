@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_f7.Thm_GlobalTheory_T_jacquet_det_pair_filtration_right
 -- name    : GlobalTheory.T.jacquet_det_pair_filtration_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T19:11:35.06838+00:00
 -- url     : https://prove2.me/theorems/eff76102-8d02-522d-b13d-9c6d760f3660

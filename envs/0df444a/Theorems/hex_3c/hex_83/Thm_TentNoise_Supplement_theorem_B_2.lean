@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3c.hex_83.Thm_TentNoise_Supplement_theorem_B_2
 -- name    : TentNoise.Supplement.theorem_B_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:46:24.984912+00:00
 -- url     : https://prove2.me/theorems/3c83e6c0-2e0d-44bf-8299-fd8921d06679
 -- title:

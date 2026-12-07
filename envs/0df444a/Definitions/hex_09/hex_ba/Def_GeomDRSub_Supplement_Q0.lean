@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_09.hex_ba.Def_GeomDRSub_Supplement_Q0
 -- name    : GeomDRSub_Supplement_Q0
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T18:48:32.17136+00:00
 -- url     : https://prove2.me/theorems/09ba649b-74bf-4a8e-9f5e-08f0e65865af
 -- title:

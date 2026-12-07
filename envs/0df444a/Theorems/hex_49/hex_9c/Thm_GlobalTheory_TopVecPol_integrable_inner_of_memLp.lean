@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_9c.Thm_GlobalTheory_TopVecPol_integrable_inner_of_memLp
 -- name    : GlobalTheory.TopVecPol.integrable_inner_of_memLp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:13:41.443034+00:00
 -- url     : https://prove2.me/theorems/499c844d-9906-5a20-baa9-5dd5b216686a

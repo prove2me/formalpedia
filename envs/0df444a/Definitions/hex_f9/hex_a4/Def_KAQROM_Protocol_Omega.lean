@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f9.hex_a4.Def_KAQROM_Protocol_Omega
 -- name    : KAQROM_Protocol_Omega
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:33:19.046042+00:00
 -- url     : https://prove2.me/theorems/f9a40851-6f8f-4a42-94db-351ebb978db7
 -- title:

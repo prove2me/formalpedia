@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_4c.Thm_GlobalTheory_HL_TermOrbit_term_eq_iff_lRel
 -- name    : GlobalTheory.HL.TermOrbit.term_eq_iff_lRel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:46:01.222866+00:00
 -- url     : https://prove2.me/theorems/bd4cbaaa-6018-560d-a1f2-9dbfcde3be7a

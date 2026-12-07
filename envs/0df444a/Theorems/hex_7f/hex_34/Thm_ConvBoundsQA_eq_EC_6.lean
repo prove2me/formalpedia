@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7f.hex_34.Thm_ConvBoundsQA_eq_EC_6
 -- name    : ConvBoundsQA.eq_EC_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:27:09.643119+00:00
 -- url     : https://prove2.me/theorems/7f340270-186c-4398-8cae-c53a98c60f94
 -- title:

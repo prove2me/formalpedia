@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9d.hex_ca.Def_JRCurvedQFT_SharpTime_sliceMeasure
 -- name    : JRCurvedQFT_SharpTime_sliceMeasure
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T18:36:43.341996+00:00
 -- url     : https://prove2.me/theorems/9dcaa07b-bcc8-4f61-a583-2ea8af3fe0cc
 -- title:

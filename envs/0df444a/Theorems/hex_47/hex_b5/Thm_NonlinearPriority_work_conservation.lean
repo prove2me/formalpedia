@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_47.hex_b5.Thm_NonlinearPriority_work_conservation
 -- name    : NonlinearPriority.work_conservation
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:24:26.19498+00:00
 -- url     : https://prove2.me/theorems/47b539e0-1ec1-46ba-b583-56e9dc6627fe
 -- title:

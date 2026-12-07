@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_0c.Thm_GlobalTheory_T_exists_schroedinger_eigenvector_compact_cocycle
 -- name    : GlobalTheory.T.exists_schroedinger_eigenvector_compact_cocycle
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T19:09:16.554045+00:00
 -- url     : https://prove2.me/theorems/fe0c38bd-0160-50e3-8636-bcfc1e5f60c1

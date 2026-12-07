@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_81.Thm_GlobalTheory_TwInputs_HEig_hEig_eq_heckeVal
 -- name    : GlobalTheory.TwInputs.HEig.hEig_eq_heckeVal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T23:10:31.612855+00:00
 -- url     : https://prove2.me/theorems/00811021-e929-507a-8398-d82b478b9e60

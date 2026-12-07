@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2c.hex_93.Def_OnlineUBSR_acceptanceSet
 -- name    : OnlineUBSR_acceptanceSet
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:18:14.644271+00:00
 -- url     : https://prove2.me/theorems/2c93f076-a2de-43c1-8885-f3a197d6fad9
 -- title:

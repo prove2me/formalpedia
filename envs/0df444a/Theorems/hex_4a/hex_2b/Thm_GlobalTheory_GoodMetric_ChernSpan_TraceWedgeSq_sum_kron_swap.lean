@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_2b.Thm_GlobalTheory_GoodMetric_ChernSpan_TraceWedgeSq_sum_kron_swap
 -- name    : GlobalTheory.GoodMetric.ChernSpan.TraceWedgeSq.sum_kron_swap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:38:18.794624+00:00
 -- url     : https://prove2.me/theorems/4a2b6971-acbc-536e-b4d8-1ee8ad16347b

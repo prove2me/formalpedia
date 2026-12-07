@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_bb.Thm_GlobalTheory_MovedWeights_exists_io_conj_ofFive
 -- name    : GlobalTheory.MovedWeights.exists_io_conj_ofFive
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:45:03.049509+00:00
 -- url     : https://prove2.me/theorems/4fbbccfc-f38c-53ce-9fae-fea2efeb4aa1

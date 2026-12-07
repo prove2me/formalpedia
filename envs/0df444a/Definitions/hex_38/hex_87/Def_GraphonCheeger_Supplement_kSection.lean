@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_38.hex_87.Def_GraphonCheeger_Supplement_kSection
 -- name    : GraphonCheeger_Supplement_kSection
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:21:52.030794+00:00
 -- url     : https://prove2.me/theorems/3887ab53-1ed5-43ae-a21a-b48efa9af0cc
 -- title:

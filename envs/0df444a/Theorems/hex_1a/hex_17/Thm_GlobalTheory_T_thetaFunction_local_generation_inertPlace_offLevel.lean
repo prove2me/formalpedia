@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_17.Thm_GlobalTheory_T_thetaFunction_local_generation_inertPlace_offLevel
 -- name    : GlobalTheory.T.thetaFunction_local_generation_inertPlace_offLevel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:11:22.705953+00:00
 -- url     : https://prove2.me/theorems/1a1757cf-0651-5e7b-9498-d01c643e5609

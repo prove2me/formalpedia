@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_96.hex_37.Def_TiltedCvx_Supplement_comparisonSet
 -- name    : TiltedCvx_Supplement_comparisonSet
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T13:25:29.379953+00:00
 -- url     : https://prove2.me/theorems/96375027-ade7-4806-bb4e-8adf324ba9cf
 -- title:

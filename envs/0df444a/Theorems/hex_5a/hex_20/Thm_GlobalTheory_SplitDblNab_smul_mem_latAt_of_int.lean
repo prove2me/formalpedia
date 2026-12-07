@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_20.Thm_GlobalTheory_SplitDblNab_smul_mem_latAt_of_int
 -- name    : GlobalTheory.SplitDblNab.smul_mem_latAt_of_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:02:21.473928+00:00
 -- url     : https://prove2.me/theorems/5a20a7a4-20bd-5de6-983c-25a1d19f269d

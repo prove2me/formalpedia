@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_79.hex_79.Def_LinfContractionFP_thinPoint
 -- name    : LinfContractionFP_thinPoint
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:16:07.307065+00:00
 -- url     : https://prove2.me/theorems/7979749a-3dcf-4583-a69e-de2926d0c450
 -- title:

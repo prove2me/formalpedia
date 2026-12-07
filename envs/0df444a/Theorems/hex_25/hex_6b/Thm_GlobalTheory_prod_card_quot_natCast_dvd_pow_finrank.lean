@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_6b.Thm_GlobalTheory_prod_card_quot_natCast_dvd_pow_finrank
 -- name    : GlobalTheory.prod_card_quot_natCast_dvd_pow_finrank
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:25:42.904286+00:00
 -- url     : https://prove2.me/theorems/256b52f9-56d7-566f-9d1c-1dcf6df38289

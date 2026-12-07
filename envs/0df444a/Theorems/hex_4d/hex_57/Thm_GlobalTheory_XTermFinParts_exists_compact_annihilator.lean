@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_57.Thm_GlobalTheory_XTermFinParts_exists_compact_annihilator
 -- name    : GlobalTheory.XTermFinParts.exists_compact_annihilator
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:49:54.421465+00:00
 -- url     : https://prove2.me/theorems/4d57e414-6ba8-569e-a12a-c24905673555

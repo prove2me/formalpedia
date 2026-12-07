@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_73.hex_3e.Def_ArbLindbladLearn_choiJ
 -- name    : ArbLindbladLearn_choiJ
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:21:25.963193+00:00
 -- url     : https://prove2.me/theorems/733e44ff-8b7b-4280-9817-3363de7addf8
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_54.Thm_GlobalTheory_HoweRealKer_ker_ne_pol
 -- name    : GlobalTheory.HoweRealKer.ker_ne_pol
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:39:05.171693+00:00
 -- url     : https://prove2.me/theorems/5c545aa5-5b66-5a2d-8d96-e0c985be798d

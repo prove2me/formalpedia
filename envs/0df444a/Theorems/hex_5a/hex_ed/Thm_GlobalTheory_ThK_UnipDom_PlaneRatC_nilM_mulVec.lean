@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_ed.Thm_GlobalTheory_ThK_UnipDom_PlaneRatC_nilM_mulVec
 -- name    : GlobalTheory.ThK.UnipDom.PlaneRatC.nilM_mulVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:16:46.4975+00:00
 -- url     : https://prove2.me/theorems/5aedfd3e-0d24-5e53-80ac-51dd5e266669

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_36.Thm_GlobalTheory_TwoPlanes_symp_gramM
 -- name    : GlobalTheory.TwoPlanes.symp_gramM
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:21:10.042187+00:00
 -- url     : https://prove2.me/theorems/3a3617a2-9d54-5635-8475-bde56a4495fd

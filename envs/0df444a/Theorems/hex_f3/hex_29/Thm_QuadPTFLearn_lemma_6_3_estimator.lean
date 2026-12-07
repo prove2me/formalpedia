@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f3.hex_29.Thm_QuadPTFLearn_lemma_6_3_estimator
 -- name    : QuadPTFLearn.lemma_6_3_estimator
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:25:20.696251+00:00
 -- url     : https://prove2.me/theorems/f3293e23-6b6e-4fb8-a8fd-f65cc624e427
 -- title:

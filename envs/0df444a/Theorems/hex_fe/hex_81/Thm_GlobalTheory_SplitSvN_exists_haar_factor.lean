@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_81.Thm_GlobalTheory_SplitSvN_exists_haar_factor
 -- name    : GlobalTheory.SplitSvN.exists_haar_factor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:01:09.070786+00:00
 -- url     : https://prove2.me/theorems/fe8135a7-48bd-554f-89ea-92089c505372

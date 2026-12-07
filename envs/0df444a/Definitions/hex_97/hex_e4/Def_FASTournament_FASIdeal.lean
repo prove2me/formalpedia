@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_97.hex_e4.Def_FASTournament_FASIdeal
 -- name    : FASTournament_FASIdeal
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:33:24.181322+00:00
 -- url     : https://prove2.me/theorems/97e44c39-df2e-428c-bc20-d9b091182bc9
 -- title:

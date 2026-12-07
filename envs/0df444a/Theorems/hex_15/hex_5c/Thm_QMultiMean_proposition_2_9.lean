@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_15.hex_5c.Thm_QMultiMean_proposition_2_9
 -- name    : QMultiMean.proposition_2_9
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T04:12:46.666216+00:00
 -- url     : https://prove2.me/theorems/155c411b-b0fb-4ec3-93cf-349c14df41ba
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_86.hex_40.Def_BayesBAI_insertTwo
 -- name    : BayesBAI_insertTwo
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T07:52:56.721614+00:00
 -- url     : https://prove2.me/theorems/8640c690-48fa-4ddb-ae95-b1c582739192
 -- title:

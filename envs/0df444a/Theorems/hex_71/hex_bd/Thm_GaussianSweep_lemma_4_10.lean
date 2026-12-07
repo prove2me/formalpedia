@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_71.hex_bd.Thm_GaussianSweep_lemma_4_10
 -- name    : GaussianSweep.lemma_4_10
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:54:14.920945+00:00
 -- url     : https://prove2.me/theorems/71bdcb76-71b7-4393-8a52-cabded0fc88e
 -- title:

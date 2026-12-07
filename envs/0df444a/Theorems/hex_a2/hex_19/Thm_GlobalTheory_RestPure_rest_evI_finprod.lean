@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_19.Thm_GlobalTheory_RestPure_rest_evI_finprod
 -- name    : GlobalTheory.RestPure.rest_evI_finprod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:01:09.315068+00:00
 -- url     : https://prove2.me/theorems/a219e991-b8c2-5898-9f87-bc8e6d2f913d

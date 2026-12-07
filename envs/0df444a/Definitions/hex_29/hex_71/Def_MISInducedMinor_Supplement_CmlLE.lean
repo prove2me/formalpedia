@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_29.hex_71.Def_MISInducedMinor_Supplement_CmlLE
 -- name    : MISInducedMinor_Supplement_CmlLE
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:38:37.066196+00:00
 -- url     : https://prove2.me/theorems/2971eb51-7c90-42af-8295-16847a6dc4dd
 -- title:

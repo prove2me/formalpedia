@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b1.hex_d9.Def_ChowFormsCH_expList
 -- name    : ChowFormsCH_expList
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:56:32.007918+00:00
 -- url     : https://prove2.me/theorems/b1d979e2-4801-441f-ac99-836dfaa4957e
 -- title:

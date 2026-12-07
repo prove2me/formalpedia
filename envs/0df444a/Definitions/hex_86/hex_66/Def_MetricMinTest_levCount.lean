@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_86.hex_66.Def_MetricMinTest_levCount
 -- name    : MetricMinTest_levCount
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:04:59.844388+00:00
 -- url     : https://prove2.me/theorems/8666890f-8d59-4376-9b5c-a6cf7fe4ed7a
 -- title:

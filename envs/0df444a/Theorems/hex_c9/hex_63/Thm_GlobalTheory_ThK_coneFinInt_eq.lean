@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_63.Thm_GlobalTheory_ThK_coneFinInt_eq
 -- name    : GlobalTheory.ThK.coneFinInt_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:26:14.348541+00:00
 -- url     : https://prove2.me/theorems/c963ee74-6153-5ce9-b138-e601e7718782

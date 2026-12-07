@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_6c.Thm_GlobalTheory_BSP_locAway_span_nzd_bdd
 -- name    : GlobalTheory.BSP.locAway_span_nzd_bdd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T23:27:05.422485+00:00
 -- url     : https://prove2.me/theorems/746c6396-adc9-52b9-ac02-a23a1f1ef361

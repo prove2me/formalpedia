@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a9.hex_23.Def_LocalDOvS_SUS_SeqAlg
 -- name    : LocalDOvS_SUS_SeqAlg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:24:53.327215+00:00
 -- url     : https://prove2.me/theorems/a92378d3-13d9-4ace-a681-af1541734992
 -- title:

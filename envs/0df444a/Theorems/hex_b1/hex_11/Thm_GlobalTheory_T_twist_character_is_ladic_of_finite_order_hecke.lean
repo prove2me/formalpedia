@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_11.Thm_GlobalTheory_T_twist_character_is_ladic_of_finite_order_hecke
 -- name    : GlobalTheory.T.twist_character_is_ladic_of_finite_order_hecke
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:11:18.336598+00:00
 -- url     : https://prove2.me/theorems/b1119247-769d-5ddb-8d7d-3848c91702de

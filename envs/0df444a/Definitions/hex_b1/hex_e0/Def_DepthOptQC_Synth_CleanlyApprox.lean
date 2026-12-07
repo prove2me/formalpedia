@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b1.hex_e0.Def_DepthOptQC_Synth_CleanlyApprox
 -- name    : DepthOptQC_Synth_CleanlyApprox
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T04:13:35.793195+00:00
 -- url     : https://prove2.me/theorems/b1e0040c-770f-463c-9137-cd6c36292114
 -- title:

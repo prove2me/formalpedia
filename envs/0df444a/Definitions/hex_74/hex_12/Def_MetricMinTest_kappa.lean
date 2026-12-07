@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_74.hex_12.Def_MetricMinTest_kappa
 -- name    : MetricMinTest_kappa
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:05:59.897322+00:00
 -- url     : https://prove2.me/theorems/74125c24-c8bd-4e6a-9202-256a4c4873e1
 -- title:

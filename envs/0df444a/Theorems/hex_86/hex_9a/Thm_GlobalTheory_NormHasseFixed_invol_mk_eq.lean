@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_9a.Thm_GlobalTheory_NormHasseFixed_invol_mk_eq
 -- name    : GlobalTheory.NormHasseFixed.invol_mk_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T20:47:00.914286+00:00
 -- url     : https://prove2.me/theorems/869add29-d3ed-57bd-8363-57eb8bfaf7e9

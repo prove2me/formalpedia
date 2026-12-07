@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_bb.hex_68.Thm_FriedgutCoalition_corollary_3_2
 -- name    : FriedgutCoalition.corollary_3_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:34:23.908875+00:00
 -- url     : https://prove2.me/theorems/bb68c42d-c2a6-490e-91a0-5f9756184fd4
 -- title:

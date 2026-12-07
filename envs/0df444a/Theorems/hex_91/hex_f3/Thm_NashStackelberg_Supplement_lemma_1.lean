@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_91.hex_f3.Thm_NashStackelberg_Supplement_lemma_1
 -- name    : NashStackelberg.Supplement.lemma_1
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-27T00:34:18.979787+00:00
 -- url     : https://prove2.me/theorems/91f32087-4c6c-4ae7-9dfb-e450e1602292
 -- title:

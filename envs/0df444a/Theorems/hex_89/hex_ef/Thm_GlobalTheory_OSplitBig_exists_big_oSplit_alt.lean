@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_ef.Thm_GlobalTheory_OSplitBig_exists_big_oSplit_alt
 -- name    : GlobalTheory.OSplitBig.exists_big_oSplit_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T05:55:48.917496+00:00
 -- url     : https://prove2.me/theorems/89efd2a1-76f3-5f69-abc0-fea424a65d5e

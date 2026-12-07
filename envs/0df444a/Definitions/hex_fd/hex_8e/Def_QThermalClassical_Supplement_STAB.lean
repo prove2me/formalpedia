@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fd.hex_8e.Def_QThermalClassical_Supplement_STAB
 -- name    : QThermalClassical_Supplement_STAB
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:37:15.380644+00:00
 -- url     : https://prove2.me/theorems/fd8efd04-b9bf-4e8f-a457-9a3b21e7ec19
 -- title:

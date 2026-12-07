@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_85.hex_f9.Thm_PSDPolyApprox_reduction_to_identity
 -- name    : PSDPolyApprox.reduction_to_identity
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T07:50:53.789724+00:00
 -- url     : https://prove2.me/theorems/85f98ee4-e6ab-42d8-bb1b-80ac4b922d7b
 -- title:

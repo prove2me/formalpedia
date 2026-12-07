@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7b.hex_5d.Def_BosonicLearn_Herm0
 -- name    : BosonicLearn_Herm0
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:15:23.414771+00:00
 -- url     : https://prove2.me/theorems/7b5dfd49-5ed3-4acb-8ac5-278b1fe00903
 -- title:

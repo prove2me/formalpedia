@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_99.hex_ab.Thm_GibbsCongestion_eq_14_projection_mlsi
 -- name    : GibbsCongestion.eq_14_projection_mlsi
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T12:05:09.341409+00:00
 -- url     : https://prove2.me/theorems/99abf862-a61b-4ec4-a153-4fc56754282d
 -- title:

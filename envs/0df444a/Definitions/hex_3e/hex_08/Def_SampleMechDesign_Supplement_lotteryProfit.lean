@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3e.hex_08.Def_SampleMechDesign_Supplement_lotteryProfit
 -- name    : SampleMechDesign_Supplement_lotteryProfit
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-26T22:47:29.568712+00:00
 -- url     : https://prove2.me/theorems/3e082306-d05b-5bb8-a8b5-1509466d0a98
 -- title:

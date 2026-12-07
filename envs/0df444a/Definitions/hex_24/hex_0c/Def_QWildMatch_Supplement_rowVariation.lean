@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_24.hex_0c.Def_QWildMatch_Supplement_rowVariation
 -- name    : QWildMatch_Supplement_rowVariation
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T10:19:30.620605+00:00
 -- url     : https://prove2.me/theorems/240c0d91-e379-4ccf-84d8-501a0a7b35cf
 -- title:

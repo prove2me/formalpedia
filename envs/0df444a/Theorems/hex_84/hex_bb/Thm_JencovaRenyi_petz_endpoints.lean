@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_84.hex_bb.Thm_JencovaRenyi_petz_endpoints
 -- name    : JencovaRenyi.petz_endpoints
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:43:11.041084+00:00
 -- url     : https://prove2.me/theorems/84bb767d-ecb2-44a1-b5ce-e163cec08c54
 -- title:

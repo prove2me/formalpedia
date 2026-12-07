@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_57.hex_3e.Def_AvgPHETH_Supplement_Formula_FanInLe
 -- name    : AvgPHETH_Supplement_Formula_FanInLe
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-22T04:29:41.172153+00:00
 -- url     : https://prove2.me/theorems/573e7929-311e-4775-9721-27acd36b7640
 -- title:

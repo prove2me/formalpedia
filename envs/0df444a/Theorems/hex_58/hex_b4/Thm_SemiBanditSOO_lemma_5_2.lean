@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_58.hex_b4.Thm_SemiBanditSOO_lemma_5_2
 -- name    : SemiBanditSOO.lemma_5_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T23:59:25.104198+00:00
 -- url     : https://prove2.me/theorems/58b480e1-7d29-42ef-83e2-99efba041ec5
 -- title:

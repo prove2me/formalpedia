@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_fe.Thm_GlobalTheory_UnipCocompact_form_smul
 -- name    : GlobalTheory.UnipCocompact.form_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:47:09.951562+00:00
 -- url     : https://prove2.me/theorems/03feddca-d63f-533a-97ad-aab8c8c766ef

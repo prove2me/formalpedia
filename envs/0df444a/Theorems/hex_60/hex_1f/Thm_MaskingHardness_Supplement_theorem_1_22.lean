@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_60.hex_1f.Thm_MaskingHardness_Supplement_theorem_1_22
 -- name    : MaskingHardness.Supplement.theorem_1_22
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:35:49.78521+00:00
 -- url     : https://prove2.me/theorems/601f6005-819f-424c-8018-481c0c483d7a
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_54.hex_54.Def_TractableComposite_phiBarJ
 -- name    : TractableComposite_phiBarJ
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:50:09.467707+00:00
 -- url     : https://prove2.me/theorems/545441d6-f7ee-49a4-888b-99d1acd44a38
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d7.hex_40.Def_OMSRArbitrary_Policies
 -- name    : OMSRArbitrary_Policies
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:36:46.635381+00:00
 -- url     : https://prove2.me/theorems/d74098d6-04b3-4390-826b-a53d0e328766
 -- title:

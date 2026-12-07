@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_4a.Thm_GlobalTheory_CompanionTheory_RatGen_GF_le_of_levi_unip_weyl
 -- name    : GlobalTheory.CompanionTheory.RatGen.GF_le_of_levi_unip_weyl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:52:23.439286+00:00
 -- url     : https://prove2.me/theorems/194ae819-eef5-51d5-a6ea-42cc49a0fd08

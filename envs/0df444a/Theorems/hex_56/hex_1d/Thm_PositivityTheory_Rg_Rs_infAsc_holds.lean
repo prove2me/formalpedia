@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_1d.Thm_PositivityTheory_Rg_Rs_infAsc_holds
 -- name    : PositivityTheory.Rg.Rs.infAsc_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:08:20.585135+00:00
 -- url     : https://prove2.me/theorems/561d6910-f685-5a37-bbee-0d555aa4c8d9

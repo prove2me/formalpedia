@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_fb.Thm_GlobalTheory_T_real_read_levi
 -- name    : GlobalTheory.T.real_read_levi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T07:30:55.608574+00:00
 -- url     : https://prove2.me/theorems/44fb80ea-4023-568f-87be-c89db09febbe

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_03.hex_da.Def_FracMPGA_Problem
 -- name    : FracMPGA_Problem
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:39:53.704023+00:00
 -- url     : https://prove2.me/theorems/03daf162-ae08-48c2-ac9d-04d747212d25
 -- title:

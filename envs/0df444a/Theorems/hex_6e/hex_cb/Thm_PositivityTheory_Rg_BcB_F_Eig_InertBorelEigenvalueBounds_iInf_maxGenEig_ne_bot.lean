@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_cb.Thm_PositivityTheory_Rg_BcB_F_Eig_InertBorelEigenvalueBounds_iInf_maxGenEig_ne_bot
 -- name    : PositivityTheory.Rg.BcB.F.Eig.InertBorelEigenvalueBounds.iInf_maxGenEig_ne_bot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:32:31.770598+00:00
 -- url     : https://prove2.me/theorems/6ecb0591-1f8f-5cf6-b1ca-a4142a3826ff

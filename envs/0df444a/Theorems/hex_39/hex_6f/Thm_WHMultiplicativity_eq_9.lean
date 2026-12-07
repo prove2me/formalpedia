@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_39.hex_6f.Thm_WHMultiplicativity_eq_9
 -- name    : WHMultiplicativity.eq_9
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T15:25:30.014816+00:00
 -- url     : https://prove2.me/theorems/396fc080-eb8d-42d1-8129-86c120c367f3
 -- title:

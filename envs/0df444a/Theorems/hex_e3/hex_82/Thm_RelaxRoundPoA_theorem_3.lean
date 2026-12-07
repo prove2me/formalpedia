@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e3.hex_82.Thm_RelaxRoundPoA_theorem_3
 -- name    : RelaxRoundPoA.theorem_3
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T07:52:15.647377+00:00
 -- url     : https://prove2.me/theorems/e382e514-9225-4fae-bdde-b67cab2bb81e
 -- title:

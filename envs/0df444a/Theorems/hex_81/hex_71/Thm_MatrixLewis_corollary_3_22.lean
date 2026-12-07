@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_81.hex_71.Thm_MatrixLewis_corollary_3_22
 -- name    : MatrixLewis.corollary_3_22
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:09:54.875464+00:00
 -- url     : https://prove2.me/theorems/81717d47-848e-4437-9b4b-80b545bc7667
 -- title:

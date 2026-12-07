@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fa.hex_fa.Def_PolymatroidCover_Iter
 -- name    : PolymatroidCover_Iter
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:20:05.047758+00:00
 -- url     : https://prove2.me/theorems/fafa1807-afc3-4b00-99d3-c8a875f418e1
 -- title:

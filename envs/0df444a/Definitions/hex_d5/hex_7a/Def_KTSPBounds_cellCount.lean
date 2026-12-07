@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d5.hex_7a.Def_KTSPBounds_cellCount
 -- name    : KTSPBounds_cellCount
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:36:09.375669+00:00
 -- url     : https://prove2.me/theorems/d57aaa26-3d41-40cf-9c0f-66f8b6fef67f
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_74.hex_d2.Thm_CNFLearnMQ_lemma_3_5
 -- name    : CNFLearnMQ.lemma_3_5
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:12:41.778651+00:00
 -- url     : https://prove2.me/theorems/74d27a48-810f-4154-84f6-f8f9447038c2
 -- title:

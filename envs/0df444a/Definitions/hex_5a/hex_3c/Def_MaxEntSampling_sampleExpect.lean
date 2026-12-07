@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5a.hex_3c.Def_MaxEntSampling_sampleExpect
 -- name    : MaxEntSampling_sampleExpect
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:58:47.661318+00:00
 -- url     : https://prove2.me/theorems/5a3c0d86-c905-4641-bcce-ce317dce4622
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_53.hex_68.Def_HeilmanMax3Cut_thetaG
 -- name    : HeilmanMax3Cut_thetaG
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:28:02.057609+00:00
 -- url     : https://prove2.me/theorems/536894e0-487b-40d8-9d7a-74ea633ae7b6
 -- title:

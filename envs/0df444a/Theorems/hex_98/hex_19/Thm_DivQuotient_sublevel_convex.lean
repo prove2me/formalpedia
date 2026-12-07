@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_98.hex_19.Thm_DivQuotient_sublevel_convex
 -- name    : DivQuotient.sublevel_convex
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T07:54:27.98348+00:00
 -- url     : https://prove2.me/theorems/9819f1a1-9893-4582-8a44-5d8f761ee4c2
 -- title:

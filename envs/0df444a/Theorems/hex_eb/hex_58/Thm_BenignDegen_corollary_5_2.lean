@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_eb.hex_58.Thm_BenignDegen_corollary_5_2
 -- name    : BenignDegen.corollary_5_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:57:56.103195+00:00
 -- url     : https://prove2.me/theorems/eb585acd-dd93-4424-98b3-86b94c0dd62c
 -- title:

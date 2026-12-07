@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_70.hex_7e.Def_MatrixLeeSidford_Supplement_updateWeight
 -- name    : MatrixLeeSidford_Supplement_updateWeight
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T15:17:19.479766+00:00
 -- url     : https://prove2.me/theorems/707e039c-cf7b-4a19-ab8a-f8b974b15f05
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_4b.Thm_PositivityTheory_AdelicQuotientData_NormAverageBound_norm_avg_le
 -- name    : PositivityTheory.AdelicQuotientData.NormAverageBound.norm_avg_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:31:14.719504+00:00
 -- url     : https://prove2.me/theorems/ed4bccbb-5d04-5b69-94b3-eb0c714d365c

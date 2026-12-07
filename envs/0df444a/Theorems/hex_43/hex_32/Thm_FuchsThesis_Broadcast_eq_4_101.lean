@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_43.hex_32.Thm_FuchsThesis_Broadcast_eq_4_101
 -- name    : FuchsThesis.Broadcast.eq_4_101
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T15:57:27.907398+00:00
 -- url     : https://prove2.me/theorems/4332f615-4f65-4a72-a081-2e2196e08ecf
 -- title:

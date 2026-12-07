@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3a.hex_ca.Def_CombOpt_HeldKarp_Graph_cut
 -- name    : CombOpt_HeldKarp_Graph_cut
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:06:39.686984+00:00
 -- url     : https://prove2.me/theorems/3acafe21-6486-4880-a37d-06fe30075d41
 -- title:

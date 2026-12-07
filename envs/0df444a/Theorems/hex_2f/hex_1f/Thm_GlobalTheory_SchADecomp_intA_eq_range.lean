@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_1f.Thm_GlobalTheory_SchADecomp_intA_eq_range
 -- name    : GlobalTheory.SchADecomp.intA_eq_range
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:15:20.062993+00:00
 -- url     : https://prove2.me/theorems/2f1ff32e-0540-5855-b200-6e595ff401a7

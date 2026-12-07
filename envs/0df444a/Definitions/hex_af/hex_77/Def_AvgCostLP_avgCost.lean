@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_af.hex_77.Def_AvgCostLP_avgCost
 -- name    : AvgCostLP_avgCost
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:29:17.32126+00:00
 -- url     : https://prove2.me/theorems/af776549-41cf-4231-861c-ced9b6d9dda2
 -- title:

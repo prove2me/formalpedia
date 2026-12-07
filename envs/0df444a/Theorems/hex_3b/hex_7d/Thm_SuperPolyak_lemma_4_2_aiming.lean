@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3b.hex_7d.Thm_SuperPolyak_lemma_4_2_aiming
 -- name    : SuperPolyak.lemma_4_2_aiming
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:13:51.650989+00:00
 -- url     : https://prove2.me/theorems/3b7d2a47-69ff-4a75-bf89-430784dc1b63
 -- title:

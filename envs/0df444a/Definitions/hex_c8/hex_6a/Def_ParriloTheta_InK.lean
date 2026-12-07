@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c8.hex_6a.Def_ParriloTheta_InK
 -- name    : ParriloTheta_InK
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:28:02.100326+00:00
 -- url     : https://prove2.me/theorems/c86a6310-4a43-4608-9f7e-52fc89f458bc
 -- title:

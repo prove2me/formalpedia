@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_37.Thm_GlobalTheory_KerConjTransport_conj_top_transport
 -- name    : GlobalTheory.KerConjTransport.conj_top_transport
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:44:29.401693+00:00
 -- url     : https://prove2.me/theorems/ba37c17e-11eb-5ae2-96fb-49ca3a596657

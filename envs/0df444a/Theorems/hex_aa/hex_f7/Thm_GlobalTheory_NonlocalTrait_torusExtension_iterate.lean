@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_f7.Thm_GlobalTheory_NonlocalTrait_torusExtension_iterate
 -- name    : GlobalTheory.NonlocalTrait.torusExtension_iterate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:51:46.772712+00:00
 -- url     : https://prove2.me/theorems/aaf7a6d2-ff27-5963-8888-4f17afb2fb56

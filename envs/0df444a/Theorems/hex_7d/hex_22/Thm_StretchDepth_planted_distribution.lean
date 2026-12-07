@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7d.hex_22.Thm_StretchDepth_planted_distribution
 -- name    : StretchDepth.planted_distribution
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:05:50.974672+00:00
 -- url     : https://prove2.me/theorems/7d2245fd-a091-445e-93d6-b76f410d3e30
 -- title:

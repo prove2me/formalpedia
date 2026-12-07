@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d4.hex_2a.Def_ReplicableOL_wBound
 -- name    : ReplicableOL_wBound
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:47:09.456124+00:00
 -- url     : https://prove2.me/theorems/d42ab4fd-7650-4462-ade1-91058c0d8520
 -- title:

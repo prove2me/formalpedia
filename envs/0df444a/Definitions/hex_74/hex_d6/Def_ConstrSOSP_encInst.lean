@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_74.hex_d6.Def_ConstrSOSP_encInst
 -- name    : ConstrSOSP_encInst
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:57:54.586453+00:00
 -- url     : https://prove2.me/theorems/74d6a45a-2a0a-4324-be39-f130b9c0279c
 -- title:

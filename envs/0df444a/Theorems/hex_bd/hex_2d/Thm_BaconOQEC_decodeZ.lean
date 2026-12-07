@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_bd.hex_2d.Thm_BaconOQEC_decodeZ
 -- name    : BaconOQEC.decodeZ
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:25:55.068199+00:00
 -- url     : https://prove2.me/theorems/bd2df933-5832-4354-9989-76640642a056
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_ce.Thm_GlobalTheory_T_exists_ladicCoefficientField_embeddings_complex
 -- name    : GlobalTheory.T.exists_ladicCoefficientField_embeddings_complex
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:06:45.747483+00:00
 -- url     : https://prove2.me/theorems/bcce9455-c340-54ef-925a-45914bb4b70e

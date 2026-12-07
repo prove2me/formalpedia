@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f5.hex_a4.Def_DynChoiceJEO_Ry
 -- name    : DynChoiceJEO_Ry
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:39:12.092384+00:00
 -- url     : https://prove2.me/theorems/f5a42782-ef6f-4ba5-bf3c-d01a1176fe20
 -- title:

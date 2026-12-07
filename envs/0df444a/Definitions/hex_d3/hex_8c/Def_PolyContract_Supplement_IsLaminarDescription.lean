@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d3.hex_8c.Def_PolyContract_Supplement_IsLaminarDescription
 -- name    : PolyContract_Supplement_IsLaminarDescription
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:58:33.868536+00:00
 -- url     : https://prove2.me/theorems/d38c4655-9966-496a-9cb4-5f4703d32ffc
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_54.hex_d5.Def_BorderDiffEq_diagSubst
 -- name    : BorderDiffEq_diagSubst
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T22:25:56.373554+00:00
 -- url     : https://prove2.me/theorems/54d5db06-d90d-46e4-8769-ee988e31c029
 -- title:

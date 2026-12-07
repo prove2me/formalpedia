@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_29.hex_61.Thm_ParallelHAC_lemma_22_num_phases
 -- name    : ParallelHAC.lemma_22_num_phases
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:29:26.32113+00:00
 -- url     : https://prove2.me/theorems/296164c8-2f61-4898-9325-c47dab7852ea
 -- title:

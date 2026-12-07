@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f1.hex_9b.Def_WinterExtrinsic_canonState
 -- name    : WinterExtrinsic_canonState
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T03:18:24.647542+00:00
 -- url     : https://prove2.me/theorems/f19b330c-5b0f-4250-b15a-2babb0bbf0ae
 -- title:

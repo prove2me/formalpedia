@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fe.hex_8d.Def_AdvanceSellDistress_Model
 -- name    : AdvanceSellDistress_Model
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:23:47.84522+00:00
 -- url     : https://prove2.me/theorems/fe8d89d0-6758-443b-aa55-a2eb95ef08dc
 -- title:

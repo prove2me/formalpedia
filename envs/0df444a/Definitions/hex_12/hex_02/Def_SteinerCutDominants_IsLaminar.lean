@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_12.hex_02.Def_SteinerCutDominants_IsLaminar
 -- name    : SteinerCutDominants_IsLaminar
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:15:23.176606+00:00
 -- url     : https://prove2.me/theorems/12025aac-fc5a-4d75-b60a-5b84a65b1b64
 -- title:

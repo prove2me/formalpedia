@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ef.hex_4b.Thm_GraphonCheeger_theorem_4_20
 -- name    : GraphonCheeger.theorem_4_20
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T05:01:27.825409+00:00
 -- url     : https://prove2.me/theorems/ef4b5847-707e-462c-9299-438c62d91f03
 -- title:

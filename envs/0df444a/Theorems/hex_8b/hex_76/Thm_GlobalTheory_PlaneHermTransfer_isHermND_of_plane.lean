@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_76.Thm_GlobalTheory_PlaneHermTransfer_isHermND_of_plane
 -- name    : GlobalTheory.PlaneHermTransfer.isHermND_of_plane
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:22:54.297624+00:00
 -- url     : https://prove2.me/theorems/8b76fc81-0d88-5fca-abd5-fce51c002afd

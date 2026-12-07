@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c3.hex_4c.Thm_PhyloCSP_theorem_7_4
 -- name    : PhyloCSP.theorem_7_4
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:24:53.605272+00:00
 -- url     : https://prove2.me/theorems/c34c7c9d-edb4-4ff4-8191-2b26bc0b9ebe
 -- title:

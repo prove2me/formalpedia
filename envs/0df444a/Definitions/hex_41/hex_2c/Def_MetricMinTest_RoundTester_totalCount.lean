@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_41.hex_2c.Def_MetricMinTest_RoundTester_totalCount
 -- name    : MetricMinTest_RoundTester_totalCount
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:05:39.609495+00:00
 -- url     : https://prove2.me/theorems/412cfe50-9ce0-4146-b50d-b028ca9edf31
 -- title:

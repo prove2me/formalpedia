@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_32.hex_fe.Thm_PWDB_theorem_3
 -- name    : PWDB.theorem_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:39:10.936363+00:00
 -- url     : https://prove2.me/theorems/32fea5dc-7bce-43ff-bc00-446385454f28
 -- title:

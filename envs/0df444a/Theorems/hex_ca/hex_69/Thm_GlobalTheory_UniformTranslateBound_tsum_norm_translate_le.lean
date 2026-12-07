@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_69.Thm_GlobalTheory_UniformTranslateBound_tsum_norm_translate_le
 -- name    : GlobalTheory.UniformTranslateBound.tsum_norm_translate_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:06:49.508878+00:00
 -- url     : https://prove2.me/theorems/ca69cd3e-565a-549c-b1a4-361f19430e4a

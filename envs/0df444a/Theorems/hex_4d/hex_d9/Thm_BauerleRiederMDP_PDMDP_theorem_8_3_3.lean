@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4d.hex_d9.Thm_BauerleRiederMDP_PDMDP_theorem_8_3_3
 -- name    : BauerleRiederMDP.PDMDP.theorem_8_3_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:33:02.460177+00:00
 -- url     : https://prove2.me/theorems/4dd91e28-39c5-4eb3-8e9f-82677d1ce7ce
 -- title:

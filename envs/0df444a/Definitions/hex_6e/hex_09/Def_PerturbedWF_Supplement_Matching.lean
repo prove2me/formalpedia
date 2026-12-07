@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6e.hex_09.Def_PerturbedWF_Supplement_Matching
 -- name    : PerturbedWF_Supplement_Matching
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:06:01.061208+00:00
 -- url     : https://prove2.me/theorems/6e0939c9-74b2-425b-b7a1-622b904d5b51
 -- title:

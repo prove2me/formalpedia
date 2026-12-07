@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f1.hex_91.Def_MultimodularDocks_cost
 -- name    : MultimodularDocks_cost
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:35:43.631384+00:00
 -- url     : https://prove2.me/theorems/f191e5c7-db40-49d0-9499-7a987a7e4020
 -- title:

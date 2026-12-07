@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_57.Thm_P2M_PositivityTheory_LocInh__B_cB_f1900dbe845a
 -- name    : P2M_PositivityTheory_LocInh__B_cB_f1900dbe845a
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:39:33.41148+00:00
 -- url     : https://prove2.me/theorems/6957d72e-d9cf-57d0-8150-ca450246de1f

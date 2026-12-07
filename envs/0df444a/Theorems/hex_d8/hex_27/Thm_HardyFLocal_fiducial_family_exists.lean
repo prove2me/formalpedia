@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d8.hex_27.Thm_HardyFLocal_fiducial_family_exists
 -- name    : HardyFLocal.fiducial_family_exists
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:41:29.852203+00:00
 -- url     : https://prove2.me/theorems/d827edd8-a244-48d9-9fdc-223bfe05fbe0
 -- title:

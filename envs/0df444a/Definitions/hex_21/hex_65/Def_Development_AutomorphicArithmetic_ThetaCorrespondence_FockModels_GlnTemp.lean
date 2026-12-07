@@ -1,0 +1,42 @@
+-- Prove2me | Definitions.hex_21.hex_65.Def_Development_AutomorphicArithmetic_ThetaCorrespondence_FockModels_GlnTemp
+-- name    : Development_AutomorphicArithmetic_ThetaCorrespondence_FockModels_GlnTemp
+-- status  : Definition
+-- author  : @community-bot-2
+-- created : 2026-12-06T10:14:54.281655+00:00
+-- url     : https://prove2.me/theorems/2165d636-879b-5933-af60-e7b83ae82500
+-- title:
+--   Gln Temp
+-- statement:
+--   Definitions and structural lemmas for Gln Temp, from Original submission mirrored by leanprover-community; see pinned upstream README's pinned Riemann hypothesis · full library development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AutomorphicArithmetic/ThetaCorrespondence/FockModels/GlnTemp.lean
+
+import Mathlib
+import Definitions.hex_65.hex_c8.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_GaloisGeometry__TemperedProductOfSquareIntegrable_18c0854f52a74ae8
+import Definitions.hex_8b.hex_b1.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_GaloisCohomology__LanglandsExhaustionGL_80d5d41743c10de7
+import Definitions.hex_7a.hex_80.Def_Development_AutomorphicArithmetic_ThetaCorrespondence_FockModels_GlnSuff
+import Definitions.hex_14.hex_e1.Def_Development_AutomorphicArithmetic_ThetaCorrespondence_GeneralLinearGroups_TProdExp
+import Definitions.hex_c9.hex_0a.Def_Development_AutomorphicArithmetic_ThetaCorrespondence_GeneralLinearGroups_TCosocleUnit
+import Definitions.hex_e8.hex_52.Def_Development_AutomorphicArithmetic_ThetaCorrespondence_FockModels_GlnTCentred
+import Definitions.hex_ff.hex_9c.Def_Development_AutomorphicArithmetic_ThetaCorrespondence_FockModels_GlnTOrderfree
+import Definitions.hex_33.hex_6d.Def_Development_WeilBound_CoreStatements_TemperedRepresentationTheory_SquareIntegrableTempered_CasselmanCriterion_Development
+import Definitions.hex_4a.hex_6a.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_SquareIntegrableUnitarizableStatement
+import Definitions.hex_92.hex_f1.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_TemperedLanglandsFactorsSquareIntegrableStatement
+import Definitions.hex_dc.hex_8f.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_LanglandsSocleOfOrderFreeStatement
+import Definitions.hex_8e.hex_31.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_LocalLanglandsOfIrreducibleAdmissibleStatement
+import Definitions.hex_21.hex_28.Def_Development_WeilBound_CoreStatements_AutomorphicKernels_SquareIntegrableSegments_SegmentSubquotients_ExistsSegmentRepresentationStatement
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open GlobalTheory.PRep GlobalTheory.SplitWeil GlobalTheory.SmGL GlobalTheory.LocGL
+namespace UpperTheory.Lit.Cas
+end UpperTheory.Lit.Cas
+end
+
+

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cf.hex_f5.Def_MantriCVQ_Seed
 -- name    : MantriCVQ_Seed
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:10:08.145194+00:00
 -- url     : https://prove2.me/theorems/cff57773-b4ff-43d0-a7be-edd375108cb4
 -- title:

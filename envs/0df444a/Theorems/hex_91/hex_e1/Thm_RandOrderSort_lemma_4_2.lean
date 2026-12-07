@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_91.hex_e1.Thm_RandOrderSort_lemma_4_2
 -- name    : RandOrderSort.lemma_4_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:06:28.896668+00:00
 -- url     : https://prove2.me/theorems/91e1013a-4601-4c79-be13-ea22db680d60
 -- title:

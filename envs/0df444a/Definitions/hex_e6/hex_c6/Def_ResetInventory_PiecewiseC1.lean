@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e6.hex_c6.Def_ResetInventory_PiecewiseC1
 -- name    : ResetInventory_PiecewiseC1
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:19:40.314017+00:00
 -- url     : https://prove2.me/theorems/e6c65c8c-1a93-4def-bc0b-d6f05db22dba
 -- title:

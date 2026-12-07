@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a1.hex_ae.Def_FairFacilityLoc_tau
 -- name    : FairFacilityLoc_tau
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:11:04.133613+00:00
 -- url     : https://prove2.me/theorems/a1ae23c2-f93b-4c8f-8984-0f8421f78a01
 -- title:

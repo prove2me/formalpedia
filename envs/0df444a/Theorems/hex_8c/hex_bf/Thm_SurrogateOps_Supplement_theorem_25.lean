@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8c.hex_bf.Thm_SurrogateOps_Supplement_theorem_25
 -- name    : SurrogateOps.Supplement.theorem_25
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-27T00:41:43.277923+00:00
 -- url     : https://prove2.me/theorems/8cbf2a13-db55-46ac-95b9-16932a0e198a
 -- title:

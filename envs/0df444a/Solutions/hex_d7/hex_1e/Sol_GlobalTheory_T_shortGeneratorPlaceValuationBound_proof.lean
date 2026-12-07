@@ -1,0 +1,23 @@
+-- Prove2me | solution 1 for GlobalTheory.T.shortGeneratorPlaceValuationBound_proof
+-- status  : ACCEPTED   (prove)
+-- author  : @Louis
+-- created : 2026-12-07T03:26:19.685489+00:00
+-- url     : https://prove2.me/submissions/56edc464-34c4-484f-bbf0-e9e88791a177
+
+import Mathlib
+import Definitions.hex_af.hex_56.Def_Development_AbelianVarietyTheory_Proofs_RingsOfIntegers_ShortGeneratorPlaceValuationBoundProof
+import Definitions.hex_dd.hex_a6.Def_Development_AbelianVarietyTheory_Statements_ShortVectorBound_ScaledLatticesInSupLattices
+import Definitions.hex_09.hex_41.Def_Development_AbelianVarietyTheory_Proofs_RingsOfIntegers_ShortGeneratorPlaceValuationBoundProofStatement
+import Theorems.hex_c0.hex_39.Thm_GlobalTheory_ShortBound_shortBound
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open NumberField IsDedekindDomain Formalism.BasicNotions Formalism.MainNotions Formalism.MainNotions.WeightAlgebra Formalism.MainNotions.DIV.Cons Formalism.L2.Pj GlobalTheory.PtTie GlobalTheory.PlaceTop
+set_option maxHeartbeats 1000000
+theorem solution : ShortBoundSt := by
+  first | exact @GlobalTheory.ShortBound.shortBound | exact GlobalTheory.ShortBound.shortBound | (intros; apply GlobalTheory.ShortBound.shortBound <;> assumption)

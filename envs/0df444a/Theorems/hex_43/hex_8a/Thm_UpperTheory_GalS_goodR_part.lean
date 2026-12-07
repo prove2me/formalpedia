@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_8a.Thm_UpperTheory_GalS_goodR_part
 -- name    : UpperTheory.GalS.goodR_part
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:36:10.575288+00:00
 -- url     : https://prove2.me/theorems/438af5c3-83e6-5ebd-9835-11b8a4ee3ec4

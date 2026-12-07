@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_11.hex_ee.Def_QVolTransducer_Supplement_metroKernel
 -- name    : QVolTransducer_Supplement_metroKernel
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:33:47.880433+00:00
 -- url     : https://prove2.me/theorems/11ee9316-9b48-41db-8360-eed822a64081
 -- title:

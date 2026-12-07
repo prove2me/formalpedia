@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_92.Thm_GlobalTheory_UnipChart_Hyp_eq_zero
 -- name    : GlobalTheory.UnipChart.Hyp.eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:19:04.686323+00:00
 -- url     : https://prove2.me/theorems/e992b836-3d12-54ad-a1c2-ef1be549b23f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_7f.Thm_GlobalTheory_CondLESplit_condLE_iff
 -- name    : GlobalTheory.CondLESplit.condLE_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:07:06.591666+00:00
 -- url     : https://prove2.me/theorems/6c7f42c4-14a3-525d-8152-b3a6781147f0

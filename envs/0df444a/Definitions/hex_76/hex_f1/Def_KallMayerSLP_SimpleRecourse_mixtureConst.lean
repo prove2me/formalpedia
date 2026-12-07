@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_76.hex_f1.Def_KallMayerSLP_SimpleRecourse_mixtureConst
 -- name    : KallMayerSLP_SimpleRecourse_mixtureConst
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:12:30.642599+00:00
 -- url     : https://prove2.me/theorems/76f1a3fc-4701-4fd3-b00a-b18add5b7e26
 -- title:

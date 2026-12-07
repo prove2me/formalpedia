@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d9.hex_ea.Def_ConicBlackwell_cbaPlusState
 -- name    : ConicBlackwell_cbaPlusState
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T12:44:06.390977+00:00
 -- url     : https://prove2.me/theorems/d9ea0b45-d68a-463c-8521-06fb1068d150
 -- title:

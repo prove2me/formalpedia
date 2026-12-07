@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_72.hex_23.Thm_PrivPCP_lemma_5_4
 -- name    : PrivPCP.lemma_5_4
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T21:42:35.903533+00:00
 -- url     : https://prove2.me/theorems/72231088-113c-4ea8-bdea-6fa5bf682f6b
 -- title:

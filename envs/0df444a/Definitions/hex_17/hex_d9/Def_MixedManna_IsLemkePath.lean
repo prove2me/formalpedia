@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_17.hex_d9.Def_MixedManna_IsLemkePath
 -- name    : MixedManna_IsLemkePath
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:15:53.629211+00:00
 -- url     : https://prove2.me/theorems/17d96cb5-ce7f-4428-896c-1d7e5ce2a770
 -- title:

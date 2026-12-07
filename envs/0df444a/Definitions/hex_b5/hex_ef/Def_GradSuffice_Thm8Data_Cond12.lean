@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b5.hex_ef.Def_GradSuffice_Thm8Data_Cond12
 -- name    : GradSuffice_Thm8Data_Cond12
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:23:24.89213+00:00
 -- url     : https://prove2.me/theorems/b5efd8a9-c588-494d-a977-f5b0d7383747
 -- title:

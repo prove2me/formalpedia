@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d1.hex_57.Thm_FlowLatRound_lemma_C_4
 -- name    : FlowLatRound.lemma_C_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:56:34.755502+00:00
 -- url     : https://prove2.me/theorems/d1576b41-c621-4a19-83eb-ad592ed225bb
 -- title:

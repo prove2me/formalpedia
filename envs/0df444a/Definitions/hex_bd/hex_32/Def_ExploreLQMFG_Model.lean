@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bd.hex_32.Def_ExploreLQMFG_Model
 -- name    : ExploreLQMFG_Model
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:12:05.097521+00:00
 -- url     : https://prove2.me/theorems/bd324872-ee24-46ed-bae2-70edb8055812
 -- title:

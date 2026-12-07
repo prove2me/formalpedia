@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_36.hex_ef.Def_SpatialSorting_boundedComps
 -- name    : SpatialSorting_boundedComps
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:42:58.243163+00:00
 -- url     : https://prove2.me/theorems/36efa92d-408f-4949-b536-8e9629a72ee4
 -- title:

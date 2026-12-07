@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_41.hex_6b.Thm_SalesEffort_delta_one_upper_of_b_le_p
 -- name    : SalesEffort.delta_one_upper_of_b_le_p
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:15:43.857473+00:00
 -- url     : https://prove2.me/theorems/416b9274-5a23-4f1d-8b19-b47f2b99093a
 -- title:

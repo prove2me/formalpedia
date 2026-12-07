@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_36.Thm_GlobalTheory_T_scaling_function_bound
 -- name    : GlobalTheory.T.scaling_function_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:11:36.555734+00:00
 -- url     : https://prove2.me/theorems/7d36a161-461b-51df-9599-25da5e4fc82f

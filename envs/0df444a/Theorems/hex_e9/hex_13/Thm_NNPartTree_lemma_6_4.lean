@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e9.hex_13.Thm_NNPartTree_lemma_6_4
 -- name    : NNPartTree.lemma_6_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:12:02.64754+00:00
 -- url     : https://prove2.me/theorems/e913423b-74bb-409f-b586-876bf98511fc
 -- title:

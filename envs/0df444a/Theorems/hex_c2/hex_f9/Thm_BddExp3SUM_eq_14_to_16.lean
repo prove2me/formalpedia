@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c2.hex_f9.Thm_BddExp3SUM_eq_14_to_16
 -- name    : BddExp3SUM.eq_14_to_16
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:01:16.068761+00:00
 -- url     : https://prove2.me/theorems/c2f98ed0-2790-413b-8cba-7b57402b6381
 -- title:

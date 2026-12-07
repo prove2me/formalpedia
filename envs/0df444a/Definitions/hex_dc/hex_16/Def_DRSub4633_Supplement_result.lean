@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_dc.hex_16.Def_DRSub4633_Supplement_result
 -- name    : DRSub4633_Supplement_result
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T18:28:33.010477+00:00
 -- url     : https://prove2.me/theorems/dc168055-4d13-49fc-9e48-5a0352da8a86
 -- title:

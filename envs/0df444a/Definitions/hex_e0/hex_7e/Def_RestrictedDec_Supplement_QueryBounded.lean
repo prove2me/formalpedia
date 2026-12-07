@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e0.hex_7e.Def_RestrictedDec_Supplement_QueryBounded
 -- name    : RestrictedDec_Supplement_QueryBounded
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T13:34:14.091374+00:00
 -- url     : https://prove2.me/theorems/e07ea7b4-1f96-44e8-a904-788e4539b57e
 -- title:

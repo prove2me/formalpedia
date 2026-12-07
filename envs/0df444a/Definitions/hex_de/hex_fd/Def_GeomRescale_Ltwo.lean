@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_de.hex_fd.Def_GeomRescale_Ltwo
 -- name    : GeomRescale_Ltwo
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:14:40.071436+00:00
 -- url     : https://prove2.me/theorems/defde931-665a-4f14-ab5c-3be0963c0200
 -- title:

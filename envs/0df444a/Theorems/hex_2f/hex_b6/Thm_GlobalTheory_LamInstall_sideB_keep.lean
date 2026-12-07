@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_b6.Thm_GlobalTheory_LamInstall_sideB_keep
 -- name    : GlobalTheory.LamInstall.sideB_keep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:45:14.547763+00:00
 -- url     : https://prove2.me/theorems/2fb68f2c-da87-5bf7-a0ce-24f32b8e4ad0

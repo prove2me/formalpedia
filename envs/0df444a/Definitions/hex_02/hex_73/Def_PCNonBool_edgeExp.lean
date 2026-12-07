@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_02.hex_73.Def_PCNonBool_edgeExp
 -- name    : PCNonBool_edgeExp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:28:47.177341+00:00
 -- url     : https://prove2.me/theorems/0273ef48-cb2c-4498-a9cf-585143ccc58d
 -- title:

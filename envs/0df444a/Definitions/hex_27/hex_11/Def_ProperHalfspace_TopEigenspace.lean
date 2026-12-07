@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_27.hex_11.Def_ProperHalfspace_TopEigenspace
 -- name    : ProperHalfspace_TopEigenspace
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:00:56.375842+00:00
 -- url     : https://prove2.me/theorems/27113d86-b2bf-4cec-a000-1cc2fe4e5153
 -- title:

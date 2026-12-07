@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bf.hex_55.Def_GraphonCheeger_Supplement_KGraphon
 -- name    : GraphonCheeger_Supplement_KGraphon
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:19:09.37269+00:00
 -- url     : https://prove2.me/theorems/bf559f82-f6ff-4c20-872e-f98de39e3620
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_05.hex_5d.Def_KarpLiptonOM_IsLexFirstCircuit
 -- name    : KarpLiptonOM_IsLexFirstCircuit
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:42:23.083312+00:00
 -- url     : https://prove2.me/theorems/055d9f30-8740-4245-adb1-2cbf6d74a20a
 -- title:

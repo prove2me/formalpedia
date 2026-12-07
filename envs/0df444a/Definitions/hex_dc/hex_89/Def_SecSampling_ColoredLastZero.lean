@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_dc.hex_89.Def_SecSampling_ColoredLastZero
 -- name    : SecSampling_ColoredLastZero
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:31:04.568641+00:00
 -- url     : https://prove2.me/theorems/dc894492-9d3f-4676-9f69-516bd33f4229
 -- title:

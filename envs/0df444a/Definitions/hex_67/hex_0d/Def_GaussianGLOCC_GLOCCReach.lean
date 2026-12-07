@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_67.hex_0d.Def_GaussianGLOCC_GLOCCReach
 -- name    : GaussianGLOCC_GLOCCReach
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:23:40.505983+00:00
 -- url     : https://prove2.me/theorems/670da5a6-32ac-44c6-9c23-682fc6f1bf48
 -- title:

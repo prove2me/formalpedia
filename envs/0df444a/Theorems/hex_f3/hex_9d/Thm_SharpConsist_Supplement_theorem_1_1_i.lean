@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f3.hex_9d.Thm_SharpConsist_Supplement_theorem_1_1_i
 -- name    : SharpConsist.Supplement.theorem_1_1_i
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:23:17.290954+00:00
 -- url     : https://prove2.me/theorems/f39dab50-8f50-4e0a-9294-f4c3f6e52b65
 -- title:

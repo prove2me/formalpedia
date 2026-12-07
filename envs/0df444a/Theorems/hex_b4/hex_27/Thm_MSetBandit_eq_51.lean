@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b4.hex_27.Thm_MSetBandit_eq_51
 -- name    : MSetBandit.eq_51
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:43:33.679213+00:00
 -- url     : https://prove2.me/theorems/b42748c5-1c5d-4885-9508-f1bad3d46d34
 -- title:

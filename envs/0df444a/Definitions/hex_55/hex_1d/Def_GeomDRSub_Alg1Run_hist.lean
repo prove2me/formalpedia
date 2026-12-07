@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_55.hex_1d.Def_GeomDRSub_Alg1Run_hist
 -- name    : GeomDRSub_Alg1Run_hist
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:12:28.043104+00:00
 -- url     : https://prove2.me/theorems/551d6482-8e69-4cf6-9a05-d817f972c550
 -- title:

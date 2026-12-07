@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_28.hex_f6.Def_MemQueryFeas_DetMemAlg_run
 -- name    : MemQueryFeas_DetMemAlg_run
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:34:58.626751+00:00
 -- url     : https://prove2.me/theorems/28f67582-38bc-4551-933d-92442dc63c60
 -- title:

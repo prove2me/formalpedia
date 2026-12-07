@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a3.hex_a3.Def_AgnHalfMem_sineFn
 -- name    : AgnHalfMem_sineFn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:12:46.867021+00:00
 -- url     : https://prove2.me/theorems/a3a3a7b4-b630-4e80-9df6-7fcdeeb2d00b
 -- title:

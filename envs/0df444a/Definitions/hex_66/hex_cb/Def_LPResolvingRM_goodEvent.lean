@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_66.hex_cb.Def_LPResolvingRM_goodEvent
 -- name    : LPResolvingRM_goodEvent
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T14:43:25.43188+00:00
 -- url     : https://prove2.me/theorems/66cb07f1-ce3b-4f28-97e5-5b1821ce7481
 -- title:

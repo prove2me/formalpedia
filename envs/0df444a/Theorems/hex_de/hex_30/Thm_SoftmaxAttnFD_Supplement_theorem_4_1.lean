@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_de.hex_30.Thm_SoftmaxAttnFD_Supplement_theorem_4_1
 -- name    : SoftmaxAttnFD.Supplement.theorem_4_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:43:11.551578+00:00
 -- url     : https://prove2.me/theorems/de300da1-b1ec-4b52-a8ac-3f7ae6806f07
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b3.hex_7f.Thm_SubexpPrimes_corollary_3_2_multiplication
 -- name    : SubexpPrimes.corollary_3_2_multiplication
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:00:53.99533+00:00
 -- url     : https://prove2.me/theorems/b37fead3-0276-4197-a7d1-72eebf948de0
 -- title:

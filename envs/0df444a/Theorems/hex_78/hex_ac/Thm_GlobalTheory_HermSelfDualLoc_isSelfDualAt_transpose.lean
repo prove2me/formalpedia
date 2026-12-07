@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_ac.Thm_GlobalTheory_HermSelfDualLoc_isSelfDualAt_transpose
 -- name    : GlobalTheory.HermSelfDualLoc.isSelfDualAt_transpose
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:23:46.23347+00:00
 -- url     : https://prove2.me/theorems/78ace8ab-1b31-5349-a04d-e2bdfcb1dcd2

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_81.hex_ce.Def_ProdMomentConc_kSubsetLaw
 -- name    : ProdMomentConc_kSubsetLaw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:12:16.263148+00:00
 -- url     : https://prove2.me/theorems/81cea281-5ed1-425b-8aa9-e758d8c31df8
 -- title:

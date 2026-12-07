@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_50.hex_1c.Def_ManipPotential_Supplement_IsBirankingMajorityConsistent
 -- name    : ManipPotential_Supplement_IsBirankingMajorityConsistent
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:08:43.168955+00:00
 -- url     : https://prove2.me/theorems/501c5fc2-0ab4-4425-b7ad-b418c3fd9c45
 -- title:

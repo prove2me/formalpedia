@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5e.hex_d0.Def_PNormReg_Machine
 -- name    : PNormReg_Machine
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:38:17.685948+00:00
 -- url     : https://prove2.me/theorems/5ed06846-dd54-479a-a155-b752598df44d
 -- title:

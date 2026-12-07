@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ae.hex_5a.Thm_GaussDiffSVP_theorem_5_2
 -- name    : GaussDiffSVP.theorem_5_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T22:04:24.305683+00:00
 -- url     : https://prove2.me/theorems/ae5a664d-028d-46f3-9539-f3cd34ee2e8c
 -- title:

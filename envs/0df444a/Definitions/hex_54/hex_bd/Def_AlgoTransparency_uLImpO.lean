@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_54.hex_bd.Def_AlgoTransparency_uLImpO
 -- name    : AlgoTransparency_uLImpO
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:49:02.777995+00:00
 -- url     : https://prove2.me/theorems/54bd10b2-ea28-4d12-a317-fe13ff370240
 -- title:

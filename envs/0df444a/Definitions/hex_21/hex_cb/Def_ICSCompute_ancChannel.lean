@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_21.hex_cb.Def_ICSCompute_ancChannel
 -- name    : ICSCompute_ancChannel
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:47:37.934043+00:00
 -- url     : https://prove2.me/theorems/21cbf17a-99a3-45db-871d-edc25a8a33fe
 -- title:

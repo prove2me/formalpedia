@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fc.hex_bf.Def_RobustToDynamics_alpha2
 -- name    : RobustToDynamics_alpha2
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:36:34.146603+00:00
 -- url     : https://prove2.me/theorems/fcbfb937-ca09-4872-a4a6-a058dd09dee3
 -- title:

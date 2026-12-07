@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_67.hex_64.Def_FreeOrderEPTAS_delta
 -- name    : FreeOrderEPTAS_delta
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:23:37.878643+00:00
 -- url     : https://prove2.me/theorems/67649903-ea1c-4188-bc41-dc1ce6adc10f
 -- title:

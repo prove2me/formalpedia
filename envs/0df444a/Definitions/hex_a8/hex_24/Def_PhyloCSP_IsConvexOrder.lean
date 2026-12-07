@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a8.hex_24.Def_PhyloCSP_IsConvexOrder
 -- name    : PhyloCSP_IsConvexOrder
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:22:50.944592+00:00
 -- url     : https://prove2.me/theorems/a8247ba4-2838-4781-99ed-81193f99c86d
 -- title:

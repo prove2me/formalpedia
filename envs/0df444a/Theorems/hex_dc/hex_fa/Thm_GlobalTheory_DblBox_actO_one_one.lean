@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_fa.Thm_GlobalTheory_DblBox_actO_one_one
 -- name    : GlobalTheory.DblBox.actO_one_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:29:01.689754+00:00
 -- url     : https://prove2.me/theorems/dcfa288f-2ac5-5a42-a21e-fee22ac97be8

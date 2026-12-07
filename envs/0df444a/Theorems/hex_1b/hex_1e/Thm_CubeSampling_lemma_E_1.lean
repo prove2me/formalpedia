@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1b.hex_1e.Thm_CubeSampling_lemma_E_1
 -- name    : CubeSampling.lemma_E_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:22:41.511548+00:00
 -- url     : https://prove2.me/theorems/1b1ec9cc-2744-4655-afdd-f7d9160cb5e1
 -- title:

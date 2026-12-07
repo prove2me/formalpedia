@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e1.hex_10.Def_HypercliqueFalse_SolvedWithin
 -- name    : HypercliqueFalse_SolvedWithin
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T17:29:54.969752+00:00
 -- url     : https://prove2.me/theorems/e110b86d-4050-4ab4-9913-55c63d9df8e2
 -- title:

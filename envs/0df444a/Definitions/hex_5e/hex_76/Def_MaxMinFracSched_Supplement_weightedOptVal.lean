@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5e.hex_76.Def_MaxMinFracSched_Supplement_weightedOptVal
 -- name    : MaxMinFracSched_Supplement_weightedOptVal
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T19:11:08.912936+00:00
 -- url     : https://prove2.me/theorems/5e762434-4f9c-402d-8bec-e29bf32ff899
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_bd.hex_05.Thm_PersistQMem_eq_70_74_joint_density
 -- name    : PersistQMem.eq_70_74_joint_density
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T08:37:38.393072+00:00
 -- url     : https://prove2.me/theorems/bd05344c-2328-47cb-bc87-3566dd2638cf
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f7.hex_79.Thm_RandLatEnum_eq_7_5_area
 -- name    : RandLatEnum.eq_7_5_area
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:15:22.249796+00:00
 -- url     : https://prove2.me/theorems/f7797e79-e049-4880-aeb1-7723d21624f6
 -- title:

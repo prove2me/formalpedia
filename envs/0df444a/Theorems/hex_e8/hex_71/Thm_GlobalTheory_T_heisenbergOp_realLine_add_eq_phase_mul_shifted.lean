@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_71.Thm_GlobalTheory_T_heisenbergOp_realLine_add_eq_phase_mul_shifted
 -- name    : GlobalTheory.T.heisenbergOp_realLine_add_eq_phase_mul_shifted
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:07:12.549793+00:00
 -- url     : https://prove2.me/theorems/e8718d56-f3cc-5041-8a39-16031b3a0976

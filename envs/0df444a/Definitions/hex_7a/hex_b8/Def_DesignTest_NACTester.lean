@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7a.hex_b8.Def_DesignTest_NACTester
 -- name    : DesignTest_NACTester
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T04:10:14.522314+00:00
 -- url     : https://prove2.me/theorems/7ab8c11c-e6db-4877-8dcb-b11e480caf6b
 -- title:

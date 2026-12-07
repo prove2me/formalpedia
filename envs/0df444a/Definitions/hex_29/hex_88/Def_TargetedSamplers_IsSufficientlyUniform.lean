@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_29.hex_88.Def_TargetedSamplers_IsSufficientlyUniform
 -- name    : TargetedSamplers_IsSufficientlyUniform
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T04:06:32.07452+00:00
 -- url     : https://prove2.me/theorems/29885b52-f07b-4dc2-8412-b5b6f8796b80
 -- title:

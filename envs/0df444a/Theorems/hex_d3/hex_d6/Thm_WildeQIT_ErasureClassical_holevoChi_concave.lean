@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d3.hex_d6.Thm_WildeQIT_ErasureClassical_holevoChi_concave
 -- name    : WildeQIT.ErasureClassical.holevoChi_concave
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T18:36:39.883357+00:00
 -- url     : https://prove2.me/theorems/d3d6951a-ce7f-4eab-8adc-d6cf2ac55009
 -- title:

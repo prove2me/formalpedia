@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_ea.Thm_GlobalTheory_ArchRhoPure_rho_pureA_schrF
 -- name    : GlobalTheory.ArchRhoPure.rho_pureA_schrF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:21:22.772121+00:00
 -- url     : https://prove2.me/theorems/40ea7bf5-da6e-5e11-a2e2-7711b3828400

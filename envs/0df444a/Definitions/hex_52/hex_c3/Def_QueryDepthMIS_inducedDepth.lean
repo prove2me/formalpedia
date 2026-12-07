@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_52.hex_c3.Def_QueryDepthMIS_inducedDepth
 -- name    : QueryDepthMIS_inducedDepth
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T22:34:14.825205+00:00
 -- url     : https://prove2.me/theorems/52c37bbe-af3e-4c36-8d25-a83183d0f798
 -- title:

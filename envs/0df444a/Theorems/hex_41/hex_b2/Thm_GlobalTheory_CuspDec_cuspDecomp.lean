@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_b2.Thm_GlobalTheory_CuspDec_cuspDecomp
 -- name    : GlobalTheory.CuspDec.cuspDecomp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:51:12.044587+00:00
 -- url     : https://prove2.me/theorems/41b208c9-44ac-59ab-b85c-e666cd5c6a99

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b8.hex_22.Def_RandomLPIPM_IsHalted
 -- name    : RandomLPIPM_IsHalted
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:08:10.883341+00:00
 -- url     : https://prove2.me/theorems/b8225207-92f2-44ef-b5e0-d1016969ec5b
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e5.hex_91.Thm_OLPDual_proposition_2
 -- name    : OLPDual.proposition_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:21:18.435555+00:00
 -- url     : https://prove2.me/theorems/e591a932-2993-4ce1-9380-0563d743522e
 -- title:

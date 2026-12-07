@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_72.hex_f7.Thm_PolyContract_Supplement_theorem_3_9
 -- name    : PolyContract.Supplement.theorem_3_9
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:02:17.00238+00:00
 -- url     : https://prove2.me/theorems/72f76b00-5c83-46a1-baf6-cd401a1e2402
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_71.hex_13.Def_PreservePast_IsPromised
 -- name    : PreservePast_IsPromised
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T10:40:27.824319+00:00
 -- url     : https://prove2.me/theorems/7113c911-2824-4eb1-aee9-d6ccfd9f8051
 -- title:

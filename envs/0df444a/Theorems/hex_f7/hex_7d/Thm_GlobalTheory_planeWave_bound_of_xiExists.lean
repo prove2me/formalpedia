@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_7d.Thm_GlobalTheory_planeWave_bound_of_xiExists
 -- name    : GlobalTheory.planeWave_bound_of_xiExists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T19:12:21.189774+00:00
 -- url     : https://prove2.me/theorems/f77d13ac-3851-5f95-9f40-475f5481f5e2

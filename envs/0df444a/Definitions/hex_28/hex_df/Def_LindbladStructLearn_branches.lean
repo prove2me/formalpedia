@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_28.hex_df.Def_LindbladStructLearn_branches
 -- name    : LindbladStructLearn_branches
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T21:58:30.257417+00:00
 -- url     : https://prove2.me/theorems/28df2ede-9ae0-4389-b4dd-a7e9deeca9fb
 -- title:

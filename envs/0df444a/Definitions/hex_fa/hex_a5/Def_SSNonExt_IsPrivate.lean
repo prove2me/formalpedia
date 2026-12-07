@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fa.hex_a5.Def_SSNonExt_IsPrivate
 -- name    : SSNonExt_IsPrivate
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T05:54:46.255621+00:00
 -- url     : https://prove2.me/theorems/faa5de87-ffd5-4eb1-965a-732dcb81d754
 -- title:

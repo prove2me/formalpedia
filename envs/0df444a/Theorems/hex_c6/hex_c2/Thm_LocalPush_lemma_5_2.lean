@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c6.hex_c2.Thm_LocalPush_lemma_5_2
 -- name    : LocalPush.lemma_5_2
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T23:07:46.193705+00:00
 -- url     : https://prove2.me/theorems/c6c268a9-ff4e-462a-a748-c8f209aee6fb
 -- title:

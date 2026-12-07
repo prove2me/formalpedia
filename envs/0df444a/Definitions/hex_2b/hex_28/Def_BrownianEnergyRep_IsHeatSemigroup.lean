@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2b.hex_28.Def_BrownianEnergyRep_IsHeatSemigroup
 -- name    : BrownianEnergyRep_IsHeatSemigroup
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T07:02:24.096338+00:00
 -- url     : https://prove2.me/theorems/2b28560f-cdc0-420c-839d-8beda8c4f8d1
 -- title:

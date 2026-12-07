@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c2.hex_e5.Def_OWFLocalDesc_Supplement_GlobalDecoder
 -- name    : OWFLocalDesc_Supplement_GlobalDecoder
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T12:39:49.014264+00:00
 -- url     : https://prove2.me/theorems/c2e587a3-5141-4957-b2bb-ac8d1f38873b
 -- title:

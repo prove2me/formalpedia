@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_37.hex_37.Def_MatchedUCLB_baseSeq
 -- name    : MatchedUCLB_baseSeq
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:31:32.216772+00:00
 -- url     : https://prove2.me/theorems/37373f49-0bc8-4edb-9f90-046dfa610421
 -- title:

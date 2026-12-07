@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_10.hex_1a.Def_TorchFire_Model_basisMat
 -- name    : TorchFire_Model_basisMat
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T08:27:56.873271+00:00
 -- url     : https://prove2.me/theorems/101a772e-dcdc-451e-87b9-48c8df14604a
 -- title:

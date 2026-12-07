@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_ef.Thm_GlobalTheory_ThK_InducedCons_exists_isParDec
 -- name    : GlobalTheory.ThK.InducedCons.exists_isParDec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:38:55.814134+00:00
 -- url     : https://prove2.me/theorems/8eef334b-5a5c-52e5-a35e-2ec691c5b977

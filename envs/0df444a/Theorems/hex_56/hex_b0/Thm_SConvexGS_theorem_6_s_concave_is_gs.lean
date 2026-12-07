@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_56.hex_b0.Thm_SConvexGS_theorem_6_s_concave_is_gs
 -- name    : SConvexGS.theorem_6_s_concave_is_gs
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:30:19.740876+00:00
 -- url     : https://prove2.me/theorems/56b0b553-50b0-446f-aa9c-b8be8fab7ae5
 -- title:

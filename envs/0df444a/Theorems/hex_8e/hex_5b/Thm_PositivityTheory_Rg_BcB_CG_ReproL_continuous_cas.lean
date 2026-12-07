@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_5b.Thm_PositivityTheory_Rg_BcB_CG_ReproL_continuous_cas
 -- name    : PositivityTheory.Rg.BcB.CG.ReproL.continuous_cas
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:29:56.135365+00:00
 -- url     : https://prove2.me/theorems/8e5b6384-09fa-5b6e-b796-67e4b4be96fa

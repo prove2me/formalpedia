@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e3.hex_53.Def_AvoidPlast_Supplement_OneWayTape
 -- name    : AvoidPlast_Supplement_OneWayTape
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:14:23.530108+00:00
 -- url     : https://prove2.me/theorems/e3530650-1ca4-43bc-9dca-11cca3c0f529
 -- title:

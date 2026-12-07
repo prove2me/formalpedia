@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_eb.hex_89.Def_PlugInRisk_HasSpectralRep
 -- name    : PlugInRisk_HasSpectralRep
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:26:31.033983+00:00
 -- url     : https://prove2.me/theorems/eb89592d-7f77-48af-83a4-3c96e33dab58
 -- title:

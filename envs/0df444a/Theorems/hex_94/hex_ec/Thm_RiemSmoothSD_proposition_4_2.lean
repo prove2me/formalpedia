@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_94.hex_ec.Thm_RiemSmoothSD_proposition_4_2
 -- name    : RiemSmoothSD.proposition_4_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:27:43.936243+00:00
 -- url     : https://prove2.me/theorems/94ec5d37-947b-41d4-b2b0-3c6b56e986bb
 -- title:

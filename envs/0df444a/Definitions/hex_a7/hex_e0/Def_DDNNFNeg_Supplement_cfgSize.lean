@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a7.hex_e0.Def_DDNNFNeg_Supplement_cfgSize
 -- name    : DDNNFNeg_Supplement_cfgSize
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T21:45:37.593363+00:00
 -- url     : https://prove2.me/theorems/a7e04cbb-fbb1-405f-9de9-f5093f175fff
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_bf.hex_e5.Thm_BilateralRegret_lemma_1_eq3
 -- name    : BilateralRegret.lemma_1_eq3
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:12:43.853901+00:00
 -- url     : https://prove2.me/theorems/bfe5bb3d-16c4-443a-847d-4240c8fd323a
 -- title:

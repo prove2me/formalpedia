@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ba.hex_91.Def_TSPSDPGap_sdp2Objective
 -- name    : TSPSDPGap_sdp2Objective
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:37:52.127091+00:00
 -- url     : https://prove2.me/theorems/ba9185ca-87c1-4944-a780-6da2294ba4c5
 -- title:

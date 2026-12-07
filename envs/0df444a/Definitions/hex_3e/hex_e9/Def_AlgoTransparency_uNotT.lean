@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3e.hex_e9.Def_AlgoTransparency_uNotT
 -- name    : AlgoTransparency_uNotT
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:49:50.169621+00:00
 -- url     : https://prove2.me/theorems/3ee9b02d-a480-479f-93e8-45b6d23c3161
 -- title:

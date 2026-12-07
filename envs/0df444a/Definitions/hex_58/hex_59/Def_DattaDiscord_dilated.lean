@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_58.hex_59.Def_DattaDiscord_dilated
 -- name    : DattaDiscord_dilated
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:21:01.501626+00:00
 -- url     : https://prove2.me/theorems/5859ee22-cfe4-4c8a-b61e-f2f099ebaf06
 -- title:

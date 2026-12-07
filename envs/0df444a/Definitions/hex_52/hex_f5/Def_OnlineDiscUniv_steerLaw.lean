@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_52.hex_f5.Def_OnlineDiscUniv_steerLaw
 -- name    : OnlineDiscUniv_steerLaw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:16:06.782194+00:00
 -- url     : https://prove2.me/theorems/52f51c85-e619-400a-b8b3-545440cea6ef
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_92.hex_3b.Def_QuantumKtSoI_CodedMachine
 -- name    : QuantumKtSoI_CodedMachine
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T08:36:50.090772+00:00
 -- url     : https://prove2.me/theorems/923bd493-c4d7-4cc4-b22a-e58d2e851a3e
 -- title:

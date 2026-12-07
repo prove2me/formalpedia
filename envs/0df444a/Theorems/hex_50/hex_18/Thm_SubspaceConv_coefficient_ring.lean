@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_50.hex_18.Thm_SubspaceConv_coefficient_ring
 -- name    : SubspaceConv.coefficient_ring
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:16:57.257904+00:00
 -- url     : https://prove2.me/theorems/5018dd34-8d09-41a9-85b4-7597ee0febf4
 -- title:

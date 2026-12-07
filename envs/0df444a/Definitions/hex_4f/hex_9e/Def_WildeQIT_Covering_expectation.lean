@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4f.hex_9e.Def_WildeQIT_Covering_expectation
 -- name    : WildeQIT_Covering_expectation
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T18:35:50.943013+00:00
 -- url     : https://prove2.me/theorems/4f9e6c47-cb6c-4558-9579-bb8e5d46a906
 -- title:

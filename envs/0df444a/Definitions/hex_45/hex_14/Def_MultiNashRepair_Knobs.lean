@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_45.hex_14.Def_MultiNashRepair_Knobs
 -- name    : MultiNashRepair_Knobs
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T22:26:41.640129+00:00
 -- url     : https://prove2.me/theorems/4514f40a-a61e-4f11-bf65-f7ee334bb3d7
 -- title:

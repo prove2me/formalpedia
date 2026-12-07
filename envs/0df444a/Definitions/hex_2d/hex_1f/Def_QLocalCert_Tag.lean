@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2d.hex_1f.Def_QLocalCert_Tag
 -- name    : QLocalCert_Tag
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:39:16.510205+00:00
 -- url     : https://prove2.me/theorems/2d1f5077-1280-413f-975c-810d3bb2c66c
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a9.hex_5d.Def_WeightedCongestionBR_Reach
 -- name    : WeightedCongestionBR_Reach
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:20:22.664875+00:00
 -- url     : https://prove2.me/theorems/a95d1b7d-9a83-4c1a-a068-5bd09884a5e8
 -- title:

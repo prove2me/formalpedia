@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b5.hex_66.Thm_TwoSidedPI_theorem_1
 -- name    : TwoSidedPI.theorem_1
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:14:07.807716+00:00
 -- url     : https://prove2.me/theorems/b5663743-c66d-4016-9d92-1080a9ca4773
 -- title:

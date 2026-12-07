@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_d3.Thm_PositivityTheory_ThKCT_Ad_pureA_cancel
 -- name    : PositivityTheory.ThKCT.Ad.pureA_cancel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:34:22.332687+00:00
 -- url     : https://prove2.me/theorems/43d3002d-353b-5271-9896-b7c383b11216

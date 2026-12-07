@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6b.hex_58.Def_PolySphereLP_Fa
 -- name    : PolySphereLP_Fa
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:59:32.552826+00:00
 -- url     : https://prove2.me/theorems/6b588eb1-31a3-4ef9-8515-931ef9c9b32a
 -- title:

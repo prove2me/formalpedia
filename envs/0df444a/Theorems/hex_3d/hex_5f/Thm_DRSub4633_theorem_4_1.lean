@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3d.hex_5f.Thm_DRSub4633_theorem_4_1
 -- name    : DRSub4633.theorem_4_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:11:39.883454+00:00
 -- url     : https://prove2.me/theorems/3d5f5c71-e5be-4dd3-957e-110af71ace11
 -- title:

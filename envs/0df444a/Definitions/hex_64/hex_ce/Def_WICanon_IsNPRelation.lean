@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_64.hex_ce.Def_WICanon_IsNPRelation
 -- name    : WICanon_IsNPRelation
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:00:40.463132+00:00
 -- url     : https://prove2.me/theorems/64ceff21-95c7-43d0-a66c-6671a911150a
 -- title:

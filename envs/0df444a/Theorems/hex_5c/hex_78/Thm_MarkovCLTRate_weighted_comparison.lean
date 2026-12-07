@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5c.hex_78.Thm_MarkovCLTRate_weighted_comparison
 -- name    : MarkovCLTRate.weighted_comparison
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:28:20.162315+00:00
 -- url     : https://prove2.me/theorems/5c782a04-06f2-4ca0-a729-f851c9116892
 -- title:

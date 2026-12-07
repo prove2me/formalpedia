@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9f.hex_5a.Def_SybilClinch_Run_beta
 -- name    : SybilClinch_Run_beta
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:41:51.784593+00:00
 -- url     : https://prove2.me/theorems/9f5af3ba-c320-454f-a5c1-fe20e8ced687
 -- title:

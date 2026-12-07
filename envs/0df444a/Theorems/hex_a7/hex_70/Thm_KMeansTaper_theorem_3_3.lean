@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a7.hex_70.Thm_KMeansTaper_theorem_3_3
 -- name    : KMeansTaper.theorem_3_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T17:06:21.07136+00:00
 -- url     : https://prove2.me/theorems/a7708444-25d5-4e31-be6e-d371a249cae9
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_48.Thm_GlobalTheory_T_seesaw_left_restriction_global
 -- name    : GlobalTheory.T.seesaw_left_restriction_global
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T07:15:26.93807+00:00
 -- url     : https://prove2.me/theorems/8c483f61-37d7-50f6-b38e-f51429a9908c

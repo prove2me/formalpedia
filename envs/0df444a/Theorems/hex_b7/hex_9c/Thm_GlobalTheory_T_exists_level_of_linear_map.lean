@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_9c.Thm_GlobalTheory_T_exists_level_of_linear_map
 -- name    : GlobalTheory.T.exists_level_of_linear_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:10:31.273567+00:00
 -- url     : https://prove2.me/theorems/b79c812b-10ae-5856-b3c9-9133e6bc9bc5

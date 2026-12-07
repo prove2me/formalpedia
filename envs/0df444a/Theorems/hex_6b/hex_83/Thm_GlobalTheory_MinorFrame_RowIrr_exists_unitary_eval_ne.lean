@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_83.Thm_GlobalTheory_MinorFrame_RowIrr_exists_unitary_eval_ne
 -- name    : GlobalTheory.MinorFrame.RowIrr.exists_unitary_eval_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:51:17.556591+00:00
 -- url     : https://prove2.me/theorems/6b83796e-5c67-573f-85ef-d4bcba2b7148

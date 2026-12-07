@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_66.hex_14.Thm_ThinShellSampling_Supplement_theorem_1_5
 -- name    : ThinShellSampling.Supplement.theorem_1_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:39:53.316632+00:00
 -- url     : https://prove2.me/theorems/66141e2a-75dd-44b9-a503-8bd9206c4a58
 -- title:

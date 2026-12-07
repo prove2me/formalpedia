@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_40.hex_aa.Thm_DynSetCover_coverage
 -- name    : DynSetCover.coverage
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:46:16.302647+00:00
 -- url     : https://prove2.me/theorems/40aaabd7-792d-4023-b9e4-d55f86bd7c66
 -- title:

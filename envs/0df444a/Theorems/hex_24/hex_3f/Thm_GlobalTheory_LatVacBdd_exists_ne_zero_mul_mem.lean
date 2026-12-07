@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_3f.Thm_GlobalTheory_LatVacBdd_exists_ne_zero_mul_mem
 -- name    : GlobalTheory.LatVacBdd.exists_ne_zero_mul_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:44:15.407614+00:00
 -- url     : https://prove2.me/theorems/243fd2b3-1830-5127-a38d-0799c0bdb6ee

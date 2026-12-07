@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9f.hex_62.Def_FourierEntropyApprox_entropyFun
 -- name    : FourierEntropyApprox_entropyFun
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:45:28.724198+00:00
 -- url     : https://prove2.me/theorems/9f62d50e-01e3-4442-ae1a-2196930a33db
 -- title:

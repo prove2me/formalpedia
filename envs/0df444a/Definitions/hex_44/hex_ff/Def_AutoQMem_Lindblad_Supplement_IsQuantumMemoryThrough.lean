@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_44.hex_ff.Def_AutoQMem_Lindblad_Supplement_IsQuantumMemoryThrough
 -- name    : AutoQMem_Lindblad_Supplement_IsQuantumMemoryThrough
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:39:32.225398+00:00
 -- url     : https://prove2.me/theorems/44ff0462-c7cc-45b9-b8a5-812a37e853b2
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f2.hex_3a.Def_GSRandomOrder_Supplement_frozenRouting
 -- name    : GSRandomOrder_Supplement_frozenRouting
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:07:42.033846+00:00
 -- url     : https://prove2.me/theorems/f23a0449-5ca3-45fe-b064-0de89b3183a1
 -- title:

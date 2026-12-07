@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_42.Thm_GlobalTheory_ThK_PlaneCo_Std_exists_ratS_single
 -- name    : GlobalTheory.ThK.PlaneCo.Std.exists_ratS_single
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:12:54.792958+00:00
 -- url     : https://prove2.me/theorems/11423370-df39-53b4-8cf3-56a75f2d2da4

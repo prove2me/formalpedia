@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a5.hex_54.Def_SubsetConvFPRAS_Supplement_MonomerDimer
 -- name    : SubsetConvFPRAS_Supplement_MonomerDimer
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:48:18.366035+00:00
 -- url     : https://prove2.me/theorems/a5546491-70ed-45b1-99d5-b21cbf41fbcf
 -- title:

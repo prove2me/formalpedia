@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bf.hex_39.Def_CubicProductLB_Supplement_PolyCubicRep
 -- name    : CubicProductLB_Supplement_PolyCubicRep
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:36:35.795191+00:00
 -- url     : https://prove2.me/theorems/bf397083-6401-45a4-a9e9-32e76eb7ace4
 -- title:

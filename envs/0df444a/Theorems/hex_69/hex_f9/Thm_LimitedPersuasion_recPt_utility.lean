@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_69.hex_f9.Thm_LimitedPersuasion_recPt_utility
 -- name    : LimitedPersuasion.recPt_utility
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:25:49.483961+00:00
 -- url     : https://prove2.me/theorems/69f9db70-4cf3-4dd9-a5b2-6b26c9ce9a37
 -- title:

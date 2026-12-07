@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_44.hex_41.Def_FowlerLSQC_Steane_logicalZ
 -- name    : FowlerLSQC_Steane_logicalZ
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:36:18.601956+00:00
 -- url     : https://prove2.me/theorems/4441eef0-ba4a-40d6-af61-771f0944f974
 -- title:

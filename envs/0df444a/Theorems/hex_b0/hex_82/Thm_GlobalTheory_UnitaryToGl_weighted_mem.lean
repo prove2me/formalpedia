@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_82.Thm_GlobalTheory_UnitaryToGl_weighted_mem
 -- name    : GlobalTheory.UnitaryToGl.weighted_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:19:36.087112+00:00
 -- url     : https://prove2.me/theorems/b082061f-6ae9-5db7-beba-545382b83784

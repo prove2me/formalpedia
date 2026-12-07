@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_87.hex_ed.Thm_CircTrichotomy_proposition_D_1
 -- name    : CircTrichotomy.proposition_D_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T22:03:46.356174+00:00
 -- url     : https://prove2.me/theorems/87ed1cc6-6c17-4c10-825b-34ad49171219
 -- title:

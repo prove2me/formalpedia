@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7a.hex_a9.Thm_EllsbergLearning_ellsberg_optimal_learning
 -- name    : EllsbergLearning.ellsberg_optimal_learning
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T20:24:13.783313+00:00
 -- url     : https://prove2.me/theorems/7aa9bdfc-6371-49b0-bcf7-f146622d31d5
 -- title:

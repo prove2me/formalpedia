@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_38.hex_b2.Def_RobustKellyTV_Mmix
 -- name    : RobustKellyTV_Mmix
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:35:46.952914+00:00
 -- url     : https://prove2.me/theorems/38b2852a-5295-4147-8ebb-4fa78bcc64b9
 -- title:

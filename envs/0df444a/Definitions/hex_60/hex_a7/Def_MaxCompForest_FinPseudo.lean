@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_60.hex_a7.Def_MaxCompForest_FinPseudo
 -- name    : MaxCompForest_FinPseudo
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:33:11.314921+00:00
 -- url     : https://prove2.me/theorems/60a702e7-fe5c-4465-99f0-e16acbf5fb3b
 -- title:

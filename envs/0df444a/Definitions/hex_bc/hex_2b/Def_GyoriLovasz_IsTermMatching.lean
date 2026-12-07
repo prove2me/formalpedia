@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bc.hex_2b.Def_GyoriLovasz_IsTermMatching
 -- name    : GyoriLovasz_IsTermMatching
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:49:24.366226+00:00
 -- url     : https://prove2.me/theorems/bc2ba61e-cec2-4586-a68f-9901961a7e1e
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_39.Thm_PositivityTheory_Rg_Sw_Glob_gCSch
 -- name    : PositivityTheory.Rg.Sw.Glob.gCSch
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:40:18.239875+00:00
 -- url     : https://prove2.me/theorems/60395748-0005-5b83-8768-e6db9e960bc4

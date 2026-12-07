@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_aa.hex_c6.Def_PolySphereLP_restrictT
 -- name    : PolySphereLP_restrictT
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:57:29.419068+00:00
 -- url     : https://prove2.me/theorems/aac6dab0-5e9f-420b-927f-d96821d42f81
 -- title:

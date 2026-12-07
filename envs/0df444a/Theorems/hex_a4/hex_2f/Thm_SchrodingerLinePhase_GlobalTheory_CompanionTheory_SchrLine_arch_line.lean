@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_2f.Thm_SchrodingerLinePhase_GlobalTheory_CompanionTheory_SchrLine_arch_line
 -- name    : SchrodingerLinePhase.GlobalTheory.CompanionTheory.SchrLine.arch_line
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T20:06:03.760484+00:00
 -- url     : https://prove2.me/theorems/a42f9e2a-87bc-54e1-b4f0-152a893f5089

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b9.hex_b3.Thm_NewtonLCP_theorem_6_4
 -- name    : NewtonLCP.theorem_6_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:31:38.280799+00:00
 -- url     : https://prove2.me/theorems/b9b31610-e175-4710-a8f0-e1da87fe7e78
 -- title:

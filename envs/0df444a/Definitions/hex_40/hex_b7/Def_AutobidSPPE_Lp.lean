@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_40.hex_b7.Def_AutobidSPPE_Lp
 -- name    : AutobidSPPE_Lp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:59:47.466415+00:00
 -- url     : https://prove2.me/theorems/40b77105-6aae-491d-b44a-731936f0d207
 -- title:

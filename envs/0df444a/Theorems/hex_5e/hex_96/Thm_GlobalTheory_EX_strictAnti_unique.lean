@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_96.Thm_GlobalTheory_EX_strictAnti_unique
 -- name    : GlobalTheory.EX.strictAnti_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:32:58.016791+00:00
 -- url     : https://prove2.me/theorems/5e962331-8dc3-5bc2-8183-9b186662154e

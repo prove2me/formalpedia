@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f8.hex_82.Thm_AdaDiscRL_lemma_C_3
 -- name    : AdaDiscRL.lemma_C_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:29:15.720992+00:00
 -- url     : https://prove2.me/theorems/f882ddc6-44d7-4c92-862f-eda3bfde3d1b
 -- title:

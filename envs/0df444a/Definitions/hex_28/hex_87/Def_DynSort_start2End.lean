@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_28.hex_87.Def_DynSort_start2End
 -- name    : DynSort_start2End
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:37:31.295219+00:00
 -- url     : https://prove2.me/theorems/28875a3c-ea7d-4395-bedd-3ee394940f3c
 -- title:

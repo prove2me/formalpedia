@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_67.hex_20.Def_RiskAverseConsistency_Assumption20
 -- name    : RiskAverseConsistency_Assumption20
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:21:55.266251+00:00
 -- url     : https://prove2.me/theorems/6720e63d-7e6a-4cfb-8ee6-211df1fcb4ed
 -- title:

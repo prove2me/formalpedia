@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e9.hex_4f.Thm_SysBathGibbs_proposition_3_3
 -- name    : SysBathGibbs.proposition_3_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:36:37.842207+00:00
 -- url     : https://prove2.me/theorems/e94f3e80-0ac0-483e-acbe-6db02659d2b6
 -- title:

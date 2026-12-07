@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4e.hex_0c.Def_LocalBreadth_Supplement_IsCopyProtectedTree
 -- name    : LocalBreadth_Supplement_IsCopyProtectedTree
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:22:35.356211+00:00
 -- url     : https://prove2.me/theorems/4e0cb1b8-521e-4a91-a0cb-9ce67efa6f51
 -- title:

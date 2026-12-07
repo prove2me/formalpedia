@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5d.hex_f4.Def_BauerleRiederMDP_TransactionCosts_IsConeRule
 -- name    : BauerleRiederMDP_TransactionCosts_IsConeRule
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:25:24.073223+00:00
 -- url     : https://prove2.me/theorems/5df4b23b-d573-4803-8212-518c5c49a889
 -- title:

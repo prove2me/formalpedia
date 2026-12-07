@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_61.Thm_GlobalTheory_TwV_Xc_ringHom_mem_qbar
 -- name    : GlobalTheory.TwV.Xc.ringHom_mem_qbar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:21:39.517681+00:00
 -- url     : https://prove2.me/theorems/e0614d02-8a9c-5bb6-9fa7-5648cdb16b9f

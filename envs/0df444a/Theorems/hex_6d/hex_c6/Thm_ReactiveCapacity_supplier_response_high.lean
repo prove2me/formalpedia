@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6d.hex_c6.Thm_ReactiveCapacity_supplier_response_high
 -- name    : ReactiveCapacity.supplier_response_high
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:19:19.524312+00:00
 -- url     : https://prove2.me/theorems/6dc6dbbb-017d-4b7d-bcfc-2164e7d64b41
 -- title:

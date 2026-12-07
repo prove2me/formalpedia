@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0c.hex_b6.Def_KSPolySign_grad
 -- name    : KSPolySign_grad
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T22:39:30.45324+00:00
 -- url     : https://prove2.me/theorems/0cb60a95-f16b-4ee4-83a5-cbae7031e9e9
 -- title:

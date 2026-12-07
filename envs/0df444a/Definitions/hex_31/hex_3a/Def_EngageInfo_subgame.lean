@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_31.hex_3a.Def_EngageInfo_subgame
 -- name    : EngageInfo_subgame
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:17:40.030048+00:00
 -- url     : https://prove2.me/theorems/313a4aee-ac49-47ac-ab61-fb23711079c9
 -- title:

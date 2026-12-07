@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_92.Thm_GlobalTheory_DefPt_ReadsPt_eq_zero_of_reads
 -- name    : GlobalTheory.DefPt.ReadsPt.eq_zero_of_reads
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:31:19.684134+00:00
 -- url     : https://prove2.me/theorems/ca92d2cf-1946-57b7-88c6-1e6173f83366

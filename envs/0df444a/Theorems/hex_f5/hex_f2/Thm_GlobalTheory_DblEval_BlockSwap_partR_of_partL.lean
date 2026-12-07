@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_f2.Thm_GlobalTheory_DblEval_BlockSwap_partR_of_partL
 -- name    : GlobalTheory.DblEval.BlockSwap.partR_of_partL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:29:06.555116+00:00
 -- url     : https://prove2.me/theorems/f5f27448-035f-555d-ad86-458ce96cc993

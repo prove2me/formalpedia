@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_90.hex_37.Thm_MetricMatchingDistortion_Supplement_theorem_9
 -- name    : MetricMatchingDistortion.Supplement.theorem_9
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:05:49.841207+00:00
 -- url     : https://prove2.me/theorems/9037c9f1-0ea7-4f9a-ad28-25436b151783
 -- title:

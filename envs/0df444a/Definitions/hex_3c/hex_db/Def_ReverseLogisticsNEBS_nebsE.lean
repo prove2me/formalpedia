@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3c.hex_db.Def_ReverseLogisticsNEBS_nebsE
 -- name    : ReverseLogisticsNEBS_nebsE
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:52:01.712051+00:00
 -- url     : https://prove2.me/theorems/3cdb0cb4-c7b8-4892-8ffe-dd7e921d19f9
 -- title:

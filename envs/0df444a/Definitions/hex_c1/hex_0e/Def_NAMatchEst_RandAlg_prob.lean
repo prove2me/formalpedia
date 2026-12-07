@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c1.hex_0e.Def_NAMatchEst_RandAlg_prob
 -- name    : NAMatchEst_RandAlg_prob
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T02:54:11.403404+00:00
 -- url     : https://prove2.me/theorems/c10e4a00-3bd6-4d74-ad01-28bc157883d5
 -- title:

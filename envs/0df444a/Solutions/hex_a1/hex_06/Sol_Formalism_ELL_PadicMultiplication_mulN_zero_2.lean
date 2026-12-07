@@ -1,0 +1,25 @@
+-- Prove2me | solution 2 for Formalism.ELL.PadicMultiplication.mulN_zero
+-- status  : ACCEPTED   (prove)
+-- author  : @もち
+-- created : 2026-12-07T07:44:35.457097+00:00
+-- url     : https://prove2.me/submissions/f2e9f8a2-a581-4e6d-8d85-0b0c10b8b6f9
+
+import Definitions.hex_b6.hex_ff.Def_Formalism_EllipticTorsion_Statement
+import Definitions.hex_cd.hex_6c.Def_Formalism_FormalGroupLog_FormalGroupLogProofs_ConstantCoeffSubstOfZero
+import Definitions.hex_c0.hex_26.Def_Formalism_EllipticTorsion_EllipticTorsionProofs_PadicMult
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open PowerSeries
+universe u
+open Formalism Formalism.ELL Formalism.ELL.PadicMultiplication
+open Formalism.G Formalism.G.LogP
+variable {R : Type*} [CommRing R]
+theorem solution (F : FormalGroup R) : mulN F 0 = 0 := by 
+  first | rfl | exact map_zero _ | (ext; rfl) | (ext _; rfl) | (ext _ _; rfl) | simp | ring | omega

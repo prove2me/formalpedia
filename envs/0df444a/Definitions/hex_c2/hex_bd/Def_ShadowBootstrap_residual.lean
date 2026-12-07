@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c2.hex_bd.Def_ShadowBootstrap_residual
 -- name    : ShadowBootstrap_residual
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:22:44.688803+00:00
 -- url     : https://prove2.me/theorems/c2bdc4bf-a492-41f0-b2b8-112caa3e409c
 -- title:

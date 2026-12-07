@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4f.hex_ad.Thm_CompetitionComplexity_claim_4
 -- name    : CompetitionComplexity.claim_4
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:29:14.218987+00:00
 -- url     : https://prove2.me/theorems/4fad6a17-0ef6-4df1-b95e-7864b2720a6f
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_41.hex_76.Def_DynTargetMV_reachableStates
 -- name    : DynTargetMV_reachableStates
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:39:14.566411+00:00
 -- url     : https://prove2.me/theorems/4176fb75-2b2a-4d1f-840d-23ef36f5503f
 -- title:

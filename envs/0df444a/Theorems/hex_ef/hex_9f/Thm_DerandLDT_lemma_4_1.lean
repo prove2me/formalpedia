@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ef.hex_9f.Thm_DerandLDT_lemma_4_1
 -- name    : DerandLDT.lemma_4_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T23:05:00.042518+00:00
 -- url     : https://prove2.me/theorems/ef9f0056-5bf1-4e7f-b4fc-6bb5788dc1fe
 -- title:

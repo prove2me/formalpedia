@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c8.hex_67.Def_AbelianCayleyHDX_affineSpace
 -- name    : AbelianCayleyHDX_affineSpace
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T22:34:35.417072+00:00
 -- url     : https://prove2.me/theorems/c8679854-d4b0-48fc-8f45-2440e3c02a37
 -- title:

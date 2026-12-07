@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b2.hex_f6.Def_DRSub4633_resid
 -- name    : DRSub4633_resid
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:03:58.693781+00:00
 -- url     : https://prove2.me/theorems/b2f62e38-8581-49b7-b7d7-6290cec900e9
 -- title:

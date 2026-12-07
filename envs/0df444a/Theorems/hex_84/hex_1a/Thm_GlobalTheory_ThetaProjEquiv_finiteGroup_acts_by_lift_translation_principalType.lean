@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_1a.Thm_GlobalTheory_ThetaProjEquiv_finiteGroup_acts_by_lift_translation_principalType
 -- name    : GlobalTheory.ThetaProjEquiv.finiteGroup_acts_by_lift_translation_principalType
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:41:44.547699+00:00
 -- url     : https://prove2.me/theorems/841a70da-249c-5697-ab80-8dacb24a3452

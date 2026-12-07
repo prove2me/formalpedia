@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f9.hex_67.Def_SteinerCutDominants_WSG_Iso
 -- name    : SteinerCutDominants_WSG_Iso
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:16:16.551934+00:00
 -- url     : https://prove2.me/theorems/f967234f-3920-44b2-afee-5bd6de53fd0d
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_62.hex_8a.Def_SingleInteraction_dsihProblem
 -- name    : SingleInteraction_dsihProblem
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:56:50.90962+00:00
 -- url     : https://prove2.me/theorems/628a15c6-70a4-4252-bfb9-a9398e57b6d7
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5e.hex_18.Def_TiltedCvx_eta
 -- name    : TiltedCvx_eta
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:40:11.75638+00:00
 -- url     : https://prove2.me/theorems/5e18daf9-8d11-40ef-93d4-7661bf4fe605
 -- title:

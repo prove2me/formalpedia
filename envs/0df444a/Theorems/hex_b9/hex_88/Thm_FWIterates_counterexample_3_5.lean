@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b9.hex_88.Thm_FWIterates_counterexample_3_5
 -- name    : FWIterates.counterexample_3_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:24:15.456917+00:00
 -- url     : https://prove2.me/theorems/b988504f-6a50-4f80-8b61-9a4975d4d016
 -- title:

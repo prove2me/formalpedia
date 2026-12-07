@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_91.Thm_GlobalTheory_LieVB_isIso_lieSubBase_of_isVB
 -- name    : GlobalTheory.LieVB.isIso_lieSubBase_of_isVB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:39:58.051541+00:00
 -- url     : https://prove2.me/theorems/0491a6f2-c9d7-564f-9505-ee52873aaf3f

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_25.hex_0c.Thm_LIPAlgorithm_theorem_4_6
 -- name    : LIPAlgorithm.theorem_4_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T15:56:48.429473+00:00
 -- url     : https://prove2.me/theorems/250cecff-cf9d-43f3-a5ea-c4f31fd8ca1f
 -- title:

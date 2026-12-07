@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_00.hex_82.Def_LocalDOvS_SUS_meanFn
 -- name    : LocalDOvS_SUS_meanFn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:25:19.669751+00:00
 -- url     : https://prove2.me/theorems/0082565e-296c-4a1d-bf34-68039c574e43
 -- title:

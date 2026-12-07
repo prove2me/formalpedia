@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d8.hex_c1.Def_TangleStructTree_IsTangle
 -- name    : TangleStructTree_IsTangle
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:53:10.441674+00:00
 -- url     : https://prove2.me/theorems/d8c17654-7f99-4491-ba74-739b07e5e29d
 -- title:

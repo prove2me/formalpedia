@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_20.hex_88.Thm_AltRegret_lemma_2
 -- name    : AltRegret.lemma_2
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T23:59:36.987353+00:00
 -- url     : https://prove2.me/theorems/2088cb35-180f-4f48-949a-a562a4c3cd56
 -- title:

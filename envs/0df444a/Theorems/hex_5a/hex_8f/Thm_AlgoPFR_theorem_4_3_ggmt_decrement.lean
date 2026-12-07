@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5a.hex_8f.Thm_AlgoPFR_theorem_4_3_ggmt_decrement
 -- name    : AlgoPFR.theorem_4_3_ggmt_decrement
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:43:31.970946+00:00
 -- url     : https://prove2.me/theorems/5a8f678c-7140-49d8-a4ff-e0b2d8bade84
 -- title:

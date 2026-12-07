@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_15.hex_48.Thm_MatroidEquitability_proof_theorem_2_eq_8
 -- name    : MatroidEquitability.proof_theorem_2_eq_8
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:31:30.785562+00:00
 -- url     : https://prove2.me/theorems/1548601b-3dc4-4428-ab3b-3557e64cc22e
 -- title:

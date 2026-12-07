@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7d.hex_c4.Thm_LindbladShallow_Supplement_theorem_6_1
 -- name    : LindbladShallow.Supplement.theorem_6_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T14:25:51.205511+00:00
 -- url     : https://prove2.me/theorems/7dc4b31e-1799-40bb-be66-18d0d87d4d80
 -- title:

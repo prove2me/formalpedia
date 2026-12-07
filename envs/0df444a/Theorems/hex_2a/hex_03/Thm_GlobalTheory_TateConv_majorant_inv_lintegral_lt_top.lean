@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_03.Thm_GlobalTheory_TateConv_majorant_inv_lintegral_lt_top
 -- name    : GlobalTheory.TateConv.majorant_inv_lintegral_lt_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T23:07:54.730082+00:00
 -- url     : https://prove2.me/theorems/2a03cb4e-fc0a-5829-b671-da380f3bdf26

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_2d.Thm_PositivityTheory_AdelicQuotientData_SphericalFunctionIntegral_int_KGL
 -- name    : PositivityTheory.AdelicQuotientData.SphericalFunctionIntegral.int_KGL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:40:41.664212+00:00
 -- url     : https://prove2.me/theorems/6a2db50a-3fb1-55e2-9b21-25e0cdedd28a

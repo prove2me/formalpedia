@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_41.hex_94.Def_BinaryQueryLB_KW
 -- name    : BinaryQueryLB_KW
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:45:33.867197+00:00
 -- url     : https://prove2.me/theorems/419487c9-7ded-4548-b4aa-02fe68e76d1d
 -- title:

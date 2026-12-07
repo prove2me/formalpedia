@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_80.hex_8e.Thm_RBMSensitivity_corollary_7_4
 -- name    : RBMSensitivity.corollary_7_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:39:25.924875+00:00
 -- url     : https://prove2.me/theorems/808e7d4d-1c21-44ee-8770-5a04d0388cb5
 -- title:

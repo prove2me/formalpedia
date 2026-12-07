@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_57.Thm_GlobalTheory_T_polarisedTopChernCoeff_curvature_comp_holomorphic
 -- name    : GlobalTheory.T.polarisedTopChernCoeff_curvature_comp_holomorphic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:08:19.64249+00:00
 -- url     : https://prove2.me/theorems/3d57fcdd-9e05-5542-b63e-9584a8b23035

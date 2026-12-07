@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e5.hex_05.Def_BipColorHard_Objective
 -- name    : BipColorHard_Objective
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:33:35.775414+00:00
 -- url     : https://prove2.me/theorems/e505aba4-9e02-4957-9868-791cbe83734b
 -- title:

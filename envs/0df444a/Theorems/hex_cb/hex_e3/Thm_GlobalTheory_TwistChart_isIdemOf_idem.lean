@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_e3.Thm_GlobalTheory_TwistChart_isIdemOf_idem
 -- name    : GlobalTheory.TwistChart.isIdemOf_idem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:21:35.337168+00:00
 -- url     : https://prove2.me/theorems/cbe3f461-0ac0-5ebf-89f2-835a204e4a67

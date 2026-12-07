@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c8.hex_cc.Def_SamplingLLL_Primitives
 -- name    : SamplingLLL_Primitives
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T15:54:08.012701+00:00
 -- url     : https://prove2.me/theorems/c8cc9829-5b5e-4262-a86b-15baaa0a57dc
 -- title:

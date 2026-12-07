@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_bc.hex_96.Thm_KAQROM_eq_5
 -- name    : KAQROM.eq_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:37:52.167714+00:00
 -- url     : https://prove2.me/theorems/bc963650-c4de-4ac4-b295-24ca3dd8ea4d
 -- title:

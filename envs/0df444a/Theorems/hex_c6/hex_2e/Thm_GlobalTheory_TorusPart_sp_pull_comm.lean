@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_2e.Thm_GlobalTheory_TorusPart_sp_pull_comm
 -- name    : GlobalTheory.TorusPart.sp_pull_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:16:37.230169+00:00
 -- url     : https://prove2.me/theorems/c62e0b95-db17-56d9-aa06-8e9ecbd6774a

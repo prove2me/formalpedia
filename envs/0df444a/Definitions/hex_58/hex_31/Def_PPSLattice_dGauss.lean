@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_58.hex_31.Def_PPSLattice_dGauss
 -- name    : PPSLattice_dGauss
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T22:33:04.729473+00:00
 -- url     : https://prove2.me/theorems/5831e717-503f-404c-9877-2f3867c7888c
 -- title:

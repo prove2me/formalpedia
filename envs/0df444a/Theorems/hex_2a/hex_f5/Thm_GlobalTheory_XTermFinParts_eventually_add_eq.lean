@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_f5.Thm_GlobalTheory_XTermFinParts_eventually_add_eq
 -- name    : GlobalTheory.XTermFinParts.eventually_add_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:50:30.397178+00:00
 -- url     : https://prove2.me/theorems/2af52f1b-b764-51a8-bfed-8ab90bc707d8

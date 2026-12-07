@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f3.hex_b5.Thm_HellmanLevy_Graphical_proposition_4_10
 -- name    : HellmanLevy.Graphical.proposition_4_10
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:57:08.674908+00:00
 -- url     : https://prove2.me/theorems/f3b513a5-d8ca-4303-9e93-0aa2d26fbd96
 -- title:

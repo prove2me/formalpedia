@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5f.hex_1c.Def_StengelZeroSum_Supplement_IsMinimallyInfeasibleEq
 -- name    : StengelZeroSum_Supplement_IsMinimallyInfeasibleEq
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T03:26:07.410618+00:00
 -- url     : https://prove2.me/theorems/5f1ce58d-cae5-548a-875c-56ea7fcd69a3
 -- title:

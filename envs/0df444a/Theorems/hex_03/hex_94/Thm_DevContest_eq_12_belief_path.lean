@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_03.hex_94.Thm_DevContest_eq_12_belief_path
 -- name    : DevContest.eq_12_belief_path
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:50:26.557141+00:00
 -- url     : https://prove2.me/theorems/03946f80-3563-42c4-bce9-ba39e6d8af98
 -- title:

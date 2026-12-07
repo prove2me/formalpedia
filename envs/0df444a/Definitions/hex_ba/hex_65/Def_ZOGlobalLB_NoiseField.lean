@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ba.hex_65.Def_ZOGlobalLB_NoiseField
 -- name    : ZOGlobalLB_NoiseField
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:49:24.65706+00:00
 -- url     : https://prove2.me/theorems/ba65089f-8efd-41f5-af00-c9467134d608
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7d.hex_b0.Thm_SchmidtKPos_trace_choi_mul_eq_dual
 -- name    : SchmidtKPos.trace_choi_mul_eq_dual
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:48:23.32562+00:00
 -- url     : https://prove2.me/theorems/7db06af5-ebee-4160-8d69-8b554daab85c
 -- title:

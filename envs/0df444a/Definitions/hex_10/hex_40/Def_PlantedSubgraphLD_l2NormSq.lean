@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_10.hex_40.Def_PlantedSubgraphLD_l2NormSq
 -- name    : PlantedSubgraphLD_l2NormSq
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:18:35.654061+00:00
 -- url     : https://prove2.me/theorems/10403b00-11ee-4196-9c42-9744e407718c
 -- title:

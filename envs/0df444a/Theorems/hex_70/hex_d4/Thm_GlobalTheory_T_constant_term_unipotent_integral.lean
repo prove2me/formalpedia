@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_d4.Thm_GlobalTheory_T_constant_term_unipotent_integral
 -- name    : GlobalTheory.T.constant_term_unipotent_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:46:29.826285+00:00
 -- url     : https://prove2.me/theorems/70d4532b-bd8d-50f3-a367-d57aef57b2f1

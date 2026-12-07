@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7c.hex_03.Thm_CompNonlocal_lemma_16_randomized_normalization
 -- name    : CompNonlocal.lemma_16_randomized_normalization
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:39:06.64471+00:00
 -- url     : https://prove2.me/theorems/7c03c27d-c865-470f-8162-0a41ff375859
 -- title:

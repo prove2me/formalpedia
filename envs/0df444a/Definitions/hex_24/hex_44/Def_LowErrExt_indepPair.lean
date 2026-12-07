@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_24.hex_44.Def_LowErrExt_indepPair
 -- name    : LowErrExt_indepPair
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:52:17.077669+00:00
 -- url     : https://prove2.me/theorems/24444ed2-06fc-4315-8fd0-eafa305b93f0
 -- title:

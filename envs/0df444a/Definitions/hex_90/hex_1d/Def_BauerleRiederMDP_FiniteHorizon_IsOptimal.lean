@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_90.hex_1d.Def_BauerleRiederMDP_FiniteHorizon_IsOptimal
 -- name    : BauerleRiederMDP_FiniteHorizon_IsOptimal
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:27:29.894054+00:00
 -- url     : https://prove2.me/theorems/901d4f6b-00cf-4a8f-afe6-3fe4b900ba6e
 -- title:

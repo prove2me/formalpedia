@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_f2.Thm_GlobalTheory_T_integral_antiholomorphicDeriv_compactSupport_eq_zero
 -- name    : GlobalTheory.T.integral_antiholomorphicDeriv_compactSupport_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:09:01.014691+00:00
 -- url     : https://prove2.me/theorems/eff2380b-c8ae-54c6-a77c-602053544580

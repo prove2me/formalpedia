@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_0e.hex_32.Thm_TimeVaryingGames_lemma_A_4
 -- name    : TimeVaryingGames.lemma_A_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:30:30.878186+00:00
 -- url     : https://prove2.me/theorems/0e32a638-5aa5-4e68-97cc-4ef40f03f0d4
 -- title:

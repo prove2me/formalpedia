@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_8b.Thm_GlobalTheory_HaarSB_exists_invariant_form_matrix
 -- name    : GlobalTheory.HaarSB.exists_invariant_form_matrix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:38:14.654541+00:00
 -- url     : https://prove2.me/theorems/e08b79ca-753a-5ff2-a189-b29c32856913

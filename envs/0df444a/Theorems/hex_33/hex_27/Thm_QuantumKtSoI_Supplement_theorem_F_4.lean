@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_33.hex_27.Thm_QuantumKtSoI_Supplement_theorem_F_4
 -- name    : QuantumKtSoI.Supplement.theorem_F_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-22T04:59:22.201706+00:00
 -- url     : https://prove2.me/theorems/3327ca20-8c9e-4afe-b1c6-6bb0ade9c993
 -- title:

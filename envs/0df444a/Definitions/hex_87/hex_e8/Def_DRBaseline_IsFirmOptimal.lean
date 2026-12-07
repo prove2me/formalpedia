@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_87.hex_e8.Def_DRBaseline_IsFirmOptimal
 -- name    : DRBaseline_IsFirmOptimal
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:41:18.476042+00:00
 -- url     : https://prove2.me/theorems/87e8ce31-d88b-407c-b624-0abcb06041d2
 -- title:

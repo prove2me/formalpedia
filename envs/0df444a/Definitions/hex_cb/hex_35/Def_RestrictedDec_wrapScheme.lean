@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cb.hex_35.Def_RestrictedDec_wrapScheme
 -- name    : RestrictedDec_wrapScheme
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:53:21.105525+00:00
 -- url     : https://prove2.me/theorems/cb351ff5-c97b-4162-b504-12df5726bdb2
 -- title:

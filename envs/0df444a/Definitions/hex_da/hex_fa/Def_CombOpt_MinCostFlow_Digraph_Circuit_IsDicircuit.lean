@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_da.hex_fa.Def_CombOpt_MinCostFlow_Digraph_Circuit_IsDicircuit
 -- name    : CombOpt_MinCostFlow_Digraph_Circuit_IsDicircuit
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:01:52.193879+00:00
 -- url     : https://prove2.me/theorems/dafa19ef-96b9-477e-aae9-769178173a9a
 -- title:

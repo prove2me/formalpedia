@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_56.hex_df.Def_AnytimeAdaVR_Path
 -- name    : AnytimeAdaVR_Path
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:26:46.50038+00:00
 -- url     : https://prove2.me/theorems/56dfb768-6912-463f-81b8-111cbca71a76
 -- title:

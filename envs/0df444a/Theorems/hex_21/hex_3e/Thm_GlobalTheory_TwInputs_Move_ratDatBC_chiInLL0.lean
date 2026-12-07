@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_3e.Thm_GlobalTheory_TwInputs_Move_ratDatBC_chiInLL0
 -- name    : GlobalTheory.TwInputs.Move.ratDatBC_chiInLL0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:43:15.688909+00:00
 -- url     : https://prove2.me/theorems/213e98d5-2f0e-50e1-882b-a7b97ebbb4ab

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1c.hex_87.Def_CNFEncComplexity_AnramEvaluates
 -- name    : CNFEncComplexity_AnramEvaluates
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:32:10.846263+00:00
 -- url     : https://prove2.me/theorems/1c87d438-a733-4ffe-b929-264d88a482cc
 -- title:

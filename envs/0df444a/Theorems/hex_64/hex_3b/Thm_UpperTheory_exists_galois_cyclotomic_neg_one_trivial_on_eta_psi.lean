@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_3b.Thm_UpperTheory_exists_galois_cyclotomic_neg_one_trivial_on_eta_psi
 -- name    : UpperTheory.exists_galois_cyclotomic_neg_one_trivial_on_eta_psi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:38:13.113528+00:00
 -- url     : https://prove2.me/theorems/643b240e-698d-55a5-8518-3b6634edfee1

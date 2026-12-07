@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_12.hex_b8.Def_BorderDiffEq_wronskian
 -- name    : BorderDiffEq_wronskian
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T22:25:13.447698+00:00
 -- url     : https://prove2.me/theorems/12b8d536-aa5f-468e-ab8a-a8c26a2ea698
 -- title:

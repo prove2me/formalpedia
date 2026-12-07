@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b2.hex_15.Def_FreeOrderEPTAS_IPProphets
 -- name    : FreeOrderEPTAS_IPProphets
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:24:15.615287+00:00
 -- url     : https://prove2.me/theorems/b2154c6d-d926-409b-8829-e29e508f67de
 -- title:

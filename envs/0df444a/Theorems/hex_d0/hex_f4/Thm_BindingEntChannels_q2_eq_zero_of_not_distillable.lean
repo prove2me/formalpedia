@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d0.hex_f4.Thm_BindingEntChannels_q2_eq_zero_of_not_distillable
 -- name    : BindingEntChannels.q2_eq_zero_of_not_distillable
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:40:14.162812+00:00
 -- url     : https://prove2.me/theorems/d0f4ed26-469f-4ba8-9be9-15ca217dd3a1
 -- title:

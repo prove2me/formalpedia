@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_e1.Thm_UpperTheory_V_Z_Sym_Sig_modelD
 -- name    : UpperTheory.V.Z.Sym.Sig.modelD
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:37:51.391475+00:00
 -- url     : https://prove2.me/theorems/f7e106fd-eb61-5f11-8c04-d7ef805fb16c

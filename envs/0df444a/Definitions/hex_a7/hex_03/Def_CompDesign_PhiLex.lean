@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a7.hex_03.Def_CompDesign_PhiLex
 -- name    : CompDesign_PhiLex
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T05:52:36.766313+00:00
 -- url     : https://prove2.me/theorems/a703822a-1ca1-4dfa-9bfb-8fc8debfd974
 -- title:

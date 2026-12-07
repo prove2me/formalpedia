@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e2.hex_b3.Def_HousingImprove_hmImproveProg
 -- name    : HousingImprove_hmImproveProg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:29:23.555803+00:00
 -- url     : https://prove2.me/theorems/e2b3924c-e272-4cdf-a531-e7a88a72a2be
 -- title:

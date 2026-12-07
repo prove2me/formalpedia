@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_72.hex_db.Def_BipColorHard_PhaseLabeling
 -- name    : BipColorHard_PhaseLabeling
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:33:44.557861+00:00
 -- url     : https://prove2.me/theorems/72db8746-cd3b-4cf1-b226-f4632cc494f4
 -- title:

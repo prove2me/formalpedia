@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_73.hex_e1.Def_GaussianSweep_c3
 -- name    : GaussianSweep_c3
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:53:02.143485+00:00
 -- url     : https://prove2.me/theorems/73e14857-d6f8-4e66-baaf-83e33811e2c0
 -- title:

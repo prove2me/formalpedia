@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a3.hex_45.Def_SymTensorNet_SymmetricTensor
 -- name    : SymTensorNet_SymmetricTensor
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:18:29.224297+00:00
 -- url     : https://prove2.me/theorems/a345cbb8-37e9-4607-918b-f2da8ede94c3
 -- title:

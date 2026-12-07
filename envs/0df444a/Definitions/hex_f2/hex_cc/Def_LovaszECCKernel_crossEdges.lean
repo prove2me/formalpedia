@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f2.hex_cc.Def_LovaszECCKernel_crossEdges
 -- name    : LovaszECCKernel_crossEdges
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:55:05.942106+00:00
 -- url     : https://prove2.me/theorems/f2cc6cb1-d975-4e7f-851f-dd2b6e89f515
 -- title:

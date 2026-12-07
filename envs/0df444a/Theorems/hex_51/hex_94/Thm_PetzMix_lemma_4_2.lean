@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_51.hex_94.Thm_PetzMix_lemma_4_2
 -- name    : PetzMix.lemma_4_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T04:16:11.546174+00:00
 -- url     : https://prove2.me/theorems/51942cc1-df05-4cde-afb2-15bfd76cf17e
 -- title:

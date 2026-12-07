@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_78.hex_0a.Def_PCNonBool_splitSet
 -- name    : PCNonBool_splitSet
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:30:47.121111+00:00
 -- url     : https://prove2.me/theorems/780a2e98-b84a-49e9-b5eb-e1011c21a22c
 -- title:

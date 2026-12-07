@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_36.hex_ff.Def_ColumnRandLP_StandardLP
 -- name    : ColumnRandLP_StandardLP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:23:21.051816+00:00
 -- url     : https://prove2.me/theorems/36ffe80b-77f3-4ed2-b314-88caf2276aae
 -- title:

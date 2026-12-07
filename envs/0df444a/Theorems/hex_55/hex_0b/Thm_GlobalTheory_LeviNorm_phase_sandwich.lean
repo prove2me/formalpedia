@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_0b.Thm_GlobalTheory_LeviNorm_phase_sandwich
 -- name    : GlobalTheory.LeviNorm.phase_sandwich
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:44:30.778567+00:00
 -- url     : https://prove2.me/theorems/550ba7d0-8e87-58a6-928d-b3068ac82577

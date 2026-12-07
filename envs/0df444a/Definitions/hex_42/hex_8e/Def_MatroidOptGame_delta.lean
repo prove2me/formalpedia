@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_42.hex_8e.Def_MatroidOptGame_delta
 -- name    : MatroidOptGame_delta
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:52:11.776048+00:00
 -- url     : https://prove2.me/theorems/428eed40-b3f1-4124-83d7-2f738cd80f19
 -- title:

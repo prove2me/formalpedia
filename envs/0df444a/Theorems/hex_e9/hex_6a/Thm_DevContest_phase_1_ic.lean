@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e9.hex_6a.Thm_DevContest_phase_1_ic
 -- name    : DevContest.phase_1_ic
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:55:05.198259+00:00
 -- url     : https://prove2.me/theorems/e96a8e49-c3ed-48ee-915c-a31e758ace91
 -- title:

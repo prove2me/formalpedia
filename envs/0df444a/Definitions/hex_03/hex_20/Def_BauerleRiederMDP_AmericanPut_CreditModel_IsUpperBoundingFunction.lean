@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_03.hex_20.Def_BauerleRiederMDP_AmericanPut_CreditModel_IsUpperBoundingFunction
 -- name    : BauerleRiederMDP_AmericanPut_CreditModel_IsUpperBoundingFunction
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:30:37.603954+00:00
 -- url     : https://prove2.me/theorems/032018da-adfe-440b-9ed4-6527d33f2f22
 -- title:

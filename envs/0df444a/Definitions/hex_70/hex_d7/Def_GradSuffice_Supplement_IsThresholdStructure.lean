@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_70.hex_d7.Def_GradSuffice_Supplement_IsThresholdStructure
 -- name    : GradSuffice_Supplement_IsThresholdStructure
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T20:26:06.185231+00:00
 -- url     : https://prove2.me/theorems/70d70b8f-cdf9-4027-9bb2-1ae6822f34bb
 -- title:

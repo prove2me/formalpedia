@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8d.hex_2c.Def_CutRankSched_Overlap
 -- name    : CutRankSched_Overlap
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T13:31:22.06448+00:00
 -- url     : https://prove2.me/theorems/8d2c3bca-b66a-4b69-9820-3e336cdd8a80
 -- title:

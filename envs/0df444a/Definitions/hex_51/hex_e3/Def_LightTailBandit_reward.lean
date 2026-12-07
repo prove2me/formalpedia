@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_51.hex_e3.Def_LightTailBandit_reward
 -- name    : LightTailBandit_reward
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:23:27.335972+00:00
 -- url     : https://prove2.me/theorems/51e39ead-abba-4bab-8f6b-4f7697524133
 -- title:

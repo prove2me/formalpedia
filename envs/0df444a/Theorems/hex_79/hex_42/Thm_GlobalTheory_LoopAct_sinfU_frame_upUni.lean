@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_42.Thm_GlobalTheory_LoopAct_sinfU_frame_upUni
 -- name    : GlobalTheory.LoopAct.sinfU_frame_upUni
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:46:10.89645+00:00
 -- url     : https://prove2.me/theorems/79420304-bfd7-5aaf-be0f-9535b177571d

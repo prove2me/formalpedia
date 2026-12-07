@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_45.hex_77.Thm_PlantedSubgraphLD_proposition_5_1
 -- name    : PlantedSubgraphLD.proposition_5_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:21:03.829605+00:00
 -- url     : https://prove2.me/theorems/45770ade-e931-450b-a107-92ee8c972003
 -- title:

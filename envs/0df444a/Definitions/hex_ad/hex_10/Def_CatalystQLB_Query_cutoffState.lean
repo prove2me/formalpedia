@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ad.hex_10.Def_CatalystQLB_Query_cutoffState
 -- name    : CatalystQLB_Query_cutoffState
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T20:21:25.450797+00:00
 -- url     : https://prove2.me/theorems/ad102015-8e14-4271-ab33-23dc5b027d9b
 -- title:

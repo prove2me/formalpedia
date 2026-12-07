@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_74.hex_bb.Thm_TSPSDPGap_lemma_4_20
 -- name    : TSPSDPGap.lemma_4_20
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:38:32.759592+00:00
 -- url     : https://prove2.me/theorems/74bb6dd0-e4e2-4f21-9f39-45f8a5329a9d
 -- title:

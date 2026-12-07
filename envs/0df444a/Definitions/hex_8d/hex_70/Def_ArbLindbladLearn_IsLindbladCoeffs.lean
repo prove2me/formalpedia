@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8d.hex_70.Def_ArbLindbladLearn_IsLindbladCoeffs
 -- name    : ArbLindbladLearn_IsLindbladCoeffs
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:23:37.462525+00:00
 -- url     : https://prove2.me/theorems/8d701462-d4e7-470f-9432-00aaeeafd6b2
 -- title:

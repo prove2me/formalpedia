@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f2.hex_ff.Def_FanInSemigroup_IsGroupfree
 -- name    : FanInSemigroup_IsGroupfree
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:31:06.174419+00:00
 -- url     : https://prove2.me/theorems/f2ff18e0-d4da-4c64-9143-74e256281ec2
 -- title:

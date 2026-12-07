@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a3.hex_30.Thm_HMBinPacking_theorem_1
 -- name    : HMBinPacking.theorem_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:00:26.094201+00:00
 -- url     : https://prove2.me/theorems/a3306300-69fc-4a59-bb40-1ae4193769b3
 -- title:

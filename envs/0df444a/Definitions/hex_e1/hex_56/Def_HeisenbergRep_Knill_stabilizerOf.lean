@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e1.hex_56.Def_HeisenbergRep_Knill_stabilizerOf
 -- name    : HeisenbergRep_Knill_stabilizerOf
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:59:28.612935+00:00
 -- url     : https://prove2.me/theorems/e1562dc6-466b-4cce-8ad5-14eaab13ab73
 -- title:

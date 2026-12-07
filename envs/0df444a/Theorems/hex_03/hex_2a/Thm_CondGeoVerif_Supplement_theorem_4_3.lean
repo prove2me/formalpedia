@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_03.hex_2a.Thm_CondGeoVerif_Supplement_theorem_4_3
 -- name    : CondGeoVerif.Supplement.theorem_4_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:12:24.14021+00:00
 -- url     : https://prove2.me/theorems/032a7e3f-9aea-4749-8635-d5304b18cc1e
 -- title:

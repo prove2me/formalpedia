@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_f5.Thm_GlobalTheory_LogDR_exists_baseForm_eq
 -- name    : GlobalTheory.LogDR.exists_baseForm_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:42:32.076269+00:00
 -- url     : https://prove2.me/theorems/0ff54f6d-150e-5513-bd5d-f4740eb89e45

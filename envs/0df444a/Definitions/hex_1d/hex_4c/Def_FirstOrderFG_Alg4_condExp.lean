@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1d.hex_4c.Def_FirstOrderFG_Alg4_condExp
 -- name    : FirstOrderFG_Alg4_condExp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:58:18.909586+00:00
 -- url     : https://prove2.me/theorems/1d4c6c92-db44-4501-857b-9a3509379229
 -- title:

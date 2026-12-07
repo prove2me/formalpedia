@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_51.hex_76.Def_RankOneSK_twoSpinLX
 -- name    : RankOneSK_twoSpinLX
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:29:48.051878+00:00
 -- url     : https://prove2.me/theorems/51762b27-e157-4399-aeaf-aa92ef5e178b
 -- title:

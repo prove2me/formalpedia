@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_c4.Thm_GlobalTheory_T_exists_breuilKisin_eisenstein_lattice_basis
 -- name    : GlobalTheory.T.exists_breuilKisin_eisenstein_lattice_basis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:02:13.067559+00:00
 -- url     : https://prove2.me/theorems/e3c4ca3f-1185-5193-a708-cbcb22ddde42

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_37.Thm_GlobalTheory_ThetaProjEquiv_ext_shift
 -- name    : GlobalTheory.ThetaProjEquiv.ext_shift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:41:42.339873+00:00
 -- url     : https://prove2.me/theorems/6d379cc6-a7e7-54cf-8f9a-9c725ac043d7

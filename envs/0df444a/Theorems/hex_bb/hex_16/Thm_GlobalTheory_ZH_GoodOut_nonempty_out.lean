@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_16.Thm_GlobalTheory_ZH_GoodOut_nonempty_out
 -- name    : GlobalTheory.ZH.GoodOut.nonempty_out
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:48:21.483271+00:00
 -- url     : https://prove2.me/theorems/bb16e6de-b8d7-5093-9375-63c744f1346a

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_64.hex_51.Def_CritWinSpin_nuPm
 -- name    : CritWinSpin_nuPm
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:42:33.974194+00:00
 -- url     : https://prove2.me/theorems/64510a95-2764-4b15-bafd-962ba23a2d84
 -- title:

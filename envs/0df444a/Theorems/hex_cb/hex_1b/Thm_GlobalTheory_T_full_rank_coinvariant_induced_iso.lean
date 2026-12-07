@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_1b.Thm_GlobalTheory_T_full_rank_coinvariant_induced_iso
 -- name    : GlobalTheory.T.full_rank_coinvariant_induced_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:54:35.591597+00:00
 -- url     : https://prove2.me/theorems/cb1b13ce-f132-5645-b526-e2a52c6305f6

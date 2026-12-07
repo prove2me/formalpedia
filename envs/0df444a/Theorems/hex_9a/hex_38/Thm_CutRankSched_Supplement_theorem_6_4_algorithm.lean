@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9a.hex_38.Thm_CutRankSched_Supplement_theorem_6_4_algorithm
 -- name    : CutRankSched.Supplement.theorem_6_4_algorithm
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:54:48.321346+00:00
 -- url     : https://prove2.me/theorems/9a38e38f-779f-4407-98e4-936d686c40ff
 -- title:

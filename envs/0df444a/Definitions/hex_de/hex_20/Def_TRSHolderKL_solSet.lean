@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_de.hex_20.Def_TRSHolderKL_solSet
 -- name    : TRSHolderKL_solSet
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:49:53.394994+00:00
 -- url     : https://prove2.me/theorems/de209668-2404-4e14-b7f3-7345385f19d0
 -- title:

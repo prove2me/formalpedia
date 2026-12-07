@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2a.hex_67.Def_LindbladStructLearn_letterMul
 -- name    : LindbladStructLearn_letterMul
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T21:47:52.70354+00:00
 -- url     : https://prove2.me/theorems/2a67d3f5-c0b4-4d70-9074-aafb90c0279f
 -- title:

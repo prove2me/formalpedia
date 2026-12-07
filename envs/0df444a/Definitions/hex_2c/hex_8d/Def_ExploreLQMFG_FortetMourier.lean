@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2c.hex_8d.Def_ExploreLQMFG_FortetMourier
 -- name    : ExploreLQMFG_FortetMourier
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:12:44.390486+00:00
 -- url     : https://prove2.me/theorems/2c8d2606-5903-47d0-8277-45e27a5d9551
 -- title:

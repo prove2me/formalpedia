@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_09.hex_0c.Def_ModLatSVP_Supplement_IsSVPOracle
 -- name    : ModLatSVP_Supplement_IsSVPOracle
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:17:30.710683+00:00
 -- url     : https://prove2.me/theorems/090c0e35-6277-490f-9c24-dae9ed960f1e
 -- title:

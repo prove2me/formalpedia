@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_50.hex_fb.Def_DDNNFNeg_BDD_IsReadOnce
 -- name    : DDNNFNeg_BDD_IsReadOnce
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:23:27.627298+00:00
 -- url     : https://prove2.me/theorems/50fb2e93-0130-41eb-bec0-024c7c5121e8
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0b.hex_a2.Def_NondetConn_Supplement_communicationRounds
 -- name    : NondetConn_Supplement_communicationRounds
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T04:04:13.781207+00:00
 -- url     : https://prove2.me/theorems/0ba200e1-4d8e-4a48-abe9-61de5356100f
 -- title:

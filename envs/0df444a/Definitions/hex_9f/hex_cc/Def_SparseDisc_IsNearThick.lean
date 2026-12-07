@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9f.hex_cc.Def_SparseDisc_IsNearThick
 -- name    : SparseDisc_IsNearThick
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:54:26.919473+00:00
 -- url     : https://prove2.me/theorems/9fcc6b00-3c60-4bce-93d3-ba77d468d2fa
 -- title:

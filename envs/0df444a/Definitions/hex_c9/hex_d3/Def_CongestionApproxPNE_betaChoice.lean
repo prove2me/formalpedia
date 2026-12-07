@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c9.hex_d3.Def_CongestionApproxPNE_betaChoice
 -- name    : CongestionApproxPNE_betaChoice
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:17:12.667499+00:00
 -- url     : https://prove2.me/theorems/c9d3c520-7608-438c-875a-60a3343e510e
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_06.hex_24.Thm_DualRCD_theorem_4_rcd_linear_rate
 -- name    : DualRCD.theorem_4_rcd_linear_rate
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:51:00.031634+00:00
 -- url     : https://prove2.me/theorems/0624df2d-2119-4ce5-80d2-93466c8bcf02
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_da.hex_f1.Def_GnpColoring_condVar
 -- name    : GnpColoring_condVar
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:31:01.022053+00:00
 -- url     : https://prove2.me/theorems/daf19a7f-6737-490c-8607-65b8356d31e5
 -- title:

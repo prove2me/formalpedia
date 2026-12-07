@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_39.hex_e6.Thm_SemiBanditSOO_Supplement_theorem_3_7
 -- name    : SemiBanditSOO.Supplement.theorem_3_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:18:21.311384+00:00
 -- url     : https://prove2.me/theorems/39e68825-1ae6-420f-a092-8c6df9a2aa0e
 -- title:

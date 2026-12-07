@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_2a.Thm_GlobalTheory_CompInjInt_pureA_glue
 -- name    : GlobalTheory.CompInjInt.pureA_glue
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:22:01.522036+00:00
 -- url     : https://prove2.me/theorems/f42a3ecd-4d17-583f-ab48-deddfdc63f55

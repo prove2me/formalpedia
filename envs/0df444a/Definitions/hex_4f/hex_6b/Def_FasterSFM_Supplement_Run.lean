@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4f.hex_6b.Def_FasterSFM_Supplement_Run
 -- name    : FasterSFM_Supplement_Run
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:52:35.543191+00:00
 -- url     : https://prove2.me/theorems/4f6b923e-ad1f-4856-8726-83d28d38df05
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_75.hex_e9.Thm_MultiServerAppt_system_law_step
 -- name    : MultiServerAppt.system_law_step
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:05:08.135999+00:00
 -- url     : https://prove2.me/theorems/75e9c053-0395-4c3e-bd7e-56a632fe1d23
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_93.Thm_GlobalTheory_DblVacEigen_eigen_pointwise
 -- name    : GlobalTheory.DblVacEigen.eigen_pointwise
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T22:38:47.549824+00:00
 -- url     : https://prove2.me/theorems/6993fb0f-6948-5b9f-954f-5ca1e21da2b3

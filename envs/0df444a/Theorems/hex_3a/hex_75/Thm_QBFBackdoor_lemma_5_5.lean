@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3a.hex_75.Thm_QBFBackdoor_lemma_5_5
 -- name    : QBFBackdoor.lemma_5_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:33:09.446238+00:00
 -- url     : https://prove2.me/theorems/3a756029-44fe-4b2e-b2ce-865ca4d769ee
 -- title:

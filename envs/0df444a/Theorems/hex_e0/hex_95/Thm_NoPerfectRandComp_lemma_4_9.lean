@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e0.hex_95.Thm_NoPerfectRandComp_lemma_4_9
 -- name    : NoPerfectRandComp.lemma_4_9
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:47:50.592921+00:00
 -- url     : https://prove2.me/theorems/e095dac6-5402-4e67-8d2a-98f1292d7ebc
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5a.hex_97.Def_MatroidOptGame_unionMinBaseWeight
 -- name    : MatroidOptGame_unionMinBaseWeight
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:51:27.28932+00:00
 -- url     : https://prove2.me/theorems/5a978908-d140-438a-8b0f-cbe0b9906293
 -- title:

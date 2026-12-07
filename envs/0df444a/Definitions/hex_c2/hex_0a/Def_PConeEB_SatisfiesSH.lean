@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c2.hex_0a.Def_PConeEB_SatisfiesSH
 -- name    : PConeEB_SatisfiesSH
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:31:27.232227+00:00
 -- url     : https://prove2.me/theorems/c20ac284-7f10-4d10-b541-480bcdec5a0b
 -- title:

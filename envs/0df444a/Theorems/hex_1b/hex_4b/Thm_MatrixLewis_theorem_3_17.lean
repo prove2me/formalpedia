@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1b.hex_4b.Thm_MatrixLewis_theorem_3_17
 -- name    : MatrixLewis.theorem_3_17
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:14:52.812199+00:00
 -- url     : https://prove2.me/theorems/1b4b4506-b2aa-4641-b8f2-4062c07c568b
 -- title:

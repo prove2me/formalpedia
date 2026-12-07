@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0c.hex_38.Def_HiddenPartition_IsLocallyCoherent
 -- name    : HiddenPartition_IsLocallyCoherent
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:27:30.215824+00:00
 -- url     : https://prove2.me/theorems/0c38a43b-21b2-491d-b25e-7456ec2a2441
 -- title:

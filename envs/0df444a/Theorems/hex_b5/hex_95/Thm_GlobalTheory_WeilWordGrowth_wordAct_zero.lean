@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_95.Thm_GlobalTheory_WeilWordGrowth_wordAct_zero
 -- name    : GlobalTheory.WeilWordGrowth.wordAct_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:26:37.418846+00:00
 -- url     : https://prove2.me/theorems/b5950750-8fab-5278-9088-7ab4a697a828

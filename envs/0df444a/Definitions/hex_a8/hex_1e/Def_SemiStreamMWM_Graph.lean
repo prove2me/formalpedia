@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a8.hex_1e.Def_SemiStreamMWM_Graph
 -- name    : SemiStreamMWM_Graph
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:14:31.901733+00:00
 -- url     : https://prove2.me/theorems/a81e8d1e-53b1-4a34-be70-945597c05908
 -- title:

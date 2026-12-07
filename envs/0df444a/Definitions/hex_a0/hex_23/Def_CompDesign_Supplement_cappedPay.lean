@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a0.hex_23.Def_CompDesign_Supplement_cappedPay
 -- name    : CompDesign_Supplement_cappedPay
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T20:52:12.01418+00:00
 -- url     : https://prove2.me/theorems/a0237821-3410-4f7d-9e92-284c641573ed
 -- title:

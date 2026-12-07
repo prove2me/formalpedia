@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0b.hex_bd.Def_CircTrichotomy_BoundedDefinable
 -- name    : CircTrichotomy_BoundedDefinable
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:59:43.159375+00:00
 -- url     : https://prove2.me/theorems/0bbd3fb5-e60c-4e3b-ad94-5574ff9be55b
 -- title:

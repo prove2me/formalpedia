@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_d1.Thm_GlobalTheory_T_induced_in_principal_series
 -- name    : GlobalTheory.T.induced_in_principal_series
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T19:10:42.651578+00:00
 -- url     : https://prove2.me/theorems/21d10ce2-9e12-5c7c-b289-01d73dd2c402

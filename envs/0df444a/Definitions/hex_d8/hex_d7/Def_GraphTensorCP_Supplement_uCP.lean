@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d8.hex_d7.Def_GraphTensorCP_Supplement_uCP
 -- name    : GraphTensorCP_Supplement_uCP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T04:22:18.656944+00:00
 -- url     : https://prove2.me/theorems/d8d70440-49f5-44ed-803f-213f41b255a8
 -- title:

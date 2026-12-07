@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_be.Thm_GlobalTheory_LeviHC_blk_y
 -- name    : GlobalTheory.LeviHC.blk_y
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:21:45.125737+00:00
 -- url     : https://prove2.me/theorems/8cbe8d68-86f3-5f83-9235-fd3644326930

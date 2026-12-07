@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0c.hex_58.Def_NKtLB_Supplement_NPpoly
 -- name    : NKtLB_Supplement_NPpoly
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:31:46.890011+00:00
 -- url     : https://prove2.me/theorems/0c58a65b-b377-4c8e-ad35-10bd940aaeae
 -- title:

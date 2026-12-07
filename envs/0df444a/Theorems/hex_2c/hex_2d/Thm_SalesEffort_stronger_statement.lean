@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2c.hex_2d.Thm_SalesEffort_stronger_statement
 -- name    : SalesEffort.stronger_statement
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:15:37.632922+00:00
 -- url     : https://prove2.me/theorems/2c2d5a49-1d03-42ed-839a-a0739fef7624
 -- title:

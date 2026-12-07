@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_e0.Thm_PositivityTheory_ThKG_Loc_Cone_Fin_plane_y
 -- name    : PositivityTheory.ThKG.Loc.Cone.Fin.plane_y
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:40:24.68688+00:00
 -- url     : https://prove2.me/theorems/6ee064bc-3746-5e02-b8a3-d9a7897cd4f7

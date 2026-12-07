@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_93.hex_ed.Def_ShallowSym_IsSymmetric
 -- name    : ShallowSym_IsSymmetric
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:59:00.235297+00:00
 -- url     : https://prove2.me/theorems/93edf694-142f-4db5-bdfa-e59dc90039c7
 -- title:

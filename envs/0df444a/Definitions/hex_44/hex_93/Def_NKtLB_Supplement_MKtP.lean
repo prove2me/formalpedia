@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_44.hex_93.Def_NKtLB_Supplement_MKtP
 -- name    : NKtLB_Supplement_MKtP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:23:48.454203+00:00
 -- url     : https://prove2.me/theorems/44936a82-8b94-42dd-9d5f-220ec9e14298
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b3.hex_96.Def_RecursiveStopping_Infinite_InA
 -- name    : RecursiveStopping_Infinite_InA
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:41:25.888655+00:00
 -- url     : https://prove2.me/theorems/b3962194-6592-4b90-be2c-53b3e92e5efd
 -- title:

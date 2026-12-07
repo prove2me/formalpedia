@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_5c.Thm_GlobalTheory_TransUnit_model_unit
 -- name    : GlobalTheory.TransUnit.model_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:46:25.767321+00:00
 -- url     : https://prove2.me/theorems/ac5c5dae-ed9d-542b-87b7-f765f2f3a836

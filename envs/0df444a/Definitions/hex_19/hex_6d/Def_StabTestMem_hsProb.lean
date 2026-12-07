@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_19.hex_6d.Def_StabTestMem_hsProb
 -- name    : StabTestMem_hsProb
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:12:27.091513+00:00
 -- url     : https://prove2.me/theorems/196dfade-bfbc-4140-9ff7-b39ef794c832
 -- title:

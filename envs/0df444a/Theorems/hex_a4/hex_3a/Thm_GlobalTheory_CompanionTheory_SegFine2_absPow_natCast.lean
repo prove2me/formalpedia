@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_3a.Thm_GlobalTheory_CompanionTheory_SegFine2_absPow_natCast
 -- name    : GlobalTheory.CompanionTheory.SegFine2.absPow_natCast
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:25:16.079683+00:00
 -- url     : https://prove2.me/theorems/a43af783-3df9-5611-b84d-ffa3d9c44b23

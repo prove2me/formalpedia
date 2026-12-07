@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_6e.Thm_GlobalTheory_DoubledPlaneEmb_transpose_mul_eq_coef
 -- name    : GlobalTheory.DoubledPlaneEmb.transpose_mul_eq_coef
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:30:04.310399+00:00
 -- url     : https://prove2.me/theorems/4b6e4fab-19a8-5f31-8957-41aa083acbc1

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_84.hex_cd.Thm_HomotopyProxVM_path_solution
 -- name    : HomotopyProxVM.path_solution
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:37:36.203484+00:00
 -- url     : https://prove2.me/theorems/84cd8d98-7556-4a8a-ac94-f850dccfff0c
 -- title:

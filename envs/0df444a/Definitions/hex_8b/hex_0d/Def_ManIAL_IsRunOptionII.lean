@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8b.hex_0d.Def_ManIAL_IsRunOptionII
 -- name    : ManIAL_IsRunOptionII
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:13:54.072554+00:00
 -- url     : https://prove2.me/theorems/8b0de19b-5767-4b87-96af-f1efc9dd2aec
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c5.hex_17.Def_HSElemKernel_represented
 -- name    : HSElemKernel_represented
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:24:04.752166+00:00
 -- url     : https://prove2.me/theorems/c517481b-beb3-404c-a7ca-770fa2e7be40
 -- title:

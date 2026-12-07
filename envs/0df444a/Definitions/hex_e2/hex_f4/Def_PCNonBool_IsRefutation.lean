@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e2.hex_f4.Def_PCNonBool_IsRefutation
 -- name    : PCNonBool_IsRefutation
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:28:01.050507+00:00
 -- url     : https://prove2.me/theorems/e2f44f6b-c8b5-4ea8-8787-db403b2998de
 -- title:

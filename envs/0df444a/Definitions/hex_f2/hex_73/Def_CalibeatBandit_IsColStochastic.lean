@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f2.hex_73.Def_CalibeatBandit_IsColStochastic
 -- name    : CalibeatBandit_IsColStochastic
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:40:15.579208+00:00
 -- url     : https://prove2.me/theorems/f2731dc9-a91b-4f58-851c-6d6081683458
 -- title:

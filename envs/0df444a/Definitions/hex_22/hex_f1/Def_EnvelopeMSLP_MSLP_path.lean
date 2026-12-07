@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_22.hex_f1.Def_EnvelopeMSLP_MSLP_path
 -- name    : EnvelopeMSLP_MSLP_path
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:27:02.802907+00:00
 -- url     : https://prove2.me/theorems/22f1d97c-160c-4785-bc57-9a21c650e9b6
 -- title:

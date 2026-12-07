@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_47.hex_2e.Def_CloudCostOpt_resCost
 -- name    : CloudCostOpt_resCost
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T12:01:06.667993+00:00
 -- url     : https://prove2.me/theorems/472ecd67-2598-407d-838e-670f820ba2a0
 -- title:

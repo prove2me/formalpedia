@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_48.hex_db.Def_QPSpinProfile_Supplement_revmagClean
 -- name    : QPSpinProfile_Supplement_revmagClean
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T19:32:36.947451+00:00
 -- url     : https://prove2.me/theorems/48db955c-c217-45c7-979a-09eb870bfe56
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a8.hex_4f.Def_QMAvsQCIP_PCVerifier
 -- name    : QMAvsQCIP_PCVerifier
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T02:49:09.892169+00:00
 -- url     : https://prove2.me/theorems/a84fe7c2-4a6f-4573-8e80-e022bd82c044
 -- title:

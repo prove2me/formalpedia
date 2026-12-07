@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_e7.Thm_DetConnSketch_Main_claim_4_8
 -- name    : DetConnSketch.Main.claim_4_8
--- status  : Open
+-- status  : Disproved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T06:42:18.633533+00:00
 -- url     : https://prove2.me/theorems/d4e77fa3-91c4-4214-9709-d87039eae092

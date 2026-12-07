@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_af.hex_01.Def_DerandSq_Supplement_sEval
 -- name    : DerandSq_Supplement_sEval
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T20:05:36.233209+00:00
 -- url     : https://prove2.me/theorems/af01c6d9-b262-4e18-8931-79c51f8e1bc9
 -- title:

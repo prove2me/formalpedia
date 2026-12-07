@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_64.Thm_PositivityTheory_RgHe_A_Pf_bigProjP
 -- name    : PositivityTheory.RgHe.A.Pf.bigProjP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:36:22.50858+00:00
 -- url     : https://prove2.me/theorems/4364fa81-7f98-5b08-8d29-a28893906d9c

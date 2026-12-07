@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_18.Thm_UpperTheory_ConvolutionTheory_R2_M_fromGL
 -- name    : UpperTheory.ConvolutionTheory.R2.M.fromGL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:03:20.769767+00:00
 -- url     : https://prove2.me/theorems/fe18d404-2e4b-57da-91f9-6d323f1ddd71

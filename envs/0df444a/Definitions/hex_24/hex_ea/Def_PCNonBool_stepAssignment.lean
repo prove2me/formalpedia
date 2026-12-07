@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_24.hex_ea.Def_PCNonBool_stepAssignment
 -- name    : PCNonBool_stepAssignment
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:29:07.192225+00:00
 -- url     : https://prove2.me/theorems/24eafa97-95ff-435f-b6d3-e2780c0b07ac
 -- title:

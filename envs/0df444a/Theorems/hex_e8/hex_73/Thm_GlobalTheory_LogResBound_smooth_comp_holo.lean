@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_73.Thm_GlobalTheory_LogResBound_smooth_comp_holo
 -- name    : GlobalTheory.LogResBound.smooth_comp_holo
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:46:43.362012+00:00
 -- url     : https://prove2.me/theorems/e8739fab-34e2-515b-8073-fab33698b5c0

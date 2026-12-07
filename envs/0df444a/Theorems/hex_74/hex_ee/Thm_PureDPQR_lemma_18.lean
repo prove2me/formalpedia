@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_74.hex_ee.Thm_PureDPQR_lemma_18
 -- name    : PureDPQR.lemma_18
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:58:54.728194+00:00
 -- url     : https://prove2.me/theorems/74eedfae-b0ba-4386-8cca-67ac0dfa1ca1
 -- title:

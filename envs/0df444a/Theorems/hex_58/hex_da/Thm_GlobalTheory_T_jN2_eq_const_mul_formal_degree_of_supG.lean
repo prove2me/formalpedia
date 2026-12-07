@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_da.Thm_GlobalTheory_T_jN2_eq_const_mul_formal_degree_of_supG
 -- name    : GlobalTheory.T.jN2_eq_const_mul_formal_degree_of_supG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:07:40.196078+00:00
 -- url     : https://prove2.me/theorems/58dace27-b577-5f97-9b6a-1bf0e8693c18

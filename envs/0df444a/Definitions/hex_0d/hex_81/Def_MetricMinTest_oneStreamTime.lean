@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0d.hex_81.Def_MetricMinTest_oneStreamTime
 -- name    : MetricMinTest_oneStreamTime
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:06:34.167869+00:00
 -- url     : https://prove2.me/theorems/0d814e38-f951-44ac-81f1-8e086ca1dc75
 -- title:

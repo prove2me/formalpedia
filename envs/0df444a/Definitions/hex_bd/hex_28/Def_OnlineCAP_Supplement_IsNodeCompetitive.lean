@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bd.hex_28.Def_OnlineCAP_Supplement_IsNodeCompetitive
 -- name    : OnlineCAP_Supplement_IsNodeCompetitive
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:20:52.505441+00:00
 -- url     : https://prove2.me/theorems/bd28cbdc-58ed-4722-accc-e3f976618db7
 -- title:

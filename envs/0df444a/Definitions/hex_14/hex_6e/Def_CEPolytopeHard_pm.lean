@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_14.hex_6e.Def_CEPolytopeHard_pm
 -- name    : CEPolytopeHard_pm
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:15:25.728527+00:00
 -- url     : https://prove2.me/theorems/146ec260-94eb-4352-af93-c32beabef58f
 -- title:

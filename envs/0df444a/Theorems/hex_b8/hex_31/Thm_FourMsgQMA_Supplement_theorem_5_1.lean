@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b8.hex_31.Thm_FourMsgQMA_Supplement_theorem_5_1
 -- name    : FourMsgQMA.Supplement.theorem_5_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T16:33:41.720382+00:00
 -- url     : https://prove2.me/theorems/b831c505-fbbb-4e70-92f2-6de16e1c1cf8
 -- title:

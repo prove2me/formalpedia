@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_77.hex_1b.Def_FastCore_IsEpsTight
 -- name    : FastCore_IsEpsTight
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:30:00.860102+00:00
 -- url     : https://prove2.me/theorems/771b8412-0549-40a8-a685-d96f97e5dfec
 -- title:

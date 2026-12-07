@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_2c.Thm_GlobalTheory_CompHS_exists_vertLift
 -- name    : GlobalTheory.CompHS.exists_vertLift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:24:23.90848+00:00
 -- url     : https://prove2.me/theorems/712cd492-2fd4-5cd7-bf97-16b8f456e010

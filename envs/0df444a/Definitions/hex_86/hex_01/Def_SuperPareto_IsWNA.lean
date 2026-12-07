@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_86.hex_01.Def_SuperPareto_IsWNA
 -- name    : SuperPareto_IsWNA
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:15:19.424835+00:00
 -- url     : https://prove2.me/theorems/86018eba-9acd-4010-a6cc-8a72ef6d20b3
 -- title:

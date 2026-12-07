@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fb.hex_49.Def_ImpactCopula_IsCopulaOf
 -- name    : ImpactCopula_IsCopulaOf
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:54:00.571694+00:00
 -- url     : https://prove2.me/theorems/fb49a84c-770a-47cb-a55d-848a0d5d72bf
 -- title:

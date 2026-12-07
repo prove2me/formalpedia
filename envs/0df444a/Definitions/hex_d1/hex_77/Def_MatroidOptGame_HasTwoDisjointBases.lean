@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d1.hex_77.Def_MatroidOptGame_HasTwoDisjointBases
 -- name    : MatroidOptGame_HasTwoDisjointBases
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:49:44.996071+00:00
 -- url     : https://prove2.me/theorems/d1775d66-7f9f-46c7-9eb9-34d2c2b5c2de
 -- title:

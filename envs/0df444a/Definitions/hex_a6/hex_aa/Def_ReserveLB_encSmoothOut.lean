@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a6.hex_aa.Def_ReserveLB_encSmoothOut
 -- name    : ReserveLB_encSmoothOut
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:30:37.968259+00:00
 -- url     : https://prove2.me/theorems/a6aab62d-60e3-4c59-abf1-b336892e5463
 -- title:

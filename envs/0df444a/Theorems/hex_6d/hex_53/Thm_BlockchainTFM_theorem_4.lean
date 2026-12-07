@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6d.hex_53.Thm_BlockchainTFM_theorem_4
 -- name    : BlockchainTFM.theorem_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T14:03:53.653849+00:00
 -- url     : https://prove2.me/theorems/6d5304cc-2ba3-421c-aa7a-4a4976e2059d
 -- title:

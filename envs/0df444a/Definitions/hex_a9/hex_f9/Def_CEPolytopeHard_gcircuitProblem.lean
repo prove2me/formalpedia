@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a9.hex_f9.Def_CEPolytopeHard_gcircuitProblem
 -- name    : CEPolytopeHard_gcircuitProblem
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:16:38.109877+00:00
 -- url     : https://prove2.me/theorems/a9f9a94f-a73f-4745-802d-2f2dadb554b6
 -- title:

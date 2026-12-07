@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ca.hex_87.Thm_ImplicitParityWL_Supplement_theorem_8_6
 -- name    : ImplicitParityWL.Supplement.theorem_8_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:31:00.474424+00:00
 -- url     : https://prove2.me/theorems/ca876657-424c-4450-b101-504c48308b4f
 -- title:

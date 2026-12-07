@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1e.hex_1f.Def_SelfCorrect3D_Memory_QubitDegreeLE
 -- name    : SelfCorrect3D_Memory_QubitDegreeLE
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:34:13.917001+00:00
 -- url     : https://prove2.me/theorems/1e1f1237-0a49-409c-adad-9e83f0240ceb
 -- title:

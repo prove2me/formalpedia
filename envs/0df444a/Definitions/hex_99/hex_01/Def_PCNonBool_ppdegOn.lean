@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_99.hex_01.Def_PCNonBool_ppdegOn
 -- name    : PCNonBool_ppdegOn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:31:20.895793+00:00
 -- url     : https://prove2.me/theorems/990188b0-e59f-4fbb-ac89-9efa93ccaffc
 -- title:

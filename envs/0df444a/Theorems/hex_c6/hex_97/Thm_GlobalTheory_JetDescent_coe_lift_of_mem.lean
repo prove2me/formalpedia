@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_97.Thm_GlobalTheory_JetDescent_coe_lift_of_mem
 -- name    : GlobalTheory.JetDescent.coe_lift_of_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:42:24.571994+00:00
 -- url     : https://prove2.me/theorems/c69733c8-6635-5a4f-ba88-6fcf453fb77b

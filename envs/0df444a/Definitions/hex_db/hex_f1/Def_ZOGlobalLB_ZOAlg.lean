@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_db.hex_f1.Def_ZOGlobalLB_ZOAlg
 -- name    : ZOGlobalLB_ZOAlg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:46:39.276953+00:00
 -- url     : https://prove2.me/theorems/dbf18c2f-0c5d-4707-8166-0fd339af92d8
 -- title:

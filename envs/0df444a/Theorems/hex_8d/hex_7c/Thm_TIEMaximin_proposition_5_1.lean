@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8d.hex_7c.Thm_TIEMaximin_proposition_5_1
 -- name    : TIEMaximin.proposition_5_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:47:45.84942+00:00
 -- url     : https://prove2.me/theorems/8d7c4616-0444-447a-bb80-1122d03e8ede
 -- title:

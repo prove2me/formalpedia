@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e4.hex_e3.Thm_ICSCompute_eq_6_8
 -- name    : ICSCompute.eq_6_8
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:48:22.427851+00:00
 -- url     : https://prove2.me/theorems/e4e3ab9c-741d-439c-b47a-f9fd54d61b4e
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_46.Thm_GlobalTheory_T_traceSymplecticForm_eq_orientedHomSymplecticForm
 -- name    : GlobalTheory.T.traceSymplecticForm_eq_orientedHomSymplecticForm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:13:36.21097+00:00
 -- url     : https://prove2.me/theorems/7d46bcfc-a019-5e4c-ab96-c988ec9e4d38

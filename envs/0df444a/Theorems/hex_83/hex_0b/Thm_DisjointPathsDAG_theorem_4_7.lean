@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_83.hex_0b.Thm_DisjointPathsDAG_theorem_4_7
 -- name    : DisjointPathsDAG.theorem_4_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:35:04.614692+00:00
 -- url     : https://prove2.me/theorems/830b4e27-45b0-4fe8-9528-e4b0a9a3ba6c
 -- title:

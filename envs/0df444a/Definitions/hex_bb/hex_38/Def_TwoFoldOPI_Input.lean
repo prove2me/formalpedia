@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bb.hex_38.Def_TwoFoldOPI_Input
 -- name    : TwoFoldOPI_Input
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:45:31.511831+00:00
 -- url     : https://prove2.me/theorems/bb38da16-94cb-40d8-b924-41eb6d85ac1e
 -- title:

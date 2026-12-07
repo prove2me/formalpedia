@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_23.hex_3f.Def_MeanBudgetXC_zeroSection
 -- name    : MeanBudgetXC_zeroSection
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:39:35.570008+00:00
 -- url     : https://prove2.me/theorems/233f7b99-e865-44c3-9fbe-e1eee2e35621
 -- title:

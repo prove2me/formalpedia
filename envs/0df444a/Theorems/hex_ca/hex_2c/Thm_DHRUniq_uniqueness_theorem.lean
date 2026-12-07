@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ca.hex_2c.Thm_DHRUniq_uniqueness_theorem
 -- name    : DHRUniq.uniqueness_theorem
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:37:09.20754+00:00
 -- url     : https://prove2.me/theorems/ca2c0957-f004-4510-be6b-bddeed480b5c
 -- title:

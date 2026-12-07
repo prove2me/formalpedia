@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_15.hex_13.Def_OptRobustCD_NBMatrix
 -- name    : OptRobustCD_NBMatrix
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:50:40.130648+00:00
 -- url     : https://prove2.me/theorems/1513c0ba-aab7-4213-b6dd-89026260e5ae
 -- title:

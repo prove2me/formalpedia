@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_de.Thm_GlobalTheory_Core_Rk_TopLift_form_left
 -- name    : GlobalTheory.Core.Rk.TopLift.form_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T22:25:34.219475+00:00
 -- url     : https://prove2.me/theorems/44de1767-d86a-5b8e-a9b1-d3b8c8b85668

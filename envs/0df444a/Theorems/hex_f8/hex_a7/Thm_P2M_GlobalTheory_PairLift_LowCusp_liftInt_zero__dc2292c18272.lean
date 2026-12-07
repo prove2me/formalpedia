@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_a7.Thm_P2M_GlobalTheory_PairLift_LowCusp_liftInt_zero__dc2292c18272
 -- name    : P2M_GlobalTheory_PairLift_LowCusp_liftInt_zero__dc2292c18272
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:32:01.22037+00:00
 -- url     : https://prove2.me/theorems/f8a7dd36-c6a5-5253-a500-35b27c205a1d

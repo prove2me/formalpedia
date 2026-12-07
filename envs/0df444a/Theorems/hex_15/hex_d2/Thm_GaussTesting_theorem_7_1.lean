@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_15.hex_d2.Thm_GaussTesting_theorem_7_1
 -- name    : GaussTesting.theorem_7_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T17:02:11.21408+00:00
 -- url     : https://prove2.me/theorems/15d28a8b-999a-4fa2-a95c-e9303d36703e
 -- title:

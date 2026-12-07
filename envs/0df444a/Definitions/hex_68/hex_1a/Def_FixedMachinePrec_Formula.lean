@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_68.hex_1a.Def_FixedMachinePrec_Formula
 -- name    : FixedMachinePrec_Formula
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:05:46.528438+00:00
 -- url     : https://prove2.me/theorems/681aec9f-efad-424d-bbd5-4f5d68e75a7a
 -- title:

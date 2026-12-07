@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_0f.hex_70.Thm_ReadTwiceCount_marginal_le_half
 -- name    : ReadTwiceCount.marginal_le_half
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:40:53.574959+00:00
 -- url     : https://prove2.me/theorems/0f7048e5-80ee-417e-bbbf-5d7cea4016c4
 -- title:

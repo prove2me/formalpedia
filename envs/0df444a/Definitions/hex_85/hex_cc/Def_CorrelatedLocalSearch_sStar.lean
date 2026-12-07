@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_85.hex_cc.Def_CorrelatedLocalSearch_sStar
 -- name    : CorrelatedLocalSearch_sStar
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:37:34.009094+00:00
 -- url     : https://prove2.me/theorems/85cc8bf5-b158-4d51-8c0c-fc9ac9c7a7d9
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_24.hex_f2.Def_AffDisp4n_Src
 -- name    : AffDisp4n_Src
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:55:31.162043+00:00
 -- url     : https://prove2.me/theorems/24f29e4d-f875-4dd7-b68f-838d45e492cd
 -- title:

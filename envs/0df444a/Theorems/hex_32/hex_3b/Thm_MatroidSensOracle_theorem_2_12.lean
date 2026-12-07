@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_32.hex_3b.Thm_MatroidSensOracle_theorem_2_12
 -- name    : MatroidSensOracle.theorem_2_12
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:50:01.930074+00:00
 -- url     : https://prove2.me/theorems/323bfe07-2b42-4913-9cae-f8517a9dbcaf
 -- title:

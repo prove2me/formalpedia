@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6b.hex_eb.Thm_PrettyGoodShadow_lemma_4_13
 -- name    : PrettyGoodShadow.lemma_4_13
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:24:06.745123+00:00
 -- url     : https://prove2.me/theorems/6beb2f35-3cdf-4ab8-af2e-e27646eab1b2
 -- title:

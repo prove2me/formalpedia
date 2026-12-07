@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_50.hex_3e.Def_LiqPremiaEq_IsPSDQuad
 -- name    : LiqPremiaEq_IsPSDQuad
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:00:59.910057+00:00
 -- url     : https://prove2.me/theorems/503e8a14-edf6-424a-9d9d-3518a3c8860b
 -- title:

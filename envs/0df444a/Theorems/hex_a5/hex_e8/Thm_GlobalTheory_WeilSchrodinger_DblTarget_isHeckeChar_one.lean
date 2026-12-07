@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_e8.Thm_GlobalTheory_WeilSchrodinger_DblTarget_isHeckeChar_one
 -- name    : GlobalTheory.WeilSchrodinger.DblTarget.isHeckeChar_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:24:22.950229+00:00
 -- url     : https://prove2.me/theorems/a5e86e8b-8923-58d3-87b4-22a4aa4db7db

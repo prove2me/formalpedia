@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_90.hex_fc.Thm_QuantumHMMR_theorem_1_3
 -- name    : QuantumHMMR.theorem_1_3
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:41:08.21076+00:00
 -- url     : https://prove2.me/theorems/90fc56e5-64f4-48ef-9d8a-0fe36edd441d
 -- title:

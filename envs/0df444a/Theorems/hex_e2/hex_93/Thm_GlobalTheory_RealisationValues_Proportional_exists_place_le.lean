@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_93.Thm_GlobalTheory_RealisationValues_Proportional_exists_place_le
 -- name    : GlobalTheory.RealisationValues.Proportional.exists_place_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:56:05.056429+00:00
 -- url     : https://prove2.me/theorems/e293c2a0-3bb4-5108-a39c-6aca7e9543b9

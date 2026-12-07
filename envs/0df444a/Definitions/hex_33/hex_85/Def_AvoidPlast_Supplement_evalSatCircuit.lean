@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_33.hex_85.Def_AvoidPlast_Supplement_evalSatCircuit
 -- name    : AvoidPlast_Supplement_evalSatCircuit
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:53:41.486752+00:00
 -- url     : https://prove2.me/theorems/338578e0-f270-4fe2-a325-98d5fc1f6d75
 -- title:

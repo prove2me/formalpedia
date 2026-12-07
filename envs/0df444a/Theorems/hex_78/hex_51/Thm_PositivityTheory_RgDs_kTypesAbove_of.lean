@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_51.Thm_PositivityTheory_RgDs_kTypesAbove_of
 -- name    : PositivityTheory.RgDs.kTypesAbove_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:42:58.270905+00:00
 -- url     : https://prove2.me/theorems/7851aecb-707e-528f-b9b5-d7a32efd0e16

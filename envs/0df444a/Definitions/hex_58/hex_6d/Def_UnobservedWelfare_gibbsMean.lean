@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_58.hex_6d.Def_UnobservedWelfare_gibbsMean
 -- name    : UnobservedWelfare_gibbsMean
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:29:46.229586+00:00
 -- url     : https://prove2.me/theorems/586d7c5f-dd64-471a-93a4-924d3ca0251d
 -- title:

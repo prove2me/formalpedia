@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_54.Thm_GlobalTheory_UnipCompact_adj_mul
 -- name    : GlobalTheory.UnipCompact.adj_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:24:23.561818+00:00
 -- url     : https://prove2.me/theorems/8e54a902-49f8-5783-82cf-74a268e0d172

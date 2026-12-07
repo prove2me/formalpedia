@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4a.hex_53.Def_FewExperts_Supplement_harvestDP
 -- name    : FewExperts_Supplement_harvestDP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T22:53:04.626206+00:00
 -- url     : https://prove2.me/theorems/4a53789f-250e-4f95-bef1-b9cd2987b2ef
 -- title:

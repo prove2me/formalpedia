@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_14.hex_29.Def_QuantumHMMR_adaptiveState
 -- name    : QuantumHMMR_adaptiveState
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:35:49.2842+00:00
 -- url     : https://prove2.me/theorems/1429304a-e252-4126-837b-955aa605df5d
 -- title:

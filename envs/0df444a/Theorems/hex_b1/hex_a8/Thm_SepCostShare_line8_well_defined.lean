@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b1.hex_a8.Thm_SepCostShare_line8_well_defined
 -- name    : SepCostShare.line8_well_defined
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:08:42.562623+00:00
 -- url     : https://prove2.me/theorems/b1a8182e-de70-40b2-931b-104fb336d38a
 -- title:

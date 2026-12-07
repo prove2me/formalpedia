@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_ab.Thm_GlobalTheory_HolRead_card_le_finrank_of_semilinear
 -- name    : GlobalTheory.HolRead.card_le_finrank_of_semilinear
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:42:35.092527+00:00
 -- url     : https://prove2.me/theorems/9cab0d0d-2867-5ddd-932a-5e4accab9816

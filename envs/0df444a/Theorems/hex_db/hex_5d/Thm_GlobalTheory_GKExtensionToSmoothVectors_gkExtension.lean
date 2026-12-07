@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_5d.Thm_GlobalTheory_GKExtensionToSmoothVectors_gkExtension
 -- name    : GlobalTheory.GKExtensionToSmoothVectors.gkExtension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T06:34:15.343514+00:00
 -- url     : https://prove2.me/theorems/db5d5299-4e5f-51ca-9ecd-18461237977e

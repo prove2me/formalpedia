@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_23.hex_14.Def_DiffCtrlRobust_IsHJBSolution
 -- name    : DiffCtrlRobust_IsHJBSolution
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:48:49.693976+00:00
 -- url     : https://prove2.me/theorems/2314ab21-3660-43da-b335-b14f8efcaf9e
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c9.hex_e5.Def_PrettyGoodCriterion_Supplement_ldpcRateFunction
 -- name    : PrettyGoodCriterion_Supplement_ldpcRateFunction
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T20:31:18.977358+00:00
 -- url     : https://prove2.me/theorems/c9e57999-e10c-498a-bfca-a50612b61378
 -- title:

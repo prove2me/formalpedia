@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_68.hex_ae.Thm_EntangledPIR_claim_C_4
 -- name    : EntangledPIR.claim_C_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:15:59.230829+00:00
 -- url     : https://prove2.me/theorems/68ae46fe-636f-4ef1-b7f4-101b4f2cb48e
 -- title:

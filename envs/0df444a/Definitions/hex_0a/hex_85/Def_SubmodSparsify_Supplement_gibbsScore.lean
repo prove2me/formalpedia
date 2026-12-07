@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0a.hex_85.Def_SubmodSparsify_Supplement_gibbsScore
 -- name    : SubmodSparsify_Supplement_gibbsScore
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:09:47.782512+00:00
 -- url     : https://prove2.me/theorems/0a85d76e-637d-4f69-9aa8-4d514bf1600a
 -- title:

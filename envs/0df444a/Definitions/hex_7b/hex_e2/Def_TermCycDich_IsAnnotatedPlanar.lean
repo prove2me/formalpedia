@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7b.hex_e2.Def_TermCycDich_IsAnnotatedPlanar
 -- name    : TermCycDich_IsAnnotatedPlanar
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T21:43:29.215282+00:00
 -- url     : https://prove2.me/theorems/7be2dcf5-7674-4087-8765-49ed9bcc075e
 -- title:

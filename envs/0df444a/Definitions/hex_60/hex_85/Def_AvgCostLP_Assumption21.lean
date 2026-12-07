@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_60.hex_85.Def_AvgCostLP_Assumption21
 -- name    : AvgCostLP_Assumption21
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:30:18.603125+00:00
 -- url     : https://prove2.me/theorems/6085334b-61dd-4545-80f0-65643e4850f9
 -- title:

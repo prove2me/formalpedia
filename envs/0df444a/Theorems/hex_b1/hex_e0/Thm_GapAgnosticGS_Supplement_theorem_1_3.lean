@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b1.hex_e0.Thm_GapAgnosticGS_Supplement_theorem_1_3
 -- name    : GapAgnosticGS.Supplement.theorem_1_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:31:37.949338+00:00
 -- url     : https://prove2.me/theorems/b1e0c5ba-8c98-41ab-a6c0-5ccafcef24af
 -- title:

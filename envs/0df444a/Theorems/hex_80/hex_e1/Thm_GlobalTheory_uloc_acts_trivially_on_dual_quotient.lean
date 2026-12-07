@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_e1.Thm_GlobalTheory_uloc_acts_trivially_on_dual_quotient
 -- name    : GlobalTheory.uloc_acts_trivially_on_dual_quotient
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:52:13.411838+00:00
 -- url     : https://prove2.me/theorems/80e1a7a2-9025-59cb-a81a-1f432125db5a

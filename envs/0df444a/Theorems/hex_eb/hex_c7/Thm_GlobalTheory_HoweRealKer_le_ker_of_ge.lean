@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_c7.Thm_GlobalTheory_HoweRealKer_le_ker_of_ge
 -- name    : GlobalTheory.HoweRealKer.le_ker_of_ge
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:36:56.597352+00:00
 -- url     : https://prove2.me/theorems/ebc778d6-f668-5b81-a801-297c334093a8

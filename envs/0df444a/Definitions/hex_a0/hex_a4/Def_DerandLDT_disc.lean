@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a0.hex_a4.Def_DerandLDT_disc
 -- name    : DerandLDT_disc
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T23:04:34.320348+00:00
 -- url     : https://prove2.me/theorems/a0a44076-2b60-4be3-bb7d-81f590b5e220
 -- title:

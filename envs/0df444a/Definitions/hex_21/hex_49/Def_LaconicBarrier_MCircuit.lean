@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_21.hex_49.Def_LaconicBarrier_MCircuit
 -- name    : LaconicBarrier_MCircuit
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:41:12.832323+00:00
 -- url     : https://prove2.me/theorems/21496655-1f6e-4b04-85fc-ce888cf3f260
 -- title:

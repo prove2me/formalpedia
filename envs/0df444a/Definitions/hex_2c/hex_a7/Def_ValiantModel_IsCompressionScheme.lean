@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2c.hex_a7.Def_ValiantModel_IsCompressionScheme
 -- name    : ValiantModel_IsCompressionScheme
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:35:49.36883+00:00
 -- url     : https://prove2.me/theorems/2ca72803-28ea-43b1-be1a-ffd5d9e4b5d0
 -- title:

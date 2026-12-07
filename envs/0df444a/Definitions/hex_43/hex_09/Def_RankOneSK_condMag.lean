@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_43.hex_09.Def_RankOneSK_condMag
 -- name    : RankOneSK_condMag
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:28:37.634133+00:00
 -- url     : https://prove2.me/theorems/4309c66d-9c46-4ae8-94a2-6bb03b095273
 -- title:

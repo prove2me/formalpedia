@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_13.hex_23.Thm_FixedPriceTrade_theorem_A
 -- name    : FixedPriceTrade.theorem_A
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:42:33.017934+00:00
 -- url     : https://prove2.me/theorems/13234b34-a90e-421c-aaed-fa9aaf798b00
 -- title:

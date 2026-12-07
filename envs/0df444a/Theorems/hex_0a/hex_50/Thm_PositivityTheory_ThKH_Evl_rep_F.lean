@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_50.Thm_PositivityTheory_ThKH_Evl_rep_F
 -- name    : PositivityTheory.ThKH.Evl.rep_F
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:44:56.356649+00:00
 -- url     : https://prove2.me/theorems/0a506b2e-affb-5dec-a06b-7b345791584d

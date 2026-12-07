@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_52.Thm_PositivityTheory_Rg_BcB_CG_compatEx
 -- name    : PositivityTheory.Rg.BcB.CG.compatEx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:53:18.492495+00:00
 -- url     : https://prove2.me/theorems/33527a7e-cb0e-5637-ba28-fa301263f48a

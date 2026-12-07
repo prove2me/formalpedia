@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_69.hex_08.Thm_GMRDiversity_Supplement_theorem_2
 -- name    : GMRDiversity.Supplement.theorem_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:10:59.194948+00:00
 -- url     : https://prove2.me/theorems/6908e580-14de-4baf-b63b-67ae5da61834
 -- title:

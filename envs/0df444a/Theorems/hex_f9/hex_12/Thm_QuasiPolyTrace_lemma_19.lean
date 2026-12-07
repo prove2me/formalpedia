@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f9.hex_12.Thm_QuasiPolyTrace_lemma_19
 -- name    : QuasiPolyTrace.lemma_19
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:31:54.569503+00:00
 -- url     : https://prove2.me/theorems/f9126650-18ca-41b7-a80a-f6b218e48d65
 -- title:

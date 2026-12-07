@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9d.hex_fc.Thm_RegExperiment_optimal_withdrawal_standard
 -- name    : RegExperiment.optimal_withdrawal_standard
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:44:34.867347+00:00
 -- url     : https://prove2.me/theorems/9dfc05c3-45f5-4478-8bfb-1ae9d61df555
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_22.hex_f4.Def_GaussTesting_Supplement_IsCopyTester
 -- name    : GaussTesting_Supplement_IsCopyTester
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:26:34.450543+00:00
 -- url     : https://prove2.me/theorems/22f436b0-5efb-497f-818e-52bd841d2dd0
 -- title:

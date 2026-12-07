@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_30.Thm_GlobalTheory_TensRep_exists_mmap
 -- name    : GlobalTheory.TensRep.exists_mmap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T23:07:51.134642+00:00
 -- url     : https://prove2.me/theorems/c7305b36-4ec7-5f25-b007-436c1e8fc7ed

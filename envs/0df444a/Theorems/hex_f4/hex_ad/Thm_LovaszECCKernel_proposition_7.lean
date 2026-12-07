@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f4.hex_ad.Thm_LovaszECCKernel_proposition_7
 -- name    : LovaszECCKernel.proposition_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:56:22.567683+00:00
 -- url     : https://prove2.me/theorems/f4addead-dbe0-4d96-b375-4ae442b23b28
 -- title:

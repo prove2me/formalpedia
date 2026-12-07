@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_8a.Thm_UpperTheory_V_Ws_H5_isTwistOf
 -- name    : UpperTheory.V.Ws.H5.isTwistOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:38:33.379386+00:00
 -- url     : https://prove2.me/theorems/f78a2683-b272-517d-8502-10876dca6bdc

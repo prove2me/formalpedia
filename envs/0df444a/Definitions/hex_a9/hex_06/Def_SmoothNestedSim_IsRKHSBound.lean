@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a9.hex_06.Def_SmoothNestedSim_IsRKHSBound
 -- name    : SmoothNestedSim_IsRKHSBound
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:37:17.731194+00:00
 -- url     : https://prove2.me/theorems/a906bb68-319c-4153-9121-4a219e4979eb
 -- title:

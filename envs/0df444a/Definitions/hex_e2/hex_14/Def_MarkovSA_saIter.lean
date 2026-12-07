@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e2.hex_14.Def_MarkovSA_saIter
 -- name    : MarkovSA_saIter
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:49:14.608524+00:00
 -- url     : https://prove2.me/theorems/e214d84c-3c4a-4635-937e-856e9a461663
 -- title:

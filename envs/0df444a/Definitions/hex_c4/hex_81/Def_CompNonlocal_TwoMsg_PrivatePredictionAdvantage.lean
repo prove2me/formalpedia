@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c4.hex_81.Def_CompNonlocal_TwoMsg_PrivatePredictionAdvantage
 -- name    : CompNonlocal_TwoMsg_PrivatePredictionAdvantage
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:44:45.636681+00:00
 -- url     : https://prove2.me/theorems/c481d9ee-fd23-47ec-ae9e-2e46485c7f03
 -- title:

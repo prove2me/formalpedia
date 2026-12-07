@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ce.hex_0c.Thm_IncrementalER_lemma_4_13
 -- name    : IncrementalER.lemma_4_13
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T17:08:14.612498+00:00
 -- url     : https://prove2.me/theorems/ce0c2c26-8de0-4755-b96e-25a86ee3949d
 -- title:

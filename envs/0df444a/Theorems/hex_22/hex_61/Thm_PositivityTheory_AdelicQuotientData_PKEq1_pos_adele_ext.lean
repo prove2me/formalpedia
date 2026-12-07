@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_61.Thm_PositivityTheory_AdelicQuotientData_PKEq1_pos_adele_ext
 -- name    : PositivityTheory.AdelicQuotientData.PKEq1.pos_adele_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:31:27.639284+00:00
 -- url     : https://prove2.me/theorems/22614a95-73b3-59d2-87bb-62fafd06c8b4

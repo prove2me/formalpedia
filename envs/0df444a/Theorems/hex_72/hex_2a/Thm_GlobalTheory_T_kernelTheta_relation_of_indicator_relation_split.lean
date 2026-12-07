@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_2a.Thm_GlobalTheory_T_kernelTheta_relation_of_indicator_relation_split
 -- name    : GlobalTheory.T.kernelTheta_relation_of_indicator_relation_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T05:50:48.173617+00:00
 -- url     : https://prove2.me/theorems/722a7eea-ee7e-58b3-99d8-b8f8ad2b41d6

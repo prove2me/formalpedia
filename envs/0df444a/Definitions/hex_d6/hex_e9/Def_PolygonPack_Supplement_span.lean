@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d6.hex_e9.Def_PolygonPack_Supplement_span
 -- name    : PolygonPack_Supplement_span
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:14:31.809017+00:00
 -- url     : https://prove2.me/theorems/d6e9845d-a5f9-4495-aebf-83b39c855b1f
 -- title:

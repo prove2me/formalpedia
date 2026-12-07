@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_01.hex_db.Def_SpatialSorting_Contour
 -- name    : SpatialSorting_Contour
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:39:40.374194+00:00
 -- url     : https://prove2.me/theorems/01db95b5-b37f-48d9-99ab-579b1955e08c
 -- title:

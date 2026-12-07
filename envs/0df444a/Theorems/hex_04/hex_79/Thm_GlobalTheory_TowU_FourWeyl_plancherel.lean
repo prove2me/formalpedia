@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_79.Thm_GlobalTheory_TowU_FourWeyl_plancherel
 -- name    : GlobalTheory.TowU.FourWeyl.plancherel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:21:41.451654+00:00
 -- url     : https://prove2.me/theorems/0479d329-0179-5eef-91f6-71ce0cc2b941

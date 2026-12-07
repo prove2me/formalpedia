@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_91.hex_d4.Def_CompNonlocal_Certificate_senderObs
 -- name    : CompNonlocal_Certificate_senderObs
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:45:45.936988+00:00
 -- url     : https://prove2.me/theorems/91d407c9-9c78-40f5-b322-0de75d7a3911
 -- title:

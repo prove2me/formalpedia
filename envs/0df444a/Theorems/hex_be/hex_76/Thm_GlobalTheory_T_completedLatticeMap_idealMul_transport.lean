@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_76.Thm_GlobalTheory_T_completedLatticeMap_idealMul_transport
 -- name    : GlobalTheory.T.completedLatticeMap_idealMul_transport
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:51:37.102327+00:00
 -- url     : https://prove2.me/theorems/be761307-d8a1-5ef6-998e-e4612cc779c0

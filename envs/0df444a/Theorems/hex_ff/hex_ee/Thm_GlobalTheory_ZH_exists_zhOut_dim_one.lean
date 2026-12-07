@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_ee.Thm_GlobalTheory_ZH_exists_zhOut_dim_one
 -- name    : GlobalTheory.ZH.exists_zhOut_dim_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-04T11:49:14.887537+00:00
 -- url     : https://prove2.me/theorems/ffeebbe5-e113-52db-87a6-81e9603ad933

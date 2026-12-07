@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_49.hex_5f.Def_SymNormLoad_phi
 -- name    : SymNormLoad_phi
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:29:26.81995+00:00
 -- url     : https://prove2.me/theorems/495f4cbb-bad8-47d6-af92-1f2535326e83
 -- title:

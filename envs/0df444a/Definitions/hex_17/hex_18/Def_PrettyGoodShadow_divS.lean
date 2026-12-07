@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_17.hex_18.Def_PrettyGoodShadow_divS
 -- name    : PrettyGoodShadow_divS
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:21:39.965983+00:00
 -- url     : https://prove2.me/theorems/17180794-e319-40cf-ac52-0c5380ff22b9
 -- title:

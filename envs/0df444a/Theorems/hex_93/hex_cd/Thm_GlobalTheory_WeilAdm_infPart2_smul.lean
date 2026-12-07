@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_cd.Thm_GlobalTheory_WeilAdm_infPart2_smul
 -- name    : GlobalTheory.WeilAdm.infPart2_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:26:46.534498+00:00
 -- url     : https://prove2.me/theorems/93cd7764-b048-56f7-91e8-6c4f126c9a65

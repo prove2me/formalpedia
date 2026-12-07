@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6b.hex_10.Def_NKtLB_Supplement_UNSAT
 -- name    : NKtLB_Supplement_UNSAT
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:35:34.426407+00:00
 -- url     : https://prove2.me/theorems/6b104334-8edd-422b-9b27-883afabb593d
 -- title:

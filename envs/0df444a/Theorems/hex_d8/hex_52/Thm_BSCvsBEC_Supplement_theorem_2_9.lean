@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d8.hex_52.Thm_BSCvsBEC_Supplement_theorem_2_9
 -- name    : BSCvsBEC.Supplement.theorem_2_9
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:36:58.211677+00:00
 -- url     : https://prove2.me/theorems/d852b336-daef-4360-94cb-d07dbcb795f1
 -- title:

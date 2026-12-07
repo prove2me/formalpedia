@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b8.hex_35.Def_OWFLocalDesc_ValidOn
 -- name    : OWFLocalDesc_ValidOn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:44:32.878741+00:00
 -- url     : https://prove2.me/theorems/b835931a-6d8d-40c4-b678-eb1f4c41a869
 -- title:

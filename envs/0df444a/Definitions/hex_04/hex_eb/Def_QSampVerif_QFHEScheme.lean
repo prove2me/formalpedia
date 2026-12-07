@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_04.hex_eb.Def_QSampVerif_QFHEScheme
 -- name    : QSampVerif_QFHEScheme
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T08:29:47.378166+00:00
 -- url     : https://prove2.me/theorems/04eb472a-0598-4802-a88c-12c71b4b766a
 -- title:

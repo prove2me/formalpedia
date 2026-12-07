@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c9.hex_3b.Thm_VolunteerNotify_proposition_2
 -- name    : VolunteerNotify.proposition_2
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:39:30.647289+00:00
 -- url     : https://prove2.me/theorems/c93b90cf-655a-4d81-bc1b-3577f9dabb30
 -- title:

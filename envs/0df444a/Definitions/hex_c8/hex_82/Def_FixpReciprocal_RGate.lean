@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c8.hex_82.Def_FixpReciprocal_RGate
 -- name    : FixpReciprocal_RGate
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:47:25.042229+00:00
 -- url     : https://prove2.me/theorems/c8827c10-88ac-40a6-ae62-c490437615a3
 -- title:

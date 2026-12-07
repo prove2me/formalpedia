@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_e3.Thm_GlobalTheory_SliceFinDim_glide
 -- name    : GlobalTheory.SliceFinDim.glide
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:59:57.862146+00:00
 -- url     : https://prove2.me/theorems/0ae3efc3-2e43-51e7-bc0a-f4052f3716b9

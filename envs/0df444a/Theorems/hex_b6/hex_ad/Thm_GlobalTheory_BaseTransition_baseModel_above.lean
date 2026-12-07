@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_ad.Thm_GlobalTheory_BaseTransition_baseModel_above
 -- name    : GlobalTheory.BaseTransition.baseModel_above
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-03T20:22:05.348193+00:00
 -- url     : https://prove2.me/theorems/b6ad6839-9e48-5ac1-87f9-026b591e2ac2

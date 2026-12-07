@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e7.hex_ab.Def_AvoidPlast_Supplement_AMVerifier54
 -- name    : AvoidPlast_Supplement_AMVerifier54
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:01:18.168941+00:00
 -- url     : https://prove2.me/theorems/e7abb9e2-de45-4611-9558-904c12e4256c
 -- title:

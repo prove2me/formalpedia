@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_0c.hex_8c.Thm_ZeroExtensionGap_lemma_10_fractional
 -- name    : ZeroExtensionGap.lemma_10_fractional
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:05:45.679559+00:00
 -- url     : https://prove2.me/theorems/0c8c4f0d-4ef9-4aed-ba79-8d1933242a56
 -- title:

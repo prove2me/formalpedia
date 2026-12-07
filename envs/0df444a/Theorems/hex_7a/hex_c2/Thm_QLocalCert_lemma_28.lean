@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7a.hex_c2.Thm_QLocalCert_lemma_28
 -- name    : QLocalCert.lemma_28
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:42:52.315488+00:00
 -- url     : https://prove2.me/theorems/7ac2aad5-70a5-4628-b6a1-efa909bb178e
 -- title:

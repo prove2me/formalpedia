@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6e.hex_60.Thm_TwoSidedPI_lemma_4_ineq_5
 -- name    : TwoSidedPI.lemma_4_ineq_5
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:14:12.67498+00:00
 -- url     : https://prove2.me/theorems/6e605c8a-0acc-4006-87c5-7bb505393125
 -- title:

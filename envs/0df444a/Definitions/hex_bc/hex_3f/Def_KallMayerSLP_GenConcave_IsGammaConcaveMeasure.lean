@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bc.hex_3f.Def_KallMayerSLP_GenConcave_IsGammaConcaveMeasure
 -- name    : KallMayerSLP_GenConcave_IsGammaConcaveMeasure
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:10:37.634089+00:00
 -- url     : https://prove2.me/theorems/bc3fe9fe-2796-4641-9482-d2d8e6492111
 -- title:

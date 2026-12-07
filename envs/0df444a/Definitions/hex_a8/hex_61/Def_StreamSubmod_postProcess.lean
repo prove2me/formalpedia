@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a8.hex_61.Def_StreamSubmod_postProcess
 -- name    : StreamSubmod_postProcess
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:25:11.686636+00:00
 -- url     : https://prove2.me/theorems/a861a612-077c-48bd-8ab6-9481dcfc020e
 -- title:

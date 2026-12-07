@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_0e.hex_f9.Thm_StaticProphetSec_exists_threshold
 -- name    : StaticProphetSec.exists_threshold
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:11:04.386772+00:00
 -- url     : https://prove2.me/theorems/0ef91852-3926-477e-9863-b32554b3e18b
 -- title:

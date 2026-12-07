@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d0.hex_4e.Thm_UltrametricFit_theorem_1_sum
 -- name    : UltrametricFit.theorem_1_sum
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:46:43.986814+00:00
 -- url     : https://prove2.me/theorems/d04e2e27-6a76-4d01-8484-eb9b4d4a9455
 -- title:

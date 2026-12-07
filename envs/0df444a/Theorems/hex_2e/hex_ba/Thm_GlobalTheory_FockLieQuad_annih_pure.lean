@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_ba.Thm_GlobalTheory_FockLieQuad_annih_pure
 -- name    : GlobalTheory.FockLieQuad.annih_pure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:38:02.313128+00:00
 -- url     : https://prove2.me/theorems/2eba3d12-dbf6-5f8d-90e2-5fb0b6689ea0

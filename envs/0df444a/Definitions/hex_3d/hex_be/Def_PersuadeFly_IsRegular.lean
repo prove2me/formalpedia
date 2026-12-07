@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3d.hex_be.Def_PersuadeFly_IsRegular
 -- name    : PersuadeFly_IsRegular
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:29:53.123394+00:00
 -- url     : https://prove2.me/theorems/3dbe6269-3f58-4f04-b4af-cea4aad6aedf
 -- title:

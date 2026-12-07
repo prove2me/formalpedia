@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_13.hex_2c.Thm_RepairSched_lemma_A_3_8
 -- name    : RepairSched.lemma_A_3_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:50:06.377082+00:00
 -- url     : https://prove2.me/theorems/132c032c-1b71-4b39-9fde-bbaa309820c1
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_05.Thm_GlobalTheory_WeilAtPlaceSrc_weilDatum_source_eq_scalar_smul_latticeIntertwiner
 -- name    : GlobalTheory.WeilAtPlaceSrc.weilDatum_source_eq_scalar_smul_latticeIntertwiner
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:24:51.66037+00:00
 -- url     : https://prove2.me/theorems/ef05461b-2f77-57c3-b607-fcb226ca4117

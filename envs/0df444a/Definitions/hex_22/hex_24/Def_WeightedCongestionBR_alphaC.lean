@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_22.hex_24.Def_WeightedCongestionBR_alphaC
 -- name    : WeightedCongestionBR_alphaC
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:16:04.679182+00:00
 -- url     : https://prove2.me/theorems/2224378c-d1c9-46fd-8cfa-842772c5cb41
 -- title:

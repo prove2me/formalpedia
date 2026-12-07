@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2a.hex_ad.Thm_SplayDynOpt_corollary_3
 -- name    : SplayDynOpt.corollary_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T15:57:27.093208+00:00
 -- url     : https://prove2.me/theorems/2aadb983-c3c0-4d64-875d-91416a6ecedd
 -- title:

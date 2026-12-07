@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_dd.hex_e2.Def_OmniThreshold_FlowNetwork
 -- name    : OmniThreshold_FlowNetwork
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:33:56.880091+00:00
 -- url     : https://prove2.me/theorems/dde235a2-4d28-4108-908a-517643473ad1
 -- title:

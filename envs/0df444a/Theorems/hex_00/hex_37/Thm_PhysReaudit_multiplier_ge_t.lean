@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_00.hex_37.Thm_PhysReaudit_multiplier_ge_t
 -- name    : PhysReaudit.multiplier_ge_t
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-12T06:47:29.680635+00:00
 -- url     : https://prove2.me/theorems/0037a686-cf0d-4e65-bf3a-3cdee4dd6727
 -- title:

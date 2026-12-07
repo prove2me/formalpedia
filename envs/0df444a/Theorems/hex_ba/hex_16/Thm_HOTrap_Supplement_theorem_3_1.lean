@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ba.hex_16.Thm_HOTrap_Supplement_theorem_3_1
 -- name    : HOTrap.Supplement.theorem_3_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T04:29:59.526125+00:00
 -- url     : https://prove2.me/theorems/ba16a4ad-fb96-4ef2-a484-f4b2e6df9b5e
 -- title:

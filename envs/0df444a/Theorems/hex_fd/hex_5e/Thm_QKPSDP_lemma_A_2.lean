@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fd.hex_5e.Thm_QKPSDP_lemma_A_2
 -- name    : QKPSDP.lemma_A_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:50:16.144184+00:00
 -- url     : https://prove2.me/theorems/fd5eda1f-4444-461f-976c-94b485a01b9e
 -- title:

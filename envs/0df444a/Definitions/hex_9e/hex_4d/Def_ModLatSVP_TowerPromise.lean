@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9e.hex_4d.Def_ModLatSVP_TowerPromise
 -- name    : ModLatSVP_TowerPromise
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:11:28.394729+00:00
 -- url     : https://prove2.me/theorems/9e4d81fc-4047-4e25-989c-843aca0cea5f
 -- title:

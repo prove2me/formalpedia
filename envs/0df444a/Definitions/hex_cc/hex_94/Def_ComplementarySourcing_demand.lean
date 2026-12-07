@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cc.hex_94.Def_ComplementarySourcing_demand
 -- name    : ComplementarySourcing_demand
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:05:34.084671+00:00
 -- url     : https://prove2.me/theorems/cc94aab6-d8d0-47a6-9a14-411e3b6f5aad
 -- title:

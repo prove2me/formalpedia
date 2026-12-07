@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_a2.Thm_GlobalTheory_LiftScalarL_proj_scalar
 -- name    : GlobalTheory.LiftScalarL.proj_scalar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:44:19.338155+00:00
 -- url     : https://prove2.me/theorems/bba22bb2-9dd8-5f4f-9c38-7d8bbbaa2deb

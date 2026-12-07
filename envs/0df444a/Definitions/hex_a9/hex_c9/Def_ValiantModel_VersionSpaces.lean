@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a9.hex_c9.Def_ValiantModel_VersionSpaces
 -- name    : ValiantModel_VersionSpaces
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:35:04.100325+00:00
 -- url     : https://prove2.me/theorems/a9c91b64-95e6-4aad-8395-8a1e7b2ce582
 -- title:

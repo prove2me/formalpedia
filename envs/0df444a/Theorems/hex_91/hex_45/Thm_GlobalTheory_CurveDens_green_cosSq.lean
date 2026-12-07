@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_45.Thm_GlobalTheory_CurveDens_green_cosSq
 -- name    : GlobalTheory.CurveDens.green_cosSq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T05:29:30.772344+00:00
 -- url     : https://prove2.me/theorems/9145b1e1-8fe0-541a-8973-fb6a99657844

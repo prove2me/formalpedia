@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_fb.Thm_GlobalTheory_LaurentAut_uniform_growth_near_rho
 -- name    : GlobalTheory.LaurentAut.uniform_growth_near_rho
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:44:54.036859+00:00
 -- url     : https://prove2.me/theorems/75fbf9e4-3cb2-5af1-9a0c-563f98e21808

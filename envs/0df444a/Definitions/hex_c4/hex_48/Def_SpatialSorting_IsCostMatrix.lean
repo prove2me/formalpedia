@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c4.hex_48.Def_SpatialSorting_IsCostMatrix
 -- name    : SpatialSorting_IsCostMatrix
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:39:38.506198+00:00
 -- url     : https://prove2.me/theorems/c448eb11-bf65-492c-93db-6b2a5388dff5
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_53.hex_89.Def_FlexRigidity_Postulate53iii
 -- name    : FlexRigidity_Postulate53iii
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:26:14.390147+00:00
 -- url     : https://prove2.me/theorems/538929b3-5018-4415-9603-faa9c3fba422
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_ea.Thm_PositivityTheory_ThKW_PhaseFourierInjectivity_periodic
 -- name    : PositivityTheory.ThKW.PhaseFourierInjectivity.periodic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T07:47:12.333064+00:00
 -- url     : https://prove2.me/theorems/8eeaf608-210e-5a1c-99d5-8945ab968aaf

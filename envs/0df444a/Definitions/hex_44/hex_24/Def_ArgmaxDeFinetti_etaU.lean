@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_44.hex_24.Def_ArgmaxDeFinetti_etaU
 -- name    : ArgmaxDeFinetti_etaU
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:40:40.451895+00:00
 -- url     : https://prove2.me/theorems/4424b8e7-ab88-4dbb-b48f-ac5e031d079e
 -- title:

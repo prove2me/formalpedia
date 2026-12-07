@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_8b.Thm_GlobalTheory_T_adelicSchroedinger_schur_commuting_operator_scalar
 -- name    : GlobalTheory.T.adelicSchroedinger_schur_commuting_operator_scalar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:55:34.383215+00:00
 -- url     : https://prove2.me/theorems/208b6bc2-dc6f-5311-86a6-f1756daa58f9

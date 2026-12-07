@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_96.hex_81.Def_PersuadeFly_Instance
 -- name    : PersuadeFly_Instance
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:28:10.19834+00:00
 -- url     : https://prove2.me/theorems/96819f22-164f-404b-9587-83fa0e2b3195
 -- title:

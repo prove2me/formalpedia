@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_41.hex_97.Thm_LindenReversibility_every_step
 -- name    : LindenReversibility.every_step
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T03:19:53.733919+00:00
 -- url     : https://prove2.me/theorems/4197e578-da79-403f-9d61-add12e79b325
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_56.hex_3b.Thm_ShortBroadcastDom_Supplement_theorem_F_1
 -- name    : ShortBroadcastDom.Supplement.theorem_F_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T23:45:00.086247+00:00
 -- url     : https://prove2.me/theorems/563b05ae-2871-4d1b-aa11-8584a632fb1d
 -- title:

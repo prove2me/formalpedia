@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_20.hex_1e.Def_BlockSSM_coverDim
 -- name    : BlockSSM_coverDim
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:21:35.611731+00:00
 -- url     : https://prove2.me/theorems/201ec8e9-3add-43ac-837c-a0a4686d5a2b
 -- title:

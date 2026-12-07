@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9a.hex_1a.Thm_NeebLieExt_lemma_I_9
 -- name    : NeebLieExt.lemma_I_9
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:19:24.443552+00:00
 -- url     : https://prove2.me/theorems/9a1a55ca-579c-41b2-87a0-a1ae760bf8ec
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_02.Thm_GlobalTheory_T_standard_character_kernel_integral_trace
 -- name    : GlobalTheory.T.standard_character_kernel_integral_trace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:11:12.093948+00:00
 -- url     : https://prove2.me/theorems/6102cf6d-ed1a-5059-be78-5f1e9a632e19

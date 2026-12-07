@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_96.hex_e0.Thm_HypClass1_corollary_4_7
 -- name    : HypClass1.corollary_4_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:34:37.411211+00:00
 -- url     : https://prove2.me/theorems/96e006df-0409-43d7-9148-af92c07a45c5
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b8.hex_cc.Def_OrderedExperts_gamma
 -- name    : OrderedExperts_gamma
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:33:41.476219+00:00
 -- url     : https://prove2.me/theorems/b8cc272b-f16c-489d-9741-ca60d0da075b
 -- title:

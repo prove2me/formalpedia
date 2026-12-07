@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_94.hex_e9.Def_IAFTRL_chi
 -- name    : IAFTRL_chi
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:44:53.563701+00:00
 -- url     : https://prove2.me/theorems/94e9cec3-ac55-4c48-b1e0-d87786a416fc
 -- title:

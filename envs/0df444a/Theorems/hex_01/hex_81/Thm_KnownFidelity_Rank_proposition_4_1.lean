@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_01.hex_81.Thm_KnownFidelity_Rank_proposition_4_1
 -- name    : KnownFidelity.Rank.proposition_4_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T21:47:52.648462+00:00
 -- url     : https://prove2.me/theorems/01817d30-4867-4a15-8f8c-7817fbc2f399
 -- title:

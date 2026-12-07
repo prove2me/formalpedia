@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c4.hex_3e.Def_TangleStructTree_SepTree_Consistent
 -- name    : TangleStructTree_SepTree_Consistent
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:53:14.375272+00:00
 -- url     : https://prove2.me/theorems/c43e94aa-4649-47aa-91a7-c820e1ee85bc
 -- title:

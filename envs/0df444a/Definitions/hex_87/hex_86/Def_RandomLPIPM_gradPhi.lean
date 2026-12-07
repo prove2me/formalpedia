@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_87.hex_86.Def_RandomLPIPM_gradPhi
 -- name    : RandomLPIPM_gradPhi
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:06:39.094653+00:00
 -- url     : https://prove2.me/theorems/8786f9dc-aaba-4980-a239-3f654a5fa073
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_62.hex_6d.Def_RobustFcstAgg_Supplement_IsQueryLE
 -- name    : RobustFcstAgg_Supplement_IsQueryLE
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T10:37:46.200221+00:00
 -- url     : https://prove2.me/theorems/626d69e6-e8bd-44d9-85eb-99cc600eb7ed
 -- title:

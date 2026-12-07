@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_96.hex_e9.Def_ApproxDegComp_Supplement_QE
 -- name    : ApproxDegComp_Supplement_QE
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T12:59:51.095592+00:00
 -- url     : https://prove2.me/theorems/96e98d6e-e8ab-44af-bd3a-aca51f59f3eb
 -- title:

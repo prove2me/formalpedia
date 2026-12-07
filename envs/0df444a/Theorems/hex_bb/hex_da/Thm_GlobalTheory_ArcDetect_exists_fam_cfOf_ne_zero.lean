@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_da.Thm_GlobalTheory_ArcDetect_exists_fam_cfOf_ne_zero
 -- name    : GlobalTheory.ArcDetect.exists_fam_cfOf_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T23:30:11.581658+00:00
 -- url     : https://prove2.me/theorems/bbdad1dc-df1d-5de2-b9d6-d1d67f75c888

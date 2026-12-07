@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f2.hex_7c.Def_QuasiStrictNE_IsLPSelection
 -- name    : QuasiStrictNE_IsLPSelection
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T13:09:50.477301+00:00
 -- url     : https://prove2.me/theorems/f27c7355-2a41-40e8-8328-97e211a2ce2d
 -- title:

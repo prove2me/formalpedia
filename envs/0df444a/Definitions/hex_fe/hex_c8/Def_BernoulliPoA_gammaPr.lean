@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fe.hex_c8.Def_BernoulliPoA_gammaPr
 -- name    : BernoulliPoA_gammaPr
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T12:43:46.756235+00:00
 -- url     : https://prove2.me/theorems/fec86bad-b6a9-40c3-9e28-f3b4ef4118a9
 -- title:

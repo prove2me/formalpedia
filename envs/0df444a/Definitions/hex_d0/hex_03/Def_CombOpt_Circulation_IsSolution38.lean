@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d0.hex_03.Def_CombOpt_Circulation_IsSolution38
 -- name    : CombOpt_Circulation_IsSolution38
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:02:18.386484+00:00
 -- url     : https://prove2.me/theorems/d0036b7c-5432-41fb-abc2-b14d075bfbd2
 -- title:

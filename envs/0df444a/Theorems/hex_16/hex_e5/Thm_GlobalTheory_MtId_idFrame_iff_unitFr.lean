@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_e5.Thm_GlobalTheory_MtId_idFrame_iff_unitFr
 -- name    : GlobalTheory.MtId.idFrame_iff_unitFr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:50:34.44962+00:00
 -- url     : https://prove2.me/theorems/16e5502e-4d98-5346-ae4b-284bbe303dcd

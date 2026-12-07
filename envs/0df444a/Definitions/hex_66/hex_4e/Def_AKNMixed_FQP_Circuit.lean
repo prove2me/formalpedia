@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_66.hex_4e.Def_AKNMixed_FQP_Circuit
 -- name    : AKNMixed_FQP_Circuit
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T03:19:10.124384+00:00
 -- url     : https://prove2.me/theorems/664e27d3-9279-482b-ba0e-6c617b601d0c
 -- title:

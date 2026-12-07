@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_80.hex_c4.Thm_QCSepTotal_lemma_2_1
 -- name    : QCSepTotal.lemma_2_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T08:33:40.707324+00:00
 -- url     : https://prove2.me/theorems/80c42700-e63f-4672-919f-812ca1234b40
 -- title:

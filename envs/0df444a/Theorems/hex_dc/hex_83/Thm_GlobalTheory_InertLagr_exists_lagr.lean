@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_83.Thm_GlobalTheory_InertLagr_exists_lagr
 -- name    : GlobalTheory.InertLagr.exists_lagr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:43:19.920346+00:00
 -- url     : https://prove2.me/theorems/dc83128e-8aad-59c3-8a59-130c475d66a8

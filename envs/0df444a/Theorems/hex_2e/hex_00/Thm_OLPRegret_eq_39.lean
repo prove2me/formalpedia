@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2e.hex_00.Thm_OLPRegret_eq_39
 -- name    : OLPRegret.eq_39
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T14:05:30.107675+00:00
 -- url     : https://prove2.me/theorems/2e008aa2-2348-42ab-a314-4ea7affca66f
 -- title:

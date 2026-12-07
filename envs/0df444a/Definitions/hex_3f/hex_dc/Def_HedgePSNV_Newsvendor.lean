@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3f.hex_dc.Def_HedgePSNV_Newsvendor
 -- name    : HedgePSNV_Newsvendor
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T12:00:58.963231+00:00
 -- url     : https://prove2.me/theorems/3fdc0532-733b-4db0-a6de-a21f1f7bbedf
 -- title:

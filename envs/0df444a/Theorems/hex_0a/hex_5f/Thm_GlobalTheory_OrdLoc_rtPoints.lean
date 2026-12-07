@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_5f.Thm_GlobalTheory_OrdLoc_rtPoints
 -- name    : GlobalTheory.OrdLoc.rtPoints
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:37:37.621387+00:00
 -- url     : https://prove2.me/theorems/0a5f8ae2-c579-5a8e-a302-e9bbb62a97f6

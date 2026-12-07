@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0c.hex_c8.Def_MultiwayCut_A53
 -- name    : MultiwayCut_A53
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:14:05.170241+00:00
 -- url     : https://prove2.me/theorems/0cc80945-6732-457c-b00b-38accbee7580
 -- title:

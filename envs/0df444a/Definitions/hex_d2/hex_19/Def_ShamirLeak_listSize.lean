@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d2.hex_19.Def_ShamirLeak_listSize
 -- name    : ShamirLeak_listSize
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:11:53.326822+00:00
 -- url     : https://prove2.me/theorems/d2195249-fd6d-4a07-9745-cbd369bb30c0
 -- title:

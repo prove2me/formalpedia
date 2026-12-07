@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a0.hex_2d.Def_SKWeakPoincare_alg1Law
 -- name    : SKWeakPoincare_alg1Law
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:39:35.080835+00:00
 -- url     : https://prove2.me/theorems/a02d01f0-4bb6-4a6a-99a5-aec41425600b
 -- title:

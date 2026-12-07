@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_32.hex_23.Def_MinrankTW_thm1Input
 -- name    : MinrankTW_thm1Input
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:31:48.491936+00:00
 -- url     : https://prove2.me/theorems/3223c995-1425-442d-8142-fcb916bab83d
 -- title:

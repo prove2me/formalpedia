@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_75.hex_40.Def_GeoSemialgCSP_PartitionFormula
 -- name    : GeoSemialgCSP_PartitionFormula
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:50:59.173205+00:00
 -- url     : https://prove2.me/theorems/7540321a-358a-4630-b3de-aa7bac0db20d
 -- title:

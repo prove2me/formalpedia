@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d6.hex_88.Thm_PrideGuilt_theorem_2
 -- name    : PrideGuilt.theorem_2
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:01:18.599784+00:00
 -- url     : https://prove2.me/theorems/d688909d-59df-45e0-b775-b42800e6f54d
 -- title:

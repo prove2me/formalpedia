@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_a4.Thm_GlobalTheory_OneMapRef_IoCmp_isHomogeneous_of_span
 -- name    : GlobalTheory.OneMapRef.IoCmp.isHomogeneous_of_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:00:06.312022+00:00
 -- url     : https://prove2.me/theorems/80a480ed-3848-5fe1-9f09-5761a6682f45

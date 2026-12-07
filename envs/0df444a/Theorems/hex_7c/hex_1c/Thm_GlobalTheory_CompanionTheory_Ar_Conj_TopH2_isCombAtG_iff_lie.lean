@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_1c.Thm_GlobalTheory_CompanionTheory_Ar_Conj_TopH2_isCombAtG_iff_lie
 -- name    : GlobalTheory.CompanionTheory.Ar.Conj.TopH2.isCombAtG_iff_lie
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T23:31:00.579899+00:00
 -- url     : https://prove2.me/theorems/7c1ca416-2f56-5515-b159-a48e1115c5b2

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_54.hex_e0.Thm_CompDesignBFM_lemma_3_3
 -- name    : CompDesignBFM.lemma_3_3
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:32:35.952264+00:00
 -- url     : https://prove2.me/theorems/54e071ea-c55f-496d-8c46-ce0c257ca864
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_97.Thm_GlobalTheory_RealFreq_cA_inclR
 -- name    : GlobalTheory.RealFreq.cA_inclR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:53:42.855803+00:00
 -- url     : https://prove2.me/theorems/4e979948-2972-5311-8f39-e973e0bc0713

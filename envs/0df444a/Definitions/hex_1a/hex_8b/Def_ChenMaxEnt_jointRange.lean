@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1a.hex_8b.Def_ChenMaxEnt_jointRange
 -- name    : ChenMaxEnt_jointRange
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:21:32.361058+00:00
 -- url     : https://prove2.me/theorems/1a8baf60-c557-494a-843b-e33f86fc0177
 -- title:

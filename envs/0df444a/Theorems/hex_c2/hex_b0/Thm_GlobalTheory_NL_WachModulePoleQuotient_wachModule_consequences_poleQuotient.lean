@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_b0.Thm_GlobalTheory_NL_WachModulePoleQuotient_wachModule_consequences_poleQuotient
 -- name    : GlobalTheory.NL.WachModulePoleQuotient.wachModule_consequences_poleQuotient
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-04T18:00:23.006821+00:00
 -- url     : https://prove2.me/theorems/c2b0d504-f757-5867-842f-f02b869b22cc

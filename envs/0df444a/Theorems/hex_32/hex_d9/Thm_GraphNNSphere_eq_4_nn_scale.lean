@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_32.hex_d9.Thm_GraphNNSphere_eq_4_nn_scale
 -- name    : GraphNNSphere.eq_4_nn_scale
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:43:19.359568+00:00
 -- url     : https://prove2.me/theorems/32d9ea13-b049-4c32-a2d3-c4995d810952
 -- title:

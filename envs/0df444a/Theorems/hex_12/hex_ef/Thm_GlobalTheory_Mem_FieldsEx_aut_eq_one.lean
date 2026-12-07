@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_ef.Thm_GlobalTheory_Mem_FieldsEx_aut_eq_one
 -- name    : GlobalTheory.Mem.FieldsEx.aut_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:45:43.614233+00:00
 -- url     : https://prove2.me/theorems/12ef6fe2-0393-5274-81bf-6a9947e1014b

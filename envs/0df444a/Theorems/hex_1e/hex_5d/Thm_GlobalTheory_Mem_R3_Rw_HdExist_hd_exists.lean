@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_5d.Thm_GlobalTheory_Mem_R3_Rw_HdExist_hd_exists
 -- name    : GlobalTheory.Mem.R3.Rw.HdExist.hd_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T20:46:44.369482+00:00
 -- url     : https://prove2.me/theorems/1e5d6fd8-309a-57ee-b80e-2b36ac86f03d

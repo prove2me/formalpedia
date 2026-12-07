@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_e6.Thm_GlobalTheory_ArchUniq_Coord_sympM_eq_zero
 -- name    : GlobalTheory.ArchUniq.Coord.sympM_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:52:30.070407+00:00
 -- url     : https://prove2.me/theorems/53e62771-afb8-5e5f-be70-15138aef4c7f

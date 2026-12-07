@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_76.hex_59.Def_OnlineColoringKYY_advGraph
 -- name    : OnlineColoringKYY_advGraph
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:31:33.313003+00:00
 -- url     : https://prove2.me/theorems/765926ca-1688-4dd6-ba6c-395c8ab37c40
 -- title:

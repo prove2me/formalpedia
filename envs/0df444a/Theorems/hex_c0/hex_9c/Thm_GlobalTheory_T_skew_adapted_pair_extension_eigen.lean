@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_9c.Thm_GlobalTheory_T_skew_adapted_pair_extension_eigen
 -- name    : GlobalTheory.T.skew_adapted_pair_extension_eigen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T07:31:01.966883+00:00
 -- url     : https://prove2.me/theorems/c09c481e-b187-58a3-a42f-750f35e8fd1b

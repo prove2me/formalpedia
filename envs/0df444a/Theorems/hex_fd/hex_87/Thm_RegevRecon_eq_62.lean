@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fd.hex_87.Thm_RegevRecon_eq_62
 -- name    : RegevRecon.eq_62
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:04:37.980715+00:00
 -- url     : https://prove2.me/theorems/fd879fa2-cf0e-4463-b23e-1cc652459a9f
 -- title:

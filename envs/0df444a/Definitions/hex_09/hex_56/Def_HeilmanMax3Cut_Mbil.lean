@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_09.hex_56.Def_HeilmanMax3Cut_Mbil
 -- name    : HeilmanMax3Cut_Mbil
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:28:59.711935+00:00
 -- url     : https://prove2.me/theorems/0956dd49-33e1-449e-99b3-e4c3216cff80
 -- title:

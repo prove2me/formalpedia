@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_03.hex_3d.Def_DRSub4633_Supplement_CubeQueries
 -- name    : DRSub4633_Supplement_CubeQueries
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T18:30:26.911207+00:00
 -- url     : https://prove2.me/theorems/033daa17-acae-441e-820e-29af4a7e6109
 -- title:

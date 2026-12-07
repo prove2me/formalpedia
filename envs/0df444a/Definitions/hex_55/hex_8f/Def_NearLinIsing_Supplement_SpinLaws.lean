@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_55.hex_8f.Def_NearLinIsing_Supplement_SpinLaws
 -- name    : NearLinIsing_Supplement_SpinLaws
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:38:07.84579+00:00
 -- url     : https://prove2.me/theorems/558f4d37-3d7e-4186-8546-81d7129072bb
 -- title:

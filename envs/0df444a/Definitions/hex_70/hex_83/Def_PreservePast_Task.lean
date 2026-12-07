@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_70.hex_83.Def_PreservePast_Task
 -- name    : PreservePast_Task
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T10:39:39.94307+00:00
 -- url     : https://prove2.me/theorems/7083c683-a1df-4fc3-9129-5e14d000ea40
 -- title:

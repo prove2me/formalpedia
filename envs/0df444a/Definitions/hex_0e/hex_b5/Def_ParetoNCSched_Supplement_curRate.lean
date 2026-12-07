@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0e.hex_b5.Def_ParetoNCSched_Supplement_curRate
 -- name    : ParetoNCSched_Supplement_curRate
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:26:56.053054+00:00
 -- url     : https://prove2.me/theorems/0eb5d815-c5fc-4da2-8d90-abb051397016
 -- title:

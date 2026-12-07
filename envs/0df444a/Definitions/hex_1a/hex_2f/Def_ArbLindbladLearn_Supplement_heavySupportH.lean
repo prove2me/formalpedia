@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1a.hex_2f.Def_ArbLindbladLearn_Supplement_heavySupportH
 -- name    : ArbLindbladLearn_Supplement_heavySupportH
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:12:39.631329+00:00
 -- url     : https://prove2.me/theorems/1a2f38df-6b56-43fe-891d-efbbcd72ae65
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fb.hex_60.Thm_LDPSelect_minor_minimal
 -- name    : LDPSelect.minor_minimal
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T15:55:57.311641+00:00
 -- url     : https://prove2.me/theorems/fb60b851-79e1-4708-9e2b-2fe06150c53a
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_46.hex_61.Def_CombOpt_TJoin_charVec
 -- name    : CombOpt_TJoin_charVec
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:03:45.492574+00:00
 -- url     : https://prove2.me/theorems/4661f11e-5b2d-418d-9a19-9a4c9de2cabb
 -- title:

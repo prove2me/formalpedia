@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_11.hex_9c.Thm_ShorAdditivityEquiv_strongSuperadditive_imp_holevoAdditive
 -- name    : ShorAdditivityEquiv.strongSuperadditive_imp_holevoAdditive
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:31:59.24854+00:00
 -- url     : https://prove2.me/theorems/119c1098-57ba-40a1-83fa-fd59e2b413d5
 -- title:

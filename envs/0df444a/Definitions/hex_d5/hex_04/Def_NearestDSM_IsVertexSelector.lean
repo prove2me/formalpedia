@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d5.hex_04.Def_NearestDSM_IsVertexSelector
 -- name    : NearestDSM_IsVertexSelector
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:20:18.129215+00:00
 -- url     : https://prove2.me/theorems/d504b671-7545-4774-b1ba-630a8589afa7
 -- title:

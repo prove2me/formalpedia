@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_70.hex_8d.Def_HierADA_noiseLaw
 -- name    : HierADA_noiseLaw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:58:59.444219+00:00
 -- url     : https://prove2.me/theorems/708d5dfb-b0e3-45ea-8e6f-12b1eaf46623
 -- title:

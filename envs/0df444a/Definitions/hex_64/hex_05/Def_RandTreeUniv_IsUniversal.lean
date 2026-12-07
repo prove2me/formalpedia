@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_64.hex_05.Def_RandTreeUniv_IsUniversal
 -- name    : RandTreeUniv_IsUniversal
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:10:17.135528+00:00
 -- url     : https://prove2.me/theorems/64058fb8-35fc-4c66-8422-c36c0197a93a
 -- title:

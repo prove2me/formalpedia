@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c1.hex_3d.Def_SpatialSorting_labelGroup
 -- name    : SpatialSorting_labelGroup
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:44:08.461251+00:00
 -- url     : https://prove2.me/theorems/c13d9d6c-2c82-4254-8b09-aec8cf83f368
 -- title:

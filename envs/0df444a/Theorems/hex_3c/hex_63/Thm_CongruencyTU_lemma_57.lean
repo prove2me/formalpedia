@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3c.hex_63.Thm_CongruencyTU_lemma_57
 -- name    : CongruencyTU.lemma_57
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:46:54.426372+00:00
 -- url     : https://prove2.me/theorems/3c633623-cdd4-472a-bc8f-2a8b61f0b735
 -- title:

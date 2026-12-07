@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_15.hex_a4.Thm_PrivLittlestone_theorem_4_1
 -- name    : PrivLittlestone.theorem_4_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:48:36.364662+00:00
 -- url     : https://prove2.me/theorems/15a41ead-31f8-4335-871a-13503a11ffba
 -- title:

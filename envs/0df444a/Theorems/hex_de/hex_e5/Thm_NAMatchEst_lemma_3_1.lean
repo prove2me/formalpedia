@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_de.hex_e5.Thm_NAMatchEst_lemma_3_1
 -- name    : NAMatchEst.lemma_3_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T02:55:23.921371+00:00
 -- url     : https://prove2.me/theorems/dee59752-b6cf-4c1a-95ef-4bfaaee46774
 -- title:

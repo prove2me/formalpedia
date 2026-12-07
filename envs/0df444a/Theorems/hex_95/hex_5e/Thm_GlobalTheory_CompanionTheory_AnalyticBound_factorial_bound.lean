@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_5e.Thm_GlobalTheory_CompanionTheory_AnalyticBound_factorial_bound
 -- name    : GlobalTheory.CompanionTheory.AnalyticBound.factorial_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T23:30:26.142283+00:00
 -- url     : https://prove2.me/theorems/955ed98d-b5f5-596d-85db-3a00cbe9ab3d

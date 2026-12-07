@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7e.hex_98.Def_AgnosticTNS_Supplement_OrdIndex
 -- name    : AgnosticTNS_Supplement_OrdIndex
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:40:13.889195+00:00
 -- url     : https://prove2.me/theorems/7e98de3c-a6cf-464a-bf13-b7d16e720aad
 -- title:

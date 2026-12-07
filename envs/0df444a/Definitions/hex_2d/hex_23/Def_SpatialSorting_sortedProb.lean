@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2d.hex_23.Def_SpatialSorting_sortedProb
 -- name    : SpatialSorting_sortedProb
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:45:49.761532+00:00
 -- url     : https://prove2.me/theorems/2d238a96-9b00-4a2f-9a30-b8a5be26a2eb
 -- title:

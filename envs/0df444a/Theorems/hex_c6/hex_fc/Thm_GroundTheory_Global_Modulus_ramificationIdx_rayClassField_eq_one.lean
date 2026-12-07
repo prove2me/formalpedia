@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_fc.Thm_GroundTheory_Global_Modulus_ramificationIdx_rayClassField_eq_one
 -- name    : GroundTheory.Global.Modulus.ramificationIdx_rayClassField_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T07:46:55.229477+00:00
 -- url     : https://prove2.me/theorems/c6fc25db-057d-5ed5-878b-46bad4417e22

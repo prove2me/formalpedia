@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_2a.Thm_GlobalTheory_IndefLinks_exists_ioP_of_realDat
 -- name    : GlobalTheory.IndefLinks.exists_ioP_of_realDat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T07:17:03.036774+00:00
 -- url     : https://prove2.me/theorems/862ab918-34a1-52cf-b054-0f02580075c1

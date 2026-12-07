@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ae.hex_ea.Def_RecordInaccuracy_Objective
 -- name    : RecordInaccuracy_Objective
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:14:44.73439+00:00
 -- url     : https://prove2.me/theorems/aeea7897-98ce-4ef0-94ce-477a8ad63bd7
 -- title:

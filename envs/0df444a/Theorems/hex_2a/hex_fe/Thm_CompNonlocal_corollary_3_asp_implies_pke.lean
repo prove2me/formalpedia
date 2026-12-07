@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2a.hex_fe.Thm_CompNonlocal_corollary_3_asp_implies_pke
 -- name    : CompNonlocal.corollary_3_asp_implies_pke
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:49:42.477257+00:00
 -- url     : https://prove2.me/theorems/2afe2272-b853-40d2-94cd-6a78e7eeae96
 -- title:

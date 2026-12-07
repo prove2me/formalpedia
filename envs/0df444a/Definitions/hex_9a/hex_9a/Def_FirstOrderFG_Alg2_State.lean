@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9a.hex_9a.Def_FirstOrderFG_Alg2_State
 -- name    : FirstOrderFG_Alg2_State
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:44:29.594117+00:00
 -- url     : https://prove2.me/theorems/9a9a713e-9c13-489f-bb53-dca192c718d4
 -- title:

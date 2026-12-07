@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1a.hex_d3.Def_TwoFoldOPI_singleInputState
 -- name    : TwoFoldOPI_singleInputState
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:46:19.985731+00:00
 -- url     : https://prove2.me/theorems/1ad33ee0-b03b-4475-bc18-871965469651
 -- title:

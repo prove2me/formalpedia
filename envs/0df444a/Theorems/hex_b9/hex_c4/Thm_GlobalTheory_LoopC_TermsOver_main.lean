@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_c4.Thm_GlobalTheory_LoopC_TermsOver_main
 -- name    : GlobalTheory.LoopC.TermsOver.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:32:06.129586+00:00
 -- url     : https://prove2.me/theorems/b9c4b591-35fb-5644-bbb9-16153cdc7df8

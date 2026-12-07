@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6f.hex_4e.Def_SNPTreedepth_Supplement_HasBoxRep
 -- name    : SNPTreedepth_Supplement_HasBoxRep
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:53:43.185877+00:00
 -- url     : https://prove2.me/theorems/6f4e835c-59b6-422f-b73e-92bb1af2adef
 -- title:

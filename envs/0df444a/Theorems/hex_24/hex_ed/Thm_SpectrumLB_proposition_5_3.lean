@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_24.hex_ed.Thm_SpectrumLB_proposition_5_3
 -- name    : SpectrumLB.proposition_5_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:37:22.428719+00:00
 -- url     : https://prove2.me/theorems/24edd992-01f2-4d2b-8e2f-a32d7e2f3029
 -- title:

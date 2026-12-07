@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_44.hex_52.Thm_BasketMVMNL_M_bound
 -- name    : BasketMVMNL.M_bound
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T10:31:45.517786+00:00
 -- url     : https://prove2.me/theorems/44527c94-bdc8-48b9-afde-d014088cb0ec
 -- title:

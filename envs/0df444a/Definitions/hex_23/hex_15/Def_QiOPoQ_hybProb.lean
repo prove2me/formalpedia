@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_23.hex_15.Def_QiOPoQ_hybProb
 -- name    : QiOPoQ_hybProb
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:04:18.623957+00:00
 -- url     : https://prove2.me/theorems/2315791c-c8c0-4e14-93a4-70955f6b330a
 -- title:

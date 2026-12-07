@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_44.hex_22.Thm_SampleRemoval_rounding_step
 -- name    : SampleRemoval.rounding_step
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T05:13:35.973691+00:00
 -- url     : https://prove2.me/theorems/4422fd30-e8d4-4322-abef-0f108f16e341
 -- title:

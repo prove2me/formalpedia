@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d6.hex_d8.Thm_GhostPenalty_proposition_3
 -- name    : GhostPenalty.proposition_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:38:25.888728+00:00
 -- url     : https://prove2.me/theorems/d6d89b85-a175-4a5f-966c-d3f702adda65
 -- title:

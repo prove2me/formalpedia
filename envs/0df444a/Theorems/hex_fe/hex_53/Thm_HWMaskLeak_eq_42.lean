@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fe.hex_53.Thm_HWMaskLeak_eq_42
 -- name    : HWMaskLeak.eq_42
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:33:59.085398+00:00
 -- url     : https://prove2.me/theorems/fe53bacb-2cb3-4899-8520-7c67728a203f
 -- title:

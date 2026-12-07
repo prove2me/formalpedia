@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_15.hex_78.Def_DRSub4633_wDens
 -- name    : DRSub4633_wDens
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T23:58:40.329974+00:00
 -- url     : https://prove2.me/theorems/1578e0e2-d245-4eb1-ab08-b0149ed3d77c
 -- title:

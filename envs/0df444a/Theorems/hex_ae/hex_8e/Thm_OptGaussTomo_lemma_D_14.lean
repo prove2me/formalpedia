@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ae.hex_8e.Thm_OptGaussTomo_lemma_D_14
 -- name    : OptGaussTomo.lemma_D_14
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:07:27.715204+00:00
 -- url     : https://prove2.me/theorems/ae8e57ad-5c80-4d45-ba12-c9a0f85a43a1
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5a.hex_33.Def_DynTargetMV_sqNorm
 -- name    : DynTargetMV_sqNorm
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:38:17.618384+00:00
 -- url     : https://prove2.me/theorems/5a3317ae-113a-4ab9-9891-9010bb15a17d
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8c.hex_52.Thm_WarrantyMatch_lemma_EC_1
 -- name    : WarrantyMatch.lemma_EC_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:37:29.485707+00:00
 -- url     : https://prove2.me/theorems/8c52af57-8548-4048-8f58-d00ee8bf4cd0
 -- title:

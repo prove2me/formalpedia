@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_03.Thm_GlobalTheory_HaarFactorOffPlace_lintegral_factor
 -- name    : GlobalTheory.HaarFactorOffPlace.lintegral_factor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:39:07.528163+00:00
 -- url     : https://prove2.me/theorems/5e03ce78-40d1-5627-9452-4ddc039e4062

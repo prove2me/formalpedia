@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_19.Thm_GlobalTheory_SeeConjAdj_hform_unitary
 -- name    : GlobalTheory.SeeConjAdj.hform_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:56:40.185926+00:00
 -- url     : https://prove2.me/theorems/c6192d85-3632-59a2-826a-5d4fbd96d78d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_ee.Thm_GlobalTheory_T_stable_twisted_orbital_unit_almost_all
 -- name    : GlobalTheory.T.stable_twisted_orbital_unit_almost_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T06:20:40.346508+00:00
 -- url     : https://prove2.me/theorems/aeee0864-4abd-5c73-8b74-47cd581da9b3

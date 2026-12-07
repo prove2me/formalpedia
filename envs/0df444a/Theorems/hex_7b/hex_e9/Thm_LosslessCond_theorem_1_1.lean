@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7b.hex_e9.Thm_LosslessCond_theorem_1_1
 -- name    : LosslessCond.theorem_1_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:33:38.661017+00:00
 -- url     : https://prove2.me/theorems/7be9ced6-d918-4ccb-a2db-d2b15de7f562
 -- title:

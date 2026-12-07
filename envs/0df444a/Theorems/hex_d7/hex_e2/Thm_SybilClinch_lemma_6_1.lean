@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d7.hex_e2.Thm_SybilClinch_lemma_6_1
 -- name    : SybilClinch.lemma_6_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:41:28.366578+00:00
 -- url     : https://prove2.me/theorems/d7e274a4-b7b0-495c-937b-400aa891681f
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f3.hex_62.Def_ReplicableDecisions_confidenceBound
 -- name    : ReplicableDecisions_confidenceBound
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:01:22.312531+00:00
 -- url     : https://prove2.me/theorems/f362ffab-6487-4ff5-8abc-d7a70d5c05c3
 -- title:

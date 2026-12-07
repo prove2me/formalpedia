@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4e.hex_81.Thm_RegimeDRCVaR_worstCase_eq_EC3
 -- name    : RegimeDRCVaR.worstCase_eq_EC3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:25:31.3536+00:00
 -- url     : https://prove2.me/theorems/4e8121c7-5938-4415-bdeb-f321d822445f
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5d.hex_cd.Def_FirstOrderFG_Dphi
 -- name    : FirstOrderFG_Dphi
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:44:27.611802+00:00
 -- url     : https://prove2.me/theorems/5dcdc8a9-0711-4561-a79a-b3fe7257cb2e
 -- title:

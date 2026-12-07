@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_af.hex_21.Thm_OracleStateHSP_Supplement_theorem_5_1
 -- name    : OracleStateHSP.Supplement.theorem_5_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:14:41.641163+00:00
 -- url     : https://prove2.me/theorems/af21defd-e737-4f37-bc1a-bbe1871c1381
 -- title:

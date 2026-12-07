@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b2.hex_c9.Thm_DoublyEffIP_theorem_5
 -- name    : DoublyEffIP.theorem_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:19:37.515091+00:00
 -- url     : https://prove2.me/theorems/b2c901ab-fc72-4131-87f8-a22e692013d4
 -- title:

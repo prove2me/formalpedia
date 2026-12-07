@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_7c.Thm_GlobalTheory_wittVector_exists_eq_pow_add_natCast_mul
 -- name    : GlobalTheory.wittVector_exists_eq_pow_add_natCast_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:24:50.235721+00:00
 -- url     : https://prove2.me/theorems/677c3e2d-ee1b-558b-ad97-642947bd5c39

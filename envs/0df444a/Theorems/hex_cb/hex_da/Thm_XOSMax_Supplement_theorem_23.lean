@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_cb.hex_da.Thm_XOSMax_Supplement_theorem_23
 -- name    : XOSMax.Supplement.theorem_23
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-27T01:39:29.578503+00:00
 -- url     : https://prove2.me/theorems/cbda614c-72db-475a-ad69-b5855ad29e4e
 -- title:

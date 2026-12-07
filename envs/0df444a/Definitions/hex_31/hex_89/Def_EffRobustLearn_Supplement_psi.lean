@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_31.hex_89.Def_EffRobustLearn_Supplement_psi
 -- name    : EffRobustLearn_Supplement_psi
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T10:16:41.19745+00:00
 -- url     : https://prove2.me/theorems/3189e7b1-ce34-403b-815b-f5e1bb7c0ec9
 -- title:

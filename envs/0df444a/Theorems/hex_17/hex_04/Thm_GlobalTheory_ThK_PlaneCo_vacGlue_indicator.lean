@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_04.Thm_GlobalTheory_ThK_PlaneCo_vacGlue_indicator
 -- name    : GlobalTheory.ThK.PlaneCo.vacGlue_indicator
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:11:54.296613+00:00
 -- url     : https://prove2.me/theorems/170471b7-8f05-5521-ba29-ec29fc8b1bc8

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b5.hex_6e.Thm_GlobalSinkhorn_eq_31
 -- name    : GlobalSinkhorn.eq_31
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T04:22:06.072966+00:00
 -- url     : https://prove2.me/theorems/b56e0f32-8994-4ff0-9911-45e7be01141e
 -- title:

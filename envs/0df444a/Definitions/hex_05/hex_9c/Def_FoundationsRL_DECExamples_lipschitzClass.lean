@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_05.hex_9c.Def_FoundationsRL_DECExamples_lipschitzClass
 -- name    : FoundationsRL_DECExamples_lipschitzClass
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:19:45.254682+00:00
 -- url     : https://prove2.me/theorems/059cec99-d0b9-4700-87cd-0e44dbf6b7e6
 -- title:

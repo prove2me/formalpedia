@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_62.hex_c0.Def_FairFlows_MaxMinimizer
 -- name    : FairFlows_MaxMinimizer
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:14:57.094553+00:00
 -- url     : https://prove2.me/theorems/62c03061-9b63-4fba-adce-35a725f95acd
 -- title:

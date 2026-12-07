@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_99.hex_c8.Def_MNLStability_Prog
 -- name    : MNLStability_Prog
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:26:24.144529+00:00
 -- url     : https://prove2.me/theorems/99c8385c-4d94-4001-8033-10867f3c6bd5
 -- title:

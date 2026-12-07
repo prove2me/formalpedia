@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_62.hex_4c.Def_DRBaseline_IsCustomerOptimal
 -- name    : DRBaseline_IsCustomerOptimal
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:41:24.951519+00:00
 -- url     : https://prove2.me/theorems/624cc636-d02c-4c88-bd3c-4643ee0763cc
 -- title:

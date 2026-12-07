@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_44.hex_32.Def_BayesClock_IsZeroPriceAuction
 -- name    : BayesClock_IsZeroPriceAuction
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:13:18.965637+00:00
 -- url     : https://prove2.me/theorems/443204a7-b514-4b3d-805e-e3259f640d4c
 -- title:

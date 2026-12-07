@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ef.hex_d3.Def_PFRelease_IsFriendlyDP
 -- name    : PFRelease_IsFriendlyDP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:45:52.866965+00:00
 -- url     : https://prove2.me/theorems/efd39209-0320-44c5-affc-e01b0d608c26
 -- title:

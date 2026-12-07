@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_05.hex_3c.Thm_FourMsgQMA_Supplement_theorem_7_1
 -- name    : FourMsgQMA.Supplement.theorem_7_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T16:34:21.74391+00:00
 -- url     : https://prove2.me/theorems/053cf13e-f9c4-40c2-bc88-aa5911d83495
 -- title:

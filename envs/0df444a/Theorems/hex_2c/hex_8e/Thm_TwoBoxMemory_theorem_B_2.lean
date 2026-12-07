@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2c.hex_8e.Thm_TwoBoxMemory_theorem_B_2
 -- name    : TwoBoxMemory.theorem_B_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:35:59.086955+00:00
 -- url     : https://prove2.me/theorems/2c8e65aa-3a75-4470-807b-6fcab28fd06c
 -- title:

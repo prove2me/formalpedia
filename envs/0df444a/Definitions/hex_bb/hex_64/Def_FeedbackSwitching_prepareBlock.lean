@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bb.hex_64.Def_FeedbackSwitching_prepareBlock
 -- name    : FeedbackSwitching_prepareBlock
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:39:37.687305+00:00
 -- url     : https://prove2.me/theorems/bb641767-5b23-4bf5-9c14-d81e9cbcca43
 -- title:

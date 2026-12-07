@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_85.Thm_GlobalTheory_GoodModUnr_chrTh_unrAt
 -- name    : GlobalTheory.GoodModUnr.chrTh_unrAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:45:53.033364+00:00
 -- url     : https://prove2.me/theorems/7b8524aa-a2b0-5e7e-89e2-6cd111f16f7f

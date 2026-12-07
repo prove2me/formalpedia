@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_cd.Thm_GlobalTheory_TowerRestrict_periodic_iso
 -- name    : GlobalTheory.TowerRestrict.periodic_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T20:08:21.712293+00:00
 -- url     : https://prove2.me/theorems/21cdc7c6-a362-5d17-b8ad-ad63fbb77251

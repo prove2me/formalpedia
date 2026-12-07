@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_82.hex_29.Def_SetMultCost_IsSetMultilinearOn
 -- name    : SetMultCost_IsSetMultilinearOn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T15:52:53.552205+00:00
 -- url     : https://prove2.me/theorems/8229b77f-fe6e-45f3-8632-b0955fb173ed
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_11.hex_4c.Def_KallMayerSLP_Multistage_ex31Measure
 -- name    : KallMayerSLP_Multistage_ex31Measure
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:13:46.956813+00:00
 -- url     : https://prove2.me/theorems/114c03c6-afd7-4b50-aa72-22bb75473984
 -- title:

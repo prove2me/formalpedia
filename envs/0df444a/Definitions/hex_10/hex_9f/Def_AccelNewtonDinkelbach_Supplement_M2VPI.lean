@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_10.hex_9f.Def_AccelNewtonDinkelbach_Supplement_M2VPI
 -- name    : AccelNewtonDinkelbach_Supplement_M2VPI
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T00:59:05.244197+00:00
 -- url     : https://prove2.me/theorems/109fb7ed-42e1-4faa-aadb-a94258c88dec
 -- title:

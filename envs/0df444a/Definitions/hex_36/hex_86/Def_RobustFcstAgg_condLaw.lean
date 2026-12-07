@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_36.hex_86.Def_RobustFcstAgg_condLaw
 -- name    : RobustFcstAgg_condLaw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:47:09.244055+00:00
 -- url     : https://prove2.me/theorems/3686e078-a620-493f-8c04-cebf1da9fdf6
 -- title:

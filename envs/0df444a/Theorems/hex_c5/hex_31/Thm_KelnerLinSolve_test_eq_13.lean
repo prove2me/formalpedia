@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c5.hex_31.Thm_KelnerLinSolve_test_eq_13
 -- name    : KelnerLinSolve.test_eq_13
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:55:35.485838+00:00
 -- url     : https://prove2.me/theorems/c531a09d-f4c9-477a-b1a1-0b88dbf2f3de
 -- title:

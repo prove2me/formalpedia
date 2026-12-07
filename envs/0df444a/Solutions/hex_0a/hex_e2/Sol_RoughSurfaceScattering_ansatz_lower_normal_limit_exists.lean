@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for RoughSurfaceScattering.ansatz_lower_normal_limit_exists
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @もち
 -- created : 2026-12-04T00:08:27.254792+00:00
 -- url     : https://prove2.me/submissions/3bed1a27-f2c6-4d15-a047-1ef61c765838
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Definitions.hex_93.hex_e2.Def_RoughSurfaceScattering_Basic

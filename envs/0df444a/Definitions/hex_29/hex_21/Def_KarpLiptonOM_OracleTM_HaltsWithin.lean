@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_29.hex_21.Def_KarpLiptonOM_OracleTM_HaltsWithin
 -- name    : KarpLiptonOM_OracleTM_HaltsWithin
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:44:05.990226+00:00
 -- url     : https://prove2.me/theorems/2921ec95-8dc5-47ba-a4be-0721772f4655
 -- title:

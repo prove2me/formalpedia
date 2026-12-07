@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b9.hex_9a.Def_OceanPlastic_Problem4
 -- name    : OceanPlastic_Problem4
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:51:29.156179+00:00
 -- url     : https://prove2.me/theorems/b99a3cd2-c0dd-4af6-b294-da11be89c137
 -- title:

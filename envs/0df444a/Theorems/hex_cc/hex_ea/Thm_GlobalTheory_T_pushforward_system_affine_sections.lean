@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_ea.Thm_GlobalTheory_T_pushforward_system_affine_sections
 -- name    : GlobalTheory.T.pushforward_system_affine_sections
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T19:10:43.240885+00:00
 -- url     : https://prove2.me/theorems/ccead733-6c6b-5f57-9590-cb6ff778d3ab

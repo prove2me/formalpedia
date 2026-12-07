@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_46.hex_6a.Thm_ReviewInfoShare_proposition_7
 -- name    : ReviewInfoShare.proposition_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:40:44.736116+00:00
 -- url     : https://prove2.me/theorems/466a7355-8a23-465b-89bd-44de831800ca
 -- title:

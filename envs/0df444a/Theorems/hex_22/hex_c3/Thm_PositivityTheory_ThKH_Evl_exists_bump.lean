@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_c3.Thm_PositivityTheory_ThKH_Evl_exists_bump
 -- name    : PositivityTheory.ThKH.Evl.exists_bump
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:40:57.634868+00:00
 -- url     : https://prove2.me/theorems/22c32f16-10c5-596f-a6eb-29749598fa8d

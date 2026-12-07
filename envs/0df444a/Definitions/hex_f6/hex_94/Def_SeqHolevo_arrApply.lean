@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f6.hex_94.Def_SeqHolevo_arrApply
 -- name    : SeqHolevo_arrApply
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:56:59.595094+00:00
 -- url     : https://prove2.me/theorems/f694f05e-4a27-412e-994b-7ee23f19ce66
 -- title:

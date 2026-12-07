@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_79.hex_b9.Def_CombOpt_TutteBerge_Multigraph_Path_IsAugmenting
 -- name    : CombOpt_TutteBerge_Multigraph_Path_IsAugmenting
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:07:25.937365+00:00
 -- url     : https://prove2.me/theorems/79b98771-9768-4f23-a19b-e4b12c4b1ef4
 -- title:

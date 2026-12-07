@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9f.hex_77.Thm_GuoZhaoADRC_theorem_3_1
 -- name    : GuoZhaoADRC.theorem_3_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:41:52.669627+00:00
 -- url     : https://prove2.me/theorems/9f770573-1bca-45c9-9134-6a5b06ec247f
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_19.hex_36.Thm_BimatrixStableSet_lemma_4
 -- name    : BimatrixStableSet.lemma_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:19:45.479672+00:00
 -- url     : https://prove2.me/theorems/19360d7e-a790-456c-abaf-b1b7ae3fbf79
 -- title:

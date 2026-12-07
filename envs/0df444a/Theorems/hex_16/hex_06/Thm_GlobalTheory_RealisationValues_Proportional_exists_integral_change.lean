@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_06.Thm_GlobalTheory_RealisationValues_Proportional_exists_integral_change
 -- name    : GlobalTheory.RealisationValues.Proportional.exists_integral_change
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:15:36.826677+00:00
 -- url     : https://prove2.me/theorems/1606d76f-492a-5c2d-988c-313142e69a52

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_b2.Thm_GlobalTheory_FinZeta_AbsZeta_hasSum_norm_kerGL
 -- name    : GlobalTheory.FinZeta.AbsZeta.hasSum_norm_kerGL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:35:45.632336+00:00
 -- url     : https://prove2.me/theorems/84b20a33-d60b-50cc-8e94-e492d1cf2fb3

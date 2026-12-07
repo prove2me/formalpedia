@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_34.hex_70.Def_MatroidOptGame_Live
 -- name    : MatroidOptGame_Live
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:54:09.471577+00:00
 -- url     : https://prove2.me/theorems/3470dffb-1418-4ab5-bad0-948c17063d76
 -- title:

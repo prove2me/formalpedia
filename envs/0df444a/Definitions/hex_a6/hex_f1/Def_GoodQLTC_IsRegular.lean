@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a6.hex_f1.Def_GoodQLTC_IsRegular
 -- name    : GoodQLTC_IsRegular
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:43:53.618123+00:00
 -- url     : https://prove2.me/theorems/a6f11ec2-f3dc-4d41-a211-e1105e1a8b01
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_28.hex_8b.Thm_EnvelopeMSLP_theorem_3
 -- name    : EnvelopeMSLP.theorem_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:31:58.2857+00:00
 -- url     : https://prove2.me/theorems/288b057a-8a09-4ba6-a01e-7eaaeefcd800
 -- title:

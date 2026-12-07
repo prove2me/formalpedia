@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_45.hex_12.Def_NAMatchEst_EdgeStats
 -- name    : NAMatchEst_EdgeStats
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T02:51:39.918139+00:00
 -- url     : https://prove2.me/theorems/45129428-baf2-4b4f-be5d-1ff9d9873c42
 -- title:

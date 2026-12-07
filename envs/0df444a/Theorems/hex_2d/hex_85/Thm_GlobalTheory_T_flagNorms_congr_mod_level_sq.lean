@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_85.Thm_GlobalTheory_T_flagNorms_congr_mod_level_sq
 -- name    : GlobalTheory.T.flagNorms_congr_mod_level_sq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:05:15.890517+00:00
 -- url     : https://prove2.me/theorems/2d85da38-40d6-5b51-8830-18ec30711a09

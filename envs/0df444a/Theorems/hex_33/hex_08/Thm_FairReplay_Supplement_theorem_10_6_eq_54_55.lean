@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_33.hex_08.Thm_FairReplay_Supplement_theorem_10_6_eq_54_55
 -- name    : FairReplay.Supplement.theorem_10_6_eq_54_55
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T13:56:27.848076+00:00
 -- url     : https://prove2.me/theorems/3308e49d-6c90-4c37-b209-ae3e5f0fae04
 -- title:

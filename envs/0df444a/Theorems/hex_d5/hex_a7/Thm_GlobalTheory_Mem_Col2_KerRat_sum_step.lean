@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_a7.Thm_GlobalTheory_Mem_Col2_KerRat_sum_step
 -- name    : GlobalTheory.Mem.Col2.KerRat.sum_step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:54:28.769701+00:00
 -- url     : https://prove2.me/theorems/d5a72e45-73c9-5dc4-bfa8-72cf54741704

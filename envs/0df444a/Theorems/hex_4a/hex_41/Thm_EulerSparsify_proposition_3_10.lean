@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4a.hex_41.Thm_EulerSparsify_proposition_3_10
 -- name    : EulerSparsify.proposition_3_10
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:32:25.999863+00:00
 -- url     : https://prove2.me/theorems/4a41d8cd-4aa6-423c-89a0-7883756c21cc
 -- title:

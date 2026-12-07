@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_6a.Thm_UpperTheory_ConvolutionTheory_G2_ellCsr
 -- name    : UpperTheory.ConvolutionTheory.G2.ellCsr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:37:22.568809+00:00
 -- url     : https://prove2.me/theorems/496ad411-397d-50a3-bac0-ce2fc4c799a1

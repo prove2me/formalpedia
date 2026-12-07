@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_4d.Thm_GlobalTheory_TorusOnto_restrict_surjective
 -- name    : GlobalTheory.TorusOnto.restrict_surjective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T05:04:18.586372+00:00
 -- url     : https://prove2.me/theorems/614da7a9-d669-58d8-8db8-d667b016dcaf

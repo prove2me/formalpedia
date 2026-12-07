@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_83.hex_1e.Thm_DotySW_Deranged_deranged_schurWeyl
 -- name    : DotySW.Deranged.deranged_schurWeyl
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:39:03.255485+00:00
 -- url     : https://prove2.me/theorems/831e6c5d-190d-4d8b-b183-8e57ee52e8d5
 -- title:

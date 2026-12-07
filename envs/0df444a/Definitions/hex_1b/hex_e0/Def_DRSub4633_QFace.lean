@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1b.hex_e0.Def_DRSub4633_QFace
 -- name    : DRSub4633_QFace
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:06:21.772699+00:00
 -- url     : https://prove2.me/theorems/1be0b740-87ea-4065-8644-bd8c86570db9
 -- title:

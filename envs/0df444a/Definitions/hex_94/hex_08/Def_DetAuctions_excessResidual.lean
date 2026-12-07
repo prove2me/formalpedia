@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_94.hex_08.Def_DetAuctions_excessResidual
 -- name    : DetAuctions_excessResidual
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:16:19.733313+00:00
 -- url     : https://prove2.me/theorems/9408ed94-b942-4818-987a-6f42137fb7f5
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_62.hex_22.Def_FirstOrderFG_Alg2_sumOn
 -- name    : FirstOrderFG_Alg2_sumOn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:53:01.713708+00:00
 -- url     : https://prove2.me/theorems/62227477-7e35-425c-a7ac-45ba98ca6e1e
 -- title:

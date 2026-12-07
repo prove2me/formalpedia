@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c2.hex_6a.Thm_TSDRiem_theorem_4_5
 -- name    : TSDRiem.theorem_4_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:30:52.457166+00:00
 -- url     : https://prove2.me/theorems/c26ac4a6-0ad3-404b-abaf-523a8891c44b
 -- title:

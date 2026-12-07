@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_d5.Thm_GlobalTheory_DblEvalLaw_rho_apply_zero
 -- name    : GlobalTheory.DblEvalLaw.rho_apply_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:29:16.088269+00:00
 -- url     : https://prove2.me/theorems/36d5338b-0f5b-55ce-93dd-6ebbceca4fd5

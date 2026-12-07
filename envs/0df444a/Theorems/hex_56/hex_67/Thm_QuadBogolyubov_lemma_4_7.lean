@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_56.hex_67.Thm_QuadBogolyubov_lemma_4_7
 -- name    : QuadBogolyubov.lemma_4_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:04:58.590037+00:00
 -- url     : https://prove2.me/theorems/566792a8-7edf-486c-b903-d48baa7c8293
 -- title:

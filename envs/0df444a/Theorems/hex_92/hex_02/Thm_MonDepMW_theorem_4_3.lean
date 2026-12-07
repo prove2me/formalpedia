@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_92.hex_02.Thm_MonDepMW_theorem_4_3
 -- name    : MonDepMW.theorem_4_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:52:08.701013+00:00
 -- url     : https://prove2.me/theorems/92029006-22e2-4981-ac09-7933d3c82039
 -- title:

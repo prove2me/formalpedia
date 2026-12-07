@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_83.hex_e7.Def_RobustSPUA_LP
 -- name    : RobustSPUA_LP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T12:43:19.073667+00:00
 -- url     : https://prove2.me/theorems/83e7f7db-acd4-4d75-90da-5de497703a2b
 -- title:

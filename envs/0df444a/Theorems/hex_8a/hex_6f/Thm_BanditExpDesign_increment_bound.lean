@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8a.hex_6f.Thm_BanditExpDesign_increment_bound
 -- name    : BanditExpDesign.increment_bound
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:36:12.892519+00:00
 -- url     : https://prove2.me/theorems/8a6f8dcd-6797-4b6f-a2a8-d9116e491dc8
 -- title:

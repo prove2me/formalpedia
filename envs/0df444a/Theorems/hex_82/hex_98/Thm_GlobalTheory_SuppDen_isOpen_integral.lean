@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_98.Thm_GlobalTheory_SuppDen_isOpen_integral
 -- name    : GlobalTheory.SuppDen.isOpen_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:14:12.208351+00:00
 -- url     : https://prove2.me/theorems/8298cb94-ab99-50f7-9cef-819ba174d669

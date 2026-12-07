@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_42.hex_03.Def_ShamirLLR_relations
 -- name    : ShamirLLR_relations
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T08:26:02.002586+00:00
 -- url     : https://prove2.me/theorems/42035c14-df67-47a5-ad08-2c1ba6d4ac43
 -- title:

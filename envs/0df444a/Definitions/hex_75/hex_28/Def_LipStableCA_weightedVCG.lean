@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_75.hex_28.Def_LipStableCA_weightedVCG
 -- name    : LipStableCA_weightedVCG
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:48:47.353194+00:00
 -- url     : https://prove2.me/theorems/75284f8e-9cca-46d3-b839-8fe759ab140c
 -- title:

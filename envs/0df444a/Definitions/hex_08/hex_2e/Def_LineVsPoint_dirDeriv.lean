@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_08.hex_2e.Def_LineVsPoint_dirDeriv
 -- name    : LineVsPoint_dirDeriv
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T08:03:05.433328+00:00
 -- url     : https://prove2.me/theorems/082e17de-516e-41c4-bfa1-c5869731114d
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4f.hex_05.Thm_AlgoPFR_lemma_4_4_sum_access
 -- name    : AlgoPFR.lemma_4_4_sum_access
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:44:27.002208+00:00
 -- url     : https://prove2.me/theorems/4f05670a-7609-4e1f-81a2-8e2088af22ee
 -- title:

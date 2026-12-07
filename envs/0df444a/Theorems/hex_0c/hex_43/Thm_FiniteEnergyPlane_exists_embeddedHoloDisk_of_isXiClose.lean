@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_43.Thm_FiniteEnergyPlane_exists_embeddedHoloDisk_of_isXiClose
 -- name    : FiniteEnergyPlane.exists_embeddedHoloDisk_of_isXiClose
--- status  : Open
+-- status  : Proved
 -- author  : @Mazecto
 -- created : 2026-12-04T19:47:48.730339+00:00
 -- url     : https://prove2.me/theorems/0c4335f6-50ab-595e-b715-5af8287425ab

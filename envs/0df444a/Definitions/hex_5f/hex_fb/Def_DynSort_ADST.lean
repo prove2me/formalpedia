@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5f.hex_fb.Def_DynSort_ADST
 -- name    : DynSort_ADST
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:39:22.509193+00:00
 -- url     : https://prove2.me/theorems/5ffb0d14-037c-4d85-ad79-f9eb7646a717
 -- title:

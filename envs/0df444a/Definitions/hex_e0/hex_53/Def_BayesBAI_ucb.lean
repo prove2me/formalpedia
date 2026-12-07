@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e0.hex_53.Def_BayesBAI_ucb
 -- name    : BayesBAI_ucb
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T07:54:45.003657+00:00
 -- url     : https://prove2.me/theorems/e0535561-df0a-4227-a553-34d3be6ad0d7
 -- title:

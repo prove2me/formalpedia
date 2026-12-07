@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c8.hex_59.Def_VDCyclePack_encWeighted
 -- name    : VDCyclePack_encWeighted
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T13:09:08.608939+00:00
 -- url     : https://prove2.me/theorems/c859633c-de49-4716-8da9-6aee9919c64f
 -- title:

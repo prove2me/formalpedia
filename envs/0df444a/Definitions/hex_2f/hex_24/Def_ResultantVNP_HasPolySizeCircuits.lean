@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2f.hex_24.Def_ResultantVNP_HasPolySizeCircuits
 -- name    : ResultantVNP_HasPolySizeCircuits
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T22:27:39.025103+00:00
 -- url     : https://prove2.me/theorems/2f24e095-eb08-408f-9cbd-ccec28a1a314
 -- title:

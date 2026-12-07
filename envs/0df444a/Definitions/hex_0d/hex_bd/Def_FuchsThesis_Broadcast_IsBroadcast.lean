@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0d.hex_bd.Def_FuchsThesis_Broadcast_IsBroadcast
 -- name    : FuchsThesis_Broadcast_IsBroadcast
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T15:56:39.881307+00:00
 -- url     : https://prove2.me/theorems/0dbd4666-2fda-4086-ab1d-cc89160e5e30
 -- title:

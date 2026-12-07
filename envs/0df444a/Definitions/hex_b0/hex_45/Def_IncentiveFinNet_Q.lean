@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b0.hex_45.Def_IncentiveFinNet_Q
 -- name    : IncentiveFinNet_Q
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:18:03.908082+00:00
 -- url     : https://prove2.me/theorems/b0459cc9-0d63-4cfd-9cda-1a2cb968ddc6
 -- title:

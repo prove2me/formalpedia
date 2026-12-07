@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ae.hex_44.Def_FoundationsRL_E2DStructured_OnlineRegressionGuarantee
 -- name    : FoundationsRL_E2DStructured_OnlineRegressionGuarantee
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:21:27.339031+00:00
 -- url     : https://prove2.me/theorems/ae44d43e-1d5f-4234-8b2e-c18f559744f5
 -- title:

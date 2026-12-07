@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c6.hex_f7.Def_DIObliviousTransfer_Protocol
 -- name    : DIObliviousTransfer_Protocol
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T09:03:59.785415+00:00
 -- url     : https://prove2.me/theorems/c6f77444-accd-42eb-aae3-6b5710e092a9
 -- title:

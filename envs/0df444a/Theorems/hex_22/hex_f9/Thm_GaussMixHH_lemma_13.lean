@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_22.hex_f9.Thm_GaussMixHH_lemma_13
 -- name    : GaussMixHH.lemma_13
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:33:31.007217+00:00
 -- url     : https://prove2.me/theorems/22f906a9-00e1-4228-8d15-79f81635ba6f
 -- title:

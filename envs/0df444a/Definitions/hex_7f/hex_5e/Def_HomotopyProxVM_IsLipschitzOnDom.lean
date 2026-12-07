@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7f.hex_5e.Def_HomotopyProxVM_IsLipschitzOnDom
 -- name    : HomotopyProxVM_IsLipschitzOnDom
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:35:51.130478+00:00
 -- url     : https://prove2.me/theorems/7f5e1ce9-e803-407f-854e-fa0cc8fc5891
 -- title:

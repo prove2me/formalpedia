@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_81.hex_65.Def_LowAccLTC_PartiteComplex
 -- name    : LowAccLTC_PartiteComplex
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:36:41.21446+00:00
 -- url     : https://prove2.me/theorems/8165348e-e367-4cc2-96ad-50e62a5e09b9
 -- title:

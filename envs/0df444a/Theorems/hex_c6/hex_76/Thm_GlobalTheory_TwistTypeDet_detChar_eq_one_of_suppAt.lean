@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_76.Thm_GlobalTheory_TwistTypeDet_detChar_eq_one_of_suppAt
 -- name    : GlobalTheory.TwistTypeDet.detChar_eq_one_of_suppAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:41:44.055294+00:00
 -- url     : https://prove2.me/theorems/c6764a1e-3326-5344-b336-a7d4bbdc1806

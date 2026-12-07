@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e8.hex_33.Def_PhiSobBayes_phiEnt
 -- name    : PhiSobBayes_phiEnt
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T23:05:03.957064+00:00
 -- url     : https://prove2.me/theorems/e833405d-74c5-4a26-ba36-cc99e5eac8c5
 -- title:

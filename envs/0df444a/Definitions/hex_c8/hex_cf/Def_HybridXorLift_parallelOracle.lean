@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c8.hex_cf.Def_HybridXorLift_parallelOracle
 -- name    : HybridXorLift_parallelOracle
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:11:45.193692+00:00
 -- url     : https://prove2.me/theorems/c8cf2c18-b65a-4aa1-a67d-aa373165c3b7
 -- title:

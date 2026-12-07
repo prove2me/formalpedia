@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c3.hex_88.Thm_FeedbackSwitching_proposition_4
 -- name    : FeedbackSwitching.proposition_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:41:18.810622+00:00
 -- url     : https://prove2.me/theorems/c388ada3-3b0d-4082-a221-2802800afd77
 -- title:

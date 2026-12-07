@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e5.hex_15.Def_AFIsingKS_overlap
 -- name    : AFIsingKS_overlap
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T10:13:50.421769+00:00
 -- url     : https://prove2.me/theorems/e51585ec-1c38-42bc-ac74-a863b16b664b
 -- title:

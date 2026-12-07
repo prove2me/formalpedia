@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_27.hex_cb.Thm_GSRandomOrder_proposition_B_6
 -- name    : GSRandomOrder.proposition_B_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T17:04:54.125199+00:00
 -- url     : https://prove2.me/theorems/27cbf325-188f-47a7-8acd-8bcb3826ce89
 -- title:

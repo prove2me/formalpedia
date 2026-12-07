@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c8.hex_d9.Def_AgnosticTNS_Supplement_TCIndex
 -- name    : AgnosticTNS_Supplement_TCIndex
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:41:03.616208+00:00
 -- url     : https://prove2.me/theorems/c8d9f993-7f8c-4081-a741-e64c0f4deb29
 -- title:

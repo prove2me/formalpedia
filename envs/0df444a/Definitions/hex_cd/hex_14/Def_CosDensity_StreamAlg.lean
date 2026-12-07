@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cd.hex_14.Def_CosDensity_StreamAlg
 -- name    : CosDensity_StreamAlg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:37:44.646873+00:00
 -- url     : https://prove2.me/theorems/cd149aa2-5d46-4a40-aa8d-744685adc1dc
 -- title:

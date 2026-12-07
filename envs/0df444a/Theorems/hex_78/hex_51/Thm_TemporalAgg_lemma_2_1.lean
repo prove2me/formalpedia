@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_78.hex_51.Thm_TemporalAgg_lemma_2_1
 -- name    : TemporalAgg.lemma_2_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:37:47.143203+00:00
 -- url     : https://prove2.me/theorems/78512e0d-2e72-474c-b24a-e65c913f4707
 -- title:

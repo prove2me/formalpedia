@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b9.hex_7f.Def_SparseHistComm_Protocol
 -- name    : SparseHistComm_Protocol
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:36:49.89397+00:00
 -- url     : https://prove2.me/theorems/b97f8fa4-d191-458f-8de3-15ae9bda1596
 -- title:

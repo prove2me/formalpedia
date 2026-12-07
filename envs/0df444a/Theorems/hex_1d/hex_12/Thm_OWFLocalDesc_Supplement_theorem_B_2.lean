@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1d.hex_12.Thm_OWFLocalDesc_Supplement_theorem_B_2
 -- name    : OWFLocalDesc.Supplement.theorem_B_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T17:02:03.646589+00:00
 -- url     : https://prove2.me/theorems/1d121147-4562-4a24-bde0-b3279e5c7466
 -- title:

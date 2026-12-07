@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_92.hex_ae.Thm_SigRoute_theorem_14_mgf_step
 -- name    : SigRoute.theorem_14_mgf_step
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-12T06:43:10.821225+00:00
 -- url     : https://prove2.me/theorems/92aea637-6386-43f7-abd6-cc2bdef63eb4
 -- title:

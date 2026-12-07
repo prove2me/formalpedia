@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_87.hex_67.Def_QCollLB_Supplement_testProb
 -- name    : QCollLB_Supplement_testProb
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T10:10:09.943066+00:00
 -- url     : https://prove2.me/theorems/8767642b-ad52-4b95-92ff-8478e19d325e
 -- title:

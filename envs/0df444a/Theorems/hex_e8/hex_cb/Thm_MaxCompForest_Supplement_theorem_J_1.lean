@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e8.hex_cb.Thm_MaxCompForest_Supplement_theorem_J_1
 -- name    : MaxCompForest.Supplement.theorem_J_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:29:53.907203+00:00
 -- url     : https://prove2.me/theorems/e8cbe01a-cd5b-4879-aa91-4ee1fad995d7
 -- title:

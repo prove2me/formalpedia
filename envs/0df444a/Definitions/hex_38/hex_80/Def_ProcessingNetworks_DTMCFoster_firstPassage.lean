@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_38.hex_80.Def_ProcessingNetworks_DTMCFoster_firstPassage
 -- name    : ProcessingNetworks_DTMCFoster_firstPassage
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:26:30.739182+00:00
 -- url     : https://prove2.me/theorems/3880cea5-4244-491e-9eb4-9466a0a4efb2
 -- title:

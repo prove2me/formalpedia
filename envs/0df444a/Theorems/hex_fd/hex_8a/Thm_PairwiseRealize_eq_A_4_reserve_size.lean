@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fd.hex_8a.Thm_PairwiseRealize_eq_A_4_reserve_size
 -- name    : PairwiseRealize.eq_A_4_reserve_size
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:55:42.123637+00:00
 -- url     : https://prove2.me/theorems/fd8a2196-1ddf-4f6d-80ca-79293bf2a643
 -- title:

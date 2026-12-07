@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d5.hex_b8.Def_MinSumFPT_IsFar
 -- name    : MinSumFPT_IsFar
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:16:40.319404+00:00
 -- url     : https://prove2.me/theorems/d5b80406-effe-4c52-8a2c-123d4fbcca01
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8a.hex_90.Def_BrouwerLaplacian_splitGraphOf
 -- name    : BrouwerLaplacian_splitGraphOf
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:58:21.172809+00:00
 -- url     : https://prove2.me/theorems/8a90f15f-f8bf-474f-989b-f6bc68eda276
 -- title:

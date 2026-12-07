@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_69.hex_06.Def_ReplicableOL_modeDefect
 -- name    : ReplicableOL_modeDefect
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:43:37.201236+00:00
 -- url     : https://prove2.me/theorems/690692ea-55ce-4f3a-a100-fd7817d9cf00
 -- title:

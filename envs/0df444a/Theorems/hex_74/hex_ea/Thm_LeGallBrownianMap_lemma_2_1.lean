@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_74.hex_ea.Thm_LeGallBrownianMap_lemma_2_1
 -- name    : LeGallBrownianMap.lemma_2_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:38:02.532415+00:00
 -- url     : https://prove2.me/theorems/74ea98cb-0674-49ca-b8a4-697b8dca4d19
 -- title:

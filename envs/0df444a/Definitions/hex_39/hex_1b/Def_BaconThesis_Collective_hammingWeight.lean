@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_39.hex_1b.Def_BaconThesis_Collective_hammingWeight
 -- name    : BaconThesis_Collective_hammingWeight
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:12:10.434806+00:00
 -- url     : https://prove2.me/theorems/391bff4e-1691-4871-b139-d3b9c686bd8b
 -- title:

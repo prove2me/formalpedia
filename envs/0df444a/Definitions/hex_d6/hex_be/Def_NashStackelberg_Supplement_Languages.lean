@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d6.hex_be.Def_NashStackelberg_Supplement_Languages
 -- name    : NashStackelberg_Supplement_Languages
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T00:31:38.881844+00:00
 -- url     : https://prove2.me/theorems/d6be516e-e0e8-4aad-a78a-6c95e4eca4f8
 -- title:

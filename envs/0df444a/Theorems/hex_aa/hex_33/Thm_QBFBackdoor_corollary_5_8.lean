@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_aa.hex_33.Thm_QBFBackdoor_corollary_5_8
 -- name    : QBFBackdoor.corollary_5_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:35:27.363952+00:00
 -- url     : https://prove2.me/theorems/aa339922-01c0-4a1c-8137-6f3f38ba0e6d
 -- title:

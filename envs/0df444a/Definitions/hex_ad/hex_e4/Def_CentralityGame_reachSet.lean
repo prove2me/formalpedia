@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ad.hex_e4.Def_CentralityGame_reachSet
 -- name    : CentralityGame_reachSet
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:13:25.328346+00:00
 -- url     : https://prove2.me/theorems/ade4d68a-ba55-4820-b870-bb3f8f961078
 -- title:

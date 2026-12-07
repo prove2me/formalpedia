@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c9.hex_7b.Def_PADMPriv_Supplement_stopPadmLawLap
 -- name    : PADMPriv_Supplement_stopPadmLawLap
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:49:37.583211+00:00
 -- url     : https://prove2.me/theorems/c97ba82c-dbbc-4746-9891-cf13d7dce6d4
 -- title:

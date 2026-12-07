@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9c.hex_21.Thm_LowDepthPRF_lemma_3_10
 -- name    : LowDepthPRF.lemma_3_10
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:36:41.406991+00:00
 -- url     : https://prove2.me/theorems/9c21e0b2-831b-4977-9855-a9c8bd46c692
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_0b.hex_ae.Thm_TiltedCvx_theorem_34
 -- name    : TiltedCvx.theorem_34
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:40:52.1001+00:00
 -- url     : https://prove2.me/theorems/0bae9abe-6e6f-4cca-a15a-fdad69c81f35
 -- title:

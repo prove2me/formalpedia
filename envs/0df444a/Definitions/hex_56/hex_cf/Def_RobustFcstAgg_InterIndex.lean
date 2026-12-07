@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_56.hex_cf.Def_RobustFcstAgg_InterIndex
 -- name    : RobustFcstAgg_InterIndex
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:41:14.198099+00:00
 -- url     : https://prove2.me/theorems/56cf6ac6-b002-46d1-b2fc-8412057b5c5d
 -- title:

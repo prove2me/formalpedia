@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_37.hex_38.Def_LogStarBinPacking_AdmissibleTreeData
 -- name    : LogStarBinPacking_AdmissibleTreeData
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:29:36.829997+00:00
 -- url     : https://prove2.me/theorems/37382b03-48d0-4a01-9fa5-464abb9c183a
 -- title:

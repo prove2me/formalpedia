@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e5.hex_48.Def_ShadowBootstrap_walshHadamard
 -- name    : ShadowBootstrap_walshHadamard
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:22:55.833522+00:00
 -- url     : https://prove2.me/theorems/e5488c6c-008b-4169-8a63-cec09eb5e50b
 -- title:

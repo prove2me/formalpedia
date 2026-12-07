@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a6.hex_6d.Def_GradSuffice_DetAlg_lastQuery
 -- name    : GradSuffice_DetAlg_lastQuery
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:20:17.536898+00:00
 -- url     : https://prove2.me/theorems/a66d9acf-deef-4a35-8f40-2b53f8047743
 -- title:

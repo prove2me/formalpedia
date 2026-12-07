@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_75.hex_f2.Thm_TemporalAgg_Supplement_theorem_1_6
 -- name    : TemporalAgg.Supplement.theorem_1_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:20:20.427636+00:00
 -- url     : https://prove2.me/theorems/75f236ef-3b78-4028-b03d-05f2ff1805b0
 -- title:

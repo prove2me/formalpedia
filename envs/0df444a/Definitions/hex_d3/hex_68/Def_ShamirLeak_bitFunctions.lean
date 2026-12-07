@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d3.hex_68.Def_ShamirLeak_bitFunctions
 -- name    : ShamirLeak_bitFunctions
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:12:01.904295+00:00
 -- url     : https://prove2.me/theorems/d368b138-7087-4f82-8019-f15fab9901b0
 -- title:

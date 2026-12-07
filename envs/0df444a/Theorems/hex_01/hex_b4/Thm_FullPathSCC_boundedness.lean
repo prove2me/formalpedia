@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_01.hex_b4.Thm_FullPathSCC_boundedness
 -- name    : FullPathSCC.boundedness
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:23:14.711195+00:00
 -- url     : https://prove2.me/theorems/01b461c7-8b76-4249-b380-832d55ef6323
 -- title:

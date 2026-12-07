@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_66.hex_71.Def_MultiIssueMediation_ConsistentOrdering
 -- name    : MultiIssueMediation_ConsistentOrdering
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:18:33.832617+00:00
 -- url     : https://prove2.me/theorems/6671dca4-1cbc-4bf7-980b-2d12c210c55d
 -- title:

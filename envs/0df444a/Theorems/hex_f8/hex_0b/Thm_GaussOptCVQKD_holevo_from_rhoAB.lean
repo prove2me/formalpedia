@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f8.hex_0b.Thm_GaussOptCVQKD_holevo_from_rhoAB
 -- name    : GaussOptCVQKD.holevo_from_rhoAB
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T16:01:27.350003+00:00
 -- url     : https://prove2.me/theorems/f80b36c6-3263-4f98-ad31-7cb3bacfe2ce
 -- title:

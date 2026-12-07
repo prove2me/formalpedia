@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_68.Thm_GlobalTheory_T_exists_smooth_partition_of_unity_complexPoints
 -- name    : GlobalTheory.T.exists_smooth_partition_of_unity_complexPoints
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:04:33.579702+00:00
 -- url     : https://prove2.me/theorems/bc682ea9-08ba-501d-a85e-e8e5cbabafd2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_f8.Thm_GlobalTheory_LevScalar_isIntegral_eig
 -- name    : GlobalTheory.LevScalar.isIntegral_eig
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:44:51.999638+00:00
 -- url     : https://prove2.me/theorems/57f86cce-d39c-5b83-a54c-46ecfb14e39b

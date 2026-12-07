@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_78.hex_e2.Thm_BorelRobustMDP_lemma_8_1
 -- name    : BorelRobustMDP.lemma_8_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:15:29.963458+00:00
 -- url     : https://prove2.me/theorems/78e23245-621a-4cac-893a-a43a2c644e21
 -- title:

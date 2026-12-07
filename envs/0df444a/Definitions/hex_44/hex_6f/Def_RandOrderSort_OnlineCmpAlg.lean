@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_44.hex_6f.Def_RandOrderSort_OnlineCmpAlg
 -- name    : RandOrderSort_OnlineCmpAlg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:03:10.833106+00:00
 -- url     : https://prove2.me/theorems/446f7ff9-9fc1-4174-bf35-7a37e6546131
 -- title:

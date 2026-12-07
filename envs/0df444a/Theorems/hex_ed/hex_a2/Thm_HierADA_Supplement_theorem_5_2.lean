@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ed.hex_a2.Thm_HierADA_Supplement_theorem_5_2
 -- name    : HierADA.Supplement.theorem_5_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:39:34.286021+00:00
 -- url     : https://prove2.me/theorems/eda2db75-65ee-4a33-928f-70310f7bf01b
 -- title:

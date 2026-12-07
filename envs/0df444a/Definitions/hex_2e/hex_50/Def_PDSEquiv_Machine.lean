@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2e.hex_50.Def_PDSEquiv_Machine
 -- name    : PDSEquiv_Machine
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:01:40.971202+00:00
 -- url     : https://prove2.me/theorems/2e5021db-b1db-4ff0-891a-08f42d9ead7f
 -- title:

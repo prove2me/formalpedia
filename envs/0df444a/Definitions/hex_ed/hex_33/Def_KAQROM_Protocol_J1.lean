@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ed.hex_33.Def_KAQROM_Protocol_J1
 -- name    : KAQROM_Protocol_J1
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:36:17.389548+00:00
 -- url     : https://prove2.me/theorems/ed33f1f9-b3aa-44c3-9497-78ff32f2abb7
 -- title:

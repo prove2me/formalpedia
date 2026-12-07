@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2b.hex_5d.Def_MonoidProdQ_prodMap
 -- name    : MonoidProdQ_prodMap
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T04:41:43.14506+00:00
 -- url     : https://prove2.me/theorems/2b5d540f-098e-4a04-a098-2ae1a4f60005
 -- title:

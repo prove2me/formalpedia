@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_78.Thm_GlobalTheory_ProjLift_goodProjector_levelMultiplicitySpace_mem_goodRows
 -- name    : GlobalTheory.ProjLift.goodProjector_levelMultiplicitySpace_mem_goodRows
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:51:07.680799+00:00
 -- url     : https://prove2.me/theorems/a27821d6-ac59-5ae9-942a-eff0f61bab94

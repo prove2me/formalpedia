@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4c.hex_5a.Def_BaconThesis_OSRUnitary_IsTracePreservingOSR
 -- name    : BaconThesis_OSRUnitary_IsTracePreservingOSR
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:58:09.826991+00:00
 -- url     : https://prove2.me/theorems/4c5ad619-d15b-475f-b233-f1d6f65ef993
 -- title:

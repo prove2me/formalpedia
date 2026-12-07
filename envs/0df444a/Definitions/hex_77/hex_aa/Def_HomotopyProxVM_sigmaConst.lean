@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_77.hex_aa.Def_HomotopyProxVM_sigmaConst
 -- name    : HomotopyProxVM_sigmaConst
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:36:38.882687+00:00
 -- url     : https://prove2.me/theorems/77aa93f4-e0bd-4db2-a9eb-ea05d0deb837
 -- title:

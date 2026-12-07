@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_94.hex_62.Def_TriFormQ_AdaptiveAlg_maxQueries
 -- name    : TriFormQ_AdaptiveAlg_maxQueries
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T21:46:10.323975+00:00
 -- url     : https://prove2.me/theorems/94626478-d10a-4154-89ce-967c6eef3f36
 -- title:

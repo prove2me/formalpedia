@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f4.hex_b5.Thm_LogStarBinPacking_lemma_2_1
 -- name    : LogStarBinPacking.lemma_2_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:33:09.083331+00:00
 -- url     : https://prove2.me/theorems/f4b57f8d-d47a-450a-aaca-7d161bb72fea
 -- title:

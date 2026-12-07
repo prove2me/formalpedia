@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_75.hex_46.Thm_RevisitXor_claim_7_2
 -- name    : RevisitXor.claim_7_2
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T17:04:54.2954+00:00
 -- url     : https://prove2.me/theorems/754625ab-9244-45d5-b329-a5468c8e02a6
 -- title:

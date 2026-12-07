@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_43.hex_13.Def_HierADA_objective
 -- name    : HierADA_objective
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:58:07.989128+00:00
 -- url     : https://prove2.me/theorems/43132dbf-a1c3-4708-b892-22ccc70b752e
 -- title:

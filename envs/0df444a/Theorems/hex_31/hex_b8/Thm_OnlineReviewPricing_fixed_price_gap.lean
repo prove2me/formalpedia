@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_31.hex_b8.Thm_OnlineReviewPricing_fixed_price_gap
 -- name    : OnlineReviewPricing.fixed_price_gap
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T04:29:41.925782+00:00
 -- url     : https://prove2.me/theorems/31b8b085-1a7b-4c12-9dd2-dec8b4e22610
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e2.hex_74.Def_GroupIsoPoly_CosetCorrect
 -- name    : GroupIsoPoly_CosetCorrect
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T02:50:41.406577+00:00
 -- url     : https://prove2.me/theorems/e274fe75-1291-4710-ac25-dd9c456c8506
 -- title:

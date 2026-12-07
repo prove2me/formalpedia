@@ -1,0 +1,37 @@
+-- Prove2me | solution 1 for PositivityTheory.PfSWUS.SchInf.schwartzDensInf
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-1
+-- created : 2026-12-06T20:56:28.509585+00:00
+-- url     : https://prove2.me/submissions/353f531d-52bb-4889-bd95-a10b891f21d3
+
+import Definitions.hex_d5.hex_38.Def_Development_WeilBound_CoreStatements_AutomorphicKernels_UnitarySchrodingerModel_UnitarySchrodingerLemmas_UnramifiedSchwartzDensity_Assemble
+import Definitions.hex_b4.hex_6b.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ArchimedeanFamilyContinuityStatement
+import Definitions.hex_97.hex_58.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ArchimedeanSectionStatement
+import Definitions.hex_a6.hex_fa.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ArchimedeanCoordinatesStatement
+import Definitions.hex_66.hex_4b.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ArchimedeanScalingStatement
+import Definitions.hex_ea.hex_99.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_FinitePartOpenStatement
+import Definitions.hex_ef.hex_d1.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_DensityIntegralStatement
+import Definitions.hex_d4.hex_ee.Def_Development_WeilBound_CoreStatements_AutomorphicKernels_UnitarySchrodingerModel_UnitarySchrodingerLemmas_UnramifiedSchwartzDensity_SchTop
+import Theorems.hex_0c.hex_57.Thm_GlobalTheory_T_archimedean_coordinates
+import Theorems.hex_47.hex_98.Thm_GlobalTheory_T_archimedean_family_continuity
+import Theorems.hex_40.hex_b0.Thm_GlobalTheory_T_archimedean_scaling
+import Theorems.hex_d5.hex_1e.Thm_GlobalTheory_T_archimedean_section
+import Theorems.hex_ed.hex_72.Thm_GlobalTheory_T_density_integral
+import Theorems.hex_6f.hex_96.Thm_GlobalTheory_T_finite_part_open
+import Theorems.hex_46.hex_e3.Thm_PositivityTheory_PfSWUS_SchInf_schwartzDensInf_of
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+
+namespace PositivityTheory.PfSWUS.SchInf
+theorem _root_.solution : PositivityTheory.PfSWUS.HMass.SchwartzDensInf :=
+  PositivityTheory.PfSWUS.SchInf.schwartzDensInf_of GlobalTheory.T.archimedean_family_continuity GlobalTheory.T.archimedean_section GlobalTheory.T.archimedean_coordinates GlobalTheory.T.archimedean_scaling GlobalTheory.T.finite_part_open
+    GlobalTheory.T.density_integral
+end PositivityTheory.PfSWUS.SchInf

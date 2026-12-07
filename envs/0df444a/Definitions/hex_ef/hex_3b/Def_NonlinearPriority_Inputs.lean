@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ef.hex_3b.Def_NonlinearPriority_Inputs
 -- name    : NonlinearPriority_Inputs
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:22:53.723861+00:00
 -- url     : https://prove2.me/theorems/ef3bde61-81e8-4965-a8fc-8054fcf44028
 -- title:

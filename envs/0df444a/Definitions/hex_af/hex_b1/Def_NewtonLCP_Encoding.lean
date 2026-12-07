@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_af.hex_b1.Def_NewtonLCP_Encoding
 -- name    : NewtonLCP_Encoding
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:28:06.01076+00:00
 -- url     : https://prove2.me/theorems/afb1b14b-99ef-4486-b050-1d5fb5edf25e
 -- title:

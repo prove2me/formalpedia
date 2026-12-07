@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a7.hex_87.Def_PunctSketch_Update
 -- name    : PunctSketch_Update
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:41:43.99431+00:00
 -- url     : https://prove2.me/theorems/a787809d-b66f-47c2-b14c-81233109d70b
 -- title:

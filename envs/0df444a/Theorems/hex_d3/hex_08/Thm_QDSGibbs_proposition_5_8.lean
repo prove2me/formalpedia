@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d3.hex_08.Thm_QDSGibbs_proposition_5_8
 -- name    : QDSGibbs.proposition_5_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:38:55.933623+00:00
 -- url     : https://prove2.me/theorems/d308f469-3c5b-4108-8177-a032912394d9
 -- title:

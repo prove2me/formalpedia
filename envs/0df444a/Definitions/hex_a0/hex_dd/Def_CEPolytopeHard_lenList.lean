@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a0.hex_dd.Def_CEPolytopeHard_lenList
 -- name    : CEPolytopeHard_lenList
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:15:26.025351+00:00
 -- url     : https://prove2.me/theorems/a0dd5cfc-840e-4868-9c89-de1872a72a1b
 -- title:

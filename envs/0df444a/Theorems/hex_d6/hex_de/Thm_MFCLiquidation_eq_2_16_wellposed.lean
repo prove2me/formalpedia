@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d6.hex_de.Thm_MFCLiquidation_eq_2_16_wellposed
 -- name    : MFCLiquidation.eq_2_16_wellposed
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:25:30.041845+00:00
 -- url     : https://prove2.me/theorems/d6def16f-746e-4243-a1b7-aa73dafebd0c
 -- title:

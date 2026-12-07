@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_cf.Thm_GlobalTheory_MixedCoord_frame_mul
 -- name    : GlobalTheory.MixedCoord.frame_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:23:29.16549+00:00
 -- url     : https://prove2.me/theorems/75cf71a1-e5df-5983-99d2-eb5c367a78a5

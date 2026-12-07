@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e9.hex_61.Thm_OMSRArbitrary_lemma_19
 -- name    : OMSRArbitrary.lemma_19
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:38:59.953521+00:00
 -- url     : https://prove2.me/theorems/e961be1e-5928-4372-8502-838f9637583a
 -- title:

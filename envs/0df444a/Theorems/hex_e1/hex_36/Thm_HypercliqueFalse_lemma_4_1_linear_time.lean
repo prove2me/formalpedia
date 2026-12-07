@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e1.hex_36.Thm_HypercliqueFalse_lemma_4_1_linear_time
 -- name    : HypercliqueFalse.lemma_4_1_linear_time
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T17:33:03.722413+00:00
 -- url     : https://prove2.me/theorems/e136d7d3-20a2-4582-83ac-6544e6d0fdac
 -- title:

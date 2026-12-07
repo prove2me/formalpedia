@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e7.hex_f9.Def_CodeSW_evenCover
 -- name    : CodeSW_evenCover
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:24:58.643192+00:00
 -- url     : https://prove2.me/theorems/e7f9a824-6039-436c-8de7-41cd8c442087
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d6.hex_10.Def_FDivToolkit_gwc
 -- name    : FDivToolkit_gwc
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:23:59.728158+00:00
 -- url     : https://prove2.me/theorems/d6102fec-ab10-4535-9f47-919722a50213
 -- title:

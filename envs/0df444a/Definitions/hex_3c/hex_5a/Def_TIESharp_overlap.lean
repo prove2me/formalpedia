@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3c.hex_5a.Def_TIESharp_overlap
 -- name    : TIESharp_overlap
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:39:07.917365+00:00
 -- url     : https://prove2.me/theorems/3c5aeec4-4f70-4a82-8365-d6319acad0a7
 -- title:

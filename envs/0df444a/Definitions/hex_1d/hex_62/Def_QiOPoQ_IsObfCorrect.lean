@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1d.hex_62.Def_QiOPoQ_IsObfCorrect
 -- name    : QiOPoQ_IsObfCorrect
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:06:18.27225+00:00
 -- url     : https://prove2.me/theorems/1d62b182-e0ec-4f99-8e13-0f735567f636
 -- title:

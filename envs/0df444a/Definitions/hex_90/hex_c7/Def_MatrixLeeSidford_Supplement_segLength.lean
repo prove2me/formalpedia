@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_90.hex_c7.Def_MatrixLeeSidford_Supplement_segLength
 -- name    : MatrixLeeSidford_Supplement_segLength
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T15:16:42.944371+00:00
 -- url     : https://prove2.me/theorems/90c77281-f093-4b91-b8d9-1bec05edb75f
 -- title:

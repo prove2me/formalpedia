@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bf.hex_2b.Def_DDNNFNeg_HasColor
 -- name    : DDNNFNeg_HasColor
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:18:04.315169+00:00
 -- url     : https://prove2.me/theorems/bf2b65c4-7ecf-45b4-8221-b29791ff823a
 -- title:

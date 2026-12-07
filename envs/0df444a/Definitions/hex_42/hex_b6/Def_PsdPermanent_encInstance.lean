@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_42.hex_b6.Def_PsdPermanent_encInstance
 -- name    : PsdPermanent_encInstance
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:31:33.465473+00:00
 -- url     : https://prove2.me/theorems/42b64caf-4e3b-44b5-9ba4-46e42ebe4819
 -- title:

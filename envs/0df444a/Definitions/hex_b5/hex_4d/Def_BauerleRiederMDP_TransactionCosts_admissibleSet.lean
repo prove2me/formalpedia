@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b5.hex_4d.Def_BauerleRiederMDP_TransactionCosts_admissibleSet
 -- name    : BauerleRiederMDP_TransactionCosts_admissibleSet
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:24:19.188044+00:00
 -- url     : https://prove2.me/theorems/b54d0e58-ba3a-4575-96b2-9790a213d508
 -- title:

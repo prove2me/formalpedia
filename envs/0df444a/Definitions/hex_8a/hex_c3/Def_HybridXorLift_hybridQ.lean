@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8a.hex_c3.Def_HybridXorLift_hybridQ
 -- name    : HybridXorLift_hybridQ
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:14:34.413276+00:00
 -- url     : https://prove2.me/theorems/8ac36695-b8b4-4f9c-b745-ab43ef919023
 -- title:

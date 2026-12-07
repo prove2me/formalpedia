@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a4.hex_fd.Thm_AlgoTransparency_eq_15
 -- name    : AlgoTransparency.eq_15
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:51:12.921743+00:00
 -- url     : https://prove2.me/theorems/a4fd328f-0d26-46ab-958c-b364ce0a896c
 -- title:

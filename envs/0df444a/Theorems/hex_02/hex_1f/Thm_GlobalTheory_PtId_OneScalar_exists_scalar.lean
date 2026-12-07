@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_1f.Thm_GlobalTheory_PtId_OneScalar_exists_scalar
 -- name    : GlobalTheory.PtId.OneScalar.exists_scalar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:56:25.113839+00:00
 -- url     : https://prove2.me/theorems/021fc52a-98b2-5e51-a020-f9328929fdb3

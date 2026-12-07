@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e8.hex_aa.Def_GhostPenalty_StandingAssumptions
 -- name    : GhostPenalty_StandingAssumptions
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:33:58.509137+00:00
 -- url     : https://prove2.me/theorems/e8aafad5-6f30-45da-8984-11d458a1604e
 -- title:

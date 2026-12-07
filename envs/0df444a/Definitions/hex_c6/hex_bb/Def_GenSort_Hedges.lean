@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c6.hex_bb.Def_GenSort_Hedges
 -- name    : GenSort_Hedges
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:29:37.392869+00:00
 -- url     : https://prove2.me/theorems/c6bba0f7-1bb5-4e3b-ac85-e5471748f459
 -- title:

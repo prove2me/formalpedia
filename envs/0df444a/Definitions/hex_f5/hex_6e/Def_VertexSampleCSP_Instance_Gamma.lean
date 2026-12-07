@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f5.hex_6e.Def_VertexSampleCSP_Instance_Gamma
 -- name    : VertexSampleCSP_Instance_Gamma
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T15:54:34.836547+00:00
 -- url     : https://prove2.me/theorems/f56e6857-b272-47b0-9c41-77ad5b556981
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_51.hex_89.Thm_KramerSaglam_theorem_1_1
 -- name    : KramerSaglam.theorem_1_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:06:09.935196+00:00
 -- url     : https://prove2.me/theorems/51894a7f-6f41-4b04-8aee-f08ab2453f1d
 -- title:

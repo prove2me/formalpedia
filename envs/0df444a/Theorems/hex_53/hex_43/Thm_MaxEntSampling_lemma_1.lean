@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_53.hex_43.Thm_MaxEntSampling_lemma_1
 -- name    : MaxEntSampling.lemma_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:58:35.599591+00:00
 -- url     : https://prove2.me/theorems/5343a2ff-d8a8-48e9-94f1-7f5540ac74f6
 -- title:

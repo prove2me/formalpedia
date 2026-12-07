@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_07.hex_4b.Thm_WeightedEdgeColor_Supplement_theorem_E_4
 -- name    : WeightedEdgeColor.Supplement.theorem_E_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:40:12.081943+00:00
 -- url     : https://prove2.me/theorems/074bd230-c8b3-4eba-bb9b-2478c3fcbc9c
 -- title:

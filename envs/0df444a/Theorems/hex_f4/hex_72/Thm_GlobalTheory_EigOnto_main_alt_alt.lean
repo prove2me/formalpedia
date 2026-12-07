@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_72.Thm_GlobalTheory_EigOnto_main_alt_alt
 -- name    : GlobalTheory.EigOnto.main_alt_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T05:50:49.772274+00:00
 -- url     : https://prove2.me/theorems/f472892a-97ae-5b49-b127-9504671d735e

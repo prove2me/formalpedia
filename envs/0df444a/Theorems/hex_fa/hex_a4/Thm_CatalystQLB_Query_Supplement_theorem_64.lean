@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fa.hex_a4.Thm_CatalystQLB_Query_Supplement_theorem_64
 -- name    : CatalystQLB.Query.Supplement.theorem_64
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T22:03:18.721824+00:00
 -- url     : https://prove2.me/theorems/faa45281-e46a-4d78-9c86-39bd7eaa7cd2
 -- title:

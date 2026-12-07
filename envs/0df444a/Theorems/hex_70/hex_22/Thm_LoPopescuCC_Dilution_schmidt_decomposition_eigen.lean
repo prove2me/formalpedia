@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_70.hex_22.Thm_LoPopescuCC_Dilution_schmidt_decomposition_eigen
 -- name    : LoPopescuCC.Dilution.schmidt_decomposition_eigen
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:41:28.747367+00:00
 -- url     : https://prove2.me/theorems/7022d82a-1b97-4ff4-9f1f-8fc6066f5096
 -- title:

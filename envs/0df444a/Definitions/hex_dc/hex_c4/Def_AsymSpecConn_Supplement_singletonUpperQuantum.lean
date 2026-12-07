@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_dc.hex_c4.Def_AsymSpecConn_Supplement_singletonUpperQuantum
 -- name    : AsymSpecConn_Supplement_singletonUpperQuantum
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T01:21:45.016053+00:00
 -- url     : https://prove2.me/theorems/dcc42d82-005e-44f8-b45c-803d77b7b34c
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_ba.Thm_KellyLossNetworks_RevisedDual_revisedDual_existsUnique_optimum
 -- name    : KellyLossNetworks.RevisedDual.revisedDual_existsUnique_optimum
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-06T11:09:02.072105+00:00
 -- url     : https://prove2.me/theorems/49babcab-7466-4c17-9e25-f15d9c5054b4

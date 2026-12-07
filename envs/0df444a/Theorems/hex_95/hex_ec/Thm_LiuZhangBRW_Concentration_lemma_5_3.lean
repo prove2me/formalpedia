@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_95.hex_ec.Thm_LiuZhangBRW_Concentration_lemma_5_3
 -- name    : LiuZhangBRW.Concentration.lemma_5_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:20:17.315228+00:00
 -- url     : https://prove2.me/theorems/95eca182-f1aa-43b8-9b28-de7a4b0d7456
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ac.hex_3d.Def_AutobidSPPE_condError
 -- name    : AutobidSPPE_condError
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T18:05:11.589035+00:00
 -- url     : https://prove2.me/theorems/ac3d3e2a-877d-412d-bfb3-2bb6c1a03446
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_45.Thm_GlobalTheory_SeeConjChar_hT_pairAt_int
 -- name    : GlobalTheory.SeeConjChar.hT_pairAt_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:57:47.224164+00:00
 -- url     : https://prove2.me/theorems/754552f3-8fbf-5592-af46-7acf069428c6

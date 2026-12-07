@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d5.hex_85.Thm_ContAssortLogit_regret_identity
 -- name    : ContAssortLogit.regret_identity
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:36:48.506733+00:00
 -- url     : https://prove2.me/theorems/d5858819-966c-4489-a2a2-1b5489000afb
 -- title:

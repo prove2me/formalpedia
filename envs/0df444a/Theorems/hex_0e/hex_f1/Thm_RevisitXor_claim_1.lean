@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_0e.hex_f1.Thm_RevisitXor_claim_1
 -- name    : RevisitXor.claim_1
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-06T17:05:35.162455+00:00
 -- url     : https://prove2.me/theorems/0ef129ed-b169-45d1-804c-be8d604ba190
 -- title:

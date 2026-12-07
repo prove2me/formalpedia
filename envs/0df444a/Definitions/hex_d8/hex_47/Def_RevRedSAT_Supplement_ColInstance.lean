@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d8.hex_47.Def_RevRedSAT_Supplement_ColInstance
 -- name    : RevRedSAT_Supplement_ColInstance
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T10:57:07.131204+00:00
 -- url     : https://prove2.me/theorems/d8474195-4f50-4abe-8e47-2b790d4ecba4
 -- title:

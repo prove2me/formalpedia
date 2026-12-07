@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7f.hex_4e.Thm_OnlineGND_theorem_1
 -- name    : OnlineGND.theorem_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:23:51.960684+00:00
 -- url     : https://prove2.me/theorems/7f4e31ce-1174-4aaf-8982-18c42b768873
 -- title:

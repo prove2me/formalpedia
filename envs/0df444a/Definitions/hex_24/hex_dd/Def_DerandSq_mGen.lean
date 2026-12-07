@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_24.hex_dd.Def_DerandSq_mGen
 -- name    : DerandSq_mGen
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T05:56:54.209192+00:00
 -- url     : https://prove2.me/theorems/24dd800d-73e7-4cd7-8f4d-de5b6bcdc489
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_65.hex_54.Def_BrownianEnergyRep_MatrixLieAlgebra_laplacian
 -- name    : BrownianEnergyRep_MatrixLieAlgebra_laplacian
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T07:01:28.555463+00:00
 -- url     : https://prove2.me/theorems/65541be3-6511-4085-b949-d5a4c499bb0a
 -- title:

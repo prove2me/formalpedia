@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d4.hex_1f.Def_SponsoredAssort_welfare
 -- name    : SponsoredAssort_welfare
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:50:51.305749+00:00
 -- url     : https://prove2.me/theorems/d41fee2a-09e2-4e69-b099-89eb3da7a1a3
 -- title:

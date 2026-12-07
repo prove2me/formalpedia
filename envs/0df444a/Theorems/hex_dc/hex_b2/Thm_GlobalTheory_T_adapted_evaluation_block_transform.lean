@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_b2.Thm_GlobalTheory_T_adapted_evaluation_block_transform
 -- name    : GlobalTheory.T.adapted_evaluation_block_transform
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T06:20:02.849366+00:00
 -- url     : https://prove2.me/theorems/dcb2da0a-3184-5236-a62e-b7a0da1a5420

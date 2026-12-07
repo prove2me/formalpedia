@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7d.hex_3d.Thm_PPSLattice_theorem_4_3
 -- name    : PPSLattice.theorem_4_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T22:36:18.415278+00:00
 -- url     : https://prove2.me/theorems/7d3de116-cd05-403c-9216-d8db58da7694
 -- title:

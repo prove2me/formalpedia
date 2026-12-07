@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7c.hex_25.Def_KTUnitary_Synth_measProb
 -- name    : KTUnitary_Synth_measProb
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:29:03.270303+00:00
 -- url     : https://prove2.me/theorems/7c257578-f5dc-441a-8882-174774f13672
 -- title:

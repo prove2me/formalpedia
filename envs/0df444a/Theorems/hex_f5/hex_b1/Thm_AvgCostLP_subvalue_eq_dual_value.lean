@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f5.hex_b1.Thm_AvgCostLP_subvalue_eq_dual_value
 -- name    : AvgCostLP.subvalue_eq_dual_value
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:31:08.637112+00:00
 -- url     : https://prove2.me/theorems/f5b18cbb-b8ee-4b5a-b258-e2429dbec51f
 -- title:

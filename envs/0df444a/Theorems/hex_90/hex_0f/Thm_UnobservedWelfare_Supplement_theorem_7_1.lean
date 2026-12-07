@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_90.hex_0f.Thm_UnobservedWelfare_Supplement_theorem_7_1
 -- name    : UnobservedWelfare.Supplement.theorem_7_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:19:40.820037+00:00
 -- url     : https://prove2.me/theorems/900f8ade-e7a3-4878-a629-a495abed2b7f
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_13.hex_e1.Def_ResultantVNP_tensorDet
 -- name    : ResultantVNP_tensorDet
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T22:36:29.57618+00:00
 -- url     : https://prove2.me/theorems/13e179ea-eff2-43a9-93d7-b89255e64b1f
 -- title:

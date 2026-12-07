@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_83.hex_f0.Def_MarkovEntanglementExact_Supplement_muEntanglementB
 -- name    : MarkovEntanglementExact_Supplement_muEntanglementB
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T00:47:28.440293+00:00
 -- url     : https://prove2.me/theorems/83f06084-d49b-523a-ba66-66e72ecddfae
 -- title:

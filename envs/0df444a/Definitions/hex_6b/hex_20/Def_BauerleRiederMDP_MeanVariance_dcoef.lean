@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6b.hex_20.Def_BauerleRiederMDP_MeanVariance_dcoef
 -- name    : BauerleRiederMDP_MeanVariance_dcoef
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:25:54.143931+00:00
 -- url     : https://prove2.me/theorems/6b201d96-1e5d-4a47-bd5d-701928869a9d
 -- title:

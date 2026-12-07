@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d0.hex_c7.Def_MarkovSA_Kidx
 -- name    : MarkovSA_Kidx
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:49:19.788687+00:00
 -- url     : https://prove2.me/theorems/d0c743ad-09a5-4f4f-9e84-c66850a2a73c
 -- title:

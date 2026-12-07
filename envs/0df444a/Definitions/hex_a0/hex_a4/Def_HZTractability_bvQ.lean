@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a0.hex_a4.Def_HZTractability_bvQ
 -- name    : HZTractability_bvQ
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T04:08:28.012638+00:00
 -- url     : https://prove2.me/theorems/a0a4d380-cd0a-49ad-8fd9-dfb0f4db9ce7
 -- title:

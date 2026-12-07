@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ae.hex_f6.Def_SelfGuidedALP_IsAlgorithm2Run
 -- name    : SelfGuidedALP_IsAlgorithm2Run
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:26:34.16437+00:00
 -- url     : https://prove2.me/theorems/aef6806e-bf6b-426e-a2cf-b0b926476aae
 -- title:

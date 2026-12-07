@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_73.hex_4d.Def_SimpleMechMRF_TypeDist
 -- name    : SimpleMechMRF_TypeDist
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:11:38.805682+00:00
 -- url     : https://prove2.me/theorems/734de509-7918-4e85-aeed-5ea315a91e10
 -- title:

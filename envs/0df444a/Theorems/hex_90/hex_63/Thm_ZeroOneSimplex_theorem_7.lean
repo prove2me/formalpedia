@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_90.hex_63.Thm_ZeroOneSimplex_theorem_7
 -- name    : ZeroOneSimplex.theorem_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:51:48.839506+00:00
 -- url     : https://prove2.me/theorems/9063b799-6029-4559-9aad-6068bffde0b9
 -- title:

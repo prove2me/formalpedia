@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_41.hex_b5.Def_HeilmanMax3Cut_Supplement_ouOpVec
 -- name    : HeilmanMax3Cut_Supplement_ouOpVec
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:00:25.973064+00:00
 -- url     : https://prove2.me/theorems/41b5160e-dd5e-4419-b0ee-73cdb0905485
 -- title:

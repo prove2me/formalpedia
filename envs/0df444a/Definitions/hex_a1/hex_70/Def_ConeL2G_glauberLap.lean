@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a1.hex_70.Def_ConeL2G_glauberLap
 -- name    : ConeL2G_glauberLap
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:41:50.358692+00:00
 -- url     : https://prove2.me/theorems/a170da25-4b36-4615-9e3d-21c2c8b84045
 -- title:

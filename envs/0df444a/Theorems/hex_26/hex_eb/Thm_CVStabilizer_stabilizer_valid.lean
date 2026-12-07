@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_26.hex_eb.Thm_CVStabilizer_stabilizer_valid
 -- name    : CVStabilizer.stabilizer_valid
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:21:03.615459+00:00
 -- url     : https://prove2.me/theorems/26eb2bb7-5ca0-4401-bcdc-f9002278013c
 -- title:

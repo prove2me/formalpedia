@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ff.hex_e6.Def_ConicBlackwell_tail
 -- name    : ConicBlackwell_tail
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T12:42:26.340788+00:00
 -- url     : https://prove2.me/theorems/ffe683f7-4212-4f4b-ae06-3fd32b72b6bf
 -- title:

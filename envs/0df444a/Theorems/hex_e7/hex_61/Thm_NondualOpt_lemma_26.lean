@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e7.hex_61.Thm_NondualOpt_lemma_26
 -- name    : NondualOpt.lemma_26
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T23:59:32.051947+00:00
 -- url     : https://prove2.me/theorems/e76107f4-305b-4f94-89fd-a7fc799ea7db
 -- title:

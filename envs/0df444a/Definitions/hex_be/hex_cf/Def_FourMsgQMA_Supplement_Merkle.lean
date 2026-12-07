@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_be.hex_cf.Def_FourMsgQMA_Supplement_Merkle
 -- name    : FourMsgQMA_Supplement_Merkle
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:18:32.133395+00:00
 -- url     : https://prove2.me/theorems/becf3940-f153-4c28-bd36-b79995d74d87
 -- title:

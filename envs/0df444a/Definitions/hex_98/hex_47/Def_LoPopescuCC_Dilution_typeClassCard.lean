@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_98.hex_47.Def_LoPopescuCC_Dilution_typeClassCard
 -- name    : LoPopescuCC_Dilution_typeClassCard
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:41:56.089835+00:00
 -- url     : https://prove2.me/theorems/98477624-b444-4c2b-b0c4-456556dcdf0c
 -- title:

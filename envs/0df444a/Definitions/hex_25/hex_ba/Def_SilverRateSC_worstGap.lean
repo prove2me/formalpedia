@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_25.hex_ba.Def_SilverRateSC_worstGap
 -- name    : SilverRateSC_worstGap
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:45:17.658911+00:00
 -- url     : https://prove2.me/theorems/25bab992-aa95-455c-be53-cd6eff2480b0
 -- title:

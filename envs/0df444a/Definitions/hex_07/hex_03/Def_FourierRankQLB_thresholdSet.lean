@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_07.hex_03.Def_FourierRankQLB_thresholdSet
 -- name    : FourierRankQLB_thresholdSet
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:39:29.843571+00:00
 -- url     : https://prove2.me/theorems/070360b0-aa99-47bf-9461-18bbeabb27ce
 -- title:

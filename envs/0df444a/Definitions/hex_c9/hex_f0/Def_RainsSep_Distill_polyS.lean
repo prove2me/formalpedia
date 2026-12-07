@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c9.hex_f0.Def_RainsSep_Distill_polyS
 -- name    : RainsSep_Distill_polyS
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T16:01:09.26141+00:00
 -- url     : https://prove2.me/theorems/c9f0021d-fae4-45cf-b574-c81b5c23a562
 -- title:

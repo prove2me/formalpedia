@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_4b.Thm_UpperTheory_Dv_LagrForm_schr_zero_mem
 -- name    : UpperTheory.Dv.LagrForm.schr_zero_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:37:39.907478+00:00
 -- url     : https://prove2.me/theorems/1e4b475c-0e1d-5c23-a8a6-f4349672d8ba

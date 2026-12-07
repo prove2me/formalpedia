@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6d.hex_91.Def_DynChoiceJEO_Supplement_IsDirectionalGradientOn
 -- name    : DynChoiceJEO_Supplement_IsDirectionalGradientOn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T02:12:43.183571+00:00
 -- url     : https://prove2.me/theorems/6d91ba0d-b0f8-501f-a528-36450016d330
 -- title:

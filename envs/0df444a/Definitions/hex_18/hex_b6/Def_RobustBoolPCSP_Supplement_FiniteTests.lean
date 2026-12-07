@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_18.hex_b6.Def_RobustBoolPCSP_Supplement_FiniteTests
 -- name    : RobustBoolPCSP_Supplement_FiniteTests
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:28:18.663838+00:00
 -- url     : https://prove2.me/theorems/18b6ecdd-58c5-45af-ab9e-7c9ef8b4543c
 -- title:

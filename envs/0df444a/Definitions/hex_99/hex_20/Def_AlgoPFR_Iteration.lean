@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_99.hex_20.Def_AlgoPFR_Iteration
 -- name    : AlgoPFR_Iteration
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:44:27.570193+00:00
 -- url     : https://prove2.me/theorems/9920fa8e-1a0a-4f2d-a92f-cc09d72887fd
 -- title:

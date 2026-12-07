@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_cd.hex_13.Thm_ProofCryptoSynergy_Supplement_theorem_56
 -- name    : ProofCryptoSynergy.Supplement.theorem_56
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:53:30.519552+00:00
 -- url     : https://prove2.me/theorems/cd130c97-8695-44ce-b46b-b5ac16cabd90
 -- title:

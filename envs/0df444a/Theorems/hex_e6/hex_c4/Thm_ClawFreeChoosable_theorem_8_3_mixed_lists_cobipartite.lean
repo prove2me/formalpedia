@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e6.hex_c4.Thm_ClawFreeChoosable_theorem_8_3_mixed_lists_cobipartite
 -- name    : ClawFreeChoosable.theorem_8_3_mixed_lists_cobipartite
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:45:18.476988+00:00
 -- url     : https://prove2.me/theorems/e6c41cdf-be4a-440f-8ec8-8bf21883251f
 -- title:

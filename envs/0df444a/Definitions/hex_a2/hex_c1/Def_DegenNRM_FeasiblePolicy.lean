@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a2.hex_c1.Def_DegenNRM_FeasiblePolicy
 -- name    : DegenNRM_FeasiblePolicy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:34:46.846878+00:00
 -- url     : https://prove2.me/theorems/a2c13a48-87d0-4120-808d-ef8f7353a3fb
 -- title:

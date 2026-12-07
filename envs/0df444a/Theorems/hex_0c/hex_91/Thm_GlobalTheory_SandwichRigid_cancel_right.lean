@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_91.Thm_GlobalTheory_SandwichRigid_cancel_right
 -- name    : GlobalTheory.SandwichRigid.cancel_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T23:06:47.975437+00:00
 -- url     : https://prove2.me/theorems/0c91e36c-bc70-5d0a-8db2-f023e469ef89

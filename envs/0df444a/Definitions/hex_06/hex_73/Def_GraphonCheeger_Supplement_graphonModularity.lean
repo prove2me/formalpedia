@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_06.hex_73.Def_GraphonCheeger_Supplement_graphonModularity
 -- name    : GraphonCheeger_Supplement_graphonModularity
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:22:54.923286+00:00
 -- url     : https://prove2.me/theorems/0673e90a-a71b-4426-b290-f14615a4051b
 -- title:

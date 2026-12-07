@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a5.hex_b2.Thm_LipStableCA_lemma_5_6
 -- name    : LipStableCA.lemma_5_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:54:43.582779+00:00
 -- url     : https://prove2.me/theorems/a5b2017b-8ff4-44f2-93a8-8a68d1e2625e
 -- title:

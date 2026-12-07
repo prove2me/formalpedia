@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_28.hex_58.Def_ComplementarySourcing_Supplement_expectedManufacturerProfit
 -- name    : ComplementarySourcing_Supplement_expectedManufacturerProfit
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T03:43:58.486929+00:00
 -- url     : https://prove2.me/theorems/28589329-ca3e-53db-9558-42d6a1c5e265
 -- title:

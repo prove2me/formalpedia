@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_5f.Thm_GlobalTheory_IsoDualChars_exists_pair_ne_one
 -- name    : GlobalTheory.IsoDualChars.exists_pair_ne_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:40:43.530641+00:00
 -- url     : https://prove2.me/theorems/555f7963-c57c-5d3c-a09d-7c86d60e2858

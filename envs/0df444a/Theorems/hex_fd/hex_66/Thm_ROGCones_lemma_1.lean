@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fd.hex_66.Thm_ROGCones_lemma_1
 -- name    : ROGCones.lemma_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T20:21:29.293767+00:00
 -- url     : https://prove2.me/theorems/fd66d289-c736-4c21-ad5f-e3386f9ccb4f
 -- title:

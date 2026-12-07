@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_b6.Thm_UpperTheory_Gal_CertificateRingHomMap_pStepAt_of
 -- name    : UpperTheory.Gal.CertificateRingHomMap.pStepAt_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:46:34.891791+00:00
 -- url     : https://prove2.me/theorems/2fb6b5cd-e8e7-575c-9361-2d8f353afcee

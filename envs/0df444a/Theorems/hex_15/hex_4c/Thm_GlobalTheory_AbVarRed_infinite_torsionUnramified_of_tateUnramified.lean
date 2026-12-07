@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_4c.Thm_GlobalTheory_AbVarRed_infinite_torsionUnramified_of_tateUnramified
 -- name    : GlobalTheory.AbVarRed.infinite_torsionUnramified_of_tateUnramified
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T21:18:23.686832+00:00
 -- url     : https://prove2.me/theorems/154c079c-23e9-51e0-94a8-f437fba28d56

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b5.hex_ed.Def_AgnosticTNS_Supplement_encOrdIndex
 -- name    : AgnosticTNS_Supplement_encOrdIndex
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:40:47.13464+00:00
 -- url     : https://prove2.me/theorems/b5ed6358-7cce-41a5-94ab-465b74c99279
 -- title:

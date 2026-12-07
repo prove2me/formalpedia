@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6d.hex_59.Def_GradedReserve_interimUtility
 -- name    : GradedReserve_interimUtility
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:33:51.859875+00:00
 -- url     : https://prove2.me/theorems/6d5911bb-4e6e-4b13-8b1a-30d8dfd70732
 -- title:

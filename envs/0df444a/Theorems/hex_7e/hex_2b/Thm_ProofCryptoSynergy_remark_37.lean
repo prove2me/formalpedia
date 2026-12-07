@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7e.hex_2b.Thm_ProofCryptoSynergy_remark_37
 -- name    : ProofCryptoSynergy.remark_37
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:07:53.252949+00:00
 -- url     : https://prove2.me/theorems/7e2bb06b-710c-423f-9e8b-2bf690de803e
 -- title:

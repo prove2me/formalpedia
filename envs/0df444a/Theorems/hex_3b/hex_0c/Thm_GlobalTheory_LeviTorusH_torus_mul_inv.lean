@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_0c.Thm_GlobalTheory_LeviTorusH_torus_mul_inv
 -- name    : GlobalTheory.LeviTorusH.torus_mul_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T22:42:54.361544+00:00
 -- url     : https://prove2.me/theorems/3b0c9151-6949-522f-9383-7a24d6a9c173

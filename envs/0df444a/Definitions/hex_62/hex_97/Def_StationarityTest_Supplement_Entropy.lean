@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_62.hex_97.Def_StationarityTest_Supplement_Entropy
 -- name    : StationarityTest_Supplement_Entropy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:46:02.798658+00:00
 -- url     : https://prove2.me/theorems/6297aaec-94dc-4848-b1c8-1a2a3f6a2aa8
 -- title:

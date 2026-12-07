@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_91.hex_cb.Thm_MobilePromo_exploration_data_law
 -- name    : MobilePromo.exploration_data_law
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:21:01.388442+00:00
 -- url     : https://prove2.me/theorems/91cb3b54-8a34-4879-922b-cc1c6fbbd208
 -- title:

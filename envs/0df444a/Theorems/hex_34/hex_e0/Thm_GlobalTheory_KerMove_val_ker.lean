@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_e0.Thm_GlobalTheory_KerMove_val_ker
 -- name    : GlobalTheory.KerMove.val_ker
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:24:08.965301+00:00
 -- url     : https://prove2.me/theorems/34e002ea-1a65-5d8b-b574-e0d13e1522d1

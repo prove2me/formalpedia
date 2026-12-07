@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_60.hex_3e.Def_GuoZhaoADRC_partialDeriv
 -- name    : GuoZhaoADRC_partialDeriv
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:37:04.802345+00:00
 -- url     : https://prove2.me/theorems/603e5123-56b3-4b8d-98e7-b1a7378987d9
 -- title:

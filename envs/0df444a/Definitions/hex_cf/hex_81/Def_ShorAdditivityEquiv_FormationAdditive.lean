@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cf.hex_81.Def_ShorAdditivityEquiv_FormationAdditive
 -- name    : ShorAdditivityEquiv_FormationAdditive
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:29:19.35424+00:00
 -- url     : https://prove2.me/theorems/cf817a28-47ea-41df-b543-ce9c26abb5d7
 -- title:

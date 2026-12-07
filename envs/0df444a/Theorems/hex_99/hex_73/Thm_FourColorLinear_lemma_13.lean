@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_99.hex_73.Thm_FourColorLinear_lemma_13
 -- name    : FourColorLinear.lemma_13
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:53:06.194202+00:00
 -- url     : https://prove2.me/theorems/99732b96-eeb2-4b7a-8b69-782d6b2dff2e
 -- title:

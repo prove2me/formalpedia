@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_dc.hex_70.Thm_RollingProbeQN_Convex_Supplement_theorem_B_3
 -- name    : RollingProbeQN.Convex.Supplement.theorem_B_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:48:57.817282+00:00
 -- url     : https://prove2.me/theorems/dc70693a-e9e4-40b3-87e8-f954101baea8
 -- title:

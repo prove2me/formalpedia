@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a9.hex_33.Thm_RobustRiskOpt_var_eq_essSup_compl
 -- name    : RobustRiskOpt.var_eq_essSup_compl
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:41:40.699777+00:00
 -- url     : https://prove2.me/theorems/a933fd9c-33d3-4470-abb4-1819a0d621fc
 -- title:

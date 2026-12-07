@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fc.hex_c0.Thm_SysBathGibbs_theorem_9_1
 -- name    : SysBathGibbs.theorem_9_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:38:33.015867+00:00
 -- url     : https://prove2.me/theorems/fcc0a859-9be1-421a-84b2-a9aa01edb938
 -- title:

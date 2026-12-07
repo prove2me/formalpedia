@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_e2.Thm_GlobalTheory_DefU_CoefSp_le_Y
 -- name    : GlobalTheory.DefU.CoefSp.le_Y
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:28:42.087658+00:00
 -- url     : https://prove2.me/theorems/57e2c026-0056-533d-9c03-31d7eb01decb

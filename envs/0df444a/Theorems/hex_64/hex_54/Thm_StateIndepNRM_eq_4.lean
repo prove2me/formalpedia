@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_64.hex_54.Thm_StateIndepNRM_eq_4
 -- name    : StateIndepNRM.eq_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:38:53.762174+00:00
 -- url     : https://prove2.me/theorems/64544c81-c537-45a8-86f3-7d39ea1f04d1
 -- title:

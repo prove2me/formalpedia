@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6c.hex_50.Thm_AnchoredEP_eq_87
 -- name    : AnchoredEP.eq_87
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:37:33.140366+00:00
 -- url     : https://prove2.me/theorems/6c50a0a3-1df0-45e0-8f1e-121ec87afe9e
 -- title:

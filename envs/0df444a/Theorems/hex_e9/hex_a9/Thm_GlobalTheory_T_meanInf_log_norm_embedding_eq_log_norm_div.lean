@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_a9.Thm_GlobalTheory_T_meanInf_log_norm_embedding_eq_log_norm_div
 -- name    : GlobalTheory.T.meanInf_log_norm_embedding_eq_log_norm_div
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:09:39.428602+00:00
 -- url     : https://prove2.me/theorems/e9a9cccb-fe68-543d-ba59-20d5be86a224

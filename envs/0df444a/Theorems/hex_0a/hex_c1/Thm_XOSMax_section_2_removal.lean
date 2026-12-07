@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_0a.hex_c1.Thm_XOSMax_section_2_removal
 -- name    : XOSMax.section_2_removal
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:25:12.904515+00:00
 -- url     : https://prove2.me/theorems/0ac12cf7-04f5-4633-845f-e04f6c6d02c7
 -- title:

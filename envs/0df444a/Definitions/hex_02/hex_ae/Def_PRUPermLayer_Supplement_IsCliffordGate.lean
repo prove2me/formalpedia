@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_02.hex_ae.Def_PRUPermLayer_Supplement_IsCliffordGate
 -- name    : PRUPermLayer_Supplement_IsCliffordGate
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T14:39:24.133253+00:00
 -- url     : https://prove2.me/theorems/02ae68cb-eda9-4308-b5fd-3b273f941172
 -- title:

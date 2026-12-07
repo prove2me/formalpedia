@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b0.hex_c2.Def_BddExp3SUM_Instance
 -- name    : BddExp3SUM_Instance
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:57:12.413821+00:00
 -- url     : https://prove2.me/theorems/b0c24f13-25db-4251-be41-6e29805128fc
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3b.hex_ad.Def_QuantileMDP_opt
 -- name    : QuantileMDP_opt
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:41:24.745482+00:00
 -- url     : https://prove2.me/theorems/3badbebc-3330-4e9a-9d13-0d8f7fb3faed
 -- title:

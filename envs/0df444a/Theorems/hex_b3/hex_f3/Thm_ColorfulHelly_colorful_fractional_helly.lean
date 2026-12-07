@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b3.hex_f3.Thm_ColorfulHelly_colorful_fractional_helly
 -- name    : ColorfulHelly.colorful_fractional_helly
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-08T18:17:07.42721+00:00
 -- url     : https://prove2.me/theorems/b3f3bd73-4797-464c-85ab-9cd3f2a398c3
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_06.hex_8d.Thm_MeanBudgetXC_section_3_5_formulation
 -- name    : MeanBudgetXC.section_3_5_formulation
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:42:51.764331+00:00
 -- url     : https://prove2.me/theorems/068d6f09-c96a-4969-8210-5c722c9a644b
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_91.hex_be.Def_TSPSDPGap_sdp2Opt
 -- name    : TSPSDPGap_sdp2Opt
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:38:47.862316+00:00
 -- url     : https://prove2.me/theorems/91beb564-8492-421f-9fc8-dc9883408276
 -- title:

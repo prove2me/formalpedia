@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_43.hex_20.Def_ProdMixedTomo_Goodness
 -- name    : ProdMixedTomo_Goodness
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:18:46.655318+00:00
 -- url     : https://prove2.me/theorems/43202cd3-4539-4b04-8255-0fff3bbd8306
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ed.hex_72.Def_FixedMachinePrec_EvaluateFamily
 -- name    : FixedMachinePrec_EvaluateFamily
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:05:55.2017+00:00
 -- url     : https://prove2.me/theorems/ed7263ea-6681-477c-b918-a752e396f6b6
 -- title:

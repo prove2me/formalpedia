@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_f5.Thm_GlobalTheory_T_contDiff_deriv_heisenbergCM_real_line_theta
 -- name    : GlobalTheory.T.contDiff_deriv_heisenbergCM_real_line_theta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:15:31.22016+00:00
 -- url     : https://prove2.me/theorems/e0f56218-fc19-5964-b960-64acb062cd47

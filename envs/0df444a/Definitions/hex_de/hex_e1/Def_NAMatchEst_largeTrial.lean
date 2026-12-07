@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_de.hex_e1.Def_NAMatchEst_largeTrial
 -- name    : NAMatchEst_largeTrial
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T02:56:11.074692+00:00
 -- url     : https://prove2.me/theorems/dee1a2dd-14d2-4ed3-bfec-9c566cd2a307
 -- title:

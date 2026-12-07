@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c9.hex_12.Thm_QuadBogolyubov_claim_3_2
 -- name    : QuadBogolyubov.claim_3_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:05:10.963268+00:00
 -- url     : https://prove2.me/theorems/c9120542-8349-4b56-ae31-746f821eff21
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_95.hex_f9.Def_RelaxRoundPoA_Mechanism
 -- name    : RelaxRoundPoA_Mechanism
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T07:49:13.792161+00:00
 -- url     : https://prove2.me/theorems/95f966e2-f815-44b9-a045-a06250d001e7
 -- title:

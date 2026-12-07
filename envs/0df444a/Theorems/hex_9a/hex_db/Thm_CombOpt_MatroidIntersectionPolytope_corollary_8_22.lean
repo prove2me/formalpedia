@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9a.hex_db.Thm_CombOpt_MatroidIntersectionPolytope_corollary_8_22
 -- name    : CombOpt.MatroidIntersectionPolytope.corollary_8_22
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:41:36.700008+00:00
 -- url     : https://prove2.me/theorems/9adb5b26-5d8f-478b-aeb4-2737c6527138
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_60.hex_35.Def_SamplingLLL_Supplement_coreSample
 -- name    : SamplingLLL_Supplement_coreSample
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-22T04:54:01.432035+00:00
 -- url     : https://prove2.me/theorems/6035c5ec-e98b-4034-97c9-32731657d812
 -- title:

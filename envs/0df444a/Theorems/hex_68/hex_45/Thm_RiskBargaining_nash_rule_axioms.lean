@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_68.hex_45.Thm_RiskBargaining_nash_rule_axioms
 -- name    : RiskBargaining.nash_rule_axioms
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T20:32:07.856072+00:00
 -- url     : https://prove2.me/theorems/684584e6-c104-4cc9-add6-2570d0f75dfc
 -- title:

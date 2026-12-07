@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1e.hex_13.Def_FractionalSpectralGP_IsBoundedS1
 -- name    : FractionalSpectralGP_IsBoundedS1
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:25:39.063681+00:00
 -- url     : https://prove2.me/theorems/1e13c3c0-0351-4234-b411-d7c7b1d7d5b9
 -- title:

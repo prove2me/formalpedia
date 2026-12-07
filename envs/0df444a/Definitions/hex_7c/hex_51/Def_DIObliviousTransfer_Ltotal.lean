@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7c.hex_51.Def_DIObliviousTransfer_Ltotal
 -- name    : DIObliviousTransfer_Ltotal
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T09:05:54.270446+00:00
 -- url     : https://prove2.me/theorems/7c514120-82d5-41f3-b79d-3586cd3c6ae1
 -- title:

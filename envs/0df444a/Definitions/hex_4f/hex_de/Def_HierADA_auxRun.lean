@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4f.hex_de.Def_HierADA_auxRun
 -- name    : HierADA_auxRun
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T18:03:28.641893+00:00
 -- url     : https://prove2.me/theorems/4fdef8ae-0711-4d38-a1e3-4cdcc3b1632c
 -- title:

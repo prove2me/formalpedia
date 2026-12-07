@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_32.Thm_GlobalTheory_CompHS_le_preimage_of_fst
 -- name    : GlobalTheory.CompHS.le_preimage_of_fst
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:03:20.005943+00:00
 -- url     : https://prove2.me/theorems/253234c6-d4ef-51cd-9018-f479783f5bfa

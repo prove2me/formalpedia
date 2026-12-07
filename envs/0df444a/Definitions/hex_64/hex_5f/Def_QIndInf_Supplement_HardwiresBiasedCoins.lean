@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_64.hex_5f.Def_QIndInf_Supplement_HardwiresBiasedCoins
 -- name    : QIndInf_Supplement_HardwiresBiasedCoins
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:27:14.394206+00:00
 -- url     : https://prove2.me/theorems/645fb977-b600-4b80-bd0e-3bbb90d4eaa0
 -- title:

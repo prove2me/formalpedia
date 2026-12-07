@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_62.hex_cb.Thm_KawasakiSOS_Threshold_mountain_climbers
 -- name    : KawasakiSOS.Threshold.mountain_climbers
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T21:01:13.045713+00:00
 -- url     : https://prove2.me/theorems/62cbee2e-2260-4984-a4e4-2d2680c69378
 -- title:

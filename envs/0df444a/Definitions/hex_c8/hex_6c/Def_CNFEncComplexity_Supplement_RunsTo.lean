@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c8.hex_6c.Def_CNFEncComplexity_Supplement_RunsTo
 -- name    : CNFEncComplexity_Supplement_RunsTo
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:34:53.327171+00:00
 -- url     : https://prove2.me/theorems/c86cbce1-3267-4e70-a337-912574b524e0
 -- title:

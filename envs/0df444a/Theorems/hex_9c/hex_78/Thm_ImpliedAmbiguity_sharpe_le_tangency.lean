@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9c.hex_78.Thm_ImpliedAmbiguity_sharpe_le_tangency
 -- name    : ImpliedAmbiguity.sharpe_le_tangency
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:05:48.75797+00:00
 -- url     : https://prove2.me/theorems/9c78b8e9-a6ba-4dc4-b72d-158d2f073fa6
 -- title:

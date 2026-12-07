@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_47.Thm_GlobalTheory_KerMove_smul_fix
 -- name    : GlobalTheory.KerMove.smul_fix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:26:55.005286+00:00
 -- url     : https://prove2.me/theorems/0d475b45-5b00-5586-a8ee-0cf19495216e

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_54.hex_cf.Def_QPVEntanglement_Supplement_CoalitionD
 -- name    : QPVEntanglement_Supplement_CoalitionD
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:17:52.060206+00:00
 -- url     : https://prove2.me/theorems/54cf401d-6fa9-4745-a531-48830e2c96a3
 -- title:

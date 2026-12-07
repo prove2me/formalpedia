@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_cb.Thm_PositivityTheory_Rg_Sw_Glob_FTD_ftLoc_surj
 -- name    : PositivityTheory.Rg.Sw.Glob.FTD.ftLoc_surj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:33:04.968202+00:00
 -- url     : https://prove2.me/theorems/cacb4bd2-2445-5c8c-82f4-bd5875e3dd63

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2e.hex_ec.Def_AnchoredEP_tangentResidual
 -- name    : AnchoredEP_tangentResidual
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:34:55.099554+00:00
 -- url     : https://prove2.me/theorems/2eec2f17-eb98-4b11-979c-3d070a6b4fb1
 -- title:

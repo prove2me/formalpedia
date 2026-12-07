@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_0b.Thm_PositivityTheory_Rg_BcB_F_Eig_IndexUAAux_comap_eq
 -- name    : PositivityTheory.Rg.BcB.F.Eig.IndexUAAux.comap_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:33:29.155356+00:00
 -- url     : https://prove2.me/theorems/1c0bcbc3-976f-5c5a-a5bd-7479198bcfe4

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_58.hex_e5.Def_SmoothedNash_Supplement_alg4Runtime
 -- name    : SmoothedNash_Supplement_alg4Runtime
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T23:07:49.640306+00:00
 -- url     : https://prove2.me/theorems/58e527b9-9d1f-4d12-b6f8-b9280def56f2
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c7.hex_6c.Def_FermionModewise_IsCAR
 -- name    : FermionModewise_IsCAR
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:31:22.906884+00:00
 -- url     : https://prove2.me/theorems/c76c7d83-a7d8-456b-92ea-778e9709a787
 -- title:

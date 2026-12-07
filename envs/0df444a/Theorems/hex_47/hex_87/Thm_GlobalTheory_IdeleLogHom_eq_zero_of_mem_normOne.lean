@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_87.Thm_GlobalTheory_IdeleLogHom_eq_zero_of_mem_normOne
 -- name    : GlobalTheory.IdeleLogHom.eq_zero_of_mem_normOne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:39:32.885572+00:00
 -- url     : https://prove2.me/theorems/47875508-cdd8-519b-b2c8-abbb27df8c12

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d7.hex_2f.Thm_TwoConnSS_initial_cover
 -- name    : TwoConnSS.initial_cover
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:48:10.384436+00:00
 -- url     : https://prove2.me/theorems/d72fbbdc-e774-465e-a80a-1d1d2cc89b84
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5e.hex_95.Thm_OmniMix_app_A3_bound
 -- name    : OmniMix.app_A3_bound
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:46:58.325032+00:00
 -- url     : https://prove2.me/theorems/5e95006c-feb3-4266-b376-af1c96218b36
 -- title:

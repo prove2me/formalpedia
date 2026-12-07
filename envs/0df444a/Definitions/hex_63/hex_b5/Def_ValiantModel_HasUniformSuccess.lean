@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_63.hex_b5.Def_ValiantModel_HasUniformSuccess
 -- name    : ValiantModel_HasUniformSuccess
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:38:58.055197+00:00
 -- url     : https://prove2.me/theorems/63b5e4df-d808-4bdc-830e-6c1814f45026
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c4.hex_04.Def_FoundationsRL_DECExamples_cheatingClass
 -- name    : FoundationsRL_DECExamples_cheatingClass
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:20:45.246989+00:00
 -- url     : https://prove2.me/theorems/c4044761-656b-4aff-8dd0-64f747501e38
 -- title:

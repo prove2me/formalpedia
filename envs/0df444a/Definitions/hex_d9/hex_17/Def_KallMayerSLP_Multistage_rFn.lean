@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d9.hex_17.Def_KallMayerSLP_Multistage_rFn
 -- name    : KallMayerSLP_Multistage_rFn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:18:15.379867+00:00
 -- url     : https://prove2.me/theorems/d917567e-4f3f-4307-9ee9-2d1e43fc2cef
 -- title:

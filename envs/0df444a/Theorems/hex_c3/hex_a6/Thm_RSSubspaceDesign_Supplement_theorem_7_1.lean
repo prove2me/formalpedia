@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c3.hex_a6.Thm_RSSubspaceDesign_Supplement_theorem_7_1
 -- name    : RSSubspaceDesign.Supplement.theorem_7_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T20:43:54.862491+00:00
 -- url     : https://prove2.me/theorems/c3a63065-67f8-4249-aeaf-85044f12b85a
 -- title:

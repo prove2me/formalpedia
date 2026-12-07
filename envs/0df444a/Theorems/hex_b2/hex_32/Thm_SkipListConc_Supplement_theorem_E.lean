@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b2.hex_32.Thm_SkipListConc_Supplement_theorem_E
 -- name    : SkipListConc.Supplement.theorem_E
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:03:15.120449+00:00
 -- url     : https://prove2.me/theorems/b23294b6-823b-49ec-9234-cc16511c7aeb
 -- title:

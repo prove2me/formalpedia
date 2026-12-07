@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f2.hex_8d.Thm_PrettyGoodCriterion_theorem_7
 -- name    : PrettyGoodCriterion.theorem_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T08:38:17.579513+00:00
 -- url     : https://prove2.me/theorems/f28d7a2a-6fb8-473c-a465-387b8be00c52
 -- title:

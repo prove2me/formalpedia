@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2c.hex_30.Def_CutRankSched_stateOf
 -- name    : CutRankSched_stateOf
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T13:35:29.005635+00:00
 -- url     : https://prove2.me/theorems/2c30cba8-52fa-453b-9dbb-c0dc83ccbe39
 -- title:

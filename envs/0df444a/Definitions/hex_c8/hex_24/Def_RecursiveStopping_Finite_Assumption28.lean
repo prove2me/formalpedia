@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c8.hex_24.Def_RecursiveStopping_Finite_Assumption28
 -- name    : RecursiveStopping_Finite_Assumption28
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:40:25.723488+00:00
 -- url     : https://prove2.me/theorems/c8240291-a19e-4139-9ff2-19f0e0c04bde
 -- title:

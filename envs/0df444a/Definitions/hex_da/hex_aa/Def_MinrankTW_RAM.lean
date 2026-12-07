@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_da.hex_aa.Def_MinrankTW_RAM
 -- name    : MinrankTW_RAM
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:31:48.503612+00:00
 -- url     : https://prove2.me/theorems/daaa09fe-1c88-466c-bc83-3571adb68f80
 -- title:

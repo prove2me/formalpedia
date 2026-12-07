@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b4.hex_98.Def_LIPAlgorithm_Gram
 -- name    : LIPAlgorithm_Gram
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T15:52:36.09062+00:00
 -- url     : https://prove2.me/theorems/b498ea9e-c629-4767-9d02-a836e1eb5a29
 -- title:

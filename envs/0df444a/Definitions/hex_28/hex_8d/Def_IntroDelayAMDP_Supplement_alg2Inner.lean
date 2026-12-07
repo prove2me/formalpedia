@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_28.hex_8d.Def_IntroDelayAMDP_Supplement_alg2Inner
 -- name    : IntroDelayAMDP_Supplement_alg2Inner
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:47:38.175116+00:00
 -- url     : https://prove2.me/theorems/288d40d8-2b93-4094-b257-e30db4b02b78
 -- title:

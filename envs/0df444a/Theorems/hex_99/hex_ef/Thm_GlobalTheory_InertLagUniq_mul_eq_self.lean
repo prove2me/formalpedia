@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_ef.Thm_GlobalTheory_InertLagUniq_mul_eq_self
 -- name    : GlobalTheory.InertLagUniq.mul_eq_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T19:48:45.9528+00:00
 -- url     : https://prove2.me/theorems/99ef586a-0a25-5e5a-b826-afc04435f182

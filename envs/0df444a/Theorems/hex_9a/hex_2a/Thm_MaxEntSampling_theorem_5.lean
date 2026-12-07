@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9a.hex_2a.Thm_MaxEntSampling_theorem_5
 -- name    : MaxEntSampling.theorem_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:00:24.547168+00:00
 -- url     : https://prove2.me/theorems/9a2a6c8b-2778-4f38-9fbc-8b4386db7e61
 -- title:

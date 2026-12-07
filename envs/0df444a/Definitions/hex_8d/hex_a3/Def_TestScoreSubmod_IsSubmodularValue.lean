@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8d.hex_a3.Def_TestScoreSubmod_IsSubmodularValue
 -- name    : TestScoreSubmod_IsSubmodularValue
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:46:45.762831+00:00
 -- url     : https://prove2.me/theorems/8da31019-2678-4930-9a7e-8b684d0eb70d
 -- title:

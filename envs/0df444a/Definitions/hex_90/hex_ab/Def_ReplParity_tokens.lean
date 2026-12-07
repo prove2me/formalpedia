@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_90.hex_ab.Def_ReplParity_tokens
 -- name    : ReplParity_tokens
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:39:55.052791+00:00
 -- url     : https://prove2.me/theorems/90aba573-73cd-421f-916b-76cb81d847d5
 -- title:

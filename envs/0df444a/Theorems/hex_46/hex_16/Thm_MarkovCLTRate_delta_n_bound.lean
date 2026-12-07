@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_46.hex_16.Thm_MarkovCLTRate_delta_n_bound
 -- name    : MarkovCLTRate.delta_n_bound
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:28:25.178258+00:00
 -- url     : https://prove2.me/theorems/46165e77-41a1-4069-abf2-07a164561cc6
 -- title:

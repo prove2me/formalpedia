@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f2.hex_c5.Def_RBMSensitivity_Data_IsDerivProblemSolution
 -- name    : RBMSensitivity_Data_IsDerivProblemSolution
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:33:09.79998+00:00
 -- url     : https://prove2.me/theorems/f2c5b9cf-1598-4906-9858-24b27ee52cd7
 -- title:

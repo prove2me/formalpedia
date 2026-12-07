@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_de.hex_35.Thm_FairReplay_Supplement_eq_56
 -- name    : FairReplay.Supplement.eq_56
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T13:57:06.393207+00:00
 -- url     : https://prove2.me/theorems/de35f6a3-6bad-4f25-ac21-fa7d40049abd
 -- title:

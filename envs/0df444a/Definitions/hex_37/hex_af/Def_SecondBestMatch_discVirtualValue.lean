@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_37.hex_af.Def_SecondBestMatch_discVirtualValue
 -- name    : SecondBestMatch_discVirtualValue
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:16:30.77129+00:00
 -- url     : https://prove2.me/theorems/37af6e0f-179c-4260-9e48-b82389e11882
 -- title:

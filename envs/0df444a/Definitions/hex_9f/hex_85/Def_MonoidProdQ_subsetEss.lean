@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9f.hex_85.Def_MonoidProdQ_subsetEss
 -- name    : MonoidProdQ_subsetEss
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T04:50:41.662063+00:00
 -- url     : https://prove2.me/theorems/9f858e1d-b729-49bf-840e-e9cc8b7ab1cb
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_22.hex_1e.Thm_BilatMatch_lemma_3_1
 -- name    : BilatMatch.lemma_3_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:09:10.022477+00:00
 -- url     : https://prove2.me/theorems/221e462b-0706-4486-a6a3-cf51e0ca22de
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_10.hex_94.Thm_WiretapFeedback_iInf_condDiv_eq_condMutualInfo
 -- name    : WiretapFeedback.iInf_condDiv_eq_condMutualInfo
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:59:49.166302+00:00
 -- url     : https://prove2.me/theorems/1094734c-5aa0-43b9-9fa7-3167c8959456
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_31.hex_a4.Def_TechBreakthrough_IsDiffusionFamily
 -- name    : TechBreakthrough_IsDiffusionFamily
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:33:22.453552+00:00
 -- url     : https://prove2.me/theorems/31a46878-b729-4ad7-8e4f-41aa0519f6ba
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_56.Thm_PositivityTheory_AdelicQuotientData_UnipotentMeasureProperties_lubinTateSeries_eq_of_coeff_one_eq
 -- name    : PositivityTheory.AdelicQuotientData.UnipotentMeasureProperties.lubinTateSeries_eq_of_coeff_one_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:29:20.717235+00:00
 -- url     : https://prove2.me/theorems/21564f15-1fe1-56f4-9f35-a688405677a8

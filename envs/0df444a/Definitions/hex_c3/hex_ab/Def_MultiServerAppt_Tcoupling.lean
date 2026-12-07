@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c3.hex_ab.Def_MultiServerAppt_Tcoupling
 -- name    : MultiServerAppt_Tcoupling
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:57:48.305546+00:00
 -- url     : https://prove2.me/theorems/c3abe623-f94a-4528-a756-55eab2609bc6
 -- title:

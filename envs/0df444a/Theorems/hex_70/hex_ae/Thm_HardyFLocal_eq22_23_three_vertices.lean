@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_70.hex_ae.Thm_HardyFLocal_eq22_23_three_vertices
 -- name    : HardyFLocal.eq22_23_three_vertices
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:39:16.547804+00:00
 -- url     : https://prove2.me/theorems/70ae015d-17b2-4e20-907b-7e5fa3dbe38d
 -- title:

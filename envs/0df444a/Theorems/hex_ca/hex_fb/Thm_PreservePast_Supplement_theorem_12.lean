@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ca.hex_fb.Thm_PreservePast_Supplement_theorem_12
 -- name    : PreservePast.Supplement.theorem_12
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-22T04:37:27.719789+00:00
 -- url     : https://prove2.me/theorems/cafbdd98-8d3f-4b27-aaf8-70673c3e9d3b
 -- title:

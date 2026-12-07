@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8d.hex_9a.Thm_DevContest_pcsd_equilibrium
 -- name    : DevContest.pcsd_equilibrium
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:54:19.609482+00:00
 -- url     : https://prove2.me/theorems/8d9af28e-005a-4956-9ca2-56945f3d724d
 -- title:

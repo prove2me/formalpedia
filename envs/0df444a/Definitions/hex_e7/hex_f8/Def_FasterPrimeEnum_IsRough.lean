@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e7.hex_f8.Def_FasterPrimeEnum_IsRough
 -- name    : FasterPrimeEnum_IsRough
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T10:37:48.913292+00:00
 -- url     : https://prove2.me/theorems/e7f8095f-c167-4d9b-9250-48bcc95b5194
 -- title:

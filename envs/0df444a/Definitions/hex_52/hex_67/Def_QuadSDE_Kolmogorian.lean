@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_52.hex_67.Def_QuadSDE_Kolmogorian
 -- name    : QuadSDE_Kolmogorian
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:16:07.727147+00:00
 -- url     : https://prove2.me/theorems/52675c98-2cfb-436a-9b7a-6face681dd8f
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_74.hex_09.Def_DecrNbhdCover_Supplement_Ball
 -- name    : DecrNbhdCover_Supplement_Ball
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-22T04:26:20.138819+00:00
 -- url     : https://prove2.me/theorems/7409bbdf-773c-48c2-be05-348fc6f8a657
 -- title:

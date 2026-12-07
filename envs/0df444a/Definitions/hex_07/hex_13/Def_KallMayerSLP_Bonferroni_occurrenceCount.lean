@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_07.hex_13.Def_KallMayerSLP_Bonferroni_occurrenceCount
 -- name    : KallMayerSLP_Bonferroni_occurrenceCount
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:13:01.047292+00:00
 -- url     : https://prove2.me/theorems/0713e0e0-0a95-4dc6-8fa5-df0e52ba2f2c
 -- title:

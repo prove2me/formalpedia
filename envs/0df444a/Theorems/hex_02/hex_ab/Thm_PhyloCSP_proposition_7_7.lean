@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_02.hex_ab.Thm_PhyloCSP_proposition_7_7
 -- name    : PhyloCSP.proposition_7_7
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:27:54.453442+00:00
 -- url     : https://prove2.me/theorems/02ab8c3b-17f2-4a52-aa36-abaad450afbd
 -- title:

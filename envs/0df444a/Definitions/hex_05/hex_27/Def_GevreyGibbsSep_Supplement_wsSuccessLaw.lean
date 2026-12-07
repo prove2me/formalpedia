@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_05.hex_27.Def_GevreyGibbsSep_Supplement_wsSuccessLaw
 -- name    : GevreyGibbsSep_Supplement_wsSuccessLaw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T10:01:22.182665+00:00
 -- url     : https://prove2.me/theorems/0527697f-ffaf-44a2-b26f-caefc1514733
 -- title:

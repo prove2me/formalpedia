@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4f.hex_5d.Def_GaussianSweep_simplexVec
 -- name    : GaussianSweep_simplexVec
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:53:05.348317+00:00
 -- url     : https://prove2.me/theorems/4f5d23a3-1266-484e-b82a-81528ba989d6
 -- title:

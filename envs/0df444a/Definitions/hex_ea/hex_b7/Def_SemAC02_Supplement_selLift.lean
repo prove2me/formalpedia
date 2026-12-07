@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ea.hex_b7.Def_SemAC02_Supplement_selLift
 -- name    : SemAC02_Supplement_selLift
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T19:45:31.044573+00:00
 -- url     : https://prove2.me/theorems/eab70aeb-a98a-4b12-be3a-38d793368b24
 -- title:

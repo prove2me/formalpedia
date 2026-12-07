@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4b.hex_07.Def_EffRobustLearn_MajClass
 -- name    : EffRobustLearn_MajClass
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:32:30.955235+00:00
 -- url     : https://prove2.me/theorems/4b07c5a3-d38c-4b2a-88ae-ba4e22c6900d
 -- title:

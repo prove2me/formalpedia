@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_b5.Thm_GlobalTheory_FockCompactAction_trace_Jm
 -- name    : GlobalTheory.FockCompactAction.trace_Jm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:34:34.272066+00:00
 -- url     : https://prove2.me/theorems/ebb5feea-e427-5419-996f-9b8e12429736

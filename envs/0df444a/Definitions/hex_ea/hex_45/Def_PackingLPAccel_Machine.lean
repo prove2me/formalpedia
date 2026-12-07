@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ea.hex_45.Def_PackingLPAccel_Machine
 -- name    : PackingLPAccel_Machine
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:38:32.243848+00:00
 -- url     : https://prove2.me/theorems/ea456438-2198-4e5b-bc85-eaf1dc4e2324
 -- title:

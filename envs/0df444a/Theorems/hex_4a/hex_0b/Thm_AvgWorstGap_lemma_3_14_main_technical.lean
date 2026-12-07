@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4a.hex_0b.Thm_AvgWorstGap_lemma_3_14_main_technical
 -- name    : AvgWorstGap.lemma_3_14_main_technical
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:51:09.846927+00:00
 -- url     : https://prove2.me/theorems/4a0bd1c9-94e4-4613-9ca8-36a91a952e85
 -- title:

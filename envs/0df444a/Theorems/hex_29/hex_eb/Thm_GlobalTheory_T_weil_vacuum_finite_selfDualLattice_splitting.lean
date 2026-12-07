@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_eb.Thm_GlobalTheory_T_weil_vacuum_finite_selfDualLattice_splitting
 -- name    : GlobalTheory.T.weil_vacuum_finite_selfDualLattice_splitting
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T21:16:53.732492+00:00
 -- url     : https://prove2.me/theorems/29eb450b-1656-576d-9602-1aae7d66cd63

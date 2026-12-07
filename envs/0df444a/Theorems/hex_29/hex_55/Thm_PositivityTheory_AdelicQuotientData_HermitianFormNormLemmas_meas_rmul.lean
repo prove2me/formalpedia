@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_55.Thm_PositivityTheory_AdelicQuotientData_HermitianFormNormLemmas_meas_rmul
 -- name    : PositivityTheory.AdelicQuotientData.HermitianFormNormLemmas.meas_rmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:28:50.602273+00:00
 -- url     : https://prove2.me/theorems/29558577-5d0e-5c80-9d7d-414bf07a78a8

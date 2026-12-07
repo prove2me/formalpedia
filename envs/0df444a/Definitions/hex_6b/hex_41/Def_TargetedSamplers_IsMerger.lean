@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6b.hex_41.Def_TargetedSamplers_IsMerger
 -- name    : TargetedSamplers_IsMerger
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T04:08:03.893049+00:00
 -- url     : https://prove2.me/theorems/6b417746-08c0-4f42-a821-b4596d4ea6b2
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_49.hex_8a.Thm_ReplicableOL_lemma_3_4
 -- name    : ReplicableOL.lemma_3_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:53:44.79319+00:00
 -- url     : https://prove2.me/theorems/498a4169-c6f0-403a-88bd-362f7eb53604
 -- title:

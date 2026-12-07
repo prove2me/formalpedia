@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_20.hex_18.Def_MultitaskContracts_Instance_IsIndependent
 -- name    : MultitaskContracts_Instance_IsIndependent
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T22:32:24.95002+00:00
 -- url     : https://prove2.me/theorems/2018c07c-2480-490a-8759-bb5cbda426dd
 -- title:

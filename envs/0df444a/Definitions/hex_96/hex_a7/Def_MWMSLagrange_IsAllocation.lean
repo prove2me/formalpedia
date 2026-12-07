@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_96.hex_a7.Def_MWMSLagrange_IsAllocation
 -- name    : MWMSLagrange_IsAllocation
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:02:51.811519+00:00
 -- url     : https://prove2.me/theorems/96a7af65-62c3-4be0-9cf4-01effc311b84
 -- title:

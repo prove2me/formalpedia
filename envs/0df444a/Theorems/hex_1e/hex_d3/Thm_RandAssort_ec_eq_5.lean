@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1e.hex_d3.Thm_RandAssort_ec_eq_5
 -- name    : RandAssort.ec_eq_5
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T10:31:51.799319+00:00
 -- url     : https://prove2.me/theorems/1ed3af38-c49b-4804-8248-8621e0f4bc20
 -- title:

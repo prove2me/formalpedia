@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_51.hex_3f.Thm_BlockSSM_theorem_4
 -- name    : BlockSSM.theorem_4
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:26:14.087786+00:00
 -- url     : https://prove2.me/theorems/513f92f7-17ac-48aa-bf83-51743a83bb6d
 -- title:

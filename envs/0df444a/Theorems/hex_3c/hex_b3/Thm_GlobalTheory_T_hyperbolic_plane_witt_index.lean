@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_b3.Thm_GlobalTheory_T_hyperbolic_plane_witt_index
 -- name    : GlobalTheory.T.hyperbolic_plane_witt_index
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:46:25.530907+00:00
 -- url     : https://prove2.me/theorems/3cb3c144-b8c5-5f78-b051-eda14395a0f2

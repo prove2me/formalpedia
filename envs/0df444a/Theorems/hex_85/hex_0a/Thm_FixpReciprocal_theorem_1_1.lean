@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_85.hex_0a.Thm_FixpReciprocal_theorem_1_1
 -- name    : FixpReciprocal.theorem_1_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:52:55.099201+00:00
 -- url     : https://prove2.me/theorems/850adfd8-9033-4135-bf17-fa75e94b452f
 -- title:

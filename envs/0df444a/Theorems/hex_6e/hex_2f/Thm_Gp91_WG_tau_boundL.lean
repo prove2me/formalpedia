@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_2f.Thm_Gp91_WG_tau_boundL
 -- name    : Gp91.WG.tau_boundL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:36:54.127354+00:00
 -- url     : https://prove2.me/theorems/6e2f3ddc-2a3f-5159-a28f-d136023f1900

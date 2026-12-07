@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c4.hex_ac.Def_AcceptSubcube_Supplement_RandApproxOn
 -- name    : AcceptSubcube_Supplement_RandApproxOn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:49:02.110591+00:00
 -- url     : https://prove2.me/theorems/c4ac1204-af8e-4f25-8c26-5e161c9d019a
 -- title:

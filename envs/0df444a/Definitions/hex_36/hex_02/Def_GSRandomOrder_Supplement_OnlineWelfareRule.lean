@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_36.hex_02.Def_GSRandomOrder_Supplement_OnlineWelfareRule
 -- name    : GSRandomOrder_Supplement_OnlineWelfareRule
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:10:14.120645+00:00
 -- url     : https://prove2.me/theorems/3602ce04-71cd-4a44-a1e4-89b299f062d0
 -- title:

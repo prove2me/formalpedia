@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_96.hex_75.Def_ConstrSOSP_nodeBits
 -- name    : ConstrSOSP_nodeBits
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:57:24.27766+00:00
 -- url     : https://prove2.me/theorems/967581d0-d0fe-4e10-816c-a8273b0db53b
 -- title:

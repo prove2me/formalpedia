@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a3.hex_50.Def_KawasakiSOS_Threshold_mu
 -- name    : KawasakiSOS_Threshold_mu
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:59:02.704202+00:00
 -- url     : https://prove2.me/theorems/a3504df4-7bcb-487e-8b37-1e5021295e40
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_bb.Thm_GlobalTheory_T_theta_series_factorizable_restriction_finite
 -- name    : GlobalTheory.T.theta_series_factorizable_restriction_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:11:14.087662+00:00
 -- url     : https://prove2.me/theorems/2fbba238-0fe8-56fc-946a-5d5e58da987d

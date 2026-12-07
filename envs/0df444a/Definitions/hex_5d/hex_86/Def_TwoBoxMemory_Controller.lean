@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5d.hex_86.Def_TwoBoxMemory_Controller
 -- name    : TwoBoxMemory_Controller
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:34:44.96968+00:00
 -- url     : https://prove2.me/theorems/5d867e0c-a988-4410-8dd8-4c8bbab8bb0f
 -- title:

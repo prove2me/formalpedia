@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_d9.Thm_GlobalTheory_T_deriv_heisenbergCM_theta_quasiInvariant_rational
 -- name    : GlobalTheory.T.deriv_heisenbergCM_theta_quasiInvariant_rational
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:17:29.46015+00:00
 -- url     : https://prove2.me/theorems/b3d9acf1-6c73-58d3-a2bc-ff95ec7149fc

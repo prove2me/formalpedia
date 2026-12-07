@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0f.hex_c3.Def_GoodQLTC_faceWalk
 -- name    : GoodQLTC_faceWalk
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:43:49.673667+00:00
 -- url     : https://prove2.me/theorems/0fc36913-8f86-4d71-a429-c588b93e0054
 -- title:

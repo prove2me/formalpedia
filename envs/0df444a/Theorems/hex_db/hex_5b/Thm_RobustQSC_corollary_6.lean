@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_db.hex_5b.Thm_RobustQSC_corollary_6
 -- name    : RobustQSC.corollary_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:53:16.05573+00:00
 -- url     : https://prove2.me/theorems/db5b69fd-1aa6-4752-8106-b292f481c3f3
 -- title:

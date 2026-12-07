@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1f.hex_2c.Def_CSPSubsample_Supplement_subgameValue
 -- name    : CSPSubsample_Supplement_subgameValue
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:53:53.037303+00:00
 -- url     : https://prove2.me/theorems/1f2c8b7a-091c-401d-92e3-679eafc300ac
 -- title:

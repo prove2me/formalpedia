@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4d.hex_4e.Def_JRCurvedQFT_SharpTime_IsOmegaSq
 -- name    : JRCurvedQFT_SharpTime_IsOmegaSq
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T18:39:42.357151+00:00
 -- url     : https://prove2.me/theorems/4d4e7a8d-4711-4a1b-9e87-52afa883bb12
 -- title:

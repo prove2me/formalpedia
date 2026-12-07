@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8a.hex_cb.Thm_LosslessCond_eq_2_1
 -- name    : LosslessCond.eq_2_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:33:36.72193+00:00
 -- url     : https://prove2.me/theorems/8acb9772-f9f4-4b1d-8b50-449ce4560700
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_60.hex_24.Def_GraphNNSphere_dirLaw
 -- name    : GraphNNSphere_dirLaw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:39:53.275884+00:00
 -- url     : https://prove2.me/theorems/6024535e-77ad-41d2-9328-2aba07d9859b
 -- title:

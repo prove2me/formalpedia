@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ae.hex_b0.Def_SurrogateOps_HessAccNear
 -- name    : SurrogateOps_HessAccNear
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:50:12.223706+00:00
 -- url     : https://prove2.me/theorems/aeb0a084-fb64-43e0-a92d-229dfb4739ea
 -- title:

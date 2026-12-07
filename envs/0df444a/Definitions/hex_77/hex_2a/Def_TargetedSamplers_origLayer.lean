@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_77.hex_2a.Def_TargetedSamplers_origLayer
 -- name    : TargetedSamplers_origLayer
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T04:06:38.536417+00:00
 -- url     : https://prove2.me/theorems/772a2cf3-e6e6-4a02-9522-c3efbcbf50ec
 -- title:

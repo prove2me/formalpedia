@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a1.hex_be.Thm_AdaptiveSparsify_Supplement_theorem_6
 -- name    : AdaptiveSparsify.Supplement.theorem_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T11:54:00.273386+00:00
 -- url     : https://prove2.me/theorems/a1beb660-fa97-4838-83fc-f1f3234c63cc
 -- title:

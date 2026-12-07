@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_91.hex_f7.Thm_FixedPriceTrade_eq_7_8_scalar_curve
 -- name    : FixedPriceTrade.eq_7_8_scalar_curve
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:41:25.915946+00:00
 -- url     : https://prove2.me/theorems/91f7ecfd-1415-4fc4-9220-d594b76fda9d
 -- title:

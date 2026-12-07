@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_18.hex_5c.Thm_ExitSpirals_proposition_3
 -- name    : ExitSpirals.proposition_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:03:46.53566+00:00
 -- url     : https://prove2.me/theorems/185c583f-17b1-4a67-8cb9-5645fedf6de7
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_b8.Thm_PositivityTheory_ThKF_A_phB_one
 -- name    : PositivityTheory.ThKF.A.phB_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:22:13.609559+00:00
 -- url     : https://prove2.me/theorems/81b83e20-336b-5fb7-8d11-4c89b0d5430b

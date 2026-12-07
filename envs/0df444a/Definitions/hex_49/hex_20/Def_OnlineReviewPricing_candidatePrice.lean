@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_49.hex_20.Def_OnlineReviewPricing_candidatePrice
 -- name    : OnlineReviewPricing_candidatePrice
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T04:27:36.81575+00:00
 -- url     : https://prove2.me/theorems/4920ac90-e1f9-490a-9bb4-b08e19834e31
 -- title:

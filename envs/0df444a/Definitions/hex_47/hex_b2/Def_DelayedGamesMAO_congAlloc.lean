@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_47.hex_b2.Def_DelayedGamesMAO_congAlloc
 -- name    : DelayedGamesMAO_congAlloc
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:27:33.471631+00:00
 -- url     : https://prove2.me/theorems/47b22d62-cf2e-4b6c-82ec-7be5eec29356
 -- title:

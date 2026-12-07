@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e5.hex_90.Thm_ConicBlackwell_Supplement_theorem_3_4
 -- name    : ConicBlackwell.Supplement.theorem_3_4
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-27T01:48:17.462566+00:00
 -- url     : https://prove2.me/theorems/e5900a82-0b00-5d52-8c13-625ab53a3650
 -- title:

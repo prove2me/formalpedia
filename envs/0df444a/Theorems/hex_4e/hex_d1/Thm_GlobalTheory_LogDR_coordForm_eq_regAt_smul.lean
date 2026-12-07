@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_d1.Thm_GlobalTheory_LogDR_coordForm_eq_regAt_smul
 -- name    : GlobalTheory.LogDR.coordForm_eq_regAt_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:43:14.445184+00:00
 -- url     : https://prove2.me/theorems/4ed12c54-8a0c-5891-b0e5-bba0122c8088

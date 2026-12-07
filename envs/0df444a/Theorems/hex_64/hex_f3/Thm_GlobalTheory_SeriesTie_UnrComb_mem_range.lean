@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_f3.Thm_GlobalTheory_SeriesTie_UnrComb_mem_range
 -- name    : GlobalTheory.SeriesTie.UnrComb.mem_range
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T22:53:50.312509+00:00
 -- url     : https://prove2.me/theorems/64f30c07-646f-5227-9e23-d0787a1e8e8b

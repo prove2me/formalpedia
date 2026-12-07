@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_76.hex_f7.Def_PredAdvice_Supplement_IsMissingSpanner
 -- name    : PredAdvice_Supplement_IsMissingSpanner
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:29:45.35808+00:00
 -- url     : https://prove2.me/theorems/76f7903f-09ab-4ace-9d74-707a60c9048a
 -- title:

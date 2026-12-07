@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7e.hex_28.Thm_PolymatroidCover_theorem_1_1_exponential_time_covering
 -- name    : PolymatroidCover.theorem_1_1_exponential_time_covering
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:20:53.475521+00:00
 -- url     : https://prove2.me/theorems/7e289479-c38d-436f-82b1-b4f55ee688ec
 -- title:

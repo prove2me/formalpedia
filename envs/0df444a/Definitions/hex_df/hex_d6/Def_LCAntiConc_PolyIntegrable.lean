@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_df.hex_d6.Def_LCAntiConc_PolyIntegrable
 -- name    : LCAntiConc_PolyIntegrable
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:46:48.445208+00:00
 -- url     : https://prove2.me/theorems/dfd65e69-f0ef-4157-a003-07a4fd78c758
 -- title:

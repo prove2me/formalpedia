@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_29.hex_a4.Thm_PFRelease_lemma_A_10
 -- name    : PFRelease.lemma_A_10
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:43:49.994623+00:00
 -- url     : https://prove2.me/theorems/29a425a9-73a2-4e17-a687-5bbe66e5ef3f
 -- title:

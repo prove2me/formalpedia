@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4c.hex_5d.Def_TestScoreSubmod_pad
 -- name    : TestScoreSubmod_pad
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:46:58.957348+00:00
 -- url     : https://prove2.me/theorems/4c5d2f09-348b-48e0-9d13-1a52e332f977
 -- title:

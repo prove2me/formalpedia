@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_24.hex_24.Def_AgnosticTNS_Supplement_SuppressStep
 -- name    : AgnosticTNS_Supplement_SuppressStep
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:36:47.505838+00:00
 -- url     : https://prove2.me/theorems/2424041b-917d-4b78-9222-ebefe710720d
 -- title:

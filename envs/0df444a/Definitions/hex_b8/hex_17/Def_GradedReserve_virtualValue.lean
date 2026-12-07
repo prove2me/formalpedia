@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b8.hex_17.Def_GradedReserve_virtualValue
 -- name    : GradedReserve_virtualValue
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:29:42.865973+00:00
 -- url     : https://prove2.me/theorems/b8177dab-9a24-4e28-b5df-9aef4c1161d6
 -- title:

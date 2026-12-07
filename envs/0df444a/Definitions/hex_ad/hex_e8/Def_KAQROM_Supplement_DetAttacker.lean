@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ad.hex_e8.Def_KAQROM_Supplement_DetAttacker
 -- name    : KAQROM_Supplement_DetAttacker
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:47:33.593202+00:00
 -- url     : https://prove2.me/theorems/ade8a584-86aa-4e1a-b0c1-02b20a008dad
 -- title:

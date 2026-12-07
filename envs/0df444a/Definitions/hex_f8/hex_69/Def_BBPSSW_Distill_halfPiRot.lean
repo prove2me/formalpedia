@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f8.hex_69.Def_BBPSSW_Distill_halfPiRot
 -- name    : BBPSSW_Distill_halfPiRot
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T03:16:38.136404+00:00
 -- url     : https://prove2.me/theorems/f86929fa-4a1f-447e-8478-7556b1857545
 -- title:

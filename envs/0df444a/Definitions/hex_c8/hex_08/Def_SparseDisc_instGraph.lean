@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c8.hex_08.Def_SparseDisc_instGraph
 -- name    : SparseDisc_instGraph
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:51:42.795571+00:00
 -- url     : https://prove2.me/theorems/c808bfb6-11c9-48a7-b536-f4f6b5ccf562
 -- title:

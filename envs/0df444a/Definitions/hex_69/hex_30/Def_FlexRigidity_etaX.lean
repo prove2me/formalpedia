@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_69.hex_30.Def_FlexRigidity_etaX
 -- name    : FlexRigidity_etaX
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:31:23.471723+00:00
 -- url     : https://prove2.me/theorems/6930b53d-f245-4563-9965-83ca53ec90ff
 -- title:

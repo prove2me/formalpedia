@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_bd.Thm_GlobalTheory_MomT_CosetBar_Wx_neg_add
 -- name    : GlobalTheory.MomT.CosetBar.Wx_neg_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T03:51:36.140655+00:00
 -- url     : https://prove2.me/theorems/8cbdc5b2-4844-5926-a79f-ed3132a352ca

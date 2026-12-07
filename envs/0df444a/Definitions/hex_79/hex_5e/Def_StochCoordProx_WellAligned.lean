@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_79.hex_5e.Def_StochCoordProx_WellAligned
 -- name    : StochCoordProx_WellAligned
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:32:23.570322+00:00
 -- url     : https://prove2.me/theorems/795e80f0-2a71-42ab-8b42-0be22ac10644
 -- title:

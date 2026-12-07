@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a6.hex_b5.Thm_ModFormPIR_theorem_9_4
 -- name    : ModFormPIR.theorem_9_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:01:55.309066+00:00
 -- url     : https://prove2.me/theorems/a6b53c95-6b23-4dda-b389-ae1269ee5c6d
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_55.Thm_GlobalTheory_LocOpInv_isLocOp_inv
 -- name    : GlobalTheory.LocOpInv.isLocOp_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:26:43.894388+00:00
 -- url     : https://prove2.me/theorems/73558737-210b-592b-b2c1-60a310e317ff

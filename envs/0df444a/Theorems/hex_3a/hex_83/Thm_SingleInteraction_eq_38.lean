@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3a.hex_83.Thm_SingleInteraction_eq_38
 -- name    : SingleInteraction.eq_38
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T08:00:15.79621+00:00
 -- url     : https://prove2.me/theorems/3a8349e7-6f3a-4ee5-80e0-7630fa65400f
 -- title:

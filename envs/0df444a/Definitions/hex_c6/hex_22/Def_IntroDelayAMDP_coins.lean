@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c6.hex_22.Def_IntroDelayAMDP_coins
 -- name    : IntroDelayAMDP_coins
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:45:53.578272+00:00
 -- url     : https://prove2.me/theorems/c622b34f-8d42-46e2-8fb9-60ef74c46c9b
 -- title:

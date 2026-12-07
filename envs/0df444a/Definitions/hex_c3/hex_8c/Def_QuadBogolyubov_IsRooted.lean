@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c3.hex_8c.Def_QuadBogolyubov_IsRooted
 -- name    : QuadBogolyubov_IsRooted
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:04:19.040201+00:00
 -- url     : https://prove2.me/theorems/c38c12f2-5e17-4f97-b1e5-08db26ac18cd
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3f.hex_eb.Def_VAS5Reach_VASS_DeletesCycles
 -- name    : VAS5Reach_VASS_DeletesCycles
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T22:28:26.092738+00:00
 -- url     : https://prove2.me/theorems/3feb4bc8-471e-4914-95f7-0e5fc0723949
 -- title:

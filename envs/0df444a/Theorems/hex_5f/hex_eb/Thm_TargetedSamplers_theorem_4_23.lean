@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5f.hex_eb.Thm_TargetedSamplers_theorem_4_23
 -- name    : TargetedSamplers.theorem_4_23
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T04:08:35.106419+00:00
 -- url     : https://prove2.me/theorems/5feb4740-007c-4419-bc0f-49ce389367aa
 -- title:

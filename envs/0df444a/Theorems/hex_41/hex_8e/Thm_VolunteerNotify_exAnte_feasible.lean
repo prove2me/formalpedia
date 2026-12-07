@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_41.hex_8e.Thm_VolunteerNotify_exAnte_feasible
 -- name    : VolunteerNotify.exAnte_feasible
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:39:47.680198+00:00
 -- url     : https://prove2.me/theorems/418e782c-53ac-4cd4-85f3-d648e8cc0b31
 -- title:

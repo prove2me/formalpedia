@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d0.hex_22.Def_CatalystQLB_Query_searchProj
 -- name    : CatalystQLB_Query_searchProj
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T20:22:02.3779+00:00
 -- url     : https://prove2.me/theorems/d0228fd5-548c-4bbc-8251-ddfc9c5d354c
 -- title:

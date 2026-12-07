@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_73.hex_3c.Thm_OnDemandCoord_system_optimum_interior
 -- name    : OnDemandCoord.system_optimum_interior
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:22:13.034938+00:00
 -- url     : https://prove2.me/theorems/733cfcb6-2c4a-4a71-8631-e10cafd69c17
 -- title:

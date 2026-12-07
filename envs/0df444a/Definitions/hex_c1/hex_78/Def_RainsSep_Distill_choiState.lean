@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c1.hex_78.Def_RainsSep_Distill_choiState
 -- name    : RainsSep_Distill_choiState
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T15:57:07.415501+00:00
 -- url     : https://prove2.me/theorems/c178f386-144d-432d-8f32-42359993189d
 -- title:

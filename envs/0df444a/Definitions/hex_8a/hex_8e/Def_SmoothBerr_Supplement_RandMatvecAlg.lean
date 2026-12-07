@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8a.hex_8e.Def_SmoothBerr_Supplement_RandMatvecAlg
 -- name    : SmoothBerr_Supplement_RandMatvecAlg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:55:41.676924+00:00
 -- url     : https://prove2.me/theorems/8a8edaf6-a3ee-4573-b096-2cce78c92829
 -- title:

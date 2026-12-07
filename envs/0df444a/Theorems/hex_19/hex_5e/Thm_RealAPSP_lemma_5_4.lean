@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_19.hex_5e.Thm_RealAPSP_lemma_5_4
 -- name    : RealAPSP.lemma_5_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:02:18.127283+00:00
 -- url     : https://prove2.me/theorems/195e3344-61a8-4368-a1a8-92b4fb058016
 -- title:

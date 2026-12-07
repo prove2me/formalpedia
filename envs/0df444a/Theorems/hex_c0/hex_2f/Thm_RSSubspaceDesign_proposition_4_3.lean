@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c0.hex_2f.Thm_RSSubspaceDesign_proposition_4_3
 -- name    : RSSubspaceDesign.proposition_4_3
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T22:28:36.007766+00:00
 -- url     : https://prove2.me/theorems/c02ff964-9e15-41f7-acd1-d2d5f8010d74
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_80.hex_ab.Def_GradSuffice_IsValidOracle
 -- name    : GradSuffice_IsValidOracle
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:19:16.777175+00:00
 -- url     : https://prove2.me/theorems/80ab1cc4-c593-4a17-8218-ae3d63b9b6ba
 -- title:

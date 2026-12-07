@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_22.Thm_PositivityTheory_KCo_usm_chrW
 -- name    : PositivityTheory.KCo.usm_chrW
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:48:21.509996+00:00
 -- url     : https://prove2.me/theorems/8b22de5f-039e-5725-a16d-e321b98722d5

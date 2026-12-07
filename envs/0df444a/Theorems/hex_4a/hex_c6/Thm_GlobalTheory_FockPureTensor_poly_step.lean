@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_c6.Thm_GlobalTheory_FockPureTensor_poly_step
 -- name    : GlobalTheory.FockPureTensor.poly_step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:35:59.707869+00:00
 -- url     : https://prove2.me/theorems/4ac68f4a-be18-5571-ac27-02f87575b610

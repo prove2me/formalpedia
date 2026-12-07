@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_49.hex_ad.Def_SetDefinedGraphs_Classes
 -- name    : SetDefinedGraphs_Classes
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T22:26:17.734029+00:00
 -- url     : https://prove2.me/theorems/49ad693f-368a-470d-97dc-aad8056234c9
 -- title:

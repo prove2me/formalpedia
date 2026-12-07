@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d6.hex_69.Def_SimpleMenus_CR
 -- name    : SimpleMenus_CR
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:37:41.555792+00:00
 -- url     : https://prove2.me/theorems/d6699394-ad09-4a9a-863f-006dc29163d3
 -- title:

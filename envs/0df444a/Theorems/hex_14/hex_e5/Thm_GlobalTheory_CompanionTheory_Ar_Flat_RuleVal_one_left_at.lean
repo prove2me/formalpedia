@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_e5.Thm_GlobalTheory_CompanionTheory_Ar_Flat_RuleVal_one_left_at
 -- name    : GlobalTheory.CompanionTheory.Ar.Flat.RuleVal.one_left_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:26:49.250485+00:00
 -- url     : https://prove2.me/theorems/14e55422-f924-556b-944a-2bc6ef9c0228

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fb.hex_fa.Def_HMBinPacking_Instance
 -- name    : HMBinPacking_Instance
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T23:58:25.376343+00:00
 -- url     : https://prove2.me/theorems/fbfad311-3a7a-4bad-9ac0-046966171bc0
 -- title:

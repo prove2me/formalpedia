@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_20.hex_1a.Thm_FrechetPrefs_minimality
 -- name    : FrechetPrefs.minimality
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:04:01.157283+00:00
 -- url     : https://prove2.me/theorems/201abfdf-9b28-4d94-a13d-7eb47292f7b2
 -- title:

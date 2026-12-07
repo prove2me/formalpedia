@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1b.hex_3d.Def_GaussDiffSVP_lensCount
 -- name    : GaussDiffSVP_lensCount
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T22:00:57.49585+00:00
 -- url     : https://prove2.me/theorems/1b3db774-48ba-4069-a1e9-cb2c5463886d
 -- title:

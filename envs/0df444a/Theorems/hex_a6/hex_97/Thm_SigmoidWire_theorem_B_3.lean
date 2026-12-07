@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a6.hex_97.Thm_SigmoidWire_theorem_B_3
 -- name    : SigmoidWire.theorem_B_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:05:19.488423+00:00
 -- url     : https://prove2.me/theorems/a6973c85-c241-4ca6-9611-88cbddc3ddb0
 -- title:

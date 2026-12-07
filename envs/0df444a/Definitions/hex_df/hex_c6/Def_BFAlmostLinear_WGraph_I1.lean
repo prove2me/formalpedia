@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_df.hex_c6.Def_BFAlmostLinear_WGraph_I1
 -- name    : BFAlmostLinear_WGraph_I1
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:40:14.482637+00:00
 -- url     : https://prove2.me/theorems/dfc6a99c-4d2c-4409-853c-a54b3d4f92c8
 -- title:

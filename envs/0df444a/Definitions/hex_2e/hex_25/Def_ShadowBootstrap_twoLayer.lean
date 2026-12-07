@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2e.hex_25.Def_ShadowBootstrap_twoLayer
 -- name    : ShadowBootstrap_twoLayer
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:22:24.499169+00:00
 -- url     : https://prove2.me/theorems/2e2563e1-7738-4d08-a38f-a8eca366d386
 -- title:

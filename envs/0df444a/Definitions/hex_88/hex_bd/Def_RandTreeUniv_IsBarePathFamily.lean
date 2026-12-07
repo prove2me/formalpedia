@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_88.hex_bd.Def_RandTreeUniv_IsBarePathFamily
 -- name    : RandTreeUniv_IsBarePathFamily
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:10:17.142888+00:00
 -- url     : https://prove2.me/theorems/88bd294b-1025-4bd4-bab0-321517e1d6c4
 -- title:

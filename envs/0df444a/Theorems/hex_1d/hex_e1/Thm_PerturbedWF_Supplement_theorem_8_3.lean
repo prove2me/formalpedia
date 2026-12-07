@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1d.hex_e1.Thm_PerturbedWF_Supplement_theorem_8_3
 -- name    : PerturbedWF.Supplement.theorem_8_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:09:59.518178+00:00
 -- url     : https://prove2.me/theorems/1de1c09a-7832-4f99-b595-9f2f8920d134
 -- title:

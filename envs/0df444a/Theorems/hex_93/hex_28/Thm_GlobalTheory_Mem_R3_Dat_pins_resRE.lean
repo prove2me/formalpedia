@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_28.Thm_GlobalTheory_Mem_R3_Dat_pins_resRE
 -- name    : GlobalTheory.Mem.R3.Dat.pins_resRE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:47:25.947554+00:00
 -- url     : https://prove2.me/theorems/93285fb6-3233-53e7-aa33-899c34bf0ee6

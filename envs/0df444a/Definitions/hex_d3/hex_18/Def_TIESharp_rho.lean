@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d3.hex_18.Def_TIESharp_rho
 -- name    : TIESharp_rho
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:38:54.075664+00:00
 -- url     : https://prove2.me/theorems/d318b5bd-a107-4a96-a814-0dd206143805
 -- title:

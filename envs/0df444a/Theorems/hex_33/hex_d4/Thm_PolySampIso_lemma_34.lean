@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_33.hex_d4.Thm_PolySampIso_lemma_34
 -- name    : PolySampIso.lemma_34
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:30:02.323207+00:00
 -- url     : https://prove2.me/theorems/33d47eff-d795-4c6b-9074-2bb2b1fb7481
 -- title:

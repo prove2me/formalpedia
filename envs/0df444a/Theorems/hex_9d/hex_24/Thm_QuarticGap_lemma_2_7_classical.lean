@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9d.hex_24.Thm_QuarticGap_lemma_2_7_classical
 -- name    : QuarticGap.lemma_2_7_classical
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:44:12.480923+00:00
 -- url     : https://prove2.me/theorems/9d245463-f5db-4994-a65f-b61fe6697a93
 -- title:

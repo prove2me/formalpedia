@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_16.Thm_GlobalTheory_RealFreq_evI_realAd
 -- name    : GlobalTheory.RealFreq.evI_realAd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:54:01.065277+00:00
 -- url     : https://prove2.me/theorems/e416a046-2e01-524d-9a6d-61469f49b200

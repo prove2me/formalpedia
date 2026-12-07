@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_27.hex_92.Def_MemQueryFeas_skelOracle
 -- name    : MemQueryFeas_skelOracle
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:37:57.069264+00:00
 -- url     : https://prove2.me/theorems/27923b34-31ec-449b-86ae-869153ccc51a
 -- title:

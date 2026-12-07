@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_73.hex_ee.Def_NoPerfectRandComp_SeedIdx
 -- name    : NoPerfectRandComp_SeedIdx
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:42:07.089333+00:00
 -- url     : https://prove2.me/theorems/73eee331-e4ff-41ae-8054-90d36428a489
 -- title:

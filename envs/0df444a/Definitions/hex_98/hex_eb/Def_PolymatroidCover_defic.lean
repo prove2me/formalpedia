@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_98.hex_eb.Def_PolymatroidCover_defic
 -- name    : PolymatroidCover_defic
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:18:26.178191+00:00
 -- url     : https://prove2.me/theorems/98eba3a6-3122-4741-9194-75d1f83f4eba
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bd.hex_81.Def_PsdPermanent_gibbsDensity
 -- name    : PsdPermanent_gibbsDensity
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:31:47.120635+00:00
 -- url     : https://prove2.me/theorems/bd819d3c-342f-477d-b45f-f37d42b367fb
 -- title:

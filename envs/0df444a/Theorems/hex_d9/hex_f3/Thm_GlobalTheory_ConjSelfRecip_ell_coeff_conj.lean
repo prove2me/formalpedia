@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_f3.Thm_GlobalTheory_ConjSelfRecip_ell_coeff_conj
 -- name    : GlobalTheory.ConjSelfRecip.ell_coeff_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:30:01.144696+00:00
 -- url     : https://prove2.me/theorems/d9f37353-ee5e-5c0c-9958-c70b8fbb99a8

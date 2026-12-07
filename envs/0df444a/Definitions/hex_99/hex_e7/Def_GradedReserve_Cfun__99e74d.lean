@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_99.hex_e7.Def_GradedReserve_Cfun__99e74d
 -- name    : GradedReserve_Cfun
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:34:13.285001+00:00
 -- url     : https://prove2.me/theorems/99e74df7-b467-4d39-aabe-af22480857eb
 -- title:

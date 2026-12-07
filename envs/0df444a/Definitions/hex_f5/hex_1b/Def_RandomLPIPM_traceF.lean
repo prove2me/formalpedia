@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f5.hex_1b.Def_RandomLPIPM_traceF
 -- name    : RandomLPIPM_traceF
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:07:06.007546+00:00
 -- url     : https://prove2.me/theorems/f51bb1e8-e3d2-4ff9-aadf-abf7efa5edd5
 -- title:

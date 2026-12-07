@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9f.hex_f9.Def_QWildMatch_Supplement_IsExactCleanTest
 -- name    : QWildMatch_Supplement_IsExactCleanTest
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T10:19:17.132453+00:00
 -- url     : https://prove2.me/theorems/9ff9b633-69eb-4717-9215-c5155be66acf
 -- title:

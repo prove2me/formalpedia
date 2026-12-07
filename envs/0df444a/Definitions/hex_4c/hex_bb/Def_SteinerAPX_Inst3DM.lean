@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4c.hex_bb.Def_SteinerAPX_Inst3DM
 -- name    : SteinerAPX_Inst3DM
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:33:20.837762+00:00
 -- url     : https://prove2.me/theorems/4cbbb374-b727-45e4-be98-46a67ff21805
 -- title:

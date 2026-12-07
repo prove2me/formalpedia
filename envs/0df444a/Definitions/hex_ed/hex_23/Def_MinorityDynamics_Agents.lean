@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ed.hex_23.Def_MinorityDynamics_Agents
 -- name    : MinorityDynamics_Agents
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:15:48.212947+00:00
 -- url     : https://prove2.me/theorems/ed23c149-41d5-4465-ba76-726d09d4431b
 -- title:

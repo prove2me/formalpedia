@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_47.Thm_GlobalTheory_CompanionTheory_LocAssembly_locJ_cj
 -- name    : GlobalTheory.CompanionTheory.LocAssembly.locJ_cj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T22:26:19.772402+00:00
 -- url     : https://prove2.me/theorems/5e478776-469f-521c-b76d-2e0fd2e65af8

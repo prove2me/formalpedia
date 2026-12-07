@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_34.hex_15.Thm_ValiantModel_theorem_4_7
 -- name    : ValiantModel.theorem_4_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:39:10.079116+00:00
 -- url     : https://prove2.me/theorems/34158d91-d828-453e-b801-057714abadec
 -- title:

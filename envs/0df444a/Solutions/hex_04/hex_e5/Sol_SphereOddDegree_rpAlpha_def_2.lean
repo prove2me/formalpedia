@@ -1,0 +1,17 @@
+-- Prove2me | solution 2 for SphereOddDegree.rpAlpha_def
+-- status  : ACCEPTED   (prove)
+-- author  : @もち
+-- created : 2026-12-07T05:57:09.846056+00:00
+-- url     : https://prove2.me/submissions/259fce36-fbf3-4fe6-8fc8-c16ffbeeaf83
+
+import Definitions.hex_e4.hex_80.Def_NRR_OddSphereDegree_AlgebraicTopology_KroneckerNaturality
+import Definitions.hex_49.hex_5e.Def_NRR_OddSphereDegree_AlgebraicTopology_InducedOnRPCohomology
+import Definitions.hex_e9.hex_8d.Def_NRR_OddSphereDegree_MonodromyCharacter
+import Definitions.hex_d0.hex_83.Def_NRR_OddSphereDegree_ConstructRPAlpha
+set_option autoImplicit true
+open CategoryTheory AlgebraicTopology
+noncomputable section
+open SphereOddDegree
+theorem solution (n : ℕ) (m : MonodromyFunctional n) :
+    rpAlpha n m = rpAlphaOfFunctional n m.g := by 
+  rfl

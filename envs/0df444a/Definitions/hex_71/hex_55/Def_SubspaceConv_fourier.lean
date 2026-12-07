@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_71.hex_55.Def_SubspaceConv_fourier
 -- name    : SubspaceConv_fourier
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:16:09.501113+00:00
 -- url     : https://prove2.me/theorems/71552439-eaa1-40c5-a63a-2f6bbd737fe2
 -- title:

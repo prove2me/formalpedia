@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_48.Thm_GlobalTheory_WeilPairPartner_pair_partner
 -- name    : GlobalTheory.WeilPairPartner.pair_partner
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:24:14.336479+00:00
 -- url     : https://prove2.me/theorems/4048617a-3ce1-55bf-92ab-49a6fdfcb47c

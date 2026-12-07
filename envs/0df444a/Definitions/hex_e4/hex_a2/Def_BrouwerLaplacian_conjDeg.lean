@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e4.hex_a2.Def_BrouwerLaplacian_conjDeg
 -- name    : BrouwerLaplacian_conjDeg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:58:08.548196+00:00
 -- url     : https://prove2.me/theorems/e4a214ea-d338-47ae-ad15-b3e796d577f7
 -- title:

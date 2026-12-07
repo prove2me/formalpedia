@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f1.hex_04.Def_TetraOT_Msg
 -- name    : TetraOT_Msg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T22:25:05.042603+00:00
 -- url     : https://prove2.me/theorems/f104a95c-866f-4169-8dd0-be3cace12807
 -- title:

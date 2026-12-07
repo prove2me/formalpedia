@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_30.Thm_GlobalTheory_FormDictEx_phi_add
 -- name    : GlobalTheory.FormDictEx.phi_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:33:55.421734+00:00
 -- url     : https://prove2.me/theorems/773073e0-b783-571b-8a35-f0416f68a417

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_95.hex_cf.Def_MCPoise_Connects
 -- name    : MCPoise_Connects
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:27:13.729447+00:00
 -- url     : https://prove2.me/theorems/95cf8154-268b-44f3-9650-4ed44baab2c2
 -- title:

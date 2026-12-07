@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_27.Thm_Formalism_L2_SG_Pf_ProdEP2Cut_unimod_of_sub
 -- name    : Formalism.L2.SG.Pf.ProdEP2Cut.unimod_of_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:20:33.091387+00:00
 -- url     : https://prove2.me/theorems/372746ee-083a-589d-89c8-68f4b366d00a

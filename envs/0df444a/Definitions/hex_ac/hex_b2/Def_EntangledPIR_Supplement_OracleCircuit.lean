@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ac.hex_b2.Def_EntangledPIR_Supplement_OracleCircuit
 -- name    : EntangledPIR_Supplement_OracleCircuit
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:28:04.62984+00:00
 -- url     : https://prove2.me/theorems/acb245df-b738-46b3-bf8c-b48f2c0b6b3e
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_85.hex_0e.Thm_RobustCtxPricing_section_4_2_close_rounds
 -- name    : RobustCtxPricing.section_4_2_close_rounds
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:00:04.370744+00:00
 -- url     : https://prove2.me/theorems/850e81d9-12a6-4f4e-b8f4-dba29360d2c5
 -- title:

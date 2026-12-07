@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_56.hex_f6.Def_FairFacilityLoc_alpha
 -- name    : FairFacilityLoc_alpha
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:10:15.603876+00:00
 -- url     : https://prove2.me/theorems/56f6ae58-1783-434a-90ef-474aeae6007c
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9a.hex_dd.Thm_ResultantVNP_theorem_1_4_symmetric_tensor
 -- name    : ResultantVNP.theorem_1_4_symmetric_tensor
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T22:38:52.069736+00:00
 -- url     : https://prove2.me/theorems/9addfaec-e8e2-460a-ab7d-2af36aa8281e
 -- title:

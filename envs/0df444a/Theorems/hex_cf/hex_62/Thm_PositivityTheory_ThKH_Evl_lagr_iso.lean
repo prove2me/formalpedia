@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_62.Thm_PositivityTheory_ThKH_Evl_lagr_iso
 -- name    : PositivityTheory.ThKH.Evl.lagr_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:44:04.770886+00:00
 -- url     : https://prove2.me/theorems/cf62e543-9b62-5723-a6a5-1d63974dd872

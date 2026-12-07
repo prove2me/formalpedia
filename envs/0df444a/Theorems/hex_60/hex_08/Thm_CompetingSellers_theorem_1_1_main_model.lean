@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_60.hex_08.Thm_CompetingSellers_theorem_1_1_main_model
 -- name    : CompetingSellers.theorem_1_1_main_model
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:10:46.42268+00:00
 -- url     : https://prove2.me/theorems/6008b8b3-e78d-4ffa-8e1e-e823e92dcd1f
 -- title:

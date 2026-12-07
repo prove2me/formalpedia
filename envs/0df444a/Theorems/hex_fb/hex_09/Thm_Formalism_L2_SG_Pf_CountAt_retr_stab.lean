@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_09.Thm_Formalism_L2_SG_Pf_CountAt_retr_stab
 -- name    : Formalism.L2.SG.Pf.CountAt.retr_stab
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:20:25.542998+00:00
 -- url     : https://prove2.me/theorems/fb090cef-e1d4-5a41-88bb-d3b3cffc4568

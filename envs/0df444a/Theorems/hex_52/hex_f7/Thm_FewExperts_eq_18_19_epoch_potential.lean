@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_52.hex_f7.Thm_FewExperts_eq_18_19_epoch_potential
 -- name    : FewExperts.eq_18_19_epoch_potential
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:55:19.533467+00:00
 -- url     : https://prove2.me/theorems/52f7ec16-94da-4f94-8935-b5f1e8dcabfb
 -- title:

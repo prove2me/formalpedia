@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_01.Thm_Gp91_GlobalTheory_bessel_orth_of_param_ne
 -- name    : Gp91.GlobalTheory.bessel_orth_of_param_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:50:19.720981+00:00
 -- url     : https://prove2.me/theorems/5b01c141-56f7-5190-9333-7b10f06d0b30

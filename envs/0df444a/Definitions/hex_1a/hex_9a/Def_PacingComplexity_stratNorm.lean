@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1a.hex_9a.Def_PacingComplexity_stratNorm
 -- name    : PacingComplexity_stratNorm
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:27:57.646345+00:00
 -- url     : https://prove2.me/theorems/1a9afb98-02cf-48c6-bf0b-2f8ee5a80038
 -- title:

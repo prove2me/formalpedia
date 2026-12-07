@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_da.hex_d8.Thm_FreeReplExchange_Supplement_theorem_14
 -- name    : FreeReplExchange.Supplement.theorem_14
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T02:39:21.769282+00:00
 -- url     : https://prove2.me/theorems/dad8b1ca-c74a-45a5-b2ac-b92e0f5e7028
 -- title:

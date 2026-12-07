@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_1c.Thm_GlobalTheory_T_splitTrivialTranslate_localComponent_disjoint_or_le
 -- name    : GlobalTheory.T.splitTrivialTranslate_localComponent_disjoint_or_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:09:47.261357+00:00
 -- url     : https://prove2.me/theorems/4e1c7c0d-4fcd-5062-bccb-c9e441618d0d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_1c.Thm_GlobalTheory_WeilAdm_eInf_smul_snd
 -- name    : GlobalTheory.WeilAdm.eInf_smul_snd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:22:07.035628+00:00
 -- url     : https://prove2.me/theorems/1e1c34e4-a999-5a7a-9ac7-c55d1f46b388

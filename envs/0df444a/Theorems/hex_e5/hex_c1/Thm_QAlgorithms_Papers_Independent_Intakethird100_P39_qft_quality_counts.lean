@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_c1.Thm_QAlgorithms_Papers_Independent_Intakethird100_P39_qft_quality_counts
 -- name    : QAlgorithms.Papers.Independent.Intakethird100.P39.qft_quality_counts
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-11-01T09:46:15.9257+00:00
 -- url     : https://prove2.me/theorems/e5c19c45-5949-4121-9bb7-bc20f6c673c4

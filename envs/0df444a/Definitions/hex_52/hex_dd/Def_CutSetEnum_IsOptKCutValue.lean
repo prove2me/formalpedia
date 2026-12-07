@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_52.hex_dd.Def_CutSetEnum_IsOptKCutValue
 -- name    : CutSetEnum_IsOptKCutValue
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:14:15.767381+00:00
 -- url     : https://prove2.me/theorems/52ddbd37-ce54-47de-8243-8f67e39c0f5a
 -- title:

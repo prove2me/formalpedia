@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_08.hex_c1.Def_DynSetCover_Potential
 -- name    : DynSetCover_Potential
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:46:06.07542+00:00
 -- url     : https://prove2.me/theorems/08c1118b-1600-4566-9be4-f1f89acdf2dd
 -- title:

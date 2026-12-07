@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_38.hex_b4.Def_OptimalSpectrum_Entangled_kronFamily
 -- name    : OptimalSpectrum_Entangled_kronFamily
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:18:07.32192+00:00
 -- url     : https://prove2.me/theorems/38b4d00e-2017-4fdb-8315-659c0a688f9d
 -- title:

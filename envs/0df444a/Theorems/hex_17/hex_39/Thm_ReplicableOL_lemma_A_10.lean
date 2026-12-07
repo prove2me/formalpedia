@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_17.hex_39.Thm_ReplicableOL_lemma_A_10
 -- name    : ReplicableOL.lemma_A_10
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:50:07.251131+00:00
 -- url     : https://prove2.me/theorems/1739486b-463c-4e77-a3c2-f406e960741c
 -- title:

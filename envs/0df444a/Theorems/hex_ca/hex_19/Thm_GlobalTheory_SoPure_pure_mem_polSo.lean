@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_19.Thm_GlobalTheory_SoPure_pure_mem_polSo
 -- name    : GlobalTheory.SoPure.pure_mem_polSo
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:40:31.229486+00:00
 -- url     : https://prove2.me/theorems/ca19e364-a1f1-5ba4-a760-9918d345dc31

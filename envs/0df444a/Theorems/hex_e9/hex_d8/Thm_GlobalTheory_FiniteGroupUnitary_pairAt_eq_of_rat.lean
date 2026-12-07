@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_d8.Thm_GlobalTheory_FiniteGroupUnitary_pairAt_eq_of_rat
 -- name    : GlobalTheory.FiniteGroupUnitary.pairAt_eq_of_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:33:51.694486+00:00
 -- url     : https://prove2.me/theorems/e9d84c65-cc67-5e7e-9822-01bf83528745

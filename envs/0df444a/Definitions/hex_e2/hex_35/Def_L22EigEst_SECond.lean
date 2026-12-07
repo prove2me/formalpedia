@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e2.hex_35.Def_L22EigEst_SECond
 -- name    : L22EigEst_SECond
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T06:14:15.501221+00:00
 -- url     : https://prove2.me/theorems/e23522b1-de0e-4cde-8fee-636e2ef333a8
 -- title:

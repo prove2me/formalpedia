@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_42.hex_fb.Def_QiOPoQ_Supplement_IsBlindCVQC
 -- name    : QiOPoQ_Supplement_IsBlindCVQC
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:48:47.959086+00:00
 -- url     : https://prove2.me/theorems/42fb1482-ad22-4519-a51b-c280ed7a211f
 -- title:

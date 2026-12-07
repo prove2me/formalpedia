@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c7.hex_9d.Def_QPVEntanglement_Supplement_GeometryD
 -- name    : QPVEntanglement_Supplement_GeometryD
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:16:58.570659+00:00
 -- url     : https://prove2.me/theorems/c79d213b-d53e-4509-9eab-65acc7c7cd04
 -- title:

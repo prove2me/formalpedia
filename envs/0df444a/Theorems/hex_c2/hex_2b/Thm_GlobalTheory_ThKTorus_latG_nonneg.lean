@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_2b.Thm_GlobalTheory_ThKTorus_latG_nonneg
 -- name    : GlobalTheory.ThKTorus.latG_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:16:17.859089+00:00
 -- url     : https://prove2.me/theorems/c22b3237-b88a-5265-99c4-24def3506c56

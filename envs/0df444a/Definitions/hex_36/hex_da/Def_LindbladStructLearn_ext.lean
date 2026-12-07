@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_36.hex_da.Def_LindbladStructLearn_ext
 -- name    : LindbladStructLearn_ext
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T21:52:16.150268+00:00
 -- url     : https://prove2.me/theorems/36da7eea-8b68-43f1-8dc0-86a09a0861dd
 -- title:

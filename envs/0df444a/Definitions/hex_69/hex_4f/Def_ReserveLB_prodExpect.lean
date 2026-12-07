@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_69.hex_4f.Def_ReserveLB_prodExpect
 -- name    : ReserveLB_prodExpect
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:28:51.436605+00:00
 -- url     : https://prove2.me/theorems/694f76d9-7c96-4fdc-a1aa-321102815e95
 -- title:

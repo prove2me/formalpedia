@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d4.hex_b5.Def_ResetInventory_A3
 -- name    : ResetInventory_A3
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:20:30.255778+00:00
 -- url     : https://prove2.me/theorems/d4b5bea2-13ed-417f-9cb6-b76b92e6ed93
 -- title:

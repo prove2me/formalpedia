@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_33.Thm_GlobalTheory_T_local_duality_class_field_facts_of_artin_tate_euler
 -- name    : GlobalTheory.T.local_duality_class_field_facts_of_artin_tate_euler
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:10:03.789866+00:00
 -- url     : https://prove2.me/theorems/27332c8c-ed55-54c7-a062-ec856854a42a

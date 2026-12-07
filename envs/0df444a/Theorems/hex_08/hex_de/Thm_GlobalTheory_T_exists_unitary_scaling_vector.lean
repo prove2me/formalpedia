@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_de.Thm_GlobalTheory_T_exists_unitary_scaling_vector
 -- name    : GlobalTheory.T.exists_unitary_scaling_vector
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:04:52.434474+00:00
 -- url     : https://prove2.me/theorems/08de0205-f387-5db2-9ed5-2ff901f989d7

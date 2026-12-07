@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_91.hex_1a.Def_SteinerAPX_tube
 -- name    : SteinerAPX_tube
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:37:06.199709+00:00
 -- url     : https://prove2.me/theorems/911a4403-8d67-4aef-9fa7-2413b6fdc6be
 -- title:

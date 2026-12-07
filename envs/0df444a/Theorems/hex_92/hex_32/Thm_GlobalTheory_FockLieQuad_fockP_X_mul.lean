@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_32.Thm_GlobalTheory_FockLieQuad_fockP_X_mul
 -- name    : GlobalTheory.FockLieQuad.fockP_X_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:36:26.143743+00:00
 -- url     : https://prove2.me/theorems/9232e840-f968-5cf0-b381-275a629d99bf

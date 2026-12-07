@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3d.hex_60.Def_PushInfoShare_profitGap
 -- name    : PushInfoShare_profitGap
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:49:33.159653+00:00
 -- url     : https://prove2.me/theorems/3d603461-5c56-4192-9a1f-ce7acce5cb0d
 -- title:

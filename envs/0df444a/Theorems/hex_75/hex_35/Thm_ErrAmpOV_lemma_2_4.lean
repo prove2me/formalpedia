@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_75.hex_35.Thm_ErrAmpOV_lemma_2_4
 -- name    : ErrAmpOV.lemma_2_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:38:35.039179+00:00
 -- url     : https://prove2.me/theorems/7535c6ec-ad03-4bec-9df8-1902119af9a1
 -- title:

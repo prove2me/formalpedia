@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_68.hex_c7.Def_DerandSq_NCPoly
 -- name    : DerandSq_NCPoly
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T05:53:57.513018+00:00
 -- url     : https://prove2.me/theorems/68c7a61e-c056-47df-8e5f-bac7550ca698
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_03.Thm_GlobalTheory_AcrisDisc_isClosed_range_E_pow
 -- name    : GlobalTheory.AcrisDisc.isClosed_range_E_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:17:24.160006+00:00
 -- url     : https://prove2.me/theorems/bb034d21-02a2-5655-8d67-002f33fb2cfb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_2b.Thm_PositivityTheory_ThKF_A_D_mem_Pol
 -- name    : PositivityTheory.ThKF.A.D_mem_Pol
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:49:56.164367+00:00
 -- url     : https://prove2.me/theorems/a82bf682-43c6-52d2-a5e0-90d359cd9684

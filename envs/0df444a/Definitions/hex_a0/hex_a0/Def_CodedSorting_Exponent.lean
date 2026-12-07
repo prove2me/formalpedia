@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a0.hex_a0.Def_CodedSorting_Exponent
 -- name    : CodedSorting_Exponent
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T23:04:53.062968+00:00
 -- url     : https://prove2.me/theorems/a0a00332-7631-48ab-b3e5-cdff38390fcb
 -- title:

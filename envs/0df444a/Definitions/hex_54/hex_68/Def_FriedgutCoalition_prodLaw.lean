@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_54.hex_68.Def_FriedgutCoalition_prodLaw
 -- name    : FriedgutCoalition_prodLaw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:33:29.491174+00:00
 -- url     : https://prove2.me/theorems/5468b0b3-e03a-49e5-b97c-db84788d20b2
 -- title:

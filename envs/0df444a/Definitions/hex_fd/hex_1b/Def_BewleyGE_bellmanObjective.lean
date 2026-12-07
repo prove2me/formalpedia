@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fd.hex_1b.Def_BewleyGE_bellmanObjective
 -- name    : BewleyGE_bellmanObjective
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:28:18.387633+00:00
 -- url     : https://prove2.me/theorems/fd1bca7e-a6f8-4763-8d5c-b822c2c9ae9b
 -- title:

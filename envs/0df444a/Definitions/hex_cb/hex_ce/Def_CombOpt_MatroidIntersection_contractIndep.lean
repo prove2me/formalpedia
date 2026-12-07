@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cb.hex_ce.Def_CombOpt_MatroidIntersection_contractIndep
 -- name    : CombOpt_MatroidIntersection_contractIndep
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:06:49.960993+00:00
 -- url     : https://prove2.me/theorems/cbcea109-ce4d-4854-ad17-57be701e218f
 -- title:

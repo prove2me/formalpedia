@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_98.hex_01.Def_TiltedCvx_psiBar
 -- name    : TiltedCvx_psiBar
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:39:07.824134+00:00
 -- url     : https://prove2.me/theorems/98014090-a3e4-45df-9369-a83937807a4a
 -- title:

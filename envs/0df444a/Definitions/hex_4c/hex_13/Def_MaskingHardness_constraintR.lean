@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4c.hex_13.Def_MaskingHardness_constraintR
 -- name    : MaskingHardness_constraintR
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T02:49:27.576611+00:00
 -- url     : https://prove2.me/theorems/4c1331e2-54ef-45ea-910b-5314961a8a10
 -- title:

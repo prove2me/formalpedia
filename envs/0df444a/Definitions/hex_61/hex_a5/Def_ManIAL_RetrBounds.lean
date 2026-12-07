@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_61.hex_a5.Def_ManIAL_RetrBounds
 -- name    : ManIAL_RetrBounds
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:12:07.210277+00:00
 -- url     : https://prove2.me/theorems/61a50852-8d62-42de-af20-dc04b37bd973
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2e.hex_c8.Def_Underdogs_Params_Standing
 -- name    : Underdogs_Params_Standing
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:50:43.09308+00:00
 -- url     : https://prove2.me/theorems/2ec8be28-04c9-45c1-bbb9-a3cd64b27ab6
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_65.hex_b9.Def_OptimalSignalEnsembles_holevoChi
 -- name    : OptimalSignalEnsembles_holevoChi
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T03:17:49.603657+00:00
 -- url     : https://prove2.me/theorems/65b9af4c-9b11-4810-b6ad-39e6887f2fcd
 -- title:

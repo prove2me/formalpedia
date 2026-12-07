@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8a.hex_7c.Thm_RSCapacity_Supplement_theorem_6_5
 -- name    : RSCapacity.Supplement.theorem_6_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:28:32.130518+00:00
 -- url     : https://prove2.me/theorems/8a7c7993-009e-4d01-bbee-e9a7cbc6f18b
 -- title:

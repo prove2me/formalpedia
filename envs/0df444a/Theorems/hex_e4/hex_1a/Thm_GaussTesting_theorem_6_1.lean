@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e4.hex_1a.Thm_GaussTesting_theorem_6_1
 -- name    : GaussTesting.theorem_6_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T17:02:13.642194+00:00
 -- url     : https://prove2.me/theorems/e41ab229-5f3a-4a18-bd82-4b0c62d6c149
 -- title:

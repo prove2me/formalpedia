@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_16.Thm_GlobalTheory_T_exists_GL_charpoly_eq_of_mem_Ell
 -- name    : GlobalTheory.T.exists_GL_charpoly_eq_of_mem_Ell
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:04:23.101467+00:00
 -- url     : https://prove2.me/theorems/9c168902-da9b-5cef-891f-3e92d9632566

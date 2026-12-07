@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c6.hex_7d.Def_ResistantSets_IsPolar
 -- name    : ResistantSets_IsPolar
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:25:19.019782+00:00
 -- url     : https://prove2.me/theorems/c67d44bf-8074-44f7-ba34-3b080fb9bfda
 -- title:

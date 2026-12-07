@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a7.hex_91.Thm_HardyFLocal_eq25_26_single_vertex
 -- name    : HardyFLocal.eq25_26_single_vertex
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:39:06.31688+00:00
 -- url     : https://prove2.me/theorems/a7915bd2-8888-48e1-93c1-752e4bd7a5f4
 -- title:

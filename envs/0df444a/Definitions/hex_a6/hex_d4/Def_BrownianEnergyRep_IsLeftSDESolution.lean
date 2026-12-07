@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a6.hex_d4.Def_BrownianEnergyRep_IsLeftSDESolution
 -- name    : BrownianEnergyRep_IsLeftSDESolution
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T07:02:28.640668+00:00
 -- url     : https://prove2.me/theorems/a6d4b11d-a4d2-4559-b275-6aa0780f5c33
 -- title:

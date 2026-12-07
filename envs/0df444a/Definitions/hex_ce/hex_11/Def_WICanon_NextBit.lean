@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ce.hex_11.Def_WICanon_NextBit
 -- name    : WICanon_NextBit
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:04:54.505162+00:00
 -- url     : https://prove2.me/theorems/ce1124ce-0af2-4761-a76c-96fd19614dec
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8d.hex_51.Thm_BorderD4_corollary_6_18
 -- name    : BorderD4.corollary_6_18
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:02:18.668975+00:00
 -- url     : https://prove2.me/theorems/8d515569-83d1-48f2-b94f-5cb96d711385
 -- title:

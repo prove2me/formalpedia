@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_8c.Thm_PositivityTheory_Rg_BcB_CG_Slice_continuous_RvB_comp
 -- name    : PositivityTheory.Rg.BcB.CG.Slice.continuous_RvB_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T07:06:58.468621+00:00
 -- url     : https://prove2.me/theorems/e28cc29f-7e99-5120-8440-861c3d21626e

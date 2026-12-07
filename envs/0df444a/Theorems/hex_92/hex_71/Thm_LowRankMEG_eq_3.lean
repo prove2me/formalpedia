@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_92.hex_71.Thm_LowRankMEG_eq_3
 -- name    : LowRankMEG.eq_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:51:19.133989+00:00
 -- url     : https://prove2.me/theorems/9271b10a-9287-49d0-a903-79fc84a7ec9a
 -- title:

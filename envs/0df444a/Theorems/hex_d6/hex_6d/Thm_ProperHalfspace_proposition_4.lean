@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d6.hex_6d.Thm_ProperHalfspace_proposition_4
 -- name    : ProperHalfspace.proposition_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:03:02.062034+00:00
 -- url     : https://prove2.me/theorems/d66d9dba-7db2-4019-8337-2e9f66774472
 -- title:

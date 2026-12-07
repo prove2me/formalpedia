@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_38.hex_4c.Def_ErrAmpOV_OV
 -- name    : ErrAmpOV_OV
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:37:38.201681+00:00
 -- url     : https://prove2.me/theorems/384c8784-9216-454b-ba9c-1bf6c9dfcade
 -- title:

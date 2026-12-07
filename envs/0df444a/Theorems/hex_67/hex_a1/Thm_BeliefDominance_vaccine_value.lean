@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_67.hex_a1.Thm_BeliefDominance_vaccine_value
 -- name    : BeliefDominance.vaccine_value
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T04:26:52.117343+00:00
 -- url     : https://prove2.me/theorems/67a1a1ac-cdc9-4949-a93b-b81cbb639cab
 -- title:

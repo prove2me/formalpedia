@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_96.hex_9c.Def_DecodablePOMDP_Value
 -- name    : DecodablePOMDP_Value
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:23:55.795787+00:00
 -- url     : https://prove2.me/theorems/969c6c42-4536-405c-80ed-8e6209e48c9e
 -- title:

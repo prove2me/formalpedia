@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9a.hex_10.Thm_RankOneSK_proposition_2_7
 -- name    : RankOneSK.proposition_2_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:28:35.64897+00:00
 -- url     : https://prove2.me/theorems/9a106918-15d0-47d9-917a-9f3ecf2f1db0
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_71.hex_82.Def_ParetoIneff_IsCanonical
 -- name    : ParetoIneff_IsCanonical
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:23:58.368383+00:00
 -- url     : https://prove2.me/theorems/7182327f-a983-4a29-bd62-58f9d9bc4c6c
 -- title:

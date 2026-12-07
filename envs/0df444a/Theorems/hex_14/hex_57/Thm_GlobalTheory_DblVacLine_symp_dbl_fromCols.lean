@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_57.Thm_GlobalTheory_DblVacLine_symp_dbl_fromCols
 -- name    : GlobalTheory.DblVacLine.symp_dbl_fromCols
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:28:37.841553+00:00
 -- url     : https://prove2.me/theorems/14571b33-6c97-53a2-ae94-4f1e8535f7cf

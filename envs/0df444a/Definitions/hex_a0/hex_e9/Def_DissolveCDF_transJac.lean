@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a0.hex_e9.Def_DissolveCDF_transJac
 -- name    : DissolveCDF_transJac
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:29:51.679414+00:00
 -- url     : https://prove2.me/theorems/a0e9a69a-bb05-4547-b5b9-a03deaabfb19
 -- title:

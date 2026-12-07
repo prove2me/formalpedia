@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e7.hex_41.Thm_OptQJunta_theorem_3_19
 -- name    : OptQJunta.theorem_3_19
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T20:21:22.464625+00:00
 -- url     : https://prove2.me/theorems/e74193bc-feb4-4862-839b-a59e00f32fde
 -- title:

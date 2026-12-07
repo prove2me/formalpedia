@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3e.hex_2e.Def_DebtDoubleMarg_Model
 -- name    : DebtDoubleMarg_Model
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:40:01.582852+00:00
 -- url     : https://prove2.me/theorems/3e2e813b-aafa-44fa-9cae-a30833444bf7
 -- title:

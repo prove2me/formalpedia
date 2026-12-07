@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ca.hex_e1.Def_ChoresEFX_Alg1Run
 -- name    : ChoresEFX_Alg1Run
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:12:17.636891+00:00
 -- url     : https://prove2.me/theorems/cae1ee2f-cd64-4ec9-8317-2ff3d7dbbc9f
 -- title:

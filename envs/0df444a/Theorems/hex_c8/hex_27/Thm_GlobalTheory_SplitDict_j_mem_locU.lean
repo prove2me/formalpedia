@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_27.Thm_GlobalTheory_SplitDict_j_mem_locU
 -- name    : GlobalTheory.SplitDict.j_mem_locU
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:03:37.718851+00:00
 -- url     : https://prove2.me/theorems/c82748e8-90eb-5971-a7a0-70197567b0f8

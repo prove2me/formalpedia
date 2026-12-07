@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d6.hex_17.Def_QiOPoQ_Supplement_OCirc
 -- name    : QiOPoQ_Supplement_OCirc
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:55:27.322938+00:00
 -- url     : https://prove2.me/theorems/d617f567-2d18-49f3-a2c9-0a9cb2a36e53
 -- title:

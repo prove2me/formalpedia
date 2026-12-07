@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f7.hex_ab.Def_MarkovSA_T3
 -- name    : MarkovSA_T3
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:50:38.328036+00:00
 -- url     : https://prove2.me/theorems/f7ab15b5-8e3d-430f-9311-aef5c221e8ad
 -- title:

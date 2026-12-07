@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_15.hex_d4.Thm_SparseHistComm_posterior_list_card_le
 -- name    : SparseHistComm.posterior_list_card_le
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:40:23.235184+00:00
 -- url     : https://prove2.me/theorems/15d43c8a-b00e-478d-8d92-5f8cc5db7b46
 -- title:

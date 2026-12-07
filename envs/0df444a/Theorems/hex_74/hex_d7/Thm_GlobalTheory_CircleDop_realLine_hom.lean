@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_d7.Thm_GlobalTheory_CircleDop_realLine_hom
 -- name    : GlobalTheory.CircleDop.realLine_hom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:38:06.60916+00:00
 -- url     : https://prove2.me/theorems/74d74740-06b4-5c27-b41b-779a51d8f858

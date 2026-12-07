@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f9.hex_7e.Thm_ShorAdditivityEquiv_formationAdditive_imp_strongSuperadditive
 -- name    : ShorAdditivityEquiv.formationAdditive_imp_strongSuperadditive
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:30:33.239989+00:00
 -- url     : https://prove2.me/theorems/f97e0616-e795-4f9e-b579-064d92144f66
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_11.hex_dc.Def_SaglamGV_Params
 -- name    : SaglamGV_Params
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-12T06:47:37.738516+00:00
 -- url     : https://prove2.me/theorems/11dcbf91-e8dd-46e4-9857-63c4a33aa570
 -- title:

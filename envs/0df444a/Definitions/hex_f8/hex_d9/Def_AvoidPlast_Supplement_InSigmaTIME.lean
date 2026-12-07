@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f8.hex_d9.Def_AvoidPlast_Supplement_InSigmaTIME
 -- name    : AvoidPlast_Supplement_InSigmaTIME
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:51:18.766642+00:00
 -- url     : https://prove2.me/theorems/f8d96051-47cc-427f-b2d1-13295a7bffe8
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_21.hex_a1.Def_DSICCompComp_mechM
 -- name    : DSICCompComp_mechM
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T13:32:29.916684+00:00
 -- url     : https://prove2.me/theorems/21a12b61-2e51-48c9-854e-b54c78a60cbb
 -- title:

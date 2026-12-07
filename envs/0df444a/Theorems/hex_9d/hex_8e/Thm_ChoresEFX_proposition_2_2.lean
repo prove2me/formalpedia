@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9d.hex_8e.Thm_ChoresEFX_proposition_2_2
 -- name    : ChoresEFX.proposition_2_2
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:08:00.961198+00:00
 -- url     : https://prove2.me/theorems/9d8e874d-3f37-4925-84f4-3e9cbd8121f8
 -- title:

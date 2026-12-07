@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f7.hex_ef.Def_SweepingDesing_UpperRegularAt
 -- name    : SweepingDesing_UpperRegularAt
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:17:01.75489+00:00
 -- url     : https://prove2.me/theorems/f7ef184a-f292-4d05-a32c-6da46a323a28
 -- title:

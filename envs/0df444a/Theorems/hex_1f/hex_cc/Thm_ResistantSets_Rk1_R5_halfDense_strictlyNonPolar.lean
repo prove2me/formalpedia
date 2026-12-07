@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1f.hex_cc.Thm_ResistantSets_Rk1_R5_halfDense_strictlyNonPolar
 -- name    : ResistantSets.Rk1_R5_halfDense_strictlyNonPolar
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:28:09.218402+00:00
 -- url     : https://prove2.me/theorems/1fccc1c6-1146-44e8-aa50-d0c62c53c08e
 -- title:

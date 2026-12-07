@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_e7.Thm_GlobalTheory_T_sepClosure_exists_pow_mem_range_of_finiteDimensional
 -- name    : GlobalTheory.T.sepClosure_exists_pow_mem_range_of_finiteDimensional
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:10:00.464498+00:00
 -- url     : https://prove2.me/theorems/a7e7f0aa-cde5-52d5-bfd6-dcfb6380b52e

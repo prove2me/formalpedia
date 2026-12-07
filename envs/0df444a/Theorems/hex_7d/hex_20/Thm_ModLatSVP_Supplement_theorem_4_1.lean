@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7d.hex_20.Thm_ModLatSVP_Supplement_theorem_4_1
 -- name    : ModLatSVP.Supplement.theorem_4_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:21:04.167754+00:00
 -- url     : https://prove2.me/theorems/7d207e62-c177-4fdd-b29d-2860c77af774
 -- title:

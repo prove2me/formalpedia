@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_31.hex_57.Thm_PacketFlowConv_rate_bound
 -- name    : PacketFlowConv.rate_bound
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:27:58.233881+00:00
 -- url     : https://prove2.me/theorems/31573406-5fa8-4838-b04d-37434195f1b2
 -- title:

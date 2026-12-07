@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_18.Thm_GlobalTheory_ArchIntertw_evFin_infAd
 -- name    : GlobalTheory.ArchIntertw.evFin_infAd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:04:49.846677+00:00
 -- url     : https://prove2.me/theorems/5b1896ba-654a-5865-8f1c-54f2b8986717

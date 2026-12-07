@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6b.hex_a1.Thm_BlockBochner_lemma_13_two_sites
 -- name    : BlockBochner.lemma_13_two_sites
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:41:11.63346+00:00
 -- url     : https://prove2.me/theorems/6ba1979d-6023-4009-8b17-87d934df2fef
 -- title:

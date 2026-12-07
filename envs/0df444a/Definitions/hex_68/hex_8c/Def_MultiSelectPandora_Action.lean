@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_68.hex_8c.Def_MultiSelectPandora_Action
 -- name    : MultiSelectPandora_Action
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:01:33.047599+00:00
 -- url     : https://prove2.me/theorems/688cb6ae-5595-4da7-8ccf-66b870c39d88
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_2e.Thm_GlobalTheory_ChainOnto_StepVecLawBoth_stepLevLawT
 -- name    : GlobalTheory.ChainOnto.StepVecLawBoth.stepLevLawT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:45:02.242626+00:00
 -- url     : https://prove2.me/theorems/a72e4adf-5445-56a9-8fbf-e28deb8a6056

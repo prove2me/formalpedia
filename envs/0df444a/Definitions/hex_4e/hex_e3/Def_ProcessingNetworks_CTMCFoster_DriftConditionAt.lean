@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4e.hex_e3.Def_ProcessingNetworks_CTMCFoster_DriftConditionAt
 -- name    : ProcessingNetworks_CTMCFoster_DriftConditionAt
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:26:43.521483+00:00
 -- url     : https://prove2.me/theorems/4ee315a3-9cfc-45f5-bc97-35ca35cdbdf7
 -- title:

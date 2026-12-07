@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9c.hex_4b.Def_AvgPHETH_Supplement_aAnswer
 -- name    : AvgPHETH_Supplement_aAnswer
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-22T04:43:36.787058+00:00
 -- url     : https://prove2.me/theorems/9c4bdc9a-a9b8-4da8-b5c1-fcff67af513a
 -- title:

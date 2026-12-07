@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_5d.Thm_GlobalTheory_Mem_Col2_TC_top_level_classes
 -- name    : GlobalTheory.Mem.Col2.TC.top_level_classes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T20:46:45.598751+00:00
 -- url     : https://prove2.me/theorems/995dbadc-ae76-5342-888f-f9754aeef6b3

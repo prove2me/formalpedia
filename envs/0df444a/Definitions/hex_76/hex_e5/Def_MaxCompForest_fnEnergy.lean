@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_76.hex_e5.Def_MaxCompForest_fnEnergy
 -- name    : MaxCompForest_fnEnergy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:33:23.5057+00:00
 -- url     : https://prove2.me/theorems/76e5ddd1-49a0-455e-8540-fd85dc086147
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_83.hex_4a.Thm_RockafellianRelax_Supplement_theorem_4_6
 -- name    : RockafellianRelax.Supplement.theorem_4_6
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-27T03:19:28.756117+00:00
 -- url     : https://prove2.me/theorems/834a08d6-1e62-4757-95b4-2d2fbb0cf882
 -- title:

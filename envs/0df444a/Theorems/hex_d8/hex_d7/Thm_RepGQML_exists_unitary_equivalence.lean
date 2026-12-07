@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d8.hex_d7.Thm_RepGQML_exists_unitary_equivalence
 -- name    : RepGQML.exists_unitary_equivalence
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:45:50.212304+00:00
 -- url     : https://prove2.me/theorems/d8d7bed5-54ef-400b-908c-88bb21e4dc5f
 -- title:

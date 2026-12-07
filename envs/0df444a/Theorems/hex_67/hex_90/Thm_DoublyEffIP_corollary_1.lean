@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_67.hex_90.Thm_DoublyEffIP_corollary_1
 -- name    : DoublyEffIP.corollary_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:19:13.053122+00:00
 -- url     : https://prove2.me/theorems/6790746e-a114-4bcb-89cc-09f6452b4937
 -- title:

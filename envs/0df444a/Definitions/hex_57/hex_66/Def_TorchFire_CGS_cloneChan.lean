@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_57.hex_66.Def_TorchFire_CGS_cloneChan
 -- name    : TorchFire_CGS_cloneChan
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T08:42:51.917078+00:00
 -- url     : https://prove2.me/theorems/57665e7a-f02b-4ba3-9050-f19711cd7de0
 -- title:

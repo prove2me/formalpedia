@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_db.hex_74.Def_ParetoNCSched_qFun
 -- name    : ParetoNCSched_qFun
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:04:33.991037+00:00
 -- url     : https://prove2.me/theorems/db748b97-23a4-48d4-bee1-eeda7ab98b9b
 -- title:

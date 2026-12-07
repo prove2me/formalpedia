@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_36.hex_c9.Def_QuerySampleRev_rStar
 -- name    : QuerySampleRev_rStar
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:34:50.362823+00:00
 -- url     : https://prove2.me/theorems/36c9cced-bbb1-4420-bdd1-4a0486f2cf91
 -- title:

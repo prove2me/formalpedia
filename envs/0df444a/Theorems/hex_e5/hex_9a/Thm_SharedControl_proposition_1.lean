@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e5.hex_9a.Thm_SharedControl_proposition_1
 -- name    : SharedControl.proposition_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:08:41.607121+00:00
 -- url     : https://prove2.me/theorems/e59a9311-b34d-4695-9086-fed856432983
 -- title:

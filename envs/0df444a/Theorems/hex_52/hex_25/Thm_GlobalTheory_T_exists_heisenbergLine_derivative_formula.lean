@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_25.Thm_GlobalTheory_T_exists_heisenbergLine_derivative_formula
 -- name    : GlobalTheory.T.exists_heisenbergLine_derivative_formula
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:44:20.255079+00:00
 -- url     : https://prove2.me/theorems/5225e6b2-cb25-5383-9758-d9aafd8be0cf

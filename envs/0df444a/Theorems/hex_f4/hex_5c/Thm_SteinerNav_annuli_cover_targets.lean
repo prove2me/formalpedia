@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f4.hex_5c.Thm_SteinerNav_annuli_cover_targets
 -- name    : SteinerNav.annuli_cover_targets
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:47:30.869751+00:00
 -- url     : https://prove2.me/theorems/f45cb4d1-e332-48fa-b50c-bde28e8832aa
 -- title:

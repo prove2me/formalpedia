@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_93.Thm_GlobalTheory_T_exists_heckeElement_idempotentPart_splitPlace_lattice
 -- name    : GlobalTheory.T.exists_heckeElement_idempotentPart_splitPlace_lattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:06:49.868653+00:00
 -- url     : https://prove2.me/theorems/ef937df3-971d-5ca5-96df-aeb514e9d22f

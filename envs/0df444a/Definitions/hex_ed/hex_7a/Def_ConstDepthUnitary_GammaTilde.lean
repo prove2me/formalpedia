@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ed.hex_7a.Def_ConstDepthUnitary_GammaTilde
 -- name    : ConstDepthUnitary_GammaTilde
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:47:06.484321+00:00
 -- url     : https://prove2.me/theorems/ed7a3ca3-3fdb-4f69-bbbf-cef2376268ba
 -- title:

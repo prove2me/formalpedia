@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_08.hex_a5.Def_FixpReciprocal_clip
 -- name    : FixpReciprocal_clip
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:45:05.020672+00:00
 -- url     : https://prove2.me/theorems/08a5bb28-f3c1-4755-88ca-a4d01aabe6c6
 -- title:

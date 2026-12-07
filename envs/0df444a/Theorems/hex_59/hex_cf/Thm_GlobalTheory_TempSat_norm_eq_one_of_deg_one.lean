@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_cf.Thm_GlobalTheory_TempSat_norm_eq_one_of_deg_one
 -- name    : GlobalTheory.TempSat.norm_eq_one_of_deg_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:25:15.743108+00:00
 -- url     : https://prove2.me/theorems/59cfd5dd-7cd0-5741-9288-6c95f9b07425

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_62.hex_2a.Def_RouzeFranca_LearnGibbs_relEnt
 -- name    : RouzeFranca_LearnGibbs_relEnt
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:46:39.321925+00:00
 -- url     : https://prove2.me/theorems/622a6073-260a-4469-a3d9-f95dc78f7f5f
 -- title:

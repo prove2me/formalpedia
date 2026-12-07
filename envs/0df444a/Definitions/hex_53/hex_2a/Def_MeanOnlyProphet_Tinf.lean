@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_53.hex_2a.Def_MeanOnlyProphet_Tinf
 -- name    : MeanOnlyProphet_Tinf
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:21:56.664493+00:00
 -- url     : https://prove2.me/theorems/532a6e87-593e-4a11-bdc5-4c833f6affdf
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_76.hex_fa.Def_RobustFcstAgg_OrderLE
 -- name    : RobustFcstAgg_OrderLE
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:43:28.513038+00:00
 -- url     : https://prove2.me/theorems/76faabf8-ab73-4bff-b2c6-b18f87a72844
 -- title:

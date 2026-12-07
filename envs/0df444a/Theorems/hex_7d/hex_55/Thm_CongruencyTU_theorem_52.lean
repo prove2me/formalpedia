@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7d.hex_55.Thm_CongruencyTU_theorem_52
 -- name    : CongruencyTU.theorem_52
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:45:28.20944+00:00
 -- url     : https://prove2.me/theorems/7d55eab5-66b0-4965-a2d9-89dccae0399f
 -- title:

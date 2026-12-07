@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_85.hex_c2.Thm_InfoShareH2_step2_bound
 -- name    : InfoShareH2.step2_bound
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:30:29.114253+00:00
 -- url     : https://prove2.me/theorems/85c24247-18b0-44d2-832b-18c707f3c7cf
 -- title:

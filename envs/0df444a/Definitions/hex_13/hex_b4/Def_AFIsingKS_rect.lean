@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_13.hex_b4.Def_AFIsingKS_rect
 -- name    : AFIsingKS_rect
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T10:14:28.465787+00:00
 -- url     : https://prove2.me/theorems/13b4e13a-f89c-4c12-92a1-db82f89bd943
 -- title:

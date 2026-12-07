@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_39.hex_57.Def_FairReplay_Supplement_TwoClassFamily_Bcap
 -- name    : FairReplay_Supplement_TwoClassFamily_Bcap
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T13:50:35.173174+00:00
 -- url     : https://prove2.me/theorems/39577557-2cc4-41d1-8767-44404c37a3eb
 -- title:

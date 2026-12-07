@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e6.hex_85.Def_CutRankSched_spaceBound
 -- name    : CutRankSched_spaceBound
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T13:36:16.726255+00:00
 -- url     : https://prove2.me/theorems/e6855a62-2d9b-446c-aa73-a234cd16a6f0
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_59.hex_ec.Thm_LeGallBrownianMap_corollary_7_3
 -- name    : LeGallBrownianMap.corollary_7_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:38:34.441325+00:00
 -- url     : https://prove2.me/theorems/59ec34db-a40c-49dd-87fb-8d8b6b91712b
 -- title:

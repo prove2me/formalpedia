@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_85.Thm_P2M_GlobalTheory_InertUnitOrb_ratCast_finsum__1340c46ee750
 -- name    : P2M_GlobalTheory_InertUnitOrb_ratCast_finsum__1340c46ee750
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:31:35.696658+00:00
 -- url     : https://prove2.me/theorems/5c855dcf-5215-599a-b680-6651800ecf9a

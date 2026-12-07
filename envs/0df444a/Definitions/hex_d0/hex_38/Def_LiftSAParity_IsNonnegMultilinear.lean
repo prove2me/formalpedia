@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d0.hex_38.Def_LiftSAParity_IsNonnegMultilinear
 -- name    : LiftSAParity_IsNonnegMultilinear
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T13:06:29.131966+00:00
 -- url     : https://prove2.me/theorems/d0389fa7-af91-46c1-afa2-e87e9d7cdce4
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4b.hex_11.Def_SubspaceConv_SubLE
 -- name    : SubspaceConv_SubLE
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:15:19.543421+00:00
 -- url     : https://prove2.me/theorems/4b11398c-2988-4a3b-9838-ddfecc8ccaf6
 -- title:

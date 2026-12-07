@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_37.hex_f4.Def_LawLocalComp_Resource_params
 -- name    : LawLocalComp_Resource_params
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:10:57.151979+00:00
 -- url     : https://prove2.me/theorems/37f45426-1027-417c-940a-713e828e8af4
 -- title:

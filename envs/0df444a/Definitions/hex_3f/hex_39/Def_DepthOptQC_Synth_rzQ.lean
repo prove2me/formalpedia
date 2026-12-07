@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3f.hex_39.Def_DepthOptQC_Synth_rzQ
 -- name    : DepthOptQC_Synth_rzQ
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T04:11:58.967749+00:00
 -- url     : https://prove2.me/theorems/3f394156-e2cf-426e-82ef-73e1a1ac26da
 -- title:

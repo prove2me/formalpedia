@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9f.hex_7f.Def_JRCurvedQFT_SharpTime_IsSliceTestFunction
 -- name    : JRCurvedQFT_SharpTime_IsSliceTestFunction
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T18:36:47.483548+00:00
 -- url     : https://prove2.me/theorems/9f7f2693-e45e-439d-87b9-31d55e2d0af3
 -- title:

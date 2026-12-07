@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1b.hex_9d.Def_SecondBestMatch_IsInterimIR
 -- name    : SecondBestMatch_IsInterimIR
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:19:42.657825+00:00
 -- url     : https://prove2.me/theorems/1b9d5991-46e1-4f65-9b5e-aea77a6db4fa
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_69.hex_47.Thm_SamplingLLL_lemma_A_7
 -- name    : SamplingLLL.lemma_A_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T15:53:20.306202+00:00
 -- url     : https://prove2.me/theorems/6947144b-ef48-46f2-8360-408e2b709e29
 -- title:

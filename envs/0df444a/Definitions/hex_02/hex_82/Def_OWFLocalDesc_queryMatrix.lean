@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_02.hex_82.Def_OWFLocalDesc_queryMatrix
 -- name    : OWFLocalDesc_queryMatrix
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:43:37.391319+00:00
 -- url     : https://prove2.me/theorems/0282f6ae-8e16-4fd2-bc86-2ad099b4c6fc
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_58.hex_bf.Def_BFAlmostLinear_flagInit
 -- name    : BFAlmostLinear_flagInit
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:40:35.379774+00:00
 -- url     : https://prove2.me/theorems/58bf653d-28e2-4b4b-8f9b-32d980803e1f
 -- title:

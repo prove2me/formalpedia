@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8e.hex_4a.Def_QuasiStrictNE_Qregion
 -- name    : QuasiStrictNE_Qregion
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T13:07:08.818718+00:00
 -- url     : https://prove2.me/theorems/8e4aebe3-32ca-408e-b4a5-47b86c3bcf2a
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5f.hex_b1.Thm_RSCapacity_theorem_1_1_capacity_list_recovery
 -- name    : RSCapacity.theorem_1_1_capacity_list_recovery
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T11:29:18.976112+00:00
 -- url     : https://prove2.me/theorems/5fb1b841-3a1b-4ae0-ae7d-0b4c5dca9540
 -- title:

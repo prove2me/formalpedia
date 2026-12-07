@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1c.hex_0b.Thm_LoPopescuCC_Dilution_degenerate_eq_singlets_tensor
 -- name    : LoPopescuCC.Dilution.degenerate_eq_singlets_tensor
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:42:46.605284+00:00
 -- url     : https://prove2.me/theorems/1c0bdbe5-9386-4e25-b145-67d0d7f00953
 -- title:

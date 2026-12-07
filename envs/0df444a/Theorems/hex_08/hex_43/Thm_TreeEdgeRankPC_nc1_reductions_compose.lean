@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_08.hex_43.Thm_TreeEdgeRankPC_nc1_reductions_compose
 -- name    : TreeEdgeRankPC.nc1_reductions_compose
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:35:54.570317+00:00
 -- url     : https://prove2.me/theorems/08433fdc-04d7-4272-8fe9-78c797a3f3db
 -- title:

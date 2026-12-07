@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c3.hex_4a.Thm_ProcessingNetworks_MArP_proposition_B_5
 -- name    : ProcessingNetworks.MArP.proposition_B_5
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:29:21.002512+00:00
 -- url     : https://prove2.me/theorems/c34a0f3d-462e-4bfe-bd78-7b67c8999050
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0a.hex_9a.Def_WiretapFeedback_condDiv
 -- name    : WiretapFeedback_condDiv
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:24:51.465571+00:00
 -- url     : https://prove2.me/theorems/0a9a4f28-0098-4223-b321-ada8e5d337d3
 -- title:

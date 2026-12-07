@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d1.hex_4e.Thm_BudgetCoreExchange_qsat2_polyReducible_coreWelfare
 -- name    : BudgetCoreExchange.qsat2_polyReducible_coreWelfare
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:26:00.194815+00:00
 -- url     : https://prove2.me/theorems/d14e32b3-764e-436a-b549-7c0e3125c205
 -- title:

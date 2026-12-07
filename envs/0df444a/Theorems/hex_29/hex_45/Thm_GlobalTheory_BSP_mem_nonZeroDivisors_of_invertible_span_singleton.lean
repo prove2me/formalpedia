@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_45.Thm_GlobalTheory_BSP_mem_nonZeroDivisors_of_invertible_span_singleton
 -- name    : GlobalTheory.BSP.mem_nonZeroDivisors_of_invertible_span_singleton
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T22:55:43.693518+00:00
 -- url     : https://prove2.me/theorems/2945e8fd-42ea-501d-ba9d-9da005add2ec

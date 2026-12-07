@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_5d.Thm_PositivityTheory_Rg_BcB_G3_InertBaseP_exists_real
 -- name    : PositivityTheory.Rg.BcB.G3.InertBaseP.exists_real
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:31:40.981492+00:00
 -- url     : https://prove2.me/theorems/795d2852-d611-5394-a49d-e6946adf6031

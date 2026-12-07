@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_bd.hex_ba.Thm_WildeQIT_Schumacher_theorem_18_2_1
 -- name    : WildeQIT.Schumacher.theorem_18_2_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T18:39:36.858346+00:00
 -- url     : https://prove2.me/theorems/bdbafe34-1915-4b99-9df8-0623565ca689
 -- title:

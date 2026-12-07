@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_da.hex_9f.Def_LaconicBarrier_Supplement_SNARG
 -- name    : LaconicBarrier_Supplement_SNARG
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:29:46.268584+00:00
 -- url     : https://prove2.me/theorems/da9ff277-6ff6-4808-8e9b-ed057a113b15
 -- title:

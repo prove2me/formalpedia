@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_31.hex_02.Def_QiOPoQ_Supplement_opNorm
 -- name    : QiOPoQ_Supplement_opNorm
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:01:08.910456+00:00
 -- url     : https://prove2.me/theorems/31029ae0-96db-484f-8e87-cfd52b739b4e
 -- title:

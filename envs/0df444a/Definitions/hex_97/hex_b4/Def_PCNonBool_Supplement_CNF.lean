@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_97.hex_b4.Def_PCNonBool_Supplement_CNF
 -- name    : PCNonBool_Supplement_CNF
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:25:35.605196+00:00
 -- url     : https://prove2.me/theorems/97b4fc38-8b0f-4ea2-8878-ce7fa804af7d
 -- title:

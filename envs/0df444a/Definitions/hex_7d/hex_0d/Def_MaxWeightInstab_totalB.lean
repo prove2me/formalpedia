@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7d.hex_0d.Def_MaxWeightInstab_totalB
 -- name    : MaxWeightInstab_totalB
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:13:39.131023+00:00
 -- url     : https://prove2.me/theorems/7d0d0616-8d55-4256-abff-17477a4cc97b
 -- title:

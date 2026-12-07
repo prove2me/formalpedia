@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d7.hex_bb.Thm_LindbladStructLearn_proposition_2_9
 -- name    : LindbladStructLearn.proposition_2_9
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T21:59:58.306198+00:00
 -- url     : https://prove2.me/theorems/d7bbc7e4-73c8-44b9-8756-05153f1a459b
 -- title:

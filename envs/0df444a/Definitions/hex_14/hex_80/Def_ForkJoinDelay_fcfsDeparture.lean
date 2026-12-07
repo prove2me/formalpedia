@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_14.hex_80.Def_ForkJoinDelay_fcfsDeparture
 -- name    : ForkJoinDelay_fcfsDeparture
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:28:29.408044+00:00
 -- url     : https://prove2.me/theorems/148020c1-e948-46cd-a501-06aba929da8b
 -- title:

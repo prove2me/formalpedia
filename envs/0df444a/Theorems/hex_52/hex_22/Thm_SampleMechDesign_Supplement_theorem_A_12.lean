@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_52.hex_22.Thm_SampleMechDesign_Supplement_theorem_A_12
 -- name    : SampleMechDesign.Supplement.theorem_A_12
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-26T22:50:10.578849+00:00
 -- url     : https://prove2.me/theorems/522223e3-71fe-4b51-99ed-aa9d65c238d0
 -- title:

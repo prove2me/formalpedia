@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_5d.Thm_GlobalTheory_TowU_UnipOp_invOf_two_eq
 -- name    : GlobalTheory.TowU.UnipOp.invOf_two_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:17:55.794899+00:00
 -- url     : https://prove2.me/theorems/5e5d9a4a-f044-5aa4-9e7d-ff04b25e10d2

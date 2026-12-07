@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fe.hex_05.Def_AndOrSched_nonRedPred
 -- name    : AndOrSched_nonRedPred
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:28:00.75767+00:00
 -- url     : https://prove2.me/theorems/fe05ff22-2930-4e91-ae88-22e11ef5ed29
 -- title:

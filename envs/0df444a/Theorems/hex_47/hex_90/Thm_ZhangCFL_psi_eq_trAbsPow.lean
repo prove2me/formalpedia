@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_47.hex_90.Thm_ZhangCFL_psi_eq_trAbsPow
 -- name    : ZhangCFL.psi_eq_trAbsPow
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:51:05.086437+00:00
 -- url     : https://prove2.me/theorems/479022e9-b55a-4111-a450-bcfae39967fe
 -- title:

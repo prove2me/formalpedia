@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1c.hex_d8.Thm_RandomLPIPM_lemma_6_9
 -- name    : RandomLPIPM.lemma_6_9
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:07:25.849542+00:00
 -- url     : https://prove2.me/theorems/1cd8f144-7087-41f7-8fe4-4f7975950e43
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4c.hex_87.Def_InfoShareH2_Process
 -- name    : InfoShareH2_Process
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:28:05.543356+00:00
 -- url     : https://prove2.me/theorems/4c873f83-2c0a-47b7-a9d5-3f2ffb121171
 -- title:

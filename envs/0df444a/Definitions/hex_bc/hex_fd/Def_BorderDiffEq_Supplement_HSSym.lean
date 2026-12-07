@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bc.hex_fd.Def_BorderDiffEq_Supplement_HSSym
 -- name    : BorderDiffEq_Supplement_HSSym
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:53:00.246505+00:00
 -- url     : https://prove2.me/theorems/bcfd253b-87a3-46cc-ba0b-282bb347990c
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_af.hex_dc.Def_StableVotingDistortion_voterMean
 -- name    : StableVotingDistortion_voterMean
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T01:59:54.698268+00:00
 -- url     : https://prove2.me/theorems/afdc01da-4fd4-4228-86c5-870ccc2aa636
 -- title:

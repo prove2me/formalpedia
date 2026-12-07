@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a8.hex_84.Def_KarpLiptonOM_Tape_move
 -- name    : KarpLiptonOM_Tape_move
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:38:26.283428+00:00
 -- url     : https://prove2.me/theorems/a884fa9b-ecc9-40d0-ad71-a155dbd6377e
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_63.hex_04.Def_MeanOnlyProphet_Supplement_HistAlg
 -- name    : MeanOnlyProphet_Supplement_HistAlg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:27:46.118026+00:00
 -- url     : https://prove2.me/theorems/6304053e-02bd-4ae2-be0a-2acab3acf820
 -- title:

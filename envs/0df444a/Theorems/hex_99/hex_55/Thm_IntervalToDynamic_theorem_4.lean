@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_99.hex_55.Thm_IntervalToDynamic_theorem_4
 -- name    : IntervalToDynamic.theorem_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:26:11.065066+00:00
 -- url     : https://prove2.me/theorems/9955f20f-207a-41be-89e3-b3de89dad8f2
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_7c.Thm_GlobalTheory_WtClass_exists_beig_mem
 -- name    : GlobalTheory.WtClass.exists_beig_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:25:00.681193+00:00
 -- url     : https://prove2.me/theorems/457c03a5-e406-551f-9170-ffe68aab8e2a

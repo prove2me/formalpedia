@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_05.hex_58.Thm_DSICCompComp_appendix_B_opening
 -- name    : DSICCompComp.appendix_B_opening
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T13:33:31.902121+00:00
 -- url     : https://prove2.me/theorems/055883fd-09e1-450f-bb69-98fe4cff5adc
 -- title:

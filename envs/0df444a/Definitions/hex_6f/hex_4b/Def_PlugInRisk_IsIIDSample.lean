@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6f.hex_4b.Def_PlugInRisk_IsIIDSample
 -- name    : PlugInRisk_IsIIDSample
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:25:40.381168+00:00
 -- url     : https://prove2.me/theorems/6f4b525d-f27e-4c10-9ad8-a544252ee431
 -- title:

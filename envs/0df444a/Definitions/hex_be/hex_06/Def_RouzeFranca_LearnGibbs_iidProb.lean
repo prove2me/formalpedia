@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_be.hex_06.Def_RouzeFranca_LearnGibbs_iidProb
 -- name    : RouzeFranca_LearnGibbs_iidProb
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:46:41.992305+00:00
 -- url     : https://prove2.me/theorems/be06c87d-dcff-42da-89c2-f4f18ff7bcad
 -- title:

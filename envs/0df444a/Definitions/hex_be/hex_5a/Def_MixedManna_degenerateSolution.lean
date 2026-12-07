@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_be.hex_5a.Def_MixedManna_degenerateSolution
 -- name    : MixedManna_degenerateSolution
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:14:28.926719+00:00
 -- url     : https://prove2.me/theorems/be5a0eb7-d3e5-45d5-910d-9f03855f3b35
 -- title:

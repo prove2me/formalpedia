@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_ba.Thm_GlobalTheory_WeilAdm_infPart_infE
 -- name    : GlobalTheory.WeilAdm.infPart_infE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:27:03.103361+00:00
 -- url     : https://prove2.me/theorems/5fba00e5-c257-5230-80ee-dfe9f554f94a

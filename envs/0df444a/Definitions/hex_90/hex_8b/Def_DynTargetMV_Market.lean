@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_90.hex_8b.Def_DynTargetMV_Market
 -- name    : DynTargetMV_Market
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:38:21.01961+00:00
 -- url     : https://prove2.me/theorems/908ba833-4587-46ea-a742-888220b298e0
 -- title:

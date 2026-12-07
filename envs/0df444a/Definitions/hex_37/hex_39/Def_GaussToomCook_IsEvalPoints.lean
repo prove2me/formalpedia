@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_37.hex_39.Def_GaussToomCook_IsEvalPoints
 -- name    : GaussToomCook_IsEvalPoints
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:45:07.71896+00:00
 -- url     : https://prove2.me/theorems/37393d54-19a4-4756-8240-3158ff6bd393
 -- title:

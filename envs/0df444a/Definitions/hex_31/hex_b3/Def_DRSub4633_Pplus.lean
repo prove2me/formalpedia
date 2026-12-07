@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_31.hex_b3.Def_DRSub4633_Pplus
 -- name    : DRSub4633_Pplus
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:00:19.005116+00:00
 -- url     : https://prove2.me/theorems/31b3cf71-7e27-4ceb-aba4-03fbee5c4e0f
 -- title:

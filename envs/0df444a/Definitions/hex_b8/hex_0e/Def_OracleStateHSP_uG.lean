@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b8.hex_0e.Def_OracleStateHSP_uG
 -- name    : OracleStateHSP_uG
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T11:29:39.142513+00:00
 -- url     : https://prove2.me/theorems/b80e4a9c-eeb4-442e-b889-582f608334b2
 -- title:

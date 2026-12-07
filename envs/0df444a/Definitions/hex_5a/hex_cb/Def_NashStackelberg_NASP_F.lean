@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5a.hex_cb.Def_NashStackelberg_NASP_F
 -- name    : NashStackelberg_NASP_F
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:16:25.531993+00:00
 -- url     : https://prove2.me/theorems/5acbb206-89e2-4299-a7b7-33452e3cb484
 -- title:

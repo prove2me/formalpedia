@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_92.hex_58.Thm_EulerianLE_lemma_22
 -- name    : EulerianLE.lemma_22
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T17:02:51.947995+00:00
 -- url     : https://prove2.me/theorems/925841ee-3112-40ef-b3fb-94651d2732a2
 -- title:

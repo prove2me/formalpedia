@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b2.hex_78.Thm_GaussPart_lemma_3_10
 -- name    : GaussPart.lemma_3_10
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:32:03.536532+00:00
 -- url     : https://prove2.me/theorems/b278d3f9-4476-49aa-bce2-79edc9c3ef54
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_24.Thm_GlobalTheory_MtIn_OpenLev_redFn_eq_one_of_cong
 -- name    : GlobalTheory.MtIn.OpenLev.redFn_eq_one_of_cong
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:51:04.774114+00:00
 -- url     : https://prove2.me/theorems/0524e299-516d-5276-b8d3-037330547c41

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_21.hex_f0.Def_PhysReaudit_Rule
 -- name    : PhysReaudit_Rule
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-12T06:42:26.878225+00:00
 -- url     : https://prove2.me/theorems/21f04eed-0e4f-40f1-ba3b-6226e742b50f
 -- title:

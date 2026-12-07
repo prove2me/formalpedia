@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5a.hex_3e.Def_LatentMixDRO_empHolderClass
 -- name    : LatentMixDRO_empHolderClass
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:23:40.552851+00:00
 -- url     : https://prove2.me/theorems/5a3eacb2-eeb0-44bb-81d0-cd707f3e2cd5
 -- title:

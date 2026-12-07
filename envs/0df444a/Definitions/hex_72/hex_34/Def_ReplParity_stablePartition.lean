@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_72.hex_34.Def_ReplParity_stablePartition
 -- name    : ReplParity_stablePartition
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:37:40.160869+00:00
 -- url     : https://prove2.me/theorems/723476d9-5225-4b44-9099-b69f3acbfc1e
 -- title:

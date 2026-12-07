@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c7.hex_86.Def_MPBSelect_Problem_ldr
 -- name    : MPBSelect_Problem_ldr
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:27:33.676022+00:00
 -- url     : https://prove2.me/theorems/c786bce9-4f03-4ddf-9feb-59939d97ecef
 -- title:

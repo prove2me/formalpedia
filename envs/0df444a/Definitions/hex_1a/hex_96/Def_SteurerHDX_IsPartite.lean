@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1a.hex_96.Def_SteurerHDX_IsPartite
 -- name    : SteurerHDX_IsPartite
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:30:38.231576+00:00
 -- url     : https://prove2.me/theorems/1a96a7d8-e3d9-4ca5-8c43-9ed144c6d4cf
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_90.hex_a8.Def_LinSSWorst_Supplement_Qexp
 -- name    : LinSSWorst_Supplement_Qexp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T12:45:51.548967+00:00
 -- url     : https://prove2.me/theorems/90a880e1-0384-4363-8964-51902b9d7099
 -- title:

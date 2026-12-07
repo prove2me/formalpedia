@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0a.hex_4a.Def_NearOptOWF_InNP
 -- name    : NearOptOWF_InNP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:12:22.535204+00:00
 -- url     : https://prove2.me/theorems/0a4a0bf0-2813-4605-a9eb-6a926315e725
 -- title:

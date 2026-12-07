@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8b.hex_31.Def_NearOptOWF_Supplement_blocks
 -- name    : NearOptOWF_Supplement_blocks
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:10:39.19741+00:00
 -- url     : https://prove2.me/theorems/8b31400f-fa3a-4c3e-b482-54b2a7fde114
 -- title:

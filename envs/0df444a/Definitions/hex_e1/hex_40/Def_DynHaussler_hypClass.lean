@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e1.hex_40.Def_DynHaussler_hypClass
 -- name    : DynHaussler_hypClass
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:34:54.474102+00:00
 -- url     : https://prove2.me/theorems/e1406c54-88b2-4543-bb79-77dad658e683
 -- title:

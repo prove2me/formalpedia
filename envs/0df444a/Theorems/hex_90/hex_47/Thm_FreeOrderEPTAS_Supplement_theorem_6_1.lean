@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_90.hex_47.Thm_FreeOrderEPTAS_Supplement_theorem_6_1
 -- name    : FreeOrderEPTAS.Supplement.theorem_6_1
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-26T22:42:31.385046+00:00
 -- url     : https://prove2.me/theorems/9047646f-4606-4f75-909d-f7e4ed35ae71
 -- title:

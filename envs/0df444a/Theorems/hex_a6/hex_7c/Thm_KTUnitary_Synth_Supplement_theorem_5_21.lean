@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a6.hex_7c.Thm_KTUnitary_Synth_Supplement_theorem_5_21
 -- name    : KTUnitary.Synth.Supplement.theorem_5_21
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:18:04.196046+00:00
 -- url     : https://prove2.me/theorems/a67c5f00-0a06-4cf2-a836-2fc0753440e7
 -- title:

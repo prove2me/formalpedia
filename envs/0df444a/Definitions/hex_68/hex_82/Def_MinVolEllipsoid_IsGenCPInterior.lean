@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_68.hex_82.Def_MinVolEllipsoid_IsGenCPInterior
 -- name    : MinVolEllipsoid_IsGenCPInterior
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:44:45.677241+00:00
 -- url     : https://prove2.me/theorems/6882363d-0231-44e9-b560-1dee7a07ca9a
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_78.hex_fa.Def_IPMJumpLB_nHat
 -- name    : IPMJumpLB_nHat
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:28:09.751931+00:00
 -- url     : https://prove2.me/theorems/78fa373e-7909-46aa-a10f-2d0e44117369
 -- title:

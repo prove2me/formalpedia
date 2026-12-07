@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c5.hex_29.Def_FisherInfoIneq_score
 -- name    : FisherInfoIneq_score
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:56:54.750678+00:00
 -- url     : https://prove2.me/theorems/c5299f7e-b377-4c99-9824-7daa4b04e17a
 -- title:

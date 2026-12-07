@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a8.hex_18.Def_CombOpt_MatchingPolytope_IsSupportingHyperplane
 -- name    : CombOpt_MatchingPolytope_IsSupportingHyperplane
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:05:08.207116+00:00
 -- url     : https://prove2.me/theorems/a818aa5a-d2e8-4373-8b58-a68bf3ab89df
 -- title:

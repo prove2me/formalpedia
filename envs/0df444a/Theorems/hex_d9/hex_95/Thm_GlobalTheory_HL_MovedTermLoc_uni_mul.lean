@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_95.Thm_GlobalTheory_HL_MovedTermLoc_uni_mul
 -- name    : GlobalTheory.HL.MovedTermLoc.uni_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:39:57.178504+00:00
 -- url     : https://prove2.me/theorems/d995949b-9c46-5215-b808-3f4c23f371b7

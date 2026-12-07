@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_95.Thm_P2M_GlobalTheory_MixedPlane_Cm_mul__150643e0f0bb
 -- name    : P2M_GlobalTheory_MixedPlane_Cm_mul__150643e0f0bb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:28:18.059737+00:00
 -- url     : https://prove2.me/theorems/2a95d4f3-2552-5c16-b899-4710b63ad9de

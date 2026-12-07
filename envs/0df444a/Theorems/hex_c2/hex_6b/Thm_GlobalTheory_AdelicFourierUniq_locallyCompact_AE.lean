@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_6b.Thm_GlobalTheory_AdelicFourierUniq_locallyCompact_AE
 -- name    : GlobalTheory.AdelicFourierUniq.locallyCompact_AE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:19:01.323779+00:00
 -- url     : https://prove2.me/theorems/c26b1430-bdee-5852-9694-c27a327fdc43

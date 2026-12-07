@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e1.hex_81.Def_QDSGibbs_Supplement_perturb
 -- name    : QDSGibbs_Supplement_perturb
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T14:25:05.674934+00:00
 -- url     : https://prove2.me/theorems/e181c4e0-d7ed-47df-8b5c-31bab7a83257
 -- title:

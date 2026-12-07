@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_17.hex_ee.Def_SigmoidWire_Supplement_ip2
 -- name    : SigmoidWire_Supplement_ip2
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T11:39:38.255005+00:00
 -- url     : https://prove2.me/theorems/17ee421b-e292-43ca-81d6-edaadd519cae
 -- title:

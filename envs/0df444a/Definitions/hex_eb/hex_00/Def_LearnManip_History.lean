@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_eb.hex_00.Def_LearnManip_History
 -- name    : LearnManip_History
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:54:43.368552+00:00
 -- url     : https://prove2.me/theorems/eb00e103-1b1c-4a77-be9f-cb9ffaeba073
 -- title:

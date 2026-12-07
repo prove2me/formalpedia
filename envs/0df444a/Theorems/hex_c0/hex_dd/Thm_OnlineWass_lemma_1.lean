@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c0.hex_dd.Thm_OnlineWass_lemma_1
 -- name    : OnlineWass.lemma_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:17:30.850367+00:00
 -- url     : https://prove2.me/theorems/c0ddb4f2-43ef-4af5-95d0-ec60cf3d6a34
 -- title:

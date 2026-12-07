@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a5.hex_3a.Def_OrderedExperts_Supplement_TwoPointPolicy
 -- name    : OrderedExperts_Supplement_TwoPointPolicy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-18T06:24:42.950762+00:00
 -- url     : https://prove2.me/theorems/a53a94c3-a520-4f64-8b07-3127af83e010
 -- title:

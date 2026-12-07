@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7f.hex_fa.Def_DecodablePOMDP_Planner
 -- name    : DecodablePOMDP_Planner
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:28:07.382869+00:00
 -- url     : https://prove2.me/theorems/7ffa08d3-0939-41e9-a744-d213e168c8c2
 -- title:

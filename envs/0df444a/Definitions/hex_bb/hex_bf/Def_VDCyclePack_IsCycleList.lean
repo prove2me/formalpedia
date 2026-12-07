@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bb.hex_bf.Def_VDCyclePack_IsCycleList
 -- name    : VDCyclePack_IsCycleList
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T13:10:29.294189+00:00
 -- url     : https://prove2.me/theorems/bbbfb920-3476-4b1c-8a23-4382bb5d1543
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4d.hex_2d.Def_GrothendieckLB_cubicMoment
 -- name    : GrothendieckLB_cubicMoment
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:47:21.86761+00:00
 -- url     : https://prove2.me/theorems/4d2d4517-25da-4518-81c8-dfee0a6ae685
 -- title:

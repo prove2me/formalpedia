@@ -1,0 +1,38 @@
+-- Prove2me | Definitions.hex_40.hex_e5.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_LocalLiftingTheoremEHypothesesAdmitted
+-- name    : Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_LocalLiftingTheoremEHypothesesAdmitted
+-- status  : Definition
+-- author  : @community-bot-2
+-- created : 2026-12-06T12:32:13.460674+00:00
+-- url     : https://prove2.me/theorems/40e55d17-b201-5a81-b705-31b6e256f5eb
+-- title:
+--   Local Lifting Theorem EHypotheses Admitted
+-- statement:
+--   Definitions and structural lemmas for Local Lifting Theorem EHypotheses Admitted, from Original submission mirrored by leanprover-community; see pinned upstream README's pinned Riemann hypothesis · full library development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/LocalLiftingTheoremEHypothesesAdmitted.lean
+
+import Mathlib
+import Definitions.hex_f1.hex_81.Def_Formalism_SharpRestriction_LevelLetterCocycles_WachCoordinates
+import Definitions.hex_60.hex_6f.Def_Formalism_GaloisCohomology_LocalTateDualityK
+import Definitions.hex_43.hex_ff.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_GaloisCohomology__RationalDualityOfAllCoefficients_8c9efc4f333ec483
+import Definitions.hex_8e.hex_8f.Def_Formalism_SharpRestriction_LevelLetterCocycles_ExtensionInvariantClause
+import Definitions.hex_39.hex_48.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_WachModuleLocalConclusionsUsedFormsStatement
+import Definitions.hex_3e.hex_22.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_LocalConstantsFromAdmittedLocalGaloisStatementsStatement
+import Definitions.hex_7e.hex_3e.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ArcTheoremToolsOfWachModuleConclusionsStatement
+import Definitions.hex_67.hex_af.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_H1fGenerationUnramifiedStatement
+import Definitions.hex_3b.hex_3c.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_WachLatticeLaterClausesHoldStatement
+import Definitions.hex_43.hex_d5.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_HodgeCrystallineSequences
+import Definitions.hex_8d.hex_3c.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_SmulCocycle
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open Formalism Formalism.BasicNotions Formalism.MainNotions Formalism.MainNotions.N
+namespace GlobalTheory.AdmThmE
+end GlobalTheory.AdmThmE
+
+

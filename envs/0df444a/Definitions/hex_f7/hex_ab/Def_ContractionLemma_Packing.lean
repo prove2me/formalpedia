@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f7.hex_ab.Def_ContractionLemma_Packing
 -- name    : ContractionLemma_Packing
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:58:10.867308+00:00
 -- url     : https://prove2.me/theorems/f7abefca-1085-44d8-933a-423f3a96ef8c
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4c.hex_f7.Def_GaussianSweep_IsPathDecomposition
 -- name    : GaussianSweep_IsPathDecomposition
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:53:03.992204+00:00
 -- url     : https://prove2.me/theorems/4cf76157-8d5b-44bc-b8ca-f3c911357510
 -- title:

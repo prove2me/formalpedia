@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2f.hex_d4.Thm_BaconThesis_Multilevel_lemma_12_1_1
 -- name    : BaconThesis.Multilevel.lemma_12_1_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T16:38:28.954496+00:00
 -- url     : https://prove2.me/theorems/2fd46f8c-cac7-4718-af39-9764c837cd69
 -- title:

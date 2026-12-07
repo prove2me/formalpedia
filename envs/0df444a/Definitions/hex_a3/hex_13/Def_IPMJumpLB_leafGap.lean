@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a3.hex_13.Def_IPMJumpLB_leafGap
 -- name    : IPMJumpLB_leafGap
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:30:05.581651+00:00
 -- url     : https://prove2.me/theorems/a313d183-c47e-40eb-a6c1-e432da5d838b
 -- title:

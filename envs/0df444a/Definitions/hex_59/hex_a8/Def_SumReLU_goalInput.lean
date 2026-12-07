@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_59.hex_a8.Def_SumReLU_goalInput
 -- name    : SumReLU_goalInput
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T08:25:39.644378+00:00
 -- url     : https://prove2.me/theorems/59a88b21-ce8c-4f73-b101-d415eb540ddf
 -- title:

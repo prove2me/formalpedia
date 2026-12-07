@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f5.hex_ca.Def_OneStepProx_eigenRatioSqrt
 -- name    : OneStepProx_eigenRatioSqrt
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:08:52.775995+00:00
 -- url     : https://prove2.me/theorems/f5ca3479-0bcb-4342-83cc-170d30fe79ab
 -- title:

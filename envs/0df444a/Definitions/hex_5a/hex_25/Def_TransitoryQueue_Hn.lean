@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5a.hex_25.Def_TransitoryQueue_Hn
 -- name    : TransitoryQueue_Hn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:00:25.686852+00:00
 -- url     : https://prove2.me/theorems/5a25ce6b-dc0d-4d39-8d43-a4b1338b1444
 -- title:

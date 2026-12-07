@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_12.hex_de.Def_PathRecording_omega
 -- name    : PathRecording_omega
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T08:05:31.908976+00:00
 -- url     : https://prove2.me/theorems/12de10c8-f208-44c2-967d-e9cff6ccf1b3
 -- title:

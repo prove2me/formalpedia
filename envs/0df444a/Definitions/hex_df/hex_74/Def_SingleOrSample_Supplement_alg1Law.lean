@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_df.hex_74.Def_SingleOrSample_Supplement_alg1Law
 -- name    : SingleOrSample_Supplement_alg1Law
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:32:00.403798+00:00
 -- url     : https://prove2.me/theorems/df74550b-ba3c-48e0-bf66-073b6e470def
 -- title:

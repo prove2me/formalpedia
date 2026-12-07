@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b9.hex_7a.Thm_RandTreeUniv_lemma_3_4
 -- name    : RandTreeUniv.lemma_3_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:12:15.479077+00:00
 -- url     : https://prove2.me/theorems/b97ac475-ed7f-46ef-8dd9-5b194f646fb9
 -- title:

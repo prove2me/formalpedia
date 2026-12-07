@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3a.hex_6e.Thm_NKtLB_Supplement_theorem_66
 -- name    : NKtLB.Supplement.theorem_66
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:44:43.026295+00:00
 -- url     : https://prove2.me/theorems/3a6ed5a9-7688-4b6c-b974-e5896e46835f
 -- title:

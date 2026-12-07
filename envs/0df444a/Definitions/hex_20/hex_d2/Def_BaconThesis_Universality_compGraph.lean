@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_20.hex_d2.Def_BaconThesis_Universality_compGraph
 -- name    : BaconThesis_Universality_compGraph
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:59:15.179985+00:00
 -- url     : https://prove2.me/theorems/20d2fb42-f3ac-4953-940c-c4956a0d04da
 -- title:

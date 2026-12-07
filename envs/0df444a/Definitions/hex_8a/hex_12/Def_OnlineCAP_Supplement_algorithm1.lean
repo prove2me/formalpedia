@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8a.hex_12.Def_OnlineCAP_Supplement_algorithm1
 -- name    : OnlineCAP_Supplement_algorithm1
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:19:45.119745+00:00
 -- url     : https://prove2.me/theorems/8a12bcb3-b2df-4e7d-9bf8-0c5fccc0e162
 -- title:

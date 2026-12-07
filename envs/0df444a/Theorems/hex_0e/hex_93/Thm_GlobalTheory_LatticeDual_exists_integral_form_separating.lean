@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_93.Thm_GlobalTheory_LatticeDual_exists_integral_form_separating
 -- name    : GlobalTheory.LatticeDual.exists_integral_form_separating
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:45:31.792184+00:00
 -- url     : https://prove2.me/theorems/0e93e1cc-2a06-585c-9fa5-780740922efc

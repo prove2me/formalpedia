@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a6.hex_57.Def_DoublingMST_Machine
 -- name    : DoublingMST_Machine
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:24:19.815445+00:00
 -- url     : https://prove2.me/theorems/a657b191-72e2-40a6-ada2-1ff7036d7956
 -- title:

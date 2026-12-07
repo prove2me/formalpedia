@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_a9.Thm_FiniteEnergyPlane_sobolevNorm_two_le_linearization
 -- name    : FiniteEnergyPlane.sobolevNorm_two_le_linearization
--- status  : Open
+-- status  : Proved
 -- author  : @Mazecto
 -- created : 2026-12-05T21:21:55.404876+00:00
 -- url     : https://prove2.me/theorems/a1a9d8ba-8ed8-5263-b500-8b4919c73d2f

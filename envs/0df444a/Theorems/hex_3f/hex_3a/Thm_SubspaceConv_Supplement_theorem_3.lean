@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3f.hex_3a.Thm_SubspaceConv_Supplement_theorem_3
 -- name    : SubspaceConv.Supplement.theorem_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T13:50:05.490064+00:00
 -- url     : https://prove2.me/theorems/3f3ae7d2-d362-427c-83cb-ef149f2897fd
 -- title:

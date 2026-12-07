@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_38.Thm_GlobalTheory_DefPt_Model_tval_eq_of_reads
 -- name    : GlobalTheory.DefPt.Model.tval_eq_of_reads
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:57:31.078109+00:00
 -- url     : https://prove2.me/theorems/4738ef37-7d6b-567d-9b29-7e8593189244

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ee.hex_b4.Thm_GeoSemialgCSP_proposition_5_3
 -- name    : GeoSemialgCSP.proposition_5_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:53:23.674635+00:00
 -- url     : https://prove2.me/theorems/eeb4bfac-a312-4505-be42-7db763381e4e
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fe.hex_78.Def_ZeroExtensionGap_RandomPartition
 -- name    : ZeroExtensionGap_RandomPartition
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:00:37.964283+00:00
 -- url     : https://prove2.me/theorems/fe78f48d-da16-4243-9383-dd33b8f91a84
 -- title:

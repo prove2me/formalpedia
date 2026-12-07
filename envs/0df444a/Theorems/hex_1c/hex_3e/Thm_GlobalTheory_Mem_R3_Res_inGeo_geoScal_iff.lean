@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_3e.Thm_GlobalTheory_Mem_R3_Res_inGeo_geoScal_iff
 -- name    : GlobalTheory.Mem.R3.Res.inGeo_geoScal_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:46:26.398433+00:00
 -- url     : https://prove2.me/theorems/1c3e2cec-3a92-5b8e-90bc-4e0b145bc199

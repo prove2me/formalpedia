@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a6.hex_2a.Def_MetricTSPSublinear_rdist
 -- name    : MetricTSPSublinear_rdist
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T22:27:58.671203+00:00
 -- url     : https://prove2.me/theorems/a62af20d-7279-48e0-a0e3-f943b4645af4
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b3.hex_35.Def_QDSGibbs_Supplement_fhLattice
 -- name    : QDSGibbs_Supplement_fhLattice
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T14:26:27.002042+00:00
 -- url     : https://prove2.me/theorems/b335a149-8f79-4131-9c71-c474032ffd7e
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fd.hex_72.Def_ProactiveUpgrade_mnlModel
 -- name    : ProactiveUpgrade_mnlModel
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T07:49:53.493545+00:00
 -- url     : https://prove2.me/theorems/fd72a2e6-3215-49f8-9a23-3766f2fa1ad1
 -- title:

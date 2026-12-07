@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b9.hex_9a.Thm_SimpleMechMRF_lemma_7
 -- name    : SimpleMechMRF.lemma_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:15:11.129057+00:00
 -- url     : https://prove2.me/theorems/b99a526a-a4ca-408c-bdcd-fca9404cf9a8
 -- title:

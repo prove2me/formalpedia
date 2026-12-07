@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2f.hex_72.Thm_DivQuotient_sandwich
 -- name    : DivQuotient.sandwich
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T07:54:02.573868+00:00
 -- url     : https://prove2.me/theorems/2f724d5d-5644-47b6-8352-44a6c725f6d1
 -- title:

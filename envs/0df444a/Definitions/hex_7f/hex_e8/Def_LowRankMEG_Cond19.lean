@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7f.hex_e8.Def_LowRankMEG_Cond19
 -- name    : LowRankMEG_Cond19
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:51:38.722611+00:00
 -- url     : https://prove2.me/theorems/7fe86ec1-9df6-4f59-ab05-b6db0fb8ed7a
 -- title:

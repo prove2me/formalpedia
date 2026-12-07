@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e1.hex_4d.Def_SingleFactorPricing_LogBound_typeProfit
 -- name    : SingleFactorPricing_LogBound_typeProfit
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:14:57.182097+00:00
 -- url     : https://prove2.me/theorems/e14de477-d556-4272-a64c-2d0cf24e5212
 -- title:

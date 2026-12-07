@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fa.hex_5e.Def_PermInvCC_Supplement_IsRigidTreeDeg3
 -- name    : PermInvCC_Supplement_IsRigidTreeDeg3
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:55:43.191979+00:00
 -- url     : https://prove2.me/theorems/fa5ec8f6-0237-4ac9-8071-58aa988d7866
 -- title:

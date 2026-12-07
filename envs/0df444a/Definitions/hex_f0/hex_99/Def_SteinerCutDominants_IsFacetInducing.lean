@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f0.hex_99.Def_SteinerCutDominants_IsFacetInducing
 -- name    : SteinerCutDominants_IsFacetInducing
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:18:03.753009+00:00
 -- url     : https://prove2.me/theorems/f099cb64-6114-483a-9d00-6164f2a68fc7
 -- title:

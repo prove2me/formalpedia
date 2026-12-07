@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b5.hex_ae.Def_EffRobustLearn_certificateProb
 -- name    : EffRobustLearn_certificateProb
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:35:35.554203+00:00
 -- url     : https://prove2.me/theorems/b5ae9bf3-c2f5-4cae-914c-a35974a1b42a
 -- title:

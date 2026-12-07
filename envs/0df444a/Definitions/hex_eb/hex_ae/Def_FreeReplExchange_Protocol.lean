@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_eb.hex_ae.Def_FreeReplExchange_Protocol
 -- name    : FreeReplExchange_Protocol
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:17:29.949748+00:00
 -- url     : https://prove2.me/theorems/ebaef453-4029-4733-b185-4e1ae822574a
 -- title:

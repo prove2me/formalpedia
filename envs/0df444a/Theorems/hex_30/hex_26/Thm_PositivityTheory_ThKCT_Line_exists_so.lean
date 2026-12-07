@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_26.Thm_PositivityTheory_ThKCT_Line_exists_so
 -- name    : PositivityTheory.ThKCT.Line.exists_so
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T05:14:47.428159+00:00
 -- url     : https://prove2.me/theorems/30260725-1b27-5848-93b3-988f42b61a9d

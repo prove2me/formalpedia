@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_0b.Thm_GlobalTheory_T_ringAut_fixing_smallField_fixes_delta_values
 -- name    : GlobalTheory.T.ringAut_fixing_smallField_fixes_delta_values
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:38:40.704796+00:00
 -- url     : https://prove2.me/theorems/cb0b95a1-b20d-5775-a14c-a4371032adbb

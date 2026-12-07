@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8e.hex_ad.Thm_QCollLB_lemma_7_1
 -- name    : QCollLB.lemma_7_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:17:51.563597+00:00
 -- url     : https://prove2.me/theorems/8ead91b4-b594-42ae-a986-933688295ace
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_30.hex_1b.Def_TightClock_tailState
 -- name    : TightClock_tailState
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T04:56:01.65955+00:00
 -- url     : https://prove2.me/theorems/301bc450-0274-4f6e-a184-b045a8ade0ff
 -- title:

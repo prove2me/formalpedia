@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_e9.Thm_GlobalTheory_Vert_Model_GenIso_cls_div_trans
 -- name    : GlobalTheory.Vert.Model.GenIso.cls_div_trans
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:47:09.798067+00:00
 -- url     : https://prove2.me/theorems/a5e98234-5cf0-54e0-afc3-33929309caca

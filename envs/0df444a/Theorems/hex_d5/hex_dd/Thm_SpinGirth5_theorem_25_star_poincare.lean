@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d5.hex_dd.Thm_SpinGirth5_theorem_25_star_poincare
 -- name    : SpinGirth5.theorem_25_star_poincare
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:12:57.929527+00:00
 -- url     : https://prove2.me/theorems/d5dd99c8-6ca3-47bb-8f4c-9582b8a282ce
 -- title:

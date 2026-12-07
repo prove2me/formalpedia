@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d5.hex_57.Def_JRCurvedQFT_Symmetries_trajectorySet
 -- name    : JRCurvedQFT_Symmetries_trajectorySet
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T07:02:07.424548+00:00
 -- url     : https://prove2.me/theorems/d557b321-cc69-4fdf-99a6-ce4706c46b92
 -- title:

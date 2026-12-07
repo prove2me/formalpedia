@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_fb.Thm_GlobalTheory_Core_ColRam_embF_colForm_mem_Mram
 -- name    : GlobalTheory.Core.ColRam.embF_colForm_mem_Mram
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:27:04.53634+00:00
 -- url     : https://prove2.me/theorems/8cfb9591-c374-564a-a514-b4975a4ac402

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ce.hex_62.Def_OppenheimRelay_RelayCode
 -- name    : OppenheimRelay_RelayCode
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:26:23.024203+00:00
 -- url     : https://prove2.me/theorems/ce622b5e-3e41-4085-8e9d-b17d85461f06
 -- title:

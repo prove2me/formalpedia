@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2a.hex_2f.Thm_MaxEntSampling_lemma_2
 -- name    : MaxEntSampling.lemma_2
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:57:39.082703+00:00
 -- url     : https://prove2.me/theorems/2a2f55a7-f9e2-413b-80eb-2463fd8dcd67
 -- title:

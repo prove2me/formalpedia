@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_aa.hex_86.Thm_CtrlVolMFG_lemma_3_13
 -- name    : CtrlVolMFG.lemma_3_13
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:25:12.483985+00:00
 -- url     : https://prove2.me/theorems/aa863199-e2e9-4913-b5cb-64b956e394b0
 -- title:

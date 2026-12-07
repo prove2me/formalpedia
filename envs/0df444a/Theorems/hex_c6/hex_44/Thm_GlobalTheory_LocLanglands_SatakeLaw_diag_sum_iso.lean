@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_44.Thm_GlobalTheory_LocLanglands_SatakeLaw_diag_sum_iso
 -- name    : GlobalTheory.LocLanglands.SatakeLaw.diag_sum_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:44:59.138648+00:00
 -- url     : https://prove2.me/theorems/c644592b-c153-5d3d-9ad5-d8938beaacda

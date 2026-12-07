@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_56.Thm_GlobalTheory_PointwiseBound_extension_at_zero
 -- name    : GlobalTheory.PointwiseBound.extension_at_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T20:47:06.953287+00:00
 -- url     : https://prove2.me/theorems/a756258f-512b-5545-9da3-589ba8c182d0

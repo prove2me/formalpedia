@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1c.hex_c3.Def_TractableComposite_IsMovement
 -- name    : TractableComposite_IsMovement
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:49:48.544187+00:00
 -- url     : https://prove2.me/theorems/1cc35a58-000f-4ae1-a51a-9805d2fd5abe
 -- title:

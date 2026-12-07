@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_dd.Thm_GlobalTheory_HoweLocal_continuous_liftE
 -- name    : GlobalTheory.HoweLocal.continuous_liftE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:39:20.103413+00:00
 -- url     : https://prove2.me/theorems/06dd061e-b8c3-552e-af87-bacea35e7fb9

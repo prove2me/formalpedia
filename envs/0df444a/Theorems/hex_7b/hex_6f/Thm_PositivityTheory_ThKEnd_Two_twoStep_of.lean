@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_6f.Thm_PositivityTheory_ThKEnd_Two_twoStep_of
 -- name    : PositivityTheory.ThKEnd.Two.twoStep_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:43:46.71188+00:00
 -- url     : https://prove2.me/theorems/7b6f48c5-dd26-5d7a-a05a-32e6aa29d61c

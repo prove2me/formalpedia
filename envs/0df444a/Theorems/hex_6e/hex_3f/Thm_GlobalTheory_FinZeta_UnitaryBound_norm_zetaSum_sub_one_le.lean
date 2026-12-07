@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_3f.Thm_GlobalTheory_FinZeta_UnitaryBound_norm_zetaSum_sub_one_le
 -- name    : GlobalTheory.FinZeta.UnitaryBound.norm_zetaSum_sub_one_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:35:46.640576+00:00
 -- url     : https://prove2.me/theorems/6e3fd9f1-e671-5148-bd1f-447196943d16

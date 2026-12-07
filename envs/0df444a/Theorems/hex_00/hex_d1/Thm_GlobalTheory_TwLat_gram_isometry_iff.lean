@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_d1.Thm_GlobalTheory_TwLat_gram_isometry_iff
 -- name    : GlobalTheory.TwLat.gram_isometry_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:25:06.790777+00:00
 -- url     : https://prove2.me/theorems/00d174bb-1ed7-561b-a6ac-0131393811d8

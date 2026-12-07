@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8b.hex_b2.Thm_QuasiStrictNE_lemma_5
 -- name    : QuasiStrictNE.lemma_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T13:13:27.03181+00:00
 -- url     : https://prove2.me/theorems/8bb2c391-d2c3-408f-afaf-461e9900e14d
 -- title:

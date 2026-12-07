@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_66.hex_ab.Def_ApproxDegComp_Supplement_orFn
 -- name    : ApproxDegComp_Supplement_orFn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T12:57:39.71766+00:00
 -- url     : https://prove2.me/theorems/66ab52db-ebe2-4b54-be21-1d9e840cef55
 -- title:

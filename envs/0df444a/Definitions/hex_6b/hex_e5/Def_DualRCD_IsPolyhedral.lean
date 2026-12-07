@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6b.hex_e5.Def_DualRCD_IsPolyhedral
 -- name    : DualRCD_IsPolyhedral
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:44:35.499748+00:00
 -- url     : https://prove2.me/theorems/6be5ff7e-cc09-4baf-9d21-1d5eef66a988
 -- title:

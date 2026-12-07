@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_64.hex_41.Def_ResultantVNP_gridSum
 -- name    : ResultantVNP_gridSum
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T22:25:16.814673+00:00
 -- url     : https://prove2.me/theorems/644192db-4ea3-4650-9baf-5c77966b9339
 -- title:

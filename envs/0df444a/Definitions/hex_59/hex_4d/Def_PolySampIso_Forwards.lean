@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_59.hex_4d.Def_PolySampIso_Forwards
 -- name    : PolySampIso_Forwards
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:27:08.152194+00:00
 -- url     : https://prove2.me/theorems/594d7479-90bf-4cd7-9b0d-e8080dcbdde0
 -- title:

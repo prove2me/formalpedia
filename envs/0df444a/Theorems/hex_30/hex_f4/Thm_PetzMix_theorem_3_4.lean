@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_30.hex_f4.Thm_PetzMix_theorem_3_4
 -- name    : PetzMix.theorem_3_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T04:15:22.349972+00:00
 -- url     : https://prove2.me/theorems/30f4e778-2d87-4d60-b277-b29f2374fba3
 -- title:

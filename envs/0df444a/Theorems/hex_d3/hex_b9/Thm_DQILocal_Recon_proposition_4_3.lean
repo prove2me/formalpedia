@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d3.hex_b9.Thm_DQILocal_Recon_proposition_4_3
 -- name    : DQILocal.Recon.proposition_4_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:09:03.103683+00:00
 -- url     : https://prove2.me/theorems/d3b9cb1b-9f33-42ca-8306-c78cc183af1d
 -- title:

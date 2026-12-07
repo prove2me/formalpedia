@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_f2.Thm_GlobalTheory_T_definiteThetaPairNorm_padicValuation_bound
 -- name    : GlobalTheory.T.definiteThetaPairNorm_padicValuation_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T19:09:56.081234+00:00
 -- url     : https://prove2.me/theorems/faf25d81-347b-5563-b1e7-71e84b79b603

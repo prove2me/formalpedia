@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1b.hex_44.Def_DirTeleMC_JumpGreedyRun
 -- name    : DirTeleMC_JumpGreedyRun
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T11:35:48.952332+00:00
 -- url     : https://prove2.me/theorems/1b44dcef-63d8-4aa8-9642-e842203590f9
 -- title:

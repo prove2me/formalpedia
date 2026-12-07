@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_96.hex_f0.Def_EntangledPIR_encClientInput
 -- name    : EntangledPIR_encClientInput
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:12:18.658181+00:00
 -- url     : https://prove2.me/theorems/96f0fdfb-03b2-4651-a4bf-df0c7b923bc8
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9f.hex_e8.Thm_SquashedKey_eq_21_cmi_continuity
 -- name    : SquashedKey.eq_21_cmi_continuity
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:30:00.621117+00:00
 -- url     : https://prove2.me/theorems/9fe8f046-1fac-47ce-9c2b-42ebd23b1ef4
 -- title:

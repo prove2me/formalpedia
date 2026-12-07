@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c6.hex_69.Thm_LiqPremiaEq_lemma_4_2
 -- name    : LiqPremiaEq.lemma_4_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:04:48.749987+00:00
 -- url     : https://prove2.me/theorems/c66959e4-d20a-4d3b-9da2-774ac541a5e5
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1e.hex_e3.Thm_AvgPHETH_Supplement_theorem_6_2
 -- name    : AvgPHETH.Supplement.theorem_6_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-22T05:01:04.851921+00:00
 -- url     : https://prove2.me/theorems/1ee3004e-4a87-43a4-90ef-bdc1822f4a6e
 -- title:

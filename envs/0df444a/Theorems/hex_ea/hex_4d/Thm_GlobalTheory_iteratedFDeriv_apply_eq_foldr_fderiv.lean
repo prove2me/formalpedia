@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_4d.Thm_GlobalTheory_iteratedFDeriv_apply_eq_foldr_fderiv
 -- name    : GlobalTheory.iteratedFDeriv_apply_eq_foldr_fderiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:22:34.362614+00:00
 -- url     : https://prove2.me/theorems/ea4dc7ef-bba6-5196-a890-160606edb52b

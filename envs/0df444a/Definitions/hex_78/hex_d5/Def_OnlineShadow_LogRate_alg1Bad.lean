@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_78.hex_d5.Def_OnlineShadow_LogRate_alg1Bad
 -- name    : OnlineShadow_LogRate_alg1Bad
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T04:15:27.742195+00:00
 -- url     : https://prove2.me/theorems/78d58e42-703d-41f2-be05-ee53f29c1b78
 -- title:

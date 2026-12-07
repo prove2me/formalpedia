@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1f.hex_3c.Def_TightClock_Supplement_groupFamily
 -- name    : TightClock_Supplement_groupFamily
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T18:07:54.701329+00:00
 -- url     : https://prove2.me/theorems/1f3ce19f-b9af-4f7c-bc1d-cfc9ce14b464
 -- title:

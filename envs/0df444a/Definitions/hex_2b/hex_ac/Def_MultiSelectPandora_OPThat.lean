@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2b.hex_ac.Def_MultiSelectPandora_OPThat
 -- name    : MultiSelectPandora_OPThat
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:11:14.874881+00:00
 -- url     : https://prove2.me/theorems/2bac9370-ffdf-4f25-98a9-6d628d17b458
 -- title:

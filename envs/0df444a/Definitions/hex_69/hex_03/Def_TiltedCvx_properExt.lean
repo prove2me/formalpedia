@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_69.hex_03.Def_TiltedCvx_properExt
 -- name    : TiltedCvx_properExt
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:39:13.347555+00:00
 -- url     : https://prove2.me/theorems/69037453-9d09-4e4e-9c88-624ba7c72496
 -- title:

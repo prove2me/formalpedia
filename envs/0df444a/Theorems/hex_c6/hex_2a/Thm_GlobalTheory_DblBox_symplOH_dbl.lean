@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_2a.Thm_GlobalTheory_DblBox_symplOH_dbl
 -- name    : GlobalTheory.DblBox.symplOH_dbl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T22:59:49.542883+00:00
 -- url     : https://prove2.me/theorems/c62a540e-163f-5211-bfc6-844d4c3a0832

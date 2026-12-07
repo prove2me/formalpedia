@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ba.hex_6a.Def_CombOpt_TutteBerge_Multigraph_Path_IsTight
 -- name    : CombOpt_TutteBerge_Multigraph_Path_IsTight
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:09:40.359356+00:00
 -- url     : https://prove2.me/theorems/ba6a4421-bb2e-4535-b8ee-8b1eeaa588f6
 -- title:

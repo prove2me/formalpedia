@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f6.hex_cc.Def_WeightedCongestionBR_groupLoad
 -- name    : WeightedCongestionBR_groupLoad
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:16:09.032407+00:00
 -- url     : https://prove2.me/theorems/f6cca46a-dc7a-486f-a09f-6c991836886e
 -- title:

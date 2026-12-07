@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3f.hex_4c.Thm_QuerySampleRev_Supplement_theorem_3
 -- name    : QuerySampleRev.Supplement.theorem_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:18:38.4434+00:00
 -- url     : https://prove2.me/theorems/3f4c6b27-44a3-40a5-9868-b588751a9dab
 -- title:

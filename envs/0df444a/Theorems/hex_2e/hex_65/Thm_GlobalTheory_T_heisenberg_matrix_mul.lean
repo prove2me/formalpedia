@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_65.Thm_GlobalTheory_T_heisenberg_matrix_mul
 -- name    : GlobalTheory.T.heisenberg_matrix_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:32:31.571943+00:00
 -- url     : https://prove2.me/theorems/2e65a869-20e0-5222-a776-52c19ab9a5df

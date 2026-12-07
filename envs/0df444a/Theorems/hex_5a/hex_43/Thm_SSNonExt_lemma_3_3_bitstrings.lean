@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5a.hex_43.Thm_SSNonExt_lemma_3_3_bitstrings
 -- name    : SSNonExt.lemma_3_3_bitstrings
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-08T06:03:39.211104+00:00
 -- url     : https://prove2.me/theorems/5a439a29-2a8b-4638-beba-635385406ab9
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_65.hex_a6.Def_HoneycombCodes_M2
 -- name    : HoneycombCodes_M2
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T22:27:29.005761+00:00
 -- url     : https://prove2.me/theorems/65a6ec44-43de-46a8-b771-3867bd5843e2
 -- title:

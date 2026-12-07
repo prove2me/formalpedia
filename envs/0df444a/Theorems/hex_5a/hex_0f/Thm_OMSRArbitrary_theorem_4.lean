@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5a.hex_0f.Thm_OMSRArbitrary_theorem_4
 -- name    : OMSRArbitrary.theorem_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:36:20.269519+00:00
 -- url     : https://prove2.me/theorems/5a0f84c3-d55c-46ee-a1df-3816fb858971
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_94.hex_05.Thm_PercCubeCycles_proposition_3_1
 -- name    : PercCubeCycles.proposition_3_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:35:48.677103+00:00
 -- url     : https://prove2.me/theorems/9405e984-ec35-4d1d-b532-7e01bb94bd83
 -- title:

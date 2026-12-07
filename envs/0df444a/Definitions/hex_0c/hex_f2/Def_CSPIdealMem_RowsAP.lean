@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0c.hex_f2.Def_CSPIdealMem_RowsAP
 -- name    : CSPIdealMem_RowsAP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T08:29:48.392545+00:00
 -- url     : https://prove2.me/theorems/0cf2fabf-dae9-405c-8c6b-709b8136e6bf
 -- title:

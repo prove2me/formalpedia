@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_45.hex_17.Thm_HolevoCQ_appendix_additivity
 -- name    : HolevoCQ.appendix_additivity
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T03:16:59.282075+00:00
 -- url     : https://prove2.me/theorems/4517442c-69f7-4821-b827-2c3caedbf1b0
 -- title:

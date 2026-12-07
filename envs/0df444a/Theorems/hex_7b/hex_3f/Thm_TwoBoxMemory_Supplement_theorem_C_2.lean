@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7b.hex_3f.Thm_TwoBoxMemory_Supplement_theorem_C_2
 -- name    : TwoBoxMemory.Supplement.theorem_C_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T10:14:24.461006+00:00
 -- url     : https://prove2.me/theorems/7b3ff7c4-c4c7-410c-9d9e-2ab1e2d15b29
 -- title:

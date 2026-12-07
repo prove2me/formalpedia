@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6d.hex_9c.Def_ProcNetStab_Supplement_WeightedNet
 -- name    : ProcNetStab_Supplement_WeightedNet
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T00:54:41.507547+00:00
 -- url     : https://prove2.me/theorems/6d9c55fa-3a60-57f9-ad51-e43288cd1d70
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_6d.Thm_P2M_PositivityTheory_AdelicQuotientData_QuadraticTransferReal_q1__b2123c9b369c
 -- name    : P2M_PositivityTheory_AdelicQuotientData_QuadraticTransferReal_q1__b2123c9b369c
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:26:22.0564+00:00
 -- url     : https://prove2.me/theorems/e76dfd27-97cc-57d7-a235-e2cdb90665f1

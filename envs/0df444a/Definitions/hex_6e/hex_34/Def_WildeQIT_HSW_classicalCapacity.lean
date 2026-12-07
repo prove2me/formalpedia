@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6e.hex_34.Def_WildeQIT_HSW_classicalCapacity
 -- name    : WildeQIT_HSW_classicalCapacity
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T19:14:35.215645+00:00
 -- url     : https://prove2.me/theorems/6e34c36e-d2b8-4726-9d21-eb2bad56f6a9
 -- title:

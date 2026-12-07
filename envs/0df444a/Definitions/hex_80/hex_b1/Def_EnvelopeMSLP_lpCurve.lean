@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_80.hex_b1.Def_EnvelopeMSLP_lpCurve
 -- name    : EnvelopeMSLP_lpCurve
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:26:50.491235+00:00
 -- url     : https://prove2.me/theorems/80b1f612-2af0-4310-9217-676410727804
 -- title:

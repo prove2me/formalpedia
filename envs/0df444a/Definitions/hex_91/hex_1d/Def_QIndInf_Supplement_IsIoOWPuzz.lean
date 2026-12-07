@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_91.hex_1d.Def_QIndInf_Supplement_IsIoOWPuzz
 -- name    : QIndInf_Supplement_IsIoOWPuzz
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:22:48.075906+00:00
 -- url     : https://prove2.me/theorems/911dd2f1-3071-45ce-880d-f1088daecf07
 -- title:

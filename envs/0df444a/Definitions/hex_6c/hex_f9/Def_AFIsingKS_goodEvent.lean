@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6c.hex_f9.Def_AFIsingKS_goodEvent
 -- name    : AFIsingKS_goodEvent
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T10:15:45.91805+00:00
 -- url     : https://prove2.me/theorems/6cf943ee-c943-4827-8d8d-f8b35986d6b0
 -- title:

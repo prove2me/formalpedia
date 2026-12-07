@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_8f.Thm_GlobalTheory_Published_Amb_pull_congr
 -- name    : GlobalTheory.Published.Amb.pull_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:59:50.610482+00:00
 -- url     : https://prove2.me/theorems/928fec45-d751-5d69-be43-e0ff57a90949

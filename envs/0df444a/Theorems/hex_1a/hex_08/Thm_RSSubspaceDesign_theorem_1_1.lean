@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1a.hex_08.Thm_RSSubspaceDesign_theorem_1_1
 -- name    : RSSubspaceDesign.theorem_1_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T22:28:29.816898+00:00
 -- url     : https://prove2.me/theorems/1a088f94-38c8-4061-bba5-a390c8035167
 -- title:

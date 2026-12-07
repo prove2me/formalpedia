@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e1.hex_69.Thm_BauerleRiederMDP_RegimeSwitching_theorem_4_4_2
 -- name    : BauerleRiederMDP.RegimeSwitching.theorem_4_4_2
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:28:59.638852+00:00
 -- url     : https://prove2.me/theorems/e1694fd1-07b5-4bb9-88c6-56605c0e292f
 -- title:

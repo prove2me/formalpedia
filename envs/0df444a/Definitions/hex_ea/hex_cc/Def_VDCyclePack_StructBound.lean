@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ea.hex_cc.Def_VDCyclePack_StructBound
 -- name    : VDCyclePack_StructBound
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T13:07:11.964419+00:00
 -- url     : https://prove2.me/theorems/eacc4ea3-28f1-49bc-9b4e-438b98df5a26
 -- title:

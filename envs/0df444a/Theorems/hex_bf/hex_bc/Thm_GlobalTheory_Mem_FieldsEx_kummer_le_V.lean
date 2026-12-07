@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_bc.Thm_GlobalTheory_Mem_FieldsEx_kummer_le_V
 -- name    : GlobalTheory.Mem.FieldsEx.kummer_le_V
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T21:06:55.608016+00:00
 -- url     : https://prove2.me/theorems/bfbc6ab8-69a9-5f25-a2e5-f9429f5bc1fa

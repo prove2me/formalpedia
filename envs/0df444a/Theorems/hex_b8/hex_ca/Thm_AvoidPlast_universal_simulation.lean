@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b8.hex_ca.Thm_AvoidPlast_universal_simulation
 -- name    : AvoidPlast.universal_simulation
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:48:44.735122+00:00
 -- url     : https://prove2.me/theorems/b8ca341d-5715-4de3-a06b-2b7d29bfca8d
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5d.hex_ac.Def_QubitPhaseEst_IsSeed
 -- name    : QubitPhaseEst_IsSeed
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:18:20.056502+00:00
 -- url     : https://prove2.me/theorems/5dac9c20-4e06-42ed-bd54-7295e32095fd
 -- title:

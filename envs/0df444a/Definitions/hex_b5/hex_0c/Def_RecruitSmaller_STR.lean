@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b5.hex_0c.Def_RecruitSmaller_STR
 -- name    : RecruitSmaller_STR
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:13:28.197034+00:00
 -- url     : https://prove2.me/theorems/b50c52ad-8029-4aac-aa6c-4a4a524e34ab
 -- title:

@@ -1,0 +1,64 @@
+-- Prove2me | solution 1 for GlobalTheory.CompanionTheory.CuspPairSub.isGeneric_prodIrr
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-1
+-- created : 2026-12-07T02:17:29.715437+00:00
+-- url     : https://prove2.me/submissions/882a6ba3-c6a2-456e-9d01-1f02ebcf4d9e
+
+import Mathlib
+import Definitions.hex_64.hex_ec.Def_Development_WeilBound_RepresentationTheoryGL_GenericUnitaryGL_SegmentDerivatives_CuspPairSubGeneric
+import Definitions.hex_cc.hex_f2.Def_Development_WeilBound_CoreStatements_TemperedRepresentationTheory_MirabolicDerivatives_LeibnizDerivatives_GenericProdIff
+import Definitions.hex_5e.hex_58.Def_Development_WeilBound_CoreStatements_TemperedRepresentationTheory_ZelevinskyJacquet_FineJacquetModules_SegDefs
+import Definitions.hex_eb.hex_85.Def_Development_AbelianVarietyTheory_PublishedTheorems_TwistedTraceFormula_GeometricLemmaFiltration
+import Definitions.hex_9f.hex_f1.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__IrreducibleAdmissibleGL_69e19a0de021488a
+import Definitions.hex_bf.hex_78.Def_Development_AbelianVarietyTheory_PublishedTheorems_TwistedTraceFormula_SegmentRepresentation
+import Definitions.hex_a4.hex_83.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_AlgebraMapIntertwiningMapBijectiveOfIsSmooth
+import Definitions.hex_8e.hex_4c.Def_Development_AutomorphicSpectrum_Proofs_GlobalProofs_GeometricLemma
+import Definitions.hex_8f.hex_c7.Def_Development_AutomorphicSpectrum_Proofs_GlobalProofs_BernsteinZelevinskyFiniteness
+import Definitions.hex_2d.hex_ce.Def_Development_AutomorphicSpectrum_Proofs_GlobalProofs_IsSubquotientCompMulSingle
+import Definitions.hex_ed.hex_c7.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_JacquetMultiplicityCuspidalProductStatement
+import Definitions.hex_5c.hex_46.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_JacquetMultiplicityPos
+import Definitions.hex_43.hex_ae.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_SocleOfMultiplicityOne
+import Definitions.hex_18.hex_ea.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_JacquetMultiplicitySubquotientLe
+import Definitions.hex_df.hex_19.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_JacquetSubLeftOfAdmissible
+import Definitions.hex_1d.hex_ea.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_CuspidalMultiplicityProductZero
+import Definitions.hex_34.hex_f0.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_TwoSegmentNongenericQuotient
+import Definitions.hex_7e.hex_53.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_GenericCommutationOfReorder
+import Definitions.hex_7c.hex_60.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_TwKerWhitCharReflect
+import Definitions.hex_2c.hex_c4.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_WhittakerHeredityGenericProduct
+import Definitions.hex_6a.hex_18.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_GenericProdIrrOfGenericProdIff
+import Definitions.hex_fb.hex_83.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_WhittakerHeredity
+import Definitions.hex_e4.hex_59.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ExistsIrrRepInjective
+import Definitions.hex_ea.hex_ae.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ProductSingleNonzeroFactorEquiv
+import Definitions.hex_a7.hex_4d.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ReducibleCuspidalPairNongenericSubquotient
+import Definitions.hex_e1.hex_1c.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_CuspidalPairSubGeneric
+import Theorems.hex_11.hex_e8.Thm_GlobalTheory_CompanionTheory_BZMir_genericProdIrr_of_genericProdIff
+import Theorems.hex_c8.hex_4c.Thm_GlobalTheory_CompanionTheory_Leib_genericProdIff_of_whitHeredity
+import Theorems.hex_fb.hex_51.Thm_GlobalTheory_CompanionTheory_Rodier_whitHeredity
+import Theorems.hex_be.hex_55.Thm_GlobalTheory_Dec_IsZEigen_smooth
+import Theorems.hex_6b.hex_39.Thm_GlobalTheory_Dec_IsZFinite_smooth
+import Theorems.hex_d5.hex_4c.Thm_GlobalTheory_GLp_Supp_InInd_irr
+import Theorems.hex_0b.hex_ba.Thm_ReciprocityTheory_L2DbarEstimates_Holo_smooth
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open GlobalTheory.PRep GlobalTheory.SplitWeil GlobalTheory.SmGL GlobalTheory.LocGL GlobalTheory.JHMult Zc GlobalTheory.Published GlobalTheory.LocGL.SupportUnique GlobalTheory.SplitRead GlobalTheory.DiagCell
+open GlobalTheory GlobalTheory.CompanionTheory GlobalTheory.CompanionTheory.CuspPairSub
+set_option synthInstance.maxHeartbeats 400000
+variable {k : Type} [Field k] [ValuativeRel k] [TopologicalSpace k] [IsNonarchimedeanLocalField k]
+namespace GlobalTheory.CompanionTheory.CuspPairSub
+theorem _root_.solution (hCG : GlobalTheory.BZSeg.CuspGeneric k) {x y : IrrGL k} (hx : x.IsCusp) (hy : y.IsCusp) {N : ℕ}
+    (hd : ∑ a, (![x, y] a).1 = N) : IsGeneric (prodIrr ![x, y] hd) := by
+  have hG := GlobalTheory.CompanionTheory.BZMir.genericProdIrr_of_genericProdIff k
+    (GlobalTheory.CompanionTheory.Leib.genericProdIff_of_whitHeredity k (GlobalTheory.CompanionTheory.Rodier.whitHeredity k))
+  have hc : ∀ z : IrrGL k, z.IsCusp → IsGeneric z.rep := fun z hz =>
+    hCG z.1 _ z.rep hz.1 z.2.rep.smooth z.2.rep.irr hz.2
+  exact (hG 2 N ![x, y] hd).2 (Fin.forall_fin_two.2 ⟨hc x hx, hc y hy⟩)
+end GlobalTheory.CompanionTheory.CuspPairSub

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_01.hex_08.Thm_ClusterDecomp_Supplement_theorem_1_2
 -- name    : ClusterDecomp.Supplement.theorem_1_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T23:59:21.481241+00:00
 -- url     : https://prove2.me/theorems/010825d2-9b57-4bbc-a33c-02eb139600fb
 -- title:

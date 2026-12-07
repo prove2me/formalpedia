@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_12.hex_6d.Thm_FermiHubbardMix_Supplement_example_16_1
 -- name    : FermiHubbardMix.Supplement.example_16_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:08:01.318871+00:00
 -- url     : https://prove2.me/theorems/126dc899-1c23-40f8-81a8-0df301571991
 -- title:

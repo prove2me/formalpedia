@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c7.hex_c4.Def_PolySampIso_LogBarrier
 -- name    : PolySampIso_LogBarrier
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:26:24.173457+00:00
 -- url     : https://prove2.me/theorems/c7c4eae2-c41f-44c6-a41b-d37fcbb7e60b
 -- title:

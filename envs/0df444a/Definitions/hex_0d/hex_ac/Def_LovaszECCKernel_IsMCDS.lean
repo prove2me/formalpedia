@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0d.hex_ac.Def_LovaszECCKernel_IsMCDS
 -- name    : LovaszECCKernel_IsMCDS
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:55:03.360894+00:00
 -- url     : https://prove2.me/theorems/0dacbd2b-5425-4ff0-96bc-5b44aa4173c6
 -- title:

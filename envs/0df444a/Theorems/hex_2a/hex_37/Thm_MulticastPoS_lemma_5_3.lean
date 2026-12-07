@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2a.hex_37.Thm_MulticastPoS_lemma_5_3
 -- name    : MulticastPoS.lemma_5_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:41:31.1326+00:00
 -- url     : https://prove2.me/theorems/2a37e40c-4a0d-4d82-be86-cd8cb82dff1f
 -- title:

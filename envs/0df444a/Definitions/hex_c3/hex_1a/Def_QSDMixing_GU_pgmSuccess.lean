@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c3.hex_1a.Def_QSDMixing_GU_pgmSuccess
 -- name    : QSDMixing_GU_pgmSuccess
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:50:45.700071+00:00
 -- url     : https://prove2.me/theorems/c31adf94-180a-45ba-8393-a3fbe0c65678
 -- title:

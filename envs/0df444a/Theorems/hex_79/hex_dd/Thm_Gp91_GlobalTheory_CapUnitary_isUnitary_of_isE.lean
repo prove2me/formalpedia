@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_dd.Thm_Gp91_GlobalTheory_CapUnitary_isUnitary_of_isE
 -- name    : Gp91.GlobalTheory.CapUnitary.isUnitary_of_isE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-04T11:50:00.149482+00:00
 -- url     : https://prove2.me/theorems/79ddeca9-d931-5d61-acba-00891c320a5d

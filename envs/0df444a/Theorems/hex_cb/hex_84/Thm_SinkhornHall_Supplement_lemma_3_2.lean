@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_cb.hex_84.Thm_SinkhornHall_Supplement_lemma_3_2
 -- name    : SinkhornHall.Supplement.lemma_3_2
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-27T02:08:30.24537+00:00
 -- url     : https://prove2.me/theorems/cb841031-189b-5636-b284-3d2d20b7f2a5
 -- title:

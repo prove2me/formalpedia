@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_dd.hex_29.Def_BauerleRiederMDP_LQ_Supplement_ConvergenceAssumptionCNeg
 -- name    : BauerleRiederMDP_LQ_Supplement_ConvergenceAssumptionCNeg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-26T23:08:15.233714+00:00
 -- url     : https://prove2.me/theorems/dd294ee1-5575-575a-bb4d-585e75984455
 -- title:

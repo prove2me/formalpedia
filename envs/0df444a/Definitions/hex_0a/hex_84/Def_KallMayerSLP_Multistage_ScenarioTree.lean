@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0a.hex_84.Def_KallMayerSLP_Multistage_ScenarioTree
 -- name    : KallMayerSLP_Multistage_ScenarioTree
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:15:00.829694+00:00
 -- url     : https://prove2.me/theorems/0a84f298-e26a-4b24-bc1e-6930a395e833
 -- title:

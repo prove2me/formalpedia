@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d3.hex_9e.Def_QAdvFew_PoQOracle_Supplement_UQFamily
 -- name    : QAdvFew_PoQOracle_Supplement_UQFamily
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:12:42.414909+00:00
 -- url     : https://prove2.me/theorems/d39e8f90-49ab-44da-baa6-2adba20dd80d
 -- title:

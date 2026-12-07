@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8c.hex_38.Def_ParetoIneff_IsWellBehaved
 -- name    : ParetoIneff_IsWellBehaved
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:26:11.547994+00:00
 -- url     : https://prove2.me/theorems/8c38e223-5d1b-4f57-801a-f1d43a86a9f8
 -- title:

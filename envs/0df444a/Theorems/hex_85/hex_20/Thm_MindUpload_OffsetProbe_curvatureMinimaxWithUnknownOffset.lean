@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_20.Thm_MindUpload_OffsetProbe_curvatureMinimaxWithUnknownOffset
 -- name    : MindUpload.OffsetProbe.curvatureMinimaxWithUnknownOffset
--- status  : Open
+-- status  : Proved
 -- author  : @Yasufumi Nakata
 -- created : 2026-12-05T23:10:43.17608+00:00
 -- url     : https://prove2.me/theorems/85209ff8-e38b-51af-990c-a0ed948f94de

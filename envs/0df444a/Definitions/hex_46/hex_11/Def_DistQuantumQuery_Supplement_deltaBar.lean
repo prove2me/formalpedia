@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_46.hex_11.Def_DistQuantumQuery_Supplement_deltaBar
 -- name    : DistQuantumQuery_Supplement_deltaBar
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:46:19.790206+00:00
 -- url     : https://prove2.me/theorems/4611ae5d-1ef6-490d-bb8e-e1cd25627f88
 -- title:

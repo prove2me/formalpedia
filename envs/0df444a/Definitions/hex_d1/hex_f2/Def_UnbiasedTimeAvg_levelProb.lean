@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d1.hex_f2.Def_UnbiasedTimeAvg_levelProb
 -- name    : UnbiasedTimeAvg_levelProb
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:19:18.6241+00:00
 -- url     : https://prove2.me/theorems/d1f2a0b1-95fd-4121-a0f9-9c8456aa488b
 -- title:

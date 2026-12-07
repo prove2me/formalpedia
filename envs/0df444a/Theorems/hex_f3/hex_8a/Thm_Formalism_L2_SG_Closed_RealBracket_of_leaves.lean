@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_8a.Thm_Formalism_L2_SG_Closed_RealBracket_of_leaves
 -- name    : Formalism.L2.SG.Closed.RealBracket_of_leaves
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T19:15:13.987537+00:00
 -- url     : https://prove2.me/theorems/f38a3b17-7bca-509c-acfd-0d14aa2abd7c

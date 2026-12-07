@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_ce.Thm_PositivityTheory_ThKG_Loc_Cone_coneFacB_of
 -- name    : PositivityTheory.ThKG.Loc.Cone.coneFacB_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T06:43:32.635638+00:00
 -- url     : https://prove2.me/theorems/edcec3c0-3e3e-5124-b1d5-1ffc0c2ae0ad

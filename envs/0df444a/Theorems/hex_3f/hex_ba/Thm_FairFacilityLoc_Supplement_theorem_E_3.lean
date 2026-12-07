@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3f.hex_ba.Thm_FairFacilityLoc_Supplement_theorem_E_3
 -- name    : FairFacilityLoc.Supplement.theorem_E_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T02:29:56.741563+00:00
 -- url     : https://prove2.me/theorems/3fbacc8c-f189-4bd5-b122-530de7e0c309
 -- title:

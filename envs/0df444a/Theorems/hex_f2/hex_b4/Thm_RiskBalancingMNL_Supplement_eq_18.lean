@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f2.hex_b4.Thm_RiskBalancingMNL_Supplement_eq_18
 -- name    : RiskBalancingMNL.Supplement.eq_18
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-27T02:57:04.69251+00:00
 -- url     : https://prove2.me/theorems/f2b42ca8-6861-4985-9fd3-c9be02d29f92
 -- title:

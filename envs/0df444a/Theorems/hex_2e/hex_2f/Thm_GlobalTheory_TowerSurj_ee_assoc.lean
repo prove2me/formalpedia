@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_2f.Thm_GlobalTheory_TowerSurj_ee_assoc
 -- name    : GlobalTheory.TowerSurj.ee_assoc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:20:25.612107+00:00
 -- url     : https://prove2.me/theorems/2e2fb2f0-61c4-562b-b8a9-204c02fa0e77

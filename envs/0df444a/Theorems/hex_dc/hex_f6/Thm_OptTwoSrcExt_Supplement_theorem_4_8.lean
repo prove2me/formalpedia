@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_dc.hex_f6.Thm_OptTwoSrcExt_Supplement_theorem_4_8
 -- name    : OptTwoSrcExt.Supplement.theorem_4_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:41:49.017217+00:00
 -- url     : https://prove2.me/theorems/dcf6301d-2f22-4b07-b6fb-cc0d40e32f64
 -- title:

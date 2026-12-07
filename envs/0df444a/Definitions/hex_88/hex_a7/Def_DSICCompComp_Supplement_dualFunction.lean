@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_88.hex_a7.Def_DSICCompComp_Supplement_dualFunction
 -- name    : DSICCompComp_Supplement_dualFunction
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T14:31:08.376198+00:00
 -- url     : https://prove2.me/theorems/88a7e106-e095-43cc-ac66-439721f617ff
 -- title:

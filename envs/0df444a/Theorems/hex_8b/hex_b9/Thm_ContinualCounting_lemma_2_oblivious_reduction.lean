@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8b.hex_b9.Thm_ContinualCounting_lemma_2_oblivious_reduction
 -- name    : ContinualCounting.lemma_2_oblivious_reduction
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:43:04.513602+00:00
 -- url     : https://prove2.me/theorems/8bb9dbb7-b204-4dc2-b06f-f4aeaac7df0d
 -- title:

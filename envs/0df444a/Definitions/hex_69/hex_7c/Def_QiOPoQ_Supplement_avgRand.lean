@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_69.hex_7c.Def_QiOPoQ_Supplement_avgRand
 -- name    : QiOPoQ_Supplement_avgRand
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:05:41.280014+00:00
 -- url     : https://prove2.me/theorems/697ce3a6-367a-43f1-8224-6cf7a1085e74
 -- title:

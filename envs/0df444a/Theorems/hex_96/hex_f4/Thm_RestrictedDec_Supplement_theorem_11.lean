@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_96.hex_f4.Thm_RestrictedDec_Supplement_theorem_11
 -- name    : RestrictedDec.Supplement.theorem_11
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T13:44:23.141195+00:00
 -- url     : https://prove2.me/theorems/96f47ea0-71dd-48dd-bb2a-6178d6b91258
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6d.hex_27.Thm_HoneycombCodes_eq_45
 -- name    : HoneycombCodes.eq_45
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T22:30:37.383039+00:00
 -- url     : https://prove2.me/theorems/6d274d08-fb1c-4738-b7d5-121177ddf8eb
 -- title:

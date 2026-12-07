@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_53.hex_ea.Def_FermionModewise_majorana
 -- name    : FermionModewise_majorana
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:31:25.199498+00:00
 -- url     : https://prove2.me/theorems/53ea9d19-41ca-41c1-a5ef-e58ebb3da158
 -- title:

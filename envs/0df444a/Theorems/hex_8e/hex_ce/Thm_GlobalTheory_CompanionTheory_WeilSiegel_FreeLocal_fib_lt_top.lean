@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_ce.Thm_GlobalTheory_CompanionTheory_WeilSiegel_FreeLocal_fib_lt_top
 -- name    : GlobalTheory.CompanionTheory.WeilSiegel.FreeLocal.fib_lt_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:26:33.808277+00:00
 -- url     : https://prove2.me/theorems/8ece2f4b-50c2-570f-b4fe-df0b0cb34bed

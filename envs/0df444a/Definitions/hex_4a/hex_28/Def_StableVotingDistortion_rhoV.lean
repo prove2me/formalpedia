@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4a.hex_28.Def_StableVotingDistortion_rhoV
 -- name    : StableVotingDistortion_rhoV
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:00:14.414789+00:00
 -- url     : https://prove2.me/theorems/4a2884cb-c512-4968-9671-a301606bb019
 -- title:

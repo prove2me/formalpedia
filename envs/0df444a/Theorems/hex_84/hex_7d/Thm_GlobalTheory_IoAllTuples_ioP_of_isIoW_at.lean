@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_7d.Thm_GlobalTheory_IoAllTuples_ioP_of_isIoW_at
 -- name    : GlobalTheory.IoAllTuples.ioP_of_isIoW_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T05:20:27.124554+00:00
 -- url     : https://prove2.me/theorems/847dc02b-72ae-5ff2-8ecd-43a6977a8059

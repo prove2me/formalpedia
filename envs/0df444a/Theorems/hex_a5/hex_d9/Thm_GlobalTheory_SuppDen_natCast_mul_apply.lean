@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_d9.Thm_GlobalTheory_SuppDen_natCast_mul_apply
 -- name    : GlobalTheory.SuppDen.natCast_mul_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:01:58.385903+00:00
 -- url     : https://prove2.me/theorems/a5d9a4fb-7bab-5a74-8334-ef40b4d04e38

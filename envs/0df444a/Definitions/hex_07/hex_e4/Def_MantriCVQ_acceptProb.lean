@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_07.hex_e4.Def_MantriCVQ_acceptProb
 -- name    : MantriCVQ_acceptProb
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:09:25.306473+00:00
 -- url     : https://prove2.me/theorems/07e40a1b-7ca1-4e7c-a61c-cb0718057b05
 -- title:

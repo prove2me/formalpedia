@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_85.hex_bd.Def_LearningBasedRO_Supplement_uniformOrderStatLaw
 -- name    : LearningBasedRO_Supplement_uniformOrderStatLaw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T02:15:10.787803+00:00
 -- url     : https://prove2.me/theorems/85bde158-5152-5be9-9421-d2eeb94c73af
 -- title:

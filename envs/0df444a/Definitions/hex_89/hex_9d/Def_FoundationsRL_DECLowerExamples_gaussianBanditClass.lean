@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_89.hex_9d.Def_FoundationsRL_DECLowerExamples_gaussianBanditClass
 -- name    : FoundationsRL_DECLowerExamples_gaussianBanditClass
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:20:24.897334+00:00
 -- url     : https://prove2.me/theorems/899df2f9-a419-4621-92a2-e875a88e676c
 -- title:

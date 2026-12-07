@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_85.hex_35.Def_ClawFreeChoosable_IsPeculiar
 -- name    : ClawFreeChoosable_IsPeculiar
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:45:18.159911+00:00
 -- url     : https://prove2.me/theorems/8535fa90-f9c5-434c-8c6f-bf99c0b3972e
 -- title:

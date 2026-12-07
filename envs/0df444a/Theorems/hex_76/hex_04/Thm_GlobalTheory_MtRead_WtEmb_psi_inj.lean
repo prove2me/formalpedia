@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_04.Thm_GlobalTheory_MtRead_WtEmb_psi_inj
 -- name    : GlobalTheory.MtRead.WtEmb.psi_inj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:28:31.604791+00:00
 -- url     : https://prove2.me/theorems/7604ab26-dd9c-5880-92c2-5dba6db4f1a4

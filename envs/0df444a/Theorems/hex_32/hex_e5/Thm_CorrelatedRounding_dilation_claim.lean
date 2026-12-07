@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_32.hex_e5.Thm_CorrelatedRounding_dilation_claim
 -- name    : CorrelatedRounding.dilation_claim
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:36:58.667325+00:00
 -- url     : https://prove2.me/theorems/32e58ca7-eae3-48ab-a2f7-e1bb654f6976
 -- title:

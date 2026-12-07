@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7c.hex_78.Thm_RGGThreshold_lemma_3_2
 -- name    : RGGThreshold.lemma_3_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T18:01:25.88921+00:00
 -- url     : https://prove2.me/theorems/7c789e8a-6132-419f-b428-22173a4c18c0
 -- title:

@@ -1,0 +1,25 @@
+-- Prove2me | solution 2 for GlobalTheory.LKTorus.conjId_ratId
+-- status  : ACCEPTED   (prove)
+-- author  : @もち
+-- created : 2026-12-07T13:25:15.610483+00:00
+-- url     : https://prove2.me/submissions/d4e940ec-75e6-4243-98a9-ba96134c82be
+
+import Mathlib
+import Definitions.hex_b4.hex_32.Def_Development_AbelianVarietyTheory_Definitions_Divisors_NormSub
+import Definitions.hex_18.hex_18.Def_Formalism_LocalToGlobal_Divisibility_Tuples
+import Definitions.hex_89.hex_29.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_IdFMapAlgebraMap
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open NumberField IsDedekindDomain Formalism.L2.DIV Formalism.UG
+open GlobalTheory GlobalTheory.LKTorus
+variable (L : Type) [Field L] [NumberField L]
+theorem solution (c : L →ₐ[ℚ] L) (a : Lˣ) :
+    conjId c (ratId ℚ L a) = ratId ℚ L (Units.map (c : L →+* L).toMonoidHom a) := by 
+  first | rfl | exact Iff.rfl | (ext; rfl) | simp

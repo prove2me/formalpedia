@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_94.hex_b3.Def_GhostPenalty_theta
 -- name    : GhostPenalty_theta
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:36:17.964433+00:00
 -- url     : https://prove2.me/theorems/94b3ceb2-f337-4b0f-bfc1-b065fd3afc8a
 -- title:

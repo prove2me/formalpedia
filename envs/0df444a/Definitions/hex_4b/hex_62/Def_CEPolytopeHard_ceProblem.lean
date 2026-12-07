@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4b.hex_62.Def_CEPolytopeHard_ceProblem
 -- name    : CEPolytopeHard_ceProblem
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:17:46.395876+00:00
 -- url     : https://prove2.me/theorems/4b62a9d3-999d-4273-9283-32a30971a20f
 -- title:

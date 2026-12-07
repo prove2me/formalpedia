@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_cf.hex_47.Thm_StateSynthNP_derandomize_coherently
 -- name    : StateSynthNP.derandomize_coherently
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-12T06:49:12.039614+00:00
 -- url     : https://prove2.me/theorems/cf470b96-f231-42a6-b174-3ce24f017903
 -- title:

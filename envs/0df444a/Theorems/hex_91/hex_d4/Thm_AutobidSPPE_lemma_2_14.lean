@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_91.hex_d4.Thm_AutobidSPPE_lemma_2_14
 -- name    : AutobidSPPE.lemma_2_14
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T18:03:37.225116+00:00
 -- url     : https://prove2.me/theorems/91d44e6a-1588-46a0-b4d2-5eb7fb997abe
 -- title:

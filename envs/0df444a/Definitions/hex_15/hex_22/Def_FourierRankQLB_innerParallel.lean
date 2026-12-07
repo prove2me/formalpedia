@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_15.hex_22.Def_FourierRankQLB_innerParallel
 -- name    : FourierRankQLB_innerParallel
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:39:25.637461+00:00
 -- url     : https://prove2.me/theorems/1522194a-fd2c-4507-a9f0-18c1178ca99a
 -- title:

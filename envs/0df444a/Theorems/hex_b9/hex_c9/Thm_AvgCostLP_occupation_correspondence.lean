@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b9.hex_c9.Thm_AvgCostLP_occupation_correspondence
 -- name    : AvgCostLP.occupation_correspondence
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:31:36.556873+00:00
 -- url     : https://prove2.me/theorems/b9c9a8df-438a-4d42-9fa7-396d0e3b0276
 -- title:

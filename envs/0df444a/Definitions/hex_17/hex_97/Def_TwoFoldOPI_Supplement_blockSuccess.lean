@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_17.hex_97.Def_TwoFoldOPI_Supplement_blockSuccess
 -- name    : TwoFoldOPI_Supplement_blockSuccess
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T13:59:13.917268+00:00
 -- url     : https://prove2.me/theorems/17973b6b-136b-493b-bd1b-9453636b0783
 -- title:

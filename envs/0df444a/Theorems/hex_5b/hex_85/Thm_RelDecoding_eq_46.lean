@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5b.hex_85.Thm_RelDecoding_eq_46
 -- name    : RelDecoding.eq_46
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T06:25:46.449206+00:00
 -- url     : https://prove2.me/theorems/5b85338b-2069-4a12-a96f-dae7bc82ca4e
 -- title:

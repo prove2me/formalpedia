@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_41.hex_7a.Thm_QuantumHMMR_eq_16
 -- name    : QuantumHMMR.eq_16
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:39:31.551763+00:00
 -- url     : https://prove2.me/theorems/417a27f6-4fd5-4c07-b372-72957209358b
 -- title:

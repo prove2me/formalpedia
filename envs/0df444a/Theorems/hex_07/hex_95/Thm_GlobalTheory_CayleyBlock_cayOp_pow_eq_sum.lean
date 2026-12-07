@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_95.Thm_GlobalTheory_CayleyBlock_cayOp_pow_eq_sum
 -- name    : GlobalTheory.CayleyBlock.cayOp_pow_eq_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T18:52:47.543533+00:00
 -- url     : https://prove2.me/theorems/079527e5-0e22-5d5a-8b3e-48a7e9a615cb

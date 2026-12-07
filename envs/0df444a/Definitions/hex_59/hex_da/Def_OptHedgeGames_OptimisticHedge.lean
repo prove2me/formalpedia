@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_59.hex_da.Def_OptHedgeGames_OptimisticHedge
 -- name    : OptHedgeGames_OptimisticHedge
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:39:25.683564+00:00
 -- url     : https://prove2.me/theorems/59da2dcf-0114-45a0-a688-b2a321b6280a
 -- title:

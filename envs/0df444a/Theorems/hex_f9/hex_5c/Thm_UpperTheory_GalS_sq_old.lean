@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_5c.Thm_UpperTheory_GalS_sq_old
 -- name    : UpperTheory.GalS.sq_old
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:37:09.994261+00:00
 -- url     : https://prove2.me/theorems/f95ce356-582b-5a8c-9b59-a9be864999d5

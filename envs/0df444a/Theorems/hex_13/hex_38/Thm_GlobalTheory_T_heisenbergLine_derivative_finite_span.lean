@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_38.Thm_GlobalTheory_T_heisenbergLine_derivative_finite_span
 -- name    : GlobalTheory.T.heisenbergLine_derivative_finite_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:54:49.428883+00:00
 -- url     : https://prove2.me/theorems/133835be-a04a-57b4-8205-1ba2411262c1

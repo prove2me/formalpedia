@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_cd.hex_28.Thm_BlockSSM_lemma_5
 -- name    : BlockSSM.lemma_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:27:45.633811+00:00
 -- url     : https://prove2.me/theorems/cd28fb4a-9a33-4c70-9322-4f3176a22251
 -- title:

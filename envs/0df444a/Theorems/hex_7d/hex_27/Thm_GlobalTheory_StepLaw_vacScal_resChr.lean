@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_27.Thm_GlobalTheory_StepLaw_vacScal_resChr
 -- name    : GlobalTheory.StepLaw.vacScal_resChr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:02:37.43867+00:00
 -- url     : https://prove2.me/theorems/7d27af38-827d-58d9-9223-74d3dfbc32b7

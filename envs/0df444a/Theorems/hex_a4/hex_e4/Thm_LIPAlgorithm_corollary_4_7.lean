@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a4.hex_e4.Thm_LIPAlgorithm_corollary_4_7
 -- name    : LIPAlgorithm.corollary_4_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T15:56:34.776204+00:00
 -- url     : https://prove2.me/theorems/a4e41d0b-404e-4b3b-9c2b-d14b2024d88d
 -- title:

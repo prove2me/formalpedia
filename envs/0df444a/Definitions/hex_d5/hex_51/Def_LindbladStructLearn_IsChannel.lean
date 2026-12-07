@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d5.hex_51.Def_LindbladStructLearn_IsChannel
 -- name    : LindbladStructLearn_IsChannel
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T21:46:54.362194+00:00
 -- url     : https://prove2.me/theorems/d5514558-f4a1-4edf-9111-76cf6c6caaa3
 -- title:

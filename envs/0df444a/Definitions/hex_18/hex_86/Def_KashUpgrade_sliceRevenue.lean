@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_18.hex_86.Def_KashUpgrade_sliceRevenue
 -- name    : KashUpgrade_sliceRevenue
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:22:59.320538+00:00
 -- url     : https://prove2.me/theorems/1886d245-3ed6-4b95-8327-519eb1038ddb
 -- title:

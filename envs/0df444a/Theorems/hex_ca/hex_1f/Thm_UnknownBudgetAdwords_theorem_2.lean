@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ca.hex_1f.Thm_UnknownBudgetAdwords_theorem_2
 -- name    : UnknownBudgetAdwords.theorem_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:22:37.27836+00:00
 -- url     : https://prove2.me/theorems/ca1f6867-e163-4972-ac70-fe22b89e7389
 -- title:

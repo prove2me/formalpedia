@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_86.hex_0c.Def_GoodQLTC_cssDist
 -- name    : GoodQLTC_cssDist
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:38:13.121041+00:00
 -- url     : https://prove2.me/theorems/860c5183-7fa2-4987-abc3-528f0b106bfb
 -- title:

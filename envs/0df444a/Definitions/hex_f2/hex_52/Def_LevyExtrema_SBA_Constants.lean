@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f2.hex_52.Def_LevyExtrema_SBA_Constants
 -- name    : LevyExtrema_SBA_Constants
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:44:03.251952+00:00
 -- url     : https://prove2.me/theorems/f252844c-b898-400d-9868-97596b7d9822
 -- title:

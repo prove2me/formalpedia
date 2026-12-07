@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4e.hex_02.Def_LearnManip_Gclosed
 -- name    : LearnManip_Gclosed
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:00:06.159179+00:00
 -- url     : https://prove2.me/theorems/4e026793-7fa3-45a0-88c3-151434e67456
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_33.Thm_GlobalTheory_CompanionTheory_Ar_RT_Move_const_step
 -- name    : GlobalTheory.CompanionTheory.Ar.RT.Move.const_step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:28:54.775735+00:00
 -- url     : https://prove2.me/theorems/79339079-cc13-5c63-b9c8-55fd0a1ee007

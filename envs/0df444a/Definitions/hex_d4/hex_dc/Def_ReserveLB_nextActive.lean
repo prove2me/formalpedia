@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d4.hex_dc.Def_ReserveLB_nextActive
 -- name    : ReserveLB_nextActive
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:29:09.757582+00:00
 -- url     : https://prove2.me/theorems/d4dc6454-7a8f-4a59-873a-191ebffd670f
 -- title:

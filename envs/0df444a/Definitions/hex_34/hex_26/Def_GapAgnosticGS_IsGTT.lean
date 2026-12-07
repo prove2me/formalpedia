@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_34.hex_26.Def_GapAgnosticGS_IsGTT
 -- name    : GapAgnosticGS_IsGTT
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:34:31.489487+00:00
 -- url     : https://prove2.me/theorems/34264dd2-7680-485d-8263-bd38786691df
 -- title:

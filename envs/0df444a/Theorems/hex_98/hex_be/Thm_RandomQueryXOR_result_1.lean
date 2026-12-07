@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_98.hex_be.Thm_RandomQueryXOR_result_1
 -- name    : RandomQueryXOR.result_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T06:12:22.318052+00:00
 -- url     : https://prove2.me/theorems/98be9014-48ed-4015-8519-40a470c7d4dc
 -- title:

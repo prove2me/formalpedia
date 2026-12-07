@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_67.Thm_GlobalTheory_Mem_SymChar_ResBar_unip_inv_sup
 -- name    : GlobalTheory.Mem.SymChar.ResBar.unip_inv_sup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:46:02.371193+00:00
 -- url     : https://prove2.me/theorems/5c6746af-afc9-5221-ac0f-171972ba856d

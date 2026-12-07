@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_28.Thm_GlobalTheory_OppConv_pathArgs_opp
 -- name    : GlobalTheory.OppConv.pathArgs_opp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T20:47:04.21563+00:00
 -- url     : https://prove2.me/theorems/20288731-4948-5011-89ed-80b6ece89f31

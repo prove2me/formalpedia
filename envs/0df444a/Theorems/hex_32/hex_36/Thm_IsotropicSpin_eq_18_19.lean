@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_32.hex_36.Thm_IsotropicSpin_eq_18_19
 -- name    : IsotropicSpin.eq_18_19
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T04:26:23.215446+00:00
 -- url     : https://prove2.me/theorems/3236f215-2e25-42a3-8b07-e41079523a92
 -- title:

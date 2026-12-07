@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_27.hex_b7.Def_QuerySampleRev_hardDist
 -- name    : QuerySampleRev_hardDist
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:35:52.505136+00:00
 -- url     : https://prove2.me/theorems/27b7890d-3e5f-4caa-8b53-04beffb21168
 -- title:

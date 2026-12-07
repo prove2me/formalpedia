@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3e.hex_42.Thm_BrownianEnergyRep_path_abstract_wiener_space
 -- name    : BrownianEnergyRep.path_abstract_wiener_space
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T07:05:40.476135+00:00
 -- url     : https://prove2.me/theorems/3e427bea-2278-4466-a18b-c8c8b7cf5079
 -- title:

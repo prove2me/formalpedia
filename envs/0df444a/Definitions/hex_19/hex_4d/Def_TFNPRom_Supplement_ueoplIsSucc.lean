@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_19.hex_4d.Def_TFNPRom_Supplement_ueoplIsSucc
 -- name    : TFNPRom_Supplement_ueoplIsSucc
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:25:09.176175+00:00
 -- url     : https://prove2.me/theorems/194d9996-4d08-4f60-b2eb-ea8df01dd102
 -- title:

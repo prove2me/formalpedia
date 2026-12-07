@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_87.hex_06.Thm_CompNonlocal_lemma_11_prepared_state
 -- name    : CompNonlocal.lemma_11_prepared_state
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:49:10.945434+00:00
 -- url     : https://prove2.me/theorems/870663c4-fce3-4e87-b8e1-ccddd30f1f3c
 -- title:

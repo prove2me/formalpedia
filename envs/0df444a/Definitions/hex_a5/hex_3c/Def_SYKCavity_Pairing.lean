@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a5.hex_3c.Def_SYKCavity_Pairing
 -- name    : SYKCavity_Pairing
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:33:41.521963+00:00
 -- url     : https://prove2.me/theorems/a53c20db-cee6-4065-8d97-fd6fe7d4b734
 -- title:

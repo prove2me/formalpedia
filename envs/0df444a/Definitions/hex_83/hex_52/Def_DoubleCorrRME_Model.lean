@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_83.hex_52.Def_DoubleCorrRME_Model
 -- name    : DoubleCorrRME_Model
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:54:25.888907+00:00
 -- url     : https://prove2.me/theorems/83523c7f-ff60-4f18-8560-648cc564f51f
 -- title:

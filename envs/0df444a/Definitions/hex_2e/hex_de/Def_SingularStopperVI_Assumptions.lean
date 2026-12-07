@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2e.hex_de.Def_SingularStopperVI_Assumptions
 -- name    : SingularStopperVI_Assumptions
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:37:43.982798+00:00
 -- url     : https://prove2.me/theorems/2ede40f3-91af-47cb-8eeb-a4fe682b71ae
 -- title:

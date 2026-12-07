@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_81.Thm_GlobalTheory_ThK_UnipDom_PlaneRatC_incM_gam_mulVec
 -- name    : GlobalTheory.ThK.UnipDom.PlaneRatC.incM_gam_mulVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:14:23.732363+00:00
 -- url     : https://prove2.me/theorems/4e81188b-a4e5-563f-b000-606d6667f783

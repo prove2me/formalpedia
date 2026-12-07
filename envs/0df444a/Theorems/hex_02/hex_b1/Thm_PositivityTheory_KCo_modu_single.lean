@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_b1.Thm_PositivityTheory_KCo_modu_single
 -- name    : PositivityTheory.KCo.modu_single
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:48:22.359528+00:00
 -- url     : https://prove2.me/theorems/02b14008-a780-5c92-964c-b832cff08446

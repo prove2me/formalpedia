@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_6a.Thm_GlobalTheory_T_exists_conjugateModel_extremal_dual_parameter
 -- name    : GlobalTheory.T.exists_conjugateModel_extremal_dual_parameter
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:04:24.294496+00:00
 -- url     : https://prove2.me/theorems/a36a6c0f-eebc-5a3e-be16-7ec7a92776c8

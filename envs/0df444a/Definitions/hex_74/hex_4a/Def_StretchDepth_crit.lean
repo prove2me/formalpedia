@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_74.hex_4a.Def_StretchDepth_crit
 -- name    : StretchDepth_crit
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:05:35.144752+00:00
 -- url     : https://prove2.me/theorems/744adc02-d0ab-4778-80f4-55e9c56e7248
 -- title:

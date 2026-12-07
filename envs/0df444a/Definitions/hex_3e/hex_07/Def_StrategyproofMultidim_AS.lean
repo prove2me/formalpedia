@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3e.hex_07.Def_StrategyproofMultidim_AS
 -- name    : StrategyproofMultidim_AS
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:12:23.858078+00:00
 -- url     : https://prove2.me/theorems/3e076db3-4fca-44f2-b9a1-fcd54eafb1e8
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ec.hex_54.Def_PertComp_IsReflexive
 -- name    : PertComp_IsReflexive
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:12:18.338726+00:00
 -- url     : https://prove2.me/theorems/ec5421d4-0103-463c-85c1-0bd625d3efe3
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b5.hex_83.Def_GapAgnosticGS_OracleAlg_expQueries
 -- name    : GapAgnosticGS_OracleAlg_expQueries
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:34:20.630058+00:00
 -- url     : https://prove2.me/theorems/b5835ff9-7a72-419d-92b4-9020a1e75321
 -- title:

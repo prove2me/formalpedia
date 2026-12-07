@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_92.hex_4d.Def_PunctSketch_alpha
 -- name    : PunctSketch_alpha
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:41:42.304224+00:00
 -- url     : https://prove2.me/theorems/924d3536-3a58-469c-8e72-91de71e00f61
 -- title:

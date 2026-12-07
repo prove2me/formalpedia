@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_50.Thm_PositivityTheory_Rg_Sw_Glob_VacC_ftLoc_eq
 -- name    : PositivityTheory.Rg.Sw.Glob.VacC.ftLoc_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T23:13:17.24253+00:00
 -- url     : https://prove2.me/theorems/e0501a94-e1ee-5263-ad6e-e2b6c7e01ba0

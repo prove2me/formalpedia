@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_55.hex_61.Thm_IntQuotHNP_Supplement_theorem_5_2
 -- name    : IntQuotHNP.Supplement.theorem_5_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:06:11.078826+00:00
 -- url     : https://prove2.me/theorems/556133b0-34cd-414d-b991-9ea1d87f8a3b
 -- title:

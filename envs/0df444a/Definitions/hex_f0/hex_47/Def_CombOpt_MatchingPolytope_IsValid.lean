@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f0.hex_47.Def_CombOpt_MatchingPolytope_IsValid
 -- name    : CombOpt_MatchingPolytope_IsValid
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:04:16.43453+00:00
 -- url     : https://prove2.me/theorems/f047e27d-21f8-4261-b87c-f56aba254060
 -- title:

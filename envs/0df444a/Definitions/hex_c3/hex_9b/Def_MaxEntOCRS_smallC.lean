@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c3.hex_9b.Def_MaxEntOCRS_smallC
 -- name    : MaxEntOCRS_smallC
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:32:21.440887+00:00
 -- url     : https://prove2.me/theorems/c39b49f3-d16e-4272-9104-8e1ace2ce278
 -- title:

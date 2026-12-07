@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_13.hex_91.Def_PunctSketch_samplerOutput
 -- name    : PunctSketch_samplerOutput
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:46:24.839657+00:00
 -- url     : https://prove2.me/theorems/13916fee-d6e3-4bdb-8a3c-6b620db37d17
 -- title:

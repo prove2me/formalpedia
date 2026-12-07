@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_40.Thm_PositivityTheory_ThKF_A_exists_lin
 -- name    : PositivityTheory.ThKF.A.exists_lin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T21:17:00.178897+00:00
 -- url     : https://prove2.me/theorems/fa40b861-3fca-5861-a096-59f063bcd432

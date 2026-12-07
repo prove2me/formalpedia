@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_57.hex_a9.Def_DRBaseline_demandReduction
 -- name    : DRBaseline_demandReduction
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:39:49.57672+00:00
 -- url     : https://prove2.me/theorems/57a94f83-71f3-4d36-81ea-ecfc02d11d51
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_57.hex_16.Def_KSPolySign_jC
 -- name    : KSPolySign_jC
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T22:34:35.408204+00:00
 -- url     : https://prove2.me/theorems/5716d320-ae8b-41be-9e18-c1f81bba385c
 -- title:

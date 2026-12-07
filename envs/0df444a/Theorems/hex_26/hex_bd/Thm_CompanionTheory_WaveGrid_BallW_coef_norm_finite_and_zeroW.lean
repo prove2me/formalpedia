@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_bd.Thm_CompanionTheory_WaveGrid_BallW_coef_norm_finite_and_zeroW
 -- name    : CompanionTheory.WaveGrid.BallW.coef_norm_finite_and_zeroW
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T00:37:50.774583+00:00
 -- url     : https://prove2.me/theorems/26bd4eef-93d2-54c1-935e-fe7d1a0e1198

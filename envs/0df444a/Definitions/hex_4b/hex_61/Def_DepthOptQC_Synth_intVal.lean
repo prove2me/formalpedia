@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4b.hex_61.Def_DepthOptQC_Synth_intVal
 -- name    : DepthOptQC_Synth_intVal
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T04:13:41.602205+00:00
 -- url     : https://prove2.me/theorems/4b619247-975d-4640-a026-71676d31228e
 -- title:

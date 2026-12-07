@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ca.hex_1e.Thm_GoldProxGap_Supplement_theorem_5_22
 -- name    : GoldProxGap.Supplement.theorem_5_22
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:48:02.584108+00:00
 -- url     : https://prove2.me/theorems/ca1ebfae-868f-44cd-be1a-b92ec332b331
 -- title:

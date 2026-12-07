@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_69.hex_d9.Def_CompositeSAA_excess
 -- name    : CompositeSAA_excess
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:31:45.088783+00:00
 -- url     : https://prove2.me/theorems/69d93bea-32ed-4669-abf5-0c8c28e61a27
 -- title:

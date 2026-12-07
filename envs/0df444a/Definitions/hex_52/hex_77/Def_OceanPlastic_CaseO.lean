@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_52.hex_77.Def_OceanPlastic_CaseO
 -- name    : OceanPlastic_CaseO
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:50:34.428997+00:00
 -- url     : https://prove2.me/theorems/5277c9cf-2fd2-4b55-9137-e189c857c4b5
 -- title:

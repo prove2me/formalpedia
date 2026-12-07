@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_71.hex_07.Thm_LowDepthPRF_theorem_4_6
 -- name    : LowDepthPRF.theorem_4_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:39:38.418476+00:00
 -- url     : https://prove2.me/theorems/7107a47b-0c66-4ac2-adcd-47196f928907
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_88.hex_5a.Def_TreeCoverLB_IsFinMetric
 -- name    : TreeCoverLB_IsFinMetric
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:21:58.135416+00:00
 -- url     : https://prove2.me/theorems/885a7fc9-5b6c-4fcf-9730-95273bc4ab08
 -- title:

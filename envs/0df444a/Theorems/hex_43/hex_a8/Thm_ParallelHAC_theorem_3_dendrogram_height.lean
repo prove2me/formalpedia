@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_43.hex_a8.Thm_ParallelHAC_theorem_3_dendrogram_height
 -- name    : ParallelHAC.theorem_3_dendrogram_height
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:27:56.769576+00:00
 -- url     : https://prove2.me/theorems/43a83d22-7004-44ef-b9a7-c2f277a67252
 -- title:

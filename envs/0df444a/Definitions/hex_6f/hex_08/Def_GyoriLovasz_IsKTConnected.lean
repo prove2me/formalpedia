@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6f.hex_08.Def_GyoriLovasz_IsKTConnected
 -- name    : GyoriLovasz_IsKTConnected
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:51:20.033388+00:00
 -- url     : https://prove2.me/theorems/6f082d63-747e-4209-9502-b0c89e0a916d
 -- title:

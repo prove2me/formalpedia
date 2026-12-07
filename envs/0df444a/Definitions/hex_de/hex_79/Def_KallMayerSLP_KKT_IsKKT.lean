@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_de.hex_79.Def_KallMayerSLP_KKT_IsKKT
 -- name    : KallMayerSLP_KKT_IsKKT
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:08:47.796506+00:00
 -- url     : https://prove2.me/theorems/de7984b6-684b-4dd9-88a8-ce8b0a6e4681
 -- title:

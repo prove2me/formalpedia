@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4a.hex_4a.Def_SpectrumLB_powSum
 -- name    : SpectrumLB_powSum
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:36:17.380959+00:00
 -- url     : https://prove2.me/theorems/4a4a62b8-4141-4fa2-b749-df0ba5f6a659
 -- title:

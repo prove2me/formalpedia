@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_ec.Thm_GlobalTheory_LiftScalarCompare_eC_idem
 -- name    : GlobalTheory.LiftScalarCompare.eC_idem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:11:50.388565+00:00
 -- url     : https://prove2.me/theorems/4aecba89-e46b-514f-a477-3c3ad16b5823

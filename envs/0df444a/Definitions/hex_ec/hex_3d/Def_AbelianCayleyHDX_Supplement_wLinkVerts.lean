@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ec.hex_3d.Def_AbelianCayleyHDX_Supplement_wLinkVerts
 -- name    : AbelianCayleyHDX_Supplement_wLinkVerts
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T10:03:10.598432+00:00
 -- url     : https://prove2.me/theorems/ec3dddec-d712-465c-9f42-86e0a8f54c19
 -- title:

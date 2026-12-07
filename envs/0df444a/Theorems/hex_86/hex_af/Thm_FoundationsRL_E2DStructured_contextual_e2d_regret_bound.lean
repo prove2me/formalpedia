@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_86.hex_af.Thm_FoundationsRL_E2DStructured_contextual_e2d_regret_bound
 -- name    : FoundationsRL.E2DStructured.contextual_e2d_regret_bound
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:26:48.336169+00:00
 -- url     : https://prove2.me/theorems/86afb600-7fd4-4e37-b7b1-2a41df9abb06
 -- title:

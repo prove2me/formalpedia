@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_95.Thm_GlobalTheory_ColRowsTop_period_le
 -- name    : GlobalTheory.ColRowsTop.period_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T23:01:13.541403+00:00
 -- url     : https://prove2.me/theorems/dd95739d-6224-5061-8a92-a850dd7c8402

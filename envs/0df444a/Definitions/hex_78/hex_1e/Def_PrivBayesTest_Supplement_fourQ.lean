@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_78.hex_1e.Def_PrivBayesTest_Supplement_fourQ
 -- name    : PrivBayesTest_Supplement_fourQ
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:11:14.330435+00:00
 -- url     : https://prove2.me/theorems/781e1439-7074-4718-94e3-2140c1c16f6d
 -- title:

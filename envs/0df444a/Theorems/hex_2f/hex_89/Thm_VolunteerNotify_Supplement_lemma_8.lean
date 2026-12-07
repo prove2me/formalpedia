@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2f.hex_89.Thm_VolunteerNotify_Supplement_lemma_8
 -- name    : VolunteerNotify.Supplement.lemma_8
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-26T22:28:36.576438+00:00
 -- url     : https://prove2.me/theorems/2f89b6ff-4d51-4557-b5be-2e3194cb9617
 -- title:

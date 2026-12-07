@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1c.hex_d6.Thm_RegevRecon_reconstruction_link
 -- name    : RegevRecon.reconstruction_link
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:04:55.392958+00:00
 -- url     : https://prove2.me/theorems/1cd6e5c7-73e1-46d1-99bf-d676a99f9009
 -- title:

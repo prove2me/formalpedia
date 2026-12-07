@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6b.hex_f2.Def_QuantumPRC_Supplement_C51
 -- name    : QuantumPRC_Supplement_C51
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:34:46.334024+00:00
 -- url     : https://prove2.me/theorems/6bf2edf3-fc9b-4511-af6a-25e9593347a2
 -- title:

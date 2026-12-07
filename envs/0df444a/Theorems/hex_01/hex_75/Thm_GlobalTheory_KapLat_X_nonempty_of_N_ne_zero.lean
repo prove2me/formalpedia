@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_75.Thm_GlobalTheory_KapLat_X_nonempty_of_N_ne_zero
 -- name    : GlobalTheory.KapLat.X_nonempty_of_N_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:42:08.529225+00:00
 -- url     : https://prove2.me/theorems/0175f9cf-b2c7-5d3e-8817-17c35e828c63

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2d.hex_18.Def_QThermalClassical_ent35Coeff
 -- name    : QThermalClassical_ent35Coeff
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:11:37.613464+00:00
 -- url     : https://prove2.me/theorems/2d1858b5-ef11-4490-9e8e-c289e7f7a7bb
 -- title:

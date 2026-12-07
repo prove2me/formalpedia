@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_82.hex_ee.Thm_GevreyGibbsSep_Supplement_theorem_A_3
 -- name    : GevreyGibbsSep.Supplement.theorem_A_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T10:02:34.027085+00:00
 -- url     : https://prove2.me/theorems/82ee4b53-1b82-46dc-8e89-3f3aa0ad60d3
 -- title:

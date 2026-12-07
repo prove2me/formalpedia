@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fd.hex_f2.Thm_SimpleMechMRF_definition_7_property
 -- name    : SimpleMechMRF.definition_7_property
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:14:49.133577+00:00
 -- url     : https://prove2.me/theorems/fdf2c4be-5176-4268-afc8-a0290a4eb08d
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f4.hex_53.Def_UnitalMIP_MIPPsi
 -- name    : UnitalMIP_MIPPsi
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T10:39:51.426833+00:00
 -- url     : https://prove2.me/theorems/f45320c9-555f-41cb-b42c-fcd784f54fb0
 -- title:

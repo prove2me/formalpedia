@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b5.hex_62.Def_LocalBreadth_Supplement_GeneratorP
 -- name    : LocalBreadth_Supplement_GeneratorP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:18:10.86375+00:00
 -- url     : https://prove2.me/theorems/b562cd92-7ccf-4a5a-bfa6-647899d3c2a6
 -- title:

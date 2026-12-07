@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fb.hex_44.Def_ScalarMultiRisk_IsSupermartingaleE
 -- name    : ScalarMultiRisk_IsSupermartingaleE
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:16:25.710281+00:00
 -- url     : https://prove2.me/theorems/fb44529e-b11d-4a56-bbda-aea1fafb391e
 -- title:

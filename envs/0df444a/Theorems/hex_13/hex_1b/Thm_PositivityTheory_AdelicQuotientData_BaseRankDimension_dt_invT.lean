@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_1b.Thm_PositivityTheory_AdelicQuotientData_BaseRankDimension_dt_invT
 -- name    : PositivityTheory.AdelicQuotientData.BaseRankDimension.dt_invT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:26:13.614904+00:00
 -- url     : https://prove2.me/theorems/131bd47a-ee5c-5550-bbc5-84d806993f5e

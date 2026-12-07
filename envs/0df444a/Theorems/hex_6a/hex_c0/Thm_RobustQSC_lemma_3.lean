@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6a.hex_c0.Thm_RobustQSC_lemma_3
 -- name    : RobustQSC.lemma_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:54:12.762429+00:00
 -- url     : https://prove2.me/theorems/6ac0e524-f2c9-4b03-ae61-10023aaebb18
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_65.hex_97.Def_MatrixLewis_Fdu
 -- name    : MatrixLewis_Fdu
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:08:44.707976+00:00
 -- url     : https://prove2.me/theorems/65974eea-be42-4b77-9414-4e0c4d2b73d4
 -- title:

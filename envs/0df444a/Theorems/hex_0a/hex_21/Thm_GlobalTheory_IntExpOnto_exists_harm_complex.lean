@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_21.Thm_GlobalTheory_IntExpOnto_exists_harm_complex
 -- name    : GlobalTheory.IntExpOnto.exists_harm_complex
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:46:15.094486+00:00
 -- url     : https://prove2.me/theorems/0a2166ee-7fad-5095-a010-afb0128eb511

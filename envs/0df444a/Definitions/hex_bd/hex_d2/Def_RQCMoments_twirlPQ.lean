@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bd.hex_d2.Def_RQCMoments_twirlPQ
 -- name    : RQCMoments_twirlPQ
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T04:08:23.313722+00:00
 -- url     : https://prove2.me/theorems/bdd22d9b-ef8a-4205-b142-5d9ff7508a1c
 -- title:

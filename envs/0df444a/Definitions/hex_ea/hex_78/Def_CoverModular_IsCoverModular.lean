@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ea.hex_78.Def_CoverModular_IsCoverModular
 -- name    : CoverModular_IsCoverModular
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:13:28.197352+00:00
 -- url     : https://prove2.me/theorems/ea78758a-0d2d-4fcf-a05e-98c4474908c3
 -- title:

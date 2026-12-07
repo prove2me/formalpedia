@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_74.hex_27.Def_ABPOnline_Supplement_dpH
 -- name    : ABPOnline_Supplement_dpH
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:35:12.913449+00:00
 -- url     : https://prove2.me/theorems/74272289-98e1-495b-a96d-a70b4dba6b81
 -- title:

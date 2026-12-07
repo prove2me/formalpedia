@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_13.Thm_PositivityTheory_Mix_chi_indep
 -- name    : PositivityTheory.Mix.chi_indep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:39:11.821937+00:00
 -- url     : https://prove2.me/theorems/d81333a0-b88f-5bea-8bcd-cf844d6ab346

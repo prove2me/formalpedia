@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_34.hex_4a.Def_ImpactCopula_condInvTilde
 -- name    : ImpactCopula_condInvTilde
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:55:44.936625+00:00
 -- url     : https://prove2.me/theorems/344ae5b6-0e39-48ed-8304-441e070299ab
 -- title:

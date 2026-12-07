@@ -1,0 +1,46 @@
+-- Prove2me | solution 2 for Formalism.FourierDecayAlt.P.built_bounds_compact_of_head_top
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-1
+-- created : 2026-12-06T22:14:00.116679+00:00
+-- url     : https://prove2.me/submissions/85560169-2d4f-41fd-a8fc-21fbc2ece2b9
+
+import Definitions.hex_8c.hex_b2.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_BuiltBoundsCompactOfLeaves
+import Definitions.hex_27.hex_f2.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_UniformDecayOfPlace
+import Definitions.hex_3c.hex_76.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_UniformDecayOfParts
+import Definitions.hex_c8.hex_74.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_HeadGermSmoothExtension
+import Definitions.hex_d0.hex_3a.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_LevelFormsJointContinuity
+import Definitions.hex_6d.hex_95.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_GermRateBound
+import Definitions.hex_93.hex_32.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_TopLocalBuiltPlaces
+import Definitions.hex_77.hex_bf.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_TopRatioAlt
+import Definitions.hex_83.hex_26.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_DegreeTop
+import Definitions.hex_95.hex_a9.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_PBGDegLift
+import Definitions.hex_dc.hex_9f.Def_Formalism_HermitianCurvature_HermitianCurvatureProofs_BuiltBoundsCompactOfHeadTop
+import Theorems.hex_ac.hex_7d.Thm_Formalism_FourierDecayAlt_P_built_bounds_compact_of_leaves
+import Theorems.hex_af.hex_fd.Thm_Formalism_FourierDecayAlt_P_degree_of_lift_pairing
+import Theorems.hex_71.hex_eb.Thm_Formalism_FourierDecayAlt_P_degree_top
+import Theorems.hex_08.hex_ad.Thm_Formalism_FourierDecayAlt_P_germ_parts_compact_support
+import Theorems.hex_90.hex_d5.Thm_Formalism_FourierDecayAlt_P_germ_rate_bound
+import Theorems.hex_0b.hex_48.Thm_Formalism_FourierDecayAlt_P_kernel_continuity_built
+import Theorems.hex_a0.hex_07.Thm_Formalism_FourierDecayAlt_P_radial_head
+import Theorems.hex_c4.hex_f4.Thm_Formalism_FourierDecayAlt_P_top_local_built_places
+import Theorems.hex_9f.hex_f2.Thm_Formalism_FourierDecayAlt_P_top_ratio
+import Theorems.hex_e8.hex_46.Thm_Formalism_FourierDecayAlt_P_uniform_decay_of_heads
+import Theorems.hex_1f.hex_ea.Thm_Formalism_FourierDecayAlt_P_uniform_decay_of_place
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open Formalism Formalism.FourierDecayAlt Formalism.FourierDecayAlt.P
+namespace Formalism.FourierDecayAlt.P
+theorem _root_.solution (hH : Formalism.FourierDecayAlt.KB.HeadTop) : Formalism.FourierDecayAlt.KB.BuiltBounds2Cpt := fun hA =>
+  built_bounds_compact_of_leaves radial_head hH degree_of_lift_pairing top_local_built_places degree_top
+    top_ratio (germ_parts_compact_support kernel_continuity_built germ_rate_bound hA)
+    (fun hA' => uniform_decay_of_place hA' radial_head hH
+      (uniform_decay_of_heads radial_head hH)) hA
+end Formalism.FourierDecayAlt.P

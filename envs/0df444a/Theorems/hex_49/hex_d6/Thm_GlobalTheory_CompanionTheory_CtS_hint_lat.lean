@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_d6.Thm_GlobalTheory_CompanionTheory_CtS_hint_lat
 -- name    : GlobalTheory.CompanionTheory.CtS.hint_lat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T07:31:58.648586+00:00
 -- url     : https://prove2.me/theorems/49d65dfb-1179-5397-ae30-33871c50ed18

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5c.hex_42.Def_PubFrequency_MixedEquilibrium
 -- name    : PubFrequency_MixedEquilibrium
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:29:53.305317+00:00
 -- url     : https://prove2.me/theorems/5c422a28-9a83-40e5-a77f-a10541f14fd5
 -- title:

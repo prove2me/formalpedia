@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_df.Thm_GlobalTheory_HolDict_extWt_arr_eq_wtCol
 -- name    : GlobalTheory.HolDict.extWt_arr_eq_wtCol
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:42:43.070482+00:00
 -- url     : https://prove2.me/theorems/91df74eb-5909-5be4-8313-6f974d19a43e

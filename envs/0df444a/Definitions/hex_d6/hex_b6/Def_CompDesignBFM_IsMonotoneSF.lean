@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d6.hex_b6.Def_CompDesignBFM_IsMonotoneSF
 -- name    : CompDesignBFM_IsMonotoneSF
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:32:30.500455+00:00
 -- url     : https://prove2.me/theorems/d6b6fc40-b45f-4dd9-99f7-a3135fa38908
 -- title:

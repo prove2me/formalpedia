@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8e.hex_84.Thm_QSDMixing_GU_kWc_stable
 -- name    : QSDMixing.GU.kWc_stable
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:55:47.375494+00:00
 -- url     : https://prove2.me/theorems/8e84e172-098b-4091-94dd-db493a4b9a3f
 -- title:

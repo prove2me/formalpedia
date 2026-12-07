@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8a.hex_ea.Thm_OnlineGND_lemma_2
 -- name    : OnlineGND.lemma_2
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:22:51.812235+00:00
 -- url     : https://prove2.me/theorems/8aea983a-a452-4bc7-8185-f43578ca3955
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2e.hex_cf.Def_LeGallBrownianMap_mapGH
 -- name    : LeGallBrownianMap_mapGH
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:37:36.68206+00:00
 -- url     : https://prove2.me/theorems/2ecff2e4-1584-4737-8e31-e000ac2a15a2
 -- title:

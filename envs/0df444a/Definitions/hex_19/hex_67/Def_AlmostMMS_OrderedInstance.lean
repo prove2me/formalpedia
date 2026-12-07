@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_19.hex_67.Def_AlmostMMS_OrderedInstance
 -- name    : AlmostMMS_OrderedInstance
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:47:38.218953+00:00
 -- url     : https://prove2.me/theorems/19678186-dce5-4b4e-8079-361eb880dc57
 -- title:

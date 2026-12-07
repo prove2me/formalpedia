@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_6c.Thm_GlobalTheory_ThK_TorusCentre_incV_form
 -- name    : GlobalTheory.ThK.TorusCentre.incV_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:14:36.867483+00:00
 -- url     : https://prove2.me/theorems/236cfe7e-dbd3-5b28-bb43-185a81ebe1e1

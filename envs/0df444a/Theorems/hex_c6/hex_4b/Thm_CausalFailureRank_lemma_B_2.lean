@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c6.hex_4b.Thm_CausalFailureRank_lemma_B_2
 -- name    : CausalFailureRank.lemma_B_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:15:24.814856+00:00
 -- url     : https://prove2.me/theorems/c64bd856-fe60-4391-b7d9-4080345afeda
 -- title:

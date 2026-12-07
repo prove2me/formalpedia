@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_92.hex_24.Def_BimatrixStableSet_Polyhedra
 -- name    : BimatrixStableSet_Polyhedra
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:18:29.282303+00:00
 -- url     : https://prove2.me/theorems/9224bee6-0577-4b2c-81f2-a42937361384
 -- title:

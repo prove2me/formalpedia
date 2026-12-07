@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_05.Thm_GlobalTheory_TwFour_exists_coords
 -- name    : GlobalTheory.TwFour.exists_coords
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:17:52.819222+00:00
 -- url     : https://prove2.me/theorems/52056fd2-1b40-5fdb-a170-1a2ce0102f75

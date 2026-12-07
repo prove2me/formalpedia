@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6b.hex_2e.Def_GradSuffice_TreeNode
 -- name    : GradSuffice_TreeNode
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:18:22.446734+00:00
 -- url     : https://prove2.me/theorems/6b2e621e-5818-4bb9-be32-b45fe12088a4
 -- title:

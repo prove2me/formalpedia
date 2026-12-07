@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6b.hex_57.Def_UniqueOptScores_InPr
 -- name    : UniqueOptScores_InPr
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:25:22.708696+00:00
 -- url     : https://prove2.me/theorems/6b575f93-fcc2-4bb8-8ed9-b73b5e336b06
 -- title:

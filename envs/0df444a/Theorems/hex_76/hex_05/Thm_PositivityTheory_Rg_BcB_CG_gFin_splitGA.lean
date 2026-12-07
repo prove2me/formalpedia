@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_05.Thm_PositivityTheory_Rg_BcB_CG_gFin_splitGA
 -- name    : PositivityTheory.Rg.BcB.CG.gFin_splitGA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:59:59.240564+00:00
 -- url     : https://prove2.me/theorems/76052d38-28d7-5219-a61d-da2dd7b596e3

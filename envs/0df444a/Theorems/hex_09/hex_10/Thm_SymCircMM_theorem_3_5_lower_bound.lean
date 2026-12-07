@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_09.hex_10.Thm_SymCircMM_theorem_3_5_lower_bound
 -- name    : SymCircMM.theorem_3_5_lower_bound
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T17:32:59.104027+00:00
 -- url     : https://prove2.me/theorems/0910e710-c3de-4447-aa5b-4ec2cbf1f2d0
 -- title:

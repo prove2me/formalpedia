@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c3.hex_09.Thm_LocalPush_lemma_5_4
 -- name    : LocalPush.lemma_5_4
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T23:07:34.572972+00:00
 -- url     : https://prove2.me/theorems/c3091b74-cac8-4ac8-bf42-9079b7143d76
 -- title:

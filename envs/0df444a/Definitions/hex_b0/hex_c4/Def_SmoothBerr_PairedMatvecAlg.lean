@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b0.hex_c4.Def_SmoothBerr_PairedMatvecAlg
 -- name    : SmoothBerr_PairedMatvecAlg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:27:00.993695+00:00
 -- url     : https://prove2.me/theorems/b0c4c9f9-00b2-4427-84cd-58e6dde142c7
 -- title:

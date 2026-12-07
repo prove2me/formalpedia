@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_9c.Thm_GlobalTheory_StdUnn_LeftInvSect_mat_inj
 -- name    : GlobalTheory.StdUnn.LeftInvSect.mat_inj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:45:25.583494+00:00
 -- url     : https://prove2.me/theorems/739c249f-361f-503d-94dd-81939f02fabf

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_7f.Thm_PositivityTheory_Rg_BcB_N3_Pee_extremeSph_of
 -- name    : PositivityTheory.Rg.BcB.N3.Pee.extremeSph_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:33:30.054399+00:00
 -- url     : https://prove2.me/theorems/fb7f9477-04d6-5f87-afda-c8ee14d65fb3

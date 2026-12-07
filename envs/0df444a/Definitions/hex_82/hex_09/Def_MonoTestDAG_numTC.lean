@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_82.hex_09.Def_MonoTestDAG_numTC
 -- name    : MonoTestDAG_numTC
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:08:24.938194+00:00
 -- url     : https://prove2.me/theorems/82095740-4278-4e3f-9f0d-c4ef88e4a3ee
 -- title:

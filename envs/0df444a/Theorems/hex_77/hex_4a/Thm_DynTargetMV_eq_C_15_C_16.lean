@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_77.hex_4a.Thm_DynTargetMV_eq_C_15_C_16
 -- name    : DynTargetMV.eq_C_15_C_16
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:41:43.986375+00:00
 -- url     : https://prove2.me/theorems/774abde9-c147-4dc1-8651-a32c1b9d17c6
 -- title:

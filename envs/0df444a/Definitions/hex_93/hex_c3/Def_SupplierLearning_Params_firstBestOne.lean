@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_93.hex_c3.Def_SupplierLearning_Params_firstBestOne
 -- name    : SupplierLearning_Params_firstBestOne
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:45:56.446598+00:00
 -- url     : https://prove2.me/theorems/93c38399-ec61-4056-9fae-c24d24ce6515
 -- title:

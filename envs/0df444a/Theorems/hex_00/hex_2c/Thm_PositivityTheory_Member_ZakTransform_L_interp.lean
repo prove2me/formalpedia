@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_2c.Thm_PositivityTheory_Member_ZakTransform_L_interp
 -- name    : PositivityTheory.Member.ZakTransform.L_interp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:18:40.234986+00:00
 -- url     : https://prove2.me/theorems/002c7f48-5f62-5fe9-8918-b8fe0d1529e5

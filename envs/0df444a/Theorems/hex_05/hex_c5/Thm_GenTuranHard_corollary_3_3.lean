@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_05.hex_c5.Thm_GenTuranHard_corollary_3_3
 -- name    : GenTuranHard.corollary_3_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:37:01.029749+00:00
 -- url     : https://prove2.me/theorems/05c5a470-21b1-4ab2-ac95-8c5a0a75c415
 -- title:

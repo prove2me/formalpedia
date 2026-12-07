@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_45.hex_48.Thm_RandomOrderCRS_theorem_3
 -- name    : RandomOrderCRS.theorem_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:21:59.559196+00:00
 -- url     : https://prove2.me/theorems/4548d63c-c475-43d0-8ea7-306e39fc7d80
 -- title:

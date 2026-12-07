@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_de.hex_a6.Def_DualTwoStageRO_Problem
 -- name    : DualTwoStageRO_Problem
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:47:07.557562+00:00
 -- url     : https://prove2.me/theorems/dea6b7f2-575f-46ea-ad9f-9c8a67b60f82
 -- title:

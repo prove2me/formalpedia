@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7c.hex_01.Def_BaconThesis_Collective_exchange
 -- name    : BaconThesis_Collective_exchange
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:12:13.136145+00:00
 -- url     : https://prove2.me/theorems/7c010808-33ef-41b0-8746-f45fc41c9aa3
 -- title:

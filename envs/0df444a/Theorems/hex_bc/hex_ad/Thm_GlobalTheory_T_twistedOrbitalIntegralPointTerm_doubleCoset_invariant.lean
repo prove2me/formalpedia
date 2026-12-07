@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_ad.Thm_GlobalTheory_T_twistedOrbitalIntegralPointTerm_doubleCoset_invariant
 -- name    : GlobalTheory.T.twistedOrbitalIntegralPointTerm_doubleCoset_invariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:12:31.232336+00:00
 -- url     : https://prove2.me/theorems/bcadafba-07f2-5dac-9cf6-73c2be44a15a

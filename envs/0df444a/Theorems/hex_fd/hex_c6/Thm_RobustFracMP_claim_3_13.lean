@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fd.hex_c6.Thm_RobustFracMP_claim_3_13
 -- name    : RobustFracMP.claim_3_13
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:58:45.404127+00:00
 -- url     : https://prove2.me/theorems/fdc65801-8b8f-4e9f-a8f3-8e33e04c4bb6
 -- title:

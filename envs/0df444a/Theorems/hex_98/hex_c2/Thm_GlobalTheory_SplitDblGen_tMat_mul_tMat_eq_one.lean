@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_c2.Thm_GlobalTheory_SplitDblGen_tMat_mul_tMat_eq_one
 -- name    : GlobalTheory.SplitDblGen.tMat_mul_tMat_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:02:56.542866+00:00
 -- url     : https://prove2.me/theorems/98c29aa7-599f-5d3d-8c39-8a201c22978c

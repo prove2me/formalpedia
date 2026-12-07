@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_af.hex_4c.Def_PPSLattice_uniformZq
 -- name    : PPSLattice_uniformZq
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T22:32:14.969204+00:00
 -- url     : https://prove2.me/theorems/af4cfbe1-9f01-42ab-bb85-9a03beeee0f3
 -- title:

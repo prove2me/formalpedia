@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_48.hex_d8.Thm_KingDiagonal_product_state_lower_bound
 -- name    : KingDiagonal.product_state_lower_bound
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T03:15:12.040267+00:00
 -- url     : https://prove2.me/theorems/48d8db2f-7934-4540-90d0-1f6faab9be84
 -- title:

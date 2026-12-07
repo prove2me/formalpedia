@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_39.hex_1a.Def_UnivAccel_bisect
 -- name    : UnivAccel_bisect
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:18:07.835251+00:00
 -- url     : https://prove2.me/theorems/391a3a79-370e-47a3-ada3-e4c312dcdb16
 -- title:

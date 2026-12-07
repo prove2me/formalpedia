@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b4.hex_08.Def_QAdvFew_PoQOracle_psAccepts
 -- name    : QAdvFew_PoQOracle_psAccepts
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:51:31.575871+00:00
 -- url     : https://prove2.me/theorems/b4089475-5c62-4bd2-8c79-c770bfe6e7b1
 -- title:

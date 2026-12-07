@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ff.hex_78.Thm_PetzMix_corollary_3_5
 -- name    : PetzMix.corollary_3_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T04:14:55.656065+00:00
 -- url     : https://prove2.me/theorems/ff782904-0b5f-4602-80d0-ef29540ccfe2
 -- title:

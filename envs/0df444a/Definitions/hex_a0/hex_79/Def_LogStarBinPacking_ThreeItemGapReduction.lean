@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a0.hex_79.Def_LogStarBinPacking_ThreeItemGapReduction
 -- name    : LogStarBinPacking_ThreeItemGapReduction
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:29:33.91486+00:00
 -- url     : https://prove2.me/theorems/a07992d9-5aca-4fae-b344-5baaa9b0ccab
 -- title:

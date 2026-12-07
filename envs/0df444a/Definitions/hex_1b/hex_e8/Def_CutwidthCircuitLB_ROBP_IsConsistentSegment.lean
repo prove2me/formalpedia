@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1b.hex_e8.Def_CutwidthCircuitLB_ROBP_IsConsistentSegment
 -- name    : CutwidthCircuitLB_ROBP_IsConsistentSegment
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:25:22.361347+00:00
 -- url     : https://prove2.me/theorems/1be8fb01-11cb-4d12-aab7-06e896faed53
 -- title:

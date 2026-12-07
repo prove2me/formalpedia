@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3d.hex_58.Thm_HoneycombCodes_proposition_6_5
 -- name    : HoneycombCodes.proposition_6_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T22:31:08.458171+00:00
 -- url     : https://prove2.me/theorems/3d5817f3-b10d-4a8d-ae31-99299a206597
 -- title:

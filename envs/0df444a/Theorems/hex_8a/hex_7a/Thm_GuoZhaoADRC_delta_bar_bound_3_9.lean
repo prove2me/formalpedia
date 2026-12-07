@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8a.hex_7a.Thm_GuoZhaoADRC_delta_bar_bound_3_9
 -- name    : GuoZhaoADRC.delta_bar_bound_3_9
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:43:00.765625+00:00
 -- url     : https://prove2.me/theorems/8a7a7025-99cb-4bd7-b835-a30a680be026
 -- title:

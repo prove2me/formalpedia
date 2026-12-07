@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e4.hex_d4.Def_SemiStreamMWM_Supplement_Incremental
 -- name    : SemiStreamMWM_Supplement_Incremental
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:35:19.05851+00:00
 -- url     : https://prove2.me/theorems/e4d43433-7f09-49b2-a4cd-19be6dc1f445
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_e9.Thm_GlobalTheory_NormExact_Hf_scale
 -- name    : GlobalTheory.NormExact.Hf_scale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:27:38.054481+00:00
 -- url     : https://prove2.me/theorems/6fe94464-ac67-51e8-8cc9-2996c0894771

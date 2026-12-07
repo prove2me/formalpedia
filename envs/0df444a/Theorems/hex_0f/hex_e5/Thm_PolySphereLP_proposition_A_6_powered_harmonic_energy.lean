@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_0f.hex_e5.Thm_PolySphereLP_proposition_A_6_powered_harmonic_energy
 -- name    : PolySphereLP.proposition_A_6_powered_harmonic_energy
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:58:05.07874+00:00
 -- url     : https://prove2.me/theorems/0fe5ce1c-cb78-483f-b194-d7b6e6b2418e
 -- title:

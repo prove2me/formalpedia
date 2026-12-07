@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6b.hex_fd.Def_GradSuffice_IsAccurateC1
 -- name    : GradSuffice_IsAccurateC1
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:21:26.279454+00:00
 -- url     : https://prove2.me/theorems/6bfdaff8-92e3-44a5-8a65-a79cd230752f
 -- title:

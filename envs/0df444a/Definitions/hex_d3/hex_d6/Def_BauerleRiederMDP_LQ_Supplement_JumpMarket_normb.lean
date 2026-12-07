@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d3.hex_d6.Def_BauerleRiederMDP_LQ_Supplement_JumpMarket_normb
 -- name    : BauerleRiederMDP_LQ_Supplement_JumpMarket_normb
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-26T23:12:39.7678+00:00
 -- url     : https://prove2.me/theorems/d3d6e47c-cf61-4fe9-a2eb-0593e4315d05
 -- title:

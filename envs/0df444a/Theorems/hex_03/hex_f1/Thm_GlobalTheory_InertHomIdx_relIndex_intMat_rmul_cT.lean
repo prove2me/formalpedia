@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_f1.Thm_GlobalTheory_InertHomIdx_relIndex_intMat_rmul_cT
 -- name    : GlobalTheory.InertHomIdx.relIndex_intMat_rmul_cT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:43:30.064061+00:00
 -- url     : https://prove2.me/theorems/03f12b92-edc3-5f4a-97dd-5415fee9da84

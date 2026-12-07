@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_01.Thm_PositivityTheory_Member_ZakTransform_L_comb
 -- name    : PositivityTheory.Member.ZakTransform.L_comb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:30:37.466874+00:00
 -- url     : https://prove2.me/theorems/9b01ec82-673c-5aac-bcf8-acd71b0b56bb

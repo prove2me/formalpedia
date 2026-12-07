@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_28.hex_72.Thm_SYKLearn_lemma_4_5
 -- name    : SYKLearn.lemma_4_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:17:06.902819+00:00
 -- url     : https://prove2.me/theorems/2872c204-54cc-495b-b539-544a19f7e2aa
 -- title:

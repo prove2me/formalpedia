@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b9.hex_73.Def_CodedSorting_Supplement_LinearProtocol
 -- name    : CodedSorting_Supplement_LinearProtocol
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T11:50:03.166501+00:00
 -- url     : https://prove2.me/theorems/b9734148-a25b-43a2-891e-504524e16856
 -- title:

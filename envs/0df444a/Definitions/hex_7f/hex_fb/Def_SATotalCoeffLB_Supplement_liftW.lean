@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7f.hex_fb.Def_SATotalCoeffLB_Supplement_liftW
 -- name    : SATotalCoeffLB_Supplement_liftW
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:29:36.74605+00:00
 -- url     : https://prove2.me/theorems/7ffbeb01-2c50-4042-bd22-6cac35424291
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e6.hex_f5.Def_ManipPotential_Ranking_WeaklyPrefers
 -- name    : ManipPotential_Ranking_WeaklyPrefers
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T21:43:22.058278+00:00
 -- url     : https://prove2.me/theorems/e6f5d2f1-48c8-46f6-886d-18d93f329790
 -- title:

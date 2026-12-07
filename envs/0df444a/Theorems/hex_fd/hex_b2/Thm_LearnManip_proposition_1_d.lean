@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fd.hex_b2.Thm_LearnManip_proposition_1_d
 -- name    : LearnManip.proposition_1_d
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:58:23.09946+00:00
 -- url     : https://prove2.me/theorems/fdb21bf9-5d69-491b-a42d-3745638151b7
 -- title:

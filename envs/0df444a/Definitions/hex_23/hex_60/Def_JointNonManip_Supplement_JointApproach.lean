@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_23.hex_60.Def_JointNonManip_Supplement_JointApproach
 -- name    : JointNonManip_Supplement_JointApproach
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:28:17.829102+00:00
 -- url     : https://prove2.me/theorems/23604d85-c027-4427-80c1-f9fc1990976a
 -- title:

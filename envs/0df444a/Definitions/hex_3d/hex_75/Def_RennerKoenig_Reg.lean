@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3d.hex_75.Def_RennerKoenig_Reg
 -- name    : RennerKoenig_Reg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:43:57.28727+00:00
 -- url     : https://prove2.me/theorems/3d757585-9672-4fc7-b4f2-b698116a95d0
 -- title:

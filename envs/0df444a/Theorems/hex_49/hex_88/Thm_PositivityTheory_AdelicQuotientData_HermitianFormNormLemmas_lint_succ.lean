@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_88.Thm_PositivityTheory_AdelicQuotientData_HermitianFormNormLemmas_lint_succ
 -- name    : PositivityTheory.AdelicQuotientData.HermitianFormNormLemmas.lint_succ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:28:50.940072+00:00
 -- url     : https://prove2.me/theorems/4988c7fd-4a4a-5580-ba69-1f9a02914635

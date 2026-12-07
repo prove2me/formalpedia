@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_91.hex_8d.Thm_KnownFidelity_Rank_corollary_5_12
 -- name    : KnownFidelity.Rank.corollary_5_12
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T21:52:35.750542+00:00
 -- url     : https://prove2.me/theorems/918d0844-8c13-4b37-8617-ec5967742272
 -- title:

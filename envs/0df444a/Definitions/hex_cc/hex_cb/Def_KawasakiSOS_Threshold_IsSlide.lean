@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cc.hex_cb.Def_KawasakiSOS_Threshold_IsSlide
 -- name    : KawasakiSOS_Threshold_IsSlide
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T21:02:20.93174+00:00
 -- url     : https://prove2.me/theorems/cccb8484-b43e-4d70-87bd-ac7293add599
 -- title:

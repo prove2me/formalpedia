@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f2.hex_64.Def_ReplicableOL_fourRun
 -- name    : ReplicableOL_fourRun
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:48:31.344028+00:00
 -- url     : https://prove2.me/theorems/f2645b6e-b861-4fa8-b8d7-d2ec34587ca3
 -- title:

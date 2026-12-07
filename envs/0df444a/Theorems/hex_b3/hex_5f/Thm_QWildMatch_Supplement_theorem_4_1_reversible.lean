@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b3.hex_5f.Thm_QWildMatch_Supplement_theorem_4_1_reversible
 -- name    : QWildMatch.Supplement.theorem_4_1_reversible
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T10:20:29.738238+00:00
 -- url     : https://prove2.me/theorems/b35f3478-ed4f-4191-ab3b-f8ab25310869
 -- title:

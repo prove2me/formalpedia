@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_89.hex_c1.Def_LindbladStructLearn_expVec
 -- name    : LindbladStructLearn_expVec
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T21:57:00.865206+00:00
 -- url     : https://prove2.me/theorems/89c13b05-6c53-4d95-ace3-263fcbe9394c
 -- title:

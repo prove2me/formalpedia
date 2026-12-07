@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_09.Thm_GlobalTheory_IsoDualChars_midPart_zero
 -- name    : GlobalTheory.IsoDualChars.midPart_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:39:30.878872+00:00
 -- url     : https://prove2.me/theorems/2d09ab08-4a84-5799-86f3-53c98defb5e7

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0d.hex_cb.Def_KTUnitary_Synth_Supplement_projUnitaryPU
 -- name    : KTUnitary_Synth_Supplement_projUnitaryPU
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:16:01.74765+00:00
 -- url     : https://prove2.me/theorems/0dcbf591-ff56-4c21-9424-3510c44dd1f3
 -- title:

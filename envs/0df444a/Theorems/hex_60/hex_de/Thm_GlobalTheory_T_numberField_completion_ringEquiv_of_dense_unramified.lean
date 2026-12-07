@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_de.Thm_GlobalTheory_T_numberField_completion_ringEquiv_of_dense_unramified
 -- name    : GlobalTheory.T.numberField_completion_ringEquiv_of_dense_unramified
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:08:46.322132+00:00
 -- url     : https://prove2.me/theorems/60de753b-3d0c-5d78-ad32-2b27a0dddd1a

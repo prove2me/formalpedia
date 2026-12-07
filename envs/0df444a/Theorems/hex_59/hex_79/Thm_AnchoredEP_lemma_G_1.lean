@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_59.hex_79.Thm_AnchoredEP_lemma_G_1
 -- name    : AnchoredEP.lemma_G_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:37:00.173569+00:00
 -- url     : https://prove2.me/theorems/5979e604-478c-4691-90c7-9e814f25f6c0
 -- title:

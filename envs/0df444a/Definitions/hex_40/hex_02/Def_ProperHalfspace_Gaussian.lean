@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_40.hex_02.Def_ProperHalfspace_Gaussian
 -- name    : ProperHalfspace_Gaussian
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:02:47.86999+00:00
 -- url     : https://prove2.me/theorems/4002dfe4-07a2-45cf-930e-120ea84d4ccf
 -- title:

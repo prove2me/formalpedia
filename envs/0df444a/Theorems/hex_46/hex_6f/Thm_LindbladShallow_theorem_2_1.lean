@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_46.hex_6f.Thm_LindbladShallow_theorem_2_1
 -- name    : LindbladShallow.theorem_2_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T04:22:53.073797+00:00
 -- url     : https://prove2.me/theorems/466f3b6b-3e0e-4772-b791-6b67c467d0ec
 -- title:

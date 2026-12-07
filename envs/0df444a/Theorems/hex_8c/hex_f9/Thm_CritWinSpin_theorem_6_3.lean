@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8c.hex_f9.Thm_CritWinSpin_theorem_6_3
 -- name    : CritWinSpin.theorem_6_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:46:08.625696+00:00
 -- url     : https://prove2.me/theorems/8cf9f50a-fbe7-48bc-8816-4238e9b18c26
 -- title:

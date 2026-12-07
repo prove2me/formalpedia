@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d1.hex_2c.Thm_FairFacilityLoc_Supplement_theorem_4_1_lower_bound
 -- name    : FairFacilityLoc.Supplement.theorem_4_1_lower_bound
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T02:29:12.040758+00:00
 -- url     : https://prove2.me/theorems/d12c5d14-2070-4a0d-8cf6-7a12c6ccc367
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_db.hex_08.Thm_FuchsVdGraaf_proposition_1
 -- name    : FuchsVdGraaf.proposition_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T03:16:03.223036+00:00
 -- url     : https://prove2.me/theorems/db08f6ad-c66f-42fa-b6fb-57d583f8318f
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_e2.Thm_PositivityTheory_Rg_Sw_Glob_DRealH_det_ne_zero
 -- name    : PositivityTheory.Rg.Sw.Glob.DRealH.det_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:31:12.735596+00:00
 -- url     : https://prove2.me/theorems/a4e2bf1b-69e1-5e04-9f60-5b247d1fe495

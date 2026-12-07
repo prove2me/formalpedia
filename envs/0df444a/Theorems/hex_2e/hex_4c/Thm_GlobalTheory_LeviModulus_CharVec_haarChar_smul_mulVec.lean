@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_4c.Thm_GlobalTheory_LeviModulus_CharVec_haarChar_smul_mulVec
 -- name    : GlobalTheory.LeviModulus.CharVec.haarChar_smul_mulVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T20:55:19.479959+00:00
 -- url     : https://prove2.me/theorems/2e4c5427-2d94-575c-94bd-51425a563e4f

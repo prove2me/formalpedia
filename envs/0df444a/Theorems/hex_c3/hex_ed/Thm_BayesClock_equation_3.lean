@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c3.hex_ed.Thm_BayesClock_equation_3
 -- name    : BayesClock.equation_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:15:13.122556+00:00
 -- url     : https://prove2.me/theorems/c3ed58ac-bd87-443d-9065-40645f60f19e
 -- title:

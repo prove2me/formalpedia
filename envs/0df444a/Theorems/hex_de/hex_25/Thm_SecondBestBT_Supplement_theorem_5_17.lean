@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_de.hex_25.Thm_SecondBestBT_Supplement_theorem_5_17
 -- name    : SecondBestBT.Supplement.theorem_5_17
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:40:26.898088+00:00
 -- url     : https://prove2.me/theorems/de252d98-5930-40fc-9169-f44a77673ebf
 -- title:

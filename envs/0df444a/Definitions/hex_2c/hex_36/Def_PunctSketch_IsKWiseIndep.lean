@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2c.hex_36.Def_PunctSketch_IsKWiseIndep
 -- name    : PunctSketch_IsKWiseIndep
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:43:59.934478+00:00
 -- url     : https://prove2.me/theorems/2c36c1c9-9cfe-4d88-9ca6-2f2e47305f2d
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_58.Thm_Formalism_FourierDecayAlt_P_CutMP_modelPlaceBuilt2_of_ssnRep
 -- name    : Formalism.FourierDecayAlt.P.CutMP.modelPlaceBuilt2_of_ssnRep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-05T21:19:15.225385+00:00
 -- url     : https://prove2.me/theorems/62587e8f-5003-53c9-8040-f6b503e5dea8

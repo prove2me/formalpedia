@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_67.hex_40.Thm_ImpatientMatching_Supplement_theorem_3_1
 -- name    : ImpatientMatching.Supplement.theorem_3_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T02:31:01.722244+00:00
 -- url     : https://prove2.me/theorems/67401651-bc9e-4186-8cf5-eb4d12f0600f
 -- title:

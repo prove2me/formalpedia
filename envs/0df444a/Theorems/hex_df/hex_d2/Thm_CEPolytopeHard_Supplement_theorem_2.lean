@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_df.hex_d2.Thm_CEPolytopeHard_Supplement_theorem_2
 -- name    : CEPolytopeHard.Supplement.theorem_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T21:14:10.706922+00:00
 -- url     : https://prove2.me/theorems/dfd23e91-12a2-4854-b1cf-aa3a82ad2de9
 -- title:

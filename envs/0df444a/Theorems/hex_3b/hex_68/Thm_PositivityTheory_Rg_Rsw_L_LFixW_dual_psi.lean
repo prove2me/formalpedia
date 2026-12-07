@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_68.Thm_PositivityTheory_Rg_Rsw_L_LFixW_dual_psi
 -- name    : PositivityTheory.Rg.Rsw.L.LFixW.dual_psi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:54:53.142039+00:00
 -- url     : https://prove2.me/theorems/3b687a01-f0b0-50a5-9bea-e9d9936336a2

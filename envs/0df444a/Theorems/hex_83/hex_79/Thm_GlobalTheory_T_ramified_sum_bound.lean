@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_79.Thm_GlobalTheory_T_ramified_sum_bound
 -- name    : GlobalTheory.T.ramified_sum_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:10:24.435838+00:00
 -- url     : https://prove2.me/theorems/83791836-e2fc-5f03-ace0-1830d61d434f

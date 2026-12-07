@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4f.hex_02.Def_BauerleRiederMDP_LQ_Supplement_BayesStopping_J
 -- name    : BauerleRiederMDP_LQ_Supplement_BayesStopping_J
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-26T23:00:37.210079+00:00
 -- url     : https://prove2.me/theorems/4f02ee02-3ad5-4282-bee7-d64bc3caa48d
 -- title:

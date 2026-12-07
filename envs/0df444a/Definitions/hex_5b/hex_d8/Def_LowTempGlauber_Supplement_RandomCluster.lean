@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5b.hex_d8.Def_LowTempGlauber_Supplement_RandomCluster
 -- name    : LowTempGlauber_Supplement_RandomCluster
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:26:55.174203+00:00
 -- url     : https://prove2.me/theorems/5bd860e0-2527-40ad-ad4e-9a7c3e8adf30
 -- title:

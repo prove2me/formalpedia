@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f9.hex_2b.Thm_TransvectionMixing_section_5_2_2_arbitrary_patterns
 -- name    : TransvectionMixing.section_5_2_2_arbitrary_patterns
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:20:55.490206+00:00
 -- url     : https://prove2.me/theorems/f92b23c7-ebeb-495f-ab9c-32a712b081f1
 -- title:

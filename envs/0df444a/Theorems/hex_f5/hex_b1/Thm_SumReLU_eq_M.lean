@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f5.hex_b1.Thm_SumReLU_eq_M
 -- name    : SumReLU.eq_M
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T08:28:00.180187+00:00
 -- url     : https://prove2.me/theorems/f5b1a99c-21ef-4be0-905a-0f9dbe9f6b63
 -- title:

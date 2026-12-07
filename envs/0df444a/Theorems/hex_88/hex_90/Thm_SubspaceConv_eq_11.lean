@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_88.hex_90.Thm_SubspaceConv_eq_11
 -- name    : SubspaceConv.eq_11
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:17:07.210196+00:00
 -- url     : https://prove2.me/theorems/8890c61e-a976-4dd9-b023-963460cb22b6
 -- title:

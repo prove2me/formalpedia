@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_48.hex_c8.Def_FairShares_IsSMDominantFeasible
 -- name    : FairShares_IsSMDominantFeasible
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:15:50.666571+00:00
 -- url     : https://prove2.me/theorems/48c8def7-fbe9-48bc-930d-2532d16358ef
 -- title:

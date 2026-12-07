@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b3.hex_6f.Thm_GenTuranHard_lemma_4_5
 -- name    : GenTuranHard.lemma_4_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:36:11.411741+00:00
 -- url     : https://prove2.me/theorems/b36ff421-b601-4e38-af98-be4238e0b75f
 -- title:

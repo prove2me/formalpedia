@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_dc.Thm_PositivityTheory_Rg_BcB_G3_Count2P_charpoly_eq
 -- name    : PositivityTheory.Rg.BcB.G3.Count2P.charpoly_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:32:03.474011+00:00
 -- url     : https://prove2.me/theorems/b9dcf3a8-2bf0-5385-979f-01366ae6899f

@@ -1,0 +1,32 @@
+-- Prove2me | solution 2 for GroundTheory.Automorphic.Parabolic.Refines.coe_leviIncl
+-- status  : ACCEPTED   (prove)
+-- author  : @もち
+-- created : 2026-12-07T14:58:51.624661+00:00
+-- url     : https://prove2.me/submissions/80cff60b-b9bb-4d1c-81d0-f2b82628b495
+
+import Mathlib
+import Definitions.hex_d9.hex_97.Def_GroundTheory_AutomorphicForms_GeometricLemmaModular
+import Definitions.hex_d9.hex_40.Def_GroundTheory_AutomorphicForms_GeometricLemmaCharacters
+import Definitions.hex_6d.hex_ff.Def_GroundTheory_AutomorphicForms_JacquetAdmissible
+import Definitions.hex_93.hex_05.Def_GroundTheory_AutomorphicForms_LeviStagesJacquet
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+set_option maxSynthPendingDepth 1
+noncomputable section
+set_option linter.unusedSectionVars false
+open GroundTheory GroundTheory.Automorphic
+open GroundTheory.Automorphic.Parabolic
+open Matrix Iwasawa MeasureTheory Measure Topology Set ValuativeRel Measures GLnLocal
+open scoped NNReal
+variable {F : Type*} [Field F] [ValuativeRel F] [TopologicalSpace F] [IsNonarchimedeanLocalField F]
+  {n : ℕ}
+variable {β γ : Fin n → ℕ} {W : Type*} [AddCommGroup W] [Module ℂ W]
+theorem solution (h : Refines β γ) (m : levi F n γ) :
+    ((h.leviIncl F m : levi F n β) : GL (Fin n) F) = m := by 
+  first | rfl | (ext; rfl) | (ext _; rfl) | (ext _ _; rfl)

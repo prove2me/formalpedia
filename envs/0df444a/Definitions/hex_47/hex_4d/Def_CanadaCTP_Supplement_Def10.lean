@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_47.hex_4d.Def_CanadaCTP_Supplement_Def10
 -- name    : CanadaCTP_Supplement_Def10
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T17:36:13.703436+00:00
 -- url     : https://prove2.me/theorems/474db381-5b4b-41f2-9dde-c843091fc0d3
 -- title:

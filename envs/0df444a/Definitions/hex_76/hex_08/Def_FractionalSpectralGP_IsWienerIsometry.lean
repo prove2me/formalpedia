@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_76.hex_08.Def_FractionalSpectralGP_IsWienerIsometry
 -- name    : FractionalSpectralGP_IsWienerIsometry
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:24:03.457269+00:00
 -- url     : https://prove2.me/theorems/7608beab-185b-4f5a-a551-aa3fe2e6a549
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_25.hex_f5.Thm_SubmodSparsify_lemma_4_4
 -- name    : SubmodSparsify.lemma_4_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:22:30.858067+00:00
 -- url     : https://prove2.me/theorems/25f5b669-4b41-4e90-a1a9-1c7f3af12a46
 -- title:

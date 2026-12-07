@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7e.hex_ec.Def_DHRUniq_IsSchmidtDecomp
 -- name    : DHRUniq_IsSchmidtDecomp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:33:27.441563+00:00
 -- url     : https://prove2.me/theorems/7eeca957-e52b-414a-a2df-6cdbb0d90208
 -- title:

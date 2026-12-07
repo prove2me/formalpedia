@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f2.hex_c1.Def_ConvBoundsQA_Lam
 -- name    : ConvBoundsQA_Lam
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:26:15.56157+00:00
 -- url     : https://prove2.me/theorems/f2c17619-f89a-4805-8c88-fb7e18ade5da
 -- title:

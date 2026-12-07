@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c7.hex_42.Thm_DynConnWC_theorem_1
 -- name    : DynConnWC.theorem_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:41:41.837227+00:00
 -- url     : https://prove2.me/theorems/c74291f8-e028-4ef0-b841-789181451660
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_18.hex_08.Thm_AutobidSPPE_theorem_2_19
 -- name    : AutobidSPPE.theorem_2_19
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T18:11:39.635199+00:00
 -- url     : https://prove2.me/theorems/18088c95-3341-493f-b2f2-a54dca9d72aa
 -- title:

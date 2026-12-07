@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a7.hex_36.Thm_SparseSDP_TwoSided_eq_280
 -- name    : SparseSDP.TwoSided.eq_280
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:57:50.492926+00:00
 -- url     : https://prove2.me/theorems/a7365ea2-0f33-4e80-9366-bd003a184dda
 -- title:

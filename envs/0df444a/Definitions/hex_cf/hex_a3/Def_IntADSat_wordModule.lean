@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cf.hex_a3.Def_IntADSat_wordModule
 -- name    : IntADSat_wordModule
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:50:45.82489+00:00
 -- url     : https://prove2.me/theorems/cfa3479e-89e6-4e4f-aae1-09c4e250e097
 -- title:

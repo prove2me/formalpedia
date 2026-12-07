@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_69.Thm_GlobalTheory_PrimeData_secQ_data_of_real
 -- name    : GlobalTheory.PrimeData.secQ_data_of_real
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:54:27.4817+00:00
 -- url     : https://prove2.me/theorems/d16931b3-004c-51fa-8df6-abde458d7821

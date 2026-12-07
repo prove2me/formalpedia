@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_98.hex_c1.Thm_GibbsCongestion_cryan_guo_mousa_mlsi
 -- name    : GibbsCongestion.cryan_guo_mousa_mlsi
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T12:02:21.656728+00:00
 -- url     : https://prove2.me/theorems/98c1045c-25d1-4959-9ef6-783e71782e0a
 -- title:

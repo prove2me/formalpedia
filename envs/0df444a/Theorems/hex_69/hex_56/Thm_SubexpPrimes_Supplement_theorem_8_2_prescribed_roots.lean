@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_69.hex_56.Thm_SubexpPrimes_Supplement_theorem_8_2_prescribed_roots
 -- name    : SubexpPrimes.Supplement.theorem_8_2_prescribed_roots
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:48:37.91935+00:00
 -- url     : https://prove2.me/theorems/69568efe-057a-494d-825e-1fbd297a5308
 -- title:

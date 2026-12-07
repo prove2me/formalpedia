@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_80.hex_85.Thm_QuadraticRE_Supplement_theorem_4_13
 -- name    : QuadraticRE.Supplement.theorem_4_13
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T12:55:47.871307+00:00
 -- url     : https://prove2.me/theorems/8085f2ac-213c-46b8-8f39-fdd038890286
 -- title:

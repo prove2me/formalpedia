@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_05.hex_4b.Thm_LinSSWorst_lemma_3_3
 -- name    : LinSSWorst.lemma_3_3
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-11-07T04:05:12.00004+00:00
 -- url     : https://prove2.me/theorems/054b9b90-ce41-4efa-8791-547a33b75671
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9f.hex_96.Thm_EThetaPoula_Risk_proposition_6_5
 -- name    : EThetaPoula.Risk.proposition_6_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:23:41.903673+00:00
 -- url     : https://prove2.me/theorems/9f969961-078d-4f12-b0fd-14e49cc986c2
 -- title:

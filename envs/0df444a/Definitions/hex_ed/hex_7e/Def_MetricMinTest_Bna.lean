@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ed.hex_7e.Def_MetricMinTest_Bna
 -- name    : MetricMinTest_Bna
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:10:56.470581+00:00
 -- url     : https://prove2.me/theorems/ed7ea7a3-164d-4938-997b-d36c22bb6a68
 -- title:

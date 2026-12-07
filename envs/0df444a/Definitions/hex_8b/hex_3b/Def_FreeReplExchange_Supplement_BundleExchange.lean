@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8b.hex_3b.Def_FreeReplExchange_Supplement_BundleExchange
 -- name    : FreeReplExchange_Supplement_BundleExchange
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T02:32:54.49356+00:00
 -- url     : https://prove2.me/theorems/8b3bc8c8-7a0f-4f9d-b72a-1d2a3a210e16
 -- title:

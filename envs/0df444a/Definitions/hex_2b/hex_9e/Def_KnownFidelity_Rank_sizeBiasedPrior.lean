@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2b.hex_9e.Def_KnownFidelity_Rank_sizeBiasedPrior
 -- name    : KnownFidelity_Rank_sizeBiasedPrior
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T21:49:41.821204+00:00
 -- url     : https://prove2.me/theorems/2b9ea5c4-7c6f-4717-bca2-c756eebbaf85
 -- title:

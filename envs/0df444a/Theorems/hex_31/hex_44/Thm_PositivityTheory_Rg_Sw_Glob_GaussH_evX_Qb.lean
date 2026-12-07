@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_44.Thm_PositivityTheory_Rg_Sw_Glob_GaussH_evX_Qb
 -- name    : PositivityTheory.Rg.Sw.Glob.GaussH.evX_Qb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:31:42.723381+00:00
 -- url     : https://prove2.me/theorems/3144555a-f17f-5729-9f6a-0cc6fec3506f

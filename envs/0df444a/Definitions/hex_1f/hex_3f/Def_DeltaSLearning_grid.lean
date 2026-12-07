@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1f.hex_3f.Def_DeltaSLearning_grid
 -- name    : DeltaSLearning_grid
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:05:49.004451+00:00
 -- url     : https://prove2.me/theorems/1f3f4222-d649-4353-a73c-277fdf00fff1
 -- title:

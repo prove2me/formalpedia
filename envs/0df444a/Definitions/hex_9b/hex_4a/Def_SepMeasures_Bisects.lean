@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9b.hex_4a.Def_SepMeasures_Bisects
 -- name    : SepMeasures_Bisects
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:10:36.666839+00:00
 -- url     : https://prove2.me/theorems/9b4afc29-d40f-4361-950d-ca8d12566b58
 -- title:

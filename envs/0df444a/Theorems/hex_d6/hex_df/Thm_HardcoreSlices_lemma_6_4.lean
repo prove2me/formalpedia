@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d6.hex_df.Thm_HardcoreSlices_lemma_6_4
 -- name    : HardcoreSlices.lemma_6_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:37:55.140828+00:00
 -- url     : https://prove2.me/theorems/d6df1c22-1400-4384-a48b-8aad3894155f
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_37.Thm_GlobalTheory_T_cechPicardClass_gradedTensorBundle_finset_sum
 -- name    : GlobalTheory.T.cechPicardClass_gradedTensorBundle_finset_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:03:42.850742+00:00
 -- url     : https://prove2.me/theorems/1a37f6de-8227-58d2-adb2-9e10d3473f73

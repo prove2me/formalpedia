@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_04.hex_fe.Def_KAQROM_Supplement_ToNC
 -- name    : KAQROM_Supplement_ToNC
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:52:50.664972+00:00
 -- url     : https://prove2.me/theorems/04fe815c-3022-41b3-8894-fdf68fb54eb2
 -- title:

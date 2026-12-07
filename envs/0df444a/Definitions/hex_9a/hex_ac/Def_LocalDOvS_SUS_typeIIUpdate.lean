@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9a.hex_ac.Def_LocalDOvS_SUS_typeIIUpdate
 -- name    : LocalDOvS_SUS_typeIIUpdate
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:24:52.390712+00:00
 -- url     : https://prove2.me/theorems/9aace812-b448-4107-8351-c8fbb02c289d
 -- title:

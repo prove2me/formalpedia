@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2a.hex_22.Def_F3SubsetSum_Supplement_DegreeOfRegularity
 -- name    : F3SubsetSum_Supplement_DegreeOfRegularity
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T10:29:50.657208+00:00
 -- url     : https://prove2.me/theorems/2a220e2b-2874-44a6-a868-629cf64bdced
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e4.hex_42.Thm_MultitaskContracts_theorem_2_identical_ratio
 -- name    : MultitaskContracts.theorem_2_identical_ratio
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T22:34:04.388951+00:00
 -- url     : https://prove2.me/theorems/e4420a44-87ce-4c53-8712-73c3fe041609
 -- title:

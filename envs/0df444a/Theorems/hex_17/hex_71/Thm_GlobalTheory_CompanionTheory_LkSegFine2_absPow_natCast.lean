@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_71.Thm_GlobalTheory_CompanionTheory_LkSegFine2_absPow_natCast
 -- name    : GlobalTheory.CompanionTheory.LkSegFine2.absPow_natCast
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:25:11.51881+00:00
 -- url     : https://prove2.me/theorems/177150a6-3749-5e2b-812b-c0f012e8f28e

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_97.hex_10.Def_ModFormPIR_Machine
 -- name    : ModFormPIR_Machine
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:57:52.215023+00:00
 -- url     : https://prove2.me/theorems/9710545e-18fb-4f7c-98d1-a87bdaecf3e8
 -- title:

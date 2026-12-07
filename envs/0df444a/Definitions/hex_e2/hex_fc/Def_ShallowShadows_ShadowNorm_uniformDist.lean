@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e2.hex_fc.Def_ShallowShadows_ShadowNorm_uniformDist
 -- name    : ShallowShadows_ShadowNorm_uniformDist
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:30:53.572204+00:00
 -- url     : https://prove2.me/theorems/e2fca904-a1ce-4f29-bdd6-186df6110c99
 -- title:

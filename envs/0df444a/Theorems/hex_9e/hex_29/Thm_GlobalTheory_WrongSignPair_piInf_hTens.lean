@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_29.Thm_GlobalTheory_WrongSignPair_piInf_hTens
 -- name    : GlobalTheory.WrongSignPair.piInf_hTens
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:22:01.745895+00:00
 -- url     : https://prove2.me/theorems/9e2977ad-82b0-524c-aeda-45d016c46e6b

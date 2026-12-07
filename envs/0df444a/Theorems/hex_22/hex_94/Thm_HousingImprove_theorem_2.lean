@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_22.hex_94.Thm_HousingImprove_theorem_2
 -- name    : HousingImprove.theorem_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:31:24.740914+00:00
 -- url     : https://prove2.me/theorems/2294c9ed-cae2-4264-bc7e-1c52ce97b5f7
 -- title:

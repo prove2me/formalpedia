@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4f.hex_d0.Thm_DoublingMST_Supplement_theorem_1_2
 -- name    : DoublingMST.Supplement.theorem_1_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:18:19.238898+00:00
 -- url     : https://prove2.me/theorems/4fd07820-2624-43e1-ae11-28e34e6aadd3
 -- title:

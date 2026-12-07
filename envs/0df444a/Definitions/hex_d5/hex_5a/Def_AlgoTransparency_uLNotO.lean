@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d5.hex_5a.Def_AlgoTransparency_uLNotO
 -- name    : AlgoTransparency_uLNotO
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:49:11.831294+00:00
 -- url     : https://prove2.me/theorems/d55aa626-3719-40df-829e-bcb9669ee89a
 -- title:

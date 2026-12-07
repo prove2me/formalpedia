@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f0.hex_d9.Def_ConvexRMDP_Supplement_geoMean
 -- name    : ConvexRMDP_Supplement_geoMean
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T01:51:41.964796+00:00
 -- url     : https://prove2.me/theorems/f0d920e4-2218-5fbb-9eaa-2f5c9a6e2e51
 -- title:

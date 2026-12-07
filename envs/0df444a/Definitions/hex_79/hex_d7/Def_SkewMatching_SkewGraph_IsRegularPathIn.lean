@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_79.hex_d7.Def_SkewMatching_SkewGraph_IsRegularPathIn
 -- name    : SkewMatching_SkewGraph_IsRegularPathIn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:08:31.341448+00:00
 -- url     : https://prove2.me/theorems/79d79dff-77a6-4321-821e-da5b90b59797
 -- title:

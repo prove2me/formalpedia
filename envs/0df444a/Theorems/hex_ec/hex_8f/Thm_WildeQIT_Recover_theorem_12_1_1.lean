@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ec.hex_8f.Thm_WildeQIT_Recover_theorem_12_1_1
 -- name    : WildeQIT.Recover.theorem_12_1_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:21:53.396185+00:00
 -- url     : https://prove2.me/theorems/ec8fece1-7b85-4f6c-9ff1-db439110ae76
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_87.hex_98.Def_FlexRigidity_finalOp
 -- name    : FlexRigidity_finalOp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:22:13.282711+00:00
 -- url     : https://prove2.me/theorems/879886c3-6fa7-4847-ad72-055d07480995
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d2.hex_33.Def_StaticCalendar_IsLPFeasible
 -- name    : StaticCalendar_IsLPFeasible
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T04:25:50.515094+00:00
 -- url     : https://prove2.me/theorems/d2335004-4b95-49fd-a55f-cee612da30a0
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f9.hex_a4.Def_BeatingGV42_truncWE
 -- name    : BeatingGV42_truncWE
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:31:26.96321+00:00
 -- url     : https://prove2.me/theorems/f9a4ad09-327a-4361-bee6-49d873f5215c
 -- title:

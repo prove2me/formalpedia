@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_da.hex_86.Thm_ExitGamePrivate_theorem_4_17
 -- name    : ExitGamePrivate.theorem_4_17
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:26:03.710992+00:00
 -- url     : https://prove2.me/theorems/da8603e4-c13a-424a-ba6d-31491ea64cf3
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ba.hex_07.Thm_MatMulTimeLP_proof_lemma_4_2_projections
 -- name    : MatMulTimeLP.proof_lemma_4_2_projections
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:48:41.040971+00:00
 -- url     : https://prove2.me/theorems/ba07922e-2116-4ea3-889e-70b40768f553
 -- title:

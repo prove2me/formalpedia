@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e7.hex_00.Def_RankOneSK_siteLap
 -- name    : RankOneSK_siteLap
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:28:34.090192+00:00
 -- url     : https://prove2.me/theorems/e700b439-3d37-4ef5-9baf-892183b15825
 -- title:

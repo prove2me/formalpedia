@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d4.hex_6e.Def_PelagicFF_Supplement_OneWayProtocol
 -- name    : PelagicFF_Supplement_OneWayProtocol
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T21:24:30.982036+00:00
 -- url     : https://prove2.me/theorems/d46e33e8-efe4-4683-97b8-f369f1541ab4
 -- title:

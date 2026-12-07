@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b6.hex_65.Def_CombOpt_Circulation_IsIncrementing
 -- name    : CombOpt_Circulation_IsIncrementing
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:00:23.197396+00:00
 -- url     : https://prove2.me/theorems/b66530e6-10fe-42cf-a9c9-ebfb523cbd24
 -- title:

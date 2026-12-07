@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a9.hex_84.Thm_CompInvestBayes_posterior_eq_condExp
 -- name    : CompInvestBayes.posterior_eq_condExp
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:06:12.834177+00:00
 -- url     : https://prove2.me/theorems/a984a1f1-1c56-4618-b5ad-6308363c1377
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_69.hex_36.Def_ProperHalfspace_HeadTail
 -- name    : ProperHalfspace_HeadTail
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:03:58.168769+00:00
 -- url     : https://prove2.me/theorems/693610eb-a25f-426b-9603-5b1f4c4a5d10
 -- title:

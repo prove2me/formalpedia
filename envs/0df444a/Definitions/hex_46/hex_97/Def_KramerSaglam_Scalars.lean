@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_46.hex_97.Def_KramerSaglam_Scalars
 -- name    : KramerSaglam_Scalars
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:03:33.920587+00:00
 -- url     : https://prove2.me/theorems/469704bf-f173-419f-8333-6c11f4390f92
 -- title:

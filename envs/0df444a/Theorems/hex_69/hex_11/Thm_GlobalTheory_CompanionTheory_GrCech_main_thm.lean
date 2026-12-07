@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_11.Thm_GlobalTheory_CompanionTheory_GrCech_main_thm
 -- name    : GlobalTheory.CompanionTheory.GrCech.main_thm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T06:01:27.286529+00:00
 -- url     : https://prove2.me/theorems/6911145c-d2d9-5b72-8566-629bab2bb0ae

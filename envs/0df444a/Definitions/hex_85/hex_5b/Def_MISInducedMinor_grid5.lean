@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_85.hex_5b.Def_MISInducedMinor_grid5
 -- name    : MISInducedMinor_grid5
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:18:25.267434+00:00
 -- url     : https://prove2.me/theorems/855baace-edcb-4134-8844-e29f3a4141f5
 -- title:

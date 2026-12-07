@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_71.hex_fc.Def_QPACLarge_owfInvSuccess
 -- name    : QPACLarge_owfInvSuccess
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:05:19.705974+00:00
 -- url     : https://prove2.me/theorems/71fce6cc-ae19-4660-b78c-018b047f41e6
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_aa.hex_3b.Def_SelfGuidedALP_IsFALPSGOptimal
 -- name    : SelfGuidedALP_IsFALPSGOptimal
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:25:43.230657+00:00
 -- url     : https://prove2.me/theorems/aa3b0c8c-051c-4a80-8955-4f45d3caecc1
 -- title:

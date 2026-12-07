@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_95.Thm_GlobalTheory_T_infinite_torsionUnramified_of_tateModuleUnramified
 -- name    : GlobalTheory.T.infinite_torsionUnramified_of_tateModuleUnramified
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:06:52.602291+00:00
 -- url     : https://prove2.me/theorems/9d9512d7-dfe5-5dfb-ba4c-f9c316de9f9e

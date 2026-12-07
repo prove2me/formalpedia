@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e9.hex_f0.Def_HopRamsey_truncGeom
 -- name    : HopRamsey_truncGeom
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T21:43:53.314635+00:00
 -- url     : https://prove2.me/theorems/e9f0b6ee-1887-4074-89c4-1846b453fe25
 -- title:

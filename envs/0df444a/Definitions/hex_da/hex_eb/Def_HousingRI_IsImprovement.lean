@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_da.hex_eb.Def_HousingRI_IsImprovement
 -- name    : HousingRI_IsImprovement
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:11:29.286875+00:00
 -- url     : https://prove2.me/theorems/daebed5e-0a27-458f-8d3b-5818d3288436
 -- title:

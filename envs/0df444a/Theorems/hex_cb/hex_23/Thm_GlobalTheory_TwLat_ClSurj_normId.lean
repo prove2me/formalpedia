@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_23.Thm_GlobalTheory_TwLat_ClSurj_normId
 -- name    : GlobalTheory.TwLat.ClSurj.normId
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:24:16.191488+00:00
 -- url     : https://prove2.me/theorems/cb235160-93c9-59cb-9e95-bfb15cd49e6e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_12.Thm_GlobalTheory_T_siegel_weil_orbital_integral_formula
 -- name    : GlobalTheory.T.siegel_weil_orbital_integral_formula
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:13:27.488126+00:00
 -- url     : https://prove2.me/theorems/d612e6f5-ceee-5fd4-a414-82f3bb0e132e

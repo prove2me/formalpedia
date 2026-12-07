@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_84.hex_03.Def_ShapleyNV_Data
 -- name    : ShapleyNV_Data
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:51:06.302+00:00
 -- url     : https://prove2.me/theorems/8403d81d-213f-439c-b464-50de2a8ba08b
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_12.hex_5e.Thm_ScarceIdeas_lemma_2_i
 -- name    : ScarceIdeas.lemma_2_i
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:16:09.227987+00:00
 -- url     : https://prove2.me/theorems/125e4c8d-d950-4a8f-bf04-a1703a425c14
 -- title:

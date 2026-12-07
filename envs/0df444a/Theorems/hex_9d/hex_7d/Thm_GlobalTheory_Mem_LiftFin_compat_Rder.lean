@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_7d.Thm_GlobalTheory_Mem_LiftFin_compat_Rder
 -- name    : GlobalTheory.Mem.LiftFin.compat_Rder
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:46:13.727587+00:00
 -- url     : https://prove2.me/theorems/9d7d9ea7-6452-5389-ae4e-895ac955ecc0

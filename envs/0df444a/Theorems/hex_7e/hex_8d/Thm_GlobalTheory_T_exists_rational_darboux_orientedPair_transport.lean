@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_8d.Thm_GlobalTheory_T_exists_rational_darboux_orientedPair_transport
 -- name    : GlobalTheory.T.exists_rational_darboux_orientedPair_transport
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T23:09:04.414973+00:00
 -- url     : https://prove2.me/theorems/7e8da6fc-0702-58c8-9d3d-523a1a4d2ba7

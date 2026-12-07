@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a9.hex_88.Def_ParamSDPTraj_Pfeas
 -- name    : ParamSDPTraj_Pfeas
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:13:19.393653+00:00
 -- url     : https://prove2.me/theorems/a988e8c6-719f-405e-a7bd-f23039e57394
 -- title:

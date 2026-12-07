@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a0.hex_f2.Def_FracTruthSched_CoreTask
 -- name    : FracTruthSched_CoreTask
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:28:16.622594+00:00
 -- url     : https://prove2.me/theorems/a0f214f2-06b2-4930-bb23-25d2f5031d4b
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_0d.Thm_Formalism_FourierDecayAlt_P_CutMP_Gauge_GC_gauge_construction_holds
 -- name    : Formalism.FourierDecayAlt.P.CutMP.Gauge.GC.gauge_construction_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:23:28.021255+00:00
 -- url     : https://prove2.me/theorems/640d06ce-66b0-546f-8c7b-f8a42ce02283

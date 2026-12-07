@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3c.hex_b3.Def_NoPerfectRandComp_andOr
 -- name    : NoPerfectRandComp_andOr
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:43:14.421337+00:00
 -- url     : https://prove2.me/theorems/3cb3ccfb-0a61-4c93-b9ad-6ea1ed3c7691
 -- title:

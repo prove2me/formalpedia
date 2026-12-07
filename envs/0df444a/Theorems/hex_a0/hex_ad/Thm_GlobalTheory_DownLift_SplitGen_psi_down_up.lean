@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_ad.Thm_GlobalTheory_DownLift_SplitGen_psi_down_up
 -- name    : GlobalTheory.DownLift.SplitGen.psi_down_up
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:06:58.124203+00:00
 -- url     : https://prove2.me/theorems/a0ad44de-1db3-5d55-957e-eaa84538ce09

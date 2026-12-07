@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_b1.Thm_GlobalTheory_CuspIntertwiner_exists_of_mem
 -- name    : GlobalTheory.CuspIntertwiner.exists_of_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:56:18.114715+00:00
 -- url     : https://prove2.me/theorems/fcb19c9e-2bcd-5037-a1e0-785a93bd3622

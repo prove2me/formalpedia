@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ec.hex_f6.Def_RedundancyHT_cocStationary
 -- name    : RedundancyHT_cocStationary
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:25:32.675838+00:00
 -- url     : https://prove2.me/theorems/ecf61c43-2105-4234-8d3f-d4a08730ce0f
 -- title:

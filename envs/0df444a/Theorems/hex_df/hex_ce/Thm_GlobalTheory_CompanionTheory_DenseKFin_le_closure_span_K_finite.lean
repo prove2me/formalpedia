@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_ce.Thm_GlobalTheory_CompanionTheory_DenseKFin_le_closure_span_K_finite
 -- name    : GlobalTheory.CompanionTheory.DenseKFin.le_closure_span_K_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T21:19:31.646623+00:00
 -- url     : https://prove2.me/theorems/dfce56bb-0929-59f2-bc27-f957a2ec8034

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_16.hex_18.Thm_PhyloCSP_Supplement_theorem_9_5
 -- name    : PhyloCSP.Supplement.theorem_9_5
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T12:28:59.345819+00:00
 -- url     : https://prove2.me/theorems/1618eb3f-f3fc-43cf-a027-b0bd73053fdd
 -- title:

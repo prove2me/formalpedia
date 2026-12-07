@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a9.hex_1d.Def_MultitaskContracts_priceOfSeparation
 -- name    : MultitaskContracts_priceOfSeparation
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T22:32:42.57858+00:00
 -- url     : https://prove2.me/theorems/a91d0119-b7fc-4087-bf3a-bc0f8ba07647
 -- title:

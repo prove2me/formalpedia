@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_57.Thm_StochGradTrack_Const_lemma_3_contraction
 -- name    : StochGradTrack.Const.lemma_3_contraction
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-09T12:44:36.201273+00:00
 -- url     : https://prove2.me/theorems/85572306-0325-4ccd-8df1-50e3abc910aa

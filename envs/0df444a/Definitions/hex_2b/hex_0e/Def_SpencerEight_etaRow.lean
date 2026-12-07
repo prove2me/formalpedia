@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2b.hex_0e.Def_SpencerEight_etaRow
 -- name    : SpencerEight_etaRow
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:10:36.772399+00:00
 -- url     : https://prove2.me/theorems/2b0ee985-6d6d-43eb-883c-6fc188299436
 -- title:

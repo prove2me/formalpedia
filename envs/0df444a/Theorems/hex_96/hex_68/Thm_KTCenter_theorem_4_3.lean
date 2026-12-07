@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_96.hex_68.Thm_KTCenter_theorem_4_3
 -- name    : KTCenter.theorem_4_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:28:31.96421+00:00
 -- url     : https://prove2.me/theorems/96686c78-a793-4ffb-92f6-6529efbfcbba
 -- title:

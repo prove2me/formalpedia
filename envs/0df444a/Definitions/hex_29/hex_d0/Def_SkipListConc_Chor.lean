@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_29.hex_d0.Def_SkipListConc_Chor
 -- name    : SkipListConc_Chor
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:54:22.671229+00:00
 -- url     : https://prove2.me/theorems/29d085cc-34d5-487d-8115-54059a631c9e
 -- title:

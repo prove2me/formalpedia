@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_bd.Thm_Formalism_L2_SG_Pf_CountAt_UP_up
 -- name    : Formalism.L2.SG.Pf.CountAt.UP_up
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:19:33.623061+00:00
 -- url     : https://prove2.me/theorems/5fbd6aac-dfa0-5d0f-adf5-64ed142f31e8

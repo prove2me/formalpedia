@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_b9.Thm_GlobalTheory_DimFull_killed_le_left
 -- name    : GlobalTheory.DimFull.killed_le_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:29:34.383503+00:00
 -- url     : https://prove2.me/theorems/c5b90e62-6112-59f6-80b7-b8b98ea06858

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_e8.Thm_GlobalTheory_T_arch_bound_linear_coordinates
 -- name    : GlobalTheory.T.arch_bound_linear_coordinates
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:37:20.96799+00:00
 -- url     : https://prove2.me/theorems/3fe85d28-ae9a-5b0a-b979-eec50a85d953

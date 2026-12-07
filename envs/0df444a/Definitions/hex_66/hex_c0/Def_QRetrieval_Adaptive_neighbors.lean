@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_66.hex_c0.Def_QRetrieval_Adaptive_neighbors
 -- name    : QRetrieval_Adaptive_neighbors
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:52:16.194043+00:00
 -- url     : https://prove2.me/theorems/66c0154e-6069-47f0-9e33-404c947f0223
 -- title:

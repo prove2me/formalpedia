@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_25.hex_18.Thm_CoCoNet_superfair_shift_identity
 -- name    : CoCoNet.superfair_shift_identity
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:28:42.930766+00:00
 -- url     : https://prove2.me/theorems/2518141e-4400-4b12-9903-8ba98879cb09
 -- title:

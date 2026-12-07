@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0d.hex_74.Def_RegExperiment_ExAnte
 -- name    : RegExperiment_ExAnte
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:44:36.861978+00:00
 -- url     : https://prove2.me/theorems/0d7473e0-fe77-4e0e-8a59-443a55d11ba4
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_21.hex_70.Def_TightClock_tierProb
 -- name    : TightClock_tierProb
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T04:52:15.416778+00:00
 -- url     : https://prove2.me/theorems/217010ae-337a-44e2-8b5b-22a80ac318db
 -- title:

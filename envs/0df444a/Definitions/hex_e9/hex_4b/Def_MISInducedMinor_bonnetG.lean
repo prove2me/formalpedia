@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e9.hex_4b.Def_MISInducedMinor_bonnetG
 -- name    : MISInducedMinor_bonnetG
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:18:26.934298+00:00
 -- url     : https://prove2.me/theorems/e94b5c0c-4d58-47c2-9ec6-7785d9971c52
 -- title:

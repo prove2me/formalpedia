@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b4.hex_d1.Def_CutwidthCircuitLB_cutSize
 -- name    : CutwidthCircuitLB_cutSize
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:24:31.04557+00:00
 -- url     : https://prove2.me/theorems/b4d1ff0e-bb66-47de-8024-da8457e631fd
 -- title:

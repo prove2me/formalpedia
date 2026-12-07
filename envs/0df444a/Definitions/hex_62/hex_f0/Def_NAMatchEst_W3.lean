@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_62.hex_f0.Def_NAMatchEst_W3
 -- name    : NAMatchEst_W3
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T02:54:51.130177+00:00
 -- url     : https://prove2.me/theorems/62f0d5d5-5bcb-4316-862b-fc38f6f7756b
 -- title:

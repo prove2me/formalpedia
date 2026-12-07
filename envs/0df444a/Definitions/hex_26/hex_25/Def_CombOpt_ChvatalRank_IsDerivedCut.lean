@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_26.hex_25.Def_CombOpt_ChvatalRank_IsDerivedCut
 -- name    : CombOpt_ChvatalRank_IsDerivedCut
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:06:27.854968+00:00
 -- url     : https://prove2.me/theorems/26255f7a-bc21-427b-bc0b-f4505377257c
 -- title:

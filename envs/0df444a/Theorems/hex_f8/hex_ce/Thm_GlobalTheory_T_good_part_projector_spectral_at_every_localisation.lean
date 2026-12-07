@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_ce.Thm_GlobalTheory_T_good_part_projector_spectral_at_every_localisation
 -- name    : GlobalTheory.T.good_part_projector_spectral_at_every_localisation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:09:09.633614+00:00
 -- url     : https://prove2.me/theorems/f8cebe69-ed2f-5343-9c46-b18ca02c205d

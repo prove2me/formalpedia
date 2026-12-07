@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d6.hex_1e.Def_ParetoNCSched_eventCands
 -- name    : ParetoNCSched_eventCands
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:12:06.692701+00:00
 -- url     : https://prove2.me/theorems/d61ec563-4939-477e-91ad-16a4fbf48c61
 -- title:

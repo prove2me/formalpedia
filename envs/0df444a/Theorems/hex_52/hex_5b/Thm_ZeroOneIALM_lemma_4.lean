@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_52.hex_5b.Thm_ZeroOneIALM_lemma_4
 -- name    : ZeroOneIALM.lemma_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:31:11.486653+00:00
 -- url     : https://prove2.me/theorems/525b466b-450c-4271-b27f-edf0eecf2731
 -- title:

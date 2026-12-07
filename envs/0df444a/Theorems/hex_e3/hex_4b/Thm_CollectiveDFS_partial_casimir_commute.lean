@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e3.hex_4b.Thm_CollectiveDFS_partial_casimir_commute
 -- name    : CollectiveDFS.partial_casimir_commute
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T16:03:03.116591+00:00
 -- url     : https://prove2.me/theorems/e34b0b0c-e9f4-4d8e-a414-3fcec5db79c6
 -- title:

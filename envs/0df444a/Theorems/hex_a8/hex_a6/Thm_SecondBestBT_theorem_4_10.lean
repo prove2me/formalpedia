@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a8.hex_a6.Thm_SecondBestBT_theorem_4_10
 -- name    : SecondBestBT.theorem_4_10
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:49:21.218563+00:00
 -- url     : https://prove2.me/theorems/a8a658d5-6c64-46a9-a5ca-ac60e56e3a7d
 -- title:

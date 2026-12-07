@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2f.hex_41.Def_RedundancyHT_pgfSum
 -- name    : RedundancyHT_pgfSum
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:27:37.971415+00:00
 -- url     : https://prove2.me/theorems/2f41c2a2-c82a-4221-83d1-eb2d8d34de03
 -- title:

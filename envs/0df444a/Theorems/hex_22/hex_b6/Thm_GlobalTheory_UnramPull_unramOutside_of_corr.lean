@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_b6.Thm_GlobalTheory_UnramPull_unramOutside_of_corr
 -- name    : GlobalTheory.UnramPull.unramOutside_of_corr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:21:41.499191+00:00
 -- url     : https://prove2.me/theorems/22b6efaa-b3e7-5340-9d57-b6c38407763b

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ee.hex_e9.Def_LIPAlgorithm_Supplement_autGroup
 -- name    : LIPAlgorithm_Supplement_autGroup
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T18:54:32.087048+00:00
 -- url     : https://prove2.me/theorems/eee9f8e7-8d68-4795-8528-481b45e202b1
 -- title:

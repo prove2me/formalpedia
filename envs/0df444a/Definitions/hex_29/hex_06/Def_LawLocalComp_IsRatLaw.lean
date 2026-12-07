@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_29.hex_06.Def_LawLocalComp_IsRatLaw
 -- name    : LawLocalComp_IsRatLaw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:11:19.953134+00:00
 -- url     : https://prove2.me/theorems/2906e99b-69ab-4c62-8f9b-0c643c84df16
 -- title:

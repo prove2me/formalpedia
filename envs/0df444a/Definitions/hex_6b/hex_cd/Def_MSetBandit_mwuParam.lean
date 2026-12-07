@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6b.hex_cd.Def_MSetBandit_mwuParam
 -- name    : MSetBandit_mwuParam
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:42:29.841894+00:00
 -- url     : https://prove2.me/theorems/6bcd06ad-4d03-47cb-94f5-fc2f8ee1f107
 -- title:

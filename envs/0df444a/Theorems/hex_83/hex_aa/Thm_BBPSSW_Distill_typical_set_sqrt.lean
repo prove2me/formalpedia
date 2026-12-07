@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_83.hex_aa.Thm_BBPSSW_Distill_typical_set_sqrt
 -- name    : BBPSSW.Distill.typical_set_sqrt
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T03:45:42.78457+00:00
 -- url     : https://prove2.me/theorems/83aae809-f2aa-433a-a5ed-c4380d0447d2
 -- title:

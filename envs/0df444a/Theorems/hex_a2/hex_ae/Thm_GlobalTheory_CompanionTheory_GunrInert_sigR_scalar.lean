@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_ae.Thm_GlobalTheory_CompanionTheory_GunrInert_sigR_scalar
 -- name    : GlobalTheory.CompanionTheory.GunrInert.sigR_scalar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:24:57.000216+00:00
 -- url     : https://prove2.me/theorems/a2ae1a85-6d8a-508c-9740-65c53c5f5405

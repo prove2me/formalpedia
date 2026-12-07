@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_ff.Thm_GlobalTheory_LieVB_act_omegaAct
 -- name    : GlobalTheory.LieVB.act_omegaAct
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:42:41.609722+00:00
 -- url     : https://prove2.me/theorems/8aff38c8-ebe6-536d-b7eb-3b14e05a651a

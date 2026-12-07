@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_c7.Thm_GlobalTheory_SplitConj_inclR_algebraMap
 -- name    : GlobalTheory.SplitConj.inclR_algebraMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:00:48.953516+00:00
 -- url     : https://prove2.me/theorems/48c7828b-9ac2-5dce-9edb-07d857d05678

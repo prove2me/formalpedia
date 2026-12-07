@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1c.hex_cb.Thm_EntanglementParadigm_theorem_1
 -- name    : EntanglementParadigm.theorem_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:29:33.216598+00:00
 -- url     : https://prove2.me/theorems/1ccbcff3-b8ad-4555-a432-377e4ce6aa34
 -- title:

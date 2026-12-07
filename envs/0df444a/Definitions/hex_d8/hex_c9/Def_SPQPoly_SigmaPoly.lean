@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d8.hex_c9.Def_SPQPoly_SigmaPoly
 -- name    : SPQPoly_SigmaPoly
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:36:14.804917+00:00
 -- url     : https://prove2.me/theorems/d8c97c68-6dd8-4a67-ae15-3019c88e6176
 -- title:

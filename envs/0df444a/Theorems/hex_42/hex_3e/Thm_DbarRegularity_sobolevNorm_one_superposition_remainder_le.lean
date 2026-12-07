@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_3e.Thm_DbarRegularity_sobolevNorm_one_superposition_remainder_le
 -- name    : DbarRegularity.sobolevNorm_one_superposition_remainder_le
--- status  : Open
+-- status  : Proved
 -- author  : @Mazecto
 -- created : 2026-12-05T23:50:02.577818+00:00
 -- url     : https://prove2.me/theorems/423e5018-d501-56d9-b50b-0897823963c3

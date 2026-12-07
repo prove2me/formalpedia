@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bf.hex_0a.Def_ShapleyNV_worstCase
 -- name    : ShapleyNV_worstCase
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:52:16.404288+00:00
 -- url     : https://prove2.me/theorems/bf0ab8b6-e87c-43f4-84e2-2cc1d54d79ab
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ce.hex_20.Def_ArbLindbladLearn_muMix
 -- name    : ArbLindbladLearn_muMix
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:28:03.412114+00:00
 -- url     : https://prove2.me/theorems/ce209258-217c-4f92-a3e7-3452f29c986b
 -- title:

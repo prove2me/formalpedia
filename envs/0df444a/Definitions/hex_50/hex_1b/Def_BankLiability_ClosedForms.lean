@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_50.hex_1b.Def_BankLiability_ClosedForms
 -- name    : BankLiability_ClosedForms
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:49:06.916998+00:00
 -- url     : https://prove2.me/theorems/501bdd4b-7271-450a-96c4-ab675ef179e0
 -- title:

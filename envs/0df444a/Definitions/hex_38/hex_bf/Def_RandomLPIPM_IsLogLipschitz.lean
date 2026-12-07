@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_38.hex_bf.Def_RandomLPIPM_IsLogLipschitz
 -- name    : RandomLPIPM_IsLogLipschitz
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:08:56.183304+00:00
 -- url     : https://prove2.me/theorems/38bf5902-7e78-4bd1-8f51-598853a1f1dd
 -- title:

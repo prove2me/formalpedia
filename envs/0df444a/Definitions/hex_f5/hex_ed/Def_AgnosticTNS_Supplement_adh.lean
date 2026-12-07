@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f5.hex_ed.Def_AgnosticTNS_Supplement_adh
 -- name    : AgnosticTNS_Supplement_adh
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:36:10.304447+00:00
 -- url     : https://prove2.me/theorems/f5ed8bba-a4f5-4a6a-8637-b7d118650091
 -- title:

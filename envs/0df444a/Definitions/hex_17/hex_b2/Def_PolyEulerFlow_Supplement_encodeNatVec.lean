@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_17.hex_b2.Def_PolyEulerFlow_Supplement_encodeNatVec
 -- name    : PolyEulerFlow_Supplement_encodeNatVec
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:03:38.080213+00:00
 -- url     : https://prove2.me/theorems/17b27f22-d789-4e0a-b434-05722975403b
 -- title:

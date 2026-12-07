@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7f.hex_fc.Def_SilverRateSC_localIter
 -- name    : SilverRateSC_localIter
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:45:03.499259+00:00
 -- url     : https://prove2.me/theorems/7ffc7d0f-019c-44ec-9c9e-d29fea1ce27c
 -- title:

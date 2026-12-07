@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_a4.Thm_PositivityTheory_ThKF_A_inv_mem_UAt
 -- name    : PositivityTheory.ThKF.A.inv_mem_UAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:22:08.757496+00:00
 -- url     : https://prove2.me/theorems/13a43785-4114-50d6-af37-249ffa65bfb6

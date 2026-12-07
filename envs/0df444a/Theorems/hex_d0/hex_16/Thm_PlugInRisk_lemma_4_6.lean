@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d0.hex_16.Thm_PlugInRisk_lemma_4_6
 -- name    : PlugInRisk.lemma_4_6
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:25:44.678686+00:00
 -- url     : https://prove2.me/theorems/d01674bb-68d6-4a72-b210-0b9898ee4d35
 -- title:

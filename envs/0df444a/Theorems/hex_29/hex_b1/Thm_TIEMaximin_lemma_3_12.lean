@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_29.hex_b1.Thm_TIEMaximin_lemma_3_12
 -- name    : TIEMaximin.lemma_3_12
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:42:32.535984+00:00
 -- url     : https://prove2.me/theorems/29b1d3fe-cba1-47d0-84c8-8ff42db85e1a
 -- title:

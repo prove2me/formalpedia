@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e0.hex_23.Thm_AvgWorstGap_theorem_3_1_np_bpp_iff_mild_gap
 -- name    : AvgWorstGap.theorem_3_1_np_bpp_iff_mild_gap
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:53:01.094901+00:00
 -- url     : https://prove2.me/theorems/e0234bdc-6a37-4d53-998b-32c42db95fef
 -- title:

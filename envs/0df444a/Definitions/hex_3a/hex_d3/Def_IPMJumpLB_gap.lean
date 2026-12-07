@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3a.hex_d3.Def_IPMJumpLB_gap
 -- name    : IPMJumpLB_gap
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:30:11.594792+00:00
 -- url     : https://prove2.me/theorems/3ad3b98f-b501-44f7-9aca-3ab27bf7cc9f
 -- title:

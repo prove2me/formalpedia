@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_66.hex_25.Def_TolProdTest_Supplement_learnSuccess
 -- name    : TolProdTest_Supplement_learnSuccess
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:08:16.08639+00:00
 -- url     : https://prove2.me/theorems/6625eda9-777d-400c-9b8b-8038a4978e60
 -- title:

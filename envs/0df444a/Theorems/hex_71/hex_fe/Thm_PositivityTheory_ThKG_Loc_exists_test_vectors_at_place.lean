@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_fe.Thm_PositivityTheory_ThKG_Loc_exists_test_vectors_at_place
 -- name    : PositivityTheory.ThKG.Loc.exists_test_vectors_at_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:28:34.348031+00:00
 -- url     : https://prove2.me/theorems/71fed58f-841a-50a4-aee8-24aef4c3e827

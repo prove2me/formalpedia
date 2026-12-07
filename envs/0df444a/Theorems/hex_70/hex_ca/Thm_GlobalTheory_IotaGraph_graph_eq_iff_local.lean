@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_ca.Thm_GlobalTheory_IotaGraph_graph_eq_iff_local
 -- name    : GlobalTheory.IotaGraph.graph_eq_iff_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T06:45:13.351571+00:00
 -- url     : https://prove2.me/theorems/70cad09e-87aa-50a5-8ef7-6ec7d6c60b42

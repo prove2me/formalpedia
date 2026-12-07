@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d5.hex_03.Def_MultiCollQ_HasExactType
 -- name    : MultiCollQ_HasExactType
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:14:33.572198+00:00
 -- url     : https://prove2.me/theorems/d5035ba5-ad38-43cf-a690-652b1e498639
 -- title:

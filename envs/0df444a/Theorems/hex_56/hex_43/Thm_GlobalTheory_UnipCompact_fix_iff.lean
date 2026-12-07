@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_43.Thm_GlobalTheory_UnipCompact_fix_iff
 -- name    : GlobalTheory.UnipCompact.fix_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:23:59.205543+00:00
 -- url     : https://prove2.me/theorems/5643165c-a79f-5fd9-b39d-602fc4fedad1

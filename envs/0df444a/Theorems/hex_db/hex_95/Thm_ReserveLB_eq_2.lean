@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_db.hex_95.Thm_ReserveLB_eq_2
 -- name    : ReserveLB.eq_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:29:33.758751+00:00
 -- url     : https://prove2.me/theorems/db9573e9-aa0a-4051-9cae-1995bb450961
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d1.hex_23.Def_IncrementalER_hitBefore
 -- name    : IncrementalER_hitBefore
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T17:06:49.3006+00:00
 -- url     : https://prove2.me/theorems/d123dac8-65c1-47ec-91ca-4de4b82964d7
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5f.hex_d0.Def_EffHorizonProphet_effHorizon
 -- name    : EffHorizonProphet_effHorizon
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:40:55.925298+00:00
 -- url     : https://prove2.me/theorems/5fd03815-78b5-438d-9d9d-4be0bb0662ee
 -- title:

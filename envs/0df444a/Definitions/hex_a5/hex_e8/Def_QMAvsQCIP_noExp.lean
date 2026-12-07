@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a5.hex_e8.Def_QMAvsQCIP_noExp
 -- name    : QMAvsQCIP_noExp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T02:53:42.587943+00:00
 -- url     : https://prove2.me/theorems/a5e85e2a-6621-462b-8c43-3ec5a9989144
 -- title:

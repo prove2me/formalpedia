@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_90.hex_9c.Thm_StochCompStatics_theorem_3
 -- name    : StochCompStatics.theorem_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:32:25.512983+00:00
 -- url     : https://prove2.me/theorems/909c65b5-e6da-4330-bec1-2e81e93143d1
 -- title:

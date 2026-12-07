@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_63.Thm_GlobalTheory_FrameTransport_frConj_ratG
 -- name    : GlobalTheory.FrameTransport.frConj_ratG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:36:42.440482+00:00
 -- url     : https://prove2.me/theorems/56633a2f-5276-526a-9a02-1f325e2fd264

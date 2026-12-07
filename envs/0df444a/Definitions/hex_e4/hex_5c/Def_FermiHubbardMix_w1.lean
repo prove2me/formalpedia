@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e4.hex_5c.Def_FermiHubbardMix_w1
 -- name    : FermiHubbardMix_w1
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:32:47.096846+00:00
 -- url     : https://prove2.me/theorems/e45c4f91-de3e-438b-8a3d-d05ff8c2a1c0
 -- title:

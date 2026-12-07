@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_b4.Thm_PositivityTheory_ThKF_A_exists_char_ne
 -- name    : PositivityTheory.ThKF.A.exists_char_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:36:28.973344+00:00
 -- url     : https://prove2.me/theorems/50b41793-fd21-58bf-bccb-3ef94e22fb53

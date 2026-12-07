@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ec.hex_b6.Thm_CosDensity_Supplement_theorem_5_2
 -- name    : CosDensity.Supplement.theorem_5_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T03:19:33.217125+00:00
 -- url     : https://prove2.me/theorems/ecb6908b-7d69-41e5-9d94-407579fc356b
 -- title:

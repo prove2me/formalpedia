@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_91.hex_33.Def_QSDMixing_GU_schurChannel
 -- name    : QSDMixing_GU_schurChannel
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:50:25.614748+00:00
 -- url     : https://prove2.me/theorems/91331b26-ff69-43c8-a19b-cb1e575f3be2
 -- title:

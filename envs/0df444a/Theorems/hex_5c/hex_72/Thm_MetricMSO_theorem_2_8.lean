@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5c.hex_72.Thm_MetricMSO_theorem_2_8
 -- name    : MetricMSO.theorem_2_8
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:46:01.414048+00:00
 -- url     : https://prove2.me/theorems/5c726a02-079b-4799-9238-01444f9047ba
 -- title:

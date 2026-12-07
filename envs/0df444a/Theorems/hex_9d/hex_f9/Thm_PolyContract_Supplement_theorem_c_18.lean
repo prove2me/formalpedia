@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9d.hex_f9.Thm_PolyContract_Supplement_theorem_c_18
 -- name    : PolyContract.Supplement.theorem_c_18
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:06:09.357563+00:00
 -- url     : https://prove2.me/theorems/9df9b058-0ecc-494b-a829-7f7537392722
 -- title:

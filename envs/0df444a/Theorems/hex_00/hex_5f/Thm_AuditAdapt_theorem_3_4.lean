@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_00.hex_5f.Thm_AuditAdapt_theorem_3_4
 -- name    : AuditAdapt.theorem_3_4
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-12T06:06:23.438355+00:00
 -- url     : https://prove2.me/theorems/005ff413-17ec-4909-a18d-ffbb12f558f4
 -- title:

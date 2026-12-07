@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_ce.Thm_PositivityTheory_Stage1_PM_cuspBounded
 -- name    : PositivityTheory.Stage1.PM.cuspBounded
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:43:17.565482+00:00
 -- url     : https://prove2.me/theorems/38ce8fac-5f5b-54b3-baed-d24efd92762e

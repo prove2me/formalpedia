@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_f5.Thm_GlobalTheory_SkewDblIwasawa_exists_isStab_iwasawaOf
 -- name    : GlobalTheory.SkewDblIwasawa.exists_isStab_iwasawaOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T05:20:46.546713+00:00
 -- url     : https://prove2.me/theorems/b5f519cc-bb9b-52e7-9a17-5712bdb3a7ed

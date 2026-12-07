@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_47.Thm_PositivityTheory_AdelicQuotientData_ExponentialDecomposition_decomp
 -- name    : PositivityTheory.AdelicQuotientData.ExponentialDecomposition.decomp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T20:21:02.453151+00:00
 -- url     : https://prove2.me/theorems/d5474a45-8207-5a57-aa9a-3117e34ac3a2

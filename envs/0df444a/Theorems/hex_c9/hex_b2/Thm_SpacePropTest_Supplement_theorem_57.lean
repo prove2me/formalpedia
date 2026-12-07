@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c9.hex_b2.Thm_SpacePropTest_Supplement_theorem_57
 -- name    : SpacePropTest.Supplement.theorem_57
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:46:29.316124+00:00
 -- url     : https://prove2.me/theorems/c9b20bc5-145f-457a-a50d-d3c1e93bdf77
 -- title:

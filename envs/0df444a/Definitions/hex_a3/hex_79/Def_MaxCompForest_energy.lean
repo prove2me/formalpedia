@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a3.hex_79.Def_MaxCompForest_energy
 -- name    : MaxCompForest_energy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:34:53.652368+00:00
 -- url     : https://prove2.me/theorems/a37941d7-98cb-442a-b9fe-6a7d21b8060d
 -- title:

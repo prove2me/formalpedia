@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e8.hex_c9.Thm_FOMCMonDep_lemma_12_2
 -- name    : FOMCMonDep.lemma_12_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:26:09.116415+00:00
 -- url     : https://prove2.me/theorems/e8c99178-4a91-4860-9cf8-c23d16430f5a
 -- title:

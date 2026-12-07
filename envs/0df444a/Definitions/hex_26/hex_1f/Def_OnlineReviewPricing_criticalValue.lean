@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_26.hex_1f.Def_OnlineReviewPricing_criticalValue
 -- name    : OnlineReviewPricing_criticalValue
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T04:26:56.440533+00:00
 -- url     : https://prove2.me/theorems/261f0fce-e79f-4ce8-9360-d5527b69597c
 -- title:

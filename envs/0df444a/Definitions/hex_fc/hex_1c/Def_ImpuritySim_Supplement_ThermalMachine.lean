@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fc.hex_1c.Def_ImpuritySim_Supplement_ThermalMachine
 -- name    : ImpuritySim_Supplement_ThermalMachine
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:31:56.903564+00:00
 -- url     : https://prove2.me/theorems/fc1cce8f-05d5-4294-ae8d-c565f99bcc40
 -- title:

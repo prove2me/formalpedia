@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a4.hex_eb.Thm_TiltedCvx_Supplement_theorem_19
 -- name    : TiltedCvx.Supplement.theorem_19
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T13:33:46.230293+00:00
 -- url     : https://prove2.me/theorems/a4ebacd7-e149-46d9-bebd-8d24a411b73e
 -- title:

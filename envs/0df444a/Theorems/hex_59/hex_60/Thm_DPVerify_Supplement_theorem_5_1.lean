@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_59.hex_60.Thm_DPVerify_Supplement_theorem_5_1
 -- name    : DPVerify.Supplement.theorem_5_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:57:53.253667+00:00
 -- url     : https://prove2.me/theorems/596011ab-3266-4d5b-84fd-6ef18b0648f3
 -- title:

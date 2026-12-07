@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_26.hex_37.Thm_DRSubmodHull_theorem_4_21_CZ_eq_convexHull
 -- name    : DRSubmodHull.theorem_4_21_CZ_eq_convexHull
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:25:16.507234+00:00
 -- url     : https://prove2.me/theorems/2637872a-062d-40c7-9041-222f4f161173
 -- title:

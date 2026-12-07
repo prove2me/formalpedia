@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_51.hex_99.Def_BBPSSW_Distill_unilMap
 -- name    : BBPSSW_Distill_unilMap
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T03:15:53.330593+00:00
 -- url     : https://prove2.me/theorems/5199d4e0-a71d-462d-beaf-feacec72302e
 -- title:

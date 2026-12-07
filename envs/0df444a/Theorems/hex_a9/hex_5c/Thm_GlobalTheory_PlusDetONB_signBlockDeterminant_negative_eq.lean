@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_5c.Thm_GlobalTheory_PlusDetONB_signBlockDeterminant_negative_eq
 -- name    : GlobalTheory.PlusDetONB.signBlockDeterminant_negative_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:50:57.709888+00:00
 -- url     : https://prove2.me/theorems/a95c881e-3732-527c-96c8-366d6218ce64

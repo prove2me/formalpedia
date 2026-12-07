@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cc.hex_83.Def_TightClock_IsValidSingleStep
 -- name    : TightClock_IsValidSingleStep
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T05:10:36.510207+00:00
 -- url     : https://prove2.me/theorems/cc83880f-67ff-4e13-90c9-fc6c04b2064b
 -- title:

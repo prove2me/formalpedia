@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fe.hex_f8.Def_AgnosticTNS_Supplement_IsContractionSeq
 -- name    : AgnosticTNS_Supplement_IsContractionSeq
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:27:08.201936+00:00
 -- url     : https://prove2.me/theorems/fef83148-2448-459e-bfcf-c28f1af32d1e
 -- title:

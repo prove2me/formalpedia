@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ce.hex_0a.Def_GraphNNSphere_goodQueries
 -- name    : GraphNNSphere_goodQueries
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:42:05.188061+00:00
 -- url     : https://prove2.me/theorems/ce0a541c-2842-4244-9157-586c23e421b2
 -- title:

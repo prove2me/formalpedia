@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8e.hex_d5.Def_BaconOQEC_SX
 -- name    : BaconOQEC_SX
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:23:46.551647+00:00
 -- url     : https://prove2.me/theorems/8ed5345c-4212-4f63-9bf2-3038693e24ad
 -- title:

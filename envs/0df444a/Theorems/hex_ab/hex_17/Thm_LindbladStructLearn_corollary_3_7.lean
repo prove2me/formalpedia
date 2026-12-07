@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ab.hex_17.Thm_LindbladStructLearn_corollary_3_7
 -- name    : LindbladStructLearn.corollary_3_7
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T22:02:49.179207+00:00
 -- url     : https://prove2.me/theorems/ab175c67-31f6-4e0e-9cbe-3b994d799ac3
 -- title:

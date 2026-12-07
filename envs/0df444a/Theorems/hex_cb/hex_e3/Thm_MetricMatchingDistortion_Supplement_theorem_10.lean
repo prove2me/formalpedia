@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_cb.hex_e3.Thm_MetricMatchingDistortion_Supplement_theorem_10
 -- name    : MetricMatchingDistortion.Supplement.theorem_10
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:07:06.58161+00:00
 -- url     : https://prove2.me/theorems/cbe31bbe-ae80-4d92-93f2-9d3b2782895d
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_03.Thm_GlobalTheory_CompanionTheory_Shuffle2_stdBlocks_drop
 -- name    : GlobalTheory.CompanionTheory.Shuffle2.stdBlocks_drop
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T22:49:09.759727+00:00
 -- url     : https://prove2.me/theorems/93039150-2795-5307-8324-e6a105b9f94b

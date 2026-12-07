@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_68.Thm_GlobalTheory_T_heisenberg_compression_real_place_fock_vacua_scalar
 -- name    : GlobalTheory.T.heisenberg_compression_real_place_fock_vacua_scalar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:07:26.51062+00:00
 -- url     : https://prove2.me/theorems/9f68787e-356e-5785-9ae0-e10e94f31877

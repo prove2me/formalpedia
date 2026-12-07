@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e1.hex_b4.Thm_SmallLossGraph_claim_3_2
 -- name    : SmallLossGraph.claim_3_2
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T07:54:24.47199+00:00
 -- url     : https://prove2.me/theorems/e1b42d97-2450-42cb-8ca4-ac841b41389b
 -- title:

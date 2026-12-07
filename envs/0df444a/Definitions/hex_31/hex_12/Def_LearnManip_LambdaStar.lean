@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_31.hex_12.Def_LearnManip_LambdaStar
 -- name    : LearnManip_LambdaStar
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:57:52.117836+00:00
 -- url     : https://prove2.me/theorems/31128d73-829b-4b26-83d6-625deaaf83cb
 -- title:

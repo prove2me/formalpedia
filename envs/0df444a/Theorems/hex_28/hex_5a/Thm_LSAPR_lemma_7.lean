@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_28.hex_5a.Thm_LSAPR_lemma_7
 -- name    : LSAPR.lemma_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:33:01.991807+00:00
 -- url     : https://prove2.me/theorems/285a9c8a-9e53-4a4e-8329-79e9719706b0
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b4.hex_7e.Def_LDPSelect_TwoState
 -- name    : LDPSelect_TwoState
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T15:55:29.541193+00:00
 -- url     : https://prove2.me/theorems/b47e79c7-9c85-4e97-ac75-0d3432253323
 -- title:

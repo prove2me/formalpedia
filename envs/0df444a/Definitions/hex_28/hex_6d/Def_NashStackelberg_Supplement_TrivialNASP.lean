@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_28.hex_6d.Def_NashStackelberg_Supplement_TrivialNASP
 -- name    : NashStackelberg_Supplement_TrivialNASP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T00:30:54.614922+00:00
 -- url     : https://prove2.me/theorems/286d4df6-1b37-4b81-928b-3a60995dac94
 -- title:

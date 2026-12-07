@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c5.hex_14.Def_TightClock_histProb
 -- name    : TightClock_histProb
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T05:10:43.80789+00:00
 -- url     : https://prove2.me/theorems/c5149c20-0354-4364-9a48-510d252cdabc
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_ae.Thm_GlobalTheory_CtTypGlob_eq_one_of_density
 -- name    : GlobalTheory.CtTypGlob.eq_one_of_density
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T05:41:46.485608+00:00
 -- url     : https://prove2.me/theorems/5dae25c7-e88d-500c-9ac5-eacd36b034ac

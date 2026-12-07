@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_24.hex_ee.Thm_MCPoise_lemma_2_10
 -- name    : MCPoise.lemma_2_10
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:31:47.786782+00:00
 -- url     : https://prove2.me/theorems/24ee21e2-c95c-4ebd-ae9d-a4fb13faca2d
 -- title:

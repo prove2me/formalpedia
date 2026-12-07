@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_93.hex_b2.Thm_MemoryRegret_theorem_6_memory_regret_tradeoff
 -- name    : MemoryRegret.theorem_6_memory_regret_tradeoff
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:40:42.346246+00:00
 -- url     : https://prove2.me/theorems/93b2d829-f77e-4f19-95eb-204a20a17363
 -- title:

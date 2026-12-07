@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_74.hex_e3.Def_PPSLattice_figOut
 -- name    : PPSLattice_figOut
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T22:35:50.00732+00:00
 -- url     : https://prove2.me/theorems/74e3cc12-cd25-4e25-a17e-b08ceed1df74
 -- title:

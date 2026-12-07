@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_89.hex_9b.Def_MonoidProdQ_Supplement_prefixChangeBound
 -- name    : MonoidProdQ_Supplement_prefixChangeBound
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T11:07:52.673201+00:00
 -- url     : https://prove2.me/theorems/899be2dd-fec2-4855-b7c0-9d4427bb6ef7
 -- title:

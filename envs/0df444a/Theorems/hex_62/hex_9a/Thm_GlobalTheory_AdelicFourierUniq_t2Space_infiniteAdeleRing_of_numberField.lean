@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_9a.Thm_GlobalTheory_AdelicFourierUniq_t2Space_infiniteAdeleRing_of_numberField
 -- name    : GlobalTheory.AdelicFourierUniq.t2Space_infiniteAdeleRing_of_numberField
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:04:20.990888+00:00
 -- url     : https://prove2.me/theorems/629a5b0d-2f3a-5f82-ac94-2c80ec69c5c7

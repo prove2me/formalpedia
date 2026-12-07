@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c1.hex_af.Def_MultiStageAlloc_Supplement_MCAInstance
 -- name    : MultiStageAlloc_Supplement_MCAInstance
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-26T22:16:37.828811+00:00
 -- url     : https://prove2.me/theorems/c1af7632-51e3-4492-9ffb-7275237fd69d
 -- title:

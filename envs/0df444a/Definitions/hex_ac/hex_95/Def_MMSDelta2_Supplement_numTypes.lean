@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ac.hex_95.Def_MMSDelta2_Supplement_numTypes
 -- name    : MMSDelta2_Supplement_numTypes
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:05:14.612837+00:00
 -- url     : https://prove2.me/theorems/ac95f7c0-ac8e-4d71-8caf-52e4fb2b82f3
 -- title:

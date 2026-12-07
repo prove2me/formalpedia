@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1d.hex_f7.Def_MultimodularDocks_udf
 -- name    : MultimodularDocks_udf
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:34:45.55898+00:00
 -- url     : https://prove2.me/theorems/1df7872e-8d5f-4448-9a2b-77198b49f8bd
 -- title:

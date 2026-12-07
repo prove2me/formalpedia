@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_57.hex_33.Thm_CongruencyTU_theorem_40
 -- name    : CongruencyTU.theorem_40
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:45:30.14716+00:00
 -- url     : https://prove2.me/theorems/57338a87-9396-4d62-98cd-680fa773a8e2
 -- title:

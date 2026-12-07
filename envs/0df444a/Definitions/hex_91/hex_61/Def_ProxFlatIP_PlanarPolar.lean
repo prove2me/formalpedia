@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_91.hex_61.Def_ProxFlatIP_PlanarPolar
 -- name    : ProxFlatIP_PlanarPolar
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:12:20.644537+00:00
 -- url     : https://prove2.me/theorems/9161ea0c-d136-4e6b-aa8a-8e76f59406e9
 -- title:

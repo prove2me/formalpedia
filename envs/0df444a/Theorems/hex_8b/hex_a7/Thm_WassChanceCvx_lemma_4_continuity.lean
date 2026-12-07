@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8b.hex_a7.Thm_WassChanceCvx_lemma_4_continuity
 -- name    : WassChanceCvx.lemma_4_continuity
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T08:26:17.686059+00:00
 -- url     : https://prove2.me/theorems/8ba7d3b7-b095-4274-b7aa-6f9d564d23ad
 -- title:

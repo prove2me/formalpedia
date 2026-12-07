@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b6.hex_77.Def_SPQPoly_p33
 -- name    : SPQPoly_p33
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:36:11.780653+00:00
 -- url     : https://prove2.me/theorems/b6775438-3fb4-4bfc-a541-6855a42aaca8
 -- title:

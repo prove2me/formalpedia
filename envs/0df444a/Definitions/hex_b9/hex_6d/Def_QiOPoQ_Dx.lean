@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b9.hex_6d.Def_QiOPoQ_Dx
 -- name    : QiOPoQ_Dx
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:01:17.86752+00:00
 -- url     : https://prove2.me/theorems/b96d0e94-09c0-4b9e-b3ff-99e629dc6117
 -- title:

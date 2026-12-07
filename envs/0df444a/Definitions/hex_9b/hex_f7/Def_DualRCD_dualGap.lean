@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9b.hex_f7.Def_DualRCD_dualGap
 -- name    : DualRCD_dualGap
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:48:25.603718+00:00
 -- url     : https://prove2.me/theorems/9bf7038f-3639-475a-97c2-78bf306337ac
 -- title:

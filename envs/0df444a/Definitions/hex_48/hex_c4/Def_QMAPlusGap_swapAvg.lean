@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_48.hex_c4.Def_QMAPlusGap_swapAvg
 -- name    : QMAPlusGap_swapAvg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T04:07:52.401625+00:00
 -- url     : https://prove2.me/theorems/48c4d7af-0fb1-4c31-b253-55c2e34745dd
 -- title:

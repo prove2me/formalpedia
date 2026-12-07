@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_01.hex_d1.Thm_PushInfoShare_full_information_reduction
 -- name    : PushInfoShare.full_information_reduction
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:49:00.654994+00:00
 -- url     : https://prove2.me/theorems/01d1873a-5d37-41a9-923a-f9d4d2651c07
 -- title:

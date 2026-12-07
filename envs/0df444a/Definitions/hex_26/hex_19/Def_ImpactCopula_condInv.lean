@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_26.hex_19.Def_ImpactCopula_condInv
 -- name    : ImpactCopula_condInv
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:54:49.517236+00:00
 -- url     : https://prove2.me/theorems/26198eb9-bab7-4a95-974d-3d5f7aaf9c69
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_64.hex_91.Def_MinimalAccess_StudentTypes
 -- name    : MinimalAccess_StudentTypes
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:42:01.388015+00:00
 -- url     : https://prove2.me/theorems/6491e5d4-860f-4e53-aabe-f8170da2649f
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_a1.Thm_GlobalTheory_MovedWeights_exists_isIoW
 -- name    : GlobalTheory.MovedWeights.exists_isIoW
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:37:01.52185+00:00
 -- url     : https://prove2.me/theorems/24a1b756-aab6-56f9-ac93-39e01d2b5f5e

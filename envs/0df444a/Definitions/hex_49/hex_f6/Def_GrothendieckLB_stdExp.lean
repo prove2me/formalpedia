@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_49.hex_f6.Def_GrothendieckLB_stdExp
 -- name    : GrothendieckLB_stdExp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:46:25.638988+00:00
 -- url     : https://prove2.me/theorems/49f6a89a-a349-439d-8131-a967c4e4c380
 -- title:

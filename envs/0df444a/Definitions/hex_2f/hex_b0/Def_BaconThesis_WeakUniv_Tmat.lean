@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2f.hex_b0.Def_BaconThesis_WeakUniv_Tmat
 -- name    : BaconThesis_WeakUniv_Tmat
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T16:36:43.052486+00:00
 -- url     : https://prove2.me/theorems/2fb0bc03-04a8-4c39-9413-3ee843abb13e
 -- title:

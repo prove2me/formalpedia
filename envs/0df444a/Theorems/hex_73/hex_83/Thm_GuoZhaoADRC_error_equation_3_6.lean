@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_73.hex_83.Thm_GuoZhaoADRC_error_equation_3_6
 -- name    : GuoZhaoADRC.error_equation_3_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:42:45.563901+00:00
 -- url     : https://prove2.me/theorems/73833633-0dbc-40c8-816e-7f4111dc0e50
 -- title:

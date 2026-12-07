@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_55.hex_a4.Thm_ZeroExtensionGap_lemma_8_distances
 -- name    : ZeroExtensionGap.lemma_8_distances
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:05:33.854217+00:00
 -- url     : https://prove2.me/theorems/55a4fcb5-f9b3-4149-a9f5-7232d61cff99
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4e.hex_a5.Def_CommitFrontRun_Model
 -- name    : CommitFrontRun_Model
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:38:27.449029+00:00
 -- url     : https://prove2.me/theorems/4ea5f76d-3dfd-46b3-b726-874408be1c57
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a8.hex_ac.Def_HSElemKernel_outputList
 -- name    : HSElemKernel_outputList
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:22:53.912533+00:00
 -- url     : https://prove2.me/theorems/a8ace7a6-a06d-4fb5-8dc9-dd4c947b7572
 -- title:

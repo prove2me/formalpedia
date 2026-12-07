@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_7b.Thm_GlobalTheory_T_diagonal_integral_heisenberg_translate_integral_indicator
 -- name    : GlobalTheory.T.diagonal_integral_heisenberg_translate_integral_indicator
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:04:42.905002+00:00
 -- url     : https://prove2.me/theorems/847b0e02-7520-5b24-876c-89f8579f6f35

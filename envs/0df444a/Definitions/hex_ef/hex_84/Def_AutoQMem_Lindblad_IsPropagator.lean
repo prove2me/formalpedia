@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ef.hex_84.Def_AutoQMem_Lindblad_IsPropagator
 -- name    : AutoQMem_Lindblad_IsPropagator
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:57:08.679337+00:00
 -- url     : https://prove2.me/theorems/ef841f2e-0b46-48ab-85ce-94cb546989ae
 -- title:

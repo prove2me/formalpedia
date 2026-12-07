@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_f8.Thm_GlobalTheory_FlagBundle_conclusion
 -- name    : GlobalTheory.FlagBundle.conclusion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:30:44.377897+00:00
 -- url     : https://prove2.me/theorems/4cf89ac7-d1a1-57bb-ae69-dc94399956b7

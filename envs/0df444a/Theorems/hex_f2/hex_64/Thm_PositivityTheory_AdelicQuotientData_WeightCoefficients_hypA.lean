@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_64.Thm_PositivityTheory_AdelicQuotientData_WeightCoefficients_hypA
 -- name    : PositivityTheory.AdelicQuotientData.WeightCoefficients.hypA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:32:29.438595+00:00
 -- url     : https://prove2.me/theorems/f264aaea-e91f-5954-8bd2-9e9abada1d5c

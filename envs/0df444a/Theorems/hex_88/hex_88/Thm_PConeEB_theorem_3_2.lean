@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_88.hex_88.Thm_PConeEB_theorem_3_2
 -- name    : PConeEB.theorem_3_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:33:58.665366+00:00
 -- url     : https://prove2.me/theorems/88887ffd-2f33-40cc-ab7b-122b2084c8b9
 -- title:

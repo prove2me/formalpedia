@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e2.hex_ed.Def_ClusterDecomp_Instance
 -- name    : ClusterDecomp_Instance
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:08:56.097934+00:00
 -- url     : https://prove2.me/theorems/e2edcf21-4cb3-4a65-8fbe-9dd2f4fe3cf8
 -- title:

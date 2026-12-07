@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ee.hex_5e.Def_SecondBestMatch_IsBIC
 -- name    : SecondBestMatch_IsBIC
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:19:42.647336+00:00
 -- url     : https://prove2.me/theorems/ee5e6f19-4773-4b35-b2d4-82aeb8d2f298
 -- title:

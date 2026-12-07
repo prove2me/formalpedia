@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ab.hex_bc.Def_CongestionTaxes_gRatio
 -- name    : CongestionTaxes_gRatio
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:31:49.384321+00:00
 -- url     : https://prove2.me/theorems/abbcfb44-6abc-4de9-8aaf-8278daf0cda8
 -- title:

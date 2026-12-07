@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3c.hex_b8.Thm_SelfAdaptingFNR_dlp_optimal_value
 -- name    : SelfAdaptingFNR.dlp_optimal_value
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:38:39.790341+00:00
 -- url     : https://prove2.me/theorems/3cb88305-fcf7-4e2f-ae6f-b530a187c8bb
 -- title:

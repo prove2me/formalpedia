@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c7.hex_43.Thm_HeisenbergRep_Knill_measurement_correction
 -- name    : HeisenbergRep.Knill.measurement_correction
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:59:28.076497+00:00
 -- url     : https://prove2.me/theorems/c743b7e1-0607-44f6-aa3c-5e80a8cde194
 -- title:

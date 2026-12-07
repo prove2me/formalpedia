@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ab.hex_cf.Def_EulerianLE_Supplement_IsOrientedRing
 -- name    : EulerianLE_Supplement_IsOrientedRing
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:17:23.097195+00:00
 -- url     : https://prove2.me/theorems/abcf8124-0c17-48cb-b918-a01d7c7900af
 -- title:

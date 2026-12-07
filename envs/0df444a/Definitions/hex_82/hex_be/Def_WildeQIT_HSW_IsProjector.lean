@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_82.hex_be.Def_WildeQIT_HSW_IsProjector
 -- name    : WildeQIT_HSW_IsProjector
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T19:11:53.823997+00:00
 -- url     : https://prove2.me/theorems/82beef16-c998-4f3b-8a37-6db8fa06f0c8
 -- title:

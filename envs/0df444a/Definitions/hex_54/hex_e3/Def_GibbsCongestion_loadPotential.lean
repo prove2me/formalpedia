@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_54.hex_e3.Def_GibbsCongestion_loadPotential
 -- name    : GibbsCongestion_loadPotential
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T12:00:25.081895+00:00
 -- url     : https://prove2.me/theorems/54e3217d-5f05-46a5-a052-9ffadff56b78
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_a1.Thm_GlobalTheory_VmTwo_twoSided_goodInert
 -- name    : GlobalTheory.VmTwo.twoSided_goodInert
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:00:11.259939+00:00
 -- url     : https://prove2.me/theorems/6ea16ce8-4333-5a9e-89d8-ab6d7e226e54

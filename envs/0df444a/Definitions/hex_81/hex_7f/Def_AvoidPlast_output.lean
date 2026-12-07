@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_81.hex_7f.Def_AvoidPlast_output
 -- name    : AvoidPlast_output
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:46:18.073093+00:00
 -- url     : https://prove2.me/theorems/817f1863-ddf2-43b3-9273-4ff6787b1a2b
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_08.hex_04.Def_DoublingMST_IsCriticalLevel
 -- name    : DoublingMST_IsCriticalLevel
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:31:33.606619+00:00
 -- url     : https://prove2.me/theorems/08043db5-6642-4ee9-b6c9-4b37be25d156
 -- title:

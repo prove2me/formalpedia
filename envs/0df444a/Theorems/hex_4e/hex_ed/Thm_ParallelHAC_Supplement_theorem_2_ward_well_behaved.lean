@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4e.hex_ed.Thm_ParallelHAC_Supplement_theorem_2_ward_well_behaved
 -- name    : ParallelHAC.Supplement.theorem_2_ward_well_behaved
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:34:08.037304+00:00
 -- url     : https://prove2.me/theorems/4eed0bb3-df90-4a1a-b9a4-ee1e460102f2
 -- title:

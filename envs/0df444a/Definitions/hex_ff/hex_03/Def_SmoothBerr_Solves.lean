@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ff.hex_03.Def_SmoothBerr_Solves
 -- name    : SmoothBerr_Solves
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:27:15.214143+00:00
 -- url     : https://prove2.me/theorems/ff030cb8-09da-4ab6-a9b4-852846ceeca5
 -- title:

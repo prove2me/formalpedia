@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_05.Thm_GlobalTheory_T_exists_local_dictionary_splitPlace
 -- name    : GlobalTheory.T.exists_local_dictionary_splitPlace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T19:09:56.933368+00:00
 -- url     : https://prove2.me/theorems/930571d3-24d7-5fcb-ab50-43211fa003fd

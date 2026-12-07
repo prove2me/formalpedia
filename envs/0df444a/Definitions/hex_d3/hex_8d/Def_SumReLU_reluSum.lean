@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d3.hex_8d.Def_SumReLU_reluSum
 -- name    : SumReLU_reluSum
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T08:25:23.203423+00:00
 -- url     : https://prove2.me/theorems/d38de759-7754-4bab-a1bd-914a5714a3b9
 -- title:

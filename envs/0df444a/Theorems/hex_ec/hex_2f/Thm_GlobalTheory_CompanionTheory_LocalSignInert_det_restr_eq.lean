@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_2f.Thm_GlobalTheory_CompanionTheory_LocalSignInert_det_restr_eq
 -- name    : GlobalTheory.CompanionTheory.LocalSignInert.det_restr_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:25:49.122967+00:00
 -- url     : https://prove2.me/theorems/ec2fbd38-ff34-557b-a1fc-b1fa0edc8d8e

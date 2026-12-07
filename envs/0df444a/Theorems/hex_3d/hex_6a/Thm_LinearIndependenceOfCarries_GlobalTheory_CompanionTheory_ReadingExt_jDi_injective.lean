@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_6a.Thm_LinearIndependenceOfCarries_GlobalTheory_CompanionTheory_ReadingExt_jDi_injective
 -- name    : LinearIndependenceOfCarries.GlobalTheory.CompanionTheory.ReadingExt.jDi_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:25:36.429677+00:00
 -- url     : https://prove2.me/theorems/3d6afac1-b627-54c3-8310-219a5aff7dcc

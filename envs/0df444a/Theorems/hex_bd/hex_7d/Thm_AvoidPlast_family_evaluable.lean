@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_bd.hex_7d.Thm_AvoidPlast_family_evaluable
 -- name    : AvoidPlast.family_evaluable
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:48:58.314245+00:00
 -- url     : https://prove2.me/theorems/bd7dab74-65fe-449a-8b57-a78002c27bbe
 -- title:

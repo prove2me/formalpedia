@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7d.hex_34.Thm_RobustBoolPCSP_Supplement_theorem_5_20
 -- name    : RobustBoolPCSP.Supplement.theorem_5_20
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:34:27.682974+00:00
 -- url     : https://prove2.me/theorems/7d346e9c-3dcc-4ba2-960a-99f21ea294a8
 -- title:

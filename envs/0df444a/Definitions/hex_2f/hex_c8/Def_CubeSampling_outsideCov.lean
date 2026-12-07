@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2f.hex_c8.Def_CubeSampling_outsideCov
 -- name    : CubeSampling_outsideCov
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:16:12.253199+00:00
 -- url     : https://prove2.me/theorems/2fc89c0f-dc1f-425b-9b84-a6cb68561d13
 -- title:

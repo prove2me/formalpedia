@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bf.hex_bb.Def_RecoveringBandits_IsAlg2Run
 -- name    : RecoveringBandits_IsAlg2Run
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T07:56:47.830028+00:00
 -- url     : https://prove2.me/theorems/bfbb632a-6ee4-4a2e-8ae5-208c84c9e06c
 -- title:

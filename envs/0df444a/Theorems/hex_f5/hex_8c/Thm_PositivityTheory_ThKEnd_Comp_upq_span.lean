@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_8c.Thm_PositivityTheory_ThKEnd_Comp_upq_span
 -- name    : PositivityTheory.ThKEnd.Comp.upq_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:35:07.648842+00:00
 -- url     : https://prove2.me/theorems/f58c67fd-d467-5479-aaa0-db4700383e77

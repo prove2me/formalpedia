@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d1.hex_1d.Thm_PlantedIQP_lemma_40
 -- name    : PlantedIQP.lemma_40
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:21:26.130053+00:00
 -- url     : https://prove2.me/theorems/d11dcad4-1b92-4410-aa2b-79aa63c6f093
 -- title:

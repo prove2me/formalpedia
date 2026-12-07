@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3f.hex_0c.Def_MaxMinFracSched_Supplement_IsWeightedScaledEDF
 -- name    : MaxMinFracSched_Supplement_IsWeightedScaledEDF
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T19:11:35.322731+00:00
 -- url     : https://prove2.me/theorems/3f0c4321-d3d0-44cc-bb47-6b01670e7a74
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cc.hex_d8.Def_LipStableCA_emd
 -- name    : LipStableCA_emd
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:47:12.25098+00:00
 -- url     : https://prove2.me/theorems/ccd88c9f-fbc9-4919-8829-ec5a50da69ee
 -- title:

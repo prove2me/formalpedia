@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fb.hex_af.Def_NashStackelberg_IsPNE
 -- name    : NashStackelberg_IsPNE
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:14:12.466152+00:00
 -- url     : https://prove2.me/theorems/fbaf93e8-2482-45d8-ab40-4d69365283ca
 -- title:

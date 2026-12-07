@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_25.hex_85.Def_KhintchineTwoRegime_fourProfile
 -- name    : KhintchineTwoRegime_fourProfile
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:33:37.954947+00:00
 -- url     : https://prove2.me/theorems/258569ab-ffe5-4efa-a22f-f7c30a9e8025
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6f.hex_78.Def_ProperHalfspace_InfluencePCA
 -- name    : ProperHalfspace_InfluencePCA
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:02:50.473125+00:00
 -- url     : https://prove2.me/theorems/6f78f169-b73b-4ed1-b6f2-90314f0e7922
 -- title:

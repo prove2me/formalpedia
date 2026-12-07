@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_52.hex_9f.Thm_ReserveLB_partition_rounding
 -- name    : ReserveLB.partition_rounding
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:30:22.654211+00:00
 -- url     : https://prove2.me/theorems/529f8157-caa1-4be7-a5bf-974501d73f95
 -- title:

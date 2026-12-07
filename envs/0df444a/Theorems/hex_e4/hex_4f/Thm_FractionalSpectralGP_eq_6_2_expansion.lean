@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e4.hex_4f.Thm_FractionalSpectralGP_eq_6_2_expansion
 -- name    : FractionalSpectralGP.eq_6_2_expansion
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:30:52.74362+00:00
 -- url     : https://prove2.me/theorems/e44f4792-0345-4ab6-b3f6-a88e82d89b28
 -- title:

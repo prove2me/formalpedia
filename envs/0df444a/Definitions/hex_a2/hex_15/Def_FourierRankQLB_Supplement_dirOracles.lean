@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a2.hex_15.Def_FourierRankQLB_Supplement_dirOracles
 -- name    : FourierRankQLB_Supplement_dirOracles
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T23:12:42.921224+00:00
 -- url     : https://prove2.me/theorems/a21549db-39d9-40d3-bb1d-2eeffd5dec5b
 -- title:

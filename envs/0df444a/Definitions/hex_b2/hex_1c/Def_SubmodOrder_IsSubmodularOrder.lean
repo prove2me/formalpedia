@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b2.hex_1c.Def_SubmodOrder_IsSubmodularOrder
 -- name    : SubmodOrder_IsSubmodularOrder
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:36:48.448993+00:00
 -- url     : https://prove2.me/theorems/b21c7e4b-004f-4cd9-981c-ed27501ae54e
 -- title:

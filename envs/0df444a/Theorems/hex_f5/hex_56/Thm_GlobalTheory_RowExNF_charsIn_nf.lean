@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_56.Thm_GlobalTheory_RowExNF_charsIn_nf
 -- name    : GlobalTheory.RowExNF.charsIn_nf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T20:50:09.335773+00:00
 -- url     : https://prove2.me/theorems/f5566156-75e2-515a-992f-b36140eb1c84

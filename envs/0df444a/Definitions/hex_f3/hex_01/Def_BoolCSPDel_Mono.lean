@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f3.hex_01.Def_BoolCSPDel_Mono
 -- name    : BoolCSPDel_Mono
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T15:55:45.933723+00:00
 -- url     : https://prove2.me/theorems/f301a56c-8db1-4c10-9812-cac60f134c09
 -- title:

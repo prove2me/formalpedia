@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_71.hex_40.Def_StretchDepth_PartialAssign
 -- name    : StretchDepth_PartialAssign
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:04:07.73408+00:00
 -- url     : https://prove2.me/theorems/7140f3b1-bce2-491a-bb2b-ce27de02ddce
 -- title:

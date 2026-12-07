@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_4f.Thm_GlobalTheory_IntTerm_RecTerm_isInCell_ptOf
 -- name    : GlobalTheory.IntTerm.RecTerm.isInCell_ptOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:40:21.627829+00:00
 -- url     : https://prove2.me/theorems/5f4f1602-f853-5dd8-8a30-52e90a482bb9

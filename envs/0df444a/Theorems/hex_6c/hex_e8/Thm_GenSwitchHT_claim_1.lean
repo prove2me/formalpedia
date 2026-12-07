@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6c.hex_e8.Thm_GenSwitchHT_claim_1
 -- name    : GenSwitchHT.claim_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:20:38.61773+00:00
 -- url     : https://prove2.me/theorems/6ce8aa71-5ea7-48d9-a9db-c0f3750ac6b4
 -- title:

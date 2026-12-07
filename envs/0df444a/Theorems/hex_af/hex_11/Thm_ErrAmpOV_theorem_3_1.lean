@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_af.hex_11.Thm_ErrAmpOV_theorem_3_1
 -- name    : ErrAmpOV.theorem_3_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:39:40.454224+00:00
 -- url     : https://prove2.me/theorems/af111b90-49da-43e9-a765-16817b4d700c
 -- title:

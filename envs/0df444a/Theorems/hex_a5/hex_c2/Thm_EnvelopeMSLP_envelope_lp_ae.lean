@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a5.hex_c2.Thm_EnvelopeMSLP_envelope_lp_ae
 -- name    : EnvelopeMSLP.envelope_lp_ae
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:28:39.256418+00:00
 -- url     : https://prove2.me/theorems/a5c2fb5d-dc6f-4b80-94f7-cde483ff3bf9
 -- title:

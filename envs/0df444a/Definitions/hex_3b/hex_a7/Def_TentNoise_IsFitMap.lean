@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3b.hex_a7.Def_TentNoise_IsFitMap
 -- name    : TentNoise_IsFitMap
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-12T06:40:05.883062+00:00
 -- url     : https://prove2.me/theorems/3ba75c35-41a0-49dc-aa7f-5e7d36bf3238
 -- title:

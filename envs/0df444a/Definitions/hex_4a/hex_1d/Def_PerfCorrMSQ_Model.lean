@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4a.hex_1d.Def_PerfCorrMSQ_Model
 -- name    : PerfCorrMSQ_Model
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:39:02.563276+00:00
 -- url     : https://prove2.me/theorems/4a1d60aa-dc58-4b85-8021-520715474cfa
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ef.hex_a1.Def_CombOpt_MinCostFlow_Digraph_delta
 -- name    : CombOpt_MinCostFlow_Digraph_delta
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:01:09.686957+00:00
 -- url     : https://prove2.me/theorems/efa10c3c-2d83-4062-a409-2ff7b9a76150
 -- title:

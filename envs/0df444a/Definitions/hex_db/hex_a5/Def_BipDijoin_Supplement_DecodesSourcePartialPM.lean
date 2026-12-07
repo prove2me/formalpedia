@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_db.hex_a5.Def_BipDijoin_Supplement_DecodesSourcePartialPM
 -- name    : BipDijoin_Supplement_DecodesSourcePartialPM
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T09:51:42.780897+00:00
 -- url     : https://prove2.me/theorems/dba5ab12-c1ac-4278-89f3-27dd17e5e08c
 -- title:

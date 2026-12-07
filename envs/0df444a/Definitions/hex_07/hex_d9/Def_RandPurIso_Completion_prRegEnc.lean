@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_07.hex_d9.Def_RandPurIso_Completion_prRegEnc
 -- name    : RandPurIso_Completion_prRegEnc
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:29:20.291647+00:00
 -- url     : https://prove2.me/theorems/07d9944b-ad08-4a09-926c-7c01060d2c7f
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ec.hex_12.Thm_OnlineBinCover_lemma_B_8
 -- name    : OnlineBinCover.lemma_B_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:53:38.001349+00:00
 -- url     : https://prove2.me/theorems/ec12f098-ff18-4974-9156-c6225ca648f5
 -- title:

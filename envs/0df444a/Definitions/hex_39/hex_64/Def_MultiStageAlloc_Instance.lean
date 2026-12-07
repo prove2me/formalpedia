@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_39.hex_64.Def_MultiStageAlloc_Instance
 -- name    : MultiStageAlloc_Instance
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T05:29:53.144191+00:00
 -- url     : https://prove2.me/theorems/39647285-5f67-4d81-a90f-561471868b5f
 -- title:

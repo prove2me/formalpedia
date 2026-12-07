@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_b9.Thm_PositivityTheory_Rg_Sw_Glob_GaussH_actZ_K
 -- name    : PositivityTheory.Rg.Sw.Glob.GaussH.actZ_K
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T05:48:58.016791+00:00
 -- url     : https://prove2.me/theorems/beb9582a-cc3b-5f4b-b4ca-6e69458af4a0

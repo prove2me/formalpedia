@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_dd.hex_12.Thm_PertComp_lemma_2_7
 -- name    : PertComp.lemma_2_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:13:28.492047+00:00
 -- url     : https://prove2.me/theorems/dd12e02b-cab7-4761-83ff-d260696f5780
 -- title:

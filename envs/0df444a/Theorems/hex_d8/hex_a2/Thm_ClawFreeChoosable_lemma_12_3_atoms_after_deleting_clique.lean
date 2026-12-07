@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d8.hex_a2.Thm_ClawFreeChoosable_lemma_12_3_atoms_after_deleting_clique
 -- name    : ClawFreeChoosable.lemma_12_3_atoms_after_deleting_clique
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:47:54.218194+00:00
 -- url     : https://prove2.me/theorems/d8a2c4c1-88f0-4a64-bbc9-993a115aa6ea
 -- title:

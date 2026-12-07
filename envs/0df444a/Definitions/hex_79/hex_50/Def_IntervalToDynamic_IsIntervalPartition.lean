@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_79.hex_50.Def_IntervalToDynamic_IsIntervalPartition
 -- name    : IntervalToDynamic_IsIntervalPartition
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:19:51.725526+00:00
 -- url     : https://prove2.me/theorems/79507c83-9b42-4869-ac61-4cadc06df2a7
 -- title:

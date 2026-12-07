@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_52.hex_ac.Def_ManipPotential_Supplement_pluralityWithRunoff
 -- name    : ManipPotential_Supplement_pluralityWithRunoff
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:02:25.611011+00:00
 -- url     : https://prove2.me/theorems/52ac4e70-0e68-4081-b2f2-4a7aa3cecaf7
 -- title:

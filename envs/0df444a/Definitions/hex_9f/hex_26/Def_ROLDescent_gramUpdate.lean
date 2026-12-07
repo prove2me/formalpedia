@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9f.hex_26.Def_ROLDescent_gramUpdate
 -- name    : ROLDescent_gramUpdate
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T21:44:03.258386+00:00
 -- url     : https://prove2.me/theorems/9f2663df-8b7a-4ec7-8fe7-5d319707f96f
 -- title:

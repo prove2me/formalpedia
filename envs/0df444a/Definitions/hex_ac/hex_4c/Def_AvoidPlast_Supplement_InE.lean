@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ac.hex_4c.Def_AvoidPlast_Supplement_InE
 -- name    : AvoidPlast_Supplement_InE
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:47:22.057367+00:00
 -- url     : https://prove2.me/theorems/ac4c7376-03ce-4270-9f76-638c10484078
 -- title:

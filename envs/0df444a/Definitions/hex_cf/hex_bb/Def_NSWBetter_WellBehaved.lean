@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cf.hex_bb.Def_NSWBetter_WellBehaved
 -- name    : NSWBetter_WellBehaved
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:54:48.830366+00:00
 -- url     : https://prove2.me/theorems/cfbbb058-86a9-447e-9ae6-c0b46c0616c3
 -- title:

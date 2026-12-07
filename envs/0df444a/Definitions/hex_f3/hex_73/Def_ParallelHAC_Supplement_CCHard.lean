@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f3.hex_73.Def_ParallelHAC_Supplement_CCHard
 -- name    : ParallelHAC_Supplement_CCHard
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:32:12.630304+00:00
 -- url     : https://prove2.me/theorems/f3739946-6b22-4ac9-a95f-4455eb4829c7
 -- title:

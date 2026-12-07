@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_67.hex_68.Def_DDNNFNeg_HasEdge
 -- name    : DDNNFNeg_HasEdge
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:18:05.888554+00:00
 -- url     : https://prove2.me/theorems/67687f00-9a7d-49b5-8efe-03ea562f76c3
 -- title:

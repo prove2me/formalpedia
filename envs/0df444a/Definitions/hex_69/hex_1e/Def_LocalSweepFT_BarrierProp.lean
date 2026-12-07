@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_69.hex_1e.Def_LocalSweepFT_BarrierProp
 -- name    : LocalSweepFT_BarrierProp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T08:41:36.513232+00:00
 -- url     : https://prove2.me/theorems/691ede25-80da-4d62-8828-ff642bd96204
 -- title:

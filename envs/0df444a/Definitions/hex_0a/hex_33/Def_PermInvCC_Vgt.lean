@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0a.hex_33.Def_PermInvCC_Vgt
 -- name    : PermInvCC_Vgt
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T20:26:08.231985+00:00
 -- url     : https://prove2.me/theorems/0a33bf40-002d-43fd-b8c9-0f1a0e830728
 -- title:

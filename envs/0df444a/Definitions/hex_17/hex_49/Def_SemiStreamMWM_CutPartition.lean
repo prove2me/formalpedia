@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_17.hex_49.Def_SemiStreamMWM_CutPartition
 -- name    : SemiStreamMWM_CutPartition
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:19:21.638357+00:00
 -- url     : https://prove2.me/theorems/1749ad48-83c4-4829-9d10-2fbb2f480be6
 -- title:

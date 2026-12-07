@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2c.hex_7a.Thm_SteinerAPX_lemma_16
 -- name    : SteinerAPX.lemma_16
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:37:02.793419+00:00
 -- url     : https://prove2.me/theorems/2c7a1e44-34fd-47f7-a03d-182797f1562c
 -- title:

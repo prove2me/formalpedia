@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_1b.Thm_GlobalTheory_T_local_character_finite_extension
 -- name    : GlobalTheory.T.local_character_finite_extension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:08:04.392169+00:00
 -- url     : https://prove2.me/theorems/851bc09b-f29b-5063-89ec-e60c54980f6f

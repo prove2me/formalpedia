@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_48.hex_db.Def_GL2QFT_InductionTransform
 -- name    : GL2QFT_InductionTransform
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:15:40.065925+00:00
 -- url     : https://prove2.me/theorems/48db5348-b1df-4e41-879c-abc49b20f5a5
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_b6.Thm_GlobalTheory_ThK_mem_UAtSub
 -- name    : GlobalTheory.ThK.mem_UAtSub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:27:57.845104+00:00
 -- url     : https://prove2.me/theorems/93b6cdcf-5f17-5da3-8bcf-5285b5973d00

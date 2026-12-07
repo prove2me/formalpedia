@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_eb.hex_5b.Def_GnpColoring_heatBathMatrix
 -- name    : GnpColoring_heatBathMatrix
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:31:37.662228+00:00
 -- url     : https://prove2.me/theorems/eb5bf365-6388-49af-a918-03a1aa4fb8c7
 -- title:

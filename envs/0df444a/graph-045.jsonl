@@ -8388,7 +8388,7 @@
 {"parent": "RSBDDHard.lemma_3_3", "child": "RSBDDHard_recipProd", "via": ["statement"]}
 {"parent": "RSBDDHardness.PolyGap.Supplement.theorem_a_2", "child": "RSBDDHardness_PolyGap_Algebra", "via": ["statement"]}
 {"parent": "RSBDDHardness.PolyGap.lemma_6_1", "child": "RSBDDHardness_PolyGap_Algebra", "via": ["solution", "statement"]}
-{"parent": "RSBDDHardness.PolyGap.proposition_3_5", "child": "RSBDDHardness_PolyGap_Algebra", "via": ["statement"]}
+{"parent": "RSBDDHardness.PolyGap.proposition_3_5", "child": "RSBDDHardness_PolyGap_Algebra", "via": ["solution", "statement"]}
 {"parent": "RSBDDHardness.PolyGap.theorem_5_1", "child": "RSBDDHardness_PolyGap_Algebra", "via": ["statement"]}
 {"parent": "RSBDDHardness.PolyGap.theorem_5_2", "child": "RSBDDHardness_PolyGap_Algebra", "via": ["statement"]}
 {"parent": "RSBDDHardness.PolyGap.theorem_7_1", "child": "RSBDDHardness_PolyGap_Algebra", "via": ["statement"]}
@@ -9709,8 +9709,8 @@
 {"parent": "RamanujanLostNotebook.PartI.entry_11_2_1_a", "child": "RamanujanLostNotebook_PartI_shared_qPoch", "via": ["solution", "statement"]}
 {"parent": "RamanujanLostNotebook.PartI.entry_11_2_1_a", "child": "RamanujanLostNotebook_PartI_shared_qPochInf", "via": ["solution", "statement"]}
 {"parent": "RamanujanLostNotebook.PartI.entry_11_2_1_a", "child": "RamanujanLostNotebook_PartI_shared_rrG", "via": ["solution", "statement"]}
-{"parent": "RamanujanLostNotebook.PartI.entry_12_2_1", "child": "RamanujanLostNotebook_PartI_shared_qPoch", "via": ["statement"]}
-{"parent": "RamanujanLostNotebook.PartI.entry_12_2_1", "child": "RamanujanLostNotebook_PartI_shared_qPochInf", "via": ["statement"]}
+{"parent": "RamanujanLostNotebook.PartI.entry_12_2_1", "child": "RamanujanLostNotebook_PartI_shared_qPoch", "via": ["solution", "statement"]}
+{"parent": "RamanujanLostNotebook.PartI.entry_12_2_1", "child": "RamanujanLostNotebook_PartI_shared_qPochInf", "via": ["solution", "statement"]}
 {"parent": "RamanujanLostNotebook.PartI.entry_13_6_1_product", "child": "RamanujanLostNotebook_PartI_ch13_ch13Falling", "via": ["statement"]}
 {"parent": "RamanujanLostNotebook.PartI.entry_13_6_1_product", "child": "RamanujanLostNotebook_PartI_ch13_ch13Omega", "via": ["statement"]}
 {"parent": "RamanujanLostNotebook.PartI.entry_13_6_1_product", "child": "RamanujanLostNotebook_PartI_ch13_ch13Partitions", "via": ["statement"]}
@@ -9719,16 +9719,16 @@
 {"parent": "RamanujanLostNotebook.PartI.entry_13_6_1_product", "child": "RamanujanLostNotebook_PartI_ch13_ch13Y", "via": ["statement"]}
 {"parent": "RamanujanLostNotebook.PartI.entry_13_6_1_product", "child": "RamanujanLostNotebook_PartI_ch13_ch13YVec", "via": ["statement"]}
 {"parent": "RamanujanLostNotebook.PartI.entry_13_6_1_product", "child": "RamanujanLostNotebook_PartI_shared_qPoch", "via": ["statement"]}
-{"parent": "RamanujanLostNotebook.PartI.entry_14_3_6_a", "child": "RamanujanLostNotebook_PartI_ch14_ch14A", "via": ["statement"]}
-{"parent": "RamanujanLostNotebook.PartI.entry_14_3_6_a", "child": "RamanujanLostNotebook_PartI_ch14_ch14C", "via": ["statement"]}
-{"parent": "RamanujanLostNotebook.PartI.entry_14_3_6_a", "child": "RamanujanLostNotebook_PartI_ch14_ch14Chi3", "via": ["statement"]}
-{"parent": "RamanujanLostNotebook.PartI.entry_14_3_6_a", "child": "RamanujanLostNotebook_PartI_shared_eulerF", "via": ["statement"]}
-{"parent": "RamanujanLostNotebook.PartI.entry_14_3_6_a", "child": "RamanujanLostNotebook_PartI_shared_qPochInf", "via": ["statement"]}
-{"parent": "RamanujanLostNotebook.PartI.entry_15_7_1_a", "child": "RamanujanLostNotebook_PartI_ch15_ch15Elliptic", "via": ["statement"]}
-{"parent": "RamanujanLostNotebook.PartI.entry_15_7_1_a", "child": "RamanujanLostNotebook_PartI_ch15_ch15F", "via": ["statement"]}
-{"parent": "RamanujanLostNotebook.PartI.entry_15_7_1_a", "child": "RamanujanLostNotebook_PartI_ch15_ch15V15", "via": ["statement"]}
-{"parent": "RamanujanLostNotebook.PartI.entry_15_7_1_a", "child": "RamanujanLostNotebook_PartI_shared_eulerF", "via": ["statement"]}
-{"parent": "RamanujanLostNotebook.PartI.entry_15_7_1_a", "child": "RamanujanLostNotebook_PartI_shared_qPochInf", "via": ["statement"]}
+{"parent": "RamanujanLostNotebook.PartI.entry_14_3_6_a", "child": "RamanujanLostNotebook_PartI_ch14_ch14A", "via": ["solution", "statement"]}
+{"parent": "RamanujanLostNotebook.PartI.entry_14_3_6_a", "child": "RamanujanLostNotebook_PartI_ch14_ch14C", "via": ["solution", "statement"]}
+{"parent": "RamanujanLostNotebook.PartI.entry_14_3_6_a", "child": "RamanujanLostNotebook_PartI_ch14_ch14Chi3", "via": ["solution", "statement"]}
+{"parent": "RamanujanLostNotebook.PartI.entry_14_3_6_a", "child": "RamanujanLostNotebook_PartI_shared_eulerF", "via": ["solution", "statement"]}
+{"parent": "RamanujanLostNotebook.PartI.entry_14_3_6_a", "child": "RamanujanLostNotebook_PartI_shared_qPochInf", "via": ["solution", "statement"]}
+{"parent": "RamanujanLostNotebook.PartI.entry_15_7_1_a", "child": "RamanujanLostNotebook_PartI_ch15_ch15Elliptic", "via": ["solution", "statement"]}
+{"parent": "RamanujanLostNotebook.PartI.entry_15_7_1_a", "child": "RamanujanLostNotebook_PartI_ch15_ch15F", "via": ["solution", "statement"]}
+{"parent": "RamanujanLostNotebook.PartI.entry_15_7_1_a", "child": "RamanujanLostNotebook_PartI_ch15_ch15V15", "via": ["solution", "statement"]}
+{"parent": "RamanujanLostNotebook.PartI.entry_15_7_1_a", "child": "RamanujanLostNotebook_PartI_shared_eulerF", "via": ["solution", "statement"]}
+{"parent": "RamanujanLostNotebook.PartI.entry_15_7_1_a", "child": "RamanujanLostNotebook_PartI_shared_qPochInf", "via": ["solution", "statement"]}
 {"parent": "RamanujanLostNotebook.PartI.entry_16_1_5", "child": "RamanujanLostNotebook_PartI_shared_qPochInf", "via": ["solution", "statement"]}
 {"parent": "RamanujanLostNotebook.PartI.entry_17_2_5", "child": "RamanujanLostNotebook_PartI_ch17_ch17EtaQuotient", "via": ["statement"]}
 {"parent": "RamanujanLostNotebook.PartI.entry_17_2_5", "child": "RamanujanLostNotebook_PartI_shared_eulerF", "via": ["statement"]}
@@ -9761,26 +9761,26 @@
 {"parent": "RamanujanLostNotebook.PartI.entry_6_2_1", "child": "RamanujanLostNotebook_PartI_ch06_ch6RegularCF", "via": ["statement"]}
 {"parent": "RamanujanLostNotebook.PartI.entry_6_2_1", "child": "RamanujanLostNotebook_PartI_ch06_ch6Term", "via": ["statement"]}
 {"parent": "RamanujanLostNotebook.PartI.entry_6_2_1", "child": "RamanujanLostNotebook_PartI_shared_qPoch", "via": ["statement"]}
-{"parent": "RamanujanLostNotebook.PartI.entry_7_3_1_expansion", "child": "RamanujanLostNotebook_PartI_ch07_ch07CFConverges", "via": ["statement"]}
-{"parent": "RamanujanLostNotebook.PartI.entry_7_3_1_expansion", "child": "RamanujanLostNotebook_PartI_ch07_ch07Chi3", "via": ["statement"]}
-{"parent": "RamanujanLostNotebook.PartI.entry_7_3_1_expansion", "child": "RamanujanLostNotebook_PartI_ch07_ch07Coefficient", "via": ["statement"]}
-{"parent": "RamanujanLostNotebook.PartI.entry_7_3_1_expansion", "child": "RamanujanLostNotebook_PartI_ch07_ch07Continuants", "via": ["statement"]}
-{"parent": "RamanujanLostNotebook.PartI.entry_7_3_1_expansion", "child": "RamanujanLostNotebook_PartI_ch07_ch07Convergent", "via": ["statement"]}
-{"parent": "RamanujanLostNotebook.PartI.entry_7_3_1_expansion", "child": "RamanujanLostNotebook_PartI_ch07_ch07L", "via": ["statement"]}
-{"parent": "RamanujanLostNotebook.PartI.entry_7_3_1_expansion", "child": "RamanujanLostNotebook_PartI_ch07_ch07LTerm", "via": ["statement"]}
-{"parent": "RamanujanLostNotebook.PartI.entry_7_3_1_expansion", "child": "RamanujanLostNotebook_PartI_ch07_ch07MinusDenominator", "via": ["statement"]}
-{"parent": "RamanujanLostNotebook.PartI.entry_7_3_1_expansion", "child": "RamanujanLostNotebook_PartI_ch07_ch07MinusNumerator", "via": ["statement"]}
-{"parent": "RamanujanLostNotebook.PartI.entry_7_3_1_expansion", "child": "RamanujanLostNotebook_PartI_ch07_ch07Moment", "via": ["statement"]}
-{"parent": "RamanujanLostNotebook.PartI.entry_7_3_1_expansion", "child": "RamanujanLostNotebook_PartI_ch07_ch07OddG", "via": ["statement"]}
-{"parent": "RamanujanLostNotebook.PartI.entry_7_3_1_expansion", "child": "RamanujanLostNotebook_PartI_ch07_ch07Poch", "via": ["statement"]}
-{"parent": "RamanujanLostNotebook.PartI.entry_7_3_1_expansion", "child": "RamanujanLostNotebook_PartI_ch07_ch07PochConverges", "via": ["statement"]}
-{"parent": "RamanujanLostNotebook.PartI.entry_7_3_1_expansion", "child": "RamanujanLostNotebook_PartI_ch07_ch07Product", "via": ["statement"]}
-{"parent": "RamanujanLostNotebook.PartI.entry_7_3_1_expansion", "child": "RamanujanLostNotebook_PartI_ch07_ch07Zeta", "via": ["statement"]}
-{"parent": "RamanujanLostNotebook.PartI.entry_7_3_1_expansion", "child": "RamanujanLostNotebook_PartI_shared_qPochInf", "via": ["statement"]}
-{"parent": "RamanujanLostNotebook.PartI.entry_8_2_2", "child": "RamanujanLostNotebook_PartI_ch08_ch08P", "via": ["statement"]}
-{"parent": "RamanujanLostNotebook.PartI.entry_8_2_2", "child": "RamanujanLostNotebook_PartI_ch08_ch08PQ0", "via": ["statement"]}
-{"parent": "RamanujanLostNotebook.PartI.entry_8_2_2", "child": "RamanujanLostNotebook_PartI_ch08_ch08Q", "via": ["statement"]}
-{"parent": "RamanujanLostNotebook.PartI.entry_8_2_2", "child": "RamanujanLostNotebook_PartI_shared_qPochInf", "via": ["statement"]}
+{"parent": "RamanujanLostNotebook.PartI.entry_7_3_1_expansion", "child": "RamanujanLostNotebook_PartI_ch07_ch07CFConverges", "via": ["solution", "statement"]}
+{"parent": "RamanujanLostNotebook.PartI.entry_7_3_1_expansion", "child": "RamanujanLostNotebook_PartI_ch07_ch07Chi3", "via": ["solution", "statement"]}
+{"parent": "RamanujanLostNotebook.PartI.entry_7_3_1_expansion", "child": "RamanujanLostNotebook_PartI_ch07_ch07Coefficient", "via": ["solution", "statement"]}
+{"parent": "RamanujanLostNotebook.PartI.entry_7_3_1_expansion", "child": "RamanujanLostNotebook_PartI_ch07_ch07Continuants", "via": ["solution", "statement"]}
+{"parent": "RamanujanLostNotebook.PartI.entry_7_3_1_expansion", "child": "RamanujanLostNotebook_PartI_ch07_ch07Convergent", "via": ["solution", "statement"]}
+{"parent": "RamanujanLostNotebook.PartI.entry_7_3_1_expansion", "child": "RamanujanLostNotebook_PartI_ch07_ch07L", "via": ["solution", "statement"]}
+{"parent": "RamanujanLostNotebook.PartI.entry_7_3_1_expansion", "child": "RamanujanLostNotebook_PartI_ch07_ch07LTerm", "via": ["solution", "statement"]}
+{"parent": "RamanujanLostNotebook.PartI.entry_7_3_1_expansion", "child": "RamanujanLostNotebook_PartI_ch07_ch07MinusDenominator", "via": ["solution", "statement"]}
+{"parent": "RamanujanLostNotebook.PartI.entry_7_3_1_expansion", "child": "RamanujanLostNotebook_PartI_ch07_ch07MinusNumerator", "via": ["solution", "statement"]}
+{"parent": "RamanujanLostNotebook.PartI.entry_7_3_1_expansion", "child": "RamanujanLostNotebook_PartI_ch07_ch07Moment", "via": ["solution", "statement"]}
+{"parent": "RamanujanLostNotebook.PartI.entry_7_3_1_expansion", "child": "RamanujanLostNotebook_PartI_ch07_ch07OddG", "via": ["solution", "statement"]}
+{"parent": "RamanujanLostNotebook.PartI.entry_7_3_1_expansion", "child": "RamanujanLostNotebook_PartI_ch07_ch07Poch", "via": ["solution", "statement"]}
+{"parent": "RamanujanLostNotebook.PartI.entry_7_3_1_expansion", "child": "RamanujanLostNotebook_PartI_ch07_ch07PochConverges", "via": ["solution", "statement"]}
+{"parent": "RamanujanLostNotebook.PartI.entry_7_3_1_expansion", "child": "RamanujanLostNotebook_PartI_ch07_ch07Product", "via": ["solution", "statement"]}
+{"parent": "RamanujanLostNotebook.PartI.entry_7_3_1_expansion", "child": "RamanujanLostNotebook_PartI_ch07_ch07Zeta", "via": ["solution", "statement"]}
+{"parent": "RamanujanLostNotebook.PartI.entry_7_3_1_expansion", "child": "RamanujanLostNotebook_PartI_shared_qPochInf", "via": ["solution", "statement"]}
+{"parent": "RamanujanLostNotebook.PartI.entry_8_2_2", "child": "RamanujanLostNotebook_PartI_ch08_ch08P", "via": ["solution", "statement"]}
+{"parent": "RamanujanLostNotebook.PartI.entry_8_2_2", "child": "RamanujanLostNotebook_PartI_ch08_ch08PQ0", "via": ["solution", "statement"]}
+{"parent": "RamanujanLostNotebook.PartI.entry_8_2_2", "child": "RamanujanLostNotebook_PartI_ch08_ch08Q", "via": ["solution", "statement"]}
+{"parent": "RamanujanLostNotebook.PartI.entry_8_2_2", "child": "RamanujanLostNotebook_PartI_shared_qPochInf", "via": ["solution", "statement"]}
 {"parent": "RamanujanLostNotebook.PartI.entry_9_4_1", "child": "RamanujanLostNotebook_PartI_ch09_ch09G", "via": ["statement"]}
 {"parent": "RamanujanLostNotebook.PartI.entry_9_4_1", "child": "RamanujanLostNotebook_PartI_ch09_ch09GTerm", "via": ["statement"]}
 {"parent": "RamanujanLostNotebook.PartI.entry_9_4_1", "child": "RamanujanLostNotebook_PartI_shared_qPoch", "via": ["statement"]}
@@ -19981,8 +19981,8 @@
 {"parent": "RandDelMatroid.Indep.lemma_19", "child": "RandDelMatroid_Indep_MinCircuitSize", "via": ["statement"]}
 {"parent": "RandDelMatroid.Indep.lemma_19", "child": "RandDelMatroid_Indep_RandomDelete", "via": ["statement"]}
 {"parent": "RandDelMatroid.Indep.lemma_19", "child": "RandDelMatroid_Indep_Rooted", "via": ["statement"]}
-{"parent": "RandDelMatroid.Indep.lemma_2", "child": "RandDelMatroid_Indep_Regular", "via": ["statement"]}
-{"parent": "RandDelMatroid.Indep.lemma_2", "child": "RandDelMatroid_Indep_Sums", "via": ["statement"]}
+{"parent": "RandDelMatroid.Indep.lemma_2", "child": "RandDelMatroid_Indep_Regular", "via": ["solution", "statement"]}
+{"parent": "RandDelMatroid.Indep.lemma_2", "child": "RandDelMatroid_Indep_Sums", "via": ["solution", "statement"]}
 {"parent": "RandDelMatroid.Indep.lemma_3", "child": "RandDelMatroid_Indep_Regular", "via": ["statement"]}
 {"parent": "RandDelMatroid.Indep.lemma_3", "child": "RandDelMatroid_Indep_Sums", "via": ["statement"]}
 {"parent": "RandDelMatroid.Indep.lemma_6", "child": "RandDelMatroid_Indep_DecompTree", "via": ["statement"]}
@@ -21666,9 +21666,9 @@
 {"parent": "RandomQueryXOR.lemma_4_6", "child": "RandomQueryXOR_cmi", "via": ["statement"]}
 {"parent": "RandomQueryXOR.lemma_5_2", "child": "RandomQueryXOR_TwoBitProtocol", "via": ["statement"]}
 {"parent": "RandomQueryXOR.lemma_5_2", "child": "RandomQueryXOR_cmi", "via": ["statement"]}
-{"parent": "RandomQueryXOR.observation_4_3", "child": "RandomQueryXOR_hardDist", "via": ["statement"]}
-{"parent": "RandomQueryXOR.observation_4_3", "child": "RandomQueryXOR_sens", "via": ["statement"]}
-{"parent": "RandomQueryXOR.observation_4_3", "child": "RandomQueryXOR_xorLift", "via": ["statement"]}
+{"parent": "RandomQueryXOR.observation_4_3", "child": "RandomQueryXOR_hardDist", "via": ["solution", "statement"]}
+{"parent": "RandomQueryXOR.observation_4_3", "child": "RandomQueryXOR_sens", "via": ["solution", "statement"]}
+{"parent": "RandomQueryXOR.observation_4_3", "child": "RandomQueryXOR_xorLift", "via": ["solution", "statement"]}
 {"parent": "RandomQueryXOR.result_1", "child": "RandomQueryXOR_DetBP", "via": ["statement"]}
 {"parent": "RandomQueryXOR.result_1", "child": "RandomQueryXOR_sens", "via": ["statement"]}
 {"parent": "RandomQueryXOR.result_1", "child": "RandomQueryXOR_successProb", "via": ["statement"]}
@@ -22343,28 +22343,28 @@
 {"parent": "RankRobustAssort.Supplement.claim_EC_15", "child": "RankRobustAssort_InL", "via": ["statement"]}
 {"parent": "RankRobustAssort.Supplement.claim_EC_15", "child": "RankRobustAssort_Reach", "via": ["statement"]}
 {"parent": "RankRobustAssort.Supplement.claim_EC_15", "child": "RankRobustAssort_Supplement_xi", "via": ["statement"]}
-{"parent": "RankRobustAssort.Supplement.lemma_10", "child": "RankRobustAssort_InL", "via": ["statement"]}
-{"parent": "RankRobustAssort.Supplement.lemma_10", "child": "RankRobustAssort_Supplement_Bset", "via": ["statement"]}
-{"parent": "RankRobustAssort.Supplement.lemma_5", "child": "RankRobustAssort_SHat", "via": ["statement"]}
-{"parent": "RankRobustAssort.Supplement.lemma_5", "child": "RankRobustAssort_Supplement_revPast", "via": ["statement"]}
-{"parent": "RankRobustAssort.Supplement.lemma_EC_5", "child": "RankRobustAssort_SHat", "via": ["statement"]}
-{"parent": "RankRobustAssort.Supplement.lemma_EC_5", "child": "RankRobustAssort_Supplement_lamEC16", "via": ["statement"]}
-{"parent": "RankRobustAssort.Supplement.lemma_EC_5", "child": "RankRobustAssort_Supplement_revPast", "via": ["statement"]}
-{"parent": "RankRobustAssort.Supplement.lemma_EC_5", "child": "RankRobustAssort_Supplement_systemEC14", "via": ["statement"]}
-{"parent": "RankRobustAssort.Supplement.lemma_EC_5", "child": "RankRobustAssort_Supplement_vEC15", "via": ["statement"]}
-{"parent": "RankRobustAssort.Supplement.proposition_EC_3", "child": "RankRobustAssort_Supplement_bestCase", "via": ["statement"]}
-{"parent": "RankRobustAssort.Supplement.proposition_EC_3", "child": "RankRobustAssort_Supplement_lpMaxValue", "via": ["statement"]}
+{"parent": "RankRobustAssort.Supplement.lemma_10", "child": "RankRobustAssort_InL", "via": ["solution", "statement"]}
+{"parent": "RankRobustAssort.Supplement.lemma_10", "child": "RankRobustAssort_Supplement_Bset", "via": ["solution", "statement"]}
+{"parent": "RankRobustAssort.Supplement.lemma_5", "child": "RankRobustAssort_SHat", "via": ["solution", "statement"]}
+{"parent": "RankRobustAssort.Supplement.lemma_5", "child": "RankRobustAssort_Supplement_revPast", "via": ["solution", "statement"]}
+{"parent": "RankRobustAssort.Supplement.lemma_EC_5", "child": "RankRobustAssort_SHat", "via": ["solution", "statement"]}
+{"parent": "RankRobustAssort.Supplement.lemma_EC_5", "child": "RankRobustAssort_Supplement_lamEC16", "via": ["solution", "statement"]}
+{"parent": "RankRobustAssort.Supplement.lemma_EC_5", "child": "RankRobustAssort_Supplement_revPast", "via": ["solution", "statement"]}
+{"parent": "RankRobustAssort.Supplement.lemma_EC_5", "child": "RankRobustAssort_Supplement_systemEC14", "via": ["solution", "statement"]}
+{"parent": "RankRobustAssort.Supplement.lemma_EC_5", "child": "RankRobustAssort_Supplement_vEC15", "via": ["solution", "statement"]}
+{"parent": "RankRobustAssort.Supplement.proposition_EC_3", "child": "RankRobustAssort_Supplement_bestCase", "via": ["solution", "statement"]}
+{"parent": "RankRobustAssort.Supplement.proposition_EC_3", "child": "RankRobustAssort_Supplement_lpMaxValue", "via": ["solution", "statement"]}
 {"parent": "RankRobustAssort.Supplement.proposition_EC_4", "child": "RankRobustAssort_Ical", "via": ["statement"]}
 {"parent": "RankRobustAssort.Supplement.proposition_EC_4", "child": "RankRobustAssort_InL", "via": ["statement"]}
 {"parent": "RankRobustAssort.Supplement.proposition_EC_4", "child": "RankRobustAssort_Supplement_xi", "via": ["statement"]}
-{"parent": "RankRobustAssort.Supplement.proposition_EC_5", "child": "RankRobustAssort_InL", "via": ["statement"]}
-{"parent": "RankRobustAssort.Supplement.proposition_EC_5", "child": "RankRobustAssort_Mset", "via": ["statement"]}
-{"parent": "RankRobustAssort.Supplement.proposition_EC_5", "child": "RankRobustAssort_Supplement_xi", "via": ["statement"]}
-{"parent": "RankRobustAssort.Supplement.theorem_2", "child": "RankRobustAssort_IsOptimalRO", "via": ["statement"]}
-{"parent": "RankRobustAssort.Supplement.theorem_2", "child": "RankRobustAssort_SHat", "via": ["statement"]}
-{"parent": "RankRobustAssort.Supplement.theorem_2", "child": "RankRobustAssort_Supplement_revPast", "via": ["statement"]}
-{"parent": "RankRobustAssort.Supplement.theorem_EC_1", "child": "RankRobustAssort_Supplement_IsOptimalOO", "via": ["statement"]}
-{"parent": "RankRobustAssort.Supplement.theorem_EC_1", "child": "RankRobustAssort_Supplement_SHatOO", "via": ["statement"]}
+{"parent": "RankRobustAssort.Supplement.proposition_EC_5", "child": "RankRobustAssort_InL", "via": ["solution", "statement"]}
+{"parent": "RankRobustAssort.Supplement.proposition_EC_5", "child": "RankRobustAssort_Mset", "via": ["solution", "statement"]}
+{"parent": "RankRobustAssort.Supplement.proposition_EC_5", "child": "RankRobustAssort_Supplement_xi", "via": ["solution", "statement"]}
+{"parent": "RankRobustAssort.Supplement.theorem_2", "child": "RankRobustAssort_IsOptimalRO", "via": ["solution", "statement"]}
+{"parent": "RankRobustAssort.Supplement.theorem_2", "child": "RankRobustAssort_SHat", "via": ["solution", "statement"]}
+{"parent": "RankRobustAssort.Supplement.theorem_2", "child": "RankRobustAssort_Supplement_revPast", "via": ["solution", "statement"]}
+{"parent": "RankRobustAssort.Supplement.theorem_EC_1", "child": "RankRobustAssort_Supplement_IsOptimalOO", "via": ["solution", "statement"]}
+{"parent": "RankRobustAssort.Supplement.theorem_EC_1", "child": "RankRobustAssort_Supplement_SHatOO", "via": ["solution", "statement"]}
 {"parent": "RankRobustAssort.claim_EC_1", "child": "RankRobustAssort_Ical", "via": ["statement"]}
 {"parent": "RankRobustAssort.claim_EC_1", "child": "RankRobustAssort_InL", "via": ["statement"]}
 {"parent": "RankRobustAssort.claim_EC_1", "child": "RankRobustAssort_rho", "via": ["statement"]}
@@ -70514,7 +70514,7 @@
 {"parent": "ReciprocityTheory.ChartRestriction.G.FreeQuotientRank.galAct_mem_baseSpan", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_Rationality_FunKerPf", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.G.FreeQuotientRank.galAct_mem_baseSpan", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_Rationality_FunKerSt", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.G.FreeQuotientRank.galAct_mem_baseSpan", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_Rationality_RationalityHolds", "via": ["solution", "statement"]}
-{"parent": "ReciprocityTheory.ChartRestriction.G.FreeQuotientRank.galAct_tmul", "child": "ReciprocityTheory.ChartRestriction.G.FreeQuotientRank.DescPf.galAct_tmul", "via": ["statement"]}
+{"parent": "ReciprocityTheory.ChartRestriction.G.FreeQuotientRank.galAct_tmul", "child": "ReciprocityTheory.ChartRestriction.G.FreeQuotientRank.DescPf.galAct_tmul", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.G.FreeQuotientRank.galAct_tmul", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_Rationality_DescPf", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.G.FreeQuotientRank.galAct_tmul", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_Rationality_FunKerPf", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.ChartRestriction.G.FreeQuotientRank.galAct_tmul", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_Rationality_FunKerSt", "via": ["solution", "statement"]}
@@ -94303,7 +94303,7 @@
 {"parent": "ReciprocityTheory.Coh.KernelCokernelKilling.triv_odd", "child": "ReciprocityTheory_GroupCohomology_PairHomFCoeOfId", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.Coh.KernelCokernelKilling.triv_odd", "child": "ReciprocityTheory_GroupCohomology_Shapiro", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.Coh.KernelCokernelKilling.triv_odd", "child": "ReciprocityTheory_GroupCohomology_ShiftA", "via": ["solution", "statement"]}
-{"parent": "ReciprocityTheory.Coh.LongExactSequenceMaps.H_cls", "child": "ReciprocityTheory.Coh.Cx.Hom.H_cls", "via": ["statement"]}
+{"parent": "ReciprocityTheory.Coh.LongExactSequenceMaps.H_cls", "child": "ReciprocityTheory.Coh.Cx.Hom.H_cls", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.Coh.LongExactSequenceMaps.H_cls", "child": "ReciprocityTheory_GroupCohomology_ConnNatHolds", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.Coh.LongExactSequenceMaps.H_cls", "child": "ReciprocityTheory_GroupCohomology_CupConnRightStatement", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.Coh.LongExactSequenceMaps.H_cls", "child": "ReciprocityTheory_GroupCohomology_DEqZeroOfMemB", "via": ["solution", "statement"]}
@@ -94487,8 +94487,8 @@
 {"parent": "ReciprocityTheory.Coh.ProcyclicCohomology.zpow_mem_iff", "child": "ReciprocityTheory.Coh.ProcyclicCohomology.mem_zpowers_quot", "via": ["solution"]}
 {"parent": "ReciprocityTheory.Coh.ProcyclicCohomology.zpow_mem_iff", "child": "ReciprocityTheory.Coh.ProcyclicCohomology.normal_of_comm", "via": ["solution"]}
 {"parent": "ReciprocityTheory.Coh.ProcyclicCohomology.zpow_mem_iff", "child": "ReciprocityTheory_GroupCohomology_MemZpowersQuot", "via": ["solution", "statement"]}
-{"parent": "ReciprocityTheory.Coh.ProjectiveLinePlaces.H_cls", "child": "ReciprocityTheory.Coh.Cx.Hom.H_cls", "via": ["statement"]}
-{"parent": "ReciprocityTheory.Coh.ProjectiveLinePlaces.H_cls", "child": "ReciprocityTheory.Coh.LongExactSequenceMaps.H_cls", "via": ["statement"]}
+{"parent": "ReciprocityTheory.Coh.ProjectiveLinePlaces.H_cls", "child": "ReciprocityTheory.Coh.Cx.Hom.H_cls", "via": ["solution", "statement"]}
+{"parent": "ReciprocityTheory.Coh.ProjectiveLinePlaces.H_cls", "child": "ReciprocityTheory.Coh.LongExactSequenceMaps.H_cls", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.Coh.ProjectiveLinePlaces.H_cls", "child": "ReciprocityTheory_GroupCohomology_ConnNatHolds", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.Coh.ProjectiveLinePlaces.H_cls", "child": "ReciprocityTheory_GroupCohomology_CupConnRightStatement", "via": ["solution", "statement"]}
 {"parent": "ReciprocityTheory.Coh.ProjectiveLinePlaces.H_cls", "child": "ReciprocityTheory_GroupCohomology_DEqZeroOfMemB", "via": ["solution", "statement"]}

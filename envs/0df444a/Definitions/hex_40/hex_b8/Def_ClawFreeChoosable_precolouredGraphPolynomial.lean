@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_40.hex_b8.Def_ClawFreeChoosable_precolouredGraphPolynomial
 -- name    : ClawFreeChoosable_precolouredGraphPolynomial
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:44:57.673318+00:00
 -- url     : https://prove2.me/theorems/40b8c6d9-bfad-4537-94ec-c787dffa12f9
 -- title:

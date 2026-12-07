@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3b.hex_ae.Def_FlowLatRound_Geometry
 -- name    : FlowLatRound_Geometry
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:55:05.525195+00:00
 -- url     : https://prove2.me/theorems/3baeb340-8dbf-413f-8aae-e8dff5b85b87
 -- title:

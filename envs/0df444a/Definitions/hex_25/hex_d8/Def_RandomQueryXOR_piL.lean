@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_25.hex_d8.Def_RandomQueryXOR_piL
 -- name    : RandomQueryXOR_piL
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T05:57:59.393954+00:00
 -- url     : https://prove2.me/theorems/25d8f134-5524-42c3-ae57-2b4a05172aae
 -- title:

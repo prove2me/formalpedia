@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8d.hex_ae.Def_GaussDiffSVP_halfGrid
 -- name    : GaussDiffSVP_halfGrid
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:58:15.062435+00:00
 -- url     : https://prove2.me/theorems/8dae52fd-739a-4f59-9a18-517f74ddfee5
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_cb.Thm_ReciprocityTheory_DiscreteGroups_LocalClassField_exists_of_mem_commutator
 -- name    : ReciprocityTheory.DiscreteGroups.LocalClassField.exists_of_mem_commutator
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:37:28.556475+00:00
 -- url     : https://prove2.me/theorems/1dcbb40b-3816-5df0-8717-bca16f95c035

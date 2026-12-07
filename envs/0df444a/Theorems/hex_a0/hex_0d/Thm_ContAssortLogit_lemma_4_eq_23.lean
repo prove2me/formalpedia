@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a0.hex_0d.Thm_ContAssortLogit_lemma_4_eq_23
 -- name    : ContAssortLogit.lemma_4_eq_23
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:35:16.929704+00:00
 -- url     : https://prove2.me/theorems/a00d1b22-54c6-47d0-9e89-23982c9bfcea
 -- title:

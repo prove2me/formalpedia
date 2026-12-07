@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_76.hex_b1.Thm_LEDPCount_lemma_3_2_expansion
 -- name    : LEDPCount.lemma_3_2_expansion
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:06:18.497835+00:00
 -- url     : https://prove2.me/theorems/76b18dad-7e74-42aa-987f-40af406054c6
 -- title:

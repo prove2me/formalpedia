@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_25.hex_93.Def_ReservationPolicy_Params_sStar
 -- name    : ReservationPolicy_Params_sStar
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T20:25:42.372794+00:00
 -- url     : https://prove2.me/theorems/25936b8e-a74a-4ca1-9311-b266ff35d709
 -- title:

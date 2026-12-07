@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b7.hex_c0.Def_CorrelatedLocalSearch_Supplement_RetryTasks
 -- name    : CorrelatedLocalSearch_Supplement_RetryTasks
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T02:01:25.992871+00:00
 -- url     : https://prove2.me/theorems/b7c0feca-9121-4d7f-b544-ff501d52213a
 -- title:

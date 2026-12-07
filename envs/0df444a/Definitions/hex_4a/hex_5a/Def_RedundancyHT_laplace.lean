@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4a.hex_5a.Def_RedundancyHT_laplace
 -- name    : RedundancyHT_laplace
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:23:41.871013+00:00
 -- url     : https://prove2.me/theorems/4a5a3a06-c964-428b-a59e-d4b652ee95ba
 -- title:

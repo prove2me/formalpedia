@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_14.Thm_GlobalTheory_T_mem_pow_of_mul_mem_pow_bounded_torsion
 -- name    : GlobalTheory.T.mem_pow_of_mul_mem_pow_bounded_torsion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:07:57.558572+00:00
 -- url     : https://prove2.me/theorems/8514be0b-d0a9-5c57-9047-e713d8ea38aa

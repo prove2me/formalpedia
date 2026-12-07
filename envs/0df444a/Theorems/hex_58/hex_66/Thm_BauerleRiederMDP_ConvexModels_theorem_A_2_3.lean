@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_58.hex_66.Thm_BauerleRiederMDP_ConvexModels_theorem_A_2_3
 -- name    : BauerleRiederMDP.ConvexModels.theorem_A_2_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:22:51.165314+00:00
 -- url     : https://prove2.me/theorems/586648fb-595f-4e9a-9f2b-68a69e523288
 -- title:

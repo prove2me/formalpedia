@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_d5.Thm_GlobalTheory_SourceLaw_levelDatum_target_under_sourceLevel_element
 -- name    : GlobalTheory.SourceLaw.levelDatum_target_under_sourceLevel_element
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:06:45.860367+00:00
 -- url     : https://prove2.me/theorems/09d5f4a4-451e-5d57-8246-67754860df31

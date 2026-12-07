@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_0e.hex_0c.Thm_DDNNFNeg_lemma_5_4
 -- name    : DDNNFNeg.lemma_5_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:22:45.650201+00:00
 -- url     : https://prove2.me/theorems/0e0c7092-86f5-4507-850d-08ddfb6b7ce1
 -- title:

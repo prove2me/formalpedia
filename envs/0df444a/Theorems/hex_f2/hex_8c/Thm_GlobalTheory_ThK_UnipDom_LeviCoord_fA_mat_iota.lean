@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_8c.Thm_GlobalTheory_ThK_UnipDom_LeviCoord_fA_mat_iota
 -- name    : GlobalTheory.ThK.UnipDom.LeviCoord.fA_mat_iota
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:12:45.607199+00:00
 -- url     : https://prove2.me/theorems/f28c9f74-dd17-5447-a4d9-e5f93a39b078

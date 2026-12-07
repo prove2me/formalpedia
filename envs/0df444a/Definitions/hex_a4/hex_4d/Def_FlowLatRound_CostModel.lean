@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a4.hex_4d.Def_FlowLatRound_CostModel
 -- name    : FlowLatRound_CostModel
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:54:57.483474+00:00
 -- url     : https://prove2.me/theorems/a44dcbe3-919e-4926-9804-5ee41db80673
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_c8.Thm_GlobalTheory_UnitOrb_twOrb_unit_eventually
 -- name    : GlobalTheory.UnitOrb.twOrb_unit_eventually
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:19:43.228849+00:00
 -- url     : https://prove2.me/theorems/86c8dab4-c430-55c3-a009-4b1feaa13d00

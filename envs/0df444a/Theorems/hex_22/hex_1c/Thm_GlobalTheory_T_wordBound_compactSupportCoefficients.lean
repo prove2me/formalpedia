@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_1c.Thm_GlobalTheory_T_wordBound_compactSupportCoefficients
 -- name    : GlobalTheory.T.wordBound_compactSupportCoefficients
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:12:17.086575+00:00
 -- url     : https://prove2.me/theorems/221c839f-2250-50d2-adc8-f51c0ecf0003

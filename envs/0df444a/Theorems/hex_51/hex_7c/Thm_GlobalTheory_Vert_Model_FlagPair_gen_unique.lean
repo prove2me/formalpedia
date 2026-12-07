@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_7c.Thm_GlobalTheory_Vert_Model_FlagPair_gen_unique
 -- name    : GlobalTheory.Vert.Model.FlagPair.gen_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:15:37.684835+00:00
 -- url     : https://prove2.me/theorems/517c7a6f-cfc7-5763-b9ef-167e567d1f70

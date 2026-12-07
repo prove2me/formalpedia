@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a1.hex_37.Def_AgnGaussTomo_opNorm
 -- name    : AgnGaussTomo_opNorm
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T20:20:23.52893+00:00
 -- url     : https://prove2.me/theorems/a1371424-bd6d-4ec0-bfd6-02182866182a
 -- title:

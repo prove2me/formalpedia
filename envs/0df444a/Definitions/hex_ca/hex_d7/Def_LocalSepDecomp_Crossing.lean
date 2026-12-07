@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ca.hex_d7.Def_LocalSepDecomp_Crossing
 -- name    : LocalSepDecomp_Crossing
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:40:37.017072+00:00
 -- url     : https://prove2.me/theorems/cad7913f-ff9a-4191-9c52-45220b7ca4e0
 -- title:

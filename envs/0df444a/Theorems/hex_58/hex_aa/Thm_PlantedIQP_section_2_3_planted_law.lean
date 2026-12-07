@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_58.hex_aa.Thm_PlantedIQP_section_2_3_planted_law
 -- name    : PlantedIQP.section_2_3_planted_law
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:23:23.098919+00:00
 -- url     : https://prove2.me/theorems/58aa31dc-6f73-459b-b625-1305c8b0ac08
 -- title:

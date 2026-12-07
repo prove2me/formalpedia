@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_54.hex_d5.Def_AubinLipschitz_solMap
 -- name    : AubinLipschitz_solMap
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:51:23.303001+00:00
 -- url     : https://prove2.me/theorems/54d560d1-609f-4a08-acb5-f8a04d613401
 -- title:

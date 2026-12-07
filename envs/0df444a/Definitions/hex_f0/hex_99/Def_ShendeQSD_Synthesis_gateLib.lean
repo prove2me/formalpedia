@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f0.hex_99.Def_ShendeQSD_Synthesis_gateLib
 -- name    : ShendeQSD_Synthesis_gateLib
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:17:43.724514+00:00
 -- url     : https://prove2.me/theorems/f099f3ff-20ff-4f99-a6a3-634d915e8ff8
 -- title:

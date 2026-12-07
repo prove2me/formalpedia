@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1b.hex_b4.Def_SecondBestMatch_InPolytope
 -- name    : SecondBestMatch_InPolytope
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:19:42.955193+00:00
 -- url     : https://prove2.me/theorems/1bb45aeb-7a74-40ba-9bf0-df32501714e6
 -- title:

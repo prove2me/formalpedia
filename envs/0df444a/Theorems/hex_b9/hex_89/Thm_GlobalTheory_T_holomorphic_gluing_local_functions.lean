@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_89.Thm_GlobalTheory_T_holomorphic_gluing_local_functions
 -- name    : GlobalTheory.T.holomorphic_gluing_local_functions
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:06:03.179256+00:00
 -- url     : https://prove2.me/theorems/b989d5dc-d17f-52e0-bea8-eb1babd94b7b

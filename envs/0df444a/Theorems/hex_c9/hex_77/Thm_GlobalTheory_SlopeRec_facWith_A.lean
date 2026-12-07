@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_77.Thm_GlobalTheory_SlopeRec_facWith_A
 -- name    : GlobalTheory.SlopeRec.facWith_A
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T14:07:08.828478+00:00
 -- url     : https://prove2.me/theorems/c977886a-f321-57c7-93b9-99d24a259d97

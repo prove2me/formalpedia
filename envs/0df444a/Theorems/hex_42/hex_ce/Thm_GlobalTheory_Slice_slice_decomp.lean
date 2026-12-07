@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_ce.Thm_GlobalTheory_Slice_slice_decomp
 -- name    : GlobalTheory.Slice.slice_decomp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:00:22.84788+00:00
 -- url     : https://prove2.me/theorems/42ce0d02-7431-50ff-ba03-affc6858286e

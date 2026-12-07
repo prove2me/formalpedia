@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_50.hex_3a.Thm_PlanningProphet_lemma_2
 -- name    : PlanningProphet.lemma_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:13:46.489976+00:00
 -- url     : https://prove2.me/theorems/503a3f18-1607-443f-b0d4-28ac0b2ac474
 -- title:

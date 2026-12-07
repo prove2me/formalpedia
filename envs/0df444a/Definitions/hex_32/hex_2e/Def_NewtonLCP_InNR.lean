@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_32.hex_2e.Def_NewtonLCP_InNR
 -- name    : NewtonLCP_InNR
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:30:36.646407+00:00
 -- url     : https://prove2.me/theorems/322ef2b5-b7c6-406d-b1cc-56bd62526cd5
 -- title:

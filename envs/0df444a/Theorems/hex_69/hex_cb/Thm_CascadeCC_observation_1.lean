@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_69.hex_cb.Thm_CascadeCC_observation_1
 -- name    : CascadeCC.observation_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:35:03.571012+00:00
 -- url     : https://prove2.me/theorems/69cb2280-1ae9-424f-84e9-206d2cc4c12a
 -- title:

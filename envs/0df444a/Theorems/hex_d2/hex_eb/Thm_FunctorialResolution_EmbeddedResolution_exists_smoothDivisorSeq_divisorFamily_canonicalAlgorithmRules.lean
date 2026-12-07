@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_eb.Thm_FunctorialResolution_EmbeddedResolution_exists_smoothDivisorSeq_divisorFamily_canonicalAlgorithmRules
 -- name    : FunctorialResolution.EmbeddedResolution.exists_smoothDivisorSeq_divisorFamily_canonicalAlgorithmRules
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-04T16:01:57.393482+00:00
 -- url     : https://prove2.me/theorems/d2eb6f34-9b8f-5e89-bd50-e075573876de

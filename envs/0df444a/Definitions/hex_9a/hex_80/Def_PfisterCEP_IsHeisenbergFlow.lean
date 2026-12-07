@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9a.hex_80.Def_PfisterCEP_IsHeisenbergFlow
 -- name    : PfisterCEP_IsHeisenbergFlow
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:27:00.241483+00:00
 -- url     : https://prove2.me/theorems/9a80755d-bbda-46d9-a8f9-4c6cee7a3133
 -- title:

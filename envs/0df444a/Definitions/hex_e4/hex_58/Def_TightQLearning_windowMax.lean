@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e4.hex_58.Def_TightQLearning_windowMax
 -- name    : TightQLearning_windowMax
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:31:13.628093+00:00
 -- url     : https://prove2.me/theorems/e458416b-f4e0-4be8-9499-1f7c427e2dc5
 -- title:

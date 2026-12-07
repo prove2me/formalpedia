@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_de.hex_73.Def_PrivLittlestone_witnessSpace
 -- name    : PrivLittlestone_witnessSpace
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:31:34.519185+00:00
 -- url     : https://prove2.me/theorems/de739017-585f-4ebe-aca2-9b2a71b000a0
 -- title:

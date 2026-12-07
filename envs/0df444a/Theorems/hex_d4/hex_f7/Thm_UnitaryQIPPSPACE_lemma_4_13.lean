@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d4.hex_f7.Thm_UnitaryQIPPSPACE_lemma_4_13
 -- name    : UnitaryQIPPSPACE.lemma_4_13
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:34:10.913286+00:00
 -- url     : https://prove2.me/theorems/d4f72ebc-2706-41e5-8340-29dc99771109
 -- title:

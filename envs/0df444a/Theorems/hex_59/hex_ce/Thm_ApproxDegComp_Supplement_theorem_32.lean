@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_59.hex_ce.Thm_ApproxDegComp_Supplement_theorem_32
 -- name    : ApproxDegComp.Supplement.theorem_32
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T13:02:30.283967+00:00
 -- url     : https://prove2.me/theorems/59cedbb1-8cc8-476e-aa06-594269d18a7d
 -- title:

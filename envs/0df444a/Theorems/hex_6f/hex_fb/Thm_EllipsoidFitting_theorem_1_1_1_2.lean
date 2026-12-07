@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6f.hex_fb.Thm_EllipsoidFitting_theorem_1_1_1_2
 -- name    : EllipsoidFitting.theorem_1_1_1_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:42:22.868333+00:00
 -- url     : https://prove2.me/theorems/6ffb485c-f408-4473-92ed-484dd3d1f0f8
 -- title:

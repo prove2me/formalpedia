@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_93.Thm_GlobalTheory_T_exists_split_supported_rep_finite_unitary_class
 -- name    : GlobalTheory.T.exists_split_supported_rep_finite_unitary_class
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:15:41.203485+00:00
 -- url     : https://prove2.me/theorems/fb93bc59-dce4-5f73-96a8-8ca6812fd523

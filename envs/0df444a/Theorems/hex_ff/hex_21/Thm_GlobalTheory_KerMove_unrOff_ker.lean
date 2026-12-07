@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_21.Thm_GlobalTheory_KerMove_unrOff_ker
 -- name    : GlobalTheory.KerMove.unrOff_ker
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:27:21.765406+00:00
 -- url     : https://prove2.me/theorems/ff217e9b-8243-5fbd-a60c-91dff83e87e4

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bc.hex_73.Def_SupplierLearning_Params_printedLowTerm
 -- name    : SupplierLearning_Params_printedLowTerm
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:47:11.532986+00:00
 -- url     : https://prove2.me/theorems/bc733485-be22-434c-a221-5633bdafbe30
 -- title:

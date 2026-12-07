@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_e7.Thm_GlobalTheory_CompanionTheory_DenseKFin_exists_openSubgroup_GLAf
 -- name    : GlobalTheory.CompanionTheory.DenseKFin.exists_openSubgroup_GLAf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T20:59:29.908287+00:00
 -- url     : https://prove2.me/theorems/f4e71d11-1f29-5c8b-b66e-c65d51873279

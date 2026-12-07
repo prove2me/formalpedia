@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ef.hex_f2.Thm_GaussPart_claim_3_19
 -- name    : GaussPart.claim_3_19
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:29:04.549607+00:00
 -- url     : https://prove2.me/theorems/eff2bdec-7ff1-4a24-a5f5-92bc10b95db6
 -- title:

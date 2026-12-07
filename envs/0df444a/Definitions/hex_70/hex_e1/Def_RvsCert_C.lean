@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_70.hex_e1.Def_RvsCert_C
 -- name    : RvsCert_C
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-12T06:41:07.028615+00:00
 -- url     : https://prove2.me/theorems/70e1463d-3177-4926-807d-236388cbfbbd
 -- title:

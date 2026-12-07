@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d1.hex_a6.Thm_BauerleRiederMDP_Indifference_theorem_C_1_6
 -- name    : BauerleRiederMDP.Indifference.theorem_C_1_6
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:30:09.791453+00:00
 -- url     : https://prove2.me/theorems/d1a61d03-6d64-44ed-96ed-94894f85aac2
 -- title:

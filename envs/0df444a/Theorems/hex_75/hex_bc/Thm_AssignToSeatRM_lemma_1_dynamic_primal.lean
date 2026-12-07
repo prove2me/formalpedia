@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_75.hex_bc.Thm_AssignToSeatRM_lemma_1_dynamic_primal
 -- name    : AssignToSeatRM.lemma_1_dynamic_primal
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:27:37.146495+00:00
 -- url     : https://prove2.me/theorems/75bc3f21-95e0-4f4c-b2e0-db437e9961e3
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_f4.Thm_GlobalTheory_T_semiabelian_finite_cover_torus
 -- name    : GlobalTheory.T.semiabelian_finite_cover_torus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-04T11:35:55.714615+00:00
 -- url     : https://prove2.me/theorems/77f4eb8e-db67-5516-9a40-65c4bca343bd

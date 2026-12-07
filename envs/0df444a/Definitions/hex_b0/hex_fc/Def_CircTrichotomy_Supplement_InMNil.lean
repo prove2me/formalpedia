@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b0.hex_fc.Def_CircTrichotomy_Supplement_InMNil
 -- name    : CircTrichotomy_Supplement_InMNil
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:13:54.530508+00:00
 -- url     : https://prove2.me/theorems/b0fc7a9d-91d1-43c6-b78c-71f1758476ba
 -- title:

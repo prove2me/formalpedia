@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_26.hex_eb.Thm_IndefPOMFG_proposition_4_4
 -- name    : IndefPOMFG.proposition_4_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:13:54.489101+00:00
 -- url     : https://prove2.me/theorems/26ebc29c-d1d4-45cc-aaa0-8fc4596a581c
 -- title:

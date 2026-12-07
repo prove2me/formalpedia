@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_86.hex_31.Def_AffDisp4n_IsAffineFn
 -- name    : AffDisp4n_IsAffineFn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:55:32.421448+00:00
 -- url     : https://prove2.me/theorems/8631237a-b96d-4970-88ee-d0f818c26058
 -- title:

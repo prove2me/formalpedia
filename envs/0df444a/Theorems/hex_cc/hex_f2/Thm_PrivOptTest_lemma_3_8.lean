@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_cc.hex_f2.Thm_PrivOptTest_lemma_3_8
 -- name    : PrivOptTest.lemma_3_8
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:57:50.989163+00:00
 -- url     : https://prove2.me/theorems/ccf2c25b-65d2-4a1f-bfb6-99025c072e50
 -- title:

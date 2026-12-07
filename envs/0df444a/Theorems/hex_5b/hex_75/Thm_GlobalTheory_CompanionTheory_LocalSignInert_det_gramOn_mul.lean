@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_75.Thm_GlobalTheory_CompanionTheory_LocalSignInert_det_gramOn_mul
 -- name    : GlobalTheory.CompanionTheory.LocalSignInert.det_gramOn_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:26:36.558555+00:00
 -- url     : https://prove2.me/theorems/5b751290-1928-5da2-ab9a-ecf117445489

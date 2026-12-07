@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_64.Thm_P2M_GlobalTheory_T_exists_wittVector_lift_of_isAdicComplete__d942d8c6bc3e
 -- name    : P2M_GlobalTheory_T_exists_wittVector_lift_of_isAdicComplete__d942d8c6bc3e
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:26:58.38077+00:00
 -- url     : https://prove2.me/theorems/81647052-668d-5511-8e20-b7c6443626f6

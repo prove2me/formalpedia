@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0d.hex_6e.Def_FASTournament_Arc
 -- name    : FASTournament_Arc
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:30:24.111151+00:00
 -- url     : https://prove2.me/theorems/0d6eaadd-b8c7-4f26-b220-7306f3a3fd4b
 -- title:

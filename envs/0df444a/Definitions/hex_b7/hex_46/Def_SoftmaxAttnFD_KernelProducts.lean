@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b7.hex_46.Def_SoftmaxAttnFD_KernelProducts
 -- name    : SoftmaxAttnFD_KernelProducts
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:02:43.554657+00:00
 -- url     : https://prove2.me/theorems/b74663a4-93e1-4df4-a5c1-cfd0728fe53b
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_60.hex_94.Def_FairFacilityLoc_WeightSelection
 -- name    : FairFacilityLoc_WeightSelection
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:12:40.141565+00:00
 -- url     : https://prove2.me/theorems/60947506-e597-43f6-8784-22117d0ef115
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6c.hex_fd.Def_CompDesignBFM_singletonMech
 -- name    : CompDesignBFM_singletonMech
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:33:19.259418+00:00
 -- url     : https://prove2.me/theorems/6cfd3d01-4582-4cc2-a851-3b5b1ed6016a
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_55.hex_59.Thm_CubicProductLB_Supplement_theorem_50
 -- name    : CubicProductLB.Supplement.theorem_50
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:43:55.799292+00:00
 -- url     : https://prove2.me/theorems/55592018-616b-428a-b0f1-81037e647dcc
 -- title:

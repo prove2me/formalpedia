@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_b4.Thm_GlobalTheory_WachBlock_integralBlock_of_blockPair
 -- name    : GlobalTheory.WachBlock.integralBlock_of_blockPair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:20:41.207773+00:00
 -- url     : https://prove2.me/theorems/02b4d712-6cfe-57bd-a749-3d56d13ee8e7

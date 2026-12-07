@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a9.hex_39.Def_BoolCSPDel_Params
 -- name    : BoolCSPDel_Params
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T15:52:46.554813+00:00
 -- url     : https://prove2.me/theorems/a939daa4-a4a2-4c7a-9349-f44d0fda3fe7
 -- title:

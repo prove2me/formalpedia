@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5b.hex_ce.Def_KMeansTaper_Supplement_powerCost
 -- name    : KMeansTaper_Supplement_powerCost
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T04:44:04.714087+00:00
 -- url     : https://prove2.me/theorems/5bce31e3-1293-4d0e-a45b-0fc208f01df0
 -- title:

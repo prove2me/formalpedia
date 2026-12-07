@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fd.hex_b0.Thm_FuchsThesis_Helstrom_eq_2_11
 -- name    : FuchsThesis.Helstrom.eq_2_11
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T15:55:30.228315+00:00
 -- url     : https://prove2.me/theorems/fdb09e4d-80b8-4861-bd47-80f223d3a133
 -- title:

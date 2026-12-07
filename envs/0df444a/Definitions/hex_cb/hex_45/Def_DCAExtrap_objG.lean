@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cb.hex_45.Def_DCAExtrap_objG
 -- name    : DCAExtrap_objG
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:22:30.457436+00:00
 -- url     : https://prove2.me/theorems/cb4534f1-2e96-49ac-9547-a14d823d1d9b
 -- title:

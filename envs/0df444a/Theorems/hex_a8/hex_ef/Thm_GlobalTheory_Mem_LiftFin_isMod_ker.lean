@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_ef.Thm_GlobalTheory_Mem_LiftFin_isMod_ker
 -- name    : GlobalTheory.Mem.LiftFin.isMod_ker
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:46:19.920875+00:00
 -- url     : https://prove2.me/theorems/a8efafda-8b97-55d6-ad09-8bf5219dc7fb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_64.Thm_GlobalTheory_SpecFac_theta_sum
 -- name    : GlobalTheory.SpecFac.theta_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:59:32.866996+00:00
 -- url     : https://prove2.me/theorems/a0648b5f-ea95-5fe9-9a83-19eb5f6a16ed

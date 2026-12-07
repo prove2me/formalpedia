@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_6c.Thm_GlobalTheory_BSP_invariant_phi_solution_approx
 -- name    : GlobalTheory.BSP.invariant_phi_solution_approx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:13:44.462115+00:00
 -- url     : https://prove2.me/theorems/dc6cc102-02a5-5dce-98d1-e0cc00d15944

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9a.hex_e1.Thm_FairTeamContracts_theorem_3_2
 -- name    : FairTeamContracts.theorem_3_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:32:09.679638+00:00
 -- url     : https://prove2.me/theorems/9ae1ffc3-b59d-49e0-ac5d-1e49d00f2c8c
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_1e.Thm_ReciprocityTheory_DiscreteGroups_LocalClassField_recipHom_ker
 -- name    : ReciprocityTheory.DiscreteGroups.LocalClassField.recipHom_ker
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:16:55.533614+00:00
 -- url     : https://prove2.me/theorems/f41e12d3-8b90-5b48-a400-5f636a44a034

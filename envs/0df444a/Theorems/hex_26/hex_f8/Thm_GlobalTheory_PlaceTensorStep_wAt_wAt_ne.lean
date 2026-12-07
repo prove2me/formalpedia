@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_f8.Thm_GlobalTheory_PlaceTensorStep_wAt_wAt_ne
 -- name    : GlobalTheory.PlaceTensorStep.wAt_wAt_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:50:39.461478+00:00
 -- url     : https://prove2.me/theorems/26f86c3a-b376-5225-98d8-693fb7acbf12

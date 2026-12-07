@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cd.hex_73.Def_ProperHalfspace_Supplement_LabeledDist
 -- name    : ProperHalfspace_Supplement_LabeledDist
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:49:20.056644+00:00
 -- url     : https://prove2.me/theorems/cd73bc89-211a-4253-b08a-2dafd4345220
 -- title:

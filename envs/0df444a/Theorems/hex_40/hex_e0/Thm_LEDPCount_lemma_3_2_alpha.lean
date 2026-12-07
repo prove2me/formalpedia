@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_40.hex_e0.Thm_LEDPCount_lemma_3_2_alpha
 -- name    : LEDPCount.lemma_3_2_alpha
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:07:50.716585+00:00
 -- url     : https://prove2.me/theorems/40e07be7-a509-4c93-b8a5-f78f99ba8344
 -- title:

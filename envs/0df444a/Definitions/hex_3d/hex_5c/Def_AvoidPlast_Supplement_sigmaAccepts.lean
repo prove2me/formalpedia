@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3d.hex_5c.Def_AvoidPlast_Supplement_sigmaAccepts
 -- name    : AvoidPlast_Supplement_sigmaAccepts
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:50:37.712624+00:00
 -- url     : https://prove2.me/theorems/3d5c3aca-0f85-4d0d-8c92-61604fec7f03
 -- title:

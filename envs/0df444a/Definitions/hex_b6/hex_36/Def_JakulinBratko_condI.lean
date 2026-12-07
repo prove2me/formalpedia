@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b6.hex_36.Def_JakulinBratko_condI
 -- name    : JakulinBratko_condI
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T16:03:14.906589+00:00
 -- url     : https://prove2.me/theorems/b63631fd-00aa-4eb8-84be-bfca4ddaa13c
 -- title:

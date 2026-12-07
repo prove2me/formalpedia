@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_cb.hex_44.Thm_QuadPTFLearn_lemma_5_6
 -- name    : QuadPTFLearn.lemma_5_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:22:57.970033+00:00
 -- url     : https://prove2.me/theorems/cb440fb4-ebc2-43cf-86c6-9aa0cfd9b72b
 -- title:

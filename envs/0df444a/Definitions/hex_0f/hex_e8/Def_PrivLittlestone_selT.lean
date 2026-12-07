@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0f.hex_e8.Def_PrivLittlestone_selT
 -- name    : PrivLittlestone_selT
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:37:53.714651+00:00
 -- url     : https://prove2.me/theorems/0fe87024-f4f8-4687-9907-40493d97e51e
 -- title:

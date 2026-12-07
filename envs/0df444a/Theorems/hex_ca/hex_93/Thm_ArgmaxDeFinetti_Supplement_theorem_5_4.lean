@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ca.hex_93.Thm_ArgmaxDeFinetti_Supplement_theorem_5_4
 -- name    : ArgmaxDeFinetti.Supplement.theorem_5_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:46:10.567548+00:00
 -- url     : https://prove2.me/theorems/ca937500-3b63-479a-aba0-68747278f0b4
 -- title:

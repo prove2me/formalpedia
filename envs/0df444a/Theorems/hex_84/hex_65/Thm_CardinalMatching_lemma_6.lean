@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_84.hex_65.Thm_CardinalMatching_lemma_6
 -- name    : CardinalMatching.lemma_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:28:23.713821+00:00
 -- url     : https://prove2.me/theorems/8465a13d-e8fd-4876-befd-0005e3395d70
 -- title:

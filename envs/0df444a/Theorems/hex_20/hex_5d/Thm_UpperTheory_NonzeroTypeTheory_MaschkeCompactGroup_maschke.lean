@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_5d.Thm_UpperTheory_NonzeroTypeTheory_MaschkeCompactGroup_maschke
 -- name    : UpperTheory.NonzeroTypeTheory.MaschkeCompactGroup.maschke
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:36:33.065287+00:00
 -- url     : https://prove2.me/theorems/205dc390-e337-5562-9a27-ca2f5034284a

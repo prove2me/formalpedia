@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_bb.hex_54.Thm_GMRDiversity_lemma_2_query_count
 -- name    : GMRDiversity.lemma_2_query_count
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-12T06:44:20.758205+00:00
 -- url     : https://prove2.me/theorems/bb54efb9-9029-4c83-b981-ca8c213b3970
 -- title:

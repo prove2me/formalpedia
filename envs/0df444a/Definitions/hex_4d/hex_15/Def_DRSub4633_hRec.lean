@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4d.hex_15.Def_DRSub4633_hRec
 -- name    : DRSub4633_hRec
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:00:24.278676+00:00
 -- url     : https://prove2.me/theorems/4d15b0e9-1850-4b96-b510-9518af6bfb8b
 -- title:

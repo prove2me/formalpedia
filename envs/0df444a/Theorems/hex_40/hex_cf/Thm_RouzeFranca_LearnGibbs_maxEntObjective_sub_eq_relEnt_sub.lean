@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_40.hex_cf.Thm_RouzeFranca_LearnGibbs_maxEntObjective_sub_eq_relEnt_sub
 -- name    : RouzeFranca.LearnGibbs.maxEntObjective_sub_eq_relEnt_sub
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:47:53.967549+00:00
 -- url     : https://prove2.me/theorems/40cf5bd4-5448-411c-a443-0744cf6c87d8
 -- title:

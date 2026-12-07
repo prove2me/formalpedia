@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3e.hex_2c.Def_HolevoCQ_holevoChi
 -- name    : HolevoCQ_holevoChi
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T03:15:47.18899+00:00
 -- url     : https://prove2.me/theorems/3e2c26dc-1c60-46e8-8df1-e0ac011e960c
 -- title:

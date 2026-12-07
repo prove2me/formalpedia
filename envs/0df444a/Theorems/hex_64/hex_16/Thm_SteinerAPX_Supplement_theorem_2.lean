@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_64.hex_16.Thm_SteinerAPX_Supplement_theorem_2
 -- name    : SteinerAPX.Supplement.theorem_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:13:05.187185+00:00
 -- url     : https://prove2.me/theorems/6416a9d8-72c5-489c-a0a3-2e605f608d8c
 -- title:

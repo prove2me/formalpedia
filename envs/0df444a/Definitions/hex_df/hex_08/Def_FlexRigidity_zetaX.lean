@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_df.hex_08.Def_FlexRigidity_zetaX
 -- name    : FlexRigidity_zetaX
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:29:31.945121+00:00
 -- url     : https://prove2.me/theorems/df08d8e6-f11b-41cf-bdc7-97c97a9fa5d6
 -- title:

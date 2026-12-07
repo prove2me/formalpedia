@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_79.hex_03.Def_EulerSparsify_DiGraph_effRes
 -- name    : EulerSparsify_DiGraph_effRes
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:34:17.164754+00:00
 -- url     : https://prove2.me/theorems/7903e1d2-61be-43fc-8af2-b00e278e47f6
 -- title:

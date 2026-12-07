@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9e.hex_64.Def_OrderedExperts_Supplement_oneExpLoss
 -- name    : OrderedExperts_Supplement_oneExpLoss
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-18T06:32:39.558329+00:00
 -- url     : https://prove2.me/theorems/9e6478e0-d02d-4409-8de7-cd4688f42e4b
 -- title:

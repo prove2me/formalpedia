@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_56.Thm_GlobalTheory_GalOne_Rebase_rebase_gen
 -- name    : GlobalTheory.GalOne.Rebase.rebase_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:38:38.803808+00:00
 -- url     : https://prove2.me/theorems/a256640d-7ba9-5b8c-a596-c36f584b34de

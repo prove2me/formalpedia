@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_de.Thm_GlobalTheory_T_exists_short_basis_uniformization_lattice
 -- name    : GlobalTheory.T.exists_short_basis_uniformization_lattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T19:09:01.965641+00:00
 -- url     : https://prove2.me/theorems/cede2004-4fac-5ca9-97d7-389df2c1cfdd

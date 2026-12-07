@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_77.hex_59.Def_LowDimMeanEst_Basic
 -- name    : LowDimMeanEst_Basic
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T04:40:00.867769+00:00
 -- url     : https://prove2.me/theorems/7759826f-e7e5-4a06-835d-8d97aa543419
 -- title:

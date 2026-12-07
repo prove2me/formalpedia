@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_5e.Thm_Formalism_FourierDecayAlt_P_wave_local_compact_support_route
 -- name    : Formalism.FourierDecayAlt.P.wave_local_compact_support_route
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T01:23:54.949607+00:00
 -- url     : https://prove2.me/theorems/bf5e2a36-e584-5781-acb2-e165ee484bf9

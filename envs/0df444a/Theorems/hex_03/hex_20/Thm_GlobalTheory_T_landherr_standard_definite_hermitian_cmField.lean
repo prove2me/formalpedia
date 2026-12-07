@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_20.Thm_GlobalTheory_T_landherr_standard_definite_hermitian_cmField
 -- name    : GlobalTheory.T.landherr_standard_definite_hermitian_cmField
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:07:55.76341+00:00
 -- url     : https://prove2.me/theorems/03202623-4544-517b-93b5-0bc354b6a64a

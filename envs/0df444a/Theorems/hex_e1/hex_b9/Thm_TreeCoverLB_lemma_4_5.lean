@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e1.hex_b9.Thm_TreeCoverLB_lemma_4_5
 -- name    : TreeCoverLB.lemma_4_5
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:24:53.750032+00:00
 -- url     : https://prove2.me/theorems/e1b9468e-1358-4d8f-bc89-9ac25204cb4b
 -- title:

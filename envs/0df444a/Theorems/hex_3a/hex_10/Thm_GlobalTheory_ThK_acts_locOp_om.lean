@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_10.Thm_GlobalTheory_ThK_acts_locOp_om
 -- name    : GlobalTheory.ThK.acts_locOp_om
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:24:24.324037+00:00
 -- url     : https://prove2.me/theorems/3a1015a2-55be-5b2c-ad68-3f107b218f7a

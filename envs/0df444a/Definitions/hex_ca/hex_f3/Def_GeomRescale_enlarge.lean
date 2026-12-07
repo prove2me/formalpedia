@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ca.hex_f3.Def_GeomRescale_enlarge
 -- name    : GeomRescale_enlarge
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:13:39.180425+00:00
 -- url     : https://prove2.me/theorems/caf33390-c8ea-4c0d-b016-8e6cf7290178
 -- title:

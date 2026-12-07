@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c2.hex_51.Thm_MultiParamQEC_eq_26_pre_sdp
 -- name    : MultiParamQEC.eq_26_pre_sdp
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:39:21.607592+00:00
 -- url     : https://prove2.me/theorems/c251ba4c-e5d2-49a4-b8fe-9d14630b0d95
 -- title:

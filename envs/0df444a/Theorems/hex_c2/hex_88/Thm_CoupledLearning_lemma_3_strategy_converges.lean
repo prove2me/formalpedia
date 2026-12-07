@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c2.hex_88.Thm_CoupledLearning_lemma_3_strategy_converges
 -- name    : CoupledLearning.lemma_3_strategy_converges
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:40:58.189956+00:00
 -- url     : https://prove2.me/theorems/c2882c97-6f9b-4299-9140-7aca096899c4
 -- title:

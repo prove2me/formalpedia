@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f7.hex_44.Def_SparseDisc_Supplement_NoTwoNeighboursOnAvoidingCycle
 -- name    : SparseDisc_Supplement_NoTwoNeighboursOnAvoidingCycle
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T03:05:16.037207+00:00
 -- url     : https://prove2.me/theorems/f744bb5b-f1a2-4c57-8563-75eeee4cac6b
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ba.hex_42.Thm_CoDecompFO_observation_5_79
 -- name    : CoDecompFO.observation_5_79
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:49:28.026206+00:00
 -- url     : https://prove2.me/theorems/ba42a224-fa5c-4a70-bdf3-3333122eea51
 -- title:

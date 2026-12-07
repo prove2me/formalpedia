@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8a.hex_3c.Def_AndOrSched_IsNormalized
 -- name    : AndOrSched_IsNormalized
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:28:54.784172+00:00
 -- url     : https://prove2.me/theorems/8a3c0d55-5eec-484b-95e5-8a96b297103e
 -- title:

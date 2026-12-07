@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_02.hex_8f.Def_GeoSemialgCSP_lowerPred
 -- name    : GeoSemialgCSP_lowerPred
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:49:33.386373+00:00
 -- url     : https://prove2.me/theorems/028f560f-9367-4233-b441-f857cfd8f9c5
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_50.hex_2d.Def_ArbLindbladLearn_Coeffs
 -- name    : ArbLindbladLearn_Coeffs
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:22:02.93942+00:00
 -- url     : https://prove2.me/theorems/502d5437-3238-45b4-ab10-6447cfe65f1a
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_73.hex_48.Thm_WinterExtrinsic_lemma_3
 -- name    : WinterExtrinsic.lemma_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T03:18:13.116568+00:00
 -- url     : https://prove2.me/theorems/7348bae7-03d4-443d-b338-8588d2ad8adb
 -- title:

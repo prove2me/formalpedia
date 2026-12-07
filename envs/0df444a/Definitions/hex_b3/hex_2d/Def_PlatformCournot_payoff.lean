@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b3.hex_2d.Def_PlatformCournot_payoff
 -- name    : PlatformCournot_payoff
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:24:10.335364+00:00
 -- url     : https://prove2.me/theorems/b32d8aba-8e46-4f75-baa9-32dd179e5e95
 -- title:

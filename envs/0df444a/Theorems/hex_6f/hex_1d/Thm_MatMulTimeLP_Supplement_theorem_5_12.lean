@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6f.hex_1d.Thm_MatMulTimeLP_Supplement_theorem_5_12
 -- name    : MatMulTimeLP.Supplement.theorem_5_12
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T04:57:45.937485+00:00
 -- url     : https://prove2.me/theorems/6f1d250c-ee88-4ce0-bc15-3cfc10adaeb9
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a5.hex_7b.Def_LindbladStructLearn_lindbladAdj
 -- name    : LindbladStructLearn_lindbladAdj
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T21:50:26.640675+00:00
 -- url     : https://prove2.me/theorems/a57bef62-adb6-4999-bb79-401b85df9bb2
 -- title:

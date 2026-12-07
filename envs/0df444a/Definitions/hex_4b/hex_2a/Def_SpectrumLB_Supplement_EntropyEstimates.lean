@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4b.hex_2a.Def_SpectrumLB_Supplement_EntropyEstimates
 -- name    : SpectrumLB_Supplement_EntropyEstimates
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:56:42.165504+00:00
 -- url     : https://prove2.me/theorems/4b2aed03-dd29-4d74-af14-cd3e2512d646
 -- title:

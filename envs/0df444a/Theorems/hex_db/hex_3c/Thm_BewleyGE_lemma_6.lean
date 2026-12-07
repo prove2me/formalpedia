@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_db.hex_3c.Thm_BewleyGE_lemma_6
 -- name    : BewleyGE.lemma_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:36:23.28579+00:00
 -- url     : https://prove2.me/theorems/db3c7574-9e43-4f65-8553-3c07ae1b6e14
 -- title:

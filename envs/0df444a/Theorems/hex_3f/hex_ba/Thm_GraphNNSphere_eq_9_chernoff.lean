@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_3f.hex_ba.Thm_GraphNNSphere_eq_9_chernoff
 -- name    : GraphNNSphere.eq_9_chernoff
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:38:25.43058+00:00
 -- url     : https://prove2.me/theorems/3fba5af1-0764-4eb0-bf34-7b2d74499f4a
 -- title:

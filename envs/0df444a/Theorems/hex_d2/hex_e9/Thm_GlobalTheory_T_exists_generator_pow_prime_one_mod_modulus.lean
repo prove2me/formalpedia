@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_e9.Thm_GlobalTheory_T_exists_generator_pow_prime_one_mod_modulus
 -- name    : GlobalTheory.T.exists_generator_pow_prime_one_mod_modulus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:04:14.024399+00:00
 -- url     : https://prove2.me/theorems/d2e943bf-e8a1-5c0a-93d7-19cdab61e68c

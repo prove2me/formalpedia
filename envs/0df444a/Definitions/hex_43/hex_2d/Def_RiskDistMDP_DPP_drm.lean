@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_43.hex_2d.Def_RiskDistMDP_DPP_drm
 -- name    : RiskDistMDP_DPP_drm
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:53:41.508926+00:00
 -- url     : https://prove2.me/theorems/432dbb9f-ab44-4680-a0f4-41ffc3353cec
 -- title:

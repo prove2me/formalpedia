@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_08.Thm_GlobalTheory_restrict_torus_smul_comm
 -- name    : GlobalTheory.restrict_torus_smul_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T05:04:28.683837+00:00
 -- url     : https://prove2.me/theorems/1608427d-da26-5ce7-b0e8-c131b17af84c

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_15.hex_c6.Thm_SpatialSorting_small_changes_magnetization
 -- name    : SpatialSorting.small_changes_magnetization
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:44:42.205466+00:00
 -- url     : https://prove2.me/theorems/15c6f345-f0fb-4cb2-95f6-89a85a46c54c
 -- title:

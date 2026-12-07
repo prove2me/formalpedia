@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6f.hex_59.Def_SpatialSorting_Coloring
 -- name    : SpatialSorting_Coloring
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:40:37.747998+00:00
 -- url     : https://prove2.me/theorems/6f59ecb2-39f4-42dd-a831-fecd655b731c
 -- title:

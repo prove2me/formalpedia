@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_56.hex_00.Thm_SalesEffort_proposition_1
 -- name    : SalesEffort.proposition_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:15:51.267036+00:00
 -- url     : https://prove2.me/theorems/5600b966-7c01-41f6-9d73-9cce412184c6
 -- title:

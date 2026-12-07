@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_4a.Thm_GlobalTheory_T_exists_integral_clopen_cover_of_smooth_quasiCompact_field
 -- name    : GlobalTheory.T.exists_integral_clopen_cover_of_smooth_quasiCompact_field
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:06:50.684893+00:00
 -- url     : https://prove2.me/theorems/e54a9c2d-a224-5518-a958-5fa9aeec5328

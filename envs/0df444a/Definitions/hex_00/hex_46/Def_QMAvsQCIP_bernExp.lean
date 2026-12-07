@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_00.hex_46.Def_QMAvsQCIP_bernExp
 -- name    : QMAvsQCIP_bernExp
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T02:46:30.502121+00:00
 -- url     : https://prove2.me/theorems/00469ad6-c041-416a-88ed-2d8a8045ffca
 -- title:

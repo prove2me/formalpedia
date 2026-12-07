@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_01.hex_19.Def_QuantumKtSoI_Supplement_qKtChargeRho
 -- name    : QuantumKtSoI_Supplement_qKtChargeRho
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-22T04:38:25.657738+00:00
 -- url     : https://prove2.me/theorems/01198130-adea-4eca-89eb-1ee07677efa2
 -- title:

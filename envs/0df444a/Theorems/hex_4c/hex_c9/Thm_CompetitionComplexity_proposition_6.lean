@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4c.hex_c9.Thm_CompetitionComplexity_proposition_6
 -- name    : CompetitionComplexity.proposition_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:29:36.109096+00:00
 -- url     : https://prove2.me/theorems/4cc936a9-a160-447c-bf0d-04528ed63630
 -- title:

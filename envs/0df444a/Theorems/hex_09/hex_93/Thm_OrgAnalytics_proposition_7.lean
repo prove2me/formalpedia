@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_09.hex_93.Thm_OrgAnalytics_proposition_7
 -- name    : OrgAnalytics.proposition_7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:09:28.755348+00:00
 -- url     : https://prove2.me/theorems/0993a2a1-448e-45f3-b27e-7ce9a5ad7023
 -- title:

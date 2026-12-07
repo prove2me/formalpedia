@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_20.hex_57.Thm_DiffCtrlRobust_usm_compact_metrizable
 -- name    : DiffCtrlRobust.usm_compact_metrizable
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:48:29.608077+00:00
 -- url     : https://prove2.me/theorems/20579d7f-7679-4ccf-9e74-615bdd37eaab
 -- title:

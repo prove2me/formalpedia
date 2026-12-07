@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_c2.Thm_PositivityTheory_ThKOwn_KPol_exists_nadual
 -- name    : PositivityTheory.ThKOwn.KPol.exists_nadual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:43:33.722046+00:00
 -- url     : https://prove2.me/theorems/25c2748b-7646-56ed-827a-fb6fa4a8ddca

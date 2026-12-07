@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_32.hex_04.Def_ReverseLogisticsNEBS_Model
 -- name    : ReverseLogisticsNEBS_Model
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:50:02.354657+00:00
 -- url     : https://prove2.me/theorems/320443ea-0c84-4bed-ac51-e55cba0eee85
 -- title:

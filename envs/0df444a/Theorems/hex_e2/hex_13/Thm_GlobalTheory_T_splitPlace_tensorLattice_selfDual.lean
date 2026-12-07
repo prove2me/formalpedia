@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_13.Thm_GlobalTheory_T_splitPlace_tensorLattice_selfDual
 -- name    : GlobalTheory.T.splitPlace_tensorLattice_selfDual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T00:54:44.89291+00:00
 -- url     : https://prove2.me/theorems/e2132968-fdd0-5b66-9acf-13f369d20633

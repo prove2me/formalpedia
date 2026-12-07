@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9e.hex_a5.Def_KnownFidelity_Rank_frobSq
 -- name    : KnownFidelity_Rank_frobSq
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T21:46:07.038916+00:00
 -- url     : https://prove2.me/theorems/9ea5fc98-05da-484a-8a5d-704cb1022039
 -- title:

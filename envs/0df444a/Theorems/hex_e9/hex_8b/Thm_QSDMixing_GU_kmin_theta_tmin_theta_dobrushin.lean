@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e9.hex_8b.Thm_QSDMixing_GU_kmin_theta_tmin_theta_dobrushin
 -- name    : QSDMixing.GU.kmin_theta_tmin_theta_dobrushin
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:57:17.071206+00:00
 -- url     : https://prove2.me/theorems/e98b6b0f-364f-4506-8036-504e0f546c23
 -- title:

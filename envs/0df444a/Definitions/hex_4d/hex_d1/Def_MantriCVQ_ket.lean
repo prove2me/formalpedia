@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4d.hex_d1.Def_MantriCVQ_ket
 -- name    : MantriCVQ_ket
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:08:28.66668+00:00
 -- url     : https://prove2.me/theorems/4dd12ff5-b3d6-4343-966d-0250154fb571
 -- title:

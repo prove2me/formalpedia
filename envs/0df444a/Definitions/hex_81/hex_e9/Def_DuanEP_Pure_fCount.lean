@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_81.hex_e9.Def_DuanEP_Pure_fCount
 -- name    : DuanEP_Pure_fCount
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:20:49.791278+00:00
 -- url     : https://prove2.me/theorems/81e96b52-7394-4119-bac8-73e4192234a0
 -- title:

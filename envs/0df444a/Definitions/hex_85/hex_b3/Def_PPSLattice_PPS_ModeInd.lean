@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_85.hex_b3.Def_PPSLattice_PPS_ModeInd
 -- name    : PPSLattice_PPS_ModeInd
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T22:38:49.397176+00:00
 -- url     : https://prove2.me/theorems/85b3d895-bc4d-43dd-9e34-dd89be59aca9
 -- title:

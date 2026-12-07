@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_43.hex_1d.Thm_MaxObjBandit_lemma_8
 -- name    : MaxObjBandit.lemma_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:33:58.306225+00:00
 -- url     : https://prove2.me/theorems/431d5eb2-e9ee-4617-8427-1a17af32e8eb
 -- title:

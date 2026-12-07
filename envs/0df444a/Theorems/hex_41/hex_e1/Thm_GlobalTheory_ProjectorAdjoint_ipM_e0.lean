@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_e1.Thm_GlobalTheory_ProjectorAdjoint_ipM_e0
 -- name    : GlobalTheory.ProjectorAdjoint.ipM_e0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T07:16:39.85948+00:00
 -- url     : https://prove2.me/theorems/41e105af-0aa9-5823-b0dd-06034a4a0cdb

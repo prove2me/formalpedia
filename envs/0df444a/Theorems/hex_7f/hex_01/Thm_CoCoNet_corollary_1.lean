@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7f.hex_01.Thm_CoCoNet_corollary_1
 -- name    : CoCoNet.corollary_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:29:06.105954+00:00
 -- url     : https://prove2.me/theorems/7f0116d8-5bcf-4fe6-a3a3-b670f668e4e7
 -- title:

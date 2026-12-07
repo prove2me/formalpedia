@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_73.Thm_GlobalTheory_UpInj_LocalSum_mem_dc_self
 -- name    : GlobalTheory.UpInj.LocalSum.mem_dc_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:25:54.148477+00:00
 -- url     : https://prove2.me/theorems/b773dc74-edb9-594b-8c76-8bd0b2c0550a

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9c.hex_68.Thm_RestrictedDec_Supplement_theorem_10
 -- name    : RestrictedDec.Supplement.theorem_10
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T13:43:28.641742+00:00
 -- url     : https://prove2.me/theorems/9c680fb7-723f-421f-8ba9-42bc14f10ee6
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ce.hex_77.Def_AccessibleMaps_reducedEvolution
 -- name    : AccessibleMaps_reducedEvolution
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T16:02:04.871005+00:00
 -- url     : https://prove2.me/theorems/ce776ae6-1a1f-4476-9836-39069ab49645
 -- title:

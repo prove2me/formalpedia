@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_93.hex_23.Def_EntanglementParadigm_IsSideInformation
 -- name    : EntanglementParadigm_IsSideInformation
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:28:16.525021+00:00
 -- url     : https://prove2.me/theorems/93230801-52f6-4ad0-a92e-3ff4a5f7317a
 -- title:

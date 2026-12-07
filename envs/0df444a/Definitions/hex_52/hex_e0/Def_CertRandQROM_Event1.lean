@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_52.hex_e0.Def_CertRandQROM_Event1
 -- name    : CertRandQROM_Event1
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:34:35.902294+00:00
 -- url     : https://prove2.me/theorems/52e04853-94cb-4284-a97e-3f55a65988fd
 -- title:

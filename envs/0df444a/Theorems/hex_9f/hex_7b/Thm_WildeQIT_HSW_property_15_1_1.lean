@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9f.hex_7b.Thm_WildeQIT_HSW_property_15_1_1
 -- name    : WildeQIT.HSW.property_15_1_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T19:12:12.045921+00:00
 -- url     : https://prove2.me/theorems/9f7b9e5e-c8d8-479f-b201-40db3915fef6
 -- title:

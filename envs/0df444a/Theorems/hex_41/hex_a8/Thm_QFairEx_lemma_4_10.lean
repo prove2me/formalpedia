@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_41.hex_a8.Thm_QFairEx_lemma_4_10
 -- name    : QFairEx.lemma_4_10
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:26:32.832945+00:00
 -- url     : https://prove2.me/theorems/41a8ba8c-912c-4f9c-8fd5-718fcfd664c1
 -- title:

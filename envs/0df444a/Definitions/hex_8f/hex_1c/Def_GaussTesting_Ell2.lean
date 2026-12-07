@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8f.hex_1c.Def_GaussTesting_Ell2
 -- name    : GaussTesting_Ell2
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:57:28.10407+00:00
 -- url     : https://prove2.me/theorems/8f1c1257-a5e0-49aa-acf3-45d56b1e9159
 -- title:

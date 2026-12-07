@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1d.hex_57.Def_ReserveLB_Feasible
 -- name    : ReserveLB_Feasible
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:31:35.958684+00:00
 -- url     : https://prove2.me/theorems/1d577cfc-9e1e-463a-96cf-21fd445c6263
 -- title:

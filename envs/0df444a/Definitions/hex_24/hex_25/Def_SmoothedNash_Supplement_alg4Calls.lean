@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_24.hex_25.Def_SmoothedNash_Supplement_alg4Calls
 -- name    : SmoothedNash_Supplement_alg4Calls
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T23:07:20.973333+00:00
 -- url     : https://prove2.me/theorems/2425e5f6-f733-438e-9379-c98d4eb332a9
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ef.hex_af.Def_HolevoCQ_typProj
 -- name    : HolevoCQ_typProj
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T03:15:38.984652+00:00
 -- url     : https://prove2.me/theorems/efafd374-20b0-4153-b6dc-e106bd171cea
 -- title:

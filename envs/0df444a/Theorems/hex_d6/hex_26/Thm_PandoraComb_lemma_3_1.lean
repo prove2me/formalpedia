@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d6.hex_26.Thm_PandoraComb_lemma_3_1
 -- name    : PandoraComb.lemma_3_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:10:35.065003+00:00
 -- url     : https://prove2.me/theorems/d626e1e4-e9c6-4250-bbdb-ec63699635c3
 -- title:

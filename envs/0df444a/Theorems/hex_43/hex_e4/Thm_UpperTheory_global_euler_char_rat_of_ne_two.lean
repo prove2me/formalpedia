@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_e4.Thm_UpperTheory_global_euler_char_rat_of_ne_two
 -- name    : UpperTheory.global_euler_char_rat_of_ne_two
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:38:23.761495+00:00
 -- url     : https://prove2.me/theorems/43e493f0-1321-58f9-9d2c-f78336b69008

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fe.hex_94.Def_LiqPremiaEq_IsOptimalRate
 -- name    : LiqPremiaEq_IsOptimalRate
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:03:02.566214+00:00
 -- url     : https://prove2.me/theorems/fe946eb7-a537-4486-95de-c98fe93f8944
 -- title:

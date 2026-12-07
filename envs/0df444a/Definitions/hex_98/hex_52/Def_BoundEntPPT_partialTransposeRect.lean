@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_98.hex_52.Def_BoundEntPPT_partialTransposeRect
 -- name    : BoundEntPPT_partialTransposeRect
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:24:26.370805+00:00
 -- url     : https://prove2.me/theorems/98524c1b-922c-4e83-a912-44dd45b9bfa8
 -- title:

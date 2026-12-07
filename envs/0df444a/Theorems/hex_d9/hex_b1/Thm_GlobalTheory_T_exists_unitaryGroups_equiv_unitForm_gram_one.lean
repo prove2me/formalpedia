@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_b1.Thm_GlobalTheory_T_exists_unitaryGroups_equiv_unitForm_gram_one
 -- name    : GlobalTheory.T.exists_unitaryGroups_equiv_unitForm_gram_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T21:14:57.923374+00:00
 -- url     : https://prove2.me/theorems/d9b1736a-f3aa-5748-a03a-28ff7cd4bd67

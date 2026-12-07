@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ae.hex_14.Def_GreedyReusableNet_thresholdLaw
 -- name    : GreedyReusableNet_thresholdLaw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:33:01.237032+00:00
 -- url     : https://prove2.me/theorems/ae14d937-d2f8-49cc-8bb3-cbe7a24a5bf9
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_cd.hex_9b.Thm_PConeEB_lemma_2_3
 -- name    : PConeEB.lemma_2_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:33:02.98212+00:00
 -- url     : https://prove2.me/theorems/cd9bf8fc-5b85-42d5-ac33-a96e6cb6f2da
 -- title:

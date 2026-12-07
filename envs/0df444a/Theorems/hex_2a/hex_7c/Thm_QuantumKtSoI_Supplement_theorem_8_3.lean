@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2a.hex_7c.Thm_QuantumKtSoI_Supplement_theorem_8_3
 -- name    : QuantumKtSoI.Supplement.theorem_8_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-22T04:47:02.591158+00:00
 -- url     : https://prove2.me/theorems/2a7cc751-afe0-408f-bcfe-a20f7e08a614
 -- title:

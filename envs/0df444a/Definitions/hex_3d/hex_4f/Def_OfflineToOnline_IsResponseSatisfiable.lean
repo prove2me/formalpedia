@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3d.hex_4f.Def_OfflineToOnline_IsResponseSatisfiable
 -- name    : OfflineToOnline_IsResponseSatisfiable
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:33:02.798516+00:00
 -- url     : https://prove2.me/theorems/3d4f2753-9564-4f22-a318-89d02e94b201
 -- title:

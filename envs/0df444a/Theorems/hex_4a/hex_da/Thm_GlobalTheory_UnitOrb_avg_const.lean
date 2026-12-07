@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_da.Thm_GlobalTheory_UnitOrb_avg_const
 -- name    : GlobalTheory.UnitOrb.avg_const
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:20:42.007997+00:00
 -- url     : https://prove2.me/theorems/4ada000e-4ab8-5967-b9ac-78ab2df2e70a

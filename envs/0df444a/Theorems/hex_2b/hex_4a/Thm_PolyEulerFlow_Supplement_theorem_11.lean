@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2b.hex_4a.Thm_PolyEulerFlow_Supplement_theorem_11
 -- name    : PolyEulerFlow.Supplement.theorem_11
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:09:40.443349+00:00
 -- url     : https://prove2.me/theorems/2b4ac461-b45e-4648-9a6e-d7c73cdfbf15
 -- title:

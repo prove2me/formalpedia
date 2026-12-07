@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d9.hex_56.Def_NonstatNV_windowMean
 -- name    : NonstatNV_windowMean
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T14:01:56.423704+00:00
 -- url     : https://prove2.me/theorems/d9564daf-108d-41c8-b739-67b807617ba3
 -- title:

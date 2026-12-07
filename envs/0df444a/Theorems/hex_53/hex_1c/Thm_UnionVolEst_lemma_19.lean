@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_53.hex_1c.Thm_UnionVolEst_lemma_19
 -- name    : UnionVolEst.lemma_19
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T08:06:56.197204+00:00
 -- url     : https://prove2.me/theorems/531c0f53-dc9a-4eaa-8361-c9a80c91d2aa
 -- title:

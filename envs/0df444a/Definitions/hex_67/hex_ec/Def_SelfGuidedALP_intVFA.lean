@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_67.hex_ec.Def_SelfGuidedALP_intVFA
 -- name    : SelfGuidedALP_intVFA
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:25:41.430744+00:00
 -- url     : https://prove2.me/theorems/67ec70fb-310d-413d-8752-59a3706d4f18
 -- title:

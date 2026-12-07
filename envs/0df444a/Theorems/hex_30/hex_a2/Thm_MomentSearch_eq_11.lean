@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_30.hex_a2.Thm_MomentSearch_eq_11
 -- name    : MomentSearch.eq_11
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:08:00.303095+00:00
 -- url     : https://prove2.me/theorems/30a283fd-2904-4c17-bcba-9b372a119e34
 -- title:

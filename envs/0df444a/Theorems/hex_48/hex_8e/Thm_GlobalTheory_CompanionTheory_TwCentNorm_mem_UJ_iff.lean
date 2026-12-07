@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_8e.Thm_GlobalTheory_CompanionTheory_TwCentNorm_mem_UJ_iff
 -- name    : GlobalTheory.CompanionTheory.TwCentNorm.mem_UJ_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:34:45.572509+00:00
 -- url     : https://prove2.me/theorems/488e8592-324e-55cf-a641-d85fefd89291

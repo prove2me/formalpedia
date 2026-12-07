@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cb.hex_e3.Def_ForkJoinDelay_recStep
 -- name    : ForkJoinDelay_recStep
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:31:07.433774+00:00
 -- url     : https://prove2.me/theorems/cbe32d25-3d02-4bf5-a29a-bd41820f0898
 -- title:

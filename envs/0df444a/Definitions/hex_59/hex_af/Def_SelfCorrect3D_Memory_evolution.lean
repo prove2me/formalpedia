@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_59.hex_af.Def_SelfCorrect3D_Memory_evolution
 -- name    : SelfCorrect3D_Memory_evolution
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:34:35.814192+00:00
 -- url     : https://prove2.me/theorems/59af369c-dc1d-4001-be80-2cfb96a4757a
 -- title:

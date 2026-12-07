@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6d.hex_1f.Def_ArbLindbladLearn_Supplement_decodeSupports
 -- name    : ArbLindbladLearn_Supplement_decodeSupports
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:14:07.743926+00:00
 -- url     : https://prove2.me/theorems/6d1f5ce1-463f-473f-94a5-19125318c893
 -- title:

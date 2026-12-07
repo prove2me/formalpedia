@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_08.hex_5b.Thm_Holant3Dich_proposition_9_10
 -- name    : Holant3Dich.proposition_9_10
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T05:05:51.61072+00:00
 -- url     : https://prove2.me/theorems/085b39a1-7ba1-4aef-b180-a581d7453dfa
 -- title:

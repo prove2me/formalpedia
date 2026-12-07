@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_48.Thm_P2M_GlobalTheory_ThetaSiegelRat_schr_schr__d7f3ca43be61
 -- name    : P2M_GlobalTheory_ThetaSiegelRat_schr_schr__d7f3ca43be61
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:32:17.642928+00:00
 -- url     : https://prove2.me/theorems/ff48bb1d-6c14-5da2-b560-1509583dbf68

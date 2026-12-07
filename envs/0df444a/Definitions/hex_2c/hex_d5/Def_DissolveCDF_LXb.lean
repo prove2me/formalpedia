@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2c.hex_d5.Def_DissolveCDF_LXb
 -- name    : DissolveCDF_LXb
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:33:13.253052+00:00
 -- url     : https://prove2.me/theorems/2cd58c4e-4dc4-4f6c-87d1-81dd35153dd2
 -- title:

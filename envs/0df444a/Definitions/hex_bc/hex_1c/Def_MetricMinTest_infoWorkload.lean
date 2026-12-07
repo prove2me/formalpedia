@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bc.hex_1c.Def_MetricMinTest_infoWorkload
 -- name    : MetricMinTest_infoWorkload
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:04:38.482418+00:00
 -- url     : https://prove2.me/theorems/bc1c62f1-be07-4d2b-8d36-2635e14984fe
 -- title:

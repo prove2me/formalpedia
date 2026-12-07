@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d8.hex_16.Def_CompDesign_Supplement_kappaGamma
 -- name    : CompDesign_Supplement_kappaGamma
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T20:50:22.256227+00:00
 -- url     : https://prove2.me/theorems/d816986d-f157-40a2-8faf-55e5a77ccbc5
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_af.hex_82.Def_QuantumKtSoI_Machine_outputProb
 -- name    : QuantumKtSoI_Machine_outputProb
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T08:34:32.51329+00:00
 -- url     : https://prove2.me/theorems/af8282a1-6380-4807-aad4-2deaf4c72a68
 -- title:

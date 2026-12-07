@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_47.Thm_PositivityTheory_ThKOwn_KPol_rho_char
 -- name    : PositivityTheory.ThKOwn.KPol.rho_char
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:41:46.564487+00:00
 -- url     : https://prove2.me/theorems/5a47de46-7fd3-5ff2-b559-84144fb51367

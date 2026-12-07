@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_d5.Thm_GlobalTheory_KerConjRow_conjRowK
 -- name    : GlobalTheory.KerConjRow.conjRowK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:42:00.585097+00:00
 -- url     : https://prove2.me/theorems/acd5eeff-2401-52bd-a581-f2532ba0b731

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_54.hex_7c.Def_FourierRankQLB_dn
 -- name    : FourierRankQLB_dn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:38:08.959031+00:00
 -- url     : https://prove2.me/theorems/547c560f-b460-4ef9-b33b-4aedab60aa82
 -- title:

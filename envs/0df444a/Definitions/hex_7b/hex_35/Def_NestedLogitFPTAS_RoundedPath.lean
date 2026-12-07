@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7b.hex_35.Def_NestedLogitFPTAS_RoundedPath
 -- name    : NestedLogitFPTAS_RoundedPath
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:27:40.989997+00:00
 -- url     : https://prove2.me/theorems/7b35f3e6-23de-43f0-947f-d31089d7fd2a
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_27.hex_a0.Def_ParetoNCSched_OPT
 -- name    : ParetoNCSched_OPT
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:07:46.475482+00:00
 -- url     : https://prove2.me/theorems/27a0eaaf-7975-4910-bf21-43e4790aeb45
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ae.hex_67.Thm_MagnonCode_AQEDC_matrix_elements_bound
 -- name    : MagnonCode.AQEDC.matrix_elements_bound
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:42:04.498415+00:00
 -- url     : https://prove2.me/theorems/ae67ded8-4f7b-428f-aaec-4589d9d631a5
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_42.hex_9e.Def_MMSDelta2_CircuitMMSLang
 -- name    : MMSDelta2_CircuitMMSLang
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:58:23.008433+00:00
 -- url     : https://prove2.me/theorems/429e75fe-9e90-4834-b360-d7611583ed19
 -- title:

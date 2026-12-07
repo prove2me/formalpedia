@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_05.hex_53.Def_CircTrichotomy_InQEJ1
 -- name    : CircTrichotomy_InQEJ1
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:59:04.765449+00:00
 -- url     : https://prove2.me/theorems/0553984c-7184-4678-8c65-ed7f5d6e0b25
 -- title:

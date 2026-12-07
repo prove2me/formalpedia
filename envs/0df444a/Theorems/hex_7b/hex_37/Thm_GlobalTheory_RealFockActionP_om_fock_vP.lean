@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_37.Thm_GlobalTheory_RealFockActionP_om_fock_vP
 -- name    : GlobalTheory.RealFockActionP.om_fock_vP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:55:25.152582+00:00
 -- url     : https://prove2.me/theorems/7b37ec94-2a49-581c-aa46-f820a2f70768

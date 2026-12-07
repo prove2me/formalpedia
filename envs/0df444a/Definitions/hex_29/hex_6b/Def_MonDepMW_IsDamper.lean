@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_29.hex_6b.Def_MonDepMW_IsDamper
 -- name    : MonDepMW_IsDamper
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:49:33.184033+00:00
 -- url     : https://prove2.me/theorems/296b5a88-84ea-40e0-a40d-1777b1484feb
 -- title:

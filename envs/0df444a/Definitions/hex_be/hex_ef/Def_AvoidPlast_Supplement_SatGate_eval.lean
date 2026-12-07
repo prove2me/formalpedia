@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_be.hex_ef.Def_AvoidPlast_Supplement_SatGate_eval
 -- name    : AvoidPlast_Supplement_SatGate_eval
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:52:59.819199+00:00
 -- url     : https://prove2.me/theorems/beef2d0f-f2ef-4c3c-a9aa-4604b5546195
 -- title:

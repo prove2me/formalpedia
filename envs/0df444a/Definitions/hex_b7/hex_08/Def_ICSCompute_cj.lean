@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b7.hex_08.Def_ICSCompute_cj
 -- name    : ICSCompute_cj
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:45:54.255344+00:00
 -- url     : https://prove2.me/theorems/b708e28c-a237-4659-8f6c-d7bc9b7310d8
 -- title:

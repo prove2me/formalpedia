@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_ae.Thm_GlobalTheory_T_hyperbolic_plane_complement_form
 -- name    : GlobalTheory.T.hyperbolic_plane_complement_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:06:49.030486+00:00
 -- url     : https://prove2.me/theorems/89aee2a9-89b2-5fcb-844b-f105b24a800e

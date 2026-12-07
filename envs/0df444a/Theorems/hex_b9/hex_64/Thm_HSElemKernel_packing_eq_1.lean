@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b9.hex_64.Thm_HSElemKernel_packing_eq_1
 -- name    : HSElemKernel.packing_eq_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:24:34.304427+00:00
 -- url     : https://prove2.me/theorems/b964cb12-790a-48ac-a683-e9ed1bf0c78e
 -- title:

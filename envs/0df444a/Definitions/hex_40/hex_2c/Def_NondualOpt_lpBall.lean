@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_40.hex_2c.Def_NondualOpt_lpBall
 -- name    : NondualOpt_lpBall
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T23:57:49.862422+00:00
 -- url     : https://prove2.me/theorems/402c687c-0aed-4ed4-bbf0-641c09c895cc
 -- title:

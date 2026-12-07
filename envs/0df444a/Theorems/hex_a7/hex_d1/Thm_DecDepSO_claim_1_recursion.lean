@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a7.hex_d1.Thm_DecDepSO_claim_1_recursion
 -- name    : DecDepSO.claim_1_recursion
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:17:25.609563+00:00
 -- url     : https://prove2.me/theorems/a7d1560e-a5a0-4966-a473-e03a966082d5
 -- title:

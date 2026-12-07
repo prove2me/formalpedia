@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5a.hex_9b.Thm_KawasakiSOS_Threshold_low_energy_congestion
 -- name    : KawasakiSOS.Threshold.low_energy_congestion
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T21:05:36.049952+00:00
 -- url     : https://prove2.me/theorems/5a9b812b-6b35-42af-9eb0-0f4938e0053e
 -- title:

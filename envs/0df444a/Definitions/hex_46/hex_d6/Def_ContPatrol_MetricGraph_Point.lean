@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_46.hex_d6.Def_ContPatrol_MetricGraph_Point
 -- name    : ContPatrol_MetricGraph_Point
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:10:29.393858+00:00
 -- url     : https://prove2.me/theorems/46d61c6e-f383-4c7c-b787-44b6efdbbf8f
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4e.hex_10.Def_MonoidProdQ_Supplement_selectedRecords
 -- name    : MonoidProdQ_Supplement_selectedRecords
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T11:10:57.370391+00:00
 -- url     : https://prove2.me/theorems/4e10d799-b8cb-40ba-8cbe-4ac2ae07f0be
 -- title:

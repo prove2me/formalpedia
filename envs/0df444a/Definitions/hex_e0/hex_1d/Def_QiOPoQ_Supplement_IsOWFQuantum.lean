@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e0.hex_1d.Def_QiOPoQ_Supplement_IsOWFQuantum
 -- name    : QiOPoQ_Supplement_IsOWFQuantum
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:53:48.454567+00:00
 -- url     : https://prove2.me/theorems/e01df200-d2f4-4ea3-8607-98f995dc8c53
 -- title:

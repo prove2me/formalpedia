@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9c.hex_32.Def_HomotopyProxVM_IsStronglyConvexParam
 -- name    : HomotopyProxVM_IsStronglyConvexParam
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:35:50.751986+00:00
 -- url     : https://prove2.me/theorems/9c325742-c018-4477-bb19-ef633888952b
 -- title:

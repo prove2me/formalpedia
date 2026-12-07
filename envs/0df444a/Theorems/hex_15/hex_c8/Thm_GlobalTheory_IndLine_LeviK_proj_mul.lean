@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_c8.Thm_GlobalTheory_IndLine_LeviK_proj_mul
 -- name    : GlobalTheory.IndLine.LeviK.proj_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:40:31.728477+00:00
 -- url     : https://prove2.me/theorems/15c88c50-090b-5cbb-a07b-1a804af6e300

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_0f.hex_76.Thm_MonoInclCLC_lemma_2_10
 -- name    : MonoInclCLC.lemma_2_10
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:20:05.874206+00:00
 -- url     : https://prove2.me/theorems/0f76f58a-998b-4eae-94e4-60f40afe6b9b
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c8.hex_e9.Def_AvgValueAlloc_OPTinv
 -- name    : AvgValueAlloc_OPTinv
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:39:18.186106+00:00
 -- url     : https://prove2.me/theorems/c8e95b6d-1be3-459b-8f1e-0370750b34ed
 -- title:

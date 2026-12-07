@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_db.hex_78.Def_CSPIdealMem_ConstraintLanguage
 -- name    : CSPIdealMem_ConstraintLanguage
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T08:27:07.379301+00:00
 -- url     : https://prove2.me/theorems/db78f90a-8f67-4be9-91a5-7250b46606e7
 -- title:

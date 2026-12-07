@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ef.hex_fb.Thm_FRouting_Supplement_theorem_6_3
 -- name    : FRouting.Supplement.theorem_6_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T14:22:20.59225+00:00
 -- url     : https://prove2.me/theorems/effb95c8-b13e-4776-8d55-ecd92cc45410
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_99.hex_e3.Def_DSICHardRev_Supplement_TwoSimAlg
 -- name    : DSICHardRev_Supplement_TwoSimAlg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T13:09:36.042528+00:00
 -- url     : https://prove2.me/theorems/99e34b59-8e1b-4a68-ac94-f46a1429c563
 -- title:

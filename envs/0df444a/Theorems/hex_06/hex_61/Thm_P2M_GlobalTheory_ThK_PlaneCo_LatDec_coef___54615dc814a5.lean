@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_61.Thm_P2M_GlobalTheory_ThK_PlaneCo_LatDec_coef___54615dc814a5
 -- name    : P2M_GlobalTheory_ThK_PlaneCo_LatDec_coef___54615dc814a5
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:27:58.133776+00:00
 -- url     : https://prove2.me/theorems/06613435-4c81-5b29-939c-32ae4e99d067

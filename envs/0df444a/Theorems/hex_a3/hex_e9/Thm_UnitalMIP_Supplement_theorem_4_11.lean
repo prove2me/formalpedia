@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a3.hex_e9.Thm_UnitalMIP_Supplement_theorem_4_11
 -- name    : UnitalMIP.Supplement.theorem_4_11
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:16:13.289807+00:00
 -- url     : https://prove2.me/theorems/a3e9fce0-37f6-41fe-a8a2-15e729dba071
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ab.hex_58.Def_PunctSketch_sgn
 -- name    : PunctSketch_sgn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:41:57.416648+00:00
 -- url     : https://prove2.me/theorems/ab586257-7222-4ab3-9113-21c1a434eb90
 -- title:

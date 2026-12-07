@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e1.hex_c2.Thm_ModFormPIR_corollary_10_36
 -- name    : ModFormPIR.corollary_10_36
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:01:59.580264+00:00
 -- url     : https://prove2.me/theorems/e1c2cdea-af4c-49d5-b47c-ea7061f00e9d
 -- title:

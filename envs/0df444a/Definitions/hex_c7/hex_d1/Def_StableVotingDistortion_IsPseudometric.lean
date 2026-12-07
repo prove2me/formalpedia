@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c7.hex_d1.Def_StableVotingDistortion_IsPseudometric
 -- name    : StableVotingDistortion_IsPseudometric
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T01:59:59.012906+00:00
 -- url     : https://prove2.me/theorems/c7d16e17-91a2-46ae-badc-dc695ef981d3
 -- title:

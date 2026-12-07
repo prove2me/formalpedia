@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e0.hex_8d.Def_FermiGaussMix_IsMiddleForm
 -- name    : FermiGaussMix_IsMiddleForm
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:58:37.081242+00:00
 -- url     : https://prove2.me/theorems/e08d2608-f8ec-42e9-a5fa-ff8cded31296
 -- title:

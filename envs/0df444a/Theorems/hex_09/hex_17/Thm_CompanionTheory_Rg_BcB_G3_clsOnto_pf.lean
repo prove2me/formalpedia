@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_17.Thm_CompanionTheory_Rg_BcB_G3_clsOnto_pf
 -- name    : CompanionTheory.Rg.BcB.G3.clsOnto_pf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:01:12.476783+00:00
 -- url     : https://prove2.me/theorems/09175e15-5202-5616-8047-aec1a307fe7d

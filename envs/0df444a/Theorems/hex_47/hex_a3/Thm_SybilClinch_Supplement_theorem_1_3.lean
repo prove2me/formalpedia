@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_47.hex_a3.Thm_SybilClinch_Supplement_theorem_1_3
 -- name    : SybilClinch.Supplement.theorem_1_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T04:17:14.893223+00:00
 -- url     : https://prove2.me/theorems/47a3bc15-fa1c-48da-9a3b-b5c60dcb1d4a
 -- title:

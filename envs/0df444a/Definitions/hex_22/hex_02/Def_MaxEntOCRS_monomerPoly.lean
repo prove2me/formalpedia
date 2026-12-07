@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_22.hex_02.Def_MaxEntOCRS_monomerPoly
 -- name    : MaxEntOCRS_monomerPoly
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:31:35.09337+00:00
 -- url     : https://prove2.me/theorems/22026076-1d9b-4315-a79d-0418d3609e61
 -- title:

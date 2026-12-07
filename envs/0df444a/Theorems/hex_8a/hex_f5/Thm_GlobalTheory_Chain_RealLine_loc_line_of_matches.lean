@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_f5.Thm_GlobalTheory_Chain_RealLine_loc_line_of_matches
 -- name    : GlobalTheory.Chain.RealLine.loc_line_of_matches
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T21:19:13.032674+00:00
 -- url     : https://prove2.me/theorems/8af50d7b-ce67-5c21-8e97-62998146efed

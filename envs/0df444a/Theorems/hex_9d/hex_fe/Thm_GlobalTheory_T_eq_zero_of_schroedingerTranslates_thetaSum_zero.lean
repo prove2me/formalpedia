@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_fe.Thm_GlobalTheory_T_eq_zero_of_schroedingerTranslates_thetaSum_zero
 -- name    : GlobalTheory.T.eq_zero_of_schroedingerTranslates_thetaSum_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:05:18.704636+00:00
 -- url     : https://prove2.me/theorems/9dfe5d0d-32cc-5c53-8f02-3ed84dc5800a

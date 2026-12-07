@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_83.Thm_UpperTheory_V_Ws_Bl_selToZc
 -- name    : UpperTheory.V.Ws.Bl.selToZc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:38:03.192008+00:00
 -- url     : https://prove2.me/theorems/73836c0a-b660-5636-a333-be8a4f2d8440

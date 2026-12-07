@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c1.hex_8e.Thm_InsiderDonations_donor_foc
 -- name    : InsiderDonations.donor_foc
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T20:20:46.217985+00:00
 -- url     : https://prove2.me/theorems/c18e24e0-bd3b-4573-999d-73c2cd89dd0d
 -- title:

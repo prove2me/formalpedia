@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_55.hex_af.Def_TTTSampling_alg3Abort
 -- name    : TTTSampling_alg3Abort
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:43:26.01321+00:00
 -- url     : https://prove2.me/theorems/55af04b1-ba08-44b8-9cf4-e924a5b5adbf
 -- title:

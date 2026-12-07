@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c1.hex_f1.Def_CommitFrontRun_Model_threatTotal
 -- name    : CommitFrontRun_Model_threatTotal
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:41:53.502263+00:00
 -- url     : https://prove2.me/theorems/c1f1fa43-5175-473f-9260-c620b874fb6e
 -- title:

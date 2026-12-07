@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f9.hex_08.Thm_LogStarBinPacking_Supplement_theorem_1_2
 -- name    : LogStarBinPacking.Supplement.theorem_1_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:16:43.303181+00:00
 -- url     : https://prove2.me/theorems/f9088b23-8565-465e-96ae-5dfcaf0c8c62
 -- title:

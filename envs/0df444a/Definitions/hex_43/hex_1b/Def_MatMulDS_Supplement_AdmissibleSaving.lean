@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_43.hex_1b.Def_MatMulDS_Supplement_AdmissibleSaving
 -- name    : MatMulDS_Supplement_AdmissibleSaving
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T20:12:41.624495+00:00
 -- url     : https://prove2.me/theorems/431b9334-0490-4877-b5ab-e19ac9ee2873
 -- title:

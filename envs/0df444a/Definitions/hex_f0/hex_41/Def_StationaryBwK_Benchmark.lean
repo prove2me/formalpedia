@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f0.hex_41.Def_StationaryBwK_Benchmark
 -- name    : StationaryBwK_Benchmark
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:50:31.482205+00:00
 -- url     : https://prove2.me/theorems/f041be40-091c-4a6f-a618-2ccf9905156c
 -- title:

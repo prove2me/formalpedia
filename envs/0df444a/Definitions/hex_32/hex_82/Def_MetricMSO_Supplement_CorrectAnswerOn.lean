@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_32.hex_82.Def_MetricMSO_Supplement_CorrectAnswerOn
 -- name    : MetricMSO_Supplement_CorrectAnswerOn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:54:26.954278+00:00
 -- url     : https://prove2.me/theorems/32828fa6-513b-471d-bd6b-e40710634806
 -- title:

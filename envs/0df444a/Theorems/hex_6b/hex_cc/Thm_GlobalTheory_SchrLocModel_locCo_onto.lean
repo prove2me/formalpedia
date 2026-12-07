@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_cc.Thm_GlobalTheory_SchrLocModel_locCo_onto
 -- name    : GlobalTheory.SchrLocModel.locCo_onto
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:56:40.836559+00:00
 -- url     : https://prove2.me/theorems/6bcc94ff-0bb3-57ff-8d76-41ca694f7d77

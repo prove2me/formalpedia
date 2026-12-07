@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8d.hex_da.Def_BetheKS_GWTree
 -- name    : BetheKS_GWTree
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:34:16.340011+00:00
 -- url     : https://prove2.me/theorems/8ddaaf9d-a6fd-438d-8f56-bce7e71a212c
 -- title:

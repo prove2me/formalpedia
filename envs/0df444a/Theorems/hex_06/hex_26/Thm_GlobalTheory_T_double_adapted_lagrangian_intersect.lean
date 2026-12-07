@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_26.Thm_GlobalTheory_T_double_adapted_lagrangian_intersect
 -- name    : GlobalTheory.T.double_adapted_lagrangian_intersect
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T05:04:18.526982+00:00
 -- url     : https://prove2.me/theorems/062614a6-bfd2-5d1c-a2d1-b5b3090e2d16

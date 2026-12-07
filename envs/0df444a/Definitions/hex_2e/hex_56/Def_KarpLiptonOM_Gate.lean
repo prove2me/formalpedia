@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2e.hex_56.Def_KarpLiptonOM_Gate
 -- name    : KarpLiptonOM_Gate
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:38:02.252048+00:00
 -- url     : https://prove2.me/theorems/2e566323-de8c-48fc-87d8-ae9a8348a809
 -- title:

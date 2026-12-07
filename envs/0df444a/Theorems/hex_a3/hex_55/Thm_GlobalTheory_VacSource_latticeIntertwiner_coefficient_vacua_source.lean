@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_55.Thm_GlobalTheory_VacSource_latticeIntertwiner_coefficient_vacua_source
 -- name    : GlobalTheory.VacSource.latticeIntertwiner_coefficient_vacua_source
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T05:41:57.448951+00:00
 -- url     : https://prove2.me/theorems/a3552577-c5e0-5691-a023-43c25e2f947c

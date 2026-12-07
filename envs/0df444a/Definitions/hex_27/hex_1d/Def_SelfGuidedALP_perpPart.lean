@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_27.hex_1d.Def_SelfGuidedALP_perpPart
 -- name    : SelfGuidedALP_perpPart
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:27:53.749661+00:00
 -- url     : https://prove2.me/theorems/271d7ceb-6386-48e8-ba17-c2354be47f9d
 -- title:

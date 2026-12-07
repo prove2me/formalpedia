@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_26.hex_4a.Def_KSPolySign_IsRatC
 -- name    : KSPolySign_IsRatC
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T22:28:36.16968+00:00
 -- url     : https://prove2.me/theorems/264af1cf-ff85-4244-b8fd-24dafafd5897
 -- title:

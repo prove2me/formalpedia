@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_9e.hex_6c.Thm_KTSPBounds_theorem_2
 -- name    : KTSPBounds.theorem_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:38:09.277426+00:00
 -- url     : https://prove2.me/theorems/9e6c3904-7df0-4b29-a106-9dfe734d01ff
 -- title:

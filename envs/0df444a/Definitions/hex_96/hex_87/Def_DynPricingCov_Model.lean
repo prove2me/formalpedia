@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_96.hex_87.Def_DynPricingCov_Model
 -- name    : DynPricingCov_Model
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T14:03:00.526091+00:00
 -- url     : https://prove2.me/theorems/9687c183-e966-43c0-b0f1-d4661381e200
 -- title:

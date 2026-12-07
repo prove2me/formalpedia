@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_64.hex_13.Def_AubinLipschitz_matrixProcess
 -- name    : AubinLipschitz_matrixProcess
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:53:31.032408+00:00
 -- url     : https://prove2.me/theorems/6413afe1-5f77-404e-865c-ca14a9685714
 -- title:

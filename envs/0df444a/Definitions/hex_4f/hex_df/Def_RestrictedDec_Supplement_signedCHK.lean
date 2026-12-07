@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4f.hex_df.Def_RestrictedDec_Supplement_signedCHK
 -- name    : RestrictedDec_Supplement_signedCHK
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T13:31:03.141602+00:00
 -- url     : https://prove2.me/theorems/4fdfc0d1-f663-4c64-a9c2-8ee4a6b37a43
 -- title:

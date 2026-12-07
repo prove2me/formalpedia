@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_42.hex_a6.Thm_MaxEntOCRS_eq_3_normalization
 -- name    : MaxEntOCRS.eq_3_normalization
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:37:05.086696+00:00
 -- url     : https://prove2.me/theorems/42a617d2-19ab-4068-b344-ebd8b2ff9ba8
 -- title:

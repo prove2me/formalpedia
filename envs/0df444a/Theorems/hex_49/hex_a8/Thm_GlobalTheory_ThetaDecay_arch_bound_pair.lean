@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_a8.Thm_GlobalTheory_ThetaDecay_arch_bound_pair
 -- name    : GlobalTheory.ThetaDecay.arch_bound_pair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:22:37.463865+00:00
 -- url     : https://prove2.me/theorems/49a89b9a-9971-5079-8432-09fe97ad7345

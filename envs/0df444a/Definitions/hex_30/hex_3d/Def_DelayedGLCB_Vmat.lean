@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_30.hex_3d.Def_DelayedGLCB_Vmat
 -- name    : DelayedGLCB_Vmat
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T08:25:13.423191+00:00
 -- url     : https://prove2.me/theorems/303d3889-1752-4fbb-8aa2-a40d18a1ef29
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b2.hex_f3.Def_ReplParity_encIn
 -- name    : ReplParity_encIn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:37:35.233199+00:00
 -- url     : https://prove2.me/theorems/b2f3d04a-baba-4626-992e-061c6ac768cd
 -- title:

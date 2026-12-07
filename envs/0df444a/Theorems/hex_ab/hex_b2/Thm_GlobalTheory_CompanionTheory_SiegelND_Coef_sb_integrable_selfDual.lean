@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_b2.Thm_GlobalTheory_CompanionTheory_SiegelND_Coef_sb_integrable_selfDual
 -- name    : GlobalTheory.CompanionTheory.SiegelND.Coef.sb_integrable_selfDual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:27:07.193593+00:00
 -- url     : https://prove2.me/theorems/abb29fdf-60a5-5261-b441-e795c9b9b8a0

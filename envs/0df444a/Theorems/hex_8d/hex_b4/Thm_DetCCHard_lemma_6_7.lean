@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8d.hex_b4.Thm_DetCCHard_lemma_6_7
 -- name    : DetCCHard.lemma_6_7
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:35:10.545877+00:00
 -- url     : https://prove2.me/theorems/8db476e0-882b-4c15-ac49-1acd6142a655
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2f.hex_11.Def_TightClock_Supplement_IsStrictClock
 -- name    : TightClock_Supplement_IsStrictClock
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T17:59:45.983439+00:00
 -- url     : https://prove2.me/theorems/2f11c7a6-7c58-45a9-bb2c-c39e9fda9bea
 -- title:

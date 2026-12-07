@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_86.Thm_GlobalTheory_TopForm_derivation_eq_zero_of_jacobian
 -- name    : GlobalTheory.TopForm.derivation_eq_zero_of_jacobian
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:15:55.6567+00:00
 -- url     : https://prove2.me/theorems/88866ac9-04c1-564d-b826-4e6f664b983b

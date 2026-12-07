@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c6.hex_f2.Def_RadioInitBits_seedLaw
 -- name    : RadioInitBits_seedLaw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:10:09.767981+00:00
 -- url     : https://prove2.me/theorems/c6f2c2a1-fce6-4f0a-bfcb-f94416dabb12
 -- title:

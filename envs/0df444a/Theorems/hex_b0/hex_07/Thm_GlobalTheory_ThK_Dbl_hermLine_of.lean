@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_07.Thm_GlobalTheory_ThK_Dbl_hermLine_of
 -- name    : GlobalTheory.ThK.Dbl.hermLine_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:19:22.832651+00:00
 -- url     : https://prove2.me/theorems/b00758fb-f42e-5fc3-b0eb-59e0a846f4bb

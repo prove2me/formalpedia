@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_cc.hex_11.Def_PathCount2k_DP
 -- name    : PathCount2k_DP
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:43:00.291053+00:00
 -- url     : https://prove2.me/theorems/cc11e0c2-566e-4f1a-b7dd-32d3ffb64761
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_56.hex_16.Thm_MFHeisGibbs_eq_101_113_limits
 -- name    : MFHeisGibbs.eq_101_113_limits
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:57:49.158002+00:00
 -- url     : https://prove2.me/theorems/5616e958-5001-47ba-a708-28d1bf499e95
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2a.hex_22.Def_DepthOneQExp_Supplement_cliffordGateSet
 -- name    : DepthOneQExp_Supplement_cliffordGateSet
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T21:34:06.424331+00:00
 -- url     : https://prove2.me/theorems/2a22933b-b97d-442f-867f-d8c79af4a9a4
 -- title:

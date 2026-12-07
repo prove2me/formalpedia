@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0e.hex_91.Def_SoftmaxAttnFD_CanonicalCells
 -- name    : SoftmaxAttnFD_CanonicalCells
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:02:22.824617+00:00
 -- url     : https://prove2.me/theorems/0e916d75-dfb2-432a-946d-92723cbd9513
 -- title:

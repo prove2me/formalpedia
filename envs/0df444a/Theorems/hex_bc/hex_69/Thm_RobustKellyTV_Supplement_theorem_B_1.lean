@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_bc.hex_69.Thm_RobustKellyTV_Supplement_theorem_B_1
 -- name    : RobustKellyTV.Supplement.theorem_B_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T14:32:30.459216+00:00
 -- url     : https://prove2.me/theorems/bc69ef72-df53-437c-9615-6e1279539513
 -- title:

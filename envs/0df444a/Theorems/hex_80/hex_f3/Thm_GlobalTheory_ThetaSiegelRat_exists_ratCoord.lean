@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_f3.Thm_GlobalTheory_ThetaSiegelRat_exists_ratCoord
 -- name    : GlobalTheory.ThetaSiegelRat.exists_ratCoord
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:16:53.679484+00:00
 -- url     : https://prove2.me/theorems/80f3b47c-ef2f-538f-b5dc-3fc33fd7bfb4

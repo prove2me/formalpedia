@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ec.hex_73.Def_QuadSDE_DriftClass
 -- name    : QuadSDE_DriftClass
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:14:16.856387+00:00
 -- url     : https://prove2.me/theorems/ec7316b9-f1e4-4489-84df-b200269014a1
 -- title:

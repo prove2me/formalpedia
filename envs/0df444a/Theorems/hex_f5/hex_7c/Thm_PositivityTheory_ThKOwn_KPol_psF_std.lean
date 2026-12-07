@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_7c.Thm_PositivityTheory_ThKOwn_KPol_psF_std
 -- name    : PositivityTheory.ThKOwn.KPol.psF_std
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:41:47.444923+00:00
 -- url     : https://prove2.me/theorems/f57c3d4b-439d-5dcc-b21b-19757116552c

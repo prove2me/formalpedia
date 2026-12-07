@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_18.Thm_GlobalTheory_T_mooreDeterminant_crisPlus_ne_zero
 -- name    : GlobalTheory.T.mooreDeterminant_crisPlus_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:50:53.763294+00:00
 -- url     : https://prove2.me/theorems/cc18a3d4-08cb-5bf4-a6dc-b9a0258bdb1c

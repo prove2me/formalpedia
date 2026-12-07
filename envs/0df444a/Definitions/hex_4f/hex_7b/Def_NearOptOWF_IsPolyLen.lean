@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4f.hex_7b.Def_NearOptOWF_IsPolyLen
 -- name    : NearOptOWF_IsPolyLen
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:12:20.13922+00:00
 -- url     : https://prove2.me/theorems/4f7bc6b8-81b9-437d-bcf5-ad64e6c2a6ed
 -- title:

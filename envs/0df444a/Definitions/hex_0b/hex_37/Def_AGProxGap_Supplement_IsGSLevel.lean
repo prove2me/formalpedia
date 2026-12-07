@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0b.hex_37.Def_AGProxGap_Supplement_IsGSLevel
 -- name    : AGProxGap_Supplement_IsGSLevel
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:16:30.482534+00:00
 -- url     : https://prove2.me/theorems/0b379a66-cd00-4dbb-a0c4-4cb267cff389
 -- title:

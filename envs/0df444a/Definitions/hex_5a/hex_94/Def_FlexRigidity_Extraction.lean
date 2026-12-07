@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5a.hex_94.Def_FlexRigidity_Extraction
 -- name    : FlexRigidity_Extraction
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:26:38.581394+00:00
 -- url     : https://prove2.me/theorems/5a9419dd-6f24-4293-a6c4-d61c6c2300ee
 -- title:

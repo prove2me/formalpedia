@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_c0.Thm_AffinePSD_Necessity_lemma_4_17
 -- name    : AffinePSD.Necessity.lemma_4_17
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-07T06:46:36.221088+00:00
 -- url     : https://prove2.me/theorems/0ec0c586-15f0-44d3-a057-04f9b86b6c12

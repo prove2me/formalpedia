@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_a6.hex_d3.Thm_AlgoPFR_claim_4_10_bucketing_potential
 -- name    : AlgoPFR.claim_4_10_bucketing_potential
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:45:42.827047+00:00
 -- url     : https://prove2.me/theorems/a6d3aea8-de1f-438d-a6c4-988c8f86be00
 -- title:

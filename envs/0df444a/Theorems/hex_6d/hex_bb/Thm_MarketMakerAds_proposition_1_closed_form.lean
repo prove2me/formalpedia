@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6d.hex_bb.Thm_MarketMakerAds_proposition_1_closed_form
 -- name    : MarketMakerAds.proposition_1_closed_form
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:33:36.91889+00:00
 -- url     : https://prove2.me/theorems/6dbbd2b4-6717-4c8f-aa5b-e43ad1d01ef4
 -- title:

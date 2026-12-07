@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_ed.Thm_GlobalTheory_FormDictEx_phi_smul
 -- name    : GlobalTheory.FormDictEx.phi_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:34:23.466585+00:00
 -- url     : https://prove2.me/theorems/e4ede8e7-86fd-5dc6-a26b-6b7170a69d55

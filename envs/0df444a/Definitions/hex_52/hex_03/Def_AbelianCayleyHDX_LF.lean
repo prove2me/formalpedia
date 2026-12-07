@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_52.hex_03.Def_AbelianCayleyHDX_LF
 -- name    : AbelianCayleyHDX_LF
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T22:31:19.33398+00:00
 -- url     : https://prove2.me/theorems/52037992-4e67-49db-851b-7937c97f5594
 -- title:

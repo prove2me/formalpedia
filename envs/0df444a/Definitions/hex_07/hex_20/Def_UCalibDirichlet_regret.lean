@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_07.hex_20.Def_UCalibDirichlet_regret
 -- name    : UCalibDirichlet_regret
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:25:30.98472+00:00
 -- url     : https://prove2.me/theorems/07205803-3654-4b4a-a813-43ef208ee815
 -- title:

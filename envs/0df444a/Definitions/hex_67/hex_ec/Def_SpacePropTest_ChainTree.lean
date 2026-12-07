@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_67.hex_ec.Def_SpacePropTest_ChainTree
 -- name    : SpacePropTest_ChainTree
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:54:54.280198+00:00
 -- url     : https://prove2.me/theorems/67ec3350-d731-4863-b627-afba1c098a11
 -- title:

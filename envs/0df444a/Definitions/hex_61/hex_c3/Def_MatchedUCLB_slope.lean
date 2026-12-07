@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_61.hex_c3.Def_MatchedUCLB_slope
 -- name    : MatchedUCLB_slope
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:30:50.0536+00:00
 -- url     : https://prove2.me/theorems/61c30f9e-a1e7-4b7b-98cc-6d815d09b3e0
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_00.hex_a9.Thm_DarkKnights_footnote_13
 -- name    : DarkKnights.footnote_13
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:42:56.946442+00:00
 -- url     : https://prove2.me/theorems/00a986e2-9d7a-42de-9243-9246882d7c4e
 -- title:

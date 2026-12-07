@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1c.hex_cb.Def_AKNMixed_FQP_detPerm
 -- name    : AKNMixed_FQP_detPerm
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T03:14:36.929791+00:00
 -- url     : https://prove2.me/theorems/1ccb98e0-d0a1-4f61-9eaf-234d52a22192
 -- title:

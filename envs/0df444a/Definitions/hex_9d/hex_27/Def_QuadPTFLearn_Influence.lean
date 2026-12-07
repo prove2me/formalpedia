@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9d.hex_27.Def_QuadPTFLearn_Influence
 -- name    : QuadPTFLearn_Influence
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:22:48.919908+00:00
 -- url     : https://prove2.me/theorems/9d271e5c-f590-4fea-ac53-dc04400bd566
 -- title:

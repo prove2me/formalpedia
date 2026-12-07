@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ca.hex_4d.Def_ManipPotential_ell
 -- name    : ManipPotential_ell
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T21:43:35.235204+00:00
 -- url     : https://prove2.me/theorems/ca4dd412-2e88-4cdd-bc3e-13a41daf8408
 -- title:

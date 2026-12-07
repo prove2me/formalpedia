@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e8.hex_8e.Def_NearOptOWF_sampRun
 -- name    : NearOptOWF_sampRun
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:50:38.666447+00:00
 -- url     : https://prove2.me/theorems/e88e040a-981e-4b27-a072-3ae247aa9d29
 -- title:

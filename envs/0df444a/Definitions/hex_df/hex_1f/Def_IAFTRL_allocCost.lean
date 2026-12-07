@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_df.hex_1f.Def_IAFTRL_allocCost
 -- name    : IAFTRL_allocCost
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:44:40.758724+00:00
 -- url     : https://prove2.me/theorems/df1f7c9a-cdd3-4b72-b588-66dc87468dcb
 -- title:

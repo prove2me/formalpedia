@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6e.hex_b0.Thm_DynEdgeOrient_theorem_1_2
 -- name    : DynEdgeOrient.theorem_1_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:37:32.985687+00:00
 -- url     : https://prove2.me/theorems/6eb009ce-17c8-4157-9720-9b8086007079
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c8.hex_c5.Thm_ClawFreeChoosable_theorem_10_5_elementary_precolouring_extension
 -- name    : ClawFreeChoosable.theorem_10_5_elementary_precolouring_extension
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:46:30.295358+00:00
 -- url     : https://prove2.me/theorems/c8c5f0aa-146e-44b5-bd78-7d9eb5a3cae4
 -- title:

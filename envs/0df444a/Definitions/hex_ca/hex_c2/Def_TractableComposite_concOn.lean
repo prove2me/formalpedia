@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ca.hex_c2.Def_TractableComposite_concOn
 -- name    : TractableComposite_concOn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:49:46.097562+00:00
 -- url     : https://prove2.me/theorems/cac2c57f-5183-4338-8175-ba38fd2a47ad
 -- title:

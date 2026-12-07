@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c6.hex_c4.Def_MomentSearch_queries
 -- name    : MomentSearch_queries
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:08:33.734207+00:00
 -- url     : https://prove2.me/theorems/c6c4a949-fccc-4f78-b7b7-7e56ef5db0b1
 -- title:

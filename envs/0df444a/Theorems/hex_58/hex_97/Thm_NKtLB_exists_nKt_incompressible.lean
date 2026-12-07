@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_58.hex_97.Thm_NKtLB_exists_nKt_incompressible
 -- name    : NKtLB.exists_nKt_incompressible
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T06:10:49.854066+00:00
 -- url     : https://prove2.me/theorems/5897ad58-1600-4490-a35f-7be8e7608914
 -- title:

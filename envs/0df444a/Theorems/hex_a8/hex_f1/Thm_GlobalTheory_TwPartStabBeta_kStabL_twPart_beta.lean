@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_f1.Thm_GlobalTheory_TwPartStabBeta_kStabL_twPart_beta
 -- name    : GlobalTheory.TwPartStabBeta.kStabL_twPart_beta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:26:51.02519+00:00
 -- url     : https://prove2.me/theorems/a8f15baf-4bbe-586d-87cd-e2a818aadf4b

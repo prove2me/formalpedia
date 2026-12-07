@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_95.hex_38.Def_SymNormLoad_phiBar
 -- name    : SymNormLoad_phiBar
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:30:17.202229+00:00
 -- url     : https://prove2.me/theorems/953818e0-0c4a-45fb-9427-47e8ff529ea6
 -- title:

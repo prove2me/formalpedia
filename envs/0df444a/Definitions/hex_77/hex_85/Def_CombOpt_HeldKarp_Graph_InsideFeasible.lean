@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_77.hex_85.Def_CombOpt_HeldKarp_Graph_InsideFeasible
 -- name    : CombOpt_HeldKarp_Graph_InsideFeasible
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:07:44.99541+00:00
 -- url     : https://prove2.me/theorems/7785bdc8-d7a4-4712-8451-9d684bf02d54
 -- title:

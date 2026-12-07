@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0a.hex_03.Def_QaryCVP_corrAttempt
 -- name    : QaryCVP_corrAttempt
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:58:56.442093+00:00
 -- url     : https://prove2.me/theorems/0a0310d0-e83e-4feb-aaf7-a9082fcb43dd
 -- title:

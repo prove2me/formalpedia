@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d5.hex_f3.Thm_WeakSignalBandit_lemma_12
 -- name    : WeakSignalBandit.lemma_12
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:29:55.050403+00:00
 -- url     : https://prove2.me/theorems/d5f35686-4127-4342-bdcd-036e81db905d
 -- title:

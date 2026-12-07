@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_d8.Thm_GlobalTheory_GoodSS_Heart_goodProjector_comm
 -- name    : GlobalTheory.GoodSS.Heart.goodProjector_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:39:59.91372+00:00
 -- url     : https://prove2.me/theorems/6ed8dce1-2f6e-5fe2-92af-e971b142ed63

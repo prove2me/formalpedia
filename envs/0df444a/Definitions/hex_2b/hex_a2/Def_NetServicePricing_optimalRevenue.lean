@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2b.hex_a2.Def_NetServicePricing_optimalRevenue
 -- name    : NetServicePricing_optimalRevenue
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:39:10.606995+00:00
 -- url     : https://prove2.me/theorems/2ba2d3a8-c9c6-495b-8799-c6b9b3458532
 -- title:

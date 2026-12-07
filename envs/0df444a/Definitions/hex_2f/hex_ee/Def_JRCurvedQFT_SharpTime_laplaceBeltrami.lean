@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2f.hex_ee.Def_JRCurvedQFT_SharpTime_laplaceBeltrami
 -- name    : JRCurvedQFT_SharpTime_laplaceBeltrami
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T18:36:28.537795+00:00
 -- url     : https://prove2.me/theorems/2fee20a2-feb5-427d-9252-a686ad65a633
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d0.hex_19.Def_AffDisp4n_Acyclic_Reads
 -- name    : AffDisp4n_Acyclic_Reads
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T07:57:29.446133+00:00
 -- url     : https://prove2.me/theorems/d01909cb-e924-4974-9a5d-080cdf3c540f
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_3e.Thm_GlobalTheory_IndLine_LeviK_det_ne_zero_of_isSkew
 -- name    : GlobalTheory.IndLine.LeviK.det_ne_zero_of_isSkew
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:39:12.980475+00:00
 -- url     : https://prove2.me/theorems/7d3e5cb9-91f6-5c9a-99df-253b9efd0660

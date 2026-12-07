@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_57.hex_66.Def_CharPSComp_tableWords
 -- name    : CharPSComp_tableWords
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T13:09:44.443398+00:00
 -- url     : https://prove2.me/theorems/57669425-4012-4014-932c-03ba210f2846
 -- title:

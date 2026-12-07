@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_34.hex_48.Def_SecondBestMatch_firstBestGFT
 -- name    : SecondBestMatch_firstBestGFT
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:15:46.314731+00:00
 -- url     : https://prove2.me/theorems/344853bf-0238-4dd6-80e2-421e0d430c84
 -- title:

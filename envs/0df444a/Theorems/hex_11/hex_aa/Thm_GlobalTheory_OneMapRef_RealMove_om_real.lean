@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_aa.Thm_GlobalTheory_OneMapRef_RealMove_om_real
 -- name    : GlobalTheory.OneMapRef.RealMove.om_real
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T20:07:07.862505+00:00
 -- url     : https://prove2.me/theorems/11aad31f-36d3-5392-a7d3-8b40d6686309

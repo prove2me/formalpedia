@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_33.hex_76.Def_PctDistortion_distortion
 -- name    : PctDistortion_distortion
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:42:04.975756+00:00
 -- url     : https://prove2.me/theorems/33762a63-cde9-4122-b1e1-7e1be025e23f
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1a.hex_1a.Def_ConeL2G_unifMass
 -- name    : ConeL2G_unifMass
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:40:43.234741+00:00
 -- url     : https://prove2.me/theorems/1a1a67cb-41cf-491c-9796-11d27e112b41
 -- title:

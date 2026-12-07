@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_90.hex_0b.Def_AggCG_Supplement_ridgeClass
 -- name    : AggCG_Supplement_ridgeClass
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T23:26:46.437594+00:00
 -- url     : https://prove2.me/theorems/900bb5f0-c732-449b-88dd-e1a0cb82ff54
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_53.hex_17.Def_TermCycDich_Supplement_RailedAnnulus
 -- name    : TermCycDich_Supplement_RailedAnnulus
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:48:52.852724+00:00
 -- url     : https://prove2.me/theorems/5317bdf3-881e-4c4e-804c-ecf58ea558a8
 -- title:

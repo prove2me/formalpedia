@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ea.hex_07.Thm_BddExp3SUM_certificate_parameters
 -- name    : BddExp3SUM.certificate_parameters
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:58:54.613991+00:00
 -- url     : https://prove2.me/theorems/ea07fdb5-d9d9-43e5-b8dd-fb5d0865209a
 -- title:

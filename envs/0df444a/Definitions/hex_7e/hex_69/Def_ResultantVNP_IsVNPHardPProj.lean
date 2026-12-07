@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7e.hex_69.Def_ResultantVNP_IsVNPHardPProj
 -- name    : ResultantVNP_IsVNPHardPProj
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T22:37:53.580888+00:00
 -- url     : https://prove2.me/theorems/7e6989ce-a4d6-4910-84e7-db4f776cbaa0
 -- title:

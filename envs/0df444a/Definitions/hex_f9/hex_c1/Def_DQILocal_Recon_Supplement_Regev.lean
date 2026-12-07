@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f9.hex_c1.Def_DQILocal_Recon_Supplement_Regev
 -- name    : DQILocal_Recon_Supplement_Regev
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T23:25:31.091221+00:00
 -- url     : https://prove2.me/theorems/f9c145db-2a08-48f4-abd6-01162dea5bd2
 -- title:

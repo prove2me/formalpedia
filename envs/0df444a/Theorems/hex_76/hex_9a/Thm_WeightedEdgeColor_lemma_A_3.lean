@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_76.hex_9a.Thm_WeightedEdgeColor_lemma_A_3
 -- name    : WeightedEdgeColor.lemma_A_3
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T02:44:56.994487+00:00
 -- url     : https://prove2.me/theorems/769ad18c-ec07-4461-a8e5-05974b9e30f9
 -- title:

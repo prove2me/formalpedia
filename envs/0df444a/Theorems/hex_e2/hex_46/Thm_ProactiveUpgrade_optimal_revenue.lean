@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e2.hex_46.Thm_ProactiveUpgrade_optimal_revenue
 -- name    : ProactiveUpgrade.optimal_revenue
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T07:51:40.319132+00:00
 -- url     : https://prove2.me/theorems/e246c919-8628-4c87-af54-cddd962509fa
 -- title:

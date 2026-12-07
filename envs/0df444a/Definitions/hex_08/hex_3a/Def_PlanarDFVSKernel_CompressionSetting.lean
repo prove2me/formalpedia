@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_08.hex_3a.Def_PlanarDFVSKernel_CompressionSetting
 -- name    : PlanarDFVSKernel_CompressionSetting
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:36:38.903182+00:00
 -- url     : https://prove2.me/theorems/083a1a79-a019-4c68-af64-d521d05a9592
 -- title:

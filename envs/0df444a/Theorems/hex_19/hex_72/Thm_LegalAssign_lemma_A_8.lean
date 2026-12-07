@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_19.hex_72.Thm_LegalAssign_lemma_A_8
 -- name    : LegalAssign.lemma_A_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T20:23:15.136784+00:00
 -- url     : https://prove2.me/theorems/1972ed4b-80d5-4b64-b259-fe38b2235989
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_44.hex_50.Def_MultiwaySoS_Model
 -- name    : MultiwaySoS_Model
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:17:09.115556+00:00
 -- url     : https://prove2.me/theorems/44505df4-1f17-488e-a301-5c52a63f7af7
 -- title:

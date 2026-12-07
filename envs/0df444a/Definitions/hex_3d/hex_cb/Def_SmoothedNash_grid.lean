@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3d.hex_cb.Def_SmoothedNash_grid
 -- name    : SmoothedNash_grid
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:50:17.717914+00:00
 -- url     : https://prove2.me/theorems/3dcb3ad8-36db-4b52-a1ea-c784412487d7
 -- title:

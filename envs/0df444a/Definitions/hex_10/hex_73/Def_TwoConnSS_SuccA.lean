@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_10.hex_73.Def_TwoConnSS_SuccA
 -- name    : TwoConnSS_SuccA
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:48:15.424027+00:00
 -- url     : https://prove2.me/theorems/1073e442-feec-4235-b81a-868213f608a4
 -- title:

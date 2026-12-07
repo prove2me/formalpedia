@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_43.hex_99.Def_EuclidKSteiner_SpanningTree
 -- name    : EuclidKSteiner_SpanningTree
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:14:04.01532+00:00
 -- url     : https://prove2.me/theorems/43992ddf-b02d-4817-8f05-b1ad82a48b47
 -- title:

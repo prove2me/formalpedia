@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b5.hex_3c.Def_SlottingFees_Model
 -- name    : SlottingFees_Model
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:49:54.284424+00:00
 -- url     : https://prove2.me/theorems/b53c0402-82f9-47e5-bcb0-f94ad8b51ec0
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_26.hex_eb.Def_AnytimeAdaVR_Tape
 -- name    : AnytimeAdaVR_Tape
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:27:40.717686+00:00
 -- url     : https://prove2.me/theorems/26eb6f1a-e7ad-4a35-8322-3f026fa45028
 -- title:

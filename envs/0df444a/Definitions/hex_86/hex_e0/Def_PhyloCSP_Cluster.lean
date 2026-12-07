@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_86.hex_e0.Def_PhyloCSP_Cluster
 -- name    : PhyloCSP_Cluster
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:22:08.102204+00:00
 -- url     : https://prove2.me/theorems/86e0261a-a9a8-4f9c-8385-74035bd455aa
 -- title:

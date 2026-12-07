@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_83.Thm_GlobalTheory_ThK_SqIntMaxCpt_at_evI_of_compFin
 -- name    : GlobalTheory.ThK.SqIntMaxCpt.at_evI_of_compFin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:17:01.465491+00:00
 -- url     : https://prove2.me/theorems/d4833776-8314-51fd-82e3-6b6e6a6640ed

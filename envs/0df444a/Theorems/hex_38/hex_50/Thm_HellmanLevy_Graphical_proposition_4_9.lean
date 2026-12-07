@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_38.hex_50.Thm_HellmanLevy_Graphical_proposition_4_9
 -- name    : HellmanLevy.Graphical.proposition_4_9
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:56:36.06398+00:00
 -- url     : https://prove2.me/theorems/385098f9-b28c-4f08-b688-1727989d9ffb
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6f.hex_b1.Def_SelectiveDPT_IsNegAdvWitness
 -- name    : SelectiveDPT_IsNegAdvWitness
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:49:48.632405+00:00
 -- url     : https://prove2.me/theorems/6fb140ad-563f-476b-ab63-d467abfe3cc7
 -- title:

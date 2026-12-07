@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_36.Thm_PositivityTheory_RgBcC_Bridge_isOpen_GLs
 -- name    : PositivityTheory.RgBcC.Bridge.isOpen_GLs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:39:30.946291+00:00
 -- url     : https://prove2.me/theorems/c136db65-a46e-5923-a272-5c2bb4c03146

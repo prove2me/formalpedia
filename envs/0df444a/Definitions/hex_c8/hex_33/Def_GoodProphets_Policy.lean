@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c8.hex_33.Def_GoodProphets_Policy
 -- name    : GoodProphets_Policy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:22:54.514925+00:00
 -- url     : https://prove2.me/theorems/c83301fb-b6c2-4588-98fb-2fe6e0dd822e
 -- title:

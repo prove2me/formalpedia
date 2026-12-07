@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_55.hex_10.Def_CompositeSAA_solutionSet
 -- name    : CompositeSAA_solutionSet
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:31:42.891209+00:00
 -- url     : https://prove2.me/theorems/5510946d-6f2b-44f6-ac3b-b4583ae17b9b
 -- title:

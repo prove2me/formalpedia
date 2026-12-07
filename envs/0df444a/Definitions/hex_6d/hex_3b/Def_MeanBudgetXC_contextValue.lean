@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6d.hex_3b.Def_MeanBudgetXC_contextValue
 -- name    : MeanBudgetXC_contextValue
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T05:41:33.378996+00:00
 -- url     : https://prove2.me/theorems/6d3bec6e-5bf1-4401-9b28-298670c643e4
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_52.Thm_GlobalTheory_CompanionTheory_SegFine2_not_isSubquotient_dec
 -- name    : GlobalTheory.CompanionTheory.SegFine2.not_isSubquotient_dec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-05T23:00:37.152171+00:00
 -- url     : https://prove2.me/theorems/6052f814-ef07-5570-a2d5-0164da1bba75

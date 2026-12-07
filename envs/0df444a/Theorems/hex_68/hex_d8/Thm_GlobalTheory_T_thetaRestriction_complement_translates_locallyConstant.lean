@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_d8.Thm_GlobalTheory_T_thetaRestriction_complement_translates_locallyConstant
 -- name    : GlobalTheory.T.thetaRestriction_complement_translates_locallyConstant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T23:08:19.853605+00:00
 -- url     : https://prove2.me/theorems/68d8af11-2c28-5d77-b636-d3f6a5245217

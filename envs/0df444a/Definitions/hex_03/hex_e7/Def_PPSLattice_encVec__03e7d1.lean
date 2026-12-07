@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_03.hex_e7.Def_PPSLattice_encVec__03e7d1
 -- name    : PPSLattice_encVec
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T22:32:22.427208+00:00
 -- url     : https://prove2.me/theorems/03e7d159-a27b-4e33-989e-16973495e070
 -- title:

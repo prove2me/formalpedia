@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f2.hex_53.Thm_CausalFailureRank_reference_risk
 -- name    : CausalFailureRank.reference_risk
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:15:52.287254+00:00
 -- url     : https://prove2.me/theorems/f253f56d-a16e-416c-9a36-257d6958f2d1
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a9.hex_89.Def_MomentSearch_cost
 -- name    : MomentSearch_cost
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T04:09:16.542598+00:00
 -- url     : https://prove2.me/theorems/a98990c8-fb92-42a7-857c-4b9fdcbcfde6
 -- title:

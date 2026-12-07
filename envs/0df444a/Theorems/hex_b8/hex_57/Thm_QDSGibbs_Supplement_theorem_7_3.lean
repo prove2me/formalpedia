@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b8.hex_57.Thm_QDSGibbs_Supplement_theorem_7_3
 -- name    : QDSGibbs.Supplement.theorem_7_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T14:30:06.70172+00:00
 -- url     : https://prove2.me/theorems/b857c454-04ea-43a8-b568-f01ec324f4a1
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_17.hex_aa.Def_RandTreeUniv_binomialSubsetProb
 -- name    : RandTreeUniv_binomialSubsetProb
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:10:16.526584+00:00
 -- url     : https://prove2.me/theorems/17aa44b1-09a9-4ce5-9687-74c61e3efc7a
 -- title:

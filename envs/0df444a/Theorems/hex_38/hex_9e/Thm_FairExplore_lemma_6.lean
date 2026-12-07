@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_38.hex_9e.Thm_FairExplore_lemma_6
 -- name    : FairExplore.lemma_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:18:10.591806+00:00
 -- url     : https://prove2.me/theorems/389ed34f-89b5-4006-bc2f-cb6e86d3509f
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5e.hex_bc.Def_ManIAL_Lk
 -- name    : ManIAL_Lk
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:12:01.645308+00:00
 -- url     : https://prove2.me/theorems/5ebc5938-57e3-4c2d-8ded-ad92f2020662
 -- title:

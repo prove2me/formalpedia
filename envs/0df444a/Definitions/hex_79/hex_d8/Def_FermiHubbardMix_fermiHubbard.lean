@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_79.hex_d8.Def_FermiHubbardMix_fermiHubbard
 -- name    : FermiHubbardMix_fermiHubbard
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:34:20.588351+00:00
 -- url     : https://prove2.me/theorems/79d8d882-467b-4d58-9f8b-ebc179c91165
 -- title:

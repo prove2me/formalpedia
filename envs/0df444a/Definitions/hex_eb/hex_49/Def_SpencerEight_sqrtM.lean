@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_eb.hex_49.Def_SpencerEight_sqrtM
 -- name    : SpencerEight_sqrtM
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:09:38.927401+00:00
 -- url     : https://prove2.me/theorems/eb497d30-8016-424b-b8db-8648ab6054e4
 -- title:

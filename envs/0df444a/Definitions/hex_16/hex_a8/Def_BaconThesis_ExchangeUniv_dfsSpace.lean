@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_16.hex_a8.Def_BaconThesis_ExchangeUniv_dfsSpace
 -- name    : BaconThesis_ExchangeUniv_dfsSpace
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:52:33.770676+00:00
 -- url     : https://prove2.me/theorems/16a82213-c5bb-49c8-bf0d-0197a5a72638
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_2b.hex_10.Def_KhintchineTwoRegime_sixProfile
 -- name    : KhintchineTwoRegime_sixProfile
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:33:47.035906+00:00
 -- url     : https://prove2.me/theorems/2b102f04-7e91-4d4b-b777-a7ada455bcb1
 -- title:

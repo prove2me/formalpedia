@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_47.Thm_GlobalTheory_InertFrameLoc_compFin_incA
 -- name    : GlobalTheory.InertFrameLoc.compFin_incA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:46:59.166514+00:00
 -- url     : https://prove2.me/theorems/ca4700cf-a921-59f5-9b2e-6f14bcc89351

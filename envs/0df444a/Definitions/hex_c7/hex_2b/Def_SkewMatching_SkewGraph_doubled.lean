@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c7.hex_2b.Def_SkewMatching_SkewGraph_doubled
 -- name    : SkewMatching_SkewGraph_doubled
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:08:33.852853+00:00
 -- url     : https://prove2.me/theorems/c72b0186-74dd-445e-ba24-fcd0da655c85
 -- title:

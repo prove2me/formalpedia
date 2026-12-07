@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_83.hex_fd.Def_SymCircMM_util
 -- name    : SymCircMM_util
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T17:30:49.646019+00:00
 -- url     : https://prove2.me/theorems/83fd6797-0ae0-434a-bb87-d4128060b317
 -- title:

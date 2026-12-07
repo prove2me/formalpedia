@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4c.hex_56.Def_IntQuotHNP_Reconstructor
 -- name    : IntQuotHNP_Reconstructor
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:53:15.915211+00:00
 -- url     : https://prove2.me/theorems/4c56dd63-0af5-4284-80ca-10cc51c2f992
 -- title:

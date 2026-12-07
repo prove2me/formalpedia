@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d2.hex_6b.Def_ShallowShadows_ShadowNorm_brickwork
 -- name    : ShallowShadows_ShadowNorm_brickwork
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:34:21.448351+00:00
 -- url     : https://prove2.me/theorems/d26b380e-a3df-44d6-884d-ceca9c6f47be
 -- title:

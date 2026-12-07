@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a8.hex_86.Def_BlockSSM_Supplement_Cascade
 -- name    : BlockSSM_Supplement_Cascade
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:03:19.556279+00:00
 -- url     : https://prove2.me/theorems/a886c3f4-d4aa-4420-8595-dd44f9730a22
 -- title:

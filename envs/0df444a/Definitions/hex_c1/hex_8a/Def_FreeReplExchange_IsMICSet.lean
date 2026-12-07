@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c1.hex_8a.Def_FreeReplExchange_IsMICSet
 -- name    : FreeReplExchange_IsMICSet
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:17:34.943432+00:00
 -- url     : https://prove2.me/theorems/c18a5d04-768b-469d-8c3f-6541f0fab762
 -- title:

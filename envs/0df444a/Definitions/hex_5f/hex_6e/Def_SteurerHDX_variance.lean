@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5f.hex_6e.Def_SteurerHDX_variance
 -- name    : SteurerHDX_variance
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:31:51.222387+00:00
 -- url     : https://prove2.me/theorems/5f6eabe1-7833-4c83-8273-b6072468a3ba
 -- title:

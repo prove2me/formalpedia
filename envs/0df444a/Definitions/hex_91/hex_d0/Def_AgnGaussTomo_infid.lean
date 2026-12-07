@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_91.hex_d0.Def_AgnGaussTomo_infid
 -- name    : AgnGaussTomo_infid
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T20:20:36.453138+00:00
 -- url     : https://prove2.me/theorems/91d0bdb4-cce3-4434-878b-553071b4f33e
 -- title:

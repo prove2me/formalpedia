@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_76.hex_01.Thm_PlugInRisk_theorem_5_1
 -- name    : PlugInRisk.theorem_5_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:27:38.215567+00:00
 -- url     : https://prove2.me/theorems/76013814-82a9-446c-9671-92c0fcca79a6
 -- title:

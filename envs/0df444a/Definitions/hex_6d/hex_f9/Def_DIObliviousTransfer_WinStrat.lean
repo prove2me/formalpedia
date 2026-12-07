@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6d.hex_f9.Def_DIObliviousTransfer_WinStrat
 -- name    : DIObliviousTransfer_WinStrat
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T09:03:17.768535+00:00
 -- url     : https://prove2.me/theorems/6df9b6c4-340d-454d-9648-c93598b92ce4
 -- title:

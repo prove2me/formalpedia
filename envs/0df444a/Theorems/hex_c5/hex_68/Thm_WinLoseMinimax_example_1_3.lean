@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c5.hex_68.Thm_WinLoseMinimax_example_1_3
 -- name    : WinLoseMinimax.example_1_3
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:24:54.989293+00:00
 -- url     : https://prove2.me/theorems/c5687a5a-138d-4698-b50c-2fa13c33485d
 -- title:

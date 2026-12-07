@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7d.hex_97.Def_SecondBestMatch_virtGFT
 -- name    : SecondBestMatch_virtGFT
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:18:11.361726+00:00
 -- url     : https://prove2.me/theorems/7d975a49-30fb-4c86-aefb-3b5f8037854c
 -- title:

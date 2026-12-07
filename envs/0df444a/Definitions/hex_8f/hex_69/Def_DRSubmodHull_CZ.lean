@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8f.hex_69.Def_DRSubmodHull_CZ
 -- name    : DRSubmodHull_CZ
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:24:20.727985+00:00
 -- url     : https://prove2.me/theorems/8f69180b-b261-49f9-ad61-c387bc127a2a
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_de.hex_33.Thm_LiftSAParity_lemma_3_4_pseudo_measure
 -- name    : LiftSAParity.lemma_3_4_pseudo_measure
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T13:10:04.73328+00:00
 -- url     : https://prove2.me/theorems/de339ca4-88bb-4230-8786-e801f604caef
 -- title:

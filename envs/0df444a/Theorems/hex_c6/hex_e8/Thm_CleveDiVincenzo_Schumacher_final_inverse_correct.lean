@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c6.hex_e8.Thm_CleveDiVincenzo_Schumacher_final_inverse_correct
 -- name    : CleveDiVincenzo.Schumacher.final_inverse_correct
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:22:22.734962+00:00
 -- url     : https://prove2.me/theorems/c6e8a919-db7f-4e61-a1e4-f17ee145a6fb
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_20.hex_25.Thm_RelPerfMFG_lemma_3_1
 -- name    : RelPerfMFG.lemma_3_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:28:32.863081+00:00
 -- url     : https://prove2.me/theorems/2025cfe3-5941-413f-8359-b871b9b4d8ee
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c8.hex_b4.Def_FourierRankQLB_hardOracle
 -- name    : FourierRankQLB_hardOracle
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:45:46.627192+00:00
 -- url     : https://prove2.me/theorems/c8b4517d-417c-44d2-9f3b-a8b5605a6745
 -- title:

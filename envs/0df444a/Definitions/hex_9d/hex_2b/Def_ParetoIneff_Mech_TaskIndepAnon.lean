@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9d.hex_2b.Def_ParetoIneff_Mech_TaskIndepAnon
 -- name    : ParetoIneff_Mech_TaskIndepAnon
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:27:15.261903+00:00
 -- url     : https://prove2.me/theorems/9d2b2004-6296-4c0d-b579-234cec1986ad
 -- title:

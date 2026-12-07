@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_1f.hex_0d.Thm_LCPlanarSteiner_lemma_3_1
 -- name    : LCPlanarSteiner.lemma_3_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T17:03:27.61751+00:00
 -- url     : https://prove2.me/theorems/1f0d80e6-9262-459f-a555-e19e5a4bcd7a
 -- title:

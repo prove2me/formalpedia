@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_80.hex_38.Thm_CSPIdealMem_lemma_3_3
 -- name    : CSPIdealMem.lemma_3_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T08:29:53.414751+00:00
 -- url     : https://prove2.me/theorems/8038ddb9-9398-46d5-a934-124f1f43141b
 -- title:

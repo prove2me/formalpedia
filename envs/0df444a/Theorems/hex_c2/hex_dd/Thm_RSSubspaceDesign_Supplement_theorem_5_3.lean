@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_c2.hex_dd.Thm_RSSubspaceDesign_Supplement_theorem_5_3
 -- name    : RSSubspaceDesign.Supplement.theorem_5_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T20:42:35.323627+00:00
 -- url     : https://prove2.me/theorems/c2dd2eac-457c-4227-aa95-4676dd333686
 -- title:

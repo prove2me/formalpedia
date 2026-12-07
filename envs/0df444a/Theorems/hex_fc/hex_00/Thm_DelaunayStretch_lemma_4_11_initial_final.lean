@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fc.hex_00.Thm_DelaunayStretch_lemma_4_11_initial_final
 -- name    : DelaunayStretch.lemma_4_11_initial_final
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T02:57:36.950208+00:00
 -- url     : https://prove2.me/theorems/fc006393-0004-49c0-a084-092e76dbc6d1
 -- title:

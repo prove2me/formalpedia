@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5f.hex_da.Def_MPBSelect_Supplement_Nonunique
 -- name    : MPBSelect_Supplement_Nonunique
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T02:46:40.75545+00:00
 -- url     : https://prove2.me/theorems/5fda3ff0-6b0c-4d56-9c3b-5f120e7e647f
 -- title:

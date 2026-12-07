@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_35.Thm_GlobalTheory_T_zarhinNormalProjectiveModelExists_proof
 -- name    : GlobalTheory.T.zarhinNormalProjectiveModelExists_proof
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T19:11:00.200285+00:00
 -- url     : https://prove2.me/theorems/e635e66d-2ba5-5a2c-9b44-1fee8c0cd115

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_07.Thm_GlobalTheory_CompanionTheory_FinSign_ordL_eq_zero_of_v_eq_one
 -- name    : GlobalTheory.CompanionTheory.FinSign.ordL_eq_zero_of_v_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:28:54.918084+00:00
 -- url     : https://prove2.me/theorems/54072cdb-6fcb-519a-9c52-9b4555b89659

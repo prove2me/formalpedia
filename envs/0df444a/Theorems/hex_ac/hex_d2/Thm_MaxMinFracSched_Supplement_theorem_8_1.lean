@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ac.hex_d2.Thm_MaxMinFracSched_Supplement_theorem_8_1
 -- name    : MaxMinFracSched.Supplement.theorem_8_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T19:28:36.486042+00:00
 -- url     : https://prove2.me/theorems/acd2554d-a63d-4ca7-8763-d71b56b22314
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_0a.Thm_GlobalTheory_CompanionTheory_RgTrans_idemEx_trans
 -- name    : GlobalTheory.CompanionTheory.RgTrans.idemEx_trans
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:27:06.919584+00:00
 -- url     : https://prove2.me/theorems/010a32bb-b7d0-5460-8876-27fce6d22b85

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ed.hex_74.Thm_BrouwerLaplacian_eq_5_3
 -- name    : BrouwerLaplacian.eq_5_3
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T17:00:10.972939+00:00
 -- url     : https://prove2.me/theorems/ed74cf30-a79c-4ee1-b152-133766678290
 -- title:

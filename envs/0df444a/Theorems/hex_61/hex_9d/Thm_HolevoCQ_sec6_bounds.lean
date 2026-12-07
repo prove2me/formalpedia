@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_61.hex_9d.Thm_HolevoCQ_sec6_bounds
 -- name    : HolevoCQ.sec6_bounds
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T03:17:36.927245+00:00
 -- url     : https://prove2.me/theorems/619d21af-5a20-4fe9-8006-0b514a147c86
 -- title:

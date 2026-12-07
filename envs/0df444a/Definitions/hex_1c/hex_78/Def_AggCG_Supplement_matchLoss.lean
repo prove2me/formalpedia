@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1c.hex_78.Def_AggCG_Supplement_matchLoss
 -- name    : AggCG_Supplement_matchLoss
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T23:23:22.010364+00:00
 -- url     : https://prove2.me/theorems/1c780f56-1ad0-4c5d-8024-0be766730548
 -- title:

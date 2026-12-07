@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_51.hex_ef.Def_NearOptOWF_Supplement_relDensity
 -- name    : NearOptOWF_Supplement_relDensity
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T07:10:23.441488+00:00
 -- url     : https://prove2.me/theorems/51ef113d-91d2-4b00-9792-a38aae9b7080
 -- title:

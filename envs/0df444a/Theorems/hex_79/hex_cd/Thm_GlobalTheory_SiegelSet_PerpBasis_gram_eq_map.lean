@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_cd.Thm_GlobalTheory_SiegelSet_PerpBasis_gram_eq_map
 -- name    : GlobalTheory.SiegelSet.PerpBasis.gram_eq_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:59:11.276595+00:00
 -- url     : https://prove2.me/theorems/79cdb47e-6072-5d80-af1c-e992aa487baa

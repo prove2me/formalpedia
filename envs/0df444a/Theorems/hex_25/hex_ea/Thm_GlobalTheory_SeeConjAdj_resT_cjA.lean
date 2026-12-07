@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_ea.Thm_GlobalTheory_SeeConjAdj_resT_cjA
 -- name    : GlobalTheory.SeeConjAdj.resT_cjA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:57:13.308824+00:00
 -- url     : https://prove2.me/theorems/25ea6271-79ca-5154-9a00-5119b1669250

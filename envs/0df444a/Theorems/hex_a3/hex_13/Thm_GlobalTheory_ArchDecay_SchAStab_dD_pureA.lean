@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_13.Thm_GlobalTheory_ArchDecay_SchAStab_dD_pureA
 -- name    : GlobalTheory.ArchDecay.SchAStab.dD_pureA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:19:13.83529+00:00
 -- url     : https://prove2.me/theorems/a313119e-c75d-580f-9c4b-71cfb3c66c7b

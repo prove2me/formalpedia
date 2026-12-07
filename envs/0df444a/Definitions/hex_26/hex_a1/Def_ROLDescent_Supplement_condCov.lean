@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_26.hex_a1.Def_ROLDescent_Supplement_condCov
 -- name    : ROLDescent_Supplement_condCov
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:54:17.654193+00:00
 -- url     : https://prove2.me/theorems/26a169b4-8603-4cd2-860c-85978a026450
 -- title:

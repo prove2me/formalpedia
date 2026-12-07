@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_ff.Thm_KikuchiMoore_Moore_lemma_4_4
 -- name    : KikuchiMoore.Moore.lemma_4_4
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-09T22:42:50.131533+00:00
 -- url     : https://prove2.me/theorems/beff9854-a001-4b01-92cc-7a0650c53c19

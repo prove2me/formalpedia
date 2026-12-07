@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_dc.hex_f5.Def_SweepingDesing_orientedTalweg
 -- name    : SweepingDesing_orientedTalweg
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:16:09.282064+00:00
 -- url     : https://prove2.me/theorems/dcf5af0a-fd88-40dd-90fa-43ecd8f5090d
 -- title:

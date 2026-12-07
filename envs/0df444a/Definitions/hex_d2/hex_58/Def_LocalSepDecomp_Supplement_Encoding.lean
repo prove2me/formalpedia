@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d2.hex_58.Def_LocalSepDecomp_Supplement_Encoding
 -- name    : LocalSepDecomp_Supplement_Encoding
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T06:46:20.012576+00:00
 -- url     : https://prove2.me/theorems/d2583152-5549-4e1e-918a-84379664854e
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e5.hex_fe.Thm_TSPSDPGap_proposition_4_4
 -- name    : TSPSDPGap.proposition_4_4
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:41:29.11231+00:00
 -- url     : https://prove2.me/theorems/e5fe64c5-8c9a-466c-932c-ddd2b45dc72b
 -- title:

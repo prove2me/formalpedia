@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c6.hex_26.Def_RepGQML_IsIrrepDecomposition
 -- name    : RepGQML_IsIrrepDecomposition
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:45:25.351737+00:00
 -- url     : https://prove2.me/theorems/c6261e76-631e-49fc-839e-57a281015b0f
 -- title:

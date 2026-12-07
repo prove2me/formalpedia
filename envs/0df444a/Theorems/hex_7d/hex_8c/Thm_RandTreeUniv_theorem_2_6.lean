@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7d.hex_8c.Thm_RandTreeUniv_theorem_2_6
 -- name    : RandTreeUniv.theorem_2_6
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:11:20.593306+00:00
 -- url     : https://prove2.me/theorems/7d8cc57a-dc16-4b8a-b2ff-7b8d60a2dc57
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_ed.Thm_GlobalTheory_Chain_SourceLaw_lawsOK
 -- name    : GlobalTheory.Chain.SourceLaw.lawsOK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:36:08.173917+00:00
 -- url     : https://prove2.me/theorems/caedc940-6c43-54a7-94a4-56ee6de63858

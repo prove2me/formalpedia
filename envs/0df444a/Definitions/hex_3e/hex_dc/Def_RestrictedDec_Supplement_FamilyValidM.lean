@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3e.hex_dc.Def_RestrictedDec_Supplement_FamilyValidM
 -- name    : RestrictedDec_Supplement_FamilyValidM
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T13:21:45.234196+00:00
 -- url     : https://prove2.me/theorems/3edc5483-8b20-4048-bc35-2d12a0efb4d5
 -- title:

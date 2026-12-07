@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fa.hex_65.Thm_BosonicLearn_lemma_2
 -- name    : BosonicLearn.lemma_2
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:36:17.713755+00:00
 -- url     : https://prove2.me/theorems/fa654cc2-3195-4126-9112-e133fa7110b8
 -- title:

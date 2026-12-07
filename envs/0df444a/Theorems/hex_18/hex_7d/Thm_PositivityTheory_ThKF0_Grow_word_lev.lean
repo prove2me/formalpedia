@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_7d.Thm_PositivityTheory_ThKF0_Grow_word_lev
 -- name    : PositivityTheory.ThKF0.Grow.word_lev
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:41:54.874368+00:00
 -- url     : https://prove2.me/theorems/187d8262-157d-5a3f-bb48-59926f2645f4

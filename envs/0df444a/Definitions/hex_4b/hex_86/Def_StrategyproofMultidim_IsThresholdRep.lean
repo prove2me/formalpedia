@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4b.hex_86.Def_StrategyproofMultidim_IsThresholdRep
 -- name    : StrategyproofMultidim_IsThresholdRep
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:12:33.484963+00:00
 -- url     : https://prove2.me/theorems/4b86194d-6b0d-4079-81e9-672de8c141ae
 -- title:

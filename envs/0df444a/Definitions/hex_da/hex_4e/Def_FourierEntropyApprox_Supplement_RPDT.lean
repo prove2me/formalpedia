@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_da.hex_4e.Def_FourierEntropyApprox_Supplement_RPDT
 -- name    : FourierEntropyApprox_Supplement_RPDT
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T10:04:15.932081+00:00
 -- url     : https://prove2.me/theorems/da4e8570-8377-4b19-a2cb-ff794f7ef567
 -- title:

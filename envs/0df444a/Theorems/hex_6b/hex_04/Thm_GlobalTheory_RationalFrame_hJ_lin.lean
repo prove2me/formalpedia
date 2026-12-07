@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_04.Thm_GlobalTheory_RationalFrame_hJ_lin
 -- name    : GlobalTheory.RationalFrame.hJ_lin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:53:41.93764+00:00
 -- url     : https://prove2.me/theorems/6b0490cc-dd36-58e2-8dff-40d24beb13db

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_5b.Thm_GlobalTheory_CutAtGood_onMt_sum
 -- name    : GlobalTheory.CutAtGood.onMt_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-05T22:45:10.443128+00:00
 -- url     : https://prove2.me/theorems/f95b991e-4b0d-52c4-afd2-27e00a4cafe1

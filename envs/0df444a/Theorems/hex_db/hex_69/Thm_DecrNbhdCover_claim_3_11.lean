@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_db.hex_69.Thm_DecrNbhdCover_claim_3_11
 -- name    : DecrNbhdCover.claim_3_11
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T11:03:07.936877+00:00
 -- url     : https://prove2.me/theorems/db69c844-d972-43ff-a70f-fd35ff349eca
 -- title:

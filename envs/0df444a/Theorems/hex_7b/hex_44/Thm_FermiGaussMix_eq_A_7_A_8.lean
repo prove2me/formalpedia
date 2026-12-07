@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7b.hex_44.Thm_FermiGaussMix_eq_A_7_A_8
 -- name    : FermiGaussMix.eq_A_7_A_8
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T20:59:39.702035+00:00
 -- url     : https://prove2.me/theorems/7b44f72d-4cee-41e8-b308-26b7826d03ea
 -- title:

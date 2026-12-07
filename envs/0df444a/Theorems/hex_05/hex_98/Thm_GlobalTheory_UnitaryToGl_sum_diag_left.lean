@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_98.Thm_GlobalTheory_UnitaryToGl_sum_diag_left
 -- name    : GlobalTheory.UnitaryToGl.sum_diag_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:20:33.401055+00:00
 -- url     : https://prove2.me/theorems/0598a65c-6dd6-5757-9958-38f3c1527222

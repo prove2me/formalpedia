@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_a4.Thm_GlobalTheory_T_cuspidal_L2_norm_one_isometry
 -- name    : GlobalTheory.T.cuspidal_L2_norm_one_isometry
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-05T19:07:11.536611+00:00
 -- url     : https://prove2.me/theorems/8ca4cdc1-2e86-51fa-aed3-05cd9ee94740

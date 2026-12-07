@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bd.hex_a2.Def_WildeQIT_Wiretap_channelMutualInfo
 -- name    : WildeQIT_Wiretap_channelMutualInfo
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T04:27:14.355678+00:00
 -- url     : https://prove2.me/theorems/bda271a2-32d4-42fe-b7b1-e7f2482279b0
 -- title:

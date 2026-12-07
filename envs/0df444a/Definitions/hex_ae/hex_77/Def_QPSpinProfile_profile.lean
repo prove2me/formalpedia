@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ae.hex_77.Def_QPSpinProfile_profile
 -- name    : QPSpinProfile_profile
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T03:26:06.486204+00:00
 -- url     : https://prove2.me/theorems/ae777d7f-1f6e-4a0c-b14a-6435f739bfcc
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ca.hex_6d.Def_QKPSDP_IsGlobalOptSQKE
 -- name    : QKPSDP_IsGlobalOptSQKE
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:49:20.307812+00:00
 -- url     : https://prove2.me/theorems/ca6db718-34ae-4599-b7d4-4f90204452c6
 -- title:

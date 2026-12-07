@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_5e.hex_aa.Thm_OptTwoSrcExt_Supplement_theorem_5_18
 -- name    : OptTwoSrcExt.Supplement.theorem_5_18
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T08:43:40.07931+00:00
 -- url     : https://prove2.me/theorems/5eaa22a7-9df5-4df1-b3a7-0bda8f69e030
 -- title:

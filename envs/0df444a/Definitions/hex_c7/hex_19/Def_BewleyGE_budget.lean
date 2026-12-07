@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c7.hex_19.Def_BewleyGE_budget
 -- name    : BewleyGE_budget
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:27:29.494286+00:00
 -- url     : https://prove2.me/theorems/c7193129-3e4c-4982-ad0b-8236a6b01bb2
 -- title:

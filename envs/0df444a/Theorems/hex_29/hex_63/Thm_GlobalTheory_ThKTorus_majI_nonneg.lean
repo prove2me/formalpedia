@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_63.Thm_GlobalTheory_ThKTorus_majI_nonneg
 -- name    : GlobalTheory.ThKTorus.majI_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:16:15.485436+00:00
 -- url     : https://prove2.me/theorems/2963167e-37f0-541a-9ce1-78ce6fc19355

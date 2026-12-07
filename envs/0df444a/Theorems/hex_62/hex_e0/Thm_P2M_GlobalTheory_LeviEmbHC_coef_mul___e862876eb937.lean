@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_e0.Thm_P2M_GlobalTheory_LeviEmbHC_coef_mul___e862876eb937
 -- name    : P2M_GlobalTheory_LeviEmbHC_coef_mul___e862876eb937
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T03:35:54.777675+00:00
 -- url     : https://prove2.me/theorems/62e08992-ef3d-5cef-b40d-8d853830ac24

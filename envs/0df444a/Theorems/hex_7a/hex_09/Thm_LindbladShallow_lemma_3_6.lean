@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_7a.hex_09.Thm_LindbladShallow_lemma_3_6
 -- name    : LindbladShallow.lemma_3_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T04:19:20.590183+00:00
 -- url     : https://prove2.me/theorems/7a094947-e758-4015-a2a3-e9431e2fe367
 -- title:

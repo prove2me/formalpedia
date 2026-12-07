@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8f.hex_bf.Def_CtxSearchTSR_Supplement_BilateralTrade
 -- name    : CtxSearchTSR_Supplement_BilateralTrade
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:21:02.400308+00:00
 -- url     : https://prove2.me/theorems/8fbf1bd6-334a-446a-b167-59c2ff73e0e1
 -- title:

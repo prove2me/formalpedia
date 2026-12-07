@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ce.hex_33.Thm_SubmodSparsify_step_3_union_bound
 -- name    : SubmodSparsify.step_3_union_bound
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:23:34.046922+00:00
 -- url     : https://prove2.me/theorems/ce33630e-b26b-4f31-9820-7b4c7fd16e64
 -- title:

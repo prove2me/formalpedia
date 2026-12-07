@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_14.hex_fd.Thm_StatefulPricing_theorem_3_10
 -- name    : StatefulPricing.theorem_3_10
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T08:26:15.528986+00:00
 -- url     : https://prove2.me/theorems/14fd516d-d2d9-4dfa-871d-5bfc0e6da6a2
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_03.Thm_PositivityTheory_RgBcC_Bridge_along_add
 -- name    : PositivityTheory.RgBcC.Bridge.along_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:20:19.83812+00:00
 -- url     : https://prove2.me/theorems/7d0375e7-6f2a-58af-b8e3-51868e5b0326

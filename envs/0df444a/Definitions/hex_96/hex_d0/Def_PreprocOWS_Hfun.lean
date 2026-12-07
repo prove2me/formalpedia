@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_96.hex_d0.Def_PreprocOWS_Hfun
 -- name    : PreprocOWS_Hfun
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:29:54.46841+00:00
 -- url     : https://prove2.me/theorems/96d00a56-ba80-4b06-955a-b632faac5375
 -- title:

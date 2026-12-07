@@ -1,0 +1,35 @@
+-- Prove2me | solution 2 for GlobalTheory.NL.WachLatticeTrivialModUniformizer.wachLattice_galois_trivial_mod_uniformizer
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-1
+-- created : 2026-12-06T21:27:32.021092+00:00
+-- url     : https://prove2.me/submissions/15d39dcb-cc18-45cd-9db6-64848862edf0
+
+import Mathlib
+import Definitions.hex_2f.hex_f3.Def_Formalism_SharpRestriction_LevelLetterCocycles_UsedLocalConclusion
+import Definitions.hex_49.hex_df.Def_Development_AbelianVarietyTheory_Definitions_NonGaloisDescent_NotFullBot
+import Definitions.hex_1b.hex_25.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ExistsSmulOfDvdRepr
+import Definitions.hex_cb.hex_45.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_WachLatticeGaloisTrivialModUniformizer
+import Theorems.hex_3f.hex_1e.Thm_Formalism_MainNotions_DeltaInvariantLattices_wach_gamma_stable_first
+import Theorems.hex_df.hex_79.Thm_P2M_GlobalTheory_NL_GamModX_gam_mod___mod_X_0dfa8e027e08
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open Formalism.WeaklyAdmissibleFiltrations Formalism.BasicNotions Formalism.BasicNotions.Loc TensorProduct GlobalTheory.NL Formalism.MainNotions.DeltaInvariantLattices
+open GlobalTheory GlobalTheory.NL GlobalTheory.NL.WachLatticeTrivialModUniformizer
+set_option maxHeartbeats 1000000
+namespace GlobalTheory.NL.WachLatticeTrivialModUniformizer
+theorem _root_.solution : ∀ (D : Formalism.BasicNotions.D7) (HW : HWOf D.loc) (F : FonOf D.loc D.locA HW)
+    (Cm : CmpOf D.loc D.locA HW F), P2 D HW F := by
+  intro D HW F Cm l _ K s LL h T hT
+  obtain ⟨h1, h2, h3⟩ := GlobalTheory.NL.GamModX.gam_mod_π_mod_X D HW F Cm l K s LL h T hT
+  refine ⟨(wach_gamma_stable_first _ T).1, (wach_gamma_stable_first _ T).2, fun x hx => ?_⟩
+  obtain ⟨y, hy, e⟩ := h3 x hx
+  exact ⟨y, hy, e.symm⟩
+end GlobalTheory.NL.WachLatticeTrivialModUniformizer

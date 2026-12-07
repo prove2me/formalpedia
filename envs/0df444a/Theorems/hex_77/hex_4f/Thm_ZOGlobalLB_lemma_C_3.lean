@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_77.hex_4f.Thm_ZOGlobalLB_lemma_C_3
 -- name    : ZOGlobalLB.lemma_C_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:48:52.727094+00:00
 -- url     : https://prove2.me/theorems/774fd00b-b3e1-4a7c-bb31-e75ea2926ebf
 -- title:

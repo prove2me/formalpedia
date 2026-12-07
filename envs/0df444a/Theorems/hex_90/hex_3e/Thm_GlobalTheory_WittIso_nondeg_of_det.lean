@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_3e.Thm_GlobalTheory_WittIso_nondeg_of_det
 -- name    : GlobalTheory.WittIso.nondeg_of_det
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:23:18.855961+00:00
 -- url     : https://prove2.me/theorems/903eed6e-9ff2-5b40-a06d-f4c476a86591

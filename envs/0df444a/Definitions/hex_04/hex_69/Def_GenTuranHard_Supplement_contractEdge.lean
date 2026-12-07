@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_04.hex_69.Def_GenTuranHard_Supplement_contractEdge
 -- name    : GenTuranHard_Supplement_contractEdge
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:39:35.841209+00:00
 -- url     : https://prove2.me/theorems/04695354-fc2b-4348-9bfb-566fe2565161
 -- title:

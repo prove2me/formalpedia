@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_25.Thm_QAlgorithms_Papers_Independent_Intakethird100_P67_relational_coordinates
 -- name    : QAlgorithms.Papers.Independent.Intakethird100.P67.relational_coordinates
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-11-01T08:57:06.630203+00:00
 -- url     : https://prove2.me/theorems/a42594ea-136f-4c7f-a257-764fc651fa0e

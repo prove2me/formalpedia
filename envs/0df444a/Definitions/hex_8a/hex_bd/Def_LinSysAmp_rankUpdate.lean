@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8a.hex_bd.Def_LinSysAmp_rankUpdate
 -- name    : LinSysAmp_rankUpdate
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T15:58:36.588189+00:00
 -- url     : https://prove2.me/theorems/8abdeb8c-ee48-4695-87aa-dc06c05327d6
 -- title:

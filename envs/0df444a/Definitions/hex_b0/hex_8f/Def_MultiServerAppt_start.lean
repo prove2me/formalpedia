@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b0.hex_8f.Def_MultiServerAppt_start
 -- name    : MultiServerAppt_start
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:57:09.685241+00:00
 -- url     : https://prove2.me/theorems/b08fa797-d95a-4afa-aedf-12e4fe5a814b
 -- title:

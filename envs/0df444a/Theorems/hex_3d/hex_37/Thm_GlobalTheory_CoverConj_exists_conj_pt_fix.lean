@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_37.Thm_GlobalTheory_CoverConj_exists_conj_pt_fix
 -- name    : GlobalTheory.CoverConj.exists_conj_pt_fix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T06:11:05.558953+00:00
 -- url     : https://prove2.me/theorems/3d3788ab-52a9-55f4-a5c8-3cfab65b15a6

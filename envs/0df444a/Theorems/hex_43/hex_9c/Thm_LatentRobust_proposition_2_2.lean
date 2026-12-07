@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_43.hex_9c.Thm_LatentRobust_proposition_2_2
 -- name    : LatentRobust.proposition_2_2
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T03:20:41.61781+00:00
 -- url     : https://prove2.me/theorems/439c32fd-3646-455c-b5ac-357f707e5475
 -- title:

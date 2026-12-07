@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4d.hex_5f.Thm_FasterPrimeEnum_Supplement_theorem_9_1
 -- name    : FasterPrimeEnum.Supplement.theorem_9_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:55:14.67867+00:00
 -- url     : https://prove2.me/theorems/4d5ff977-3680-4086-ab0f-611d673af43b
 -- title:

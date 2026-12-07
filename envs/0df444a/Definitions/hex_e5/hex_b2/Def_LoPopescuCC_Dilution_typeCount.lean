@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e5.hex_b2.Def_LoPopescuCC_Dilution_typeCount
 -- name    : LoPopescuCC_Dilution_typeCount
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:41:12.920098+00:00
 -- url     : https://prove2.me/theorems/e5b20a59-3062-4c61-ba5e-f0fd9af60c89
 -- title:

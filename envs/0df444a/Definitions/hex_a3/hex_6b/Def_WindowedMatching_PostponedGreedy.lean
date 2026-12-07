@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a3.hex_6b.Def_WindowedMatching_PostponedGreedy
 -- name    : WindowedMatching_PostponedGreedy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:25:56.939662+00:00
 -- url     : https://prove2.me/theorems/a36b6c60-bfc7-43a5-9fda-3923a50a520b
 -- title:

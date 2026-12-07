@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f2.hex_c4.Def_HeisenbergRep_Knill_singlePauli
 -- name    : HeisenbergRep_Knill_singlePauli
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T15:59:21.692132+00:00
 -- url     : https://prove2.me/theorems/f2c482c3-79df-4c6f-94d4-6654b55f46ae
 -- title:

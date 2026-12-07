@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_05.Thm_GlobalTheory_SplitConjPar_mult_one
 -- name    : GlobalTheory.SplitConjPar.mult_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:01:21.947011+00:00
 -- url     : https://prove2.me/theorems/44052968-001b-5dab-b90b-4e1995f678cf

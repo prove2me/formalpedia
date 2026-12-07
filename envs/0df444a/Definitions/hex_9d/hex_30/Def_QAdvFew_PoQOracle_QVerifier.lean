@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9d.hex_30.Def_QAdvFew_PoQOracle_QVerifier
 -- name    : QAdvFew_PoQOracle_QVerifier
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:52:18.387207+00:00
 -- url     : https://prove2.me/theorems/9d30da55-c08c-4078-ad7d-1278dcf27d12
 -- title:

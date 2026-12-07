@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_73.Thm_GlobalTheory_CompanionTheory_RealCountG_CharDec_core
 -- name    : GlobalTheory.CompanionTheory.RealCountG.CharDec.core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T05:29:24.472941+00:00
 -- url     : https://prove2.me/theorems/7f732abc-1ded-5b6e-915f-b30e13e64044

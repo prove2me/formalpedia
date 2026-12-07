@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f7.hex_1e.Def_CloudCostOpt_history
 -- name    : CloudCostOpt_history
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T12:04:45.258505+00:00
 -- url     : https://prove2.me/theorems/f71eece4-73dc-4d7a-bb8d-71253a11303b
 -- title:

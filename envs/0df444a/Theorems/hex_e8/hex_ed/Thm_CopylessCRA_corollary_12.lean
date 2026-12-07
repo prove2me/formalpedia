@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_e8.hex_ed.Thm_CopylessCRA_corollary_12
 -- name    : CopylessCRA.corollary_12
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:47:32.183505+00:00
 -- url     : https://prove2.me/theorems/e8edc3bf-4b26-4ceb-b8e0-01c14504fc4b
 -- title:

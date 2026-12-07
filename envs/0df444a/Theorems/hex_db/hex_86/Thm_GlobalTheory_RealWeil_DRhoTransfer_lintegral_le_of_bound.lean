@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_86.Thm_GlobalTheory_RealWeil_DRhoTransfer_lintegral_le_of_bound
 -- name    : GlobalTheory.RealWeil.DRhoTransfer.lintegral_le_of_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:55:30.43456+00:00
 -- url     : https://prove2.me/theorems/db865978-978a-54ae-bd12-7bea7ee559d3

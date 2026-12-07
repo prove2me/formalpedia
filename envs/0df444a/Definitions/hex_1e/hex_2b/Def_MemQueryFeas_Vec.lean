@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1e.hex_2b.Def_MemQueryFeas_Vec
 -- name    : MemQueryFeas_Vec
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:32:39.125193+00:00
 -- url     : https://prove2.me/theorems/1e2b2af0-3ef5-4201-84df-69d9ead1e656
 -- title:

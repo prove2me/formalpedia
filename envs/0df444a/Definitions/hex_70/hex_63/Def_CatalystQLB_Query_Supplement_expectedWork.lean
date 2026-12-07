@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_70.hex_63.Def_CatalystQLB_Query_Supplement_expectedWork
 -- name    : CatalystQLB_Query_Supplement_expectedWork
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-15T22:02:03.080939+00:00
 -- url     : https://prove2.me/theorems/706384bf-b535-4af6-be91-c02136783c9e
 -- title:

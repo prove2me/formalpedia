@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_a7.Thm_GlobalTheory_ArchTransportDir_archPair_smul
 -- name    : GlobalTheory.ArchTransportDir.archPair_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T23:31:11.331571+00:00
 -- url     : https://prove2.me/theorems/33a7d3f5-b082-52c9-87df-4c886504e8d6

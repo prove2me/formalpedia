@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_26.hex_77.Def_LongShortSI_Model
 -- name    : LongShortSI_Model
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:25:37.81362+00:00
 -- url     : https://prove2.me/theorems/26774614-bb37-4e9e-ac22-324fd69e40f3
 -- title:

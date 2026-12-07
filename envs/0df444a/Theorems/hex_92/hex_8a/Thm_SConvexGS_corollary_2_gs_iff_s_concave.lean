@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_92.hex_8a.Thm_SConvexGS_corollary_2_gs_iff_s_concave
 -- name    : SConvexGS.corollary_2_gs_iff_s_concave
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:30:01.180078+00:00
 -- url     : https://prove2.me/theorems/928a60fc-f8c2-41e4-93d0-5af45f0d8d79
 -- title:

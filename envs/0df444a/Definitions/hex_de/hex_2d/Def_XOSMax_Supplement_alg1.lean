@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_de.hex_2d.Def_XOSMax_Supplement_alg1
 -- name    : XOSMax_Supplement_alg1
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-27T01:32:25.069339+00:00
 -- url     : https://prove2.me/theorems/de2dd20c-4f7f-4320-9e19-f03aacd411d5
 -- title:

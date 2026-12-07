@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_0a.hex_77.Thm_AC02Frege_lemma_4_5_majority_expansion
 -- name    : AC02Frege.lemma_4_5_majority_expansion
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:50:25.932778+00:00
 -- url     : https://prove2.me/theorems/0a77fdff-d5bc-4e90-9ab1-5a1914ec12da
 -- title:

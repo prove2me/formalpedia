@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_35.hex_fd.Thm_LockingAccInfo_lemma1_last_bit_measurement
 -- name    : LockingAccInfo.lemma1_last_bit_measurement
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:41:50.502654+00:00
 -- url     : https://prove2.me/theorems/35fd8795-dd4f-4510-a3ed-d75d7f7ab7f5
 -- title:

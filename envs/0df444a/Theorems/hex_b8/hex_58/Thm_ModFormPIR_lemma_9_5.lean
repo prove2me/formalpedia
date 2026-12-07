@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_b8.hex_58.Thm_ModFormPIR_lemma_9_5
 -- name    : ModFormPIR.lemma_9_5
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:02:18.997293+00:00
 -- url     : https://prove2.me/theorems/b8587767-c0ab-4a4d-9420-2f2114fe75ac
 -- title:

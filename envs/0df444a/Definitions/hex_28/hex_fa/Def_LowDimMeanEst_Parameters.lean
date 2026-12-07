@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_28.hex_fa.Def_LowDimMeanEst_Parameters
 -- name    : LowDimMeanEst_Parameters
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T04:47:57.922337+00:00
 -- url     : https://prove2.me/theorems/28fad519-22cc-4f9a-b6be-a8e0bddd02de
 -- title:

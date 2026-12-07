@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6e.hex_54.Def_DelayedGamesMAO_Supplement_boldIndex
 -- name    : DelayedGamesMAO_Supplement_boldIndex
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:50:44.897042+00:00
 -- url     : https://prove2.me/theorems/6e549974-0a6b-4612-b7f6-88bc9c7f8c63
 -- title:

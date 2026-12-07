@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_5a.Thm_GlobalTheory_UnipHaar_RadMem_form_prI
 -- name    : GlobalTheory.UnipHaar.RadMem.form_prI
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:19:15.775043+00:00
 -- url     : https://prove2.me/theorems/295a8981-c07b-5ef1-b7ae-6ad1cf3f7faf

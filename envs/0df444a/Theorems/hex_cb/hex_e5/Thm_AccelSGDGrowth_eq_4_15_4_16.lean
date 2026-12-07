@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_cb.hex_e5.Thm_AccelSGDGrowth_eq_4_15_4_16
 -- name    : AccelSGDGrowth.eq_4_15_4_16
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:33:56.421178+00:00
 -- url     : https://prove2.me/theorems/cbe5c33c-f0c6-48f4-ab71-88277c0d4c19
 -- title:

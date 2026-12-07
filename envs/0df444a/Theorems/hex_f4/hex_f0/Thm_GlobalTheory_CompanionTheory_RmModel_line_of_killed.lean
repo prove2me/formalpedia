@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_f0.Thm_GlobalTheory_CompanionTheory_RmModel_line_of_killed
 -- name    : GlobalTheory.CompanionTheory.RmModel.line_of_killed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T05:08:00.985457+00:00
 -- url     : https://prove2.me/theorems/f4f01ecc-f33f-5cb8-9ea5-d946e49423be

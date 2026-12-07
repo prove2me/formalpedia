@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_b4.Thm_GlobalTheory_TwInputs_Move_map_mem_of_span
 -- name    : GlobalTheory.TwInputs.Move.map_mem_of_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:21:03.607106+00:00
 -- url     : https://prove2.me/theorems/54b43505-450e-5199-b9e3-0fdabea23274

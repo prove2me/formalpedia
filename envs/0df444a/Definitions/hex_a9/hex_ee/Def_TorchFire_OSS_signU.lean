@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a9.hex_ee.Def_TorchFire_OSS_signU
 -- name    : TorchFire_OSS_signU
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-11T08:35:28.085652+00:00
 -- url     : https://prove2.me/theorems/a9ee510e-f3c3-4890-b991-338322cda378
 -- title:

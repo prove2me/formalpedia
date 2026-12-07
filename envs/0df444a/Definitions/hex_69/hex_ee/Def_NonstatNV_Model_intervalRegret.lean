@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_69.hex_ee.Def_NonstatNV_Model_intervalRegret
 -- name    : NonstatNV_Model_intervalRegret
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T14:04:23.666022+00:00
 -- url     : https://prove2.me/theorems/69ee14fb-57e7-4232-aa7f-43f0cfba334d
 -- title:

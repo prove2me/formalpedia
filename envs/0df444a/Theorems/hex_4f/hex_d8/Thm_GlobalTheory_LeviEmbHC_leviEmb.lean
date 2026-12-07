@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_d8.Thm_GlobalTheory_LeviEmbHC_leviEmb
 -- name    : GlobalTheory.LeviEmbHC.leviEmb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T03:37:31.427862+00:00
 -- url     : https://prove2.me/theorems/4fd8e063-f3fe-5036-9aff-1542c80d2a09

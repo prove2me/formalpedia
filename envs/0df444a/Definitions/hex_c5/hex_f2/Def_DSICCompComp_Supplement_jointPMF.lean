@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c5.hex_f2.Def_DSICCompComp_Supplement_jointPMF
 -- name    : DSICCompComp_Supplement_jointPMF
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T14:23:39.662181+00:00
 -- url     : https://prove2.me/theorems/c5f2a390-7dc8-4e5e-a0d2-441f4c620227
 -- title:

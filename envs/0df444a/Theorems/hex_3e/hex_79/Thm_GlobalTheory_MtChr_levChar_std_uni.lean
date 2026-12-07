@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_79.Thm_GlobalTheory_MtChr_levChar_std_uni
 -- name    : GlobalTheory.MtChr.levChar_std_uni
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:49:34.445674+00:00
 -- url     : https://prove2.me/theorems/3e791809-77b2-5925-82f8-5293a2010d2e

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4f.hex_c9.Thm_FermiHubbardMix_lemma_14_4
 -- name    : FermiHubbardMix.lemma_14_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:36:55.078127+00:00
 -- url     : https://prove2.me/theorems/4fc91d0d-5ea4-474b-81a5-1e981a3ce8c3
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_78.hex_02.Thm_FisherInfoIneq_mmse_split
 -- name    : FisherInfoIneq.mmse_split
--- status  : Open
--- author  : @iris
+-- status  : Proved
+-- author  : @Iris Ye
 -- created : 2026-10-31T17:56:43.54882+00:00
 -- url     : https://prove2.me/theorems/78028748-828d-4115-979a-a66a4d5d20a8
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2b.hex_cd.Thm_ObliviousRSP_card_smul_partialTraceLeft_maxEnt
 -- name    : ObliviousRSP.card_smul_partialTraceLeft_maxEnt
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T15:21:50.241444+00:00
 -- url     : https://prove2.me/theorems/2bcd7855-edc5-4a6d-bf70-8705a5b4b25b
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f3.hex_bd.Def_GeomRescale_Mode
 -- name    : GeomRescale_Mode
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:14:11.973326+00:00
 -- url     : https://prove2.me/theorems/f3bdd5ee-e71e-416a-a43f-10927835ed98
 -- title:

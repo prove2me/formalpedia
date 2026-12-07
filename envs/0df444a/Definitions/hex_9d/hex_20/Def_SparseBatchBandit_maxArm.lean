@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9d.hex_20.Def_SparseBatchBandit_maxArm
 -- name    : SparseBatchBandit_maxArm
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:23:00.837165+00:00
 -- url     : https://prove2.me/theorems/9d20ffb6-8481-46a2-9599-bcface0fc009
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_bc.hex_24.Def_ManIAL_IsEpsKKT
 -- name    : ManIAL_IsEpsKKT
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:12:18.712986+00:00
 -- url     : https://prove2.me/theorems/bc24c0b9-941b-41fa-9f03-8655eca9241b
 -- title:

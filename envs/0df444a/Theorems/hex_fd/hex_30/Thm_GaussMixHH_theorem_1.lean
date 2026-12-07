@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fd.hex_30.Thm_GaussMixHH_theorem_1
 -- name    : GaussMixHH.theorem_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:34:01.369198+00:00
 -- url     : https://prove2.me/theorems/fd3029bc-24ca-4deb-973c-83f6e03b2f96
 -- title:

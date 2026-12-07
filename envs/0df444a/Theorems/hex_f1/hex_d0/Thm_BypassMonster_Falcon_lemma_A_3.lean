@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_d0.Thm_BypassMonster_Falcon_lemma_A_3
 -- name    : BypassMonster.Falcon.lemma_A_3
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-09T17:27:32.635486+00:00
 -- url     : https://prove2.me/theorems/f1d056dd-8f37-4ead-a8c2-e698e090fe29

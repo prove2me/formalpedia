@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3d.hex_09.Def_TTTSampling_alg3
 -- name    : TTTSampling_alg3
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:42:02.00431+00:00
 -- url     : https://prove2.me/theorems/3d093780-c034-4372-bb8f-700c1feaa5e3
 -- title:

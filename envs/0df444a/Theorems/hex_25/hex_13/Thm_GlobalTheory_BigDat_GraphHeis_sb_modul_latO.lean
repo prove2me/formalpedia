@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_13.Thm_GlobalTheory_BigDat_GraphHeis_sb_modul_latO
 -- name    : GlobalTheory.BigDat.GraphHeis.sb_modul_latO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-05T19:58:27.201127+00:00
 -- url     : https://prove2.me/theorems/25137e0d-4b1d-579d-b649-8cf12500ad69

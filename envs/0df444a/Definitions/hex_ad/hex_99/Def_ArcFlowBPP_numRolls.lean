@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ad.hex_99.Def_ArcFlowBPP_numRolls
 -- name    : ArcFlowBPP_numRolls
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T18:05:07.827988+00:00
 -- url     : https://prove2.me/theorems/ad994c91-fb44-40ff-ac42-f3290064f374
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_cf.hex_9d.Thm_BundleGerbeStable_stable_iso_equivalence
 -- name    : BundleGerbeStable.stable_iso_equivalence
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:47:22.308649+00:00
 -- url     : https://prove2.me/theorems/cf9d2578-5aec-4477-9aa5-b88f96b7c6c7
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c8.hex_14.Def_GradedReserve_typeMeasure
 -- name    : GradedReserve_typeMeasure
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:28:46.629195+00:00
 -- url     : https://prove2.me/theorems/c814ad61-91ca-47f6-bc6f-ea2b10ddc503
 -- title:

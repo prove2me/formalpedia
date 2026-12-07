@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_c7.Thm_GlobalTheory_T_exists_frame_reduction_eq_flagBasis_otherInstance
 -- name    : GlobalTheory.T.exists_frame_reduction_eq_flagBasis_otherInstance
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:06:19.510491+00:00
 -- url     : https://prove2.me/theorems/bec731bd-6e61-55fc-b797-08e588fff305

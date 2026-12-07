@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_ef.Thm_GlobalTheory_LatCoef_map_eq_zero_of_local_vacuum
 -- name    : GlobalTheory.LatCoef.map_eq_zero_of_local_vacuum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:44:34.113829+00:00
 -- url     : https://prove2.me/theorems/53ef54ab-6b2c-5a50-89ee-6d635d69d0d7

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8d.hex_1d.Def_KnapsackFPRAS_Rounding
 -- name    : KnapsackFPRAS_Rounding
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T08:29:48.331194+00:00
 -- url     : https://prove2.me/theorems/8d1d2d3a-6cac-4cb7-8659-366ad8e235d6
 -- title:

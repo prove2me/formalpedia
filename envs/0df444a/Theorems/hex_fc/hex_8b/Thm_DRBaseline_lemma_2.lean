@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_fc.hex_8b.Thm_DRBaseline_lemma_2
 -- name    : DRBaseline.lemma_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:43:37.68785+00:00
 -- url     : https://prove2.me/theorems/fc8bc2ab-df7d-4e9a-9802-e72cfed24245
 -- title:

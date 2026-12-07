@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c7.hex_cb.Def_AlmostMMS_Supplement_rhoHead
 -- name    : AlmostMMS_Supplement_rhoHead
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:28:33.201783+00:00
 -- url     : https://prove2.me/theorems/c7cbe2a8-60ae-4f69-ba21-6db124d5035f
 -- title:

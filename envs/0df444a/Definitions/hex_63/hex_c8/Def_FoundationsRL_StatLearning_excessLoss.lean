@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_63.hex_c8.Def_FoundationsRL_StatLearning_excessLoss
 -- name    : FoundationsRL_StatLearning_excessLoss
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:18:11.576762+00:00
 -- url     : https://prove2.me/theorems/63c88ff6-792d-4161-9814-19d6de6a605e
 -- title:

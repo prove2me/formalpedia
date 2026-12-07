@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d7.hex_eb.Thm_NoSignalPA_bernstein_chain
 -- name    : NoSignalPA.bernstein_chain
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T16:02:43.443727+00:00
 -- url     : https://prove2.me/theorems/d7eb4570-db24-4680-831d-1243768e9788
 -- title:

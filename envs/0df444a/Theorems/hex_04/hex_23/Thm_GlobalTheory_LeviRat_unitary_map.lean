@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_23.Thm_GlobalTheory_LeviRat_unitary_map
 -- name    : GlobalTheory.LeviRat.unitary_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:10:10.339412+00:00
 -- url     : https://prove2.me/theorems/04233d7a-e4df-591b-bf3a-0c8a8e9cba82

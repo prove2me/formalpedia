@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_1a.hex_60.Def_AgnosticTNS_Supplement_pathOrd
 -- name    : AgnosticTNS_Supplement_pathOrd
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:31:42.417209+00:00
 -- url     : https://prove2.me/theorems/1a606c4d-b774-4758-9f50-993041110c6d
 -- title:

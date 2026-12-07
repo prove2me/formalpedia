@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_b6.Thm_GlobalTheory_TwLat_twCent_equiv_torus
 -- name    : GlobalTheory.TwLat.twCent_equiv_torus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:21:00.989878+00:00
 -- url     : https://prove2.me/theorems/6db676fc-0c23-55eb-b252-3c0e01afdfc2

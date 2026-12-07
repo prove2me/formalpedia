@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_52.Thm_GlobalTheory_T_heckeCharQuotient_ne_one_completelySplitPrime
 -- name    : GlobalTheory.T.heckeCharQuotient_ne_one_completelySplitPrime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:06:24.831975+00:00
 -- url     : https://prove2.me/theorems/7d52b19a-dc46-5458-99bd-21d4b2816c02

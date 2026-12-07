@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a4.hex_21.Def_LawLocalComp_upperMoment
 -- name    : LawLocalComp_upperMoment
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:11:11.623821+00:00
 -- url     : https://prove2.me/theorems/a4216fb6-95eb-4491-b93d-786facd75216
 -- title:

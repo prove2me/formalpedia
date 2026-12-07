@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_38.hex_f2.Def_AvoidPlast_SpaceO
 -- name    : AvoidPlast_SpaceO
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:46:37.152531+00:00
 -- url     : https://prove2.me/theorems/38f2e584-e42c-4da0-a132-260b77f5c9c7
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_c0.Thm_GlobalTheory_SplitDblNab_skew_block
 -- name    : GlobalTheory.SplitDblNab.skew_block
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:02:21.275546+00:00
 -- url     : https://prove2.me/theorems/bbc05335-7cdb-5b11-bc40-410a2fa055b2

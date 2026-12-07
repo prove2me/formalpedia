@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_d2.Thm_GlobalTheory_T_exists_integral_quotient_of_valuationSubring_above_dvr
 -- name    : GlobalTheory.T.exists_integral_quotient_of_valuationSubring_above_dvr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:04:42.472671+00:00
 -- url     : https://prove2.me/theorems/2dd2f6ea-f656-5fd6-b31b-dc9061953f5b

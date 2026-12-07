@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_b1.Thm_GlobalTheory_StdUnn_LeftInvSect_exists_blkA
 -- name    : GlobalTheory.StdUnn.LeftInvSect.exists_blkA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:43:55.08372+00:00
 -- url     : https://prove2.me/theorems/64b1c0ff-a2a9-5c20-a271-f2e7cdaf2860

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_87.hex_9e.Def_ComplementarySourcing_riskLevel
 -- name    : ComplementarySourcing_riskLevel
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:05:36.216979+00:00
 -- url     : https://prove2.me/theorems/879e1ae0-755b-4060-8fed-655cd8387ce3
 -- title:

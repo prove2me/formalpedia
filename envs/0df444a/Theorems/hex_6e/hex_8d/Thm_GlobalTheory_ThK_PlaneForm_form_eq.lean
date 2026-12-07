@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_8d.Thm_GlobalTheory_ThK_PlaneForm_form_eq
 -- name    : GlobalTheory.ThK.PlaneForm.form_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:18:16.702637+00:00
 -- url     : https://prove2.me/theorems/6e8dbbc5-b418-5cbc-921c-77946bdd04d8

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_0a.hex_6d.Def_QiOPoQ_IsDecider
 -- name    : QiOPoQ_IsDecider
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:02:50.593102+00:00
 -- url     : https://prove2.me/theorems/0a6da472-8419-4704-9e5a-626dfc12425e
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_91.hex_1b.Def_MaxCompForest_weight
 -- name    : MaxCompForest_weight
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T06:33:15.861018+00:00
 -- url     : https://prove2.me/theorems/911bf270-e058-4e4e-85f1-d1215364d0a8
 -- title:

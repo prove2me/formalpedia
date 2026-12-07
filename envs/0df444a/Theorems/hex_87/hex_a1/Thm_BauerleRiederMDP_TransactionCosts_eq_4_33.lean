@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_87.hex_a1.Thm_BauerleRiederMDP_TransactionCosts_eq_4_33
 -- name    : BauerleRiederMDP.TransactionCosts.eq_4_33
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:31:47.60727+00:00
 -- url     : https://prove2.me/theorems/87a10c1d-a15c-42eb-86c7-23c55bc779b0
 -- title:

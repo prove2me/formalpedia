@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_6b.hex_94.Def_MatSemiBurnside_Supplement_G
 -- name    : MatSemiBurnside_Supplement_G
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T05:43:37.940204+00:00
 -- url     : https://prove2.me/theorems/6b94c269-efa0-4d3d-9be0-0b8980d84590
 -- title:

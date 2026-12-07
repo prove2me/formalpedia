@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ff.hex_a2.Def_LawLocalComp_dirRank
 -- name    : LawLocalComp_dirRank
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:09:54.29894+00:00
 -- url     : https://prove2.me/theorems/ffa24ada-bd5c-47d4-9d46-486b143d92cb
 -- title:

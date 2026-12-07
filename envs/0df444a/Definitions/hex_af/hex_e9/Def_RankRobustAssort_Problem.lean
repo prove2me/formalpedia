@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_af.hex_e9.Def_RankRobustAssort_Problem
 -- name    : RankRobustAssort_Problem
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-03T05:25:12.793373+00:00
 -- url     : https://prove2.me/theorems/afe96d22-3294-4433-b01a-c6444195d28e
 -- title:

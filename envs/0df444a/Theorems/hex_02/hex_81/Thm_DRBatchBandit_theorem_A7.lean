@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_02.hex_81.Thm_DRBatchBandit_theorem_A7
 -- name    : DRBatchBandit.theorem_A7
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:23:56.833381+00:00
 -- url     : https://prove2.me/theorems/0281deb2-8961-4d98-9252-9d7a7b3f6d14
 -- title:

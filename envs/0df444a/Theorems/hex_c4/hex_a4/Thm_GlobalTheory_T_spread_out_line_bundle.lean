@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_a4.Thm_GlobalTheory_T_spread_out_line_bundle
 -- name    : GlobalTheory.T.spread_out_line_bundle
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:09:20.924745+00:00
 -- url     : https://prove2.me/theorems/c4a4e32c-a5b3-5fcf-8faf-c6b869586f2b

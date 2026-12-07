@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9d.hex_d8.Def_PottsRapidMixing_RandomCluster
 -- name    : PottsRapidMixing_RandomCluster
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-05T20:52:28.652713+00:00
 -- url     : https://prove2.me/theorems/9dd82e00-6867-41c4-8e6b-87cbbbd0c295
 -- title:

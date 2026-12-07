@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_39.hex_32.Def_RandPurIso_Completion_PRSt
 -- name    : RandPurIso_Completion_PRSt
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T21:26:17.891811+00:00
 -- url     : https://prove2.me/theorems/393256f3-3c1c-4d90-b177-2b6d97746d2f
 -- title:

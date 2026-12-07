@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f4.hex_c0.Thm_MixedManna_lemma_15
 -- name    : MixedManna.lemma_15
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T04:16:13.82593+00:00
 -- url     : https://prove2.me/theorems/f4c04f98-b44d-44f4-8010-95c5b0739b83
 -- title:

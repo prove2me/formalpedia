@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_dd.hex_a1.Thm_RankingCertGap_proposition_2
 -- name    : RankingCertGap.proposition_2
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:55:24.074883+00:00
 -- url     : https://prove2.me/theorems/dda16c23-5847-40b1-81c0-9ea98429a931
 -- title:

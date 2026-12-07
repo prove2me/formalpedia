@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_68.hex_36.Def_MetricMinTest_Supplement_seqStatus
 -- name    : MetricMinTest_Supplement_seqStatus
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T02:27:41.988405+00:00
 -- url     : https://prove2.me/theorems/6836ec1d-eb7c-4555-9363-1703fe1467a7
 -- title:

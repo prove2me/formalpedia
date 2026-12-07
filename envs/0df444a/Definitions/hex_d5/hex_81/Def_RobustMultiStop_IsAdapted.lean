@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d5.hex_81.Def_RobustMultiStop_IsAdapted
 -- name    : RobustMultiStop_IsAdapted
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:29:24.165884+00:00
 -- url     : https://prove2.me/theorems/d5816c44-04c8-44fd-8e05-ca095cdb4453
 -- title:

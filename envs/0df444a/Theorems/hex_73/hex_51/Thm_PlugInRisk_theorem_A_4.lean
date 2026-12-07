@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_73.hex_51.Thm_PlugInRisk_theorem_A_4
 -- name    : PlugInRisk.theorem_A_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:27:02.441982+00:00
 -- url     : https://prove2.me/theorems/7351b628-8cb8-4608-a619-a5f8fa7752cd
 -- title:

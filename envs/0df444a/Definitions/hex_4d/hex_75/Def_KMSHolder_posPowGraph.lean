@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4d.hex_75.Def_KMSHolder_posPowGraph
 -- name    : KMSHolder_posPowGraph
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:40:10.809644+00:00
 -- url     : https://prove2.me/theorems/4d7589b6-c5a3-4423-8f04-c5e4ec19df4e
 -- title:

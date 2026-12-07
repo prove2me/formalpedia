@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_9f.hex_bb.Def_KTUnitary_Synth_TimeUniform
 -- name    : KTUnitary_Synth_TimeUniform
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T03:25:04.75208+00:00
 -- url     : https://prove2.me/theorems/9fbbaf0d-c078-41cd-b696-8605fa4edc08
 -- title:

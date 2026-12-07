@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_50.hex_dc.Thm_SpikyCVP_lemma_4_6
 -- name    : SpikyCVP.lemma_4_6
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T04:47:21.061209+00:00
 -- url     : https://prove2.me/theorems/50dcdf2b-a86d-44d8-9eec-870b9e58085a
 -- title:

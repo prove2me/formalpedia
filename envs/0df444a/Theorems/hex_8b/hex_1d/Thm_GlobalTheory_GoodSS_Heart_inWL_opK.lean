@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_1d.Thm_GlobalTheory_GoodSS_Heart_inWL_opK
 -- name    : GlobalTheory.GoodSS.Heart.inWL_opK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-05T21:08:30.176565+00:00
 -- url     : https://prove2.me/theorems/8b1dc38e-2f66-5bbe-b576-fd3ec76f66f5

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_12.hex_a4.Thm_CongruencyTU_lemma_21
 -- name    : CongruencyTU.lemma_21
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:46:52.593148+00:00
 -- url     : https://prove2.me/theorems/12a4c53b-d096-4b5b-99bf-85ef1c07242c
 -- title:

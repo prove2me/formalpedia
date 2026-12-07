@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_41.Thm_GlobalTheory_WeilAtPlace_om_eq_smul
 -- name    : GlobalTheory.WeilAtPlace.om_eq_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T02:23:57.092872+00:00
 -- url     : https://prove2.me/theorems/6a41f6b0-8d04-5000-b304-14825ef45a1c

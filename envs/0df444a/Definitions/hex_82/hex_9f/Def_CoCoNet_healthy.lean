@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_82.hex_9f.Def_CoCoNet_healthy
 -- name    : CoCoNet_healthy
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:25:17.151168+00:00
 -- url     : https://prove2.me/theorems/829fb405-8aae-484e-96f3-6de4312085dd
 -- title:

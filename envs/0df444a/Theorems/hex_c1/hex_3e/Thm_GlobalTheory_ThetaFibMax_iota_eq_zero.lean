@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_3e.Thm_GlobalTheory_ThetaFibMax_iota_eq_zero
 -- name    : GlobalTheory.ThetaFibMax.iota_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:39:50.014207+00:00
 -- url     : https://prove2.me/theorems/c13e3df6-ba41-50d2-bcde-6eb5dcc6ed0b

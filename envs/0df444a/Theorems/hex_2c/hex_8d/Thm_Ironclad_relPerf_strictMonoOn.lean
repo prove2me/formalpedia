@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_2c.hex_8d.Thm_Ironclad_relPerf_strictMonoOn
 -- name    : Ironclad.relPerf_strictMonoOn
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T21:26:27.787202+00:00
 -- url     : https://prove2.me/theorems/2c8ddb5d-d7e8-4ee0-b9f0-3eb97e9f2ea3
 -- title:

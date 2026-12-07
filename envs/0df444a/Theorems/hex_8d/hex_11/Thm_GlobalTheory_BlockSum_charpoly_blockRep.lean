@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_11.Thm_GlobalTheory_BlockSum_charpoly_blockRep
 -- name    : GlobalTheory.BlockSum.charpoly_blockRep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:24:19.265062+00:00
 -- url     : https://prove2.me/theorems/8d11e27c-97f3-55b7-9a88-1dd0af1c1c6b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_da.Thm_GlobalTheory_ConjScalar_LiftPart_postOn_sum
 -- name    : GlobalTheory.ConjScalar.LiftPart.postOn_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:27:30.755473+00:00
 -- url     : https://prove2.me/theorems/61da655c-f5eb-5d90-b536-55cdeeee5f4b

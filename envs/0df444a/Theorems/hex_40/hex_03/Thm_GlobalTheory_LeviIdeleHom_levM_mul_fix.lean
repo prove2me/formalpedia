@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_03.Thm_GlobalTheory_LeviIdeleHom_levM_mul_fix
 -- name    : GlobalTheory.LeviIdeleHom.levM_mul_fix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:09:51.011094+00:00
 -- url     : https://prove2.me/theorems/40039df5-5fd7-5cc0-a922-f87bd3d80f09

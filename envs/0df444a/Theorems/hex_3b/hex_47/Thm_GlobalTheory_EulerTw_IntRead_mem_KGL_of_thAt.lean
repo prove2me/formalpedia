@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_47.Thm_GlobalTheory_EulerTw_IntRead_mem_KGL_of_thAt
 -- name    : GlobalTheory.EulerTw.IntRead.mem_KGL_of_thAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:31:55.349994+00:00
 -- url     : https://prove2.me/theorems/3b47e02f-d0a9-5732-b1a0-a35a846bb667

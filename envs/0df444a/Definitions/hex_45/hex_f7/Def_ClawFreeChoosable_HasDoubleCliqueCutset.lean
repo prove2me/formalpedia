@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_45.hex_f7.Def_ClawFreeChoosable_HasDoubleCliqueCutset
 -- name    : ClawFreeChoosable_HasDoubleCliqueCutset
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T22:44:43.184816+00:00
 -- url     : https://prove2.me/theorems/45f7e91f-c7be-4ef4-b273-c658dec2df06
 -- title:

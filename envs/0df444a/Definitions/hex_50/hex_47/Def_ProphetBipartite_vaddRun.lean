@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_50.hex_47.Def_ProphetBipartite_vaddRun
 -- name    : ProphetBipartite_vaddRun
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T09:49:15.021986+00:00
 -- url     : https://prove2.me/theorems/50470334-9d6b-4504-b7c3-fe8a7a1ffac3
 -- title:

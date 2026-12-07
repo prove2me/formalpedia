@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_30.hex_52.Def_HeilmanMax3Cut_aR
 -- name    : HeilmanMax3Cut_aR
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T12:27:26.39611+00:00
 -- url     : https://prove2.me/theorems/3052dfc7-92bb-4f9e-8554-afea67ec3423
 -- title:

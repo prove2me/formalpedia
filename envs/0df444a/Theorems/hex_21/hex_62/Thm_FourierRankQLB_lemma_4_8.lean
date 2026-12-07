@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_21.hex_62.Thm_FourierRankQLB_lemma_4_8
 -- name    : FourierRankQLB.lemma_4_8
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T00:44:46.651085+00:00
 -- url     : https://prove2.me/theorems/2162fce9-6157-4018-bad9-dc6c7cb58745
 -- title:

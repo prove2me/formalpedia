@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b9.hex_88.Def_NearOptOWF_Inverter
 -- name    : NearOptOWF_Inverter
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:12:10.191504+00:00
 -- url     : https://prove2.me/theorems/b9889de9-a4a6-4db4-bfee-c4a293ca83a0
 -- title:

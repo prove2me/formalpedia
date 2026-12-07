@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ba.hex_0b.Def_ParetoNCSched_Supplement_levelOf
 -- name    : ParetoNCSched_Supplement_levelOf
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:34:19.648762+00:00
 -- url     : https://prove2.me/theorems/ba0b13b5-6e5f-448b-913f-adee56d925ee
 -- title:

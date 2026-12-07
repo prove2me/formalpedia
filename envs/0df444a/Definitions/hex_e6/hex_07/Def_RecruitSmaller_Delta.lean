@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e6.hex_07.Def_RecruitSmaller_Delta
 -- name    : RecruitSmaller_Delta
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:09:47.504104+00:00
 -- url     : https://prove2.me/theorems/e607475a-377d-456f-80dd-f203d051d792
 -- title:

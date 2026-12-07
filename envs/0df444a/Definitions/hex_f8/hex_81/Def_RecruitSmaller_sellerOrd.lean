@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_f8.hex_81.Def_RecruitSmaller_sellerOrd
 -- name    : RecruitSmaller_sellerOrd
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T12:08:58.020227+00:00
 -- url     : https://prove2.me/theorems/f8810084-3384-4175-a222-563e5060d006
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ab.hex_08.Def_LaconicBarrier_PolyTimeOn
 -- name    : LaconicBarrier_PolyTimeOn
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T21:40:39.4778+00:00
 -- url     : https://prove2.me/theorems/ab081307-d5cc-4673-9e6d-3800219c6612
 -- title:

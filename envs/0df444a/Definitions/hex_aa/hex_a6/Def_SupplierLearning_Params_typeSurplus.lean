@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_aa.hex_a6.Def_SupplierLearning_Params_typeSurplus
 -- name    : SupplierLearning_Params_typeSurplus
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T19:45:53.697969+00:00
 -- url     : https://prove2.me/theorems/aaa62a91-e77b-4742-824d-cdb57c2490f6
 -- title:

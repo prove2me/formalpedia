@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_ee.hex_e1.Thm_CEPolytopeHard_interpolant_bounds
 -- name    : CEPolytopeHard.interpolant_bounds
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T17:16:36.682334+00:00
 -- url     : https://prove2.me/theorems/eee1cb09-02d1-4923-8a22-3ae54373bb63
 -- title:

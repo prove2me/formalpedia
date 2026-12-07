@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_37.hex_d5.Thm_SmoothNestedSim_lemma_EC_2
 -- name    : SmoothNestedSim.lemma_EC_2
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:38:11.413187+00:00
 -- url     : https://prove2.me/theorems/37d5bcae-daf6-4de4-9b50-85b9879a1e50
 -- title:

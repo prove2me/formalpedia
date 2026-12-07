@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_51.hex_6b.Def_LCPlanarSteiner_LPPoint
 -- name    : LCPlanarSteiner_LPPoint
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T17:03:25.642687+00:00
 -- url     : https://prove2.me/theorems/516ba532-16e4-4060-8922-d54b31c3de0d
 -- title:

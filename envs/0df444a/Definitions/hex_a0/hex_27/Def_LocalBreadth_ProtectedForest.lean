@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_a0.hex_27.Def_LocalBreadth_ProtectedForest
 -- name    : LocalBreadth_ProtectedForest
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T10:55:09.63949+00:00
 -- url     : https://prove2.me/theorems/a027af59-736c-4092-9cad-779d326d02db
 -- title:

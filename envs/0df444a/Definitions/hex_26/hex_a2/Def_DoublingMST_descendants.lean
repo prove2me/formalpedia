@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_26.hex_a2.Def_DoublingMST_descendants
 -- name    : DoublingMST_descendants
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T02:33:39.511694+00:00
 -- url     : https://prove2.me/theorems/26a2314a-32ed-41ba-92cf-160871803992
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_fd.hex_e7.Def_QuantumHMMR_xiLaw
 -- name    : QuantumHMMR_xiLaw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T06:36:11.983367+00:00
 -- url     : https://prove2.me/theorems/fde75997-333b-4ca9-a1b4-2a0abb95bde8
 -- title:

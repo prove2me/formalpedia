@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4e.hex_9c.Def_BrouwerLaplacian_centering
 -- name    : BrouwerLaplacian_centering
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:58:20.058292+00:00
 -- url     : https://prove2.me/theorems/4e9c2c4e-1592-4760-a3d6-58e4a7b60c40
 -- title:

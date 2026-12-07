@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_6e.hex_19.Thm_KallMayerSLP_Bonferroni_eq_3_18_spanning_tree_bound
 -- name    : KallMayerSLP.Bonferroni.eq_3_18_spanning_tree_bound
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-30T22:14:50.308989+00:00
 -- url     : https://prove2.me/theorems/6e191e4c-fe57-484a-a343-9dd768546ba3
 -- title:

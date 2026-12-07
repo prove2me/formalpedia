@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_4b.Thm_GlobalTheory_LiftClassSum_exists_low
 -- name    : GlobalTheory.LiftClassSum.exists_low
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:44:52.963397+00:00
 -- url     : https://prove2.me/theorems/974b86c4-a212-5a81-8ddc-f36c7a252c86

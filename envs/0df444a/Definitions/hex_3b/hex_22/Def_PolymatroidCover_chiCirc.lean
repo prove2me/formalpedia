@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3b.hex_22.Def_PolymatroidCover_chiCirc
 -- name    : PolymatroidCover_chiCirc
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:19:09.842343+00:00
 -- url     : https://prove2.me/theorems/3b22e00c-451c-42e4-b3e2-1f85b2eea44f
 -- title:

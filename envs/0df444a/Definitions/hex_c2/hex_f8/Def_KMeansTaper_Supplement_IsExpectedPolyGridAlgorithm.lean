@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c2.hex_f8.Def_KMeansTaper_Supplement_IsExpectedPolyGridAlgorithm
 -- name    : KMeansTaper_Supplement_IsExpectedPolyGridAlgorithm
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-17T04:45:25.344814+00:00
 -- url     : https://prove2.me/theorems/c2f88ffc-25b8-4521-9496-e84910dac243
 -- title:

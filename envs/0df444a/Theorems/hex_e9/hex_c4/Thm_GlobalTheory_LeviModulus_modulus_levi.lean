@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_c4.Thm_GlobalTheory_LeviModulus_modulus_levi
 -- name    : GlobalTheory.LeviModulus.modulus_levi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:45:00.215472+00:00
 -- url     : https://prove2.me/theorems/e9c4cefb-56ab-5cc4-bbdf-ed0cc020159e

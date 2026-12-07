@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7c.hex_b5.Def_AccelSGDGrowth_phi
 -- name    : AccelSGDGrowth_phi
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T02:29:39.190309+00:00
 -- url     : https://prove2.me/theorems/7cb5f88e-1da4-4ee3-97e8-32264db03a29
 -- title:

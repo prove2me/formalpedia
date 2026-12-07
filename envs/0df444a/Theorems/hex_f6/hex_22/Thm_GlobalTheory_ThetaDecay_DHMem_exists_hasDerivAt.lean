@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_22.Thm_GlobalTheory_ThetaDecay_DHMem_exists_hasDerivAt
 -- name    : GlobalTheory.ThetaDecay.DHMem.exists_hasDerivAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:13:26.208288+00:00
 -- url     : https://prove2.me/theorems/f62232af-1765-5480-a4d8-d7dc857c53ce

@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_45.hex_3c.Thm_RandomQueryXOR_lemma_4_16
 -- name    : RandomQueryXOR.lemma_4_16
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T06:13:58.638215+00:00
 -- url     : https://prove2.me/theorems/453c2f97-91ff-449a-9fd1-c40111a896a2
 -- title:

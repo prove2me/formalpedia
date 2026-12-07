@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_88.Thm_GlobalTheory_ArchFinSplit_pr_mul_pr_compl
 -- name    : GlobalTheory.ArchFinSplit.pr_mul_pr_compl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:03:21.596705+00:00
 -- url     : https://prove2.me/theorems/a2880bed-bccd-57e0-bb6f-5fe394048115

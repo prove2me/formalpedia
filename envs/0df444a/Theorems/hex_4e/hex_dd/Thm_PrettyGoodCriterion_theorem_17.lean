@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_4e.hex_dd.Thm_PrettyGoodCriterion_theorem_17
 -- name    : PrettyGoodCriterion.theorem_17
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T08:37:33.863081+00:00
 -- url     : https://prove2.me/theorems/4edd7e71-80ef-4eca-9f52-190d1aa2b2df
 -- title:

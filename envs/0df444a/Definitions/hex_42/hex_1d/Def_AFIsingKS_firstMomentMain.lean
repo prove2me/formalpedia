@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_42.hex_1d.Def_AFIsingKS_firstMomentMain
 -- name    : AFIsingKS_firstMomentMain
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-07T10:13:43.795812+00:00
 -- url     : https://prove2.me/theorems/421d7856-1259-49c2-a0d6-85501933d773
 -- title:

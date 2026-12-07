@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_0f.hex_8f.Thm_LearningBasedRO_lemma_3
 -- name    : LearningBasedRO.lemma_3
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T13:31:03.804856+00:00
 -- url     : https://prove2.me/theorems/0f8fe496-7436-4fc9-bdda-308e95d7c925
 -- title:

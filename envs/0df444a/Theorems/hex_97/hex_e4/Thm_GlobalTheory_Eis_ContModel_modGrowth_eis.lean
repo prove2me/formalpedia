@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_e4.Thm_GlobalTheory_Eis_ContModel_modGrowth_eis
 -- name    : GlobalTheory.Eis.ContModel.modGrowth_eis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:42:41.401478+00:00
 -- url     : https://prove2.me/theorems/97e414aa-919c-56d6-b7a7-f31699edec5a

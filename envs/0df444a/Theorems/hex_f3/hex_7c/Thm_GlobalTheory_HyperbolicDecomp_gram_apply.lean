@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_7c.Thm_GlobalTheory_HyperbolicDecomp_gram_apply
 -- name    : GlobalTheory.HyperbolicDecomp.gram_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:09:19.917012+00:00
 -- url     : https://prove2.me/theorems/f37cb77c-8634-5164-98bf-544860a7491f

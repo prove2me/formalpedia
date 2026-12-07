@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_04.hex_29.Def_CSPSubsample_probWR
 -- name    : CSPSubsample_probWR
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-08T07:15:20.392232+00:00
 -- url     : https://prove2.me/theorems/04299bcf-a4e9-4bf1-9de0-3f535b6552e2
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_8c.hex_10.Def_SNPTreedepth_Supplement_HasTrackLayout
 -- name    : SNPTreedepth_Supplement_HasTrackLayout
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T04:53:27.979479+00:00
 -- url     : https://prove2.me/theorems/8c10b45e-06a4-45d3-9bc4-82181d3bec66
 -- title:

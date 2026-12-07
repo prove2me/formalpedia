@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_67.hex_fa.Def_CovariateSAA_Assumptions
 -- name    : CovariateSAA_Assumptions
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:29:11.025442+00:00
 -- url     : https://prove2.me/theorems/67fa0565-47c1-41be-8839-fe5cbfba3612
 -- title:

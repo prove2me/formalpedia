@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_d6.Thm_GlobalTheory_OneMapRef_Equivar_latW_injective
 -- name    : GlobalTheory.OneMapRef.Equivar.latW_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T01:53:56.050384+00:00
 -- url     : https://prove2.me/theorems/89d60a03-8a60-5054-8ca5-345a9830a95e

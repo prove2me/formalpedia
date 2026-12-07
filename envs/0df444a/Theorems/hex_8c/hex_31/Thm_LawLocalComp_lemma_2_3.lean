@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_8c.hex_31.Thm_LawLocalComp_lemma_2_3
 -- name    : LawLocalComp.lemma_2_3
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T03:12:30.582853+00:00
 -- url     : https://prove2.me/theorems/8c313ba2-d467-47b1-996d-21bf38110dca
 -- title:

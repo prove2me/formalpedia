@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_34.hex_13.Def_BauerleRiederMDP_NoArbitrage_valueFunction
 -- name    : BauerleRiederMDP_NoArbitrage_valueFunction
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-04T06:26:04.085869+00:00
 -- url     : https://prove2.me/theorems/3413bf67-f50c-4db9-83c1-97cb569aade4
 -- title:

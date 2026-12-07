@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_00.hex_1f.Thm_PlantedIQP_lemma_16
 -- name    : PlantedIQP.lemma_16
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T07:20:27.1625+00:00
 -- url     : https://prove2.me/theorems/001f00b7-1e8b-4a56-b292-efa25fdb8381
 -- title:

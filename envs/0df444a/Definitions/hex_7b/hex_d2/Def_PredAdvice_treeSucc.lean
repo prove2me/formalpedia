@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_7b.hex_d2.Def_PredAdvice_treeSucc
 -- name    : PredAdvice_treeSucc
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T11:34:56.332766+00:00
 -- url     : https://prove2.me/theorems/7bd21b3f-0471-4462-8a0f-55308ad0d979
 -- title:

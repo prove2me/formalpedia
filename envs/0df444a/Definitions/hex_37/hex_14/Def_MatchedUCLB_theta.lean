@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_37.hex_14.Def_MatchedUCLB_theta
 -- name    : MatchedUCLB_theta
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T01:29:17.126221+00:00
 -- url     : https://prove2.me/theorems/37147c0a-2b8a-4c04-81ef-1199ff6c0ba6
 -- title:

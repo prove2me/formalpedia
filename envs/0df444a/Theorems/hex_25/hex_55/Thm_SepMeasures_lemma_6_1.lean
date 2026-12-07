@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_25.hex_55.Thm_SepMeasures_lemma_6_1
 -- name    : SepMeasures.lemma_6_1
 -- status  : Proved
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T09:11:39.329556+00:00
 -- url     : https://prove2.me/theorems/255512b5-d539-4866-a035-0433ac8c5ada
 -- title:

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d0.hex_74.Def_ReserveLB_resOf
 -- name    : ReserveLB_resOf
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:28:53.508983+00:00
 -- url     : https://prove2.me/theorems/d074f11d-20a3-4425-9c10-36b27b2d0114
 -- title:

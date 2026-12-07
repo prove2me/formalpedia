@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_c9.hex_c6.Def_ParetoIneff_Mech_IsComponents
 -- name    : ParetoIneff_Mech_IsComponents
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:24:51.746359+00:00
 -- url     : https://prove2.me/theorems/c9c6f942-2fc2-4816-9afc-d9eef3e00fec
 -- title:

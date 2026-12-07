@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_ea.hex_f9.Def_MaxMinFracSched_tt
 -- name    : MaxMinFracSched_tt
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T02:18:12.750205+00:00
 -- url     : https://prove2.me/theorems/eaf937ae-7c9b-48f9-b14c-8a967ac74387
 -- title:

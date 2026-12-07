@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_e7.hex_87.Def_TolProdTest_acceptProbMixed
 -- name    : TolProdTest_acceptProbMixed
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T03:25:42.542752+00:00
 -- url     : https://prove2.me/theorems/e7877567-ff2e-4f2c-8fdb-b1fb37d79189
 -- title:

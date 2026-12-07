@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_4a.hex_93.Def_GradedReserve_Supplement_profileLaw
 -- name    : GradedReserve_Supplement_profileLaw
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T03:35:29.523969+00:00
 -- url     : https://prove2.me/theorems/4a93e80a-b007-48c3-a9f3-df7204bf9d36
 -- title:

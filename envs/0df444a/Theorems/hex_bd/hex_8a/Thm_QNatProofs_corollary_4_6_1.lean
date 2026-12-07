@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_bd.hex_8a.Thm_QNatProofs_corollary_4_6_1
 -- name    : QNatProofs.corollary_4_6_1
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-10T22:04:34.581801+00:00
 -- url     : https://prove2.me/theorems/bd8a5622-0918-4571-8e9e-1e0d654ab969
 -- title:

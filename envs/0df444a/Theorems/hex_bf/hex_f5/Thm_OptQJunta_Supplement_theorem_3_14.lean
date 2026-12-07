@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_bf.hex_f5.Thm_OptQJunta_Supplement_theorem_3_14
 -- name    : OptQJunta.Supplement.theorem_3_14
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T00:15:57.703109+00:00
 -- url     : https://prove2.me/theorems/bff5ee00-6baf-4b25-af17-5ab0aa8b2fad
 -- title:

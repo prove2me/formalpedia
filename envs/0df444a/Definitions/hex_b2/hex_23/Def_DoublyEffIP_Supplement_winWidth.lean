@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_b2.hex_23.Def_DoublyEffIP_Supplement_winWidth
 -- name    : DoublyEffIP_Supplement_winWidth
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-16T01:38:55.664597+00:00
 -- url     : https://prove2.me/theorems/b2235fc0-7f0e-45fe-b106-b47175078095
 -- title:

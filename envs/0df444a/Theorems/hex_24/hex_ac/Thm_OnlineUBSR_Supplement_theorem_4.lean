@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_24.hex_ac.Thm_OnlineUBSR_Supplement_theorem_4
 -- name    : OnlineUBSR.Supplement.theorem_4
 -- status  : Open
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-26T21:41:42.966872+00:00
 -- url     : https://prove2.me/theorems/24ace373-d7b8-4733-aad7-66d546dd5292
 -- title:

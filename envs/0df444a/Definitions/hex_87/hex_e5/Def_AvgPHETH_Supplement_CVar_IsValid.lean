@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_87.hex_e5.Def_AvgPHETH_Supplement_CVar_IsValid
 -- name    : AvgPHETH_Supplement_CVar_IsValid
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-22T04:36:04.5702+00:00
 -- url     : https://prove2.me/theorems/87e57d62-cfc3-494c-9a10-c2cccadfbd2c
 -- title:

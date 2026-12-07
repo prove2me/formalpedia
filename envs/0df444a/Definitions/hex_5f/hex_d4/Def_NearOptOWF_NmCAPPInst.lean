@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_5f.hex_d4.Def_NearOptOWF_NmCAPPInst
 -- name    : NearOptOWF_NmCAPPInst
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-09T23:12:34.492852+00:00
 -- url     : https://prove2.me/theorems/5fd465d2-a828-46ab-97e1-73138ab7ad7d
 -- title:

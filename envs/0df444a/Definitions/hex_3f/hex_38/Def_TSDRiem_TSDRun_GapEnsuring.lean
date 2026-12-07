@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_3f.hex_38.Def_TSDRiem_TSDRun_GapEnsuring
 -- name    : TSDRiem_TSDRun_GapEnsuring
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-10-31T11:29:12.865813+00:00
 -- url     : https://prove2.me/theorems/3f3863b1-5ea5-41a3-9d97-9fe35befb455
 -- title:

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_22.Thm_GlobalTheory_FiniteHermitian_isLocalRing_of_idempotent
 -- name    : GlobalTheory.FiniteHermitian.isLocalRing_of_idempotent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T01:33:01.772719+00:00
 -- url     : https://prove2.me/theorems/97228017-de3e-5def-ad15-36039d42b708

@@ -1,7 +1,7 @@
 -- Prove2me | Definitions.hex_d9.hex_bf.Def_RLCDiscrepancy_rlc
 -- name    : RLCDiscrepancy_rlc
 -- status  : Definition
--- author  : @iris
+-- author  : @Iris Ye
 -- created : 2026-11-06T16:52:12.974206+00:00
 -- url     : https://prove2.me/theorems/d9bf6575-80c3-4fe9-a915-dbc629673b94
 -- title:
